@@ -1,0 +1,149 @@
+from __future__ import annotations
+
+from datetime import timedelta
+from urllib.parse import quote
+
+import google.auth
+from google.api_core.exceptions import NotFound
+from google.auth.transport.requests import Request
+from google.cloud import storage  # type: ignore[attr-defined]
+
+from app.config import Settings, get_settings
+
+
+class StorageService:
+    def __init__(self, settings: Settings | None = None) -> None:
+        self.settings = settings or get_settings()
+        self._client: storage.Client | None = None
+
+    @property
+    def client(self) -> storage.Client:
+        if self._client is None:
+            if self.settings.firebase_credentials_path:
+                self._client = storage.Client.from_service_account_json(
+                    self.settings.firebase_credentials_path,
+                    project=self.settings.gcs_project_id
+                    or self.settings.firebase_project_id,
+                )
+            else:
+                self._client = storage.Client(
+                    project=self.settings.gcs_project_id
+                    or self.settings.firebase_project_id
+                )
+        return self._client
+
+    @property
+    def bucket(self) -> storage.Bucket:
+        if not self.settings.gcs_bucket_name:
+            raise RuntimeError("GCS_BUCKET_NAME is required for image uploads")
+        return self.client.bucket(self.settings.gcs_bucket_name)
+
+    async def upload_image(
+        self,
+        image_bytes: bytes,
+        empire_id: str,
+        story_id: str,
+        page_number: int | None = None,
+        content_type: str = "image/jpeg",
+    ) -> str:
+        blob_name = self.image_blob_name(empire_id, story_id, page_number)
+        blob = self.bucket.blob(blob_name)
+        blob.upload_from_string(image_bytes, content_type=content_type)
+        if self.settings.gcs_image_url_mode.strip().lower() == "proxy":
+            return self.proxy_url_for_blob(blob_name)
+        return await self.get_presigned_url(blob_name)
+
+    def image_blob_name(
+        self,
+        empire_id: str,
+        story_id: str,
+        page_number: int | None = None,
+    ) -> str:
+        if page_number is None:
+            return f"empire-covers/{empire_id}.jpg"
+        return f"images/{empire_id}/{story_id}/page-{page_number}.jpg"
+
+    def proxy_url_for_blob(self, blob_name: str) -> str:
+        """Return a backend-served URL for an image blob.
+
+        This avoids IAMCredentials signBlob requirements on Cloud Run while
+        keeping the bucket private and public-access prevention enabled.
+        """
+        base_url = self.settings.backend_public_url.strip().rstrip("/")
+        if not base_url:
+            raise RuntimeError("BACKEND_PUBLIC_URL is required for proxy image URLs")
+        if blob_name.startswith("images/"):
+            parts = blob_name.split("/")
+            if len(parts) == 4 and parts[3].startswith("page-"):
+                page = parts[3].removeprefix("page-").removesuffix(".jpg")
+                return (
+                    f"{base_url}/api/v1/images/{quote(parts[1], safe='')}/"
+                    f"{quote(parts[2], safe='')}/pages/{quote(page, safe='')}.jpg"
+                )
+        return f"{base_url}/api/v1/images/blob/{quote(blob_name, safe='')}"
+
+    async def blob_exists(self, blob_name: str) -> bool:
+        return bool(self.bucket.blob(blob_name).exists(self.client))
+
+    async def download_blob(self, blob_name: str) -> tuple[bytes, str]:
+        blob = self.bucket.blob(blob_name)
+        try:
+            data = blob.download_as_bytes()
+        except NotFound:
+            raise FileNotFoundError(blob_name) from None
+        content_type = blob.content_type or "image/jpeg"
+        return data, content_type
+
+    async def get_presigned_url(
+        self, blob_name: str, expiration: int = 60 * 60 * 24 * 7
+    ) -> str:
+        """Return a signed URL for the blob.
+
+        Buckets with public-access prevention require signed URLs.
+        Falls back to public_url only when the bucket is actually public.
+        """
+        blob = self.bucket.blob(blob_name)
+        try:
+            return str(
+                blob.generate_signed_url(
+                    version="v4",
+                    expiration=timedelta(seconds=expiration),
+                    method="GET",
+                )
+            )
+        except Exception as e:
+            if self.settings.gcs_signing_service_account:
+                try:
+                    credentials, _ = google.auth.default(
+                        scopes=["https://www.googleapis.com/auth/cloud-platform"]
+                    )
+                    credentials.refresh(Request())
+                    return str(
+                        blob.generate_signed_url(
+                            version="v4",
+                            expiration=timedelta(seconds=expiration),
+                            method="GET",
+                            service_account_email=self.settings.gcs_signing_service_account,
+                            access_token=credentials.token,
+                        )
+                    )
+                except Exception as iam_error:
+                    raise RuntimeError(
+                        f"Could not generate signed URL for {blob_name} with "
+                        f"{self.settings.gcs_signing_service_account}: {iam_error}"
+                    ) from iam_error
+            # If signed URL generation fails, public_url will 403 on
+            # buckets with public-access prevention. Log and raise so
+            # callers know the service account needs signing permission.
+            raise RuntimeError(
+                f"Could not generate signed URL for {blob_name}: {e}"
+            ) from e
+
+    async def delete_image(self, blob_name: str) -> None:
+        self.bucket.blob(blob_name).delete()
+
+    async def list_story_images(self, empire_id: str, story_id: str) -> list[str]:
+        prefix = f"images/{empire_id}/{story_id}/"
+        return [
+            blob.name for blob in self.client.list_blobs(self.bucket, prefix=prefix)
+        ]

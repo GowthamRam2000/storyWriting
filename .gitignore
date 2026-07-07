@@ -1,0 +1,161 @@
+# =============================================================================
+# INDIAN EMPIRES STORY BOOK — ROOT .gitignore
+# DO NOT remove lines without discussion. This protects secrets and build artifacts.
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Secrets & Environment
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+fire.json
+firebase-adminsdk-*.json
+serviceAccountKey.json
+backend/secrets/
+
+# ---------------------------------------------------------------------------
+# Python (Backend)
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.env/
+*.egg-info/
+dist/
+build/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.dmypy/
+.ruff_cache/
+.uv-cache/
+graphify-out/
+
+# ---------------------------------------------------------------------------
+# Node (Frontend)
+# ---------------------------------------------------------------------------
+node_modules/
+.next/
+out/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# ---------------------------------------------------------------------------
+# Firebase / GCP
+# ---------------------------------------------------------------------------
+*adminsdk*.json
+serviceAccountKey.json
+fire.json
+.firebase/
+firestore-debug.log
+ui-debug.log
+
+# ---------------------------------------------------------------------------
+# IDEs & Editors
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.lnk
+
+# ---------------------------------------------------------------------------
+# Testing
+# ---------------------------------------------------------------------------
+htmlcov/
+.coverage
+.pytest_cache/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# ---------------------------------------------------------------------------
+# Docker
+# ---------------------------------------------------------------------------
+*.env.docker
+
+# ---------------------------------------------------------------------------
+# Misc
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+scripts/last_generation.json
+scripts/last_generation.partial.json
+scripts/*.jpg
+frontend/cd
+
+# ---------------------------------------------------------------------------
+# Deploy configs with real infra values — commit the *.example templates only
+# ---------------------------------------------------------------------------
+.firebaserc
+cloudbuild.backend.yaml
+cloudbuild.frontend.yaml
+backend/cloudrun.env.yaml
+backend/cloudrun*.env.yaml
+
+# ---------------------------------------------------------------------------
+# Generation output (large, local-only). Curated samples live in benchmark/.
+# ---------------------------------------------------------------------------
+scripts/output/
+backend/scripts/output/
+
+# ---------------------------------------------------------------------------
+# Agent / local tooling (not part of the public repo)
+# ---------------------------------------------------------------------------
+.codex/
+.hermes/
+.claude/
+.playwright-mcp/
+.graphifyignore
+AGENTS.md
+docs/superpowers/
+
+# ---------------------------------------------------------------------------
+# Root-level scratch screenshots / dev images (README art lives in docs/assets/)
+# ---------------------------------------------------------------------------
+/*.png
+/*.jpg
+/*.jpeg

@@ -1,0 +1,11 @@
+[project]
+name = "story"
+version = "0.1.0"
+description = "AI-powered Indian Empires Story Book"
+requires-python = ">=3.14"
+dependencies = [
+    "ollama>=0.6.1",
+]
+
+[tool.uv.workspace]
+members = ["backend"]

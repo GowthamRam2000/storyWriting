@@ -1,0 +1,68 @@
+# =============================================================================
+# Indian Empires Story Book — Local Development Stack
+# Includes: FastAPI backend, Firebase emulators
+# =============================================================================
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+      target: production
+    container_name: storybook-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../.env
+    environment:
+      - BACKEND_HOST=0.0.0.0
+      - BACKEND_PORT=8000
+      - BACKEND_RELOAD=false
+      - FIRESTORE_EMULATOR_HOST=firebase-emulators:8080
+      - FIREBASE_AUTH_EMULATOR_HOST=firebase-emulators:9099
+      - FIREBASE_STORAGE_EMULATOR_HOST=firebase-emulators:9199
+    volumes:
+      - ../backend/app:/app/app:ro
+    depends_on:
+      firebase-emulators:
+        condition: service_healthy
+    networks:
+      - storybook-net
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  firebase-emulators:
+    image: andreysenov/firebase-tools:latest
+    container_name: storybook-firebase
+    ports:
+      - "4000:4000"   # Emulator UI
+      - "8080:8080"   # Firestore
+      - "9099:9099"   # Auth
+      - "9199:9199"   # Storage
+      - "9005:9005"   # Pub/Sub
+    volumes:
+      - ../firebase.json:/home/node/firebase.json:ro
+      - ../firestore.rules:/home/node/firestore.rules:ro
+      - ../storage.rules:/home/node/storage.rules:ro
+      - ../firestore.indexes.json:/home/node/firestore.indexes.json:ro
+      - firebase-data:/home/node/.cache
+    command: firebase emulators:start --project demo-storybook --only auth,firestore,storage,ui
+    networks:
+      - storybook-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:4000"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+networks:
+  storybook-net:
+    driver: bridge
+
+volumes:
+  firebase-data:

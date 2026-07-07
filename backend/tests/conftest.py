@@ -1,0 +1,184 @@
+"""Pytest fixtures and dependency overrides."""
+
+from __future__ import annotations
+
+from collections.abc import Iterator
+from datetime import UTC, datetime
+from typing import Any
+
+import pytest
+from fastapi.testclient import TestClient
+
+from app.config import get_settings
+from app.dependencies import (
+    get_auth_service,
+    get_firestore_service,
+    verify_firebase_token,
+)
+from app.main import app
+from app.models.empire import Empire
+from app.models.page import Page
+from app.models.story import Story
+from app.models.user import UserProgress
+
+
+class FakeFirestoreService:
+    def __init__(self) -> None:
+        self.empires: dict[str, Empire] = {
+            "chola-empire": Empire(
+                id="chola-empire",
+                name="Chola Empire",
+                name_native="Chola",
+                time_period="c. 300 BCE - 1279 CE",
+                region="South India",
+                capital=["Thanjavur", "Gangaikonda Cholapuram"],
+                overview="A maritime empire known for temples, bronze art, and ocean trade.",
+                story_count=20,
+                published_story_count=1,
+                tags=["maritime", "temple", "bronze"],
+            )
+        }
+        self.stories: dict[str, Story] = {
+            "story-1": Story(
+                id="story-1",
+                empire_id="chola-empire",
+                title="The Bronze Messenger",
+                target_age=14,
+                summary="A young apprentice carries a secret through Thanjavur.",
+                pages=[
+                    Page(
+                        number=1,
+                        content=(
+                            "Kannan waited near the bronze workshop while temple "
+                            "bells sounded across Thanjavur."
+                        ),
+                    ),
+                    Page(
+                        number=2,
+                        content=(
+                            "His mentor explained that the story's messenger was "
+                            "invented, though bronze casting was a real Chola craft."
+                        ),
+                    ),
+                ],
+                generation_status="published",
+            )
+        }
+        self.progress: dict[str, UserProgress] = {}
+        self.reader_qa_usage: dict[str, int] = {}
+
+    async def create_empire(self, empire: Empire) -> None:
+        self.empires[empire.id] = empire
+
+    async def get_empire(self, empire_id: str) -> Empire | None:
+        return self.empires.get(empire_id)
+
+    async def list_empires(
+        self, limit: int = 100, offset: int = 0
+    ) -> tuple[list[Empire], int]:
+        values = sorted(self.empires.values(), key=lambda item: item.name)
+        return values[offset : offset + limit], len(values)
+
+    async def update_empire(self, empire_id: str, data: dict[str, Any]) -> None:
+        empire = self.empires[empire_id]
+        self.empires[empire_id] = empire.model_copy(update=data)
+
+    async def create_story(self, story: Story) -> None:
+        self.stories[story.id] = story
+
+    async def get_story(self, story_id: str) -> Story | None:
+        return self.stories.get(story_id)
+
+    async def list_stories_by_empire(
+        self,
+        empire_id: str,
+        target_age: int | None = None,
+        limit: int = 50,
+        offset: int = 0,
+    ) -> tuple[list[Story], int]:
+        values = [
+            story for story in self.stories.values() if story.empire_id == empire_id
+        ]
+        if target_age is not None:
+            values = [story for story in values if story.target_age == target_age]
+        values = sorted(values, key=lambda item: item.title)
+        return values[offset : offset + limit], len(values)
+
+    async def get_progress(self, user_id: str, story_id: str) -> UserProgress | None:
+        return self.progress.get(f"{user_id}:{story_id}")
+
+    async def save_progress(self, progress: UserProgress) -> None:
+        progress.updated_at = datetime.now(UTC)
+        self.progress[f"{progress.user_id}:{progress.story_id}"] = progress
+
+    async def consume_reader_qa_quota(
+        self,
+        user_id: str,
+        *,
+        daily_limit: int = 30,
+        now: datetime | None = None,
+    ) -> dict[str, object]:
+        usage_date = (now or datetime.now(UTC)).date().isoformat()
+        key = f"{user_id}:{usage_date}"
+        count = self.reader_qa_usage.get(key, 0)
+        if count >= daily_limit:
+            return {
+                "allowed": False,
+                "count": count,
+                "limit": daily_limit,
+                "remaining": 0,
+                "date": usage_date,
+            }
+        count += 1
+        self.reader_qa_usage[key] = count
+        return {
+            "allowed": True,
+            "count": count,
+            "limit": daily_limit,
+            "remaining": max(0, daily_limit - count),
+            "date": usage_date,
+        }
+
+    async def refund_reader_qa_quota(
+        self,
+        user_id: str,
+        *,
+        now: datetime | None = None,
+    ) -> None:
+        usage_date = (now or datetime.now(UTC)).date().isoformat()
+        key = f"{user_id}:{usage_date}"
+        self.reader_qa_usage[key] = max(0, self.reader_qa_usage.get(key, 0) - 1)
+
+
+class FakeAuthService:
+    async def verify_token(self, token: str) -> dict[str, object]:
+        if token != "valid-token":
+            return {"uid": "", "email": "", "verified": False}
+        return {"uid": "user-1", "email": "reader@example.com", "verified": True}
+
+
+@pytest.fixture
+def fake_firestore() -> FakeFirestoreService:
+    return FakeFirestoreService()
+
+
+@pytest.fixture
+def client(fake_firestore: FakeFirestoreService) -> Iterator[TestClient]:
+    async def override_firestore() -> FakeFirestoreService:
+        return fake_firestore
+
+    async def override_auth() -> FakeAuthService:
+        return FakeAuthService()
+
+    async def override_token() -> dict[str, object]:
+        return {"uid": "user-1", "email": "reader@example.com", "verified": True}
+
+    app.dependency_overrides[get_firestore_service] = override_firestore
+    app.dependency_overrides[get_auth_service] = override_auth
+    app.dependency_overrides[verify_firebase_token] = override_token
+    get_settings().admin_api_key = "test-admin-key"
+    get_settings().sarvam_api_key = "test-sarvam-key"
+    get_settings().reader_qa_daily_limit = 30
+    with TestClient(app) as test_client:
+        yield test_client
+    app.dependency_overrides.clear()

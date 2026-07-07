@@ -1,0 +1,61 @@
+id: maurya-empire
+name: Maurya Empire
+name_tamil: மௌரியர்
+time_period: 322–185 BCE
+region: Most of the Indian subcontinent
+capital: Pataliputra
+overview: >
+  From the blood-soaked fields of Kalinga, Ashoka built an empire of peace.
+  His edicts — carved into rock and pillar — still whisper across India.
+  The Mauryans gave us the first unified India, the Arthashastra, and the spread of Buddhism.
+period_context: >
+  Iron Age empire, peak under Chandragupta Maurya (322–298 BCE) and Ashoka (268–232 BCE).
+  Kalinga war (261 BCE) was a turning point. Rock and pillar edicts across the subcontinent.
+  Pataliputra was one of the world's largest cities. Chanakya's Arthashastra describes
+  governance and espionage. Buddhism spread through Ashoka's missions. No temple architecture
+  yet — stupas (Sanchi) were the main Buddhist monuments. No Nataraja, no gopurams,
+  no medieval guild systems. Iron metallurgy advanced (Delhi Iron Pillar).
+material_culture: >
+  Cotton garments in unstitched lengths (antariya and uttariya). Men wore lower garment
+  with upper cloth draped. Courtiers in finer muslin, commoners in coarse cotton.
+  No silk garments for common use. Wooden and clay architecture predominated; stone
+  construction was emerging (Ashokan pillars). Iron tools and weapons. Palm-leaf
+  manuscripts scratched with stylus. Coins were punch-marked silver. No paper,
+  no leather-bound books, no quills.
+settings_menu:
+  - "edict-inscriber's apprentice — carving Ashoka's rock edicts, chiseling Brahmi script"
+  - "Pataliputra market trader's daughter — punch-marked coins, grain and cloth stalls"
+  - "stonemason's family carving Ashokan pillars — sandstone polishing, elephant capital work"
+  - "royal courier trained in the Arthashastra's spy service — disguised messages, forest trails"
+  - "riverboat family on the Ganges — grain barges, ferry tolls at Pataliputra's water gate"
+  - "elephant-keeper's family in the royal stables — war elephants, forest capture camps"
+  - "Buddhist monastery novice near a stupa — almsgiving rounds, palm-leaf recitation"
+  - "irrigation-canal worker's family on Magadhan farmland — wheat and barley fields, state land tax"
+  - "royal mint apprentice — silver punch-marked coin stamping, metal assay"
+  - "caravan trader's family on the royal highway — salt, iron, and cotton goods, toll posts"
+  - "potter's family supplying the wooden palace kitchens — clay storage jars, kiln firing"
+  - "forest village family under Mauryan forest law — timber tax, Ashoka's animal-protection edicts"
+sensory_texture: >
+  Pataliputra's wooden palace and moated ramparts sit where the Son meets the Ganges;
+  watchtowers and drawbridges guard the river gates. Markets smell of sesame oil
+  frying, ghee, and boiling rice; wheat and barley porridge, black gram dal, honey,
+  and jujube or mango in season are everyday food. Black pepper and long pepper carry
+  the heat — no chili, no potato, no tomato, centuries before those crops reach India.
+  Elephants trumpet from the royal stables; ox-cart wheels grind on packed-earth
+  highways; town criers read out royal edicts at crossroads for those who cannot
+  read the pillar inscriptions themselves. Sandalwood and incense mark ritual
+  occasions; monsoon swells the Ganges and floods low fields. No temples yet — stupas
+  and thatched viharas are the religious buildings; no paper, no tea.
+speech_texture: >
+  A respected person is addressed as arya (noble one) — the root that, centuries
+  later, becomes the suffix -ji, which does not exist yet. The king is deva (my
+  lord) or rajan; his ministers are amatyas. A courteous stranger is bhadra (good
+  sir). Kin terms: tata (father), amba (mother), putra (son), bhagini (sister). A
+  Buddhist monk is bhadanta or bhante (venerable one). Alarm or grief draws out
+  "hā hā"; greeting is added palms (anjali), not a bow.
+tags:
+  - buddhism
+  - ashoka
+  - kalinga
+  - governance
+story_count: 20
