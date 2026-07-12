@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any, Literal
 
 import structlog
+from google.genai import types as genai_types
 
 from app.config import Settings, get_settings
 from app.models.page import Page
@@ -22,6 +23,8 @@ from app.pipeline.prompts import (
     ADVERSARIAL_REPAIR_USER,
     AI_PROSE_PASS_SYSTEM,
     AI_PROSE_PASS_USER,
+    BANNED_PHRASE_MICRO_EDIT_SYSTEM,
+    BANNED_PHRASE_MICRO_EDIT_USER,
     IMAGE_PROMPT_SYSTEM,
     IMAGE_PROMPT_USER,
     IMAGE_QA_SYSTEM,
@@ -58,6 +61,7 @@ from app.pipeline.prompts import (
 )
 from app.pipeline.state import StoryState
 from app.pipeline.story_quality import (
+    _PUBLIC_PROOF_MARKERS,
     find_ai_prose_issues,
     find_awkward_generated_diction,
     find_dialogue_tag_tics,
@@ -68,12 +72,14 @@ from app.pipeline.story_quality import (
     find_stock_idioms,
     find_teen_clarity_issues,
     find_youth_authority_reward,
+    fingerprint_for,
 )
 from app.services.firestore import FirestoreService
 from app.services.gemini_client import GeminiClient
 from app.services.imagen_client import ImagenClient, content_type_for_image
 from app.services.llm_client import StoryLLMClient, is_gemini_model
 from app.services.ollama_client import OllamaClient
+from app.services.similarity import max_similarity
 from app.services.storage import StorageService
 
 logger = structlog.get_logger()
@@ -81,6 +87,83 @@ logger = structlog.get_logger()
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
+
+QA_SHARED_CACHE_SYSTEM = (
+    "You are a Gemini QA controller. The cached context contains the story "
+    "material under review. Follow the live QA agent instructions exactly and "
+    "return only the requested JSON."
+)
+
+_GENERIC_QA_REPORT_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "overall_score": {"type": "number"},
+        "passed": {"type": "boolean"},
+        "issues": {"type": "array", "items": {"type": "string"}},
+        "required_changes": {"type": "array", "items": {"type": "string"}},
+        "revision_suggestions": {"type": "array", "items": {"type": "string"}},
+        "issues_found": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "severity": {"type": "string"},
+                    "issue": {"type": "string"},
+                    "evidence": {"type": "string"},
+                    "suggestion": {"type": "string"},
+                },
+            },
+        },
+        "category_scores": {"type": "object"},
+        "categories": {"type": "object"},
+        "checklist": {"type": "object"},
+        "worst_habit": {"type": "string"},
+    },
+    "required": ["overall_score"],
+}
+
+_OUTLINE_REVIEW_REPORT_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "overall_score": {"type": "number"},
+        "passed": {"type": "boolean"},
+        "issues": {"type": "array", "items": {"type": "string"}},
+        "required_changes": {"type": "array", "items": {"type": "string"}},
+        "revision_suggestions": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["overall_score"],
+}
+
+_STORY_OUTLINE_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "title": {"type": "string"},
+        "subtitle": {"type": "string"},
+        "summary": {"type": "string"},
+        "story_bible": {"type": "object"},
+        "pages": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "page_number": {"type": "integer"},
+                    "scene_description": {"type": "string"},
+                    "key_characters": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                    },
+                    "emotional_tone": {"type": "string"},
+                    "historical_fact_woven_in": {"type": "string"},
+                    "character_turn": {"type": "string"},
+                    "plot_turn": {"type": "string"},
+                    "payoff_from_previous_hook": {"type": "string"},
+                    "pacing": {"type": "string"},
+                },
+            },
+        },
+    },
+    "required": ["title", "subtitle", "summary", "story_bible", "pages"],
+}
 
 _BANNED_AI_PHRASES = (
     # Classic AI cliches
@@ -122,6 +205,13 @@ _BANNED_AI_PHRASES = (
     "not just copying words", "not just copying",
     "not just a copier", "not just an apprentice",
 )
+
+
+def _banned_phrase_hits(text: str) -> list[str]:
+    """Return every banned AI phrase whose lowercase form appears in *text*."""
+    lower = text.lower()
+    return [phrase for phrase in _BANNED_AI_PHRASES if phrase.lower() in lower]
+
 
 _WEAK_OPENING_PHRASES = (
     "once upon a time", "long ago", "this is a story",
@@ -672,7 +762,12 @@ def _parse_json(content: str) -> dict[str, Any]:
     Returns a dict on success.  On failure returns a fallback dict with the
     original content stored under ``content`` and ``_parse_fallback=True``.
     """
-    text = re.sub(r"<thinking>.*?</thinking>\s*", "", content, flags=re.DOTALL)
+    text = re.sub(
+        r"<(?:think|thinking)\b[^>]*>.*?</(?:think|thinking)>\s*",
+        "",
+        content,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
     text = re.sub(r"```(?:json)?\s*|\s*```", "", text)
     text = text.strip()
     try:
@@ -1017,6 +1112,73 @@ def _page_quality_issues(
 def _hard_page_max_words(max_words: int) -> int:
     """Return the absolute ceiling for a page, allowing some overflow."""
     return max(max_words + 250, int(max_words * 1.2))
+
+
+def _pacing_bounds(pacing: str | None, settings: Settings) -> tuple[int, int]:
+    """Return (min_words, max_words) for an outline page's pacing tag.
+
+    Unknown, missing, or "standard" pacing all fall back to the standard
+    bounds so write_pages, content_validator, and the editor guards agree.
+    """
+    normalized = str(pacing or "").strip().lower()
+    if normalized == "brief":
+        return (
+            settings.page_pacing_brief_min_words,
+            settings.page_pacing_brief_max_words,
+        )
+    if normalized == "expansive":
+        return (
+            settings.page_pacing_expansive_min_words,
+            settings.page_pacing_expansive_max_words,
+        )
+    return (
+        settings.page_pacing_standard_min_words,
+        settings.page_pacing_standard_max_words,
+    )
+
+
+def _page_pacing_bounds_map(
+    outline_pages: list[Any], settings: Settings
+) -> dict[int, tuple[int, int]]:
+    """Map each outline page's page_number to its pacing word bounds.
+
+    Falls back to list position (index + 1) when page_number is missing.
+    """
+    bounds: dict[int, tuple[int, int]] = {}
+    for index, page in enumerate(outline_pages):
+        if not isinstance(page, dict):
+            continue
+        try:
+            page_number = int(page.get("page_number") or 0)
+        except (TypeError, ValueError):
+            page_number = 0
+        if not page_number:
+            page_number = index + 1
+        bounds[page_number] = _pacing_bounds(page.get("pacing"), settings)
+    return bounds
+
+
+def _outline_pacing_bounds_map_from_state(
+    state: StoryState, settings: Settings
+) -> dict[int, tuple[int, int]]:
+    """Parse state["outline"] and return its per-page pacing bounds map.
+
+    Returns {} when the outline is missing or unparseable so callers can
+    fall back to the flat global word bounds.
+    """
+    outline_str = state.get("outline", "") or ""
+    if not outline_str:
+        return {}
+    outline_data = _parse_json(outline_str)
+    if isinstance(outline_data, list):
+        outline_pages = outline_data
+    elif isinstance(outline_data, dict) and not outline_data.get("_parse_fallback"):
+        outline_pages = outline_data.get("pages", [])
+    else:
+        return {}
+    if not isinstance(outline_pages, list) or not outline_pages:
+        return {}
+    return _page_pacing_bounds_map(outline_pages, settings)
 
 
 def _clean_page_content(content: str, empire: Any | None = None) -> str:
@@ -1389,9 +1551,7 @@ def _structured_json_think_allowed(model: str, max_tokens: int, think: bool) -> 
     """
     if not think:
         return False
-    if _is_qwen_model(model) and max_tokens < 12000:
-        return False
-    return True
+    return not (_is_qwen_model(model) and max_tokens < 12000)
 
 
 def _compact_story_bible(story_bible: dict[str, Any]) -> str:
@@ -1472,6 +1632,7 @@ def _outline_quality_issues(
     page_count_max: int | None = None,
     existing_story_briefs: list[str] | None = None,
     existing_story_memories: list[dict[str, Any]] | None = None,
+    premise_directive: dict[str, Any] | None = None,
 ) -> list[str]:
     """Validate the generated outline for quality and completeness."""
     issues: list[str] = []
@@ -1768,6 +1929,55 @@ def _outline_quality_issues(
                 "sabotage/royal commission); replace at least two of those elements"
             )
 
+    if premise_directive:
+        directive_engine = premise_directive.get("story_engine")
+        directive_engine = directive_engine if isinstance(directive_engine, dict) else {}
+        outline_engine = story_engine if isinstance(story_engine, dict) else {}
+        final_page = pages[-1] if pages and isinstance(pages[-1], dict) else {}
+        final_page_text = _outline_text(final_page.get("scene_description")).lower()
+
+        public_proof_terms = (
+            "proof", "demonstration", "trial", "wager", "vindicat", "public",
+        )
+        combined_public_proof_markers = set(public_proof_terms) | set(_PUBLIC_PROOF_MARKERS)
+
+        directive_resolution = _outline_text(directive_engine.get("resolution_mode")).lower()
+        if not any(term in directive_resolution for term in public_proof_terms):
+            outline_resolution = _outline_text(outline_engine.get("resolution_mode")).lower()
+            if any(
+                marker in outline_resolution for marker in combined_public_proof_markers
+            ) or any(marker in final_page_text for marker in combined_public_proof_markers):
+                issues.append(
+                    "CRITICAL: directive resolution_mode is non-public but the outline's "
+                    "resolution_mode or final page stages a public proof/demonstration/"
+                    "trial — the resolution must stay private, per the assigned premise"
+                )
+
+        # Best-effort heuristics: title-shape and ending-register drift from the
+        # assigned directive can only be caught by loose textual matching.
+        directive_title_shape = _outline_text(directive_engine.get("title_shape")).strip()
+        if (
+            directive_title_shape
+            and directive_title_shape != "the_x_of_the_y"
+            and _title_shape_label(_outline_text(data.get("title"))) == "the_x_of_the_y"
+        ):
+            issues.append(
+                f"directive title_shape is '{directive_title_shape}' but the outline "
+                "title reads as 'The X of the Y' — rename to match the assigned "
+                "title shape"
+            )
+
+        directive_ending_register = _outline_text(directive_engine.get("ending_register")).lower()
+        private_ending_terms = ("private", "quiet", "bittersweet", "no-witness", "no witness")
+        if any(
+            term in directive_ending_register for term in private_ending_terms
+        ) and any(marker in final_page_text for marker in _PUBLIC_PROOF_MARKERS):
+            issues.append(
+                "directive ending_register calls for a private/quiet/bittersweet/"
+                "no-witness ending but the final page scene reads as a public proof/"
+                "demonstration — keep the ending unwitnessed"
+            )
+
     # Categorize issues for monitoring
     outline_category_counts: dict[str, int] = {
         "page_count": 0,
@@ -2024,6 +2234,93 @@ def _build_diversity_guidance(existing_story_briefs: list[str]) -> str:
     return _compact_text("\n".join(lines), 1600)
 
 
+def _premise_directive_prompt(directive: dict[str, Any]) -> str:
+    """Render a commissioned catalog premise as a binding outline directive.
+
+    Pre-approved creative-copy scaffolding: only the {placeholders} are filled
+    in from the directive. Most fields degrade to "" when missing; the
+    cost-of-victory and distinctive-image sentences are omitted entirely
+    when their source fields are empty.
+    """
+    premise = directive.get("premise")
+    premise = premise if isinstance(premise, dict) else {}
+    protagonist = premise.get("protagonist")
+    protagonist = protagonist if isinstance(protagonist, dict) else {}
+    story_engine = directive.get("story_engine")
+    story_engine = story_engine if isinstance(story_engine, dict) else {}
+
+    def _text(value: Any) -> str:
+        return str(value).strip() if value is not None else ""
+
+    title = _text(directive.get("title"))
+    subtitle = _text(directive.get("subtitle"))
+    blurb = _text(directive.get("blurb"))
+    name = _text(protagonist.get("name"))
+    age = _text(protagonist.get("age"))
+    role = _text(protagonist.get("role"))
+    want = _text(protagonist.get("want"))
+    fear = _text(protagonist.get("fear"))
+    flaw = _text(protagonist.get("flaw"))
+    social_world = _text(story_engine.get("social_world"))
+    conflict_engine = _text(story_engine.get("conflict_engine"))
+    resolution_mode = _text(story_engine.get("resolution_mode"))
+    authority_mode = _text(story_engine.get("authority_mode"))
+    narrative_shape = _text(story_engine.get("narrative_shape"))
+    narration_style = _text(story_engine.get("narration_style"))
+    ending_register = _text(story_engine.get("ending_register"))
+    emotional_core = _text(story_engine.get("emotional_core"))
+    cost_of_victory = _text(directive.get("cost_of_victory"))
+    distinctive_image_seed = _text(directive.get("distinctive_image_seed"))
+
+    lines: list[str] = [
+        "A COMMISSIONED PREMISE HAS BEEN ASSIGNED TO THIS STORY. It is binding.",
+        "The commissioning director has already chosen what this book is; your job is",
+        "to build the best possible outline INSIDE this assignment, not to invent a",
+        "different story.",
+        "",
+        "THIS STORY IS:",
+        f"Title: {title}",
+        f"Subtitle: {subtitle}",
+        "Back-cover blurb (the promise the finished book must keep):",
+        blurb,
+        "",
+        f"Protagonist: {name}, age {age}, {role}.",
+        f"  Wants: {want}",
+        f"  Fears: {fear}",
+        f"  Flaw: {flaw}",
+        "",
+        "Story engine (each field is a hard constraint):",
+        f"  Social world: {social_world}",
+        f"  Conflict engine: {conflict_engine}",
+        f"  Resolution mode: {resolution_mode}",
+        f"  Authority mode: {authority_mode}",
+        f"  Narrative shape: {narrative_shape}",
+        f"  Narration style: {narration_style}",
+        f"  Ending register: {ending_register}",
+        f"  Emotional core: {emotional_core}",
+        "",
+    ]
+    if cost_of_victory:
+        lines.extend([
+            f"Cost of victory: {cost_of_victory}",
+            "The protagonist must genuinely lose this. Do not soften it into a win.",
+            "",
+        ])
+    if distinctive_image_seed:
+        lines.extend([
+            f"Distinctive image: {distinctive_image_seed}",
+            "Stage this image at a load-bearing moment of the story.",
+            "",
+        ])
+    lines.extend([
+        "You may invent everything else: supporting characters, scenes, complications,",
+        "historical texture. You may NOT change the premise, swap the resolution mode,",
+        "rename the protagonist, or add a public-vindication ending unless the ending",
+        "register above asks for one.",
+    ])
+    return "\n".join(lines)
+
+
 def _story_to_brief(story: Any) -> str:
     """Extract title, subtitle, summary, tags from a Story object or dict."""
     if hasattr(story, "title"):
@@ -2143,6 +2440,14 @@ def _page_count_distribution(memories: list[dict[str, Any]] | None) -> str:
             f"- Avoid clustering at {most_common[0]} pages if a {alternative} page shape fits better."
         )
     return "\n".join(rows)
+
+
+_TITLE_X_OF_THE_Y_RE = re.compile(r"^The\s+\S+(?:-\S+)?\s+of\s+(?:the\s+)?\S+", re.IGNORECASE)
+
+
+def _title_shape_label(title: str) -> str:
+    """Deterministic classifier for the one overused title shape we hard-quota."""
+    return "the_x_of_the_y" if _TITLE_X_OF_THE_Y_RE.match((title or "").strip()) else "other"
 
 
 def _top_memory_values(
@@ -2285,6 +2590,64 @@ def _format_story_tool_report(report: dict[str, Any] | None) -> str:
     return _compact_text("\n".join(lines), 4200)
 
 
+def _outline_native_tools(
+    *,
+    grounding: dict[str, str],
+    existing_story_briefs: list[str],
+    existing_story_memories: list[dict[str, Any]] | None,
+    diversity_guidance: str,
+    page_count_distribution: str,
+) -> list[Any]:
+    """Gemini native function tools for outline planning.
+
+    The deterministic tool report remains the fallback. These functions let
+    Gemini retrieve the same compact facts via native tool calls, which keeps
+    the live outline prompt smaller and makes the control step less dependent
+    on one long instruction blob.
+    """
+    memories = existing_story_memories or []
+
+    def get_empire_grounding() -> dict[str, str]:
+        """Return period, material-culture, setting, and speech grounding."""
+        return {
+            "period_context": _compact_text(grounding.get("period_context", ""), 900),
+            "material_culture": _compact_text(grounding.get("material_culture", ""), 900),
+            "settings_menu": _compact_text(grounding.get("settings_menu", ""), 900),
+            "speech_texture": _compact_text(grounding.get("speech_texture", ""), 600),
+        }
+
+    def get_story_memory_summary() -> dict[str, str]:
+        """Return compact previous-story memory to avoid repetition."""
+        return {
+            "brief_count": str(len(existing_story_briefs)),
+            "memory_count": str(len(memories)),
+            "page_counts": page_count_distribution,
+            "common_roles": _top_memory_values(memories, ("protagonist_role", "social_world")),
+            "common_settings": _top_memory_values(memories, ("main_setting", "social_world")),
+            "common_objects": _top_memory_values(memories, ("central_object", "main_object")),
+            "common_conflicts": _top_memory_values(memories, ("conflict_engine", "conflict_type")),
+            "common_resolutions": _top_memory_values(memories, ("resolution_mode", "climax_mechanism")),
+            "recent_briefs": _compact_text("\n".join(existing_story_briefs[:12]), 1800),
+        }
+
+    def get_diversity_guidance() -> dict[str, str]:
+        """Return anti-repetition and page-count guidance for this library."""
+        return {
+            "avoid_repetition": _compact_text(diversity_guidance, 1200),
+            "page_count_distribution": page_count_distribution,
+            "story_shape_rule": (
+                "Choose 6-12 pages by story need. Do not cluster at 8 pages "
+                "when a tighter or wider arc fits better."
+            ),
+            "quality_rule": (
+                "Historical fiction first: period-plausible invented people, "
+                "clear teen-readable stakes, and one meaningful change per page."
+            ),
+        }
+
+    return [get_empire_grounding, get_story_memory_summary, get_diversity_guidance]
+
+
 def _page_tool_report(
     *,
     page_number: int,
@@ -2421,6 +2784,7 @@ async def _run_outline_review_agents(
                 response_mime_type="application/json",
                 thinking_budget=settings.gemini_outline_review_thinking_budget,
                 think=settings.qa_think,
+                response_json_schema=_OUTLINE_REVIEW_REPORT_SCHEMA,
             )
             parsed = _parse_json(raw)
             if parsed.get("_parse_fallback"):
@@ -2468,6 +2832,9 @@ async def _generate_story_writer_json(
     think: bool = True,
     cache_context: str | None = None,
     cache_display_name: str | None = None,
+    response_json_schema: dict[str, Any] | None = None,
+    tools: list[Any] | None = None,
+    automatic_function_calling: Any | None = None,
 ) -> str:
     """Generate JSON with the configured model/provider.
 
@@ -2497,6 +2864,11 @@ async def _generate_story_writer_json(
         max_tokens=max_tokens,
         think=think,
         response_format="json",
+        response_json_schema=response_json_schema,
+        tools=tools if is_gemini_model(selected_model) else None,
+        automatic_function_calling=(
+            automatic_function_calling if is_gemini_model(selected_model) else None
+        ),
         thinking_budget=thinking_budget,
         cache_context=cache_context if is_gemini_model(selected_model) else None,
         cache_display_name=cache_display_name if is_gemini_model(selected_model) else None,
@@ -2517,6 +2889,7 @@ async def _generate_text_model(
     think: bool = False,
     cache_context: str | None = None,
     cache_display_name: str | None = None,
+    response_json_schema: dict[str, Any] | None = None,
 ) -> str:
     """Generate text from Gemini or Ollama based on the model name.
 
@@ -2533,6 +2906,7 @@ async def _generate_text_model(
             temperature=temperature,
             max_tokens=max_tokens,
             response_mime_type=response_mime_type,
+            response_json_schema=response_json_schema,
             thinking_budget=thinking_budget if think else 0,
             cache_context=cache_context,
             cache_display_name=cache_display_name,
@@ -2897,18 +3271,67 @@ def _has_female_in_description(desc: str) -> bool:
     return any(term in lower for term in female_terms)
 
 
-def _fallback_image_prompt(empire: Any, page: Page) -> str:
+def _fallback_named_characters(content: str, *, limit: int = 5) -> list[str]:
+    """Small fallback name extractor for image prompts."""
+    stopwords = {
+        "The", "A", "An", "And", "But", "If", "When", "Then", "There",
+        "This", "That", "These", "Those", "Page", "Scene", "Pandya",
+        "Chola", "Chera", "Empire", "Dynasty", "Sultanate", "Kingdom",
+    }
+    names: list[str] = []
+    seen: set[str] = set()
+    for match in re.finditer(r"\b[A-Z][a-z]{2,}\b", content):
+        name = match.group(0)
+        if name in stopwords or name in seen:
+            continue
+        seen.add(name)
+        names.append(name)
+        if len(names) >= limit:
+            break
+    return names
+
+
+def _fallback_image_prompt(
+    empire: Any,
+    page: Page,
+    *,
+    key_character_names: list[str] | None = None,
+    story_bible: dict[str, Any] | None = None,
+) -> str:
     """Generate a simple grounded storybook image prompt from page content."""
     empire_name = getattr(empire, "name", "") if hasattr(empire, "name") else str(empire)
-    # Use more of the page content for better scene relevance
-    words = page.content.split()
-    excerpt = " ".join(words[:120])
+    names = [name.strip() for name in (key_character_names or []) if name and name.strip()]
+    if not names:
+        bible = story_bible if isinstance(story_bible, dict) else {}
+        entities = bible.get("named_entities", {}) if isinstance(bible, dict) else {}
+        entities = entities if isinstance(entities, dict) else {}
+        excluded_keys = {"main_object", "central_object"}
+        names = [
+            value.strip()
+            for key, value in entities.items()
+            if key not in excluded_keys and isinstance(value, str) and value.strip()
+        ][:5]
+    if not names:
+        names = _fallback_named_characters(page.content)
+    excerpt = _extract_visual_payoff_excerpt(
+        page.content,
+        length_words=140,
+        anchor_terms=names,
+    )
+    if not excerpt:
+        words = page.content.split()
+        excerpt = " ".join(words[:140])
+    character_hint = (
+        f" Visible named characters from this page should include: {', '.join(names)}."
+        if names
+        else ""
+    )
     return (
         f"Grounded Indian historical fiction book illustration, painterly hand-drawn style, "
         f"warm muted earth tones, soft natural light, visible brushwork, matte paper texture, "
         f"exact page scene only, based strictly on {empire_name} material culture, "
         f"NOT a photograph, NOT photorealistic, NOT cinematic, NOT glossy digital art. "
-        f"Scene from {empire_name}: {excerpt}. Exact page moment only, period-grounded garments "
+        f"Scene from {empire_name}: {excerpt}.{character_hint} Exact page moment only, period-grounded garments "
         f"and tools, no text, no ornate borders, no generic village classroom, "
         f"no palace or court unless stated, no extra background figures."
     )
@@ -3194,6 +3617,15 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
     existing_story_briefs_raw = state.get("existing_story_briefs", [])
     existing_briefs = _format_existing_story_briefs(existing_story_briefs_raw)
     diversity_guidance = _build_diversity_guidance(existing_story_briefs_raw)
+    premise_directive = state.get("premise_directive")
+    directive_block: str | None = None
+    if premise_directive:
+        directive_block = _premise_directive_prompt(premise_directive)
+        existing_briefs = directive_block
+        diversity_guidance = (
+            "A binding commissioned premise is assigned above. Diversity has "
+            "already been planned at the catalog level; follow the assignment."
+        )
     page_count_distribution = _page_count_distribution(
         state.get("existing_story_memories", [])
     )
@@ -3233,23 +3665,84 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
         page_count_distribution=page_count_distribution,
         tool_report=tool_report_text,
     )
+    native_outline_tools: list[Any] | None = None
+    automatic_function_calling: genai_types.AutomaticFunctionCallingConfig | None = None
+    native_tool_prompt = user_prompt
+    if (
+        settings.gemini_native_tools_enabled
+        and is_gemini_model(settings.outline_model)
+        and not premise_directive
+    ):
+        native_outline_tools = _outline_native_tools(
+            grounding=grounding,
+            existing_story_briefs=existing_story_briefs_raw,
+            existing_story_memories=state.get("existing_story_memories", []),
+            diversity_guidance=diversity_guidance,
+            page_count_distribution=page_count_distribution,
+        )
+        automatic_function_calling = genai_types.AutomaticFunctionCallingConfig(
+            maximum_remote_calls=4
+        )
+        native_tool_prompt = _outline_live_prompt(
+            empire_name=empire_name,
+            existing_briefs=(
+                "(Call get_story_memory_summary before choosing the plot; use "
+                "the returned recent_briefs and pattern summaries.)"
+            ),
+            diversity_guidance=(
+                "(Call get_diversity_guidance and obey its anti-repetition and "
+                "page-count guidance.)"
+            ),
+            page_count_preference=page_count_preference,
+            page_count_distribution=page_count_distribution,
+            tool_report=(
+                "NATIVE GEMINI TOOLS AVAILABLE: get_empire_grounding, "
+                "get_story_memory_summary, get_diversity_guidance. Call them "
+                "before selecting the protagonist, setting, central object, "
+                "conflict engine, and page count."
+            ),
+        )
 
     logger.info("generate_outline.start", empire_name=empire_name)
 
     raw_content = ""
     try:
-        raw_content = await _generate_story_writer_json(
-            settings=settings,
-            model=settings.outline_model,
-            system_prompt=STORY_WRITER_SYSTEM,
-            user_prompt=user_prompt,
-            temperature=settings.outline_temperature,
-            max_tokens=settings.outline_max_tokens,
-            thinking_budget=settings.outline_thinking_budget,
-            think=settings.outline_think,
-            cache_context=cache_context,
-            cache_display_name=f"outline-{getattr(empire, 'id', empire_name)}",
-        )
+        try:
+            raw_content = await _generate_story_writer_json(
+                settings=settings,
+                model=settings.outline_model,
+                system_prompt=STORY_WRITER_SYSTEM,
+                user_prompt=native_tool_prompt if native_outline_tools else user_prompt,
+                temperature=settings.outline_temperature,
+                max_tokens=settings.outline_max_tokens,
+                thinking_budget=settings.outline_thinking_budget,
+                think=settings.outline_think,
+                cache_context=cache_context,
+                cache_display_name=f"outline-{getattr(empire, 'id', empire_name)}",
+                response_json_schema=_STORY_OUTLINE_SCHEMA,
+                tools=native_outline_tools,
+                automatic_function_calling=automatic_function_calling,
+            )
+        except Exception as tool_error:
+            if not native_outline_tools:
+                raise
+            logger.warning(
+                "generate_outline.native_tools_failed_fallback",
+                error=str(tool_error)[:300],
+            )
+            raw_content = await _generate_story_writer_json(
+                settings=settings,
+                model=settings.outline_model,
+                system_prompt=STORY_WRITER_SYSTEM,
+                user_prompt=user_prompt,
+                temperature=settings.outline_temperature,
+                max_tokens=settings.outline_max_tokens,
+                thinking_budget=settings.outline_thinking_budget,
+                think=settings.outline_think,
+                cache_context=cache_context,
+                cache_display_name=f"outline-{getattr(empire, 'id', empire_name)}",
+                response_json_schema=_STORY_OUTLINE_SCHEMA,
+            )
         outline = _parse_json(raw_content)
         if not outline.get("_parse_fallback"):
             outline = _coerce_outline_schema(outline, empire)
@@ -3274,6 +3767,7 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
                 page_count_max=state["page_count_max"],
                 existing_story_briefs=state.get("existing_story_briefs"),
                 existing_story_memories=state.get("existing_story_memories"),
+                premise_directive=premise_directive,
             )
             outline_review = await _run_outline_review_agents(
                 gemini=gemini,
@@ -3318,6 +3812,7 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
             page_count_max=state["page_count_max"],
             existing_story_briefs=state.get("existing_story_briefs"),
             existing_story_memories=state.get("existing_story_memories"),
+            premise_directive=premise_directive,
         )
         critical_issues = [
             issue for issue in quality_issues if issue.startswith("CRITICAL:")
@@ -3338,6 +3833,140 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
         summary = _clean_metadata_text(outline.get("summary", ""), empire=empire)
         story_bible = outline.get("story_bible", {})
         story_engine = story_bible.get("story_engine", {}) if isinstance(story_bible, dict) else {}
+
+        if premise_directive and directive_block:
+            try:
+                corpus: list[list[float]] = []
+                corpus_titles: list[str] = []
+                directive_title = (
+                    str(premise_directive.get("title") or "").strip().lower()
+                )
+                for memory in state.get("existing_story_memories", []) or []:
+                    if not isinstance(memory, dict):
+                        continue
+                    memory_title = str(memory.get("title") or "").strip().lower()
+                    if directive_title and memory_title == directive_title:
+                        # Memories left by earlier attempts at this same
+                        # commissioned premise are not collisions.
+                        continue
+                    embedding = memory.get("embedding")
+                    if isinstance(embedding, list) and embedding:
+                        corpus.append(embedding)
+                        corpus_titles.append(str(memory.get("title") or ""))
+
+                directive_id = premise_directive.get("id")
+                catalog_entries = await FirestoreService(settings).list_catalog_entries(
+                    limit=settings.catalog_memory_scan_limit
+                )
+                for catalog_entry in catalog_entries:
+                    if catalog_entry.get("id") == directive_id:
+                        continue
+                    embedding = catalog_entry.get("embedding")
+                    if isinstance(embedding, list) and embedding:
+                        corpus.append(embedding)
+                        corpus_titles.append(str(catalog_entry.get("title") or ""))
+
+                for regen_attempt in range(2):
+                    if not corpus:
+                        break
+                    vec = (await gemini.embed([f"{title}\n{summary}"]))[0]
+                    score, idx = max_similarity(vec, corpus)
+                    if score < settings.catalog_similarity_threshold:
+                        break
+                    nearest_title = (
+                        corpus_titles[idx]
+                        if 0 <= idx < len(corpus_titles)
+                        else "an existing story"
+                    )
+                    logger.warning(
+                        "generate_outline.similarity_collision",
+                        story_id=story_id,
+                        regen_attempt=regen_attempt,
+                        nearest_title=nearest_title,
+                        score=round(score, 4),
+                    )
+                    if regen_attempt >= 1:
+                        return {
+                            "error": (
+                                "Outline regeneration still too similar to existing "
+                                f"story '{nearest_title}'"
+                            ),
+                            "generation_status": "failed",
+                            "failure_reason": "outline_similarity_collision",
+                        }
+
+                    regen_briefs = directive_block + (
+                        "\n\nYour previous outline was too similar to the existing "
+                        f"story '{nearest_title}'. Keep the assigned premise and "
+                        "story engine, but change the concrete plot events, "
+                        "supporting cast, and setting details."
+                    )
+                    regen_prompt = _outline_live_prompt(
+                        empire_name=empire_name,
+                        existing_briefs=regen_briefs,
+                        diversity_guidance=diversity_guidance,
+                        page_count_preference=page_count_preference,
+                        page_count_distribution=page_count_distribution,
+                        tool_report=tool_report_text,
+                    )
+                    regen_raw = await _generate_story_writer_json(
+                        settings=settings,
+                        model=settings.outline_model,
+                        system_prompt=STORY_WRITER_SYSTEM,
+                        user_prompt=regen_prompt,
+                        temperature=settings.outline_temperature,
+                        max_tokens=settings.outline_max_tokens,
+                        thinking_budget=settings.outline_thinking_budget,
+                        think=settings.outline_think,
+                        cache_context=cache_context,
+                        cache_display_name=f"outline-{getattr(empire, 'id', empire_name)}",
+                        response_json_schema=_STORY_OUTLINE_SCHEMA,
+                    )
+                    regen_outline = _parse_json(regen_raw)
+                    if not regen_outline.get("_parse_fallback"):
+                        regen_outline = _coerce_outline_schema(regen_outline, empire)
+                    if regen_outline.get("_parse_fallback"):
+                        logger.warning("generate_outline.similarity_regen_parse_failed")
+                        break
+
+                    outline = _clean_outline_text_values(regen_outline, empire=empire)
+                    title = _clean_metadata_text(
+                        outline.get("title", "Untitled Story"), empire=empire
+                    )
+                    subtitle = _clean_metadata_text(outline.get("subtitle", ""), empire=empire)
+                    summary = _clean_metadata_text(outline.get("summary", ""), empire=empire)
+                    story_bible = outline.get("story_bible", {})
+                    story_engine = (
+                        story_bible.get("story_engine", {})
+                        if isinstance(story_bible, dict)
+                        else {}
+                    )
+                    quality_issues = _outline_quality_issues(
+                        outline,
+                        empire=empire,
+                        page_count_min=state["page_count_min"],
+                        page_count_max=state["page_count_max"],
+                        existing_story_briefs=state.get("existing_story_briefs"),
+                        existing_story_memories=state.get("existing_story_memories"),
+                        premise_directive=premise_directive,
+                    )
+                    regen_critical_issues = [
+                        issue for issue in quality_issues if issue.startswith("CRITICAL:")
+                    ]
+                    if regen_critical_issues:
+                        logger.error(
+                            "generate_outline.similarity_regen_critical_issues",
+                            issues=regen_critical_issues,
+                        )
+                        return {
+                            "error": (
+                                "Outline failed critical quality checks: "
+                                + "; ".join(regen_critical_issues)
+                            ),
+                            "generation_status": "failed",
+                        }
+            except Exception:
+                logger.warning("generate_outline.similarity_gate_failed", exc_info=True)
 
         logger.info(
             "generate_outline.done",
@@ -3404,12 +4033,6 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
     story_bible = state.get("story_bible", {}) or {}
     story_bible_json = json.dumps(story_bible, ensure_ascii=False, indent=2)
 
-    page_min_words = state["page_min_words"]
-    page_target_min = state["page_target_min_words"]
-    page_target_max = state["page_target_max_words"]
-    page_max_words = state["page_max_words"]
-    hard_max = _hard_page_max_words(page_max_words)
-
     pages: list[Page] = []
     page_continuity_state = dict(state.get("page_continuity_state", {}) or {})
     grounding = _empire_grounding(empire)
@@ -3438,19 +4061,10 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
         payoff = _outline_text(outline_page.get("payoff_from_previous_hook"))
 
         # Per-page pacing from the outline: turn/climax pages may run short and
-        # punchy, immersion pages long. Bounds stay inside the validator's hard
-        # floor/ceiling, so no downstream check changes.
-        pacing = str(outline_page.get("pacing", "") or "standard").strip().lower()
-        if pacing == "brief":
-            # Keep the target floor above the validator's hard floor so a
-            # modest undershoot doesn't land the page out of bounds.
-            target_min = page_min_words + 50
-            target_max = max(page_min_words + 150, 550)
-        elif pacing == "expansive":
-            target_min = max(page_target_min, 700)
-            target_max = min(1100, page_max_words)
-        else:
-            target_min, target_max = page_target_min, page_target_max
+        # punchy, immersion pages long. content_validator and
+        # _guard_editor_page_lengths apply the same per-page bounds later, so
+        # a page judged fine here stays fine downstream.
+        target_min, target_max = _pacing_bounds(outline_page.get("pacing"), settings)
 
         user_prompt = _page_live_prompt(
             page_number=page_number,
@@ -3516,8 +4130,8 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
                         title=title,
                         page_number=page_number,
                         content_so_far=content,
-                        page_target_max_words=page_target_max,
-                        page_max_words=hard_max,
+                        page_target_max_words=target_max,
+                        page_max_words=_hard_page_max_words(target_max),
                     )
                     if cont_error:
                         logger.warning("write_pages.continuation_failed", error=cont_error)
@@ -3528,8 +4142,8 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
                     content=content,
                     word_count=word_count,
                     page_number=page_number,
-                    min_words=page_min_words,
-                    max_words=hard_max,
+                    min_words=target_min,
+                    max_words=target_max,
                     previous_pages=pages,
                     story_bible=story_bible,
                 )
@@ -3584,7 +4198,7 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
             # Both attempts can come up short (endings especially run brief).
             # Extend in place rather than letting the validator kill the run.
             for _ in range(2):
-                if len(best_content.split()) >= page_min_words:
+                if len(best_content.split()) >= target_min:
                     break
                 extended, extend_error = await _extend_short_page(
                     llm=llm,
@@ -3659,17 +4273,28 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
             f"Story has {page_count} pages, maximum is {state['page_count_max']}"
         )
 
-    # Per-page word counts
+    # Per-page word counts — prefer the outline's per-page pacing bounds,
+    # falling back to the flat global bounds when the outline is missing or
+    # a page's pacing isn't in the map.
+    global_min = state["page_min_words"]
+    global_max = state["page_max_words"]
+    pacing_bounds_map = _outline_pacing_bounds_map_from_state(state, settings)
+    overflow_issues: list[str] = []
     for page in pages:
         wc = page.word_count or len(page.content.split())
         word_counts[page.number] = wc
-        if wc < state["page_min_words"]:
+        page_min, page_max = pacing_bounds_map.get(
+            page.number, (global_min, global_max)
+        )
+        if wc < page_min:
             issues.append(
-                f"Page {page.number}: {wc} words (min {state['page_min_words']})"
+                f"Page {page.number}: {wc} words (min {page_min})"
             )
-        soft_max = _hard_page_max_words(state["page_max_words"])
+        soft_max = _hard_page_max_words(page_max)
         if wc > soft_max:
-            issues.append(
+            # Overflow is a pacing miss on an otherwise complete page: feed the
+            # line-edit/QA loop instead of hard-failing the whole story.
+            overflow_issues.append(
                 f"Page {page.number}: {wc} words (hard max {soft_max})"
             )
 
@@ -3704,6 +4329,9 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
         quality_issues.append(f"AI prose hard: {issue}")
     for issue in ai_prose_report.get("advisory", []):
         quality_issues.append(f"AI prose advisory: {issue}")
+    for phrase in _banned_phrase_hits(full_story_text):
+        quality_issues.append(f"Banned AI phrase found: '{phrase}'")
+    quality_issues.extend(overflow_issues)
     quality_issues = list(dict.fromkeys(quality_issues))
     hard_quality_issues = [
         issue for issue in quality_issues if issue.startswith("Implausible youth reward:")
@@ -3725,6 +4353,7 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
             issue_categories["page_count_issues"] += 1
         elif "words (min" in issue or "words (hard max" in issue:
             issue_categories["word_count_issues"] += 1
+    issue_categories["word_count_issues"] += len(overflow_issues)
     issue_categories["bible_sweep_issues"] = len(bible_issues)
     issue_categories["quality_issues_count"] = len(quality_issues)
 
@@ -3755,7 +4384,76 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
         },
         "quality_issues": quality_issues,
         "generation_status": "content_validated",
+        "error": (
+            None
+            if content_valid
+            else "Content validation failed: " + "; ".join(issues[:3])
+        ),
     }
+
+
+def _qa_full_text_from_state(state: StoryState, max_words: int = 25000) -> str:
+    """Return capped page text for QA agents."""
+    pages = state.get("pages", [])
+    full_text_parts: list[str] = []
+    total_words = 0
+    for page in pages:
+        content = getattr(page, "content", "")
+        if total_words >= max_words:
+            break
+        full_text_parts.append(f"--- PAGE {getattr(page, 'number', '?')} ---\n{content}")
+        total_words += len(str(content).split())
+    return "\n\n".join(full_text_parts)
+
+
+def _qa_cache_context(
+    state: StoryState,
+    *,
+    full_text: str,
+    include_bible: bool = False,
+    prose_only: bool = False,
+) -> str:
+    """Shared QA context for Gemini context caching.
+
+    Normal QA agents get compact metadata plus the story text. The adversarial
+    editor gets prose only, matching its cold-read contract.
+    """
+    if prose_only:
+        return f"STORY PAGES ONLY:\n{full_text}"
+
+    empire = state.get("empire")
+    empire_name = getattr(empire, "name", state.get("empire_id", "")) if empire else state.get("empire_id", "")
+    time_period = getattr(empire, "time_period", "") if empire else ""
+    parts = [
+        f"Empire: {empire_name}",
+        f"Time period: {time_period}",
+        f"Title: {state.get('title', '')}",
+        f"Target reader age: {state.get('target_age', 14)}",
+        f"Summary: {_compact_text(str(state.get('summary', '')), 1200)}",
+    ]
+    if include_bible:
+        parts.append(
+            "Story bible:\n"
+            + _compact_text(
+                json.dumps(state.get("story_bible", {}), ensure_ascii=False, indent=2),
+                5000,
+            )
+        )
+    parts.append("Story pages:\n" + full_text)
+    return "\n\n".join(parts)
+
+
+def _cached_qa_prompt(
+    *,
+    system_prompt: str,
+    user_prompt: str,
+) -> str:
+    return (
+        "QA AGENT INSTRUCTIONS:\n"
+        f"{system_prompt}\n\n"
+        "LIVE QA REQUEST:\n"
+        f"{user_prompt}"
+    )
 
 
 async def _run_qa(
@@ -3765,10 +4463,28 @@ async def _run_qa(
     report_key: str,
     score_key: str,
     label: str,
+    *,
+    model: str | None = None,
+    temperature: float | None = None,
+    max_tokens: int | None = None,
+    think: bool | None = None,
 ) -> dict[str, Any]:
-    """Shared QA execution pattern used by historical_qa, tone_qa, coherence_qa."""
+    """Shared QA execution pattern used by historical_qa, tone_qa, coherence_qa.
+
+    ``model``/``temperature``/``max_tokens``/``think`` let a caller (e.g.
+    literary_qa) route to a different judge model than the shared
+    ``settings.qa_model``; omitted values fall back to the historical
+    qa_model-based behavior.
+    """
     settings = get_settings()
-    gemini = GeminiClient(settings)
+    effective_model = model or settings.qa_model
+    effective_temperature = (
+        temperature if temperature is not None else _qa_model_temperature(settings)
+    )
+    effective_max_tokens = (
+        max_tokens if max_tokens is not None else settings.gemini_qa_max_tokens
+    )
+    effective_think = think if think is not None else settings.qa_think
 
     empire = state.get("empire")
     empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
@@ -3777,30 +4493,33 @@ async def _run_qa(
     summary = state.get("summary", "")
     target_age = state.get("target_age", 14)
 
-    # Build full text from pages
-    pages = state.get("pages", [])
-    full_text_parts: list[str] = []
-    total_words = 0
-    for page in pages:
-        if total_words >= 25000:
-            break
-        full_text_parts.append(f"--- PAGE {page.number} ---\n{page.content}")
-        total_words += len(page.content.split())
-    full_text = "\n\n".join(full_text_parts)
+    full_text = _qa_full_text_from_state(state)
+    full_text_for_prompt = full_text
+    qa_system_prompt = system_prompt
+    cache_context: str | None = None
+    cache_display_name: str | None = None
+    if is_gemini_model(effective_model):
+        full_text_for_prompt = (
+            "(The full story text is in the cached QA context. Evaluate that "
+            "cached story text.)"
+        )
+        cache_context = _qa_cache_context(state, full_text=full_text)
+        cache_display_name = f"qa-{state.get('story_id') or title or state.get('empire_id')}"
+        qa_system_prompt = QA_SHARED_CACHE_SYSTEM
 
     user_prompt = user_prompt_template.format(
         empire_name=empire_name,
         time_period=time_period,
         title=title,
         summary=summary,
-        full_text=full_text,
+        full_text=full_text_for_prompt,
         target_age=target_age,
     )
-
-    messages = [
-        {"role": "system", "content": system_prompt},
-        {"role": "user", "content": user_prompt},
-    ]
+    live_user_prompt = (
+        _cached_qa_prompt(system_prompt=system_prompt, user_prompt=user_prompt)
+        if cache_context
+        else user_prompt
+    )
 
     report: dict[str, Any] = {}
     score = 0.0
@@ -3809,14 +4528,16 @@ async def _run_qa(
         try:
             content = await _generate_text_model(
                 settings=settings,
-                model=settings.qa_model,
-                system_prompt=system_prompt,
-                user_prompt=user_prompt,
-                temperature=_qa_model_temperature(settings),
-                max_tokens=settings.gemini_qa_max_tokens,
+                model=effective_model,
+                system_prompt=qa_system_prompt,
+                user_prompt=live_user_prompt,
+                temperature=effective_temperature,
+                max_tokens=effective_max_tokens,
                 response_mime_type="application/json",
                 thinking_budget=settings.gemini_qa_thinking_budget,
-                think=settings.qa_think,
+                think=effective_think,
+                cache_context=cache_context,
+                cache_display_name=cache_display_name,
             )
             report = _parse_json(content)
 
@@ -3881,7 +4602,13 @@ async def coherence_qa(state: StoryState) -> dict[str, Any]:
 
 
 async def literary_qa(state: StoryState) -> dict[str, Any]:
-    """Run literary quality and child-appeal QA agent."""
+    """Run literary quality and child-appeal QA agent.
+
+    Routed to a cross-family judge model (settings.literary_qa_model) rather
+    than settings.qa_model — a same-family judge shares blind spots with the
+    prose-generating model.
+    """
+    settings = get_settings()
     return await _run_qa(
         state,
         QA_LITERARY_SYSTEM,
@@ -3889,6 +4616,10 @@ async def literary_qa(state: StoryState) -> dict[str, Any]:
         "literary_report",
         "literary_score",
         "literary_qa",
+        model=settings.literary_qa_model,
+        temperature=settings.literary_qa_temperature,
+        max_tokens=settings.literary_qa_max_tokens,
+        think=settings.literary_qa_think,
     )
 
 
@@ -3899,31 +4630,37 @@ async def adversarial_editor_qa(state: StoryState) -> dict[str, Any]:
     weighted QA score or pass gate, so scores stay comparable across batches.
     """
     settings = get_settings()
-    gemini = GeminiClient(settings)
 
     title = state.get("title", "")
     target_age = state.get("target_age", 14)
 
-    pages = state.get("pages", [])
-    full_text_parts: list[str] = []
-    total_words = 0
-    for page in pages:
-        if total_words >= 25000:
-            break
-        full_text_parts.append(f"--- PAGE {page.number} ---\n{page.content}")
-        total_words += len(page.content.split())
-    full_text = "\n\n".join(full_text_parts)
+    full_text = _qa_full_text_from_state(state)
+    full_text_for_prompt = full_text
+    qa_system_prompt = ADVERSARIAL_EDITOR_SYSTEM
+    cache_context: str | None = None
+    cache_display_name: str | None = None
+    if is_gemini_model(settings.adversarial_qa_model):
+        full_text_for_prompt = (
+            "(The full story pages are in the cached prose-only QA context. "
+            "Judge only that cached prose.)"
+        )
+        cache_context = _qa_cache_context(state, full_text=full_text, prose_only=True)
+        cache_display_name = f"adv-qa-{state.get('story_id') or title or state.get('empire_id')}"
+        qa_system_prompt = QA_SHARED_CACHE_SYSTEM
 
     user_prompt = ADVERSARIAL_EDITOR_USER.format(
         title=title,
         target_age=target_age,
-        full_text=full_text,
+        full_text=full_text_for_prompt,
     )
-
-    messages = [
-        {"role": "system", "content": ADVERSARIAL_EDITOR_SYSTEM},
-        {"role": "user", "content": user_prompt},
-    ]
+    live_user_prompt = (
+        _cached_qa_prompt(
+            system_prompt=ADVERSARIAL_EDITOR_SYSTEM,
+            user_prompt=user_prompt,
+        )
+        if cache_context
+        else user_prompt
+    )
 
     prior_score = float(state.get("adversarial_score", 0.0) or 0.0)
     report: dict[str, Any] = {}
@@ -3932,14 +4669,16 @@ async def adversarial_editor_qa(state: StoryState) -> dict[str, Any]:
         try:
             content = await _generate_text_model(
                 settings=settings,
-                model=settings.qa_model,
-                system_prompt=ADVERSARIAL_EDITOR_SYSTEM,
-                user_prompt=user_prompt,
-                temperature=settings.gemini_adversarial_temperature,
-                max_tokens=settings.gemini_adversarial_max_tokens,
+                model=settings.adversarial_qa_model,
+                system_prompt=qa_system_prompt,
+                user_prompt=live_user_prompt,
+                temperature=settings.adversarial_qa_temperature,
+                max_tokens=settings.adversarial_qa_max_tokens,
                 response_mime_type="application/json",
                 thinking_budget=settings.gemini_adversarial_thinking_budget,
-                think=settings.qa_think,
+                think=settings.adversarial_qa_think,
+                cache_context=cache_context,
+                cache_display_name=cache_display_name,
             )
             report = _parse_json(content)
 
@@ -3979,7 +4718,6 @@ async def adversarial_editor_qa(state: StoryState) -> dict[str, Any]:
 async def continuity_qa(state: StoryState) -> dict[str, Any]:
     """Run continuity and bible-compliance QA agent."""
     settings = get_settings()
-    gemini = GeminiClient(settings)
 
     empire = state.get("empire")
     empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
@@ -3989,16 +4727,23 @@ async def continuity_qa(state: StoryState) -> dict[str, Any]:
     story_bible = state.get("story_bible", {})
     story_bible_json = json.dumps(story_bible, ensure_ascii=False, indent=2)
 
-    # Build full text from pages
-    pages = state.get("pages", [])
-    full_text_parts: list[str] = []
-    total_words = 0
-    for page in pages:
-        if total_words >= 25000:
-            break
-        full_text_parts.append(f"--- PAGE {page.number} ---\n{page.content}")
-        total_words += len(page.content.split())
-    full_text = "\n\n".join(full_text_parts)
+    full_text = _qa_full_text_from_state(state)
+    full_text_for_prompt = full_text
+    qa_system_prompt = QA_CONTINUITY_SYSTEM
+    cache_context: str | None = None
+    cache_display_name: str | None = None
+    if is_gemini_model(settings.qa_model):
+        full_text_for_prompt = (
+            "(The full story text and story bible are in the cached QA context. "
+            "Evaluate that cached material.)"
+        )
+        cache_context = _qa_cache_context(
+            state,
+            full_text=full_text,
+            include_bible=True,
+        )
+        cache_display_name = f"continuity-qa-{state.get('story_id') or title or state.get('empire_id')}"
+        qa_system_prompt = QA_SHARED_CACHE_SYSTEM
 
     user_prompt = QA_CONTINUITY_USER.format(
         empire_name=empire_name,
@@ -4006,13 +4751,13 @@ async def continuity_qa(state: StoryState) -> dict[str, Any]:
         title=title,
         story_bible=story_bible_json,
         summary=summary,
-        full_text=full_text,
+        full_text=full_text_for_prompt,
     )
-
-    messages = [
-        {"role": "system", "content": QA_CONTINUITY_SYSTEM},
-        {"role": "user", "content": user_prompt},
-    ]
+    live_user_prompt = (
+        _cached_qa_prompt(system_prompt=QA_CONTINUITY_SYSTEM, user_prompt=user_prompt)
+        if cache_context
+        else user_prompt
+    )
 
     report: dict[str, Any] = {}
     score = 0.0
@@ -4022,13 +4767,15 @@ async def continuity_qa(state: StoryState) -> dict[str, Any]:
             content = await _generate_text_model(
                 settings=settings,
                 model=settings.qa_model,
-                system_prompt=QA_CONTINUITY_SYSTEM,
-                user_prompt=user_prompt,
+                system_prompt=qa_system_prompt,
+                user_prompt=live_user_prompt,
                 temperature=_qa_model_temperature(settings),
                 max_tokens=settings.gemini_qa_max_tokens,
                 response_mime_type="application/json",
                 thinking_budget=settings.gemini_qa_thinking_budget,
                 think=settings.qa_think,
+                cache_context=cache_context,
+                cache_display_name=cache_display_name,
             )
             if content:
                 report = _parse_json(content)
@@ -4104,6 +4851,24 @@ async def run_all_qa(state: StoryState) -> dict[str, Any]:
     return merged
 
 
+def _dedupe_qa_reports_latest(qa_reports_raw: list[Any]) -> list[Any]:
+    """Keep only the latest report per agent_name (input is append-ordered
+    across QA cycles), preserving first-seen agent order."""
+    latest: dict[str, Any] = {}
+    order: list[str] = []
+    for report in qa_reports_raw:
+        name = (
+            report.get("agent_name")
+            if isinstance(report, dict)
+            else getattr(report, "agent_name", None)
+        )
+        key = name or f"__unnamed_{len(order)}"
+        if key not in latest:
+            order.append(key)
+        latest[key] = report
+    return [latest[key] for key in order]
+
+
 async def qa_aggregator(state: StoryState) -> dict[str, Any]:
     """Aggregate QA scores with weighted formula and determine pass/fail."""
     settings = get_settings()
@@ -4114,24 +4879,42 @@ async def qa_aggregator(state: StoryState) -> dict[str, Any]:
     continuity_score = state.get("continuity_score", 0.0)
     literary_score = state.get("literary_score", 0.0)
 
-    # Weighted score: historical 32%, tone 23%, coherence 15%, continuity 15%, literary 15%
     weighted = (
-        historical_score * 0.32
-        + tone_score * 0.23
-        + coherence_score * 0.15
-        + continuity_score * 0.15
-        + literary_score * 0.15
+        historical_score * settings.qa_weight_historical
+        + tone_score * settings.qa_weight_tone
+        + coherence_score * settings.qa_weight_coherence
+        + continuity_score * settings.qa_weight_continuity
+        + literary_score * settings.qa_weight_literary
     )
 
-    # Pass thresholds — relaxed for historical fiction (invented characters always score lower)
-    passes = (
-        historical_score >= 0.70
-        and tone_score >= 0.85
-        and coherence_score >= 0.72  # Kimi baseline for our stories is ~0.74
-        and continuity_score >= 0.72
-        and literary_score >= 0.78
-        and weighted >= 0.78
+    # Adversarial editor is advisory scoring-wise (never in the weighted
+    # score), but gates the pass when its report is actually available — an
+    # empty report or an explicit adversarial_unavailable flag (QA outage)
+    # must not fail an otherwise-passing story.
+    adversarial_report = state.get("adversarial_report") or {}
+    adversarial_available = bool(adversarial_report) and not adversarial_report.get(
+        "adversarial_unavailable"
     )
+    adversarial_score = float(state.get("adversarial_score", 0.0) or 0.0)
+
+    core_passes = (
+        historical_score >= settings.qa_gate_historical
+        and tone_score >= settings.qa_gate_tone
+        and coherence_score >= settings.qa_gate_coherence
+        and continuity_score >= settings.qa_gate_continuity
+        and literary_score >= settings.qa_gate_literary
+        and weighted >= settings.qa_gate_weighted
+    )
+    adversarial_gate_ok = (
+        not adversarial_available
+        or adversarial_score >= settings.qa_gate_adversarial
+    )
+    passes = core_passes and adversarial_gate_ok
+    # The taste judge alone failing an otherwise-passing story routes to
+    # surgical repair (then a waiver), never the generic revision loop —
+    # full revisions demonstrably cannot fix a prose habit the hostile
+    # editor flags, and would burn the attempt.
+    adversarial_only_failure = core_passes and not adversarial_gate_ok
 
     # Build QaReport list
     qa_reports: list[dict[str, Any]] = []
@@ -4140,15 +4923,10 @@ async def qa_aggregator(state: StoryState) -> dict[str, Any]:
         ("Tone QA", settings.qa_model, tone_score, state.get("tone_report", {})),
         ("Coherence QA", settings.qa_model, coherence_score, state.get("coherence_report", {})),
         ("Continuity QA", settings.qa_model, continuity_score, state.get("continuity_report", {})),
-        ("Literary QA", settings.qa_model, literary_score, state.get("literary_report", {})),
+        ("Literary QA", settings.literary_qa_model, literary_score, state.get("literary_report", {})),
         # Advisory only: recorded for visibility, excluded from weighted score
-        # and the pass gate above.
-        (
-            "Adversarial Editor",
-            settings.qa_model,
-            state.get("adversarial_score", 0.0),
-            state.get("adversarial_report", {}),
-        ),
+        # (still gates `passes` above when available).
+        ("Adversarial Editor", settings.adversarial_qa_model, adversarial_score, adversarial_report),
     ]
     for agent_name, model, score, report in report_map:
         if isinstance(report, dict):
@@ -4180,6 +4958,7 @@ async def qa_aggregator(state: StoryState) -> dict[str, Any]:
         "qa_reports": qa_reports,
         "qa_score": round(weighted, 4),
         "qa_passed": passes,
+        "qa_adversarial_only_failure": adversarial_only_failure,
     }
 
 
@@ -4268,6 +5047,30 @@ def revision_router(
             return "story_doctor"
         return "generate_image_prompts"
 
+    if state.get("qa_adversarial_only_failure"):
+        settings = get_settings()
+        if settings.adversarial_repair_enabled and not state.get(
+            "adversarial_repair_done", False
+        ):
+            logger.warning(
+                "revision_router.adversarial_only_repair",
+                adversarial_score=state.get("adversarial_score"),
+            )
+            return "adversarial_repair"
+        # Repair already spent and the taste judge alone still objects:
+        # waive the gate rather than fail a story every other agent passed.
+        logger.warning(
+            "revision_router.adversarial_gate_waived",
+            adversarial_score=state.get("adversarial_score"),
+        )
+        if (
+            settings.story_doctor_enabled
+            and not state.get("story_doctor_done", False)
+            and _story_doctor_trigger_issues(state)
+        ):
+            return "story_doctor"
+        return "generate_image_prompts"
+
     revision_count = state.get("revision_count", 0)
     max_revisions = state.get("max_revisions", 3)
 
@@ -4307,13 +5110,19 @@ def _guard_editor_page_lengths(
     """Polish passes must never push a valid page outside the hard word bounds
     the content validator enforces; keep the original prose when a rewrite does.
     """
-    min_words = state["page_min_words"]
-    hard_max = _hard_page_max_words(state["page_max_words"])
+    settings = get_settings()
+    global_min = state["page_min_words"]
+    global_max = state["page_max_words"]
+    pacing_bounds_map = _outline_pacing_bounds_map_from_state(state, settings)
     guarded = dict(revised_by_number)
     for page in pages:
         revised = guarded.get(page.number)
         if revised is None:
             continue
+        min_words, max_words = pacing_bounds_map.get(
+            page.number, (global_min, global_max)
+        )
+        hard_max = _hard_page_max_words(max_words)
         revised_words = len(revised.split())
         if min_words <= revised_words <= hard_max:
             continue
@@ -4413,6 +5222,9 @@ def _line_edit_trigger_issues(state: StoryState) -> list[str]:
     teen_clarity = [
         issue for issue in deduped if issue.startswith("Teen clarity:")
     ]
+    banned_phrases = [
+        issue for issue in deduped if issue.startswith("Banned AI phrase found:")
+    ]
     trigger: list[str] = []
     if len(repeated) >= settings.story_line_edit_repeat_issue_min:
         trigger.extend(repeated)
@@ -4428,6 +5240,8 @@ def _line_edit_trigger_issues(state: StoryState) -> list[str]:
         trigger.extend(explanation_density)
     if teen_clarity:
         trigger.extend(teen_clarity)
+    if banned_phrases:
+        trigger.extend(banned_phrases)
     return trigger[:10]
 
 
@@ -5129,7 +5943,11 @@ def _extract_middle_excerpt(content: str, start_words: int = 30, length_words: i
     return " ".join(words[start:end])
 
 
-def _extract_visual_payoff_excerpt(content: str, length_words: int = 100) -> str:
+def _extract_visual_payoff_excerpt(
+    content: str,
+    length_words: int = 100,
+    anchor_terms: list[str] | None = None,
+) -> str:
     """Pick a constructive visual payoff moment from the page, if one exists.
 
     Image models tend to over-render confrontation when the page contains both
@@ -5161,6 +5979,7 @@ def _extract_visual_payoff_excerpt(content: str, length_words: int = 100) -> str
         "pointed finger", "pointing finger",
     )
 
+    anchors = [term.lower() for term in (anchor_terms or []) if term and term.strip()]
     best: tuple[int, int, str] | None = None
     for index, chunk in enumerate(chunks):
         low = chunk.lower()
@@ -5168,6 +5987,11 @@ def _extract_visual_payoff_excerpt(content: str, length_words: int = 100) -> str
         score += sum(3 for term in positive_terms if term in low)
         score += sum(1 for term in concrete_terms if term in low)
         score -= sum(3 for term in conflict_terms if term in low)
+        if anchors:
+            if any(re.search(rf"\b{re.escape(anchor)}\b", low) for anchor in anchors):
+                score += 6
+            else:
+                score -= 4
         # Later-page paragraphs often contain proof/payoff after setup.
         score += min(index, 4)
         if best is None or score > best[0]:
@@ -5375,6 +6199,83 @@ def _character_descriptions_for_image(
 
     alt = getattr(page, "image_alt_text", "") or ""
     return image_safe_desc(alt) if alt else "No named characters in this scene."
+
+
+def _repair_image_prompt_against_page(
+    *,
+    prompt: str,
+    page: Page,
+    empire: Any,
+    key_character_names: list[str],
+    scene_summary: str,
+    story_bible: dict[str, Any] | None = None,
+) -> str:
+    """Repair obvious image-prompt drift before spending image-generation cost."""
+    repaired = prompt
+    page_text = page.content or ""
+    prompt_lower = repaired.lower()
+    page_lower = page_text.lower()
+    scene_lower = scene_summary.lower()
+
+    visible_names = [
+        name for name in key_character_names
+        if name and re.search(rf"\b{re.escape(name)}\b", page_text)
+    ]
+    primary_name = visible_names[0] if visible_names else ""
+    if primary_name:
+        hint = _character_pronoun_hint(primary_name, page_text).lower()
+        if "she/her" in hint:
+            repaired = re.sub(
+                r"\byoung\s+(?:apprentice\s+)?boy\b",
+                f"{primary_name}, young girl",
+                repaired,
+                flags=re.IGNORECASE,
+            )
+            repaired = re.sub(r"\bboy\b", "girl", repaired, flags=re.IGNORECASE)
+            repaired = re.sub(r"\bman\b", "woman", repaired, flags=re.IGNORECASE)
+        elif "he/him" in hint:
+            repaired = re.sub(
+                r"\byoung\s+(?:apprentice\s+)?girl\b",
+                f"{primary_name}, young boy",
+                repaired,
+                flags=re.IGNORECASE,
+            )
+            repaired = re.sub(r"\bgirl\b", "boy", repaired, flags=re.IGNORECASE)
+            repaired = re.sub(r"\bwoman\b", "man", repaired, flags=re.IGNORECASE)
+
+        if primary_name.lower() not in repaired.lower():
+            repaired = re.sub(
+                r"\bA young\b",
+                f"{primary_name}, a young",
+                repaired,
+                count=1,
+                flags=re.IGNORECASE,
+            )
+
+    drift_locations = (
+        "workshop", "forge", "palace", "court", "market", "temple",
+        "ship", "boat", "classroom", "school", "warehouse",
+    )
+    drift_hits = [
+        location for location in drift_locations
+        if len(re.findall(rf"\b{re.escape(location)}\b", prompt_lower)) >= 2
+        and location not in page_lower
+        and location not in scene_lower
+    ]
+    if drift_hits:
+        logger.warning(
+            "generate_image_prompts.scene_drift_repaired",
+            page=page.number,
+            prompt_locations=drift_hits[:4],
+        )
+        return _fallback_image_prompt(
+            empire,
+            page,
+            key_character_names=key_character_names,
+            story_bible=story_bible,
+        )
+
+    return repaired
 
 
 def _image_required_anchors(
@@ -5705,7 +6606,11 @@ async def _generate_one_image_prompt(
     # only the outline scene_description because page prose may contain better
     # concrete materials and action.
     middle_excerpt = _extract_middle_excerpt(page.content or "", start_words=20, length_words=80)
-    payoff_excerpt = _extract_visual_payoff_excerpt(page.content or "", length_words=100)
+    payoff_excerpt = _extract_visual_payoff_excerpt(
+        page.content or "",
+        length_words=100,
+        anchor_terms=key_character_names,
+    )
     if payoff_excerpt and scene_desc:
         scene_summary = (
             "Preferred visual payoff from page prose, illustrate this moment "
@@ -5759,6 +6664,14 @@ async def _generate_one_image_prompt(
                 prompt = str(response.get("content", "") or "")
             if prompt and len(prompt.strip()) > 20:
                 prompt = _sanitize_image_prompt_for_imagen(prompt.strip())
+                prompt = _repair_image_prompt_against_page(
+                    prompt=prompt,
+                    page=page,
+                    empire=empire,
+                    key_character_names=key_character_names,
+                    scene_summary=scene_summary,
+                    story_bible=story_bible,
+                )
                 logger.info(
                     "generate_image_prompts.page",
                     page=page.number,
@@ -5776,7 +6689,12 @@ async def _generate_one_image_prompt(
             if attempt < 2:
                 await asyncio.sleep(1)
 
-    fallback = _fallback_image_prompt(empire, page)
+    fallback = _fallback_image_prompt(
+        empire,
+        page,
+        key_character_names=key_character_names,
+        story_bible=story_bible,
+    )
     logger.warning("generate_image_prompts.fallback_used", page=page.number)
     return (page.number, fallback)
 
@@ -5874,17 +6792,12 @@ async def image_qa(state: StoryState) -> dict[str, Any]:
         }
 
     settings = get_settings()
-    gemini = GeminiClient(settings)
 
     reports: list[dict[str, Any]] = []
     all_scores: list[float] = []
 
     for i, prompt in enumerate(image_prompts):
         user_prompt = IMAGE_QA_USER.format(empire_name=empire_name, prompt=prompt)
-        messages = [
-            {"role": "system", "content": IMAGE_QA_SYSTEM},
-            {"role": "user", "content": user_prompt},
-        ]
 
         try:
             content = await _generate_text_model(
@@ -5897,6 +6810,7 @@ async def image_qa(state: StoryState) -> dict[str, Any]:
                 response_mime_type="application/json",
                 thinking_budget=settings.gemini_qa_thinking_budget,
                 think=settings.qa_think,
+                response_json_schema=_GENERIC_QA_REPORT_SCHEMA,
             )
             report = _parse_json(content)
 
@@ -6422,7 +7336,6 @@ async def _generate_story_memory(state: StoryState) -> dict[str, Any]:
         return dict(state["story_memory"])
 
     settings = get_settings()
-    gemini = GeminiClient(settings)
     empire = state.get("empire")
     empire_name = getattr(empire, "name", state.get("empire_id", "")) if empire else state.get("empire_id", "")
     pages = state.get("pages", [])
@@ -6466,7 +7379,91 @@ async def _generate_story_memory(state: StoryState) -> dict[str, Any]:
         }
     )
     cleaned_memory = _clean_outline_text_values(memory, empire=empire)
-    return cleaned_memory if isinstance(cleaned_memory, dict) else memory
+    result = cleaned_memory if isinstance(cleaned_memory, dict) else memory
+
+    story_engine = result.get("story_engine", {}) if isinstance(result.get("story_engine"), dict) else {}
+    result["fingerprint"] = fingerprint_for(
+        role=str(result.get("protagonist_role", "")),
+        conflict_engine=str(story_engine.get("conflict_engine") or result.get("conflict_type", "")),
+        resolution_mode=str(story_engine.get("resolution_mode", "")),
+    )
+    try:
+        vectors = await GeminiClient(settings).embed(
+            [f"{result.get('title', '')}\n{result.get('plot_summary', '')}"]
+        )
+        result["embedding"] = vectors[0] if vectors else []
+    except Exception as e:
+        logger.warning("story_memory.embedding_failed", error=str(e))
+        result["embedding"] = []
+
+    return result
+
+
+async def _final_banned_phrase_guard(
+    state: StoryState, pages: list[Page], empire: Any | None
+) -> list[Page]:
+    """Best-effort micro-edit pass right before publish.
+
+    Any page still carrying a banned AI phrase gets one surgical rewrite
+    attempt. This never fails the save: an LLM error or a rewrite that still
+    contains a banned phrase just keeps the original page.
+    """
+    settings = get_settings()
+    story_id = state.get("story_id", "")
+    guarded: list[Page] = []
+    for page in pages:
+        hits = _banned_phrase_hits(page.content)
+        if not hits:
+            guarded.append(page)
+            continue
+
+        try:
+            raw = await _generate_text_model(
+                settings=settings,
+                model=settings.line_edit_model,
+                system_prompt=BANNED_PHRASE_MICRO_EDIT_SYSTEM,
+                user_prompt=BANNED_PHRASE_MICRO_EDIT_USER.format(
+                    phrases=", ".join(hits),
+                    page_content=page.content,
+                ),
+                temperature=0.4,
+                max_tokens=len(page.content.split()) * 3 + 500,
+                response_mime_type="text/plain",
+            )
+            repaired = _clean_page_content(str(raw or "").strip(), empire=empire)
+        except Exception as e:
+            logger.warning(
+                "save_story.banned_phrase_guard_failed",
+                story_id=story_id,
+                page=page.number,
+                error=str(e),
+            )
+            guarded.append(page)
+            continue
+
+        if repaired and not _banned_phrase_hits(repaired):
+            guarded.append(
+                Page(
+                    number=page.number,
+                    content=repaired,
+                    word_count=len(repaired.split()),
+                    image_url=page.image_url,
+                    image_placement=page.image_placement,
+                    image_prompt=page.image_prompt,
+                    image_alt_text=page.image_alt_text,
+                    image_description=page.image_description,
+                )
+            )
+            continue
+
+        logger.warning(
+            "save_story.banned_phrase_persisted",
+            story_id=story_id,
+            page=page.number,
+            phrases=hits,
+        )
+        guarded.append(page)
+    return guarded
 
 
 async def save_story(state: StoryState) -> dict[str, Any]:
@@ -6478,8 +7475,10 @@ async def save_story(state: StoryState) -> dict[str, Any]:
     story_id = state.get("story_id", str(uuid.uuid4()))
     empire_id = state["empire_id"]
 
-    # Build QaReport objects
-    qa_reports_raw = state.get("qa_reports", [])
+    # Build QaReport objects. The reducer in state.py appends a fresh 6-report
+    # set on every QA cycle a revision loops through, so dedupe to the latest
+    # report per agent before persisting.
+    qa_reports_raw = _dedupe_qa_reports_latest(state.get("qa_reports", []))
     qa_reports: list[QaReport] = []
     for report in qa_reports_raw:
         try:
@@ -6503,6 +7502,8 @@ async def save_story(state: StoryState) -> dict[str, Any]:
         if page.image_url:
             cover_image_url = page.image_url
             break
+
+    pages = await _final_banned_phrase_guard(state, pages, state.get("empire"))
 
     story = Story(
         id=story_id,
@@ -6541,6 +7542,20 @@ async def save_story(state: StoryState) -> dict[str, Any]:
     except Exception as e:
         logger.warning("save_story.memory_save_failed", story_id=story_id, error=str(e))
 
+    directive_id = (state.get("premise_directive") or {}).get("id")
+    if directive_id:
+        try:
+            await firestore.update_catalog_entry(
+                directive_id,
+                {"status": "published", "consumed_by_story_id": story_id},
+            )
+        except Exception as e:
+            logger.warning(
+                "save_story.catalog_update_failed",
+                directive_id=directive_id,
+                error=str(e),
+            )
+
     return {
         "story_id": story_id,
         "story_memory": story_memory or state.get("story_memory", {}),
@@ -6562,8 +7577,8 @@ async def save_failed(state: StoryState) -> dict[str, Any]:
     pages = state.get("pages", [])
     error = state.get("error") or "Unknown failure"
 
-    # Build QaReports from partial data
-    qa_reports_raw = state.get("qa_reports", [])
+    # Build QaReports from partial data (deduped to the latest per agent)
+    qa_reports_raw = _dedupe_qa_reports_latest(state.get("qa_reports", []))
     qa_reports: list[QaReport] = []
     for report in qa_reports_raw:
         try:
@@ -6601,7 +7616,10 @@ async def save_failed(state: StoryState) -> dict[str, Any]:
         logger.error("save_failed.firestore_error", error=str(e))
 
     story_memory: dict[str, Any] = {}
-    if pages:
+    # Directive-bound failures leave no memory: the catalog entry already
+    # records the premise, and a memory of the failed attempt would collide
+    # with the outline similarity gate when the same entry is retried.
+    if pages and not state.get("premise_directive"):
         try:
             story_memory = await _generate_story_memory(
                 {**state, "generation_status": "failed"}
@@ -6609,6 +7627,22 @@ async def save_failed(state: StoryState) -> dict[str, Any]:
             await firestore.create_story_memory(story_id, story_memory)
         except Exception as e:
             logger.warning("save_failed.memory_save_failed", story_id=story_id, error=str(e))
+
+    directive = state.get("premise_directive")
+    if directive and directive.get("id"):
+        attempts = int(directive.get("directive_attempts", 0) or 0) + 1
+        new_status = "failed" if attempts >= 3 else "planned"
+        try:
+            await firestore.update_catalog_entry(
+                directive["id"],
+                {"status": new_status, "directive_attempts": attempts},
+            )
+        except Exception as e:
+            logger.warning(
+                "save_failed.catalog_update_failed",
+                directive_id=directive["id"],
+                error=str(e),
+            )
 
     return {
         "story_id": story_id,

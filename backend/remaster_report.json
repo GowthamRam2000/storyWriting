@@ -1,0 +1,498 @@
+{
+  "generated_at": "2026-07-10T00:50:16.330883+00:00",
+  "apply": true,
+  "empire_ids": [
+    "chera-dynasty",
+    "chola-empire",
+    "pandya-dynasty"
+  ],
+  "story_ids_filter": null,
+  "max_edits_per_story": 6,
+  "stories": [
+    {
+      "story_id": "5d90fe1f-2c82-4519-a177-0d66f45f073a",
+      "title": "The Amber Seal of Muziris",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "afef6a1d-15c0-43aa-95ac-753cfb91e466",
+      "title": "The Blue of the Estuary",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "31fde23a-4106-4760-872c-bbcf22691f1c",
+      "title": "The Carnelian Fire of Kodumanal",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "9a280cc5-763c-483d-a5e9-4a50f7074950",
+      "title": "The Crimson Pit",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "d530bea2-13ab-4f05-90d5-abad571c502d",
+      "title": "The Granite Terrace",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "f9ff521c-965d-4679-9226-3bb2979d2742",
+      "title": "The Leaf-Weaver's Grounding",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "2857cba3-9a63-486c-bfcd-4ee3ae38813b",
+      "title": "The Salt of the Lagoon",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "94070e0c-e727-4b2c-bf54-368bbe161ef5",
+      "title": "The Scent of the Scriptorium",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [
+        {
+          "page_number": 2,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "scribe at the stove"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 3,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "scribe at the stove"
+          ],
+          "outcome": "edited"
+        }
+      ]
+    },
+    {
+      "story_id": "5fc8491e-b7f2-412f-9dbe-b3da8e4b16bf",
+      "title": "The Scribe of the Monsoon",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "9e18967b-efe7-475a-8d89-3bfecdd8fe4a",
+      "title": "The Smoke-House on the Ridge",
+      "empire_id": "chera-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "2f7ac652-cb2e-4ca8-8230-cd29b19bf5fc",
+      "title": "An Iron Stylus in the Silt",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "e66f3e57-8ea4-43aa-95ab-e3074a21ecf4",
+      "title": "The Ballast of Kodikkarai",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "6d272101-c3c0-4a43-9a8a-7d8139bef323",
+      "title": "The Bitter-Root Vat",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "bf8076ba-b2e1-4fb9-98d3-9f7e351cab3c",
+      "title": "The Breath of the Casting Pit",
+      "empire_id": "chola-empire",
+      "pages_edited": [
+        {
+          "page_number": 2,
+          "defect_classes": [
+            "banned_phrase"
+          ],
+          "phrases_targeted": [
+            "the air changed"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 3,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "base of the karu"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 4,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "base of the karu"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 6,
+          "defect_classes": [
+            "banned_phrase",
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "nestled in",
+            "base of the karu"
+          ],
+          "outcome": "edited"
+        }
+      ]
+    },
+    {
+      "story_id": "9d2b3e91-184d-447a-9d1c-ea6d623347f0",
+      "title": "The Crescent Saw of Korkai",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "c12f71f9-9c57-41f1-9662-a7359470bc55",
+      "title": "The Fire-Spout of Pazhaiyarai",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "3b26ee24-1555-433b-acc8-aa563e625bcf",
+      "title": "The Glass-Drawer's Breath",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "7e8e0811-5789-4543-aff0-e48c29801a82",
+      "title": "The Iron in the Pad",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "3300ed3c-5f4a-4c5b-8537-90b84fa13666",
+      "title": "The Keel-Song of the Varuna",
+      "empire_id": "chola-empire",
+      "pages_edited": [
+        {
+          "page_number": 1,
+          "defect_classes": [
+            "banned_phrase"
+          ],
+          "phrases_targeted": [
+            "in the heart of"
+          ],
+          "outcome": "edited"
+        }
+      ]
+    },
+    {
+      "story_id": "dff6d3c4-71d3-4008-babf-572243126b0f",
+      "title": "The Lime-Burner's Yellow",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "67dd38e1-ae1a-44b4-9c5d-6ee2127fef8d",
+      "title": "The Ring of the Crucible",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "8bbc9f42-acb0-4244-b50f-ea46d746af21",
+      "title": "The Salt-Bloom on the Granite",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "04d6c36f-90b6-43cc-bb43-f991f8037757",
+      "title": "The Splicer's Whispering Chank",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "ad492ba2-9403-463b-a0cd-7ccd7495d6e4",
+      "title": "The Sweet-Salt Basin",
+      "empire_id": "chola-empire",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "46a2a0ca-1139-437f-9ac8-9ece65babdb6",
+      "title": "The Throat of the Furnace",
+      "empire_id": "chola-empire",
+      "pages_edited": [
+        {
+          "page_number": 5,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "handle of his grandfather's",
+            "handle of his grandfather"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 7,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "handle of his grandfather's",
+            "handle of his grandfather"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 8,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "handle of his grandfather's",
+            "handle of his grandfather"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 9,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "handle of his grandfather's",
+            "handle of his grandfather"
+          ],
+          "outcome": "edited"
+        }
+      ]
+    },
+    {
+      "story_id": "a6c5fc43-7472-42d1-937c-ccb5e5bbab87",
+      "title": "The Breath of the Bronze",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "0121fb82-dda7-48a5-a8c5-a8aa1f2e210e",
+      "title": "The Brine-Sieving of Korkai",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "3265be61-bed2-47c7-b421-298bbc6551f8",
+      "title": "The Elephant's Footprint",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "a3ed8126-6a56-40ab-9a07-51ac58546bd4",
+      "title": "The Fresco of the Forest Grant",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "ce354f26-089f-47eb-83c4-c92bb48cca90",
+      "title": "The Ink of the Bitter Neem",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [
+        {
+          "page_number": 1,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "light from the doorway"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 5,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "light from the doorway",
+            "old scribe had cut"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 6,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "old scribe had cut"
+          ],
+          "outcome": "edited"
+        }
+      ]
+    },
+    {
+      "story_id": "381fe44a-cf0b-433d-aecf-fbb77016ab22",
+      "title": "The Pearl-Driller's Breath",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [
+        {
+          "page_number": 2,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "before the sun touches",
+            "before the sun touches the harbor",
+            "sun touches the harbor",
+            "sun touches the harbor wall",
+            "touches the harbor wall"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 3,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "set the bow down",
+            "before the sun touches",
+            "before the sun touches the harbor",
+            "sun touches the harbor",
+            "sun touches the harbor wall",
+            "touches the harbor wall"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 7,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "set the bow down"
+          ],
+          "outcome": "edited"
+        },
+        {
+          "page_number": 9,
+          "defect_classes": [
+            "repeated_phrase"
+          ],
+          "phrases_targeted": [
+            "set the bow down"
+          ],
+          "outcome": "edited"
+        }
+      ]
+    },
+    {
+      "story_id": "a779d13f-61ef-40ac-b731-0060a628be58",
+      "title": "The Ring of the Temple Stone",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "77788c14-c5e5-485b-aadb-d309effdc9b2",
+      "title": "The Scent of the Sangam",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "e9da9323-25fd-4ce6-8999-c3885a07759c",
+      "title": "The Shell-Cutter's Whisper",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "362fb8b0-6a53-4113-a1a4-2e8a3c0b5b0b",
+      "title": "The Sluice-Stone's Weight",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "37caee90-f078-413c-a214-77f1339412db",
+      "title": "The Smolder of the Golden Vetiver",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "5d23d649-fb07-479a-b538-aa9576133195",
+      "title": "The Song of the Seven Tones",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "b1573aa4-da1f-4eaf-b095-24caf29bcc18",
+      "title": "The Thunderbolt Plaster",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "40cd9de8-85c3-40ce-92fa-a0e64eb95c77",
+      "title": "The Voice of the Valampuri",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    },
+    {
+      "story_id": "63aac51a-49e2-4358-87ea-47fc8ce91fde",
+      "title": "The Yazh's True Chord",
+      "empire_id": "pandya-dynasty",
+      "pages_edited": [],
+      "skipped_reason": "no_defects_found"
+    }
+  ],
+  "totals": {
+    "stories_scanned": 40,
+    "stories_with_defects": 6,
+    "pages_targeted": 18,
+    "pages_edited": 18,
+    "pages_kept_original": 0,
+    "pages_skipped_max_edits": 0,
+    "applied": true
+  }
+}

@@ -33,6 +33,8 @@ class StoryState(TypedDict):
     page_max_words: int
     existing_story_briefs: list[str]
     existing_story_memories: list[dict[str, Any]]
+    # Commissioned catalog premise (storyCatalog entry) binding this story, if any
+    premise_directive: dict[str, Any] | None
 
     # Story metadata
     story_id: str
@@ -73,6 +75,7 @@ class StoryState(TypedDict):
     qa_reports: Annotated[list[dict[str, Any]], _merge_qa_reports]
     qa_score: float
     qa_passed: bool
+    qa_adversarial_only_failure: bool
 
     # Images
     image_prompts: list[str]

@@ -37,7 +37,7 @@ interface UiState {
 export const useUiStore = create<UiState>()(
   persist(
     (set, get) => ({
-      kidsMode: true,
+      kidsMode: false,
       achievements: [],
       chatHistory: {},
       storiesOpened: [],

@@ -9,35 +9,94 @@ import {
   updateProfile,
   signInWithPopup,
   GoogleAuthProvider,
+  type User,
 } from "firebase/auth";
 import { getFirebaseAuth } from "@/lib/firebase";
+import { saveUserConsentProfile, isMinorAgeBand } from "@/lib/user-consent";
+import type { AgeBand } from "@/types/user-consent";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
 
 function errorMessage(error: unknown, fallback: string) {
   return error instanceof Error ? error.message : fallback;
 }
 
+const AGE_BAND_OPTIONS: { value: AgeBand; label: string }[] = [
+  { value: "under_13", label: "Under 13" },
+  { value: "13_17", label: "13–17" },
+  { value: "18_plus", label: "18 or older" },
+];
+
 export default function RegisterForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
+  const [ageBand, setAgeBand] = useState<AgeBand | "">("");
+  const [parentName, setParentName] = useState("");
+  const [parentEmail, setParentEmail] = useState("");
+  const [parentConsent, setParentConsent] = useState(false);
+  const [adultAffirmed, setAdultAffirmed] = useState(false);
   const [agreed, setAgreed] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const searchParams = useSearchParams();
   const redirect = searchParams.get("redirect") || "/";
 
+  const isMinor = ageBand !== "" && isMinorAgeBand(ageBand);
+
   const onSuccess = useCallback(() => {
     window.location.href = redirect;
   }, [redirect]);
+
+  const validateConsentFields = useCallback((): string | null => {
+    if (!ageBand) {
+      return "Please select your age.";
+    }
+    if (!agreed) {
+      return "You must agree to the Terms and Privacy Policy to continue.";
+    }
+    if (isMinorAgeBand(ageBand)) {
+      if (!parentName.trim()) {
+        return "Parent or guardian full name is required.";
+      }
+      if (!parentEmail.trim()) {
+        return "Parent or guardian email is required.";
+      }
+      if (!parentConsent) {
+        return "Parent or guardian consent affirmation is required.";
+      }
+    } else if (!adultAffirmed) {
+      return "Please confirm you are 18 or older.";
+    }
+    return null;
+  }, [ageBand, agreed, parentName, parentEmail, parentConsent, adultAffirmed]);
+
+  const persistConsent = useCallback(
+    async (user: User, displayName: string, userEmail: string) => {
+      if (!ageBand) return;
+      try {
+        await saveUserConsentProfile({
+          uid: user.uid,
+          displayName,
+          email: userEmail,
+          ageBand,
+          parentName: isMinorAgeBand(ageBand) ? parentName.trim() : undefined,
+          parentEmail: isMinorAgeBand(ageBand) ? parentEmail.trim() : undefined,
+        });
+      } catch (err) {
+        console.error("Failed to save consent profile:", err);
+      }
+    },
+    [ageBand, parentName, parentEmail],
+  );
 
   const handleRegister = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
-    if (!agreed) {
-      setError("You must agree to the Terms and Privacy Policy to continue.");
+    const consentError = validateConsentFields();
+    if (consentError) {
+      setError(consentError);
       return;
     }
 
@@ -53,6 +112,7 @@ export default function RegisterForm() {
       await updateProfile(cred.user, { displayName: name });
       const token = await cred.user.getIdToken();
       localStorage.setItem("id_token", token);
+      await persistConsent(cred.user, name, email);
       onSuccess();
     } catch (err: unknown) {
       setError(errorMessage(err, "Registration failed."));
@@ -62,10 +122,12 @@ export default function RegisterForm() {
   };
 
   const handleGoogleSignIn = async () => {
-    if (!agreed) {
-      setError("You must agree to the Terms and Privacy Policy to continue.");
+    const consentError = validateConsentFields();
+    if (consentError) {
+      setError(consentError);
       return;
     }
+
     setLoading(true);
     setError("");
     try {
@@ -74,6 +136,11 @@ export default function RegisterForm() {
       const cred = await signInWithPopup(auth, provider);
       const token = await cred.user.getIdToken();
       localStorage.setItem("id_token", token);
+      await persistConsent(
+        cred.user,
+        cred.user.displayName || name || "Reader",
+        cred.user.email || email,
+      );
       onSuccess();
     } catch (err: unknown) {
       setError(errorMessage(err, "Google sign-in failed."));
@@ -81,6 +148,9 @@ export default function RegisterForm() {
       setLoading(false);
     }
   };
+
+  const inputClass =
+    "w-full rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm text-ink placeholder:text-ink-soft/50 font-baloo focus:outline-none focus:ring-4 focus:ring-candy/30 focus:border-candy transition";
 
   return (
     <div className="space-y-5">
@@ -104,7 +174,7 @@ export default function RegisterForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             required
-            className="w-full rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm text-ink placeholder:text-ink-soft/50 font-baloo focus:outline-none focus:ring-4 focus:ring-candy/30 focus:border-candy transition"
+            className={inputClass}
             placeholder="Arjun"
           />
         </div>
@@ -116,7 +186,7 @@ export default function RegisterForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
-            className="w-full rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm text-ink placeholder:text-ink-soft/50 font-baloo focus:outline-none focus:ring-4 focus:ring-candy/30 focus:border-candy transition"
+            className={inputClass}
             placeholder="arjun@example.com"
           />
         </div>
@@ -129,7 +199,7 @@ export default function RegisterForm() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
-              className="w-full rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 pr-10 text-sm text-ink placeholder:text-ink-soft/50 font-baloo focus:outline-none focus:ring-4 focus:ring-candy/30 focus:border-candy transition"
+              className={`${inputClass} pr-10`}
               placeholder="Min 8 characters"
             />
             <button
@@ -142,6 +212,92 @@ export default function RegisterForm() {
             </button>
           </div>
         </div>
+
+        <div className="space-y-1">
+          <label htmlFor="age-band" className="block text-sm font-bold text-ink font-baloo">
+            Your age
+          </label>
+          <select
+            id="age-band"
+            value={ageBand}
+            onChange={(e) => setAgeBand(e.target.value as AgeBand | "")}
+            required
+            className={inputClass}
+          >
+            <option value="" disabled>
+              Select your age
+            </option>
+            {AGE_BAND_OPTIONS.map((opt) => (
+              <option key={opt.value} value={opt.value}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        {isMinor && (
+          <div className="space-y-4 rounded-xl border-2 border-saffron/20 bg-cream/50 p-4">
+            <p className="text-sm font-bold text-ink font-baloo">Parent or guardian details</p>
+
+            <div className="space-y-1">
+              <label className="block text-sm font-bold text-ink font-baloo">
+                Parent or guardian full name
+              </label>
+              <input
+                value={parentName}
+                onChange={(e) => setParentName(e.target.value)}
+                required
+                className={inputClass}
+                placeholder="Full name"
+              />
+            </div>
+
+            <div className="space-y-1">
+              <label className="block text-sm font-bold text-ink font-baloo">
+                Parent or guardian email
+              </label>
+              <input
+                type="email"
+                value={parentEmail}
+                onChange={(e) => setParentEmail(e.target.value)}
+                required
+                className={inputClass}
+                placeholder="parent@example.com"
+              />
+            </div>
+
+            <div className="flex items-start gap-2">
+              <input
+                id="parent-consent"
+                type="checkbox"
+                checked={parentConsent}
+                onChange={(e) => setParentConsent(e.target.checked)}
+                className="mt-0.5 h-4 w-4 rounded border-gray-300 text-saffron focus:ring-saffron"
+              />
+              <label htmlFor="parent-consent" className="text-sm text-ink-soft leading-relaxed font-baloo">
+                I am the parent or guardian of this child, or I have their parent or guardian&apos;s
+                approval, and I consent to the processing of their personal data under the Digital
+                Personal Data Protection Act, 2023.
+              </label>
+            </div>
+          </div>
+        )}
+
+        {ageBand === "18_plus" && (
+          <div className="flex items-start gap-2">
+            <input
+              id="adult-affirm"
+              type="checkbox"
+              checked={adultAffirmed}
+              onChange={(e) => setAdultAffirmed(e.target.checked)}
+              className="mt-0.5 h-4 w-4 rounded border-gray-300 text-saffron focus:ring-saffron"
+            />
+            <label htmlFor="adult-affirm" className="text-sm text-ink-soft leading-relaxed font-baloo">
+              I confirm that I am 18 years of age or older and have the legal capacity to use this
+              platform.
+            </label>
+          </div>
+        )}
 
         <div className="flex items-start gap-2">
           <input
@@ -160,7 +316,7 @@ export default function RegisterForm() {
             <Link href="/privacy/" className="text-saffron font-bold hover:underline">
               Privacy Policy
             </Link>
-            . If I am under 18, a parent or guardian has approved my use of this platform.
+            .
           </label>
         </div>
 

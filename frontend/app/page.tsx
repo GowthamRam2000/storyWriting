@@ -165,6 +165,8 @@ const STEPS = [
 export default function HomePage() {
   const { user } = useAuthStore();
   const { empires } = useLiveEmpires();
+  const liveEmpires = empires.filter((e) => e.status === "live");
+  const soonEmpires = empires.filter((e) => e.status === "soon");
 
   return (
     <main className="flex-1">
@@ -350,11 +352,44 @@ export default function HomePage() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.3 }}
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"
+              className="space-y-10 sm:space-y-12"
             >
-              {empires.map((empire, i) => (
-                <EmpireCard key={empire.id} empire={empire} index={i} />
-              ))}
+              {liveEmpires.length > 0 && (
+                <div>
+                  <div className="mb-4 sm:mb-5 flex items-center gap-2">
+                    <Sparkles size={16} className="text-mint-ink" />
+                    <h3 className="font-baloo text-lg sm:text-xl font-extrabold text-ink">
+                      Ready to read
+                    </h3>
+                    <span className="rounded-full bg-mint-soft px-2.5 py-0.5 text-[11px] font-bold text-mint-ink">
+                      {liveEmpires.length} live
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    {liveEmpires.map((empire, i) => (
+                      <EmpireCard key={empire.id} empire={empire} index={i} />
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {soonEmpires.length > 0 && (
+                <div>
+                  <div className="mb-4 sm:mb-5 flex items-center gap-2">
+                    <h3 className="font-baloo text-lg sm:text-xl font-extrabold text-stone-600">
+                      Coming soon
+                    </h3>
+                    <span className="rounded-full border border-stone-300 bg-stone-100 px-2.5 py-0.5 text-[11px] font-semibold text-stone-600">
+                      {soonEmpires.length}
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    {soonEmpires.map((empire, i) => (
+                      <EmpireCard key={empire.id} empire={empire} index={liveEmpires.length + i} />
+                    ))}
+                  </div>
+                </div>
+              )}
             </motion.div>
           </AnimatePresence>
         </div>
@@ -461,12 +496,14 @@ export default function HomePage() {
                 These dynasties built a civilization of extraordinary depth, and their stories deserve to be remembered.
               </p>
               <p>
-                Crafted for <strong className="text-ink">young readers of all ages</strong>, this platform uses
+                Crafted for <strong className="text-ink">young readers</strong>, this platform uses
                 artificial intelligence to weave historical settings into engaging fictional narratives.
                 It is designed to spark curiosity about India&apos;s past and encourage children to explore real history.
               </p>
               <div className="rounded-xl bg-sunshine-soft border-2 border-sunshine/40 p-4 sm:p-5 shadow-sticker-sunshine">
-                <p className="text-sunshine-ink font-bold mb-1">Please Note</p>
+                <p className="text-sunshine-ink font-bold mb-1">
+                  <Link href="/disclaimer/" className="hover:underline">Please Note</Link>
+                </p>
                 <p className="text-sunshine-ink text-sm leading-relaxed">
                   The stories here are <strong>works of fiction</strong> inspired by historical periods, not factual accounts.
                   Characters, dialogues, and specific events are imagined by AI to make history come alive.
@@ -475,7 +512,10 @@ export default function HomePage() {
                 </p>
               </div>
               <p>
-                Let these tales be a doorway — not the destination — to understanding the magnificent heritage of India.
+                Let these tales be a doorway — not the destination — to understanding the magnificent heritage of India.{" "}
+                <Link href="/about/" className="font-bold text-saffron hover:underline">
+                  Read more about us →
+                </Link>
               </p>
             </div>
           </motion.div>

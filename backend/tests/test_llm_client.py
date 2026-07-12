@@ -128,10 +128,16 @@ async def test_gemini_outline_model_routes_to_vertex_client() -> None:
         think=True,
         thinking_budget=4096,
         response_format="json",
+        response_json_schema={"type": "object", "properties": {"ok": {"type": "boolean"}}},
+        tools=[lambda: {"ok": "yes"}],
+        automatic_function_calling={"maximum_remote_calls": 1},
     )
 
     assert response["content"] == '{"ok": true}'
     assert gemini.calls[0]["model"] == "gemini-3.5-flash"
     assert gemini.calls[0]["response_mime_type"] == "application/json"
     assert gemini.calls[0]["thinking_budget"] == 4096
+    assert gemini.calls[0]["kwargs"]["response_json_schema"]["type"] == "object"
+    assert gemini.calls[0]["kwargs"]["tools"]
+    assert gemini.calls[0]["kwargs"]["automatic_function_calling"]
     assert ollama.calls == []

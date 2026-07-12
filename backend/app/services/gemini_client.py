@@ -164,23 +164,43 @@ class GeminiClient:
         temperature: float = 0.8,
         max_tokens: int = 64000,
         response_mime_type: str = "application/json",
+        response_schema: Any | None = None,
+        response_json_schema: Any | None = None,
+        tools: list[Any] | None = None,
+        tool_config: types.ToolConfig | None = None,
+        automatic_function_calling: types.AutomaticFunctionCallingConfig | None = None,
         thinking_budget: int | None = None,
         cache_context: str | None = None,
         cache_display_name: str | None = None,
     ) -> str:
         """Generate text using Gemini model. Returns the response text."""
         selected_model = model or self.settings.gemini_text_model
-        cached_content = await self._cached_content_name(
-            model=selected_model,
-            system_prompt=system_prompt,
-            cache_context=cache_context,
-            cache_display_name=cache_display_name,
+        cache_allowed = not (tools or tool_config or automatic_function_calling)
+        cached_content = (
+            await self._cached_content_name(
+                model=selected_model,
+                system_prompt=system_prompt,
+                cache_context=cache_context,
+                cache_display_name=cache_display_name,
+            )
+            if cache_allowed
+            else None
         )
         config_kwargs: dict[str, Any] = {
             "temperature": temperature,
             "max_output_tokens": max_tokens,
             "response_mime_type": response_mime_type,
         }
+        if response_schema is not None:
+            config_kwargs["response_schema"] = response_schema
+        if response_json_schema is not None:
+            config_kwargs["response_json_schema"] = response_json_schema
+        if tools:
+            config_kwargs["tools"] = tools
+        if tool_config is not None:
+            config_kwargs["tool_config"] = tool_config
+        if automatic_function_calling is not None:
+            config_kwargs["automatic_function_calling"] = automatic_function_calling
         if cached_content:
             config_kwargs["cached_content"] = cached_content
         else:
@@ -190,6 +210,15 @@ class GeminiClient:
                 include_thoughts=False,
                 thinking_budget=thinking_budget,
             )
+        effective_user_prompt = user_prompt
+        if cache_context and not cached_content:
+            effective_user_prompt = (
+                "CONTEXT (inline fallback because no explicit cache was used):\n"
+                f"{cache_context}\n\n"
+                "LIVE REQUEST:\n"
+                f"{user_prompt}"
+            )
+
         logger.info(
             "gemini.generate.start",
             model=selected_model,
@@ -197,9 +226,11 @@ class GeminiClient:
             temperature=temperature,
             max_tokens=max_tokens,
             thinking_budget=thinking_budget,
-            prompt_length=len(user_prompt),
+            prompt_length=len(effective_user_prompt),
             mime_type=response_mime_type,
             cached=bool(cached_content),
+            schema=bool(response_schema or response_json_schema),
+            tools=bool(tools),
         )
         try:
             response = await self._to_thread_with_timeout(
@@ -207,7 +238,7 @@ class GeminiClient:
                 selected_model,
                 self.client.models.generate_content,
                 model=selected_model,
-                contents=user_prompt,
+                contents=effective_user_prompt,
                 config=types.GenerateContentConfig(**config_kwargs),
             )
             text = response.text or ""
@@ -233,6 +264,8 @@ class GeminiClient:
         temperature: float = 0.2,
         max_tokens: int = 4096,
         response_mime_type: str = "application/json",
+        response_schema: Any | None = None,
+        response_json_schema: Any | None = None,
         thinking_budget: int | None = None,
     ) -> str:
         """Generate text from a text prompt plus one image."""
@@ -243,6 +276,10 @@ class GeminiClient:
             "system_instruction": system_prompt,
             "response_mime_type": response_mime_type,
         }
+        if response_schema is not None:
+            config_kwargs["response_schema"] = response_schema
+        if response_json_schema is not None:
+            config_kwargs["response_json_schema"] = response_json_schema
         if thinking_budget is not None:
             config_kwargs["thinking_config"] = types.ThinkingConfig(
                 include_thoughts=False,
@@ -281,6 +318,39 @@ class GeminiClient:
             return text
         except Exception as e:
             logger.error("gemini.generate_with_image.error", model=selected_model, error=str(e))
+            raise
+
+    async def embed(
+        self,
+        texts: list[str],
+        *,
+        model: str | None = None,
+        task_type: str = "SEMANTIC_SIMILARITY",
+    ) -> list[list[float]]:
+        """Embed a batch of texts. Returns one vector per input text."""
+        if not texts:
+            return []
+        selected_model = model or self.settings.embedding_model
+        logger.info(
+            "gemini.embed.start",
+            model=selected_model,
+            texts=len(texts),
+            task_type=task_type,
+        )
+        try:
+            response = await self._to_thread_with_timeout(
+                "gemini.embed",
+                selected_model,
+                self.client.models.embed_content,
+                model=selected_model,
+                contents=texts,
+                config=types.EmbedContentConfig(task_type=task_type),
+            )
+            vectors = [list(e.values or []) for e in (response.embeddings or [])]
+            logger.info("gemini.embed.done", model=selected_model, vectors=len(vectors))
+            return vectors
+        except Exception as e:
+            logger.error("gemini.embed.error", model=selected_model, error=str(e))
             raise
 
     async def chat(

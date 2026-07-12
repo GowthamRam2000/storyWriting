@@ -1,11 +1,11 @@
 export default function PrivacyContent() {
   return (
-    <article className="prose prose-stone max-w-none font-serif">
+    <article className="legal-prose">
       <p className="font-sans text-sm text-gray-500 mb-6">Last updated: July 2026</p>
 
       <h2>1. Definitions</h2>
       <ul>
-        <li><strong>&ldquo;Data Fiduciary&rdquo;</strong> means the Developer, the sole proprietor operating this Platform.</li>
+        <li><strong>&ldquo;Data Fiduciary&rdquo;</strong> means the Developer (Gowtham Ram M), the sole proprietor operating this Platform.</li>
         <li><strong>&ldquo;Data Principal&rdquo;</strong> means the User whose personal data is processed.</li>
         <li><strong>&ldquo;Personal Data&rdquo;</strong> means any data about an individual who is identifiable by or in relation to such data.</li>
         <li><strong>&ldquo;Processing&rdquo;</strong> means any operation performed on Personal Data.</li>
@@ -14,7 +14,7 @@ export default function PrivacyContent() {
 
       <h2>2. Data Fiduciary & Legal Basis</h2>
       <p>
-        The Developer acts as the <strong>Data Fiduciary</strong> under the DPDP Act, 2023. All Personal Data is processed based on <strong>explicit consent</strong> obtained during registration, which the User affirms is given freely, with full knowledge, and for specific lawful purposes as required under Section 6 of the DPDP Act.
+        The Developer acts as the <strong>Data Fiduciary</strong> under the <strong>Digital Personal Data Protection Act, 2023</strong> and the <strong>Digital Personal Data Protection Rules, 2025</strong>. All Personal Data is processed based on <strong>explicit consent</strong> obtained during registration, which the User affirms is given freely, with full knowledge, and for specific lawful purposes as required under Section 6 of the DPDP Act.
       </p>
       <p>
         The User acknowledges that the Developer is a <strong>sole individual developer</strong> and not a large corporate entity. Data protection measures are proportionate to the scale of operations and reliance on industry-standard third-party infrastructure.
@@ -23,10 +23,12 @@ export default function PrivacyContent() {
       <h2>3. Personal Data Collected</h2>
       <p>We collect and process the following categories of Personal Data:</p>
       <ul>
-        <li><strong>Identity Data:</strong> email address, display name, age (self-declared).</li>
-        <li><strong>Authentication Data:</strong> Firebase UID, authentication provider metadata.</li>
+        <li><strong>Identity Data:</strong> display name, email address.</li>
+        <li><strong>Authentication Data:</strong> password (hashed by Firebase), Firebase UID, authentication provider metadata.</li>
+        <li><strong>Age &amp; Consent Data:</strong> self-declared age band; for users under 18 — parent/guardian name, parent/guardian email, recorded parental affirmation, consent timestamp, and consent version identifier.</li>
         <li><strong>Activity Data:</strong> reading progress, bookmarks, story completion status, session timestamps.</li>
-        <li><strong>Technical Data:</strong> anonymized IP address, browser type, operating system, device category (via Firebase Analytics).</li>
+        <li><strong>Q&amp;A Data:</strong> questions submitted through the in-story reader Q&amp;A feature and associated responses.</li>
+        <li><strong>Technical Data:</strong> anonymized IP address, browser type, operating system, device category (via Firebase Analytics, where enabled).</li>
       </ul>
       <p>
         <strong>We do NOT collect:</strong> government IDs, payment information, precise geolocation, biometric data, or sensitive personal data as defined under the DPDP Act.
@@ -37,7 +39,8 @@ export default function PrivacyContent() {
       <ul>
         <li>To create and maintain user accounts and authenticate access.</li>
         <li>To sync reading progress and bookmarks across devices.</li>
-        <li>To respect parental-consent obligations for users under 18.</li>
+        <li>To fulfil parental-consent obligations for users under 18 under the DPDP Rules, 2025.</li>
+        <li>To provide the in-story Q&amp;A feature and enforce daily usage limits.</li>
         <li>To send service-related communications (no marketing without separate opt-in).</li>
         <li>To generate anonymized aggregate analytics for Platform improvement.</li>
         <li>To comply with legal obligations and respond to lawful government requests.</li>
@@ -46,7 +49,23 @@ export default function PrivacyContent() {
         Data is <strong>not sold, rented, or traded</strong> to any third party for commercial purposes.
       </p>
 
-      <h2>5. Data Principal Rights under DPDP Act, 2023</h2>
+      <h2>5. Parental Consent (Option 2 — DPDP Rules, 2025)</h2>
+      <p>
+        The Platform is designed for <strong>young readers</strong>. <strong>Accounts for users under 18 require a parent or guardian.</strong> During registration, users under 18 must:
+      </p>
+      <ul>
+        <li>Declare their age band.</li>
+        <li>Provide a parent or guardian&apos;s name and email address.</li>
+        <li>Affirm that the parent or guardian has approved use of the Platform.</li>
+      </ul>
+      <p>
+        This affirmation, along with a timestamp and consent version identifier, is recorded and stored as consent metadata. This constitutes <strong>pragmatic parental consent (Option 2)</strong> under the DPDP Rules, 2025.
+      </p>
+      <p>
+        <strong>DigiLocker or Rule 10 identity-token verification is not yet implemented.</strong> Verifiable digital parental consent via DigiLocker or equivalent government-issued identity tokens is planned as a future enhancement. Until then, the Platform relies on the declarative consent process described above.
+      </p>
+
+      <h2>6. Data Principal Rights under DPDP Act, 2023</h2>
       <p>Subject to verification of identity and applicable exceptions under Section 12, 13, and 14 of the DPDP Act, every Data Principal has the right to:</p>
       <ul>
         <li><strong>Access:</strong> Obtain confirmation of processing and a summary of Personal Data held.</li>
@@ -55,10 +74,10 @@ export default function PrivacyContent() {
         <li><strong>Nomination:</strong> Nominate another individual to exercise rights in case of death or incapacity.</li>
       </ul>
       <p>
-        <strong>Limitation:</strong> The Developer may refuse requests where identity cannot be verified, where the request is manifestly unfounded or excessive, or where compliance would require disproportionate effort given the Developer&apos;s status as an individual operator. The User agrees that the Developer&apos;s liability for any failure to fulfil a rights request is limited to the extent permitted under the Terms & Conditions.
+        <strong>Limitation:</strong> The Developer may refuse requests where identity cannot be verified, where the request is manifestly unfounded or excessive, or where compliance would require disproportionate effort given the Developer&apos;s status as an individual operator. The User agrees that the Developer&apos;s liability for any failure to fulfil a rights request is limited to the extent permitted under the Terms &amp; Conditions.
       </p>
 
-      <h2>6. Data Retention & Deletion</h2>
+      <h2>7. Data Retention & Deletion</h2>
       <ul>
         <li>Personal Data is retained only as long as the User&apos;s account is active.</li>
         <li>Upon account deletion request, Personal Data is purged within <strong>30 days</strong>, except where retention is required by law or for the exercise/defence of legal claims.</li>
@@ -66,7 +85,7 @@ export default function PrivacyContent() {
         <li>Backup systems may retain residual copies for up to 90 days after deletion.</li>
       </ul>
 
-      <h2>7. Data Storage, Security & Third-Party Processors</h2>
+      <h2>8. Data Storage, Security & Third-Party Processors</h2>
       <p>
         Personal Data is stored in <strong>Firebase Firestore</strong> and <strong>Google Cloud Storage</strong> (Google Cloud infrastructure). Firebase Authentication manages session cookies and identity tokens.
       </p>
@@ -77,24 +96,19 @@ export default function PrivacyContent() {
         <strong>No warranty of absolute security is provided.</strong> The Developer shall not be liable for data breaches, leaks, or unauthorized access originating from third-party infrastructure failures, zero-day exploits, or force majeure events, to the maximum extent permitted by law.
       </p>
 
-      <h2>8. Cross-Border Data Transfers</h2>
+      <h2>9. Cross-Border Data Transfers</h2>
       <p>
         While primary storage is in India, Google&apos;s global infrastructure may process or replicate data in other jurisdictions with adequacy decisions or standard contractual clauses. By using the Platform, the User expressly consents to such transfers as necessary for service delivery.
       </p>
 
-      <h2>9. Cookies & Tracking Technologies</h2>
+      <h2>10. Cookies & Tracking Technologies</h2>
       <p>
         We use essential cookies for Firebase Authentication session management. Firebase Analytics may deploy anonymized usage tracking cookies. Users may disable analytics tracking through browser or device settings. No third-party advertising cookies are used.
       </p>
 
-      <h2>10. Children&apos;s Data & Parental Consent</h2>
-      <p>
-        The Platform is designed for young readers of <strong>all ages</strong>. Users under 18 must register with verifiable parental or guardian consent. By registering a minor, the parent/guardian consents to processing on behalf of the child and assumes responsibility for the child&apos;s Platform activity. The Developer does not knowingly process data of users under 13 without verifiable parental consent.
-      </p>
-
       <h2>11. AI Data Processing Disclosure</h2>
       <p>
-        Story content is generated by third-party artificial intelligence models. The Developer does not train models on User Personal Data. Reading history and bookmarks are used solely for internal sync and personalization and are not fed into AI training datasets.
+        Story content is generated by <strong>third-party artificial intelligence models</strong>. The Developer does <strong>not</strong> train AI models on User Personal Data. Reading history, bookmarks, and Q&amp;A interactions are used solely for internal sync, feature delivery, and usage limits — they are not fed into AI training datasets. AI models may produce inaccurate outputs (&ldquo;hallucinations&rdquo;); see our <a href="/disclaimer/">Disclaimer</a>.
       </p>
 
       <h2>12. Limitation of Liability</h2>
@@ -104,13 +118,13 @@ export default function PrivacyContent() {
 
       <h2>13. Grievance Officer</h2>
       <p>
-        <strong>Name:</strong> Gowtham Ram<br />
+        <strong>Name:</strong> Gowtham Ram M<br />
         <strong>Email:</strong> gowthamm161@gmail.com<br />
         <strong>Address:</strong> Chennai, Tamil Nadu, India<br />
         <strong>Response Time:</strong> Acknowledgment within 48 hours; substantive resolution within 30 days.
       </p>
       <p>
-        For complaints under the <strong>IT Rules, 2021</strong> (Intermediary Guidelines and Digital Media Ethics Code), contact the Grievance Officer at the email above. Unresolved grievances may be escalated to the Data Protection Board of India under the DPDP Act, 2023.
+        For complaints under the <strong>IT Rules, 2021</strong> (Intermediary Guidelines and Digital Media Ethics Code), contact the Grievance Officer at the email above. For content-related complaints, use the subject line: <code>[Content Complaint] &lt;story title or empire&gt;</code>. Unresolved grievances may be escalated to the Data Protection Board of India under the DPDP Act, 2023.
       </p>
 
       <h2>14. Changes to this Policy</h2>

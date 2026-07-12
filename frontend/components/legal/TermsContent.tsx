@@ -1,12 +1,12 @@
 export default function TermsContent() {
   return (
-    <article className="prose prose-stone max-w-none font-serif">
+    <article className="legal-prose">
       <p className="font-sans text-sm text-gray-500 mb-6">Last updated: July 2026</p>
 
       <h2>1. Definitions</h2>
       <ul>
         <li><strong>&ldquo;Platform&rdquo;</strong> means the Indian Empires Story Book website and all associated services.</li>
-        <li><strong>&ldquo;Developer&rdquo;</strong> means the sole proprietor / individual developer operating this Platform.</li>
+        <li><strong>&ldquo;Developer&rdquo;</strong> means Gowtham Ram M, the sole proprietor / individual developer operating this Platform.</li>
         <li><strong>&ldquo;User&rdquo;</strong> means any person who accesses, browses, or registers on the Platform.</li>
         <li><strong>&ldquo;Content&rdquo;</strong> means all text, stories, images, and materials displayed on the Platform.</li>
         <li><strong>&ldquo;Third-Party Services&rdquo;</strong> means Firebase, Google Cloud, and AI generation services.</li>
@@ -30,7 +30,7 @@ export default function TermsContent() {
         <li>Third-party AI service failures, hallucinations, or harmful outputs.</li>
       </ul>
       <p>
-        The User expressly acknowledges that reliance on Content for academic, religious, political, or historical purposes is entirely at the User&apos;s own risk.
+        The User expressly acknowledges that reliance on Content for academic, religious, political, or historical purposes is entirely at the User&apos;s own risk. See also our <a href="/disclaimer/">Disclaimer</a>.
       </p>
 
       <h2>3. No Endorsement of Views</h2>
@@ -40,10 +40,16 @@ export default function TermsContent() {
 
       <h2>4. User Eligibility & Parental Consent</h2>
       <p>
-        The Platform is designed for young readers of <strong>all ages</strong>. Users under 18 must register only with verifiable parental or guardian consent. By registering, the User (or their guardian) confirms legal capacity to enter into binding contracts under Indian law.
+        The Platform is designed for <strong>young readers</strong>. <strong>Accounts for users under 18 require a parent or guardian</strong> to provide consent during registration. By registering, the User (or their parent/guardian on their behalf) confirms legal capacity to enter into binding agreements under Indian law.
       </p>
       <p>
-        The Developer reserves the right to suspend or terminate accounts of users who misrepresent age or provide false information.
+        For users under 18, the Platform implements <strong>pragmatic parental consent (Option 2 under the DPDP Rules, 2025)</strong>: the registering user declares their age band, provides a parent or guardian&apos;s name and email address, and affirms that the parent or guardian has approved use of the Platform. This affirmation, along with a timestamp and consent version identifier, is recorded at registration.
+      </p>
+      <p>
+        <strong>DigiLocker or Rule 10 identity-token verification is not yet implemented</strong> on this Platform. Verifiable digital parental consent via DigiLocker or equivalent government-issued identity tokens is planned as a future enhancement. Until then, the Platform relies on the declarative consent process described above.
+      </p>
+      <p>
+        The Developer reserves the right to suspend or terminate accounts of users who misrepresent age, provide false guardian information, or otherwise breach these Terms.
       </p>
 
       <h2>5. Intellectual Property & Limited Licence</h2>
@@ -66,13 +72,21 @@ export default function TermsContent() {
 
       <h2>6. User-Generated Data and Consent to Processing</h2>
       <p>
-        By registering, the User <strong>irrevocably consents</strong> to the collection, processing, and storage of personal data (name, email, age, reading progress, bookmarks) as detailed in the Privacy Policy. This consent is obtained freely, with full knowledge, and for specific lawful purposes under the <strong>Digital Personal Data Protection Act, 2023</strong>.
+        By registering, the User <strong>consents</strong> to the collection, processing, and storage of personal data as detailed in the Privacy Policy, including: name, email, password/authentication credentials, age band, parent/guardian name and email (for users under 18), consent metadata (affirmation, timestamp, consent version), reading progress, bookmarks, and story Q&amp;A interactions.
+      </p>
+      <p>
+        This consent is obtained freely, with full knowledge, and for specific lawful purposes under the <strong>Digital Personal Data Protection Act, 2023</strong> and the <strong>Digital Personal Data Protection Rules, 2025</strong>.
       </p>
       <p>
         The User acknowledges that Firebase (Google) acts as a <strong>Data Processor</strong> and that data may be stored in India (asia-south1 / Mumbai) and other jurisdictions with adequate safeguards.
       </p>
 
-      <h2>7. Third-Party Services & No Warranty</h2>
+      <h2>7. AI Transparency</h2>
+      <p>
+        Story content is generated by <strong>third-party artificial intelligence models</strong>. The Developer does not train AI models on User personal data. AI models may produce inaccurate, inconsistent, or unexpected outputs (&ldquo;hallucinations&rdquo;). The Developer makes no warranty as to the accuracy, appropriateness, or suitability of AI-generated Content.
+      </p>
+
+      <h2>8. Third-Party Services & No Warranty</h2>
       <p>
         The Platform relies on Google Firebase (Auth, Firestore, Storage), Google Cloud, and AI generation APIs. The Developer provides <strong>no warranty</strong> as to the uptime, accuracy, or security of these third-party services. The Developer is <strong>not liable</strong> for service interruptions, data loss, or security breaches originating from third-party infrastructure.
       </p>
@@ -80,7 +94,7 @@ export default function TermsContent() {
         The Platform is provided <strong>&ldquo;AS IS&rdquo; and &ldquo;AS AVAILABLE&rdquo;</strong> without warranties of any kind, express or implied, including merchantability, fitness for purpose, or non-infringement.
       </p>
 
-      <h2>8. Limitation of Liability & Indemnification</h2>
+      <h2>9. Limitation of Liability & Indemnification</h2>
       <p>
         <strong>To the fullest extent permitted by Indian law:</strong>
       </p>
@@ -93,7 +107,7 @@ export default function TermsContent() {
         The User agrees to <strong>indemnify, defend, and hold harmless</strong> the Developer from any claim, loss, liability, or expense (including legal fees) arising from: (a) breach of these Terms, (b) misuse of the Platform, (c) violation of third-party rights, or (d) reliance on Content.
       </p>
 
-      <h2>9. Dispute Resolution, Governing Law & Forum</h2>
+      <h2>10. Dispute Resolution, Governing Law & Forum</h2>
       <p>
         These Terms are governed by the laws of the <strong>Republic of India</strong>. Any dispute shall first be attempted to be resolved through <strong>good-faith negotiation</strong> for 30 days. If unresolved, the dispute shall be submitted to <strong>binding arbitration</strong> under the Arbitration and Conciliation Act, 1996, with a sole arbitrator appointed by the Developer. The seat of arbitration shall be <strong>Chennai, Tamil Nadu</strong>, and the language shall be English.
       </p>
@@ -101,23 +115,23 @@ export default function TermsContent() {
         Notwithstanding the above, the Developer retains the right to seek <strong>injunctive or equitable relief</strong> in any competent court. Subject to arbitration, the <strong>exclusive jurisdiction</strong> for all disputes shall be the courts at Chennai, Tamil Nadu.
       </p>
 
-      <h2>10. Grievance Officer & Contact</h2>
+      <h2>11. Grievance Officer & Contact</h2>
       <p>
-        <strong>Grievance Officer:</strong> Gowtham Ram<br />
+        <strong>Grievance Officer:</strong> Gowtham Ram M<br />
         <strong>Email:</strong> gowthamm161@gmail.com<br />
         <strong>Address:</strong> Chennai, Tamil Nadu, India<br />
         <strong>Response Time:</strong> Acknowledgment within 48 hours; resolution within 30 days.
       </p>
       <p>
-        For complaints under the <strong>IT Rules, 2021</strong> (Intermediary Guidelines and Digital Media Ethics Code), contact the Grievance Officer at the email above.
+        For complaints under the <strong>IT Rules, 2021</strong> (Intermediary Guidelines and Digital Media Ethics Code), contact the Grievance Officer at the email above. For content-related complaints, use the subject line: <code>[Content Complaint] &lt;story title or empire&gt;</code>.
       </p>
 
-      <h2>11. Severability & Entire Agreement</h2>
+      <h2>12. Severability & Entire Agreement</h2>
       <p>
         If any provision is held invalid, the remainder shall continue in full force. These Terms constitute the entire agreement between the User and the Developer regarding the Platform, superseding all prior communications.
       </p>
 
-      <h2>12. Modifications</h2>
+      <h2>13. Modifications</h2>
       <p>
         The Developer may modify these Terms at any time. Material changes shall be notified by email or in-app notice. <strong>Continued use after changes constitutes binding acceptance.</strong> If the User does not agree, they must immediately cease using the Platform and request account deletion.
       </p>

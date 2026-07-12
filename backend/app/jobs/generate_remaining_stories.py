@@ -20,6 +20,7 @@ import structlog
 from google.cloud import storage
 
 from app.config import Settings, get_settings
+from app.pipeline.catalog import plan_catalog_wave
 from app.pipeline.generator import StoryGenerator
 from app.services.firestore import FirestoreService
 
@@ -116,8 +117,56 @@ class GcsManifestWriter:
 
 
 async def _published_count(firestore: FirestoreService, empire_id: str) -> int:
-    _, total = await firestore.list_stories_by_empire(empire_id, limit=1)
-    return int(total)
+    return await firestore.count_live_stories_by_empire(empire_id)
+
+
+async def _claim_directive(
+    firestore: FirestoreService, empire_id: str
+) -> dict[str, Any] | None:
+    """Best-effort claim of one commissioned catalog premise for this attempt.
+
+    Never abort the attempt over a claim failure — the caller falls back to
+    the existing free-choice generation flow when this returns None.
+    """
+    try:
+        return await firestore.claim_catalog_entry(empire_id)
+    except Exception:
+        logger.warning("story_job.catalog_claim_failed", exc_info=True)
+        return None
+
+
+async def _ensure_catalog_wave(firestore: FirestoreService, empire_id: str, settings: Settings) -> None:
+    """Keep the season catalog stocked so generation always has a planned premise queued.
+
+    Best-effort: a planning failure (director call, embedding service, etc.)
+    must never abort the generation job itself.
+    """
+    min_unconsumed = _env_int("JOB_CATALOG_MIN_UNCONSUMED", 5)
+    try:
+        planned = await firestore.list_catalog_entries(
+            empire_id=empire_id, status="planned", limit=50
+        )
+    except Exception:
+        logger.warning("story_job.catalog_wave_check_failed", exc_info=True)
+        return
+    if len(planned) >= min_unconsumed:
+        return
+
+    wave_size = _env_int("JOB_CATALOG_WAVE_SIZE", 20)
+    try:
+        accepted = await plan_catalog_wave(empire_id, wave_size=wave_size, settings=settings)
+        logger.info(
+            "story_job.catalog_wave_planned",
+            empire_id=empire_id,
+            planned_before=len(planned),
+            accepted=len(accepted),
+        )
+    except Exception as e:
+        logger.warning(
+            "story_job.catalog_wave_failed",
+            empire_id=empire_id,
+            error=str(e)[:300],
+        )
 
 
 def _story_brief(state: dict[str, Any]) -> str | None:
@@ -211,6 +260,7 @@ async def main() -> int:
         "empire_id": empire_id,
         "target_age": target_age,
         "target_published_count": target_published_count,
+        "published_statuses": ["published", "completed"],
         "max_new_successes": max_new_successes,
         "max_attempts": max_attempts,
         "deadline_minutes": deadline_minutes,
@@ -253,7 +303,11 @@ async def main() -> int:
     failed = 0
     consecutive_failures = 0
 
+    await _ensure_catalog_wave(firestore, empire_id, settings)
+
     for attempt in range(1, max_attempts + 1):
+        await _ensure_catalog_wave(firestore, empire_id, settings)
+
         elapsed_minutes = (time.monotonic() - start) / 60
         if elapsed_minutes >= max(1, deadline_minutes - stop_buffer_minutes):
             manifest["status"] = "stopped_before_timeout"
@@ -300,12 +354,14 @@ async def main() -> int:
                 attempt=attempt,
                 briefs=len(merged_briefs),
             )
+            directive = await _claim_directive(firestore, empire_id)
             state = await generator.generate(
                 empire_id=empire_id,
                 target_age=target_age,
                 genre_tags=genre_tags,
                 target_page_count=page_count,
                 avoid_story_briefs=merged_briefs,
+                premise_directive=directive,
             )
             artifact_uri = writer.save_story_state(attempt, state)
             entry.update({

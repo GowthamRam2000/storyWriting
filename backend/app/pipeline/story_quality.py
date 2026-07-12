@@ -642,6 +642,15 @@ def find_ai_prose_issues(
     return {"hard": hard[:16], "advisory": advisory[:12]}
 
 
+def fingerprint_for(role: str, conflict_engine: str, resolution_mode: str) -> str:
+    """Build a normalized dedup key from a story's role/conflict/resolution axes."""
+
+    def _norm(v: str) -> str:
+        return re.sub(r"\s+", " ", (v or "").strip().lower())
+
+    return f"{_norm(role)}|{_norm(conflict_engine)}|{_norm(resolution_mode)}"
+
+
 def story_engine_from_memory(memory: dict[str, Any]) -> dict[str, str]:
     """Normalize story-engine fields from either outline bible or saved memory."""
     if not isinstance(memory, dict):

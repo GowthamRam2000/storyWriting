@@ -44,6 +44,10 @@ class StoryLLMClient:
         max_tokens: int | None = None,
         think: bool = True,
         response_format: str | None = "json",
+        response_schema: Any | None = None,
+        response_json_schema: Any | None = None,
+        tools: list[Any] | None = None,
+        automatic_function_calling: Any | None = None,
         thinking_budget: int | None = None,
         cache_context: str | None = None,
         cache_display_name: str | None = None,
@@ -84,6 +88,10 @@ class StoryLLMClient:
                     temperature=temp,
                     max_tokens=tokens,
                     response_mime_type=mime_type,
+                    response_schema=response_schema,
+                    response_json_schema=response_json_schema,
+                    tools=tools,
+                    automatic_function_calling=automatic_function_calling,
                     thinking_budget=(
                         (
                             thinking_budget

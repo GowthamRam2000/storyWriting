@@ -31,6 +31,15 @@ class Settings(BaseSettings):
     story_page_target_min_words: int = Field(default=500, ge=200, le=1500)
     story_page_target_max_words: int = Field(default=850, ge=300, le=1800)
     story_page_max_words: int = Field(default=1200, ge=500, le=2500)
+    # Per-page pacing bounds from the outline's "brief"/"standard"/"expansive"
+    # tag, applied instead of the flat page_min_words/page_max_words bounds
+    # above wherever a page's outline pacing is known.
+    page_pacing_brief_min_words: int = Field(default=350, ge=100, le=1000)
+    page_pacing_brief_max_words: int = Field(default=550, ge=200, le=1200)
+    page_pacing_standard_min_words: int = Field(default=600, ge=200, le=1500)
+    page_pacing_standard_max_words: int = Field(default=900, ge=300, le=1800)
+    page_pacing_expansive_min_words: int = Field(default=900, ge=300, le=1800)
+    page_pacing_expansive_max_words: int = Field(default=1200, ge=500, le=2500)
 
     # Firebase
     firebase_project_id: str = Field(default="")
@@ -60,6 +69,7 @@ class Settings(BaseSettings):
     gemini_vertex_project_id: str = Field(default="")
     gemini_vertex_location: str = Field(default="global")
     gemini_text_model: str = Field(default="gemini-3.5-flash")
+    embedding_model: str = Field(default="gemini-embedding-001")
     gemini_request_timeout_seconds: float = Field(default=420.0, ge=30.0)
     vertex_ai_project_id: str = Field(default="")
     vertex_ai_location: str = Field(default="asia-south1")
@@ -112,11 +122,17 @@ class Settings(BaseSettings):
     gemini_batch_timeout_seconds: float = Field(default=900.0, ge=60.0)
     gemini_batch_min_requests: int = Field(default=3, ge=2, le=32)
     gemini_cache_enabled: bool = Field(default=True)
-    gemini_cache_ttl_seconds: int = Field(default=21600, ge=300)
+    # Caches are only reused within one story's lifecycle (~30-45 min incl.
+    # revision loops); cache storage is billed per token-hour, so a long TTL
+    # is pure waste.
+    gemini_cache_ttl_seconds: int = Field(default=3600, ge=300)
     gemini_cache_min_chars: int = Field(default=8000, ge=1000)
+    gemini_native_tools_enabled: bool = Field(default=True)
     story_doctor_enabled: bool = Field(default=True)
     adversarial_repair_enabled: bool = Field(default=True)
-    adversarial_repair_threshold: float = Field(default=0.86, ge=0.0, le=1.0)
+    # Kept above qa_gate_adversarial (0.85) so the surgical repair path stays
+    # reachable in the [0.85, 0.92) band above the hard gate.
+    adversarial_repair_threshold: float = Field(default=0.92, ge=0.0, le=1.0)
     story_line_edit_enabled: bool = Field(default=True)
     story_line_edit_repeat_issue_min: int = Field(default=2, ge=1, le=20)
     story_memory_limit_per_empire: int = Field(default=120, ge=0, le=500)
@@ -228,6 +244,50 @@ class Settings(BaseSettings):
     qa_temperature: float = Field(default=0.2)
     qa_max_tokens: int = Field(default=32000)
     qa_think: bool = Field(default=False)
+
+    # Model 4b — Literary QA (cross-family judge via Ollama, avoids the
+    # same-family blind spots a Gemini judge has for Gemini-authored prose)
+    literary_qa_model: str = Field(default="kimi-k2.6:cloud")
+    literary_qa_temperature: float = Field(default=0.2)
+    literary_qa_max_tokens: int = Field(default=32000)
+    literary_qa_think: bool = Field(default=False)
+
+    # Model 4c — Adversarial Editor (cross-family judge via Ollama, same
+    # rationale as literary_qa_model)
+    adversarial_qa_model: str = Field(default="kimi-k2.6:cloud")
+    adversarial_qa_temperature: float = Field(default=0.35)
+    adversarial_qa_max_tokens: int = Field(default=12000)
+    adversarial_qa_think: bool = Field(default=False)
+
+    # QA aggregation — weighted-score weights (must sum to ~1.0) and pass gates
+    qa_weight_historical: float = Field(default=0.32, ge=0.0, le=1.0)
+    qa_weight_tone: float = Field(default=0.23, ge=0.0, le=1.0)
+    qa_weight_coherence: float = Field(default=0.15, ge=0.0, le=1.0)
+    qa_weight_continuity: float = Field(default=0.15, ge=0.0, le=1.0)
+    qa_weight_literary: float = Field(default=0.15, ge=0.0, le=1.0)
+    qa_gate_historical: float = Field(default=0.80, ge=0.0, le=1.0)
+    qa_gate_tone: float = Field(default=0.88, ge=0.0, le=1.0)
+    qa_gate_coherence: float = Field(default=0.80, ge=0.0, le=1.0)
+    qa_gate_continuity: float = Field(default=0.80, ge=0.0, le=1.0)
+    qa_gate_literary: float = Field(default=0.84, ge=0.0, le=1.0)
+    qa_gate_weighted: float = Field(default=0.84, ge=0.0, le=1.0)
+    # Guarded by adversarial_available in qa_aggregator: an unavailable/empty
+    # adversarial report never fails this gate.
+    qa_gate_adversarial: float = Field(default=0.85, ge=0.0, le=1.0)
+
+    # Model 5 — Story Director / Catalog (season planning)
+    director_model: str = Field(default="gemini-3.5-flash")
+    director_temperature: float = Field(default=1.0)
+    director_max_tokens: int = Field(default=64000)
+    director_think: bool = Field(default=True)
+    director_thinking_budget: int = Field(default=4096, ge=0)
+    catalog_wave_size: int = Field(default=20, ge=1, le=40)
+    catalog_min_wave_size: int = Field(default=14, ge=1, le=40)
+    # Calibrated against gemini-embedding-001 on the live corpus (2026-07):
+    # all-pairs cosine runs min≈0.80 / median≈0.88 / p90≈0.90, and true
+    # premise duplicates sit at >=0.93 — a gate below ~0.90 rejects everything.
+    catalog_similarity_threshold: float = Field(default=0.92, ge=0.0, le=1.0)
+    catalog_memory_scan_limit: int = Field(default=300, ge=0, le=2000)
 
     # FastAPI / Backend
     backend_host: str = Field(default="0.0.0.0")

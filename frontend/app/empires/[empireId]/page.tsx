@@ -7,11 +7,11 @@ import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion"
 import {
   ArrowLeft,
   BookOpen,
-  Star,
   Clock,
   ChevronRight,
   AlertCircle,
   RefreshCw,
+  LogIn,
 } from "lucide-react";
 import { empires } from "@/lib/empires";
 import { empireIconMap } from "@/components/icons/EmpireIcons";
@@ -34,10 +34,10 @@ export default function EmpireDetailPage() {
   const params = useParams<{ empireId: string }>();
   const empireId = params?.empireId;
   const empire = empires.find((e) => e.id === empireId);
-  const { user } = useAuthStore();
+  const { user, initialized } = useAuthStore();
 
   const [stories, setStories] = useState<Story[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const start = useNavigationProgress((s) => s.start);
   const done = useNavigationProgress((s) => s.done);
@@ -48,7 +48,14 @@ export default function EmpireDetailPage() {
   const heroOpacity = useTransform(scrollY, [0, 200], [1, 0.4]);
 
   useEffect(() => {
-    if (!empireId) return;
+    if (!empireId || !initialized) return;
+    if (!user) {
+      setStories([]);
+      setError("");
+      setLoading(false);
+      return;
+    }
+
     let cancelled = false;
     const key = `empire-stories-${empireId}`;
     start(key);
@@ -78,7 +85,7 @@ export default function EmpireDetailPage() {
       cancelled = true;
       done(key);
     };
-  }, [empireId, start, done]);
+  }, [empireId, initialized, user, start, done]);
 
   if (!empire) {
     return (
@@ -199,7 +206,7 @@ export default function EmpireDetailPage() {
               <h2 className="font-baloo text-xl sm:text-2xl font-extrabold text-ink">Stories</h2>
             </div>
             <AnimatePresence mode="wait">
-              {!loading && (
+              {initialized && user && !loading && (
                 <motion.span
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
@@ -213,7 +220,65 @@ export default function EmpireDetailPage() {
           </div>
 
           <AnimatePresence mode="wait">
-            {loading && (
+            {!initialized && (
+              <motion.div
+                key="auth-loading"
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, transition: { duration: 0.2 } }}
+                className="rounded-card border-2 border-stone-200 bg-white/80 p-6 text-center shadow-sticker"
+              >
+                <p className="font-baloo text-base font-bold text-ink">Checking your reader account...</p>
+              </motion.div>
+            )}
+
+            {initialized && !user && (
+              <motion.div
+                key="signin-required"
+                initial={{ opacity: 0, y: 12, scale: 0.98 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, transition: { duration: 0.2 } }}
+                className="overflow-hidden rounded-card border-2 border-saffron/25 bg-white p-5 sm:p-7 shadow-sticker-lg"
+              >
+                <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex items-start gap-4">
+                    <motion.div
+                      className="shrink-0"
+                      animate={{ y: [0, -5, 0] }}
+                      transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                    >
+                      <StoryOwl size={64} pose="wave" />
+                    </motion.div>
+                    <div>
+                      <h3 className="font-baloo text-xl font-extrabold text-ink">Sign in to read stories</h3>
+                      <p className="mt-1 max-w-xl text-sm leading-relaxed text-ink-soft">
+                        Create a free reader account to open the stories from {empire.name} and save your progress.
+                      </p>
+                      <p className="mt-2 text-xs leading-relaxed text-ink-soft">
+                        Readers under 18 should ask a parent or guardian before creating an account.
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex shrink-0 flex-col gap-2 sm:min-w-40">
+                    <Link
+                      href={`/auth/login/?redirect=${encodeURIComponent(`/empires/${empireId}/`)}`}
+                      className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-5 py-3 text-sm font-bold text-white shadow-sticker transition hover:shadow-sticker-lg"
+                    >
+                      <LogIn size={16} />
+                      Sign in
+                    </Link>
+                    <Link
+                      href={`/auth/register/?redirect=${encodeURIComponent(`/empires/${empireId}/`)}`}
+                      className="inline-flex items-center justify-center rounded-2xl border-2 border-saffron/25 bg-cream px-5 py-3 text-sm font-bold text-ink-soft transition hover:border-saffron/50"
+                    >
+                      Create account
+                    </Link>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+
+            {initialized && user && loading && (
               <motion.div
                 key="loading"
                 exit={{ opacity: 0, transition: { duration: 0.25 } }}
@@ -226,7 +291,7 @@ export default function EmpireDetailPage() {
               </motion.div>
             )}
 
-            {error && !loading && (
+            {initialized && user && error && !loading && (
               <motion.div
                 key="error"
                 initial={{ opacity: 0, y: 10 }}
@@ -253,7 +318,7 @@ export default function EmpireDetailPage() {
               </motion.div>
             )}
 
-            {!loading && !error && stories.length === 0 && (
+            {initialized && user && !loading && !error && stories.length === 0 && (
               <motion.div
                 key="empty"
                 initial={{ opacity: 0, scale: 0.95 }}
@@ -280,7 +345,7 @@ export default function EmpireDetailPage() {
               </motion.div>
             )}
 
-            {!loading && !error && stories.length > 0 && (
+            {initialized && user && !loading && !error && stories.length > 0 && (
               <motion.div
                 key="stories"
                 initial={{ opacity: 0 }}
@@ -337,12 +402,6 @@ export default function EmpireDetailPage() {
                               <p className="text-sm text-ink-soft mt-0.5 truncate">{story.subtitle}</p>
                             )}
                           </div>
-                          {story.qaScore != null && (
-                            <div className="shrink-0 flex items-center gap-1 bg-sunshine-soft text-sunshine-ink px-2.5 py-1 rounded-full text-xs font-bold shadow-sticker-sunshine">
-                              <Star size={11} className="fill-sunshine text-sunshine" />
-                              <span>{story.qaScore.toFixed(2)}</span>
-                            </div>
-                          )}
                         </div>
 
                         {story.summary && (
@@ -353,18 +412,6 @@ export default function EmpireDetailPage() {
 
                         <div className="flex items-center gap-3 sm:gap-4 mt-auto pt-3 text-xs text-ink-soft">
                           <span className="font-semibold">{story.pages?.length || 0} pages</span>
-                          {story.generationStatus && (
-                            <span
-                              className={`px-2 py-0.5 rounded-full font-semibold ${
-                                story.generationStatus === "published" ||
-                                story.generationStatus === "completed"
-                                  ? "bg-mint-soft text-mint-ink"
-                                  : "bg-stone-100 text-stone-600"
-                              }`}
-                            >
-                              {story.generationStatus}
-                            </span>
-                          )}
                         </div>
                       </div>
 

@@ -33,6 +33,8 @@ export default function Footer() {
           </div>
           <div className="flex flex-col gap-2">
             <h4 className="font-baloo font-bold text-sm text-ink">Legal</h4>
+            <Link href="/about/" className="text-sm text-ink-soft hover:text-saffron transition">About</Link>
+            <Link href="/disclaimer/" className="text-sm text-ink-soft hover:text-saffron transition">Disclaimer</Link>
             <Link href="/terms/" className="text-sm text-ink-soft hover:text-saffron transition">Terms & Conditions</Link>
             <Link href="/privacy/" className="text-sm text-ink-soft hover:text-saffron transition">Privacy Policy</Link>
           </div>

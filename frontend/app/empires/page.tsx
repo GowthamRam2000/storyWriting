@@ -139,6 +139,11 @@ function EmpireCard({ empire, index }: { empire: LiveEmpire; index: number }) {
 
 export default function EmpiresPage() {
   const { empires } = useLiveEmpires();
+  // Live empires lead the grid on every device; sort() is stable so the
+  // curated lib/empires.ts order holds within each group.
+  const orderedEmpires = [...empires].sort(
+    (a, b) => Number(b.status === "live") - Number(a.status === "live"),
+  );
 
   return (
     <main className="flex-1 bg-cream">
@@ -204,7 +209,7 @@ export default function EmpiresPage() {
             transition={{ duration: 0.3 }}
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5"
           >
-            {empires.map((empire, i) => (
+            {orderedEmpires.map((empire, i) => (
               <EmpireCard key={empire.id} empire={empire} index={i} />
             ))}
           </motion.div>

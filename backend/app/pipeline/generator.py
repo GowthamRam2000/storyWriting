@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from typing import Any
+
 import structlog
 
 from app.config import get_settings
@@ -24,6 +26,7 @@ class StoryGenerator:
         genre_tags: list[str] | None = None,
         target_page_count: int | None = None,
         avoid_story_briefs: list[str] | None = None,
+        premise_directive: dict[str, Any] | None = None,
     ) -> StoryState:
         """Run the full pipeline and return the final state."""
         settings = get_settings()
@@ -46,6 +49,7 @@ class StoryGenerator:
             "page_max_words": settings.story_page_max_words,
             "existing_story_briefs": avoid_story_briefs or [],
             "existing_story_memories": [],
+            "premise_directive": premise_directive,
             "story_id": "",
             "title": "",
             "subtitle": "",

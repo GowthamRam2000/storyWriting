@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useAuthStore } from "@/stores/authStore";
 import { useReaderStore } from "@/stores/readerStore";
 import { useUiStore, type AchievementId } from "@/stores/uiStore";
@@ -12,13 +12,35 @@ import {
   Bookmark,
   ChevronRight,
   Clock,
+  Shield,
   Star,
 } from "lucide-react";
 import { empires } from "@/lib/empires";
+import { apiUrl } from "@/lib/backend-url";
+import {
+  AGE_BAND_LABELS,
+  getUserConsentProfile,
+  maskEmail,
+} from "@/lib/user-consent";
+import type { UserConsentProfile } from "@/types/user-consent";
+import type { Story } from "@/types";
 import { StatsSkeleton, BookmarkListSkeleton } from "@/components/ui/Skeleton";
 import { AchievementBadge } from "@/components/ui/Badge";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { SpeechBubble } from "@/components/ui/SpeechBubble";
+
+function formatConsentDate(iso?: string): string | null {
+  if (!iso) return null;
+  try {
+    return new Date(iso).toLocaleDateString(undefined, {
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    });
+  } catch {
+    return null;
+  }
+}
 
 const ALL_ACHIEVEMENTS: AchievementId[] = [
   "first-story-opened",
@@ -33,6 +55,9 @@ export default function ProfilePage() {
   const { bookmarks } = useReaderStore();
   const achievements = useUiStore((s) => s.achievements);
   const router = useRouter();
+  const [consentProfile, setConsentProfile] = useState<UserConsentProfile | null>(null);
+  const [consentLoading, setConsentLoading] = useState(true);
+  const [storyTitles, setStoryTitles] = useState<Record<string, string>>({});
 
   useEffect(() => {
     if (!initialized) return;
@@ -40,6 +65,66 @@ export default function ProfilePage() {
       router.push("/auth/login/");
     }
   }, [user, initialized, router]);
+
+  useEffect(() => {
+    if (!user) return;
+    let cancelled = false;
+
+    const loadConsent = async () => {
+      setConsentLoading(true);
+      try {
+        const profile = await getUserConsentProfile(user.uid);
+        if (!cancelled) setConsentProfile(profile);
+      } catch (err) {
+        console.error("Failed to load consent profile:", err);
+        if (!cancelled) setConsentProfile(null);
+      } finally {
+        if (!cancelled) setConsentLoading(false);
+      }
+    };
+
+    loadConsent();
+    return () => {
+      cancelled = true;
+    };
+  }, [user]);
+
+  const bookmarkedStoryIds = Object.keys(bookmarks).filter(
+    (id) => bookmarks[id].length > 0
+  );
+
+  useEffect(() => {
+    if (bookmarkedStoryIds.length === 0) return;
+    let cancelled = false;
+
+    const fetchTitles = async () => {
+      const results = await Promise.all(
+        bookmarkedStoryIds.map(async (storyId) => {
+          try {
+            const res = await fetch(apiUrl(`/stories/${storyId}`));
+            if (!res.ok) return { storyId, title: storyId };
+            const data = (await res.json()) as Story;
+            return { storyId, title: data.title || storyId };
+          } catch {
+            return { storyId, title: storyId };
+          }
+        }),
+      );
+      if (cancelled) return;
+      setStoryTitles((prev) => {
+        const next = { ...prev };
+        for (const { storyId, title } of results) {
+          next[storyId] = title;
+        }
+        return next;
+      });
+    };
+
+    fetchTitles();
+    return () => {
+      cancelled = true;
+    };
+  }, [bookmarkedStoryIds.join(",")]);
 
   if (!initialized || !user) {
     return (
@@ -64,10 +149,12 @@ export default function ProfilePage() {
     );
   }
 
-  const bookmarkedStoryIds = Object.keys(bookmarks).filter(
-    (id) => bookmarks[id].length > 0
-  );
   const unlockedIds = new Set(achievements.map((a) => a.id));
+  const hasConsent = Boolean(consentProfile?.consentVersion && consentProfile?.ageBand);
+  const consentDate =
+    formatConsentDate(consentProfile?.parentConsentAt) ||
+    formatConsentDate(consentProfile?.adultAffirmedAt) ||
+    formatConsentDate(consentProfile?.updatedAt);
 
   return (
     <main className="min-h-screen bg-cream px-4 sm:px-6 py-12 sm:py-16">
@@ -98,6 +185,62 @@ export default function ProfilePage() {
               <p className="text-sm text-ink-soft">{user.email}</p>
             </div>
           </div>
+        </motion.div>
+
+        {/* Account & consent */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4, delay: 0.08 }}
+          className="rounded-card border-2 border-saffron/15 bg-white p-6 sm:p-8 shadow-sticker mb-6"
+        >
+          <h2 className="font-baloo text-lg font-extrabold text-ink mb-4 flex items-center gap-2">
+            <Shield size={18} className="text-saffron" />
+            Account &amp; consent
+          </h2>
+
+          {consentLoading ? (
+            <div className="space-y-2">
+              <div className="h-4 w-48 rounded shimmer-kids bg-stone-100" />
+              <div className="h-4 w-64 rounded shimmer-kids bg-stone-100" />
+            </div>
+          ) : hasConsent ? (
+            <dl className="space-y-2 text-sm font-baloo">
+              <div className="flex flex-wrap gap-x-2">
+                <dt className="font-bold text-ink">Age band:</dt>
+                <dd className="text-ink-soft">
+                  {consentProfile?.ageBand
+                    ? AGE_BAND_LABELS[consentProfile.ageBand]
+                    : "—"}
+                </dd>
+              </div>
+              {consentProfile?.isMinor && (
+                <div className="flex flex-wrap gap-x-2">
+                  <dt className="font-bold text-ink">Parent consent:</dt>
+                  <dd className="text-ink-soft">
+                    {consentProfile.parentConsentAt && consentProfile.parentEmail
+                      ? `On file (${maskEmail(consentProfile.parentEmail)})`
+                      : "Not on file"}
+                  </dd>
+                </div>
+              )}
+              <div className="flex flex-wrap gap-x-2">
+                <dt className="font-bold text-ink">Consent version:</dt>
+                <dd className="text-ink-soft">{consentProfile?.consentVersion}</dd>
+              </div>
+              {consentDate && (
+                <div className="flex flex-wrap gap-x-2">
+                  <dt className="font-bold text-ink">Recorded:</dt>
+                  <dd className="text-ink-soft">{consentDate}</dd>
+                </div>
+              )}
+            </dl>
+          ) : (
+            <p className="text-sm text-ink-soft font-baloo leading-relaxed">
+              Consent information is not on file. Please update consent by contacting support or
+              re-registering.
+            </p>
+          )}
         </motion.div>
 
         {/* Stats — sticker cards, each icon a different kid color */}
@@ -214,7 +357,7 @@ export default function ProfilePage() {
                       </div>
                       <div className="min-w-0">
                         <p className="font-baloo text-sm font-bold text-ink truncate">
-                          {storyId}
+                          {storyTitles[storyId] ?? storyId}
                         </p>
                         <p className="text-xs text-ink-soft font-semibold">
                           {pages.length} bookmarked {pages.length === 1 ? "page" : "pages"}

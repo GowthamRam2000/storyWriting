@@ -22,6 +22,7 @@ GenerationStatus = Literal[
     "published",
     "failed",
     "completed",
+    "retired",
 ]
 
 

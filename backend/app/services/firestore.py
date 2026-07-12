@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 from datetime import UTC, datetime
 from typing import Any
 
@@ -14,6 +15,15 @@ from app.config import Settings, get_settings
 from app.models.empire import Empire
 from app.models.story import Story
 from app.models.user import UserProgress
+
+LIVE_STORY_STATUSES = {"published", "completed"}
+
+
+def _is_live_story_data(data: dict[str, Any]) -> bool:
+    status = str(
+        data.get("generation_status") or data.get("generationStatus") or ""
+    ).strip()
+    return status in LIVE_STORY_STATUSES
 
 
 class FirestoreService:
@@ -89,20 +99,29 @@ class FirestoreService:
         offset: int = 0,
     ) -> tuple[list[Empire], int]:
         """Return paginated empires + total count."""
-        total = self._count_collection("empires")
-        docs = (
-            self.db.collection("empires")
-            .order_by("name")
-            .offset(offset)
-            .limit(limit)
-            .stream()
+
+        def _fetch_page() -> list[Empire]:
+            docs = (
+                self.db.collection("empires")
+                .order_by("name")
+                .offset(offset)
+                .limit(limit)
+                .stream()
+            )
+            return [Empire.from_firestore(doc.id, doc.to_dict() or {}) for doc in docs]
+
+        items = await asyncio.to_thread(_fetch_page)
+        # Total and live-story counts are independent queries; hydrating them
+        # sequentially on the event loop was the 10-20s /empires bottleneck.
+        total, *counts = await asyncio.gather(
+            asyncio.to_thread(self._count_collection, "empires"),
+            *(
+                asyncio.to_thread(self._count_stories_by_empire, item.id)
+                for item in items
+            ),
         )
-        items: list[Empire] = []
-        for doc in docs:
-            item = Empire.from_firestore(doc.id, doc.to_dict() or {})
-            if item.published_story_count > item.story_count:
-                item.story_count = item.published_story_count
-            items.append(item)
+        for item, count in zip(items, counts, strict=True):
+            self._apply_live_story_count(item, count)
         return items, total
 
     def _count_collection(self, collection_name: str) -> int:
@@ -121,7 +140,10 @@ class FirestoreService:
         The UI should reflect actual published content even if the denormalized
         counter was missed by an older generation job.
         """
-        count = self._count_stories_by_empire(empire.id)
+        self._apply_live_story_count(empire, self._count_stories_by_empire(empire.id))
+
+    @staticmethod
+    def _apply_live_story_count(empire: Empire, count: int) -> None:
         empire.published_story_count = count
         if count > empire.story_count:
             empire.story_count = count
@@ -131,12 +153,28 @@ class FirestoreService:
             filter=FieldFilter("empire_id", "==", empire_id)
         )
         try:
-            count_result = query.count().get()
-            if count_result and count_result[0]:
-                return int(count_result[0][0].value)
+            # Server-side aggregate: equality-only filters, so Firestore serves
+            # it by merging single-field indexes — no composite index needed.
+            result = (
+                query.where(
+                    filter=FieldFilter(
+                        "generation_status", "in", sorted(LIVE_STORY_STATUSES)
+                    )
+                )
+                .count()
+                .get()
+            )
+            if result and result[0]:
+                return int(result[0][0].value)
+            return 0
         except Exception:
-            return len(list(query.stream()))
-        return 0
+            # Fallback keeps the exact legacy predicate (both field spellings)
+            # while projecting away page content so we never stream whole books.
+            docs = query.select(["generation_status", "generationStatus"]).stream()
+            return sum(1 for doc in docs if _is_live_story_data(doc.to_dict() or {}))
+
+    async def count_live_stories_by_empire(self, empire_id: str) -> int:
+        return self._count_stories_by_empire(empire_id)
 
     async def update_empire(self, empire_id: str, data: dict[str, Any]) -> None:
         self.db.collection("empires").document(empire_id).update(data)
@@ -237,6 +275,104 @@ class FirestoreService:
             data["id"] = doc.id
             rows.append(data)
         return rows
+
+    # ------------------------------------------------------------------
+    # Story catalog
+    # ------------------------------------------------------------------
+    async def create_catalog_entries(self, entries: list[dict[str, Any]]) -> None:
+        """Batch-write planned catalog entries. Commits every 400 writes."""
+        if not entries:
+            return
+        batch = self.db.batch()
+        pending = 0
+        for entry in entries:
+            payload = dict(entry)
+            doc_ref = self.db.collection("storyCatalog").document(payload["id"])
+            payload["updated_at"] = firestore.SERVER_TIMESTAMP
+            payload.setdefault("created_at", firestore.SERVER_TIMESTAMP)
+            payload.setdefault("status", "planned")
+            batch.set(doc_ref, payload, merge=True)
+            pending += 1
+            if pending >= 400:
+                batch.commit()
+                batch = self.db.batch()
+                pending = 0
+        if pending:
+            batch.commit()
+
+    async def list_catalog_entries(
+        self,
+        empire_id: str | None = None,
+        status: str | None = None,
+        limit: int = 200,
+    ) -> list[dict[str, Any]]:
+        """Return catalog entries, optionally filtered by empire and/or status."""
+        if limit <= 0:
+            return []
+        query = self.db.collection("storyCatalog")
+        if empire_id is not None:
+            query = query.where(filter=FieldFilter("empire_id", "==", empire_id))
+        if status is not None:
+            query = query.where(filter=FieldFilter("status", "==", status))
+        docs = query.limit(limit).stream()
+        rows: list[dict[str, Any]] = []
+        for doc in docs:
+            data = doc.to_dict() or {}
+            data["id"] = doc.id
+            rows.append(data)
+        return rows
+
+    async def claim_catalog_entry(self, empire_id: str) -> dict[str, Any] | None:
+        """Atomically claim one 'planned' catalog entry for an empire.
+
+        Fetches a handful of planned candidates, then tries each in its own
+        transaction so concurrent generation jobs never claim the same entry.
+        """
+        candidates = (
+            self.db.collection("storyCatalog")
+            .where(filter=FieldFilter("empire_id", "==", empire_id))
+            .where(filter=FieldFilter("status", "==", "planned"))
+            .limit(5)
+            .stream()
+        )
+        candidate_ids = [doc.id for doc in candidates]
+
+        for entry_id in candidate_ids:
+            doc_ref = self.db.collection("storyCatalog").document(entry_id)
+            transaction = self.db.transaction()
+
+            @firestore.transactional
+            def claim_in_transaction(
+                transaction: Any, doc_ref: Any = doc_ref
+            ) -> dict[str, Any] | None:
+                snapshot = doc_ref.get(transaction=transaction)
+                if not snapshot.exists:
+                    return None
+                data = snapshot.to_dict() or {}
+                if data.get("status") != "planned":
+                    return None
+                transaction.update(
+                    doc_ref,
+                    {
+                        "status": "generating",
+                        "updated_at": firestore.SERVER_TIMESTAMP,
+                    },
+                )
+                data["status"] = "generating"
+                data["id"] = doc_ref.id
+                return data
+
+            claimed = claim_in_transaction(transaction)
+            if claimed is not None:
+                return claimed
+
+        return None
+
+    async def update_catalog_entry(self, entry_id: str, fields: dict[str, Any]) -> None:
+        """Update a catalog entry's fields, refreshing updated_at."""
+        payload = dict(fields)
+        payload["updated_at"] = firestore.SERVER_TIMESTAMP
+        self.db.collection("storyCatalog").document(entry_id).update(payload)
 
     async def increment_published_story_count(self, empire_id: str) -> None:
         self.db.collection("empires").document(empire_id).update(

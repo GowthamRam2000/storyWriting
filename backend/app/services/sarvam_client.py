@@ -47,9 +47,8 @@ class SarvamClient:
             "max_tokens": max_tokens,
         }
         reasoning_effort = self.settings.sarvam_reasoning_effort.strip().lower()
-        if reasoning_effort not in {"low", "medium", "high"}:
-            reasoning_effort = "low"
-        payload["reasoning_effort"] = reasoning_effort
+        if reasoning_effort in {"low", "medium", "high"}:
+            payload["reasoning_effort"] = reasoning_effort
 
         logger.info(
             "sarvam.chat.start",

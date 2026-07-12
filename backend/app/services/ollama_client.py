@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import contextlib
+import re
 from typing import Any
 
 import httpx
@@ -13,6 +14,11 @@ import structlog
 from app.config import Settings, get_settings
 
 logger = structlog.get_logger()
+
+_INLINE_THINKING_RE = re.compile(
+    r"<(?:think|thinking)\b[^>]*>.*?</(?:think|thinking)>\s*",
+    flags=re.IGNORECASE | re.DOTALL,
+)
 
 
 def is_kimi_k2_model(model: str) -> bool:
@@ -26,6 +32,13 @@ def effective_temperature(model: str, temperature: float, think: bool) -> float:
     if is_kimi_k2_model(model):
         return 1.0 if think else 0.6
     return temperature
+
+
+def strip_inline_thinking(text: str) -> str:
+    """Remove inline reasoning blocks some Ollama-hosted models leak in content."""
+    if not text:
+        return ""
+    return _INLINE_THINKING_RE.sub("", text).strip()
 
 
 async def _log_progress(model: str, method: str) -> None:
@@ -99,6 +112,9 @@ class OllamaClient:
         else:
             content = getattr(msg, "content", "") or ""
             thinking = getattr(msg, "thinking", "") or ""
+
+        content = strip_inline_thinking(str(content))
+        thinking = strip_inline_thinking(str(thinking))
 
         if content.strip():
             return content
@@ -233,6 +249,8 @@ class OllamaClient:
                     **kwargs,
                 )
             result = dict(response)
+            if isinstance(result.get("response"), str):
+                result["response"] = strip_inline_thinking(result["response"])
             logger.info(
                 "ollama.generate.done",
                 model=model,

@@ -341,6 +341,10 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
                     <MessageCircle size={15} style={{ color: accentColor }} />
                     Hi friend! Ask me anything about the story!
                   </div>
+                  <p className="mb-2 text-[11px] leading-snug opacity-70">
+                    My answers are friendly helpers about this story — not real history. If
+                    you&apos;re not sure, ask a grown-up!
+                  </p>
                   <div className="flex flex-wrap gap-2">
                     {suggestionPrompts.map((prompt, i) => (
                       <motion.button

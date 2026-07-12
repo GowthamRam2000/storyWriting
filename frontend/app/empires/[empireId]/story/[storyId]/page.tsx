@@ -10,7 +10,6 @@ import { Story } from "@/types";
 import { empires } from "@/lib/empires";
 import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
-import { useRouter } from "next/navigation";
 import { apiUrl } from "@/lib/backend-url";
 import { StoryReaderSkeleton } from "@/components/ui/Skeleton";
 import { StoryOwl } from "@/components/icons/StoryOwl";
@@ -28,7 +27,6 @@ export default function StoryReaderPage() {
   const params = useParams<{ empireId: string; storyId: string }>();
   const { empireId, storyId } = params;
   const empire = empires.find((e) => e.id === empireId);
-  const router = useRouter();
   const { user, initialized } = useAuthStore();
   const recordStoryOpened = useUiStore((s) => s.recordStoryOpened);
   const start = useNavigationProgress((s) => s.start);
@@ -38,12 +36,6 @@ export default function StoryReaderPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [phraseIndex, setPhraseIndex] = useState(0);
-
-  useEffect(() => {
-    if (initialized && !user) {
-      router.push(`/auth/login?redirect=/empires/${empireId}/story/${storyId}/`);
-    }
-  }, [initialized, user, router, empireId, storyId]);
 
   useEffect(() => {
     if (!storyId || !user) return;
@@ -86,7 +78,7 @@ export default function StoryReaderPage() {
     return () => window.clearInterval(id);
   }, [loading]);
 
-  if (!initialized || loading) {
+  if (!initialized) {
     return (
       <main className="flex h-full min-h-0 flex-col">
         <StoryReaderSkeleton
@@ -99,8 +91,12 @@ export default function StoryReaderPage() {
 
   if (!user) {
     return (
-      <main className="flex h-full min-h-0 flex-col items-center justify-center bg-cream">
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-center">
+      <main className="flex h-full min-h-0 flex-col items-center justify-center bg-cream px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-center max-w-md"
+        >
           <motion.div
             className="mx-auto mb-4"
             animate={{ y: [0, -6, 0] }}
@@ -108,8 +104,52 @@ export default function StoryReaderPage() {
           >
             <StoryOwl size={72} pose="wave" />
           </motion.div>
-          <p className="text-ink-soft font-baloo text-lg font-bold">Taking you to sign in…</p>
+          <h2 className="font-baloo text-xl font-bold text-ink mb-2">Sign in to read</h2>
+          <p className="text-ink-soft text-sm leading-relaxed mb-2">
+            A free account is needed to read full stories.
+          </p>
+          <p className="text-ink-soft text-sm leading-relaxed mb-4">
+            If you&apos;re under 18, a parent or guardian needs to approve your account.
+          </p>
+          <p className="text-xs text-ink-soft mb-5">
+            <Link href="/about/" className="text-saffron font-semibold hover:underline">
+              About
+            </Link>
+            <span className="mx-2 opacity-40">·</span>
+            <Link href="/terms/" className="text-saffron font-semibold hover:underline">
+              Terms
+            </Link>
+            <span className="mx-2 opacity-40">·</span>
+            <Link href="/disclaimer/" className="text-saffron font-semibold hover:underline">
+              Disclaimer
+            </Link>
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link
+              href={`/auth/login/?redirect=/empires/${empireId}/story/${storyId}/`}
+              className="inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-5 py-2.5 text-sm font-bold text-white shadow-sticker hover:shadow-sticker-lg transition font-baloo"
+            >
+              Sign in
+            </Link>
+            <Link
+              href={`/auth/register/?redirect=/empires/${empireId}/story/${storyId}/`}
+              className="inline-flex items-center justify-center rounded-2xl border-2 border-saffron/30 bg-white px-5 py-2.5 text-sm font-bold text-ink-soft shadow-sticker hover:border-saffron transition font-baloo"
+            >
+              Create free account
+            </Link>
+          </div>
         </motion.div>
+      </main>
+    );
+  }
+
+  if (loading) {
+    return (
+      <main className="flex h-full min-h-0 flex-col">
+        <StoryReaderSkeleton
+          tint={empire?.color || "#FF9933"}
+          subtitle={LOADING_PHRASES[phraseIndex]}
+        />
       </main>
     );
   }

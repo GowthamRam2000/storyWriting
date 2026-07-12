@@ -14,6 +14,7 @@ import {
   Type,
 } from "lucide-react";
 import { marked } from "marked";
+import Link from "next/link";
 import { Story, Page } from "@/types";
 import { useReaderStore, type Theme, type FontSize, type LineHeight } from "@/stores/readerStore";
 import { useUiStore } from "@/stores/uiStore";
@@ -198,6 +199,42 @@ function ProgressRing({ percent, color, size = 36 }: { percent: number; color: s
         {Math.round(percent)}%
       </text>
     </svg>
+  );
+}
+
+function KidsModeToggle({
+  isDark,
+  setTheme,
+}: {
+  isDark: boolean;
+  setTheme: (t: Theme) => void;
+}) {
+  const kidsMode = useUiStore((s) => s.kidsMode);
+  const setKidsMode = useUiStore((s) => s.setKidsMode);
+
+  const handleToggle = () => {
+    const next = !kidsMode;
+    setKidsMode(next);
+    if (next) setTheme("kids");
+  };
+
+  return (
+    <button
+      type="button"
+      onClick={handleToggle}
+      className={`flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${
+        kidsMode
+          ? "bg-candy-soft text-candy-ink shadow-sticker-candy"
+          : isDark
+            ? "text-gray-300 hover:bg-gray-800"
+            : "text-ink-soft hover:bg-gray-100"
+      }`}
+      aria-label="Kids mode — larger text and warmer colors"
+      aria-pressed={kidsMode}
+      title="Kids mode"
+    >
+      Kids mode
+    </button>
   );
 }
 
@@ -537,13 +574,26 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
                   <X size={18} className={t.text} />
                 </button>
               )}
-              <div className="min-w-0 hidden sm:block">
-                <h2 className={`font-serif text-sm font-bold ${t.text} truncate`}>
-                  {story.title}
-                </h2>
-                {story.subtitle && (
-                  <p className={`text-xs opacity-60 truncate`}>{story.subtitle}</p>
-                )}
+              <div className="min-w-0 flex items-center gap-2">
+                <div className="min-w-0 hidden sm:block">
+                  <h2 className={`font-serif text-sm font-bold ${t.text} truncate`}>
+                    {story.title}
+                  </h2>
+                  {story.subtitle && (
+                    <p className={`text-xs opacity-60 truncate`}>{story.subtitle}</p>
+                  )}
+                </div>
+                <Link
+                  href="/disclaimer/"
+                  className={`shrink-0 inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold transition hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${
+                    isDark
+                      ? "border-saffron/40 bg-saffron/15 text-sunshine"
+                      : "border-sunshine/40 bg-sunshine-soft text-sunshine-ink"
+                  }`}
+                  aria-label="This story is AI-generated fiction. Learn more on our disclaimer page."
+                >
+                  AI fiction
+                </Link>
               </div>
             </div>
 
@@ -558,6 +608,8 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
                 accent={t.accent}
                 isDark={isDark}
               />
+
+              <KidsModeToggle isDark={isDark} setTheme={setTheme} />
 
               <ThemeMenu theme={theme} setTheme={setTheme} accent={t.accent} />
 

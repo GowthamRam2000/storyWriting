@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Toaster } from "react-hot-toast";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { useAuthStore } from "@/stores/authStore";
+import { useUiStore } from "@/stores/uiStore";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageTransition from "@/components/providers/PageTransition";
@@ -18,6 +19,7 @@ export default function ClientProviders({
   children: React.ReactNode;
 }) {
   const { setUser, setInitialized } = useAuthStore();
+  const kidsMode = useUiStore((s) => s.kidsMode);
   const pathname = usePathname();
   const isReaderRoute = /^\/empires\/[^/]+\/story\/[^/]+\/?$/.test(pathname);
 
@@ -50,8 +52,8 @@ export default function ClientProviders({
 
   useEffect(() => {
     if (typeof document === "undefined") return;
-    document.body.classList.add("kids-mode");
-  }, []);
+    document.body.classList.toggle("kids-mode", kidsMode);
+  }, [kidsMode]);
 
   return (
     <>
