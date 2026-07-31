@@ -1,0 +1,115 @@
+{
+  "empire_id": "chola-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_gate_and_the_two_fields.json",
+      "id": "chola-the-gate-and-the-two-fields",
+      "title": "The Gate and the Two Fields",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        728,
+        639,
+        661,
+        631,
+        745,
+        663,
+        721
+      ],
+      "total_words": 4788,
+      "issues": []
+    },
+    {
+      "file": "02_the_plate_that_cannot_be_uncut.json",
+      "id": "chola-the-plate-that-cannot-be-uncut",
+      "title": "The Plate That Cannot Be Un-Cut",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        746,
+        639,
+        694,
+        676,
+        673,
+        654,
+        697
+      ],
+      "total_words": 4779,
+      "issues": []
+    },
+    {
+      "file": "03_the_anchor_drags.json",
+      "id": "chola-the-anchor-drags",
+      "title": "The Anchor Drags",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        697,
+        638,
+        632,
+        718,
+        624,
+        638,
+        642
+      ],
+      "total_words": 4589,
+      "issues": []
+    },
+    {
+      "file": "04_the_road_under_water.json",
+      "id": "chola-the-road-under-water",
+      "title": "The Road Under Water",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        686,
+        658,
+        687,
+        679,
+        666,
+        625,
+        657
+      ],
+      "total_words": 4658,
+      "issues": []
+    },
+    {
+      "file": "05_where_the_river_put_it.json",
+      "id": "chola-where-the-river-put-it",
+      "title": "Where the River Put It",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        764,
+        707,
+        668,
+        679,
+        703,
+        771,
+        720
+      ],
+      "total_words": 5012,
+      "issues": []
+    },
+    {
+      "file": "06_the_better_berth.json",
+      "id": "chola-the-better-berth",
+      "title": "The Better Berth",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        655,
+        638,
+        654,
+        683,
+        633,
+        623,
+        631
+      ],
+      "total_words": 4517,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

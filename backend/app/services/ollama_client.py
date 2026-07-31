@@ -156,8 +156,9 @@ class OllamaClient:
             num_ctx=context_window,
         )
         try:
-            async with _progress_heartbeat(model, "chat"), asyncio.timeout(
-                self.settings.ollama_request_timeout_seconds
+            async with (
+                _progress_heartbeat(model, "chat"),
+                asyncio.timeout(self.settings.ollama_request_timeout_seconds),
             ):
                 response = await self.client.chat(
                     model=model,
@@ -234,8 +235,9 @@ class OllamaClient:
             num_ctx=context_window,
         )
         try:
-            async with _progress_heartbeat(model, "generate"), asyncio.timeout(
-                self.settings.ollama_request_timeout_seconds
+            async with (
+                _progress_heartbeat(model, "generate"),
+                asyncio.timeout(self.settings.ollama_request_timeout_seconds),
             ):
                 response = await self.client.generate(
                     model=model,

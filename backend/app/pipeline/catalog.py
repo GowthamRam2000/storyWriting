@@ -99,7 +99,9 @@ def _build_used_inventory(
     protagonist_roles = _top_memory_values(
         combined_rows, ("protagonist_role", "social_world"), limit=10
     )
-    settings_used = _top_memory_values(combined_rows, ("main_setting", "social_world"), limit=10)
+    settings_used = _top_memory_values(
+        combined_rows, ("main_setting", "social_world"), limit=10
+    )
     central_objects = _top_memory_values(
         combined_rows, ("central_object", "main_object"), limit=10
     )
@@ -110,10 +112,14 @@ def _build_used_inventory(
         combined_rows, ("resolution_mode", "climax_mechanism"), limit=10
     )
 
-    briefs = [brief for brief in (_memory_row_brief(row) for row in combined_rows) if brief]
+    briefs = [
+        brief for brief in (_memory_row_brief(row) for row in combined_rows) if brief
+    ]
     pattern_counts = _existing_pattern_counts(briefs)
     pattern_summary = (
-        ", ".join(f"{label} ({count})" for label, count in pattern_counts.most_common(8))
+        ", ".join(
+            f"{label} ({count})" for label, count in pattern_counts.most_common(8)
+        )
         or "(no dominant patterns yet)"
     )
 
@@ -138,7 +144,9 @@ def _build_used_inventory(
     )
 
 
-def _repair_prompt(base_user_prompt: str, failed: list[tuple[dict[str, Any], str]]) -> str:
+def _repair_prompt(
+    base_user_prompt: str, failed: list[tuple[dict[str, Any], str]]
+) -> str:
     """Append a repair instruction naming each rejected entry and why."""
     lines = [
         base_user_prompt,
@@ -152,8 +160,12 @@ def _repair_prompt(base_user_prompt: str, failed: list[tuple[dict[str, Any], str
         "REJECTED ENTRIES:",
     ]
     for candidate, reason in failed:
-        title = candidate.get("title", "(untitled)") if isinstance(candidate, dict) else "(untitled)"
-        lines.append(f"- \"{title}\": {reason}")
+        title = (
+            candidate.get("title", "(untitled)")
+            if isinstance(candidate, dict)
+            else "(untitled)"
+        )
+        lines.append(f'- "{title}": {reason}')
     return "\n".join(lines)
 
 
@@ -196,14 +208,18 @@ class _WaveGates:
         if not valid_candidates:
             return failed
 
-        texts = [f"{c.get('title', '')}\n{c.get('blurb', '')}" for c in valid_candidates]
+        texts = [
+            f"{c.get('title', '')}\n{c.get('blurb', '')}" for c in valid_candidates
+        ]
         try:
             vectors = await self.gemini.embed(texts)
         except Exception as e:
             logger.warning("catalog.embed_failed", error=str(e)[:300])
             vectors = []
         if len(vectors) != len(valid_candidates):
-            vectors = (list(vectors) + [[] for _ in valid_candidates])[: len(valid_candidates)]
+            vectors = (list(vectors) + [[] for _ in valid_candidates])[
+                : len(valid_candidates)
+            ]
 
         for candidate, vector in zip(valid_candidates, vectors, strict=True):
             reason = self._evaluate(candidate, vector)
@@ -281,14 +297,18 @@ async def plan_catalog_wave(
     empire_memories = await firestore.list_story_memories_by_empire(
         empire_id, limit=settings.story_memory_limit_per_empire
     )
-    global_memories = await firestore.list_story_memories(limit=settings.catalog_memory_scan_limit)
+    global_memories = await firestore.list_story_memories(
+        limit=settings.catalog_memory_scan_limit
+    )
     by_key: dict[str, dict[str, Any]] = {}
     for memory in [*empire_memories, *global_memories]:
         key = str(memory.get("story_id") or memory.get("id") or len(by_key))
         by_key[key] = memory
     memories = list(by_key.values())
 
-    catalog_entries = await firestore.list_catalog_entries(limit=settings.catalog_memory_scan_limit)
+    catalog_entries = await firestore.list_catalog_entries(
+        limit=settings.catalog_memory_scan_limit
+    )
 
     used_inventory = _build_used_inventory(memories, catalog_entries)
 
@@ -309,7 +329,9 @@ async def plan_catalog_wave(
         region=empire.region,
         overview=empire.overview,
         period_context=empire.period_context or "(not documented)",
-        settings_menu=", ".join(empire.settings_menu) if empire.settings_menu else "(none listed)",
+        settings_menu=", ".join(empire.settings_menu)
+        if empire.settings_menu
+        else "(none listed)",
         target_age=target_age,
         emotional_palette=emotional_palette,
         emotional_quota_line=emotional_quota_line,
@@ -379,12 +401,16 @@ async def plan_catalog_wave(
             )
             repair_parsed = _parse_json(repair_raw)
             repair_entries = (
-                repair_parsed.get("entries", []) if isinstance(repair_parsed, dict) else []
+                repair_parsed.get("entries", [])
+                if isinstance(repair_parsed, dict)
+                else []
             )
             if not isinstance(repair_entries, list):
                 repair_entries = []
         except Exception as e:
-            logger.warning("catalog.repair_call_failed", empire_id=empire_id, error=str(e)[:300])
+            logger.warning(
+                "catalog.repair_call_failed", empire_id=empire_id, error=str(e)[:300]
+            )
             repair_entries = []
         failed = await gates.run(repair_entries)
 

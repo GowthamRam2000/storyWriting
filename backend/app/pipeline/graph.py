@@ -46,6 +46,7 @@ from app.pipeline.state import StoryState
 
 def _failed_or(next_node: str):
     """Return a router that stops early failures instead of continuing."""
+
     def route(state: StoryState) -> str:
         if state.get("generation_status") == "failed" or state.get("error"):
             return "save_failed"

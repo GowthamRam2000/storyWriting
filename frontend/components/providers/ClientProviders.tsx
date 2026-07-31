@@ -12,6 +12,7 @@ import Footer from "@/components/layout/Footer";
 import PageTransition from "@/components/providers/PageTransition";
 import NavigationProgress from "@/components/ui/NavigationProgress";
 import AchievementToaster from "@/components/ui/AchievementToaster";
+import FirstLoginFictionNotice from "@/components/legal/FirstLoginFictionNotice";
 
 export default function ClientProviders({
   children,
@@ -59,6 +60,7 @@ export default function ClientProviders({
     <>
       <NavigationProgress />
       <AchievementToaster />
+      <FirstLoginFictionNotice />
       <Toaster
         position="top-right"
         toastOptions={{
@@ -73,7 +75,13 @@ export default function ClientProviders({
         }}
       />
       {!isReaderRoute && <Navbar />}
-      <div className={`flex-1 ${isReaderRoute ? "min-h-0 overflow-hidden" : ""}`}>
+      <div
+        className={
+          isReaderRoute
+            ? "h-dvh min-h-0 flex-none overflow-hidden"
+            : "flex-1"
+        }
+      >
         {isReaderRoute ? children : <PageTransition>{children}</PageTransition>}
       </div>
       {!isReaderRoute && <Footer />}

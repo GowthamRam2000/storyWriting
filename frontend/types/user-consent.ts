@@ -10,5 +10,7 @@ export interface UserConsentProfile {
   parentConsentAt?: string;
   adultAffirmedAt?: string;
   consentVersion?: string;
+  fictionNoticeVersion?: string;
+  fictionNoticeAcknowledgedAt?: string;
   updatedAt?: string;
 }

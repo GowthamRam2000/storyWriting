@@ -1,0 +1,11 @@
+empire_id: maurya-empire
+folder: data/agent_stories/maurya
+target_age: 12
+story_count: 20
+quality_bar: maratha-grade → elevate to vijayanagara-peer
+index: INDEX.yaml
+fact_sheet: scripts/empire_fact_sheets/maurya-empire.yaml
+one_line: >-
+  Twenty Magadha/Pataliputra craft-and-duty stories (edicts, mint, barges, elephants,
+  vihara, canals, caravan, forest law, stupa, gate, press) with sticky costs and adult refusal.
+pipeline: L4 INDEX (done) → L3 Composer prose → L1 gate → L4 literary QA → elevate → publish

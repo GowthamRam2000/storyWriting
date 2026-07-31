@@ -88,7 +88,11 @@ class FakeFirestore:
         return self.empires, len(self.empires)
 
     async def list_stories_by_empire(
-        self, empire_id: str, limit: int = 50, offset: int = 0
+        self,
+        empire_id: str,
+        limit: int = 50,
+        offset: int = 0,
+        include_retired: bool = False,
     ) -> tuple[list[Story], int]:
         stories = self.stories_by_empire.get(empire_id, [])
         return stories, len(stories)
@@ -149,7 +153,9 @@ async def test_backfill_fills_missing_fields_and_reconstructs_missing_row(
 ) -> None:
     empire = _empire("chola-empire", "Chola Empire")
     s1 = _story("s1", "chola-empire", "The Bronze Apprentice", qa_score=0.7)
-    s2 = _story("s2", "chola-empire", "The River Bell", qa_score=0.6, summary="A river tale.")
+    s2 = _story(
+        "s2", "chola-empire", "The River Bell", qa_score=0.6, summary="A river tale."
+    )
 
     existing_row = {
         "story_id": "s1",
@@ -211,16 +217,26 @@ async def test_backfill_fills_missing_fields_and_reconstructs_missing_row(
 def _title_dup_dataset() -> FakeFirestore:
     chola = _empire("chola-empire", "Chola Empire")
     pandya = _empire("pandya-dynasty", "Pandya Dynasty")
-    high = _story("chola-voice", "chola-empire", "  The Voice of the Valampuri", qa_score=0.95)
-    low = _story("pandya-voice", "pandya-dynasty", "the voice of the valampuri  ", qa_score=0.80)
+    high = _story(
+        "chola-voice", "chola-empire", "  The Voice of the Valampuri", qa_score=0.95
+    )
+    low = _story(
+        "pandya-voice", "pandya-dynasty", "the voice of the valampuri  ", qa_score=0.80
+    )
     memories = {
         "chola-voice": _memory_row(
-            "chola-voice", "chola-empire", "  The Voice of the Valampuri",
-            qa_score=0.95, embedding=[1.0, 0.0],
+            "chola-voice",
+            "chola-empire",
+            "  The Voice of the Valampuri",
+            qa_score=0.95,
+            embedding=[1.0, 0.0],
         ),
         "pandya-voice": _memory_row(
-            "pandya-voice", "pandya-dynasty", "the voice of the valampuri  ",
-            qa_score=0.80, embedding=[0.0, 1.0],
+            "pandya-voice",
+            "pandya-dynasty",
+            "the voice of the valampuri  ",
+            qa_score=0.80,
+            embedding=[0.0, 1.0],
         ),
     }
     return FakeFirestore(
@@ -300,10 +316,18 @@ def _threshold_dataset() -> FakeFirestore:
     c2 = _story("c2", "pandya-dynasty", "Cross Story Two", qa_score=0.7)
 
     memories = {
-        "w1": _memory_row("w1", "chola-empire", "Within Story One", qa_score=0.9, embedding=w1_vec),
-        "w2": _memory_row("w2", "chola-empire", "Within Story Two", qa_score=0.7, embedding=w2_vec),
-        "c1": _memory_row("c1", "chola-empire", "Cross Story One", qa_score=0.9, embedding=c1_vec),
-        "c2": _memory_row("c2", "pandya-dynasty", "Cross Story Two", qa_score=0.7, embedding=c2_vec),
+        "w1": _memory_row(
+            "w1", "chola-empire", "Within Story One", qa_score=0.9, embedding=w1_vec
+        ),
+        "w2": _memory_row(
+            "w2", "chola-empire", "Within Story Two", qa_score=0.7, embedding=w2_vec
+        ),
+        "c1": _memory_row(
+            "c1", "chola-empire", "Cross Story One", qa_score=0.9, embedding=c1_vec
+        ),
+        "c2": _memory_row(
+            "c2", "pandya-dynasty", "Cross Story Two", qa_score=0.7, embedding=c2_vec
+        ),
     }
     return FakeFirestore(
         empires=[chola, pandya],
@@ -332,7 +356,9 @@ async def test_within_empire_clusters_at_default_cross_empire_needs_lower_thresh
 
     all_members = {sid for c in report["clusters"] for sid in _cluster_member_ids(c)}
     assert all_members == {"w1", "w2"}
-    within_cluster = next(c for c in report["clusters"] if "w1" in _cluster_member_ids(c))
+    within_cluster = next(
+        c for c in report["clusters"] if "w1" in _cluster_member_ids(c)
+    )
     assert within_cluster["kept"]["story_id"] == "w1"
     assert {r["story_id"] for r in within_cluster["retired"]} == {"w2"}
 
@@ -344,7 +370,9 @@ async def test_within_empire_clusters_at_default_cross_empire_needs_lower_thresh
 
     all_members2 = {sid for c in report2["clusters"] for sid in _cluster_member_ids(c)}
     assert all_members2 == {"w1", "w2", "c1", "c2"}
-    cross_cluster = next(c for c in report2["clusters"] if "c1" in _cluster_member_ids(c))
+    cross_cluster = next(
+        c for c in report2["clusters"] if "c1" in _cluster_member_ids(c)
+    )
     assert cross_cluster["kept"]["story_id"] == "c1"
     assert {r["story_id"] for r in cross_cluster["retired"]} == {"c2"}
 
@@ -363,10 +391,34 @@ def _scope_dataset() -> FakeFirestore:
     t2 = _story("t2", "pandya-dynasty", "shared title story", qa_score=0.6)
 
     memories = {
-        "sim1": _memory_row("sim1", "chola-empire", "Sim Story Alpha", qa_score=0.9, embedding=[1.0, 0.0, 0.0, 0.0]),
-        "sim2": _memory_row("sim2", "pandya-dynasty", "Sim Story Beta", qa_score=0.7, embedding=[1.0, 0.0, 0.0, 0.0]),
-        "t1": _memory_row("t1", "chola-empire", "Shared Title Story", qa_score=0.85, embedding=[0.0, 0.0, 1.0, 0.0]),
-        "t2": _memory_row("t2", "pandya-dynasty", "shared title story", qa_score=0.6, embedding=[0.0, 0.0, 0.0, 1.0]),
+        "sim1": _memory_row(
+            "sim1",
+            "chola-empire",
+            "Sim Story Alpha",
+            qa_score=0.9,
+            embedding=[1.0, 0.0, 0.0, 0.0],
+        ),
+        "sim2": _memory_row(
+            "sim2",
+            "pandya-dynasty",
+            "Sim Story Beta",
+            qa_score=0.7,
+            embedding=[1.0, 0.0, 0.0, 0.0],
+        ),
+        "t1": _memory_row(
+            "t1",
+            "chola-empire",
+            "Shared Title Story",
+            qa_score=0.85,
+            embedding=[0.0, 0.0, 1.0, 0.0],
+        ),
+        "t2": _memory_row(
+            "t2",
+            "pandya-dynasty",
+            "shared title story",
+            qa_score=0.6,
+            embedding=[0.0, 0.0, 0.0, 1.0],
+        ),
     }
     return FakeFirestore(
         empires=[chola, pandya],
@@ -398,7 +450,9 @@ async def test_within_empire_scope_ignores_cross_similarity_keeps_title_matches(
     assert "sim2" not in all_members
     assert {"t1", "t2"}.issubset(all_members)
 
-    title_cluster = next(c for c in report["clusters"] if "t1" in _cluster_member_ids(c))
+    title_cluster = next(
+        c for c in report["clusters"] if "t1" in _cluster_member_ids(c)
+    )
     assert "exact_title" in title_cluster["edge_reasons"]
 
 
@@ -419,9 +473,15 @@ def _transitivity_dataset() -> FakeFirestore:
     c = _story("c", "chola-empire", "Story Gamma", qa_score=0.60)
 
     memories = {
-        "a": _memory_row("a", "chola-empire", "Story Alpha", qa_score=0.75, embedding=_vec(0)),
-        "b": _memory_row("b", "chola-empire", "Story Beta", qa_score=0.95, embedding=_vec(20)),
-        "c": _memory_row("c", "chola-empire", "Story Gamma", qa_score=0.60, embedding=_vec(40)),
+        "a": _memory_row(
+            "a", "chola-empire", "Story Alpha", qa_score=0.75, embedding=_vec(0)
+        ),
+        "b": _memory_row(
+            "b", "chola-empire", "Story Beta", qa_score=0.95, embedding=_vec(20)
+        ),
+        "c": _memory_row(
+            "c", "chola-empire", "Story Gamma", qa_score=0.60, embedding=_vec(40)
+        ),
     }
     return FakeFirestore(
         empires=[chola],

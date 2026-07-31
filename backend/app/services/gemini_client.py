@@ -116,7 +116,9 @@ class GeminiClient:
                 )
                 return existing
 
-            safe_name = re.sub(r"[^a-zA-Z0-9_.-]+", "-", cache_display_name or "story-cache")
+            safe_name = re.sub(
+                r"[^a-zA-Z0-9_.-]+", "-", cache_display_name or "story-cache"
+            )
             display_name = f"{safe_name[:48]}-{key[:10]}"
             try:
                 cached = await self._to_thread_with_timeout(
@@ -246,7 +248,9 @@ class GeminiClient:
                 "gemini.generate.done",
                 model=selected_model,
                 content_length=len(text),
-                usage_metadata=str(response.usage_metadata) if response.usage_metadata else "N/A",
+                usage_metadata=str(response.usage_metadata)
+                if response.usage_metadata
+                else "N/A",
             )
             return text
         except Exception as e:
@@ -313,11 +317,15 @@ class GeminiClient:
                 "gemini.generate_with_image.done",
                 model=selected_model,
                 content_length=len(text),
-                usage_metadata=str(response.usage_metadata) if response.usage_metadata else "N/A",
+                usage_metadata=str(response.usage_metadata)
+                if response.usage_metadata
+                else "N/A",
             )
             return text
         except Exception as e:
-            logger.error("gemini.generate_with_image.error", model=selected_model, error=str(e))
+            logger.error(
+                "gemini.generate_with_image.error", model=selected_model, error=str(e)
+            )
             raise
 
     async def embed(

@@ -56,7 +56,11 @@ class FakeFirestore:
         self.update_story_calls: list[tuple[str, dict[str, Any]]] = []
 
     async def list_stories_by_empire(
-        self, empire_id: str, limit: int = 100, offset: int = 0
+        self,
+        empire_id: str,
+        limit: int = 100,
+        offset: int = 0,
+        include_retired: bool = False,
     ) -> tuple[list[Story], int]:
         stories = self.stories_by_empire.get(empire_id, [])
         return stories, len(stories)
@@ -76,7 +80,9 @@ class FakeLLM:
     async def __call__(self, **kwargs: Any) -> str:
         self.calls.append(kwargs)
         page_content = _extract_page_text(kwargs["user_prompt"])
-        return self._responder(system_prompt=kwargs["system_prompt"], page_content=page_content)
+        return self._responder(
+            system_prompt=kwargs["system_prompt"], page_content=page_content
+        )
 
 
 def _swap_responder(replacements: dict[str, str]) -> Callable[..., str]:
@@ -86,7 +92,9 @@ def _swap_responder(replacements: dict[str, str]) -> Callable[..., str]:
     def _respond(*, system_prompt: str, page_content: str) -> str:
         edited = page_content
         for phrase in sorted(replacements, key=len, reverse=True):
-            edited = re.sub(re.escape(phrase), replacements[phrase], edited, flags=re.IGNORECASE)
+            edited = re.sub(
+                re.escape(phrase), replacements[phrase], edited, flags=re.IGNORECASE
+            )
         return edited
 
     return _respond
@@ -123,7 +131,12 @@ _BUSTLING_PAGE = (
 async def test_report_only_detects_banned_phrase_and_records_edit(
     monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
-    story = _story("s1", "chola-empire", "The Bronze Coin", [Page(number=1, content=_BUSTLING_PAGE)])
+    story = _story(
+        "s1",
+        "chola-empire",
+        "The Bronze Coin",
+        [Page(number=1, content=_BUSTLING_PAGE)],
+    )
     fake_fs = FakeFirestore({"chola-empire": [story]})
     fake_llm = FakeLLM(_swap_responder({"bustling": "busy"}))
     report_path = _setup(monkeypatch, tmp_path, fake_fs, fake_llm)
@@ -152,7 +165,12 @@ async def test_report_only_detects_banned_phrase_and_records_edit(
 async def test_apply_run_persists_edited_page_and_recomputes_word_count(
     monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
-    story = _story("s1", "chola-empire", "The Bronze Coin", [Page(number=1, content=_BUSTLING_PAGE)])
+    story = _story(
+        "s1",
+        "chola-empire",
+        "The Bronze Coin",
+        [Page(number=1, content=_BUSTLING_PAGE)],
+    )
     fake_fs = FakeFirestore({"chola-empire": [story]})
     fake_llm = FakeLLM(_swap_responder({"bustling": "busy"}))
     _setup(monkeypatch, tmp_path, fake_fs, fake_llm)
@@ -180,11 +198,18 @@ async def test_apply_run_persists_edited_page_and_recomputes_word_count(
 async def test_regression_guard_keeps_original_when_phrase_still_present(
     monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
-    story = _story("s1", "chola-empire", "The Bronze Coin", [Page(number=1, content=_BUSTLING_PAGE)])
+    story = _story(
+        "s1",
+        "chola-empire",
+        "The Bronze Coin",
+        [Page(number=1, content=_BUSTLING_PAGE)],
+    )
     fake_fs = FakeFirestore({"chola-empire": [story]})
     # Edits something else but leaves "bustling" in place -- count unchanged.
     fake_llm = FakeLLM(
-        lambda *, system_prompt, page_content: page_content.replace("twice", "two times")
+        lambda *, system_prompt, page_content: page_content.replace(
+            "twice", "two times"
+        )
     )
     report_path = _setup(monkeypatch, tmp_path, fake_fs, fake_llm)
 
@@ -207,7 +232,12 @@ async def test_regression_guard_keeps_original_when_phrase_still_present(
 async def test_length_guard_keeps_original_when_edit_is_too_short(
     monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
-    story = _story("s1", "chola-empire", "The Bronze Coin", [Page(number=1, content=_BUSTLING_PAGE)])
+    story = _story(
+        "s1",
+        "chola-empire",
+        "The Bronze Coin",
+        [Page(number=1, content=_BUSTLING_PAGE)],
+    )
     fake_fs = FakeFirestore({"chola-empire": [story]})
     fake_llm = FakeLLM(lambda *, system_prompt, page_content: "Meena left.")
     report_path = _setup(monkeypatch, tmp_path, fake_fs, fake_llm)
@@ -238,7 +268,12 @@ async def test_story_ids_filter_only_processes_named_story(
         "s2",
         "chola-empire",
         "Story Two",
-        [Page(number=1, content="A quiet evening by the river with nothing amiss here today.")],
+        [
+            Page(
+                number=1,
+                content="A quiet evening by the river with nothing amiss here today.",
+            )
+        ],
     )
     fake_fs = FakeFirestore({"chola-empire": [story1, story2]})
     fake_llm = FakeLLM(_swap_responder({"bustling": "busy"}))
@@ -293,8 +328,14 @@ async def test_repeated_phrase_triggers_variation_prompt_not_banned_prompt(
 
     assert exit_code == 0
     assert len(fake_llm.calls) == 3
-    assert all(call["system_prompt"] == REMASTER_PHRASE_VARIATION_SYSTEM for call in fake_llm.calls)
-    assert not any(call["system_prompt"] == BANNED_PHRASE_MICRO_EDIT_SYSTEM for call in fake_llm.calls)
+    assert all(
+        call["system_prompt"] == REMASTER_PHRASE_VARIATION_SYSTEM
+        for call in fake_llm.calls
+    )
+    assert not any(
+        call["system_prompt"] == BANNED_PHRASE_MICRO_EDIT_SYSTEM
+        for call in fake_llm.calls
+    )
 
     report = json.loads(report_path.read_text())
     pages_edited = report["stories"][0]["pages_edited"]

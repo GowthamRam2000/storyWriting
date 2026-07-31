@@ -197,12 +197,22 @@ class FirestoreService:
         target_age: int | None = None,
         limit: int = 50,
         offset: int = 0,
+        include_retired: bool = False,
     ) -> tuple[list[Story], int]:
         query = self.db.collection("stories").where(
             filter=FieldFilter("empire_id", "==", empire_id)
         )
         if target_age is not None:
             query = query.where(filter=FieldFilter("target_age", "==", target_age))
+        if not include_retired:
+            # Reader-facing listings must agree with _count_stories_by_empire;
+            # without this, retired stories page in and push live ones past the
+            # limit.
+            query = query.where(
+                filter=FieldFilter(
+                    "generation_status", "in", sorted(LIVE_STORY_STATUSES)
+                )
+            )
 
         # Use Firestore aggregation count (fast, server-side)
         count_agg = query.count()
@@ -213,9 +223,18 @@ class FirestoreService:
             docs = query.order_by("title").offset(offset).limit(limit).stream()
             items = [Story.from_firestore(d.id, d.to_dict() or {}) for d in docs]
         except Exception:
-            # Fallback: stream all and slice locally if ordering fails
+            # Fallback: stream all and slice locally when the ordered query needs
+            # a composite index that does not exist. The status predicate is
+            # re-applied here because this path drops the filtered query.
             total_docs = list(query.stream())
             items = [Story.from_firestore(d.id, d.to_dict() or {}) for d in total_docs]
+            if not include_retired:
+                items = [
+                    item
+                    for item in items
+                    if item.generation_status in LIVE_STORY_STATUSES
+                ]
+                total = len(items)
             items = sorted(items, key=lambda item: item.title)[offset : offset + limit]
         return items, total
 
@@ -469,6 +488,59 @@ class FirestoreService:
             }
 
         return update_in_transaction(transaction)
+
+    # ------------------------------------------------------------------
+    # Reader Q&A threads
+    # ------------------------------------------------------------------
+    @staticmethod
+    def reader_qa_thread_id(user_id: str, story_id: str) -> str:
+        return f"{user_id}__{story_id}"
+
+    async def get_reader_qa_thread(
+        self,
+        user_id: str,
+        story_id: str,
+    ) -> dict[str, Any] | None:
+        """Return the stored Q&A thread for one user + story, if any."""
+        doc_id = self.reader_qa_thread_id(user_id, story_id)
+        doc = await asyncio.to_thread(
+            self.db.collection("readerQaThreads").document(doc_id).get
+        )
+        if not doc.exists:
+            return None
+        return doc.to_dict() or {}
+
+    async def append_reader_qa_turns(
+        self,
+        user_id: str,
+        story_id: str,
+        turns: list[dict[str, Any]],
+        *,
+        summary: str | None = None,
+        max_messages: int = 20,
+    ) -> dict[str, Any]:
+        """Append conversation turns, trimming to the newest max_messages."""
+        doc_id = self.reader_qa_thread_id(user_id, story_id)
+        doc_ref = self.db.collection("readerQaThreads").document(doc_id)
+
+        def _write() -> dict[str, Any]:
+            snapshot = doc_ref.get()
+            data = (snapshot.to_dict() or {}) if snapshot.exists else {}
+            messages = list(data.get("messages") or [])
+            messages.extend(turns)
+            if max_messages > 0:
+                messages = messages[-max_messages:]
+            payload: dict[str, Any] = {
+                "user_id": user_id,
+                "story_id": story_id,
+                "messages": messages,
+                "summary": summary if summary is not None else data.get("summary"),
+                "updated_at": firestore.SERVER_TIMESTAMP,
+            }
+            doc_ref.set(payload, merge=True)
+            return payload
+
+        return await asyncio.to_thread(_write)
 
     async def refund_reader_qa_quota(
         self,

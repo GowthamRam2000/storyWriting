@@ -1,0 +1,373 @@
+{
+  "empire_id": "mysore-kingdom",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_below_the_fourth_notch.json",
+      "id": "mysore-below-the-fourth-notch",
+      "title": "Below the Fourth Notch",
+      "ok": true,
+      "pages": 9,
+      "page_words": [
+        708,
+        748,
+        784,
+        816,
+        803,
+        753,
+        719,
+        809,
+        805
+      ],
+      "total_words": 6945,
+      "issues": []
+    },
+    {
+      "file": "02_the_last_load_before_the_chain.json",
+      "id": "mysore-the-last-load-before-the-chain",
+      "title": "The Last Load Before the Chain",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        718,
+        649,
+        632,
+        622,
+        638,
+        624,
+        623,
+        625
+      ],
+      "total_words": 5131,
+      "issues": []
+    },
+    {
+      "file": "03_green_cherries_in_the_measure.json",
+      "id": "mysore-green-cherries-in-the-measure",
+      "title": "Green Cherries in the Measure",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        637,
+        670,
+        810,
+        713,
+        698,
+        694,
+        655,
+        666
+      ],
+      "total_words": 5543,
+      "issues": []
+    },
+    {
+      "file": "04_eight_fingers_short.json",
+      "id": "mysore-eight-fingers-short",
+      "title": "Eight Fingers Short",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        670,
+        716,
+        654,
+        718,
+        692,
+        693,
+        787
+      ],
+      "total_words": 4930,
+      "issues": []
+    },
+    {
+      "file": "05_the_heartwood_tax.json",
+      "id": "mysore-the-heartwood-tax",
+      "title": "The Heartwood Tax",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        650,
+        699,
+        683,
+        705,
+        649,
+        694,
+        696
+      ],
+      "total_words": 4776,
+      "issues": []
+    },
+    {
+      "file": "06_mats_behind_the_closed_gate.json",
+      "id": "mysore-mats-behind-the-closed-gate",
+      "title": "Mats Behind the Closed Gate",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        679,
+        624,
+        697,
+        678,
+        642,
+        691,
+        701
+      ],
+      "total_words": 4712,
+      "issues": []
+    },
+    {
+      "file": "07_the_number_between_two_tongues.json",
+      "id": "mysore-the-number-between-two-tongues",
+      "title": "The Number Between Two Tongues",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        621,
+        622,
+        625,
+        661,
+        622,
+        620,
+        635,
+        634
+      ],
+      "total_words": 5040,
+      "issues": []
+    },
+    {
+      "file": "08_ash_on_the_blue_cuff.json",
+      "id": "mysore-ash-on-the-blue-cuff",
+      "title": "Ash on the Blue Cuff",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        666,
+        686,
+        727,
+        674,
+        733,
+        759,
+        728
+      ],
+      "total_words": 4973,
+      "issues": []
+    },
+    {
+      "file": "09_the_courtyard_under_the_bastion.json",
+      "id": "mysore-the-courtyard-under-the-bastion",
+      "title": "The Courtyard Under the Bastion",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        749,
+        820,
+        754,
+        753,
+        808,
+        792,
+        808,
+        785
+      ],
+      "total_words": 6269,
+      "issues": []
+    },
+    {
+      "file": "10_the_load_left_at_black_rock.json",
+      "id": "mysore-the-load-left-at-black-rock",
+      "title": "The Load Left at Black Rock",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        640,
+        677,
+        650,
+        633,
+        625,
+        627,
+        628
+      ],
+      "total_words": 4480,
+      "issues": []
+    },
+    {
+      "file": "11_the_sickles_beneath_the_casings.json",
+      "id": "mysore-the-sickles-beneath-the-casings",
+      "title": "The Sickles Beneath the Casings",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        623,
+        633,
+        643,
+        639,
+        630,
+        658,
+        641
+      ],
+      "total_words": 4467,
+      "issues": []
+    },
+    {
+      "file": "12_the_red_skein_at_the_vat_bottom.json",
+      "id": "mysore-the-red-skein-at-the-vat-bottom",
+      "title": "The Red Skein at the Vat Bottom",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        682,
+        665,
+        621,
+        661,
+        621,
+        622,
+        767
+      ],
+      "total_words": 4639,
+      "issues": []
+    },
+    {
+      "file": "13_two_processions_one_drum.json",
+      "id": "mysore-two-processions-one-drum",
+      "title": "Two Processions, One Drum",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        658,
+        661,
+        731,
+        795,
+        772,
+        782,
+        650
+      ],
+      "total_words": 5049,
+      "issues": []
+    },
+    {
+      "file": "14_the_blank_sheets_after_the_seal.json",
+      "id": "mysore-the-blank-sheets-after-the-seal",
+      "title": "The Blank Sheets After the Seal",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        620,
+        629,
+        625,
+        669,
+        647,
+        662,
+        660
+      ],
+      "total_words": 4512,
+      "issues": []
+    },
+    {
+      "file": "15_the_kiln_door_before_cooling.json",
+      "id": "mysore-the-kiln-door-before-cooling",
+      "title": "The Kiln Door Before Cooling",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        629,
+        683,
+        638,
+        733,
+        782,
+        814,
+        734
+      ],
+      "total_words": 5013,
+      "issues": []
+    },
+    {
+      "file": "16_the_bird_with_a_borrowed_spring.json",
+      "id": "mysore-the-bird-with-a-borrowed-spring",
+      "title": "The Bird with a Borrowed Spring",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        620,
+        620,
+        627,
+        628,
+        620,
+        620,
+        631
+      ],
+      "total_words": 4366,
+      "issues": []
+    },
+    {
+      "file": "17_the_mark_beneath_the_lockplate.json",
+      "id": "mysore-the-mark-beneath-the-lockplate",
+      "title": "The Mark Beneath the Lockplate",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        673,
+        713,
+        728,
+        678,
+        670,
+        704,
+        680
+      ],
+      "total_words": 4846,
+      "issues": []
+    },
+    {
+      "file": "18_the_meal_under_the_sealed_lid.json",
+      "id": "mysore-the-meal-under-the-sealed-lid",
+      "title": "The Meal Under the Sealed Lid",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        620,
+        624,
+        620,
+        620,
+        620,
+        625,
+        679
+      ],
+      "total_words": 4408,
+      "issues": []
+    },
+    {
+      "file": "19_the_splice_beneath_the_tar.json",
+      "id": "mysore-the-splice-beneath-the-tar",
+      "title": "The Splice Beneath the Tar",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        624,
+        662,
+        644,
+        632,
+        628,
+        685,
+        648
+      ],
+      "total_words": 4523,
+      "issues": []
+    },
+    {
+      "file": "20_the_petals_after_the_waiting_hour.json",
+      "id": "mysore-the-petals-after-the-waiting-hour",
+      "title": "The Petals After the Waiting Hour",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        620,
+        639,
+        632,
+        647,
+        648,
+        620,
+        630
+      ],
+      "total_words": 4436,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

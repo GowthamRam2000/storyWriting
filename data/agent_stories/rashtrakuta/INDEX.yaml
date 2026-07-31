@@ -1,0 +1,662 @@
+# Opus INDEX — Rashtrakuta batch (20 stories, text only, secular craft framing)
+# Writers MUST expand these entries; do not invent new premises.
+empire_id: rashtrakuta-empire
+target_age: 14
+pages_per_story: 6-10
+words_per_page: { min: 620, max: 820 }
+authored_by_pipeline: opus-index + sonnet-prose + opus-edit
+quality_bar: gupta-grade
+fact_sheet: scripts/empire_fact_sheets/rashtrakuta-empire.yaml
+name_map_note: >-
+  Every name below is reserved and globally unique across the pack. A supporting name
+  in one story is never a protagonist in another. Speech: Appa, Avva, Amma, Ayya,
+  Acari (master craftsman), Mestri (work-gang overseer), Acharya (teacher), Amatya
+  (minister) — never -ji / Sir / Mr / Mrs / namaste. No real historical figures, ever;
+  the court is referred to only as "the court", "the king's road", "the royal order".
+secular_framing_note: >-
+  Ellora and the copying school appear as WORKSITE and SCHOOL. Write labour, tools,
+  wages, measurement, and irreversible mistakes in stone. Never write prayer, ritual,
+  chanting, deities, priests, monks, alms, pilgrimage, or devotion; never name what a
+  carved figure depicts. See `secular_framing` in the fact sheet.
+
+stories:
+  - file: 01_nothing_goes_back_in.json
+    id: rashtrakuta-nothing-goes-back-in
+    title: Nothing Goes Back In
+    subtitle: An apprentice carver sees a flaw the master has already cut past
+    summary: >-
+      Chandrike reads a dark seam running through the basalt her gang is dressing, three
+      days after the order to cut. Speaking now costs the Acari his standing; staying
+      quiet costs a ceiling that will not hold.
+    protagonist: Chandrike
+    supporting_names: [Kariya, Devale]
+    setting: rock-cut excavation at Ellora; a hall being cut downward from the cliff top, hanging bamboo scaffolds, rubble baskets
+    stakes: a seam under the unfinished ceiling means the whole bay must be abandoned, and the gang loses a season's task-wage
+    conflict_engine: a wrong cut that cannot be undone
+    opening_mode: problem on the page — a chisel rings hollow where it should ring true
+    story_shape: three days of widening evidence against one man's judgement
+    climax_mode: she cuts a test notch in front of the gang, against orders
+    resolution_mode: proven right, and given the blame anyway
+    ending_register: respect without warmth
+    character_arc: from trusting the Acari's ear over her own to trusting the stone over both
+    dialogue_friction: Kariya forbids her to touch the face; Devale believes her and refuses to say so where it counts
+    lasting_cost: >-
+      The bay is abandoned and re-sited two arm-lengths east, which costs the gang eleven days
+      of unpaid re-cutting; Kariya never speaks to her about it again and never again cuts
+      without sending her ahead to sound the face.
+    ending_signature: >-
+      She walks the abandoned bay at dusk with her palm flat on the seam, feeling the cold
+      run of it, and understands that the hall she will finish is the one she has to give up.
+    period_anchors:
+      - cutting downward from the cliff top so the ceiling is finished before the floor exists
+      - iron points for roughing, flats for dressing, re-tempered at a charcoal fire
+      - cane baskets of rubble hauled out and tipped down the slope
+    genre_tags: [historical-fiction, rashtrakuta, teen, stonework]
+
+  - file: 02_forty_pots_before_noon.json
+    id: rashtrakuta-forty-pots-before-noon
+    title: Forty Pots Before Noon
+    subtitle: The water carrier at Ellora learns the site runs on him, not on the chisels
+    summary: >-
+      Holliga carries water up to the cutting gangs and wants a chisel of his own. When the
+      hill spring drops in the third dry month, the work slows to whatever he can haul, and
+      everyone suddenly knows his name.
+    protagonist: Holliga
+    supporting_names: [Sanga, Honnavve]
+    setting: rock-cut excavation at Ellora in the hot dry season; the path up from the spring, the tempering fire, the trench floor
+    stakes: without water for quenching and for the gangs, cutting stops and the season's task is missed
+    conflict_engine: water runs out before the work does
+    opening_mode: mid-action — a run up the path with two pots and a bad ankle
+    story_shape: a single day from before dawn to full dark, counted in trips
+    climax_mode: he rations the last pots between the tempering fire and thirsty men, and must choose
+    resolution_mode: the work continues on his terms, and the chisel stays out of reach
+    ending_register: tired satisfaction with the reward withheld
+    character_arc: from wanting to be seen as a carver to seeing what his own work actually holds up
+    dialogue_friction: Sanga demands quench water first and calls thirst a matter of discipline; Honnavve tells her brother he is being used
+    lasting_cost: >-
+      The gang finishes the month, but Holliga's ankle never fully mends and he is kept on the
+      water path for another year because he is the only one who can do it at that pace.
+    ending_signature: >-
+      He sets the last two pots down full at the tempering fire, waits until Sanga has drunk and
+      turned away, and only then drinks himself, standing, out of the same pot.
+    period_anchors:
+      - hill spring falling through the dry months, water carried up in clay pots
+      - quenching iron chisels at the charcoal fire; a badly quenched edge lasts an hour
+      - task-wage reckoned in grain measures, tallied on palm leaf by the Mestri
+    genre_tags: [historical-fiction, rashtrakuta, teen, labour]
+
+  - file: 03_cracked_before_it_moved.json
+    id: rashtrakuta-cracked-before-it-moved
+    title: Cracked Before It Moved
+    subtitle: She saw the fault in the block and let the sledge go anyway
+    summary: >-
+      Revakka spots a hairline in the dressed block as the hauling gang ropes it to the sledge.
+      She says nothing because saying it means starting the quarry work again — and then the
+      block goes down the ramp.
+    protagonist: Revakka
+    supporting_names: [Guttiya, Balliya]
+    setting: quarry and stone-hauling camp below the Deccan escarpment; rollers, ramps, hemp rope, sledge teams
+    stakes: a block lost on the ramp means six weeks of quarry work gone and a hauler under it
+    conflict_engine: a secret flaw known only to the protagonist
+    opening_mode: a refusal in dialogue — she is asked if the block is sound and answers too quickly
+    story_shape: one haul from dawn loading to the ramp at midday, then the long afternoon after
+    climax_mode: the block splits on the ramp and she must say when she first saw it
+    resolution_mode: a truth told late, at full cost
+    ending_register: a debt acknowledged and not forgiven
+    character_arc: from a silence she calls loyalty to naming what silence was actually protecting
+    dialogue_friction: Guttiya insists the block was sound and blames the rope; Balliya waits for her to speak and lets the silence run
+    lasting_cost: >-
+      Balliya's foot is crushed below the ankle and he hauls no more; Revakka is moved off the
+      loading face to the rope store, and it is Guttiya, not she, who tells the Mestri the truth.
+    ending_signature: >-
+      She coils the same rope every evening for a month, and every evening her hands find the
+      place where it burned through, and she does not look away from it.
+    period_anchors:
+      - dressed blocks moved on wooden rollers and sledges down a graded ramp
+      - hemp rope, timber levers, sand poured to slow a sledge
+      - basalt splitting along hidden flaws with no warning
+    genre_tags: [historical-fiction, rashtrakuta, teen, quarry]
+
+  - file: 04_short_weight_at_the_gin.json
+    id: rashtrakuta-short-weight-at-the-gin
+    title: Short Weight at the Gin
+    subtitle: A cotton village's count against the buyer's count
+    summary: >-
+      Nireyanna has weighed his family's ginned cotton nine times and gets the same figure. The
+      buyer's agent, with the only sealed weights in the district, gets a figure two kolaga
+      lower and will not weigh again.
+    protagonist: Nireyanna
+    supporting_names: [Rekhale, Kembeyanna]
+    setting: cotton-growing village on the black-soil plains at harvest; ginning yard, cart-loads bound for the weavers
+    stakes: two kolaga short on every cart across the village is the difference between debt and a clear season
+    conflict_engine: an honest count against a powerful buyer's count
+    opening_mode: a count that doesn't match, read out twice
+    story_shape: a contract from first cart to last, across the cool harvest weeks
+    climax_mode: he weighs the agent's own sealed stone against three village stones in the open yard
+    resolution_mode: partial win — the district weight is corrected, this season's carts are not
+    ending_register: hard-won standing, paid for in one lost season
+    character_arc: from arguing his own family's cart to holding the whole yard's line
+    dialogue_friction: Kembeyanna will not re-weigh and calls the boy's arithmetic a village habit; Rekhale wants the money now and says so in front of everyone
+    lasting_cost: >-
+      The village eats the shortfall on this year's crop, and Rekhale sells her share to another
+      buyer at a worse rate rather than wait for Nireyanna to be proved right.
+    ending_signature: >-
+      He keeps the chipped village stone on a shelf by the door, unsealed and worth nothing to
+      anyone else, and weighs against it first every time.
+    period_anchors:
+      - cotton ginned by hand-roller, measured in kolaga and khandi
+      - sealed weights held by a royal-licensed buyer's agent; village stones unsealed
+      - carts loaded for the weaving settlements on the cool-season roads
+    genre_tags: [historical-fiction, rashtrakuta, teen, trade]
+
+  - file: 05_before_the_cotton_came_in.json
+    id: rashtrakuta-before-the-cotton-came-in
+    title: Before the Cotton Came In
+    subtitle: The debt falls due a season early and the bolls are not open
+    summary: >-
+      Padmale's family borrowed against a crop that is three weeks from picking. When the lender
+      moves the reckoning forward to the market day, she has to find the value of a harvest that
+      is still standing in the field.
+    protagonist: Padmale
+    supporting_names: [Dandi, Sannuganna]
+    setting: cotton village on the black soil, late in the dry-hot months before picking; a notched tally stick, a standing field
+    stakes: an unpaid reckoning means the field is worked next season for the lender, not the family
+    conflict_engine: a debt falls due one season early
+    opening_mode: an arrival — the lender's man walks the field boundary before anyone is awake
+    story_shape: nineteen days counted down to market day
+    climax_mode: she offers her own labour contract in place of the crop, in front of witnesses
+    resolution_mode: the field is kept and something else is spent instead
+    ending_register: uncertainty accepted with open eyes
+    character_arc: from waiting for her father to answer to answering in her own name before witnesses
+    dialogue_friction: Dandi refuses to let a daughter's word stand as the family's word; Sannuganna offers help on terms that are quietly worse
+    lasting_cost: >-
+      The family keeps the field and Padmale owes eleven months of her own work to Sannuganna's
+      weaving shed, so she picks a crop she helped save and does not get to sell it.
+    ending_signature: >-
+      On market day she walks past her family's cart to Sannuganna's shed, and she does not turn
+      around, because turning around is the one thing that would make it look like a loss.
+    period_anchors:
+      - credit witnessed by word and a notched stick, not written
+      - reckoning tied to market day; village measures in grain and cloth
+      - cotton bolls opening late after a short monsoon
+    genre_tags: [historical-fiction, rashtrakuta, teen, debt]
+
+  - file: 06_what_the_exemplar_got_wrong.json
+    id: rashtrakuta-what-the-exemplar-got-wrong
+    title: What the Exemplar Got Wrong
+    subtitle: A copying novice finds the error in the leaf he is required to reproduce
+    summary: >-
+      Talleyanna is set to copy a grammar that four generations of the school have copied before
+      him. In the fourth chapter the rule contradicts its own example — and the school's whole
+      claim rests on copying exactly.
+    protagonist: Talleyanna
+    supporting_names: [Sovala, Kaliga]
+    setting: manuscript copying school on a hill road; palm leaves ruled and cut, stylus, lampblack rubbed into the incisions
+    stakes: a school that copies an error for a century sells worthless leaves, but a novice who corrects is a novice who invents
+    conflict_engine: an error in the authority everyone is required to reproduce
+    opening_mode: problem on the page — a rule and its example that cannot both be right
+    story_shape: three attempts to be heard, each at a higher cost
+    climax_mode: he copies it correct and wrong on facing leaves and puts both in front of the Acharya
+    resolution_mode: accepted on a technicality that gives him no credit
+    ending_register: respect without warmth
+    character_arc: from copying to reading, and from reading to being answerable for what he read
+    dialogue_friction: Sovala forbids the correction as arrogance; Kaliga agrees with him privately and copies the old version anyway
+    lasting_cost: >-
+      The school adopts the corrected leaf and records it as a scribe's slip found by Sovala;
+      Talleyanna is moved to ruling and leaf-cutting for a year, away from the text.
+    ending_signature: >-
+      He rules two hundred blank leaves that winter, every line true, and keeps one uncut leaf
+      at the bottom of his box with the fourth chapter on it in his own hand.
+    period_anchors:
+      - palm leaves boiled, dried, ruled, and incised with an iron stylus
+      - lampblack rubbed into the cuts and the surplus wiped away
+      - a school's exemplar copied leaf-for-leaf, with no paper anywhere
+    genre_tags: [historical-fiction, rashtrakuta, teen, manuscripts]
+
+  - file: 07_ruled_lines.json
+    id: rashtrakuta-ruled-lines
+    title: Ruled Lines
+    subtitle: The only girl in the copying hall out-works the boys and is punished for it
+    summary: >-
+      Sankave is admitted to the hill-road school because her hand is steady. When she rules more
+      true lines in a morning than the two boys ahead of her manage in a day, the hall decides the
+      problem is her.
+    protagonist: Sankave
+    supporting_names: [Kaduganna, Bommana]
+    setting: manuscript copying school on a hill road; the ruling bench, stacked leaf bundles, a rationed stylus store
+    stakes: a novice who cannot get leaves issued cannot qualify, however good the hand
+    conflict_engine: an outsider's skill resented by the group
+    opening_mode: a bargain offered — she is told she can have leaves if she slows down
+    story_shape: a season arc across the cool months to the qualifying count
+    climax_mode: the leaf store is locked against her and she rules on the backs of rejects in the open yard
+    resolution_mode: she qualifies and the hall does not change
+    ending_register: hard-won standing, held alone
+    character_arc: from trying to be liked into it to deciding the work is the only argument she owes
+    dialogue_friction: Kaduganna calls her speed carelessness and demands a slower count; Bommana defends her once and then stops
+    lasting_cost: >-
+      She qualifies on reject leaves, which the record notes; the note follows her, and Bommana,
+      who could have said what he saw, is issued the good bundle she was refused.
+    ending_signature: >-
+      She stacks her rejected leaves in order, ties them with the school's own cord, and sets them
+      on the bench where the issue-book is kept, squared to the edge.
+    period_anchors:
+      - ruling boards and cord-and-chalk lines on prepared palm leaf
+      - leaf bundles issued and counted against a novice's qualifying tally
+      - reject leaves with worm holes and short edges, kept for practice
+    genre_tags: [historical-fiction, rashtrakuta, teen, school]
+
+  - file: 08_high_water_at_the_ford.json
+    id: rashtrakuta-high-water-at-the-ford
+    title: High Water at the Ford
+    subtitle: The monsoon takes the crossing and the grain is already loaded
+    summary: >-
+      Hemmiga's family ferries grain across the Godavari on a schedule set months earlier. The
+      river comes up eleven days early, and the carts on the bank do not care what the river is
+      doing.
+    protagonist: Hemmiga
+    supporting_names: [Achala, Nemale]
+    setting: Godavari ferry crossing at the break of the monsoon; a flat-bottomed grain boat, a drowned landing, waiting carts
+    stakes: a boat lost is the family's whole living; grain unmoved rots on the bank and the contract is void
+    conflict_engine: weather destroys the schedule, not the work
+    opening_mode: a sound out of place — the river running loud in the night before the rain reaches them
+    story_shape: before-and-after a flood, across four days
+    climax_mode: one crossing attempted at the wrong hour with a load that should have been halved
+    resolution_mode: the work finished, the reward lost
+    ending_register: grief held quietly
+    character_arc: from reading the schedule to reading the water, too late to be free of the cost
+    dialogue_friction: Achala orders the full load because a half load loses the contract; Nemale refuses to pole and is called useless in front of the carters
+    lasting_cost: >-
+      They land the grain and lose the boat's steering oar and Achala's confidence with it; the
+      family ferries on a borrowed hull for two seasons and pays the loan out of the crossing fee.
+    ending_signature: >-
+      Hemmiga walks the new landing line in the dark and drives the marker stake at the height
+      the water actually reached, not where his father says it will reach next year.
+    period_anchors:
+      - flat-bottomed river craft poled at a shallow ford, drawn up in the monsoon
+      - Godavari rising early and swallowing the graded landing
+      - grain in leather and cane sacks, tallied off the cart at the bank
+    genre_tags: [historical-fiction, rashtrakuta, teen, river]
+
+  - file: 09_two_calls_one_boat.json
+    id: rashtrakuta-two-calls-one-boat
+    title: Two Calls, One Boat
+    subtitle: Both crossings are hers and they fall in the same hour
+    summary: >-
+      Malale runs the small ferry alone the week her mother is ill. On the same grey morning the
+      market carts need the north bank and a hurt cart-man needs the south, and she has one boat
+      and one pair of arms.
+    protagonist: Malale
+    supporting_names: [Goggi, Barmave]
+    setting: Godavari ferry family's small crossing, the week after the flood; a repaired hull, a low sky, an overloaded bank
+    stakes: the market carts are the month's fee, and the man on the south bank will not last the afternoon untreated
+    conflict_engine: two obligations falling in the same hour
+    opening_mode: a summons — someone shouting for the boat from the wrong bank
+    story_shape: one morning from first light to noon
+    climax_mode: she chooses, and then has to face the people she did not choose while still needing their custom
+    resolution_mode: a new responsibility accepted, permanently
+    ending_register: tired satisfaction with no thanks in it
+    character_arc: from doing what her mother would have done to deciding what she will do
+    dialogue_friction: Goggi threatens to take the market's custom elsewhere; Barmave insists she is too young to make that call and does not take the pole himself
+    lasting_cost: >-
+      The carts go to the upstream crossing for the rest of the season and the fee does not come
+      back; the cart-man lives, and Malale is now the person the bank shouts for, at any hour.
+    ending_signature: >-
+      She ties the boat off at dusk, hears her name called from the far bank, and unties it again
+      without waiting to be asked twice.
+    period_anchors:
+      - a family crossing worked with a single pole-boat and a fixed monthly fee
+      - cart traffic diverting to an upstream ford when a crossing fails them
+      - splints of split cane and a cloth binding for a crush injury
+    genre_tags: [historical-fiction, rashtrakuta, teen, duty]
+
+  - file: 10_blamed_for_the_edge.json
+    id: rashtrakuta-blamed-for-the-edge
+    title: Blamed for the Edge
+    subtitle: The chisels are failing and the smith's son is the easiest answer
+    summary: >-
+      Karidiga's father tempers every chisel the Ellora gangs use. When edges start folding after
+      an hour, the carvers blame the forge — and Karidiga is the one who has to find out whether
+      they are right.
+    protagonist: Karidiga
+    supporting_names: [Chikkave, Duggale]
+    setting: iron-smelting village in the Deccan hills; charcoal furnace, bellows pit, ore carried down from the ridge
+    stakes: lose the Ellora order and the furnace goes cold for the season
+    conflict_engine: tool failure blamed on the wrong person
+    opening_mode: an arrival — a carver walks in and throws four ruined chisels on the floor
+    story_shape: three attempts, each testing a different suspect
+    climax_mode: he proves the fault is in a new ore seam, in front of the men who buy the ore
+    resolution_mode: proven right, and the fix costs his family more than the blame did
+    ending_register: a debt acknowledged
+    character_arc: from defending his father's craft to interrogating it honestly enough to clear it
+    dialogue_friction: Duggale insists the ore is the same ore and will not open the new heap; Chikkave says the quench water changed and is ignored because she is right too early
+    lasting_cost: >-
+      The forge must buy ore from the far ridge at a third more, and Karidiga's father, cleared in
+      public, does not forgive him for having tested the forge first.
+    ending_signature: >-
+      He breaks a finished chisel across the anvil horn to show the grain, and his father watches
+      him do it and says nothing, and that is the whole of the settlement between them.
+    period_anchors:
+      - charcoal bloomery furnace with skin bellows and ore from a hill seam
+      - chisels tempered and quenched daily; a bad quench folds an edge in an hour
+      - ore heaps kept separate by seam because the metal is not the same
+    genre_tags: [historical-fiction, rashtrakuta, teen, ironwork]
+
+  - file: 11_the_blue_that_ran.json
+    id: rashtrakuta-the-blue-that-ran
+    title: The Blue That Ran
+    subtitle: The faster dye holds through the sale and not through the season
+    summary: >-
+      Jakkave learns a shortcut that gets indigo onto cloth in two days instead of nine. The
+      colour is beautiful, the buyer is delighted, and she is the only one who knows what the
+      first heavy rain will do to it.
+    protagonist: Jakkave
+    supporting_names: [Erale, Gunda]
+    setting: weaving and dyeing settlement; fermenting indigo vats, madder root, cloth on drying frames along the lane
+    stakes: an order delivered on time saves the shed, and a shed known for running dye never sells again
+    conflict_engine: a shortcut that works and shouldn't be used
+    opening_mode: mid-action — pulling cloth out of a vat days before it should be ready
+    story_shape: a contract from the shortcut to the first rain
+    climax_mode: she tells the buyer's agent before the carts leave, with the shed listening
+    resolution_mode: the order is cut and the shed's name survives
+    ending_register: uncertainty accepted
+    character_arc: from proud of a discovery to able to tell the difference between clever and sound
+    dialogue_friction: Erale forbids her to say a word to the buyer and calls it the shed's business; Gunda, who taught her the shortcut, denies teaching it
+    lasting_cost: >-
+      Half the order is refused and two dyers are let go before the cool season; Gunda is kept
+      on, Jakkave is kept on, and the shed's people know exactly who cost them what.
+    ending_signature: >-
+      She hangs one of the fast-dyed lengths out in the first rain and stands with Erale watching
+      the blue come down the cloth in streaks, and neither of them says it was worth knowing.
+    period_anchors:
+      - indigo fermented in vats over days; madder root for reds; hands stained to the wrist
+      - cloth dried on frames in the lane and folded in unstitched lengths
+      - an order carted west to the ports on the cool-season roads
+    genre_tags: [historical-fiction, rashtrakuta, teen, dyeing]
+
+  - file: 12_the_faster_loom.json
+    id: rashtrakuta-the-faster-loom
+    title: The Faster Loom
+    subtitle: His rival's method is better and everyone is waiting for him to say so
+    summary: >-
+      Sobhana weaves the way his family has always woven. The newcomer's loom setup produces more
+      cloth in a day than his does, with no loss of quality, and the shed's orders are quietly
+      moving across the floor.
+    protagonist: Sobhana
+    supporting_names: [Hariyala, Ichche]
+    setting: weaving settlement in the cool season; pit looms in a long shed, warping frames, cotton lint in the air
+    stakes: the shed keeps two setups for one order book, and one of them will be dropped
+    conflict_engine: a rival's method is better and must be admitted
+    opening_mode: a count that doesn't match — two day's tallies side by side
+    story_shape: a season arc across the order book
+    climax_mode: he takes his own loom apart in front of the shed to rebuild it her way
+    resolution_mode: he wins by giving up the thing he was defending
+    ending_register: tired satisfaction, with the old standing gone
+    character_arc: from defending inheritance as skill to separating what he knows from what he was given
+    dialogue_friction: Hariyala will not teach him the setup and is not wrong to refuse; Ichche urges him to have her removed instead, and means it kindly
+    lasting_cost: >-
+      He loses eleven working days to the rebuild and his father's loom is broken up for parts;
+      Hariyala, who taught him nothing, is made responsible for the shed's setups over him.
+    ending_signature: >-
+      He works the new pit until his feet learn it, and when a boy asks whose method it is, he
+      gives Hariyala's name without pausing the shuttle.
+    period_anchors:
+      - pit looms worked with the feet below floor level, warping frames along the shed wall
+      - unstitched cotton lengths measured off in cubits against a marked beam
+      - day-tallies of finished cloth kept per weaver against the shed's order book
+    genre_tags: [historical-fiction, rashtrakuta, teen, weaving]
+
+  - file: 13_which_ones_walk.json
+    id: rashtrakuta-which-ones-walk
+    title: Which Ones Walk
+    subtitle: The grazing trek can carry the herd or the weak, not both
+    summary: >-
+      The plateau grass has failed and Kanti's family must drive the cattle four days to the last
+      good water. Two cows and a calf cannot make the distance, and someone has to decide before
+      dawn which animals are left behind.
+    protagonist: Kanti
+    supporting_names: [Jodde, Kamale]
+    setting: cattle-herding family on the plateau grasslands at the end of the dry months; cracked black earth, a failed tank, bells at dusk
+    stakes: push the whole herd and lose animals on the road; leave the weak and lose the milk the family lives on
+    conflict_engine: an animal crisis forcing an impossible choice
+    opening_mode: a departure — the herd already standing in the dark, waiting on one decision
+    story_shape: a journey out across four days
+    climax_mode: on the third day she has to make the same choice again, having been wrong the first time
+    resolution_mode: partial win with real loss
+    ending_register: grief held quietly
+    character_arc: from believing a good herder saves everything to learning what choosing actually costs the chooser
+    dialogue_friction: Jodde insists the calf comes and blames her when it fails; Kamale wants the decision made by someone older and refuses to make it
+    lasting_cost: >-
+      They reach the water with nine of twelve; the calf that Jodde insisted on is one of the
+      three lost, and neither of them ever puts it that way out loud.
+    ending_signature: >-
+      At the far water she counts the herd in twice, gets nine both times, and writes nothing
+      down, because there is nobody to show a count to out here.
+    period_anchors:
+      - dry-season grazing treks to the last standing water, tanks cracked and empty
+      - milk and ghee as a family's daily living, not a surplus
+      - cattle bells and night-watches against the plateau cold
+    genre_tags: [historical-fiction, rashtrakuta, teen, herding]
+
+  - file: 14_cart_space_for_nine.json
+    id: rashtrakuta-cart-space-for-nine
+    title: Cart Space for Nine
+    subtitle: His father promised room on a caravan that does not have it
+    summary: >-
+      Madhava reaches the caravan halt to find that his father has pledged cart space to nine
+      families for the westward run. The carts hold six loads, the toll is paid, and the road
+      opens at first light.
+    protagonist: Madhava
+    supporting_names: [Lakkave, Kadeyiga]
+    setting: caravan halt on the Manyakheta–coast road; bullock carts under a thorn boma, toll booth, horse traders in from the ports
+    stakes: three families who sold their season to be on this run will be left at the halt with nothing
+    conflict_engine: a promise made on someone else's behalf
+    opening_mode: an arrival — he gets there and the list is longer than the carts
+    story_shape: a night from arrival to the road opening
+    climax_mode: he reads the list out in the open and reassigns it himself, in front of his father
+    resolution_mode: a truth told at cost
+    ending_register: respect without warmth
+    character_arc: from covering for his father's word to putting his own word in front of it
+    dialogue_friction: Lakkave, promised space, refuses to be moved and has the older claim; Kadeyiga offers to buy the difference and makes it worse
+    lasting_cost: >-
+      Three families travel on the next run, twenty-two days later, at their own cost, and
+      Madhava's father does not ride west with him again.
+    ending_signature: >-
+      He walks the line at first light checking loads against his own list, and when a carter
+      asks whose authority it is, he says his own and keeps walking.
+    period_anchors:
+      - bullock carts assembled into runs, tolls paid at the halt to a royal officer
+      - Arab horse traders inland from the western ports, horses badly acclimatised
+      - cart space bargained by load, not by weight, and pledged on word alone
+    genre_tags: [historical-fiction, rashtrakuta, teen, caravan]
+
+  - file: 15_the_line_they_wanted_gone.json
+    id: rashtrakuta-the-line-they-wanted-gone
+    title: The Line They Wanted Gone
+    subtitle: A court copyist is told to leave a measurement out of the record
+    summary: >-
+      Bommavve copies land records at Manyakheta. An Amatya's clerk asks her to omit one line
+      about a boundary tank — a small line, an easy omission, and a village four days away will
+      never know which copy it was.
+    protagonist: Bommavve
+    supporting_names: [Nakkave, Rachave]
+    setting: court copyists' hall at Manyakheta; leaf bundles under cord, the issue clerk's table, a royal record being reissued
+    stakes: refuse and lose the only copying post in the capital; comply and hand a village's water away in her own hand
+    conflict_engine: authority orders the wrong thing and will not hear otherwise
+    opening_mode: a bargain offered, very politely, with the leaf already in front of her
+    story_shape: three days, three chances to comply
+    climax_mode: she issues a true copy and a note of the instruction, and files both
+    resolution_mode: proven right, and removed from the work anyway
+    ending_register: uncertainty accepted
+    character_arc: from executing instructions exactly to understanding that exactness is the whole of her power
+    dialogue_friction: Nakkave tells her the omission is routine and has done it herself; Rachave warns her and then testifies against her memory of the conversation
+    lasting_cost: >-
+      The record stands and the tank stays with the village; Bommavve is reassigned to copying
+      grain returns, and the clerk who asked keeps his table.
+    ending_signature: >-
+      She rules the first grain return of the new posting, enters the figure the sack actually
+      shows, and ties the bundle with the same knot she used on the boundary leaf.
+    period_anchors:
+      - land and boundary records incised on palm leaf, tied in cord-bound bundles
+      - copies issued under a clerk's tally, with the exemplar kept at the hall
+      - irrigation tanks held by named villages under royal record
+    genre_tags: [historical-fiction, rashtrakuta, teen, records]
+
+  - file: 16_whose_cane_goes_first.json
+    id: rashtrakuta-whose-cane-goes-first
+    title: Whose Cane Goes First
+    subtitle: One crusher, four families, and cane that will not wait
+    summary: >-
+      The village's bullock crusher can press one family's cane at a time and cut cane sours in
+      three days. Vinaya keeps the roster, and by the second week everyone he knows is angry at
+      him in a different way.
+    protagonist: Vinaya
+    supporting_names: [Somale, Tumbe]
+    setting: sugarcane and jaggery-pressing village in the cool season; bullock-driven crusher, boiling pans, cane stacked and going brown
+    stakes: whoever presses last loses most of a year's income to sour cane
+    conflict_engine: scarcity rationed among equals
+    opening_mode: a refusal in dialogue — a family simply will not move off the crusher
+    story_shape: a season arc across the pressing weeks
+    climax_mode: he presses his own family last to hold the roster, and the boiling pans run out of fuel
+    resolution_mode: the rule holds and he personally pays for it
+    ending_register: tired satisfaction with no thanks in it
+    character_arc: from wanting to be fair and liked to accepting that a fair roster makes him no friends
+    dialogue_friction: Somale demands priority on the strength of an old favour; Tumbe agrees the roster is right and jumps it anyway
+    lasting_cost: >-
+      His family's cane goes through last and yields a third less jaggery than it should; the
+      roster is kept the following year, and Vinaya is asked to keep it again.
+    ending_signature: >-
+      He scrapes the last thin jaggery out of the cooling pan into a single small mould, sets it
+      on the ledge with the others, and marks it with his family's notch like any other.
+    period_anchors:
+      - bullock-driven cane crushers turning in a circle, cane cut and pressed within days
+      - jaggery boiled down in flat pans over cane-trash fires and set in moulds
+      - fuel and crusher time rationed by village roster, not by payment
+    genre_tags: [historical-fiction, rashtrakuta, teen, harvest]
+
+  - file: 17_the_pans_nobody_wanted.json
+    id: rashtrakuta-the-pans-nobody-wanted
+    title: The Pans Nobody Wanted
+    subtitle: She inherits the boiling shed and the season is already started
+    summary: >-
+      When her mother can no longer stand the heat of the pans, Bellavve takes over a boiling
+      shed with a cracked pan, an unfinished order, and two workers who each expected to be
+      running it themselves.
+    protagonist: Bellavve
+    supporting_names: [Ugrale, Vasave]
+    setting: jaggery boiling shed at the height of the pressing season; flat pans over trash fires, moulds cooling in rows, smoke in the roof
+    stakes: an unfinished order in a season that cannot be repeated for a year
+    conflict_engine: inherited work nobody wants and must be finished anyway
+    opening_mode: an injury — a burn taken in the first minute of her first shift in charge
+    story_shape: a day from dawn to dark that stands for the whole season
+    climax_mode: the cracked pan fails at full boil and she has to save the batch with what is in the shed
+    resolution_mode: the work finished and the standing not settled
+    ending_register: hard-won standing
+    character_arc: from carrying out her mother's shed to running a shed that is now hers to be wrong in
+    dialogue_friction: Ugrale takes instructions only after checking them against what her mother would have said; Vasave stops work at the crisis and demands the pan be replaced first
+    lasting_cost: >-
+      The batch is saved at half grade and sells for less; the pan is replaced out of the shed's
+      own thin margin, and Vasave leaves for another shed before the season ends.
+    ending_signature: >-
+      She banks the fire down herself at dark, walks the row of cooling moulds, and turns the
+      half-grade ones face out so the buyer sees them first.
+    period_anchors:
+      - flat iron pans over cane-trash fires, skimmed with long wooden paddles
+      - jaggery graded by colour and set, moulded and cooled in rows
+      - a shed's season fixed by the crusher roster and unrepeatable within the year
+    genre_tags: [historical-fiction, rashtrakuta, teen, inheritance]
+
+  - file: 18_what_the_muleteer_left.json
+    id: rashtrakuta-what-the-muleteer-left
+    title: What the Muleteer Left
+    subtitle: The thing entrusted to the inn is gone and only he knows
+    summary: >-
+      A muleteer leaves a sealed leaf-bundle in the keeping of Guliga's family's roadside lodging
+      and rides on. Four days later the bundle is not where Guliga put it, and the muleteer is due
+      back on the seventh.
+    protagonist: Guliga
+    supporting_names: [Yerava, Belara]
+    setting: travellers' lodging on a trade route; a stone store-room, merchants and muleteers in and out, an account board by the door
+    stakes: a lodging that loses what it is given loses the road's trade for good
+    conflict_engine: a lost object whose loss must be confessed
+    opening_mode: a count that doesn't match — the store-room shelf checked and checked again
+    story_shape: seven days counted down to the muleteer's return
+    climax_mode: he tells the muleteer before being asked, with the bundle still missing
+    resolution_mode: a truth told at cost, and the object recovered too late to matter
+    ending_register: a debt acknowledged
+    character_arc: from hiding a mistake with plausible searching to putting his name on it first
+    dialogue_friction: Yerava wants the loss blamed on a guest who has already left; Belara knows where it went and will not say, for his own reasons
+    lasting_cost: >-
+      The bundle turns up in a wrong pile the same evening, undamaged, but the muleteer takes his
+      custom to the next halt and takes the story with him down the road.
+    ending_signature: >-
+      Guliga cuts a proper tally board for the store-room, marks every item in and out by hand,
+      and starts it with the bundle he lost, listed first and dated.
+    period_anchors:
+      - roadside lodgings on trade routes keeping goods for travellers on word alone
+      - sealed palm-leaf bundles tied with cord and a clay seal impression
+      - accounts kept on a notched board by the door, settled in copper and grain
+    genre_tags: [historical-fiction, rashtrakuta, teen, honesty]
+
+  - file: 19_two_towns_one_measure.json
+    id: rashtrakuta-two-towns-one-measure
+    title: Two Towns, One Measure
+    subtitle: Both kolaga are honest and they are not the same size
+    summary: >-
+      Malligavve's father sells grain measured by the river-town kolaga and buys salt measured by
+      the hill-town one. Nobody is cheating, everyone is losing, and no one at the market will
+      admit the two measures are different.
+    protagonist: Malligavve
+    supporting_names: [Chatte, Ravale]
+    setting: salt and grain market town at a river crossing; weighers, toll booths, two sets of measures in daily use
+    stakes: a season of trade quietly bleeding out through a gap nobody will name
+    conflict_engine: a measurement dispute that cannot be proved with the tools at hand
+    opening_mode: problem on the page — the same sack measured twice, two different answers
+    story_shape: three attempts to get a ruling, each refused
+    climax_mode: she fills both measures with water in front of the toll officer and pours one into the other
+    resolution_mode: the market corrects and the correction is credited elsewhere
+    ending_register: respect without warmth
+    character_arc: from assuming someone must be lying to understanding a system can be wrong with nobody lying
+    dialogue_friction: Chatte, the weigher, refuses to test his own measure and calls the request an accusation; Ravale takes her demonstration to the toll officer as his own finding
+    lasting_cost: >-
+      The market standardises on the river measure the following season and Ravale is named for
+      it in the toll record; Malligavve's family trades a year at the bad rate before the change.
+    ending_signature: >-
+      She keeps a gourd cut to the true measure hanging inside the shop door, and every grain
+      that comes in is poured through it once before anyone talks about a price.
+    period_anchors:
+      - kolaga and khandi measures varying between towns, sealed by local custom
+      - tolls collected at a river crossing by a royal officer, receipts cut into leaf
+      - salt traded inland against grain, measured by volume not weight
+    genre_tags: [historical-fiction, rashtrakuta, teen, measures]
+
+  - file: 20_silt.json
+    id: rashtrakuta-silt
+    title: Silt
+    subtitle: He clears the channel and someone else is thanked for the water
+    summary: >-
+      The plateau tank feeds nine fields through one silted channel. Kadiganna finds the blockage,
+      clears it alone over eleven days, and watches the village credit the water to the man who
+      ordered the work and never lifted a basket.
+    protagonist: Kadiganna
+    supporting_names: [Sinda, Nanne]
+    setting: tank and canal works on the plateau before the monsoon; sluice gates, silted channel, nine fields waiting on one gate
+    stakes: no channel means no first watering, and the transplanting window closes in twelve days
+    conflict_engine: credit taken by another while the work still has to be done
+    opening_mode: mid-action — waist-deep in a channel with a basket, at the wrong end of a job
+    story_shape: eleven days counted down to the transplanting window
+    climax_mode: the cleared channel takes water and the sluice gate fails, and only he knows how to shut it
+    resolution_mode: a new responsibility accepted, without the credit
+    ending_register: tired satisfaction
+    character_arc: from working to be recognised to working because he is the one who understands the gate
+    dialogue_friction: Sinda claims the plan and the thanks and offers Kadiganna a share of neither; Nanne tells him to walk off the job and means it as friendship
+    lasting_cost: >-
+      Nine fields are watered in time and Sinda is confirmed over the channel works; Kadiganna
+      is the man they send for when the gate sticks, at any hour, for no additional grain.
+    ending_signature: >-
+      He cuts eleven notches into the gate post, one for each day, low down where the water mark
+      hides them, and drops the sluice on the first full tank of the season.
+    period_anchors:
+      - plateau irrigation tanks and earthen channels desilted before the monsoon
+      - timber sluice gates raised and dropped by hand against the head of water
+      - transplanting windows fixed by the first watering, not by a date
+    genre_tags: [historical-fiction, rashtrakuta, teen, water]

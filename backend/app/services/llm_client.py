@@ -80,7 +80,9 @@ class StoryLLMClient:
 
         try:
             if is_gemini_model(model):
-                mime_type = "application/json" if response_format == "json" else "text/plain"
+                mime_type = (
+                    "application/json" if response_format == "json" else "text/plain"
+                )
                 content = await self.gemini.generate(
                     model=model,
                     system_prompt=system_prompt,
@@ -203,11 +205,7 @@ class StoryLLMClient:
             if max_tokens is not None
             else self.settings.page_writer_max_tokens
         )
-        use_think = (
-            think
-            if think is not None
-            else self.settings.page_writer_think
-        )
+        use_think = think if think is not None else self.settings.page_writer_think
 
         logger.info(
             "llm.write_page.start", model=model, max_tokens=tokens, think=use_think

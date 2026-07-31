@@ -331,7 +331,9 @@ async def _process_story(
         title=story.title,
         empire_id=story.empire_id,
         pages_edited=sum(1 for o in page_outcomes if o.outcome == "edited"),
-        pages_kept_original=sum(1 for o in page_outcomes if o.outcome == "kept_original"),
+        pages_kept_original=sum(
+            1 for o in page_outcomes if o.outcome == "kept_original"
+        ),
         pages_skipped=sum(1 for o in page_outcomes if o.outcome == "skipped_max_edits"),
         applied=apply,
     )
@@ -339,14 +341,18 @@ async def _process_story(
     return story_report
 
 
-def _build_totals(story_reports: list[dict[str, Any]], *, apply: bool) -> dict[str, Any]:
+def _build_totals(
+    story_reports: list[dict[str, Any]], *, apply: bool
+) -> dict[str, Any]:
     all_pages = [page for story in story_reports for page in story["pages_edited"]]
     return {
         "stories_scanned": len(story_reports),
         "stories_with_defects": sum(1 for s in story_reports if s["pages_edited"]),
         "pages_targeted": len(all_pages),
         "pages_edited": sum(1 for p in all_pages if p["outcome"] == "edited"),
-        "pages_kept_original": sum(1 for p in all_pages if p["outcome"] == "kept_original"),
+        "pages_kept_original": sum(
+            1 for p in all_pages if p["outcome"] == "kept_original"
+        ),
         "pages_skipped_max_edits": sum(
             1 for p in all_pages if p["outcome"] == "skipped_max_edits"
         ),

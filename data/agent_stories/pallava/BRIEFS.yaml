@@ -1,0 +1,64 @@
+# Pallava agent-authored story briefs (text only, no images)
+# empire_id: pallava-empire | target_age: 12 | pages: 6 | words/page: 620–820
+
+stories:
+  - file: 01_granite_echo.json
+    id: pallava-granite-echo
+    title: The Granite That Would Not Listen
+    premise: A stubborn sculptor-apprentice at Mahabalipuram learns patience when a ratha wall keeps cracking until they listen to the stone's grain — and to an elder stonecutter.
+    setting: rock-cut sculptor's yard, granite rathas, chisel and mallet
+    emotional_tone: determined wonder turning to humility
+  - file: 02_cargo_for_java.json
+    id: pallava-cargo-for-java
+    title: Cargo for Java
+    premise: A harbor child's family packs spices and cotton for an outrigger bound for Java; a storm delay forces the child to choose honesty when a cracked jar of pepper is almost swapped.
+    setting: Mahabalipuram port, outrigger ships, Southeast Asia trade
+    emotional_tone: restless courage, coastal pride
+  - file: 03_threads_for_kailasanatha.json
+    id: pallava-threads-kailasanatha
+    title: Threads for Kailasanatha
+    premise: A Kanchipuram weaver's daughter must finish a temple cloth before a festival; dye runs wrong after monsoon humidity, and she invents a careful fix with elder guidance.
+    setting: weaver's courtyard, cotton/silk, natural dyes, temple commission
+    emotional_tone: quiet pressure, creative resolve
+  - file: 04_copper_plate_promise.json
+    id: pallava-copper-plate-promise
+    title: The Copper-Plate Promise
+    premise: An inscription apprentice nearly ruins a land-grant copper plate with one wrong letter; recovering the truth of the grant becomes a lesson in careful words and justice.
+    setting: scribe hall, palm leaf, iron stylus, copper plates
+    emotional_tone: anxious integrity
+  - file: 05_pearls_of_mannar.json
+    id: pallava-pearls-mannar
+    title: Pearls of Mannar
+    premise: A pearl-diver's younger sibling waits on shore, learns guild rules, and helps spot a dishonest weighing — without violence, through wit and community.
+    setting: Coromandel coast, Gulf of Mannar, merchant guilds
+    emotional_tone: sharp-eyed loyalty
+  - file: 06_conch_before_dawn.json
+    id: pallava-conch-before-dawn
+    title: Conch Before Dawn
+    premise: A temple music apprentice cannot keep rhythm on the conch; a blind elder teaches listening to waves and breath until the dawn ritual finds its pulse.
+    setting: Pallava shrine, ritual music, conch and bronze bells
+    emotional_tone: gentle perseverance
+  - file: 07_when_the_tank_sang.json
+    id: pallava-when-tank-sang
+    title: When the Tank Sang
+    premise: After northeast monsoon rains, a Palar-delta farm family fears flood; the child helps open sluices and share grain with neighbors, learning tanks are community work.
+    setting: paddy fields, tank irrigation, seasonal flood
+    emotional_tone: fear into solidarity
+  - file: 08_planks_and_coir.json
+    id: pallava-planks-and-coir
+    title: Planks and Coir
+    premise: A ship-carpenter's apprentice rushes a seam; seawater finds the gap on a trial launch. Pride yields to craft as they rework coir stitching properly.
+    setting: coastal yard, plank-sewn vessels, coir rope, timber
+    emotional_tone: bruised pride, earned skill
+  - file: 09_palm_leaf_relay.json
+    id: pallava-palm-leaf-relay
+    title: The Palm-Leaf Relay
+    premise: A junior courier carries a sealed palm-leaf dispatch from Kanchipuram toward the coast; a washed-out path and a false guide test judgment more than speed.
+    setting: relay stations, roads between capital and coastal forts
+    emotional_tone: tense responsibility
+  - file: 10_elephant_shade.json
+    id: pallava-elephant-shade
+    title: Shade for the Forest Giant
+    premise: At an elephant-capture camp, a water-carrier child notices a stressed elephant needs rest and shade; speaking up changes how the team treats the animal — no graphic harm.
+    setting: forest camp, royal elephant capture, gentle stewardship
+    emotional_tone: compassion with courage

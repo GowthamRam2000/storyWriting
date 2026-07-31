@@ -128,7 +128,9 @@ def _fingerprint_for_memory(memory: dict[str, Any]) -> str:
     engine = story_engine if isinstance(story_engine, dict) else {}
     return fingerprint_for(
         role=str(memory.get("protagonist_role", "")),
-        conflict_engine=str(engine.get("conflict_engine") or memory.get("conflict_type", "")),
+        conflict_engine=str(
+            engine.get("conflict_engine") or memory.get("conflict_type", "")
+        ),
         resolution_mode=str(engine.get("resolution_mode", "")),
     )
 
@@ -351,14 +353,21 @@ def _cluster_rows(
             continue
         ordered = sorted(
             members,
-            key=lambda r: (-r.qa_score, _created_at_sort_value(r.created_at), r.story_id),
+            key=lambda r: (
+                -r.qa_score,
+                _created_at_sort_value(r.created_at),
+                r.story_id,
+            ),
         )
         winner, *losers = ordered
 
         member_ids = {m.story_id for m in members}
         cluster_edges = [e for e in edges if e.a in member_ids and e.b in member_ids]
         max_similarity = max(
-            (cosine_similarity(a.embedding, b.embedding) for a, b in itertools.combinations(members, 2)),
+            (
+                cosine_similarity(a.embedding, b.embedding)
+                for a, b in itertools.combinations(members, 2)
+            ),
             default=0.0,
         )
 
@@ -444,7 +453,9 @@ async def main() -> int:
         for cluster in clusters:
             kept = cluster["kept"]
             for retired in cluster["retired"]:
-                await firestore.update_story(retired["story_id"], {"generation_status": "retired"})
+                await firestore.update_story(
+                    retired["story_id"], {"generation_status": "retired"}
+                )
                 logger.info(
                     "dedup.retired",
                     story_id=retired["story_id"],

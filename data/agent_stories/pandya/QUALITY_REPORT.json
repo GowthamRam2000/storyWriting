@@ -1,0 +1,117 @@
+{
+  "empire_id": "pandya-dynasty",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_horse_that_would_not_land.json",
+      "id": "pandya-the-horse-that-would-not-land",
+      "title": "The Horse That Would Not Land",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        885,
+        852,
+        788,
+        777,
+        780,
+        768,
+        781
+      ],
+      "total_words": 5631,
+      "issues": []
+    },
+    {
+      "file": "02_her_brothers_oar.json",
+      "id": "pandya-her-brothers-oar",
+      "title": "Her Brother's Oar",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        1091,
+        1037,
+        912,
+        860,
+        835,
+        794,
+        851
+      ],
+      "total_words": 6380,
+      "issues": []
+    },
+    {
+      "file": "03_the_bullock_he_was_sure_of.json",
+      "id": "pandya-the-bullock-he-was-sure-of",
+      "title": "The Bullock He Was Sure Of",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        891,
+        902,
+        866,
+        779,
+        866,
+        812,
+        895,
+        768
+      ],
+      "total_words": 6779,
+      "issues": []
+    },
+    {
+      "file": "04_the_loom_she_took.json",
+      "id": "pandya-the-loom-she-took",
+      "title": "The Loom She Took",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        949,
+        861,
+        864,
+        950,
+        810,
+        806,
+        926
+      ],
+      "total_words": 6166,
+      "issues": []
+    },
+    {
+      "file": "05_the_sea_she_never_saw.json",
+      "id": "pandya-the-sea-she-never-saw",
+      "title": "The Sea She Never Saw",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        1106,
+        941,
+        1032,
+        873,
+        887,
+        881,
+        777
+      ],
+      "total_words": 6497,
+      "issues": []
+    },
+    {
+      "file": "06_honey_from_the_high_rocks.json",
+      "id": "pandya-honey-from-the-high-rocks",
+      "title": "Honey from the High Rocks",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        931,
+        936,
+        913,
+        800,
+        969,
+        781,
+        813,
+        773
+      ],
+      "total_words": 6916,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

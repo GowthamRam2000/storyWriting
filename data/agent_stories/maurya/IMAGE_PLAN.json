@@ -1,0 +1,228 @@
+{
+  "plan_version": "1.0",
+  "empire_id": "maurya-empire",
+  "target_age": 12,
+  "pages_per_story": 6,
+  "total_stories": 20,
+  "images_per_story": 2,
+  "total_images": 40,
+  "coverage_norm": "Two images per six-page story: one concrete pressure or discovery beat and one consequence, repair, or changed-rule beat. No third image is materially necessary.",
+  "shared_style": "Non-photorealistic children's historical storybook illustration: hand-painted gouache and ink, warm natural light, expressive but grounded faces, readable silhouettes, period-accurate Maurya clothing and materials, rich environmental detail, gentle texture, no cinematic photorealism.",
+  "global_avoid": [
+    "real-person likenesses",
+    "text, readable labels, captions, or watermarks",
+    "generic people standing around an object",
+    "religious or political sensationalism",
+    "anachronistic tools, clothing, architecture, food, writing materials, or technology",
+    "modern typography, plastic, glass skyscrapers, firearms, wheels with modern tires",
+    "graphic injury, cruelty, or frightening animal harm"
+  ],
+  "stories": [
+    {
+      "story_file": "01_edict_chisel.json",
+      "story_id": "maurya-edict-chisel",
+      "title": "The Edict That Would Not Sit Straight",
+      "images": [
+        {"page_number": 2, "scene_summary": "Extreme close view of Sumana's shallow crooked Brahmi groove as Dhanu's mallet and stone dust reveal the lean; Sumana's tense face is visible beyond the rock edge.", "characters": [{"name": "Sumana", "age_gender_role": "young adolescent boy, apprentice stone carver"}, {"name": "Dhanu", "age_gender_role": "adult man, master carver"}], "required_props": ["sandstone rock face", "iron chisel", "wooden mallet", "stone dust", "Brahmi-shaped groove"], "required_action": "Dhanu tests the shallow cut while Sumana watches, chastened.", "setting": "Magadhan highway edict yard beside the rock face", "avoid": ["readable modern or invented text", "temple towers", "grand emperor portrait"]},
+        {"page_number": 5, "scene_summary": "Night repair in a pool of oil-lamp light: Sumana carefully deepens the corrected groove alone while the unfinished highway stone fills the frame.", "characters": [{"name": "Sumana", "age_gender_role": "young adolescent boy, apprentice carver learning patient depth"}], "required_props": ["oil lamp", "iron chisel", "wooden mallet", "corrected groove", "sandstone dust"], "required_action": "Sumana reworks the line with controlled strokes.", "setting": "Edict yard at night on the Magadhan highway", "avoid": ["visible writing", "crowd scene", "modern lamp"]}
+      ]
+    },
+    {
+      "story_file": "02_punch_mark_scale.json",
+      "story_id": "maurya-punch-mark-scale",
+      "title": "The Scale That Favored Silver",
+      "images": [
+        {"page_number": 1, "scene_summary": "Overhead market-stall composition: Padma catches the balance beam dipping while punch-marked silver flashes in one pan and Vasu's palm-leaf tally lies beside it.", "characters": [{"name": "Padma", "age_gender_role": "young adolescent girl, market stall helper and careful weigher"}, {"name": "Vasu", "age_gender_role": "adult man, her father and stall keeper"}, {"name": "Gopa", "age_gender_role": "adult man, smiling buyer"}], "required_props": ["wooden balance scale", "punch-marked silver coins", "palm-leaf tally", "cloth and grain sacks", "sesame-oil stall"], "required_action": "Padma studies the uneven beam while the busy sale continues around her.", "setting": "Pataliputra market lane", "avoid": ["paper ledger", "currency notes", "modern scales"]},
+        {"page_number": 5, "scene_summary": "Low-angle proof moment: the reweighed silver pan hangs visibly short as a guard presses a clay seal onto the stall record; Padma remains calm, not triumphant.", "characters": [{"name": "Padma", "age_gender_role": "young adolescent girl, composed witness"}, {"name": "Selvi", "age_gender_role": "elder woman, market witness"}, {"name": "Gopa", "age_gender_role": "adult man, exposed dishonest buyer"}], "required_props": ["balance scale", "short silver weight", "clay seal", "grain measures", "market awnings"], "required_action": "Selvi witnesses the short reweigh while the guard seals the finding.", "setting": "Pataliputra market at damp dusk", "avoid": ["fistfight", "accusatory text", "crowd packed in a circle"]}
+      ]
+    },
+    {
+      "story_file": "03_elephant_capital.json",
+      "story_id": "maurya-elephant-capital",
+      "title": "The Capital That Would Not Polish",
+      "images": [
+        {"page_number": 2, "scene_summary": "Macro side-lit view of the elephant capital's ear curve clouding under rushed polishing; Megha's hand and grit cloth stop mid-rub as Loha inspects the dull patch.", "characters": [{"name": "Megha", "age_gender_role": "young adolescent boy, sandstone polisher apprentice"}, {"name": "Loha", "age_gender_role": "adult man, yard inspector"}], "required_props": ["sandstone elephant capital", "grit cloth", "polishing grit", "iron tools", "sandstone dust"], "required_action": "Loha points out the cloudy surface while Megha freezes beside the capital.", "setting": "Sandstone pillar yard near Pataliputra", "avoid": ["elephant deity imagery", "temple architecture", "modern power tools"]},
+        {"page_number": 6, "scene_summary": "Wide raising-day aftermath: ropes and a finished elephant capital dominate the yard while Megha carries grit jars under a yoke, separated from the show face.", "characters": [{"name": "Megha", "age_gender_role": "young adolescent boy, disciplined polishing apprentice"}, {"name": "Bhima", "age_gender_role": "adult man, master mason"}], "required_props": ["polished elephant capital", "raising ropes", "grit jars", "wooden yoke", "grit-boy slate without readable text"], "required_action": "Megha hauls jars as the completed capital is prepared for raising.", "setting": "Maurya pillar yard at morning", "avoid": ["readable slate writing", "heroic palace spectacle", "modern crane"]}
+      ]
+    },
+    {
+      "story_file": "04_sealed_leaf_courier.json",
+      "story_id": "maurya-sealed-leaf-courier",
+      "title": "The Leaf That Would Not Take the Shortcut",
+      "images": [
+        {"page_number": 2, "scene_summary": "Dynamic three-quarter view of Viraj sinking ankle-deep in monsoon mud at a forest fork while Senaka gestures toward a tempting shortcut and the sealed leaf stays protected at Viraj's chest.", "characters": [{"name": "Viraj", "age_gender_role": "young adolescent boy, trained royal courier"}, {"name": "Senaka", "age_gender_role": "adult man, smiling forest guide and shortcut tempter"}], "required_props": ["sealed palm leaf", "clay seal", "route strip", "muddy ford", "teak forest"], "required_action": "Viraj refuses the shortcut and turns toward the stamped route.", "setting": "Magadhan forest trail during monsoon", "avoid": ["paper envelope", "map with readable words", "modern backpack"]},
+        {"page_number": 6, "scene_summary": "Quiet dawn desk composition: Viraj copies route strips at a low map desk with an empty badge hole on his tunic while faster couriers depart as blurred silhouettes outside.", "characters": [{"name": "Viraj", "age_gender_role": "young adolescent boy, reassigned route-copy apprentice"}, {"name": "Chanak", "age_gender_role": "adult man, courier trainer"}], "required_props": ["palm-leaf route strips", "clay stamps", "low stool", "wax remnants", "empty badge thread hole"], "required_action": "Viraj works carefully while Chanak oversees the changed duty.", "setting": "Amatya relay office at wet dawn", "avoid": ["readable script", "modern desk", "celebratory race"]}
+      ]
+    },
+    {
+      "story_file": "05_ganges_toll_rope.json",
+      "story_id": "maurya-ganges-toll-rope",
+      "title": "The Rope at the Water Gate",
+      "images": [
+        {"page_number": 1, "scene_summary": "Close low angle from the barge deck: wet coir rope bites Jalini's palm as grain sacks crowd the foreground and the toll beam crosses misty water.", "characters": [{"name": "Jalini", "age_gender_role": "young adolescent girl, grain-barge hauler and observer"}, {"name": "Nadi", "age_gender_role": "adult woman, Jalini's mother and tally keeper"}, {"name": "Ugra", "age_gender_role": "adult man, toll-crew worker"}], "required_props": ["wet coir toll rope", "grain sacks", "wooden water-gate beam", "tally stool", "barge poles"], "required_action": "Jalini feels the rope's short tie while the toll line moves.", "setting": "Ganges water gate near Pataliputra", "avoid": ["modern dock machinery", "paper receipts", "dramatic drowning"]},
+        {"page_number": 5, "scene_summary": "Split-depth evidence scene: a cut rope sample lies sealed on a plank in the foreground while the family permit receives a watch-status chalk mark behind it; Jalini stands in the gap between proof and cost.", "characters": [{"name": "Jalini", "age_gender_role": "young adolescent girl, measured witness"}, {"name": "Nadi", "age_gender_role": "adult woman, ferry-permit holder"}, {"name": "Ugra", "age_gender_role": "adult man, fined toll worker"}], "required_props": ["cut coir rope sample", "clay seal", "wooden permit tablet", "chalk", "grain barge"], "required_action": "A gate clerk seals the rope while Nadi receives the permit mark.", "setting": "Water gate toll shed at gray morning", "avoid": ["public shaming spectacle", "readable legal text", "violent arrest"]}
+      ]
+    },
+    {
+      "story_file": "06_stable_shade_water.json",
+      "story_id": "maurya-stable-shade-water",
+      "title": "Shade for the Stable Giant",
+      "images": [
+        {"page_number": 1, "scene_summary": "Heat-hazed stable view: Gaja's ear flares and trunk turns from a water pot while Hastin notices the yoke bite on his own shoulder; Kapi dismisses the signs in the background.", "characters": [{"name": "Hastin", "age_gender_role": "young adolescent boy, elephant-stable water carrier"}, {"name": "Gaja", "age_gender_role": "adult elephant, overheated royal stable animal"}, {"name": "Kapi", "age_gender_role": "adult man, impatient handler"}, {"name": "Devaki", "age_gender_role": "adult woman, experienced elephant worker"}], "required_props": ["water pot", "wooden yoke", "coir tether", "sun-baked stable", "elephant feed trough"], "required_action": "Hastin reads Gaja's thirst while preparing another pot.", "setting": "Royal elephant stables north of Pataliputra", "avoid": ["graphic distress", "chains or abuse", "mythic elephant aura"]},
+        {"page_number": 6, "scene_summary": "Long horizontal labor composition: Gaja drinks calmly near the wallow as Hastin carries a heavier yoke of jars toward the next pen; the roster leaf is tucked under a peg without readable text.", "characters": [{"name": "Hastin", "age_gender_role": "young adolescent boy, appointed water watcher"}, {"name": "Gaja", "age_gender_role": "adult elephant, calm and cared-for"}, {"name": "Danta", "age_gender_role": "adult man, stable supervisor"}], "required_props": ["heavier water yoke", "water jars", "wallow pool", "teak shade", "palm-leaf roster"], "required_action": "Hastin hauls water onward while Gaja drinks in shade.", "setting": "Maurya elephant stable yard in hot season", "avoid": ["readable roster text", "spectacle crowd", "animal injury"]}
+      ]
+    },
+    {
+      "story_file": "07_alms_bowl_count.json",
+      "story_id": "maurya-alms-bowl-count",
+      "title": "The Bowl That Must Stay Light",
+      "images": [
+        {"page_number": 2, "scene_summary": "Intimate doorway scene: Bodhi pauses with an alms bowl before a thin house's steaming rice while Soma's steady hand restrains the extra serving and Tissa moves ahead.", "characters": [{"name": "Bodhi", "age_gender_role": "young adolescent boy, novice alms walker"}, {"name": "Soma", "age_gender_role": "adult man, bhante and rule keeper"}, {"name": "Tissa", "age_gender_role": "young adolescent boy, faster novice"}], "required_props": ["clay alms bowls", "steaming rice", "simple house doorway", "bare feet", "woven lane mats"], "required_action": "Bodhi leaves the extra rice rather than treating alms as a tally.", "setting": "Magadhan lane near a thatch vihara", "avoid": ["sermon framing", "rich temple interior", "religious spectacle"]},
+        {"page_number": 6, "scene_summary": "Lamplit close scene after the round: Bodhi scrapes a clay bowl with sand in the quiet vihara while the rising stupa scaffold recedes into darkness.", "characters": [{"name": "Bodhi", "age_gender_role": "young adolescent boy, novice serving a corrective chore"}], "required_props": ["clay bowl", "scrape sand", "oil lamp", "woven mat", "unfinished stupa brickwork"], "required_action": "Bodhi cleans bowls alone after losing the lead place.", "setting": "Thatched vihara at night", "avoid": ["readable scripture", "halo effects", "crowded ceremony"]}
+      ]
+    },
+    {
+      "story_file": "08_canal_notch_tax.json",
+      "story_id": "maurya-canal-notch-tax",
+      "title": "The Notch That Named the Share",
+      "images": [
+        {"page_number": 1, "scene_summary": "Wide dawn bund composition: Dhara grips a notch board beside cracked wheat earth while Khet blocks the water opening and Poori argues across the dry channel.", "characters": [{"name": "Dhara", "age_gender_role": "young adolescent girl, cultivator's daughter and tax witness"}, {"name": "Khet", "age_gender_role": "adult man, upstream farmer"}, {"name": "Poori", "age_gender_role": "adult woman, neighboring cultivator"}], "required_props": ["notch board", "dry canal crack", "wheat and barley heads", "tally stick", "earthen bund"], "required_action": "Dhara points to the fair water notch as Khet refuses to open it.", "setting": "Magadhan canal bund at dawn", "avoid": ["modern irrigation gates", "crowd circle", "readable tax figures"]},
+        {"page_number": 6, "scene_summary": "Sunset field path: Dhara carries a smaller tax-grain sack past a worn short mark on a pillar while fields finally drink in the background and Khet passes silently.", "characters": [{"name": "Dhara", "age_gender_role": "young adolescent girl, honest tax carrier"}, {"name": "Khet", "age_gender_role": "adult man, silent upstream neighbor"}], "required_props": ["grain sack", "worn notch stick", "pillar with abstract chalk mark", "green canal-fed field", "ox path"], "required_action": "Dhara walks home with a lighter smile despite the mark remaining.", "setting": "Magadhan farm plots after the canal is cleared", "avoid": ["readable writing", "celebratory harvest crowd", "modern concrete canal"]}
+      ]
+    },
+    {
+      "story_file": "09_mint_assay_fire.json",
+      "story_id": "maurya-mint-assay-fire",
+      "title": "The Punch That Lied",
+      "images": [
+        {"page_number": 2, "scene_summary": "Forge-lit close-up: a soft silver blank bends at the assay while Rupin's empty hands hover over the stone bench and Hiranya controls the punch die.", "characters": [{"name": "Rupin", "age_gender_role": "young adolescent boy, royal mint apprentice"}, {"name": "Hiranya", "age_gender_role": "adult man, mint master"}, {"name": "Chandra", "age_gender_role": "adult man, waiting mint worker"}], "required_props": ["silver blank", "assay cup", "punch die", "charcoal fire", "stone bench"], "required_action": "Hiranya tests the blank and exposes its softness before stamping.", "setting": "Royal Maurya mint interior", "avoid": ["modern coins", "readable coin lettering", "explosive fire"]},
+        {"page_number": 6, "scene_summary": "Orderly mint bench after the rule change: Rupin records witness marks on palm leaf while clean dies are used nearby and the rejected blank hangs above the door.", "characters": [{"name": "Rupin", "age_gender_role": "young adolescent boy, supervised assay recorder"}, {"name": "Chandra", "age_gender_role": "adult man, careful mint worker"}], "required_props": ["palm-leaf witness log", "clean punch dies", "silver blanks", "charcoal brazier", "nailed rejected blank"], "required_action": "Rupin logs witnesses instead of stamping alone.", "setting": "Royal mint workroom after rain", "avoid": ["readable log text", "modern clipboard", "money display"]}
+      ]
+    },
+    {
+      "story_file": "10_highway_toll_salt.json",
+      "story_id": "maurya-highway-toll-salt",
+      "title": "Salt on the Royal Highway",
+      "images": [
+        {"page_number": 1, "scene_summary": "Low road-level view: Sarath's ox cart reaches a flooded stamp post with salt sacks and ox-bell in the foreground while Pana signals the dry unstamped side path.", "characters": [{"name": "Sarath", "age_gender_role": "young adolescent boy, royal highway cart apprentice"}, {"name": "Pana", "age_gender_role": "adult man, shortcut broker"}, {"name": "Yudha", "age_gender_role": "adult man, toll-post counter"}], "required_props": ["ox cart", "salt sacks", "ox bell", "flood line", "wooden stamp board", "clay route strip"], "required_action": "Sarath studies the flooded official post and rejects the shortcut offer.", "setting": "Packed-earth Mauryan royal highway in flood", "avoid": ["modern road signs", "motor vehicles", "readable route text"]},
+        {"page_number": 6, "scene_summary": "Long rear perspective: Sarath walks behind the last salt cart through dust, his late-mark chalk visible on the cart rim while the honest convoy continues ahead.", "characters": [{"name": "Sarath", "age_gender_role": "young adolescent boy, demoted but honest cart worker"}], "required_props": ["salt carts", "oxen", "rear dust", "chalk mark", "wooden axle board"], "required_action": "Sarath keeps the convoy moving from the rear despite the lasting penalty.", "setting": "Mauryan highway after the flooded detour", "avoid": ["modern wagons", "victory pose", "readable markings"]}
+      ]
+    },
+    {
+      "story_file": "11_palace_jar_crack.json",
+      "story_id": "maurya-palace-jar-crack",
+      "title": "The Jar the Kitchen Would Not Hide",
+      "images": [
+        {"page_number": 1, "scene_summary": "Canted kiln-yard close-up: lamplight catches a hairline crack across Mridu's clay jar while Potaka presses from the edge and an uncracked swap jar waits nearby.", "characters": [{"name": "Mridu", "age_gender_role": "young adolescent boy, palace-store pottery apprentice"}, {"name": "Potaka", "age_gender_role": "adult man, palace kitchen steward"}, {"name": "Jvala", "age_gender_role": "adult woman, kiln worker"}], "required_props": ["large clay storage jar", "hairline crack", "wet clay", "kiln yard", "wooden kitchen-store cart"], "required_action": "Mridu inspects the defective jar instead of hiding it under deadline pressure.", "setting": "Potter kiln yard serving a Maurya palace kitchen", "avoid": ["palace luxury excess", "modern ceramics", "readable labels"]},
+        {"page_number": 5, "scene_summary": "Night watch silhouette: Mridu sits beside orange kiln coals with the cracked jar set aside and grinding dust in a small bowl, festival sounds faint beyond the yard.", "characters": [{"name": "Mridu", "age_gender_role": "young adolescent boy, responsible kiln-watch apprentice"}], "required_props": ["kiln coals", "cracked jar", "clay grog dust", "wooden scraper", "oil lamp"], "required_action": "Mridu guards the kiln and reuses crack dust as grog.", "setting": "Potter yard at night", "avoid": ["fire danger spectacle", "modern furnace", "readable festival banners"]}
+      ]
+    },
+    {
+      "story_file": "12_forest_timber_edict.json",
+      "story_id": "maurya-forest-timber-edict",
+      "title": "The Tree the Edict Named",
+      "images": [
+        {"page_number": 2, "scene_summary": "Forest clearing composition with strong diagonal trunks: an officer's reader holds a palm leaf aloud while Vanaja notices the wrong felled tree among the timber stack.", "characters": [{"name": "Vanaja", "age_gender_role": "young adolescent girl, village timber tally keeper"}, {"name": "Aranya", "age_gender_role": "adult man, forest officer"}, {"name": "Vriksha", "age_gender_role": "adult man, Vanaja's uncle and timber hauler"}], "required_props": ["felled tree", "timber stack", "tally stick", "palm-leaf edict", "forest animal tracks"], "required_action": "Vanaja compares the edict's protection rule with the wrong tree on the ground.", "setting": "Magadhan forest village clearing", "avoid": ["readable edict text", "graphic chopping", "fantasy forest"]},
+        {"page_number": 6, "scene_summary": "Quiet vertical forest path: Vanaja's tally stick is worn smooth in her hand as oxen haul a smaller lawful timber load and untouched animals' tracks cross the road.", "characters": [{"name": "Vanaja", "age_gender_role": "young adolescent girl, seasoned honest tally keeper"}, {"name": "Vriksha", "age_gender_role": "adult man, cool uncle and hauler"}], "required_props": ["worn tally stick", "ox haul rope", "timber load", "forest path", "animal tracks"], "required_action": "Vanaja checks the true count while the forest remains quieter around the route.", "setting": "Magadhan forest haul path at month end", "avoid": ["slogan-like conservation imagery", "modern logging gear", "readable marks"]}
+      ]
+    },
+    {
+      "story_file": "13_crossroads_crier.json",
+      "story_id": "maurya-crossroads-crier",
+      "title": "The Voice at the Crossroads",
+      "images": [
+        {"page_number": 2, "scene_summary": "Upward-looking crossroads shot: Prakash stands on a plain crier stool with dust at his throat, stopping mid-call as the restless market listens and a tip is offered below.", "characters": [{"name": "Prakash", "age_gender_role": "young adolescent boy, town crier apprentice"}, {"name": "Lipi", "age_gender_role": "adult man, senior crier and pressure source"}, {"name": "Ghosa", "age_gender_role": "adult man, crier trainer"}], "required_props": ["wooden crier stool", "baked-clay edict copy", "tip jar", "market awnings", "dusty crossroads"], "required_action": "Prakash corrects himself and prepares to cry the full wording.", "setting": "Pataliputra crossroads at second horn", "avoid": ["readable edict", "microphone", "crowd as anonymous wall"]},
+        {"page_number": 6, "scene_summary": "Pre-dawn solitary composition: Prakash cries into gray empty lanes with a thin tip jar at his feet, worn clay copy tucked under one arm.", "characters": [{"name": "Prakash", "age_gender_role": "young adolescent boy, persistent town crier"}], "required_props": ["wooden stool", "worn clay copy", "thin tip jar", "gray dawn lane", "market shutters"], "required_action": "Prakash delivers the true edict despite losing the noon slot and tips.", "setting": "Pataliputra crossroads before market opening", "avoid": ["visible words", "modern loudspeaker", "triumphant audience"]}
+      ]
+    },
+    {
+      "story_file": "14_iron_hoe_temper.json",
+      "story_id": "maurya-iron-hoe-temper",
+      "title": "The Hoe That Lied Soft",
+      "images": [
+        {"page_number": 2, "scene_summary": "Action side view in a barley field: Tamrak's unstamped hoe bends against a clod while Lohara reaches for the tongs and Senap watches from the furrow.", "characters": [{"name": "Tamrak", "age_gender_role": "young adolescent boy, iron-forge apprentice"}, {"name": "Lohara", "age_gender_role": "adult man, forge master"}, {"name": "Senap", "age_gender_role": "adult man, farming customer"}], "required_props": ["bent iron hoe", "barley field", "forge tongs", "furrowed earth", "work apron"], "required_action": "The field test exposes the soft blade before it receives a stamp.", "setting": "Magadhan barley field at dusk", "avoid": ["modern farm machinery", "violent breakage", "readable maker mark"]},
+        {"page_number": 6, "scene_summary": "Forge interior with a diagonal bellows line: Tamrak works the bellows while witness sticks and the rejected hoe hang behind him, a clean blade cooling on the bench.", "characters": [{"name": "Tamrak", "age_gender_role": "young adolescent boy, supervised forge worker"}, {"name": "Senap", "age_gender_role": "adult man, reserved buyer"}], "required_props": ["bellows", "charcoal forge", "witness sticks", "hung bent hoe", "cooling clean blade"], "required_action": "Tamrak follows the witness process and stays on bellows duty.", "setting": "Magadhan iron forge at week three", "avoid": ["modern steelworks", "readable records", "heroic hammer pose"]}
+      ]
+    },
+    {
+      "story_file": "15_sandal_stupa_offer.json",
+      "story_id": "maurya-sandal-stupa-offer",
+      "title": "Smoke for the Rising Stupa",
+      "images": [
+        {"page_number": 2, "scene_summary": "Aromatic courtyard close-up: Nalika stops an overfull incense cup above a curling sandalwood plume while the steward flashes a tip and the rising stupa bricks loom behind.", "characters": [{"name": "Nalika", "age_gender_role": "young adolescent girl, incense-measure worker"}, {"name": "Piyadasa", "age_gender_role": "adult man, bhante and fair-offering keeper"}, {"name": "Steward", "age_gender_role": "adult man, donor's steward seeking extra smoke"}], "required_props": ["sandalwood powder", "measure cup", "incense smoke", "stupa brickwork", "thatched porch"], "required_action": "Nalika levels the exact measure instead of overpouring for a name or tip.", "setting": "Rising stupa courtyard in Magadha", "avoid": ["readable donor names", "spectacular smoke effects", "later temple architecture"]},
+        {"page_number": 6, "scene_summary": "Sunlit ground-level labor scene: Nalika grinds sandalwood at the stone while the shaded porch stays empty and the stupa wall rises beyond her.", "characters": [{"name": "Nalika", "age_gender_role": "young adolescent girl, disciplined sandalwood grinder"}], "required_props": ["sandalwood grinding stone", "pestle", "empty tip cup", "stupa bricks", "sunlit courtyard"], "required_action": "Nalika keeps the measure habit while continuing the unrewarded sun work.", "setting": "Stupa courtyard under hard afternoon sun", "avoid": ["glamorous religious procession", "readable inscription", "modern sunglasses"]}
+      ]
+    },
+    {
+      "story_file": "16_moat_gate_watch.json",
+      "story_id": "maurya-moat-gate-watch",
+      "title": "The Latch at the River Gate",
+      "images": [
+        {"page_number": 2, "scene_summary": "Tense low angle from the gate platform: a barge hull knocks dangerously near the half-latched river gate while Kush points to the fault and Rekhan turns angrily toward him.", "characters": [{"name": "Kush", "age_gender_role": "young adolescent boy, river-gate watch apprentice"}, {"name": "Rekhan", "age_gender_role": "adult man, joking gate worker"}, {"name": "Dvara", "age_gender_role": "adult man, gate supervisor"}], "required_props": ["sticking wooden latch", "iron pin", "barge hull", "drawbridge rope", "moat water"], "required_action": "Kush reports the near miss instead of joining the joke.", "setting": "Mauryan wooden river gate over a moat", "avoid": ["collision or injury", "modern lock hardware", "crowd spectacle"]},
+        {"page_number": 6, "scene_summary": "Mist-muted dawn aftermath: Kush coils damp rope alone beside the true-working latch, with roster chalk on the post and the empty watch stool behind him.", "characters": [{"name": "Kush", "age_gender_role": "young adolescent boy, reliable dawn gate watcher"}], "required_props": ["damp rope coil", "iron latch", "drawbridge", "roster chalk mark", "wooden watch stool"], "required_action": "Kush performs the continuing dawn duty without complaint or restored night shift.", "setting": "River gate in gray dawn", "avoid": ["readable chalk text", "modern bridge", "dramatic storm"]}
+      ]
+    },
+    {
+      "story_file": "17_barge_weigh_bowl.json",
+      "story_id": "maurya-barge-weigh-bowl",
+      "title": "The Bowl That Named the Load",
+      "images": [
+        {"page_number": 1, "scene_summary": "Pier-level close-up: Shyam pours grain into a measure bowl held level by Tula while Nauka leans in with a tempting jujube and the barge rocks behind.", "characters": [{"name": "Shyam", "age_gender_role": "young adolescent boy, barge weigh-pier worker"}, {"name": "Tula", "age_gender_role": "adult woman, state-store clerk"}, {"name": "Nauka", "age_gender_role": "adult man, barge loader offering a tip"}], "required_props": ["measure bowl", "grain pour", "jujube fruit", "palm-leaf tally", "wet wooden pier", "barge"], "required_action": "Shyam keeps the bowl level as Nauka offers the fruit.", "setting": "Ganges barge weigh pier", "avoid": ["modern scales", "readable tally", "bribery melodrama"]},
+        {"page_number": 6, "scene_summary": "Windy spray-side profile: Shyam weighs another barge load from the wet seat while the dry seat remains occupied by another worker and the empty tip jar sits near his feet.", "characters": [{"name": "Shyam", "age_gender_role": "young adolescent boy, persistent accurate weigher"}, {"name": "Tula", "age_gender_role": "adult woman, state-store clerk"}], "required_props": ["measure bowl", "grain sacks", "spray-wet pier", "empty tip jar", "palm-leaf store mark"], "required_action": "Shyam continues true weighing despite salt-sore hands and lost dry duty.", "setting": "Ganges store pier in wind", "avoid": ["readable marks", "modern dock crane", "posed group portrait"]}
+      ]
+    },
+    {
+      "story_file": "18_honey_weight_cheat.json",
+      "story_id": "maurya-honey-weight-cheat",
+      "title": "Honey on a Short Beam",
+      "images": [
+        {"page_number": 1, "scene_summary": "Honey-slick macro stall scene: Mitra watches the balance beam dip as a golden drip falls from the pot and Lobha's hidden thumb-stone sits in the groove.", "characters": [{"name": "Mitra", "age_gender_role": "young adolescent girl, honey-stall helper and careful weigher"}, {"name": "Lobha", "age_gender_role": "adult man, dishonest honey seller"}, {"name": "Madhu", "age_gender_role": "adult man, Mitra's stall elder"}], "required_props": ["honey pots", "wooden balance beam", "thumb-stone", "honey drip", "jujube basket"], "required_action": "Mitra notices the repeated short dip rather than accepting the sweet gift.", "setting": "Pataliputra lane honey stall", "avoid": ["modern glass jars", "readable price signs", "exaggerated villain face"]},
+        {"page_number": 4, "scene_summary": "Evening seal moment: a clerk presses clay onto Lobha's beam while Mitra receives a small festival-share jar and the market lamps begin to glow around the now-honest stall.", "characters": [{"name": "Mitra", "age_gender_role": "young adolescent girl, witness and night reweigher"}, {"name": "Madhu", "age_gender_role": "adult man, stall elder"}, {"name": "Lobha", "age_gender_role": "adult man, exposed seller"}], "required_props": ["sealed balance beam", "clay seal", "honey jar", "oil lamp", "festival lane baskets"], "required_action": "The beam is sealed and Mitra accepts the social cost of extra reweigh duty.", "setting": "Pataliputra lane at evening", "avoid": ["readable seal text", "public punishment", "dense crowd circle"]}
+      ]
+    },
+    {
+      "story_file": "19_palace_beam_true.json",
+      "story_id": "maurya-palace-beam-true",
+      "title": "The Beam That Would Not Lie",
+      "images": [
+        {"page_number": 2, "scene_summary": "Carpentry-yard close-up: Anika stops a mallet above a badly fitted peg while the beam joint gaps visibly and Anta gestures impatiently from the half-built hall.", "characters": [{"name": "Anika", "age_gender_role": "young adolescent girl, palace carpentry apprentice"}, {"name": "Anta", "age_gender_role": "adult man, impatient palace steward"}, {"name": "Sthapa", "age_gender_role": "adult man, master carpenter"}], "required_props": ["teak or sal beam", "wooden peg", "mallet", "shavings", "unfinished palace hall"], "required_action": "Anika reports the bad fit instead of tapping the peg into concealment.", "setting": "Wooden palace carpentry yard", "avoid": ["modern power saw", "royal luxury close-up", "readable construction plans"]},
+        {"page_number": 6, "scene_summary": "Structural wide shot: the hall stands true under a load test while Anika sorts pegs beside the delayed wage board and night-roster strip, both turned away from the viewer.", "characters": [{"name": "Anika", "age_gender_role": "young adolescent girl, careful carpentry worker"}, {"name": "Sthapa", "age_gender_role": "adult man, master carpenter"}], "required_props": ["standing timber hall", "sandbag load test", "sorted wooden pegs", "lamp", "wage board without readable text"], "required_action": "Anika continues night peg duty after the joint passes the test.", "setting": "Maurya palace yard at week end", "avoid": ["readable wage marks", "palace ceremony", "modern safety equipment"]}
+      ]
+    },
+    {
+      "story_file": "20_sesame_press_share.json",
+      "story_id": "maurya-sesame-press-share",
+      "title": "Oil for the Common Press",
+      "images": [
+        {"page_number": 2, "scene_summary": "Top-down press action: Harita stops the share stick before the deep notch, oil glistening on the beam while Tila's offered kin pressure and Raksha's guard seal remain separate in the frame.", "characters": [{"name": "Harita", "age_gender_role": "young adolescent girl, sesame-press worker and fair measurer"}, {"name": "Tila", "age_gender_role": "adult man, uncle pressing for a deeper kin share"}, {"name": "Raksha", "age_gender_role": "adult man, lane guard and witness"}], "required_props": ["wooden press beam", "notch stick", "oil jars", "seal clay", "sesame baskets"], "required_action": "Harita cuts the fair notch while refusing the deeper private share.", "setting": "Lane sesame press in Magadha", "avoid": ["readable seal or tally", "confrontational crowd", "modern oil machinery"]},
+        {"page_number": 5, "scene_summary": "Festival twilight contrast: the lane's full lamps glow beyond Harita's small thin hearth lamp; she holds the worn measure stick while Raksha nods only toward its seal.", "characters": [{"name": "Harita", "age_gender_role": "young adolescent girl, fair press worker bearing the cost"}, {"name": "Raksha", "age_gender_role": "adult man, formal lane guard"}, {"name": "Tila", "age_gender_role": "adult man, distant uncle seen as a turned shoulder"}], "required_props": ["thin oil lamp", "bright lane lamps", "worn notch stick", "festival jars", "sesame press post"], "required_action": "Harita lights the small household lamp after measuring the common festival share fairly.", "setting": "Magadhan lane at festival dusk", "avoid": ["religious spectacle", "readable festival text", "melodramatic villain staging"]}
+      ]
+    }
+  ],
+  "paths_read": [
+    "data/agent_stories/maurya/INDEX.yaml",
+    "data/agent_stories/maurya/01_edict_chisel.json",
+    "data/agent_stories/maurya/02_punch_mark_scale.json",
+    "data/agent_stories/maurya/03_elephant_capital.json",
+    "data/agent_stories/maurya/04_sealed_leaf_courier.json",
+    "data/agent_stories/maurya/05_ganges_toll_rope.json",
+    "data/agent_stories/maurya/06_stable_shade_water.json",
+    "data/agent_stories/maurya/07_alms_bowl_count.json",
+    "data/agent_stories/maurya/08_canal_notch_tax.json",
+    "data/agent_stories/maurya/09_mint_assay_fire.json",
+    "data/agent_stories/maurya/10_highway_toll_salt.json",
+    "data/agent_stories/maurya/11_palace_jar_crack.json",
+    "data/agent_stories/maurya/12_forest_timber_edict.json",
+    "data/agent_stories/maurya/13_crossroads_crier.json",
+    "data/agent_stories/maurya/14_iron_hoe_temper.json",
+    "data/agent_stories/maurya/15_sandal_stupa_offer.json",
+    "data/agent_stories/maurya/16_moat_gate_watch.json",
+    "data/agent_stories/maurya/17_barge_weigh_bowl.json",
+    "data/agent_stories/maurya/18_honey_weight_cheat.json",
+    "data/agent_stories/maurya/19_palace_beam_true.json",
+    "data/agent_stories/maurya/20_sesame_press_share.json",
+    "data/agent_stories/_compare_vijaya_pallava/manifest.json",
+    "data/agent_stories/_compare_vijaya_pallava/pallava-empire/planks-and-coir--pallava-planks-and-coir.md",
+    "data/agent_stories/_maratha_qa_sample/00198f1d-a7b_one-toll-after-bassein.txt"
+  ]
+}

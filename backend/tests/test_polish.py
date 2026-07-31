@@ -42,7 +42,8 @@ def _original_story(page_count: int = 2) -> Story:
         target_age=14,
         summary="A young apprentice carries a secret through Thanjavur.",
         pages=[
-            Page(number=n, content=f"Original page {n} content here.") for n in range(1, page_count + 1)
+            Page(number=n, content=f"Original page {n} content here.")
+            for n in range(1, page_count + 1)
         ],
         generation_status="published",
         qa_score=0.0,
@@ -52,7 +53,8 @@ def _original_story(page_count: int = 2) -> Story:
 def _polished_state(page_count: int = 2, **overrides: Any) -> dict[str, Any]:
     state: dict[str, Any] = {
         "pages": [
-            Page(number=n, content=f"Polished page {n} content here.") for n in range(1, page_count + 1)
+            Page(number=n, content=f"Polished page {n} content here.")
+            for n in range(1, page_count + 1)
         ],
         "content_valid": True,
         "content_report": {},
@@ -89,7 +91,9 @@ def test_compare_scores_skips_numeric_adversarial_checks_when_unavailable() -> N
 
     result = polish._compare_scores(original, polished, _args())
 
-    assert not any("adversarial score below minimum" in issue for issue in result.issues)
+    assert not any(
+        "adversarial score below minimum" in issue for issue in result.issues
+    )
     assert not any("adversarial score" in issue for issue in result.issues)
     assert result.passed is True
 
@@ -97,10 +101,19 @@ def test_compare_scores_skips_numeric_adversarial_checks_when_unavailable() -> N
 def test_detect_structural_habits_flags_metronome_and_restated_stakes() -> None:
     repeated_sentence = "The bell remembers every hand that shaped it in the workshop."
     pages = [
-        Page(number=1, content=f'"Listen," Meena said. {repeated_sentence} They walked on.'),
+        Page(
+            number=1,
+            content=f'"Listen," Meena said. {repeated_sentence} They walked on.',
+        ),
         Page(number=2, content='"Wait," Arul said. A new furnace glowed nearby today.'),
-        Page(number=3, content=f'"Careful," the sculptor warned. {repeated_sentence} Rain fell.'),
-        Page(number=4, content='"Quiet," Meena whispered. The river moved on past the quay.'),
+        Page(
+            number=3,
+            content=f'"Careful," the sculptor warned. {repeated_sentence} Rain fell.',
+        ),
+        Page(
+            number=4,
+            content='"Quiet," Meena whispered. The river moved on past the quay.',
+        ),
     ]
 
     notes = polish._detect_structural_habits(pages)
@@ -111,8 +124,14 @@ def test_detect_structural_habits_flags_metronome_and_restated_stakes() -> None:
 
 def test_detect_structural_habits_returns_empty_for_too_few_pages() -> None:
     pages = [
-        Page(number=1, content='"Listen," Meena said. They walked toward the river together.'),
-        Page(number=2, content='"Wait," Arul replied. He looked back at the workshop door.'),
+        Page(
+            number=1,
+            content='"Listen," Meena said. They walked toward the river together.',
+        ),
+        Page(
+            number=2,
+            content='"Wait," Arul replied. He looked back at the workshop door.',
+        ),
     ]
 
     assert polish._detect_structural_habits(pages) == []

@@ -1,153 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import {
   BookOpen,
   ChevronRight,
-  MapPin,
   Sparkles,
 } from "lucide-react";
-import { empireIconMap } from "@/components/icons/EmpireIcons";
 import { useAuthStore } from "@/stores/authStore";
-import { LiveEmpire, useLiveEmpires } from "@/hooks/useLiveEmpires";
+import { useLiveEmpires } from "@/hooks/useLiveEmpires";
+import { EmpireCard } from "@/components/empires/EmpireCard";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { SpeechBubble } from "@/components/ui/SpeechBubble";
-
-const KIDS_PALETTE = ["#FF9933", "#FF5C8A", "#4FC3F7", "#4FD1A8", "#FFD54F", "#9C6FE0", "#138808", "#FF6B35"];
-
-function EmpireCard({ empire, index }: { empire: LiveEmpire; index: number }) {
-  const IconComponent = empire.icon ? empireIconMap[empire.icon] : null;
-  const isLive = empire.status === "live";
-  const isSoon = empire.status === "soon";
-  const dimmed = isSoon;
-  const displayColor = dimmed ? "#8A8A8A" : (isLive ? empire.color : empire.color || KIDS_PALETTE[index % KIDS_PALETTE.length]);
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 30, scale: 0.96 }}
-      animate={{ opacity: 1, y: 0, scale: 1 }}
-      transition={{ duration: 0.5, delay: index * 0.06, ease: [0.34, 1.56, 0.64, 1] }}
-      whileHover={{ y: -8, rotate: -1 }}
-      whileTap={{ scale: 0.97 }}
-    >
-      <Link
-        href={`/empires/${empire.id}/`}
-        className="group relative block h-full"
-        aria-label={`${empire.name} ${isLive ? "is live" : "is coming soon"}`}
-      >
-        <div
-          className={`relative h-full overflow-hidden rounded-card border transition-all duration-500 ${
-            dimmed
-              ? "border-stone-200 bg-stone-100 shadow-none saturate-0 hover:border-stone-300"
-              : "border-stone-200 bg-white shadow-sticker hover:shadow-sticker-lg"
-          }`}
-        >
-          {/* Card top image band */}
-          <div className="relative h-32 sm:h-36 overflow-hidden">
-            {empire.imageUrl ? (
-              <img
-                src={empire.imageUrl}
-                alt={empire.name}
-                className={`w-full h-full object-cover transition-transform duration-700 ${
-                  dimmed ? "opacity-25 grayscale contrast-75" : "group-hover:scale-110"
-                }`}
-                loading="lazy"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).style.display = "none";
-                }}
-              />
-            ) : null}
-            {/* Gradient overlay */}
-            <div
-              className="absolute inset-0 opacity-90"
-              style={{
-                background: dimmed
-                  ? "linear-gradient(135deg, rgba(120,113,108,0.18) 0%, rgba(87,83,78,0.28) 100%)"
-                  : `linear-gradient(135deg, ${displayColor}22 0%, ${displayColor}55 100%)`,
-              }}
-            />
-            {/* Polka dots */}
-            <div
-              className="absolute inset-0 opacity-[0.10]"
-              style={{
-                backgroundImage: `radial-gradient(circle at 2px 2px, ${displayColor} 1px, transparent 0)`,
-                backgroundSize: "20px 20px",
-              }}
-            />
-            {/* Icon tile — wiggles + hops on hover */}
-            <div className="absolute inset-0 flex items-center justify-center">
-              <motion.div
-                className="flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-2xl text-white shadow-sticker animate-wiggle"
-                style={{ backgroundColor: displayColor + "DD" }}
-                whileHover={{ scale: 1.15, y: -2 }}
-                transition={{ type: "spring", stiffness: 300, damping: 12 }}
-              >
-                {IconComponent ? (
-                  <IconComponent size={28} />
-                ) : (
-                  <BookOpen size={28} />
-                )}
-              </motion.div>
-            </div>
-            {/* Status badge */}
-            <div className="absolute right-3 top-3">
-              {isLive ? (
-                <span className="inline-flex items-center gap-1 rounded-full border border-mint-soft bg-mint-soft/95 px-2.5 py-1 text-[11px] font-bold text-mint-ink shadow-sm">
-                  <Sparkles size={10} className="animate-sparkle-twinkle" />
-                  Live
-                </span>
-              ) : (
-                <span className="rounded-full border border-stone-300 bg-stone-100/95 px-2.5 py-1 text-[11px] font-semibold text-stone-600 shadow-sm">
-                  Coming soon
-                </span>
-              )}
-            </div>
-          </div>
-
-          <div className="p-5 sm:p-6 flex flex-col">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="min-w-0">
-                <h3 className={`font-baloo text-base sm:text-lg font-bold truncate ${dimmed ? "text-stone-600" : "text-ink"}`}>
-                  {empire.name}
-                </h3>
-                <div className="flex items-center gap-1 text-[11px] sm:text-xs text-ink-soft">
-                  <MapPin size={11} />
-                  <span className="truncate">{empire.region}</span>
-                </div>
-              </div>
-            </div>
-            <p className={`text-sm leading-relaxed flex-1 mb-4 line-clamp-3 ${dimmed ? "text-stone-500" : "text-ink-soft"}`}>
-              {empire.description}
-            </p>
-            <div className="flex items-center justify-between pt-3 border-t border-stone-100">
-              <span className="text-[11px] sm:text-xs font-semibold text-ink-soft tracking-wide uppercase">
-                {empire.timePeriod}
-              </span>
-              <div
-                className="flex items-center gap-1 text-xs sm:text-sm font-bold transition-opacity opacity-0 group-hover:opacity-100"
-                style={{ color: displayColor }}
-              >
-                <span>Explore</span>
-                <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </div>
-            </div>
-          </div>
-
-          {/* Hover accent line — grows from top */}
-          <motion.div
-            className="absolute left-0 top-0 bottom-0 w-1.5 origin-top rounded-l-2xl"
-            style={{ backgroundColor: displayColor }}
-            initial={{ scaleY: 0 }}
-            whileHover={{ scaleY: 1 }}
-            animate={{ scaleY: 0 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-          />
-        </div>
-      </Link>
-    </motion.div>
-  );
-}
 
 const TITLE_WORDS = [
   { text: "Indian", color: "#FF9933" },
@@ -166,7 +30,8 @@ export default function HomePage() {
   const { user } = useAuthStore();
   const { empires } = useLiveEmpires();
   const liveEmpires = empires.filter((e) => e.status === "live");
-  const soonEmpires = empires.filter((e) => e.status === "soon");
+  // Home teases a handful; /empires/ is the canonical, searchable library.
+  const featuredEmpires = liveEmpires.slice(0, 4);
 
   return (
     <main className="flex-1">
@@ -346,52 +211,29 @@ export default function HomePage() {
             </p>
           </motion.div>
 
-          <AnimatePresence mode="wait">
-            <motion.div
-              key="content"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.3 }}
-              className="space-y-10 sm:space-y-12"
-            >
-              {liveEmpires.length > 0 && (
-                <div>
-                  <div className="mb-4 sm:mb-5 flex items-center gap-2">
-                    <Sparkles size={16} className="text-mint-ink" />
-                    <h3 className="font-baloo text-lg sm:text-xl font-extrabold text-ink">
-                      Ready to read
-                    </h3>
-                    <span className="rounded-full bg-mint-soft px-2.5 py-0.5 text-[11px] font-bold text-mint-ink">
-                      {liveEmpires.length} live
-                    </span>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-                    {liveEmpires.map((empire, i) => (
-                      <EmpireCard key={empire.id} empire={empire} index={i} />
-                    ))}
-                  </div>
-                </div>
-              )}
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.3 }}
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"
+          >
+            {featuredEmpires.map((empire, i) => (
+              <EmpireCard key={empire.id} empire={empire} index={i} />
+            ))}
+          </motion.div>
 
-              {soonEmpires.length > 0 && (
-                <div>
-                  <div className="mb-4 sm:mb-5 flex items-center gap-2">
-                    <h3 className="font-baloo text-lg sm:text-xl font-extrabold text-stone-600">
-                      Coming soon
-                    </h3>
-                    <span className="rounded-full border border-stone-300 bg-stone-100 px-2.5 py-0.5 text-[11px] font-semibold text-stone-600">
-                      {soonEmpires.length}
-                    </span>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-                    {soonEmpires.map((empire, i) => (
-                      <EmpireCard key={empire.id} empire={empire} index={liveEmpires.length + i} />
-                    ))}
-                  </div>
-                </div>
-              )}
-            </motion.div>
-          </AnimatePresence>
+          <div className="mt-10 flex justify-center">
+            <Link
+              href="/empires/"
+              className="inline-flex items-center gap-2 rounded-2xl border-2 border-saffron/30 bg-white px-6 py-3 text-sm font-bold text-saffron-ink shadow-sticker transition hover:border-saffron/60 hover:shadow-sticker-lg"
+            >
+              <BookOpen size={18} />
+              {empires.length > 0
+                ? `Browse all ${empires.length} empires`
+                : "Browse the full library"}
+              <ChevronRight size={16} />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -514,7 +356,7 @@ export default function HomePage() {
               <p>
                 Let these tales be a doorway — not the destination — to understanding the magnificent heritage of India.{" "}
                 <Link href="/about/" className="font-bold text-saffron hover:underline">
-                  Read more about us →
+                  Read more about this project →
                 </Link>
               </p>
             </div>

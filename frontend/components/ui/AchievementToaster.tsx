@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import toast from "react-hot-toast";
 import { motion } from "framer-motion";
 import { X } from "lucide-react";
@@ -10,11 +10,18 @@ import { AchievementBadge } from "@/components/ui/Badge";
 export default function AchievementToaster() {
   const achievements = useUiStore((s) => s.achievements);
   const toastedIds = useRef<Set<string> | null>(null);
-  const [hydrated, setHydrated] = useState(false);
-
-  useEffect(() => {
-    setHydrated(true);
-  }, []);
+  const hydrated = useSyncExternalStore(
+    (notify) => {
+      const stopHydrating = useUiStore.persist.onHydrate(notify);
+      const stopHydrated = useUiStore.persist.onFinishHydration(notify);
+      return () => {
+        stopHydrating();
+        stopHydrated();
+      };
+    },
+    () => useUiStore.persist.hasHydrated(),
+    () => false,
+  );
 
   useEffect(() => {
     if (!hydrated) return;

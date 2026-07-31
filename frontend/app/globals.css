@@ -364,6 +364,80 @@ body.kids-mode .text-xs {
     border-radius: 0.25rem;
     color: #44403c;
   }
+
+  /* Story and chat markdown typography without the optional typography plugin. */
+  .reader-story-prose {
+    /* Scales with the reader's font-size control; keeps lines near the 60-70
+       character range instead of spanning the full max-w-5xl page. */
+    max-width: 68ch;
+    margin-inline: auto;
+    text-wrap: pretty;
+    hanging-punctuation: first last;
+  }
+  /* Spacing runs top-down off adjacency, so first and last blocks need no reset. */
+  .reader-story-prose p {
+    margin: 0;
+  }
+  .reader-story-prose p + p {
+    margin-top: 1.15em;
+  }
+  /* A run of spoken turns is one exchange — space it tighter than prose so it
+     reads as conversation rather than scattered one-liners. */
+  .reader-story-prose p.rs-dialogue + p.rs-dialogue {
+    margin-top: 0.4em;
+  }
+  /* Short narration beats keep their punch without floating free of the scene. */
+  .reader-story-prose p + p.rs-beat {
+    margin-top: 0.8em;
+  }
+  /* Opening flourish for the story's first page only — a drop cap on every page
+     reads as an error, not a flourish. Gated to narration too, since a drop cap
+     on a quotation mark looks like a mistake. */
+  .reader-story-prose--opening > p.rs-para:first-child::first-letter {
+    float: left;
+    font-size: 3.1em;
+    line-height: 0.86;
+    padding-right: 0.09em;
+    padding-top: 0.04em;
+    font-weight: 600;
+  }
+  .reader-story-prose h1,
+  .reader-story-prose h2,
+  .reader-story-prose h3 {
+    margin: 1.4em 0 0.55em;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .reader-story-prose ul,
+  .reader-story-prose ol {
+    margin: 0.75em 0 1.15em;
+    padding-left: 1.5em;
+  }
+  .reader-story-prose ul { list-style: disc; }
+  .reader-story-prose ol { list-style: decimal; }
+  .reader-story-prose li + li { margin-top: 0.35em; }
+  .reader-story-prose blockquote {
+    margin: 1em 0;
+    border-left: 3px solid currentColor;
+    padding-left: 1em;
+    opacity: 0.82;
+  }
+
+  .reader-chat-prose p {
+    margin: 0;
+  }
+  .reader-chat-prose p + p {
+    margin-top: 0.75em;
+  }
+  .reader-chat-prose ul,
+  .reader-chat-prose ol {
+    margin: 0.65em 0 0;
+    padding-left: 1.25em;
+  }
+  .reader-chat-prose ul { list-style: disc; }
+  .reader-chat-prose ol { list-style: decimal; }
+  .reader-chat-prose li + li { margin-top: 0.3em; }
+  .reader-chat-prose strong { font-weight: 700; }
   .legal-prose blockquote {
     border-left: 3px solid #FF9933;
     padding-left: 1em;

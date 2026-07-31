@@ -149,9 +149,7 @@ def test_awkward_generated_diction_flags_distance_unit_as_rain() -> None:
 
 
 def test_awkward_generated_diction_flags_measure_time_weld() -> None:
-    issues = find_awkward_generated_diction(
-        "It was fifteen viral three seasons ago."
-    )
+    issues = find_awkward_generated_diction("It was fifteen viral three seasons ago.")
 
     assert any("measurement and a time phrase" in issue for issue in issues)
 
@@ -172,7 +170,9 @@ def test_awkward_generated_diction_flags_explained_stone_beat() -> None:
     assert any("Explained beat" in issue for issue in issues)
 
 
-def test_awkward_generated_diction_flags_repeated_material_failure_explanation() -> None:
+def test_awkward_generated_diction_flags_repeated_material_failure_explanation() -> (
+    None
+):
     issues = find_awkward_generated_diction(
         "The water will make mud of it. "
         "The stone will turn to soup. "

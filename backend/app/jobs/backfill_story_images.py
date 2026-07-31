@@ -63,11 +63,15 @@ class GcsManifestWriter:
     def __init__(self, settings: Settings, run_id: str) -> None:
         self.settings = settings
         self.run_id = run_id
-        self.local_dir = Path(os.getenv("JOB_LOCAL_OUTPUT_DIR", "/tmp/image-backfill")) / run_id
+        self.local_dir = (
+            Path(os.getenv("JOB_LOCAL_OUTPUT_DIR", "/tmp/image-backfill")) / run_id
+        )
         self.local_dir.mkdir(parents=True, exist_ok=True)
         self.prefix = os.getenv("JOB_GCS_PREFIX", "job-runs/image-backfill").strip("/")
         if not settings.gcs_bucket_name:
-            raise RuntimeError("GCS_BUCKET_NAME is required for image backfill manifests")
+            raise RuntimeError(
+                "GCS_BUCKET_NAME is required for image backfill manifests"
+            )
         self._client = storage.Client(
             project=settings.gcs_project_id
             or settings.firebase_project_id
@@ -110,7 +114,14 @@ async def _list_empire_stories(
         .limit(limit)
         .stream()
     )
-    stories = [Story.from_firestore(doc.id, doc.to_dict() or {}) for doc in docs]
+    stories = [
+        story
+        for doc in docs
+        if (
+            story := Story.from_firestore(doc.id, doc.to_dict() or {})
+        ).generation_status
+        == "published"
+    ]
     return sorted(stories, key=lambda story: story.created_at)
 
 
@@ -133,7 +144,9 @@ async def _ensure_page_image(
     if sleep_seconds > 0:
         await asyncio.sleep(sleep_seconds)
 
-    logger.info("image_backfill.generate_missing.start", story_id=story.id, page=page.number)
+    logger.info(
+        "image_backfill.generate_missing.start", story_id=story.id, page=page.number
+    )
     url = await imagen.generate_image_and_upload(
         prompt=page.image_prompt,
         empire_id=story.empire_id,
@@ -141,7 +154,9 @@ async def _ensure_page_image(
         page_number=page.number,
         storage=storage_service,
     )
-    logger.info("image_backfill.generate_missing.done", story_id=story.id, page=page.number)
+    logger.info(
+        "image_backfill.generate_missing.done", story_id=story.id, page=page.number
+    )
     return url
 
 
@@ -212,7 +227,9 @@ async def _backfill_story(
         else:
             updated_pages.append(page)
 
-    cover_image_url = next((page.image_url for page in updated_pages if page.image_url), None)
+    cover_image_url = next(
+        (page.image_url for page in updated_pages if page.image_url), None
+    )
     await firestore.update_story(
         story.id,
         {
@@ -281,7 +298,9 @@ async def main() -> int:
     target_story_count = _env_int("IMAGE_BACKFILL_TARGET_STORY_COUNT", 0)
     max_passes = _env_int("IMAGE_BACKFILL_MAX_PASSES", 1)
     deadline_minutes = _env_float("IMAGE_BACKFILL_DEADLINE_MINUTES", 23 * 60)
-    sleep_between_passes = _env_float("IMAGE_BACKFILL_SLEEP_BETWEEN_PASSES_SECONDS", 300)
+    sleep_between_passes = _env_float(
+        "IMAGE_BACKFILL_SLEEP_BETWEEN_PASSES_SECONDS", 300
+    )
     sleep_between_generations = _env_float("IMAGE_BACKFILL_SLEEP_SECONDS", 45)
     force_proxy_urls = _env_bool("IMAGE_BACKFILL_FORCE_PROXY_URLS", True)
     generate_missing = _env_bool("IMAGE_BACKFILL_GENERATE_MISSING", True)
@@ -332,8 +351,7 @@ async def main() -> int:
 
         elapsed_minutes = (time.monotonic() - started) / 60
         target_reached = (
-            target_story_count <= 0
-            or pass_result["story_count"] >= target_story_count
+            target_story_count <= 0 or pass_result["story_count"] >= target_story_count
         )
         if target_reached and pass_result["stories_with_missing"] == 0:
             manifest["status"] = "complete"

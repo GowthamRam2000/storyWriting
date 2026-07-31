@@ -1,0 +1,379 @@
+{
+  "empire_id": "gupta-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_moon_shadow.json",
+      "id": "gupta-moon-shadow",
+      "title": "Counting the Moon's Shadow",
+      "ok": true,
+      "pages": 9,
+      "page_words": [
+        818,
+        738,
+        751,
+        753,
+        802,
+        785,
+        760,
+        687,
+        820
+      ],
+      "total_words": 6914,
+      "issues": []
+    },
+    {
+      "file": "02_hammer_daylight.json",
+      "id": "gupta-hammer-daylight",
+      "title": "Hammer Before Daylight",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        766,
+        782,
+        788,
+        754,
+        748,
+        783,
+        750
+      ],
+      "total_words": 5371,
+      "issues": []
+    },
+    {
+      "file": "03_pattern_lied.json",
+      "id": "gupta-pattern-lied",
+      "title": "The Pattern That Lied",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        738,
+        716,
+        708,
+        722,
+        694,
+        690,
+        720,
+        766
+      ],
+      "total_words": 5754,
+      "issues": []
+    },
+    {
+      "file": "04_held_the_rope.json",
+      "id": "gupta-held-the-rope",
+      "title": "I Held the Rope",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        814,
+        733,
+        715,
+        730,
+        767,
+        693,
+        740
+      ],
+      "total_words": 5192,
+      "issues": []
+    },
+    {
+      "file": "05_one_wrong_stroke.json",
+      "id": "gupta-one-wrong-stroke",
+      "title": "One Wrong Stroke",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        702,
+        688,
+        693,
+        671,
+        662,
+        711,
+        687
+      ],
+      "total_words": 4814,
+      "issues": []
+    },
+    {
+      "file": "06_coin_struck_twice.json",
+      "id": "gupta-coin-struck-twice",
+      "title": "A Coin Struck Twice",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        796,
+        767,
+        808,
+        789,
+        729,
+        715,
+        692,
+        658
+      ],
+      "total_words": 5954,
+      "issues": []
+    },
+    {
+      "file": "07_bitter_leaves.json",
+      "id": "gupta-bitter-leaves",
+      "title": "Bitter Leaves",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        794,
+        727,
+        810,
+        688,
+        785,
+        787,
+        657,
+        818
+      ],
+      "total_words": 6066,
+      "issues": []
+    },
+    {
+      "file": "08_before_the_rains.json",
+      "id": "gupta-before-the-rains",
+      "title": "Two Weeks Before the Rains",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        786,
+        761,
+        704,
+        706,
+        654,
+        724,
+        657,
+        730
+      ],
+      "total_words": 5722,
+      "issues": []
+    },
+    {
+      "file": "09_vat_that_slept.json",
+      "id": "gupta-vat-that-slept",
+      "title": "The Vat That Slept",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        763,
+        669,
+        662,
+        669,
+        686,
+        648,
+        745
+      ],
+      "total_words": 4842,
+      "issues": []
+    },
+    {
+      "file": "10_where_water_hides.json",
+      "id": "gupta-where-water-hides",
+      "title": "Where the Water Hides",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        796,
+        781,
+        779,
+        779,
+        815,
+        809,
+        788,
+        808
+      ],
+      "total_words": 6355,
+      "issues": []
+    },
+    {
+      "file": "11_green_glass_grey_ash.json",
+      "id": "gupta-green-glass-grey-ash",
+      "title": "Green Glass, Grey Ash",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        817,
+        798,
+        793,
+        809,
+        803,
+        797,
+        787
+      ],
+      "total_words": 5604,
+      "issues": []
+    },
+    {
+      "file": "12_messengers_hundred_words.json",
+      "id": "gupta-messengers-hundred-words",
+      "title": "The Messenger's Hundred Words",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        809,
+        750,
+        747,
+        710,
+        632,
+        679,
+        689,
+        636
+      ],
+      "total_words": 5652,
+      "issues": []
+    },
+    {
+      "file": "13_grass_under_frost.json",
+      "id": "gupta-grass-under-frost",
+      "title": "Grass Under Frost",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        638,
+        673,
+        652,
+        689,
+        686,
+        671
+      ],
+      "total_words": 4009,
+      "issues": []
+    },
+    {
+      "file": "14_short_by_forty.json",
+      "id": "gupta-short-by-forty",
+      "title": "Short by Forty Measures",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        811,
+        808,
+        811,
+        737,
+        779,
+        793,
+        770,
+        816
+      ],
+      "total_words": 6325,
+      "issues": []
+    },
+    {
+      "file": "15_press_must_not_stop.json",
+      "id": "gupta-press-must-not-stop",
+      "title": "The Press Must Not Stop",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        766,
+        706,
+        737,
+        762,
+        815,
+        737,
+        748,
+        795
+      ],
+      "total_words": 6066,
+      "issues": []
+    },
+    {
+      "file": "16_bricks_rang_wrong.json",
+      "id": "gupta-bricks-rang-wrong",
+      "title": "Bricks That Rang Wrong",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        760,
+        816,
+        817,
+        815,
+        816,
+        818,
+        814
+      ],
+      "total_words": 5656,
+      "issues": []
+    },
+    {
+      "file": "17_sinking_bowl.json",
+      "id": "gupta-sinking-bowl",
+      "title": "The Sinking Bowl",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        706,
+        682,
+        724,
+        750,
+        737,
+        756,
+        750,
+        774
+      ],
+      "total_words": 5879,
+      "issues": []
+    },
+    {
+      "file": "18_what_mirror_kept.json",
+      "id": "gupta-what-mirror-kept",
+      "title": "What the Mirror Kept",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        781,
+        780,
+        792,
+        751,
+        784,
+        718,
+        766
+      ],
+      "total_words": 5372,
+      "issues": []
+    },
+    {
+      "file": "19_hands_of_someone_else.json",
+      "id": "gupta-hands-of-someone-else",
+      "title": "Hands of Someone Else",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        793,
+        736,
+        802,
+        739,
+        737,
+        779,
+        700,
+        726
+      ],
+      "total_words": 6012,
+      "issues": []
+    },
+    {
+      "file": "20_note_gone_dull.json",
+      "id": "gupta-note-gone-dull",
+      "title": "A Note Gone Dull",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        761,
+        701,
+        707,
+        665,
+        722,
+        728,
+        665,
+        702
+      ],
+      "total_words": 5651,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

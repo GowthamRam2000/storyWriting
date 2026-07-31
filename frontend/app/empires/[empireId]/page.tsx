@@ -1,7 +1,7 @@
 "use client";
 
 import { useParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion";
 import {
@@ -12,12 +12,16 @@ import {
   AlertCircle,
   RefreshCw,
   LogIn,
+  Search,
+  X,
+  CheckCircle2,
 } from "lucide-react";
 import { empires } from "@/lib/empires";
 import { empireIconMap } from "@/components/icons/EmpireIcons";
 import { Story } from "@/types";
 import { LoadingDuel } from "@/components/ui/LoadingDuel";
 import { useAuthStore } from "@/stores/authStore";
+import { useReaderStore } from "@/stores/readerStore";
 import { useNavigationProgress } from "@/components/ui/NavigationProgress";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { SpeechBubble } from "@/components/ui/SpeechBubble";
@@ -30,6 +34,46 @@ interface StoriesResponse {
 
 const CRAYON_PALETTE = ["#FF9933", "#FF5C8A", "#4FC3F7", "#4FD1A8", "#FFD54F", "#9C6FE0", "#138808", "#FF6B35"];
 
+type StoryFilter = "all" | "unread" | "reading" | "finished";
+type StoryStatus = "unread" | "reading" | "finished";
+
+const FILTER_LABELS: { id: StoryFilter; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "unread", label: "Unread" },
+  { id: "reading", label: "In progress" },
+  { id: "finished", label: "Finished" },
+];
+
+function pageTotal(story: Story): number {
+  return story.pageCount || story.pages?.length || 0;
+}
+
+function StoryProgressBar({ page, total, color }: { page: number; total: number; color: string }) {
+  const percent = total > 0 ? Math.min(100, Math.round((page / total) * 100)) : 0;
+  return (
+    <div className="mt-1.5">
+      <div className="flex items-center justify-between text-[11px] font-semibold text-ink-soft">
+        <span>
+          Page {Math.max(1, page)} of {total}
+        </span>
+        <span>{percent}%</span>
+      </div>
+      <div
+        className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-stone-200"
+        role="progressbar"
+        aria-valuenow={percent}
+        aria-valuemin={0}
+        aria-valuemax={100}
+      >
+        <div
+          className="h-full rounded-full transition-[width] duration-500"
+          style={{ width: `${percent}%`, backgroundColor: color }}
+        />
+      </div>
+    </div>
+  );
+}
+
 export default function EmpireDetailPage() {
   const params = useParams<{ empireId: string }>();
   const empireId = params?.empireId;
@@ -39,22 +83,57 @@ export default function EmpireDetailPage() {
   const [stories, setStories] = useState<Story[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [query, setQuery] = useState("");
+  const [filter, setFilter] = useState<StoryFilter>("all");
   const start = useNavigationProgress((s) => s.start);
   const done = useNavigationProgress((s) => s.done);
+  const progress = useReaderStore((s) => s.progress);
+  const finishedStories = useReaderStore((s) => s.finishedStories);
+  // Progress is read from localStorage, so it is empty on the server. Render
+  // the progress-dependent UI only once the persisted store has rehydrated,
+  // otherwise the first client paint would not match the server markup.
+  const hydrated = useSyncExternalStore(
+    (onChange) => useReaderStore.persist.onFinishHydration(onChange),
+    () => useReaderStore.persist.hasHydrated(),
+    () => false,
+  );
+
+  const statusOf = useMemo(() => {
+    return (story: Story): StoryStatus => {
+      if (!hydrated) return "unread";
+      if (finishedStories.includes(story.id)) return "finished";
+      const p = progress[story.id];
+      if (!p) return "unread";
+      if (p.total > 0 && p.page >= p.total) return "finished";
+      return "reading";
+    };
+  }, [hydrated, finishedStories, progress]);
+
+  const visibleStories = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return stories.filter((s) => {
+      if (filter !== "all" && statusOf(s) !== filter) return false;
+      if (!q) return true;
+      return [s.title, s.subtitle, s.summary]
+        .filter(Boolean)
+        .some((field) => String(field).toLowerCase().includes(q));
+    });
+  }, [stories, query, filter, statusOf]);
+
+  const continueStory = useMemo(() => {
+    if (!hydrated) return null;
+    return stories.find((s) => statusOf(s) === "reading") || null;
+  }, [hydrated, stories, statusOf]);
 
   const { scrollY } = useScroll();
   const heroY = useTransform(scrollY, [0, 300], [0, 80]);
   const heroScale = useTransform(scrollY, [0, 300], [1.1, 1.2]);
   const heroOpacity = useTransform(scrollY, [0, 200], [1, 0.4]);
 
+  // The listing endpoint is public — only opening a story requires an account,
+  // so the catalog loads for signed-out visitors too.
   useEffect(() => {
-    if (!empireId || !initialized) return;
-    if (!user) {
-      setStories([]);
-      setError("");
-      setLoading(false);
-      return;
-    }
+    if (!empireId) return;
 
     let cancelled = false;
     const key = `empire-stories-${empireId}`;
@@ -85,7 +164,7 @@ export default function EmpireDetailPage() {
       cancelled = true;
       done(key);
     };
-  }, [empireId, initialized, user, start, done]);
+  }, [empireId, start, done]);
 
   if (!empire) {
     return (
@@ -128,10 +207,12 @@ export default function EmpireDetailPage() {
           <div
             className="absolute inset-0"
             style={{
-              background: `linear-gradient(135deg, ${empire.color}33 0%, ${empire.color}55 50%, ${empire.color}33 100%)`,
+              background: `linear-gradient(135deg, ${empire.color}22 0%, ${empire.color}33 50%, ${empire.color}22 100%)`,
             }}
           />
-          <div className="absolute inset-0 bg-cream/50 backdrop-blur-sm" />
+          {/* Bottom-up scrim instead of a flat veil: keeps the heading legible
+              without blurring away the only artwork on the page. */}
+          <div className="absolute inset-0 bg-gradient-to-t from-cream via-cream/70 to-transparent" />
           <div
             className="absolute inset-0 opacity-[0.08]"
             style={{
@@ -195,6 +276,54 @@ export default function EmpireDetailPage() {
       {/* Stories */}
       <div className="px-4 sm:px-6 py-10 md:py-16">
         <div className="max-w-5xl mx-auto">
+          {/* Signing in is only needed to open a story — the catalog is public. */}
+          {initialized && !user && (
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="mb-8 overflow-hidden rounded-card border-2 border-saffron/25 bg-white p-5 sm:p-6 shadow-sticker-lg"
+            >
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex items-start gap-4">
+                  <motion.div
+                    className="shrink-0"
+                    animate={{ y: [0, -5, 0] }}
+                    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                  >
+                    <StoryOwl size={56} pose="wave" />
+                  </motion.div>
+                  <div>
+                    <h3 className="font-baloo text-lg font-extrabold text-ink">
+                      Browse freely — sign in to read
+                    </h3>
+                    <p className="mt-1 max-w-xl text-sm leading-relaxed text-ink-soft">
+                      Every story from {empire.name} is listed below. A free reader account opens
+                      them and saves your progress.
+                    </p>
+                    <p className="mt-2 text-xs leading-relaxed text-ink-soft">
+                      Readers under 18 should ask a parent or guardian before creating an account.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex shrink-0 flex-col gap-2 sm:min-w-40">
+                  <Link
+                    href={`/auth/login/?redirect=${encodeURIComponent(`/empires/${empireId}/`)}`}
+                    className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-5 py-3 text-sm font-bold text-white shadow-sticker transition hover:shadow-sticker-lg"
+                  >
+                    <LogIn size={16} />
+                    Sign in
+                  </Link>
+                  <Link
+                    href={`/auth/register/?redirect=${encodeURIComponent(`/empires/${empireId}/`)}`}
+                    className="inline-flex items-center justify-center rounded-2xl border-2 border-saffron/25 bg-cream px-5 py-3 text-sm font-bold text-ink-soft transition hover:border-saffron/50"
+                  >
+                    Create account
+                  </Link>
+                </div>
+              </div>
+            </motion.div>
+          )}
+
           <div className="flex items-center justify-between mb-6 flex-wrap gap-3">
             <div className="flex items-center gap-3">
               <motion.div
@@ -205,80 +334,111 @@ export default function EmpireDetailPage() {
               </motion.div>
               <h2 className="font-baloo text-xl sm:text-2xl font-extrabold text-ink">Stories</h2>
             </div>
-            <AnimatePresence mode="wait">
-              {initialized && user && !loading && (
-                <motion.span
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  className="text-sm font-semibold text-ink-soft bg-sunshine-soft px-3 py-1 rounded-full shadow-sticker-sunshine"
-                >
-                  {stories.length} {stories.length === 1 ? "story" : "stories"}
-                </motion.span>
-              )}
-            </AnimatePresence>
+            {!loading && stories.length > 0 && (
+              <motion.span
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                className="text-sm font-semibold text-ink-soft bg-sunshine-soft px-3 py-1 rounded-full shadow-sticker-sunshine"
+              >
+                {visibleStories.length === stories.length
+                  ? `${stories.length} ${stories.length === 1 ? "story" : "stories"}`
+                  : `${visibleStories.length} of ${stories.length}`}
+              </motion.span>
+            )}
           </div>
 
-          <AnimatePresence mode="wait">
-            {!initialized && (
-              <motion.div
-                key="auth-loading"
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, transition: { duration: 0.2 } }}
-                className="rounded-card border-2 border-stone-200 bg-white/80 p-6 text-center shadow-sticker"
+          {/* Continue reading */}
+          {continueStory && (
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="mb-6"
+            >
+              <Link
+                href={`/empires/${empireId}/story/${continueStory.id}/`}
+                className="group flex items-center gap-4 rounded-card border-2 p-4 sm:p-5 shadow-sticker transition-all hover:shadow-sticker-lg"
+                style={{ borderColor: empire.color + "66", backgroundColor: empire.color + "0F" }}
               >
-                <p className="font-baloo text-base font-bold text-ink">Checking your reader account...</p>
-              </motion.div>
-            )}
-
-            {initialized && !user && (
-              <motion.div
-                key="signin-required"
-                initial={{ opacity: 0, y: 12, scale: 0.98 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, transition: { duration: 0.2 } }}
-                className="overflow-hidden rounded-card border-2 border-saffron/25 bg-white p-5 sm:p-7 shadow-sticker-lg"
-              >
-                <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-                  <div className="flex items-start gap-4">
-                    <motion.div
-                      className="shrink-0"
-                      animate={{ y: [0, -5, 0] }}
-                      transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                    >
-                      <StoryOwl size={64} pose="wave" />
-                    </motion.div>
-                    <div>
-                      <h3 className="font-baloo text-xl font-extrabold text-ink">Sign in to read stories</h3>
-                      <p className="mt-1 max-w-xl text-sm leading-relaxed text-ink-soft">
-                        Create a free reader account to open the stories from {empire.name} and save your progress.
-                      </p>
-                      <p className="mt-2 text-xs leading-relaxed text-ink-soft">
-                        Readers under 18 should ask a parent or guardian before creating an account.
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex shrink-0 flex-col gap-2 sm:min-w-40">
-                    <Link
-                      href={`/auth/login/?redirect=${encodeURIComponent(`/empires/${empireId}/`)}`}
-                      className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-5 py-3 text-sm font-bold text-white shadow-sticker transition hover:shadow-sticker-lg"
-                    >
-                      <LogIn size={16} />
-                      Sign in
-                    </Link>
-                    <Link
-                      href={`/auth/register/?redirect=${encodeURIComponent(`/empires/${empireId}/`)}`}
-                      className="inline-flex items-center justify-center rounded-2xl border-2 border-saffron/25 bg-cream px-5 py-3 text-sm font-bold text-ink-soft transition hover:border-saffron/50"
-                    >
-                      Create account
-                    </Link>
-                  </div>
+                <div
+                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white shadow-sticker"
+                  style={{ backgroundColor: empire.color }}
+                >
+                  <BookOpen size={22} />
                 </div>
-              </motion.div>
-            )}
+                <div className="min-w-0 flex-1">
+                  <p className="text-[11px] font-bold uppercase tracking-wide text-ink-soft">
+                    Continue reading
+                  </p>
+                  <p className="truncate font-baloo text-base font-bold text-ink">
+                    {continueStory.title}
+                  </p>
+                  <StoryProgressBar
+                    page={progress[continueStory.id]?.page ?? 0}
+                    total={progress[continueStory.id]?.total || pageTotal(continueStory)}
+                    color={empire.color || "#FF9933"}
+                  />
+                </div>
+                <ChevronRight
+                  size={20}
+                  className="shrink-0 text-ink-soft transition-transform group-hover:translate-x-1"
+                />
+              </Link>
+            </motion.div>
+          )}
 
-            {initialized && user && loading && (
+          {/* Search + filters */}
+          {!loading && !error && stories.length > 0 && (
+            <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <div className="relative flex-1">
+                <Search
+                  size={17}
+                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-ink-soft"
+                />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Search these stories…"
+                  aria-label="Search stories"
+                  className="w-full rounded-2xl border-2 border-stone-200 bg-white py-2.5 pl-11 pr-10 text-sm text-ink shadow-sticker outline-none transition focus:border-saffron/60"
+                />
+                {query && (
+                  <button
+                    onClick={() => setQuery("")}
+                    aria-label="Clear search"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-ink-soft transition hover:bg-stone-100"
+                  >
+                    <X size={15} />
+                  </button>
+                )}
+              </div>
+              {hydrated && (
+                <div className="flex flex-wrap gap-2" role="group" aria-label="Filter stories">
+                  {FILTER_LABELS.map((f) => {
+                    const active = filter === f.id;
+                    return (
+                      <button
+                        key={f.id}
+                        onClick={() => setFilter(f.id)}
+                        aria-pressed={active}
+                        className={`rounded-full border-2 px-3.5 py-1.5 text-xs font-bold transition ${
+                          active
+                            ? "border-transparent text-white shadow-sticker"
+                            : "border-stone-200 bg-white text-ink-soft hover:border-stone-300"
+                        }`}
+                        style={active ? { backgroundColor: empire.color } : undefined}
+                      >
+                        {f.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          )}
+
+          <AnimatePresence mode="wait">
+            {loading && (
               <motion.div
                 key="loading"
                 exit={{ opacity: 0, transition: { duration: 0.25 } }}
@@ -291,7 +451,7 @@ export default function EmpireDetailPage() {
               </motion.div>
             )}
 
-            {initialized && user && error && !loading && (
+            {error && !loading && (
               <motion.div
                 key="error"
                 initial={{ opacity: 0, y: 10 }}
@@ -318,7 +478,7 @@ export default function EmpireDetailPage() {
               </motion.div>
             )}
 
-            {initialized && user && !loading && !error && stories.length === 0 && (
+            {!loading && !error && stories.length === 0 && (
               <motion.div
                 key="empty"
                 initial={{ opacity: 0, scale: 0.95 }}
@@ -345,7 +505,34 @@ export default function EmpireDetailPage() {
               </motion.div>
             )}
 
-            {initialized && user && !loading && !error && stories.length > 0 && (
+            {!loading && !error && stories.length > 0 && visibleStories.length === 0 && (
+              <motion.div
+                key="no-matches"
+                initial={{ opacity: 0, scale: 0.96 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0 }}
+                className="text-center py-16"
+              >
+                <StoryOwl size={72} pose="oops" />
+                <h3 className="font-baloo mt-4 text-lg font-bold text-ink">
+                  Nothing here yet
+                </h3>
+                <p className="mx-auto mt-1 max-w-md text-sm text-ink-soft">
+                  No stories match your search and filter.
+                </p>
+                <button
+                  onClick={() => {
+                    setQuery("");
+                    setFilter("all");
+                  }}
+                  className="mt-4 rounded-2xl bg-saffron px-5 py-2.5 text-sm font-bold text-white shadow-sticker transition hover:shadow-sticker-lg"
+                >
+                  Clear search and filters
+                </button>
+              </motion.div>
+            )}
+
+            {!loading && !error && visibleStories.length > 0 && (
               <motion.div
                 key="stories"
                 initial={{ opacity: 0 }}
@@ -353,11 +540,14 @@ export default function EmpireDetailPage() {
                 transition={{ duration: 0.4 }}
                 className="space-y-4"
               >
-                {stories.map((story, i) => {
+                {visibleStories.map((story, i) => {
                   const storyHref = `/empires/${empireId}/story/${story.id}/`;
                   const crayonColor = CRAYON_PALETTE[i % CRAYON_PALETTE.length];
                   const hasImage = !!(story.imageUrls && story.imageUrls.length > 0);
                   const firstLetter = story.title?.[0]?.toUpperCase() || "📖";
+                  const status = statusOf(story);
+                  const total = progress[story.id]?.total || pageTotal(story);
+                  const readTime = story.estimatedReadTimeMin;
 
                   const cardContent = (
                     <>
@@ -384,7 +574,7 @@ export default function EmpireDetailPage() {
                             <span style={{ textShadow: "2px 2px 0 rgba(0,0,0,0.15)" }}>{firstLetter}</span>
                           )}
                           <span className="text-xs font-bold opacity-90 bg-black/20 px-2 py-0.5 rounded-full">
-                            {story.pages?.length || 0} pages
+                            {pageTotal(story)} pages
                           </span>
                         </div>
                       </div>
@@ -402,6 +592,12 @@ export default function EmpireDetailPage() {
                               <p className="text-sm text-ink-soft mt-0.5 truncate">{story.subtitle}</p>
                             )}
                           </div>
+                          {status === "finished" && (
+                            <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-mint-soft px-2.5 py-1 text-[11px] font-bold text-mint-ink">
+                              <CheckCircle2 size={12} />
+                              Finished
+                            </span>
+                          )}
                         </div>
 
                         {story.summary && (
@@ -410,8 +606,28 @@ export default function EmpireDetailPage() {
                           </p>
                         )}
 
-                        <div className="flex items-center gap-3 sm:gap-4 mt-auto pt-3 text-xs text-ink-soft">
-                          <span className="font-semibold">{story.pages?.length || 0} pages</span>
+                        {/* Page count already sits on the thumbnail — this row
+                            carries reading time and progress instead. */}
+                        <div className="mt-auto pt-3">
+                          {status === "reading" ? (
+                            <StoryProgressBar
+                              page={progress[story.id]?.page ?? 0}
+                              total={total}
+                              color={empire.color || "#FF9933"}
+                            />
+                          ) : (
+                            <div className="flex items-center gap-3 text-xs text-ink-soft">
+                              {readTime ? (
+                                <span className="inline-flex items-center gap-1 font-semibold">
+                                  <Clock size={12} />
+                                  {readTime} min read
+                                </span>
+                              ) : null}
+                              {status === "unread" && hydrated && (
+                                <span className="font-semibold opacity-70">Not started</span>
+                              )}
+                            </div>
+                          )}
                         </div>
                       </div>
 
@@ -422,7 +638,7 @@ export default function EmpireDetailPage() {
                         initial={false}
                         whileHover={{ scale: 1.1 }}
                       >
-                        <span>Read me!</span>
+                        <span>{status === "reading" ? "Continue" : "Read me!"}</span>
                         <ChevronRight size={14} />
                       </motion.div>
                     </>
@@ -433,7 +649,7 @@ export default function EmpireDetailPage() {
                       key={story.id}
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: i * 0.08, type: "spring", stiffness: 240, damping: 20 }}
+                      transition={{ delay: Math.min(i, 6) * 0.05, type: "spring", stiffness: 240, damping: 20 }}
                       whileHover={{ scale: 1.01, y: -2, rotate: -0.3 }}
                       whileTap={{ scale: 0.99 }}
                     >
@@ -447,7 +663,7 @@ export default function EmpireDetailPage() {
                         </Link>
                       ) : (
                         <Link
-                          href={`/auth/login?redirect=${encodeURIComponent(storyHref)}`}
+                          href={`/auth/login/?redirect=${encodeURIComponent(storyHref)}`}
                           className="group flex flex-col md:flex-row gap-4 sm:gap-5 rounded-card border-2 border-stone-200 bg-white p-4 sm:p-5 shadow-sticker hover:shadow-sticker-lg hover:border-[var(--hover-border)] transition-all duration-300 relative overflow-hidden"
                           style={{ "--hover-border": empire.color + "55" } as React.CSSProperties}
                         >

@@ -175,7 +175,7 @@ export default function RegisterForm() {
             onChange={(e) => setName(e.target.value)}
             required
             className={inputClass}
-            placeholder="Arjun"
+            autoComplete="name"
           />
         </div>
 
@@ -187,7 +187,7 @@ export default function RegisterForm() {
             onChange={(e) => setEmail(e.target.value)}
             required
             className={inputClass}
-            placeholder="arjun@example.com"
+            autoComplete="email"
           />
         </div>
 
@@ -201,6 +201,7 @@ export default function RegisterForm() {
               required
               className={`${inputClass} pr-10`}
               placeholder="Min 8 characters"
+              autoComplete="new-password"
             />
             <button
               type="button"

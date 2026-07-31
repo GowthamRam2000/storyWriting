@@ -3,6 +3,7 @@ import { getFirebaseDb } from "@/lib/firebase";
 import type { AgeBand, UserConsentProfile } from "@/types/user-consent";
 
 export const CONSENT_VERSION = "2026-07";
+export const FICTION_NOTICE_VERSION = "2026-07";
 
 export const AGE_BAND_LABELS: Record<AgeBand, string> = {
   under_13: "Under 13",
@@ -63,4 +64,23 @@ export async function getUserConsentProfile(
   const snap = await getDoc(doc(db, "users", uid));
   if (!snap.exists()) return null;
   return snap.data() as UserConsentProfile;
+}
+
+export async function hasAcknowledgedCurrentFictionNotice(uid: string): Promise<boolean> {
+  const profile = await getUserConsentProfile(uid);
+  return profile?.fictionNoticeVersion === FICTION_NOTICE_VERSION;
+}
+
+export async function acknowledgeCurrentFictionNotice(uid: string): Promise<void> {
+  const now = new Date().toISOString();
+  const db = getFirebaseDb();
+  await setDoc(
+    doc(db, "users", uid),
+    {
+      fictionNoticeVersion: FICTION_NOTICE_VERSION,
+      fictionNoticeAcknowledgedAt: now,
+      updatedAt: now,
+    },
+    { merge: true },
+  );
 }

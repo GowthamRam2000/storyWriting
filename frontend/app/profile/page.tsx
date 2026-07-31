@@ -10,8 +10,10 @@ import { motion } from "framer-motion";
 import {
   BookOpen,
   Bookmark,
+  CheckCircle2,
   ChevronRight,
   Clock,
+  Loader2,
   Shield,
   Star,
 } from "lucide-react";
@@ -20,9 +22,11 @@ import { apiUrl } from "@/lib/backend-url";
 import {
   AGE_BAND_LABELS,
   getUserConsentProfile,
+  isMinorAgeBand,
   maskEmail,
+  saveUserConsentProfile,
 } from "@/lib/user-consent";
-import type { UserConsentProfile } from "@/types/user-consent";
+import type { AgeBand, UserConsentProfile } from "@/types/user-consent";
 import type { Story } from "@/types";
 import { StatsSkeleton, BookmarkListSkeleton } from "@/components/ui/Skeleton";
 import { AchievementBadge } from "@/components/ui/Badge";
@@ -57,6 +61,12 @@ export default function ProfilePage() {
   const router = useRouter();
   const [consentProfile, setConsentProfile] = useState<UserConsentProfile | null>(null);
   const [consentLoading, setConsentLoading] = useState(true);
+  const [consentSaving, setConsentSaving] = useState(false);
+  const [consentError, setConsentError] = useState("");
+  const [ageBand, setAgeBand] = useState<AgeBand | "">("");
+  const [parentName, setParentName] = useState("");
+  const [parentEmail, setParentEmail] = useState("");
+  const [consentConfirmed, setConsentConfirmed] = useState(false);
   const [storyTitles, setStoryTitles] = useState<Record<string, string>>({});
 
   useEffect(() => {
@@ -151,10 +161,42 @@ export default function ProfilePage() {
 
   const unlockedIds = new Set(achievements.map((a) => a.id));
   const hasConsent = Boolean(consentProfile?.consentVersion && consentProfile?.ageBand);
+  const hasFictionNotice = Boolean(consentProfile?.fictionNoticeVersion);
   const consentDate =
     formatConsentDate(consentProfile?.parentConsentAt) ||
     formatConsentDate(consentProfile?.adultAffirmedAt) ||
     formatConsentDate(consentProfile?.updatedAt);
+
+  const saveMissingConsent = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!ageBand || !consentConfirmed || !user.email) {
+      setConsentError("Select an age band and confirm the consent statement.");
+      return;
+    }
+    if (isMinorAgeBand(ageBand) && (!parentName.trim() || !parentEmail.trim())) {
+      setConsentError("Parent or guardian name and email are required for readers under 18.");
+      return;
+    }
+
+    setConsentSaving(true);
+    setConsentError("");
+    try {
+      await saveUserConsentProfile({
+        uid: user.uid,
+        displayName: user.displayName || "Reader",
+        email: user.email,
+        ageBand,
+        parentName: isMinorAgeBand(ageBand) ? parentName.trim() : undefined,
+        parentEmail: isMinorAgeBand(ageBand) ? parentEmail.trim() : undefined,
+      });
+      setConsentProfile(await getUserConsentProfile(user.uid));
+    } catch (error) {
+      console.error("Failed to save consent profile:", error);
+      setConsentError("We could not save your consent details. Please try again.");
+    } finally {
+      setConsentSaving(false);
+    }
+  };
 
   return (
     <main className="min-h-screen bg-cream px-4 sm:px-6 py-12 sm:py-16">
@@ -234,12 +276,91 @@ export default function ProfilePage() {
                   <dd className="text-ink-soft">{consentDate}</dd>
                 </div>
               )}
+              {hasFictionNotice && (
+                <div className="flex flex-wrap gap-x-2">
+                  <dt className="font-bold text-ink">Fiction notice:</dt>
+                  <dd className="inline-flex items-center gap-1 text-emerald-700">
+                    <CheckCircle2 size={14} /> Acknowledged
+                    {formatConsentDate(consentProfile?.fictionNoticeAcknowledgedAt)
+                      ? ` on ${formatConsentDate(consentProfile?.fictionNoticeAcknowledgedAt)}`
+                      : ""}
+                  </dd>
+                </div>
+              )}
             </dl>
           ) : (
-            <p className="text-sm text-ink-soft font-baloo leading-relaxed">
-              Consent information is not on file. Please update consent by contacting support or
-              re-registering.
-            </p>
+            <div className="space-y-4 font-baloo">
+              {hasFictionNotice && (
+                <p className="flex items-center gap-2 text-sm font-semibold text-emerald-700">
+                  <CheckCircle2 size={16} /> Fiction notice acknowledged
+                </p>
+              )}
+              <p className="text-sm leading-relaxed text-ink-soft">
+                This account was created before age and consent details were recorded. Complete
+                them here once; you do not need to re-register.
+              </p>
+              <form onSubmit={saveMissingConsent} className="max-w-xl space-y-3">
+                <label className="block text-sm font-bold text-ink" htmlFor="profile-age-band">
+                  Age band
+                </label>
+                <select
+                  id="profile-age-band"
+                  value={ageBand}
+                  onChange={(event) => setAgeBand(event.target.value as AgeBand | "")}
+                  className="w-full rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm text-ink outline-none focus:border-saffron focus:ring-4 focus:ring-saffron/15"
+                  required
+                >
+                  <option value="" disabled>Select your age</option>
+                  <option value="under_13">Under 13</option>
+                  <option value="13_17">13–17</option>
+                  <option value="18_plus">18 or older</option>
+                </select>
+
+                {ageBand && isMinorAgeBand(ageBand) && (
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    <input
+                      value={parentName}
+                      onChange={(event) => setParentName(event.target.value)}
+                      placeholder="Parent or guardian name"
+                      className="rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm outline-none focus:border-saffron"
+                      required
+                    />
+                    <input
+                      type="email"
+                      value={parentEmail}
+                      onChange={(event) => setParentEmail(event.target.value)}
+                      placeholder="Parent or guardian email"
+                      className="rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm outline-none focus:border-saffron"
+                      required
+                    />
+                  </div>
+                )}
+
+                <label className="flex items-start gap-2 text-sm leading-relaxed text-ink-soft">
+                  <input
+                    type="checkbox"
+                    checked={consentConfirmed}
+                    onChange={(event) => setConsentConfirmed(event.target.checked)}
+                    className="mt-1 h-4 w-4 rounded border-stone-300 text-saffron focus:ring-saffron"
+                  />
+                  <span>
+                    {ageBand && isMinorAgeBand(ageBand)
+                      ? "I confirm that a parent or guardian approves this account and agrees to the Terms and Privacy Policy."
+                      : "I confirm that I am 18 or older and agree to the Terms and Privacy Policy."}
+                  </span>
+                </label>
+
+                {consentError && <p className="text-sm font-semibold text-red-700">{consentError}</p>}
+                <button
+                  type="submit"
+                  disabled={consentSaving}
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-indiaNavy px-5 py-2.5 text-sm font-bold text-white shadow-sticker transition hover:bg-indiaNavy/90 disabled:opacity-60"
+                >
+                  {consentSaving && <Loader2 size={16} className="animate-spin" />}
+                  Save consent details
+                </button>
+              </form>
+            </div>
           )}
         </motion.div>
 

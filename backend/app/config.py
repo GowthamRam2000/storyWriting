@@ -79,9 +79,7 @@ class Settings(BaseSettings):
     vertex_ai_imagen_model: str = Field(default="gemini-3.1-flash-lite-image")
     vertex_ai_imagen_models: str = Field(
         default=(
-            "gemini-3.1-flash-lite-image,"
-            "gemini-2.5-flash-image,"
-            "imagen-4.0-generate-001"
+            "gemini-3.1-flash-lite-image,gemini-2.5-flash-image,imagen-4.0-generate-001"
         )
     )
 
@@ -146,13 +144,17 @@ class Settings(BaseSettings):
     # Sarvam reader Q&A
     sarvam_api_key: str = Field(default="")
     sarvam_base_url: str = Field(default="https://api.sarvam.ai")
-    sarvam_model: str = Field(default="sarvam-30b")
+    sarvam_model: str = Field(default="sarvam-105b")
     sarvam_top_p: float = Field(default=1.0, ge=0.0, le=1.0)
-    sarvam_reasoning_effort: str = Field(default="low")
+    sarvam_reasoning_effort: str = Field(default="none")
     sarvam_max_requests_per_minute: int = Field(default=40, ge=1, le=600)
     sarvam_timeout_seconds: float = Field(default=90.0, ge=5.0)
     reader_qa_daily_limit: int = Field(default=30, ge=1, le=500)
     reader_qa_max_tokens: int = Field(default=4096, ge=128, le=4096)
+    # Smallest token batch flushed to the SSE client; also the lookahead used to
+    # withhold the machine-only <<<OWL_META>>> tail from the streamed answer.
+    reader_qa_stream_chunk_min_chars: int = Field(default=24, ge=1, le=2048)
+    reader_qa_thread_max_messages: int = Field(default=20, ge=2, le=200)
 
     # Ollama Cloud
     ollama_cloud_api_key: str = Field(

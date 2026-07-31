@@ -1,0 +1,42 @@
+# Mysore Wave 4 Literary Review
+
+Scope: stories 11–13, judged against their `INDEX.yaml` contracts, the Maratha-grade quality bar, the established Wave 1–3 peer standard, and a direct spot comparison with *One Toll After Bassein*. `QUALITY_REPORT.json` records 13/13 mechanical PASS; that is treated only as a prerequisite.
+
+## Scoreboard
+
+| Story | Verdict | Literary finding |
+|---|---|---|
+| 11 — *The Sickles Beneath the Casings* | **PASS** | The repaired final exit now keeps the finished sickle with the first farmer, carries exactly seven unfinished blanks past the three molds, and leaves the surrendered bellows working above them without a scene reset. |
+| 12 — *The Red Skein at the Vat Bottom* | **PASS** | Peer-comparable: ownership, shade, twist, fuel, and loom width remain distinct accounts, and Kaveri's exact separation costs both the supplier order and the household warp. |
+| 13 — *Two Processions, One Drum* | **PASS** | Peer-comparable: sound itself proves the impossible booking, adult claims stay economic rather than communal, and the pawned drum, bare peg, and absent bass line make the loss audible. |
+
+## 11 — The Sickles Beneath the Casings — PASS
+
+- **Opening and progression:** Nagamani stops the furnace basket in sentence one, and the curved blank, punched tang, cold mouth, and Rudrappa's order make ownership and irreversibility immediate. The pages advance through the farmers' present need, Zohra Bee's refused certification, Kariyappa's bellows refusal, two additional punched pieces, Nagamani's physical interception, the reduced casting, and loss of the hearth.
+- **Refusal and agency:** Rudrappa protects the fuel allotment and casing account rather than acting as a simple thief; Kariyappa refuses both later coin and participation in melting his customers' work; Zohra Bee refuses a false full lot without canceling the actual shortage; Sadiq Khan refuses to turn exposure into pardon. Nagamani uses tongs and rake to identify the iron, empties the basket before irreversible heat, lays all eight punches upward, blocks the lifting chain, and accepts the smaller count.
+- **Work texture, cost, and ending design:** Casing scrap, tangs, ownership punch, slag pan, chalk line, bellows rope, rake, lifting chain, molds, nested shells, inspection hammer, sharpening stone, and nicked sickles all carry action. The bellows and next hearth pass to another crew, three molds remain empty, and three farming households reach cutting days without enough new edges. The ending—visible punches on unfinished iron beneath another crew's bellows—is distinctive and costly.
+- **Original finding:** Page 7 established one finished sickle plus seven unfinished punched pieces, sent the finished tool away with one farmer and the old tools away with the other two, then reset the action by restoring the finished sickle and seven blanks at the small forge after Kariyappa had carried the blanks past the foundry.
+- **Original patch note:** Replace the final passage with one continuous exit in which Kariyappa carries exactly seven unfinished punched blanks past the three empty molds while the new crew works Rudrappa's bellows; keep the finished sickle with the first farmer and the old nicked tools with the other two, with no return to the forge or second pause.
+- **Language, INDEX, and culture:** The repaired prose is clean: no soft compound, meta scaffold, duplicated paragraph, weapons lecture, or official absolution appears. Farm-tool and arsenal work coexist without making religion or community the dispute, and the fictional foundry account is never presented as documented policy.
+
+## 12 — The Red Skein at the Vat Bottom — PASS
+
+- **Opening and progression:** The shell knocks against Kaveri's thumb in the first sentence, immediately interrupting the attractive red lot with an ownership claim. Dry comparison reveals nine matches; the household warp becomes the proposed subsidy; Jannat Bee refuses altered color and lost time; the second bath weakens the failures; Kaveri separates the full count; and restitution opens a permanent gap in the family warp.
+- **Refusal and agency:** Dorasetty's concealment grows from fuel debt and scarce work, not casual malice. Lakshmamma refuses to surrender the entire prepared warp, Jannat Bee refuses both later coin and false completion, and Appaji Rao refuses near shades and damaged twist under one seal. Kaveri bars the vat with the stirring stick, refuses another bath for Jannat Bee's silk, arranges the comparison rows, and names not merely the borrowed skein but every failed contract loop.
+- **Work texture, cost, and ending:** Wet and dry shade, shell knot, white comparison cloth, cotton ties, lease sticks, vat stick, loosened twist, seal cord, wax, fuel tokens, cutting knife, and separate rods make dyeing and ownership inseparable. Nine skeins leave at reduced fee; the next lot and fuel advance vanish; Jannat Bee's useful date is gone; and the family's own saree cannot be woven at its planned width. The dark marked skein, closed vat, three unsealed failures, and bare warp strip prevent restitution from becoming repair.
+- **Language, INDEX, and culture:** Names, seven-page causal shape, customer ownership, reduced lot, lost order, narrowed warp, and ending signature hold. No soft label, outline residue, repeated color lesson, stock closer, or modern dye-system analogy appears. Ceremony and saree work are specific household obligations rather than universalized cultural claims; mixed names never become the conflict.
+
+## 13 — Two Processions, One Drum — PASS
+
+- **Opening and progression:** Yellow and green advance cords appear on the same drum brace in the first sentence as both sponsors arrive. Player arithmetic fails in sound, spent advances block refund, the processions converge, Vasanti stops after one note, the replacement group names its late price, the drum is pawned, and Kamalam's departure makes the old arrangement impossible even if the drum returns.
+- **Refusal and agency:** Seshanna's evasion is materially grounded in reeds, brace repair, food, and delayed wages. Kamalam refuses to perform two percussion parts with one body; Govindayya refuses a reduced group; Rahmat Saheb refuses private delay that makes his route the public loser; the replacement leader refuses promise-priced work. Vasanti exposes both cords, moves the bass drum between the banners, names the double booking, refuses the false start, and accepts pawning the instrument tied to her own sound.
+- **Work texture, cost, and ending:** Warmed reed, charcoal-heated head, braces, laces, carrying straps, player pegs, fee knots, route banners, instrument case, pawn rope, and the missing bass answer all do narrative work. The entire fee and drum go toward remedy, both sponsor lists close, and Kamalam joins the replacement group. The drum hanging through both cord holes, Seshanna's bare peg, and Vasanti fingering a breathless opening are memorable without becoming souvenir, applause, or restored standing.
+- **Language, INDEX, and culture:** All named actors, double-booking engine, public admission, fee transfer, pawn, lost bookings, Kamalam's move, and ending signature are honored. No soft compound, meta scaffold, crowd padding, music-history lecture, sacred-doctrine claim, or communal blame appears. Hindu and Muslim sponsors are equally bounded commercial claimants; the conflict remains the sold hour and shared ensemble rather than either procession's faith.
+
+## Focused re-review
+
+- **11 page 7 continuity finding — ADDRESSED.** The one finished sickle leaves with the first farmer, while the other two farmers leave with their old nicked tools. Nagamani then sets out seven unfinished punched pieces, and Kariyappa carries exactly those seven in one open bundle past the three empty casing molds and through the foundry gate. Above Nagamani, the replacement crew continues working Rudrappa's surrendered bellows. The scene does not return to the smaller forge, no departed tool reappears, no eighth punch is claimed in the bundle, and the final line carries the loss forward to the waiting fields. The repair preserves the contracted ownership, delayed harvest work, empty molds, lost hearth, and bellows transfer without introducing a new language or cultural-sensitivity defect.
+
+## Wave verdict
+
+**Wave 4 literary PASS.** Story 11 is **PASS**, story 12 is **PASS**, and story 13 is **PASS**. The focused story 11 continuity repair is addressed with no residual reset, count drift, or cultural-sensitivity issue.

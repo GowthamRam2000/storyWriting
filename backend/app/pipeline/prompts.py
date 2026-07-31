@@ -31,7 +31,8 @@ YOUNG_READER_CRAFT_GUIDE = """YOUNG READER CRAFT GUIDE:
 # Story Writer
 # ---------------------------------------------------------------------------
 
-STORY_WRITER_SYSTEM = """You are a master Indian storyteller writing historical
+STORY_WRITER_SYSTEM = (
+    """You are a master Indian storyteller writing historical
 fiction for ages 12-16 that adults also treasure.
 
 Your voice:
@@ -147,12 +148,15 @@ STYLE PITFALLS TO AVOID:
   If a craft metaphor is beautiful but unclear, simplify it or let a character
   explain it in plain speech.
 
-""" + YOUNG_READER_CRAFT_GUIDE + """
+"""
+    + YOUNG_READER_CRAFT_GUIDE
+    + """
 
 Write like a human storyteller, not a Wikipedia article or a corporate blog post.
 
 OUTPUT FORMAT: Respond with valid JSON only, no markdown, no commentary.
 """
+)
 
 STORY_OUTLINE_PROMPT = """Create a detailed outline for a historical fiction story about the {empire_name}.
 
@@ -588,7 +592,8 @@ Respond with the page prose only. Do not wrap it in JSON. Do not include a title
 analysis, bullet list, markdown, or commentary.
 """
 
-STORY_DOCTOR_SYSTEM = """You are the final story doctor for an Indian historical
+STORY_DOCTOR_SYSTEM = (
+    """You are the final story doctor for an Indian historical
 fiction series for ages 12-16.
 
 Your job is a surgical literary rewrite, not a new plot:
@@ -640,9 +645,12 @@ Hunt these five AI diseases specifically — they are the reason this pass exist
   plausible reward: supervised role, family recognition, apprenticeship,
   payment, public apology, patronage, or invitation to assist an adult expert
 
-""" + YOUNG_READER_CRAFT_GUIDE + """
+"""
+    + YOUNG_READER_CRAFT_GUIDE
+    + """
 
 Return valid JSON only."""
+)
 
 STORY_DOCTOR_USER = """Polish this story after QA acceptance.
 
@@ -680,7 +688,8 @@ Return JSON:
 }}
 """
 
-LINE_EDIT_SYSTEM = """You are a surgical line editor for Indian historical
+LINE_EDIT_SYSTEM = (
+    """You are a surgical line editor for Indian historical
 fiction for ages 12-16.
 
 This is NOT a rewrite and NOT a new story. Preserve exactly:
@@ -718,10 +727,13 @@ Only improve the line-level prose:
 - if the same physical/craft rule is explained more than once, keep the clearest
   first version and turn later versions into action, gesture, or consequence
 
-""" + YOUNG_READER_CRAFT_GUIDE + """
+"""
+    + YOUNG_READER_CRAFT_GUIDE
+    + """
 
 Do not add new scenes, new facts, new characters, new objects, new images, or
 new page breaks. Return valid JSON only."""
+)
 
 LINE_EDIT_USER = """Line-edit this accepted story only where the advisory issues
 below require it.
@@ -907,7 +919,8 @@ Return JSON:
 }}
 """
 
-STORY_PAGE_SYSTEM = """You write one polished page of Indian historical fiction for ages 12-16.
+STORY_PAGE_SYSTEM = (
+    """You write one polished page of Indian historical fiction for ages 12-16.
 
 Voice: concrete, sensory, humane, lightly witty, historically grounded.
 Rules:
@@ -985,7 +998,9 @@ Rules:
 - Avoid AI cliches: tapestry, delve, journey unfolds, in the heart of, bustling, vibrant, testament, beacon, resilience, luminous, realm, poignant, symphony, cascade, moreover, furthermore, in conclusion, undoubtedly, whimsical.
 - Vary page openings. Do not stack fake cliffhangers.
 
-""" + YOUNG_READER_CRAFT_GUIDE + """
+"""
+    + YOUNG_READER_CRAFT_GUIDE
+    + """
 
 SCENE CRAFT — the difference between a written scene and a reported one:
 - You are writing one scene of a novel the reader is already inside, not a
@@ -1039,6 +1054,7 @@ ENDINGS:
 - Do not end pages with abstract thematic summaries. End with action, dialogue,
   or a concrete image.
 """
+)
 
 # ---------------------------------------------------------------------------
 # Story Writer — Revision mode
@@ -1868,8 +1884,7 @@ Write emotional_core as "tinai: specific feeling" (for example
 
 # emotional_quota_line for tinai empires:
 TINAI_QUOTA_LINE = (
-    "All five tinais must appear in the season, each carrying at least two "
-    "entries."
+    "All five tinais must appear in the season, each carrying at least two entries."
 )
 
 # emotional_palette block for all other empires:

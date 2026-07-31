@@ -18,6 +18,17 @@ This repository is two things, and the second one surprised us more than the fir
 
 2. **An objective benchmark for creative writing** — which we did not set out to build. We set out to write *good* stories. In the attempt we learned that frontier models can't yet do that reliably, that their failures are surprisingly *specific*, and that specificity is exactly what makes long-form creative writing one of the better underused benchmarks for measuring frontier progress. This README is mostly about that.
 
+## Built with GPT Sol and GPT Terra
+
+Indian Empires also became an experiment in **human-directed, multi-agent creative work**. Two specialized GPT collaborators played distinct roles in the curated authoring path:
+
+- **GPT Sol — story architect and lead writer.** Sol helped turn an empire, occupation, place, and historical constraint into a complete dramatic premise; drafted and repaired long-form prose; and protected character motivation, scene momentum, and earned endings across multiple pages.
+- **GPT Terra — adversarial editor and verifier.** Terra challenged convenient plot turns, continuity gaps, period-breaking language, weak emotional payoffs, repeated AI phrasing, political or religious sensitivity, and illustrations that did not match their scenes.
+
+They were not asked to agree with each other. Sol's work had to survive Terra's critique, deterministic quality gates, and a final human read before publication. Failed drafts were repaired surgically or rejected rather than published merely because they were fluent.
+
+This is separate from the configurable production generation pipeline described below. Sol and Terra were **creative collaborators used during selected agent-authored and editorial batches**, not hidden runtime dependencies. The design, division of responsibility, safeguards, and limitations are documented in **[docs/AI_COLLABORATION.md](docs/AI_COLLABORATION.md)**.
+
 ---
 
 ## The thing we actually found
@@ -116,6 +127,14 @@ docs/                  architecture, API spec, writing-voice guide
 
 ## Running it locally
 
+### Prerequisites
+
+- Python 3.14 and [`uv`](https://docs.astral.sh/uv/)
+- Node.js 22+
+- A Firebase project with Authentication and Firestore
+- A Google Cloud project with Vertex AI and Cloud Storage enabled
+- Optional provider credentials for the model routes you enable
+
 **Backend** (Python 3.14, [uv](https://docs.astral.sh/uv/)):
 
 ```bash
@@ -134,6 +153,15 @@ npm run dev
 ```
 
 Configuration is entirely environment-driven — see [`.env.example`](.env.example) for the full list of keys (Firebase, Vertex/Gemini, GCS, Sarvam). No secret is committed; you supply your own.
+
+For a deeper setup and operating guide, see:
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Firebase setup](docs/FIREBASE_SETUP.md)
+- [API specification](docs/API_SPEC.md)
+- [AI collaboration: GPT Sol and Terra](docs/AI_COLLABORATION.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
 
 ## Roadmap
 

@@ -1,0 +1,614 @@
+#!/usr/bin/env python3
+"""Quality-gate agent-authored empire stories before Firestore publish.
+
+Usage:
+  backend/.venv/bin/python scripts/gate_agent_stories.py --empire pallava-empire
+  backend/.venv/bin/python scripts/gate_agent_stories.py --empire pallava-empire --expect 10
+
+Enforces length/anachronism checks plus Maratha-grade hygiene from the
+agent-story-author skill: meta hooks, paragraph loops, soft AI labels,
+immersion lectures, cross-file shared sentences, INDEX name uniqueness.
+
+Does NOT call Gemini/Ollama/Kimi.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "backend"))
+
+from app.pipeline.nodes import (  # noqa: E402
+    _WEAK_OPENING_PHRASES,
+    _banned_phrase_hits,
+    _get_empire_anachronism_replacements,
+)
+
+MIN_PAGES = 6
+MAX_PAGES = 10
+MIN_WORDS = 620
+MAX_WORDS = 820
+TARGET_AGE = 12
+
+META_HOOK_RE = re.compile(
+    r"\bhook of (?:morning|evening|night|dawn|day)\b|"
+    r"^\s*beat\s*:|"
+    r"\bpage goal\s*:|"
+    r"\bmust_include\s*:|"
+    r"\bemotional_tone\s*:",
+    re.IGNORECASE | re.MULTILINE,
+)
+
+IMMERSION_BREAK_RE = re.compile(
+    r"\blater centuries\b|"
+    r"\blater kings\b|"
+    r"\bof later (?:kings|centuries|ages|dynasties)\b|"
+    r"\bnot tall gateway\b|"
+    r"\bchemical words of later\b|"
+    r"\btall (?:gopuram|gateway towers) of later\b",
+    re.IGNORECASE,
+)
+
+SOFT_AI_LABELS = [
+    "focused calm",
+    "soft pride",
+    "taut bravery",
+    "fierce relief",
+    "trembling courage",
+    "quiet joy",
+    "tired pride",
+    "clear-eyed pride",
+    "settled pride",
+    "pepper ghost",
+    "lesson, not trophy",
+    "lesson not trophy",
+    "wake true, weight true",
+    "wake true",
+]
+
+EMPIRE_META: dict[str, dict[str, object]] = {
+    "pallava-empire": {
+        "name": "Pallava Empire",
+        "region": "Tamil Nadu, Andhra Pradesh",
+        "time_period": "275 – 897 CE",
+        "tags": ["shore-temple", "mahabalipuram", "trade", "rock-cut"],
+        "extra_forbidden": [
+            r"\bchili\b",
+            r"\bchilli\b",
+            r"\bchillies\b",
+            r"\bgopuram\b",
+            r"\bgopura\b",
+            r"\bprinting press\b",
+            r"\bphotograph\b",
+            r"\bgunpowder\b",
+            r"\bmusket\b",
+            r"\brailway\b",
+            r"\bSir\b",
+            r"\bMrs\b",
+            r"\bMr\b",
+        ],
+    },
+    "gupta-empire": {
+        "name": "Gupta Empire",
+        "region": "Northern and Central India; Pataliputra",
+        "time_period": "320 – 550 CE",
+        "tags": ["golden-age", "science", "art", "iron-pillar"],
+        "target_age": 14,
+        "extra_forbidden": [
+            r"\bchili\b",
+            r"\bchilli\b",
+            r"\bchillies\b",
+            r"\bpotato\b",
+            r"\btomato\b",
+            r"\btea\b",
+            r"\bcoffee\b",
+            r"\bpaper\b",
+            r"\bquill\b",
+            r"\bgopuram\b",
+            r"\bgopura\b",
+            r"\bnataraja\b",
+            r"\bprinting press\b",
+            r"\bphotograph\b",
+            r"\bgunpowder\b",
+            r"\bmusket\b",
+            r"\brailway\b",
+            r"\bSir\b",
+            r"\bMrs\b",
+            r"\bMr\b",
+        ],
+    },
+    "maurya-empire": {
+        "name": "Maurya Empire",
+        "region": "Indian subcontinent; Magadha / Pataliputra",
+        "time_period": "322 – 185 BCE",
+        "tags": ["ashoka", "edicts", "pataliputra", "buddhism", "arthashastra"],
+        "extra_forbidden": [
+            r"\bchili\b",
+            r"\bchilli\b",
+            r"\bchillies\b",
+            r"\bpotato\b",
+            r"\btomato\b",
+            r"\btea\b",
+            r"\bgopuram\b",
+            r"\bgopura\b",
+            r"\bnataraja\b",
+            r"\bprinting press\b",
+            r"\bphotograph\b",
+            r"\bgunpowder\b",
+            r"\bmusket\b",
+            r"\brailway\b",
+            r"\bSir\b",
+            r"\bMrs\b",
+            r"\bMr\b",
+            r"\bpaper\b",
+            r"\bquill\b",
+        ],
+    },
+    "pandya-dynasty": {
+        "name": "Pandya Dynasty",
+        "region": "South India; Madurai, Korkai and the pearl coast",
+        "time_period": "600 – 1300 CE",
+        "tags": ["madurai", "pearl", "tamil", "sangam"],
+        "target_age": 14,
+        # This pack was written with a longer page than the agent-authored
+        # packs (median 930 words), so new stories are held to the surviving
+        # pack's own shape rather than the 620-820 default, which would make
+        # them read as stunted next to their shelf-mates.
+        "min_words": 760,
+        "max_words": 1180,
+        "extra_forbidden": [
+            r"\bchili\b",
+            r"\bchilli\b",
+            r"\bchillies\b",
+            r"\bpotato\b",
+            r"\btomato\b",
+            r"\btea\b",
+            r"\bcoffee\b",
+            r"\bpaper\b",
+            r"\bquill\b",
+            r"\bprinting press\b",
+            r"\bphotograph\b",
+            r"\bgunpowder\b",
+            r"\bmusket\b",
+            r"\bcannon\b",
+            r"\brailway\b",
+            r"\bspectacles\b",
+            # The great Madurai gopurams are Nayak-period, centuries later;
+            # the Nataraja bronze is a Chola devotional object.
+            r"\bgopuram\b",
+            r"\bgopura\b",
+            r"\bnataraja\b",
+            # Tamil stone building is corbelled and pillar-borne.
+            r"\bvaulted\b",
+            r"\bvault\b",
+            r"\bdome\b",
+            r"\barchway\b",
+            r"\bnamaste\b",
+            r"\bSir\b",
+            r"\bMrs\b",
+            r"\bMr\b",
+        ],
+    },
+    "chola-empire": {
+        "name": "Chola Empire",
+        "region": "South India, Sri Lanka, Southeast Asia; Thanjavur",
+        "time_period": "850 – 1279 CE",
+        "tags": ["maritime", "bronze", "kaveri", "tamil"],
+        "target_age": 14,
+        "extra_forbidden": [
+            r"\bchili\b",
+            r"\bchilli\b",
+            r"\bchillies\b",
+            r"\bpotato\b",
+            r"\btomato\b",
+            r"\btea\b",
+            r"\bcoffee\b",
+            r"\bpaper\b",
+            r"\bquill\b",
+            r"\bprinting press\b",
+            r"\bphotograph\b",
+            r"\bgunpowder\b",
+            r"\bmusket\b",
+            r"\bcannon\b",
+            r"\brailway\b",
+            r"\bhorseshoe\b",
+            r"\bspectacles\b",
+            # Gopuram gateways and the Nataraja bronze postdate or are named
+            # devotional objects; vimana towers are the Chola-period form.
+            r"\bgopuram\b",
+            r"\bgopura\b",
+            r"\bnataraja\b",
+            # Tamil ships are plank-built with corbelled stone ashore — the true
+            # arch, vault and dome are not in this repertoire.
+            r"\bvaulted\b",
+            r"\bvault\b",
+            r"\bdome\b",
+            r"\barchway\b",
+            # Speech register is Tamil and rank-specific.
+            r"\bnamaste\b",
+            r"\bSir\b",
+            r"\bMrs\b",
+            r"\bMr\b",
+        ],
+    },
+    "rashtrakuta-empire": {
+        "name": "Rashtrakuta Empire",
+        "region": "Deccan Plateau; Manyakheta",
+        "time_period": "753 – 982 CE",
+        "tags": ["ellora", "rock-cut", "jain", "deccan"],
+        "target_age": 14,
+        "extra_forbidden": [
+            r"\bchili\b",
+            r"\bchilli\b",
+            r"\bchillies\b",
+            r"\bpotato\b",
+            r"\btomato\b",
+            r"\btea\b",
+            r"\bcoffee\b",
+            r"\bquill\b",
+            r"\bgopuram\b",
+            r"\bgopura\b",
+            r"\bnataraja\b",
+            r"\bprinting press\b",
+            r"\bphotograph\b",
+            r"\bmusket\b",
+            r"\bcannon\b",
+            r"\brailway\b",
+            r"\bhorseshoe\b",
+            r"\bspectacles\b",
+            # Deccan rock-cut halls are corbelled and pillar-borne; the true
+            # arch, vault, and dome arrive in India centuries later.
+            r"\bvaulted\b",
+            r"\bvault\b",
+            r"\bdome\b",
+            r"\barchway\b",
+            # Speech register is Kannada/Sanskrit and rank-specific.
+            r"\bnamaste\b",
+            r"\bSir\b",
+            r"\bMrs\b",
+            r"\bMr\b",
+        ],
+    },
+}
+
+
+def _word_count(text: str) -> int:
+    return len(re.findall(r"\b[\w']+\b", text))
+
+
+def stories_dir(empire_id: str) -> Path:
+    base = ROOT / "data" / "agent_stories"
+    primary = base / empire_id
+    if primary.is_dir():
+        return primary
+    for suffix in ("-empire", "-kingdom", "-dynasty", "-sultanate"):
+        if empire_id.endswith(suffix):
+            alt = base / empire_id[: -len(suffix)]
+            if alt.is_dir():
+                return alt
+    return primary
+
+
+def _paragraphs(text: str) -> list[str]:
+    return [p.strip() for p in re.split(r"\n\s*\n+", text) if len(p.strip()) >= 80]
+
+
+def _dup_paragraph_issues(full: str) -> list[str]:
+    counts = Counter(_paragraphs(full))
+    issues = []
+    for para, n in counts.items():
+        if n >= 2:
+            issues.append(f"duplicated paragraph x{n}: {para[:70]}…")
+            if len(issues) >= 5:
+                break
+    return issues
+
+
+def _dup_line_issues(full: str) -> list[str]:
+    lines = [ln.strip() for ln in full.splitlines() if len(ln.strip()) >= 40]
+    counts = Counter(lines)
+    issues = []
+    for line, n in counts.items():
+        if n >= 3:
+            issues.append(f"duplicated line x{n}: {line[:70]}…")
+            if len(issues) >= 5:
+                break
+    return issues
+
+
+def _soft_ai_issues(full: str) -> list[str]:
+    low = full.lower()
+    hits = [label for label in SOFT_AI_LABELS if label in low]
+    # dedupe near-identical
+    hits = sorted(set(hits))
+    if len(hits) >= 2:
+        return [f"soft AI labels ({len(hits)}): {', '.join(hits[:8])}"]
+    if len(hits) == 1 and hits[0] in {
+        "pepper ghost",
+        "lesson, not trophy",
+        "lesson not trophy",
+        "wake true, weight true",
+        "wake true",
+    }:
+        # even one formula slogan is enough to fail
+        return [f"formula slogan: {hits[0]}"]
+    return []
+
+
+def _meta_issues(full: str) -> list[str]:
+    if META_HOOK_RE.search(full):
+        return ["meta scaffold/hook residue in prose (Hook of… / Beat: / etc.)"]
+    return []
+
+
+def _immersion_issues(full: str) -> list[str]:
+    if IMMERSION_BREAK_RE.search(full):
+        return ["immersion break: later-centuries/kings or gateway lecture"]
+    return []
+
+
+def _normalize_sentence(s: str) -> str:
+    s = re.sub(r"\s+", " ", s.strip().lower())
+    s = re.sub(r"[\"“”‘’]", "", s)
+    return s
+
+
+def _sentences(text: str) -> list[str]:
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    out = []
+    for p in parts:
+        n = _normalize_sentence(p)
+        if len(n.split()) >= 12:
+            out.append(n)
+    return out
+
+
+def load_index_names(directory: Path) -> tuple[list[str], list[str]]:
+    """Return (protagonists, all_reserved_names) from INDEX.yaml if present."""
+    index_path = directory / "INDEX.yaml"
+    if not index_path.exists():
+        return [], []
+    text = index_path.read_text()
+    protagonists = re.findall(r"(?m)^\s*protagonist:\s*([A-Za-z][A-Za-z\-']*)\s*$", text)
+    supporting: list[str] = []
+    for match in re.finditer(r"(?m)^\s*supporting_names:\s*\[(.*?)\]\s*$", text):
+        inner = match.group(1)
+        supporting.extend(re.findall(r"[A-Za-z][A-Za-z\-']*", inner))
+    reserved = protagonists + supporting
+    return protagonists, reserved
+
+
+def gate_story(path: Path, empire_id: str) -> dict:
+    data = json.loads(path.read_text())
+    issues: list[str] = []
+    pages = data.get("pages") or []
+    meta = EMPIRE_META.get(
+        empire_id,
+        {
+            "name": empire_id,
+            "region": "",
+            "time_period": "",
+            "tags": [],
+            "extra_forbidden": [],
+        },
+    )
+
+    if data.get("empire_id") != empire_id:
+        issues.append(f"empire_id must be {empire_id}")
+    if data.get("generation_status") not in {"published", "completed"}:
+        issues.append("generation_status must be published or completed")
+    if not data.get("title"):
+        issues.append("missing title")
+    if not data.get("summary") or len(str(data.get("summary"))) < 80:
+        issues.append("summary too short (<80 chars)")
+    expected_age = int(meta.get("target_age") or TARGET_AGE)
+    # Packs written before the agent pipeline use a longer page; a pack may
+    # pin its own band so new stories match the shelf they join.
+    min_words = int(meta.get("min_words") or MIN_WORDS)
+    max_words = int(meta.get("max_words") or MAX_WORDS)
+    if int(data.get("target_age") or 0) != expected_age:
+        issues.append(f"target_age should be {expected_age}")
+    if not (MIN_PAGES <= len(pages) <= MAX_PAGES):
+        issues.append(f"page count {len(pages)} outside {MIN_PAGES}-{MAX_PAGES}")
+
+    empire = {
+        "id": empire_id,
+        "name": meta["name"],
+        "region": meta["region"],
+        "time_period": meta["time_period"],
+        "tags": meta["tags"],
+    }
+    anach_res = _get_empire_anachronism_replacements(empire)
+    full = "\n".join(p.get("content", "") for p in pages)
+    opening = (pages[0].get("content", "")[:120].lower() if pages else "")
+    for weak in _WEAK_OPENING_PHRASES:
+        if opening.startswith(weak) or f" {weak}" in opening[:80]:
+            issues.append(f"weak opening phrase: {weak}")
+
+    banned = _banned_phrase_hits(full)
+    if banned:
+        issues.append(f"banned AI phrases ({len(banned)}): {', '.join(banned[:8])}")
+
+    for pattern, _repl in anach_res:
+        if re.search(pattern, full, flags=re.IGNORECASE):
+            issues.append(f"anachronism match: {pattern}")
+
+    for pattern in meta.get("extra_forbidden") or []:
+        assert isinstance(pattern, str)
+        if pattern in {r"\bSir\b", r"\bMrs\b", r"\bMr\b"}:
+            if re.search(pattern, full):
+                issues.append(f"forbidden modern address: {pattern}")
+        elif re.search(pattern, full, flags=re.IGNORECASE):
+            issues.append(f"empire-forbidden term: {pattern}")
+
+    issues.extend(_meta_issues(full))
+    issues.extend(_dup_paragraph_issues(full))
+    issues.extend(_dup_line_issues(full))
+    issues.extend(_soft_ai_issues(full))
+    issues.extend(_immersion_issues(full))
+
+    page_words: list[int] = []
+    for i, page in enumerate(pages, start=1):
+        content = page.get("content") or ""
+        wc = int(page.get("word_count") or 0) or _word_count(content)
+        page_words.append(wc)
+        if int(page.get("number") or 0) != i:
+            issues.append(f"page number mismatch at index {i}")
+        if not (min_words <= wc <= max_words):
+            issues.append(f"page {i} words={wc} outside {min_words}-{max_words}")
+        if page.get("image_url") or page.get("image_prompt"):
+            issues.append(f"page {i} has image fields (skip images for this run)")
+
+    return {
+        "file": path.name,
+        "id": data.get("id"),
+        "title": data.get("title"),
+        "ok": not issues,
+        "pages": len(pages),
+        "page_words": page_words,
+        "total_words": sum(page_words),
+        "issues": issues,
+        "sentences": _sentences(full),
+    }
+
+
+def batch_shared_sentence_issues(results: list[dict]) -> list[str]:
+    owner: dict[str, str] = {}
+    issues: list[str] = []
+    for r in results:
+        for sent in r.get("sentences") or []:
+            prev = owner.get(sent)
+            if prev and prev != r["file"]:
+                issues.append(
+                    f"shared sentence across {prev} and {r['file']}: {sent[:80]}…"
+                )
+                if len(issues) >= 12:
+                    return issues
+            else:
+                owner[sent] = r["file"]
+    return issues
+
+
+def batch_index_name_issues(directory: Path) -> list[str]:
+    protagonists, reserved = load_index_names(directory)
+    issues: list[str] = []
+    if not protagonists:
+        return issues
+    counts = Counter(protagonists)
+    for name, n in counts.items():
+        if n > 1:
+            issues.append(f"INDEX duplicate protagonist: {name} x{n}")
+    # supporting colliding with protagonists
+    prot_set = set(protagonists)
+    for name in reserved:
+        if name in prot_set and reserved.count(name) > protagonists.count(name):
+            # name appears as supporting elsewhere
+            issues.append(f"INDEX name collision risk: {name} used as protagonist and supporting")
+    for name in protagonists:
+        # if name appears more than once in reserved beyond its protagonist slot
+        if reserved.count(name) > 1:
+            issues.append(f"INDEX reserved-name collision: {name}")
+    # unique check already covered; also flag missing lasting_cost / ending_signature fields
+    index_text = (directory / "INDEX.yaml").read_text()
+    story_blocks = len(re.findall(r"(?m)^\s*-\s+file:", index_text))
+    lasting = len(re.findall(r"(?m)^\s*lasting_cost:", index_text))
+    endings = len(re.findall(r"(?m)^\s*ending_signature:", index_text))
+    if story_blocks and lasting < story_blocks:
+        issues.append(
+            f"INDEX missing lasting_cost on some stories ({lasting}/{story_blocks})"
+        )
+    if story_blocks and endings < story_blocks:
+        issues.append(
+            f"INDEX missing ending_signature on some stories ({endings}/{story_blocks})"
+        )
+    return sorted(set(issues))
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--empire", default="pallava-empire")
+    parser.add_argument(
+        "--expect",
+        type=int,
+        default=0,
+        help="If >0, require at least this many story files to pass",
+    )
+    args = parser.parse_args()
+
+    directory = stories_dir(args.empire)
+    if not directory.is_dir():
+        print(f"Missing directory: {directory}")
+        return 1
+
+    files = sorted(
+        p
+        for p in directory.glob("*.json")
+        if p.name != "QUALITY_REPORT.json" and not p.name.startswith("_")
+    )
+    if not files:
+        print(f"No story JSON files found in {directory}")
+        return 1
+
+    results = [gate_story(p, args.empire) for p in files]
+
+    # batch issues attach to report (and fail the run)
+    batch_issues = batch_shared_sentence_issues(results)
+    batch_issues.extend(batch_index_name_issues(directory))
+    if batch_issues:
+        print("BATCH FAIL")
+        for issue in batch_issues[:20]:
+            print(f"  - {issue}")
+        # mark all as failed for publish safety when batch contaminated
+        for r in results:
+            r["issues"] = list(r["issues"]) + ["batch contamination (see BATCH FAIL)"]
+            r["ok"] = False
+
+    # strip sentences from report payload
+    for r in results:
+        r.pop("sentences", None)
+
+    passed = [r for r in results if r["ok"]]
+    failed = [r for r in results if not r["ok"]]
+    titles = [r["title"] for r in results]
+    if len(titles) != len(set(titles)):
+        print("FAIL duplicate titles")
+
+    for r in results:
+        status = "PASS" if r["ok"] else "FAIL"
+        print(
+            f"{status} {r['file']} | {r['title']} | pages={r['pages']} words={r['page_words']}"
+        )
+        for issue in r["issues"][:12]:
+            print(f"  - {issue}")
+
+    print(f"\nSummary: {len(passed)}/{len(results)} passed ({args.empire})")
+    report_path = directory / "QUALITY_REPORT.json"
+    report_path.write_text(
+        json.dumps(
+            {
+                "empire_id": args.empire,
+                "batch_issues": batch_issues,
+                "passed": passed,
+                "failed": failed,
+            },
+            indent=2,
+        )
+    )
+    print(f"Wrote {report_path}")
+
+    expect = args.expect or 0
+    if failed or batch_issues:
+        return 1
+    if expect and len(passed) < expect:
+        print(f"Expected >= {expect} passed stories, got {len(passed)}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

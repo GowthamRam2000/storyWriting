@@ -13,7 +13,6 @@ import {
   Palette,
   Type,
 } from "lucide-react";
-import { marked } from "marked";
 import Link from "next/link";
 import { Story, Page } from "@/types";
 import { useReaderStore, type Theme, type FontSize, type LineHeight } from "@/stores/readerStore";
@@ -21,6 +20,7 @@ import { useUiStore } from "@/stores/uiStore";
 import { ReaderQaHelp } from "@/components/reader/ReaderQaHelp";
 import { fireConfetti } from "@/components/reader/Confetti";
 import { StoryOwl } from "@/components/icons/StoryOwl";
+import { renderStoryMarkdown } from "@/lib/safe-markdown";
 
 interface BookReaderProps {
   story: Story;
@@ -33,10 +33,12 @@ const fontSizeMap: Record<FontSize, string> = {
   lg: "text-[20px]",
 };
 
+// Tightened from 2.0/1.85/1.65: the old scale was loose enough that paragraph
+// gaps stopped reading as breaks between paragraphs.
 const lineHeightMap: Record<LineHeight, string> = {
-  comfortable: "leading-[2.0]",
-  normal: "leading-[1.85]",
-  compact: "leading-[1.65]",
+  comfortable: "leading-[1.8]",
+  normal: "leading-[1.65]",
+  compact: "leading-[1.5]",
 };
 
 const themeMap: Record<
@@ -97,8 +99,10 @@ function SinglePageView({
   totalPages: number;
 }) {
   const t = themeMap[theme];
+  const [failedImageUrl, setFailedImageUrl] = useState<string | null>(null);
+  const imageFailed = Boolean(page.imageUrl && failedImageUrl === page.imageUrl);
   const htmlContent = useMemo(() => {
-    return marked.parse(page.content || "", { breaks: true, gfm: true }) as string;
+    return renderStoryMarkdown(page.content || "");
   }, [page.content]);
 
   return (
@@ -117,7 +121,7 @@ function SinglePageView({
       </div>
 
       <div className="flex-1 min-h-0 overflow-y-auto px-5 py-3 scrollbar-thin">
-        {page.imageUrl && (
+        {page.imageUrl && !imageFailed && (
           <motion.div
             className="mb-6"
             initial={{ opacity: 0, scale: 0.96 }}
@@ -130,18 +134,17 @@ function SinglePageView({
                 alt={page.imageDescription || `Illustration for page ${page.number}`}
                 className="w-full h-auto object-contain max-h-[55vh] min-h-[280px] rounded-xl"
                 loading="lazy"
+                decoding="async"
+                onError={() => setFailedImageUrl(page.imageUrl || null)}
               />
             </div>
-            {page.imageDescription && (
-              <p className="mt-2 text-[11px] text-center opacity-50 italic">
-                {page.imageDescription}
-              </p>
-            )}
+            {/* The description stays on the img's alt text for screen readers;
+                showing it as a caption breaks the storybook illusion. */}
           </motion.div>
         )}
 
         <div
-          className={`${t.fontClass} ${fontSizeMap[fontSize]} ${lineHeightMap[lineHeight]} prose-headings:font-bold prose-headings:mb-2 prose-headings:mt-4 prose-p:mb-3 prose-p:mt-0 prose-em:italic prose-strong:font-bold`}
+          className={`reader-story-prose ${pageNumber === 1 ? "reader-story-prose--opening" : ""} ${t.fontClass} ${fontSizeMap[fontSize]} ${lineHeightMap[lineHeight]}`}
           dangerouslySetInnerHTML={{ __html: htmlContent }}
         />
       </div>
@@ -204,18 +207,32 @@ function ProgressRing({ percent, color, size = 36 }: { percent: number; color: s
 
 function KidsModeToggle({
   isDark,
+  theme,
   setTheme,
 }: {
   isDark: boolean;
+  theme: Theme;
   setTheme: (t: Theme) => void;
 }) {
   const kidsMode = useUiStore((s) => s.kidsMode);
   const setKidsMode = useUiStore((s) => s.setKidsMode);
+  const previousThemeRef = useRef<Exclude<Theme, "kids">>(
+    theme === "kids" ? "parchment" : theme,
+  );
+
+  useEffect(() => {
+    if (theme !== "kids") previousThemeRef.current = theme;
+  }, [theme]);
 
   const handleToggle = () => {
     const next = !kidsMode;
     setKidsMode(next);
-    if (next) setTheme("kids");
+    if (next) {
+      if (theme !== "kids") previousThemeRef.current = theme;
+      setTheme("kids");
+    } else {
+      setTheme(previousThemeRef.current);
+    }
   };
 
   return (
@@ -249,6 +266,7 @@ function ThemeMenu({
 }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const setKidsMode = useUiStore((s) => s.setKidsMode);
 
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
@@ -286,6 +304,7 @@ function ThemeMenu({
                 key={t}
                 onClick={() => {
                   setTheme(t);
+                  setKidsMode(t === "kids");
                   setOpen(false);
                 }}
                 className={`w-full flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition ${
@@ -431,6 +450,7 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
     lineHeight,
     theme,
     setPage: savePage,
+    setProgress: saveProgress,
     setFontSize,
     setLineHeight,
     setTheme,
@@ -458,7 +478,8 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
 
   useEffect(() => {
     savePage(currentPage);
-  }, [currentPage, savePage]);
+    if (storyId && totalPages > 0) saveProgress(storyId, currentPage + 1, totalPages);
+  }, [currentPage, savePage, saveProgress, storyId, totalPages]);
 
   const goNext = useCallback(() => {
     if (currentPage >= totalPages - 1) {
@@ -609,7 +630,7 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
                 isDark={isDark}
               />
 
-              <KidsModeToggle isDark={isDark} setTheme={setTheme} />
+              <KidsModeToggle isDark={isDark} theme={theme} setTheme={setTheme} />
 
               <ThemeMenu theme={theme} setTheme={setTheme} accent={t.accent} />
 
@@ -673,31 +694,6 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
           </motion.div>
         </div>
       </div>
-
-      {/* Owl celebrate peek at 90% progress */}
-      <AnimatePresence>
-        {progressPercent >= 90 && !showCelebration && (
-          <motion.div
-            initial={{ x: 80, opacity: 0 }}
-            animate={{ x: 0, opacity: 1 }}
-            exit={{ x: 80, opacity: 0 }}
-            transition={{ type: "spring", stiffness: 200, damping: 18 }}
-            className="absolute bottom-20 right-3 sm:right-6 z-20 pointer-events-none"
-          >
-            <div className="flex flex-col items-center gap-1">
-              <motion.div
-                animate={{ y: [0, -6, 0], rotate: [0, -5, 5, 0] }}
-                transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-              >
-                <StoryOwl size={56} pose="celebrate" />
-              </motion.div>
-              <span className="rounded-full bg-sunshine px-2 py-0.5 text-[10px] font-bold text-sunshine-ink shadow-sticker-sunshine">
-                Almost there!
-              </span>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
 
       {/* Bottom navigation */}
       <AnimatePresence>

@@ -111,7 +111,8 @@ def _entry(
     return {
         "title": title,
         "subtitle": f"A tale of {role}",
-        "blurb": blurb or f"{title} follows a {role} who must act before the harvest festival.",
+        "blurb": blurb
+        or f"{title} follows a {role} who must act before the harvest festival.",
         "premise": {
             "protagonist": {
                 "name": "Kavi",
@@ -169,12 +170,29 @@ async def test_plan_catalog_wave_happy_path_persists_full_wave(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     entries = [
-        _entry("The Bell of the River", "temple apprentice", "a missing mold", "public proof"),
+        _entry(
+            "The Bell of the River",
+            "temple apprentice",
+            "a missing mold",
+            "public proof",
+        ),
         _entry("Low Tide at Korkai", "pearl diver", "a lost boat", "rescue at sea"),
-        _entry("A Promise at Harvest", "farmer's daughter", "a broken vow", "reconciliation"),
+        _entry(
+            "A Promise at Harvest",
+            "farmer's daughter",
+            "a broken vow",
+            "reconciliation",
+        ),
         _entry("The Weaver's Silence", "weaver", "a torn loom", "private fix"),
-        _entry("What the Elephant Knew", "mahout's son", "a runaway elephant", "a journey"),
-        _entry("Salt on the Wind", "salt trader", "a spoiled cargo", "a festival mishap righted"),
+        _entry(
+            "What the Elephant Knew", "mahout's son", "a runaway elephant", "a journey"
+        ),
+        _entry(
+            "Salt on the Wind",
+            "salt trader",
+            "a spoiled cargo",
+            "a festival mishap righted",
+        ),
     ]
     script = _DirectorScript([{"entries": entries}])
 
@@ -184,7 +202,9 @@ async def test_plan_catalog_wave_happy_path_persists_full_wave(
     monkeypatch.setattr(catalog, "_generate_text_model", script)
 
     settings = Settings(catalog_min_wave_size=4)
-    result = await catalog.plan_catalog_wave("chola-empire", wave_size=6, settings=settings)
+    result = await catalog.plan_catalog_wave(
+        "chola-empire", wave_size=6, settings=settings
+    )
 
     assert script.call_count == 1  # no repair round needed
     assert len(result) == 6
@@ -215,13 +235,22 @@ async def test_plan_catalog_wave_drops_title_collision_then_repairs(
     memories = [{"title": "The Bronze Bell", "protagonist_role": "bronze apprentice"}]
 
     colliding_round = [
-        _entry("The Bronze Bell", "bronze apprentice", "a false accusation", "public proof"),
+        _entry(
+            "The Bronze Bell", "bronze apprentice", "a false accusation", "public proof"
+        ),
         _entry("Low Tide at Korkai", "pearl diver", "a lost boat", "rescue at sea"),
     ]
     repaired_round = [
-        _entry("The Kite That Would Not Fall", "kite maker", "a broken frame", "a private fix"),
+        _entry(
+            "The Kite That Would Not Fall",
+            "kite maker",
+            "a broken frame",
+            "a private fix",
+        ),
     ]
-    script = _DirectorScript([{"entries": colliding_round}, {"entries": repaired_round}])
+    script = _DirectorScript(
+        [{"entries": colliding_round}, {"entries": repaired_round}]
+    )
 
     firestore = FakeCatalogFirestore(memories=memories)
     monkeypatch.setattr(catalog, "FirestoreService", lambda _settings: firestore)
@@ -229,7 +258,9 @@ async def test_plan_catalog_wave_drops_title_collision_then_repairs(
     monkeypatch.setattr(catalog, "_generate_text_model", script)
 
     settings = Settings(catalog_min_wave_size=1)
-    result = await catalog.plan_catalog_wave("chola-empire", wave_size=2, settings=settings)
+    result = await catalog.plan_catalog_wave(
+        "chola-empire", wave_size=2, settings=settings
+    )
 
     assert script.call_count == 2  # initial round + one repair round
     titles = {e["title"] for e in result}
@@ -252,14 +283,24 @@ async def test_plan_catalog_wave_short_when_repair_still_collides_on_fingerprint
     ]
 
     colliding_round = [
-        _entry("Salt on the Wind", "salt trader", "a spoiled cargo", "a festival mishap righted"),
+        _entry(
+            "Salt on the Wind",
+            "salt trader",
+            "a spoiled cargo",
+            "a festival mishap righted",
+        ),
     ]
     still_colliding_repair = [
         _entry(
-            "Cargo of the Tide", "salt trader", "a spoiled cargo", "a festival mishap righted"
+            "Cargo of the Tide",
+            "salt trader",
+            "a spoiled cargo",
+            "a festival mishap righted",
         ),
     ]
-    script = _DirectorScript([{"entries": colliding_round}, {"entries": still_colliding_repair}])
+    script = _DirectorScript(
+        [{"entries": colliding_round}, {"entries": still_colliding_repair}]
+    )
 
     firestore = FakeCatalogFirestore(memories=memories)
     monkeypatch.setattr(catalog, "FirestoreService", lambda _settings: firestore)
@@ -267,7 +308,9 @@ async def test_plan_catalog_wave_short_when_repair_still_collides_on_fingerprint
     monkeypatch.setattr(catalog, "_generate_text_model", script)
 
     settings = Settings(catalog_min_wave_size=1)
-    result = await catalog.plan_catalog_wave("chola-empire", wave_size=1, settings=settings)
+    result = await catalog.plan_catalog_wave(
+        "chola-empire", wave_size=1, settings=settings
+    )
 
     assert script.call_count == 2
     assert result == []
@@ -295,7 +338,9 @@ async def test_plan_catalog_wave_drops_embedding_near_duplicate(
         }
     ]
     near_duplicate = [
-        _entry("A Different Title Entirely", "dyer", "a spilled vat", "a private apology"),
+        _entry(
+            "A Different Title Entirely", "dyer", "a spilled vat", "a private apology"
+        ),
     ]
     script = _DirectorScript([{"entries": near_duplicate}, {"entries": []}])
 
@@ -305,7 +350,9 @@ async def test_plan_catalog_wave_drops_embedding_near_duplicate(
     monkeypatch.setattr(catalog, "_generate_text_model", script)
 
     settings = Settings(catalog_min_wave_size=1, catalog_similarity_threshold=0.8)
-    result = await catalog.plan_catalog_wave("chola-empire", wave_size=1, settings=settings)
+    result = await catalog.plan_catalog_wave(
+        "chola-empire", wave_size=1, settings=settings
+    )
 
     assert result == []
     assert firestore.created == []
@@ -316,12 +363,29 @@ async def test_plan_catalog_wave_enforces_title_shape_quota(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     initial_round = [
-        _entry("The Bell of the River", "temple apprentice", "a missing mold", "public proof"),
+        _entry(
+            "The Bell of the River",
+            "temple apprentice",
+            "a missing mold",
+            "public proof",
+        ),
         _entry("The Loom of the Delta", "weaver", "a torn loom", "private fix"),
         _entry("Low Tide at Korkai", "pearl diver", "a lost boat", "rescue at sea"),
-        _entry("A Promise at Harvest", "farmer's daughter", "a broken vow", "reconciliation"),
-        _entry("What the Elephant Knew", "mahout's son", "a runaway elephant", "a journey"),
-        _entry("Salt on the Wind", "salt trader", "a spoiled cargo", "a festival mishap righted"),
+        _entry(
+            "A Promise at Harvest",
+            "farmer's daughter",
+            "a broken vow",
+            "reconciliation",
+        ),
+        _entry(
+            "What the Elephant Knew", "mahout's son", "a runaway elephant", "a journey"
+        ),
+        _entry(
+            "Salt on the Wind",
+            "salt trader",
+            "a spoiled cargo",
+            "a festival mishap righted",
+        ),
     ]
     repaired_round = [
         _entry("A Quiet Kind of Courage", "dyer", "a spilled vat", "a private apology"),
@@ -335,12 +399,18 @@ async def test_plan_catalog_wave_enforces_title_shape_quota(
 
     settings = Settings(catalog_min_wave_size=1)
     # wave_size=6 -> title_shape_quota = max(1, 6 // 4) = 1
-    result = await catalog.plan_catalog_wave("chola-empire", wave_size=6, settings=settings)
+    result = await catalog.plan_catalog_wave(
+        "chola-empire", wave_size=6, settings=settings
+    )
 
     titles = {e["title"] for e in result}
-    assert "The Loom of the Delta" not in titles  # second "The X of the Y" title rejected
+    assert (
+        "The Loom of the Delta" not in titles
+    )  # second "The X of the Y" title rejected
     assert "The Bell of the River" in titles
-    the_x_of_the_y_count = sum(1 for t in titles if _title_shape_label(t) == "the_x_of_the_y")
+    the_x_of_the_y_count = sum(
+        1 for t in titles if _title_shape_label(t) == "the_x_of_the_y"
+    )
     assert the_x_of_the_y_count <= 1
 
 
@@ -368,7 +438,10 @@ async def test_ensure_catalog_wave_triggers_when_planned_below_minimum(
 
     class ShortCatalogFirestore:
         async def list_catalog_entries(
-            self, empire_id: str | None = None, status: str | None = None, limit: int = 50
+            self,
+            empire_id: str | None = None,
+            status: str | None = None,
+            limit: int = 50,
         ) -> list[dict[str, Any]]:
             return [{"id": f"planned-{i}"} for i in range(3)]
 
@@ -397,13 +470,18 @@ async def test_ensure_catalog_wave_skips_when_planned_at_or_above_minimum(
 
     class FullCatalogFirestore:
         async def list_catalog_entries(
-            self, empire_id: str | None = None, status: str | None = None, limit: int = 50
+            self,
+            empire_id: str | None = None,
+            status: str | None = None,
+            limit: int = 50,
         ) -> list[dict[str, Any]]:
             return [{"id": f"planned-{i}"} for i in range(5)]
 
     calls: list[dict[str, Any]] = []
 
-    async def fake_plan_catalog_wave(*_args: Any, **_kwargs: Any) -> list[dict[str, Any]]:
+    async def fake_plan_catalog_wave(
+        *_args: Any, **_kwargs: Any
+    ) -> list[dict[str, Any]]:
         calls.append({})
         return []
 
@@ -423,11 +501,16 @@ async def test_ensure_catalog_wave_swallows_planning_exception(
 
     class ShortCatalogFirestore:
         async def list_catalog_entries(
-            self, empire_id: str | None = None, status: str | None = None, limit: int = 50
+            self,
+            empire_id: str | None = None,
+            status: str | None = None,
+            limit: int = 50,
         ) -> list[dict[str, Any]]:
             return []
 
-    async def failing_plan_catalog_wave(*_args: Any, **_kwargs: Any) -> list[dict[str, Any]]:
+    async def failing_plan_catalog_wave(
+        *_args: Any, **_kwargs: Any
+    ) -> list[dict[str, Any]]:
         raise RuntimeError("director model unavailable")
 
     monkeypatch.setattr(job, "plan_catalog_wave", failing_plan_catalog_wave)

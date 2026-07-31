@@ -1,0 +1,148 @@
+{
+  "story_11": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.96,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The bird-reading is taught as real craft (feeding line vs hunting bird, feed–fish–bird order) and paid off in a genuinely cinematic joint haul; the two headmen negotiate like men with ledgers, not archetypes. The cost lands precisely as designed — 'a reading demanded is a reading you are no longer allowed to be wrong at' — and the closing image of grandfather and granddaughter watching the terns unmake the line ends the story on obligation, not triumph. Minor: page 5's share-bargaining leans talky, though the Kaluve headman's dry menace keeps it alive."
+    },
+    "historical": {
+      "score": 0.95,
+      "model": "claude-sonnet-5",
+      "feedback": "Shore-seine mechanics, credit-in-grain via a merchant's olai account, and inter-village river-mouth water customs are all handled with real craft knowledge; bird-sign (tern feeding lines) and the sweet-water/salt-water seam are ecologically sound and used correctly as the plot engine. Address terms (Ajja, Anna, Ayya) and the coracle/cast-net gear match the coastal Karnataka setting with no anachronistic food, dress, or rank terms. Age-fit and internal consistency are clean throughout.",
+      "issues": []
+    }
+  },
+  "story_12": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.96,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The tally-as-spine works: counting becomes the drama, and the Tavudu billet scene — a desperate man turned back not by virtue but by arithmetic, his name deliberately left off the leaf — is the pack's sharpest single beat of judgment. The steward's ruling splits honestly (replanting duty AND the commons revoked, 'something on his side of the leaf'), and Sakavva digging the first sapling holes closes it without a moral. The fire itself stays physical and local throughout."
+    },
+    "historical": {
+      "score": 0.97,
+      "model": "claude-sonnet-5",
+      "feedback": "Excellent material-culture fidelity: the royal sandalwood monopoly, an agent's seal controlling any felling, olai tally-keeping with a knotted cord for girth measurement, and named peninsular species (sandal, tamarind, jackwood) are all correct for a c.1448 forest-edge village. The firebreak/tally logic, the temptation-and-refusal beat with the stolen billet, and the steward's two-sided penalty (replanting duty plus lost grazing commons) are historically plausible and age-appropriate. No anachronisms found.",
+      "issues": []
+    }
+  },
+  "story_13": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.97,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). A rescue story where every physical detail is load-bearing (the rope-post drill said back twice, hauling swimmers rather than lifting them, the coracle dying with 'a soft deep cough'), and a resolution that elevates it: the refusal speech — 'In one purse it is a gift. In the leaf it is a fare. The difference is the whole of my trade' — is the best economic-moral reasoning in either pack. Kalla spared into supervised barge work, pilgrims arguing with a painted stone, and the girl still cutting her notches make the ending both dry and alive."
+    },
+    "historical": {
+      "score": 0.97,
+      "model": "claude-sonnet-5",
+      "feedback": "Strong on the fact sheet's money terms, explicitly distinguishing panams from gold varahas, and on kinship address (Ayya, Anna implied via Setti's honorific). Coracle-handling detail (round hull with no keel, towing swamped victims by rope rather than hauling them over the rim, the wash-shoal rescue) reads as genuine river-craft knowledge, and the closing gesture — recording the rescue as fares/boat-price rather than accepting gift-gold — is a plausible, well-motivated piece of ghat custom. No European ranks, no anachronistic goods.",
+      "issues": []
+    }
+  },
+  "story_14": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.97,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The inversion (flaw proves the true coin) is worked with full procedural integrity — silk-thread find, touchstone streaked deeper, manjadi seed-count, water displacement — each proof escalating and period-clean. The uncle's two-debts distinction ('This copper pays neither of mine') keeps the cost honest, and the counsel against public vindication ('You want the coins good again. You do not want to win') is the kind of adult wisdom the series is for. The chore-not-office reward lands in four flat words."
+    },
+    "historical": {
+      "score": 0.93,
+      "model": "claude-sonnet-5",
+      "feedback": "The die-engraving, quench-hardening, touchstone streak-test, manjadi-seed weighing, and Archimedes-style water-displacement check are all well-chosen, era-appropriate assay techniques, and the varaha/nayaka/Ayya vocabulary and 'Chiranjeevi bhava' blessing track the fact sheet closely. The one soft spot is the 'biting water' acid reagent used alongside the touchstone (turns copper red, then green and dissolves it) — touchstone assay itself is solidly documented for this period, but a nitric-acid-style parting test as routine bazaar equipment in 1515 Hampi is a plausible-but-unverified embellishment worth a source check.",
+      "issues": [
+        "pages 4-6: the 'biting water' acid-parting test paired with the touchstone is a plausible but not fully verified technique for 1515 South India — confirm against sources before treating it as settled fact rather than color."
+      ]
+    }
+  },
+  "story_15": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.97,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The pit read by sound, the boards as the girl's own domain, and Gauri's courage/waste distinction give the story a moral engine that never once preaches. The father's three suppers of not-asking — 'his not-deciding was itself the deciding' — is adult psychology rendered at teen-readable altitude, and the weigh-in demonstration (a child's small pull the loosened joint cannot brace against) makes the climax physical, verifiable, and cruelly quiet. The withdrawal speech refuses apology; the garland is devalued in the winner's own eyes; and the ending's two places set on the boards spends the pack's allowed tenderness exactly."
+    },
+    "historical": {
+      "score": 0.96,
+      "model": "claude-sonnet-5",
+      "feedback": "Garadi training, Mahanavami wrestling, and jetti court-wrestlers are well-attested (Paes/Nuniz) and rendered with real craft detail — footwork boards, oiled turmeric-buttermilk pit, weigh-in custom, fee paid in panam. The shoulder-subluxation injury is handled with no gore, framed through touch and consequence rather than graphic description, well within a 12-16 age band. Address terms (Ayya, Akka, Atte, Ajja), nayaka usage, and honne timber are all fact-sheet-compliant.",
+      "issues": [
+        "p.2: 'a seer of almonds a day' — 'seer' is a Persian/Mughal-associated weight unit; spoken here as camp hyperbole about the Raya's jettis so it's forgivable, but a South Indian measure term (or a vaguer 'a basketful') would be more period-precise."
+      ]
+    }
+  },
+  "story_16": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.96,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The relay is built as logistics under a ritual clock, and the solo night run earns its intensity through craft detail (running with the baskets' swing, buds that must stay shut, wet knots that set crooked and hold). Vithoba the clerk is the standout adult — exact without cruelty, his 'supplied, late, once' the story's thesis held in three words. Marulasidda is given real hunger rather than villainy, and the ending's arithmetic (half-share, dead beds, a complaint left standing) refuses every consolation."
+    },
+    "historical": {
+      "score": 0.96,
+      "model": "claude-sonnet-5",
+      "feedback": "The hereditary mirasi right to supply a shrine's dawn garland, the two-lapse forfeiture rule recorded on a stores-clerk's olai, and the logistics of a night flower relay (jasmine must be picked and tied before the buds open, before the bazaar itself is open) are all well-observed and used as the actual plot mechanism rather than décor. Kasu/panam currency and Ayya address are correctly deployed, and Kampli as a real nearby waypoint grounds the geography. No anachronisms found; the ending's mix of a kept right, a permanent half-share, and a year of regrowth is appropriately bittersweet for the age band.",
+      "issues": []
+    }
+  },
+  "story_17": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.97,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The dust-reading is genuine epistemology for teens — four signs tested one by one, the wind's silence correctly discounted — and burning the family roof to light the wet beacon is the rare climax that is both spectacular and exactly costed. The fevered father surfacing to say 'Take the door too — it's honne' and bless his son is devastating restraint; the answering fires 'like a star being lit by a hand passing along a shelf' earn their beauty. The doubled watch as the price of being right closes it clean."
+    },
+    "historical": {
+      "score": 0.96,
+      "model": "claude-sonnet-5",
+      "feedback": "The beacon-relay warning system, and the craft of reading raider dust (low, wide, off-track, fast, catching glints of iron) against caravan dust (high, thin, on-track, bell-sound) is well-constructed and consistently applied at the climax. Named timber is peninsular and specific (honne-wood ridge posts, tamarind rafters, millet-straw thatch), and 'Chiranjeevi bhava' again appears correctly as an elder's blessing. The stakes (burning the family's own roof to fuel a wet beacon) are intense but non-graphic and thematically earned for a 12-16 readership; no anachronisms or rank-term issues found.",
+      "issues": []
+    }
+  },
+  "story_18": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.96,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The economics are the drama and they hold: a count that is a count (tally-sticks going down dry), a rule bent nowhere (spoil, not silt, written in the elder's own hand), and a shortfall of nineteen made good off the family's own roof with the reason recorded 'so no one calls it luck.' Sovanna's bargaining lesson — 'you have costed my half and not your own; I have daughters' — is the pack's best adult-to-child negotiation beat. The winter bill is itemized without self-pity, down to the cook-pot kept back 'because a house has to keep something.'"
+    },
+    "historical": {
+      "score": 0.97,
+      "model": "claude-sonnet-5",
+      "feedback": "Excellent craft plausibility: kiln cooling physics, the tank-silt-vs-spoil distinction and its bund-safety rationale, and the assembly's written-record custom (Gopaya's leaf, Bommarasa's ruling) all cohere as real village administration for early-empire (1370s) Tungabhadra doab. Money hierarchy (varaha/panam/kasu) and palm-leaf record-keeping are used correctly with no paper anachronism. Content (debt, a lean winter, a child put to work turning lamps) is age-appropriate and handled without melodrama.",
+      "issues": []
+    }
+  },
+  "story_19": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.96,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The leaf-back conceit (truth read from behind, a season early) organizes everything: the blight, the custom that punishes honesty, and Mudda — humanized by a dowry, never a villain. The self-declaration at the weighing cloth lands precisely because Sanjeeva won't say aloud what everyone can see, and the costs are kept unsentimental: a lean year, cooled neighbors, and a first-place purchase at exactly the standard rate, 'because the rate is the rate.' The clean unmarked leaf at the end closes without a moral."
+    },
+    "historical": {
+      "score": 0.95,
+      "model": "claude-sonnet-5",
+      "feedback": "The leaf-spot-reading craft, palace betel supply via a named-garden buying list, and new-moon steward visits are well-imagined and internally consistent across the story's timeline. Titles (Rayasam), money (panam, kasu), and address (Ajji, Appa, Chiranjeevi bhava) all match the fact sheet, and no chili/tea/coffee anachronism appears. The bribery-and-blight plot is morally complex but non-graphic, apt for the 14+ target.",
+      "issues": [
+        "Betel/areca cultivation is more typical of higher-rainfall coastal or Malnad tracts than the semi-arid Tungabhadra doab; plausible here given canal irrigation and Paes/Nuniz's descriptions of extensive Hampi-area gardens, but it's a soft geographic assumption worth flagging rather than a settled fact."
+      ]
+    }
+  },
+  "story_20": {
+    "detector": 1.0,
+    "literary": {
+      "score": 0.97,
+      "model": "claude-fable-5",
+      "feedback": "Cold read by the senior editor (Fable). The strongest close either pack could ask for: an empire that cannot pay its keepers, whose word still turns a sluice-stone two days from a court that cannot enforce it. Yerra's temptation is written as accountancy, not villainy ('a man reading his own accounts and finding them short'), and Appayya's counter-pledge — buying the record's safety with his own arrears — is a climax of pure character. The plate's worn line restoring the grandfathers' fairer settlement, the halved claim honored anyway, and the oiled ring-hole ending earn the elegy completely."
+    },
+    "historical": {
+      "score": 0.97,
+      "model": "claude-sonnet-5",
+      "feedback": "Strongest of the four on historical precision: Rayasam as an actual Vijayanagara scribal office, the copper-plate seal described as boar-and-dagger matches the documented Vijayanagara imperial insignia, and the Chandragiri/post-Talikota setting (~1600, a shrunken court unable to pay its troops or send judges) is accurate to the empire's late Aravidu-dynasty decline. The palm-leaf-vs-copper-plate distinction is used correctly throughout, with no paper anachronism. The bribery subplot and mention of a struck trooper are handled with restraint, no violence shown on-page, well-suited to teen readers.",
+      "issues": []
+    }
+  }
+}

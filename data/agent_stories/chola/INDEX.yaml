@@ -1,0 +1,293 @@
+# Opus INDEX — Chola batch (6 replacement stories, text only, secular economy framing)
+# Writers MUST expand these entries; do not invent new premises.
+empire_id: chola-empire
+target_age: 14
+pages_per_story: 6-10
+words_per_page: { min: 620, max: 820 }
+authored_by_pipeline: opus-index + sonnet-prose + opus-edit
+quality_bar: gupta-grade
+fact_sheet: scripts/empire_fact_sheets/chola-empire.yaml
+
+# ---------------------------------------------------------------------------
+# WHY THIS INDEX WAS REWRITTEN — read before adding a seventh story.
+#
+# The first version of this pack varied opening_mode, climax_mode,
+# resolution_mode, ending_register and ending_signature, and I checked all five.
+# It still produced six versions of one story, because three axes were constant
+# and were not on the checklist:
+#
+#   conflict_engine   all six = "an honest number against pressure to falsify it"
+#   protagonist_role  all six = a young person holding a record
+#   moral_shape       all six = tells the truth, pays for it
+#
+# Varying the ending gesture while holding the spine fixed does not produce
+# variety. Those three axes are now first-class and MUST be unique across the
+# pack. A checklist only catches what is on it.
+#
+# Verify with: scripts/check_pack_similarity.py --dir data/agent_stories/chola \
+#   --background data/agent_stories/gupta data/agent_stories/pallava ...
+# ---------------------------------------------------------------------------
+
+axis_uniqueness_rule: >-
+  No two stories in this pack may share a conflict_engine, a protagonist_role, or
+  a moral_shape. Not every story is a test of honesty: some have no moral test at
+  all, some end with the protagonist partly at fault and never told, one ends with
+  the protagonist choosing self-interest and not being punished for it. A pack in
+  which every child is brave and truthful is a pack with one story in it.
+
+axis_table:
+  # story | conflict_engine        | protagonist_role      | moral_shape
+  - "01 | scarcity allocation, no villain | keeper of the sluice key | no moral test; two just claims, one gate"
+  - "02 | an irreversible physical error  | apprentice engraver      | tells the truth and pays for it"
+  - "03 | physical danger, time pressure  | rope-hand on the wharf   | competence, not honesty; nobody lies"
+  - "04 | loss that cannot be undone      | a carter on a flooded road | partly at fault, and never told so"
+  - "05 | procedure defeats truth         | rod-carrier on a survey  | right, and it changes nothing"
+  - "06 | loyalty against self-interest   | a young deckhand         | takes the better berth, and is not punished"
+
+name_map_note: >-
+  Every name below is reserved and globally unique across the pack. A supporting name in
+  one story is never a protagonist in another. These 6 stories join 14 surviving Chola
+  stories, and NONE of the following already-used names may appear anywhere: Maran, Arul,
+  Ponni, Valan, Anguvai, Nallammai, Angu, Kadan, Nila, Sena, Sengamalam, Senthan, Kathir,
+  Vadivu, Ammani, Nallan, Meenavan, Arasu, Alagi, Vallimalar, Somu, Karu, Semmakkalam,
+  Kiran, Bomman, Kani, Velu, Amaithiyan, Thulir, Aruvi, Kalimuthu, Puvanan, Panai, Nenjan,
+  Vaigarai, Aatral, Poovizhi, Iniyan, Puyal, Malar, Poongodi, Thiraviyan, Porumaiyan,
+  Panimalar, Kavin, Mugilan, Ezhilan, Malarkodi, Ilavenil, Ponmalai, Thiyagan, Neethan,
+  Arivan, Vanmathi, Nidhulan, Kalaichelvan, Vembu, Kanmalar. Speech: Appa, Amma, Anna,
+  Akka, Ayya, Udaiyar (lord), Kanakkan (accountant) — never -ji / Sir / Mr / Mrs / namaste.
+  No real historical figures, ever; the court is "the court", "the royal order".
+
+secular_framing_note: >-
+  Temples appear as ECONOMY — landholder, employer, creditor, grain store, customer — and
+  never as devotion. Write wages, accounts, contracts, inspection, and disputed bills.
+  Never write prayer, ritual, puja, deities, priests, offerings, or pilgrimage; never say
+  what a casting depicts; never use sacred / holy / blessed / shrine / sanctum / altar.
+
+banned_ending_note: >-
+  The 25 earlier Chola stories nearly all ended on a hand closing around a warm, smooth,
+  or worn tool. NO story in this batch may end that way. Each `ending_signature` below
+  specifies a different closing move; deliver it.
+
+cross_pack_note: >-
+  Chola, Pandya and Chera were adjacent Tamil kingdoms sharing a coast, a language, trade
+  routes and craft traditions, and Chola later held Pandya territory outright. Shared
+  subject matter between these packs is HISTORICALLY CORRECT and is not a defect: pearl
+  fishery, shell-working, salt pans, Kaveri irrigation and the eastern sea trade belong in
+  more than one of them, and Korkai may appear in any of them. Do not invent distinctions
+  the period did not have in order to look different from a neighbouring pack.
+  What must NOT be duplicated across packs is a specific STORY or a TITLE FORMULA: no two
+  stories anywhere may share a title, and avoid echoing another pack's title shape (there
+  are already a "To Measure the Wind" and a "To Measure the Sand", and four titles built on
+  "Breath"). Same industry, different story, different title.
+
+stories:
+  - file: 01_the_gate_and_the_two_fields.json
+    id: chola-the-gate-and-the-two-fields
+    title: The Gate and the Two Fields
+    subtitle: The tank is low, the order says both villages, and the sluice only turns one way
+    summary: >-
+      Thamarai's family holds the sluice key. In the third dry month the tank will feed the
+      upper fields or the lower ones, not both, and the assembly's written order names them
+      both without saying which comes first.
+    protagonist: Thamarai
+    supporting_names: [Nesan, Panban]
+    setting: an irrigation tank on the Kaveri plain at the end of the hot season; the masonry sluice and its wooden key, a falling waterline marked on the bund stone, cracked upper fields and green lower ones
+    stakes: whichever side does not get the water loses the year's crop entirely, and both have paid the same water dues
+    conflict_engine: scarcity allocation with no villain — two just claims and one gate
+    protagonist_role: keeper of the sluice key, not a record-keeper
+    moral_shape: no moral test; she must choose between two right answers and live in the village afterwards
+    opening_mode: motion — she is chipping the week's mark into the bund stone and the water is below last week's line
+    story_shape: four days of falling water, each day narrowing the choice
+    climax_mode: she turns the key, on her own judgement, before the assembly can meet
+    resolution_mode: the assembly ratifies what she did and blames her for doing it early
+    ending_register: correct, resented, and permanent
+    character_arc: from wanting the order to tell her what to do to accepting that it never could
+    dialogue_friction: her father tells her to wait for the assembly; Panban of the upper fields asks her, reasonably, why his family is the one that starves
+    lasting_cost: >-
+      The upper fields fail and Panban's household leaves for wage work on the coast for a
+      year; her family keeps the key but is never again asked to speak at the assembly, and
+      Thamarai is the one who has to walk past the dry fields every day.
+    ending_signature: >-
+      Dusk at the sluice with the water running one way, she and Panban stand on opposite
+      sides of the channel and neither of them says anything at all — an ending on silence
+      between two people who are both right.
+    period_anchors:
+      - irrigation tanks and masonry sluices opened by written village order and closed by argument
+      - the waterline marked week by week on the bund stone through the hot dry months
+      - water dues paid in paddy measures whether the water arrives or not
+    genre_tags: [historical-fiction, chola, teen, irrigation]
+
+  - file: 02_the_plate_that_cannot_be_uncut.json
+    id: chola-the-plate-that-cannot-be-uncut
+    title: The Plate That Cannot Be Un-Cut
+    subtitle: A wrong village name is already punched into copper, and the cart leaves at noon
+    summary: >-
+      Sudarkodi spots a boundary clause naming the wrong village on a signed copper charter.
+      Metal cannot be un-cut, the despatch cart is loading, and the punch that made the error
+      was not hers.
+    protagonist: Sudarkodi
+    supporting_names: [Vairam, Kadalan]
+    setting: a copper-plate engraver's workshop in a delta market town; sheet copper on a sand bed, punches and hammers, the ring-binding forge, a bullock cart waiting in the yard
+    stakes: a charter with a wrong boundary is a land dispute for three generations, and admitting it costs the workshop a standing commission
+    conflict_engine: an irreversible physical error whose author outranks the person who found it
+    protagonist_role: apprentice engraver
+    moral_shape: tells the truth and pays for it
+    opening_mode: motion — she is weighing the finished plates for despatch when a place-name stops her hand
+    story_shape: four hours against a departing cart
+    climax_mode: she stands in front of the loaded cart at the yard gate and will not move
+    resolution_mode: the master admits the punch was his, and buys the correction out of her wages
+    ending_register: an unequal bargain, accepted with open eyes
+    character_arc: from protecting the master's reputation to pricing what her own silence would have cost
+    dialogue_friction: the master tells her the clause is close enough; the carter refuses to wait and demands to be paid for the day either way
+    lasting_cost: >-
+      A year of her wage is docked to pay for the re-cut plate and the carter's lost day, the
+      workshop loses the next charter to a rival house, and the master never says in front of
+      anyone else that the error was his.
+    ending_signature: >-
+      In the yard at dusk with the cart unloaded, the two of them agree out loud on the terms
+      of what she will be paid and not paid — a bargain struck on unequal terms, spoken.
+    period_anchors:
+      - copper charters punched letter by letter into sheet metal; a wrong letter scraps the plate
+      - plates strung on a ring and sealed, weighed before despatch
+      - a boundary clause names villages, tanks and channels as the marks of the grant
+    genre_tags: [historical-fiction, chola, teen, copper-charter]
+
+  - file: 03_the_anchor_drags.json
+    id: chola-the-anchor-drags
+    title: The Anchor Drags
+    subtitle: A loaded ship is coming ashore sideways and there are four hands on the warp
+    summary: >-
+      A squall takes the harbour at Nagapattinam before dawn and a laden vessel starts
+      dragging toward the bar. Ilavan is on the warp line. Nobody is lying, nobody is
+      cheating, and the ship is still moving.
+    protagonist: Ilavan
+    supporting_names: [Thozhan, Kanaga]
+    setting: the Nagapattinam waterfront in a pre-dawn squall at the turn of the northeast monsoon; warp lines, bollard stones, a laden ship swinging, surf on the bar, lamps that will not stay lit
+    stakes: if she takes the bar she breaks up, and the men on her deck cannot swim to a lee shore in that water
+    conflict_engine: physical danger against time — the sea, not a person, is the antagonist
+    protagonist_role: rope-hand on the wharf, no record and no authority
+    moral_shape: competence rather than honesty; nobody lies and the cost is physical
+    opening_mode: dialogue friction — someone tells him to let go of the line and he does not let go
+    story_shape: ninety minutes of one squall, told nearly in real time
+    climax_mode: they lose the warp and have to take a second line out through the surf to catch her
+    resolution_mode: the ship is saved and Thozhan's hand is crushed between line and bollard doing it
+    ending_register: a win with a body-shaped hole in it
+    character_arc: from doing what he is told on a rope to understanding what the rope is doing
+    dialogue_friction: Kanaga the harbour officer orders the line cut to save the wharf; Thozhan overrules her and is not entitled to
+    lasting_cost: >-
+      Thozhan loses two fingers and the grip that made him worth hiring, so the wharf gang
+      takes a boy in his place at half the wage; the ship's owner pays for the lost warp and
+      nothing else, and Ilavan is the one who has to tell Thozhan's family before noon.
+    ending_signature: >-
+      Full daylight on the wharf, the ship riding safe, and Ilavan walks up the lane to a
+      house where nobody knows yet — an ending on a walk toward bad news, mid-step.
+    period_anchors:
+      - the northeast monsoon closes this coast Oct-Dec and squalls come before dawn
+      - plank-built hulls caulked with coir and pitch; a bar of surf across the harbour mouth
+      - warp lines to bollard stones, worked by hired wharf gangs paid by the tide
+    genre_tags: [historical-fiction, chola, teen, harbour]
+
+  - file: 04_the_road_under_water.json
+    id: chola-the-road-under-water
+    title: The Road Under Water
+    subtitle: She took the low road because it was faster, and the paddy is at the bottom of it
+    summary: >-
+      Mullai drives her family's bullock cart on the delta run. She takes the low road with
+      the rain coming, loses the load and nearly the animals, and no one ever tells her that
+      the choice was hers.
+    protagonist: Mullai
+    supporting_names: [Anban, Thiran]
+    setting: the cart road between a delta village and the coast road junction during the first heavy rain; a bullock cart of sacked paddy, a low ford, black cotton soil that turns to grease, a wheel down to the hub
+    stakes: the load is the household's whole share of the harvest and it is owed to a creditor on a fixed day
+    conflict_engine: a loss that cannot be undone and cannot be paid back
+    protagonist_role: a carter driving her family's animals
+    moral_shape: she is partly at fault, the adults decide not to say so, and she has to live inside their kindness
+    opening_mode: motion — the near-side wheel drops and the cart goes over at the ford
+    story_shape: one night and the following day, the loss then the reckoning
+    climax_mode: she chooses to cut the traces and save the bullocks, letting the sacks go
+    resolution_mode: the family absorbs the debt and treats it as bad weather; nobody names her decision
+    ending_register: forgiven in a way that does not feel like forgiveness
+    character_arc: from wanting to be told it was not her fault to realising nobody will ever say either way
+    dialogue_friction: Anban asks her twice which road she took and accepts the answer both times without comment; Thiran the creditor is perfectly reasonable and that is worse
+    lasting_cost: >-
+      Eleven sacks are lost and the debt rolls to the next harvest at a higher share, the
+      older bullock never works a full day again, and Mullai is quietly not sent on the
+      coast run any more, which no one explains to her.
+    ending_signature: >-
+      Morning at the ford with the water down, she watches Anban hand the creditor a tally
+      and neither of them looks at her — an ending on being left out of a conversation.
+    period_anchors:
+      - black cotton soil turns to grease in the first heavy rain and carts bog to the hub
+      - paddy moved in sacks by bullock cart to the coast road in the harvest season
+      - a debt rolled to the next harvest is repaid in a larger share of the crop
+    genre_tags: [historical-fiction, chola, teen, cart-road]
+
+  - file: 05_where_the_river_put_it.json
+    id: chola-where-the-river-put-it
+    title: Where the River Put It
+    subtitle: He measures the same field three times and gets three answers
+    summary: >-
+      Nilavan carries the measuring rod for a boundary survey after the Kaveri shifts its
+      channel. Two villages hold written orders for the same thirty kuli, and his rod keeps
+      giving a different number.
+    protagonist: Nilavan
+    supporting_names: [Anbu, Amudha]
+    setting: a re-cut Kaveri bank after the northeast monsoon; a strip of new silt between two villages, measuring rods, boundary stones lying where the water left them, both headmen present with palm-leaf orders
+    stakes: thirty kuli of fresh silt is the best land either village will see in a decade
+    conflict_engine: a procedure that defeats a true measurement
+    protagonist_role: rod-carrier on a survey party
+    moral_shape: right, and it changes nothing
+    opening_mode: motion — the rod goes down in soft ground and he has to start the run again
+    story_shape: three measuring runs over two days, each producing a different total
+    climax_mode: he measures it a third time in front of both parties and reports the third figure instead of averaging
+    resolution_mode: the older survey is upheld though everyone standing there knows it is wrong
+    ending_register: procedure beats truth and everyone goes home
+    character_arc: from thinking the rod settles arguments to seeing what the rod is actually for
+    dialogue_friction: the surveyor tells him to write the mean of the three; the losing headman asks him directly whether the rod lied
+    lasting_cost: >-
+      The thirty kuli go to the village with the older order, the losing village loses its
+      river frontage and will pay for water it used to take, and the surveyor stops sending
+      him on contested runs because he says what he measured.
+    ending_signature: >-
+      Standing on the disputed strip with the judgement read and both parties walking off, he
+      is asked once more to sign the averaged figure and says no out loud — a refusal, spoken.
+    period_anchors:
+      - land measured in rods and kuli, boundaries fixed to tanks, channels and stones
+      - the Kaveri re-cuts its own banks in the northeast monsoon and voids the marks
+      - a written order on palm leaf outranks the ground it describes
+    genre_tags: [historical-fiction, chola, teen, land-survey]
+
+  - file: 06_the_better_berth.json
+    id: chola-the-better-berth
+    title: The Better Berth
+    subtitle: There is one place on the eastern run and two of them want it
+    summary: >-
+      Thenmozhi and Thunivan have crewed together since they were small. One berth on the
+      eastern voyage comes free, she is offered it, and taking it means he stays on the
+      coasting boats for another three years.
+    protagonist: Thenmozhi
+    supporting_names: [Thunivan, Vanpugazh]
+    setting: a guild wharf at the turn of the winter wind; a deep-water ship taking on crew for the eastern run, the coasting boats she and Thunivan have always worked, a shed where the berth list is read out
+    stakes: the eastern run pays four times a coasting share and makes a career; the list is read once
+    conflict_engine: loyalty against self-interest, between equals, with no villain anywhere
+    protagonist_role: a young deckhand off the coasting boats
+    moral_shape: she takes it, does not repent, and the story does not punish her for it
+    opening_mode: dialogue friction — Thunivan asks her outright whether she has been offered it and she does not answer
+    story_shape: the two days between the offer and the list being read
+    climax_mode: she says yes to Vanpugazh in front of him rather than behind his back
+    resolution_mode: she sails; he does not; the friendship does not survive and neither of them pretends otherwise
+    ending_register: an honest, unsentimental parting
+    character_arc: from believing she can take it without cost to him to accepting that she cannot, and taking it anyway
+    dialogue_friction: Thunivan never asks her to refuse it, which she finds harder than if he had; Vanpugazh assumes she will take it and is unbothered either way
+    lasting_cost: >-
+      Thunivan stays three more years on the coasting boats and marries into a family there;
+      when she comes back on the second voyage he is civil and nothing more, and the thing
+      they had as children is simply over.
+    ending_signature: >-
+      On the wharf with the wind up and the ship warping out, she says goodbye first and he
+      lets her — an ending on a parting that neither of them softens.
+    period_anchors:
+      - the eastern run sails on the winter wind and waits for nothing
+      - guild crew lists read aloud at the wharf shed; a share of the voyage, not a wage
+      - coasting boats work the Coromandel shore year-round for a fraction of a deep-water share
+    genre_tags: [historical-fiction, chola, teen, sea-trade]

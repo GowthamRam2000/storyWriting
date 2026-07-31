@@ -128,7 +128,10 @@ async def test_gemini_outline_model_routes_to_vertex_client() -> None:
         think=True,
         thinking_budget=4096,
         response_format="json",
-        response_json_schema={"type": "object", "properties": {"ok": {"type": "boolean"}}},
+        response_json_schema={
+            "type": "object",
+            "properties": {"ok": {"type": "boolean"}},
+        },
         tools=[lambda: {"ok": "yes"}],
         automatic_function_calling={"maximum_remote_calls": 1},
     )

@@ -67,6 +67,7 @@ class Story(BaseModel):
     estimated_read_time_min: int = 15
     pages: list[Page] = Field(default_factory=list)
     cover_image_url: str | None = None
+    reader_qa_starters: list[str] = Field(default_factory=list)
     qa_score: float = 0.0
     qa_reports: list[QaReport] = Field(default_factory=list)
     generation_status: GenerationStatus = "pending"

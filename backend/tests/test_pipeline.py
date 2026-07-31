@@ -70,14 +70,14 @@ def test_parse_json_salvages_trailing_garbage() -> None:
     # Real failure shape from the adversarial editor at temperature 1.0:
     # valid JSON followed by stray fragments before the closing brace.
     raw = (
-        '{\n'
+        "{\n"
         '  "overall_score": 0.78,\n'
         '  "passed": false,\n'
         '  "issues_found": ["Page 1: repeated dialogue-tag formula"],\n'
         '  "worst_habit": "Repetitive tag formulas."\n'
         'to prose construction."\n'
         '."\n'
-        '}'
+        "}"
     )
     parsed = _parse_json(raw)
     assert not parsed.get("_parse_fallback")
@@ -88,7 +88,10 @@ def test_parse_json_salvages_trailing_garbage() -> None:
 def test_graph_failure_router_stops_failed_states() -> None:
     router = _failed_or("write_pages")
 
-    assert router({"generation_status": "failed", "error": "parse failed"}) == "save_failed"
+    assert (
+        router({"generation_status": "failed", "error": "parse failed"})
+        == "save_failed"
+    )
     assert router({"generation_status": "generating", "error": None}) == "write_pages"
 
 
@@ -136,7 +139,11 @@ class PipelineFirestore:
         return []
 
     async def list_stories_by_empire(
-        self, empire_id: str, limit: int = 50, offset: int = 0
+        self,
+        empire_id: str,
+        limit: int = 50,
+        offset: int = 0,
+        include_retired: bool = False,
     ) -> tuple[list[Story], int]:
         return [], 0
 
@@ -371,7 +378,10 @@ class TruncatedThenContinuationStoryLLMClient:
         **_kwargs: Any,
     ) -> dict[str, Any]:
         TruncatedThenContinuationStoryLLMClient.calls += 1
-        if "CONTINUE THE TRUNCATED PAGE" in user_prompt or "ran out of space" in user_prompt:
+        if (
+            "CONTINUE THE TRUNCATED PAGE" in user_prompt
+            or "ran out of space" in user_prompt
+        ):
             paragraph = (
                 "Maran looked at the repaired oar and then at Sendhan. "
                 '"It holds," he said, quietly enough that only the gulls heard. '
@@ -940,7 +950,11 @@ def test_qa_cache_context_keeps_story_and_optional_bible_separate() -> None:
         "target_age": 14,
         "story_bible": {"protagonist": {"name": "Valli"}},
         "pages": [
-            Page(number=1, content="Valli found the cracked stone by the tank.", word_count=8),
+            Page(
+                number=1,
+                content="Valli found the cracked stone by the tank.",
+                word_count=8,
+            ),
             Page(number=2, content="The water rose before sunset.", word_count=5),
         ],
     }
@@ -1087,7 +1101,8 @@ def test_fallback_image_prompt_includes_later_named_characters() -> None:
         content=(
             "The pillar reached the second level and the rope men called the hold. "
             "Segu guided the sledge while Elilan called from below. "
-            + "Stone dust filled the air. " * 80
+            + "Stone dust filled the air. "
+            * 80
             + "Kannamma stood at the foot of the portico with Aravalli beside her, "
             "watching the pillar settle into its socket."
         ),
@@ -1634,7 +1649,9 @@ def test_outline_quality_rejects_famous_tamil_literary_names_for_pandya() -> Non
         ],
     }
 
-    issues = _outline_quality_issues(outline, empire=empire, page_count_min=1, page_count_max=3)
+    issues = _outline_quality_issues(
+        outline, empire=empire, page_count_min=1, page_count_max=3
+    )
 
     assert any("famous regional literary" in issue for issue in issues)
 
@@ -1672,7 +1689,9 @@ def test_outline_quality_rejects_scroll_language_for_palm_leaf_records() -> None
 
 
 def test_story_bible_sweep_ignores_placeholder_named_entities() -> None:
-    pages = [Page(number=1, content="Maran tuned the yazh beside Sembiyan.", word_count=7)]
+    pages = [
+        Page(number=1, content="Maran tuned the yazh beside Sembiyan.", word_count=7)
+    ]
     result = _story_bible_sweep(
         pages,
         {
@@ -1947,7 +1966,9 @@ async def test_generate_story_memory_adds_fingerprint_and_embedding(
         "subtitle": "A Chola tale of courage",
         "summary": "Arul learns patience while casting a bell.",
         "story_bible": {},
-        "pages": [Page(number=1, content="Arul steadied the wax model in the workshop.")],
+        "pages": [
+            Page(number=1, content="Arul steadied the wax model in the workshop.")
+        ],
         "target_age": 14,
         "qa_score": 0.9,
         "generation_status": "published",
@@ -1995,7 +2016,9 @@ async def test_generate_story_memory_embedding_failure_sets_empty_list(
         "subtitle": "A Chola tale of courage",
         "summary": "Arul learns patience while casting a bell.",
         "story_bible": {},
-        "pages": [Page(number=1, content="Arul steadied the wax model in the workshop.")],
+        "pages": [
+            Page(number=1, content="Arul steadied the wax model in the workshop.")
+        ],
         "target_age": 14,
         "qa_score": 0.9,
         "generation_status": "published",
@@ -2594,7 +2617,11 @@ async def test_literary_qa_routes_to_non_gemini_judge_and_skips_gemini_cache(
             **_kwargs: Any,
         ) -> dict[str, Any]:
             CapturingStoryLLMClient.calls.append(
-                {"model": model, "system_prompt": system_prompt, "user_prompt": user_prompt}
+                {
+                    "model": model,
+                    "system_prompt": system_prompt,
+                    "user_prompt": user_prompt,
+                }
             )
             payload = {
                 "overall_score": 0.93,
@@ -2610,7 +2637,9 @@ async def test_literary_qa_routes_to_non_gemini_judge_and_skips_gemini_cache(
             pass
 
         async def generate(self, **_kwargs: Any) -> str:
-            raise AssertionError("Gemini must not be called for a non-Gemini judge model")
+            raise AssertionError(
+                "Gemini must not be called for a non-Gemini judge model"
+            )
 
     CapturingStoryLLMClient.calls = []
     monkeypatch.setattr(nodes, "StoryLLMClient", CapturingStoryLLMClient)
@@ -2621,7 +2650,10 @@ async def test_literary_qa_routes_to_non_gemini_judge_and_skips_gemini_cache(
         "title": "The Bronze Bell",
         "target_age": 14,
         "pages": [
-            Page(number=1, content="Arul steadied the wax model in the workshop by the Kaveri."),
+            Page(
+                number=1,
+                content="Arul steadied the wax model in the workshop by the Kaveri.",
+            ),
         ],
     }
 
@@ -2632,7 +2664,10 @@ async def test_literary_qa_routes_to_non_gemini_judge_and_skips_gemini_cache(
     call = CapturingStoryLLMClient.calls[0]
     assert call["model"] == "kimi-k2.6:cloud"
     # Non-Gemini judge must get the real story text, not the Gemini-cache stub.
-    assert "Arul steadied the wax model in the workshop by the Kaveri." in call["user_prompt"]
+    assert (
+        "Arul steadied the wax model in the workshop by the Kaveri."
+        in call["user_prompt"]
+    )
     assert "cached QA context" not in call["user_prompt"]
 
 
@@ -2656,7 +2691,9 @@ async def test_historical_qa_still_uses_default_qa_model_and_gemini_cache(
             user_prompt: str = "",
             **_kwargs: Any,
         ) -> str:
-            CapturingGeminiClient.calls.append({"model": model, "user_prompt": user_prompt})
+            CapturingGeminiClient.calls.append(
+                {"model": model, "user_prompt": user_prompt}
+            )
             return json.dumps(
                 {
                     "overall_score": 0.93,
@@ -2674,7 +2711,10 @@ async def test_historical_qa_still_uses_default_qa_model_and_gemini_cache(
         "title": "The Bronze Bell",
         "target_age": 14,
         "pages": [
-            Page(number=1, content="Arul steadied the wax model in the workshop by the Kaveri."),
+            Page(
+                number=1,
+                content="Arul steadied the wax model in the workshop by the Kaveri.",
+            ),
         ],
     }
 
@@ -2821,7 +2861,9 @@ def _directive_empire() -> Empire:
     )
 
 
-def _directive_outline_state(directive: dict[str, Any], **overrides: Any) -> dict[str, Any]:
+def _directive_outline_state(
+    directive: dict[str, Any], **overrides: Any
+) -> dict[str, Any]:
     state: dict[str, Any] = {
         "empire": _directive_empire(),
         "empire_id": "chola-empire",
@@ -2870,7 +2912,12 @@ class DirectiveGeminiClient:
 
     async def generate(self, **_kwargs: Any) -> str:
         return json.dumps(
-            {"overall_score": 0.95, "passed": True, "issues": [], "required_changes": []}
+            {
+                "overall_score": 0.95,
+                "passed": True,
+                "issues": [],
+                "required_changes": [],
+            }
         )
 
     async def embed(self, texts: list[str], **_kwargs: Any) -> list[list[float]]:
@@ -2890,20 +2937,31 @@ class EmptyCatalogFirestore:
 def test_premise_directive_prompt_renders_all_fields() -> None:
     prompt = _premise_directive_prompt(_sample_directive())
 
-    assert "A COMMISSIONED PREMISE HAS BEEN ASSIGNED TO THIS STORY. It is binding." in prompt
+    assert (
+        "A COMMISSIONED PREMISE HAS BEEN ASSIGNED TO THIS STORY. It is binding."
+        in prompt
+    )
     assert "Title: Bronze Promises by the Kaveri" in prompt
     assert "Subtitle: A tale of trust and craft" in prompt
     assert "Protagonist: Kani, age 13, bronze apprentice." in prompt
     assert "  Wants: to finish the commission" in prompt
     assert "  Social world: a riverside bronze workshop" in prompt
-    assert "  Resolution mode: a private apology and repaired trust between mentor and apprentice" in prompt
+    assert (
+        "  Resolution mode: a private apology and repaired trust between mentor and apprentice"
+        in prompt
+    )
     assert "Cost of victory:" in prompt
-    assert "The protagonist must genuinely lose this. Do not soften it into a win." in prompt
+    assert (
+        "The protagonist must genuinely lose this. Do not soften it into a win."
+        in prompt
+    )
     assert "Distinctive image: a cracked wax model glowing in furnace light" in prompt
     assert "Stage this image at a load-bearing moment of the story." in prompt
 
 
-def test_premise_directive_prompt_omits_loss_sentence_when_cost_of_victory_missing() -> None:
+def test_premise_directive_prompt_omits_loss_sentence_when_cost_of_victory_missing() -> (
+    None
+):
     prompt = _premise_directive_prompt(_sample_directive(cost_of_victory=None))
 
     assert "Cost of victory:" not in prompt
@@ -3106,7 +3164,12 @@ class CollidingThenSafeGeminiClient:
 
     async def generate(self, **_kwargs: Any) -> str:
         return json.dumps(
-            {"overall_score": 0.95, "passed": True, "issues": [], "required_changes": []}
+            {
+                "overall_score": 0.95,
+                "passed": True,
+                "issues": [],
+                "required_changes": [],
+            }
         )
 
     async def embed(self, texts: list[str], **_kwargs: Any) -> list[list[float]]:
@@ -3122,7 +3185,12 @@ class AlwaysCollidingGeminiClient:
 
     async def generate(self, **_kwargs: Any) -> str:
         return json.dumps(
-            {"overall_score": 0.95, "passed": True, "issues": [], "required_changes": []}
+            {
+                "overall_score": 0.95,
+                "passed": True,
+                "issues": [],
+                "required_changes": [],
+            }
         )
 
     async def embed(self, texts: list[str], **_kwargs: Any) -> list[list[float]]:
@@ -3135,7 +3203,12 @@ class EmbedRaisesGeminiClient:
 
     async def generate(self, **_kwargs: Any) -> str:
         return json.dumps(
-            {"overall_score": 0.95, "passed": True, "issues": [], "required_changes": []}
+            {
+                "overall_score": 0.95,
+                "passed": True,
+                "issues": [],
+                "required_changes": [],
+            }
         )
 
     async def embed(self, texts: list[str], **_kwargs: Any) -> list[list[float]]:
@@ -3382,10 +3455,14 @@ async def test_save_story_publishes_catalog_entry_when_directive_present(
         async def increment_published_story_count(self, _empire_id: str) -> None:
             return None
 
-        async def create_story_memory(self, _story_id: str, _memory: dict[str, Any]) -> None:
+        async def create_story_memory(
+            self, _story_id: str, _memory: dict[str, Any]
+        ) -> None:
             return None
 
-        async def update_catalog_entry(self, entry_id: str, fields: dict[str, Any]) -> None:
+        async def update_catalog_entry(
+            self, entry_id: str, fields: dict[str, Any]
+        ) -> None:
             SaveStoryCatalogFirestore.catalog_calls.append((entry_id, fields))
 
     class MemoryGeminiClient:
@@ -3449,7 +3526,9 @@ async def test_save_failed_increments_directive_attempts_and_retires_at_three(
         async def create_failed_story(self, _story: Story) -> None:
             return None
 
-        async def update_catalog_entry(self, entry_id: str, fields: dict[str, Any]) -> None:
+        async def update_catalog_entry(
+            self, entry_id: str, fields: dict[str, Any]
+        ) -> None:
             SaveFailedCatalogFirestore.catalog_calls.append((entry_id, fields))
 
     SaveFailedCatalogFirestore.catalog_calls = []
@@ -3469,8 +3548,15 @@ async def test_save_failed_increments_directive_attempts_and_retires_at_three(
         "error": "quality gate failed",
     }
 
-    for expected_attempts, _expected_status in [(1, "planned"), (2, "planned"), (3, "failed")]:
-        directive = {"id": "catalog-entry-1", "directive_attempts": expected_attempts - 1}
+    for expected_attempts, _expected_status in [
+        (1, "planned"),
+        (2, "planned"),
+        (3, "failed"),
+    ]:
+        directive = {
+            "id": "catalog-entry-1",
+            "directive_attempts": expected_attempts - 1,
+        }
         state = {
             **base_state,
             "story_id": f"story-fail-{expected_attempts}",
@@ -3491,7 +3577,11 @@ async def test_job_claim_directive_returns_claimed_entry() -> None:
 
     class ClaimingFirestore:
         async def claim_catalog_entry(self, empire_id: str) -> dict[str, Any] | None:
-            return {"id": "catalog-entry-1", "empire_id": empire_id, "status": "generating"}
+            return {
+                "id": "catalog-entry-1",
+                "empire_id": empire_id,
+                "status": "generating",
+            }
 
     directive = await _claim_directive(ClaimingFirestore(), "chola-empire")  # type: ignore[arg-type]
 

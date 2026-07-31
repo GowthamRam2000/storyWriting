@@ -1,0 +1,347 @@
+{
+  "empire_id": "maurya-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_edict_chisel.json",
+      "id": "maurya-edict-chisel",
+      "title": "The Edict That Would Not Sit Straight",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        744,
+        716,
+        656,
+        713,
+        676,
+        638
+      ],
+      "total_words": 4143,
+      "issues": []
+    },
+    {
+      "file": "02_punch_mark_scale.json",
+      "id": "maurya-punch-mark-scale",
+      "title": "The Scale That Favored Silver",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        692,
+        694,
+        671,
+        642,
+        679,
+        639
+      ],
+      "total_words": 4017,
+      "issues": []
+    },
+    {
+      "file": "03_elephant_capital.json",
+      "id": "maurya-elephant-capital",
+      "title": "The Capital That Would Not Polish",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        676,
+        670,
+        637,
+        670,
+        669,
+        652
+      ],
+      "total_words": 3974,
+      "issues": []
+    },
+    {
+      "file": "04_sealed_leaf_courier.json",
+      "id": "maurya-sealed-leaf-courier",
+      "title": "The Leaf That Would Not Take the Shortcut",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        689,
+        665,
+        651,
+        708,
+        640,
+        641
+      ],
+      "total_words": 3994,
+      "issues": []
+    },
+    {
+      "file": "05_ganges_toll_rope.json",
+      "id": "maurya-ganges-toll-rope",
+      "title": "The Rope at the Water Gate",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        697,
+        697,
+        676,
+        627,
+        638,
+        669
+      ],
+      "total_words": 4004,
+      "issues": []
+    },
+    {
+      "file": "06_stable_shade_water.json",
+      "id": "maurya-stable-shade-water",
+      "title": "Shade for the Stable Giant",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        684,
+        680,
+        772,
+        765,
+        720,
+        635
+      ],
+      "total_words": 4256,
+      "issues": []
+    },
+    {
+      "file": "07_alms_bowl_count.json",
+      "id": "maurya-alms-bowl-count",
+      "title": "The Bowl That Must Stay Light",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        726,
+        736,
+        678,
+        660,
+        648,
+        697
+      ],
+      "total_words": 4145,
+      "issues": []
+    },
+    {
+      "file": "08_canal_notch_tax.json",
+      "id": "maurya-canal-notch-tax",
+      "title": "The Notch That Named the Share",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        792,
+        681,
+        641,
+        660,
+        635,
+        639
+      ],
+      "total_words": 4048,
+      "issues": []
+    },
+    {
+      "file": "09_mint_assay_fire.json",
+      "id": "maurya-mint-assay-fire",
+      "title": "The Punch That Lied",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        774,
+        741,
+        634,
+        620,
+        643,
+        642
+      ],
+      "total_words": 4054,
+      "issues": []
+    },
+    {
+      "file": "10_highway_toll_salt.json",
+      "id": "maurya-highway-toll-salt",
+      "title": "Salt on the Royal Highway",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        642,
+        808,
+        818,
+        766,
+        750,
+        630
+      ],
+      "total_words": 4414,
+      "issues": []
+    },
+    {
+      "file": "11_palace_jar_crack.json",
+      "id": "maurya-palace-jar-crack",
+      "title": "The Jar the Kitchen Would Not Hide",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        647,
+        649,
+        624,
+        669,
+        669,
+        623
+      ],
+      "total_words": 3881,
+      "issues": []
+    },
+    {
+      "file": "12_forest_timber_edict.json",
+      "id": "maurya-forest-timber-edict",
+      "title": "The Tree the Edict Named",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        659,
+        802,
+        664,
+        643,
+        640,
+        640
+      ],
+      "total_words": 4048,
+      "issues": []
+    },
+    {
+      "file": "13_crossroads_crier.json",
+      "id": "maurya-crossroads-crier",
+      "title": "The Voice at the Crossroads",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        715,
+        704,
+        653,
+        652,
+        756,
+        640
+      ],
+      "total_words": 4120,
+      "issues": []
+    },
+    {
+      "file": "14_iron_hoe_temper.json",
+      "id": "maurya-iron-hoe-temper",
+      "title": "The Hoe That Lied Soft",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        764,
+        784,
+        654,
+        642,
+        653,
+        653
+      ],
+      "total_words": 4150,
+      "issues": []
+    },
+    {
+      "file": "15_sandal_stupa_offer.json",
+      "id": "maurya-sandal-stupa-offer",
+      "title": "Smoke for the Rising Stupa",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        711,
+        678,
+        644,
+        635,
+        636,
+        667
+      ],
+      "total_words": 3971,
+      "issues": []
+    },
+    {
+      "file": "16_moat_gate_watch.json",
+      "id": "maurya-moat-gate-watch",
+      "title": "The Latch at the River Gate",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        691,
+        681,
+        678,
+        678,
+        636,
+        629
+      ],
+      "total_words": 3993,
+      "issues": []
+    },
+    {
+      "file": "17_barge_weigh_bowl.json",
+      "id": "maurya-barge-weigh-bowl",
+      "title": "The Bowl That Named the Load",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        767,
+        711,
+        699,
+        644,
+        689,
+        656
+      ],
+      "total_words": 4166,
+      "issues": []
+    },
+    {
+      "file": "18_honey_weight_cheat.json",
+      "id": "maurya-honey-weight-cheat",
+      "title": "Honey on a Short Beam",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        722,
+        752,
+        628,
+        658,
+        635,
+        641
+      ],
+      "total_words": 4036,
+      "issues": []
+    },
+    {
+      "file": "19_palace_beam_true.json",
+      "id": "maurya-palace-beam-true",
+      "title": "The Beam That Would Not Lie",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        820,
+        820,
+        706,
+        627,
+        625,
+        628
+      ],
+      "total_words": 4226,
+      "issues": []
+    },
+    {
+      "file": "20_sesame_press_share.json",
+      "id": "maurya-sesame-press-share",
+      "title": "Oil for the Common Press",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        669,
+        686,
+        668,
+        699,
+        691,
+        637
+      ],
+      "total_words": 4050,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

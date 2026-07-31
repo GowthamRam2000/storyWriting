@@ -12,11 +12,15 @@ export interface Story {
   summary?: string;
   empireId: string;
   pages: Page[];
+  pageCount?: number;
+  estimatedReadTimeMin?: number;
   imageUrls?: string[];
   qaScore?: number;
   qaPassed?: boolean;
   generationStatus?: string;
   createdAt?: string;
+  /** Model-authored opening questions for the reader Q&A owl. */
+  readerQaStarters?: string[];
 }
 
 export interface Empire {

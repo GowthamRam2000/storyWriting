@@ -1,0 +1,286 @@
+# Opus INDEX — Pandya batch (6 replacement stories, text only)
+# Writers MUST expand these entries; do not invent new premises.
+empire_id: pandya-dynasty
+target_age: 14
+pages_per_story: 6-9
+words_per_page: { min: 760, max: 1180 }
+authored_by_pipeline: opus-index + sonnet-prose + opus-edit
+fact_sheet: scripts/empire_fact_sheets/pandya-dynasty.yaml
+
+# ---------------------------------------------------------------------------
+# WHY THESE SIX EXIST — read before writing a word.
+#
+# Four readers read all 20 stories of this pack in full. They independently
+# found the same thing: 7 of every 10 ran ONE engine.
+#
+#     a rigid official threatens the family's livelihood
+#     -> a child solves a craft problem by physical demonstration
+#     -> the official relents and hands over a token
+#     -> NOTHING IS LOST
+#
+# One reader's verdict: "the test succeeds exactly as she predicted; the
+# tension is entirely in whether the adult will ACCEPT a result that was never
+# actually in doubt." No protagonist was ever allowed to be wrong. Six stories
+# were retired for it. These six replace them.
+#
+# THE BANNED ENGINE. None of these six may contain:
+#   - an official, inspector, steward, broker or overseer who threatens a
+#     family's contract, licence, workshop or land
+#   - a technical or craft demonstration that proves the protagonist right
+#   - an authority figure who is won over and then gives a reward, token,
+#     coin, title, promotion or tool
+# If your story could be summarised as "she proved it and they believed her",
+# it is the wrong story.
+#
+# THE ENDING TEST. The last sentence is the verdict — whatever it shows is what
+# the reader believes happened, regardless of what the preceding pages set up.
+# During the repair of this pack, three separate writers added a real permanent
+# cost and then cancelled it in the final two sentences with a warm object, a
+# gifted tool, or light "caught and held". Do not close on a beautiful image of
+# the finished work.
+# ---------------------------------------------------------------------------
+
+axis_uniqueness_rule: >-
+  No two stories here may share a conflict_engine, a protagonist_role, or a
+  moral_shape. Not every story is a test of honesty or competence. One
+  protagonist is confidently WRONG and pays for it. One takes what serves her
+  and is not punished. One faces no moral test at all, only weather and an
+  animal. A pack in which every child is brave, right and vindicated is a pack
+  with one story in it — which is exactly what we just retired.
+
+axis_table:
+  - "01 | an animal in surf, and no time      | beach-hand at a horse landing | no moral test; competence is not enough"
+  - "02 | absence — someone is simply gone    | a girl in a dead brother's place | grief does not resolve"
+  - "03 | the protagonist is confidently wrong| a boy driving another man's bullocks | wrong, and pays; the quarrel does not heal"
+  - "04 | her own interest against a neighbour's need | a weaver's daughter | she takes it and is not punished"
+  - "05 | a promise circumstance makes unkeepable | a grandson, no craft at all | no villain; he does not forgive himself"
+  - "06 | fear that does not get cured        | a honey-gatherer on a rope | no villain; a partnership ends"
+
+name_map_note: >-
+  Names are assigned per story below and are globally unique. NONE of the
+  following may appear anywhere — they are in the 14 surviving stories or were
+  audited as unsafe: Ponni, Meena, Maran, Kandan, Velan, Devi, Selvi, Selvam,
+  Kamali, Kadhiravan, Chitra, Senthamil, Vasuki, Nallini, Adaimudi, Elilan,
+  Kannamma, Segu, Madhilan, Aravalli, Chittan, Ammani, Muthu, Muthumalar,
+  Periyasamy, Lakshmi, Kadan, Bala, Isai, Kumanan, Sinnan, Shattan, Marthandan,
+  Valavan, Pazhani. Speech: Appa, Amma, Anna, Akka, Ayya. Never -ji / Sir / Mr /
+  Mrs / namaste. No real historical figures; the court is "the court", "the
+  king's order".
+
+cross_pack_note: >-
+  Chola, Pandya and Chera were adjacent Tamil kingdoms sharing a coast, a
+  language and a trade system. Shared subject matter across those packs is
+  historically CORRECT and is not a defect. What must not repeat is a specific
+  story or a title formula. Avoid echoing existing titles — this catalogue
+  already has a "To Measure the Wind", a "To Measure the Sand", and four titles
+  built on "Breath".
+
+survivor_domains_note: >-
+  The 14 surviving stories already cover: pearl diving and drilling, shell,
+  salt panning, sail and net mending, palace palm-leaf records, irrigation
+  sluices, the yazh, storm-warning flags, river sand, land deeds, pillar
+  acoustics, garland making, incense, and lime plaster. All six below sit in
+  domains this pack does not yet touch.
+
+stories:
+  - file: 01_the_horse_that_would_not_land.json
+    id: pandya-the-horse-that-would-not-land
+    title: The Horse That Would Not Land
+    subtitle: Forty horses come off the ship and the sea decides how many walk up the beach
+    summary: >-
+      Kanalan works the landing beach where Arab horses are swum ashore. One mare will not
+      swim, the surf is rising, and the men holding the ropes are running out of tide.
+    protagonist: Kanalan
+    supporting_names: [Kalanjiyam, Kanmani]
+    setting: a Pandya landing beach in the horse season; a deep-water ship standing off the bar, horses lowered into the sea and swum ashore on head-ropes, a rising surf, tally-men counting on the sand
+    stakes: a landed horse is worth more than the beach crew earns in a year, and a drowned one is worth nothing to anyone
+    conflict_engine: an animal in surf against a falling tide — the sea and a frightened horse, not a person
+    protagonist_role: a beach-hand on the rope line; he has no craft and no standing
+    moral_shape: no moral test at all; he does everything right and it is not enough
+    opening_mode: motion — the first horses are already in the water and one head-rope is going slack
+    story_shape: one landing, tide-high to tide-low, told close to real time
+    climax_mode: he goes in after the mare himself, against the shouted order to let her go
+    resolution_mode: the mare drowns; he is hauled out; the count is read on the sand
+    ending_register: nobody blames him and nobody thanks him
+    character_arc: from believing effort decides outcomes to seeing that the tide decided before he entered the water
+    dialogue_friction: Kalanjiyam orders him out of the surf and he does not come out; Kanmani, who owns nothing here either, tells him afterwards that he cost the crew nothing and gained them nothing
+    lasting_cost: >-
+      The mare drowns and two others are landed lame; the crew is paid by the head so the
+      day's wage is short for everyone including men who did nothing wrong, and Kanalan is
+      moved off the rope line to basket work for the rest of the season without being told why.
+    ending_signature: >-
+      Low tide, the beach emptying, and the tally-man reads the landed count aloud to the
+      ship's factor — a number said flat, with Kanalan standing close enough to hear it.
+    period_anchors:
+      - Arab horses imported through Pandya ports in huge numbers and swum ashore from ships standing off the bar
+      - horses arrive badly acclimatised and many die within the season
+      - beach crews paid by the head landed, not by the day
+    genre_tags: [historical-fiction, pandya, teen, horse-trade]
+
+  - file: 02_her_brothers_oar.json
+    id: pandya-her-brothers-oar
+    title: Her Brother's Oar
+    subtitle: The catamaran goes out at the same hour whether or not he is in it
+    summary: >-
+      Kuyili's brother drowned in the spring. The boat still has to go out, the family still
+      has to eat, and she is the one who fits the gap he left.
+    protagonist: Kuyili
+    supporting_names: [Vasantha, Iniya]
+    setting: a Pandya fishing hamlet through one week of the season; a three-log catamaran, shore-hauled nets, a fish-drying rack, the same launch hour every dawn
+    stakes: the household has no other income and the boat needs two people to work it
+    conflict_engine: absence — the antagonist is a person who is not there
+    protagonist_role: a girl taking a dead brother's place at the second oar
+    moral_shape: grief does not resolve; nobody is healed by the last page
+    opening_mode: motion — she is already in the water pushing the catamaran off, badly, in the dark
+    story_shape: seven dawns, each one slightly less impossible and no less unwanted
+    climax_mode: she gets the launch right for the first time and it lands on her as a loss, not a triumph
+    resolution_mode: nothing is resolved; the arrangement simply becomes permanent
+    ending_register: flat, unconsoled, and ordinary
+    character_arc: from doing it until he comes back to understanding that this is now simply what she does
+    dialogue_friction: Vasantha will not say the brother's name and corrects her when she does; Iniya says the wrong kind thing and is not forgiven for it
+    lasting_cost: >-
+      She does not go back to the drying racks with the other girls, the arrangement is never
+      discussed again, and the one person who used to talk to her about her brother stops
+      after she snaps at him for it.
+    ending_signature: >-
+      A grey dawn, the catamaran going out on time, and Vasantha says the launch hour aloud
+      the way it is said every morning — the routine closing over the gap.
+    period_anchors:
+      - three-log catamarans launched through surf and worked by two
+      - fish split and dried on shore racks; a household's whole income
+      - the launch hour set by the tide, never by the people
+    genre_tags: [historical-fiction, pandya, teen, fishing]
+
+  - file: 03_the_bullock_he_was_sure_of.json
+    id: pandya-the-bullock-he-was-sure-of
+    title: The Bullock He Was Sure Of
+    subtitle: He was certain the animal was being starved, and he was certain in front of everyone
+    summary: >-
+      Amudhan drives another man's bullocks on the Madurai road. He becomes convinced the
+      older animal is being underfed, says so publicly, and is wrong.
+    protagonist: Amudhan
+    supporting_names: [Ponmuthu, Mangai]
+    setting: the cart road inland from the coast to Madurai across three days; a pair of bullocks, a loaded cart, halting places with water and fodder sellers, a yoke that must be checked every morning
+    stakes: an accusation of starving a working animal is a serious charge among carters, and it is made in front of the men who hire them
+    conflict_engine: the protagonist is confidently, publicly wrong
+    protagonist_role: a hired boy driving another man's animals; not an apprentice to any craft
+    moral_shape: he is wrong, he pays for it, and being sincere does not soften it
+    opening_mode: dialogue friction — he refuses to yoke the older bullock and will not say why yet
+    story_shape: three days on the road, his certainty hardening each day against evidence he misreads
+    climax_mode: he says it aloud at the halting place in front of the other carters
+    resolution_mode: the animal is sick, not starved, and has been treated for weeks; the owner has receipts and witnesses
+    ending_register: humiliation that nobody makes a lesson of
+    character_arc: from certainty to the discovery that he had assembled a story out of true details
+    dialogue_friction: the owner does not shout at him, which is worse; Mangai, who agreed with him privately, says nothing at the halting place
+    lasting_cost: >-
+      The owner does not dismiss him and does not forgive him either — he simply stops
+      speaking to him beyond instructions; the other carters remember it, and Amudhan is not
+      offered the Madurai run again that season.
+    ending_signature: >-
+      The last halt before the city, the carts loading, and Amudhan asks a question about the
+      route and gets an answer of exactly four words — coldness, not a speech.
+    period_anchors:
+      - bullock carts hauling to Madurai over three-day stages with fixed halting places
+      - fodder and water bought at the halt; a carter's day reckoned by stages
+      - a working animal's condition is everyone's business on the road
+    genre_tags: [historical-fiction, pandya, teen, cart-road]
+
+  - file: 04_the_loom_she_took.json
+    id: pandya-the-loom-she-took
+    title: The Loom She Took
+    subtitle: There is one free loom in the shed and two families that need it
+    summary: >-
+      A loom comes free in the weaving shed at Madurai. Panimozhi's family needs it. So does the
+      household next door, more. She takes it.
+    protagonist: Panimozhi
+    supporting_names: [Ponnazhagu, Kanni]
+    setting: a cotton weaving quarter of Madurai; a shed of pit looms worked by several households, warping frames in the lane, the shed-holder who allots places
+    stakes: a loom place is a household's whole living and they come free perhaps twice in a decade
+    conflict_engine: her own interest against a neighbour's greater need, with no villain anywhere
+    protagonist_role: a weaver's daughter who is already good enough to hold a place
+    moral_shape: she takes it, does not repent, and the story does not punish her for it
+    opening_mode: dialogue friction — Ponnazhagu asks her outright whether she means to ask for it and she does not answer
+    story_shape: the four days between the loom falling vacant and the shed-holder deciding
+    climax_mode: she makes her case to the shed-holder in front of Ponnazhagu rather than behind her back
+    resolution_mode: she gets the loom; the neighbour household sends a daughter into wage work instead
+    ending_register: unsentimental; she is not sorry and does not pretend to be
+    character_arc: from wanting to deserve it to accepting that she only needed to be quicker
+    dialogue_friction: Ponnazhagu never asks her to stand aside, which she finds harder than if she had; Kanni tells her plainly that she was within her rights and means it as a criticism
+    lasting_cost: >-
+      The neighbour's daughter goes to wage work at the dyeing pits and the two households
+      stop sharing warping frames, which costs both of them time for years; the friendship
+      does not survive and neither girl pretends otherwise.
+    ending_signature: >-
+      Evening in the shed with her warp on the beam, Ponnazhagu passes the doorway and does not
+      look in — an ordinary coldness, unremarked.
+    period_anchors:
+      - pit looms in shared weaving sheds, places allotted by a shed-holder
+      - warping frames set up in the lane and shared between households
+      - Madurai cotton woven for inland markets and for the ports
+    genre_tags: [historical-fiction, pandya, teen, weaving]
+
+  - file: 05_the_sea_she_never_saw.json
+    id: pandya-the-sea-she-never-saw
+    title: The Sea She Never Saw
+    subtitle: He promised to take her to the coast, and the year did what years do
+    summary: >-
+      Isaiyan promised his grandmother she would see the sea before she died. She lives four
+      days inland, the harvest does not wait, and the promise is not kept.
+    protagonist: Isaiyan
+    supporting_names: [Sudarvizhi]
+    setting: an inland Pandya village across one year; a millet field, a shared cart that goes to the coast twice a season, an old woman's cot by the door, the road east that everyone talks about and few travel
+    stakes: nothing but a promise, which is why nobody else treats it as urgent
+    conflict_engine: a promise that circumstance makes unkeepable, with no villain and no obstacle anyone could name
+    protagonist_role: a grandson working his family's field; no craft, no apprenticeship, no skill at stake
+    moral_shape: no test of virtue; he means it every time and it does not happen
+    opening_mode: dialogue friction — she asks him when, and he gives a month, and both of them know he is guessing
+    story_shape: one year in four movements, each a season that has a reason
+    climax_mode: the cart finally goes and she is too weak to be lifted into it
+    resolution_mode: she dies inland; the cart goes without her; nobody blames him
+    ending_register: quiet and unabsolved
+    character_arc: from believing he will find the time to understanding that he had it and spent it
+    dialogue_friction: Sudarvizhi tells him it was never a real promise, meaning to comfort him, and he cannot accept that; the carter keeps asking, season after season, whether they are coming this time
+    lasting_cost: >-
+      She never sees it; he goes to the coast that winter on the same cart, alone, on ordinary
+      business, and finds he cannot tell anyone at home that he went.
+    ending_signature: >-
+      The cart at the coast road turning, and Isaiyan tells the carter to go on — a decision
+      spoken, with nobody there to hear what it costs him.
+    period_anchors:
+      - millet and inland fields four days from the pearl coast
+      - a shared village cart making the coast run twice a season
+      - the coast known inland by report and by traded goods, not by sight
+    genre_tags: [historical-fiction, pandya, teen, village-life]
+
+  - file: 06_honey_from_the_high_rocks.json
+    id: pandya-honey-from-the-high-rocks
+    title: Honey from the High Rocks
+    subtitle: The rope holds. That was never the part that was going to fail.
+    summary: >-
+      Thenmugil and Kaarmugil have cut rock-honey together since they were small. Forty feet down
+      the cliff face, Kaarmugil stops moving and will not go on, and will not go back.
+    protagonist: Thenmugil
+    supporting_names: [Kaarmugil, Thendral]
+    setting: a granite cliff in the Pandya hills at the honey season; a ladder of twisted creeper and cane, smoke bundles to move the bees, clay pots on a shoulder line, a top-anchor crew who cannot see the face
+    stakes: the season's honey is a year of trade goods, and a person frozen on a rope cannot stay there
+    conflict_engine: fear — not danger, but a body that stops obeying, and no villain anywhere
+    protagonist_role: a honey-gatherer on the rope, equal partner rather than apprentice
+    moral_shape: no moral test; fear is not cured, forgiven, or overcome, only got down off the cliff
+    opening_mode: motion — they are already over the lip and the smoke bundle is lit
+    story_shape: ninety minutes on a cliff face, told nearly in real time
+    climax_mode: she has to bring Kaarmugil up past her on a face too narrow for two, with the top crew unable to see or help
+    resolution_mode: both come off the rock alive; the pots are lost; Kaarmugil never goes over the lip again
+    ending_register: a rescue that ends a friendship's working half
+    character_arc: from a pairing she assumed was permanent to knowing she will be roped with someone else next season
+    dialogue_friction: Kaarmugil will not say he is frightened and Thenmugil will not say the word for him; Thendral at the top gives instructions that are useless because he cannot see the face
+    lasting_cost: >-
+      The season's pots are dropped and lost, Kaarmugil takes the top-anchor work from then on
+      and never says why, and the two of them stop being the pair everyone names together.
+    ending_signature: >-
+      On the cliff top with the ropes coiled, Thendral asks who is going over tomorrow and
+      Kaarmugil answers before Thenmugil can — a question answered by the wrong person.
+    period_anchors:
+      - rock-honey cut from cliff faces on creeper-and-cane ladders in the hill country
+      - smoke bundles used to move bees off the comb; pots lowered on a shoulder line
+      - hill honey and wax traded down to the plains as a season's income
+    genre_tags: [historical-fiction, pandya, teen, hill-country]

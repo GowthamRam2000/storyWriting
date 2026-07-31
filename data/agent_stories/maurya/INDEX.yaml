@@ -1,0 +1,650 @@
+# Grok-high INDEX — Maurya batch (20 stories, text only)
+# Writers (Composer 2.5) MUST expand these beats; do not invent new premises.
+empire_id: maurya-empire
+target_age: 12
+pages_per_story: 6
+words_per_page: { min: 620, max: 820 }
+authored_by_pipeline: grok-index + composer-prose
+quality_bar: maratha-grade
+fact_sheet: scripts/empire_fact_sheets/maurya-empire.yaml
+name_map_note: >-
+  Protagonists: Sumana, Padma, Megha, Viraj, Jalini, Hastin, Bodhi, Dhara, Rupin, Sarath,
+  Mridu, Vanaja, Prakash, Tamrak, Nalika, Kush, Shyam, Mitra, Anika, Harita.
+  Supporting names must never equal any protagonist. Speech texture: arya, amba, tata, bhante —
+  never -ji / Sir / Mr / Mrs.
+
+stories:
+  - file: 01_edict_chisel.json
+    id: maurya-edict-chisel
+    title: The Edict That Would Not Sit Straight
+    subtitle: A Brahmi apprentice learns depth before beauty
+    summary: >-
+      Sumana rushes a rock edict line for the highway pillar. The master refuses a shallow cut;
+      a crooked stroke forces honest rework before the amatya inspects.
+    protagonist: Sumana
+    supporting_names: [Dhanu, Kala]
+    setting: Magadhan highway rock face; Brahmi chisels; Ashokan edict yard
+    stakes: Crooked edict shames the workshop before the amatya and misleads travelers who cannot read well
+    character_arc: from showy speed to depth-true stroke
+    emotional_throughline: haste → crooked → depth
+    lasting_cost: >-
+      Sumana's name chalked on the slow-slab list; Dhanu refuses him the next roadside face until
+      ten clean practice lines; Kala keeps the prized panel.
+    ending_signature: >-
+      Corrected line holds; slow-slab chalk stays; Sumana grinds practice strokes at dusk while Kala takes the next face.
+    period_anchors:
+      - Brahmi rock edicts; iron chisel and wooden mallet
+      - highway reading for those who cannot read pillars alone
+      - amatya inspection; cotton antariya; no paper
+    forbidden_reminders: [no paper, no chili, no -ji, no soft-AI labels, no gopuram, no temple]
+    genre_tags: [historical-fiction, maurya, young-readers, edicts]
+    pages:
+      - { number: 1, beat: Dhanu refuses Sumana the roadside face—depth too shallow for haste; Sumana argues; Kala smirks, emotional_tone: contested pride, must_include: [Brahmi stroke, chisel ring], dialogue_friction: Dhanu refuses the face assignment, hook_out: Sumana cuts anyway }
+      - { number: 2, beat: Forced shallow beauty; stroke sits crooked; dust shows the lean; Dhanu takes the mallet for an hour, emotional_tone: stubborn heat, must_include: [stone dust in grooves], dialogue_friction: Dhanu refuses to return the mallet early, hook_out: hour of watching depth cuts }
+      - { number: 3, beat: Sumana asks for the full depth lesson; Dhanu shows one pass then leaves for another rock, emotional_tone: unfinished teaching, must_include: [wax stroke map], dialogue_friction: Dhanu refuses a full afternoon lesson, hook_out: Sumana must map alone }
+      - { number: 4, beat: Careful deepen; pride strike threatens a second lean; Sumana freezes mid-blow, emotional_tone: taut choice, must_include: [palm on cool sandstone], dialogue_friction: amatya clerk refuses to delay inspection, hook_out: night repair by lamp }
+      - { number: 5, beat: Night rework; Sumana admits the rush without proverb; inspection due at dawn, emotional_tone: fear into honesty, must_include: [lamp oil, corrected groove], dialogue_friction: Dhanu leaves Sumana to finish the correction without taking over, hook_out: morning inspection }
+      - { number: 6, beat: Line holds; chalk on slow-slab; Kala gets next face; Sumana practices ten lines alone, emotional_tone: unfinished debt, must_include: [slow-slab chalk, practice strokes], dialogue_friction: Dhanu refuses vouch for roadside faces, hook_out: closed }
+
+  - file: 02_punch_mark_scale.json
+    id: maurya-punch-mark-scale
+    title: The Scale That Favored Silver
+    subtitle: A market daughter catches a short weight in punch-marked coin
+    summary: >-
+      Padma tends her father's cloth-and-grain stall in Pataliputra. A smiling buyer short-weights
+      silver; she must prove it without starting a fight the guard will blame on her house.
+    protagonist: Padma
+    supporting_names: [Vasu, Gopa, Selvi]
+    setting: Pataliputra market; punch-marked silver; balance scale; sesame-oil stalls nearby
+    stakes: Silent short weight drains the family's tax margin and stains Vasu's seal
+    character_arc: from shy tally to public calm challenge
+    emotional_throughline: doubt → proof → marked trust
+    lasting_cost: >-
+      Padma owes a month of dawn weigh-watch; Gopa's house cools trade with them; Vasu cuts her festival
+      coin share to repay the almost-loss.
+    ending_signature: >-
+      Reweigh proves short; clay seal notes the cheat; Padma stands dawn watch while other children sleep.
+    period_anchors:
+      - punch-marked silver coins; wooden balance; clay seals
+      - sesame oil, black gram, wheat porridge smells
+      - market guard; no paper ledgers—palm-leaf tallies
+    forbidden_reminders: [no chili, no paper, no tea, no -ji, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, market]
+    pages:
+      - { number: 1, beat: Busy stall; Padma notices odd scale dip; Vasu busy with tax tally; Gopa smiles too easily, emotional_tone: alert unease, must_include: [punch-mark glitter, balance beam], dialogue_friction: Vasu refuses to stop the tax line for her whisper, hook_out: next weigh due }
+      - { number: 2, beat: Pattern of short dips; Selvi elder watches; Padma steals look at counterweight, emotional_tone: growing anger, must_include: [thumb-stone trick sense], dialogue_friction: Gopa refuses a clean reweigh, hook_out: need a witness plan }
+      - { number: 3, beat: Selvi agrees to stand as witness if Padma speaks calmly; Padma almost hides the fault instead, emotional_tone: sharp planning, must_include: [palm-leaf tally], dialogue_friction: Padma refuses Gopa's quiet discount offer, hook_out: dusk reweigh }
+      - { number: 4, beat: Public challenge with calm words; demand reweigh; crowd of stall neighbors, emotional_tone: public strain, must_include: [arya address], dialogue_friction: market guard refuses to take sides early, hook_out: Gopa blusters }
+      - { number: 5, beat: Reweigh proves cheat; clay seal mark; apology forced by custom not fists, emotional_tone: drained vindication, must_include: [clay seal], dialogue_friction: Vasu refuses to crow victory, hook_out: rain or dusk settles }
+      - { number: 6, beat: Fair count restored; Padma's dawn weigh-watch begins; festival coin cut; Gopa avoids their lane, emotional_tone: weary duty, must_include: [dawn balance, cut festival share], dialogue_friction: Vasu refuses to lighten the watch duty, hook_out: closed }
+
+  - file: 03_elephant_capital.json
+    id: maurya-elephant-capital
+    title: The Capital That Would Not Polish
+    subtitle: A pillar yard child learns sandstone will not forgive haste
+    summary: >-
+      Megha wants the elephant capital to shine before the pillar raising. Forced polish dulls the
+      stone; the master mason refuses the show face until Megha reworks the grit path.
+    protagonist: Megha
+    supporting_names: [Bhima, Loha]
+    setting: Sandstone pillar yard near Pataliputra; elephant capital; polishing grit
+    stakes: Dull capital shames the yard when the pillar rises for the edict site
+    character_arc: from glitter-pride to grit patience
+    emotional_throughline: shine → dull → true polish
+    lasting_cost: >-
+      Megha barred from solo capital faces for a moon; name on the grit-boy slate; Bhima will not vouch
+      him for the next raising.
+    ending_signature: >-
+      Capital accepts slow polish; grit-boy slate holds Megha's name; he carries grit jars while others lift.
+    period_anchors:
+      - Ashokan pillar / elephant capital work; sandstone dust
+      - iron tools; polishing grit and cloth
+      - raising day ropes; no medieval temple carving jargon
+    forbidden_reminders: [no gopuram, no Nataraja, no chili, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, stone]
+    pages:
+      - { number: 1, beat: Bhima refuses Megha the show face of the capital—grit path wrong; Megha argues shine, emotional_tone: contested pride, must_include: [elephant ear curve, grit cloth], dialogue_friction: Bhima refuses show-face assignment, hook_out: Megha polishes anyway }
+      - { number: 2, beat: Forced shine; surface clouds; Loha inspector notes dull; Bhima takes cloth, emotional_tone: stubborn heat, must_include: [sandstone clouding], dialogue_friction: Bhima refuses to return the cloth early, hook_out: watch true grit passes }
+      - { number: 3, beat: Megha asks full polish lesson; Bhima shows one pass then leaves for base drum, emotional_tone: unfinished teaching, must_include: [grit grades], dialogue_friction: Bhima refuses afternoon lesson, hook_out: Megha maps grit alone }
+      - { number: 4, beat: Slow grit; rush stroke threatens second cloud; Megha stops mid-rub, emotional_tone: taut choice, must_include: [palm on cool sandstone], dialogue_friction: Loha refuses to delay raising day, hook_out: night rework }
+      - { number: 5, beat: Night rework; Megha admits haste; raising ropes creak at dawn prep, emotional_tone: honesty under rope, must_include: [lamp oil, grit jar], dialogue_friction: Bhima keeps Megha on the cloth rather than taking over, hook_out: morning raise }
+      - { number: 6, beat: Capital holds; grit-boy slate; Megha hauls jars not faces; Bhima silent on vouch, emotional_tone: unfinished debt, must_include: [grit-boy slate, jar yoke], dialogue_friction: Bhima refuses vouch for next capital, hook_out: closed }
+
+  - file: 04_sealed_leaf_courier.json
+    id: maurya-sealed-leaf-courier
+    title: The Leaf That Would Not Take the Shortcut
+    subtitle: A courier chooses stamps over a smiling forest guide
+    summary: >-
+      Viraj carries a sealed palm-leaf for the amatya's office. Flooded roads and smiling guide
+      Senaka test whether he skips a relay stamp for speed—or delivers a living truth.
+    protagonist: Viraj
+    supporting_names: [Chanak, Senaka, Thiran]
+    setting: Magadhan forest trails; relay posts; sealed palm-leaf dispatch
+    stakes: Unstamped shortcut loses the leaf—or delivers a lie that stains Chanak's training mark
+    character_arc: from speed-pride to procedural courage
+    emotional_throughline: hurry → shortcut → stamps
+    lasting_cost: >-
+      Speed badge unpicked; map-copy desk until monsoon ends; Chanak refuses any forest sprint request;
+      Thiran sends only the corrected stamp chain; no personal message arrives.
+    ending_signature: >-
+      Leaf delivered stamped; Senaka reported; badge gone; Viraj copies route strips at dawn while glory boys leave.
+    period_anchors:
+      - Arthashastra-trained courier discipline; palm-leaf seals; relay stamps
+      - Magadhan forest mud; kiln and ford marks
+      - amatya office; no paper
+    forbidden_reminders: [no paper, no Sir, no marked-reliable sermon, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, courier]
+    pages:
+      - { number: 1, beat: Chanak refuses Viraj a skip-stamp for flooded ford; Viraj argues speed; leaf sealed warm, emotional_tone: contested hurry, must_include: [palm-leaf seal wax, route strip], dialogue_friction: Chanak refuses skip-stamp, hook_out: Senaka offers shortcut }
+      - { number: 2, beat: Mud road; Senaka smiles; Viraj almost agrees; hears ford stamp rule again, emotional_tone: temptation, must_include: [monsoon mud], dialogue_friction: Senaka refuses to wait for proper ford, hook_out: Viraj must choose path }
+      - { number: 3, beat: Viraj takes long stamped road; arrives late to mid post; Thiran cold; Senaka already lied ahead, emotional_tone: costly correctness, must_include: [relay stamp clay], dialogue_friction: Thiran refuses praise for lateness, hook_out: final leg }
+      - { number: 4, beat: Senaka waits at last fork with fake stamp tale; Viraj refuses; demands witness mark, emotional_tone: public strain, must_include: [fake vs true stamp], dialogue_friction: Viraj refuses Senaka's shortcut leaf, hook_out: delivery yard }
+      - { number: 5, beat: Leaf delivered; Senaka reported; Chanak unpicks speed badge without speech, emotional_tone: drained duty, must_include: [badge thread], dialogue_friction: Chanak assigns the map desk instead of restoring sprint status, hook_out: map desk assigned }
+      - { number: 6, beat: Dawn map-copy; glory boys leave for sprints; Chanak still refuses forest sprint requests, emotional_tone: sticky cost, must_include: [map-copy desk, empty badge hole], dialogue_friction: Chanak refuses sprint restore, hook_out: closed }
+
+  - file: 05_ganges_toll_rope.json
+    id: maurya-ganges-toll-rope
+    title: The Rope at the Water Gate
+    subtitle: A barge child finds a toll knot that steals grain
+    summary: >-
+      Jalini works her family's grain barge at Pataliputra's water gate. A toll rope is tied short
+      to skim sacks; she must expose it without sinking the family's ferry rights.
+    protagonist: Jalini
+    supporting_names: [Nadi, Ugra]
+    setting: Ganges water gate; grain barge; ferry toll post; moat smell of wet wood
+    stakes: Silent skim empties tax grain and can revoke the family's ferry permit
+    character_arc: from quiet hauler to measured witness
+    emotional_throughline: notice → proof → permit scar
+    lasting_cost: >-
+      Family permit marked watch-status for a season; Jalini owes night coil-checks; Ugra's crew
+      freezes greetings at the gate.
+    ending_signature: >-
+      Short rope cut and sealed as evidence; watch-status chalk on permit; Jalini coils ropes after dark.
+    period_anchors:
+      - Ganges barges; wooden water gate; ferry tolls
+      - wheat and barley sacks; coir rope
+      - Pataliputra moat and drawbridge atmosphere
+    forbidden_reminders: [no chili, no paper, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, river]
+    pages:
+      - { number: 1, beat: Toll line; Jalini feels rope bite short; Nadi busy with tally; Ugra laughs, emotional_tone: alert unease, must_include: [wet coir, grain sack], dialogue_friction: Nadi refuses to halt the line for a child's feel, hook_out: next barge owed }
+      - { number: 2, beat: Pattern of short ties; Jalini marks notches; Ugra offers a quiet share, emotional_tone: pressure, must_include: [notch stick], dialogue_friction: Jalini refuses Ugra's quiet share, hook_out: need witness }
+      - { number: 3, beat: Gate clerk agrees to watch one haul if Jalini speaks once; she almost stays silent, emotional_tone: forced speech, must_include: [water-gate beam], dialogue_friction: Ugra refuses clean remeasure, hook_out: dusk proof }
+      - { number: 4, beat: Public remeasure; short rope shown; crowd of barge families, emotional_tone: public strain, must_include: [cut rope sample], dialogue_friction: gate captain refuses to dismiss Ugra without seal, hook_out: seal pending }
+      - { number: 5, beat: Rope sealed; Ugra fined; family permit chalked watch-status anyway, emotional_tone: bitter fairness, must_include: [permit chalk], dialogue_friction: Nadi refuses to celebrate, hook_out: night coil duty }
+      - { number: 6, beat: Night coil-checks; Ugra's crew silent; watch-status stays; Jalini coils without speech, emotional_tone: sticky duty, must_include: [night coil, watch chalk], dialogue_friction: Nadi refuses to lift watch early, hook_out: closed }
+
+  - file: 06_stable_shade_water.json
+    id: maurya-stable-shade-water
+    title: Shade for the Stable Giant
+    subtitle: A water-carrier sees thirst where handlers see stubborn pride
+    summary: >-
+      Hastin notices royal elephant Gaja refusing water in full sun. He speaks; shade and timed
+      water change the rule—and his yoke grows heavier, not lighter.
+    protagonist: Hastin
+    supporting_names: [Danta, Kapi, Devaki]
+    setting: Royal elephant stables north of Pataliputra; water pots; teak shade
+    stakes: Silence leaves Gaja harmed by heat and handler pride
+    character_arc: from quiet carrier to voice for care
+    emotional_throughline: notice → speak → heavier care
+    lasting_cost: >-
+      Hastin gains wallow/water duty that means heavier loads every hot day; Danta will not lighten
+      the yoke because the animal thrives.
+    ending_signature: >-
+      Gaja drinks in shade; ledger names wallow crew; Hastin's water yoke weight increases.
+    period_anchors:
+      - Mauryan royal elephant stables; parai distant; coir
+      - tanks/wallows; palm-leaf camp records
+      - gentle framing—no graphic capture
+    forbidden_reminders: [no graphic cruelty, no chili, no soft-AI courage labels, no unfinished-teacher phrase]
+    genre_tags: [historical-fiction, maurya, young-readers, elephants]
+    pages:
+      - { number: 1, beat: Kapi calls Gaja stubborn; Hastin sees thirst signs; Devaki amba nearby, emotional_tone: watchful conflict, must_include: [yoke bite, ear-flare], dialogue_friction: Kapi refuses shade move, hook_out: heat climbs }
+      - { number: 2, beat: Quiet frond shade pushed aside; Hastin must speak to Danta, emotional_tone: worried, must_include: [thirst behavior], dialogue_friction: Danta skeptical refusal at first, hook_out: trial proposed }
+      - { number: 3, beat: Trial shade + timed water; Gaja drinks; Kapi softens only partly, emotional_tone: fragile hope, must_include: [teak shade, wet hide non-graphic], dialogue_friction: Kapi refuses apology, hook_out: rule change proposed }
+      - { number: 4, beat: New rest rotation argued; ledger scratch; Hastin named water watcher, emotional_tone: responsible weight, must_include: [palm-leaf ledger], dialogue_friction: Danta refuses to lighten yoke, hook_out: evening drums }
+      - { number: 5, beat: Hot day under new rule; heavier jars; Gaja calm; Kapi still cool, emotional_tone: grind, must_include: [extra jar], dialogue_friction: Kapi refuses friendly talk, hook_out: departure or next pen }
+      - { number: 6, beat: Wallow crew named; raised weight stays; Hastin hauls for next elephant without speech, emotional_tone: ongoing care, must_include: [heavier yoke, ledger weight], dialogue_friction: Danta refuses rain-season lighten promise, hook_out: closed }
+
+  - file: 07_alms_bowl_count.json
+    id: maurya-alms-bowl-count
+    title: The Bowl That Must Stay Light
+    subtitle: A novice learns alms are not a market tally
+    summary: >-
+      Bodhi wants to fill the vihara bowl fast for praise. Bhante Soma refuses counting pride;
+      a house almost over-gives; Bodhi must walk away with less and keep the rule.
+    protagonist: Bodhi
+    supporting_names: [Soma, Tissa]
+    setting: Thatch vihara near a rising stupa; alms round; Magadhan lanes
+    stakes: Treating alms like market gain stains the sangha and harms a poor house
+    character_arc: from tally-pride to restraint
+    emotional_throughline: fill → refuse → light bowl
+    lasting_cost: >-
+      Bodhi barred from lead-alms for a fortnight; Tissa takes the front place; Bodhi scrapes bowls
+      after dark instead of resting.
+    ending_signature: >-
+      Alms walk ends with a light bowl; lead place gone; Bodhi scrapes clay at night while Tissa sleeps early.
+    period_anchors:
+      - early Buddhist vihara; stupa under work; alms bowls
+      - bhante address; palm-leaf recitation distant
+      - no temple gopurams; no later Mahayana lecture
+    forbidden_reminders: [no gopuram, no chili, no soft-AI labels, no sermon-as-plot]
+    genre_tags: [historical-fiction, maurya, young-readers, buddhism]
+    pages:
+      - { number: 1, beat: Soma refuses Bodhi the lead bowl for rushing counts; Tissa smirks; lane waits, emotional_tone: contested pride, must_include: [clay bowl, bare feet dust], dialogue_friction: Soma refuses lead place, hook_out: round begins anyway }
+      - { number: 2, beat: Bodhi almost takes extra rice from a thin house; Soma's rule returns; Tissa fills faster, emotional_tone: temptation, must_include: [rice steam], dialogue_friction: Bodhi refuses the house's over-gift mid-reach, hook_out: shame heat }
+      - { number: 3, beat: Mid-round quarrel with Tissa about speed; Soma separates them; Bodhi must walk rear, emotional_tone: scraped ego, must_include: [stupa brick dust], dialogue_friction: Soma refuses to restore lead, hook_out: afternoon recitation }
+      - { number: 4, beat: Recitation; Bodhi wants praise words; Soma gives chore list instead, emotional_tone: unfinished comfort, must_include: [palm-leaf chant], dialogue_friction: Soma refuses praise speech, hook_out: next dawn round }
+      - { number: 5, beat: Dawn round light bowl held; thin house smiled at and passed; Tissa at front, emotional_tone: earned restraint, must_include: [light bowl weight], dialogue_friction: Tissa refuses to share front tips, hook_out: night scrape }
+      - { number: 6, beat: Night bowl scrape; lead barred fortnight; Soma silent; Bodhi sleeps late to chores, emotional_tone: sticky humility, must_include: [scrape sand, dark vihara], dialogue_friction: Soma refuses early restore of lead, hook_out: closed }
+
+  - file: 08_canal_notch_tax.json
+    id: maurya-canal-notch-tax
+    title: The Notch That Named the Share
+    subtitle: Shared canal water, shared tax grain, shared hard words
+    summary: >-
+      Dhara helps keep a Magadhan irrigation notch fair when neighbor Khet hoards flow. Opening
+      the share saves fields—and leaves a short mark on her house pillar and a cold fortnight.
+    protagonist: Dhara
+    supporting_names: [Bala, Khet, Poori]
+    setting: Magadhan canal bund; wheat and barley; state land-tax notch
+    stakes: Hoarded water and hoarded grain mean hunger after the dry stretch
+    character_arc: from private fear to community courage
+    emotional_throughline: fear → clog → share-scar
+    lasting_cost: >-
+      House ration marked short on the pillar; common store lighter; Khet opens his notch but withholds
+      greeting and festival barley for a fortnight.
+    ending_signature: >-
+      Notch holds fair; grain shared under thatch; short mark on pillar; Khet passes without looking.
+    period_anchors:
+      - Magadhan canal irrigation; wheat/barley; land tax
+      - wooden notch boards; bund clay
+      - state store thatch
+    forbidden_reminders: [no chili, no soft-AI labels, no tidy neighbor-heal]
+    genre_tags: [historical-fiction, maurya, young-readers, irrigation]
+    pages:
+      - { number: 1, beat: Dawn; Khet refuses to open his notch; Dhara and Poori argue at bund, emotional_tone: contested fear, must_include: [notch board, dry crack], dialogue_friction: Khet refuses shared flow, hook_out: fields wilt }
+      - { number: 2, beat: Bala overseer demands tax grain anyway; Dhara's house short; clog found upstream, emotional_tone: pressure, must_include: [tax tally stick], dialogue_friction: Bala refuses delay on tax, hook_out: clear clog or lose crop }
+      - { number: 3, beat: Neighbors clear clog; Khet still half-closes; Dhara speaks once without proverb, emotional_tone: forced speech, must_include: [mud to elbows], dialogue_friction: Khet refuses full open, hook_out: Bala returns }
+      - { number: 4, beat: Bala forces measure; fair notch ordered; Khet complies under seal not friendship, emotional_tone: bitter order, must_include: [seal clay], dialogue_friction: Khet refuses greeting, hook_out: share grain }
+      - { number: 5, beat: Common store lighter; pillar short mark on Dhara's house; festival barley withheld talk, emotional_tone: cost lands, must_include: [pillar chalk], dialogue_friction: Poori states the remaining debt plainly, hook_out: fortnight begins }
+      - { number: 6, beat: Fields drink; Khet passes silent; short mark stays; Dhara carries tax grain with lighter smile, emotional_tone: unfinished peace, must_include: [short pillar mark, silent pass], dialogue_friction: Khet refuses festival share, hook_out: closed }
+
+  - file: 09_mint_assay_fire.json
+    id: maurya-mint-assay-fire
+    title: The Punch That Lied
+    subtitle: A mint apprentice learns silver must confess its mix
+    summary: >-
+      Rupin rushes a punch-marked blank to look finished. Assay fire shows soft mix; he must admit
+      the shortcut before bad coin leaves the royal mint.
+    protagonist: Rupin
+    supporting_names: [Hiranya, Chandra]
+    setting: Royal mint; punch dies; assay fire; silver blanks
+    stakes: Soft coin stains the mint mark and cheats every market that trusts the punch
+    character_arc: from speed pride to honest assay
+    emotional_throughline: haste → soft fire → temper
+    lasting_cost: >-
+      Soft blank nailed above the door; Rupin barred from solo punch for a month; Hiranya refuses the
+      next three out-orders until weekly assay witnesses are logged.
+    ending_signature: >-
+      Soft blank displayed; solo punch barred; Rupin logs assay witnesses while Chandra takes clean dies.
+    period_anchors:
+      - punch-marked silver; assay fire; mint stamps
+      - iron punches; charcoal
+      - no modern alloy jargon lectures
+    forbidden_reminders: [no paper, no chili, no soft-AI labels, no Hot shame]
+    genre_tags: [historical-fiction, maurya, young-readers, mint]
+    pages:
+      - { number: 1, beat: Hiranya refuses to stamp Rupin's rushed blank; Chandra waits for clean die; fire waits, emotional_tone: contested pride, must_include: [punch die, silver blank], dialogue_friction: Hiranya refuses stamp, hook_out: Rupin punches anyway }
+      - { number: 2, beat: Assay soft; blank bends; Hiranya takes punch; Chandra watches, emotional_tone: hot failure, must_include: [assay glow], dialogue_friction: Hiranya refuses early return of punch, hook_out: watch true assay }
+      - { number: 3, beat: Rupin asks full mix lesson; Hiranya shows one heat then leaves for ledger, emotional_tone: unfinished teaching, must_include: [charcoal measure], dialogue_friction: Hiranya refuses full afternoon, hook_out: Rupin assays alone }
+      - { number: 4, beat: Careful blank; rush temptation; Rupin stops mid-punch, emotional_tone: taut choice, must_include: [cool blank edge], dialogue_friction: clerk refuses to hide the soft blank, hook_out: confession }
+      - { number: 5, beat: Soft blank nailed; solo barred; weekly witness rule spoken cold, emotional_tone: public mark, must_include: [nail above door], dialogue_friction: Hiranya refuses soft words, hook_out: next orders refused }
+      - { number: 6, beat: Out-orders held; Rupin logs witnesses; Chandra works clean dies; nail stays, emotional_tone: sticky debt, must_include: [witness log, nailed blank], dialogue_friction: Hiranya refuses early solo restore, hook_out: closed }
+
+  - file: 10_highway_toll_salt.json
+    id: maurya-highway-toll-salt
+    title: Salt on the Royal Highway
+    subtitle: A caravan child refuses an unstamped flood detour
+    summary: >-
+      Sarath walks the royal highway with salt and cotton. A flooded stamp-post tempts a shortcut;
+      refusing the unstamped detour costs the caravan a late-mark and Sarath the singing-seat.
+    protagonist: Sarath
+    supporting_names: [Yudha, Pana]
+    setting: Royal highway ox-cart; salt bags; flooded stamp-post; packed earth
+    stakes: Skipping a stamp leaves the axle chalk false and can brand the caravan late or lawless
+    character_arc: from quiet walker to stamp-stubborn witness
+    emotional_throughline: flood → shortcut temptation → late-mark
+    lasting_cost: >-
+      Cart carries late-mark chalk for three posts; Sarath loses singing-seat on the lead cart; Pana's
+      trough freezes water-share greetings after the refused shortcut fee.
+    ending_signature: >-
+      Stamps completed the long way; late-mark chalk stays on the rim; Sarath walks rear while lead boys sing.
+    period_anchors:
+      - Mauryan royal highway; ox-carts; salt and cotton
+      - stamp posts; axle chalk; clay route tallies
+      - no chili; black pepper only if incidental
+    forbidden_reminders: [no chili, no soft-AI labels, no skim-bribe-proof clone of 05]
+    genre_tags: [historical-fiction, maurya, young-readers, caravan]
+    pages:
+      - { number: 1, beat: Flooded stamp-post; water over the chalk board; Yudha counts hours; Pana offers a dry side-path without stamp, emotional_tone: alert haste, must_include: [salt grit, ox-bell, flood line], dialogue_friction: Yudha refuses to wait overnight for water to drop, hook_out: shortcut offered }
+      - { number: 2, beat: Pana names a quiet fee for the unstamped loop; Sarath refuses; lead boys want speed, emotional_tone: pressure, must_include: [clay route strip], dialogue_friction: Sarath refuses the unstamped loop fee, hook_out: long stamped fork or false chalk }
+      - { number: 3, beat: Yudha almost takes the loop; Sarath shows empty axle chalk rule; highway guard confirms stamps must touch wood, emotional_tone: public strain, must_include: [axle chalk board], dialogue_friction: Pana refuses to stamp without the shortcut fee, hook_out: long fork chosen }
+      - { number: 4, beat: Long stamped detour; hours lost; salt sweat-damp; late-mark threatened for delaying the post queue, emotional_tone: bitter correctness, must_include: [fresh stamp clay], dialogue_friction: Yudha refuses to praise Sarath for the delay, hook_out: late-mark stamped }
+      - { number: 5, beat: Late-mark chalk on cart rim; three posts ahead colder; singing-seat given to a faster boy, emotional_tone: cost, must_include: [late-mark chalk], dialogue_friction: lead boys refuse to share the singing-seat, hook_out: rear walk }
+      - { number: 6, beat: Sarath walks rear; Pana's trough silent; late-mark stays; honest stamps hold; salt still moves, emotional_tone: sticky duty, must_include: [rear dust, late-mark chalk], dialogue_friction: Yudha refuses early late-mark wipe, hook_out: closed }
+
+  - file: 11_palace_jar_crack.json
+    id: maurya-palace-jar-crack
+    title: The Jar the Kitchen Would Not Hide
+    subtitle: A potter's child chooses crack-truth over a quiet swap
+    summary: >-
+      Mridu supplies clay jars to the wooden palace kitchens. A hairline crack tempts a swap;
+      telling truth costs a fee cut and night kiln watch.
+    protagonist: Mridu
+    supporting_names: [Jvala, Potaka]
+    setting: Potter kiln yard; wooden palace kitchen stores; clay storage jars
+    stakes: Hidden crack spills grain stores and stains the kiln seal
+    character_arc: from clever hide to honest fire
+    emotional_throughline: crack → temptation → admit
+    lasting_cost: >-
+      Fee cut on the order; Mridu owes night kiln watches; Potaka delays the next kitchen contract.
+    ending_signature: >-
+      Cracked jar returned; fee cut logged; Mridu watches coals alone while festival drums play elsewhere.
+    period_anchors:
+      - wooden palace kitchens; clay jars; kiln
+      - Magadhan grain stores; sesame oil
+      - no porcelain anachronism
+    forbidden_reminders: [no chili, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, pottery]
+    pages:
+      - { number: 1, beat: Crack found; Potaka steward presses deadline; Jvala busy; swap jar nearby, emotional_tone: pressure, must_include: [hairline crack, wet clay smell], dialogue_friction: Potaka refuses delay, hook_out: temptation }
+      - { number: 2, beat: Quiet swap offered by rival stack; Mridu almost agrees, emotional_tone: itchy conscience, must_include: [kiln heat], dialogue_friction: Mridu refuses then almost accepts, hook_out: night fear }
+      - { number: 3, beat: Mridu retrieves almost-swapped jar; tells Jvala; Jvala angry then cold, emotional_tone: sharp honesty, must_include: [palm on jar], dialogue_friction: Jvala makes Mridu report the near-swap herself, hook_out: steward must hear }
+      - { number: 4, beat: Potaka hears; fee cut; kiln seal warned, emotional_tone: public cost, must_include: [fee chalk], dialogue_friction: Potaka refuses full pay, hook_out: night watch assigned }
+      - { number: 5, beat: Night kiln watch; festival sound far; cracked jar set aside for grind, emotional_tone: grind, must_include: [coal glow], dialogue_friction: Jvala refuses to relieve early, hook_out: next contract delay }
+      - { number: 6, beat: Next kitchen contract delayed; Mridu still on night coals; crack dust reused as grog, emotional_tone: sticky work, must_include: [grog dust, delayed leaf], dialogue_friction: Potaka refuses early reorder, hook_out: closed }
+
+  - file: 12_forest_timber_edict.json
+    id: maurya-forest-timber-edict
+    title: The Tree the Edict Named
+    subtitle: Forest law, timber tax, and a girl who will not fake the count
+    summary: >-
+      Vanaja's village owes timber tax under Mauryan forest law. An uncle wants a false low count;
+      she holds the true notch—and the village pays with harder labor and colder kin.
+    protagonist: Vanaja
+    supporting_names: [Aranya, Vriksha]
+    setting: Magadhan forest village; timber stacks; animal-protection edict read aloud
+    stakes: False count cheats the state and risks punishment that hits the whole village
+    character_arc: from kin-loyalty fear to honest notch
+    emotional_throughline: pressure → truth → kin cold
+    lasting_cost: >-
+      Village works extra haul days; Vriksha withholds festival share from Vanaja's hearth; Aranya
+      assigns her the hard tally stick for a month.
+    ending_signature: >-
+      True count sealed; extra haul days begin; Vanaja eats thin festival porridge while uncle's fire is loud.
+    period_anchors:
+      - Mauryan forest law; timber tax; Ashokan animal-protection edicts (read aloud)
+      - notch sticks; ox haul
+      - no modern ecology lecture
+    forbidden_reminders: [no chili, no soft-AI labels, no later-centuries]
+    genre_tags: [historical-fiction, maurya, young-readers, forest]
+    pages:
+      - { number: 1, beat: Vriksha urges low count; Aranya officer arrives; Vanaja holds tally stick, emotional_tone: kin pressure, must_include: [notch stick, timber smell], dialogue_friction: Vriksha refuses true count, hook_out: edict reading }
+      - { number: 2, beat: Edict against needless harm read; Vanaja almost yields; sees felled wrong tree, emotional_tone: conflict, must_include: [town-crier voice or officer read], dialogue_friction: Vanaja refuses false notch, hook_out: uncle anger }
+      - { number: 3, beat: True count spoken; Aranya seals; village murmurs; Vriksha turns away, emotional_tone: costly truth, must_include: [seal clay], dialogue_friction: Vriksha refuses hearth welcome, hook_out: extra haul ordered }
+      - { number: 4, beat: Extra haul days; Vanaja on hard stick; animals left unharmed along path, emotional_tone: grind, must_include: [ox haul rope], dialogue_friction: kin refuse soft words, hook_out: festival eve }
+      - { number: 5, beat: Festival; thin porridge at her hearth; uncle's fire loud; Aranya nods once only to the seal, emotional_tone: cold feast, must_include: [thin porridge], dialogue_friction: Vriksha refuses share bowl, hook_out: month tally begins }
+      - { number: 6, beat: Month of hard tally; forest quieter; true stick worn smooth; kin still cool, emotional_tone: unfinished mend, must_include: [worn tally stick], dialogue_friction: Vriksha refuses apology ask, hook_out: closed }
+
+  - file: 13_crossroads_crier.json
+    id: maurya-crossroads-crier
+    title: The Voice at the Crossroads
+    subtitle: A crier's apprentice learns an edict is not a private bargain
+    summary: >-
+      Prakash trains to cry royal edicts at the crossroads. A clerk wants a line softened for a
+      friend; Prakash keeps the words—and loses easy tips and early rest.
+    protagonist: Prakash
+    supporting_names: [Ghosa, Lipi]
+    setting: Pataliputra crossroads; town crier stool; clay edict copy
+    stakes: Softened cry cheats listeners who cannot read pillars and stains Ghosa's trust
+    character_arc: from crowd-pleasing to faithful voice
+    emotional_throughline: tip → pressure → true cry
+    lasting_cost: >-
+      Tip jar lighter; Prakash assigned dawn cries only for a fortnight; Lipi's friends cool;
+      Ghosa refuses the easy noon slot.
+    ending_signature: >-
+      True edict cried; noon slot gone; Prakash wakes before drums while tip boys sleep.
+    period_anchors:
+      - town criers reading edicts; Brahmi clay copy
+      - crossroads crowd; pillar distant
+      - no paper broadsheets
+    forbidden_reminders: [no paper, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, edicts]
+    pages:
+      - { number: 1, beat: Lipi asks soft wording; Ghosa refuses; Prakash tempted by tip, emotional_tone: contested, must_include: [clay copy, crier stool], dialogue_friction: Ghosa refuses softened line, hook_out: Lipi presses Prakash }
+      - { number: 2, beat: Prakash almost softens mid-cry; stops; crowd restless; tip offered after, emotional_tone: temptation, must_include: [dust throat], dialogue_friction: Prakash refuses tip for soft words, hook_out: Ghosa hears }
+      - { number: 3, beat: Ghosa assigns dawn-only; Lipi cold; noon slot given to another boy, emotional_tone: cost, must_include: [dawn gray], dialogue_friction: Ghosa refuses noon restore, hook_out: next edict }
+      - { number: 4, beat: Hard edict on animal care / road duty; Prakash cries full; market mutters, emotional_tone: public strain, must_include: [full wording], dialogue_friction: traders refuse smile, hook_out: tip jar empty }
+      - { number: 5, beat: Fortnight dawn cries; throat raw; Lipi's friends avoid; clay copy worn, emotional_tone: grind, must_include: [worn clay], dialogue_friction: Lipi refuses greeting, hook_out: fortnight end near }
+      - { number: 6, beat: Fortnight ends; noon still refused; tip jar thin; Prakash cries true at dawn again, emotional_tone: sticky duty, must_include: [thin tip jar, dawn cry], dialogue_friction: Ghosa refuses easy slot, hook_out: closed }
+
+  - file: 14_iron_hoe_temper.json
+    id: maurya-iron-hoe-temper
+    title: The Hoe That Lied Soft
+    subtitle: A forge child learns iron must confess its temper
+    summary: >-
+      Tamrak rushes a field hoe through quench to impress. The blade bends on hard clod; he must
+      admit the shortcut before more tools leave soft.
+    protagonist: Tamrak
+    supporting_names: [Lohara, Senap]
+    setting: Magadhan iron forge; hoe and plowshares; quench trough
+    stakes: Soft tools ruin farmers' trust and the forge guild mark
+    character_arc: from speed pride to honest temper
+    emotional_throughline: haste → bend → temper
+    lasting_cost: >-
+      Bent hoe hung above door; Tamrak barred from solo quench for a month; Senap refuses next three
+      village orders until weekly temper witnesses log.
+    ending_signature: >-
+      Bent hoe displayed; solo quench barred; Tamrak logs witnesses while Senap buys elsewhere once.
+    period_anchors:
+      - Mauryan iron tools; quench; charcoal forge
+      - farm hoe / plowshare (non-weapon focus)
+      - no gunpowder; no medieval sword romance
+    forbidden_reminders: [no musket, no soft-AI labels, no Hot shame]
+    genre_tags: [historical-fiction, maurya, young-readers, forge]
+    pages:
+      - { number: 1, beat: Lohara refuses stamp on rushed hoe; Tamrak argues; Senap waits, emotional_tone: pride, must_include: [quench hiss, hoe blade], dialogue_friction: Lohara refuses stamp, hook_out: Tamrak quenches anyway }
+      - { number: 2, beat: Field test bend; shame; Lohara takes tongs, emotional_tone: failure, must_include: [bent blade], dialogue_friction: Lohara refuses early tongs return, hook_out: watch temper }
+      - { number: 3, beat: Partial lesson; Lohara leaves mid-teach; Tamrak must heat alone carefully, emotional_tone: unfinished, must_include: [charcoal measure], dialogue_friction: Lohara refuses full afternoon, hook_out: second blade }
+      - { number: 4, beat: Careful temper; rush temptation; Tamrak stops, emotional_tone: choice, must_include: [color of heat in plain words], dialogue_friction: clerk refuses to hide bent hoe, hook_out: display }
+      - { number: 5, beat: Bent hoe hung; solo barred; Senap cool on orders, emotional_tone: public mark, must_include: [nail above door], dialogue_friction: Lohara keeps the hoe displayed and the quench gate locked, hook_out: witness rule }
+      - { number: 6, beat: Witness logs; Senap skips once; nail stays; Tamrak works bellows not quench, emotional_tone: sticky debt, must_include: [witness stick, hung hoe], dialogue_friction: Lohara refuses early solo, hook_out: closed }
+
+  - file: 15_sandal_stupa_offer.json
+    id: maurya-sandal-stupa-offer
+    title: Smoke for the Rising Stupa
+    subtitle: Incense is not a bribe—and a girl learns the difference
+    summary: >-
+      Nalika carries sandalwood for stupa offerings. A steward wants extra smoke to favor a name;
+      she keeps the measure—and loses tip coin and easy porch shade.
+    protagonist: Nalika
+    supporting_names: [Piyadasa, Sugandha]
+    setting: Rising stupa courtyard; sandalwood; incense measures; thatch porch
+    stakes: Bribe-smoke stains the offering and the bhante's trust
+    character_arc: from tip-hunger to clean measure
+    emotional_throughline: tip → refuse → shade lost
+    lasting_cost: >-
+      Tip coin gone; porch shade assigned to another; Nalika grinds sandal in sun heat for a fortnight.
+    ending_signature: >-
+      Clean measure offered; tip refused; Nalika grinds in sun while Sugandha takes the porch.
+    period_anchors:
+      - early stupa; sandalwood incense; bhante
+      - Magadhan courtyard brick
+      - no temple gopuram
+    forbidden_reminders: [no gopuram, no chili, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, stupa]
+    pages:
+      - { number: 1, beat: Steward asks extra smoke for a name; Piyadasa bhante refuses; Nalika hears tip offer, emotional_tone: pressure, must_include: [sandal powder, measure cup], dialogue_friction: Piyadasa refuses favor-smoke, hook_out: Sugandha presses tip }
+      - { number: 2, beat: Nalika almost overpours; stops; steward angry; tip flashed, emotional_tone: temptation, must_include: [incense smoke], dialogue_friction: Nalika refuses tip, hook_out: bhante sees }
+      - { number: 3, beat: Porch shade reassigned; sun grind duty; Sugandha cool, emotional_tone: cost, must_include: [sun on stone], dialogue_friction: Piyadasa refuses soft pity, hook_out: next offering }
+      - { number: 4, beat: Clean offering day; steward mutters; measure exact; crowd watches, emotional_tone: public restraint, must_include: [exact cup], dialogue_friction: steward refuses smile, hook_out: fortnight sun }
+      - { number: 5, beat: Fortnight sun grind; tip jar empty; stupa brick dust on ankles, emotional_tone: grind, must_include: [brick dust], dialogue_friction: Sugandha refuses water-share once, hook_out: fortnight end }
+      - { number: 6, beat: Shade still not restored; clean measure habit stays; Nalika grinds without tip hope, emotional_tone: sticky duty, must_include: [sun grind, empty tip], dialogue_friction: Piyadasa refuses early porch restore, hook_out: closed }
+
+  - file: 16_moat_gate_watch.json
+    id: maurya-moat-gate-watch
+    title: The Latch at the River Gate
+    subtitle: A watch child learns a stuck latch is not a joke
+    summary: >-
+      Kush serves at Pataliputra's river-gate watch. A stuck latch is laughed off until a barge
+      nearly strikes; telling truth costs him the easy night shift.
+    protagonist: Kush
+    supporting_names: [Dvara, Rekhan]
+    setting: Wooden river gate; moat; drawbridge ropes; watch stool
+    stakes: Hidden latch fault can wreck a barge and the gate crew's name
+    character_arc: from joke-pride to careful report
+    emotional_throughline: laugh → near-miss → night cost
+    lasting_cost: >-
+      Easy night shift gone; Kush on dawn wet-rope duty; Rekhan cool; Dvara refuses joke-talk on watch.
+    ending_signature: >-
+      Latch repaired; dawn wet-rope roster holds Kush's name; night boys sleep while he coils damp line.
+    period_anchors:
+      - Pataliputra moat and wooden gates; drawbridge
+      - barge traffic; wet rope
+      - watch horns not modern clocks
+    forbidden_reminders: [no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, gate]
+    pages:
+      - { number: 1, beat: Latch sticks; Rekhan laughs; Dvara busy; Kush almost joins the joke, emotional_tone: uneasy mirth, must_include: [wet latch, moat smell], dialogue_friction: Dvara refuses to inspect mid-joke, hook_out: barge horn }
+      - { number: 2, beat: Barge near-miss; Kush speaks; Rekhan angry at spoiling fun, emotional_tone: fear, must_include: [barge hull knock risk non-graphic], dialogue_friction: Kush refuses to stay silent, hook_out: inspection }
+      - { number: 3, beat: Latch fault found; night shift reassigned as cost of late report too, emotional_tone: bitter fair, must_include: [iron pin], dialogue_friction: Dvara refuses night restore, hook_out: dawn duty }
+      - { number: 4, beat: Dawn wet-rope; Rekhan cool; gate opens true, emotional_tone: grind, must_include: [damp coil], dialogue_friction: Rekhan refuses shared bread once, hook_out: week of dawns }
+      - { number: 5, beat: Week ends; night still refused; Kush reports small stick early now, emotional_tone: habit, must_include: [early report], dialogue_friction: Dvara refuses joke-talk, hook_out: next barge season }
+      - { number: 6, beat: Dawn roster still named; latch true; Kush coils alone in gray light, emotional_tone: sticky duty, must_include: [dawn roster chalk], dialogue_friction: Dvara refuses early night return, hook_out: closed }
+
+  - file: 17_barge_weigh_bowl.json
+    id: maurya-barge-weigh-bowl
+    title: The Bowl That Named the Load
+    subtitle: A weigh-clerk's child will not round the grain high
+    summary: >-
+      Shyam helps weigh barge grain for the state store. A captain wants a high round; Shyam keeps
+      the bowl true—and loses tip fruit and the dry seat.
+    protagonist: Shyam
+    supporting_names: [Nauka, Tula]
+    setting: Ganges barge weigh pier; measure bowl; state store thatch
+    stakes: High-round cheat steals from the store and from tax fairness
+    character_arc: from tip-hope to true bowl
+    emotional_throughline: tip → refuse → wet seat
+    lasting_cost: >-
+      Tip fruit gone; dry seat given to another; Shyam weighs in spray for a fortnight; Nauka cool.
+    ending_signature: >-
+      True bowl logged; dry seat lost; Shyam stands in spray while tip boys eat jujube.
+    period_anchors:
+      - grain barges; measure bowl; state store
+      - wheat/barley; jujube tip fruit
+      - palm-leaf weigh marks
+    forbidden_reminders: [no chili, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, weigh]
+    pages:
+      - { number: 1, beat: Nauka asks high round; Tula clerk refuses; Shyam hears tip promise, emotional_tone: pressure, must_include: [measure bowl, grain pour], dialogue_friction: Tula refuses high round, hook_out: Nauka presses Shyam }
+      - { number: 2, beat: Shyam almost rounds high; stops; tip fruit flashed; spray on pier, emotional_tone: temptation, must_include: [jujube], dialogue_friction: Shyam refuses tip, hook_out: Tula sees }
+      - { number: 3, beat: Dry seat reassigned; spray duty; Nauka cold, emotional_tone: cost, must_include: [wet wood], dialogue_friction: Tula refuses pity seat, hook_out: next barges }
+      - { number: 4, beat: True weighs all day; store tally matches; tip boys smirk, emotional_tone: grind, must_include: [palm-leaf mark], dialogue_friction: Nauka refuses greeting, hook_out: fortnight }
+      - { number: 5, beat: Fortnight spray; skin salt-sore; bowl true; fruit tip jar empty, emotional_tone: endurance, must_include: [salt-sore palms], dialogue_friction: tip boys refuse share, hook_out: fortnight end }
+      - { number: 6, beat: Dry seat still gone; true bowl habit; Shyam weighs in spray without tip hope, emotional_tone: sticky duty, must_include: [spray seat, empty tip], dialogue_friction: Tula refuses early dry restore, hook_out: closed }
+
+  - file: 18_honey_weight_cheat.json
+    id: maurya-honey-weight-cheat
+    title: Honey on a Short Beam
+    subtitle: A stall child catches a sweet cheat
+    summary: >-
+      Mitra sells honey and jujube with her mother. A merchant's short beam steals weight; proving
+      it costs them a cool lane and Mitra's evening rest.
+    protagonist: Mitra
+    supporting_names: [Madhu, Lobha]
+    setting: Pataliputra lane stall; honey pots; jujube; balance beam
+    stakes: Short beam drains the house and teaches the lane that their seal is soft
+    character_arc: from quiet helper to calm proof
+    emotional_throughline: sweet → short → proof-scar
+    lasting_cost: >-
+      Evening rest gone—Mitra reweighs every pot for a month; Lobha's friends avoid; Madhu cuts festival
+      honey share to repay almost-loss.
+    ending_signature: >-
+      Short beam sealed; month of reweighs begins; Mitra works lamps while other children play.
+    period_anchors:
+      - honey; jujube; wooden balance
+      - market lane; clay seal
+      - no sugar anachronism lectures
+    forbidden_reminders: [no chili, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, market]
+    pages:
+      - { number: 1, beat: Odd dip on honey weigh; Madhu busy; Lobha smiles, emotional_tone: alert, must_include: [honey drip, beam], dialogue_friction: Madhu refuses halt mid-crowd, hook_out: pattern }
+      - { number: 2, beat: Pattern; Lobha offers sweet gift; Mitra refuses, emotional_tone: pressure, must_include: [jujube gift], dialogue_friction: Mitra refuses gift, hook_out: witness }
+      - { number: 3, beat: Neighbor witness; reweigh; short proved; lane watches, emotional_tone: public, must_include: [clay seal], dialogue_friction: Lobha refuses apology first, hook_out: seal }
+      - { number: 4, beat: Beam sealed; Madhu cuts festival share; evening reweigh duty assigned, emotional_tone: cost, must_include: [lamp], dialogue_friction: Madhu refuses to crow, hook_out: month begins }
+      - { number: 5, beat: Month nights; Lobha's friends avoid lane; honey honest, emotional_tone: grind, must_include: [night reweigh], dialogue_friction: friends refuse chat, hook_out: month end near }
+      - { number: 6, beat: Duty continues to month end; Mitra lamp-weighs; play sounds elsewhere, emotional_tone: sticky duty, must_include: [lamp weigh, distant play], dialogue_friction: Madhu refuses early rest, hook_out: closed }
+
+  - file: 19_palace_beam_true.json
+    id: maurya-palace-beam-true
+    title: The Beam That Would Not Lie
+    subtitle: A wood apprentice refuses a rushed joint in the palace hall
+    summary: >-
+      Anika works timber for the wooden palace. A steward wants a rushed joint hidden; she refuses—
+      and earns night peg duty and a delayed wage mark.
+    protagonist: Anika
+    supporting_names: [Sthapa, Anta]
+    setting: Wooden palace carpentry yard; teak/sal beams; peg joints
+    stakes: Hidden weak joint endangers the hall and the craft seal
+    character_arc: from quiet peg-girl to refusal voice
+    emotional_throughline: rush → refuse → night pegs
+    lasting_cost: >-
+      Wage mark delayed; Anika on night peg-sorting; Anta cool; Sthapa does not intervene with the steward.
+    ending_signature: >-
+      Joint remade true; night peg roster named; Anika sorts pegs by lamp while wage chalk waits.
+    period_anchors:
+      - wooden palace architecture; peg joints; timber smell
+      - Magadhan carpentry; no iron-nail obsession
+      - steward leaf tallies
+    forbidden_reminders: [no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, wood]
+    pages:
+      - { number: 1, beat: Anta demands rush joint; Sthapa refuses hide; Anika sees bad fit, emotional_tone: pressure, must_include: [peg, beam shoulder], dialogue_friction: Sthapa refuses hide joint, hook_out: Anta presses Anika }
+      - { number: 2, beat: Anika almost taps bad peg; stops; reports; Anta angry, emotional_tone: choice, must_include: [mallet tap], dialogue_friction: Anika refuses bad peg, hook_out: remake ordered }
+      - { number: 3, beat: Joint remade; wage chalk delayed as cost of time; night peg duty assigned, emotional_tone: bitter fair, must_include: [wage chalk], dialogue_friction: Anta refuses full wage now, hook_out: night sort }
+      - { number: 4, beat: Night pegs; hall quiet; Sthapa checks once without praise, emotional_tone: grind, must_include: [lamp pegs], dialogue_friction: Sthapa refuses soft words, hook_out: week of nights }
+      - { number: 5, beat: Week; Anta still cool; joint holds under load test, emotional_tone: proof without warmth, must_include: [load test sandbag], dialogue_friction: Anta refuses smile, hook_out: wage still delayed }
+      - { number: 6, beat: Wage chalk waits; night roster stays; Anika sorts pegs; hall stands true, emotional_tone: sticky duty, must_include: [delayed wage chalk, night pegs], dialogue_friction: Anta refuses early pay, hook_out: closed }
+
+  - file: 20_sesame_press_share.json
+    id: maurya-sesame-press-share
+    title: Oil for the Common Press
+    subtitle: A press child keeps the share notch honest
+    summary: >-
+      Harita works the sesame oil press for lane families. An uncle wants a deep share for their
+      house; she keeps the notch fair—and loses soft mornings and festival oil.
+    protagonist: Harita
+    supporting_names: [Tila, Raksha]
+    setting: Lane sesame press; wooden beam press; oil jars; share notch
+    stakes: Deep-share cheat starves neighbor lamps and stains the press seal
+    character_arc: from kin favor to fair notch
+    emotional_throughline: favor → refuse → cold kin
+    lasting_cost: >-
+      Festival oil cut at her hearth; Harita assigned pre-dawn press turns; Tila withholds soft talk;
+      Raksha cool at the door.
+    ending_signature: >-
+      Fair notch sealed; pre-dawn turns begin; Harita presses in dark while festival lamps burn elsewhere.
+    period_anchors:
+      - sesame oil press; share notch; lane jars
+      - Magadhan food smell—sesame, not chili
+      - common press custom
+    forbidden_reminders: [no chili, no soft-AI labels]
+    genre_tags: [historical-fiction, maurya, young-readers, press]
+    pages:
+      - { number: 1, beat: Tila urges deep notch for kin; Raksha guard watches; Harita holds stick, emotional_tone: kin pressure, must_include: [press beam, oil smell], dialogue_friction: Tila refuses fair notch, hook_out: neighbors wait }
+      - { number: 2, beat: Harita almost cuts deep; stops; speaks fair; Tila cold, emotional_tone: costly truth, must_include: [notch stick], dialogue_friction: Harita refuses deep share, hook_out: seal }
+      - { number: 3, beat: Fair seal; pre-dawn turns assigned; festival oil talk cut, emotional_tone: cost, must_include: [seal clay], dialogue_friction: Tila refuses hearth warmth, hook_out: dark turns }
+      - { number: 4, beat: Pre-dawn press; neighbors get fair jars; kin silent, emotional_tone: grind, must_include: [dark oil], dialogue_friction: kin refuse greeting, hook_out: festival eve }
+      - { number: 5, beat: Festival; thin oil at her lamp; lane bright; Raksha nods once to seal only, emotional_tone: cold feast, must_include: [thin lamp], dialogue_friction: Tila refuses share bowl, hook_out: turns continue }
+      - { number: 6, beat: Pre-dawn roster stays; fair notch worn smooth; Harita presses without kin soft talk, emotional_tone: unfinished mend, must_include: [worn notch, dark press], dialogue_friction: Tila refuses apology ask, hook_out: closed }

@@ -141,13 +141,17 @@ backend/cloudrun*.env.yaml
 # ---------------------------------------------------------------------------
 scripts/output/
 backend/scripts/output/
+.review/
 
 # ---------------------------------------------------------------------------
 # Agent / local tooling (not part of the public repo)
 # ---------------------------------------------------------------------------
+.cursor/
 .codex/
+.agents/
 .hermes/
 .claude/
+skills-lock.json
 .playwright-mcp/
 .graphifyignore
 AGENTS.md
@@ -159,3 +163,15 @@ docs/superpowers/
 /*.png
 /*.jpg
 /*.jpeg
+.playwright-cli/
+
+# ---------------------------------------------------------------------------
+# Local tooling & working artifacts
+# ---------------------------------------------------------------------------
+# CodeGraph builds a machine-local symbol index; it is regenerated per clone.
+.codegraph/
+# Scratch exports used while reviewing or comparing packs (underscore-prefixed).
+data/agent_stories/_*/
+# Image backfill working directories hold generated art already served from
+# the backend; the repo is public and these run to tens of megabytes.
+data/agent_stories/*/image_backfill_*/

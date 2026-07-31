@@ -10,14 +10,13 @@ export default function AboutContent() {
           <div className="flex items-center justify-center w-10 h-10 rounded-2xl bg-gradient-to-br from-saffron to-[#E68A2E] text-white shadow-sticker">
             <Heart size={18} />
           </div>
-          <h2 className="font-baloo text-xl sm:text-2xl font-extrabold text-indiaNavy">Our Mission</h2>
+          <h2 className="font-baloo text-xl sm:text-2xl font-extrabold text-indiaNavy">Why This Exists</h2>
         </div>
         <p className="text-ink-soft leading-relaxed">
-          Indian Empires Story Book is a warm, welcoming place where young readers can discover the
-          grandeur of India&apos;s past through imaginative stories. We believe history should feel
-          alive — not like a textbook, but like an adventure waiting to unfold. Our goal is to spark
-          curiosity, build pride in India&apos;s heritage, and gently guide children toward real
-          history books and trusted resources.
+          Indian Empires Story Book is a warm place for young readers to discover India&apos;s past
+          through imaginative stories. History should feel alive — not like a textbook, but like an
+          adventure waiting to unfold. The aim is simple: spark curiosity, build pride in India&apos;s
+          heritage, and gently point children toward real history books and trusted resources.
         </p>
       </section>
 
@@ -30,14 +29,14 @@ export default function AboutContent() {
           <h2 className="font-baloo text-xl sm:text-2xl font-extrabold text-indiaNavy">Who It&apos;s For</h2>
         </div>
         <p className="text-ink-soft leading-relaxed mb-3">
-          This platform is built for <strong className="text-ink">young readers</strong> who love
-          stories about kings, queens, warriors, and the empires that shaped India. Whether you are
-          reading on your own or with a parent, we want every visit to feel safe and inspiring.
+          This site is for <strong className="text-ink">young readers</strong> who love stories about
+          kings, queens, warriors, and the empires that shaped India. Whether you read alone or with
+          a parent, every visit should feel safe and inspiring.
         </p>
         <p className="text-ink-soft leading-relaxed">
           <strong className="text-ink">Accounts for users under 18 require a parent or guardian.</strong>{" "}
           If you are under 18, please sign up only with your parent&apos;s or guardian&apos;s knowledge
-          and approval. We take children&apos;s privacy seriously and follow India&apos;s data
+          and approval. Children&apos;s privacy matters here, and the site follows India&apos;s data
           protection laws.
         </p>
       </section>
@@ -51,9 +50,9 @@ export default function AboutContent() {
           <h2 className="font-baloo text-xl sm:text-2xl font-extrabold text-indiaNavy">How Stories Are Made</h2>
         </div>
         <p className="text-ink-soft leading-relaxed mb-3">
-          Every story on this platform is <strong className="text-ink">AI-generated fiction</strong>.
-          We use artificial intelligence to weave historical settings — empires, eras, and cultures —
-          into engaging narratives designed for young minds.
+          Every story here is <strong className="text-ink">AI-generated fiction</strong>. Artificial
+          intelligence weaves historical settings — empires, eras, and cultures — into engaging
+          narratives meant for young minds.
         </p>
         <p className="text-ink-soft leading-relaxed">
           These tales are inspired by real historical periods, but characters, dialogues, and specific
@@ -73,18 +72,18 @@ export default function AboutContent() {
         </div>
         <p className="text-ink-soft leading-relaxed mb-3">
           <strong className="text-ink">Built by Gowtham Ram M</strong>, an independent developer
-          based in Chennai, Tamil Nadu, India. This is a passion project — a tribute to the great
-          empires that built a civilization of extraordinary depth.
+          based in Chennai, Tamil Nadu, India. This is a solo passion project — a tribute to the great
+          empires that shaped a civilization of extraordinary depth.
         </p>
         <p className="text-ink-soft leading-relaxed">
-          Questions, feedback, or concerns? Reach out at{" "}
+          Questions, feedback, or concerns? Email{" "}
           <a
             href="mailto:gowthamm161@gmail.com"
             className="font-bold text-saffron hover:underline"
           >
             gowthamm161@gmail.com
           </a>
-          . We read every message.
+          . Messages go straight to me.
         </p>
       </section>
 
@@ -94,7 +93,7 @@ export default function AboutContent() {
           Important Information
         </h2>
         <p className="text-ink-soft leading-relaxed mb-4">
-          We want parents and guardians to feel confident about how this platform works. Please read:
+          Parents and guardians can read how this platform works here:
         </p>
         <ul className="space-y-2 text-sm sm:text-base">
           <li>
@@ -107,13 +106,13 @@ export default function AboutContent() {
             <Link href="/privacy/" className="font-bold text-saffron hover:underline">
               Privacy Policy
             </Link>
-            <span className="text-ink-soft"> — how we handle your data</span>
+            <span className="text-ink-soft"> — how your data is handled</span>
           </li>
           <li>
             <Link href="/disclaimer/" className="font-bold text-saffron hover:underline">
               Disclaimer
             </Link>
-            <span className="text-ink-soft"> — what our stories are (and are not)</span>
+            <span className="text-ink-soft"> — what these stories are (and are not)</span>
           </li>
         </ul>
       </section>

@@ -167,43 +167,86 @@ _STORY_OUTLINE_SCHEMA: dict[str, Any] = {
 
 _BANNED_AI_PHRASES = (
     # Classic AI cliches
-    "tapestry", "rich tapestry", "woven tapestry",
-    "delve into", "diving into",
-    "embark on a journey", "journey unfolds",
-    "in the heart of", "at the heart of",
-    "nestled among", "nestled in",
-    "bustling", "vibrant",
-    "testament to", "a testament",
-    "beacons of", "beacon of hope",
-    "resilience", "resilient spirit",
-    "luminous", "luminescent",
-    "realm", "mystical realm",
-    "poignant", "poignantly",
-    "symphony of", "cascade of",
-    "moreover", "furthermore", "additionally",
-    "in conclusion", "in summary",
-    "it's important to note", "it's worth noting",
-    "as we journey", "as we navigate", "as we explore",
-    "undoubtedly", "undeniably",
-    "whimsical", "metropolis", "ever-changing landscape",
-    "remember that", "keep in mind", "let's explore", "let's dive",
+    "tapestry",
+    "rich tapestry",
+    "woven tapestry",
+    "delve into",
+    "diving into",
+    "embark on a journey",
+    "journey unfolds",
+    "in the heart of",
+    "at the heart of",
+    "nestled among",
+    "nestled in",
+    "bustling",
+    "vibrant",
+    "testament to",
+    "a testament",
+    "beacons of",
+    "beacon of hope",
+    "resilience",
+    "resilient spirit",
+    "luminous",
+    "luminescent",
+    "realm",
+    "mystical realm",
+    "poignant",
+    "poignantly",
+    "symphony of",
+    "cascade of",
+    "moreover",
+    "furthermore",
+    "additionally",
+    "in conclusion",
+    "in summary",
+    "it's important to note",
+    "it's worth noting",
+    "as we journey",
+    "as we navigate",
+    "as we explore",
+    "undoubtedly",
+    "undeniably",
+    "whimsical",
+    "metropolis",
+    "ever-changing landscape",
+    "remember that",
+    "keep in mind",
+    "let's explore",
+    "let's dive",
     # Abstract poetic metaphors (AI loves these)
-    "smelled of patience", "smelt of patience",
-    "cracked with a sigh", "cracked, not with a crash",
-    "hardened into something usable", "hardened into something",
-    "the weight of the record", "weight of the record",
-    "the X changed", "the silence changed", "the air changed",
-    "the truth would be hard", "the truth would be cold",
-    "the honor was not in", "the title was merely",
-    "etched in metal", "etched in copper", "etched in stone",
-    "the water would take", "the river did not care",
-    "a quiet sigh", "a quiet breath",
-    "merely a handle", "merely a title",
+    "smelled of patience",
+    "smelt of patience",
+    "cracked with a sigh",
+    "cracked, not with a crash",
+    "hardened into something usable",
+    "hardened into something",
+    "the weight of the record",
+    "weight of the record",
+    "the X changed",
+    "the silence changed",
+    "the air changed",
+    "the truth would be hard",
+    "the truth would be cold",
+    "the honor was not in",
+    "the title was merely",
+    "etched in metal",
+    "etched in copper",
+    "etched in stone",
+    "the water would take",
+    "the river did not care",
+    "a quiet sigh",
+    "a quiet breath",
+    "merely a handle",
+    "merely a title",
     # Overused thematic closers
-    "the record that kept", "the record that gave",
-    "he walked beside them", "she walked beside them",
-    "not just copying words", "not just copying",
-    "not just a copier", "not just an apprentice",
+    "the record that kept",
+    "the record that gave",
+    "he walked beside them",
+    "she walked beside them",
+    "not just copying words",
+    "not just copying",
+    "not just a copier",
+    "not just an apprentice",
 )
 
 
@@ -214,13 +257,24 @@ def _banned_phrase_hits(text: str) -> list[str]:
 
 
 _WEAK_OPENING_PHRASES = (
-    "once upon a time", "long ago", "this is a story",
-    "our story begins", "in the ancient", "in a land",
+    "once upon a time",
+    "long ago",
+    "this is a story",
+    "our story begins",
+    "in the ancient",
+    "in a land",
 )
 
 _LOW_PLAUSIBILITY_TERMS = (
-    "deck plates", "ice", "leviathan", "dragon", "demon",
-    "giant shadow", "monster", "mystical", "enchanted",
+    "deck plates",
+    "ice",
+    "leviathan",
+    "dragon",
+    "demon",
+    "giant shadow",
+    "monster",
+    "mystical",
+    "enchanted",
 )
 
 _PERIOD_VOICE_REPLACEMENTS = (
@@ -367,9 +421,21 @@ _UNSAFE_PROOF_PATTERNS = (
 )
 
 _OTHER_DYNASTIC_PERSON_NAMES = {
-    "cholan", "pandyan", "cheran", "pallavan", "mauryan", "guptan",
-    "rashtrakutan", "satavahanan", "hoysalan", "kakatiyan", "marathan",
-    "mughal", "sultan", "rajput", "sikh",
+    "cholan",
+    "pandyan",
+    "cheran",
+    "pallavan",
+    "mauryan",
+    "guptan",
+    "rashtrakutan",
+    "satavahanan",
+    "hoysalan",
+    "kakatiyan",
+    "marathan",
+    "mughal",
+    "sultan",
+    "rajput",
+    "sikh",
 }
 
 _TAMIL_FAMOUS_LITERARY_NAMES = {
@@ -380,23 +446,62 @@ _TAMIL_FAMOUS_LITERARY_NAMES = {
 }
 
 _STACKED_FAKE_HOOK_TERMS = (
-    "shadow in the water", "shadow rose",
-    "mist was moving wrong", "mist curled unnaturally",
-    "did not belong to our fleet", "far too large to be a wave",
+    "shadow in the water",
+    "shadow rose",
+    "mist was moving wrong",
+    "mist curled unnaturally",
+    "did not belong to our fleet",
+    "far too large to be a wave",
 )
 
-_STOP_WORDS = frozenset({
-    "this", "that", "with", "from", "they", "them", "their",
-    "have", "been", "were", "when", "where", "what", "which",
-    "about", "into", "over", "after", "before", "between",
-    "there", "would", "could", "should", "will", "also",
-    "then", "than", "just", "like", "some", "more", "very",
-    "only", "other", "each", "every", "first", "last",
-})
+_STOP_WORDS = frozenset(
+    {
+        "this",
+        "that",
+        "with",
+        "from",
+        "they",
+        "them",
+        "their",
+        "have",
+        "been",
+        "were",
+        "when",
+        "where",
+        "what",
+        "which",
+        "about",
+        "into",
+        "over",
+        "after",
+        "before",
+        "between",
+        "there",
+        "would",
+        "could",
+        "should",
+        "will",
+        "also",
+        "then",
+        "than",
+        "just",
+        "like",
+        "some",
+        "more",
+        "very",
+        "only",
+        "other",
+        "each",
+        "every",
+        "first",
+        "last",
+    }
+)
 
 # ---------------------------------------------------------------------------
 # Dynamic empire-specific anachronism helpers
 # ---------------------------------------------------------------------------
+
 
 def _get_empire_anachronism_replacements(empire: Any) -> list[tuple[str, str]]:
     """Return era-specific regex replacements based on empire time period.
@@ -408,20 +513,24 @@ def _get_empire_anachronism_replacements(empire: Any) -> list[tuple[str, str]]:
     descriptor_parts: list[str] = []
     if hasattr(empire, "time_period"):
         time_period = str(empire.time_period).lower()
-        descriptor_parts.extend([
-            str(getattr(empire, "id", "")),
-            str(getattr(empire, "name", "")),
-            str(getattr(empire, "region", "")),
-            " ".join(str(t) for t in getattr(empire, "tags", []) or []),
-        ])
+        descriptor_parts.extend(
+            [
+                str(getattr(empire, "id", "")),
+                str(getattr(empire, "name", "")),
+                str(getattr(empire, "region", "")),
+                " ".join(str(t) for t in getattr(empire, "tags", []) or []),
+            ]
+        )
     elif isinstance(empire, dict):
         time_period = str(empire.get("time_period", "")).lower()
-        descriptor_parts.extend([
-            str(empire.get("id", "")),
-            str(empire.get("name", "")),
-            str(empire.get("region", "")),
-            " ".join(str(t) for t in empire.get("tags", []) or []),
-        ])
+        descriptor_parts.extend(
+            [
+                str(empire.get("id", "")),
+                str(empire.get("name", "")),
+                str(empire.get("region", "")),
+                " ".join(str(t) for t in empire.get("tags", []) or []),
+            ]
+        )
     descriptor = " ".join([time_period, *descriptor_parts]).lower()
 
     # Base replacements for ALL premodern Indian empires
@@ -444,43 +553,103 @@ def _get_empire_anachronism_replacements(empire: Any) -> list[tuple[str, str]]:
     ]
 
     # Pre-Islamic / ancient India (before ~1200 CE)
-    if any(k in descriptor for k in ("bce", "bc", "ancient", "maurya", "gupta", "satavahana", "chola", "pandya", "chera", "pallava", "rashtrakuta", "hoysala", "kakatiya")):
-        base.extend([
-            (r"\bgunpowder\b", "fire"),
-            (r"\bstirrup\b", "foot loop"),
-            (r"\bgrantha script\b", "Tamil script"),
-            (r"\bgrantha characters\b", "Tamil letters"),
-            (r"\bgrantha\b", "regional script"),
-            (r"\bsultan\b", "king"),
-            (r"\bshaikh\b", "elder"),
-            (r"\bmasjid\b", "shrine"),
-            (r"\bpaper\b", "palm leaf"),
-            (r"\bmosque\b", "temple"),
-        ])
+    if any(
+        k in descriptor
+        for k in (
+            "bce",
+            "bc",
+            "ancient",
+            "maurya",
+            "gupta",
+            "satavahana",
+            "chola",
+            "pandya",
+            "chera",
+            "pallava",
+            "rashtrakuta",
+            "hoysala",
+            "kakatiya",
+        )
+    ):
+        base.extend(
+            [
+                (r"\bgunpowder\b", "fire"),
+                (r"\bstirrup\b", "foot loop"),
+                (r"\bgrantha script\b", "Tamil script"),
+                (r"\bgrantha characters\b", "Tamil letters"),
+                (r"\bgrantha\b", "regional script"),
+                (r"\bsultan\b", "king"),
+                (r"\bshaikh\b", "elder"),
+                (r"\bmasjid\b", "shrine"),
+                (r"\bpaper\b", "palm leaf"),
+                (r"\bmosque\b", "temple"),
+            ]
+        )
 
     # South Indian/Tamil stories often get a modern pan-Indian "-ji" honorific
     # from the model. Strip it unless a northern/early modern context supports it.
-    if any(k in descriptor for k in ("south india", "tamil", "chola", "pandya", "chera", "pallava", "hoysala", "kakatiya", "vijayanagara")):
+    if any(
+        k in descriptor
+        for k in (
+            "south india",
+            "tamil",
+            "chola",
+            "pandya",
+            "chera",
+            "pallava",
+            "hoysala",
+            "kakatiya",
+            "vijayanagara",
+        )
+    ):
         base.append((r"\b([A-Z][A-Za-z]+)-ji\b", r"\1"))
 
     # Pre-Mughal medieval (before ~1526)
-    if any(k in time_period for k in ("bce", "bc", "ancient", "medieval", "delhi sultanate", "vijayanagara", "bahmani", "rajput")):
-        base.extend([
-            (r"\barquebus\b", "fire lance"),
-            (r"\bmusket\b", "matchlock"),
-            (r"\bcanon\b", "great gun"),
-            (r"\bcompass\b", "lodestone"),
-            (r"\bwindmill\b", "water wheel"),
-        ])
+    if any(
+        k in time_period
+        for k in (
+            "bce",
+            "bc",
+            "ancient",
+            "medieval",
+            "delhi sultanate",
+            "vijayanagara",
+            "bahmani",
+            "rajput",
+        )
+    ):
+        base.extend(
+            [
+                (r"\barquebus\b", "fire lance"),
+                (r"\bmusket\b", "matchlock"),
+                (r"\bcanon\b", "great gun"),
+                (r"\bcompass\b", "lodestone"),
+                (r"\bwindmill\b", "water wheel"),
+            ]
+        )
 
     # Pre-colonial (before ~1757)
-    if any(k in time_period for k in ("bce", "bc", "ancient", "medieval", "mughal", "maratha", "sikh", "mysore")):
-        base.extend([
-            (r"\bsteam engine\b", "furnace"),
-            (r"\btelegraph\b", "messenger"),
-            (r"\bphotography\b", "portrait"),
-            (r"\brailway\b", "cart road"),
-        ])
+    if any(
+        k in time_period
+        for k in (
+            "bce",
+            "bc",
+            "ancient",
+            "medieval",
+            "mughal",
+            "maratha",
+            "sikh",
+            "mysore",
+        )
+    ):
+        base.extend(
+            [
+                (r"\bsteam engine\b", "furnace"),
+                (r"\btelegraph\b", "messenger"),
+                (r"\bphotography\b", "portrait"),
+                (r"\brailway\b", "cart road"),
+            ]
+        )
 
     return base
 
@@ -491,7 +660,12 @@ def _get_empire_anachronism_list(empire: Any) -> list[str]:
     terms: list[str] = []
     for pattern, _ in replacements:
         # crude extraction: drop regex syntax
-        clean = pattern.replace(r"\b", "").replace("(?:", "").replace(")", "").replace("|", " / ")
+        clean = (
+            pattern.replace(r"\b", "")
+            .replace("(?:", "")
+            .replace(")", "")
+            .replace("|", " / ")
+        )
         if clean not in terms:
             terms.append(clean)
     return terms
@@ -571,9 +745,23 @@ def _dynastic_name_conflicts(data: dict[str, Any], empire: Any | None) -> list[s
     )
     allowed_roots = {
         token
-        for token in ("chola", "pandya", "chera", "pallava", "maurya", "gupta",
-                      "rashtrakuta", "satavahana", "hoysala", "kakatiya",
-                      "maratha", "mughal", "sultan", "rajput", "sikh")
+        for token in (
+            "chola",
+            "pandya",
+            "chera",
+            "pallava",
+            "maurya",
+            "gupta",
+            "rashtrakuta",
+            "satavahana",
+            "hoysala",
+            "kakatiya",
+            "maratha",
+            "mughal",
+            "sultan",
+            "rajput",
+            "sikh",
+        )
         if token in current
     }
 
@@ -623,7 +811,9 @@ def _dynastic_name_conflicts(data: dict[str, Any], empire: Any | None) -> list[s
     return conflicts
 
 
-def _famous_literary_name_conflicts(data: dict[str, Any], empire: Any | None) -> list[str]:
+def _famous_literary_name_conflicts(
+    data: dict[str, Any], empire: Any | None
+) -> list[str]:
     """Flag high-confidence famous literary names used as ordinary characters."""
     if empire is None:
         return []
@@ -848,10 +1038,14 @@ def _page_quality_issues(
 
     # Word count bounds
     if word_count < min_words:
-        issues.append(f"Page {page_number}: too short ({word_count} words, min {min_words})")
+        issues.append(
+            f"Page {page_number}: too short ({word_count} words, min {min_words})"
+        )
     hard_max = _hard_page_max_words(max_words)
     if word_count > hard_max:
-        issues.append(f"Page {page_number}: too long ({word_count:,} words, max {hard_max:,})")
+        issues.append(
+            f"Page {page_number}: too long ({word_count:,} words, max {hard_max:,})"
+        )
 
     # Banned AI phrases (>= 3 hits)
     banned_hits = sum(1 for phrase in _BANNED_AI_PHRASES if phrase.lower() in lower)
@@ -897,14 +1091,16 @@ def _page_quality_issues(
 
     # Sensory markers on page 1 (< 3 sensory markers)
     if page_number == 1:
-        sensory = len(re.findall(
-            r"\b(smell|scent|aroma|stank|reek|fragrance|perfume|"
-            r"sound|heard|echo|rustle|whisper|noise|silence|quiet|"
-            r"felt|touch|cool|warm|hot|cold|rough|smooth|soft|hard|"
-            r"saw|sight|light|dark|shadow|glow|gleam|colour|colourful|"
-            r"taste|flavour|bitter|sweet|salt|salty|sour)\b",
-            lower,
-        ))
+        sensory = len(
+            re.findall(
+                r"\b(smell|scent|aroma|stank|reek|fragrance|perfume|"
+                r"sound|heard|echo|rustle|whisper|noise|silence|quiet|"
+                r"felt|touch|cool|warm|hot|cold|rough|smooth|soft|hard|"
+                r"saw|sight|light|dark|shadow|glow|gleam|colour|colourful|"
+                r"taste|flavour|bitter|sweet|salt|salty|sour)\b",
+                lower,
+            )
+        )
         if sensory < 3:
             issues.append(
                 f"Page 1: only {sensory} sensory markers — "
@@ -912,7 +1108,7 @@ def _page_quality_issues(
             )
 
     # Dialogue presence (page > 1 without quotes)
-    if page_number > 1 and "\"" not in content and "'" not in content:
+    if page_number > 1 and '"' not in content and "'" not in content:
         issues.append(
             f"Page {page_number}: no dialogue detected — "
             "consider adding a moment of character speech"
@@ -964,13 +1160,20 @@ def _page_quality_issues(
         entities = story_bible.get("named_entities", {})
         if isinstance(entities, dict):
             for key, val in entities.items():
-                if isinstance(val, str) and key in ("main_object", "tool", "weapon", "artifact"):
+                if isinstance(val, str) and key in (
+                    "main_object",
+                    "tool",
+                    "weapon",
+                    "artifact",
+                ):
                     _repetition_phrases.append(val.lower())
     # Fallback generic tics if bible has no continuity rules
     if not _repetition_phrases:
         _repetition_phrases = [
-            "the weight of the", "the truth would be",
-            "the record that", "the honor was",
+            "the weight of the",
+            "the truth would be",
+            "the record that",
+            "the honor was",
         ]
     for phrase in _repetition_phrases:
         count = lower.count(phrase)
@@ -987,7 +1190,9 @@ def _page_quality_issues(
         for pp in previous_pages:
             if pp.number == 1:
                 # crude extraction: first capitalized word in first sentence
-                first_sent = pp.content.split(".")[0] if "." in pp.content else pp.content
+                first_sent = (
+                    pp.content.split(".")[0] if "." in pp.content else pp.content
+                )
                 words = first_sent.split()
                 for w in words:
                     if w[0].isupper() and len(w) > 2:
@@ -995,7 +1200,10 @@ def _page_quality_issues(
                         break
                 break
         if protagonist_name:
-            para_starts = [p.split()[0].lower().strip(",.\"'") if p.split() else "" for p in paragraphs]
+            para_starts = [
+                p.split()[0].lower().strip(",.\"'") if p.split() else ""
+                for p in paragraphs
+            ]
             name_starts = sum(1 for s in para_starts if s == protagonist_name)
             if len(para_starts) > 0 and name_starts / len(para_starts) > 0.4:
                 issues.append(
@@ -1014,7 +1222,7 @@ def _page_quality_issues(
             dialogue_words += len(match.group(1).split())
         if total_words > 0 and dialogue_words / total_words > 0.70:
             issues.append(
-                f"Page {page_number}: {int(dialogue_words/total_words*100)}% dialogue — "
+                f"Page {page_number}: {int(dialogue_words / total_words * 100)}% dialogue — "
                 "add physical action, environmental pressure, or craft labor to break up talk"
             )
 
@@ -1022,10 +1230,18 @@ def _page_quality_issues(
     if paragraphs:
         last_para = paragraphs[-1].lower()
         abstract_closers = (
-            "he realized that", "she realized that", "he understood that", "she understood that",
-            "the truth would be", "the honor was not", "the title was merely",
-            "not just copying", "not just an apprentice", "not just a",
-            "he was not just", "she was not just",
+            "he realized that",
+            "she realized that",
+            "he understood that",
+            "she understood that",
+            "the truth would be",
+            "the honor was not",
+            "the title was merely",
+            "not just copying",
+            "not just an apprentice",
+            "not just a",
+            "he was not just",
+            "she was not just",
         )
         for phrase in abstract_closers:
             if phrase in last_para:
@@ -1150,7 +1366,7 @@ def _page_pacing_bounds_map(
             continue
         try:
             page_number = int(page.get("page_number") or 0)
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             page_number = 0
         if not page_number:
             page_number = index + 1
@@ -1266,10 +1482,23 @@ def _looks_complete_page(content: str) -> bool:
         return False
     # Last word not a dangling connector
     dangling = {
-        "and", "but", "because", "while", "toward", "into",
-        "with", "without", "where", "when", "then",
+        "and",
+        "but",
+        "because",
+        "while",
+        "toward",
+        "into",
+        "with",
+        "without",
+        "where",
+        "when",
+        "then",
     }
-    last_word = stripped.rstrip(".!?\"").split()[-1].lower() if stripped.rstrip(".!?\"").split() else ""
+    last_word = (
+        stripped.rstrip('.!?"').split()[-1].lower()
+        if stripped.rstrip('.!?"').split()
+        else ""
+    )
     return last_word not in dangling
 
 
@@ -1318,7 +1547,7 @@ async def _extend_short_page(
     needed = max(page_target_min_words - current_words + 40, 120)
     previous_ending = " ".join(content_so_far.split()[-40:])
     extension_prompt = (
-        f"You wrote page {page_number} of \"{title}\", but at {current_words} "
+        f'You wrote page {page_number} of "{title}", but at {current_words} '
         f"words it is too short. Continue the scene from its final beat:\n\n"
         f"...{previous_ending}\n\n"
         f"Write roughly {needed} more words that deepen this same scene — "
@@ -1359,7 +1588,7 @@ async def _continue_truncated_page(
     remaining_words = max(page_max_words - len(content_so_far.split()), 100)
     previous_ending = " ".join(content_so_far.split()[-40:])
     continuation_prompt = (
-        f"You were writing page {page_number} for \"{title}\". "
+        f'You were writing page {page_number} for "{title}". '
         f"You ran out of space mid-scene. Continue naturally from:\n\n"
         f"...{previous_ending}\n\n"
         f"Write the next {remaining_words} words to finish the scene. "
@@ -1472,13 +1701,24 @@ def _update_page_continuity_state(
     thread_resolution = str(outline_page.get("thread_resolution", "") or "").strip()
     what_could_go_wrong = str(outline_page.get("what_could_go_wrong", "") or "").strip()
     key_chars = outline_page.get("key_characters", [])
-    characters = ", ".join(str(c) for c in key_chars) if isinstance(key_chars, list) else str(key_chars)
+    characters = (
+        ", ".join(str(c) for c in key_chars)
+        if isinstance(key_chars, list)
+        else str(key_chars)
+    )
 
     if character_turn:
         protagonist_progress.append(f"Page {page_number}: {character_turn}")
     if characters:
-        relationship_progress.append(f"Page {page_number}: on page together: {characters}")
-    if what_could_go_wrong and page_number == 1 or what_could_go_wrong and "resolved" not in what_could_go_wrong.lower():
+        relationship_progress.append(
+            f"Page {page_number}: on page together: {characters}"
+        )
+    if (
+        what_could_go_wrong
+        and page_number == 1
+        or what_could_go_wrong
+        and "resolved" not in what_could_go_wrong.lower()
+    ):
         open_threads.append(f"Page {page_number}: {what_could_go_wrong}")
     if thread_resolution:
         resolved_threads.append(f"Page {page_number}: {thread_resolution}")
@@ -1599,13 +1839,15 @@ def _outline_uniqueness_issues(
     if not existing_story_briefs:
         return issues
 
-    candidate_text = " ".join([
-        str(data.get("title", "")),
-        str(data.get("subtitle", "")),
-        str(data.get("summary", "")),
-        json.dumps(data.get("story_bible", {}), ensure_ascii=False),
-        json.dumps(data.get("pages", []), ensure_ascii=False),
-    ])
+    candidate_text = " ".join(
+        [
+            str(data.get("title", "")),
+            str(data.get("subtitle", "")),
+            str(data.get("summary", "")),
+            json.dumps(data.get("story_bible", {}), ensure_ascii=False),
+            json.dumps(data.get("pages", []), ensure_ascii=False),
+        ]
+    )
     new_keywords = _story_brief_keywords(candidate_text)
     if not new_keywords:
         return issues
@@ -1615,7 +1857,9 @@ def _outline_uniqueness_issues(
             continue
         intersection = new_keywords & existing_kw
         if len(intersection) >= 8:
-            similarity = len(intersection) / max(1, min(len(new_keywords), len(existing_kw)))
+            similarity = len(intersection) / max(
+                1, min(len(new_keywords), len(existing_kw))
+            )
             if similarity >= 0.25:
                 issues.append(
                     f"outline is too similar (Jaccard {similarity:.0%}) to existing story #{i + 1} "
@@ -1698,13 +1942,15 @@ def _outline_quality_issues(
             )
         )
 
-    candidate_text = " ".join([
-        str(data.get("title", "")),
-        str(data.get("subtitle", "")),
-        str(data.get("summary", "")),
-        json.dumps(bible, ensure_ascii=False),
-        json.dumps(pages, ensure_ascii=False),
-    ])
+    candidate_text = " ".join(
+        [
+            str(data.get("title", "")),
+            str(data.get("subtitle", "")),
+            str(data.get("summary", "")),
+            json.dumps(bible, ensure_ascii=False),
+            json.dumps(pages, ensure_ascii=False),
+        ]
+    )
 
     palm_leaf_conflicts = _palm_leaf_scroll_conflicts(candidate_text)
     if palm_leaf_conflicts:
@@ -1714,11 +1960,13 @@ def _outline_quality_issues(
             "books instead"
         )
 
-    metadata_text = " ".join([
-        str(data.get("title", "")),
-        str(data.get("subtitle", "")),
-        str(data.get("summary", "")),
-    ]).lower()
+    metadata_text = " ".join(
+        [
+            str(data.get("title", "")),
+            str(data.get("subtitle", "")),
+            str(data.get("summary", "")),
+        ]
+    ).lower()
     metadata_banned = [
         phrase for phrase in _BANNED_AI_PHRASES if phrase.lower() in metadata_text
     ]
@@ -1763,7 +2011,9 @@ def _outline_quality_issues(
 
     # Uniqueness strategy
     if existing_story_briefs and "uniqueness_strategy" not in bible:
-        issues.append("story_bible: missing uniqueness_strategy (existing stories exist)")
+        issues.append(
+            "story_bible: missing uniqueness_strategy (existing stories exist)"
+        )
 
     # Female character agency
     if "female_character_agency" not in bible:
@@ -1777,7 +2027,9 @@ def _outline_quality_issues(
         characters = page.get("key_characters", [])
         if isinstance(characters, list):
             for name_entry in characters:
-                name_str = str(name_entry) if not isinstance(name_entry, str) else name_entry
+                name_str = (
+                    str(name_entry) if not isinstance(name_entry, str) else name_entry
+                )
                 if _is_female_name(name_str) or _has_female_in_description(name_str):
                     pages_with_female += 1
                     break
@@ -1825,27 +2077,96 @@ def _outline_quality_issues(
 
     # Action beat ratio: at least 50% of pages should have physical action
     action_keywords = (
-        "walk", "run", "climb", "build", "carve", "forge", "sail", "ride",
-        "swim", "row", "climb", "dig", "melt", "cast", "weave", "sew",
-        "cook", "hunt", "fish", "fight", "storm", "rain", "flood",
-        "burn", "break", "cut", "throw", "carry", "drag", "push",
-        "travel", "march", "flee", "chase", "race", "dance", "sing",
-        "hammer", "chisel", "polish", "grind", "mix", "pour",
-        "soak", "rinse", "wash", "dye", "boil", "stir", "strain",
-        "sort", "weigh", "measure", "pack", "sell", "buy", "bargain",
-        "plant", "harvest", "pound", "knead", "bake", "sweep", "lift",
-        "pull", "tie", "untie", "repair", "mend", "patch", "open",
-        "close", "hide", "search", "find", "fetch", "deliver", "test",
+        "walk",
+        "run",
+        "climb",
+        "build",
+        "carve",
+        "forge",
+        "sail",
+        "ride",
+        "swim",
+        "row",
+        "climb",
+        "dig",
+        "melt",
+        "cast",
+        "weave",
+        "sew",
+        "cook",
+        "hunt",
+        "fish",
+        "fight",
+        "storm",
+        "rain",
+        "flood",
+        "burn",
+        "break",
+        "cut",
+        "throw",
+        "carry",
+        "drag",
+        "push",
+        "travel",
+        "march",
+        "flee",
+        "chase",
+        "race",
+        "dance",
+        "sing",
+        "hammer",
+        "chisel",
+        "polish",
+        "grind",
+        "mix",
+        "pour",
+        "soak",
+        "rinse",
+        "wash",
+        "dye",
+        "boil",
+        "stir",
+        "strain",
+        "sort",
+        "weigh",
+        "measure",
+        "pack",
+        "sell",
+        "buy",
+        "bargain",
+        "plant",
+        "harvest",
+        "pound",
+        "knead",
+        "bake",
+        "sweep",
+        "lift",
+        "pull",
+        "tie",
+        "untie",
+        "repair",
+        "mend",
+        "patch",
+        "open",
+        "close",
+        "hide",
+        "search",
+        "find",
+        "fetch",
+        "deliver",
+        "test",
     )
     action_pages = 0
     for page in pages:
         if not isinstance(page, dict):
             continue
-        text = " ".join([
-            _outline_text(page.get("scene_description")),
-            _outline_text(page.get("plot_turn")),
-            _outline_text(page.get("what_could_go_wrong")),
-        ]).lower()
+        text = " ".join(
+            [
+                _outline_text(page.get("scene_description")),
+                _outline_text(page.get("plot_turn")),
+                _outline_text(page.get("what_could_go_wrong")),
+            ]
+        ).lower()
         if any(kw in text for kw in action_keywords):
             action_pages += 1
     min_action_pages = max(1, int(len(pages) * 0.5))
@@ -1859,15 +2180,29 @@ def _outline_quality_issues(
     if pages:
         final_page = pages[-1]
         if isinstance(final_page, dict):
-            final_text = " ".join([
-                _outline_text(final_page.get("plot_turn")),
-                _outline_text(final_page.get("what_could_go_wrong")),
-                _outline_text(final_page.get("scene_description")),
-            ]).lower()
+            final_text = " ".join(
+                [
+                    _outline_text(final_page.get("plot_turn")),
+                    _outline_text(final_page.get("what_could_go_wrong")),
+                    _outline_text(final_page.get("scene_description")),
+                ]
+            ).lower()
             resistance_keywords = (
-                "refuse", "resist", "fight back", "push back", "retaliate",
-                "threaten", "demand", "counter", "argue", "protest",
-                "hold out", "stand firm", "defy", "rebuff", "challenge",
+                "refuse",
+                "resist",
+                "fight back",
+                "push back",
+                "retaliate",
+                "threaten",
+                "demand",
+                "counter",
+                "argue",
+                "protest",
+                "hold out",
+                "stand firm",
+                "defy",
+                "rebuff",
+                "challenge",
             )
             if not any(kw in final_text for kw in resistance_keywords):
                 issues.append(
@@ -1879,18 +2214,39 @@ def _outline_quality_issues(
     summary_text = _outline_text(data.get("summary")).lower()
     climax_pages = pages[-2:] if len(pages) >= 2 else pages
     climax_text = " ".join(
-        " ".join([
-            _outline_text(p.get("scene_description")),
-            _outline_text(p.get("plot_turn")),
-        ])
-        for p in climax_pages if isinstance(p, dict)
+        " ".join(
+            [
+                _outline_text(p.get("scene_description")),
+                _outline_text(p.get("plot_turn")),
+            ]
+        )
+        for p in climax_pages
+        if isinstance(p, dict)
     ).lower()
     # Extract potential stake words from summary (disaster/danger nouns)
     stake_keywords = (
-        "flood", "fire", "war", "attack", "invasion", "rebellion",
-        "collapse", "famine", "plague", "storm", "surge", "drought",
-        "betrayal", "treason", "assassination", "siege", "raid",
-        "shipwreck", "earthquake", "curse", "debt", "exile",
+        "flood",
+        "fire",
+        "war",
+        "attack",
+        "invasion",
+        "rebellion",
+        "collapse",
+        "famine",
+        "plague",
+        "storm",
+        "surge",
+        "drought",
+        "betrayal",
+        "treason",
+        "assassination",
+        "siege",
+        "raid",
+        "shipwreck",
+        "earthquake",
+        "curse",
+        "debt",
+        "exile",
     )
     summary_stakes = [kw for kw in stake_keywords if kw in summary_text]
     if summary_stakes:
@@ -1931,22 +2287,37 @@ def _outline_quality_issues(
 
     if premise_directive:
         directive_engine = premise_directive.get("story_engine")
-        directive_engine = directive_engine if isinstance(directive_engine, dict) else {}
+        directive_engine = (
+            directive_engine if isinstance(directive_engine, dict) else {}
+        )
         outline_engine = story_engine if isinstance(story_engine, dict) else {}
         final_page = pages[-1] if pages and isinstance(pages[-1], dict) else {}
         final_page_text = _outline_text(final_page.get("scene_description")).lower()
 
         public_proof_terms = (
-            "proof", "demonstration", "trial", "wager", "vindicat", "public",
+            "proof",
+            "demonstration",
+            "trial",
+            "wager",
+            "vindicat",
+            "public",
         )
-        combined_public_proof_markers = set(public_proof_terms) | set(_PUBLIC_PROOF_MARKERS)
+        combined_public_proof_markers = set(public_proof_terms) | set(
+            _PUBLIC_PROOF_MARKERS
+        )
 
-        directive_resolution = _outline_text(directive_engine.get("resolution_mode")).lower()
+        directive_resolution = _outline_text(
+            directive_engine.get("resolution_mode")
+        ).lower()
         if not any(term in directive_resolution for term in public_proof_terms):
-            outline_resolution = _outline_text(outline_engine.get("resolution_mode")).lower()
+            outline_resolution = _outline_text(
+                outline_engine.get("resolution_mode")
+            ).lower()
             if any(
                 marker in outline_resolution for marker in combined_public_proof_markers
-            ) or any(marker in final_page_text for marker in combined_public_proof_markers):
+            ) or any(
+                marker in final_page_text for marker in combined_public_proof_markers
+            ):
                 issues.append(
                     "CRITICAL: directive resolution_mode is non-public but the outline's "
                     "resolution_mode or final page stages a public proof/demonstration/"
@@ -1955,7 +2326,9 @@ def _outline_quality_issues(
 
         # Best-effort heuristics: title-shape and ending-register drift from the
         # assigned directive can only be caught by loose textual matching.
-        directive_title_shape = _outline_text(directive_engine.get("title_shape")).strip()
+        directive_title_shape = _outline_text(
+            directive_engine.get("title_shape")
+        ).strip()
         if (
             directive_title_shape
             and directive_title_shape != "the_x_of_the_y"
@@ -1967,8 +2340,16 @@ def _outline_quality_issues(
                 "title shape"
             )
 
-        directive_ending_register = _outline_text(directive_engine.get("ending_register")).lower()
-        private_ending_terms = ("private", "quiet", "bittersweet", "no-witness", "no witness")
+        directive_ending_register = _outline_text(
+            directive_engine.get("ending_register")
+        ).lower()
+        private_ending_terms = (
+            "private",
+            "quiet",
+            "bittersweet",
+            "no-witness",
+            "no witness",
+        )
         if any(
             term in directive_ending_register for term in private_ending_terms
         ) and any(marker in final_page_text for marker in _PUBLIC_PROOF_MARKERS):
@@ -1998,7 +2379,9 @@ def _outline_quality_issues(
     }
     for issue in issues:
         issue_lower = issue.lower()
-        if "pages," in issue_lower and ("minimum" in issue_lower or "maximum" in issue_lower):
+        if "pages," in issue_lower and (
+            "minimum" in issue_lower or "maximum" in issue_lower
+        ):
             outline_category_counts["page_count"] += 1
         elif "story_bible:" in issue_lower:
             outline_category_counts["bible_missing"] += 1
@@ -2018,7 +2401,12 @@ def _outline_quality_issues(
             outline_category_counts["female_presence"] += 1
         elif "what_could_go_wrong" in issue_lower or "obstacle" in issue_lower:
             outline_category_counts["obstacles"] += 1
-        elif "missing" in issue_lower and ("plot_turn" in issue_lower or "character_turn" in issue_lower or "payoff" in issue_lower or "historical_fact" in issue_lower):
+        elif "missing" in issue_lower and (
+            "plot_turn" in issue_lower
+            or "character_turn" in issue_lower
+            or "payoff" in issue_lower
+            or "historical_fact" in issue_lower
+        ):
             outline_category_counts["outline_keys"] += 1
         elif "uniqueness" in issue_lower or "too similar" in issue_lower:
             outline_category_counts["uniqueness"] += 1
@@ -2077,7 +2465,15 @@ def _story_bible_sweep(
                 issues.append(
                     f"Bible sweep: named entity '{name}' ({role}) never appears in story text"
                 )
-                if role in ("mentor", "captain", "ruler", "officer", "father", "mother", "sibling"):
+                if role in (
+                    "mentor",
+                    "captain",
+                    "ruler",
+                    "officer",
+                    "father",
+                    "mother",
+                    "sibling",
+                ):
                     metrics["missing_names"] += 1
                 else:
                     metrics["missing_objects"] += 1
@@ -2089,6 +2485,7 @@ def _story_bible_sweep(
             rel_text = str(rel).lower()
             # Extract names from relationship text (simple heuristic: capitalized words)
             import re
+
             names_in_rel = re.findall(r"\b[A-Z][a-z]+\b", rel_text)
             for name in names_in_rel:
                 metrics["total_bible_elements_checked"] += 1
@@ -2168,8 +2565,12 @@ def _existing_pattern_counts(existing_story_briefs: list[str]) -> Counter[str]:
 def _candidate_pattern_hits(data: dict[str, Any]) -> set[str]:
     """Return coarse story-engine labels present in a candidate outline."""
     story_bible = data.get("story_bible", {}) if isinstance(data, dict) else {}
-    protagonist = story_bible.get("protagonist", {}) if isinstance(story_bible, dict) else {}
-    entities = story_bible.get("named_entities", {}) if isinstance(story_bible, dict) else {}
+    protagonist = (
+        story_bible.get("protagonist", {}) if isinstance(story_bible, dict) else {}
+    )
+    entities = (
+        story_bible.get("named_entities", {}) if isinstance(story_bible, dict) else {}
+    )
     candidate_text = " ".join(
         [
             str(data.get("title", "")),
@@ -2179,7 +2580,9 @@ def _candidate_pattern_hits(data: dict[str, Any]) -> set[str]:
             json.dumps(data.get("pages", []), ensure_ascii=False),
         ]
     ).lower()
-    role = str(protagonist.get("role", "") if isinstance(protagonist, dict) else "").lower()
+    role = str(
+        protagonist.get("role", "") if isinstance(protagonist, dict) else ""
+    ).lower()
     hits: set[str] = set()
     pattern_map = {
         "apprentice protagonist": r"\bapprentice\b",
@@ -2219,11 +2622,15 @@ def _build_diversity_guidance(existing_story_briefs: list[str]) -> str:
     ]
     lines: list[str] = []
     if overused:
-        lines.append("Overused in current library/batch; avoid unless genuinely transformed:")
+        lines.append(
+            "Overused in current library/batch; avoid unless genuinely transformed:"
+        )
         for label, count in overused[:7]:
             lines.append(f"- {label}: {count}/{story_count} existing briefs")
     else:
-        lines.append("- No single pattern dominates yet; choose a fresh social world and conflict engine.")
+        lines.append(
+            "- No single pattern dominates yet; choose a fresh social world and conflict engine."
+        )
     lines.extend(
         [
             "- Prefer everyday stakes before imperial stakes: home, food, river, tools, land, animal, honor, promise, or friendship.",
@@ -2301,23 +2708,29 @@ def _premise_directive_prompt(directive: dict[str, Any]) -> str:
         "",
     ]
     if cost_of_victory:
-        lines.extend([
-            f"Cost of victory: {cost_of_victory}",
-            "The protagonist must genuinely lose this. Do not soften it into a win.",
-            "",
-        ])
+        lines.extend(
+            [
+                f"Cost of victory: {cost_of_victory}",
+                "The protagonist must genuinely lose this. Do not soften it into a win.",
+                "",
+            ]
+        )
     if distinctive_image_seed:
-        lines.extend([
-            f"Distinctive image: {distinctive_image_seed}",
-            "Stage this image at a load-bearing moment of the story.",
-            "",
-        ])
-    lines.extend([
-        "You may invent everything else: supporting characters, scenes, complications,",
-        "historical texture. You may NOT change the premise, swap the resolution mode,",
-        "rename the protagonist, or add a public-vindication ending unless the ending",
-        "register above asks for one.",
-    ])
+        lines.extend(
+            [
+                f"Distinctive image: {distinctive_image_seed}",
+                "Stage this image at a load-bearing moment of the story.",
+                "",
+            ]
+        )
+    lines.extend(
+        [
+            "You may invent everything else: supporting characters, scenes, complications,",
+            "historical texture. You may NOT change the premise, swap the resolution mode,",
+            "rename the protagonist, or add a public-vindication ending unless the ending",
+            "register above asks for one.",
+        ]
+    )
     return "\n".join(lines)
 
 
@@ -2385,7 +2798,10 @@ def _story_memory_to_brief(memory: dict[str, Any]) -> str:
         )
     motifs = memory.get("historical_motifs") or memory.get("keywords")
     if isinstance(motifs, list) and motifs:
-        parts.append("Motifs: " + _clean_metadata_text(", ".join(str(item) for item in motifs[:8])))
+        parts.append(
+            "Motifs: "
+            + _clean_metadata_text(", ".join(str(item) for item in motifs[:8]))
+        )
     return " | ".join(parts)
 
 
@@ -2410,16 +2826,20 @@ def _page_count_distribution(memories: list[dict[str, Any]] | None) -> str:
         raw_count = memory.get("page_count")
         try:
             page_count = int(raw_count)
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             continue
         if 1 <= page_count <= 24:
             counts[page_count] += 1
-            story_shape = str(memory.get("story_shape") or _story_shape_for_page_count(page_count)).strip()
+            story_shape = str(
+                memory.get("story_shape") or _story_shape_for_page_count(page_count)
+            ).strip()
             if story_shape:
                 shape_counts[story_shape] += 1
 
     if not counts:
-        return "- No saved page-count memory yet; choose the natural count for this story."
+        return (
+            "- No saved page-count memory yet; choose the natural count for this story."
+        )
 
     total = sum(counts.values())
     rows = [
@@ -2442,12 +2862,18 @@ def _page_count_distribution(memories: list[dict[str, Any]] | None) -> str:
     return "\n".join(rows)
 
 
-_TITLE_X_OF_THE_Y_RE = re.compile(r"^The\s+\S+(?:-\S+)?\s+of\s+(?:the\s+)?\S+", re.IGNORECASE)
+_TITLE_X_OF_THE_Y_RE = re.compile(
+    r"^The\s+\S+(?:-\S+)?\s+of\s+(?:the\s+)?\S+", re.IGNORECASE
+)
 
 
 def _title_shape_label(title: str) -> str:
     """Deterministic classifier for the one overused title shape we hard-quota."""
-    return "the_x_of_the_y" if _TITLE_X_OF_THE_Y_RE.match((title or "").strip()) else "other"
+    return (
+        "the_x_of_the_y"
+        if _TITLE_X_OF_THE_Y_RE.match((title or "").strip())
+        else "other"
+    )
 
 
 def _top_memory_values(
@@ -2489,7 +2915,9 @@ def _build_story_tool_report(
     return {
         "empire_fact_lookup": {
             "period_context": _compact_text(grounding.get("period_context", ""), 550),
-            "material_culture": _compact_text(grounding.get("material_culture", ""), 700),
+            "material_culture": _compact_text(
+                grounding.get("material_culture", ""), 700
+            ),
             "settings_menu": _compact_text(grounding.get("settings_menu", ""), 700),
             "speech_texture": _compact_text(grounding.get("speech_texture", ""), 450),
         },
@@ -2611,7 +3039,9 @@ def _outline_native_tools(
         """Return period, material-culture, setting, and speech grounding."""
         return {
             "period_context": _compact_text(grounding.get("period_context", ""), 900),
-            "material_culture": _compact_text(grounding.get("material_culture", ""), 900),
+            "material_culture": _compact_text(
+                grounding.get("material_culture", ""), 900
+            ),
             "settings_menu": _compact_text(grounding.get("settings_menu", ""), 900),
             "speech_texture": _compact_text(grounding.get("speech_texture", ""), 600),
         }
@@ -2622,11 +3052,21 @@ def _outline_native_tools(
             "brief_count": str(len(existing_story_briefs)),
             "memory_count": str(len(memories)),
             "page_counts": page_count_distribution,
-            "common_roles": _top_memory_values(memories, ("protagonist_role", "social_world")),
-            "common_settings": _top_memory_values(memories, ("main_setting", "social_world")),
-            "common_objects": _top_memory_values(memories, ("central_object", "main_object")),
-            "common_conflicts": _top_memory_values(memories, ("conflict_engine", "conflict_type")),
-            "common_resolutions": _top_memory_values(memories, ("resolution_mode", "climax_mechanism")),
+            "common_roles": _top_memory_values(
+                memories, ("protagonist_role", "social_world")
+            ),
+            "common_settings": _top_memory_values(
+                memories, ("main_setting", "social_world")
+            ),
+            "common_objects": _top_memory_values(
+                memories, ("central_object", "main_object")
+            ),
+            "common_conflicts": _top_memory_values(
+                memories, ("conflict_engine", "conflict_type")
+            ),
+            "common_resolutions": _top_memory_values(
+                memories, ("resolution_mode", "climax_mechanism")
+            ),
             "recent_briefs": _compact_text("\n".join(existing_story_briefs[:12]), 1800),
         }
 
@@ -2663,7 +3103,9 @@ def _page_tool_report(
         "risk_or_obstacle": outline_page.get("what_could_go_wrong", ""),
         "payoff_due": outline_page.get("payoff_from_previous_hook", ""),
         "threads_already_open": (page_continuity_state or {}).get("open_threads", []),
-        "important_objects_seen": (page_continuity_state or {}).get("important_objects", []),
+        "important_objects_seen": (page_continuity_state or {}).get(
+            "important_objects", []
+        ),
     }
     return _compact_text(
         "PAGE TOOL REPORT:\n"
@@ -2693,7 +3135,7 @@ def _safe_score(report: dict[str, Any]) -> float:
     """Extract a 0..1 score from an agent report."""
     try:
         return max(0.0, min(1.0, float(report.get("overall_score", 0.0))))
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         return 0.0
 
 
@@ -2706,8 +3148,7 @@ def _outline_review_passed(report: dict[str, Any]) -> bool:
         return False
     min_score = min(_safe_score(r) for r in agents.values() if isinstance(r, dict))
     explicit_fail = any(
-        isinstance(r, dict) and r.get("passed") is False
-        for r in agents.values()
+        isinstance(r, dict) and r.get("passed") is False for r in agents.values()
     )
     return min_score >= 0.86 and not explicit_fail
 
@@ -2772,7 +3213,9 @@ async def _run_outline_review_agents(
         ("uniqueness", OUTLINE_UNIQUENESS_SYSTEM, 0.90),
     ]
 
-    async def _run(name: str, system_prompt: str, threshold: float) -> tuple[str, dict[str, Any]]:
+    async def _run(
+        name: str, system_prompt: str, threshold: float
+    ) -> tuple[str, dict[str, Any]]:
         try:
             raw = await _generate_text_model(
                 settings=settings,
@@ -2806,10 +3249,12 @@ async def _run_outline_review_agents(
                 "required_changes": ["Retry or repair outline conservatively"],
             }
 
-    results = await asyncio.gather(*[
-        _run(name, system_prompt, threshold)
-        for name, system_prompt, threshold in agent_specs
-    ])
+    results = await asyncio.gather(
+        *[
+            _run(name, system_prompt, threshold)
+            for name, system_prompt, threshold in agent_specs
+        ]
+    )
     agents = dict(results)
     scores = [_safe_score(report) for report in agents.values()]
     overall = sum(scores) / len(scores) if scores else 0.0
@@ -2871,7 +3316,9 @@ async def _generate_story_writer_json(
         ),
         thinking_budget=thinking_budget,
         cache_context=cache_context if is_gemini_model(selected_model) else None,
-        cache_display_name=cache_display_name if is_gemini_model(selected_model) else None,
+        cache_display_name=cache_display_name
+        if is_gemini_model(selected_model)
+        else None,
     )
     return str(response.get("content", "") or "")
 
@@ -2975,7 +3422,17 @@ def _coerce_outline_schema(outline: dict[str, Any], empire: Any) -> dict[str, An
         protagonist_role = str(protagonist.get("role") or "").strip()
         central_object = "central story object"
         lower_blob = json.dumps(coerced, ensure_ascii=False).lower()
-        for candidate in ("lamp", "kettle", "stone", "record", "shell", "yazh", "basket", "seed", "jar"):
+        for candidate in (
+            "lamp",
+            "kettle",
+            "stone",
+            "record",
+            "shell",
+            "yazh",
+            "basket",
+            "seed",
+            "jar",
+        ):
             if candidate in lower_blob:
                 central_object = candidate
                 break
@@ -2987,10 +3444,13 @@ def _coerce_outline_schema(outline: dict[str, Any], empire: Any) -> dict[str, An
                 "role": protagonist_role or "young local helper",
                 "want": protagonist.get("want") or coerced.get("inciting_incident", ""),
                 "fear": protagonist.get("fear") or "failing the family obligation",
-                "flaw": protagonist.get("flaw") or "rushes before understanding the whole problem",
-                "growth": protagonist.get("growth") or "learns to solve the problem with care and restraint",
+                "flaw": protagonist.get("flaw")
+                or "rushes before understanding the whole problem",
+                "growth": protagonist.get("growth")
+                or "learns to solve the problem with care and restraint",
             },
-            "important_relationships": relationships[:4] or [
+            "important_relationships": relationships[:4]
+            or [
                 f"{protagonist_name} depends on family and local elders while solving the problem."
             ],
             "female_character_agency": (
@@ -3014,12 +3474,15 @@ def _coerce_outline_schema(outline: dict[str, Any], empire: Any) -> dict[str, An
             ),
             "named_entities": named_entities,
             "thread_resolution": {
-                "main_conflict": ending_hook or "Resolved on the final page through a local, supervised solution."
+                "main_conflict": ending_hook
+                or "Resolved on the final page through a local, supervised solution."
             },
             "uniqueness_strategy": "Uses a local everyday problem and avoids repeating the existing batch's main engines.",
             "story_engine": {
                 "social_world": protagonist_role or "local Pandya community work",
-                "conflict_engine": central_conflict or inciting_incident or "a local obligation goes wrong",
+                "conflict_engine": central_conflict
+                or inciting_incident
+                or "a local obligation goes wrong",
                 "resolution_mode": "practical repair and negotiated responsibility",
                 "authority_mode": "adults retain formal authority while the child helps reveal the solution",
                 "similarity_risk": "avoid public proof-before-officials and repeated artisan-sabotage shape",
@@ -3041,7 +3504,12 @@ def _coerce_outline_schema(outline: dict[str, Any], empire: Any) -> dict[str, An
                     or item.get("plot_turn")
                     or ""
                 ).strip()
-                page_number = item.get("page_number") or item.get("page") or item.get("number") or idx
+                page_number = (
+                    item.get("page_number")
+                    or item.get("page")
+                    or item.get("number")
+                    or idx
+                )
                 pages.append(
                     {
                         "page_number": int(page_number),
@@ -3055,7 +3523,10 @@ def _coerce_outline_schema(outline: dict[str, Any], empire: Any) -> dict[str, An
                         or "Use visible local material culture and period-plausible community duties.",
                         "character_turn": item.get("character_turn") or action,
                         "plot_turn": item.get("plot_turn") or action,
-                        "payoff_from_previous_hook": item.get("payoff_from_previous_hook") or "",
+                        "payoff_from_previous_hook": item.get(
+                            "payoff_from_previous_hook"
+                        )
+                        or "",
                         "thread_resolution": item.get("thread_resolution") or "",
                     }
                 )
@@ -3149,10 +3620,15 @@ def _extract_page_number(issue: object) -> int | None:
         if pn is not None:
             try:
                 return int(pn)
-            except (ValueError, TypeError):
+            except ValueError, TypeError:
                 pass
         # Try parsing from a string like "Page 3"
-        text = issue.get("note", "") or issue.get("issue", "") or issue.get("correction", "") or ""
+        text = (
+            issue.get("note", "")
+            or issue.get("issue", "")
+            or issue.get("correction", "")
+            or ""
+        )
         if isinstance(text, str):
             match = re.search(r"page\s+(\d+)", text, re.IGNORECASE)
             if match:
@@ -3255,7 +3731,14 @@ def _is_female_name(name: str) -> bool:
     """Crude heuristic: common feminine name endings/patterns in Indian languages."""
     lower = name.lower().strip()
     feminine_indicators = (
-        "devi", "amma", "bai", "vati", "rani", "kumari", "a", "i",
+        "devi",
+        "amma",
+        "bai",
+        "vati",
+        "rani",
+        "kumari",
+        "a",
+        "i",
     )
     return any(lower.endswith(suffix) for suffix in feminine_indicators)
 
@@ -3264,9 +3747,22 @@ def _has_female_in_description(desc: str) -> bool:
     """Check if description mentions female-gendered terms."""
     lower = desc.lower()
     female_terms = (
-        "woman", "women", "mother", "sister", "daughter", "queen",
-        "goddess", "female", "lady", "girl", "sultana", "devi",
-        "matron", "midwife", "weaver woman", "dancer",
+        "woman",
+        "women",
+        "mother",
+        "sister",
+        "daughter",
+        "queen",
+        "goddess",
+        "female",
+        "lady",
+        "girl",
+        "sultana",
+        "devi",
+        "matron",
+        "midwife",
+        "weaver woman",
+        "dancer",
     )
     return any(term in lower for term in female_terms)
 
@@ -3274,9 +3770,28 @@ def _has_female_in_description(desc: str) -> bool:
 def _fallback_named_characters(content: str, *, limit: int = 5) -> list[str]:
     """Small fallback name extractor for image prompts."""
     stopwords = {
-        "The", "A", "An", "And", "But", "If", "When", "Then", "There",
-        "This", "That", "These", "Those", "Page", "Scene", "Pandya",
-        "Chola", "Chera", "Empire", "Dynasty", "Sultanate", "Kingdom",
+        "The",
+        "A",
+        "An",
+        "And",
+        "But",
+        "If",
+        "When",
+        "Then",
+        "There",
+        "This",
+        "That",
+        "These",
+        "Those",
+        "Page",
+        "Scene",
+        "Pandya",
+        "Chola",
+        "Chera",
+        "Empire",
+        "Dynasty",
+        "Sultanate",
+        "Kingdom",
     }
     names: list[str] = []
     seen: set[str] = set()
@@ -3299,8 +3814,12 @@ def _fallback_image_prompt(
     story_bible: dict[str, Any] | None = None,
 ) -> str:
     """Generate a simple grounded storybook image prompt from page content."""
-    empire_name = getattr(empire, "name", "") if hasattr(empire, "name") else str(empire)
-    names = [name.strip() for name in (key_character_names or []) if name and name.strip()]
+    empire_name = (
+        getattr(empire, "name", "") if hasattr(empire, "name") else str(empire)
+    )
+    names = [
+        name.strip() for name in (key_character_names or []) if name and name.strip()
+    ]
     if not names:
         bible = story_bible if isinstance(story_bible, dict) else {}
         entities = bible.get("named_entities", {}) if isinstance(bible, dict) else {}
@@ -3360,7 +3879,11 @@ async def load_empire(state: StoryState) -> dict[str, Any]:
     existing_briefs = list(state.get("existing_story_briefs", []))
     existing_memories: list[dict[str, Any]] = []
     try:
-        stories, _ = await firestore.list_stories_by_empire(empire_id, limit=200)
+        # Retired stories still count for dedup: a premise we pulled should not
+        # come straight back out of the generator.
+        stories, _ = await firestore.list_stories_by_empire(
+            empire_id, limit=200, include_retired=True
+        )
         for story in stories:
             brief = _story_to_brief(story)
             if brief and brief not in existing_briefs:
@@ -3408,7 +3931,9 @@ def _empire_grounding(empire: Any) -> dict[str, str]:
         return text or fallback
 
     menu = getattr(empire, "settings_menu", None) or []
-    menu_lines = "\n".join(f"- {str(item).strip()}" for item in menu if str(item).strip())
+    menu_lines = "\n".join(
+        f"- {str(item).strip()}" for item in menu if str(item).strip()
+    )
     return {
         "period_context": _field(
             "period_context",
@@ -3540,10 +4065,7 @@ def _page_cache_context(
         speech_texture=grounding["speech_texture"],
         page_target_min_words="(provided in the live request)",
         page_target_max_words="(provided in the live request)",
-    ) + (
-        f"\n\nTOTAL PAGES IN THIS STORY: {page_count}\n"
-        f"\n{story_tool_report}\n"
-    )
+    ) + (f"\n\nTOTAL PAGES IN THIS STORY: {page_count}\n\n{story_tool_report}\n")
 
 
 def _page_live_prompt(
@@ -3823,16 +4345,21 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
                 issues=critical_issues,
             )
             return {
-                "error": "Outline failed critical quality checks: " + "; ".join(critical_issues),
+                "error": "Outline failed critical quality checks: "
+                + "; ".join(critical_issues),
                 "generation_status": "failed",
             }
 
         story_id = str(uuid.uuid4())
-        title = _clean_metadata_text(outline.get("title", "Untitled Story"), empire=empire)
+        title = _clean_metadata_text(
+            outline.get("title", "Untitled Story"), empire=empire
+        )
         subtitle = _clean_metadata_text(outline.get("subtitle", ""), empire=empire)
         summary = _clean_metadata_text(outline.get("summary", ""), empire=empire)
         story_bible = outline.get("story_bible", {})
-        story_engine = story_bible.get("story_engine", {}) if isinstance(story_bible, dict) else {}
+        story_engine = (
+            story_bible.get("story_engine", {}) if isinstance(story_bible, dict) else {}
+        )
 
         if premise_directive and directive_block:
             try:
@@ -3933,8 +4460,12 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
                     title = _clean_metadata_text(
                         outline.get("title", "Untitled Story"), empire=empire
                     )
-                    subtitle = _clean_metadata_text(outline.get("subtitle", ""), empire=empire)
-                    summary = _clean_metadata_text(outline.get("summary", ""), empire=empire)
+                    subtitle = _clean_metadata_text(
+                        outline.get("subtitle", ""), empire=empire
+                    )
+                    summary = _clean_metadata_text(
+                        outline.get("summary", ""), empire=empire
+                    )
                     story_bible = outline.get("story_bible", {})
                     story_engine = (
                         story_bible.get("story_engine", {})
@@ -3951,7 +4482,9 @@ async def generate_outline(state: StoryState) -> dict[str, Any]:
                         premise_directive=premise_directive,
                     )
                     regen_critical_issues = [
-                        issue for issue in quality_issues if issue.startswith("CRITICAL:")
+                        issue
+                        for issue in quality_issues
+                        if issue.startswith("CRITICAL:")
                     ]
                     if regen_critical_issues:
                         logger.error(
@@ -4053,7 +4586,11 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
         page_number = i + 1
         scene_desc = _outline_text(outline_page.get("scene_description"))
         key_chars = outline_page.get("key_characters", [])
-        key_chars_str = ", ".join(_outline_text(item) for item in key_chars) if isinstance(key_chars, list) else _outline_text(key_chars)
+        key_chars_str = (
+            ", ".join(_outline_text(item) for item in key_chars)
+            if isinstance(key_chars, list)
+            else _outline_text(key_chars)
+        )
         emotional_tone = _outline_text(outline_page.get("emotional_tone") or "neutral")
         historical_fact = _outline_text(outline_page.get("historical_fact_woven_in"))
         character_turn = _outline_text(outline_page.get("character_turn"))
@@ -4110,7 +4647,9 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
 
                 if not page_content:
                     best_error = f"empty response on attempt {attempt + 1}"
-                    logger.warning("write_pages.empty", page=page_number, attempt=attempt + 1)
+                    logger.warning(
+                        "write_pages.empty", page=page_number, attempt=attempt + 1
+                    )
                     continue
 
                 content = _clean_page_content(page_content, empire=empire)
@@ -4134,7 +4673,9 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
                         page_max_words=_hard_page_max_words(target_max),
                     )
                     if cont_error:
-                        logger.warning("write_pages.continuation_failed", error=cont_error)
+                        logger.warning(
+                            "write_pages.continuation_failed", error=cont_error
+                        )
                     word_count = len(content.split())
 
                 # Quality checks
@@ -4180,7 +4721,12 @@ async def write_pages(state: StoryState) -> dict[str, Any]:
 
             except Exception as e:
                 best_error = f"error on attempt {attempt + 1}: {e}"
-                logger.warning("write_pages.error", page=page_number, attempt=attempt + 1, error=str(e))
+                logger.warning(
+                    "write_pages.error",
+                    page=page_number,
+                    attempt=attempt + 1,
+                    error=str(e),
+                )
                 if attempt < 1:
                     await asyncio.sleep(1)
                 continue
@@ -4287,9 +4833,7 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
             page.number, (global_min, global_max)
         )
         if wc < page_min:
-            issues.append(
-                f"Page {page.number}: {wc} words (min {page_min})"
-            )
+            issues.append(f"Page {page.number}: {wc} words (min {page_min})")
         soft_max = _hard_page_max_words(page_max)
         if wc > soft_max:
             # Overflow is a pacing miss on an otherwise complete page: feed the
@@ -4318,9 +4862,7 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
         min_count=settings.story_phrase_repeat_limit,
     )
     for phrase, count in repeated_phrases.items():
-        quality_issues.append(
-            f"Repeated phrase appears {count} times: '{phrase}'"
-        )
+        quality_issues.append(f"Repeated phrase appears {count} times: '{phrase}'")
     ai_prose_report = find_ai_prose_issues(
         full_story_text,
         repeated_phrase_min=settings.story_phrase_repeat_limit,
@@ -4334,7 +4876,9 @@ async def content_validator(state: StoryState) -> dict[str, Any]:
     quality_issues.extend(overflow_issues)
     quality_issues = list(dict.fromkeys(quality_issues))
     hard_quality_issues = [
-        issue for issue in quality_issues if issue.startswith("Implausible youth reward:")
+        issue
+        for issue in quality_issues
+        if issue.startswith("Implausible youth reward:")
     ]
     issues.extend(hard_quality_issues)
 
@@ -4401,7 +4945,9 @@ def _qa_full_text_from_state(state: StoryState, max_words: int = 25000) -> str:
         content = getattr(page, "content", "")
         if total_words >= max_words:
             break
-        full_text_parts.append(f"--- PAGE {getattr(page, 'number', '?')} ---\n{content}")
+        full_text_parts.append(
+            f"--- PAGE {getattr(page, 'number', '?')} ---\n{content}"
+        )
         total_words += len(str(content).split())
     return "\n\n".join(full_text_parts)
 
@@ -4422,7 +4968,11 @@ def _qa_cache_context(
         return f"STORY PAGES ONLY:\n{full_text}"
 
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state.get("empire_id", "")) if empire else state.get("empire_id", "")
+    empire_name = (
+        getattr(empire, "name", state.get("empire_id", ""))
+        if empire
+        else state.get("empire_id", "")
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     parts = [
         f"Empire: {empire_name}",
@@ -4448,12 +4998,7 @@ def _cached_qa_prompt(
     system_prompt: str,
     user_prompt: str,
 ) -> str:
-    return (
-        "QA AGENT INSTRUCTIONS:\n"
-        f"{system_prompt}\n\n"
-        "LIVE QA REQUEST:\n"
-        f"{user_prompt}"
-    )
+    return f"QA AGENT INSTRUCTIONS:\n{system_prompt}\n\nLIVE QA REQUEST:\n{user_prompt}"
 
 
 async def _run_qa(
@@ -4487,7 +5032,9 @@ async def _run_qa(
     effective_think = think if think is not None else settings.qa_think
 
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     title = state.get("title", "")
     summary = state.get("summary", "")
@@ -4504,7 +5051,9 @@ async def _run_qa(
             "cached story text.)"
         )
         cache_context = _qa_cache_context(state, full_text=full_text)
-        cache_display_name = f"qa-{state.get('story_id') or title or state.get('empire_id')}"
+        cache_display_name = (
+            f"qa-{state.get('story_id') or title or state.get('empire_id')}"
+        )
         qa_system_prompt = QA_SHARED_CACHE_SYSTEM
 
     user_prompt = user_prompt_template.format(
@@ -4645,7 +5194,9 @@ async def adversarial_editor_qa(state: StoryState) -> dict[str, Any]:
             "Judge only that cached prose.)"
         )
         cache_context = _qa_cache_context(state, full_text=full_text, prose_only=True)
-        cache_display_name = f"adv-qa-{state.get('story_id') or title or state.get('empire_id')}"
+        cache_display_name = (
+            f"adv-qa-{state.get('story_id') or title or state.get('empire_id')}"
+        )
         qa_system_prompt = QA_SHARED_CACHE_SYSTEM
 
     user_prompt = ADVERSARIAL_EDITOR_USER.format(
@@ -4720,7 +5271,9 @@ async def continuity_qa(state: StoryState) -> dict[str, Any]:
     settings = get_settings()
 
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     title = state.get("title", "")
     summary = state.get("summary", "")
@@ -4742,7 +5295,9 @@ async def continuity_qa(state: StoryState) -> dict[str, Any]:
             full_text=full_text,
             include_bible=True,
         )
-        cache_display_name = f"continuity-qa-{state.get('story_id') or title or state.get('empire_id')}"
+        cache_display_name = (
+            f"continuity-qa-{state.get('story_id') or title or state.get('empire_id')}"
+        )
         qa_system_prompt = QA_SHARED_CACHE_SYSTEM
 
     user_prompt = QA_CONTINUITY_USER.format(
@@ -4906,8 +5461,7 @@ async def qa_aggregator(state: StoryState) -> dict[str, Any]:
         and weighted >= settings.qa_gate_weighted
     )
     adversarial_gate_ok = (
-        not adversarial_available
-        or adversarial_score >= settings.qa_gate_adversarial
+        not adversarial_available or adversarial_score >= settings.qa_gate_adversarial
     )
     passes = core_passes and adversarial_gate_ok
     # The taste judge alone failing an otherwise-passing story routes to
@@ -4919,29 +5473,56 @@ async def qa_aggregator(state: StoryState) -> dict[str, Any]:
     # Build QaReport list
     qa_reports: list[dict[str, Any]] = []
     report_map = [
-        ("Historical QA", settings.qa_model, historical_score, state.get("historical_report", {})),
+        (
+            "Historical QA",
+            settings.qa_model,
+            historical_score,
+            state.get("historical_report", {}),
+        ),
         ("Tone QA", settings.qa_model, tone_score, state.get("tone_report", {})),
-        ("Coherence QA", settings.qa_model, coherence_score, state.get("coherence_report", {})),
-        ("Continuity QA", settings.qa_model, continuity_score, state.get("continuity_report", {})),
-        ("Literary QA", settings.literary_qa_model, literary_score, state.get("literary_report", {})),
+        (
+            "Coherence QA",
+            settings.qa_model,
+            coherence_score,
+            state.get("coherence_report", {}),
+        ),
+        (
+            "Continuity QA",
+            settings.qa_model,
+            continuity_score,
+            state.get("continuity_report", {}),
+        ),
+        (
+            "Literary QA",
+            settings.literary_qa_model,
+            literary_score,
+            state.get("literary_report", {}),
+        ),
         # Advisory only: recorded for visibility, excluded from weighted score
         # (still gates `passes` above when available).
-        ("Adversarial Editor", settings.adversarial_qa_model, adversarial_score, adversarial_report),
+        (
+            "Adversarial Editor",
+            settings.adversarial_qa_model,
+            adversarial_score,
+            adversarial_report,
+        ),
     ]
     for agent_name, model, score, report in report_map:
         if isinstance(report, dict):
             passed = report.get("passed", score >= 0.80)
-            qa_reports.append({
-                "agent_name": agent_name,
-                "model": model,
-                "score": score,
-                "passed": passed,
-                "feedback": json.dumps(report, ensure_ascii=False),
-                "suggested_revisions": report.get("revision_suggestions", [])
-                if isinstance(report.get("revision_suggestions"), list)
-                else [],
-                "timestamp": datetime.now(UTC).isoformat(),
-            })
+            qa_reports.append(
+                {
+                    "agent_name": agent_name,
+                    "model": model,
+                    "score": score,
+                    "passed": passed,
+                    "feedback": json.dumps(report, ensure_ascii=False),
+                    "suggested_revisions": report.get("revision_suggestions", [])
+                    if isinstance(report.get("revision_suggestions"), list)
+                    else [],
+                    "timestamp": datetime.now(UTC).isoformat(),
+                }
+            )
 
     logger.info(
         "qa_aggregator.done",
@@ -5029,13 +5610,20 @@ def _story_doctor_trigger_issues(state: StoryState) -> list[str]:
 
 def revision_router(
     state: StoryState,
-) -> Literal["story_doctor", "adversarial_repair", "generate_image_prompts", "revise_story", "save_failed"]:
+) -> Literal[
+    "story_doctor",
+    "adversarial_repair",
+    "generate_image_prompts",
+    "revise_story",
+    "save_failed",
+]:
     """Route after QA aggregation based on pass/fail and revision count."""
     if state.get("qa_passed"):
         settings = get_settings()
         if (
             settings.adversarial_repair_enabled
-            and state.get("adversarial_score", 1.0) < settings.adversarial_repair_threshold
+            and state.get("adversarial_score", 1.0)
+            < settings.adversarial_repair_threshold
             and _adversarial_repair_trigger_issues(state)
         ):
             return "adversarial_repair"
@@ -5219,9 +5807,7 @@ def _line_edit_trigger_issues(state: StoryState) -> list[str]:
     explanation_density = [
         issue for issue in deduped if issue.startswith("Explanation density:")
     ]
-    teen_clarity = [
-        issue for issue in deduped if issue.startswith("Teen clarity:")
-    ]
+    teen_clarity = [issue for issue in deduped if issue.startswith("Teen clarity:")]
     banned_phrases = [
         issue for issue in deduped if issue.startswith("Banned AI phrase found:")
     ]
@@ -5279,8 +5865,7 @@ def content_quality_router(
 
     settings = get_settings()
     story_doctor_ready = (
-        state.get("story_doctor_done", False)
-        or not settings.story_doctor_enabled
+        state.get("story_doctor_done", False) or not settings.story_doctor_enabled
     )
     if not story_doctor_ready:
         return "run_all_qa"
@@ -5307,11 +5892,16 @@ async def story_doctor(state: StoryState) -> dict[str, Any]:
 
     pages = state.get("pages", [])
     if not pages:
-        return {"story_doctor_done": True, "story_doctor_report": {"skipped": "no pages"}}
+        return {
+            "story_doctor_done": True,
+            "story_doctor_report": {"skipped": "no pages"},
+        }
 
     settings = get_settings()
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     story_bible = state.get("story_bible", {})
 
@@ -5345,11 +5935,15 @@ async def story_doctor(state: StoryState) -> dict[str, Any]:
             }
 
         revised_pages_raw = payload.get("pages", [])
-        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(pages):
+        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(
+            pages
+        ):
             logger.warning(
                 "story_doctor.page_count_mismatch",
                 expected=len(pages),
-                got=len(revised_pages_raw) if isinstance(revised_pages_raw, list) else "invalid",
+                got=len(revised_pages_raw)
+                if isinstance(revised_pages_raw, list)
+                else "invalid",
             )
             return {
                 "story_doctor_done": True,
@@ -5362,14 +5956,18 @@ async def story_doctor(state: StoryState) -> dict[str, Any]:
                 continue
             try:
                 pn = int(item.get("page_number") or item.get("number"))
-            except (TypeError, ValueError):
+            except TypeError, ValueError:
                 continue
             content = str(item.get("content", "") or "").strip()
             if content:
-                revised_pages_by_number[pn] = _clean_page_content(content, empire=empire)
+                revised_pages_by_number[pn] = _clean_page_content(
+                    content, empire=empire
+                )
 
         if len(revised_pages_by_number) != len(pages):
-            logger.warning("story_doctor.incomplete_pages", got=len(revised_pages_by_number))
+            logger.warning(
+                "story_doctor.incomplete_pages", got=len(revised_pages_by_number)
+            )
             return {
                 "story_doctor_done": True,
                 "story_doctor_report": {"skipped": "incomplete_pages"},
@@ -5440,7 +6038,9 @@ async def adversarial_repair(state: StoryState) -> dict[str, Any]:
 
     settings = get_settings()
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     story_bible = state.get("story_bible", {})
 
@@ -5455,9 +6055,7 @@ async def adversarial_repair(state: StoryState) -> dict[str, Any]:
                 target_age=state.get("target_age", 14),
                 story_bible=json.dumps(story_bible, ensure_ascii=False, indent=2),
                 adversarial_score=state.get("adversarial_score", 0.0),
-                adversarial_issues="\n".join(
-                    f"- {issue}" for issue in trigger_issues
-                ),
+                adversarial_issues="\n".join(f"- {issue}" for issue in trigger_issues),
                 title=state.get("title", ""),
                 subtitle=state.get("subtitle", ""),
                 summary=state.get("summary", ""),
@@ -5480,11 +6078,15 @@ async def adversarial_repair(state: StoryState) -> dict[str, Any]:
             }
 
         revised_pages_raw = payload.get("pages", [])
-        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(pages):
+        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(
+            pages
+        ):
             logger.warning(
                 "adversarial_repair.page_count_mismatch",
                 expected=len(pages),
-                got=len(revised_pages_raw) if isinstance(revised_pages_raw, list) else "invalid",
+                got=len(revised_pages_raw)
+                if isinstance(revised_pages_raw, list)
+                else "invalid",
             )
             return {
                 "adversarial_repair_done": True,
@@ -5500,14 +6102,18 @@ async def adversarial_repair(state: StoryState) -> dict[str, Any]:
                 continue
             try:
                 pn = int(item.get("page_number") or item.get("number"))
-            except (TypeError, ValueError):
+            except TypeError, ValueError:
                 continue
             content = str(item.get("content", "") or "").strip()
             if content:
-                revised_pages_by_number[pn] = _clean_page_content(content, empire=empire)
+                revised_pages_by_number[pn] = _clean_page_content(
+                    content, empire=empire
+                )
 
         if len(revised_pages_by_number) != len(pages):
-            logger.warning("adversarial_repair.incomplete_pages", got=len(revised_pages_by_number))
+            logger.warning(
+                "adversarial_repair.incomplete_pages", got=len(revised_pages_by_number)
+            )
             return {
                 "adversarial_repair_done": True,
                 "adversarial_repair_report": {
@@ -5582,7 +6188,9 @@ async def line_edit_story(state: StoryState) -> dict[str, Any]:
 
     settings = get_settings()
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     story_bible = state.get("story_bible", {})
 
@@ -5612,15 +6220,22 @@ async def line_edit_story(state: StoryState) -> dict[str, Any]:
             logger.warning("line_edit_story.parse_failed")
             return {
                 "line_edit_done": True,
-                "line_edit_report": {"skipped": "parse_failed", "trigger_issues": trigger_issues},
+                "line_edit_report": {
+                    "skipped": "parse_failed",
+                    "trigger_issues": trigger_issues,
+                },
             }
 
         revised_pages_raw = payload.get("pages", [])
-        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(pages):
+        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(
+            pages
+        ):
             logger.warning(
                 "line_edit_story.page_count_mismatch",
                 expected=len(pages),
-                got=len(revised_pages_raw) if isinstance(revised_pages_raw, list) else "invalid",
+                got=len(revised_pages_raw)
+                if isinstance(revised_pages_raw, list)
+                else "invalid",
             )
             return {
                 "line_edit_done": True,
@@ -5636,14 +6251,18 @@ async def line_edit_story(state: StoryState) -> dict[str, Any]:
                 continue
             try:
                 pn = int(item.get("page_number") or item.get("number"))
-            except (TypeError, ValueError):
+            except TypeError, ValueError:
                 continue
             content = str(item.get("content", "") or "").strip()
             if content:
-                revised_pages_by_number[pn] = _clean_page_content(content, empire=empire)
+                revised_pages_by_number[pn] = _clean_page_content(
+                    content, empire=empire
+                )
 
         if len(revised_pages_by_number) != len(pages):
-            logger.warning("line_edit_story.incomplete_pages", got=len(revised_pages_by_number))
+            logger.warning(
+                "line_edit_story.incomplete_pages", got=len(revised_pages_by_number)
+            )
             return {
                 "line_edit_done": True,
                 "line_edit_report": {
@@ -5723,7 +6342,9 @@ async def ai_prose_pass(state: StoryState) -> dict[str, Any]:
 
     settings = get_settings()
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     time_period = getattr(empire, "time_period", "") if empire else ""
     story_bible = state.get("story_bible", {})
 
@@ -5760,11 +6381,15 @@ async def ai_prose_pass(state: StoryState) -> dict[str, Any]:
             }
 
         revised_pages_raw = payload.get("pages", [])
-        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(pages):
+        if not isinstance(revised_pages_raw, list) or len(revised_pages_raw) != len(
+            pages
+        ):
             logger.warning(
                 "ai_prose_pass.page_count_mismatch",
                 expected=len(pages),
-                got=len(revised_pages_raw) if isinstance(revised_pages_raw, list) else "invalid",
+                got=len(revised_pages_raw)
+                if isinstance(revised_pages_raw, list)
+                else "invalid",
             )
             return {
                 "ai_prose_pass_done": True,
@@ -5780,14 +6405,18 @@ async def ai_prose_pass(state: StoryState) -> dict[str, Any]:
                 continue
             try:
                 pn = int(item.get("page_number") or item.get("number"))
-            except (TypeError, ValueError):
+            except TypeError, ValueError:
                 continue
             content = str(item.get("content", "") or "").strip()
             if content:
-                revised_pages_by_number[pn] = _clean_page_content(content, empire=empire)
+                revised_pages_by_number[pn] = _clean_page_content(
+                    content, empire=empire
+                )
 
         if len(revised_pages_by_number) != len(pages):
-            logger.warning("ai_prose_pass.incomplete_pages", got=len(revised_pages_by_number))
+            logger.warning(
+                "ai_prose_pass.incomplete_pages", got=len(revised_pages_by_number)
+            )
             return {
                 "ai_prose_pass_done": True,
                 "ai_prose_pass_report": {
@@ -5851,7 +6480,9 @@ async def revise_story(state: StoryState) -> dict[str, Any]:
     settings = get_settings()
     llm = StoryLLMClient(settings)
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
     title = state.get("title", "")
     story_bible = state.get("story_bible", {})
     story_bible_json = json.dumps(story_bible, ensure_ascii=False, indent=2)
@@ -5885,7 +6516,7 @@ async def revise_story(state: StoryState) -> dict[str, Any]:
         next_content = pages[idx + 1].content if idx + 1 < len(pages) else "(none)"
 
         revision_prompt = (
-            f"Revise page {page_index} of \"{title}\" ({empire_name}).\n\n"
+            f'Revise page {page_index} of "{title}" ({empire_name}).\n\n'
             f"STORY BIBLE:\n{story_bible_json}\n\n"
             f"PREVIOUS PAGE (page {idx}):\n{prev_content[-300:] if idx > 0 else prev_content}\n\n"
             f"NEXT PAGE (page {idx + 2}):\n{next_content[:300] if idx + 1 < len(pages) else next_content}\n\n"
@@ -5932,7 +6563,9 @@ async def revise_story(state: StoryState) -> dict[str, Any]:
     }
 
 
-def _extract_middle_excerpt(content: str, start_words: int = 30, length_words: int = 90) -> str:
+def _extract_middle_excerpt(
+    content: str, start_words: int = 30, length_words: int = 90
+) -> str:
     """Extract a middle excerpt that captures the actual scene, not just the opening."""
     words = content.split()
     if len(words) <= start_words + 20:
@@ -5955,28 +6588,102 @@ def _extract_visual_payoff_excerpt(
     action with tools, objects, repairs, demonstrations, rescues, reveals, or
     recognition, and downranks pure accusation/violence.
     """
-    chunks = [chunk.strip() for chunk in re.split(r"\n\s*\n", content or "") if chunk.strip()]
+    chunks = [
+        chunk.strip() for chunk in re.split(r"\n\s*\n", content or "") if chunk.strip()
+    ]
     if not chunks:
         sentences = re.split(r"(?<=[.!?])\s+", content or "")
-        chunks = [" ".join(sentences[i : i + 3]).strip() for i in range(0, len(sentences), 3)]
+        chunks = [
+            " ".join(sentences[i : i + 3]).strip() for i in range(0, len(sentences), 3)
+        ]
 
     positive_terms = (
-        "show", "shows", "showed", "demonstrat", "prove", "proves", "proved",
-        "placed", "place", "sets", "set", "held", "holds", "lifted", "floated",
-        "float", "mended", "repaired", "finished", "opened", "revealed", "saved",
-        "guided", "accepted", "awarded", "recognized", "recognition", "honor",
-        "tool", "instrument", "craft", "work", "rescue", "safe", "home",
+        "show",
+        "shows",
+        "showed",
+        "demonstrat",
+        "prove",
+        "proves",
+        "proved",
+        "placed",
+        "place",
+        "sets",
+        "set",
+        "held",
+        "holds",
+        "lifted",
+        "floated",
+        "float",
+        "mended",
+        "repaired",
+        "finished",
+        "opened",
+        "revealed",
+        "saved",
+        "guided",
+        "accepted",
+        "awarded",
+        "recognized",
+        "recognition",
+        "honor",
+        "tool",
+        "instrument",
+        "craft",
+        "work",
+        "rescue",
+        "safe",
+        "home",
     )
     concrete_terms = (
-        "bowl", "bucket", "lamp", "leaf", "palm", "iron", "stone", "wood",
-        "rope", "ship", "boat", "horse", "elephant", "cart", "wheel", "statue",
-        "bronze", "copper", "clay", "needle", "water", "grain", "thread",
-        "cloth", "map", "chisel", "hammer", "oar", "seed", "wall", "gate",
+        "bowl",
+        "bucket",
+        "lamp",
+        "leaf",
+        "palm",
+        "iron",
+        "stone",
+        "wood",
+        "rope",
+        "ship",
+        "boat",
+        "horse",
+        "elephant",
+        "cart",
+        "wheel",
+        "statue",
+        "bronze",
+        "copper",
+        "clay",
+        "needle",
+        "water",
+        "grain",
+        "thread",
+        "cloth",
+        "map",
+        "chisel",
+        "hammer",
+        "oar",
+        "seed",
+        "wall",
+        "gate",
     )
     conflict_terms = (
-        "accus", "angry", "fury", "furious", "threat", "fight", "battle",
-        "blood", "kill", "sword", "blade", "weapon", "banish", "punish",
-        "pointed finger", "pointing finger",
+        "accus",
+        "angry",
+        "fury",
+        "furious",
+        "threat",
+        "fight",
+        "battle",
+        "blood",
+        "kill",
+        "sword",
+        "blade",
+        "weapon",
+        "banish",
+        "punish",
+        "pointed finger",
+        "pointing finger",
     )
 
     anchors = [term.lower() for term in (anchor_terms or []) if term and term.strip()]
@@ -6005,39 +6712,141 @@ def _extract_visual_payoff_excerpt(
 
 # Common English words that get capitalized at sentence starts — NOT character names
 _CHAR_BLOCKLIST = {
-    "a", "an", "and", "are", "as", "at", "be", "been", "but", "by", "for",
-    "from", "had", "has", "have", "he", "her", "him", "his", "how", "i",
-    "if", "in", "is", "it", "its", "let", "may", "might", "must", "my",
-    "no", "not", "of", "on", "one", "or", "our", "out", "she", "should",
-    "so", "some", "such", "than", "that", "the", "their", "them", "then",
-    "there", "these", "they", "this", "those", "to", "too", "under", "until",
-    "up", "us", "was", "we", "were", "what", "when", "where", "which",
-    "while", "who", "whom", "whose", "why", "will", "with", "would", "you",
+    "a",
+    "an",
+    "and",
+    "are",
+    "as",
+    "at",
+    "be",
+    "been",
+    "but",
+    "by",
+    "for",
+    "from",
+    "had",
+    "has",
+    "have",
+    "he",
+    "her",
+    "him",
+    "his",
+    "how",
+    "i",
+    "if",
+    "in",
+    "is",
+    "it",
+    "its",
+    "let",
+    "may",
+    "might",
+    "must",
+    "my",
+    "no",
+    "not",
+    "of",
+    "on",
+    "one",
+    "or",
+    "our",
+    "out",
+    "she",
+    "should",
+    "so",
+    "some",
+    "such",
+    "than",
+    "that",
+    "the",
+    "their",
+    "them",
+    "then",
+    "there",
+    "these",
+    "they",
+    "this",
+    "those",
+    "to",
+    "too",
+    "under",
+    "until",
+    "up",
+    "us",
+    "was",
+    "we",
+    "were",
+    "what",
+    "when",
+    "where",
+    "which",
+    "while",
+    "who",
+    "whom",
+    "whose",
+    "why",
+    "will",
+    "with",
+    "would",
+    "you",
     "your",
     # Scene/place words
-    "granite", "mountain", "temple", "kumbam", "vimana", "thanjavur", "monsoon",
-    "dawn", "rain", "wind", "stone", "earth", "fire", "water", "sky", "sun",
-    "moon", "light", "dark", "shadow", "voice", "sound", "eye", "hand", "foot",
-    "head", "face", "heart", "mind", "soul", "master", "page",
+    "granite",
+    "mountain",
+    "temple",
+    "kumbam",
+    "vimana",
+    "thanjavur",
+    "monsoon",
+    "dawn",
+    "rain",
+    "wind",
+    "stone",
+    "earth",
+    "fire",
+    "water",
+    "sky",
+    "sun",
+    "moon",
+    "light",
+    "dark",
+    "shadow",
+    "voice",
+    "sound",
+    "eye",
+    "hand",
+    "foot",
+    "head",
+    "face",
+    "heart",
+    "mind",
+    "soul",
+    "master",
+    "page",
 }
 
 
 def _build_character_sheet_from_pages(pages: list[Page]) -> dict[str, str]:
     """Extract recurring characters and build locked physical descriptions from page text."""
     import re
+
     all_text = "\n\n".join(p.content or "" for p in pages)
 
     # Step 1: find capitalized words that appear 2+ times and are NOT blocklisted
     words = re.findall(r"\b[A-Z][a-z]+\b", all_text)
     from collections import Counter
+
     counts = Counter(words)
     candidates = {
-        w for w, c in counts.items()
-        if c >= 2 and w.lower() not in _CHAR_BLOCKLIST
+        w for w, c in counts.items() if c >= 2 and w.lower() not in _CHAR_BLOCKLIST
     }
 
     # Step 2: include names preceded by character markers (young, old, etc.)
-    extra = re.findall(r"(?:young|elderly|old|the|master)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)", all_text, re.IGNORECASE)
+    extra = re.findall(
+        r"(?:young|elderly|old|the|master)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)",
+        all_text,
+        re.IGNORECASE,
+    )
     for name in extra:
         first = name.split()[0]
         if first.lower() not in _CHAR_BLOCKLIST:
@@ -6057,7 +6866,20 @@ def _build_character_sheet_from_pages(pages: list[Page]) -> dict[str, str]:
 
     # Step 4: heuristic — a real character name should appear in dialogue tags or action contexts
     # Look for patterns like: "Name said", "Name looked", "Name sat"
-    action_verbs = ("said", "looked", "sat", "stood", "walked", "ran", "held", "wiped", "glanced", "shouted", "leaned", "rested")
+    action_verbs = (
+        "said",
+        "looked",
+        "sat",
+        "stood",
+        "walked",
+        "ran",
+        "held",
+        "wiped",
+        "glanced",
+        "shouted",
+        "leaned",
+        "rested",
+    )
     confirmed: set[str] = set()
     for name in candidates:
         for verb in action_verbs:
@@ -6074,7 +6896,7 @@ def _build_character_sheet_from_pages(pages: list[Page]) -> dict[str, str]:
     sheet: dict[str, str] = {}
     for name in sorted(confirmed):
         # Find sentences containing this name that include physical descriptors
-        sentences = re.split(r'(?<=[.!?])\s+', all_text)
+        sentences = re.split(r"(?<=[.!?])\s+", all_text)
         desc_parts: list[str] = []
         for sent in sentences:
             if name not in sent:
@@ -6084,12 +6906,45 @@ def _build_character_sheet_from_pages(pages: list[Page]) -> dict[str, str]:
             has_descriptor = any(
                 kw in sent_lower
                 for kw in (
-                    "wore", "wearing", "dressed", "veshti", "cotton", "waist", "cloth",
-                    "sari", "bare", "sandals", "skin", "hair", "beard", "young",
-                    "elderly", "old", "slender", "sturdy", "strong", "grey", "white",
-                    "dark", "brown", "black", "notched", "ear", "trunk", "eyes",
-                    "hands", "feet", "tall", "short", "thin", "heavy", "muscular",
-                    "chain", "ankle", "tusk", "grey"  # for elephant
+                    "wore",
+                    "wearing",
+                    "dressed",
+                    "veshti",
+                    "cotton",
+                    "waist",
+                    "cloth",
+                    "sari",
+                    "bare",
+                    "sandals",
+                    "skin",
+                    "hair",
+                    "beard",
+                    "young",
+                    "elderly",
+                    "old",
+                    "slender",
+                    "sturdy",
+                    "strong",
+                    "grey",
+                    "white",
+                    "dark",
+                    "brown",
+                    "black",
+                    "notched",
+                    "ear",
+                    "trunk",
+                    "eyes",
+                    "hands",
+                    "feet",
+                    "tall",
+                    "short",
+                    "thin",
+                    "heavy",
+                    "muscular",
+                    "chain",
+                    "ankle",
+                    "tusk",
+                    "grey",  # for elephant
                 )
             )
             if has_descriptor and len(sent) < 350:
@@ -6106,7 +6961,9 @@ def _build_character_sheet_from_pages(pages: list[Page]) -> dict[str, str]:
     return sheet
 
 
-def _extract_present_characters(page: Page, character_sheet: dict[str, str]) -> dict[str, str]:
+def _extract_present_characters(
+    page: Page, character_sheet: dict[str, str]
+) -> dict[str, str]:
     """Return only characters physically present in the scene.
 
     Uses a heuristic: characters mentioned in the first ~60% of sentences
@@ -6114,6 +6971,7 @@ def _extract_present_characters(page: Page, character_sheet: dict[str, str]) -> 
     dialogue about absent people, or references.
     """
     import re
+
     present: dict[str, str] = {}
     content = page.content or ""
     sentences = re.split(r"(?<=[.!?])\s+", content)
@@ -6140,8 +6998,12 @@ def _character_pronoun_hint(name: str, content: str) -> str:
     if not snippets:
         return ""
     nearby = " ".join(snippets)
-    female_hits = len(re.findall(r"\b(?:she|her|hers|sister|girl|woman|aunt|mother)\b", nearby))
-    male_hits = len(re.findall(r"\b(?:he|him|his|brother|boy|man|uncle|father)\b", nearby))
+    female_hits = len(
+        re.findall(r"\b(?:she|her|hers|sister|girl|woman|aunt|mother)\b", nearby)
+    )
+    male_hits = len(
+        re.findall(r"\b(?:he|him|his|brother|boy|man|uncle|father)\b", nearby)
+    )
     if female_hits > male_hits:
         return "Story pronouns indicate she/her; depict as a girl or woman, not a boy or man."
     if male_hits > female_hits:
@@ -6155,16 +7017,21 @@ def _character_descriptions_for_image(
     key_character_names: list[str] | None = None,
 ) -> str:
     """Return only characters intended to be physically visible in the image."""
+
     def image_safe_desc(text: str) -> str:
         cleaned = _sanitize_image_prompt_for_imagen(text)
-        if not re.search(r"\b(draped|wrapped|cotton|garment|sari|veshti|dhoti|robe)\b", cleaned, re.I):
+        if not re.search(
+            r"\b(draped|wrapped|cotton|garment|sari|veshti|dhoti|robe)\b", cleaned, re.I
+        ):
             cleaned = (
                 f"{cleaned} Wears modest period-appropriate draped or wrapped cotton; "
                 "no modern shirt, collar, buttons, pockets, or tailored upper garment."
             )
         return cleaned
 
-    names = [name.strip() for name in (key_character_names or []) if name and name.strip()]
+    names = [
+        name.strip() for name in (key_character_names or []) if name and name.strip()
+    ]
     if character_sheet and names:
         lines: list[str] = []
         for name in names:
@@ -6218,7 +7085,8 @@ def _repair_image_prompt_against_page(
     scene_lower = scene_summary.lower()
 
     visible_names = [
-        name for name in key_character_names
+        name
+        for name in key_character_names
         if name and re.search(rf"\b{re.escape(name)}\b", page_text)
     ]
     primary_name = visible_names[0] if visible_names else ""
@@ -6253,11 +7121,21 @@ def _repair_image_prompt_against_page(
             )
 
     drift_locations = (
-        "workshop", "forge", "palace", "court", "market", "temple",
-        "ship", "boat", "classroom", "school", "warehouse",
+        "workshop",
+        "forge",
+        "palace",
+        "court",
+        "market",
+        "temple",
+        "ship",
+        "boat",
+        "classroom",
+        "school",
+        "warehouse",
     )
     drift_hits = [
-        location for location in drift_locations
+        location
+        for location in drift_locations
         if len(re.findall(rf"\b{re.escape(location)}\b", prompt_lower)) >= 2
         and location not in page_lower
         and location not in scene_lower
@@ -6290,14 +7168,18 @@ def _image_required_anchors(
     bible = story_bible if isinstance(story_bible, dict) else {}
     entities = bible.get("named_entities", {}) if isinstance(bible, dict) else {}
     entities = entities if isinstance(entities, dict) else {}
-    central_object = str(entities.get("main_object") or entities.get("central_object") or "").strip()
+    central_object = str(
+        entities.get("main_object") or entities.get("central_object") or ""
+    ).strip()
     protagonist = bible.get("protagonist", {}) if isinstance(bible, dict) else {}
     protagonist = protagonist if isinstance(protagonist, dict) else {}
     protagonist_name = str(protagonist.get("name") or "").strip()
     protagonist_role = str(protagonist.get("role") or "").strip()
 
     outline = outline_page if isinstance(outline_page, dict) else {}
-    scene_description = str(outline.get("scene_description") or page.image_description or "").strip()
+    scene_description = str(
+        outline.get("scene_description") or page.image_description or ""
+    ).strip()
     plot_turn = str(outline.get("plot_turn") or "").strip()
     payoff = str(outline.get("payoff_from_previous_hook") or "").strip()
     obstacle = str(outline.get("what_could_go_wrong") or "").strip()
@@ -6323,17 +7205,45 @@ def _image_required_anchors(
         value = value.strip()
         if not value or value.lower() in {"none", "null", "n/a", "not applicable"}:
             continue
-        if value.lower() in lower_visible_context or key in {"main_object", "central_object"}:
+        if value.lower() in lower_visible_context or key in {
+            "main_object",
+            "central_object",
+        }:
             props.append(value)
     prop_keywords = (
-        "yazh", "veena", "drum", "lamp", "palm leaf", "copper plate", "boat",
-        "ship", "river", "flood", "loom", "thread", "dye", "granary",
-        "pot", "wheel", "elephant", "horse", "cart", "net", "pearl",
-        "conch", "basket", "measure", "rope", "oar", "harp",
+        "yazh",
+        "veena",
+        "drum",
+        "lamp",
+        "palm leaf",
+        "copper plate",
+        "boat",
+        "ship",
+        "river",
+        "flood",
+        "loom",
+        "thread",
+        "dye",
+        "granary",
+        "pot",
+        "wheel",
+        "elephant",
+        "horse",
+        "cart",
+        "net",
+        "pearl",
+        "conch",
+        "basket",
+        "measure",
+        "rope",
+        "oar",
+        "harp",
     )
     for keyword in prop_keywords:
         pattern = rf"\b{re.escape(keyword)}s?\b"
-        if re.search(pattern, lower_visible_context) and keyword not in [item.lower() for item in props]:
+        if re.search(pattern, lower_visible_context) and keyword not in [
+            item.lower() for item in props
+        ]:
             props.append(keyword)
     props = props[:8]
 
@@ -6355,7 +7265,9 @@ def _image_required_anchors(
             "include them clearly unless the image is explicitly a close-up of an object."
         )
     if central_object:
-        lines.append(f"Central object: {central_object}. It must be visible if the page scene allows it.")
+        lines.append(
+            f"Central object: {central_object}. It must be visible if the page scene allows it."
+        )
         if re.search(r"\bscrolls?\b", central_object, flags=re.I):
             lines.append(
                 "Manuscript material: depict the scroll as South Asian palm-leaf "
@@ -6399,7 +7311,12 @@ def _sanitize_image_prompt_for_imagen(prompt: str) -> str:
         "large wooden ship",
         text,
     )
-    text = re.sub(r"\b(?:ship|boat|vessel)\s+(?:named|called)\s+[^.,;]+", "large wooden ship", text, flags=re.I)
+    text = re.sub(
+        r"\b(?:ship|boat|vessel)\s+(?:named|called)\s+[^.,;]+",
+        "large wooden ship",
+        text,
+        flags=re.I,
+    )
     text = re.sub(
         r"\bhull of (?:the\s+)?[\"'“”]?[A-Z][A-Za-z-]*(?:-[A-Z][A-Za-z-]*)*[\"'“”]?",
         "hull of a large wooden ship",
@@ -6443,7 +7360,11 @@ def _sanitize_image_prompt_for_imagen(prompt: str) -> str:
     }
     for pattern, repl in replacements.items():
         text = re.sub(pattern, repl, text, flags=re.I)
-    if re.search(r"\b(person|people|apprentice|helper|master|commander|worker|rower|Selvi|Chinna)\b", text, re.I):
+    if re.search(
+        r"\b(person|people|apprentice|helper|master|commander|worker|rower|Selvi|Chinna)\b",
+        text,
+        re.I,
+    ):
         text += (
             " All visible people wear unstitched draped or wrapped period cotton; "
             "no modern shirts, collars, buttons, pockets, wristwatches, caps, uniforms, "
@@ -6558,10 +7479,18 @@ async def _generate_one_image_prompt(
     if outline_page and isinstance(outline_page, dict):
         scene_desc = _outline_text(outline_page.get("scene_description")).strip()
         key_chars = outline_page.get("key_characters", [])
-        key_character_names = [_outline_text(c) for c in key_chars] if isinstance(key_chars, list) else [_outline_text(key_chars)]
-        emotional_tone = _outline_text(outline_page.get("emotional_tone") or "appropriate for page content")
+        key_character_names = (
+            [_outline_text(c) for c in key_chars]
+            if isinstance(key_chars, list)
+            else [_outline_text(key_chars)]
+        )
+        emotional_tone = _outline_text(
+            outline_page.get("emotional_tone") or "appropriate for page content"
+        )
         plot_turn = _outline_text(outline_page.get("plot_turn")).strip()
-        what_could_go_wrong = _outline_text(outline_page.get("what_could_go_wrong")).strip()
+        what_could_go_wrong = _outline_text(
+            outline_page.get("what_could_go_wrong")
+        ).strip()
         # Build a richer scene description from outline data
         scene_parts = [scene_desc] if scene_desc else []
         if plot_turn:
@@ -6605,7 +7534,9 @@ async def _generate_one_image_prompt(
     # Build a concise scene description from the middle excerpt — do not use
     # only the outline scene_description because page prose may contain better
     # concrete materials and action.
-    middle_excerpt = _extract_middle_excerpt(page.content or "", start_words=20, length_words=80)
+    middle_excerpt = _extract_middle_excerpt(
+        page.content or "", start_words=20, length_words=80
+    )
     payoff_excerpt = _extract_visual_payoff_excerpt(
         page.content or "",
         length_words=100,
@@ -6707,7 +7638,10 @@ async def generate_image_prompts(state: StoryState) -> dict[str, Any]:
 
     pages = state.get("pages", [])
     if not pages:
-        return {"error": "No pages to generate images for", "generation_status": "failed"}
+        return {
+            "error": "No pages to generate images for",
+            "generation_status": "failed",
+        }
 
     settings = get_settings()
     gemini = GeminiClient(settings)
@@ -6728,18 +7662,26 @@ async def generate_image_prompts(state: StoryState) -> dict[str, Any]:
     if not character_sheet:
         # Fallback to heuristic extraction
         character_sheet = _build_character_sheet_from_pages(pages)
-    logger.info("generate_image_prompts.character_sheet", characters=list(character_sheet.keys()))
+    logger.info(
+        "generate_image_prompts.character_sheet",
+        characters=list(character_sheet.keys()),
+    )
 
     # Generate all prompts concurrently
-    results = await asyncio.gather(*[
-        _generate_one_image_prompt(
-            page, empire, gemini, settings,
-            outline_page=outline_by_page.get(page.number),
-            character_sheet=character_sheet,
-            story_bible=state.get("story_bible", {}),
-        )
-        for page in image_pages
-    ])
+    results = await asyncio.gather(
+        *[
+            _generate_one_image_prompt(
+                page,
+                empire,
+                gemini,
+                settings,
+                outline_page=outline_by_page.get(page.number),
+                character_sheet=character_sheet,
+                story_bible=state.get("story_bible", {}),
+            )
+            for page in image_pages
+        ]
+    )
 
     prompt_by_page = dict(results)
     image_prompts = [prompt_by_page[page.number] for page in image_pages]
@@ -6780,7 +7722,9 @@ async def generate_image_prompts(state: StoryState) -> dict[str, Any]:
 async def image_qa(state: StoryState) -> dict[str, Any]:
     """Validate image prompts before generation."""
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    empire_name = (
+        getattr(empire, "name", state["empire_id"]) if empire else state["empire_id"]
+    )
 
     image_prompts = state.get("image_prompts", [])
     if not image_prompts:
@@ -6815,7 +7759,11 @@ async def image_qa(state: StoryState) -> dict[str, Any]:
             report = _parse_json(content)
 
             if report.get("_parse_fallback"):
-                report = {"overall_score": 0.5, "passed": False, "issues": ["Parse failed"]}
+                report = {
+                    "overall_score": 0.5,
+                    "passed": False,
+                    "issues": ["Parse failed"],
+                }
 
             all_scores.append(float(report.get("overall_score", 0.5)))
             reports.append(report)
@@ -6828,7 +7776,12 @@ async def image_qa(state: StoryState) -> dict[str, Any]:
     passed = _image_qa_passes(reports)
     avg_score = sum(all_scores) / len(all_scores) if all_scores else 0.0
 
-    logger.info("image_qa.done", avg_score=round(avg_score, 3), passed=passed, prompts=len(image_prompts))
+    logger.info(
+        "image_qa.done",
+        avg_score=round(avg_score, 3),
+        passed=passed,
+        prompts=len(image_prompts),
+    )
 
     return {
         "image_qa_score": round(avg_score, 4),
@@ -6849,7 +7802,9 @@ def image_qa_router(state: StoryState) -> Literal["generate_images", "save_faile
 
     image_prompts = state.get("image_prompts", [])
     if not image_prompts:
-        logger.warning("image_qa_router.no_prompts — proceeding anyway (advisory guardrail)")
+        logger.warning(
+            "image_qa_router.no_prompts — proceeding anyway (advisory guardrail)"
+        )
         return "generate_images"
 
     if state.get("image_qa_passed", False):
@@ -6870,7 +7825,7 @@ def _image_visual_qa_passes(report: dict[str, Any], *, threshold: float) -> bool
     """
     try:
         score = float(report.get("overall_score", 0.0))
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         score = 0.0
     if 1.0 < score <= 10.0:
         score = score / 10.0
@@ -6942,7 +7897,9 @@ def _image_visual_qa_passes(report: dict[str, Any], *, threshold: float) -> bool
     return True
 
 
-def _image_repair_prompt(base_prompt: str, reports: list[dict[str, Any]], attempt: int) -> str:
+def _image_repair_prompt(
+    base_prompt: str, reports: list[dict[str, Any]], attempt: int
+) -> str:
     """Build a bounded retry prompt from visual-QA feedback.
 
     The second retry deliberately switches to a close-up/object-focused
@@ -7031,8 +7988,12 @@ def _visual_anchors_for_page_state(state: StoryState, page: Page) -> str:
         outline_pages = outline
     outline_by_page = _outline_page_by_number(outline_pages)
     outline_page = outline_by_page.get(page.number, {})
-    key_chars = outline_page.get("key_characters", []) if isinstance(outline_page, dict) else []
-    key_character_names = [str(c) for c in key_chars] if isinstance(key_chars, list) else [str(key_chars)]
+    key_chars = (
+        outline_page.get("key_characters", []) if isinstance(outline_page, dict) else []
+    )
+    key_character_names = (
+        [str(c) for c in key_chars] if isinstance(key_chars, list) else [str(key_chars)]
+    )
     return _image_required_anchors(
         page=page,
         outline_page=outline_page,
@@ -7060,7 +8021,8 @@ async def _visual_qa_generated_image(
             system_prompt=IMAGE_VISUAL_QA_SYSTEM,
             user_prompt=IMAGE_VISUAL_QA_USER.format(
                 page_number=page.number,
-                image_description=page.image_description or f"Page {page.number} illustration",
+                image_description=page.image_description
+                or f"Page {page.number} illustration",
                 required_visual_anchors=required_visual_anchors,
                 image_prompt=image_prompt,
             ),
@@ -7077,14 +8039,18 @@ async def _visual_qa_generated_image(
             return {"skipped": "parse_failed", "passed": True, "overall_score": 1.0}
         try:
             report["overall_score"] = float(report.get("overall_score", 0.0))
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             report["overall_score"] = 0.0
         if 1.0 < report["overall_score"] <= 10.0:
             report["overall_score"] = report["overall_score"] / 10.0
-        report.setdefault("passed", report["overall_score"] >= settings.image_visual_qa_threshold)
+        report.setdefault(
+            "passed", report["overall_score"] >= settings.image_visual_qa_threshold
+        )
         return report
     except Exception as e:
-        logger.warning("image_visual_qa.unavailable", page=page.number, error=str(e)[:200])
+        logger.warning(
+            "image_visual_qa.unavailable", page=page.number, error=str(e)[:200]
+        )
         return {
             "skipped": "unavailable",
             "passed": True,
@@ -7116,7 +8082,13 @@ async def _generate_one_image(
                 image_prompt = _image_repair_prompt(prompt, reports, attempt)
             images = await imagen.generate_image(image_prompt)
             if not images:
-                reports.append({"attempt": attempt + 1, "passed": False, "issues": ["Imagen returned no images"]})
+                reports.append(
+                    {
+                        "attempt": attempt + 1,
+                        "passed": False,
+                        "issues": ["Imagen returned no images"],
+                    }
+                )
                 continue
             image_bytes = images[0]
             visual_report = await _visual_qa_generated_image(
@@ -7145,7 +8117,9 @@ async def _generate_one_image(
                     content_type=content_type_for_image(image_bytes),
                 )
                 url_text = str(url)
-                logger.info("generate_images.page_done", page=page.number, url=url_text[:80])
+                logger.info(
+                    "generate_images.page_done", page=page.number, url=url_text[:80]
+                )
                 return (page.number, url_text, reports)
             logger.warning(
                 "generate_images.visual_qa_rejected",
@@ -7209,7 +8183,10 @@ async def generate_images(state: StoryState) -> dict[str, Any]:
                 anchors_by_page.get(page.number, ""),
             )
         )
-        if index < len(pages_with_prompts) - 1 and settings.image_generation_pause_seconds:
+        if (
+            index < len(pages_with_prompts) - 1
+            and settings.image_generation_pause_seconds
+        ):
             await asyncio.sleep(settings.image_generation_pause_seconds)
 
     url_by_page = {num: url for num, url, _reports in results if url}
@@ -7272,10 +8249,18 @@ def _full_text_from_pages(pages: list[Page], max_words: int = 12000) -> str:
 def _story_memory_fallback(state: StoryState) -> dict[str, Any]:
     """Build deterministic story memory if LLM distillation fails."""
     story_bible = state.get("story_bible", {}) or {}
-    protagonist_raw = story_bible.get("protagonist", {}) if isinstance(story_bible, dict) else {}
+    protagonist_raw = (
+        story_bible.get("protagonist", {}) if isinstance(story_bible, dict) else {}
+    )
     protagonist = protagonist_raw if isinstance(protagonist_raw, dict) else {}
-    entities = story_bible.get("named_entities", {}) if isinstance(story_bible, dict) else {}
-    anchors = story_bible.get("historical_anchors", []) if isinstance(story_bible, dict) else []
+    entities = (
+        story_bible.get("named_entities", {}) if isinstance(story_bible, dict) else {}
+    )
+    anchors = (
+        story_bible.get("historical_anchors", [])
+        if isinstance(story_bible, dict)
+        else []
+    )
     story_engine_raw = (
         story_bible.get("story_engine", {}) if isinstance(story_bible, dict) else {}
     )
@@ -7292,7 +8277,9 @@ def _story_memory_fallback(state: StoryState) -> dict[str, Any]:
                 settings_text.append(str(p.get("scene_description", "")))
                 conflict_text.append(str(p.get("what_could_go_wrong", "")))
         if pages and isinstance(pages[-1], dict):
-            climax_text = str(pages[-1].get("plot_turn", "") or pages[-1].get("scene_description", ""))
+            climax_text = str(
+                pages[-1].get("plot_turn", "") or pages[-1].get("scene_description", "")
+            )
 
     return {
         "title": state.get("title", ""),
@@ -7304,28 +8291,46 @@ def _story_memory_fallback(state: StoryState) -> dict[str, Any]:
             or protagonist.get("want", "")
             or protagonist.get("name", "")
         ),
-        "protagonist_age": protagonist.get("age") if isinstance(protagonist, dict) else None,
+        "protagonist_age": protagonist.get("age")
+        if isinstance(protagonist, dict)
+        else None,
         "main_setting": _compact_text(" ".join(settings_text), 300),
-        "central_object": entities.get("main_object", "") if isinstance(entities, dict) else "",
+        "central_object": entities.get("main_object", "")
+        if isinstance(entities, dict)
+        else "",
         "conflict_type": _compact_text(" ".join(conflict_text), 300),
         "antagonist_type": "",
-        "relationship_core": "; ".join(story_bible.get("important_relationships", [])[:2])
+        "relationship_core": "; ".join(
+            story_bible.get("important_relationships", [])[:2]
+        )
         if isinstance(story_bible.get("important_relationships", []), list)
         else "",
-        "emotional_arc": str(protagonist.get("growth", "") if isinstance(protagonist, dict) else ""),
+        "emotional_arc": str(
+            protagonist.get("growth", "") if isinstance(protagonist, dict) else ""
+        ),
         "climax_mechanism": _compact_text(climax_text, 300),
         "page_count": actual_page_count,
         "story_shape": _story_shape_for_page_count(actual_page_count),
         "story_engine": story_engine,
         "social_world": _compact_text(str(story_engine.get("social_world", "")), 240),
-        "conflict_engine": _compact_text(str(story_engine.get("conflict_engine", "")), 240),
-        "resolution_mode": _compact_text(str(story_engine.get("resolution_mode", "")), 240),
-        "authority_mode": _compact_text(str(story_engine.get("authority_mode", "")), 240),
-        "similarity_risk": _compact_text(str(story_engine.get("similarity_risk", "")), 240),
+        "conflict_engine": _compact_text(
+            str(story_engine.get("conflict_engine", "")), 240
+        ),
+        "resolution_mode": _compact_text(
+            str(story_engine.get("resolution_mode", "")), 240
+        ),
+        "authority_mode": _compact_text(
+            str(story_engine.get("authority_mode", "")), 240
+        ),
+        "similarity_risk": _compact_text(
+            str(story_engine.get("similarity_risk", "")), 240
+        ),
         "historical_motifs": anchors[:8] if isinstance(anchors, list) else [],
-        "keywords": sorted(_story_brief_keywords(
-            f"{state.get('title', '')} {state.get('summary', '')} {json.dumps(story_bible, ensure_ascii=False)}"
-        ))[:20],
+        "keywords": sorted(
+            _story_brief_keywords(
+                f"{state.get('title', '')} {state.get('summary', '')} {json.dumps(story_bible, ensure_ascii=False)}"
+            )
+        )[:20],
         "plot_summary": _compact_text(state.get("summary", ""), 800),
     }
 
@@ -7337,7 +8342,11 @@ async def _generate_story_memory(state: StoryState) -> dict[str, Any]:
 
     settings = get_settings()
     empire = state.get("empire")
-    empire_name = getattr(empire, "name", state.get("empire_id", "")) if empire else state.get("empire_id", "")
+    empire_name = (
+        getattr(empire, "name", state.get("empire_id", ""))
+        if empire
+        else state.get("empire_id", "")
+    )
     pages = state.get("pages", [])
 
     fallback = _story_memory_fallback(state)
@@ -7351,7 +8360,9 @@ async def _generate_story_memory(state: StoryState) -> dict[str, Any]:
                 title=state.get("title", ""),
                 subtitle=state.get("subtitle", ""),
                 summary=state.get("summary", ""),
-                story_bible=json.dumps(state.get("story_bible", {}), ensure_ascii=False, indent=2),
+                story_bible=json.dumps(
+                    state.get("story_bible", {}), ensure_ascii=False, indent=2
+                ),
                 full_text=_full_text_from_pages(pages, max_words=8000),
             ),
             temperature=0.2,
@@ -7381,10 +8392,16 @@ async def _generate_story_memory(state: StoryState) -> dict[str, Any]:
     cleaned_memory = _clean_outline_text_values(memory, empire=empire)
     result = cleaned_memory if isinstance(cleaned_memory, dict) else memory
 
-    story_engine = result.get("story_engine", {}) if isinstance(result.get("story_engine"), dict) else {}
+    story_engine = (
+        result.get("story_engine", {})
+        if isinstance(result.get("story_engine"), dict)
+        else {}
+    )
     result["fingerprint"] = fingerprint_for(
         role=str(result.get("protagonist_role", "")),
-        conflict_engine=str(story_engine.get("conflict_engine") or result.get("conflict_type", "")),
+        conflict_engine=str(
+            story_engine.get("conflict_engine") or result.get("conflict_type", "")
+        ),
         resolution_mode=str(story_engine.get("resolution_mode", "")),
     )
     try:
@@ -7485,14 +8502,16 @@ async def save_story(state: StoryState) -> dict[str, Any]:
             if isinstance(report, QaReport):
                 qa_reports.append(report)
             elif isinstance(report, dict):
-                qa_reports.append(QaReport(
-                    agent_name=report.get("agent_name", "Unknown"),
-                    model=report.get("model"),
-                    score=float(report.get("score", 0)),
-                    passed=bool(report.get("passed", False)),
-                    feedback=report.get("feedback"),
-                    suggested_revisions=report.get("suggested_revisions", []),
-                ))
+                qa_reports.append(
+                    QaReport(
+                        agent_name=report.get("agent_name", "Unknown"),
+                        model=report.get("model"),
+                        score=float(report.get("score", 0)),
+                        passed=bool(report.get("passed", False)),
+                        feedback=report.get("feedback"),
+                        suggested_revisions=report.get("suggested_revisions", []),
+                    )
+                )
         except Exception:
             logger.warning("save_story.qa_report_invalid", report=str(report)[:100])
 
@@ -7583,13 +8602,15 @@ async def save_failed(state: StoryState) -> dict[str, Any]:
     for report in qa_reports_raw:
         try:
             if isinstance(report, dict):
-                qa_reports.append(QaReport(
-                    agent_name=report.get("agent_name", "Unknown"),
-                    model=report.get("model"),
-                    score=float(report.get("score", 0)),
-                    passed=bool(report.get("passed", False)),
-                    feedback=report.get("feedback"),
-                ))
+                qa_reports.append(
+                    QaReport(
+                        agent_name=report.get("agent_name", "Unknown"),
+                        model=report.get("model"),
+                        score=float(report.get("score", 0)),
+                        passed=bool(report.get("passed", False)),
+                        feedback=report.get("feedback"),
+                    )
+                )
         except Exception:
             continue
 
@@ -7626,7 +8647,9 @@ async def save_failed(state: StoryState) -> dict[str, Any]:
             )
             await firestore.create_story_memory(story_id, story_memory)
         except Exception as e:
-            logger.warning("save_failed.memory_save_failed", story_id=story_id, error=str(e))
+            logger.warning(
+                "save_failed.memory_save_failed", story_id=story_id, error=str(e)
+            )
 
     directive = state.get("premise_directive")
     if directive and directive.get("id"):

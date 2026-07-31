@@ -20,6 +20,7 @@ from app.models.empire import Empire
 from app.models.page import Page
 from app.models.story import Story
 from app.models.user import UserProgress
+from app.services.firestore import LIVE_STORY_STATUSES
 
 
 class FakeFirestoreService:
@@ -66,6 +67,7 @@ class FakeFirestoreService:
         }
         self.progress: dict[str, UserProgress] = {}
         self.reader_qa_usage: dict[str, int] = {}
+        self.reader_qa_threads: dict[str, dict[str, Any]] = {}
 
     async def create_empire(self, empire: Empire) -> None:
         self.empires[empire.id] = empire
@@ -95,12 +97,19 @@ class FakeFirestoreService:
         target_age: int | None = None,
         limit: int = 50,
         offset: int = 0,
+        include_retired: bool = False,
     ) -> tuple[list[Story], int]:
         values = [
             story for story in self.stories.values() if story.empire_id == empire_id
         ]
         if target_age is not None:
             values = [story for story in values if story.target_age == target_age]
+        if not include_retired:
+            values = [
+                story
+                for story in values
+                if story.generation_status in LIVE_STORY_STATUSES
+            ]
         values = sorted(values, key=lambda item: item.title)
         return values[offset : offset + limit], len(values)
 
@@ -148,6 +157,35 @@ class FakeFirestoreService:
         usage_date = (now or datetime.now(UTC)).date().isoformat()
         key = f"{user_id}:{usage_date}"
         self.reader_qa_usage[key] = max(0, self.reader_qa_usage.get(key, 0) - 1)
+
+    async def get_reader_qa_thread(
+        self, user_id: str, story_id: str
+    ) -> dict[str, Any] | None:
+        return self.reader_qa_threads.get(f"{user_id}__{story_id}")
+
+    async def append_reader_qa_turns(
+        self,
+        user_id: str,
+        story_id: str,
+        turns: list[dict[str, Any]],
+        *,
+        summary: str | None = None,
+        max_messages: int = 20,
+    ) -> dict[str, Any]:
+        key = f"{user_id}__{story_id}"
+        existing = self.reader_qa_threads.get(key, {})
+        messages = [*(existing.get("messages") or []), *turns]
+        if max_messages > 0:
+            messages = messages[-max_messages:]
+        thread = {
+            "user_id": user_id,
+            "story_id": story_id,
+            "messages": messages,
+            "summary": summary if summary is not None else existing.get("summary"),
+            "updated_at": datetime.now(UTC),
+        }
+        self.reader_qa_threads[key] = thread
+        return thread
 
 
 class FakeAuthService:

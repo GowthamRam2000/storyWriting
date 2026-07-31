@@ -79,7 +79,9 @@ class GcsManifestWriter:
     def __init__(self, settings: Settings, run_id: str) -> None:
         self.settings = settings
         self.run_id = run_id
-        self.local_dir = Path(os.getenv("JOB_LOCAL_OUTPUT_DIR", "/tmp/story-job")) / run_id
+        self.local_dir = (
+            Path(os.getenv("JOB_LOCAL_OUTPUT_DIR", "/tmp/story-job")) / run_id
+        )
         self.local_dir.mkdir(parents=True, exist_ok=True)
         self._client = storage.Client(
             project=settings.gcs_project_id
@@ -89,7 +91,9 @@ class GcsManifestWriter:
         if not settings.gcs_bucket_name:
             raise RuntimeError("GCS_BUCKET_NAME is required for job manifests")
         self._bucket = self._client.bucket(settings.gcs_bucket_name)
-        self.prefix = os.getenv("JOB_GCS_PREFIX", "job-runs/story-generation").strip("/")
+        self.prefix = os.getenv("JOB_GCS_PREFIX", "job-runs/story-generation").strip(
+            "/"
+        )
 
     def _upload_json(self, name: str, payload: dict[str, Any]) -> str:
         path = self.local_dir / name
@@ -135,7 +139,9 @@ async def _claim_directive(
         return None
 
 
-async def _ensure_catalog_wave(firestore: FirestoreService, empire_id: str, settings: Settings) -> None:
+async def _ensure_catalog_wave(
+    firestore: FirestoreService, empire_id: str, settings: Settings
+) -> None:
     """Keep the season catalog stocked so generation always has a planned premise queued.
 
     Best-effort: a planning failure (director call, embedding service, etc.)
@@ -154,7 +160,9 @@ async def _ensure_catalog_wave(firestore: FirestoreService, empire_id: str, sett
 
     wave_size = _env_int("JOB_CATALOG_WAVE_SIZE", 20)
     try:
-        accepted = await plan_catalog_wave(empire_id, wave_size=wave_size, settings=settings)
+        accepted = await plan_catalog_wave(
+            empire_id, wave_size=wave_size, settings=settings
+        )
         logger.info(
             "story_job.catalog_wave_planned",
             empire_id=empire_id,
@@ -224,9 +232,15 @@ async def _latest_story_briefs(
         logger.warning("story_job.story_memory_refresh_failed", exc_info=True)
 
     try:
-        stories, _ = await firestore.list_stories_by_empire(empire_id, limit=limit)
+        stories, _ = await firestore.list_stories_by_empire(
+            empire_id, limit=limit, include_retired=True
+        )
         for story in stories:
-            add(_story_brief(story.model_dump() if hasattr(story, "model_dump") else story))
+            add(
+                _story_brief(
+                    story.model_dump() if hasattr(story, "model_dump") else story
+                )
+            )
     except Exception:
         logger.warning("story_job.story_brief_refresh_failed", exc_info=True)
 
@@ -364,17 +378,19 @@ async def main() -> int:
                 premise_directive=directive,
             )
             artifact_uri = writer.save_story_state(attempt, state)
-            entry.update({
-                "story_id": state.get("story_id"),
-                "title": state.get("title"),
-                "status": state.get("generation_status"),
-                "qa_score": state.get("qa_score"),
-                "qa_passed": state.get("qa_passed"),
-                "revision_count": state.get("revision_count", 0),
-                "error": state.get("error"),
-                "artifact_uri": artifact_uri,
-                "finished_at": datetime.now(UTC).isoformat(),
-            })
+            entry.update(
+                {
+                    "story_id": state.get("story_id"),
+                    "title": state.get("title"),
+                    "status": state.get("generation_status"),
+                    "qa_score": state.get("qa_score"),
+                    "qa_passed": state.get("qa_passed"),
+                    "revision_count": state.get("revision_count", 0),
+                    "error": state.get("error"),
+                    "artifact_uri": artifact_uri,
+                    "finished_at": datetime.now(UTC).isoformat(),
+                }
+            )
             if state.get("generation_status") == "published":
                 success += 1
                 consecutive_failures = 0
@@ -400,18 +416,24 @@ async def main() -> int:
         except Exception as e:
             failed += 1
             consecutive_failures += 1
-            entry.update({
-                "status": "exception",
-                "error": str(e),
-                "traceback": traceback.format_exc(),
-                "finished_at": datetime.now(UTC).isoformat(),
-            })
-            logger.exception("story_job.attempt_exception", attempt=attempt, error=str(e))
+            entry.update(
+                {
+                    "status": "exception",
+                    "error": str(e),
+                    "traceback": traceback.format_exc(),
+                    "finished_at": datetime.now(UTC).isoformat(),
+                }
+            )
+            logger.exception(
+                "story_job.attempt_exception", attempt=attempt, error=str(e)
+            )
 
         manifest["success"] = success
         manifest["failed"] = failed
         manifest["attempts"].append(entry)
-        manifest["latest_published_count"] = await _published_count(firestore, empire_id)
+        manifest["latest_published_count"] = await _published_count(
+            firestore, empire_id
+        )
         manifest_uri = writer.save_manifest(manifest)
         logger.info("story_job.manifest_saved", uri=manifest_uri)
 
@@ -424,7 +446,9 @@ async def main() -> int:
             break
 
     if manifest.get("status") == "running":
-        manifest["status"] = "complete" if success >= desired_new_successes else "incomplete"
+        manifest["status"] = (
+            "complete" if success >= desired_new_successes else "incomplete"
+        )
     manifest["finished_at"] = datetime.now(UTC).isoformat()
     manifest["elapsed_minutes"] = round((time.monotonic() - start) / 60, 2)
     manifest["success"] = success

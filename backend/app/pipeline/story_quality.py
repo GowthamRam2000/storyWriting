@@ -186,9 +186,18 @@ _ABSTRACT_CLOSER_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"\bin that moment\b", "in that moment"),
     (r"\bfor the first time\b", "for the first time"),
     (r"\bsomething inside (?:him|her|them) changed\b", "something inside changed"),
-    (r"\bthe (?:silence|air|room|courtyard|river|sea) changed\b", "the silence/air changed"),
-    (r"\bthe weight of (?:the )?(?:record|truth|choice|promise|secret)\b", "the weight of the abstract noun"),
-    (r"\b(?:he|she|they) (?:would|could) never (?:forget|be the same)\b", "would never forget/be the same"),
+    (
+        r"\bthe (?:silence|air|room|courtyard|river|sea) changed\b",
+        "the silence/air changed",
+    ),
+    (
+        r"\bthe weight of (?:the )?(?:record|truth|choice|promise|secret)\b",
+        "the weight of the abstract noun",
+    ),
+    (
+        r"\b(?:he|she|they) (?:would|could) never (?:forget|be the same)\b",
+        "would never forget/be the same",
+    ),
 )
 
 _ECHOED_IMAGE_PATTERNS: tuple[tuple[str, str], ...] = (
@@ -255,11 +264,7 @@ def find_repeated_phrases(text: str, *, min_count: int = 3) -> dict[str, int]:
             if gram[0] in _STOPWORDS or gram[-1] in _STOPWORDS:
                 continue
             counts[" ".join(gram)] += 1
-    repeated = {
-        phrase: count
-        for phrase, count in counts.items()
-        if count >= min_count
-    }
+    repeated = {phrase: count for phrase, count in counts.items() if count >= min_count}
     return dict(
         sorted(
             repeated.items(),
@@ -504,7 +509,9 @@ def find_explanation_density_issues(
         ]
         if terms:
             term_counts.update(terms)
-        has_connector = any(connector in sentence for connector in _EXPLANATION_CONNECTORS)
+        has_connector = any(
+            connector in sentence for connector in _EXPLANATION_CONNECTORS
+        )
         if terms and has_connector and len(sentence.split()) >= 9:
             explanatory_sentences.append(sentence)
 
@@ -613,9 +620,7 @@ def find_ai_prose_issues(
     for pattern, label in _STOCK_IDIOM_PATTERNS:
         count = len(re.findall(pattern, lower, flags=re.IGNORECASE))
         if count >= 2:
-            add_hard(
-                f"Repeated stock body reaction: '{label}' appears {count} times"
-            )
+            add_hard(f"Repeated stock body reaction: '{label}' appears {count} times")
         elif count == 1:
             add_advisory(f"Stock body reaction: '{label}'")
 
@@ -635,9 +640,7 @@ def find_ai_prose_issues(
         text,
         min_count=repeated_phrase_min,
     ).items():
-        add_hard(
-            f"Repeated anchor phrase appears {count} times: '{phrase}'"
-        )
+        add_hard(f"Repeated anchor phrase appears {count} times: '{phrase}'")
 
     return {"hard": hard[:16], "advisory": advisory[:12]}
 
@@ -658,11 +661,21 @@ def story_engine_from_memory(memory: dict[str, Any]) -> dict[str, str]:
     engine = memory.get("story_engine")
     source = engine if isinstance(engine, dict) else memory
     return {
-        "social_world": _compact(source.get("social_world") or source.get("main_setting")),
-        "conflict_engine": _compact(source.get("conflict_engine") or source.get("conflict_type")),
-        "resolution_mode": _compact(source.get("resolution_mode") or source.get("climax_mechanism")),
-        "authority_mode": _compact(source.get("authority_mode") or source.get("antagonist_type")),
-        "similarity_risk": _compact(source.get("similarity_risk") or source.get("plot_summary")),
+        "social_world": _compact(
+            source.get("social_world") or source.get("main_setting")
+        ),
+        "conflict_engine": _compact(
+            source.get("conflict_engine") or source.get("conflict_type")
+        ),
+        "resolution_mode": _compact(
+            source.get("resolution_mode") or source.get("climax_mechanism")
+        ),
+        "authority_mode": _compact(
+            source.get("authority_mode") or source.get("antagonist_type")
+        ),
+        "similarity_risk": _compact(
+            source.get("similarity_risk") or source.get("plot_summary")
+        ),
     }
 
 
@@ -676,7 +689,9 @@ def find_repeated_story_engine(
         return []
 
     current_text = " ".join(current.values())
-    current_public_proof = any(marker in current_text for marker in _PUBLIC_PROOF_MARKERS)
+    current_public_proof = any(
+        marker in current_text for marker in _PUBLIC_PROOF_MARKERS
+    )
     issues: list[str] = []
 
     for index, memory in enumerate(previous_memories, start=1):
@@ -685,7 +700,12 @@ def find_repeated_story_engine(
             continue
         shared_axes = [
             axis
-            for axis in ("social_world", "conflict_engine", "resolution_mode", "authority_mode")
+            for axis in (
+                "social_world",
+                "conflict_engine",
+                "resolution_mode",
+                "authority_mode",
+            )
             if current.get(axis)
             and previous.get(axis)
             and (
@@ -695,7 +715,9 @@ def find_repeated_story_engine(
             )
         ]
         previous_text = " ".join(previous.values())
-        previous_public_proof = any(marker in previous_text for marker in _PUBLIC_PROOF_MARKERS)
+        previous_public_proof = any(
+            marker in previous_text for marker in _PUBLIC_PROOF_MARKERS
+        )
 
         if current_public_proof and previous_public_proof:
             issues.append(
