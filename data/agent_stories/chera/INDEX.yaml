@@ -1,0 +1,187 @@
+# Opus INDEX — Chera batch (3 replacement stories, text only)
+# Writers MUST expand these entries; do not invent new premises.
+empire_id: chera-dynasty
+target_age: 14
+pages_per_story: 6-9
+words_per_page: { min: 780, max: 1200 }
+authored_by_pipeline: opus-index + sonnet-prose + opus-edit
+fact_sheet: scripts/empire_fact_sheets/chera-dynasty.yaml
+
+# ---------------------------------------------------------------------------
+# WHY THESE THREE EXIST — read before writing a word.
+#
+# Four readers read all 20 stories of this pack in full. Their finding:
+#
+#     a broker or official sabotages or threatens a family's craft
+#     -> a teenage girl proves them wrong by public demonstration
+#     -> the villain is humiliated and banished
+#     -> the family wins outright and NOTHING IS LOST
+#
+# One reader: "the test succeeds exactly as she predicted; the tension is
+# entirely in whether the adult will ACCEPT a result that was never actually
+# in doubt." Three stories were retired for running this shape a second and
+# third time. These three replace them.
+#
+# THE BANNED ENGINE. None of these three may contain:
+#   - a broker, official, inspector, steward or collector who threatens a
+#     family's craft, contract, land or livelihood
+#   - a technical demonstration, trial or test that proves the protagonist right
+#   - a villain who is humiliated, banished, or made to apologise
+#   - any reward, licence, token, coin or gift at the close
+# If your story could be summarised as "she proved it and they believed her",
+# it is the wrong story.
+#
+# THE ENDING TEST. The last sentence is the verdict — whatever it shows is what
+# the reader believes happened, regardless of the preceding pages. In the sister
+# pack, three writers added a real permanent cost and then cancelled it in the
+# final two sentences with a warm object, a gifted tool, or light "caught and
+# held". Every one of them sincerely reported delivering the cost. Do not close
+# on a beautiful image of the finished work.
+# ---------------------------------------------------------------------------
+
+axis_uniqueness_rule: >-
+  No two stories here may share a conflict_engine, a protagonist_role, or a
+  moral_shape — and none may repeat the shapes already used by the 17 surviving
+  stories. Not every story is a test of competence. One protagonist here loses
+  something because of a decision that was correct. One is a boy with no craft
+  at all whose problem is another person's memory. One ends with two people who
+  are both right and cannot both have what they want.
+
+axis_table:
+  - "01 | a correct decision with a bad outcome | a girl steering a laden boat | right, and it costs her anyway"
+  - "02 | another person's failing memory       | a boy with no craft, minding an elder | no villain; nothing is recovered"
+  - "03 | two just claims, one thing            | a pepper-vine tenant's daughter | both right; the friendship does not survive it"
+
+name_map_note: >-
+  Names assigned per story below, globally unique. NONE of these may appear —
+  they are in the 17 surviving stories: Aazhi, Adambu, Ahoo, Akkan, Anthuvan,
+  Aravan, Aruvi, Athi, Atti, Ayvel, Berenike, Chattan, Chirutha, Chitrai,
+  Devaki, Devan, Elango, Elilan, Elini, Kadan, Kannan, Karuppan, Kiran, Koppu,
+  Kovan, Kumanan, Kumaran, Kurinji, Kuttan, Kuyili, Maran, Marcus, Mathi, Mili,
+  Murugan, Muthi, Muthu, Nagan, Nakkan, Nili, Pannan, Perumal, Peruman,
+  Perundan, Ponnamma, Ponni, Sathan, Selvan, Selvi, Sennicus, Thamil, Thavan,
+  Valerius, Valli, Vallimai, Velan, Velu, Yannis. Speech: Appa, Amma, Anna,
+  Akka, Ayya. Never -ji / Sir / Mr / Mrs / namaste. No real historical figures.
+  Foreign traders are referred to by role, not by invented personal names.
+
+cross_pack_note: >-
+  Chera, Chola and Pandya were adjacent Tamil kingdoms sharing a coast, a
+  language and a trade system. Shared subject matter across those packs is
+  HISTORICALLY CORRECT and is not a defect. What must not repeat is a specific
+  story or a title formula. This catalogue already has a "To Measure the Wind",
+  a "To Measure the Sand", and four titles built on "Breath" — do not add another.
+
+survivor_domains_note: >-
+  The 17 survivors already cover: indigo and crimson dye works, salt pans,
+  cardamom curing, carnelian bead cutting, shell gathering, leaf weaving,
+  vetiver screens, palm-leaf curing, lime mortar, caravan salt runs, desert
+  courier work, gem cutting, conch signalling, bard's path-songs, and irrigation
+  channels. The three below sit in domains this pack does not touch: backwater
+  boat freight, an elder's failing memory in an inland herding hamlet, and pepper-vine
+  tenancy in the Ghats.
+
+stories:
+  - file: 01_the_draught_she_read_right.json
+    id: chera-the-draught-she-read-right
+    title: The Draught She Read Right
+    subtitle: She judged the water correctly and the boat is on the bottom anyway
+    summary: >-
+      Kayal takes a laden backwater boat over the bar at the reading her father taught her.
+      The reading is right. The boat grounds and breaks its back, and being right about the
+      water does not raise it.
+    protagonist: Kayal
+    supporting_names: [Vaadai, Kunru]
+    setting: the Chera backwaters between an inland pepper landing and Muziris; a laden country boat, a shifting sandbar at the river mouth, poles and a sounding line, a monsoon-swollen channel that changes weekly
+    stakes: the load is a season's pepper on consignment for other families, and the boat is the household's only capital
+    conflict_engine: a correct decision that produces a bad outcome — the water, not a person
+    protagonist_role: a girl steering her family's freight boat; competent, and it does not save her
+    moral_shape: she was right, and being right changes nothing about what it costs her
+    opening_mode: motion — she is already committed to the channel and the pole is not finding bottom where it should
+    story_shape: one crossing and the three days of salvage after it
+    climax_mode: she says out loud, to the men hauling, that she would take the same channel again
+    resolution_mode: the boat is broken up for timber; nobody disputes her reading and nobody is comforted by it
+    ending_register: vindicated on a point that does not matter
+    character_arc: from believing a right reading protects you to seeing that it only tells you the loss was not avoidable
+    dialogue_friction: Vaadai insists on going over the wreck decision again and again and will not let it rest; Kunru, who lost pepper on the boat, is perfectly reasonable and never once blames her, which she cannot bear
+    lasting_cost: >-
+      The boat is broken up and not replaced; the family carries freight on other people's
+      hulls for a share instead of a fee, which is less money for more work, and the
+      consignment families quietly stop offering them the heavy loads.
+    ending_signature: >-
+      The third evening on the sand beside the broken hull, Kunru reads out what each
+      family is owed from the salvage — a list of names and figures said flat, hers last.
+    period_anchors:
+      - country boats poled and sailed through the backwaters from inland landings to Muziris
+      - a river-mouth bar that shifts through the monsoon and is read by sounding pole
+      - pepper carried on consignment for several households in one hull
+    genre_tags: [historical-fiction, chera, teen, backwater-freight]
+
+  - file: 02_what_the_old_man_kept.json
+    id: chera-what-the-old-man-kept
+    title: What the Old Man Kept
+    subtitle: He knows every water hole in the valley and cannot remember the boy's name
+    summary: >-
+      Mazhai minds his grandfather, who holds the grazing rights, water holes and herd paths
+      of the whole valley in his head, and has begun to lose the ordinary things — names,
+      meals, the way home.
+    protagonist: Mazhai
+    supporting_names: [Maalai, Kuruvi]
+    setting: a cattle-herding hamlet on the dry inland flank of the Ghats over one month; a hut at the edge of the grazing ground, herd paths and water holes and grazing shares that live only in memory, a village that has never written them down
+    stakes: nothing legal is at stake — the boundaries are not disputed. The loss is simply happening.
+    conflict_engine: another person's failing memory; there is no antagonist and nothing to solve
+    protagonist_role: a boy with no craft, no apprenticeship and no skill at stake
+    moral_shape: nothing is recovered, nothing is learned that helps, and no one is at fault
+    opening_mode: dialogue friction — his grandfather calls him by his dead uncle's name and will not be corrected
+    story_shape: one month in four visits, each a little further on
+    climax_mode: the old man walks out at night to check a water hole and Mazhai finds him on the wrong side of the valley entirely
+    resolution_mode: nothing is fixed; the household rearranges itself around the fact
+    ending_register: ordinary and unrelieved
+    character_arc: from trying to hold the boundaries in the old man's place to understanding that this was never the thing being lost
+    dialogue_friction: Maalai wants the grazing shares written down before they are gone and Mazhai finds he cannot bear to be the one to do it; Kuruvi talks to the old man exactly as she always has and is the only one he is easy with
+    lasting_cost: >-
+      The grazing shares are written down, badly and incompletely, by someone else; the old man is
+      moved to a cot in the front room where he can be watched, and Mazhai stops sleeping in
+      the hut on the slope, which was the only place that had ever been only his.
+    ending_signature: >-
+      A morning in the front room, the old man says Mazhai's name correctly for the first time
+      in a fortnight and then asks him whose boy he is — a question, left unanswered.
+    period_anchors:
+      - cattle herded on the dry inland flank of the Ghats, grazing shares reckoned by household
+      - grazing grounds, water holes and herd paths held in memory and recited, not written
+      - inland hamlets a day's walk from the nearest market
+    genre_tags: [historical-fiction, chera, teen, hill-country]
+
+  - file: 03_the_vine_between_two_houses.json
+    id: chera-the-vine-between-two-houses
+    title: The Vine Between Two Houses
+    subtitle: The pepper vine is old, it is one vine, and it grows on the line
+    summary: >-
+      A pepper vine sixty years old grows on the boundary between two tenant households.
+      Kili's family has trained it; Neithal's family owns the tree it climbs. This year
+      the landholder wants the vine assigned to one of them.
+    protagonist: Kili
+    supporting_names: [Neithal, Aaru]
+    setting: two adjoining tenant plots on a Ghat slope at the harvest; a sixty-year-old pepper vine climbing a jack tree on the boundary, drying floors, a landholder's agent who comes twice a year
+    stakes: a mature vine is the difference between a household that clears its rent and one that does not
+    conflict_engine: two just claims on one thing, with no villain and no wrongdoing anywhere
+    protagonist_role: a pepper-vine tenant's daughter who has done the training work herself
+    moral_shape: both are right; the assignment is fair either way; the friendship does not survive it
+    opening_mode: motion — she is up in the jack tree cutting spikes when Neithal tells her to come down
+    story_shape: the eight days between the agent's notice and his return
+    climax_mode: she states her family's claim to the agent in front of Neithal, and Neithal states hers, and both accounts are true
+    resolution_mode: the vine goes to Neithal's household on the older tenancy; nobody cheated and nobody is sorry
+    ending_register: a fair outcome that costs a friendship
+    character_arc: from assuming the work she put in is what decides it to learning what actually decides it
+    dialogue_friction: Neithal never claims Kili did no work — she agrees she did, and claims it anyway; Aaru tells Kili he would have done the same in her place, meaning it kindly
+    lasting_cost: >-
+      The vine and its yield go to the other household; Kili's family takes on two extra
+      plots of young vines that will not bear for four years to make the rent, and the two
+      girls, who worked the same slope every season of their lives, stop working it together.
+    ending_signature: >-
+      The agent reads the tenancy assignment aloud on the drying floor with both families
+      standing there, and Kili walks back up the slope before he has finished.
+    period_anchors:
+      - black pepper trained up jack and other support trees on Ghat slopes
+      - tenant households holding plots from a landholder, rent reckoned in pepper
+      - a mature vine takes years to bear and is inherited work, not planted work
+    genre_tags: [historical-fiction, chera, teen, pepper-tenancy]

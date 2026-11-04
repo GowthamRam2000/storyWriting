@@ -1,0 +1,62 @@
+{
+  "empire_id": "chera-dynasty",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_draught_she_read_right.json",
+      "id": "chera-the-draught-she-read-right",
+      "title": "The Draught She Read Right",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        887,
+        998,
+        839,
+        890,
+        782,
+        981,
+        872
+      ],
+      "total_words": 6249,
+      "issues": []
+    },
+    {
+      "file": "02_what_the_old_man_kept.json",
+      "id": "chera-what-the-old-man-kept",
+      "title": "What the Old Man Kept",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        849,
+        826,
+        946,
+        878,
+        883,
+        840,
+        947
+      ],
+      "total_words": 6169,
+      "issues": []
+    },
+    {
+      "file": "03_the_vine_between_two_houses.json",
+      "id": "chera-the-vine-between-two-houses",
+      "title": "The Vine Between Two Houses",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        786,
+        826,
+        838,
+        851,
+        824,
+        840,
+        822,
+        894
+      ],
+      "total_words": 6681,
+      "issues": []
+    }
+  ],
+  "failed": []
+}
