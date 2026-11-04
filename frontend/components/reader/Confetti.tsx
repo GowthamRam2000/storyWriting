@@ -20,14 +20,15 @@ interface Particle {
   shape: "rect" | "circle";
 }
 
-const DEFAULT_COLORS = ["#FF9933", "#FF5C8A", "#4FC3F7", "#4FD1A8", "#FFD54F", "#9C6FE0"];
+// Turmeric, madder, palm and indigo, plus the peacock era colour for a cool note.
+const DEFAULT_COLORS = ["#F0A81C", "#A8322A", "#D9C79A", "#283370", "#0B7A6F", "#F3EBD6"];
 
 export function fireConfetti(opts: ConfettiOptions = {}) {
   if (typeof window === "undefined") return;
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const baseCount = opts.count ?? 90;
-  const { count = reduced ? Math.min(30, baseCount) : baseCount, durationMs = 1800, colors = DEFAULT_COLORS } = opts;
-  if (reduced && count === 0) return;
+  // A burst of moving particles is exactly what reduced motion asks us to skip;
+  // the finish page itself carries the moment.
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const { count = 90, durationMs = 1800, colors = DEFAULT_COLORS } = opts;
 
   const canvas = document.createElement("canvas");
   canvas.style.position = "fixed";

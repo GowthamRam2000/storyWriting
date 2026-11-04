@@ -3,7 +3,6 @@
 import { useState, useCallback } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
 import {
   createUserWithEmailAndPassword,
   updateProfile,
@@ -14,11 +13,18 @@ import {
 import { getFirebaseAuth } from "@/lib/firebase";
 import { saveUserConsentProfile, isMinorAgeBand } from "@/lib/user-consent";
 import type { AgeBand } from "@/types/user-consent";
-import { Eye, EyeOff, Loader2 } from "lucide-react";
-
-function errorMessage(error: unknown, fallback: string) {
-  return error instanceof Error ? error.message : fallback;
-}
+import { Loader2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import {
+  CheckboxField,
+  FormAlert,
+  GoogleButton,
+  OrDivider,
+  PasswordField,
+  SelectField,
+  TextField,
+  authErrorMessage,
+} from "@/components/auth/fields";
 
 const AGE_BAND_OPTIONS: { value: AgeBand; label: string }[] = [
   { value: "under_13", label: "Under 13" },
@@ -26,47 +32,61 @@ const AGE_BAND_OPTIONS: { value: AgeBand; label: string }[] = [
   { value: "18_plus", label: "18 or older" },
 ];
 
+/** Field ids double as the key that places a validation message under its field. */
+type FieldId = "age-band" | "terms" | "parent-name" | "parent-email" | "parent-consent" | "adult-affirm" | "password";
+type FormError = { message: string; field: FieldId | null };
+
+const ALERT_ID = "register-error";
+
+const linkClass = "font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink";
+
 export default function RegisterForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [showPassword, setShowPassword] = useState(false);
   const [ageBand, setAgeBand] = useState<AgeBand | "">("");
   const [parentName, setParentName] = useState("");
   const [parentEmail, setParentEmail] = useState("");
   const [parentConsent, setParentConsent] = useState(false);
   const [adultAffirmed, setAdultAffirmed] = useState(false);
   const [agreed, setAgreed] = useState(false);
-  const [error, setError] = useState("");
+  const [error, setErrorState] = useState<FormError>({ message: "", field: null });
   const [loading, setLoading] = useState(false);
   const searchParams = useSearchParams();
   const redirect = searchParams.get("redirect") || "/";
 
   const isMinor = ageBand !== "" && isMinorAgeBand(ageBand);
 
+  const setError = useCallback((message: string, field: FieldId | null = null) => {
+    setErrorState({ message, field });
+    if (field) requestAnimationFrame(() => document.getElementById(field)?.focus());
+  }, []);
+
+  const fieldError = (field: FieldId) => (error.field === field ? error.message : undefined);
+
   const onSuccess = useCallback(() => {
     window.location.href = redirect;
   }, [redirect]);
 
-  const validateConsentFields = useCallback((): string | null => {
+  const validateConsentFields = useCallback((): FormError | null => {
     if (!ageBand) {
-      return "Please select your age.";
+      return { message: "Please select your age.", field: "age-band" };
     }
     if (!agreed) {
-      return "You must agree to the Terms and Privacy Policy to continue.";
+      return { message: "You must agree to the Terms and Privacy Policy to continue.", field: "terms" };
     }
     if (isMinorAgeBand(ageBand)) {
       if (!parentName.trim()) {
-        return "Parent or guardian full name is required.";
+        return { message: "Parent or guardian full name is required.", field: "parent-name" };
       }
       if (!parentEmail.trim()) {
-        return "Parent or guardian email is required.";
+        return { message: "Parent or guardian email is required.", field: "parent-email" };
       }
       if (!parentConsent) {
-        return "Parent or guardian consent affirmation is required.";
+        return { message: "Parent or guardian consent affirmation is required.", field: "parent-consent" };
       }
     } else if (!adultAffirmed) {
-      return "Please confirm you are 18 or older.";
+      return { message: "Please confirm you are 18 or older.", field: "adult-affirm" };
     }
     return null;
   }, [ageBand, agreed, parentName, parentEmail, parentConsent, adultAffirmed]);
@@ -96,12 +116,12 @@ export default function RegisterForm() {
 
     const consentError = validateConsentFields();
     if (consentError) {
-      setError(consentError);
+      setError(consentError.message, consentError.field);
       return;
     }
 
     if (password.length < 8) {
-      setError("Password must be at least 8 characters.");
+      setError("Password must be at least 8 characters.", "password");
       return;
     }
 
@@ -115,7 +135,7 @@ export default function RegisterForm() {
       await persistConsent(cred.user, name, email);
       onSuccess();
     } catch (err: unknown) {
-      setError(errorMessage(err, "Registration failed."));
+      setError(authErrorMessage(err, "Registration failed."));
     } finally {
       setLoading(false);
     }
@@ -124,7 +144,7 @@ export default function RegisterForm() {
   const handleGoogleSignIn = async () => {
     const consentError = validateConsentFields();
     if (consentError) {
-      setError(consentError);
+      setError(consentError.message, consentError.field);
       return;
     }
 
@@ -143,218 +163,148 @@ export default function RegisterForm() {
       );
       onSuccess();
     } catch (err: unknown) {
-      setError(errorMessage(err, "Google sign-in failed."));
+      setError(authErrorMessage(err, "Google sign-in failed."));
     } finally {
       setLoading(false);
     }
   };
 
-  const inputClass =
-    "w-full rounded-xl border-2 border-stone-200 bg-cream px-4 py-3 text-sm text-ink placeholder:text-ink-soft/50 font-baloo focus:outline-none focus:ring-4 focus:ring-candy/30 focus:border-candy transition";
-
   return (
-    <div className="space-y-5">
-      <AnimatePresence>
-        {error && (
-          <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            className="rounded-xl bg-candy/10 border-2 border-candy/30 px-4 py-3 text-sm text-candy-ink font-semibold"
-          >
-            {error}
-          </motion.div>
-        )}
-      </AnimatePresence>
+    <div className="space-y-6">
+      {/* Messages tied to a field show under that field; anything else shows here. */}
+      <FormAlert id={ALERT_ID} message={error.field ? "" : error.message} />
 
-      <form onSubmit={handleRegister} className="space-y-4">
-        <div className="space-y-1">
-          <label className="block text-sm font-bold text-ink font-baloo">Full name</label>
-          <input
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            required
-            className={inputClass}
-            autoComplete="name"
-          />
-        </div>
+      <form onSubmit={handleRegister} className="space-y-5">
+        <TextField
+          id="name"
+          label="Full name"
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          required
+          autoComplete="name"
+        />
 
-        <div className="space-y-1">
-          <label className="block text-sm font-bold text-ink font-baloo">Email</label>
-          <input
-            type="email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            required
-            className={inputClass}
-            autoComplete="email"
-          />
-        </div>
+        <TextField
+          id="register-email"
+          label="Email address"
+          type="email"
+          inputMode="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          required
+          autoComplete="email"
+        />
 
-        <div className="space-y-1">
-          <label className="block text-sm font-bold text-ink font-baloo">Password</label>
-          <div className="relative">
-            <input
-              type={showPassword ? "text" : "password"}
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              required
-              className={`${inputClass} pr-10`}
-              placeholder="Min 8 characters"
-              autoComplete="new-password"
-            />
-            <button
-              type="button"
-              onClick={() => setShowPassword(!showPassword)}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-ink-soft/60 hover:text-ink transition"
-              aria-label={showPassword ? "Hide password" : "Show password"}
-            >
-              {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
-            </button>
-          </div>
-        </div>
+        <PasswordField
+          id="password"
+          label="Password"
+          hint="At least 8 characters."
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          required
+          autoComplete="new-password"
+          error={fieldError("password")}
+        />
 
-        <div className="space-y-1">
-          <label htmlFor="age-band" className="block text-sm font-bold text-ink font-baloo">
-            Your age
-          </label>
-          <select
-            id="age-band"
-            value={ageBand}
-            onChange={(e) => setAgeBand(e.target.value as AgeBand | "")}
-            required
-            className={inputClass}
-          >
-            <option value="" disabled>
-              Select your age
+        <SelectField
+          id="age-band"
+          label="Your age"
+          value={ageBand}
+          onChange={(e) => setAgeBand(e.target.value as AgeBand | "")}
+          required
+          error={fieldError("age-band")}
+        >
+          <option value="" disabled>
+            Select your age
+          </option>
+          {AGE_BAND_OPTIONS.map((opt) => (
+            <option key={opt.value} value={opt.value}>
+              {opt.label}
             </option>
-            {AGE_BAND_OPTIONS.map((opt) => (
-              <option key={opt.value} value={opt.value}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
-        </div>
+          ))}
+        </SelectField>
 
         {isMinor && (
-          <div className="space-y-4 rounded-xl border-2 border-saffron/20 bg-cream/50 p-4">
-            <p className="text-sm font-bold text-ink font-baloo">Parent or guardian details</p>
-
-            <div className="space-y-1">
-              <label className="block text-sm font-bold text-ink font-baloo">
-                Parent or guardian full name
-              </label>
-              <input
-                value={parentName}
-                onChange={(e) => setParentName(e.target.value)}
-                required
-                className={inputClass}
-                placeholder="Full name"
-              />
+          <fieldset className="space-y-5 rounded-[var(--radius-card)] border border-line bg-limewash-deep/60 p-4 sm:p-5">
+            <legend className="sr-only">Parent or guardian details</legend>
+            <div>
+              <p aria-hidden className="font-display text-[1.2rem] font-semibold leading-tight text-ink">Parent or guardian details</p>
+              <p className="mt-1 text-[0.95rem] leading-relaxed text-ink-soft">
+                Readers under 18 need a parent or guardian to agree to this account.
+              </p>
             </div>
 
-            <div className="space-y-1">
-              <label className="block text-sm font-bold text-ink font-baloo">
-                Parent or guardian email
-              </label>
-              <input
-                type="email"
-                value={parentEmail}
-                onChange={(e) => setParentEmail(e.target.value)}
-                required
-                className={inputClass}
-                placeholder="parent@example.com"
-              />
-            </div>
+            <TextField
+              id="parent-name"
+              label="Parent or guardian full name"
+              value={parentName}
+              onChange={(e) => setParentName(e.target.value)}
+              required
+              autoComplete="off"
+              error={fieldError("parent-name")}
+            />
 
-            <div className="flex items-start gap-2">
-              <input
-                id="parent-consent"
-                type="checkbox"
-                checked={parentConsent}
-                onChange={(e) => setParentConsent(e.target.checked)}
-                className="mt-0.5 h-4 w-4 rounded border-gray-300 text-saffron focus:ring-saffron"
-              />
-              <label htmlFor="parent-consent" className="text-sm text-ink-soft leading-relaxed font-baloo">
-                I am the parent or guardian of this child, or I have their parent or guardian&apos;s
-                approval, and I consent to the processing of their personal data under the Digital
-                Personal Data Protection Act, 2023.
-              </label>
-            </div>
-          </div>
+            <TextField
+              id="parent-email"
+              label="Parent or guardian email"
+              type="email"
+              inputMode="email"
+              value={parentEmail}
+              onChange={(e) => setParentEmail(e.target.value)}
+              required
+              autoComplete="off"
+              error={fieldError("parent-email")}
+            />
+
+            <CheckboxField
+              id="parent-consent"
+              checked={parentConsent}
+              onChange={setParentConsent}
+              error={fieldError("parent-consent")}
+            >
+              I am the parent or guardian of this child, or I have their parent or guardian&apos;s approval, and I
+              consent to the processing of their personal data under the Digital Personal Data Protection Act, 2023.
+            </CheckboxField>
+          </fieldset>
         )}
 
         {ageBand === "18_plus" && (
-          <div className="flex items-start gap-2">
-            <input
-              id="adult-affirm"
-              type="checkbox"
-              checked={adultAffirmed}
-              onChange={(e) => setAdultAffirmed(e.target.checked)}
-              className="mt-0.5 h-4 w-4 rounded border-gray-300 text-saffron focus:ring-saffron"
-            />
-            <label htmlFor="adult-affirm" className="text-sm text-ink-soft leading-relaxed font-baloo">
-              I confirm that I am 18 years of age or older and have the legal capacity to use this
-              platform.
-            </label>
-          </div>
+          <CheckboxField
+            id="adult-affirm"
+            checked={adultAffirmed}
+            onChange={setAdultAffirmed}
+            error={fieldError("adult-affirm")}
+          >
+            I confirm that I am 18 years of age or older and have the legal capacity to use this platform.
+          </CheckboxField>
         )}
 
-        <div className="flex items-start gap-2">
-          <input
-            id="terms"
-            type="checkbox"
-            checked={agreed}
-            onChange={(e) => setAgreed(e.target.checked)}
-            className="mt-0.5 h-4 w-4 rounded border-gray-300 text-saffron focus:ring-saffron"
-          />
-          <label htmlFor="terms" className="text-sm text-ink-soft leading-relaxed font-baloo">
-            I agree to the{" "}
-            <Link href="/terms/" className="text-saffron font-bold hover:underline">
-              Terms & Conditions
-            </Link>{" "}
-            and{" "}
-            <Link href="/privacy/" className="text-saffron font-bold hover:underline">
-              Privacy Policy
-            </Link>
-            .
-          </label>
-        </div>
+        <CheckboxField id="terms" checked={agreed} onChange={setAgreed} error={fieldError("terms")}>
+          I agree to the{" "}
+          <Link href="/terms/" className={linkClass}>
+            Terms and Conditions
+          </Link>{" "}
+          and{" "}
+          <Link href="/privacy/" className={linkClass}>
+            Privacy Policy
+          </Link>
+          .
+        </CheckboxField>
 
-        <motion.button
-          whileTap={{ scale: 0.96 }}
-          type="submit"
-          disabled={loading}
-          className="w-full rounded-2xl bg-gradient-to-r from-candy to-saffron py-3 text-white font-bold shadow-sticker-candy hover:shadow-sticker-lg transition disabled:opacity-50 flex items-center justify-center gap-2 font-baloo"
-        >
-          {loading ? <Loader2 size={18} className="animate-spin" /> : null}
-          {loading ? "Creating account..." : "Create Account"}
-        </motion.button>
+        <Button type="submit" size="lg" disabled={loading} className="w-full text-[1.0625rem]">
+          {loading ? <Loader2 className="size-5 animate-spin" aria-hidden /> : null}
+          {loading ? "Creating your account…" : "Create account"}
+        </Button>
       </form>
 
-      <div className="relative">
-        <div className="absolute inset-0 flex items-center">
-          <div className="w-full border-t border-stone-200" />
-        </div>
-        <div className="relative flex justify-center text-sm">
-          <span className="bg-white px-4 text-ink-soft font-baloo font-semibold">Or</span>
-        </div>
-      </div>
+      <OrDivider />
 
-      <motion.button
-        whileTap={{ scale: 0.96 }}
-        onClick={handleGoogleSignIn}
-        disabled={loading}
-        className="w-full rounded-2xl border-2 border-stone-200 bg-white py-3 font-bold text-ink-soft hover:bg-cream shadow-sticker transition disabled:opacity-50 flex items-center justify-center gap-2 font-baloo"
-      >
-        <svg className="h-5 w-5" viewBox="0 0 24 24">
-          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4" />
-          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853" />
-          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05" />
-          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335" />
-        </svg>
-        Sign up with Google
-      </motion.button>
+      <div>
+        <GoogleButton onClick={handleGoogleSignIn} disabled={loading}>
+          Sign up with Google
+        </GoogleButton>
+        <p className="mt-2.5 text-[0.95rem] text-ink-soft">Choose your age and agree to the terms above first.</p>
+      </div>
     </div>
   );
 }

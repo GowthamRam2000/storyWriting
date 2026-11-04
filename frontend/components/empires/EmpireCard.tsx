@@ -1,150 +1,74 @@
-"use client";
-
+import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
-import { BookOpen, ChevronRight, MapPin, Sparkles } from "lucide-react";
-import { empireIconMap } from "@/components/icons/EmpireIcons";
+import { BookOpen } from "lucide-react";
 import type { LiveEmpire } from "@/hooks/useLiveEmpires";
+import { cn } from "@/lib/utils";
+import { ERA_BANDS, ERA_CLASSES, eraBand } from "@/lib/empires";
 
-const KIDS_PALETTE = ["#FF9933", "#FF5C8A", "#4FC3F7", "#4FD1A8", "#FFD54F", "#9C6FE0", "#138808", "#FF6B35"];
-
+/**
+ * The library's signature tile: the empire's painting in a temple-niche arch,
+ * the name set in Eczar beneath it. Arches are reserved for empires — stories
+ * use the rectangular StoryCard.
+ */
 export function EmpireCard({
   empire,
-  index,
-  ctaLabel = "View stories",
+  priority = false,
+  sizes = "(min-width: 2400px) 16vw, (min-width: 1800px) 19vw, (min-width: 1280px) 23vw, (min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw",
 }: {
   empire: LiveEmpire;
-  index: number;
-  ctaLabel?: string;
+  priority?: boolean;
+  sizes?: string;
 }) {
-  const IconComponent = empire.icon ? empireIconMap[empire.icon] : null;
-  const isLive = empire.status === "live";
-  const dimmed = empire.status === "soon";
-  const displayColor = dimmed
-    ? "#8A8A8A"
-    : empire.color || KIDS_PALETTE[index % KIDS_PALETTE.length];
+  const soon = empire.status === "soon";
+  const count = empire.liveStoryCount;
+  const band = eraBand(empire.timePeriod);
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20, scale: 0.96 }}
-      animate={{ opacity: 1, y: 0, scale: 1 }}
-      // Capped so a long grid still finishes appearing promptly.
-      transition={{ duration: 0.5, delay: Math.min(index, 8) * 0.04, ease: [0.34, 1.56, 0.64, 1] }}
-      whileHover={{ y: -8, rotate: -1 }}
-      whileTap={{ scale: 0.97 }}
+    <Link
+      href={`/empires/${empire.id}/`}
+      className="group block rounded-[var(--radius-card)] focus-visible:outline-offset-4"
     >
-      <Link
-        href={`/empires/${empire.id}/`}
-        className="group relative block h-full"
-        aria-label={`${empire.name} ${isLive ? "is live" : "is coming soon"}`}
-      >
-        <div
-          className={`relative h-full overflow-hidden rounded-card border transition-all duration-500 ${
-            dimmed
-              ? "border-stone-200 bg-stone-100 shadow-none saturate-0 hover:border-stone-300"
-              : "border-stone-200 bg-white shadow-sticker hover:shadow-sticker-lg"
-          }`}
-        >
-          <div className="relative h-32 sm:h-36 overflow-hidden">
-            {empire.imageUrl ? (
-              <img
-                src={empire.imageUrl}
-                alt={empire.name}
-                className={`w-full h-full object-cover transition-transform duration-700 ${
-                  dimmed ? "opacity-25 grayscale contrast-75" : "group-hover:scale-110"
-                }`}
-                loading="lazy"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).style.display = "none";
-                }}
-              />
-            ) : null}
-            <div
-              className="absolute inset-0 opacity-90"
-              style={{
-                background: dimmed
-                  ? "linear-gradient(135deg, rgba(120,113,108,0.18) 0%, rgba(87,83,78,0.28) 100%)"
-                  : `linear-gradient(135deg, ${displayColor}22 0%, ${displayColor}55 100%)`,
-              }}
-            />
-            <div
-              className="absolute inset-0 opacity-[0.10]"
-              style={{
-                backgroundImage: `radial-gradient(circle at 2px 2px, ${displayColor} 1px, transparent 0)`,
-                backgroundSize: "20px 20px",
-              }}
-            />
-            <div className="absolute inset-0 flex items-center justify-center">
-              <motion.div
-                className="flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-2xl text-white shadow-sticker animate-wiggle"
-                style={{ backgroundColor: displayColor + "DD" }}
-                whileHover={{ scale: 1.15, y: -2 }}
-                transition={{ type: "spring", stiffness: 300, damping: 12 }}
-              >
-                {IconComponent ? <IconComponent size={28} /> : <BookOpen size={28} />}
-              </motion.div>
-            </div>
-            <div className="absolute right-3 top-3">
-              {isLive ? (
-                <span className="inline-flex items-center gap-1 rounded-full border border-mint-soft bg-mint-soft/95 px-2.5 py-1 text-[11px] font-bold text-mint-ink shadow-sm">
-                  <Sparkles size={10} className="animate-sparkle-twinkle" />
-                  Live
-                </span>
-              ) : (
-                <span className="rounded-full border border-stone-300 bg-stone-100/95 px-2.5 py-1 text-[11px] font-semibold text-stone-600 shadow-sm">
-                  Coming soon
-                </span>
-              )}
-            </div>
-          </div>
-
-          <div className="p-5 sm:p-6 flex flex-col">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="min-w-0">
-                <h3
-                  className={`font-baloo text-base sm:text-lg font-bold truncate ${
-                    dimmed ? "text-stone-600" : "text-ink"
-                  }`}
-                >
-                  {empire.name}
-                </h3>
-                <div className="flex items-center gap-1 text-[11px] sm:text-xs text-ink-soft">
-                  <MapPin size={11} />
-                  <span className="truncate">{empire.region}</span>
-                </div>
-              </div>
-            </div>
-            <p
-              className={`text-sm leading-relaxed flex-1 mb-4 line-clamp-3 ${
-                dimmed ? "text-stone-500" : "text-ink-soft"
-              }`}
-            >
-              {empire.description}
-            </p>
-            <div className="flex items-center justify-between pt-3 border-t border-stone-100">
-              <span className="text-[11px] sm:text-xs font-semibold text-ink-soft tracking-wide uppercase">
-                {empire.timePeriod}
-              </span>
-              <div
-                className="flex items-center gap-1 text-xs sm:text-sm font-bold transition-opacity opacity-0 group-hover:opacity-100"
-                style={{ color: displayColor }}
-              >
-                <span>{ctaLabel}</span>
-                <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </div>
-            </div>
-          </div>
-
-          <motion.div
-            className="absolute left-0 top-0 bottom-0 w-1.5 origin-top rounded-l-2xl"
-            style={{ backgroundColor: displayColor }}
-            initial={{ scaleY: 0 }}
-            whileHover={{ scaleY: 1 }}
-            animate={{ scaleY: 0 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+      <div className="arch relative aspect-[4/5] overflow-hidden bg-indigo">
+        {empire.imageUrl ? (
+          <Image
+            src={empire.imageUrl}
+            alt=""
+            fill
+            sizes={sizes}
+            priority={priority}
+            className={cn(
+              "object-cover transition-transform duration-700 ease-[var(--ease-page)] group-hover:scale-[1.045]",
+              soon && "opacity-45 saturate-[0.35]",
+            )}
           />
+        ) : null}
+        <div className="absolute inset-0 bg-gradient-to-t from-indigo-night/85 via-indigo-night/10 to-transparent" />
+        <p className="absolute bottom-4 left-5 right-5 text-[0.95rem] font-semibold text-on-dark">
+          {empire.timePeriod}
+        </p>
+      </div>
+
+      <div className="px-1 pt-4">
+        <h3 className="font-display text-[1.6rem] font-bold leading-[1.05] tracking-[-0.015em] text-ink decoration-turmeric decoration-[3px] underline-offset-[5px] group-hover:underline">
+          {empire.name}
+        </h3>
+        <p className="mt-1.5 text-[0.95rem] text-ink-soft">{empire.region}</p>
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-semibold">
+          {band ? (
+            <span className={cn("rounded-full px-2.5 py-1", ERA_CLASSES[band].soft)}>
+              {ERA_BANDS.find((b) => b.id === band)?.label}
+            </span>
+          ) : null}
+          {soon ? (
+            <span className="text-ink-soft">Stories on the way</span>
+          ) : (
+            <span className="inline-flex items-center gap-1.5 text-ink">
+              <BookOpen className="size-4 text-ink-soft" aria-hidden />
+              {count} {count === 1 ? "story" : "stories"}
+            </span>
+          )}
         </div>
-      </Link>
-    </motion.div>
+      </div>
+    </Link>
   );
 }

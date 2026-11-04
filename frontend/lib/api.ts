@@ -12,7 +12,14 @@ export type ReaderQaRequest = {
   conversation?: ReaderQaTurn[];
   stream?: boolean;
   useThread?: boolean;
+  /** Passage the reader highlighted; max 600 chars server-side (422 above). */
+  selection?: string;
 };
+
+/** Longest `selection` the reader-qa endpoint accepts. */
+export const READER_QA_SELECTION_MAX = 600;
+
+export type ReaderQaStarters = { page: number; starters: string[] };
 
 export type ReaderQaGrounding = {
   storyPages: number[];
@@ -257,6 +264,9 @@ export const api = {
       body: JSON.stringify(body),
     }) as Promise<ReaderQaResponse>,
   askReaderQuestionStream,
+  /** Page-aware opening questions. Always 200; `starters` may be empty. No quota cost. */
+  getReaderQaStarters: (storyId: string, page: number) =>
+    apiFetch(`/stories/${storyId}/reader-qa/starters?page=${encodeURIComponent(page)}`) as Promise<ReaderQaStarters>,
   getProgress: (storyId: string) => apiFetch(`/me/progress/${storyId}`),
   saveProgress: (storyId: string, page: number, completed: boolean) =>
     apiFetch(`/me/progress/${storyId}`, {

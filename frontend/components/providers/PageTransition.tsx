@@ -1,26 +1,19 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
 
-export default function PageTransition({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+/**
+ * A 150ms fade when the route changes, and nothing else. The old version
+ * waited for an exit animation before showing the next page, which made every
+ * navigation feel slower. This is a CSS animation (tw-animate-css), so content
+ * is visible without JavaScript and the global reduced-motion rule turns it off.
+ */
+export default function PageTransition({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
 
   return (
-    <AnimatePresence mode="wait">
-      <motion.div
-        key={pathname}
-        initial={{ opacity: 0, y: 8 }}
-        animate={{ opacity: 1, y: 0 }}
-        exit={{ opacity: 0, y: -8 }}
-        transition={{ duration: 0.25, ease: "easeInOut" }}
-      >
-        {children}
-      </motion.div>
-    </AnimatePresence>
+    <div key={pathname} className="animate-in fade-in duration-150 ease-out">
+      {children}
+    </div>
   );
 }

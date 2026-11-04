@@ -3,7 +3,26 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-export type Theme = "parchment" | "white" | "dark" | "kids";
+export type Theme = "palm" | "day" | "night";
+
+export const THEMES: Theme[] = ["palm", "day", "night"];
+
+/**
+ * Theme names before the palm-leaf redesign. They are still in some readers'
+ * localStorage, so they map onto the nearest current theme.
+ */
+const LEGACY_THEMES: Record<string, Theme> = {
+  parchment: "palm",
+  kids: "palm",
+  white: "day",
+  dark: "night",
+};
+
+function toTheme(value: unknown): Theme {
+  if (typeof value !== "string") return "palm";
+  if ((THEMES as string[]).includes(value)) return value as Theme;
+  return LEGACY_THEMES[value] ?? "palm";
+}
 export type FontSize = "sm" | "md" | "lg";
 export type LineHeight = "comfortable" | "normal" | "compact";
 
@@ -37,7 +56,7 @@ export const useReaderStore = create<ReaderState>()(
       currentPage: 1,
       fontSize: "md",
       lineHeight: "comfortable",
-      theme: "parchment",
+      theme: "palm",
       bookmarks: {},
       finishedStories: [],
       progress: {},
@@ -70,6 +89,18 @@ export const useReaderStore = create<ReaderState>()(
         set({ finishedStories: [...finished, storyId] });
       },
     }),
-    { name: "indian-empires-reader" },
+    {
+      name: "indian-empires-reader",
+      version: 1,
+      migrate: (persisted) => {
+        const state = (persisted ?? {}) as Partial<ReaderState>;
+        return { ...state, theme: toTheme(state.theme) } as ReaderState;
+      },
+      // Guards against a value written by an older tab after migration ran.
+      merge: (persisted, current) => {
+        const state = (persisted ?? {}) as Partial<ReaderState>;
+        return { ...current, ...state, theme: toTheme(state.theme ?? current.theme) };
+      },
+    },
   ),
 );

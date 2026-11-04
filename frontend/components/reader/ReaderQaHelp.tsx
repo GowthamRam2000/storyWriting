@@ -2,6 +2,8 @@
 
 import {
   FormEvent,
+  useLayoutEffect,
+  type KeyboardEvent as ReactKeyboardEvent,
   useEffect,
   useMemo,
   useRef,
@@ -10,22 +12,13 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import {
-  HelpCircle,
-  MessageCircle,
-  Send,
-  Sparkles,
-  X,
-  Trash2,
-  Volume2,
-  Mic,
-  ChevronDown,
-} from "lucide-react";
+import { Send, Loader2, X, Trash2, Volume2, Mic, ChevronDown } from "lucide-react";
 import {
   api,
   type ReaderQaMeta,
   type ReaderQaStream,
   type ReaderQaStreamError,
+  READER_QA_SELECTION_MAX,
 } from "@/lib/api";
 import { renderSafeMarkdown } from "@/lib/safe-markdown";
 import { getOwlStrings } from "@/components/reader/owlStrings";
@@ -34,7 +27,8 @@ import { useUiStore } from "@/stores/uiStore";
 import { type Theme } from "@/stores/readerStore";
 import { Story } from "@/types";
 import { StoryOwl } from "@/components/icons/StoryOwl";
-import { ChatSkeleton } from "@/components/ui/Skeleton";
+import { TypingDots } from "@/components/reader/TypingDots";
+import { cn } from "@/lib/utils";
 
 type QaMessage = {
   role: "user" | "assistant";
@@ -42,30 +36,81 @@ type QaMessage = {
   /** Story pages the answer was grounded in, from the server's meta frame. */
   storyPages?: number[];
   uncertain?: boolean;
+  /** Passage the question was about, shown above the reader's message. */
+  passage?: string;
 };
 
-const shellClass: Record<Theme, string> = {
-  parchment: "bg-[#FFF8F0] text-[#2C2416] border-[#D4C5B0]",
-  white: "bg-white text-gray-900 border-gray-200",
-  dark: "bg-[#1E1E1E] text-[#E0D8C8] border-gray-700",
-  kids: "bg-white/95 text-[#2C2416] border-candy/30",
-};
+/** Trimmed, whitespace collapsed, and cut to what the endpoint accepts. */
+function normaliseSelection(text: string): string {
+  return text.replace(/\s+/g, " ").trim().slice(0, READER_QA_SELECTION_MAX);
+}
 
-const subtleClass: Record<Theme, string> = {
-  parchment: "bg-[#F5EBD0] border-[#D4C5B0]",
-  white: "bg-gray-50 border-gray-200",
-  dark: "bg-[#141414] border-gray-700",
-  kids: "bg-gradient-to-br from-saffron/10 to-candy/10 border-saffron/20",
+/**
+ * The panel is a paper sheet in the light themes and an indigo sheet at night,
+ * so opening it never flashes white at a reader in the dark. The reader's own
+ * messages are indigo with on-dark text; the guide's answers are paper with ink.
+ */
+const QA_THEME: Record<
+  Theme,
+  { shell: string; answer: string; chip: string; field: string; soft: string; quiet: string; userBubble: string }
+> = {
+  palm: {
+    shell: "bg-paper text-ink border-line",
+    answer: "bg-[#F8F1DE] text-ink border-[#E5D9B8]",
+    chip: "border-[#D2BF8E] text-ink hover:border-ink-faint hover:bg-[#F8F1DE]",
+    field: "border-line bg-paper text-ink focus-within:border-ink",
+    soft: "text-ink-soft",
+    quiet: "text-ink-soft hover:bg-limewash-deep hover:text-ink",
+    userBubble: "bg-indigo text-on-dark",
+  },
+  day: {
+    shell: "bg-paper text-ink border-line",
+    answer: "bg-limewash text-ink border-line",
+    chip: "border-line text-ink hover:border-ink-faint hover:bg-limewash",
+    field: "border-line bg-paper text-ink focus-within:border-ink",
+    soft: "text-ink-soft",
+    quiet: "text-ink-soft hover:bg-limewash-deep hover:text-ink",
+    userBubble: "bg-indigo text-on-dark",
+  },
+  night: {
+    shell: "on-dark bg-[#1A2147] text-[#E6E4F0] border-white/15",
+    answer: "bg-indigo-raised text-[#E6E4F0] border-white/10",
+    chip: "border-white/25 text-[#E6E4F0] hover:border-white/45 hover:bg-white/10",
+    field: "border-white/20 bg-indigo-night text-[#E6E4F0] focus-within:border-white/50",
+    soft: "text-on-dark-soft",
+    quiet: "text-on-dark-soft hover:bg-white/10 hover:text-on-dark",
+    userBubble: "bg-[#3A4790] text-on-dark",
+  },
 };
-
-const CHIP_COLORS = ["#FF9933", "#FF5C8A", "#4FC3F7", "#4FD1A8", "#FFD54F", "#9C6FE0"];
 
 const MAX_FOLLOW_UPS = 3;
+const MAX_STARTERS = 3;
 
 interface ReaderQaHelpProps {
   story: Story;
   currentPageNumber: number;
   theme: Theme;
+  /** Floating sheet open state; the reader owns it and renders the launcher. */
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  /**
+   * "sheet": bottom sheet on phones and tablets. "window": a floating chat
+   * window anchored bottom-right above the reader's launcher bubble (lg+).
+   */
+  variant?: "sheet" | "window";
+  /**
+   * Opening questions. Defaults to the story's model-written starters, then a
+   * generic set; pass a page-aware list here once the backend provides one.
+   */
+  starters?: string[];
+  /**
+   * Text of the page being read. Reserved for page-aware answers; not sent to
+   * the backend yet (it already receives `pageNumber` from currentPageNumber).
+   */
+  pageText?: string;
+  /** Passage highlighted in the story, attached to the next question. */
+  selection?: string | null;
+  onSelectionClear?: () => void;
 }
 
 interface MinimalSpeechRecognition {
@@ -96,24 +141,17 @@ function getServerPortalTarget(): null {
   return null;
 }
 
-function KidTypingDots({ label }: { label: string }) {
-  return (
-    <span className="inline-flex items-center gap-1.5" aria-label={label} role="status">
-      {CHIP_COLORS.slice(0, 3).map((c, i) => (
-        <span
-          key={i}
-          className="inline-block h-2 w-2 rounded-full"
-          style={{
-            backgroundColor: c,
-            animation: `typing-dot 1.2s ease-in-out ${i * 0.18}s infinite`,
-          }}
-        />
-      ))}
-    </span>
-  );
-}
-
-export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpProps) {
+export function ReaderQaHelp({
+  story,
+  currentPageNumber,
+  theme,
+  open,
+  onOpenChange,
+  variant = "sheet",
+  starters,
+  selection = null,
+  onSelectionClear,
+}: ReaderQaHelpProps) {
   const { user } = useAuthStore();
   const unlockAchievement = useUiStore((s) => s.unlockAchievement);
   const chatHistory = useUiStore((s) => s.chatHistory);
@@ -121,7 +159,6 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
   const clearChatHistory = useUiStore((s) => s.clearChatHistory);
   const recordStoryOpened = useUiStore((s) => s.recordStoryOpened);
 
-  const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState<QaMessage[]>(() => chatHistory[story.id] ?? []);
   const [loading, setLoading] = useState(false);
@@ -134,6 +171,7 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
   const [followUps, setFollowUps] = useState<string[]>([]);
 
   const messagesRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
   const recognitionRef = useRef<MinimalSpeechRecognition | null>(null);
   const streamRef = useRef<ReaderQaStream | null>(null);
   const requestIdRef = useRef(0);
@@ -159,9 +197,11 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
     [story.empireId],
   );
   const suggestionPrompts = useMemo(() => {
-    const starters = story.readerQaStarters?.filter((item) => item.trim().length > 0) ?? [];
-    return starters.length > 0 ? starters : strings.fallbackStarters(empireLabel);
-  }, [story.readerQaStarters, strings, empireLabel]);
+    const fromProps = starters?.filter((item) => item.trim().length > 0) ?? [];
+    if (fromProps.length > 0) return fromProps.slice(0, MAX_STARTERS);
+    const fromStory = story.readerQaStarters?.filter((item) => item.trim().length > 0) ?? [];
+    return (fromStory.length > 0 ? fromStory : strings.fallbackStarters(empireLabel)).slice(0, MAX_STARTERS);
+  }, [starters, story.readerQaStarters, strings, empireLabel]);
 
   useEffect(() => {
     recordStoryOpened(story.id);
@@ -187,12 +227,27 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
     setChatHistory(story.id, messages);
   }, [messages, story.id, setChatHistory]);
 
+  const visible = open;
+
+  // The question box grows with its text up to its CSS max-height (about five
+  // lines), then scrolls, so the start of a long question never slides away.
+  useLayoutEffect(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${el.scrollHeight}px`;
+  }, [input, visible]);
+
   useEffect(() => {
-    if (!open) return;
+    if (!visible) return;
     const el = messagesRef.current;
     if (!el) return;
     el.scrollTop = el.scrollHeight;
-  }, [open, messages, loading, streamText]);
+  }, [visible, messages, loading, streamText]);
+
+  useEffect(() => {
+    if (open) inputRef.current?.focus({ preventScroll: true });
+  }, [open, selection]);
 
   const onScroll = () => {
     const el = messagesRef.current;
@@ -224,9 +279,11 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
 
     const requestId = ++requestIdRef.current;
     const isStale = () => requestIdRef.current !== requestId;
-    const userMessage: QaMessage = { role: "user", content: finalQuestion };
+    const passage = selection ? normaliseSelection(selection) : "";
+    const userMessage: QaMessage = { role: "user", content: finalQuestion, ...(passage ? { passage } : {}) };
     setMessages((items) => [...items, userMessage]);
     setInput("");
+    if (passage) onSelectionClear?.();
     setError("");
     setFollowUps([]);
     setStreamText("");
@@ -239,6 +296,7 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
       storyTitle: story.title,
       pageNumber: currentPageNumber,
       useThread: true,
+      ...(passage ? { selection: passage } : {}),
     };
 
     let answer = "";
@@ -378,7 +436,7 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
     streamRef.current = null;
     setStreamText("");
     setLoading(false);
-    setOpen(false);
+    onOpenChange(false);
   };
 
   const startListening = () => {
@@ -433,210 +491,152 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
     return renderSafeMarkdown(content);
   };
 
-  const accentColor = theme === "kids" ? "#FF5C8A" : "#FF9933";
+  const q = QA_THEME[theme];
+  const statusLine =
+    dailyRemaining === null
+      ? strings.pageStatus(currentPageNumber, story.pages?.length ?? 0)
+      : dailyRemaining > 0
+        ? strings.questionsLeft(dailyRemaining)
+        : strings.comeBackTomorrow;
+  const chipClass = cn(
+    "min-h-11 rounded-full border bg-transparent px-4 py-2 text-left text-[0.95rem] font-medium leading-snug transition-colors",
+    q.chip,
+  );
 
   if (!portalTarget) return null;
 
-  return createPortal(
-    <div
-      data-reader-qa="true"
-      className="pointer-events-none fixed inset-x-3 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-[80] sm:left-auto sm:right-5 sm:w-[min(410px,calc(100vw-2.5rem))] sm:bottom-16"
-      onClick={(event) => event.stopPropagation()}
-      onKeyDown={(event) => {
-        event.stopPropagation();
-        if (event.key === "Escape") closeChat();
-      }}
-    >
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0, y: 24, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 18, scale: 0.96 }}
-            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className={`pointer-events-auto mb-3 flex h-[min(570px,calc(100dvh-8.5rem))] max-h-[calc(100dvh-8.5rem)] w-full origin-bottom flex-col overflow-hidden rounded-card border-2 shadow-sticker-lg sm:origin-bottom-right ${shellClass[theme]}`}
-            role="dialog"
-            aria-label={strings.panelAriaLabel}
-          >
-            {/* Header */}
-            <div className="flex items-center justify-between border-b border-current/10 px-4 py-3">
-              <div className="flex min-w-0 items-center gap-2.5">
-                <motion.div
-                  className="shrink-0"
-                  animate={{ rotate: [0, -5, 5, 0] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                >
-                  <StoryOwl
-                    size={36}
-                    pose={loading ? "think" : rateLimited ? "sleep" : error ? "oops" : "think"}
-                    followCursor
-                  />
-                </motion.div>
-                <div className="min-w-0">
-                  <h3 className="truncate text-sm font-bold font-baloo">{strings.panelTitle}</h3>
-                  <p className="truncate text-[11px] opacity-60 font-semibold">
-                    {dailyRemaining === null
-                      ? strings.pageStatus(currentPageNumber, story.pages?.length ?? 0)
-                      : dailyRemaining > 0
-                      ? strings.questionsLeft(dailyRemaining)
-                      : strings.comeBackTomorrow}
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-center gap-1">
-                {messages.length > 0 && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setMessages([]);
-                      setFollowUps([]);
-                      clearChatHistory(story.id);
-                    }}
-                    className="rounded-lg p-1.5 opacity-65 transition hover:bg-black/5 hover:opacity-100 dark:hover:bg-white/10"
-                    aria-label={strings.clearChat}
-                    title={strings.clearChat}
-                  >
-                    <Trash2 size={16} />
-                  </button>
-                )}
-                <button
-                  type="button"
-                  onClick={closeChat}
-                  className="rounded-lg p-1.5 opacity-65 transition hover:bg-black/5 hover:opacity-100 dark:hover:bg-white/10"
-                  aria-label={strings.closeChat}
-                >
-                  <X size={17} />
-                </button>
-              </div>
+  const panelBody = (
+    <>
+          <div className="on-dark flex shrink-0 items-center gap-3 bg-indigo py-2 pl-3 pr-1.5 text-on-dark">
+            <span className="grid size-11 shrink-0 place-items-center rounded-full bg-palm-soft" aria-hidden>
+              <StoryOwl
+                size={34}
+                crown={false}
+                pose={rateLimited ? "sleep" : error ? "oops" : "think"}
+                animate={false}
+              />
+            </span>
+            <div className="min-w-0 flex-1">
+              <h2 className="truncate font-display text-[1.125rem] font-semibold leading-tight">{strings.panelTitle}</h2>
+              <p className="truncate text-sm text-on-dark-soft">{statusLine}</p>
             </div>
-
-            {/* Messages */}
-            <div
-              ref={messagesRef}
-              onScroll={onScroll}
-              className="relative flex-1 space-y-3 overflow-y-auto px-3 py-3 scrollbar-thin sm:px-4"
-              role="log"
-              aria-live="polite"
+            {messages.length > 0 && (
+              <button
+                type="button"
+                onClick={() => {
+                  setMessages([]);
+                  setFollowUps([]);
+                  clearChatHistory(story.id);
+                }}
+                className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-on-dark-soft transition-colors hover:bg-white/10 hover:text-on-dark"
+                aria-label={strings.clearChat}
+                title={strings.clearChat}
+              >
+                <Trash2 className="size-5" />
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={closeChat}
+              className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] transition-colors hover:bg-white/10"
+              aria-label={strings.closeChat}
             >
-              {messages.length === 0 && !error && !loading && !rateLimited && (
-                <div className={`rounded-2xl border-2 px-3 py-3 text-sm shadow-sticker ${subtleClass[theme]}`}>
-                  <div className="mb-2 flex items-center gap-2 font-bold">
-                    <MessageCircle size={15} style={{ color: accentColor }} />
-                    {strings.emptyTitle}
-                  </div>
-                  <p className="mb-2 text-[11px] leading-snug opacity-70">{strings.emptyBody}</p>
-                  <div className="flex flex-wrap gap-2">
-                    {suggestionPrompts.map((prompt) => (
-                      <motion.button
-                        key={prompt}
-                        type="button"
-                        whileHover={{ scale: 1.06, y: -1 }}
-                        whileTap={{ scale: 0.96 }}
-                        onClick={() => askQuestion(prompt.replace(/\*/g, ""))}
-                        className={`rounded-full border-2 px-2.5 py-1 text-left text-[11px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron ${
-                          theme === "dark"
-                            ? "border-white/30 bg-white/5 text-white hover:bg-white/10"
-                            : "border-stone-300 bg-white/75 text-ink hover:border-saffron/60 hover:bg-white"
-                        }`}
-                      >
-                        {prompt}
-                      </motion.button>
-                    ))}
-                  </div>
+              <X className="size-5" />
+            </button>
+          </div>
+
+          <div
+            ref={messagesRef}
+            onScroll={onScroll}
+            className="relative min-h-0 flex-1 overflow-y-auto px-3 py-4 scrollbar-thin sm:px-4"
+            role="log"
+            aria-live="polite"
+          >
+            {messages.length === 0 && !error && !loading && !rateLimited && (
+              <div>
+                <p className="font-display text-[1.25rem] font-semibold leading-snug">{strings.emptyTitle}</p>
+                <p className={cn("mt-1.5 text-[0.95rem] leading-relaxed", q.soft)}>
+                  {strings.emptyBody} {strings.languageHint}
+                </p>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {suggestionPrompts.map((prompt) => (
+                    <button
+                      key={prompt}
+                      type="button"
+                      onClick={() => askQuestion(prompt.replace(/\*/g, ""))}
+                      className={chipClass}
+                    >
+                      {prompt.replace(/\*/g, "")}
+                    </button>
+                  ))}
                 </div>
-              )}
+              </div>
+            )}
 
-              {messages.length === 0 && loading && <ChatSkeleton />}
+            {rateLimited && messages.length === 0 && (
+              <div className="flex flex-col items-center gap-2 py-8 text-center">
+                <span className="grid size-20 place-items-center rounded-full bg-palm-soft" aria-hidden>
+                  <StoryOwl size={60} crown={false} pose="sleep" animate={false} />
+                </span>
+                <p className="mt-2 font-display text-[1.25rem] font-semibold">{strings.quotaSleepTitle}</p>
+                <p className={cn("max-w-[17rem] text-[0.95rem]", q.soft)}>{strings.quotaSleepBody}</p>
+              </div>
+            )}
 
-              {/* Rate-limited state — owl sleeping */}
-              {rateLimited && messages.length === 0 && (
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  className="flex flex-col items-center gap-2 py-8 text-center"
-                >
-                  <motion.div
-                    animate={{ y: [0, -4, 0] }}
-                    transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
-                  >
-                    <StoryOwl size={72} pose="sleep" />
-                  </motion.div>
-                  <p className="font-baloo font-bold text-ink">{strings.quotaSleepTitle}</p>
-                  <p className="text-sm text-ink-soft max-w-[260px]">{strings.quotaSleepBody}</p>
-                </motion.div>
-              )}
-
+            <div className="space-y-1">
               {messages.map((message, index) => {
                 const prev = messages[index - 1];
                 const grouped = prev && prev.role === message.role;
+                const isUser = message.role === "user";
                 return (
                   <div
                     key={`${message.role}-${index}`}
-                    className={`flex ${message.role === "user" ? "justify-end" : "justify-start"} ${grouped ? "mt-1" : "mt-3"}`}
+                    className={cn("flex", isUser ? "justify-end" : "justify-start", grouped ? "pt-1" : "pt-3 first:pt-0")}
                   >
-                    {message.role === "assistant" && !grouped && (
-                      <motion.div
-                        className="mr-2 mt-1 shrink-0"
-                        initial={{ scale: 0.6, opacity: 0 }}
-                        animate={{ scale: 1, opacity: 1 }}
-                        transition={{ type: "spring", stiffness: 300, damping: 15 }}
+                    <div className={cn("flex max-w-[88%] flex-col gap-1", isUser ? "items-end" : "items-start")}>
+                      {isUser && message.passage ? (
+                        <blockquote
+                          className={cn(
+                            "line-clamp-2 border-r-2 border-turmeric pr-2.5 text-right font-display text-[0.95rem] leading-snug",
+                            q.soft,
+                          )}
+                        >
+                          {message.passage}
+                        </blockquote>
+                      ) : null}
+                      <div
+                        className={cn(
+                          "whitespace-pre-wrap break-words rounded-2xl px-4 py-2.5 text-[1rem] leading-relaxed",
+                          isUser ? cn("rounded-br-md", q.userBubble) : cn("rounded-bl-md border", q.answer),
+                        )}
                       >
-                        <StoryOwl
-                          size={26}
-                          crown={false}
-                          pose={message.uncertain ? "oops" : "think"}
-                        />
-                      </motion.div>
-                    )}
-                    <div className="flex max-w-[85%] flex-col gap-1">
-                      <motion.div
-                        initial={{ opacity: 0, y: 8, scale: 0.95 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        transition={{ type: "spring", stiffness: 300, damping: 18 }}
-                        className={`whitespace-pre-wrap break-words rounded-2xl px-3.5 py-2 text-sm leading-relaxed shadow-sticker ${
-                          message.role === "user"
-                            ? "rounded-br-md text-white"
-                            : `${subtleClass[theme]} rounded-bl-md border-2`
-                        }`}
-                        style={
-                          message.role === "user"
-                            ? { background: `linear-gradient(135deg, ${accentColor} 0%, ${accentColor}DD 100%)` }
-                            : undefined
-                        }
-                      >
-                        {message.role === "assistant" ? (
+                        {isUser ? (
+                          message.content
+                        ) : (
                           <span
                             className="reader-chat-prose block max-w-none"
                             dangerouslySetInnerHTML={{ __html: renderMarkdown(message.content) }}
                           />
-                        ) : (
-                          message.content
                         )}
-                      </motion.div>
-                      {message.role === "assistant" &&
-                        (message.storyPages?.length || message.uncertain) && (
-                          <p className="px-1 text-[10px] font-semibold leading-snug opacity-60">
-                            {message.storyPages?.length
-                              ? strings.groundedInStory(message.storyPages)
-                              : null}
-                            {message.storyPages?.length && message.uncertain ? " · " : null}
-                            {message.uncertain ? strings.uncertainNote : null}
-                          </p>
-                        )}
-                      {message.role === "assistant" && (
+                      </div>
+                      {!isUser && (message.storyPages?.length || message.uncertain) ? (
+                        <p className={cn("px-1 text-sm leading-snug", q.soft)}>
+                          {message.storyPages?.length ? strings.groundedInStory(message.storyPages) : null}
+                          {message.storyPages?.length && message.uncertain ? ". " : null}
+                          {message.uncertain ? strings.uncertainNote : null}
+                        </p>
+                      ) : null}
+                      {!isUser && (
                         <button
                           type="button"
                           onClick={() => speak(message.content)}
-                          className={`flex w-fit items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-bold transition ${
-                            speaking
-                              ? "bg-saffron/20 text-saffron"
-                              : "opacity-50 hover:opacity-100"
-                          }`}
-                          aria-label={
-                            speaking ? strings.stopListeningAriaLabel : strings.listenAriaLabel
-                          }
+                          className={cn(
+                            "inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold transition-colors",
+                            speaking ? "border-turmeric bg-turmeric text-ink" : q.chip,
+                          )}
+                          aria-label={speaking ? strings.stopListeningAriaLabel : strings.listenAriaLabel}
                         >
-                          <Volume2 size={11} />
+                          <Volume2 className="size-4" />
                           {speaking ? strings.stopListening : strings.listen}
                         </button>
                       )}
@@ -644,164 +644,180 @@ export function ReaderQaHelp({ story, currentPageNumber, theme }: ReaderQaHelpPr
                   </div>
                 );
               })}
-
-              {loading && (
-                <div className="flex justify-start mt-3">
-                  <div className="mr-2 mt-1 shrink-0">
-                    <motion.div
-                      animate={{ y: [0, -3, 0] }}
-                      transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-                    >
-                      <StoryOwl size={26} crown={false} pose="think" />
-                    </motion.div>
-                  </div>
-                  {streamText ? (
-                    // Plain text while tokens land; markdown once the answer is committed.
-                    <div
-                      className={`max-w-[85%] whitespace-pre-wrap break-words rounded-2xl border-2 px-3.5 py-2 text-sm leading-relaxed shadow-sticker ${subtleClass[theme]} rounded-bl-md`}
-                    >
-                      {streamText}
-                    </div>
-                  ) : (
-                    <div className={`flex items-center gap-2 rounded-2xl border-2 px-3.5 py-2.5 text-sm shadow-sticker ${subtleClass[theme]} rounded-bl-md`}>
-                      <KidTypingDots label={strings.thinkingAriaLabel} />
-                    </div>
-                  )}
-                </div>
-              )}
-
-              {error && !rateLimited && (
-                <motion.div
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  className="flex items-start gap-2 rounded-2xl border-2 border-red-200 bg-red-50 px-3 py-2.5 text-sm text-red-700 shadow-sticker-candy"
-                >
-                  <StoryOwl size={28} pose="oops" />
-                  <div>
-                    <p className="font-semibold">{strings.errorTitle}</p>
-                    <p className="text-xs opacity-80">{error}</p>
-                    <button
-                      type="button"
-                      onClick={() => askQuestion(lastUserQuestion || input)}
-                      className="mt-1 text-xs font-bold underline hover:no-underline"
-                    >
-                      {strings.retry}
-                    </button>
-                  </div>
-                </motion.div>
-              )}
-
-              {showScrollDown && (
-                <motion.button
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  onClick={scrollToBottom}
-                  className="sticky bottom-0 left-1/2 -translate-x-1/2 rounded-full border-2 border-saffron/30 bg-white/90 px-2 py-1 shadow-sticker-sunshine"
-                  aria-label={strings.scrollToLatest}
-                >
-                  <ChevronDown size={14} className="text-saffron" />
-                </motion.button>
-              )}
             </div>
 
-            {/* Follow-up chips — suggested by the model in the meta frame */}
-            {followUps.length > 0 && !loading && messages[messages.length - 1]?.role === "assistant" && (
-              <div className="flex flex-wrap gap-1.5 px-3 pb-1.5 sm:px-4">
-                {followUps.map((chip) => (
-                  <motion.button
-                    key={chip}
-                    whileHover={{ scale: 1.06, y: -1 }}
-                    whileTap={{ scale: 0.96 }}
-                    type="button"
-                    onClick={() => askQuestion(chip)}
-                    className={`rounded-full border-2 px-2.5 py-1 text-[11px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron ${
-                      theme === "dark"
-                        ? "border-white/30 bg-white/5 text-white hover:bg-white/10"
-                        : "border-stone-300 bg-white/75 text-ink hover:border-saffron/60 hover:bg-white"
-                    }`}
+            {loading && (
+              <div className="flex justify-start pt-3">
+                {streamText ? (
+                  // Plain text while tokens land; markdown once the answer is committed.
+                  <div
+                    className={cn(
+                      "max-w-[88%] whitespace-pre-wrap break-words rounded-2xl rounded-bl-md border px-4 py-2.5 text-[1rem] leading-relaxed",
+                      q.answer,
+                    )}
                   >
-                    {chip}
-                  </motion.button>
-                ))}
+                    {streamText}
+                  </div>
+                ) : (
+                  <div className={cn("rounded-2xl rounded-bl-md border px-4 py-3.5", q.answer, q.soft)}>
+                    <TypingDots label={strings.thinkingAriaLabel} />
+                  </div>
+                )}
               </div>
             )}
 
-            {/* Input */}
-            <form onSubmit={handleSubmit} className="border-t border-current/10 p-2.5 sm:p-3">
-              <div className={`flex items-end gap-2 rounded-2xl border-2 p-2 shadow-sticker ${subtleClass[theme]}`}>
-                <textarea
-                  value={input}
-                  onChange={(event) => setInput(event.target.value)}
-                  onKeyDown={(event) => {
-                    if (
-                      event.key === "Enter" &&
-                      !event.shiftKey &&
-                      !event.nativeEvent.isComposing
-                    ) {
-                      event.preventDefault();
-                      askQuestion(input);
-                    }
-                  }}
-                  rows={2}
-                  maxLength={1200}
-                  className="min-h-10 max-h-28 flex-1 resize-none bg-transparent text-sm leading-5 outline-none placeholder:opacity-45 font-baloo"
-                  placeholder={strings.inputPlaceholder}
-                  aria-label={strings.inputAriaLabel}
-                />
+            {error && !rateLimited && (
+              <div
+                className={cn(
+                  "mt-3 rounded-2xl px-4 py-3 text-[0.95rem]",
+                  theme === "night" ? "bg-madder text-white" : "border border-madder/30 bg-madder-soft text-madder",
+                )}
+                role="alert"
+              >
+                <p className="font-semibold">{strings.errorTitle}</p>
+                <p className="mt-0.5">{error}</p>
                 <button
                   type="button"
-                  onClick={startListening}
-                  className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl transition ${
-                    listening
-                      ? "bg-candy text-white animate-pulse"
-                      : "opacity-70 hover:bg-black/5 hover:opacity-100 dark:hover:bg-white/10"
-                  }`}
-                  aria-label={listening ? strings.stopVoiceInput : strings.startVoiceInput}
-                  title={strings.voiceInputTitle}
+                  onClick={() => askQuestion(lastUserQuestion || input)}
+                  className="mt-1.5 min-h-9 font-semibold underline underline-offset-4 hover:no-underline"
                 >
-                  <Mic size={16} />
-                </button>
-                <button
-                  type="submit"
-                  disabled={!canSend}
-                  className="grid h-9 w-9 shrink-0 place-items-center rounded-xl text-white shadow-sticker transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40"
-                  style={{ backgroundColor: accentColor }}
-                  aria-label={strings.sendAriaLabel}
-                >
-                  {loading ? <Sparkles size={16} className="animate-spin" /> : <Send size={16} />}
+                  {strings.retry}
                 </button>
               </div>
-            </form>
-          </motion.div>
-        )}
-      </AnimatePresence>
+            )}
 
-      <div className="pointer-events-auto ml-auto flex w-fit flex-col items-center">
-        {!open && (
-          <motion.div
-            className="pointer-events-none z-10 -mb-1"
-            animate={{ y: [0, -3, 0], rotate: [0, -3, 3, 0] }}
-            transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <StoryOwl size={42} pose={rateLimited ? "sleep" : "think"} followCursor />
-          </motion.div>
-        )}
-        <motion.button
-          type="button"
-          onClick={() => (open ? closeChat() : setOpen(true))}
-          whileTap={{ scale: 0.94 }}
-          className="flex h-12 min-w-12 items-center justify-center gap-2 rounded-full px-3 text-sm font-bold text-white transition hover:brightness-110"
-          style={{ background: `linear-gradient(135deg, ${accentColor} 0%, ${accentColor}DD 100%)` }}
-          aria-expanded={open}
-          aria-label={open ? strings.closeChat : strings.launcherOpen}
+            {showScrollDown && (
+              <button
+                type="button"
+                onClick={scrollToBottom}
+                className={cn(
+                  "sticky bottom-0 left-1/2 grid size-11 -translate-x-1/2 place-items-center rounded-full border shadow-lift",
+                  q.shell,
+                )}
+                aria-label={strings.scrollToLatest}
+              >
+                <ChevronDown className="size-5" />
+              </button>
+            )}
+          </div>
+
+          {followUps.length > 0 && !loading && messages[messages.length - 1]?.role === "assistant" && (
+            <div className="flex shrink-0 flex-wrap gap-2 px-3 pb-2 sm:px-4">
+              {followUps.map((chip) => (
+                <button key={chip} type="button" onClick={() => askQuestion(chip)} className={chipClass}>
+                  {chip}
+                </button>
+              ))}
+            </div>
+          )}
+
+          <form onSubmit={handleSubmit} className={cn("shrink-0 border-t px-3 pb-3 pt-2.5 sm:px-4", theme === "night" ? "border-white/10" : "border-line")}>
+            {selection ? (
+              <div className={cn("mb-2.5 flex items-start gap-1 rounded-[var(--radius-control)] border py-2 pl-3 pr-1", q.answer)}>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-semibold">{strings.selectionLabel}</p>
+                  <blockquote className="mt-0.5 line-clamp-3 border-l-2 border-turmeric pl-2.5 font-display text-[0.95rem] leading-snug">
+                    {normaliseSelection(selection)}
+                  </blockquote>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onSelectionClear?.();
+                    inputRef.current?.focus({ preventScroll: true });
+                  }}
+                  className={cn("grid size-11 shrink-0 place-items-center rounded-[0.6rem] transition-colors", q.quiet)}
+                  aria-label={strings.selectionRemove}
+                >
+                  <X className="size-5" />
+                </button>
+              </div>
+            ) : null}
+            <label htmlFor={`reader-qa-input-${story.id}`} className="mb-1.5 block text-sm font-semibold">
+              {strings.inputLabel}
+            </label>
+            <div className={cn("flex items-end gap-1.5 rounded-[var(--radius-control)] border p-1", q.field)}>
+              <textarea
+                id={`reader-qa-input-${story.id}`}
+                ref={inputRef}
+                value={input}
+                onChange={(event) => setInput(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) {
+                    event.preventDefault();
+                    askQuestion(input);
+                  }
+                }}
+                rows={1}
+                maxLength={1200}
+                className={cn(
+                  "max-h-[8.75rem] min-h-11 flex-1 resize-none overflow-y-auto bg-transparent px-2.5 py-2.5 text-[1.0625rem] leading-6 outline-none focus-visible:outline-none",
+                  theme === "night" ? "placeholder:text-on-dark-soft/80" : "placeholder:text-ink-faint",
+                )}
+                placeholder={selection ? strings.selectionPlaceholder : strings.inputPlaceholder}
+                aria-label={strings.inputAriaLabel}
+              />
+              <button
+                type="button"
+                onClick={startListening}
+                className={cn(
+                  "grid size-11 shrink-0 place-items-center rounded-[0.6rem] transition-colors",
+                  listening ? "bg-madder text-white" : q.quiet,
+                )}
+                aria-label={listening ? strings.stopVoiceInput : strings.startVoiceInput}
+                aria-pressed={listening}
+                title={strings.voiceInputTitle}
+              >
+                <Mic className="size-5" />
+              </button>
+              <button
+                type="submit"
+                disabled={!canSend}
+                className="grid size-11 shrink-0 place-items-center rounded-[0.6rem] bg-turmeric text-ink shadow-[inset_0_-2px_0_rgba(26,33,80,0.16)] transition-colors hover:bg-[#F6B843] disabled:cursor-not-allowed disabled:opacity-45"
+                aria-label={strings.sendAriaLabel}
+              >
+                {loading ? <Loader2 className="size-5 animate-spin" /> : <Send className="size-5" />}
+              </button>
+            </div>
+          </form>
+    </>
+  );
+
+  const keyHandler = (event: ReactKeyboardEvent) => {
+    event.stopPropagation();
+    if (event.key === "Escape") closeChat();
+  };
+
+  if (!portalTarget) return null;
+
+  return createPortal(
+    <AnimatePresence>
+      {open && (
+        <motion.div
+          key="reader-qa"
+          data-reader-qa="true"
+          role="dialog"
+          aria-label={strings.panelAriaLabel}
+          initial={variant === "window" ? { opacity: 0, scale: 0.94 } : { opacity: 0, y: 16 }}
+          animate={variant === "window" ? { opacity: 1, scale: 1 } : { opacity: 1, y: 0 }}
+          exit={variant === "window" ? { opacity: 0, scale: 0.94 } : { opacity: 0, y: 12 }}
+          transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+          className={cn(
+            "fixed z-[80] flex flex-col overflow-hidden border font-sans shadow-float",
+            variant === "window"
+              ? // Sits above the launcher bubble, which itself sits above the page's nav row,
+                // so Previous and Next stay reachable while the window is open.
+                "bottom-[13.25rem] right-6 h-[min(640px,calc(100dvh-3.5rem-14.25rem))] w-[min(24rem,calc(100vw-2rem))] origin-bottom-right rounded-[var(--radius-card)]"
+              : "inset-x-2 bottom-[calc(0.5rem+env(safe-area-inset-bottom))] h-[min(640px,calc(100dvh-4.5rem))] rounded-[var(--radius-pop)] sm:inset-x-auto sm:bottom-4 sm:right-4 sm:w-[26rem]",
+            q.shell,
+          )}
+          onClick={(event) => event.stopPropagation()}
+          onKeyDown={keyHandler}
         >
-          {open ? <X size={19} /> : <HelpCircle size={20} />}
-          <span className="hidden sm:inline">
-            {open ? strings.launcherClose : strings.launcherOpen}
-          </span>
-        </motion.button>
-      </div>
-    </div>,
+          {panelBody}
+        </motion.div>
+      )}
+    </AnimatePresence>,
     portalTarget,
   );
 }

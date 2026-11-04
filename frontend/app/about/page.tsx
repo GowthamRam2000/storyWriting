@@ -1,17 +1,20 @@
-import AboutContent from "@/components/legal/AboutContent";
+import { ProsePage } from "@/components/legal/ProsePage";
+import AboutContent, { ABOUT_SECTIONS, AboutArt, AboutCta, AboutSteps } from "@/components/legal/AboutContent";
 
-export const metadata = { title: "About Us" };
+export const metadata = { title: "How the stories are made" };
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-cream">
-      <div className="max-w-3xl mx-auto px-6 py-16">
-        <h1 className="font-baloo text-4xl font-extrabold text-indiaNavy mb-3">About Us</h1>
-        <p className="text-ink-soft text-sm sm:text-base mb-10">
-          A safe, story-filled space for young readers to discover India&apos;s heritage.
-        </p>
-        <AboutContent />
-      </div>
-    </main>
+    <ProsePage
+      title="How the stories are made"
+      description="A safe, story-filled space for young readers to discover India's heritage."
+      current="/about/"
+      sections={ABOUT_SECTIONS}
+      art={<AboutArt />}
+      intro={<AboutSteps />}
+      after={<AboutCta />}
+    >
+      <AboutContent />
+    </ProsePage>
   );
 }

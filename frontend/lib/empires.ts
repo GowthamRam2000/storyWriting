@@ -200,3 +200,62 @@ export const empires: Empire[] = [
     imageUrl: "/images/empires/satavahana-empire.jpg",
   },
 ];
+
+export type EraRange = { start: number; end: number };
+
+/**
+ * Parse a period label ("c. 300 BCE – 1279 CE", "322 – 185 BCE",
+ * "230 BCE – 220 CE") into signed years, BCE negative. A trailing era applies
+ * to both ends unless the start carries its own, which is how the labels are
+ * written. Returns null when the label has no year in it.
+ */
+export function parseEra(timePeriod?: string): EraRange | null {
+  if (!timePeriod) return null;
+  const [rawStart, rawEnd = rawStart] = timePeriod.split(/\s*[–—-]\s*/);
+  const year = (part: string) => Number(part.match(/\d+/)?.[0]);
+  const start = year(rawStart);
+  const end = year(rawEnd);
+  if (!Number.isFinite(start) || !Number.isFinite(end)) return null;
+  const endIsBce = /BCE/i.test(rawEnd);
+  const startIsBce = /BCE/i.test(rawStart) || (endIsBce && !/\bCE\b/i.test(rawStart));
+  return { start: startIsBce ? -start : start, end: endIsBce ? -end : end };
+}
+
+/** Human year label for a signed year: -322 → "322 BCE", 1336 → "1336". */
+export function formatYear(year: number): string {
+  return year < 0 ? `${Math.abs(year)} BCE` : `${year}`;
+}
+
+/** Empires in chronological order of founding, then by length of rule. */
+export function byEra<T extends { timePeriod?: string }>(list: T[]): T[] {
+  return [...list].sort((a, b) => {
+    const ea = parseEra(a.timePeriod);
+    const eb = parseEra(b.timePeriod);
+    if (!ea || !eb) return ea ? -1 : eb ? 1 : 0;
+    return ea.start - eb.start || ea.end - eb.end;
+  });
+}
+
+export type EraBand = "ancient" | "classical" | "medieval" | "modern";
+
+/** Coarse eras used to colour-code the timeline. Bands are by founding year. */
+export const ERA_BANDS: { id: EraBand; label: string; span: string; from: number }[] = [
+  { id: "ancient", label: "Ancient", span: "before 300 CE", from: -Infinity },
+  { id: "classical", label: "Classical", span: "300 – 1200", from: 300 },
+  { id: "medieval", label: "Medieval", span: "1200 – 1700", from: 1200 },
+  { id: "modern", label: "Early modern", span: "1700 – 1850", from: 1700 },
+];
+
+export function eraBand(timePeriod?: string): EraBand | null {
+  const era = parseEra(timePeriod);
+  if (!era) return null;
+  return [...ERA_BANDS].reverse().find((b) => era.start >= b.from)?.id ?? null;
+}
+
+/** Tailwind classes per band, spelled out so the compiler can see them. */
+export const ERA_CLASSES: Record<EraBand, { fill: string; soft: string; text: string; dot: string }> = {
+  ancient: { fill: "bg-era-ancient text-white", soft: "bg-era-ancient-soft text-era-ancient-ink", text: "text-era-ancient", dot: "bg-era-ancient" },
+  classical: { fill: "bg-era-classical text-white", soft: "bg-era-classical-soft text-era-classical-ink", text: "text-era-classical", dot: "bg-era-classical" },
+  medieval: { fill: "bg-era-medieval text-white", soft: "bg-era-medieval-soft text-era-medieval-ink", text: "text-era-medieval", dot: "bg-era-medieval" },
+  modern: { fill: "bg-era-modern text-white", soft: "bg-era-modern-soft text-era-modern-ink", text: "text-era-modern", dot: "bg-era-modern" },
+};

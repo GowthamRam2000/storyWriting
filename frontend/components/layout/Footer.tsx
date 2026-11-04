@@ -1,53 +1,70 @@
 import Link from "next/link";
-import { motion } from "framer-motion";
-import { Crown } from "lucide-react";
-import { StoryOwl } from "@/components/icons/StoryOwl";
+import { BrandMark } from "@/components/brand/BrandMark";
+
+const LINK_GROUPS = [
+  {
+    heading: "Read",
+    links: [
+      { href: "/empires/", label: "The library" },
+      { href: "/about/", label: "How the stories are made" },
+    ],
+  },
+  {
+    heading: "The fine print",
+    links: [
+      { href: "/disclaimer/", label: "Disclaimer" },
+      { href: "/terms/", label: "Terms" },
+      { href: "/privacy/", label: "Privacy" },
+    ],
+  },
+];
 
 export default function Footer() {
   return (
-    <footer className="w-full border-t-2 border-saffron/15 bg-cream">
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-40px" }}
-        transition={{ duration: 0.4 }}
-        className="page-shell px-6 py-10"
-      >
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="flex items-start gap-3">
-            <motion.div
-              animate={{ y: [0, -4, 0], rotate: [0, -3, 3, 0] }}
-              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+    <footer className="on-dark w-full bg-indigo-night text-on-dark">
+      <div className="blockprint-edge" aria-hidden />
+      <div className="page-shell px-4 py-14 sm:px-6 md:py-16">
+        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+          <div className="max-w-sm">
+            <Link href="/" className="inline-flex items-center gap-3 rounded-lg">
+              <BrandMark className="size-10" />
+              <span className="font-display text-2xl font-bold">Indian Empires</span>
+            </Link>
+            <p className="mt-4 text-on-dark-soft">
+              Illustrated stories set across two thousand years of India, written for young readers.
+            </p>
+          </div>
+
+          {LINK_GROUPS.map((group) => (
+            <nav key={group.heading} aria-label={group.heading}>
+              <h2 className="font-sans text-sm font-semibold text-on-dark-soft">{group.heading}</h2>
+              <ul className="mt-3 space-y-2">
+                {group.links.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} className="rounded text-on-dark hover:text-turmeric">
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
+
+          <div>
+            <h2 className="font-sans text-sm font-semibold text-on-dark-soft">Write to us</h2>
+            <a
+              href="mailto:gowthamm161@gmail.com"
+              className="mt-3 inline-block break-all rounded text-on-dark hover:text-turmeric"
             >
-              <StoryOwl size={44} pose="wave" />
-            </motion.div>
-            <div>
-              <div className="flex items-center gap-2 mb-1">
-                <div className="flex items-center justify-center w-7 h-7 rounded-lg bg-gradient-to-br from-saffron to-[#E68A2E] text-white">
-                  <Crown size={14} />
-                </div>
-                <h3 className="font-baloo text-lg font-extrabold text-indiaNavy">Indian Empires</h3>
-              </div>
-              <p className="text-sm text-ink-soft">Stories that breathe history.</p>
-            </div>
-          </div>
-          <div className="flex flex-col gap-2">
-            <h4 className="font-baloo font-bold text-sm text-ink">Legal</h4>
-            <Link href="/about/" className="text-sm text-ink-soft hover:text-saffron transition">About</Link>
-            <Link href="/disclaimer/" className="text-sm text-ink-soft hover:text-saffron transition">Disclaimer</Link>
-            <Link href="/terms/" className="text-sm text-ink-soft hover:text-saffron transition">Terms & Conditions</Link>
-            <Link href="/privacy/" className="text-sm text-ink-soft hover:text-saffron transition">Privacy Policy</Link>
-          </div>
-          <div className="flex flex-col gap-2">
-            <h4 className="font-baloo font-bold text-sm text-ink">Contact</h4>
-            <p className="text-sm text-ink-soft">gowthamm161@gmail.com</p>
-            <p className="text-xs text-ink-soft/70 mt-2">Made with love for young readers everywhere.</p>
+              gowthamm161@gmail.com
+            </a>
           </div>
         </div>
-        <p className="mt-8 text-xs text-ink-soft/70 text-center">
-          © {new Date().getFullYear()} Indian Empires Story Book. All rights reserved.
+
+        <p className="mt-12 border-t border-white/10 pt-6 text-sm text-on-dark-soft">
+          © {new Date().getFullYear()} Indian Empires Story Book. The stories are fiction set in real history.
         </p>
-      </motion.div>
+      </div>
     </footer>
   );
 }

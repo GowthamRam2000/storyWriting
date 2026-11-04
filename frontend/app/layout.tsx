@@ -1,32 +1,20 @@
-import type { Metadata } from "next";
-import { Noto_Serif, Noto_Sans, Kalam, Baloo_2 } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Eczar, Mukta } from "next/font/google";
 import "./globals.css";
 import ClientProviders from "@/components/providers/ClientProviders";
 
-const notoSerif = Noto_Serif({
+// Both faces come from Indian foundries (Rosetta / Ek Type) and were drawn
+// alongside Indic scripts — the subject's own type tradition, not a default.
+const eczar = Eczar({
   subsets: ["latin"],
-  variable: "--font-noto-serif",
+  variable: "--font-eczar",
   display: "swap",
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700", "800"],
 });
 
-const notoSans = Noto_Sans({
+const mukta = Mukta({
   subsets: ["latin"],
-  variable: "--font-noto-sans",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const kalam = Kalam({
-  subsets: ["latin"],
-  variable: "--font-kalam",
-  display: "swap",
-  weight: ["400", "700"],
-});
-
-const baloo2 = Baloo_2({
-  subsets: ["latin"],
-  variable: "--font-baloo",
+  variable: "--font-mukta",
   display: "swap",
   weight: ["400", "500", "600", "700", "800"],
 });
@@ -34,7 +22,7 @@ const baloo2 = Baloo_2({
 export const metadata: Metadata = {
   title: { default: "Indian Empires Story Book", template: "%s | Indian Empires" },
   description:
-    "AI-powered historical fiction stories celebrating India's greatest empires for young readers of all ages.",
+    "Illustrated historical fiction set across 2,000 years of India's empires, written for young readers.",
   keywords: [
     "Indian history",
     "historical fiction",
@@ -47,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Indian Empires Story Book",
     description:
-      "Immerse yourself in the grandeur of India's greatest empires through beautifully crafted stories.",
+      "Illustrated historical fiction set across 2,000 years of India's empires, written for young readers.",
     url: "https://indianempiresbook.com",
     siteName: "Indian Empires Story Book",
     locale: "en_IN",
@@ -56,7 +44,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Indian Empires Story Book",
-    description: "Discover India's greatest empires through stories.",
+    description: "Illustrated stories from 2,000 years of India's empires.",
   },
   icons: {
     icon: "/icon.svg",
@@ -65,15 +53,16 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://indianempiresbook.com" },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#1C2557",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en-IN"
-      className={`${notoSerif.variable} ${notoSans.variable} ${kalam.variable} ${baloo2.variable} font-sans`}
-    >
-      <body className="min-h-screen antialiased flex flex-col bg-parchment">
+    <html lang="en-IN" className={`${eczar.variable} ${mukta.variable}`}>
+      <body className="min-h-screen antialiased flex flex-col bg-limewash text-ink font-sans">
         <ClientProviders>{children}</ClientProviders>
       </body>
     </html>

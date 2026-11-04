@@ -1,449 +1,101 @@
 "use client";
 
-import { useState, useCallback, useEffect, useRef, useMemo } from "react";
-import { motion, AnimatePresence, type PanInfo } from "framer-motion";
+import { useState, useCallback, useEffect, useRef, useMemo, useSyncExternalStore } from "react";
+import { motion, AnimatePresence, MotionConfig, type PanInfo } from "framer-motion";
 import {
+  ArrowLeft,
   ChevronLeft,
   ChevronRight,
   Maximize,
   Minimize,
   Bookmark,
-  X,
   BookOpen,
-  Palette,
-  Type,
+  Settings2,
+  X,
 } from "lucide-react";
 import Link from "next/link";
-import { Story, Page } from "@/types";
-import { useReaderStore, type Theme, type FontSize, type LineHeight } from "@/stores/readerStore";
+import { Story } from "@/types";
+import { useReaderStore } from "@/stores/readerStore";
 import { useUiStore } from "@/stores/uiStore";
 import { ReaderQaHelp } from "@/components/reader/ReaderQaHelp";
+import { getOwlStrings } from "@/components/reader/owlStrings";
+import { ReaderSettings } from "@/components/reader/ReaderSettings";
+import { TitleView, FinishView, PageView, type ReaderViewProps } from "@/components/reader/ReaderViews";
+import { READER_THEMES } from "@/components/reader/readerTheme";
 import { fireConfetti } from "@/components/reader/Confetti";
 import { StoryOwl } from "@/components/icons/StoryOwl";
-import { renderStoryMarkdown } from "@/lib/safe-markdown";
+import { buttonVariants } from "@/components/ui/button";
+import { empires } from "@/lib/empires";
+import { cn } from "@/lib/utils";
+import { api } from "@/lib/api";
+
+export type ReaderView = "title" | "reading" | "finished";
 
 interface BookReaderProps {
   story: Story;
-  onClose?: () => void;
+  /** 0-based page to open on. */
+  initialPage?: number;
+  initialView?: ReaderView;
+  /**
+   * Page-aware Ask starters for a 1-based page. Defaults to the reader-qa
+   * starters endpoint; injectable so previews and tests can run without auth.
+   */
+  fetchStarters?: (storyId: string, page: number) => Promise<string[]>;
 }
 
-const fontSizeMap: Record<FontSize, string> = {
-  sm: "text-[15px]",
-  md: "text-[17px]",
-  lg: "text-[20px]",
+const fetchStartersFromApi = (storyId: string, page: number) =>
+  api.getReaderQaStarters(storyId, page).then((res) => res.starters ?? []);
+
+/** A passage highlighted in the current page's prose, and where to show the chip. */
+type SelectionChip = { text: string; x: number; y: number };
+
+const SWIPE_THRESHOLD = 80;
+
+function useMediaQuery(query: string): boolean {
+  return useSyncExternalStore(
+    (onChange) => {
+      const mq = window.matchMedia(query);
+      mq.addEventListener("change", onChange);
+      return () => mq.removeEventListener("change", onChange);
+    },
+    () => window.matchMedia(query).matches,
+    () => false,
+  );
+}
+
+/** Tailwind's lg breakpoint (64rem): from here Ask is a floating launcher bubble. */
+const DESKTOP_QUERY = "(min-width: 64rem)";
+
+const pageTurn = {
+  enter: (dir: number) => ({ opacity: 0, x: dir * 36 }),
+  center: { opacity: 1, x: 0 },
+  exit: (dir: number) => ({ opacity: 0, x: dir * -36 }),
 };
 
-// Tightened from 2.0/1.85/1.65: the old scale was loose enough that paragraph
-// gaps stopped reading as breaks between paragraphs.
-const lineHeightMap: Record<LineHeight, string> = {
-  comfortable: "leading-[1.8]",
-  normal: "leading-[1.65]",
-  compact: "leading-[1.5]",
-};
-
-const themeMap: Record<
-  Theme,
-  { bg: string; text: string; page: string; border: string; accent: string; label: string; fontClass: string }
-> = {
-  parchment: {
-    bg: "bg-[#F5EBD0]",
-    text: "text-[#2C2416]",
-    page: "bg-[#FFF8F0]",
-    border: "border-[#D4C5B0]",
-    accent: "#FF9933",
-    label: "Parchment",
-    fontClass: "font-serif",
-  },
-  white: {
-    bg: "bg-gray-100",
-    text: "text-gray-900",
-    page: "bg-white",
-    border: "border-gray-200",
-    accent: "#000080",
-    label: "Day",
-    fontClass: "font-sans",
-  },
-  dark: {
-    bg: "bg-[#121212]",
-    text: "text-[#E0D8C8]",
-    page: "bg-[#1E1E1E]",
-    border: "border-gray-700",
-    accent: "#FF9933",
-    label: "Night",
-    fontClass: "font-serif",
-  },
-  kids: {
-    bg: "bg-gradient-to-br from-[#FFF3E0] via-[#FFE0F0] to-[#E0F7FA]",
-    text: "text-[#2C2416]",
-    page: "bg-white/95",
-    border: "border-candy/30",
-    accent: "#FF5C8A",
-    label: "Kids",
-    fontClass: "font-baloo",
-  },
-};
-
-function SinglePageView({
-  page,
-  fontSize,
-  lineHeight,
-  theme,
-  pageNumber,
-  totalPages,
-}: {
-  page: Page;
-  fontSize: FontSize;
-  lineHeight: LineHeight;
-  theme: Theme;
-  pageNumber: number;
-  totalPages: number;
-}) {
-  const t = themeMap[theme];
-  const [failedImageUrl, setFailedImageUrl] = useState<string | null>(null);
-  const imageFailed = Boolean(page.imageUrl && failedImageUrl === page.imageUrl);
-  const htmlContent = useMemo(() => {
-    return renderStoryMarkdown(page.content || "");
-  }, [page.content]);
-
-  return (
-    <div
-      className={`relative h-full min-h-0 flex flex-col ${t.page} ${t.text} rounded-xl overflow-hidden shadow-pop`}
-      role="region"
-      aria-label={`Page ${pageNumber} of ${totalPages}`}
-    >
-      <div className="flex items-center justify-between px-5 pt-4 pb-1 select-none">
-        <span className="text-[11px] font-medium opacity-40 tracking-widest uppercase">
-          {pageNumber === 1 ? "Title Page" : `Page ${pageNumber}`}
-        </span>
-        <span className="text-[11px] opacity-40">
-          {pageNumber} / {totalPages}
-        </span>
-      </div>
-
-      <div className="flex-1 min-h-0 overflow-y-auto px-5 py-3 scrollbar-thin">
-        {page.imageUrl && !imageFailed && (
-          <motion.div
-            className="mb-6"
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <div className="relative rounded-xl overflow-hidden shadow-md bg-black/5">
-              <img
-                src={page.imageUrl}
-                alt={page.imageDescription || `Illustration for page ${page.number}`}
-                className="w-full h-auto object-contain max-h-[55vh] min-h-[280px] rounded-xl"
-                loading="lazy"
-                decoding="async"
-                onError={() => setFailedImageUrl(page.imageUrl || null)}
-              />
-            </div>
-            {/* The description stays on the img's alt text for screen readers;
-                showing it as a caption breaks the storybook illusion. */}
-          </motion.div>
-        )}
-
-        <div
-          className={`reader-story-prose ${pageNumber === 1 ? "reader-story-prose--opening" : ""} ${t.fontClass} ${fontSizeMap[fontSize]} ${lineHeightMap[lineHeight]}`}
-          dangerouslySetInnerHTML={{ __html: htmlContent }}
-        />
-      </div>
-
-      <div className="px-5 pb-4 pt-1">
-        <div className="flex items-center justify-center gap-2">
-          <div className={`h-px flex-1 ${theme === "dark" ? "bg-gray-700" : "bg-stone-200"}`} />
-          <span className="text-[11px] opacity-30 font-serif">{pageNumber}</span>
-          <div className={`h-px flex-1 ${theme === "dark" ? "bg-gray-700" : "bg-stone-200"}`} />
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function ProgressRing({ percent, color, size = 36 }: { percent: number; color: string; size?: number }) {
-  const stroke = 3;
-  const radius = (size - stroke) / 2;
-  const circumference = 2 * Math.PI * radius;
-  const offset = circumference - (percent / 100) * circumference;
-  return (
-    <svg width={size} height={size} className="shrink-0" aria-hidden>
-      <circle
-        cx={size / 2}
-        cy={size / 2}
-        r={radius}
-        fill="none"
-        stroke="currentColor"
-        strokeOpacity={0.15}
-        strokeWidth={stroke}
-      />
-      <motion.circle
-        cx={size / 2}
-        cy={size / 2}
-        r={radius}
-        fill="none"
-        stroke={color}
-        strokeWidth={stroke}
-        strokeLinecap="round"
-        strokeDasharray={circumference}
-        initial={{ strokeDashoffset: circumference }}
-        animate={{ strokeDashoffset: offset }}
-        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        transform={`rotate(-90 ${size / 2} ${size / 2})`}
-      />
-      <text
-        x="50%"
-        y="50%"
-        textAnchor="middle"
-        dy="0.35em"
-        fontSize="9"
-        fontWeight="700"
-        fill={color}
-      >
-        {Math.round(percent)}%
-      </text>
-    </svg>
-  );
-}
-
-function KidsModeToggle({
-  isDark,
-  theme,
-  setTheme,
-}: {
-  isDark: boolean;
-  theme: Theme;
-  setTheme: (t: Theme) => void;
-}) {
-  const kidsMode = useUiStore((s) => s.kidsMode);
-  const setKidsMode = useUiStore((s) => s.setKidsMode);
-  const previousThemeRef = useRef<Exclude<Theme, "kids">>(
-    theme === "kids" ? "parchment" : theme,
-  );
-
-  useEffect(() => {
-    if (theme !== "kids") previousThemeRef.current = theme;
-  }, [theme]);
-
-  const handleToggle = () => {
-    const next = !kidsMode;
-    setKidsMode(next);
-    if (next) {
-      if (theme !== "kids") previousThemeRef.current = theme;
-      setTheme("kids");
-    } else {
-      setTheme(previousThemeRef.current);
-    }
-  };
-
-  return (
-    <button
-      type="button"
-      onClick={handleToggle}
-      className={`flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${
-        kidsMode
-          ? "bg-candy-soft text-candy-ink shadow-sticker-candy"
-          : isDark
-            ? "text-gray-300 hover:bg-gray-800"
-            : "text-ink-soft hover:bg-gray-100"
-      }`}
-      aria-label="Kids mode — larger text and warmer colors"
-      aria-pressed={kidsMode}
-      title="Kids mode"
-    >
-      Kids mode
-    </button>
-  );
-}
-
-function ThemeMenu({
-  theme,
-  setTheme,
-  accent,
-}: {
-  theme: Theme;
-  setTheme: (t: Theme) => void;
-  accent: string;
-}) {
-  const [open, setOpen] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-  const setKidsMode = useUiStore((s) => s.setKidsMode);
-
-  useEffect(() => {
-    const onClick = (e: MouseEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
-    };
-    document.addEventListener("mousedown", onClick);
-    return () => document.removeEventListener("mousedown", onClick);
-  }, []);
-
-  return (
-    <div className="relative" ref={ref}>
-      <button
-        onClick={() => setOpen((v) => !v)}
-        className={`p-2 rounded-lg transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${theme === "dark" ? "hover:bg-gray-800" : "hover:bg-gray-100"}`}
-        title="Choose theme"
-        aria-label="Choose reading theme"
-        aria-expanded={open}
-      >
-        <Palette size={15} style={{ color: accent }} />
-      </button>
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0, y: -6, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -6, scale: 0.95 }}
-            transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-            className={`absolute right-0 top-full mt-2 w-40 rounded-xl border shadow-pop p-1 z-40 ${
-              theme === "dark" ? "bg-[#1A1A1A] border-gray-700" : "bg-white border-stone-200"
-            }`}
-            role="menu"
-          >
-            {(Object.keys(themeMap) as Theme[]).map((t) => (
-              <button
-                key={t}
-                onClick={() => {
-                  setTheme(t);
-                  setKidsMode(t === "kids");
-                  setOpen(false);
-                }}
-                className={`w-full flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition ${
-                  theme === t
-                    ? theme === "dark"
-                      ? "bg-gray-800 text-white"
-                      : "bg-saffron/10 text-saffron font-semibold"
-                    : theme === "dark"
-                    ? "text-gray-300 hover:bg-gray-800"
-                    : "text-gray-700 hover:bg-gray-100"
-                }`}
-                role="menuitemradio"
-                aria-checked={theme === t}
-              >
-                <span
-                  className="w-3 h-3 rounded-full"
-                  style={{ backgroundColor: themeMap[t].accent }}
-                />
-                {themeMap[t].label}
-              </button>
-            ))}
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
-
-function FontSizeMenu({
-  fontSize,
-  setFontSize,
-  lineHeight,
-  setLineHeight,
-  accent,
-  isDark,
-}: {
-  fontSize: FontSize;
-  setFontSize: (s: FontSize) => void;
-  lineHeight: LineHeight;
-  setLineHeight: (l: LineHeight) => void;
-  accent: string;
-  isDark: boolean;
-}) {
-  const [open, setOpen] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const onClick = (e: MouseEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
-    };
-    document.addEventListener("mousedown", onClick);
-    return () => document.removeEventListener("mousedown", onClick);
-  }, []);
-
-  return (
-    <div className="relative" ref={ref}>
-      <button
-        onClick={() => setOpen((v) => !v)}
-        className={`p-2 rounded-lg transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${isDark ? "hover:bg-gray-800" : "hover:bg-gray-100"}`}
-        title="Text settings"
-        aria-label="Text settings"
-        aria-expanded={open}
-      >
-        <Type size={15} style={{ color: accent }} />
-      </button>
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0, y: -6, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -6, scale: 0.95 }}
-            transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-            className={`absolute right-0 top-full mt-2 w-52 rounded-xl border shadow-pop p-3 z-40 ${
-              isDark ? "bg-[#1A1A1A] border-gray-700" : "bg-white border-stone-200"
-            }`}
-          >
-            <p className={`text-[10px] font-semibold uppercase tracking-wider mb-2 ${isDark ? "text-gray-400" : "text-gray-500"}`}>
-              Font size
-            </p>
-            <div className={`flex items-center rounded-lg p-0.5 mb-3 ${isDark ? "bg-gray-800" : "bg-gray-100"}`}>
-              {(["sm", "md", "lg"] as FontSize[]).map((size) => (
-                <button
-                  key={size}
-                  onClick={() => setFontSize(size)}
-                  className={`flex-1 py-1 rounded-md text-xs font-medium transition ${
-                    fontSize === size
-                      ? isDark
-                        ? "bg-gray-700 shadow-sm text-white"
-                        : "bg-white shadow-sm text-gray-900"
-                      : isDark
-                      ? "text-gray-400 hover:text-gray-200"
-                      : "text-gray-500 hover:text-gray-700"
-                  }`}
-                >
-                  {size === "sm" ? "Small" : size === "md" ? "Medium" : "Large"}
-                </button>
-              ))}
-            </div>
-            <p className={`text-[10px] font-semibold uppercase tracking-wider mb-2 ${isDark ? "text-gray-400" : "text-gray-500"}`}>
-              Line spacing
-            </p>
-            <div className={`flex items-center rounded-lg p-0.5 ${isDark ? "bg-gray-800" : "bg-gray-100"}`}>
-              {(["compact", "normal", "comfortable"] as LineHeight[]).map((lh) => (
-                <button
-                  key={lh}
-                  onClick={() => setLineHeight(lh)}
-                  className={`flex-1 py-1 rounded-md text-[11px] font-medium transition ${
-                    lineHeight === lh
-                      ? isDark
-                        ? "bg-gray-700 shadow-sm text-white"
-                        : "bg-white shadow-sm text-gray-900"
-                      : isDark
-                      ? "text-gray-400 hover:text-gray-200"
-                      : "text-gray-500 hover:text-gray-700"
-                  }`}
-                >
-                  {lh === "compact" ? "Tight" : lh === "normal" ? "Normal" : "Cozy"}
-                </button>
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
-
-export default function BookReader({ story, onClose }: BookReaderProps) {
-  const [currentPage, setCurrentPage] = useState(0);
+export default function BookReader({
+  story,
+  initialPage = 0,
+  initialView = "title",
+  fetchStarters = fetchStartersFromApi,
+}: BookReaderProps) {
+  const pages = useMemo(() => story.pages || [], [story.pages]);
+  const totalPages = pages.length;
+  const [view, setView] = useState<ReaderView>(initialView);
+  const [currentPage, setCurrentPage] = useState(() => Math.min(Math.max(0, initialPage), Math.max(0, totalPages - 1)));
   const [direction, setDirection] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
-  const [showControls, setShowControls] = useState(true);
-  const [showPageDots, setShowPageDots] = useState(false);
-  const [isMobile, setIsMobile] = useState(false);
-  const [showCelebration, setShowCelebration] = useState(false);
-  const [dragX, setDragX] = useState(0);
-  const controlsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-  const dotsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [qaOpen, setQaOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
+  const settingsButtonRef = useRef<HTMLButtonElement>(null);
+  const qaLauncherRef = useRef<HTMLButtonElement>(null);
+  const wasQaOpen = useRef(false);
+  // Starters are fetched only once the reader has opened Ask this session.
+  const [qaUsed, setQaUsed] = useState(false);
+  const [starterCache, setStarterCache] = useState<Record<string, string[]>>({});
+  const startersInFlight = useRef(new Set<string>());
+  const [selectionChip, setSelectionChip] = useState<SelectionChip | null>(null);
+  const [attachedSelection, setAttachedSelection] = useState<string | null>(null);
 
   const {
     fontSize,
@@ -457,56 +109,161 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
     toggleBookmark,
     bookmarks,
     markFinished,
+    progress,
   } = useReaderStore();
 
   const recordStoryFinished = useUiStore((s) => s.recordStoryFinished);
   const unlockAchievement = useUiStore((s) => s.unlockAchievement);
 
-  const pages = story.pages || [];
-  const totalPages = pages.length;
+  // Swipe only on touch screens, so desktop readers can still select text.
+  const coarsePointer = useMediaQuery("(pointer: coarse)");
+  const desktop = useMediaQuery(DESKTOP_QUERY);
+
   const storyId = story.id || "";
-  const isBookmarked = (bookmarks[storyId] || []).includes(currentPage);
-  const isDark = theme === "dark";
-  const t = themeMap[theme];
+  const empire = empires.find((e) => e.id === story.empireId);
+  const empireName = empire?.name || "the empire";
+  const empireHref = `/empires/${story.empireId}/`;
+  const isBookmarked = view === "reading" && (bookmarks[storyId] || []).includes(currentPage);
+  const t = READER_THEMES[theme] ?? READER_THEMES.palm;
+  const resumePage = progress[storyId]?.page ?? 0;
 
   useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 768);
-    checkMobile();
-    window.addEventListener("resize", checkMobile);
-    return () => window.removeEventListener("resize", checkMobile);
-  }, []);
-
-  useEffect(() => {
+    if (view !== "reading") return;
     savePage(currentPage);
     if (storyId && totalPages > 0) saveProgress(storyId, currentPage + 1, totalPages);
-  }, [currentPage, savePage, saveProgress, storyId, totalPages]);
+  }, [view, currentPage, savePage, saveProgress, storyId, totalPages]);
+
+  useEffect(() => {
+    const onChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener("fullscreenchange", onChange);
+    return () => document.removeEventListener("fullscreenchange", onChange);
+  }, []);
+
+  // Closing the Q&A panel hands focus back to the launcher that opened it.
+  useEffect(() => {
+    if (wasQaOpen.current && !qaOpen) qaLauncherRef.current?.focus({ preventScroll: true });
+    wasQaOpen.current = qaOpen;
+  }, [qaOpen]);
+
+  const openQa = useCallback(() => {
+    setQaUsed(true);
+    setQaOpen(true);
+  }, []);
+
+  // The title page uses page 1's starters; reading uses the current page's.
+  const starterPage = view === "reading" ? currentPage + 1 : 1;
+  const starterKey = `${story.id}:${starterPage}`;
+  useEffect(() => {
+    if (!qaUsed || !story.id || starterCache[starterKey] || startersInFlight.current.has(starterKey)) return;
+    startersInFlight.current.add(starterKey);
+    fetchStarters(story.id, starterPage)
+      .then((list) => {
+        const clean = list.filter((item) => typeof item === "string" && item.trim().length > 0);
+        setStarterCache((cache) => ({ ...cache, [starterKey]: clean }));
+      })
+      .catch(() => {
+        // Starters are optional; the fallback chips stay. Allow a later retry.
+      })
+      .finally(() => startersInFlight.current.delete(starterKey));
+  }, [qaUsed, story.id, starterKey, starterPage, starterCache, fetchStarters]);
+  const pageStarters = starterCache[starterKey];
+
+  // "Ask about this": follow text selections inside the current page's prose.
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed || sel.rangeCount === 0) {
+        setSelectionChip(null);
+        return;
+      }
+      const range = sel.getRangeAt(0);
+      const node = range.commonAncestorContainer;
+      const el = node instanceof Element ? node : node.parentElement;
+      const prose = el?.closest(".reader-story-prose");
+      const text = sel.toString().trim();
+      if (!prose || !containerRef.current?.contains(prose) || !text) {
+        setSelectionChip(null);
+        return;
+      }
+      const rects = range.getClientRects();
+      const last = rects[rects.length - 1] ?? range.getBoundingClientRect();
+      const chipW = 180;
+      const chipH = 48;
+      const x = Math.min(Math.max(8, last.right - chipW / 2), window.innerWidth - chipW - 8);
+      // Below the end of the selection; flip above when it would leave the screen.
+      const below = last.bottom + 10;
+      const y = below + chipH > window.innerHeight - 8 ? Math.max(8, last.top - chipH - 10) : below;
+      setSelectionChip({ text, x, y });
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    const hide = () => setSelectionChip(null);
+    document.addEventListener("selectionchange", schedule);
+    // Any scroll moves the selection out from under the chip.
+    document.addEventListener("scroll", hide, true);
+    window.addEventListener("resize", hide);
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      document.removeEventListener("selectionchange", schedule);
+      document.removeEventListener("scroll", hide, true);
+      window.removeEventListener("resize", hide);
+    };
+  }, []);
+
+  const askAboutSelection = () => {
+    if (!selectionChip) return;
+    setAttachedSelection(selectionChip.text);
+    setSelectionChip(null);
+    openQa();
+  };
+
+  const openAt = useCallback((page: number) => {
+    setDirection(1);
+    setCurrentPage(page);
+    setView("reading");
+  }, []);
 
   const goNext = useCallback(() => {
+    setSelectionChip(null);
+    if (view === "title") {
+      openAt(currentPage);
+      return;
+    }
+    if (view !== "reading") return;
     if (currentPage >= totalPages - 1) {
-      if (!showCelebration && totalPages > 0) {
-        setShowCelebration(true);
+      if (totalPages > 0) {
         markFinished(storyId);
         recordStoryFinished(storyId);
         unlockAchievement("first-story-finished");
         fireConfetti();
+        setDirection(1);
+        setView("finished");
       }
       return;
     }
     setDirection(1);
     setCurrentPage((p) => p + 1);
-  }, [currentPage, totalPages, showCelebration, markFinished, storyId, recordStoryFinished, unlockAchievement]);
+  }, [view, currentPage, totalPages, openAt, markFinished, storyId, recordStoryFinished, unlockAchievement]);
 
   const goPrev = useCallback(() => {
-    if (currentPage > 0) {
-      setDirection(-1);
-      setCurrentPage((p) => p - 1);
+    setSelectionChip(null);
+    setDirection(-1);
+    if (view === "finished") {
+      setView("reading");
+    } else if (view === "reading") {
+      if (currentPage > 0) setCurrentPage((p) => p - 1);
+      else setView("title");
     }
-  }, [currentPage]);
+  }, [view, currentPage]);
 
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (target?.closest("[data-reader-qa='true']")) return;
+      if (e.key === "Escape") setSelectionChip(null);
 
       const isTyping =
         target instanceof HTMLInputElement ||
@@ -514,6 +271,8 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
         target instanceof HTMLSelectElement ||
         target?.isContentEditable;
       if (isTyping) return;
+      // Space on a focused control must activate that control, not turn the page.
+      if (e.key === " " && target?.closest("button, a, [role='button']")) return;
 
       if (e.key === "ArrowRight" || e.key === " ") {
         e.preventDefault();
@@ -521,364 +280,323 @@ export default function BookReader({ story, onClose }: BookReaderProps) {
       } else if (e.key === "ArrowLeft") {
         e.preventDefault();
         goPrev();
-      } else if (e.key === "Escape" && isFullscreen) {
-        setIsFullscreen(false);
       }
     };
     window.addEventListener("keydown", handleKey);
     return () => window.removeEventListener("keydown", handleKey);
-  }, [goNext, goPrev, isFullscreen]);
-
-  const handleMouseMove = () => {
-    setShowControls(true);
-    if (controlsTimeoutRef.current) clearTimeout(controlsTimeoutRef.current);
-    controlsTimeoutRef.current = setTimeout(() => setShowControls(false), 3000);
-  };
+  }, [goNext, goPrev]);
 
   const toggleFullscreen = () => {
     if (!document.fullscreenElement) {
-      containerRef.current?.requestFullscreen();
-      setIsFullscreen(true);
+      containerRef.current?.requestFullscreen().catch(() => setIsFullscreen(false));
     } else {
-      document.exitFullscreen();
-      setIsFullscreen(false);
+      document.exitFullscreen().catch(() => undefined);
     }
   };
 
   const handleDragEnd = (_e: unknown, info: PanInfo) => {
-    setDragX(0);
-    const threshold = 80;
-    if (info.offset.x < -threshold) goNext();
-    else if (info.offset.x > threshold) goPrev();
+    if (info.offset.x < -SWIPE_THRESHOLD) goNext();
+    else if (info.offset.x > SWIPE_THRESHOLD) goPrev();
   };
 
+  const closeSettings = useCallback(() => setSettingsOpen(false), []);
+
   const currentPageData = pages[currentPage];
-  const progressPercent = totalPages > 0 ? ((currentPage + 1) / totalPages) * 100 : 0;
 
   if (!currentPageData) {
     return (
-      <div className={`h-full min-h-0 flex items-center justify-center ${t.bg} ${t.text}`}>
-        <div className="text-center">
-          <BookOpen size={48} className="mx-auto mb-4 opacity-30" />
-          <p className="font-serif text-lg opacity-50">No pages to display</p>
+      <div className={cn("flex h-full min-h-0 items-center justify-center px-6", t.ground, t.text, t.onDark && "on-dark")}>
+        <div className="max-w-sm text-center">
+          <BookOpen className={cn("mx-auto mb-4 size-10", t.soft)} aria-hidden />
+          <p className="font-display text-[1.375rem] font-semibold">This story has no pages yet</p>
+          <p className={cn("mt-2 text-[1.0625rem]", t.soft)}>Try another story from the {empireName}.</p>
+          <Link href={empireHref} className={cn(buttonVariants({ variant: "primary", size: "md" }), "mt-6")}>
+            Back to the {empireName}
+          </Link>
         </div>
       </div>
     );
   }
 
+  const progressValue = view === "title" ? 0 : view === "finished" ? totalPages : currentPage + 1;
+  const progressPercent = totalPages > 0 ? (progressValue / totalPages) * 100 : 0;
+  const statusLabel =
+    view === "title"
+      ? `${totalPages} pages`
+      : view === "finished"
+        ? "Finished"
+        : `Page ${currentPage + 1} of ${totalPages}`;
+  const iconButton = cn(buttonVariants({ variant: "ghost", size: "icon" }), t.ghost, "[&_svg]:size-5");
+
+  const viewProps: ReaderViewProps = {
+    story,
+    t,
+    theme,
+    fontSize,
+    lineHeight,
+    empireName,
+    empireHref,
+    timePeriod: empire?.timePeriod,
+  };
+
   return (
-    <div
-      ref={containerRef}
-      className={`relative w-full h-full min-h-0 ${t.bg} flex flex-col overflow-hidden`}
-      onMouseMove={handleMouseMove}
-      onClick={handleMouseMove}
-    >
-      {/* Top toolbar */}
-      <AnimatePresence>
-        {showControls && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            transition={{ duration: 0.2 }}
-            className={`absolute top-0 left-0 right-0 z-30 flex items-center justify-between px-3 sm:px-4 py-2.5 ${
-              isDark ? "bg-[#1A1A1A]/90" : "bg-white/85"
-            } backdrop-blur-xl border-b ${t.border}`}
-          >
-            <div className="flex items-center gap-2 min-w-0">
-              {onClose && (
-                <button
-                  onClick={onClose}
-                  className="p-2 -ml-1 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50"
-                  aria-label="Close book"
-                >
-                  <X size={18} className={t.text} />
-                </button>
+    <MotionConfig reducedMotion="user">
+      <div
+        ref={containerRef}
+        className={cn("relative flex h-full min-h-0 w-full flex-col overflow-hidden", t.ground, t.text, t.onDark && "on-dark")}
+      >
+        <header className={cn("relative z-30 shrink-0 border-b", t.page, t.line)}>
+          <div className="flex h-14 items-center gap-1 px-1.5 sm:gap-2 sm:px-3 [@media(orientation:landscape)_and_(max-height:520px)]:h-12">
+            <Link
+              href={empireHref}
+              className={cn(iconButton, "lg:w-auto lg:gap-2 lg:px-3")}
+              aria-label={`Back to the ${empireName}`}
+            >
+              <ArrowLeft aria-hidden />
+              <span className="hidden text-[0.95rem] font-semibold lg:inline">{empireName}</span>
+            </Link>
+            <span className={cn("hidden h-6 w-px shrink-0 lg:block", t.onDark ? "bg-white/15" : "bg-ink/15")} aria-hidden />
+            <div className="min-w-0 flex-1 px-1 lg:px-2">
+              <p className="truncate font-display text-[1.0625rem] font-semibold leading-tight tracking-[-0.01em] sm:text-[1.15rem]">
+                {story.title}
+              </p>
+              <p className={cn("truncate text-sm leading-tight", t.soft)} aria-live="polite">
+                {statusLabel}
+              </p>
+            </div>
+            <Link
+              href="/disclaimer/"
+              className={cn(
+                "hidden shrink-0 items-center rounded-full border px-3 py-1 text-sm font-semibold transition-colors md:inline-flex",
+                t.outline,
               )}
-              <div className="min-w-0 flex items-center gap-2">
-                <div className="min-w-0 hidden sm:block">
-                  <h2 className={`font-serif text-sm font-bold ${t.text} truncate`}>
-                    {story.title}
-                  </h2>
-                  {story.subtitle && (
-                    <p className={`text-xs opacity-60 truncate`}>{story.subtitle}</p>
-                  )}
-                </div>
-                <Link
-                  href="/disclaimer/"
-                  className={`shrink-0 inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold transition hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${
-                    isDark
-                      ? "border-saffron/40 bg-saffron/15 text-sunshine"
-                      : "border-sunshine/40 bg-sunshine-soft text-sunshine-ink"
-                  }`}
-                  aria-label="This story is AI-generated fiction. Learn more on our disclaimer page."
-                >
-                  AI fiction
-                </Link>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-0.5 sm:gap-1">
-              <ProgressRing percent={progressPercent} color={t.accent} size={36} />
-
-              <FontSizeMenu
-                fontSize={fontSize}
-                setFontSize={setFontSize}
-                lineHeight={lineHeight}
-                setLineHeight={setLineHeight}
-                accent={t.accent}
-                isDark={isDark}
+              aria-label="This story is AI-generated fiction. Read the disclaimer."
+            >
+              AI fiction
+            </Link>
+            <button
+              ref={settingsButtonRef}
+              type="button"
+              onClick={() => setSettingsOpen((v) => !v)}
+              className={cn(iconButton, settingsOpen && (t.onDark ? "bg-white/10" : "bg-black/[0.06]"))}
+              aria-label="Reading settings"
+              aria-haspopup="dialog"
+              aria-expanded={settingsOpen}
+            >
+              <Settings2 aria-hidden />
+            </button>
+            <button
+              type="button"
+              onClick={() => toggleBookmark(storyId, currentPage)}
+              disabled={view !== "reading"}
+              className={iconButton}
+              aria-label={isBookmarked ? `Remove bookmark from page ${currentPage + 1}` : `Bookmark page ${currentPage + 1}`}
+              aria-pressed={isBookmarked}
+            >
+              <Bookmark
+                aria-hidden
+                className={cn(
+                  isBookmarked && (t.onDark ? "fill-turmeric text-turmeric" : "fill-madder text-madder"),
+                )}
               />
+            </button>
+            <button
+              type="button"
+              onClick={toggleFullscreen}
+              className={cn(iconButton, "hidden sm:inline-flex")}
+              aria-label={isFullscreen ? "Exit full screen" : "Full screen"}
+              aria-pressed={isFullscreen}
+            >
+              {isFullscreen ? <Minimize aria-hidden /> : <Maximize aria-hidden />}
+            </button>
+          </div>
 
-              <KidsModeToggle isDark={isDark} theme={theme} setTheme={setTheme} />
-
-              <ThemeMenu theme={theme} setTheme={setTheme} accent={t.accent} />
-
-              <button
-                onClick={() => toggleBookmark(storyId, currentPage)}
-                className={`p-2 rounded-lg transition focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${isDark ? "hover:bg-gray-800" : "hover:bg-gray-100"}`}
-                title="Bookmark this page"
-                aria-label={isBookmarked ? "Remove bookmark" : "Bookmark this page"}
-                aria-pressed={isBookmarked}
-              >
-                <motion.div
-                  key={isBookmarked ? "filled" : "outline"}
-                  initial={{ scale: 0.4, rotate: -30, opacity: 0 }}
-                  animate={{ scale: 1, rotate: 0, opacity: 1 }}
-                  transition={{ type: "spring", stiffness: 500, damping: 12 }}
-                  whileTap={{ scale: 0.85 }}
-                >
-                  <Bookmark size={15} className={isBookmarked ? "fill-saffron text-saffron" : t.text} />
-                </motion.div>
-              </button>
-
-              <button
-                onClick={toggleFullscreen}
-                className={`p-2 rounded-lg transition hidden sm:flex focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/50 ${isDark ? "hover:bg-gray-800" : "hover:bg-gray-100"}`}
-                title="Fullscreen"
-                aria-label="Toggle fullscreen"
-              >
-                {isFullscreen ? <Minimize size={15} className={t.text} /> : <Maximize size={15} className={t.text} />}
-              </button>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      {/* Page content with swipe + depth turn */}
-      <div className="flex-1 min-h-0 flex items-center justify-center p-3 sm:p-4 md:p-6 pt-14 pb-14" style={{ perspective: "1500px" }}>
-        <div className={`relative w-full h-full min-h-0 max-h-full ${isMobile ? "max-w-lg" : "max-w-5xl"}`} style={{ transformStyle: "preserve-3d" }}>
-          <motion.div
-            key={currentPage}
-            custom={direction}
-            drag="x"
-            dragConstraints={{ left: 0, right: 0 }}
-            dragElastic={0.2}
-            onDrag={(_, info) => setDragX(info.offset.x)}
-            onDragEnd={handleDragEnd}
-            initial={{ opacity: 0, x: direction > 0 ? 80 : direction < 0 ? -80 : 0, rotateY: direction > 0 ? 25 : direction < 0 ? -25 : 0 }}
-            animate={{ opacity: 1, x: dragX, rotateY: 0 }}
-            exit={{ opacity: 0, x: direction > 0 ? -80 : 80, rotateY: direction > 0 ? -25 : 25 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="h-full min-h-0 cursor-grab active:cursor-grabbing"
-            style={{ transformStyle: "preserve-3d" }}
+          <div
+            className={cn("absolute inset-x-0 -bottom-px h-[3px]", t.track)}
+            role="progressbar"
+            aria-label="Reading progress"
+            aria-valuemin={0}
+            aria-valuemax={totalPages}
+            aria-valuenow={progressValue}
+            aria-valuetext={view === "title" ? "Not started" : view === "finished" ? "Finished" : statusLabel}
           >
-            <SinglePageView
-              page={currentPageData}
-              fontSize={fontSize}
-              lineHeight={lineHeight}
-              theme={theme}
-              pageNumber={currentPage + 1}
-              totalPages={totalPages}
+            <div
+              className="h-full rounded-r-full bg-turmeric transition-[width] duration-300 ease-out"
+              style={{ width: `${progressPercent}%` }}
             />
-          </motion.div>
+          </div>
+
+          <AnimatePresence>
+            {settingsOpen && (
+              <ReaderSettings
+                t={t}
+                theme={theme}
+                fontSize={fontSize}
+                lineHeight={lineHeight}
+                setTheme={setTheme}
+                setFontSize={setFontSize}
+                setLineHeight={setLineHeight}
+                onClose={closeSettings}
+                triggerRef={settingsButtonRef}
+              />
+            )}
+          </AnimatePresence>
+        </header>
+
+        <div className="flex min-h-0 flex-1">
+          <div className="@container relative min-h-0 min-w-0 flex-1 sm:p-4 lg:px-20 lg:py-6 xl:p-6 [@media(orientation:landscape)_and_(max-height:520px)]:p-0">
+            <AnimatePresence mode="wait" initial={false} custom={direction}>
+              <motion.div
+                key={view === "reading" ? `page-${currentPage}` : view}
+                custom={direction}
+                variants={pageTurn}
+                initial="enter"
+                animate="center"
+                exit="exit"
+                transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                drag={coarsePointer ? "x" : false}
+                dragDirectionLock
+                dragConstraints={{ left: 0, right: 0 }}
+                dragElastic={0.2}
+                dragSnapToOrigin
+                onDragEnd={handleDragEnd}
+                className="h-full min-h-0"
+              >
+                {view === "title" ? (
+                  <TitleView
+                    {...viewProps}
+                    resumePage={resumePage > 1 && resumePage < totalPages ? resumePage : null}
+                    bookmarkPages={[...(bookmarks[storyId] || [])].sort((a, b) => a - b).map((p) => p + 1)}
+                    onStart={() => openAt(0)}
+                    onResume={(page) => openAt(page - 1)}
+                  />
+                ) : view === "finished" ? (
+                  <FinishView
+                    {...viewProps}
+                    onReadAgain={() => {
+                      setDirection(-1);
+                      setCurrentPage(0);
+                      setView("title");
+                    }}
+                    onBack={goPrev}
+                  />
+                ) : (
+                  <PageView
+                    {...viewProps}
+                    page={currentPageData}
+                    pageNumber={currentPage + 1}
+                    totalPages={totalPages}
+                    onPrev={goPrev}
+                    onNext={goNext}
+                    showAsk={!desktop}
+                    onAsk={openQa}
+                    qaOpen={qaOpen}
+                    qaLauncherRef={qaLauncherRef}
+                  />
+                )}
+              </motion.div>
+            </AnimatePresence>
+
+            {view === "reading" && (
+              <>
+                <EdgeZone side="left" onClick={goPrev} onDark={t.onDark} />
+                <EdgeZone side="right" onClick={goNext} onDark={t.onDark} />
+              </>
+            )}
+          </div>
+
+          <ReaderQaHelp
+            story={story}
+            currentPageNumber={currentPage + 1}
+            theme={theme}
+            open={qaOpen}
+            onOpenChange={setQaOpen}
+            variant={desktop ? "window" : "sheet"}
+            starters={pageStarters}
+            selection={attachedSelection}
+            onSelectionClear={() => setAttachedSelection(null)}
+          />
+          {desktop && (
+            // Chat-widget launcher. It sits in the page's right margin above the
+            // nav row (the text page reserves room for it), so it never covers
+            // Next or the text.
+            <button
+              ref={qaLauncherRef}
+              type="button"
+              onClick={() => {
+                setQaUsed(true);
+                setQaOpen((v) => !v);
+              }}
+              aria-expanded={qaOpen}
+              aria-haspopup="dialog"
+              aria-label={qaOpen ? "Close questions" : "Ask about this story"}
+              className={cn(
+                "fixed bottom-[7.5rem] right-6 z-[70] flex h-[5.25rem] w-14 flex-col items-center justify-center gap-1 rounded-full font-sans text-sm font-semibold shadow-float transition-colors",
+                t.onDark
+                  ? "border border-turmeric/80 bg-indigo-raised text-on-dark hover:bg-[#33408A]"
+                  : "bg-indigo text-on-dark hover:bg-indigo-raised",
+              )}
+            >
+              <span className="grid size-10 place-items-center rounded-full bg-palm-soft" aria-hidden>
+                {qaOpen ? (
+                  <X className="size-5 text-ink" />
+                ) : (
+                  <StoryOwl size={30} crown={false} pose="think" animate={false} />
+                )}
+              </span>
+              {qaOpen ? "Close" : "Ask"}
+            </button>
+          )}
+          {selectionChip && view === "reading" && (
+            <button
+              type="button"
+              // Keep the selection alive: a normal mousedown would collapse it before click.
+              onPointerDown={(e) => e.preventDefault()}
+              onClick={askAboutSelection}
+              className={cn(
+                "fixed z-[75] inline-flex h-12 items-center gap-2 rounded-full border pl-1 pr-4 font-sans text-[0.95rem] font-semibold shadow-float transition-colors",
+                t.onDark
+                  ? "border-turmeric/80 bg-indigo-raised text-on-dark hover:bg-[#33408A]"
+                  : "border-white/20 bg-indigo text-on-dark hover:bg-indigo-raised",
+              )}
+              style={{ left: selectionChip.x, top: selectionChip.y }}
+            >
+              <span className="grid size-10 place-items-center rounded-full bg-palm-soft" aria-hidden>
+                <StoryOwl size={28} crown={false} pose="think" animate={false} />
+              </span>
+              {getOwlStrings().askAboutSelection}
+            </button>
+          )}
         </div>
       </div>
+    </MotionConfig>
+  );
+}
 
-      {/* Bottom navigation */}
-      <AnimatePresence>
-        {showControls && (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: 20 }}
-            transition={{ duration: 0.2 }}
-            className={`absolute bottom-0 left-0 right-0 z-30 flex items-center justify-between px-3 sm:px-4 py-2.5 ${
-              isDark ? "bg-[#1A1A1A]/90" : "bg-white/85"
-            } backdrop-blur-xl border-t ${t.border}`}
-          >
-            <motion.button
-              whileTap={{ scale: 0.94 }}
-              onClick={goPrev}
-              disabled={currentPage === 0}
-              className={`flex items-center gap-1 px-2 sm:px-3 py-2 rounded-lg text-sm font-medium transition ${
-                currentPage === 0
-                  ? "opacity-30 cursor-not-allowed"
-                  : isDark
-                  ? "hover:bg-gray-800"
-                  : "hover:bg-gray-100"
-              } ${t.text}`}
-              aria-label="Previous page"
-            >
-              <ChevronLeft size={16} />
-              <span className="hidden sm:inline">Previous</span>
-            </motion.button>
-
-            <div
-              className="flex-1 mx-3 sm:mx-4 max-w-xs sm:max-w-md cursor-pointer"
-              onClick={() => {
-                setShowPageDots((v) => !v);
-                if (dotsTimeoutRef.current) clearTimeout(dotsTimeoutRef.current);
-                dotsTimeoutRef.current = setTimeout(() => setShowPageDots(false), 4000);
-              }}
-            >
-              <div className={`h-2 rounded-full ${isDark ? "bg-gray-800" : "bg-gray-200"}`}>
-                <motion.div
-                  className="h-2 rounded-full"
-                  style={{ background: `linear-gradient(90deg, ${t.accent}, ${t.accent}CC)` }}
-                  animate={{ width: `${progressPercent}%` }}
-                  transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                />
-              </div>
-              <div className="flex items-center justify-center gap-2 mt-1">
-                <p className={`text-[11px] opacity-60 ${t.text}`}>
-                  Page {currentPage + 1} of {totalPages}
-                </p>
-                {totalPages - currentPage - 1 > 0 && (
-                  <motion.span
-                    key={totalPages - currentPage - 1}
-                    initial={{ scale: 0.6, opacity: 0 }}
-                    animate={{ scale: 1, opacity: 1 }}
-                    transition={{ type: "spring", stiffness: 400, damping: 15 }}
-                    className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                      isDark ? "bg-gray-800 text-saffron" : "bg-sunshine-soft text-sunshine-ink"
-                    }`}
-                  >
-                    {totalPages - currentPage - 1} {totalPages - currentPage - 1 === 1 ? "page" : "pages"} left
-                  </motion.span>
-                )}
-              </div>
-
-              <AnimatePresence>
-                {showPageDots && (
-                  <motion.div
-                    initial={{ opacity: 0, height: 0 }}
-                    animate={{ opacity: 1, height: "auto" }}
-                    exit={{ opacity: 0, height: 0 }}
-                    className={`mt-2 flex flex-wrap gap-1.5 justify-center rounded-lg p-2 ${
-                      isDark ? "bg-gray-800/80" : "bg-stone-50"
-                    }`}
-                  >
-                    {pages.map((_, i) => (
-                      <button
-                        key={i}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setDirection(i > currentPage ? 1 : -1);
-                          setCurrentPage(i);
-                          setShowPageDots(false);
-                        }}
-                        className={`w-2 h-2 rounded-full transition-all ${
-                          i === currentPage
-                            ? "bg-saffron scale-125"
-                            : i < currentPage
-                            ? "bg-saffron/40"
-                            : isDark
-                            ? "bg-gray-600 hover:bg-gray-500"
-                            : "bg-stone-300 hover:bg-stone-400"
-                        }`}
-                        aria-label={`Go to page ${i + 1}`}
-                      />
-                    ))}
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-
-            <motion.button
-              whileTap={{ scale: 0.94 }}
-              onClick={goNext}
-              className={`flex items-center gap-1 px-2 sm:px-3 py-2 rounded-lg text-sm font-medium transition ${
-                isDark ? "hover:bg-gray-800" : "hover:bg-gray-100"
-              } ${t.text}`}
-              aria-label="Next page"
-            >
-              <span className="hidden sm:inline">
-                {currentPage >= totalPages - 1 ? "Finish" : "Next"}
-              </span>
-              <ChevronRight size={16} />
-            </motion.button>
-          </motion.div>
+/**
+ * Click zones in the gutters beside the page on desktop. Hidden from the tab
+ * order and from assistive tech: the labelled buttons under the text do the
+ * same job.
+ */
+function EdgeZone({ side, onClick, onDark }: { side: "left" | "right"; onClick: () => void; onDark: boolean }) {
+  const Icon = side === "left" ? ChevronLeft : ChevronRight;
+  return (
+    <button
+      type="button"
+      tabIndex={-1}
+      aria-hidden
+      onClick={onClick}
+      className={cn(
+        "group absolute inset-y-0 z-10 hidden w-16 cursor-pointer items-center justify-center lg:flex xl:w-6 xl:[&_svg]:size-5",
+        side === "left" ? "left-0" : "right-0",
+      )}
+    >
+      <Icon
+        className={cn(
+          "size-8 opacity-0 transition-opacity duration-150 group-hover:opacity-70",
+          onDark ? "text-on-dark-soft" : "text-ink-soft",
         )}
-      </AnimatePresence>
-
-      {/* Celebration overlay */}
-      <AnimatePresence>
-        {showCelebration && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/40 backdrop-blur-sm p-4"
-            onClick={() => setShowCelebration(false)}
-          >
-            <motion.div
-              initial={{ scale: 0.7, y: 30, opacity: 0 }}
-              animate={{ scale: 1, y: 0, opacity: 1 }}
-              exit={{ scale: 0.8, opacity: 0 }}
-              transition={{ type: "spring", stiffness: 220, damping: 18 }}
-              className="rounded-3xl bg-white p-8 sm:p-10 text-center shadow-sticker-lg max-w-md"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <motion.div
-                animate={{ y: [0, -8, 0], rotate: [0, -5, 5, 0] }}
-                transition={{ duration: 1.2, repeat: Infinity, ease: "easeInOut" }}
-                className="mx-auto mb-4 inline-block"
-              >
-                <StoryOwl size={80} pose="celebrate" followCursor />
-              </motion.div>
-              <h2 className="font-baloo text-2xl sm:text-3xl font-extrabold text-indiaNavy mb-2">
-                You finished the story!
-              </h2>
-              <p className="text-ink-soft mb-6">
-                Hooray! You read <strong className="text-ink">{story.title}</strong> from cover to cover.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 justify-center">
-                <button
-                  onClick={() => setShowCelebration(false)}
-                  className="rounded-2xl border-2 border-candy px-5 py-2.5 text-candy-ink font-bold shadow-sticker-candy hover:bg-candy hover:text-white transition"
-                >
-                  Read again
-                </button>
-                {onClose && (
-                  <button
-                    onClick={onClose}
-                    className="rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-5 py-2.5 text-white font-bold shadow-sticker hover:shadow-sticker-lg transition"
-                  >
-                    Pick another adventure
-                  </button>
-                )}
-              </div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      <ReaderQaHelp story={story} currentPageNumber={currentPage + 1} theme={theme} />
-
-      {/* Touch zones */}
-      <button
-        className="absolute left-0 top-16 bottom-16 w-12 sm:w-16 z-20 cursor-pointer bg-transparent focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/40"
-        onClick={goPrev}
-        aria-label="Previous page touch zone"
-        tabIndex={-1}
       />
-      <button
-        className="absolute right-0 top-16 bottom-16 w-12 sm:w-16 z-20 cursor-pointer bg-transparent focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron/40"
-        onClick={goNext}
-        aria-label="Next page touch zone"
-        tabIndex={-1}
-      />
-    </div>
+    </button>
   );
 }

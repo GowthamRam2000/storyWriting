@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "framer-motion";
-import { BookOpenCheck, ExternalLink, Loader2, Sparkles } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { BookOpenCheck, ExternalLink, Loader2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import {
   acknowledgeCurrentFictionNotice,
   FICTION_NOTICE_VERSION,
@@ -21,6 +22,11 @@ export default function FirstLoginFictionNotice() {
   const pathname = usePathname();
   const [openForUid, setOpenForUid] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
+  const dialogRef = useRef<HTMLElement>(null);
+  // Captured before opening: autoFocus moves focus into the dialog during
+  // commit, before any effect could read what was focused.
+  const restoreFocusRef = useRef<HTMLElement | null>(null);
+  const reduceMotion = useReducedMotion();
   const isAuthRoute = pathname.startsWith("/auth/");
   const open = Boolean(user && openForUid === user.uid && !isAuthRoute);
 
@@ -30,6 +36,9 @@ export default function FirstLoginFictionNotice() {
     }
 
     let active = true;
+    const rememberFocus = () => {
+      restoreFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    };
     const checkNotice = async () => {
       if (window.localStorage.getItem(storageKey(user.uid)) === "acknowledged") {
         return;
@@ -41,11 +50,15 @@ export default function FirstLoginFictionNotice() {
         if (acknowledged) {
           window.localStorage.setItem(storageKey(user.uid), "acknowledged");
         } else {
+          rememberFocus();
           setOpenForUid(user.uid);
         }
       } catch (noticeError) {
         console.error("Failed to check fiction notice acknowledgement", noticeError);
-        if (active) setOpenForUid(user.uid);
+        if (active) {
+          rememberFocus();
+          setOpenForUid(user.uid);
+        }
       }
     };
 
@@ -61,6 +74,7 @@ export default function FirstLoginFictionNotice() {
     document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = previousOverflow;
+      restoreFocusRef.current?.focus();
     };
   }, [open]);
 
@@ -81,84 +95,100 @@ export default function FirstLoginFictionNotice() {
     }
   };
 
+  // Consent gate: there is deliberately no Escape or backdrop dismissal, since
+  // closing without acknowledging would only bring the notice back next visit.
+  // Tab is kept inside the dialog instead.
+  const trapFocus = (event: React.KeyboardEvent<HTMLElement>) => {
+    event.stopPropagation();
+    if (event.key !== "Tab" || !dialogRef.current) return;
+    const focusable = Array.from(
+      dialogRef.current.querySelectorAll<HTMLElement>('a[href], button:not([disabled])'),
+    );
+    if (focusable.length === 0) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  };
+
   return (
     <AnimatePresence>
       {open && (
         <motion.div
-          className="fixed inset-0 z-[200] flex items-end justify-center overflow-y-auto bg-indiaNavy/55 p-3 backdrop-blur-sm sm:items-center sm:p-6"
+          className="fixed inset-0 z-[200] overflow-y-auto overscroll-contain bg-indigo-night/70 backdrop-blur-[2px]"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
+          transition={{ duration: reduceMotion ? 0 : 0.2 }}
           role="presentation"
         >
-          <motion.section
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="fiction-notice-title"
-            aria-describedby="fiction-notice-description"
-            initial={{ opacity: 0, y: 32, scale: 0.97 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.98 }}
-            transition={{ type: "spring", stiffness: 300, damping: 28 }}
-            onKeyDown={(event) => event.stopPropagation()}
-            className="relative w-full max-w-lg overflow-hidden rounded-card border-2 border-white/80 bg-white shadow-sticker-lg"
-          >
-            <div className="relative overflow-hidden border-b-2 border-saffron/20 bg-[#FFF4D8] px-5 py-6 text-center sm:px-8 sm:py-7">
-              <motion.div
-                aria-hidden="true"
-                className="absolute left-7 top-5 text-saffron/40"
-                animate={{ rotate: [0, 8, -5, 0], scale: [1, 1.08, 1] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              >
-                <Sparkles size={26} />
-              </motion.div>
-              <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full border-2 border-saffron/25 bg-white text-saffron shadow-sticker">
-                <BookOpenCheck size={29} strokeWidth={2.2} />
-              </div>
-              <h2 id="fiction-notice-title" className="font-baloo text-2xl font-extrabold text-indiaNavy sm:text-3xl">
-                A note before the story begins
-              </h2>
-              <p className="mt-1 font-baloo text-sm font-semibold text-ink-soft">
-                Read, imagine, enjoy — and remember that a story is not a history book.
-              </p>
-            </div>
-
-            <div className="space-y-5 px-5 py-5 sm:px-8 sm:py-6">
-              <div id="fiction-notice-description" className="space-y-3 text-sm leading-relaxed text-ink sm:text-base">
-                <p>
-                  The stories and illustrations on Indian Empires are <strong>AI-generated works of historical fiction</strong>.
-                  They are inspired by real empires, places, and cultures, but characters, conversations,
-                  events, and images may be invented, simplified, or inaccurate.
-                </p>
-                <p className="rounded-lg border border-saffron/25 bg-cream px-4 py-3 font-semibold">
-                  Please do not treat these stories as historical facts or use them as a replacement for
-                  textbooks, museums, libraries, or other trusted sources.
-                </p>
+          <div className="flex min-h-full items-end justify-center p-3 sm:items-center sm:p-6">
+            <motion.section
+              ref={dialogRef}
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="fiction-notice-title"
+              aria-describedby="fiction-notice-description"
+              initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
+              transition={{ duration: reduceMotion ? 0 : 0.24, ease: [0.22, 1, 0.36, 1] }}
+              onKeyDown={trapFocus}
+              className="w-full max-w-[36rem] overflow-hidden rounded-[var(--radius-card)] bg-paper shadow-float"
+            >
+              <div className="on-dark flex items-start gap-4 bg-indigo px-5 py-5 text-on-dark sm:px-8 sm:py-6">
+                <BookOpenCheck className="mt-1 size-7 shrink-0 text-turmeric" strokeWidth={2} aria-hidden />
+                <div>
+                  <h2
+                    id="fiction-notice-title"
+                    className="font-display text-[1.6rem] font-bold leading-tight tracking-[-0.015em] text-on-dark sm:text-[1.85rem]"
+                  >
+                    A note before the story begins
+                  </h2>
+                  <p className="mt-1 text-[0.95rem] text-on-dark-soft">
+                    Read, imagine, enjoy — and remember that a story is not a history book.
+                  </p>
+                </div>
               </div>
 
-              <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
-                <Link
-                  href="/disclaimer/"
-                  target="_blank"
-                  className="inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-sm font-bold text-indiaNavy transition hover:bg-cream focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-saffron/30"
-                >
-                  Read the full disclaimer
-                  <ExternalLink size={15} aria-hidden="true" />
-                </Link>
-                <motion.button
-                  type="button"
-                  autoFocus
-                  whileTap={{ scale: 0.97 }}
-                  onClick={acknowledge}
-                  disabled={saving}
-                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-indiaNavy px-5 py-2.5 font-baloo text-sm font-bold text-white shadow-sticker transition hover:bg-indiaNavy/90 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-saffron/40 disabled:cursor-wait disabled:opacity-65"
-                >
-                  {saving && <Loader2 size={17} className="animate-spin" aria-hidden="true" />}
-                  {saving ? "Saving..." : "I understand — start reading"}
-                </motion.button>
+              <div className="px-5 py-6 sm:px-8 sm:py-7">
+                <div id="fiction-notice-description" className="max-w-[60ch] space-y-4 text-[1.0625rem] leading-relaxed text-ink">
+                  <p>
+                    The stories and illustrations on Indian Empires are{" "}
+                    <strong className="font-semibold">AI-generated works of historical fiction</strong>. They are
+                    inspired by real empires, places, and cultures, but characters, conversations, events, and
+                    images may be invented, simplified, or inaccurate.
+                  </p>
+                  <p className="border-l-[3px] border-turmeric bg-limewash py-3 pl-4 pr-3 font-semibold">
+                    Please do not treat these stories as historical facts or use them as a replacement for
+                    textbooks, museums, libraries, or other trusted sources.
+                  </p>
+                </div>
+
+                <div className="mt-7 flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between">
+                  <Link
+                    href="/disclaimer/"
+                    target="_blank"
+                    rel="noopener"
+                    className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-md font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink sm:justify-start"
+                  >
+                    Read the full disclaimer
+                    <ExternalLink className="size-4" aria-hidden />
+                    <span className="sr-only">(opens in a new tab)</span>
+                  </Link>
+                  <Button type="button" size="lg" autoFocus onClick={acknowledge} disabled={saving} className="disabled:cursor-wait">
+                    {saving && <Loader2 className="size-5 animate-spin" aria-hidden />}
+                    {saving ? "Saving" : "I understand, start reading"}
+                  </Button>
+                </div>
               </div>
-            </div>
-          </motion.section>
+            </motion.section>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>

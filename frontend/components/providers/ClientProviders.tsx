@@ -65,13 +65,19 @@ export default function ClientProviders({
         position="top-right"
         toastOptions={{
           duration: 4500,
+          // Paper toast in the design-system palette (DESIGN.md): ink text,
+          // line border, the shadow-float used for anything lifted off the page.
           style: {
-            background: "#fff",
-            color: "#171717",
-            border: "1px solid #e7e5e4",
-            borderRadius: "1rem",
-            boxShadow: "0 4px 16px rgba(15,23,42,0.10), 0 12px 32px rgba(15,23,42,0.08)",
+            background: "var(--color-paper)",
+            color: "var(--color-ink)",
+            border: "1px solid var(--color-line)",
+            borderRadius: "var(--radius-card)",
+            boxShadow: "var(--shadow-float)",
+            fontSize: "0.95rem",
+            padding: "12px 16px",
           },
+          success: { iconTheme: { primary: "#0B7A6F", secondary: "#FFFFFF" } },
+          error: { iconTheme: { primary: "#A8322A", secondary: "#FFFFFF" } },
         }}
       />
       {!isReaderRoute && <Navbar />}

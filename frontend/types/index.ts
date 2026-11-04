@@ -15,6 +15,7 @@ export interface Story {
   pageCount?: number;
   estimatedReadTimeMin?: number;
   imageUrls?: string[];
+  coverImageUrl?: string | null;
   qaScore?: number;
   qaPassed?: boolean;
   generationStatus?: string;

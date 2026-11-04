@@ -5,7 +5,7 @@ import toast from "react-hot-toast";
 import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import { useUiStore } from "@/stores/uiStore";
-import { AchievementBadge } from "@/components/ui/Badge";
+import { ACHIEVEMENTS, AchievementBadge } from "@/components/ui/Badge";
 
 export default function AchievementToaster() {
   const achievements = useUiStore((s) => s.achievements);
@@ -37,24 +37,25 @@ export default function AchievementToaster() {
       toast.custom(
         (t) => (
           <motion.div
-            initial={{ x: 80, opacity: 0 }}
-            animate={{ x: 0, opacity: 1 }}
-            exit={{ x: 80, opacity: 0 }}
-            className={`relative flex items-center gap-3 rounded-2xl border-2 border-saffron/30 bg-white pr-9 px-4 py-3 shadow-sticker-lg ${
-              t.visible ? "" : "opacity-50"
-            }`}
+            role="status"
+            initial={{ y: -8, opacity: 0 }}
+            animate={{ y: t.visible ? 0 : -8, opacity: t.visible ? 1 : 0 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="relative flex w-[min(22rem,calc(100vw-2rem))] items-center gap-4 rounded-[var(--radius-card)] border border-line bg-paper py-3.5 pl-4 pr-12 text-ink shadow-float"
           >
-            <AchievementBadge achievement={a.id} size="sm" />
-            <div className="pl-2">
-              <p className="text-xs font-bold uppercase tracking-wider text-saffron">Achievement unlocked!</p>
-              <p className="text-sm font-extrabold text-ink font-baloo">Nice work, reader!</p>
+            <AchievementBadge achievement={a.id} size="sm" showLabel={false} />
+            <div className="min-w-0">
+              <p className="font-display text-[1.15rem] font-semibold leading-tight tracking-[-0.01em]">
+                Achievement: {ACHIEVEMENTS[a.id].label}
+              </p>
+              <p className="mt-0.5 text-[0.95rem] text-ink-soft">Added to your reading page.</p>
             </div>
             <button
               onClick={() => toast.dismiss(t.id)}
-              className="absolute top-2 right-2 grid h-6 w-6 place-items-center rounded-full text-ink-soft/50 hover:bg-stone-100 hover:text-ink transition"
+              className="absolute right-1.5 top-1.5 grid size-11 place-items-center rounded-full text-ink-soft transition hover:bg-limewash hover:text-ink"
               aria-label="Dismiss achievement notification"
             >
-              <X size={14} />
+              <X className="size-4" />
             </button>
           </motion.div>
         ),

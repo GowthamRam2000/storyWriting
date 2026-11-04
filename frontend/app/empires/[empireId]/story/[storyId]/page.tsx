@@ -1,8 +1,7 @@
 "use client";
 
-import { useParams } from "next/navigation";
-import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { useParams, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import BookReader from "@/components/reader/BookReader";
@@ -11,22 +10,46 @@ import { empires } from "@/lib/empires";
 import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
 import { apiUrl } from "@/lib/backend-url";
-import { StoryReaderSkeleton } from "@/components/ui/Skeleton";
-import { StoryOwl } from "@/components/icons/StoryOwl";
+import { LeafLoader } from "@/components/ui/LeafLoader";
+import { buttonVariants } from "@/components/ui/button";
 import { useNavigationProgress } from "@/components/ui/NavigationProgress";
+import { cn } from "@/lib/utils";
 
 const LOADING_PHRASES = [
-  "Opening the book…",
-  "Gathering the pages…",
-  "Lighting the lamps…",
-  "Polishing the illustrations…",
-  "Setting the scene…",
+  "Opening the story",
+  "Gathering the pages",
+  "Lighting the lamps",
+  "Laying out the illustrations",
+  "Setting the scene",
 ];
 
+function ReaderMessage({ children }: { children: React.ReactNode }) {
+  return (
+    <main className="flex h-full min-h-0 items-center justify-center overflow-y-auto bg-[#EDE2C4] px-4 py-10">
+      <div className="w-full max-w-md rounded-[var(--radius-card)] border border-[#DCCCA2] bg-[#F8F1DE] p-6 text-ink sm:p-8">
+        {children}
+      </div>
+    </main>
+  );
+}
+
+// useSearchParams needs a Suspense boundary in a client page (Next 16).
 export default function StoryReaderPage() {
+  return (
+    <Suspense fallback={<main className="flex flex-1 items-center justify-center"><LeafLoader label="Opening the story" /></main>}>
+      <StoryReader />
+    </Suspense>
+  );
+}
+
+function StoryReader() {
   const params = useParams<{ empireId: string; storyId: string }>();
   const { empireId, storyId } = params;
+  // ?page=N (1-based) opens straight at that page, e.g. from a bookmark.
+  const requestedPage = Number(useSearchParams().get("page"));
+  const startPage = Number.isInteger(requestedPage) && requestedPage > 0 ? requestedPage : null;
   const empire = empires.find((e) => e.id === empireId);
+  const empireName = empire?.name || "empire";
   const { user, initialized } = useAuthStore();
   const recordStoryOpened = useUiStore((s) => s.recordStoryOpened);
   const start = useNavigationProgress((s) => s.start);
@@ -55,7 +78,7 @@ export default function StoryReaderPage() {
         recordStoryOpened(storyId);
       } catch (err) {
         if (cancelled) return;
-        setError("Could not load the story. Try again later.");
+        setError("The story didn't load. Check your connection and try again in a moment.");
         console.error(err);
       } finally {
         if (cancelled) return;
@@ -78,123 +101,82 @@ export default function StoryReaderPage() {
     return () => window.clearInterval(id);
   }, [loading]);
 
-  if (!initialized) {
+  if (!initialized || (user && loading)) {
     return (
-      <main className="flex h-full min-h-0 flex-col">
-        <StoryReaderSkeleton
-          tint={empire?.color || "#FF9933"}
-          subtitle={LOADING_PHRASES[phraseIndex]}
-        />
+      <main className="flex h-full min-h-0 items-center justify-center bg-[#EDE2C4]">
+        <LeafLoader label={LOADING_PHRASES[phraseIndex]} />
       </main>
     );
   }
+
+  const redirect = `/empires/${empireId}/story/${storyId}/${startPage ? `?page=${startPage}` : ""}`;
 
   if (!user) {
     return (
-      <main className="flex h-full min-h-0 flex-col items-center justify-center bg-cream px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="text-center max-w-md"
-        >
-          <motion.div
-            className="mx-auto mb-4"
-            animate={{ y: [0, -6, 0] }}
-            transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+      <ReaderMessage>
+        <h1 className="font-display text-[1.75rem] font-bold leading-tight tracking-[-0.015em]">Sign in to read</h1>
+        <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-soft">
+          You need a free account to read the full stories.
+        </p>
+        <p className="mt-2 text-[1.0625rem] leading-relaxed text-ink-soft">
+          If you are under 18, a parent or guardian approves your account.
+        </p>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <Link
+            href={`/auth/login/?redirect=${encodeURIComponent(redirect)}`}
+            className={buttonVariants({ variant: "primary", size: "lg" })}
           >
-            <StoryOwl size={72} pose="wave" />
-          </motion.div>
-          <h2 className="font-baloo text-xl font-bold text-ink mb-2">Sign in to read</h2>
-          <p className="text-ink-soft text-sm leading-relaxed mb-2">
-            A free account is needed to read full stories.
-          </p>
-          <p className="text-ink-soft text-sm leading-relaxed mb-4">
-            If you&apos;re under 18, a parent or guardian needs to approve your account.
-          </p>
-          <p className="text-xs text-ink-soft mb-5">
-            <Link href="/about/" className="text-saffron font-semibold hover:underline">
-              About
-            </Link>
-            <span className="mx-2 opacity-40">·</span>
-            <Link href="/terms/" className="text-saffron font-semibold hover:underline">
-              Terms
-            </Link>
-            <span className="mx-2 opacity-40">·</span>
-            <Link href="/disclaimer/" className="text-saffron font-semibold hover:underline">
-              Disclaimer
-            </Link>
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-            <Link
-              href={`/auth/login/?redirect=/empires/${empireId}/story/${storyId}/`}
-              className="inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-5 py-2.5 text-sm font-bold text-white shadow-sticker hover:shadow-sticker-lg transition font-baloo"
-            >
-              Sign in
-            </Link>
-            <Link
-              href={`/auth/register/?redirect=/empires/${empireId}/story/${storyId}/`}
-              className="inline-flex items-center justify-center rounded-2xl border-2 border-saffron/30 bg-white px-5 py-2.5 text-sm font-bold text-ink-soft shadow-sticker hover:border-saffron transition font-baloo"
-            >
-              Create free account
-            </Link>
-          </div>
-        </motion.div>
-      </main>
-    );
-  }
-
-  if (loading) {
-    return (
-      <main className="flex h-full min-h-0 flex-col">
-        <StoryReaderSkeleton
-          tint={empire?.color || "#FF9933"}
-          subtitle={LOADING_PHRASES[phraseIndex]}
-        />
-      </main>
+            Sign in
+          </Link>
+          <Link
+            href={`/auth/register/?redirect=${encodeURIComponent(redirect)}`}
+            className={cn(
+              buttonVariants({ variant: "outline", size: "lg" }),
+              "border-[#D2BF8E] bg-transparent hover:bg-[#EFE5CA]",
+            )}
+          >
+            Create a free account
+          </Link>
+        </div>
+        <p className="mt-6 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink-soft">
+          <Link href="/about/" className="underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink">
+            About
+          </Link>
+          <Link href="/terms/" className="underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink">
+            Terms
+          </Link>
+          <Link href="/disclaimer/" className="underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink">
+            Disclaimer
+          </Link>
+        </p>
+      </ReaderMessage>
     );
   }
 
   if (error || !story) {
     return (
-      <main className="flex h-full min-h-0 items-center justify-center bg-cream px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="text-center max-w-md"
-        >
-          <motion.div
-            className="mx-auto mb-4"
-            initial={{ scale: 0.8, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ type: "spring", stiffness: 200, damping: 14 }}
-          >
-            <StoryOwl size={80} pose="oops" />
-          </motion.div>
-          <h2 className="font-baloo text-xl font-bold text-ink mb-2">This story wandered off</h2>
-          <p className="text-gray-500 mb-6">{error || "We couldn't find this story. Try another one."}</p>
-          <Link
-            href={`/empires/${empireId}/`}
-            className="inline-flex items-center gap-2 rounded-xl bg-saffron px-5 py-2.5 text-white font-semibold shadow-soft hover:bg-[#E68A2E] transition"
-          >
-            <ArrowLeft size={16} />
-            Back to {empire?.name || "empire"}
-          </Link>
-        </motion.div>
-      </main>
+      <ReaderMessage>
+        <h1 className="font-display text-[1.75rem] font-bold leading-tight tracking-[-0.015em]">
+          We couldn&apos;t open this story
+        </h1>
+        <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-soft">
+          {error || "This story isn't in the library any more. Pick another one from the shelf."}
+        </p>
+        <Link href={`/empires/${empireId}/`} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-6")}>
+          <ArrowLeft aria-hidden />
+          Back to the {empireName}
+        </Link>
+      </ReaderMessage>
     );
   }
 
   return (
     <main className="flex h-full min-h-0 flex-col overflow-hidden">
-      {/* Reader — the BookReader has its own mobile-aware toolbar with close + title + theme/fonts */}
-      <div className="min-h-0 flex-1 overflow-hidden">
-        <BookReader
-          story={story}
-          onClose={() => {
-            window.location.href = `/empires/${empireId}/`;
-          }}
-        />
-      </div>
+      <BookReader
+        story={story}
+        initialPage={startPage ? startPage - 1 : 0}
+        initialView={startPage ? "reading" : "title"}
+      />
     </main>
   );
 }
