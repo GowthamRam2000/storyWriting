@@ -542,6 +542,23 @@ class FirestoreService:
 
         return await asyncio.to_thread(_write)
 
+    async def get_reader_qa_page_starters(self, doc_id: str) -> dict[str, Any] | None:
+        """Return cached page-level starter questions, if generated before."""
+        doc = await asyncio.to_thread(
+            self.db.collection("readerQaPageStarters").document(doc_id).get
+        )
+        if not doc.exists:
+            return None
+        return doc.to_dict() or {}
+
+    async def set_reader_qa_page_starters(
+        self, doc_id: str, payload: dict[str, Any]
+    ) -> None:
+        data = {**payload, "updated_at": firestore.SERVER_TIMESTAMP}
+        await asyncio.to_thread(
+            self.db.collection("readerQaPageStarters").document(doc_id).set, data
+        )
+
     async def refund_reader_qa_quota(
         self,
         user_id: str,

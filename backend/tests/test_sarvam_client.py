@@ -154,3 +154,70 @@ def test_sarvam_client_never_returns_private_reasoning() -> None:
     }
 
     assert SarvamClient._extract_content(data) == ""
+
+
+@pytest.mark.asyncio
+async def test_sarvam_client_passes_response_format_and_returns_usage(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    captured: dict[str, Any] = {}
+    usage = {
+        "prompt_tokens": 11154,
+        "completion_tokens": 40,
+        "prompt_tokens_details": {"cached_tokens": 11136},
+    }
+
+    class UsageResponse:
+        status_code = 200
+
+        def json(self) -> dict[str, Any]:
+            return {
+                "choices": [{"message": {"content": '{"a": "b"}'}}],
+                "usage": usage,
+            }
+
+    class FakeAsyncClient:
+        def __init__(self, *, timeout: float) -> None:
+            pass
+
+        async def __aenter__(self) -> FakeAsyncClient:
+            return self
+
+        async def __aexit__(self, *args: object) -> None:
+            return None
+
+        async def post(
+            self, url: str, *, headers: dict[str, str], json: dict[str, Any]
+        ) -> UsageResponse:
+            captured["json"] = json
+            return UsageResponse()
+
+    monkeypatch.setattr(httpx, "AsyncClient", FakeAsyncClient)
+    client = SarvamClient(Settings(sarvam_api_key="test-key"))
+    response_format = {
+        "type": "json_schema",
+        "json_schema": {"name": "x", "strict": True, "schema": {"type": "object"}},
+    }
+
+    content, got_usage = await client.chat_with_usage(
+        [{"role": "user", "content": "hi"}], response_format=response_format
+    )
+    assert content == '{"a": "b"}'
+    assert captured["json"]["response_format"] == response_format
+    assert got_usage == usage
+    assert SarvamClient._usage_fields(got_usage)["cached_tokens"] == 11136
+
+    await client.chat([{"role": "user", "content": "hi"}])
+    assert "response_format" not in captured["json"]
+
+
+def test_sarvam_client_reads_usage_from_stream_chunk() -> None:
+    line = (
+        'data: {"choices": [], "usage": {"prompt_tokens": 9, '
+        '"prompt_tokens_details": {"cached_tokens": 8}}}'
+    )
+    usage = SarvamClient._parse_stream_usage(line)
+    assert usage is not None
+    assert SarvamClient._usage_fields(usage)["cached_tokens"] == 8
+    assert SarvamClient._parse_stream_usage('data: {"choices": []}') is None
+    assert SarvamClient._usage_fields({"prompt_tokens": 3})["cached_tokens"] is None

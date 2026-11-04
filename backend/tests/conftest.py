@@ -20,6 +20,7 @@ from app.models.empire import Empire
 from app.models.page import Page
 from app.models.story import Story
 from app.models.user import UserProgress
+from app.routers import reader_qa
 from app.services.firestore import LIVE_STORY_STATUSES
 
 
@@ -68,6 +69,8 @@ class FakeFirestoreService:
         self.progress: dict[str, UserProgress] = {}
         self.reader_qa_usage: dict[str, int] = {}
         self.reader_qa_threads: dict[str, dict[str, Any]] = {}
+        self.reader_qa_page_starters: dict[str, dict[str, Any]] = {}
+        self.page_starter_reads = 0
 
     async def create_empire(self, empire: Empire) -> None:
         self.empires[empire.id] = empire
@@ -188,11 +191,28 @@ class FakeFirestoreService:
         return thread
 
 
+    async def get_reader_qa_page_starters(self, doc_id: str) -> dict[str, Any] | None:
+        self.page_starter_reads += 1
+        return self.reader_qa_page_starters.get(doc_id)
+
+    async def set_reader_qa_page_starters(
+        self, doc_id: str, payload: dict[str, Any]
+    ) -> None:
+        self.reader_qa_page_starters[doc_id] = dict(payload)
+
+
 class FakeAuthService:
     async def verify_token(self, token: str) -> dict[str, object]:
         if token != "valid-token":
             return {"uid": "", "email": "", "verified": False}
         return {"uid": "user-1", "email": "reader@example.com", "verified": True}
+
+
+@pytest.fixture(autouse=True)
+def reset_reader_qa_caches() -> Iterator[None]:
+    reader_qa._reset_caches()
+    yield
+    reader_qa._reset_caches()
 
 
 @pytest.fixture

@@ -31,7 +31,27 @@ class SarvamClient:
         model: str | None = None,
         temperature: float = 0.3,
         max_tokens: int = 900,
+        response_format: dict[str, Any] | None = None,
     ) -> str:
+        content, _ = await self.chat_with_usage(
+            messages,
+            model=model,
+            temperature=temperature,
+            max_tokens=max_tokens,
+            response_format=response_format,
+        )
+        return content
+
+    async def chat_with_usage(
+        self,
+        messages: list[dict[str, str]],
+        *,
+        model: str | None = None,
+        temperature: float = 0.3,
+        max_tokens: int = 900,
+        response_format: dict[str, Any] | None = None,
+    ) -> tuple[str, dict[str, Any]]:
+        """Return the assistant content plus the raw `usage` object (may be {})."""
         if not self.settings.sarvam_api_key:
             raise RuntimeError("SARVAM_API_KEY is not configured")
 
@@ -41,24 +61,21 @@ class SarvamClient:
             "Content-Type": "application/json",
             "api-subscription-key": self.settings.sarvam_api_key,
         }
-        payload = {
-            "model": model_name,
-            "messages": messages,
-            "temperature": temperature,
-            "top_p": self.settings.sarvam_top_p,
-            "max_tokens": max_tokens,
-        }
-        reasoning_effort = self.settings.sarvam_reasoning_effort.strip().lower()
-        if reasoning_effort in {"none", "off", "disabled"}:
-            payload["reasoning_effort"] = None
-        elif reasoning_effort in {"low", "medium", "high"}:
-            payload["reasoning_effort"] = reasoning_effort
+        payload = self._chat_payload(
+            model_name,
+            messages,
+            temperature=temperature,
+            max_tokens=max_tokens,
+            response_format=response_format,
+        )
 
         logger.info(
             "sarvam.chat.start",
             model=model_name,
             message_count=len(messages),
             max_tokens=max_tokens,
+            reasoning_effort=payload.get("reasoning_effort"),
+            structured=response_format is not None,
         )
         await self._respect_rate_limit()
         async with httpx.AsyncClient(
@@ -76,10 +93,29 @@ class SarvamClient:
 
         data = response.json()
         content = self._extract_content(data)
+        usage = data.get("usage") if isinstance(data.get("usage"), dict) else {}
         if not content:
+            choices = data.get("choices")
+            first = choices[0] if isinstance(choices, list) and choices else {}
+            logger.warning(
+                "sarvam.chat.empty_content",
+                model=model_name,
+                finish_reason=first.get("finish_reason")
+                if isinstance(first, dict)
+                else None,
+                **self._usage_fields(usage),
+                reasoning_tokens=(usage.get("completion_tokens_details") or {}).get(
+                    "reasoning_tokens"
+                ),
+            )
             raise RuntimeError("Sarvam returned no assistant content")
-        logger.info("sarvam.chat.done", model=model_name, content_length=len(content))
-        return content.strip()
+        logger.info(
+            "sarvam.chat.done",
+            model=model_name,
+            content_length=len(content),
+            **self._usage_fields(usage),
+        )
+        return content.strip(), usage
 
     async def chat_stream(
         self,
@@ -115,6 +151,7 @@ class SarvamClient:
         )
         await self._respect_rate_limit()
         total = 0
+        usage: dict[str, Any] = {}
         async with (
             httpx.AsyncClient(timeout=self.settings.sarvam_timeout_seconds) as client,
             client.stream("POST", url, headers=headers, json=payload) as response,
@@ -129,6 +166,9 @@ class SarvamClient:
                 )
                 response.raise_for_status()
             async for line in response.aiter_lines():
+                chunk_usage = self._parse_stream_usage(line)
+                if chunk_usage:
+                    usage = chunk_usage
                 delta = self._parse_stream_line(line)
                 if delta is None:
                     continue
@@ -136,7 +176,38 @@ class SarvamClient:
                     break
                 total += len(delta)
                 yield delta
-        logger.info("sarvam.chat_stream.done", model=model_name, content_length=total)
+        logger.info(
+            "sarvam.chat_stream.done",
+            model=model_name,
+            content_length=total,
+            **self._usage_fields(usage),
+        )
+
+    @staticmethod
+    def _usage_fields(usage: dict[str, Any]) -> dict[str, Any]:
+        """Token counts for logging; cached_tokens is None on a cache miss."""
+        if not usage:
+            return {}
+        details = usage.get("prompt_tokens_details")
+        cached = details.get("cached_tokens") if isinstance(details, dict) else None
+        return {
+            "prompt_tokens": usage.get("prompt_tokens"),
+            "completion_tokens": usage.get("completion_tokens"),
+            "cached_tokens": cached,
+        }
+
+    @staticmethod
+    def _parse_stream_usage(line: str) -> dict[str, Any] | None:
+        """Return the `usage` object if this SSE chunk carries one."""
+        stripped = line.strip()
+        if not stripped.startswith("data:") or '"usage"' not in stripped:
+            return None
+        try:
+            payload = json.loads(stripped[len("data:") :].strip())
+        except json.JSONDecodeError:
+            return None
+        usage = payload.get("usage") if isinstance(payload, dict) else None
+        return usage if isinstance(usage, dict) and usage else None
 
     @staticmethod
     def _parse_stream_line(line: str) -> str | None:
@@ -181,6 +252,7 @@ class SarvamClient:
         *,
         temperature: float,
         max_tokens: int,
+        response_format: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         payload: dict[str, Any] = {
             "model": model_name,
@@ -192,8 +264,12 @@ class SarvamClient:
         reasoning_effort = self.settings.sarvam_reasoning_effort.strip().lower()
         if reasoning_effort in {"none", "off", "disabled"}:
             payload["reasoning_effort"] = None
+        # Live /v1 rejects the string "none" (and "max") despite the docs;
+        # JSON null is what disables reasoning there.
         elif reasoning_effort in {"low", "medium", "high"}:
             payload["reasoning_effort"] = reasoning_effort
+        if response_format is not None:
+            payload["response_format"] = response_format
         return payload
 
     async def _respect_rate_limit(self) -> None:

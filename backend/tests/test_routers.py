@@ -197,7 +197,8 @@ def test_reader_qa_clamps_page_number_to_story_page_count(client: TestClient) ->
     assert response.json()["pageNumber"] == 2
     messages = fake_sarvam.calls[0]["messages"]
     assert isinstance(messages, list)
-    assert "Current page number: 2" in messages[0]["content"]
+    assert "Current page number: 2" in messages[1]["content"]
+    assert "Current page number" not in messages[0]["content"]
 
 
 def test_reader_qa_parses_meta_tail_and_strips_it(client: TestClient) -> None:
@@ -278,15 +279,19 @@ def test_reader_qa_thread_carries_context_between_calls(
     assert thread["summary"] == "The reader is asking about Chola bronze casting."
     second_messages = fake_sarvam.calls[1]["messages"]
     assert isinstance(second_messages, list)
-    assert second_messages[1] == {
+    # The thread summary is per-request material, so it rides in the second
+    # system message and the cacheable first message stays untouched.
+    assert second_messages[1]["role"] == "system"
+    assert (
+        "The reader is asking about Chola bronze casting."
+        in (second_messages[1]["content"])
+    )
+    assert second_messages[0] == fake_sarvam.calls[0]["messages"][0]
+    assert second_messages[2] == {
         "role": "user",
         "content": "How was bronze cast?",
     }
-    assert second_messages[2]["content"] == "Bronze was cast in clay moulds."
-    assert (
-        "The reader is asking about Chola bronze casting."
-        in (second_messages[0]["content"])
-    )
+    assert second_messages[3]["content"] == "Bronze was cast in clay moulds."
     assert second_messages[-1] == {"role": "user", "content": "Why did that matter?"}
 
 
