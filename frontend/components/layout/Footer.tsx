@@ -11,7 +11,7 @@ export default function Footer() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-40px" }}
         transition={{ duration: 0.4 }}
-        className="mx-auto max-w-7xl px-6 py-10"
+        className="page-shell px-6 py-10"
       >
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex items-start gap-3">

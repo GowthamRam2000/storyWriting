@@ -194,8 +194,8 @@ export default function HomePage() {
       </section>
 
       {/* Featured Empires */}
-      <section className="px-4 sm:px-6 py-12 sm:py-16 md:py-24 bg-cream">
-        <div className="max-w-6xl mx-auto">
+      <section className="py-12 sm:py-16 md:py-24 bg-cream">
+        <div className="page-shell px-4 sm:px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -222,7 +222,7 @@ export default function EmpireDetailPage() {
           />
         </motion.div>
 
-        <div className="relative px-4 sm:px-6 pt-20 pb-6 md:pt-24 md:pb-10 max-w-5xl mx-auto h-full flex flex-col justify-end">
+        <div className="relative px-4 sm:px-6 pt-20 pb-6 md:pt-24 md:pb-10 page-shell h-full flex flex-col justify-end">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -274,8 +274,8 @@ export default function EmpireDetailPage() {
       </div>
 
       {/* Stories */}
-      <div className="px-4 sm:px-6 py-10 md:py-16">
-        <div className="max-w-5xl mx-auto">
+      <div className="py-10 md:py-16">
+        <div className="page-shell px-4 sm:px-6">
           {/* Signing in is only needed to open a story — the catalog is public. */}
           {initialized && !user && (
             <motion.div
@@ -538,7 +538,7 @@ export default function EmpireDetailPage() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.4 }}
-                className="space-y-4"
+                className="grid grid-cols-1 2xl:grid-cols-2 4xl:grid-cols-3 gap-4 sm:gap-5"
               >
                 {visibleStories.map((story, i) => {
                   const storyHref = `/empires/${empireId}/story/${story.id}/`;

@@ -85,8 +85,8 @@ export default function EmpiresPage() {
       </div>
 
       {/* Grid */}
-      <div className="px-4 sm:px-6 py-12 md:py-16">
-        <div className="max-w-6xl mx-auto">
+      <div className="py-12 md:py-16">
+        <div className="page-shell px-4 sm:px-6">
           <div className="relative mb-8 max-w-md mx-auto">
             <Search
               size={18}
@@ -139,7 +139,7 @@ export default function EmpiresPage() {
                       {live.length} live
                     </span>
                   </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 4xl:grid-cols-6 gap-4 sm:gap-5">
                     {live.map((empire, i) => (
                       <EmpireCard key={empire.id} empire={empire} index={i} />
                     ))}
@@ -155,7 +155,7 @@ export default function EmpiresPage() {
                       {soon.length}
                     </span>
                   </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 4xl:grid-cols-6 gap-4 sm:gap-5">
                     {soon.map((empire, i) => (
                       <EmpireCard key={empire.id} empire={empire} index={i} />
                     ))}

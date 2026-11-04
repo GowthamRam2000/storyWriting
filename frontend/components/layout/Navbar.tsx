@@ -37,7 +37,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b-2 border-saffron/15 bg-cream/90 backdrop-blur-xl">
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 py-3">
+      <nav className="page-shell flex items-center justify-between px-4 sm:px-6 py-3">
         <Link href="/" className="flex items-center gap-2.5 group">
           <motion.div
             className="flex items-center justify-center w-10 h-10 rounded-2xl bg-gradient-to-br from-saffron to-[#E68A2E] text-white shadow-sticker"
