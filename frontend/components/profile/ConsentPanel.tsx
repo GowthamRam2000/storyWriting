@@ -42,8 +42,8 @@ export function ConsentPanel({
   if (loading) {
     return (
       <div className="space-y-2.5" aria-busy="true" aria-label="Loading consent details">
-        <div className="h-4 w-48 rounded-full bg-limewash-deep" />
-        <div className="h-4 w-64 max-w-full rounded-full bg-limewash-deep" />
+        <div className="h-4 w-48 rounded-full bg-white/10" />
+        <div className="h-4 w-64 max-w-full rounded-full bg-white/10" />
       </div>
     );
   }
@@ -73,7 +73,7 @@ export function ConsentPanel({
         term: "Fiction notice",
         detail: (
           <span className="inline-flex items-center gap-1.5">
-            <CheckCircle2 className="size-4 text-era-classical" aria-hidden />
+            <CheckCircle2 className="size-4 text-era-classical-ink" aria-hidden />
             Read{fictionDate ? ` on ${fictionDate}` : ""}
           </span>
         ),
@@ -124,7 +124,7 @@ export function ConsentPanel({
     <div className="space-y-4">
       {profile?.fictionNoticeVersion ? (
         <p className="flex items-center gap-2 text-[0.95rem] font-semibold text-ink">
-          <CheckCircle2 className="size-4 text-era-classical" aria-hidden />
+          <CheckCircle2 className="size-4 text-era-classical-ink" aria-hidden />
           Fiction notice read
         </p>
       ) : null}
@@ -180,7 +180,7 @@ export function ConsentPanel({
             : "I confirm that I am 18 or older and agree to the Terms and Privacy Policy."}
         </CheckboxField>
 
-        <Button type="submit" variant="indigo" disabled={saving}>
+        <Button type="submit" variant="outline" disabled={saving} className="focus-visible:outline-turmeric">
           {saving ? <Loader2 className="size-4 animate-spin" aria-hidden /> : null}
           Save consent details
         </Button>

@@ -2,6 +2,8 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
+import { RotateCcw } from "lucide-react";
+import { cn } from "@/lib/utils";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { StatusBand } from "@/components/legal/StatusBand";
 
@@ -18,13 +20,16 @@ export default function ErrorPage({
 
   return (
     <StatusBand
+      kicker="Page error"
+      image="/images/empires/pallava-empire.jpg"
       title="Something went wrong loading this page."
       actions={
         <>
           <Button size="lg" onClick={reset}>
+            <RotateCcw className="size-5" aria-hidden />
             Try again
           </Button>
-          <Link href="/" className={buttonVariants({ variant: "outline-dark", size: "lg" })}>
+          <Link href="/" className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "bg-indigo-night/45 backdrop-blur-sm")}>
             Home
           </Link>
         </>

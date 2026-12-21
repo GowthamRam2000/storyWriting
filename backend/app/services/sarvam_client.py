@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import json
 import time
 from collections import deque
@@ -13,6 +14,12 @@ import structlog
 from app.config import Settings, get_settings
 
 logger = structlog.get_logger()
+
+# V2 is the current OpenAI-compatible endpoint; /v1 is legacy.
+CHAT_PATH = "/v2/chat/completions"
+# Sarvam documents 429/502/503 as retry-with-backoff.
+RETRYABLE_STATUS = frozenset({429, 502, 503})
+MAX_ATTEMPTS = 3
 
 
 class SarvamClient:
@@ -32,6 +39,7 @@ class SarvamClient:
         temperature: float = 0.3,
         max_tokens: int = 900,
         response_format: dict[str, Any] | None = None,
+        session_key: str | None = None,
     ) -> str:
         content, _ = await self.chat_with_usage(
             messages,
@@ -39,6 +47,7 @@ class SarvamClient:
             temperature=temperature,
             max_tokens=max_tokens,
             response_format=response_format,
+            session_key=session_key,
         )
         return content
 
@@ -50,17 +59,15 @@ class SarvamClient:
         temperature: float = 0.3,
         max_tokens: int = 900,
         response_format: dict[str, Any] | None = None,
+        session_key: str | None = None,
     ) -> tuple[str, dict[str, Any]]:
         """Return the assistant content plus the raw `usage` object (may be {})."""
         if not self.settings.sarvam_api_key:
             raise RuntimeError("SARVAM_API_KEY is not configured")
 
         model_name = model or self.settings.sarvam_model
-        url = f"{self.settings.sarvam_base_url.rstrip('/')}/v1/chat/completions"
-        headers = {
-            "Content-Type": "application/json",
-            "api-subscription-key": self.settings.sarvam_api_key,
-        }
+        url = f"{self.settings.sarvam_base_url.rstrip('/')}{CHAT_PATH}"
+        headers = self._headers(session_key)
         payload = self._chat_payload(
             model_name,
             messages,
@@ -77,11 +84,24 @@ class SarvamClient:
             reasoning_effort=payload.get("reasoning_effort"),
             structured=response_format is not None,
         )
-        await self._respect_rate_limit()
         async with httpx.AsyncClient(
             timeout=self.settings.sarvam_timeout_seconds
         ) as client:
-            response = await client.post(url, headers=headers, json=payload)
+            for attempt in range(1, MAX_ATTEMPTS + 1):
+                await self._respect_rate_limit()
+                response = await client.post(url, headers=headers, json=payload)
+                if (
+                    response.status_code not in RETRYABLE_STATUS
+                    or attempt == MAX_ATTEMPTS
+                ):
+                    break
+                logger.warning(
+                    "sarvam.chat.retry",
+                    model=model_name,
+                    status_code=response.status_code,
+                    attempt=attempt,
+                )
+                await asyncio.sleep(self._retry_delay(response, attempt))
         if response.status_code >= 400:
             logger.warning(
                 "sarvam.chat.http_error",
@@ -124,17 +144,15 @@ class SarvamClient:
         model: str | None = None,
         temperature: float = 0.3,
         max_tokens: int = 900,
+        session_key: str | None = None,
     ) -> AsyncIterator[str]:
         """Yield assistant content deltas from an OpenAI-style SSE stream."""
         if not self.settings.sarvam_api_key:
             raise RuntimeError("SARVAM_API_KEY is not configured")
 
         model_name = model or self.settings.sarvam_model
-        url = f"{self.settings.sarvam_base_url.rstrip('/')}/v1/chat/completions"
-        headers = {
-            "Content-Type": "application/json",
-            "api-subscription-key": self.settings.sarvam_api_key,
-        }
+        url = f"{self.settings.sarvam_base_url.rstrip('/')}{CHAT_PATH}"
+        headers = self._headers(session_key)
         payload = self._chat_payload(
             model_name,
             messages,
@@ -142,6 +160,8 @@ class SarvamClient:
             max_tokens=max_tokens,
         )
         payload["stream"] = True
+        # Without this V2 sends no usage chunk, so cache hits go unlogged.
+        payload["stream_options"] = {"include_usage": True}
 
         logger.info(
             "sarvam.chat_stream.start",
@@ -182,6 +202,26 @@ class SarvamClient:
             content_length=total,
             **self._usage_fields(usage),
         )
+
+    def _headers(self, session_key: str | None) -> dict[str, str]:
+        headers = {
+            "Content-Type": "application/json",
+            "api-subscription-key": self.settings.sarvam_api_key,
+        }
+        if session_key:
+            # Routes a conversation's turns together so the prompt cache is
+            # reused. Hashed because Sarvam asks for an opaque value.
+            headers["x-session-affinity"] = hashlib.sha256(
+                session_key.encode()
+            ).hexdigest()[:32]
+        return headers
+
+    @staticmethod
+    def _retry_delay(response: httpx.Response, attempt: int) -> float:
+        retry_after = response.headers.get("retry-after", "")
+        if retry_after.isdigit():
+            return min(float(retry_after), 10.0)
+        return 0.5 * 2 ** (attempt - 1)
 
     @staticmethod
     def _usage_fields(usage: dict[str, Any]) -> dict[str, Any]:
@@ -258,16 +298,21 @@ class SarvamClient:
             "model": model_name,
             "messages": messages,
             "temperature": temperature,
-            "top_p": self.settings.sarvam_top_p,
             "max_tokens": max_tokens,
         }
+        # Sarvam advises tuning temperature or top_p, not both.
+        if self.settings.sarvam_top_p < 1.0:
+            payload["top_p"] = self.settings.sarvam_top_p
         reasoning_effort = self.settings.sarvam_reasoning_effort.strip().lower()
-        if reasoning_effort in {"none", "off", "disabled"}:
-            payload["reasoning_effort"] = None
-        # Live /v1 rejects the string "none" (and "max") despite the docs;
-        # JSON null is what disables reasoning there.
-        elif reasoning_effort in {"low", "medium", "high"}:
+        if reasoning_effort in {"off", "disabled"}:
+            reasoning_effort = "none"
+        # On V2 the string "none" disables reasoning; null or an omitted field
+        # leaves it on (the reverse of V1) and can spend the whole max_tokens
+        # budget on reasoning, returning no content.
+        if reasoning_effort in {"none", "low", "medium", "high", "max"}:
             payload["reasoning_effort"] = reasoning_effort
+        else:
+            payload["reasoning_effort"] = "none"
         if response_format is not None:
             payload["response_format"] = response_format
         return payload

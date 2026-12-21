@@ -20,8 +20,9 @@ interface Particle {
   shape: "rect" | "circle";
 }
 
-// Turmeric, madder, palm and indigo, plus the peacock era colour for a cool note.
-const DEFAULT_COLORS = ["#F0A81C", "#A8322A", "#D9C79A", "#283370", "#0B7A6F", "#F3EBD6"];
+// Gold, madder and ivory from the title-screen palette, plus two era inks.
+// All bright: the burst plays over obsidian, where navy pieces would vanish.
+const DEFAULT_COLORS = ["#F2B441", "#E0574B", "#F4EFE6", "#F7C45F", "#6FD6C8", "#F29BBB"];
 
 export function fireConfetti(opts: ConfettiOptions = {}) {
   if (typeof window === "undefined") return;

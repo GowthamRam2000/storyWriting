@@ -4,15 +4,9 @@ import { useEffect, useId, useRef, type ReactNode, type RefObject } from "react"
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { THEMES, type FontSize, type LineHeight, type Theme } from "@/stores/readerStore";
-import {
-  FONT_SIZE_LABEL,
-  LINE_HEIGHT_LABEL,
-  READER_THEMES,
-  type ReaderThemeTokens,
-} from "@/components/reader/readerTheme";
+import { CHROME, FONT_SIZE_LABEL, LINE_HEIGHT_LABEL, READER_THEMES } from "@/components/reader/readerTheme";
 
 interface ReaderSettingsProps {
-  t: ReaderThemeTokens;
   theme: Theme;
   fontSize: FontSize;
   lineHeight: LineHeight;
@@ -31,7 +25,6 @@ const SIZE_GLYPH: Record<FontSize, string> = { sm: "text-[15px]", md: "text-[19p
  * movement for free; the reader's page-turn handler ignores keys from inputs.
  */
 export function ReaderSettings({
-  t,
   theme,
   fontSize,
   lineHeight,
@@ -73,13 +66,12 @@ export function ReaderSettings({
       exit={{ opacity: 0, y: -6 }}
       transition={{ duration: 0.14 }}
       className={cn(
-        "absolute right-2 top-full z-40 mt-2 max-h-[calc(100dvh-4.5rem)] w-[min(23rem,calc(100vw-1rem))] space-y-5 overflow-y-auto rounded-[var(--radius-pop)] border p-4 font-sans shadow-float sm:right-4 sm:p-5 [@media(orientation:landscape)_and_(max-height:520px)]:grid [@media(orientation:landscape)_and_(max-height:520px)]:w-[min(42rem,calc(100vw-1rem))] [@media(orientation:landscape)_and_(max-height:520px)]:grid-cols-3 [@media(orientation:landscape)_and_(max-height:520px)]:gap-4 [@media(orientation:landscape)_and_(max-height:520px)]:space-y-0 [@media(orientation:landscape)_and_(max-height:520px)]:p-4",
-        t.popover,
+        "absolute right-2 top-full z-40 mt-2 max-h-[calc(100dvh-4.5rem)] w-[min(23rem,calc(100vw-1rem))] space-y-5 overflow-y-auto rounded-[var(--radius-pop)] p-4 font-sans sm:right-4 sm:p-5 [@media(orientation:landscape)_and_(max-height:520px)]:grid [@media(orientation:landscape)_and_(max-height:520px)]:w-[min(42rem,calc(100vw-1rem))] [@media(orientation:landscape)_and_(max-height:520px)]:grid-cols-3 [@media(orientation:landscape)_and_(max-height:520px)]:gap-4 [@media(orientation:landscape)_and_(max-height:520px)]:space-y-0 [@media(orientation:landscape)_and_(max-height:520px)]:p-4",
+        CHROME.panel,
       )}
     >
       <Segmented
         legend="Theme"
-        t={t}
         value={theme}
         options={THEMES}
         onChange={setTheme}
@@ -87,7 +79,7 @@ export function ReaderSettings({
         render={(value) => (
           <>
             <span
-              className="size-4 shrink-0 rounded-full border border-ink/25"
+              className="size-4 shrink-0 rounded-full border border-white/35"
               style={{ backgroundColor: READER_THEMES[value].swatch }}
               aria-hidden
             />
@@ -97,7 +89,6 @@ export function ReaderSettings({
       />
       <Segmented
         legend="Text size"
-        t={t}
         value={fontSize}
         options={["sm", "md", "lg"] as FontSize[]}
         onChange={setFontSize}
@@ -113,7 +104,6 @@ export function ReaderSettings({
       />
       <Segmented
         legend="Line spacing"
-        t={t}
         value={lineHeight}
         options={["compact", "normal", "comfortable"] as LineHeight[]}
         onChange={setLineHeight}
@@ -125,7 +115,6 @@ export function ReaderSettings({
 
 function Segmented<T extends string>({
   legend,
-  t,
   value,
   options,
   onChange,
@@ -135,7 +124,6 @@ function Segmented<T extends string>({
   legend: string;
   /** Icon above the label, for options whose labels are long. */
   stacked?: boolean;
-  t: ReaderThemeTokens;
   value: T;
   options: T[];
   onChange: (value: T) => void;
@@ -144,8 +132,8 @@ function Segmented<T extends string>({
   const name = useId();
   return (
     <fieldset>
-      <legend className="mb-2 text-[0.95rem] font-semibold">{legend}</legend>
-      <div className={cn("grid grid-cols-3 gap-1 rounded-[var(--radius-control)] p-1", t.track)}>
+      <legend className="mb-2 text-[0.95rem] font-semibold text-[#BDB7AB]">{legend}</legend>
+      <div className="grid grid-cols-3 gap-1 rounded-[var(--radius-control)] bg-white/[0.06] p-1">
         {options.map((option) => (
           <label key={option} className="relative">
             <input
@@ -161,9 +149,10 @@ function Segmented<T extends string>({
                 "flex min-h-11 cursor-pointer items-center justify-center rounded-[0.6rem] px-2 text-center",
                 stacked ? "flex-col gap-1 py-2" : "gap-1.5",
                 "text-[0.95rem] font-semibold leading-tight transition-colors",
-                "peer-checked:bg-turmeric peer-checked:text-ink peer-checked:hover:bg-[#F6B843] peer-checked:shadow-[inset_0_-2px_0_rgba(26,33,80,0.16)]",
-                "peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-current",
-                t.onDark ? "hover:bg-white/10" : "hover:bg-black/[0.05]",
+                "hover:bg-white/10",
+                // Gold fill takes on-gold text: ivory on gold is unreadable.
+                "peer-checked:bg-turmeric peer-checked:text-on-gold peer-checked:hover:bg-[#F7C45F] peer-checked:shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)]",
+                "peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-turmeric",
               )}
             >
               {render(option)}

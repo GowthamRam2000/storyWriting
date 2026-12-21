@@ -120,7 +120,7 @@ export default function FirstLoginFictionNotice() {
     <AnimatePresence>
       {open && (
         <motion.div
-          className="fixed inset-0 z-[200] overflow-y-auto overscroll-contain bg-indigo-night/70 backdrop-blur-[2px]"
+          className="fixed inset-0 z-[200] overflow-y-auto overscroll-contain bg-indigo-night/80 backdrop-blur-md"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -139,9 +139,9 @@ export default function FirstLoginFictionNotice() {
               exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
               transition={{ duration: reduceMotion ? 0 : 0.24, ease: [0.22, 1, 0.36, 1] }}
               onKeyDown={trapFocus}
-              className="w-full max-w-[36rem] overflow-hidden rounded-[var(--radius-card)] bg-paper shadow-float"
+              className="on-dark w-full max-w-[36rem] overflow-hidden rounded-[var(--radius-card)] border border-white/15 bg-paper shadow-float"
             >
-              <div className="on-dark flex items-start gap-4 bg-indigo px-5 py-5 text-on-dark sm:px-8 sm:py-6">
+              <div className="relative flex items-start gap-4 overflow-hidden border-b border-white/10 bg-[radial-gradient(120%_140%_at_0%_0%,rgba(242,180,65,0.2),transparent_60%),linear-gradient(180deg,#24232B,#1A191F)] px-5 py-5 text-on-dark sm:px-8 sm:py-6">
                 <BookOpenCheck className="mt-1 size-7 shrink-0 text-turmeric" strokeWidth={2} aria-hidden />
                 <div>
                   <h2
@@ -164,7 +164,7 @@ export default function FirstLoginFictionNotice() {
                     inspired by real empires, places, and cultures, but characters, conversations, events, and
                     images may be invented, simplified, or inaccurate.
                   </p>
-                  <p className="border-l-[3px] border-turmeric bg-limewash py-3 pl-4 pr-3 font-semibold">
+                  <p className="rounded-r-[var(--radius-control)] border-l-[3px] border-turmeric bg-turmeric-soft py-3 pl-4 pr-3 font-semibold">
                     Please do not treat these stories as historical facts or use them as a replacement for
                     textbooks, museums, libraries, or other trusted sources.
                   </p>

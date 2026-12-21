@@ -61,8 +61,9 @@ async def test_sarvam_client_explicitly_disables_reasoning(
     )
 
     assert answer == "A short answer."
-    assert "reasoning_effort" in captured["json"]
-    assert captured["json"]["reasoning_effort"] is None
+    # V2 needs the string: null leaves reasoning on there.
+    assert captured["json"]["reasoning_effort"] == "none"
+    assert captured["url"].endswith("/v2/chat/completions")
     assert captured["headers"]["api-subscription-key"] == "test-key"
     assert "Authorization" not in captured["headers"]
 
@@ -136,7 +137,7 @@ async def test_sarvam_client_chat_stream_yields_content_deltas(
 
     assert deltas == ["Chola ", "ports traded spices."]
     assert captured["method"] == "POST"
-    assert captured["url"].endswith("/v1/chat/completions")
+    assert captured["url"].endswith("/v2/chat/completions")
     assert captured["json"]["stream"] is True
     assert captured["json"]["max_tokens"] == 200
 

@@ -10,6 +10,8 @@ export default function TermsPage() {
       description="The rules for using Indian Empires, written for readers and their parents or guardians."
       updated={TERMS_UPDATED}
       current="/terms/"
+      image="/images/empires/mysore-kingdom.jpg"
+      kicker="The fine print"
       sections={TERMS_SECTIONS}
     >
       <TermsContent />

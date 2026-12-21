@@ -9,6 +9,8 @@ export default function AboutPage() {
       title="How the stories are made"
       description="A safe, story-filled space for young readers to discover India's heritage."
       current="/about/"
+      image="/images/empires/gupta-empire.jpg"
+      kicker="How it works"
       sections={ABOUT_SECTIONS}
       art={<AboutArt />}
       intro={<AboutSteps />}

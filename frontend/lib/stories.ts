@@ -19,3 +19,32 @@ export function storyCover(story: Story): string | null {
     null
   );
 }
+
+// Mirrors images.remotePatterns in next.config.ts. next/image throws on any
+// other host, so those are served as-is instead of crashing the page.
+const OPTIMISED_IMAGE_HOSTS = new Set([
+  "lh3.googleusercontent.com",
+  "firebasestorage.googleapis.com",
+  "storage.googleapis.com",
+]);
+// The backend's own host, read from the same variables next.config.ts uses.
+try {
+  const backend = new URL(process.env.NEXT_PUBLIC_BACKEND_URL ?? "");
+  if (backend.protocol === "https:") OPTIMISED_IMAGE_HOSTS.add(backend.hostname);
+} catch {
+  // No backend URL configured: only the fixed hosts above are resized.
+}
+for (const host of (process.env.NEXT_PUBLIC_IMAGE_HOSTS ?? "").split(",")) {
+  if (host.trim()) OPTIMISED_IMAGE_HOSTS.add(host.trim());
+}
+
+/** True when next/image can resize this source (local file or an allowed host). */
+export function canOptimiseImage(src: string): boolean {
+  if (src.startsWith("/")) return true;
+  try {
+    const url = new URL(src);
+    return url.protocol === "https:" && OPTIMISED_IMAGE_HOSTS.has(url.hostname);
+  } catch {
+    return false;
+  }
+}

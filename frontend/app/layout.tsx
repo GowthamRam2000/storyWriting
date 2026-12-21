@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Eczar, Mukta } from "next/font/google";
+import { Eczar, Mukta, Rozha_One } from "next/font/google";
 import "./globals.css";
 import ClientProviders from "@/components/providers/ClientProviders";
 
@@ -17,6 +17,14 @@ const mukta = Mukta({
   variable: "--font-mukta",
   display: "swap",
   weight: ["400", "500", "600", "700", "800"],
+});
+
+// Title face for the big lockups. Indian Type Foundry, drawn with Devanagari.
+const rozha = Rozha_One({
+  subsets: ["latin"],
+  variable: "--font-rozha",
+  display: "swap",
+  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -54,14 +62,14 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1C2557",
+  themeColor: "#0C0B0E",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className={`${eczar.variable} ${mukta.variable}`}>
+    <html lang="en-IN" className={`${eczar.variable} ${mukta.variable} ${rozha.variable}`}>
       <body className="min-h-screen antialiased flex flex-col bg-limewash text-ink font-sans">
         <ClientProviders>{children}</ClientProviders>
       </body>

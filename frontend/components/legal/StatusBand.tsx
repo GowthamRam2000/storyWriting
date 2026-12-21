@@ -2,46 +2,59 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 /**
- * Full-height indigo band for system pages (404, errors): a plain headline,
- * one sentence saying what to do, and the actions. On wide screens a row of
- * temple niches sits beside it, the middle one empty: the page that isn't here.
+ * Full-height title screen for system pages (404, errors): a dimmed painting
+ * under scrims, a HUD line naming what happened, a plain headline, one
+ * sentence saying what to do, and the actions at the lower left.
  */
 export function StatusBand({
   title,
   children,
   actions,
+  kicker,
+  image = "/images/empires/hoysala-empire.jpg",
   className,
 }: {
   title: string;
   children: React.ReactNode;
   actions: React.ReactNode;
+  /** Short HUD line above the headline, e.g. "Error 404". */
+  kicker?: string;
+  /** Painting behind the band; kept dim, never the focus. */
+  image?: string;
   className?: string;
 }) {
   return (
-    <main className={cn("on-dark flex min-h-[min(46rem,calc(100dvh-4rem))] flex-col bg-indigo text-on-dark", className)}>
-      <div className="page-shell grid flex-1 items-center gap-12 px-4 py-16 sm:px-6 md:py-24 lg:grid-cols-[minmax(0,1fr)_auto] 2xl:gap-24">
-        <div className="max-w-[48rem]">
-          <h1 className="text-display-2 text-on-dark">{title}</h1>
-          <div className="mt-5 max-w-[56ch] text-lg leading-relaxed text-on-dark-soft md:text-xl">{children}</div>
+    <main
+      className={cn(
+        "on-dark film-grain -mt-16 flex min-h-[max(34rem,100svh)] flex-col justify-end overflow-hidden bg-indigo-night text-on-dark",
+        className,
+      )}
+    >
+      <div className="absolute inset-0" aria-hidden>
+        <Image
+          src={image}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_35%] opacity-70 grayscale-[35%] motion-safe:animate-[ken-burns_30s_ease-out_forwards]"
+        />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,6,8,0.94)_0%,rgba(6,6,8,0.78)_40%,rgba(6,6,8,0.25)_75%,rgba(6,6,8,0.4)_100%)] max-md:bg-[linear-gradient(180deg,rgba(6,6,8,0.45)_0%,rgba(6,6,8,0.8)_40%,rgba(6,6,8,0.95)_100%)]" />
+        <div className="absolute inset-x-0 bottom-0 h-1/2 bg-[linear-gradient(180deg,transparent,rgba(6,6,8,0.9)_70%,#0C0B0E)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_60%_40%,transparent_55%,rgba(0,0,0,0.55))]" />
+        <div className="absolute -bottom-[30%] -left-[10%] size-[60%] rounded-full bg-turmeric opacity-[0.12] blur-[120px]" />
+      </div>
+
+      <div className="page-shell relative z-10 px-4 pb-16 pt-28 sm:px-6 md:pb-24 md:pt-32 [@media(max-height:520px)]:pb-10">
+        <div className="max-w-[52rem] motion-safe:animate-[title-rise_700ms_var(--ease-page)_both]">
+          {kicker ? <p className="hud-label text-turmeric">{kicker}</p> : null}
+          <h1 className="text-display-1 mt-4 max-w-[16ch] text-balance text-on-dark [text-shadow:0_2px_30px_rgba(0,0,0,0.55)]">
+            {title}
+          </h1>
+          <div className="mt-6 max-w-[52ch] text-lg leading-relaxed text-on-dark/90 md:text-xl">{children}</div>
           <div className="mt-9 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap">{actions}</div>
         </div>
-        <EmptyNiches />
       </div>
     </main>
-  );
-}
-
-function EmptyNiches() {
-  const frame = "arch relative aspect-[4/5] w-36 overflow-hidden xl:w-44 2xl:w-52 3xl:w-60 4xl:w-72";
-  return (
-    <div className="hidden items-end gap-4 lg:flex xl:gap-5" aria-hidden>
-      <div className={cn(frame, "bg-indigo-raised")}>
-        <Image src="/images/empires/hoysala-empire.jpg" alt="" fill sizes="288px" className="object-cover opacity-70" />
-      </div>
-      <div className={cn(frame, "mb-10 border-2 border-dashed border-on-dark-soft/40 bg-indigo-night/40")} />
-      <div className={cn(frame, "bg-indigo-raised")}>
-        <Image src="/images/empires/pallava-empire.jpg" alt="" fill sizes="288px" className="object-cover opacity-70" />
-      </div>
-    </div>
   );
 }

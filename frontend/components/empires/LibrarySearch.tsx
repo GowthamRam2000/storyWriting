@@ -28,7 +28,7 @@ export function LibrarySearch({
         {label}
       </label>
       <Search
-        className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-ink-soft"
+        className="pointer-events-none absolute left-4 top-1/2 z-10 size-5 -translate-y-1/2 text-ink-soft"
         aria-hidden
       />
       <input
@@ -37,14 +37,14 @@ export function LibrarySearch({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className="h-12 w-full rounded-[var(--radius-control)] border border-line bg-paper pl-12 pr-12 text-[1.0625rem] text-ink placeholder:text-ink-soft transition-colors hover:border-ink-faint focus:border-ink [&::-webkit-search-cancel-button]:appearance-none"
+        className="h-12 w-full rounded-full border border-white/15 bg-paper/70 pl-12 pr-14 text-[1.0625rem] text-ink backdrop-blur-sm placeholder:text-ink-soft transition-[border-color,box-shadow] hover:border-white/35 focus:border-turmeric focus:shadow-[0_0_0_3px_rgba(242,180,65,0.25)] focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
       />
       {value ? (
         <button
           type="button"
           onClick={() => onChange("")}
           aria-label="Clear search"
-          className="absolute right-1.5 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full text-ink-soft transition-colors hover:bg-limewash-deep hover:text-ink"
+          className="absolute right-0.5 top-1/2 flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-ink-soft transition-colors hover:bg-white/10 hover:text-ink"
         >
           <X className="size-4.5" aria-hidden />
         </button>

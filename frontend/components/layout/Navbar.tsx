@@ -65,7 +65,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="on-dark sticky top-0 z-50 w-full bg-indigo text-on-dark">
+    <header className="on-dark sticky top-0 z-50 w-full border-b border-white/[0.06] bg-indigo-night/70 text-on-dark backdrop-blur-xl">
       <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label="Main">
         <Link href="/" className="flex items-center gap-3 rounded-lg" aria-label="Indian Empires, home">
           <BrandMark className="size-9" />
@@ -98,7 +98,7 @@ export default function Navbar() {
           {achievements.length > 0 && (
             <button
               onClick={() => setShowAchievements((v) => !v)}
-              className="ml-2 flex h-9 items-center gap-1.5 rounded-full border border-white/20 px-3 text-sm font-semibold text-on-dark transition hover:bg-white/10"
+              className="ml-2 flex h-11 items-center gap-1.5 rounded-full border border-white/20 px-3 text-sm font-semibold text-on-dark transition hover:bg-white/10"
               aria-label={`Achievements: ${achievements.length} unlocked`}
               aria-expanded={showAchievements}
             >
@@ -128,16 +128,16 @@ export default function Navbar() {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -6 }}
                       transition={{ duration: 0.14 }}
-                      className="absolute right-0 top-full mt-3 w-60 overflow-hidden rounded-2xl border border-line bg-paper py-1.5 text-ink shadow-float"
+                      className="absolute right-0 top-full mt-3 w-64 overflow-hidden rounded-[var(--radius-card)] border border-white/15 bg-paper/95 py-1.5 text-ink shadow-float backdrop-blur-xl"
                     >
-                      <div className="border-b border-line px-4 pb-3 pt-2">
+                      <div className="border-b border-white/10 px-4 pb-3 pt-2">
                         <p className="truncate font-semibold">{user.displayName || "Reader"}</p>
-                        <p className="truncate text-sm text-ink-soft">{user.email}</p>
+                        <p className="truncate text-[0.9375rem] text-ink-soft">{user.email}</p>
                       </div>
                       <Link
                         role="menuitem"
                         href="/profile/"
-                        className="flex items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-limewash"
+                        className="flex min-h-11 items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-white/[0.06] focus-visible:bg-white/[0.06]"
                       >
                         <User className="size-4 text-ink-soft" />
                         Your reading
@@ -148,7 +148,7 @@ export default function Navbar() {
                           setProfileOpen(false);
                           handleLogout();
                         }}
-                        className="flex w-full items-center gap-2.5 px-4 py-2.5 text-left text-[0.95rem] text-madder hover:bg-madder-soft"
+                        className="flex min-h-11 w-full items-center gap-2.5 px-4 py-2.5 text-left text-[0.95rem] text-madder-ink hover:bg-madder-soft focus-visible:bg-madder-soft"
                       >
                         <LogOut className="size-4" />
                         Sign out
@@ -167,7 +167,7 @@ export default function Navbar() {
 
         <button
           onClick={() => setMenuOpen((v) => !v)}
-          className="-mr-2 rounded-lg p-2 transition hover:bg-white/10 md:hidden"
+          className="-mr-2 grid size-11 place-items-center rounded-lg transition hover:bg-white/10 md:hidden"
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
         >
@@ -182,7 +182,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="overflow-hidden border-t border-white/10 bg-indigo md:hidden"
+            className="overflow-hidden border-t border-white/10 bg-indigo-night md:hidden"
           >
             <div className="space-y-1 px-4 pb-5 pt-3">
               {NAV_LINKS.map((link) => (
@@ -208,7 +208,7 @@ export default function Navbar() {
                       setMenuOpen(false);
                       handleLogout();
                     }}
-                    className="block w-full rounded-xl px-3 py-3 text-left text-lg font-semibold text-on-dark-soft hover:bg-white/10"
+                    className="block w-full rounded-xl px-3 py-3 text-left text-lg font-semibold text-madder-ink hover:bg-madder-soft"
                   >
                     Sign out
                   </button>
@@ -232,9 +232,9 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -6 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -6 }}
-            className="absolute right-4 top-full mt-2 w-[min(24rem,calc(100vw-2rem))] rounded-2xl border border-line bg-paper p-5 text-ink shadow-float md:right-24"
+            className="absolute right-4 top-full mt-2 w-[min(24rem,calc(100vw-2rem))] rounded-[var(--radius-card)] border border-white/15 bg-paper/95 p-5 text-ink shadow-float backdrop-blur-xl md:right-24"
           >
-            <h3 className="mb-4 text-lg font-semibold">Your achievements</h3>
+            <h3 className="mb-4 font-display text-[1.2rem] font-semibold leading-tight">Your achievements</h3>
             <div className="grid grid-cols-3 gap-x-3 gap-y-5 pb-5">
               {achievements.map((a) => (
                 <AchievementBadge key={a.id} achievement={a.id} size="sm" />
@@ -279,7 +279,7 @@ function ProfileAvatar({
   }
 
   return (
-    <span className="flex size-9 items-center justify-center rounded-full bg-turmeric text-sm font-bold text-ink">
+    <span className="flex size-9 items-center justify-center rounded-full bg-turmeric text-sm font-bold text-on-gold">
       {fallbackInitial}
     </span>
   );

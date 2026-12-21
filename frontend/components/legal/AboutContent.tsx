@@ -30,28 +30,28 @@ const STEPS = [
 ];
 
 const PAINTINGS = [
-  { src: "/images/empires/maurya-empire.jpg", lift: false },
-  { src: "/images/empires/chola-empire.jpg", lift: true },
-  { src: "/images/empires/vijayanagara-empire.jpg", lift: false },
+  { src: "/images/empires/maurya-empire.jpg", tilt: "-rotate-[4deg] translate-y-6" },
+  { src: "/images/empires/chola-empire.jpg", tilt: "z-10 -translate-y-2" },
+  { src: "/images/empires/vijayanagara-empire.jpg", tilt: "rotate-[4deg] translate-y-6" },
 ];
 
-/** Three empire paintings for the right side of the About title band. */
+/** Three empire paintings fanned like chapter cards on the right of the title band (lg and up). */
 export function AboutArt() {
   return (
-    <div className="flex items-end gap-3 sm:gap-4 xl:gap-5" aria-hidden>
-      {PAINTINGS.map((p) => (
+    <div className="hidden items-end lg:flex" aria-hidden>
+      {PAINTINGS.map((p, i) => (
         <div
           key={p.src}
-          className={`arch relative aspect-[4/5] w-[calc((100%-1.5rem)/3)] overflow-hidden bg-indigo-raised sm:w-36 lg:w-40 xl:w-48 2xl:w-56 3xl:w-64 4xl:w-72 ${p.lift ? "mb-6 lg:mb-10" : ""}`}
+          className={`relative aspect-[16/10] w-44 shrink-0 overflow-hidden rounded-[0.875rem] bg-indigo-raised ring-1 ring-white/15 xl:w-52 2xl:w-64 3xl:w-80 4xl:w-96 ${i > 0 ? "-ml-10 xl:-ml-12 2xl:-ml-14" : ""} ${p.tilt} ${i === 1 ? "shadow-select" : "shadow-float"}`}
         >
           <Image
             src={p.src}
             alt=""
             fill
-            priority
-            sizes="(min-width: 2400px) 288px, (min-width: 1800px) 256px, (min-width: 1536px) 224px, (min-width: 1280px) 192px, (min-width: 640px) 160px, 30vw"
+            sizes="(min-width: 2400px) 384px, (min-width: 1800px) 320px, (min-width: 1536px) 256px, (min-width: 1280px) 208px, 176px"
             className="object-cover"
           />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_50%,rgba(6,6,8,0.55))]" />
         </div>
       ))}
     </div>
@@ -61,25 +61,35 @@ export function AboutArt() {
 /** The three-step sequence shown between the title band and the prose. */
 export function AboutSteps() {
   return (
-    <section aria-labelledby="steps-heading" className="border-b border-line">
+    <section aria-labelledby="steps-heading" className="border-b border-white/10">
       <div className="page-shell px-4 py-12 sm:px-6 md:py-16">
         <h2 id="steps-heading" className="text-display-3 text-ink">
           How a story reaches the shelf
         </h2>
         <ol className="mt-8 grid gap-5 md:grid-cols-3 lg:gap-6 2xl:gap-8">
           {STEPS.map((step, i) => (
-            <li key={step.title} className="rounded-[var(--radius-card)] border border-line bg-paper p-6 lg:p-7 2xl:p-8">
+            <li
+              key={step.title}
+              className="relative overflow-hidden rounded-[var(--radius-card)] border border-white/10 bg-[linear-gradient(165deg,#1F1E25,#141318)] p-6 lg:p-7 2xl:p-8"
+            >
+              {/* Oversized step numeral as a quiet watermark behind the card. */}
               <span
-                className="flex size-11 items-center justify-center rounded-full bg-turmeric font-display text-xl font-bold text-ink"
+                className="pointer-events-none absolute -right-2 -top-6 font-title text-[7rem] leading-none text-white/[0.04]"
                 aria-hidden
               >
                 {i + 1}
               </span>
-              <h3 className="mt-5 font-display text-[1.4rem] font-semibold leading-tight tracking-[-0.01em] text-ink">
+              <span
+                className="relative flex size-11 items-center justify-center rounded-full bg-turmeric font-display text-xl font-bold text-on-gold shadow-[0_8px_24px_-8px_rgba(242,180,65,0.6)]"
+                aria-hidden
+              >
+                {i + 1}
+              </span>
+              <h3 className="relative mt-5 font-display text-[1.4rem] font-semibold leading-tight tracking-[-0.01em] text-ink">
                 <span className="sr-only">Step {i + 1}: </span>
                 {step.title}
               </h3>
-              <p className="mt-3 max-w-[60ch] leading-relaxed text-ink-soft">{step.body}</p>
+              <p className="relative mt-3 max-w-[60ch] leading-relaxed text-ink-soft">{step.body}</p>
             </li>
           ))}
         </ol>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useCallback, useEffect, useRef, useMemo, useSyncExternalStore } from "react";
-import { motion, AnimatePresence, MotionConfig, type PanInfo } from "framer-motion";
+import { motion, AnimatePresence, MotionConfig, useReducedMotion, type PanInfo } from "framer-motion";
 import {
   ArrowLeft,
   ChevronLeft,
@@ -21,7 +21,7 @@ import { ReaderQaHelp } from "@/components/reader/ReaderQaHelp";
 import { getOwlStrings } from "@/components/reader/owlStrings";
 import { ReaderSettings } from "@/components/reader/ReaderSettings";
 import { TitleView, FinishView, PageView, type ReaderViewProps } from "@/components/reader/ReaderViews";
-import { READER_THEMES } from "@/components/reader/readerTheme";
+import { CHROME, READER_THEMES } from "@/components/reader/readerTheme";
 import { fireConfetti } from "@/components/reader/Confetti";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { buttonVariants } from "@/components/ui/button";
@@ -66,10 +66,26 @@ function useMediaQuery(query: string): boolean {
 /** Tailwind's lg breakpoint (64rem): from here Ask is a floating launcher bubble. */
 const DESKTOP_QUERY = "(min-width: 64rem)";
 
+/**
+ * Page turns slide and fade; moving between the title card, the pages and the
+ * end card dissolves instead. With mode="wait" exit and enter run back to
+ * back, so the exit stays short. Reduced motion swaps instantly.
+ */
+type TurnCustom = { dir: number; dissolve: boolean; reduce: boolean };
+const EASE_PAGE = [0.22, 1, 0.36, 1] as const;
 const pageTurn = {
-  enter: (dir: number) => ({ opacity: 0, x: dir * 36 }),
-  center: { opacity: 1, x: 0 },
-  exit: (dir: number) => ({ opacity: 0, x: dir * -36 }),
+  enter: ({ dir, dissolve }: TurnCustom) => (dissolve ? { opacity: 0, scale: 1.015, x: 0 } : { opacity: 0, x: dir * 28, scale: 1 }),
+  center: ({ dissolve, reduce }: TurnCustom) => ({
+    opacity: 1,
+    x: 0,
+    scale: 1,
+    transition: { duration: reduce ? 0 : dissolve ? 0.45 : 0.34, ease: EASE_PAGE },
+  }),
+  exit: ({ dir, dissolve, reduce }: TurnCustom) => ({
+    opacity: 0,
+    x: dissolve ? 0 : dir * -28,
+    transition: { duration: reduce ? 0 : dissolve ? 0.28 : 0.18, ease: [0.4, 0, 1, 1] as const },
+  }),
 };
 
 export default function BookReader({
@@ -86,6 +102,7 @@ export default function BookReader({
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [qaOpen, setQaOpen] = useState(false);
+  const reduceMotion = useReducedMotion() ?? false;
   const containerRef = useRef<HTMLDivElement>(null);
   const settingsButtonRef = useRef<HTMLButtonElement>(null);
   const qaLauncherRef = useRef<HTMLButtonElement>(null);
@@ -124,7 +141,7 @@ export default function BookReader({
   const empireName = empire?.name || "the empire";
   const empireHref = `/empires/${story.empireId}/`;
   const isBookmarked = view === "reading" && (bookmarks[storyId] || []).includes(currentPage);
-  const t = READER_THEMES[theme] ?? READER_THEMES.palm;
+  const t = READER_THEMES[theme] ?? READER_THEMES.night;
   const resumePage = progress[storyId]?.page ?? 0;
 
   useEffect(() => {
@@ -132,6 +149,19 @@ export default function BookReader({
     savePage(currentPage);
     if (storyId && totalPages > 0) saveProgress(storyId, currentPage + 1, totalPages);
   }, [view, currentPage, savePage, saveProgress, storyId, totalPages]);
+
+  // Speculatively preload upcoming illustrated pages so page turns feel instant.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const startIdx = view === "title" ? 0 : currentPage + 1;
+    const candidates = pages.slice(startIdx, startIdx + 3);
+    for (const p of candidates) {
+      if (p?.imageUrl) {
+        const img = new window.Image();
+        img.src = p.imageUrl;
+      }
+    }
+  }, [view, currentPage, pages]);
 
   useEffect(() => {
     const onChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
@@ -301,15 +331,30 @@ export default function BookReader({
 
   const closeSettings = useCallback(() => setSettingsOpen(false), []);
 
+  // Which kind of change the next transition is: a page turn slides, a move
+  // between the title card, the pages and the end card dissolves. Derived
+  // during render (React's "storing information from previous renders").
+  const motionKey = view === "reading" ? `page-${currentPage}` : view;
+  const [lastMotionKey, setLastMotionKey] = useState(motionKey);
+  const [dissolve, setDissolve] = useState(false);
+  // The layout (overlaid HUD, no gutters) follows the view on screen, which
+  // trails `view` until the outgoing card has faded; switching it early would
+  // shove the fading card down mid-dissolve.
+  const [shownView, setShownView] = useState(view);
+  if (motionKey !== lastMotionKey) {
+    setLastMotionKey(motionKey);
+    setDissolve(!motionKey.startsWith("page-") || !lastMotionKey.startsWith("page-"));
+  }
+
   const currentPageData = pages[currentPage];
 
   if (!currentPageData) {
     return (
-      <div className={cn("flex h-full min-h-0 items-center justify-center px-6", t.ground, t.text, t.onDark && "on-dark")}>
+      <div className="on-dark flex h-full min-h-0 items-center justify-center bg-[#060608] px-6 text-[#F4EFE6]">
         <div className="max-w-sm text-center">
-          <BookOpen className={cn("mx-auto mb-4 size-10", t.soft)} aria-hidden />
+          <BookOpen className="mx-auto mb-4 size-10 text-[#BDB7AB]" aria-hidden />
           <p className="font-display text-[1.375rem] font-semibold">This story has no pages yet</p>
-          <p className={cn("mt-2 text-[1.0625rem]", t.soft)}>Try another story from the {empireName}.</p>
+          <p className="mt-2 text-[1.0625rem] text-[#BDB7AB]">Try another story from the {empireName}.</p>
           <Link href={empireHref} className={cn(buttonVariants({ variant: "primary", size: "md" }), "mt-6")}>
             Back to the {empireName}
           </Link>
@@ -318,6 +363,9 @@ export default function BookReader({
     );
   }
 
+  // The title and end cards run full-bleed under a see-through HUD; pages get
+  // the solid glass bar so the text never sits under chrome.
+  const stage = shownView !== "reading";
   const progressValue = view === "title" ? 0 : view === "finished" ? totalPages : currentPage + 1;
   const progressPercent = totalPages > 0 ? (progressValue / totalPages) * 100 : 0;
   const statusLabel =
@@ -326,7 +374,8 @@ export default function BookReader({
       : view === "finished"
         ? "Finished"
         : `Page ${currentPage + 1} of ${totalPages}`;
-  const iconButton = cn(buttonVariants({ variant: "ghost", size: "icon" }), t.ghost, "[&_svg]:size-5");
+  const pad = (n: number) => String(n).padStart(2, "0");
+  const iconButton = cn(buttonVariants({ variant: "ghost", size: "icon" }), CHROME.ghost, "[&_svg]:size-5");
 
   const viewProps: ReaderViewProps = {
     story,
@@ -337,15 +386,24 @@ export default function BookReader({
     empireName,
     empireHref,
     timePeriod: empire?.timePeriod,
+    empireColor: empire?.color,
+    empireArt: empire?.imageUrl,
   };
 
   return (
     <MotionConfig reducedMotion="user">
       <div
         ref={containerRef}
-        className={cn("relative flex h-full min-h-0 w-full flex-col overflow-hidden", t.ground, t.text, t.onDark && "on-dark")}
+        className={cn("on-dark relative flex h-full min-h-0 w-full flex-col overflow-hidden text-[#F4EFE6]", t.ground)}
       >
-        <header className={cn("relative z-30 shrink-0 border-b", t.page, t.line)}>
+        <header
+          className={cn(
+            "z-30 shrink-0",
+            stage
+              ? "on-dark absolute inset-x-0 top-0 bg-[linear-gradient(180deg,rgba(6,6,8,0.8),rgba(6,6,8,0.35)_70%,transparent)] text-[#F4EFE6]"
+              : cn("relative border-b", CHROME.bar),
+          )}
+        >
           <div className="flex h-14 items-center gap-1 px-1.5 sm:gap-2 sm:px-3 [@media(orientation:landscape)_and_(max-height:520px)]:h-12">
             <Link
               href={empireHref}
@@ -355,20 +413,37 @@ export default function BookReader({
               <ArrowLeft aria-hidden />
               <span className="hidden text-[0.95rem] font-semibold lg:inline">{empireName}</span>
             </Link>
-            <span className={cn("hidden h-6 w-px shrink-0 lg:block", t.onDark ? "bg-white/15" : "bg-ink/15")} aria-hidden />
+            <span className="hidden h-6 w-px shrink-0 bg-white/15 lg:block" aria-hidden />
             <div className="min-w-0 flex-1 px-1 lg:px-2">
-              <p className="truncate font-display text-[1.0625rem] font-semibold leading-tight tracking-[-0.01em] sm:text-[1.15rem]">
+              {/* The cards carry the title themselves; the HUD keeps only the counter. */}
+              <p
+                className={cn(
+                  "truncate font-display text-[1.0625rem] font-semibold leading-tight tracking-[-0.01em] sm:text-[1.15rem]",
+                  stage && "sr-only",
+                )}
+              >
                 {story.title}
               </p>
-              <p className={cn("truncate text-sm leading-tight", t.soft)} aria-live="polite">
+              <p className="hud-label mt-0.5 truncate tabular-nums text-[#BDB7AB]" aria-hidden>
+                {view === "reading" ? (
+                  <>
+                    <span className="text-turmeric">{pad(currentPage + 1)}</span> / {pad(totalPages)}
+                  </>
+                ) : view === "finished" ? (
+                  "The end"
+                ) : (
+                  `${pad(totalPages)} pages`
+                )}
+              </p>
+              <p className="sr-only" aria-live="polite">
                 {statusLabel}
               </p>
             </div>
             <Link
               href="/disclaimer/"
               className={cn(
-                "hidden shrink-0 items-center rounded-full border px-3 py-1 text-sm font-semibold transition-colors md:inline-flex",
-                t.outline,
+                "hidden min-h-11 shrink-0 items-center rounded-full px-3.5 text-sm font-semibold transition-colors md:inline-flex",
+                CHROME.outline,
               )}
               aria-label="This story is AI-generated fiction. Read the disclaimer."
             >
@@ -378,7 +453,7 @@ export default function BookReader({
               ref={settingsButtonRef}
               type="button"
               onClick={() => setSettingsOpen((v) => !v)}
-              className={cn(iconButton, settingsOpen && (t.onDark ? "bg-white/10" : "bg-black/[0.06]"))}
+              className={cn(iconButton, settingsOpen && "bg-white/10")}
               aria-label="Reading settings"
               aria-haspopup="dialog"
               aria-expanded={settingsOpen}
@@ -393,12 +468,7 @@ export default function BookReader({
               aria-label={isBookmarked ? `Remove bookmark from page ${currentPage + 1}` : `Bookmark page ${currentPage + 1}`}
               aria-pressed={isBookmarked}
             >
-              <Bookmark
-                aria-hidden
-                className={cn(
-                  isBookmarked && (t.onDark ? "fill-turmeric text-turmeric" : "fill-madder text-madder"),
-                )}
-              />
+              <Bookmark aria-hidden className={cn(isBookmarked && "fill-turmeric text-turmeric")} />
             </button>
             <button
               type="button"
@@ -412,7 +482,7 @@ export default function BookReader({
           </div>
 
           <div
-            className={cn("absolute inset-x-0 -bottom-px h-[3px]", t.track)}
+            className={cn("absolute inset-x-0 -bottom-px h-[2px] bg-white/10", stage && "opacity-0")}
             role="progressbar"
             aria-label="Reading progress"
             aria-valuemin={0}
@@ -421,7 +491,7 @@ export default function BookReader({
             aria-valuetext={view === "title" ? "Not started" : view === "finished" ? "Finished" : statusLabel}
           >
             <div
-              className="h-full rounded-r-full bg-turmeric transition-[width] duration-300 ease-out"
+              className="h-full rounded-r-full bg-turmeric shadow-[0_0_12px_rgba(242,180,65,0.55)] transition-[width] duration-500 ease-page"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
@@ -429,7 +499,6 @@ export default function BookReader({
           <AnimatePresence>
             {settingsOpen && (
               <ReaderSettings
-                t={t}
                 theme={theme}
                 fontSize={fontSize}
                 lineHeight={lineHeight}
@@ -444,16 +513,25 @@ export default function BookReader({
         </header>
 
         <div className="flex min-h-0 flex-1">
-          <div className="@container relative min-h-0 min-w-0 flex-1 sm:p-4 lg:px-20 lg:py-6 xl:p-6 [@media(orientation:landscape)_and_(max-height:520px)]:p-0">
-            <AnimatePresence mode="wait" initial={false} custom={direction}>
+          <div
+            className={cn(
+              "@container relative min-h-0 min-w-0 flex-1",
+              !stage && "sm:p-4 lg:px-20 lg:py-6 xl:p-6 [@media(orientation:landscape)_and_(max-height:520px)]:p-0",
+            )}
+          >
+            <AnimatePresence
+              mode="wait"
+              initial={false}
+              custom={{ dir: direction, dissolve, reduce: reduceMotion }}
+              onExitComplete={() => setShownView(view)}
+            >
               <motion.div
-                key={view === "reading" ? `page-${currentPage}` : view}
-                custom={direction}
+                key={motionKey}
+                custom={{ dir: direction, dissolve, reduce: reduceMotion }}
                 variants={pageTurn}
                 initial="enter"
                 animate="center"
                 exit="exit"
-                transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
                 drag={coarsePointer ? "x" : false}
                 dragDirectionLock
                 dragConstraints={{ left: 0, right: 0 }}
@@ -499,8 +577,8 @@ export default function BookReader({
 
             {view === "reading" && (
               <>
-                <EdgeZone side="left" onClick={goPrev} onDark={t.onDark} />
-                <EdgeZone side="right" onClick={goNext} onDark={t.onDark} />
+                <EdgeZone side="left" onClick={goPrev} />
+                <EdgeZone side="right" onClick={goNext} />
               </>
             )}
           </div>
@@ -532,14 +610,12 @@ export default function BookReader({
               aria-label={qaOpen ? "Close questions" : "Ask about this story"}
               className={cn(
                 "fixed bottom-[7.5rem] right-6 z-[70] flex h-[5.25rem] w-14 flex-col items-center justify-center gap-1 rounded-full font-sans text-sm font-semibold shadow-float transition-colors",
-                t.onDark
-                  ? "border border-turmeric/80 bg-indigo-raised text-on-dark hover:bg-[#33408A]"
-                  : "bg-indigo text-on-dark hover:bg-indigo-raised",
+                CHROME.launcher,
               )}
             >
-              <span className="grid size-10 place-items-center rounded-full bg-palm-soft" aria-hidden>
+              <span className={cn("grid size-10 place-items-center rounded-full", CHROME.owlDisc)} aria-hidden>
                 {qaOpen ? (
-                  <X className="size-5 text-ink" />
+                  <X className="size-5 text-[#1A2150]" />
                 ) : (
                   <StoryOwl size={30} crown={false} pose="think" animate={false} />
                 )}
@@ -554,14 +630,12 @@ export default function BookReader({
               onPointerDown={(e) => e.preventDefault()}
               onClick={askAboutSelection}
               className={cn(
-                "fixed z-[75] inline-flex h-12 items-center gap-2 rounded-full border pl-1 pr-4 font-sans text-[0.95rem] font-semibold shadow-float transition-colors",
-                t.onDark
-                  ? "border-turmeric/80 bg-indigo-raised text-on-dark hover:bg-[#33408A]"
-                  : "border-white/20 bg-indigo text-on-dark hover:bg-indigo-raised",
+                "fixed z-[75] inline-flex h-12 items-center gap-2 rounded-full pl-1 pr-4 font-sans text-[0.95rem] font-semibold shadow-float transition-colors",
+                CHROME.launcher,
               )}
               style={{ left: selectionChip.x, top: selectionChip.y }}
             >
-              <span className="grid size-10 place-items-center rounded-full bg-palm-soft" aria-hidden>
+              <span className={cn("grid size-10 place-items-center rounded-full", CHROME.owlDisc)} aria-hidden>
                 <StoryOwl size={28} crown={false} pose="think" animate={false} />
               </span>
               {getOwlStrings().askAboutSelection}
@@ -578,7 +652,7 @@ export default function BookReader({
  * order and from assistive tech: the labelled buttons under the text do the
  * same job.
  */
-function EdgeZone({ side, onClick, onDark }: { side: "left" | "right"; onClick: () => void; onDark: boolean }) {
+function EdgeZone({ side, onClick }: { side: "left" | "right"; onClick: () => void }) {
   const Icon = side === "left" ? ChevronLeft : ChevronRight;
   return (
     <button
@@ -591,12 +665,7 @@ function EdgeZone({ side, onClick, onDark }: { side: "left" | "right"; onClick: 
         side === "left" ? "left-0" : "right-0",
       )}
     >
-      <Icon
-        className={cn(
-          "size-8 opacity-0 transition-opacity duration-150 group-hover:opacity-70",
-          onDark ? "text-on-dark-soft" : "text-ink-soft",
-        )}
-      />
+      <Icon className="size-8 text-[#BDB7AB] opacity-0 transition-opacity duration-150 group-hover:opacity-70" />
     </button>
   );
 }

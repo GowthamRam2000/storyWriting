@@ -254,8 +254,8 @@ export function eraBand(timePeriod?: string): EraBand | null {
 
 /** Tailwind classes per band, spelled out so the compiler can see them. */
 export const ERA_CLASSES: Record<EraBand, { fill: string; soft: string; text: string; dot: string }> = {
-  ancient: { fill: "bg-era-ancient text-white", soft: "bg-era-ancient-soft text-era-ancient-ink", text: "text-era-ancient", dot: "bg-era-ancient" },
-  classical: { fill: "bg-era-classical text-white", soft: "bg-era-classical-soft text-era-classical-ink", text: "text-era-classical", dot: "bg-era-classical" },
-  medieval: { fill: "bg-era-medieval text-white", soft: "bg-era-medieval-soft text-era-medieval-ink", text: "text-era-medieval", dot: "bg-era-medieval" },
-  modern: { fill: "bg-era-modern text-white", soft: "bg-era-modern-soft text-era-modern-ink", text: "text-era-modern", dot: "bg-era-modern" },
+  ancient: { fill: "bg-era-ancient text-white", soft: "bg-era-ancient-soft text-era-ancient-ink", text: "text-era-ancient-ink", dot: "bg-era-ancient" },
+  classical: { fill: "bg-era-classical text-white", soft: "bg-era-classical-soft text-era-classical-ink", text: "text-era-classical-ink", dot: "bg-era-classical" },
+  medieval: { fill: "bg-era-medieval text-white", soft: "bg-era-medieval-soft text-era-medieval-ink", text: "text-era-medieval-ink", dot: "bg-era-medieval" },
+  modern: { fill: "bg-era-modern text-white", soft: "bg-era-modern-soft text-era-modern-ink", text: "text-era-modern-ink", dot: "bg-era-modern" },
 };

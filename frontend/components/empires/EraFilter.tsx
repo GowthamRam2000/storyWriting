@@ -4,11 +4,11 @@ import { cn } from "@/lib/utils";
 import { ERA_BANDS, ERA_CLASSES, type EraBand } from "@/lib/empires";
 
 const chip =
-  "inline-flex h-11 items-center gap-2 rounded-full px-4 text-[0.95rem] font-semibold transition-colors";
+  "inline-flex h-11 items-center gap-2 rounded-full border px-4 text-[0.95rem] font-semibold transition-colors";
 
 /**
- * Era chips for the library. Each chip carries its era's colour: a dot on the
- * soft tint at rest, the full fill when chosen. "All" is the indigo default.
+ * Era chips for the library. Each era chip carries its colour: a dot at rest,
+ * the full fill when chosen. "All" takes the gold of the one selected thing.
  */
 export function EraFilter({
   value,
@@ -26,8 +26,8 @@ export function EraFilter({
         className={cn(
           chip,
           value === null
-            ? "bg-indigo text-on-dark"
-            : "border border-line bg-paper text-ink hover:border-ink-faint",
+            ? "border-turmeric bg-turmeric text-on-gold"
+            : "border-white/15 bg-paper/70 text-ink backdrop-blur-sm hover:border-white/35",
         )}
       >
         All
@@ -41,12 +41,14 @@ export function EraFilter({
             type="button"
             aria-pressed={active}
             onClick={() => onChange(active ? null : band.id)}
-            className={cn(chip, active ? classes.fill : cn(classes.soft, "hover:brightness-[0.97]"))}
+            className={cn(
+              chip,
+              active
+                ? cn(classes.fill, "border-transparent")
+                : "border-white/15 bg-paper/70 text-ink backdrop-blur-sm hover:border-white/35",
+            )}
           >
-            <span
-              className={cn("size-2.5 rounded-full", active ? "bg-white" : classes.dot)}
-              aria-hidden
-            />
+            <span className={cn("size-2.5 rounded-full", active ? "bg-white" : classes.dot)} aria-hidden />
             {band.label}
           </button>
         );

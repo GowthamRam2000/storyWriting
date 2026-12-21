@@ -10,44 +10,51 @@
   --font-display: var(--font-eczar), Georgia, "Times New Roman", serif;
   --font-serif: var(--font-eczar), Georgia, "Times New Roman", serif;
   --font-heading: var(--font-eczar), Georgia, serif;
+  /* Title face for the big lockups only (empire and story titles, heroes). */
+  --font-title: var(--font-rozha), var(--font-eczar), Georgia, serif;
 
-  /* ---- Palm-leaf library palette (DESIGN.md has the contrast role rules) ---- */
-  --color-indigo: #1C2557;
-  --color-indigo-night: #121838;
-  --color-indigo-raised: #283370;
-  --color-limewash: #F1F2F6;
-  --color-limewash-deep: #E4E6EF;
-  --color-paper: #FFFFFF;
-  --color-turmeric: #F0A81C;
-  --color-turmeric-soft: #FCE9BF;
-  --color-madder: #A8322A;
-  --color-madder-soft: #F6DEDB;
-  --color-palm: #D9C79A;
-  --color-palm-soft: #F3EBD6;
-  --color-ink: #1A2150;
-  --color-ink-soft: #4A5280;
-  --color-ink-faint: #7A81A6;
-  --color-line: #D8DBE7;
-  --color-on-dark: #F5F6FB;
-  --color-on-dark-soft: #B8BEDC;
+  /* ---- Title-screen palette (DESIGN.md has the contrast role rules).
+     Token names are kept from the palm-leaf system so every screen follows;
+     the names describe roles, not hues: limewash = page ground, paper = raised
+     surface, indigo = band, ink = text. ---- */
+  --color-indigo: #121116;
+  --color-indigo-night: #060608;
+  --color-indigo-raised: #24232B;
+  --color-limewash: #0C0B0E;
+  --color-limewash-deep: #17161B;
+  --color-paper: #1A191F;
+  --color-turmeric: #F2B441;
+  --color-turmeric-soft: #3B2C0C;
+  --color-madder: #E0574B;
+  --color-madder-soft: #3A1613;
+  /* Error and destructive text: plain madder is only ~4.3:1 on its own tint. */
+  --color-madder-ink: #F28B80;
+  --color-palm: #7A6C4E;
+  --color-palm-soft: #221E16;
+  --color-ink: #F4EFE6;
+  --color-ink-soft: #BDB7AB;
+  --color-ink-faint: #8E897F;
+  --color-line: #2C2A33;
+  --color-on-dark: #F4EFE6;
+  --color-on-dark-soft: #BDB7AB;
+  /* Text on a gold or madder fill. Ivory ink would vanish there. */
+  --color-on-gold: #1A1408;
 
-  /* Era colours — information, not decoration: each marks one span of the
-     timeline wherever an empire's era appears. White text on the fill, or
-     the colour as text on limewash/paper (both pass AA). Never on indigo. */
+  /* Era colours mark one span of the timeline wherever an era appears.
+     Fill = the vivid colour under white text. -soft = a dark tint for chips,
+     -ink = the bright shade used for era-coloured text on dark grounds. */
   --color-era-ancient: #B94A2A;
-  --color-era-ancient-soft: #F7DDD3;
+  --color-era-ancient-soft: #3A1B10;
   --color-era-classical: #0B7A6F;
-  --color-era-classical-soft: #D3EEEA;
+  --color-era-classical-soft: #0B2E2A;
   --color-era-medieval: #B8436E;
-  --color-era-medieval-soft: #F6DCE6;
+  --color-era-medieval-soft: #3A1524;
   --color-era-modern: #3563C9;
-  --color-era-modern-soft: #DCE5F8;
-  /* Darker shades for era-coloured text on the -soft tints (chips): the
-     vivid fills only reach ~4:1 on their own tints. All ≥ 6:1. */
-  --color-era-ancient-ink: #8E3519;
-  --color-era-classical-ink: #075E55;
-  --color-era-medieval-ink: #8F2F55;
-  --color-era-modern-ink: #23489E;
+  --color-era-modern-soft: #14244A;
+  --color-era-ancient-ink: #F2A283;
+  --color-era-classical-ink: #6FD6C8;
+  --color-era-medieval-ink: #F29BBB;
+  --color-era-modern-ink: #9DB9F5;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -79,8 +86,10 @@
 
   /* One raised shadow, used only for things lifted off the page (menus,
      dialogs, a hovered card) — resting cards use a 1px line instead. */
-  --shadow-lift: 0 1px 2px rgba(26, 33, 80, 0.06), 0 18px 40px -18px rgba(26, 33, 80, 0.35);
-  --shadow-float: 0 2px 6px rgba(18, 24, 56, 0.12), 0 28px 60px -20px rgba(18, 24, 56, 0.5);
+  --shadow-lift: 0 1px 2px rgba(0, 0, 0, 0.4), 0 22px 44px -18px rgba(0, 0, 0, 0.75);
+  --shadow-float: 0 2px 6px rgba(0, 0, 0, 0.5), 0 32px 70px -20px rgba(0, 0, 0, 0.85);
+  /* The gold halo on whatever is currently selected (rail tile, focused card). */
+  --shadow-select: 0 0 0 2px #F2B441, 0 18px 50px -12px rgba(242, 180, 65, 0.45);
 
 
   --ease-page: cubic-bezier(0.22, 1, 0.36, 1);
@@ -89,26 +98,27 @@
 }
 
 :root {
-  --background: #F1F2F6;
-  --foreground: #1A2150;
-  --card: #ffffff;
-  --card-foreground: #1A2150;
-  --popover: #ffffff;
-  --popover-foreground: #1A2150;
-  --primary: #F0A81C;
-  --primary-foreground: #1A2150;
-  --secondary: #1C2557;
-  --secondary-foreground: #F5F6FB;
-  --muted: #E4E6EF;
-  --muted-foreground: #4A5280;
-  --accent: #F0A81C;
-  --accent-foreground: #1A2150;
-  --destructive: #A8322A;
-  --border: #D8DBE7;
-  --input: #D8DBE7;
-  --ring: #1A2150;
+  color-scheme: dark;
+  --background: #0C0B0E;
+  --foreground: #F4EFE6;
+  --card: #1A191F;
+  --card-foreground: #F4EFE6;
+  --popover: #1A191F;
+  --popover-foreground: #F4EFE6;
+  --primary: #F2B441;
+  --primary-foreground: #1A1408;
+  --secondary: #24232B;
+  --secondary-foreground: #F4EFE6;
+  --muted: #17161B;
+  --muted-foreground: #BDB7AB;
+  --accent: #F2B441;
+  --accent-foreground: #1A1408;
+  --destructive: #E0574B;
+  --border: #2C2A33;
+  --input: #2C2A33;
+  --ring: #F2B441;
   --radius: 0.75rem;
-  --ink: #1A2150;
+  --ink: #F4EFE6;
 }
 
 html {
@@ -183,6 +193,20 @@ body.kids-mode .text-xs {
   30% { transform: translateY(-4px); opacity: 1; }
 }
 
+/* Slow push-in on key art: the one continuous motion on a stage. */
+@keyframes ken-burns {
+  from { transform: scale(1.02) translate3d(0, 0, 0); }
+  to { transform: scale(1.12) translate3d(-1.2%, -1.2%, 0); }
+}
+@keyframes rail-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes title-rise {
+  from { opacity: 0; transform: translate3d(0, 14px, 0); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+
 @keyframes leaf-lift {
   0%, 100% { transform: translateX(0) rotate(0deg); }
   40% { transform: translateX(10px) rotate(-3deg); }
@@ -196,20 +220,58 @@ body.kids-mode .text-xs {
   max-width: clamp(64rem, 92vw, 160rem);
 }
 
-/* Display type. Eczar, tight, large — the type itself is the hero element. */
+/* Film grain over key art: hides upscaling in the 1280px paintings and gives
+   stages a projected look. Sits on a positioned parent, above the art. */
+@utility film-grain {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.11;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Small tracked label, the "HUD" line above a title or beside a counter.
+   Metadata only, never a sentence. */
+@utility hud-label {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* The cinematic title lockup: Rozha One, very large, with a soft drop so it
+   holds on any painting. */
+@utility text-title {
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 1.2rem + 6.4vw, 9rem);
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.55);
+}
+
+/* Display type. Rozha One for the two largest sizes, Eczar below. */
 @utility text-display-1 {
-  font-family: var(--font-display);
-  font-weight: 700;
+  font-family: var(--font-title);
+  font-weight: 400;
   font-size: clamp(2.75rem, 1.6rem + 4.6vw, 7.5rem);
-  line-height: 0.95;
-  letter-spacing: -0.03em;
+  line-height: 0.98;
+  letter-spacing: -0.01em;
 }
 @utility text-display-2 {
-  font-family: var(--font-display);
-  font-weight: 700;
+  font-family: var(--font-title);
+  font-weight: 400;
   font-size: clamp(2rem, 1.3rem + 2.6vw, 4.25rem);
-  line-height: 1.02;
-  letter-spacing: -0.025em;
+  line-height: 1.05;
+  letter-spacing: -0.005em;
 }
 @utility text-display-3 {
   font-family: var(--font-display);
@@ -247,6 +309,9 @@ body.kids-mode .text-xs {
 @utility shadow-float {
   box-shadow: var(--shadow-float);
 }
+@utility shadow-select {
+  box-shadow: var(--shadow-select);
+}
 
 /* Hide scrollbars on horizontal rails while keeping them scrollable. */
 @utility scrollbar-none {
@@ -258,17 +323,17 @@ body.kids-mode .text-xs {
   .text-balance { text-wrap: balance; }
   .writing-vertical { writing-mode: vertical-rl; text-orientation: mixed; }
 
-  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: rgba(0,0,0,0.2) transparent; }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.22) transparent; }
   .scrollbar-thin::-webkit-scrollbar { width: 4px; }
   .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
-  .scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); border-radius: 4px; }
 
   .shimmer {
     background: linear-gradient(
       100deg,
-      rgba(0, 0, 0, 0.04) 30%,
-      rgba(255, 255, 255, 0.65) 50%,
-      rgba(0, 0, 0, 0.04) 70%
+      rgba(255, 255, 255, 0.03) 30%,
+      rgba(255, 255, 255, 0.12) 50%,
+      rgba(255, 255, 255, 0.03) 70%
     );
     background-size: 200% 100%;
     animation: shimmer-sweep 1.4s ease-in-out infinite;

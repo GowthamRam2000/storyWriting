@@ -25,6 +25,7 @@ import { getOwlStrings } from "@/components/reader/owlStrings";
 import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
 import { type Theme } from "@/stores/readerStore";
+import { CHROME } from "@/components/reader/readerTheme";
 import { Story } from "@/types";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { TypingDots } from "@/components/reader/TypingDots";
@@ -46,41 +47,18 @@ function normaliseSelection(text: string): string {
 }
 
 /**
- * The panel is a paper sheet in the light themes and an indigo sheet at night,
- * so opening it never flashes white at a reader in the dark. The reader's own
- * messages are indigo with on-dark text; the guide's answers are paper with ink.
+ * One dark-glass skin in every reader theme, matching the HUD, so the guide
+ * reads as an overlay above the page rather than part of it. The reader's own
+ * messages are a gold-tinted bubble; the guide's answers a lighter glass.
  */
-const QA_THEME: Record<
-  Theme,
-  { shell: string; answer: string; chip: string; field: string; soft: string; quiet: string; userBubble: string }
-> = {
-  palm: {
-    shell: "bg-paper text-ink border-line",
-    answer: "bg-[#F8F1DE] text-ink border-[#E5D9B8]",
-    chip: "border-[#D2BF8E] text-ink hover:border-ink-faint hover:bg-[#F8F1DE]",
-    field: "border-line bg-paper text-ink focus-within:border-ink",
-    soft: "text-ink-soft",
-    quiet: "text-ink-soft hover:bg-limewash-deep hover:text-ink",
-    userBubble: "bg-indigo text-on-dark",
-  },
-  day: {
-    shell: "bg-paper text-ink border-line",
-    answer: "bg-limewash text-ink border-line",
-    chip: "border-line text-ink hover:border-ink-faint hover:bg-limewash",
-    field: "border-line bg-paper text-ink focus-within:border-ink",
-    soft: "text-ink-soft",
-    quiet: "text-ink-soft hover:bg-limewash-deep hover:text-ink",
-    userBubble: "bg-indigo text-on-dark",
-  },
-  night: {
-    shell: "on-dark bg-[#1A2147] text-[#E6E4F0] border-white/15",
-    answer: "bg-indigo-raised text-[#E6E4F0] border-white/10",
-    chip: "border-white/25 text-[#E6E4F0] hover:border-white/45 hover:bg-white/10",
-    field: "border-white/20 bg-indigo-night text-[#E6E4F0] focus-within:border-white/50",
-    soft: "text-on-dark-soft",
-    quiet: "text-on-dark-soft hover:bg-white/10 hover:text-on-dark",
-    userBubble: "bg-[#3A4790] text-on-dark",
-  },
+const QA = {
+  shell: "on-dark border-white/12 bg-[#121116]/[0.94] text-[#F4EFE6] backdrop-blur-xl",
+  answer: "bg-white/[0.06] text-[#F4EFE6] border-white/10",
+  chip: "border-white/20 text-[#F4EFE6] hover:border-turmeric/70 hover:bg-white/[0.06]",
+  field: "border-white/15 bg-[#060608]/70 text-[#F4EFE6] focus-within:border-turmeric/80",
+  soft: "text-[#BDB7AB]",
+  quiet: "text-[#BDB7AB] hover:bg-white/10 hover:text-[#F4EFE6]",
+  userBubble: "border border-turmeric/30 bg-turmeric-soft text-[#F4EFE6]",
 };
 
 const MAX_FOLLOW_UPS = 3;
@@ -89,6 +67,7 @@ const MAX_STARTERS = 3;
 interface ReaderQaHelpProps {
   story: Story;
   currentPageNumber: number;
+  /** Accepted for API stability; the panel uses one dark skin in every theme. */
   theme: Theme;
   /** Floating sheet open state; the reader owns it and renders the launcher. */
   open: boolean;
@@ -144,7 +123,6 @@ function getServerPortalTarget(): null {
 export function ReaderQaHelp({
   story,
   currentPageNumber,
-  theme,
   open,
   onOpenChange,
   variant = "sheet",
@@ -491,7 +469,7 @@ export function ReaderQaHelp({
     return renderSafeMarkdown(content);
   };
 
-  const q = QA_THEME[theme];
+  const q = QA;
   const statusLine =
     dailyRemaining === null
       ? strings.pageStatus(currentPageNumber, story.pages?.length ?? 0)
@@ -507,8 +485,8 @@ export function ReaderQaHelp({
 
   const panelBody = (
     <>
-          <div className="on-dark flex shrink-0 items-center gap-3 bg-indigo py-2 pl-3 pr-1.5 text-on-dark">
-            <span className="grid size-11 shrink-0 place-items-center rounded-full bg-palm-soft" aria-hidden>
+          <div className="flex shrink-0 items-center gap-3 border-b border-white/10 bg-white/[0.04] py-2 pl-3 pr-1.5">
+            <span className={cn("grid size-11 shrink-0 place-items-center rounded-full ring-2 ring-turmeric/60", CHROME.owlDisc)} aria-hidden>
               <StoryOwl
                 size={34}
                 crown={false}
@@ -518,7 +496,7 @@ export function ReaderQaHelp({
             </span>
             <div className="min-w-0 flex-1">
               <h2 className="truncate font-display text-[1.125rem] font-semibold leading-tight">{strings.panelTitle}</h2>
-              <p className="truncate text-sm text-on-dark-soft">{statusLine}</p>
+              <p className="truncate text-sm text-[#BDB7AB]">{statusLine}</p>
             </div>
             {messages.length > 0 && (
               <button
@@ -528,7 +506,7 @@ export function ReaderQaHelp({
                   setFollowUps([]);
                   clearChatHistory(story.id);
                 }}
-                className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-on-dark-soft transition-colors hover:bg-white/10 hover:text-on-dark"
+                className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-[#BDB7AB] transition-colors hover:bg-white/10 hover:text-[#F4EFE6]"
                 aria-label={strings.clearChat}
                 title={strings.clearChat}
               >
@@ -575,7 +553,7 @@ export function ReaderQaHelp({
 
             {rateLimited && messages.length === 0 && (
               <div className="flex flex-col items-center gap-2 py-8 text-center">
-                <span className="grid size-20 place-items-center rounded-full bg-palm-soft" aria-hidden>
+                <span className={cn("grid size-20 place-items-center rounded-full", CHROME.owlDisc)} aria-hidden>
                   <StoryOwl size={60} crown={false} pose="sleep" animate={false} />
                 </span>
                 <p className="mt-2 font-display text-[1.25rem] font-semibold">{strings.quotaSleepTitle}</p>
@@ -631,8 +609,8 @@ export function ReaderQaHelp({
                           type="button"
                           onClick={() => speak(message.content)}
                           className={cn(
-                            "inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold transition-colors",
-                            speaking ? "border-turmeric bg-turmeric text-ink" : q.chip,
+                            "inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 text-sm font-semibold transition-colors",
+                            speaking ? "border-turmeric bg-turmeric text-on-gold" : q.chip,
                           )}
                           aria-label={speaking ? strings.stopListeningAriaLabel : strings.listenAriaLabel}
                         >
@@ -670,7 +648,8 @@ export function ReaderQaHelp({
               <div
                 className={cn(
                   "mt-3 rounded-2xl px-4 py-3 text-[0.95rem]",
-                  theme === "night" ? "bg-madder text-white" : "border border-madder/30 bg-madder-soft text-madder",
+                  // Light rose on the dark madder tint: 12.4:1. Madder text there is 4.3:1.
+                  "border border-madder/50 bg-madder-soft text-[#FFD9D4]",
                 )}
                 role="alert"
               >
@@ -679,7 +658,7 @@ export function ReaderQaHelp({
                 <button
                   type="button"
                   onClick={() => askQuestion(lastUserQuestion || input)}
-                  className="mt-1.5 min-h-9 font-semibold underline underline-offset-4 hover:no-underline"
+                  className="mt-1 min-h-11 font-semibold underline underline-offset-4 hover:no-underline"
                 >
                   {strings.retry}
                 </button>
@@ -711,7 +690,7 @@ export function ReaderQaHelp({
             </div>
           )}
 
-          <form onSubmit={handleSubmit} className={cn("shrink-0 border-t px-3 pb-3 pt-2.5 sm:px-4", theme === "night" ? "border-white/10" : "border-line")}>
+          <form onSubmit={handleSubmit} className="shrink-0 border-t border-white/10 px-3 pb-3 pt-2.5 sm:px-4">
             {selection ? (
               <div className={cn("mb-2.5 flex items-start gap-1 rounded-[var(--radius-control)] border py-2 pl-3 pr-1", q.answer)}>
                 <div className="min-w-0 flex-1">
@@ -752,7 +731,7 @@ export function ReaderQaHelp({
                 maxLength={1200}
                 className={cn(
                   "max-h-[8.75rem] min-h-11 flex-1 resize-none overflow-y-auto bg-transparent px-2.5 py-2.5 text-[1.0625rem] leading-6 outline-none focus-visible:outline-none",
-                  theme === "night" ? "placeholder:text-on-dark-soft/80" : "placeholder:text-ink-faint",
+                  "placeholder:text-[#BDB7AB]/80",
                 )}
                 placeholder={selection ? strings.selectionPlaceholder : strings.inputPlaceholder}
                 aria-label={strings.inputAriaLabel}
@@ -762,7 +741,7 @@ export function ReaderQaHelp({
                 onClick={startListening}
                 className={cn(
                   "grid size-11 shrink-0 place-items-center rounded-[0.6rem] transition-colors",
-                  listening ? "bg-madder text-white" : q.quiet,
+                  listening ? "bg-madder text-on-gold" : q.quiet,
                 )}
                 aria-label={listening ? strings.stopVoiceInput : strings.startVoiceInput}
                 aria-pressed={listening}
@@ -773,7 +752,7 @@ export function ReaderQaHelp({
               <button
                 type="submit"
                 disabled={!canSend}
-                className="grid size-11 shrink-0 place-items-center rounded-[0.6rem] bg-turmeric text-ink shadow-[inset_0_-2px_0_rgba(26,33,80,0.16)] transition-colors hover:bg-[#F6B843] disabled:cursor-not-allowed disabled:opacity-45"
+                className="grid size-11 shrink-0 place-items-center rounded-[0.6rem] bg-turmeric text-on-gold shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] transition-colors hover:bg-[#F7C45F] disabled:cursor-not-allowed disabled:opacity-45"
                 aria-label={strings.sendAriaLabel}
               >
                 {loading ? <Loader2 className="size-5 animate-spin" /> : <Send className="size-5" />}

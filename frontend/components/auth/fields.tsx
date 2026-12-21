@@ -5,8 +5,13 @@ import { AlertCircle, ChevronDown, Eye, EyeOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
+// white/35 keeps the field edge at 3:1 against the dark panels it sits on; the
+// gold focus ring is set here because these fields also render outside .on-dark.
 export const inputClass =
-  "h-12 w-full rounded-[var(--radius-control)] border border-line bg-paper px-4 text-[1.0625rem] text-ink transition-colors placeholder:text-ink-faint hover:border-ink-faint focus:border-ink aria-[invalid=true]:border-madder";
+  "h-12 w-full rounded-[var(--radius-control)] border border-white/35 bg-indigo-night/70 px-4 text-[1.0625rem] text-ink transition-[border-color,box-shadow] placeholder:text-ink-faint hover:border-white/55 focus:border-turmeric focus:shadow-[0_0_0_3px_rgba(242,180,65,0.28)] focus-visible:outline-none aria-[invalid=true]:border-madder aria-[invalid=true]:focus:shadow-[0_0_0_3px_rgba(224,87,75,0.3)] [&>option]:bg-paper [&>option]:text-ink";
+
+/** Error text colour: madder lifted to clear 4.5:1 on madder-soft and on the dark panels. */
+const ERROR_TEXT = "text-madder-ink";
 
 /** Firebase messages read like "Firebase: Error (auth/invalid-credential)."; say what happened instead. */
 const AUTH_ERRORS: Record<string, string> = {
@@ -31,7 +36,7 @@ export function authErrorMessage(error: unknown, fallback: string): string {
 
 export function ErrorText({ id, children }: { id: string; children: ReactNode }) {
   return (
-    <p id={id} className="mt-2 flex items-start gap-2 text-[0.95rem] font-medium leading-snug text-madder">
+    <p id={id} className={cn("mt-2 flex items-start gap-2 text-[0.95rem] font-medium leading-snug", ERROR_TEXT)}>
       <AlertCircle className="mt-0.5 size-[1.05rem] shrink-0" aria-hidden />
       <span>{children}</span>
     </p>
@@ -45,9 +50,12 @@ export function FormAlert({ id, message }: { id: string; message: string }) {
     <div
       id={id}
       role="alert"
-      className="flex items-start gap-3 rounded-[var(--radius-control)] border border-madder/30 bg-madder-soft px-4 py-3 text-[0.95rem] font-medium leading-snug text-madder"
+      className={cn(
+        "flex items-start gap-3 rounded-[var(--radius-control)] border border-madder/50 bg-madder-soft px-4 py-3 text-[0.95rem] font-medium leading-snug",
+        ERROR_TEXT,
+      )}
     >
-      <AlertCircle className="mt-0.5 size-[1.1rem] shrink-0" aria-hidden />
+      <AlertCircle className="mt-0.5 size-[1.1rem] shrink-0 text-madder" aria-hidden />
       <span>{message}</span>
     </div>
   );
@@ -129,7 +137,7 @@ export function PasswordField({
         <button
           type="button"
           onClick={() => setVisible((v) => !v)}
-          className="absolute right-0.5 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-[0.625rem] text-ink-soft transition-colors hover:text-ink"
+          className="absolute right-0.5 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-[0.625rem] text-ink-soft transition-colors hover:text-ink focus-visible:outline-turmeric"
           aria-label={visible ? "Hide password" : "Show password"}
           aria-pressed={visible}
         >
@@ -193,7 +201,8 @@ export function CheckboxField({
   const errorId = error ? `${id}-error` : undefined;
   return (
     <div>
-      <div className="flex items-start gap-3">
+      {/* The row is the 44px target: tapping anywhere in it toggles via the label. */}
+      <div className="flex min-h-11 items-start gap-3">
         <input
           id={id}
           type="checkbox"
@@ -201,9 +210,9 @@ export function CheckboxField({
           onChange={(e) => onChange(e.target.checked)}
           aria-invalid={error ? true : undefined}
           aria-describedby={errorId}
-          className="mt-[0.2rem] size-5 shrink-0 cursor-pointer rounded accent-indigo"
+          className="mt-[0.2rem] size-5 shrink-0 cursor-pointer rounded accent-turmeric focus-visible:outline-turmeric"
         />
-        <label htmlFor={id} className="cursor-pointer text-[0.95rem] leading-relaxed text-ink-soft">
+        <label htmlFor={id} className="flex-1 cursor-pointer py-0.5 text-[0.95rem] leading-relaxed text-ink-soft">
           {children}
         </label>
       </div>
@@ -228,7 +237,14 @@ export function OrDivider() {
 
 export function GoogleButton({ onClick, disabled, children }: { onClick: () => void; disabled?: boolean; children: ReactNode }) {
   return (
-    <Button type="button" variant="outline" size="lg" onClick={onClick} disabled={disabled} className="w-full text-[1.0625rem]">
+    <Button
+      type="button"
+      variant="outline"
+      size="lg"
+      onClick={onClick}
+      disabled={disabled}
+      className="w-full bg-indigo-night/50 text-[1.0625rem] focus-visible:outline-turmeric"
+    >
       <svg className="size-5" viewBox="0 0 24 24" aria-hidden>
         <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4" />
         <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853" />

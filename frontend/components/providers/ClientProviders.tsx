@@ -65,19 +65,21 @@ export default function ClientProviders({
         position="top-right"
         toastOptions={{
           duration: 4500,
-          // Paper toast in the design-system palette (DESIGN.md): ink text,
-          // line border, the shadow-float used for anything lifted off the page.
+          // Raised dark toast (DESIGN.md): ivory text, a white/15 edge so it
+          // separates from the obsidian ground, shadow-float for lifted things.
           style: {
             background: "var(--color-paper)",
             color: "var(--color-ink)",
-            border: "1px solid var(--color-line)",
+            border: "1px solid rgba(255, 255, 255, 0.15)",
             borderRadius: "var(--radius-card)",
             boxShadow: "var(--shadow-float)",
             fontSize: "0.95rem",
             padding: "12px 16px",
           },
-          success: { iconTheme: { primary: "#0B7A6F", secondary: "#FFFFFF" } },
-          error: { iconTheme: { primary: "#A8322A", secondary: "#FFFFFF" } },
+          // Bright era/madder discs with dark glyphs: the old light-palette
+          // fills sank into the dark toast.
+          success: { iconTheme: { primary: "#6FD6C8", secondary: "#0C0B0E" } },
+          error: { iconTheme: { primary: "#E0574B", secondary: "#1A1408" } },
         }}
       />
       {!isReaderRoute && <Navbar />}

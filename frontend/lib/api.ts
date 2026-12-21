@@ -1,5 +1,6 @@
 import { API_BASE, apiUrl } from "@/lib/backend-url";
 import { getFirebaseAuth } from "@/lib/firebase";
+import type { Story } from "@/types";
 
 export type ReaderQaTurn = { role: "user" | "assistant"; content: string };
 
@@ -79,18 +80,132 @@ async function getAuthToken(forceRefresh = false) {
   return localStorage.getItem("id_token");
 }
 
+const PUBLIC_CACHE_TTL_MS = 5 * 60 * 1000;
+const memoryCache = new Map<string, { expiresAt: number; data: unknown }>();
+const inflightPublic = new Map<string, Promise<unknown>>();
+
+function readMemoryCache<T>(key: string): T | null {
+  const entry = memoryCache.get(key);
+  if (!entry) return null;
+  if (Date.now() >= entry.expiresAt) {
+    memoryCache.delete(key);
+    return null;
+  }
+  return entry.data as T;
+}
+
+function writeMemoryCache(key: string, data: unknown, ttlMs = PUBLIC_CACHE_TTL_MS) {
+  memoryCache.set(key, { expiresAt: Date.now() + ttlMs, data });
+}
+
+function readSessionCache<T>(key: string): T | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.sessionStorage.getItem(key);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as { expiresAt?: number; data?: T };
+    if (parsed.expiresAt && Date.now() >= parsed.expiresAt) {
+      window.sessionStorage.removeItem(key);
+      return null;
+    }
+    return parsed.data ?? null;
+  } catch {
+    return null;
+  }
+}
+
+function writeSessionCache(key: string, data: unknown, ttlMs = PUBLIC_CACHE_TTL_MS) {
+  if (typeof window === "undefined") return;
+  try {
+    window.sessionStorage.setItem(
+      key,
+      JSON.stringify({ expiresAt: Date.now() + ttlMs, data }),
+    );
+  } catch {
+    /* sessionStorage may be full or blocked */
+  }
+}
+
+/**
+ * Simple CORS GET without Content-Type or Authorization headers, eliminating
+ * preflight OPTIONS round-trips and deduplicating concurrent in-flight calls.
+ */
+async function publicGet<T>(path: string, { cache = true, persistKey }: { cache?: boolean; persistKey?: string } = {}): Promise<T> {
+  if (cache) {
+    const hit = readMemoryCache<T>(path);
+    if (hit !== null) return hit;
+  }
+  const existing = inflightPublic.get(path);
+  if (existing) return existing as Promise<T>;
+
+  const req = (async () => {
+    const res = await fetch(apiUrl(path));
+    if (!res.ok) {
+      const body = await res.json().catch(() => ({}));
+      throw new Error(body.detail || `API error: ${res.status}`);
+    }
+    const data = (await res.json()) as T;
+    if (cache) writeMemoryCache(path, data);
+    if (persistKey) writeSessionCache(persistKey, data);
+    return data;
+  })().finally(() => {
+    inflightPublic.delete(path);
+  });
+
+  inflightPublic.set(path, req);
+  return req;
+}
+
+export type EmpireDetailPayload = {
+  empire?: { overview?: string; capital?: string[] | string };
+  stories?: Story[];
+};
+
+export function getCachedEmpireDetail(empireId: string): EmpireDetailPayload | null {
+  const path = `/empires/${empireId}?summary=true`;
+  return (
+    readMemoryCache<EmpireDetailPayload>(path) ??
+    readSessionCache<EmpireDetailPayload>(`empire-detail-v2:${empireId}`)
+  );
+}
+
+export function getCachedStory(storyId: string): Story | null {
+  return readMemoryCache<Story>(`/stories/${storyId}`);
+}
+
+export function prefetchStory(storyId: string): void {
+  if (!storyId || readMemoryCache<Story>(`/stories/${storyId}`)) return;
+  void publicGet<Story>(`/stories/${storyId}`).catch(() => {
+    /* speculative prefetch */
+  });
+}
+
+export function prefetchEmpireDetail(empireId: string): void {
+  const path = `/empires/${empireId}?summary=true`;
+  if (!empireId || readMemoryCache<EmpireDetailPayload>(path)) return;
+  void publicGet<EmpireDetailPayload>(path, {
+    persistKey: `empire-detail-v2:${empireId}`,
+  }).catch(() => {
+    /* speculative prefetch */
+  });
+}
+
 async function apiFetch(path: string, options?: RequestInit, retried = false) {
   const url = apiUrl(path);
   const token = await getAuthToken(false);
   const headers = new Headers(options?.headers);
-  headers.set("Content-Type", "application/json");
+  if (options?.body && !headers.has("Content-Type")) {
+    headers.set("Content-Type", "application/json");
+  }
   if (token) headers.set("Authorization", `Bearer ${token}`);
   const res = await fetch(url, { ...options, headers });
   if (res.status === 401 && !retried && typeof window !== "undefined") {
     const freshToken = await getAuthToken(true);
     if (freshToken && freshToken !== token) {
       const retryHeaders = new Headers(options?.headers);
-      retryHeaders.set("Content-Type", "application/json");
+      if (options?.body && !retryHeaders.has("Content-Type")) {
+        retryHeaders.set("Content-Type", "application/json");
+      }
       retryHeaders.set("Authorization", `Bearer ${freshToken}`);
       return apiFetch(path, { ...options, headers: retryHeaders }, true);
     }
@@ -254,10 +369,16 @@ export function askReaderQuestionStream(
 
 export const api = {
   getEmpires: (limit = 200, offset = 0) =>
-    apiFetch(`/empires?limit=${limit}&offset=${offset}`),
-  getEmpire: (id: string) => apiFetch(`/empires/${id}`),
-  getStories: (empireId: string) => apiFetch(`/empires/${empireId}/stories`),
-  getStory: (id: string) => apiFetch(`/stories/${id}`),
+    publicGet(`/empires?limit=${limit}&offset=${offset}`),
+  getEmpire: (id: string, summary = false) =>
+    publicGet<EmpireDetailPayload>(`/empires/${id}${summary ? "?summary=true" : ""}`, {
+      persistKey: summary ? `empire-detail-v2:${id}` : undefined,
+    }),
+  getStories: (empireId: string, { limit = 50, summary = false }: { limit?: number; summary?: boolean } = {}) =>
+    publicGet<{ items?: Story[]; stories?: Story[] }>(
+      `/empires/${empireId}/stories?limit=${limit}${summary ? "&summary=true" : ""}`,
+    ),
+  getStory: (id: string) => publicGet<Story>(`/stories/${id}`),
   askReaderQuestion: (storyId: string, body: ReaderQaRequest) =>
     apiFetch(`/stories/${storyId}/reader-qa`, {
       method: "POST",

@@ -19,7 +19,7 @@ const LEGACY_THEMES: Record<string, Theme> = {
 };
 
 function toTheme(value: unknown): Theme {
-  if (typeof value !== "string") return "palm";
+  if (typeof value !== "string") return "night";
   if ((THEMES as string[]).includes(value)) return value as Theme;
   return LEGACY_THEMES[value] ?? "palm";
 }
@@ -56,7 +56,8 @@ export const useReaderStore = create<ReaderState>()(
       currentPage: 1,
       fontSize: "md",
       lineHeight: "comfortable",
-      theme: "palm",
+      // Night suits the dark title-screen frame; Palm and Day stay one tap away.
+      theme: "night",
       bookmarks: {},
       finishedStories: [],
       progress: {},

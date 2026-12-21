@@ -1,16 +1,19 @@
 "use client";
 
-import { useMemo, useState, type RefObject } from "react";
+import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, BookOpen, Bookmark, Clock, RotateCcw } from "lucide-react";
+import { useReducedMotion } from "framer-motion";
+import { ArrowLeft, ArrowRight, Bookmark, Play, RotateCcw } from "lucide-react";
 import type { Page, Story } from "@/types";
 import type { FontSize, LineHeight, Theme } from "@/stores/readerStore";
-import { FONT_SIZE_CLASS, LINE_HEIGHT_CLASS, type ReaderThemeTokens } from "@/components/reader/readerTheme";
+import { CHROME, FONT_SIZE_CLASS, LINE_HEIGHT_CLASS, type ReaderThemeTokens } from "@/components/reader/readerTheme";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { buttonVariants } from "@/components/ui/button";
-import { ERA_BANDS, ERA_CLASSES, eraBand } from "@/lib/empires";
+import { ERA_BANDS, eraBand } from "@/lib/empires";
 import { storyCover } from "@/lib/stories";
+import { getCachedEmpireDetail } from "@/lib/api";
 import { renderStoryMarkdown } from "@/lib/safe-markdown";
+import { StageBackdrop, StageContent, StoryArt } from "@/components/reader/Stage";
 import { cn } from "@/lib/utils";
 
 export interface ReaderViewProps {
@@ -22,6 +25,10 @@ export interface ReaderViewProps {
   empireName: string;
   empireHref: string;
   timePeriod?: string;
+  /** The empire's own colour, used only as ambient light on the title and end cards. */
+  empireColor?: string;
+  /** Empire painting, the backdrop when a story has no art of its own. */
+  empireArt?: string;
 }
 
 /*
@@ -36,7 +43,7 @@ export interface ReaderViewProps {
  *    real margins. No art is ever borrowed or repeated from another page.
  */
 const SHEET =
-  "mx-auto flex h-full min-h-0 w-full flex-col overflow-hidden sm:rounded-[var(--radius-card)] sm:border sm:shadow-lift [@media(orientation:landscape)_and_(max-height:520px)]:rounded-none [@media(orientation:landscape)_and_(max-height:520px)]:border-0";
+  "mx-auto flex h-full min-h-0 w-full flex-col overflow-hidden sm:rounded-[var(--radius-card)] sm:border sm:shadow-float [@media(orientation:landscape)_and_(max-height:520px)]:rounded-none [@media(orientation:landscape)_and_(max-height:520px)]:border-0";
 
 function useArtFailure(url?: string | null) {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
@@ -46,37 +53,36 @@ function useArtFailure(url?: string | null) {
   };
 }
 
-function primaryOnTheme(size: "md" | "lg" = "lg") {
-  return buttonVariants({ variant: "primary", size });
-}
-
-function secondaryOnTheme(t: ReaderThemeTokens, size: "md" | "lg" = "lg") {
-  return cn(buttonVariants({ variant: "outline", size }), t.outline);
-}
-
-function EraChip({ timePeriod, onDark }: { timePeriod?: string; onDark: boolean }) {
-  const band = eraBand(timePeriod);
-  if (!band) return null;
-  const label = ERA_BANDS.find((b) => b.id === band)?.label;
+/** Soft dark edges so an illustration sits in the frame like key art. */
+function Vignette() {
   return (
     <span
-      className={cn(
-        "inline-flex items-center rounded-full px-3 py-0.5 text-sm font-semibold",
-        // Era colours never sit on indigo (DESIGN.md), so Night uses a neutral chip.
-        onDark ? "bg-white/12 text-on-dark" : ERA_CLASSES[band].fill,
-      )}
-    >
-      {label}
-    </span>
+      className="pointer-events-none absolute inset-0 bg-[radial-gradient(125%_100%_at_50%_42%,transparent_58%,rgba(6,6,8,0.42))] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]"
+      aria-hidden
+    />
   );
 }
 
-/** The opening spread: cover art large, title, where and when, and one clear way in. */
+// Long empire names must wrap on a 360px phone instead of overflowing.
+const glassOutline = (size: "md" | "lg" = "lg") =>
+  cn(
+    buttonVariants({ variant: "outline-dark", size }),
+    "max-w-full bg-indigo-night/45 text-center whitespace-normal backdrop-blur-sm",
+    size === "lg" ? "h-auto min-h-14 py-3" : "h-auto min-h-11 py-2",
+  );
+
+/**
+ * The title card: the "press start" moment. The story's art fills the stage
+ * with a slow push-in, the title rises, and one gold button begins (or
+ * resumes) reading. Shown only when the reader opens a story without a
+ * ?page= deep link; it never delays anything and Enter or Space begins.
+ */
 export function TitleView({
   story,
-  t,
   empireName,
   timePeriod,
+  empireColor,
+  empireArt,
   resumePage,
   bookmarkPages = [],
   onStart,
@@ -88,112 +94,132 @@ export function TitleView({
   onStart: () => void;
   onResume: (page: number) => void;
 }) {
-  const cover = storyCover(story);
+  const reduceMotion = useReducedMotion();
+  const cover = storyCover(story) || empireArt || null;
   const coverAlt = story.pages?.find((p) => p.imageUrl === cover)?.imageDescription || "";
   const art = useArtFailure(cover);
-  const showArt = Boolean(cover && !art.failed);
   const pageCount = story.pages?.length || story.pageCount || 0;
+  const band = eraBand(timePeriod);
+  const eraLabel = band ? ERA_BANDS.find((b) => b.id === band)?.label : null;
+  const primaryRef = useRef<HTMLButtonElement>(null);
+
+  // Focus the way in, so Enter or Space begins through the button itself
+  // rather than a second global shortcut.
+  useEffect(() => {
+    primaryRef.current?.focus({ preventScroll: true });
+  }, []);
+
+  const meta = [
+    eraLabel,
+    timePeriod,
+    story.estimatedReadTimeMin ? `${story.estimatedReadTimeMin} min` : null,
+    pageCount ? `${pageCount} pages` : null,
+  ].filter(Boolean);
 
   return (
     <article
-      className={cn(
-        SHEET,
-        t.page,
-        t.line,
-        "overflow-y-auto sm:max-w-[52rem] lg:max-w-[60rem] xl:max-w-none xl:flex-row xl:overflow-hidden [@media(orientation:landscape)_and_(max-height:520px)]:max-w-none [@media(orientation:landscape)_and_(max-height:520px)]:flex-row [@media(orientation:landscape)_and_(max-height:520px)]:overflow-hidden",
-      )}
+      className="on-dark relative h-full min-h-0 overflow-hidden bg-[#060608] text-[#F4EFE6]"
       aria-labelledby="reader-title"
     >
-      {showArt && (
-        <div className="relative mx-4 mt-4 aspect-[16/10] shrink-0 overflow-hidden rounded-[var(--radius-card)] bg-palm sm:mx-6 sm:mt-6 xl:m-0 xl:aspect-auto xl:basis-1/2 xl:rounded-none 3xl:basis-[60%] [@media(orientation:landscape)_and_(max-height:520px)]:m-0 [@media(orientation:landscape)_and_(max-height:520px)]:aspect-auto [@media(orientation:landscape)_and_(max-height:520px)]:basis-[42%] [@media(orientation:landscape)_and_(max-height:520px)]:rounded-none">
-          {/* eslint-disable-next-line @next/next/no-img-element -- story art is served by the backend image proxy, not a static asset */}
-          <img
-            src={cover!}
-            alt={coverAlt}
-            className="absolute inset-0 size-full object-cover"
-            decoding="async"
-            onError={art.onError}
-          />
-        </div>
-      )}
+      <StageBackdrop
+        src={cover && !art.failed ? cover : null}
+        alt={coverAlt}
+        color={empireColor}
+        push={!reduceMotion}
+        onError={art.onError}
+      />
 
-      <div className="flex min-w-0 flex-1 flex-col px-5 pb-8 pt-6 sm:px-10 sm:pb-10 sm:pt-8 xl:overflow-y-auto xl:px-14 3xl:px-20 [@media(orientation:landscape)_and_(max-height:520px)]:overflow-y-auto [@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:py-5">
-        <div className="my-auto max-w-[38rem]">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <span className="font-display text-[1.125rem] font-semibold">{empireName}</span>
-            <EraChip timePeriod={timePeriod} onDark={t.onDark} />
-          </div>
+      <StageContent>
+        <p className="hud-label flex flex-wrap items-center gap-x-3 gap-y-1.5">
+          <span className="text-turmeric">{empireName}</span>
+          {meta.map((item) => (
+            <span key={item} className="flex items-center gap-3 text-[#D9D3C7]">
+              <span className="size-1 rounded-full bg-white/40" aria-hidden />
+              {item}
+            </span>
+          ))}
+        </p>
 
-          <h1 id="reader-title" className="mt-4 text-display-2 text-balance [@media(orientation:landscape)_and_(max-height:520px)]:text-[2rem]">
-            {story.title}
-          </h1>
-          {story.subtitle ? (
-            <p className={cn("mt-3 text-[1.25rem] leading-snug text-pretty", t.soft)}>{story.subtitle}</p>
-          ) : null}
-
-          <div className={cn("mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.95rem]", t.soft)}>
-            {story.estimatedReadTimeMin ? (
-              <span className="inline-flex items-center gap-1.5">
-                <Clock className="size-4" aria-hidden />
-                {story.estimatedReadTimeMin} min read
-              </span>
-            ) : null}
-            {pageCount ? (
-              <span className="inline-flex items-center gap-1.5">
-                <BookOpen className="size-4" aria-hidden />
-                {pageCount} pages
-              </span>
-            ) : null}
-            <Link
-              href="/disclaimer/"
-              className="font-semibold underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-current md:hidden"
-            >
-              AI-written fiction
-            </Link>
-          </div>
-
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            {resumePage ? (
-              <>
-                <button type="button" onClick={() => onResume(resumePage)} className={primaryOnTheme()}>
-                  Continue from page {resumePage}
-                  <ArrowRight aria-hidden />
-                </button>
-                <button type="button" onClick={onStart} className={secondaryOnTheme(t)}>
-                  Start from the beginning
-                </button>
-              </>
-            ) : (
-              <button type="button" onClick={onStart} className={cn(primaryOnTheme(), "sm:min-w-56")}>
-                Start reading
-                <ArrowRight aria-hidden />
-              </button>
+        <h1
+          id="reader-title"
+          className={cn(
+            "text-title mt-4 text-balance motion-safe:animate-[title-rise_800ms_var(--ease-page)_both] sm:mt-5",
+            "max-[420px]:text-[2.5rem]",
+            "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[2.25rem]",
+          )}
+        >
+          {story.title}
+        </h1>
+        {story.subtitle ? (
+          <p
+            className={cn(
+              "mt-4 max-w-[48ch] text-[1.1875rem] leading-snug text-pretty text-[#F4EFE6]/90 sm:text-[1.375rem]",
+              "motion-safe:animate-[title-rise_800ms_var(--ease-page)_120ms_both]",
+              "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[1.0625rem]",
             )}
-          </div>
+          >
+            {story.subtitle}
+          </p>
+        ) : null}
 
-          {bookmarkPages.length > 0 ? (
-            <nav aria-label="Your bookmarks" className="mt-6">
-              <p className={cn("text-[0.95rem] font-semibold", t.soft)}>Your bookmarks</p>
-              <ul className="mt-2 flex flex-wrap gap-2">
-                {bookmarkPages.map((page) => (
-                  <li key={page}>
-                    <button type="button" onClick={() => onResume(page)} className={secondaryOnTheme(t, "md")}>
-                      <Bookmark aria-hidden />
-                      Page {page}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          ) : null}
-
-          {story.summary ? (
-            <p className={cn("mt-8 border-t pt-6 text-[1.0625rem] leading-relaxed text-pretty", t.soft, t.line)}>
-              {story.summary}
-            </p>
-          ) : null}
+        <div className={cn("mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-9", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-4")}>
+          {resumePage ? (
+            <>
+              <button
+                ref={primaryRef}
+                type="button"
+                onClick={() => onResume(resumePage)}
+                className={buttonVariants({ variant: "primary", size: "lg" })}
+              >
+                <Play className="size-5 fill-current" aria-hidden />
+                Continue from page {resumePage}
+              </button>
+              <button type="button" onClick={onStart} className={glassOutline()}>
+                Start from the beginning
+              </button>
+            </>
+          ) : (
+            <button
+              ref={primaryRef}
+              type="button"
+              onClick={onStart}
+              className={cn(buttonVariants({ variant: "primary", size: "lg" }), "min-[420px]:min-w-56")}
+            >
+              <Play className="size-5 fill-current" aria-hidden />
+              Begin reading
+            </button>
+          )}
         </div>
-      </div>
+        <p className="mt-3 hidden text-[0.95rem] text-[#BDB7AB] lg:block">Space and the arrow keys turn the pages.</p>
+
+        {bookmarkPages.length > 0 ? (
+          <nav aria-label="Your bookmarks" className="mt-6">
+            <p className="text-[0.95rem] font-semibold text-[#BDB7AB]">Your bookmarks</p>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {bookmarkPages.map((page) => (
+                <li key={page}>
+                  <button type="button" onClick={() => onResume(page)} className={glassOutline("md")}>
+                    <Bookmark aria-hidden />
+                    Page {page}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null}
+
+        {story.summary ? (
+          <p className="mt-8 max-w-[62ch] border-t border-white/15 pt-6 text-[1.0625rem] leading-relaxed text-pretty text-[#D9D3C7]">
+            {story.summary}
+          </p>
+        ) : null}
+        <Link
+          href="/disclaimer/"
+          className="mt-5 inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-[#F4EFE6] underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-current md:hidden"
+        >
+          AI-written fiction
+        </Link>
+      </StageContent>
     </article>
   );
 }
@@ -235,7 +261,9 @@ export function PageView({
       className={cn(
         SHEET,
         t.page,
+        t.text,
         t.line,
+        t.focus,
         // The sheet's own font sets the ch unit, so the text column is sized to
         // the reader's 68ch measure at every text size.
         "font-display",
@@ -249,15 +277,20 @@ export function PageView({
       {hasArt && (
         // xl: a banner across the top of the page (at most 40% of its height);
         // a wide book area (70rem+) or a short landscape phone: the left half.
-        <div className="relative hidden min-w-0 bg-palm xl:block xl:h-[40%] xl:shrink-0 @min-[70rem]:h-auto @min-[70rem]:flex-1 [@media(orientation:landscape)_and_(max-height:520px)]:block [@media(orientation:landscape)_and_(max-height:520px)]:h-auto [@media(orientation:landscape)_and_(max-height:520px)]:max-w-[42%] [@media(orientation:landscape)_and_(max-height:520px)]:flex-1">
-          {/* eslint-disable-next-line @next/next/no-img-element -- story art is served by the backend image proxy, not a static asset */}
-          <img
-            src={page.imageUrl}
+        <div
+          className={cn(
+            "relative hidden min-w-0 overflow-hidden bg-[#1A191F] xl:block xl:h-[42%] xl:shrink-0 @min-[70rem]:h-auto @min-[70rem]:flex-1",
+            "[@media(orientation:landscape)_and_(max-height:520px)]:block [@media(orientation:landscape)_and_(max-height:520px)]:h-auto [@media(orientation:landscape)_and_(max-height:520px)]:max-w-[42%] [@media(orientation:landscape)_and_(max-height:520px)]:flex-1",
+          )}
+        >
+          <StoryArt
+            src={page.imageUrl!}
             alt={alt}
-            className="absolute inset-0 size-full object-cover"
-            decoding="async"
+            sizes="(min-width: 1280px) 60vw, 42vw"
+            className="object-cover"
             onError={art.onError}
           />
+          <Vignette />
         </div>
       )}
 
@@ -276,29 +309,43 @@ export function PageView({
             aria-hidden
           />
         )}
-        <div className="min-h-0 flex-1 overflow-y-auto scrollbar-thin">
+        <div
+          className={cn(
+            "min-h-0 flex-1 overflow-y-auto scrollbar-thin",
+            // The shared thumb is white; on a light sheet it would vanish.
+            !t.onDark && "[scrollbar-color:rgba(26,33,80,0.32)_transparent]",
+          )}
+        >
           <div
             className={cn(
-              "mx-auto max-w-[68ch] px-5 pb-10 pt-5 sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16 [@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:pt-4",
+              "mx-auto max-w-[68ch] px-5 pb-10 pt-5 sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16",
+              "[@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:pt-4",
               // The spread's text page runs to the screen edge; keep the right
               // margin clear for the floating Ask launcher.
               hasArt && "xl:pr-24 3xl:pr-24",
             )}
           >
             {hasArt ? (
-              <div className="relative mb-6 aspect-[16/10] overflow-hidden rounded-[var(--radius-card)] bg-palm sm:mb-8 xl:hidden [@media(orientation:landscape)_and_(max-height:520px)]:hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element -- story art is served by the backend image proxy, not a static asset */}
-                <img
-                  src={page.imageUrl}
+              <div
+                className={cn(
+                  "relative mb-6 aspect-[16/10] overflow-hidden rounded-[var(--radius-card)] bg-[#1A191F] shadow-lift sm:mb-8 xl:hidden",
+                  "[@media(orientation:landscape)_and_(max-height:520px)]:hidden",
+                )}
+              >
+                <StoryArt
+                  src={page.imageUrl!}
                   alt={alt}
-                  className="absolute inset-0 size-full object-cover"
-                  decoding="async"
+                  sizes="(min-width: 640px) 68ch, 100vw"
+                  className="object-cover"
                   onError={art.onError}
                 />
+                <Vignette />
               </div>
             ) : (
               // A quiet folio gives a text-only page a clear start.
-              <p className={cn("mb-5 text-[0.95rem] font-medium sm:mb-7", t.soft)}>Page {pageNumber}</p>
+              <p className={cn("hud-label mb-5 font-sans sm:mb-7", t.soft)}>
+                Page {String(pageNumber).padStart(2, "0")}
+              </p>
             )}
             <div
               className={cn(
@@ -311,12 +358,16 @@ export function PageView({
           </div>
         </div>
 
-        {/* Three columns that grow to fit their content: Ask stays centred under
-            the text while Previous and Next keep to the edges. */}
+        {/* The bottom HUD. Dark glass in every theme, like the top bar.
+            Three columns that grow to fit their content: Ask stays centred
+            under the text while Previous and Next keep to the edges. */}
         <nav
           className={cn(
-            "grid shrink-0 grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-center gap-2 border-t px-3 py-3 font-sans sm:gap-3 sm:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:py-1.5",
-            t.line,
+            "grid shrink-0 grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-center gap-2 border-t px-3 py-3 font-sans sm:gap-3 sm:px-6",
+            "[@media(orientation:landscape)_and_(max-height:520px)]:py-1.5",
+            CHROME.bar,
+            // Beats the sheet's navy ring (light themes), which would vanish on the dark bar.
+            "[&_:focus-visible]:outline-turmeric!",
           )}
           aria-label="Page navigation"
         >
@@ -324,13 +375,15 @@ export function PageView({
             type="button"
             onClick={onPrev}
             className={cn(
-              secondaryOnTheme(t),
-              "h-12 w-12 justify-self-start px-0 sm:h-14 sm:w-auto sm:px-5 [@media(orientation:landscape)_and_(max-height:520px)]:h-11 [@media(orientation:landscape)_and_(max-height:520px)]:w-11! [@media(orientation:landscape)_and_(max-height:520px)]:px-0!",
+              buttonVariants({ variant: "outline", size: "lg" }),
+              CHROME.outline,
+              "h-12 w-12 justify-self-start px-0 sm:h-14 sm:w-auto sm:px-5",
+              "[@media(orientation:landscape)_and_(max-height:520px)]:h-11 [@media(orientation:landscape)_and_(max-height:520px)]:w-11! [@media(orientation:landscape)_and_(max-height:520px)]:px-0!",
             )}
             aria-label={pageNumber === 1 ? "Back to the title page" : "Previous page"}
           >
             <ArrowLeft aria-hidden />
-            <span className="hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!">{pageNumber === 1 ? "Title page" : "Previous"}</span>
+            <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{pageNumber === 1 ? "Title page" : "Previous"}</span>
           </button>
 
           {showAsk ? (
@@ -342,17 +395,19 @@ export function PageView({
               aria-haspopup="dialog"
               aria-label="Ask about this story"
               className={cn(
-                "inline-flex h-12 items-center gap-2 justify-self-center rounded-full pl-1.5 pr-4 text-[0.95rem] font-semibold transition-colors sm:h-14 sm:pr-5 [@media(orientation:landscape)_and_(max-height:520px)]:h-11",
-                t.onDark
-                  ? "border border-turmeric/80 bg-white/12 text-on-dark hover:bg-white/20"
-                  : "bg-indigo text-on-dark hover:bg-indigo-raised",
+                "inline-flex h-12 items-center gap-2 justify-self-center rounded-full pl-1.5 pr-4 text-[0.95rem] font-semibold transition-colors sm:h-14 sm:pr-5",
+                "[@media(orientation:landscape)_and_(max-height:520px)]:h-11",
+                CHROME.launcher,
               )}
             >
-              <span className="grid size-9 shrink-0 place-items-center rounded-full bg-palm-soft sm:size-11 [@media(orientation:landscape)_and_(max-height:520px)]:size-8" aria-hidden>
+              <span
+                className={cn("grid size-9 shrink-0 place-items-center rounded-full sm:size-11", "[@media(orientation:landscape)_and_(max-height:520px)]:size-8", CHROME.owlDisc)}
+                aria-hidden
+              >
                 <StoryOwl size={28} crown={false} pose="think" animate={false} />
               </span>
-              <span className="sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!">Ask</span>
-              <span className="hidden whitespace-nowrap sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!">Ask about this story</span>
+              <span className={"sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!"}>Ask</span>
+              <span className={"hidden whitespace-nowrap sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>Ask about this story</span>
             </button>
           ) : (
             <span aria-hidden />
@@ -362,13 +417,14 @@ export function PageView({
             type="button"
             onClick={onNext}
             className={cn(
-              primaryOnTheme(),
-              "h-12 justify-self-end px-4 sm:h-14 sm:px-7 [@media(orientation:landscape)_and_(max-height:520px)]:h-11",
+              buttonVariants({ variant: "primary", size: "lg" }),
+              "h-12 justify-self-end px-4 sm:h-14 sm:px-7",
+              "[@media(orientation:landscape)_and_(max-height:520px)]:h-11",
             )}
           >
             {/* Short labels on phones keep Ask centred between the two edges. */}
-            <span className="sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!">{isLast ? "Finish" : "Next"}</span>
-            <span className="hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!">{isLast ? "Finish story" : "Next page"}</span>
+            <span className={"sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!"}>{isLast ? "Finish" : "Next"}</span>
+            <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{isLast ? "Finish story" : "Next page"}</span>
             <ArrowRight aria-hidden />
           </button>
         </nav>
@@ -377,84 +433,95 @@ export function PageView({
   );
 }
 
-/** A quiet ending: what you finished and where to go next. */
+/** The end card: the last illustration as key art, what's next, and the way home. */
 export function FinishView({
   story,
-  t,
   empireName,
   empireHref,
+  empireColor,
+  empireArt,
   onReadAgain,
   onBack,
 }: ReaderViewProps & { onReadAgain: () => void; onBack: () => void }) {
   const lastArt = [...(story.pages || [])].reverse().find((p) => p.imageUrl);
-  const art = useArtFailure(lastArt?.imageUrl);
-  const showArt = Boolean(lastArt?.imageUrl && !art.failed);
+  const src = lastArt?.imageUrl || empireArt || null;
+  const art = useArtFailure(src);
   const pageCount = story.pages?.length || 0;
+  // Only what the empire page already cached: the end card adds no request.
+  const next = useMemo(() => {
+    const list = getCachedEmpireDetail(story.empireId)?.stories ?? [];
+    const index = list.findIndex((s) => s.id === story.id);
+    return index >= 0 ? (list[index + 1] ?? null) : null;
+  }, [story.empireId, story.id]);
 
   return (
     <article
-      className={cn(
-        SHEET,
-        t.page,
-        t.line,
-        "overflow-y-auto sm:max-w-[52rem] lg:max-w-[60rem] xl:max-w-none xl:flex-row xl:overflow-hidden [@media(orientation:landscape)_and_(max-height:520px)]:max-w-none [@media(orientation:landscape)_and_(max-height:520px)]:flex-row [@media(orientation:landscape)_and_(max-height:520px)]:overflow-hidden",
-      )}
+      className="on-dark relative h-full min-h-0 overflow-hidden bg-[#060608] text-[#F4EFE6]"
       aria-labelledby="reader-finished"
     >
-      {showArt && (
-        <div className="relative mx-4 mt-4 aspect-[16/10] shrink-0 overflow-hidden rounded-[var(--radius-card)] bg-palm sm:mx-6 sm:mt-6 xl:m-0 xl:aspect-auto xl:basis-[50%] xl:rounded-none 3xl:basis-[56%] [@media(orientation:landscape)_and_(max-height:520px)]:m-0 [@media(orientation:landscape)_and_(max-height:520px)]:aspect-auto [@media(orientation:landscape)_and_(max-height:520px)]:basis-[38%] [@media(orientation:landscape)_and_(max-height:520px)]:rounded-none">
-          {/* eslint-disable-next-line @next/next/no-img-element -- story art is served by the backend image proxy, not a static asset */}
-          <img
-            src={lastArt!.imageUrl}
-            alt={lastArt!.imageDescription || ""}
-            className="absolute inset-0 size-full object-cover"
-            decoding="async"
-            onError={art.onError}
-          />
-        </div>
-      )}
+      <StageBackdrop
+        src={src && !art.failed ? src : null}
+        alt={lastArt?.imageDescription || ""}
+        color={empireColor}
+        push={false}
+        onError={art.onError}
+      />
 
-      <div className="flex min-w-0 flex-1 flex-col px-5 pb-8 pt-6 sm:px-10 sm:pb-10 sm:pt-8 xl:overflow-y-auto xl:px-14 3xl:px-20 [@media(orientation:landscape)_and_(max-height:520px)]:overflow-y-auto [@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:py-5">
-        <div className="my-auto max-w-[36rem]">
-          <span className="block h-1 w-14 rounded-full bg-turmeric" aria-hidden />
-          <h1 id="reader-finished" className="mt-5 text-display-3 text-balance">
-            You finished {story.title}
-          </h1>
-          <p className={cn("mt-4 text-[1.0625rem] leading-relaxed text-pretty", t.soft)}>
-            That was all {pageCount} pages. The {empireName} has more stories on its shelf, and every empire in
-            the library has its own.
-          </p>
+      <StageContent>
+        <p className="hud-label text-turmeric">
+          {empireName}
+          <span className="text-[#D9D3C7]"> · {pageCount} pages read</span>
+        </p>
+        <h1
+          id="reader-finished"
+          className={cn(
+            "text-title mt-4 motion-safe:animate-[title-rise_800ms_var(--ease-page)_both]",
+            "max-[420px]:text-[2.75rem]",
+            "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[2.25rem]",
+          )}
+        >
+          The end
+        </h1>
+        <p className={cn("mt-4 max-w-[48ch] font-display text-[1.375rem] leading-snug text-pretty sm:text-[1.625rem]", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[1.125rem]")}>
+          You finished {story.title}.
+        </p>
+        <p className="mt-2 max-w-[56ch] text-[1.0625rem] leading-relaxed text-[#D9D3C7]">
+          {next
+            ? `Up next from the ${empireName}: ${next.title}.`
+            : `The ${empireName} has more stories on its shelf, and every empire in the library has its own.`}
+        </p>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <Link href={empireHref} className={primaryOnTheme()}>
+        <div className={cn("mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-4")}>
+          {next ? (
+            <Link
+              href={`/empires/${story.empireId}/story/${next.id}/`}
+              className={buttonVariants({ variant: "primary", size: "lg" })}
+            >
+              <Play className="size-5 fill-current" aria-hidden />
+              Next story
+            </Link>
+          ) : (
+            <Link href={empireHref} className={buttonVariants({ variant: "primary", size: "lg" })}>
               Choose another story
               <ArrowRight aria-hidden />
             </Link>
-            <Link href="/empires/" className={secondaryOnTheme(t)}>
-              Browse all empires
-            </Link>
-          </div>
-
-          <div className="mt-4 flex flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={onBack}
-              className={secondaryOnTheme(t, "md")}
-            >
-              <ArrowLeft aria-hidden />
-              Back to the last page
-            </button>
-            <button
-              type="button"
-              onClick={onReadAgain}
-              className={secondaryOnTheme(t, "md")}
-            >
-              <RotateCcw aria-hidden />
-              Read it again
-            </button>
-          </div>
+          )}
+          <Link href={next ? empireHref : "/empires/"} className={glassOutline()}>
+            {next ? `Back to the ${empireName}` : "Browse all empires"}
+          </Link>
         </div>
-      </div>
+
+        <div className="mt-4 flex flex-wrap gap-3">
+          <button type="button" onClick={onBack} className={glassOutline("md")}>
+            <ArrowLeft aria-hidden />
+            Back to the last page
+          </button>
+          <button type="button" onClick={onReadAgain} className={glassOutline("md")}>
+            <RotateCcw aria-hidden />
+            Read it again
+          </button>
+        </div>
+      </StageContent>
     </article>
   );
 }

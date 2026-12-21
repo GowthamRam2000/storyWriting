@@ -2,7 +2,8 @@
 
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
-import { Bookmark, BookOpen, LogOut } from "lucide-react";
+import Image from "next/image";
+import { Bookmark, BookCheck, BookOpen, Hourglass, LogOut, Trophy, type LucideIcon } from "lucide-react";
 import type { Story } from "@/types";
 import type { AchievementId } from "@/stores/uiStore";
 import { StoryCard } from "@/components/stories/StoryCard";
@@ -37,6 +38,7 @@ export type ContinueItem = {
 export type BookmarkItem = { id: string; href: string; title: string; pages: number[] };
 
 const LIBRARY = "/empires/";
+const HERO_ART = "/images/empires/maratha-empire.jpg";
 
 /**
  * "Your reading": everything on the signed-in profile, from plain props so it
@@ -71,32 +73,47 @@ export function ProfileView({
 
   return (
     <main className="pb-16 md:pb-24">
-      <section className="on-dark bg-indigo text-on-dark">
-        <div className="page-shell px-4 pb-12 pt-10 sm:px-6 md:pb-16 md:pt-14">
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-7">
+      {/* Player card: runs under the translucent navbar like the other stages. */}
+      <section className="on-dark film-grain -mt-16 overflow-hidden bg-indigo-night text-on-dark">
+        <div className="absolute inset-0" aria-hidden>
+          <Image
+            src={HERO_ART}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_40%] opacity-55 motion-safe:animate-[ken-burns_30s_ease-out_forwards]"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,6,8,0.94)_0%,rgba(6,6,8,0.8)_45%,rgba(6,6,8,0.4)_100%)] max-md:bg-[linear-gradient(180deg,rgba(6,6,8,0.75),rgba(6,6,8,0.9))]" />
+          <div className="absolute inset-x-0 bottom-0 h-1/2 bg-[linear-gradient(180deg,transparent,#0C0B0E)]" />
+          <div className="absolute -bottom-[40%] -left-[10%] size-[55%] rounded-full bg-turmeric opacity-[0.12] blur-[120px]" />
+        </div>
+        <div className="page-shell relative z-10 px-4 pb-12 pt-28 sm:px-6 md:pb-16 md:pt-32">
+          <div className="flex flex-col gap-5 motion-safe:animate-[title-rise_700ms_var(--ease-page)_both] sm:flex-row sm:items-end sm:gap-8">
             <Avatar user={user} />
             <div className="min-w-0">
-              <h1 className="text-display-2 break-words">{name}</h1>
-              <div className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-[0.95rem] text-on-dark-soft sm:text-[1.0625rem]">
+              <p className="hud-label text-turmeric">Your reading</p>
+              <h1 className="text-display-2 mt-3 break-words text-on-dark">{name}</h1>
+              <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-[0.95rem] text-on-dark-soft sm:text-[1.0625rem]">
                 {user.email ? <p className="break-all">{user.email}</p> : null}
                 {readingSince ? <p>Reading since {readingSince}</p> : null}
               </div>
             </div>
           </div>
         </div>
-        <div className="blockprint-edge" aria-hidden />
       </section>
 
       <div className="page-shell px-4 sm:px-6">
-        <section aria-labelledby="stats-title" className="pt-10 md:pt-14">
+        <section aria-labelledby="stats-title" className="pt-2 md:pt-4">
           <h2 id="stats-title" className="sr-only">
             Your reading in numbers
           </h2>
-          <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius-card)] border border-line bg-line lg:grid-cols-4">
-            <Stat value={stats.finished} label={stats.finished === 1 ? "Story finished" : "Stories finished"} />
-            <Stat value={stats.pagesRead} label={stats.pagesRead === 1 ? "Page read" : "Pages read"} />
-            <Stat value={stats.inProgress} label={stats.inProgress === 1 ? "Story in progress" : "Stories in progress"} />
+          <dl className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+            <Stat icon={BookCheck} value={stats.finished} label={stats.finished === 1 ? "Story finished" : "Stories finished"} />
+            <Stat icon={BookOpen} value={stats.pagesRead} label={stats.pagesRead === 1 ? "Page read" : "Pages read"} />
+            <Stat icon={Hourglass} value={stats.inProgress} label={stats.inProgress === 1 ? "Story in progress" : "Stories in progress"} />
             <Stat
+              icon={Trophy}
               value={stats.achievements}
               suffix={`of ${ALL_ACHIEVEMENTS.length}`}
               label={stats.achievements === 1 ? "Achievement earned" : "Achievements earned"}
@@ -112,7 +129,7 @@ export function ProfileView({
             {continueItems.length === 0 ? (
               <EmptyShelf />
             ) : continueLoading && continueItems.every((item) => !item.story) ? (
-              <LeafLoader label="Finding your stories" className="rounded-[var(--radius-card)] border border-line bg-paper" />
+              <LeafLoader label="Finding your stories" className="rounded-[var(--radius-card)] border border-white/10 bg-paper" />
             ) : (
               <ContinueShelf items={continueItems} />
             )}
@@ -129,7 +146,7 @@ export function ProfileView({
                 <li key={b.id}>
                   <Link
                     href={b.href}
-                    className="group flex min-h-16 items-center gap-4 rounded-[var(--radius-card)] border border-line bg-paper px-4 py-3.5 transition-[box-shadow,border-color] hover:border-ink-faint/50 hover:shadow-lift"
+                    className="group flex min-h-16 items-center gap-4 rounded-[var(--radius-card)] border border-white/10 bg-paper px-4 py-3.5 transition-[box-shadow,border-color] hover:border-white/25 hover:shadow-lift focus-visible:outline-turmeric"
                   >
                     <span className="grid size-10 shrink-0 place-items-center rounded-full bg-madder-soft text-madder">
                       <Bookmark className="size-[1.1rem]" aria-hidden />
@@ -138,7 +155,7 @@ export function ProfileView({
                       <span className="block truncate font-display text-[1.15rem] font-semibold leading-tight text-ink decoration-turmeric decoration-2 underline-offset-4 group-hover:underline">
                         {b.title}
                       </span>
-                      <span className="mt-0.5 block text-sm text-ink-soft">
+                      <span className="mt-0.5 block text-[0.9375rem] text-ink-soft">
                         {b.pages.length === 1 ? `Page ${b.pages[0]}` : `Pages ${b.pages.join(", ")}`}
                       </span>
                     </span>
@@ -159,7 +176,7 @@ export function ProfileView({
                 {unlocked.length} of {ALL_ACHIEVEMENTS.length} earned
               </p>
             </div>
-            <ul className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 rounded-[var(--radius-card)] border border-line bg-paper px-4 py-8 min-[420px]:grid-cols-3 sm:grid-cols-5 sm:px-6">
+            <ul className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 rounded-[var(--radius-card)] border border-white/10 bg-[radial-gradient(120%_100%_at_50%_0%,#24232B,#1A191F_60%)] px-4 py-8 min-[420px]:grid-cols-3 sm:grid-cols-5 sm:px-6">
               {ALL_ACHIEVEMENTS.map((id) => (
                 <li key={id}>
                   <AchievementBadge achievement={id} locked={!unlocked.includes(id)} />
@@ -178,7 +195,7 @@ export function ProfileView({
             <h2 id="settings-title" className="text-display-3 text-ink">
               Settings
             </h2>
-            <div className="mt-6 divide-y divide-line rounded-[var(--radius-card)] border border-line bg-paper">
+            <div className="mt-6 divide-y divide-white/10 rounded-[var(--radius-card)] border border-white/10 bg-paper">
               <LargerTextSwitch checked={largerText} onChange={onLargerTextChange} />
               <div className="px-5 py-5 sm:px-6">
                 <h3 className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">Age and consent</h3>
@@ -186,7 +203,11 @@ export function ProfileView({
               </div>
               <div className="flex flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-6">
                 <p className="text-[0.95rem] text-ink-soft">Your progress stays saved on this device.</p>
-                <Button variant="outline" onClick={onSignOut} className="text-madder hover:border-madder/40 hover:bg-madder-soft">
+                <Button
+                  variant="outline"
+                  onClick={onSignOut}
+                  className="text-madder-ink hover:border-madder/50 hover:bg-madder-soft focus-visible:outline-turmeric"
+                >
                   <LogOut aria-hidden />
                   Sign out
                 </Button>
@@ -210,13 +231,13 @@ function Avatar({ user }: { user: ProfileUser }) {
         alt=""
         referrerPolicy="no-referrer"
         onError={() => setFailed(true)}
-        className="size-20 shrink-0 rounded-full border-[3px] border-turmeric/80 bg-indigo-raised object-cover sm:size-24"
+        className="size-20 shrink-0 rounded-full bg-indigo-raised object-cover shadow-select sm:size-28"
       />
     );
   }
   return (
     <span
-      className="grid size-20 shrink-0 place-items-center rounded-full bg-turmeric font-display text-[2.25rem] font-bold text-ink sm:size-24 sm:text-[2.75rem]"
+      className="grid size-20 shrink-0 place-items-center rounded-full bg-turmeric font-title text-[2.5rem] text-on-gold shadow-select sm:size-28 sm:text-[3.25rem]"
       aria-hidden
     >
       {initial}
@@ -224,11 +245,12 @@ function Avatar({ user }: { user: ProfileUser }) {
   );
 }
 
-function Stat({ value, label, suffix }: { value: number; label: string; suffix?: string }) {
+function Stat({ value, label, suffix, icon: Icon }: { value: number; label: string; suffix?: string; icon: LucideIcon }) {
   return (
-    <div className="flex flex-col-reverse justify-end bg-paper px-5 py-6 sm:px-7 sm:py-7">
-      <dt className="mt-1.5 text-[0.95rem] leading-snug text-ink-soft">{label}</dt>
-      <dd className="font-display text-[2.5rem] font-bold leading-none tracking-[-0.02em] text-ink sm:text-[3.25rem] 2xl:text-[3.75rem]">
+    <div className="relative flex flex-col-reverse justify-end overflow-hidden rounded-[var(--radius-card)] border border-white/10 bg-[linear-gradient(160deg,#24232B,#16151A)] px-5 py-5 sm:px-6 sm:py-6">
+      <Icon className="absolute right-4 top-4 size-5 text-turmeric/80 sm:size-6" aria-hidden />
+      <dt className="mt-1.5 pr-6 text-[0.95rem] leading-snug text-ink-soft">{label}</dt>
+      <dd className="font-title text-[2.5rem] leading-none text-ink tabular-nums sm:text-[3.25rem] 2xl:text-[3.75rem]">
         {value.toLocaleString()}
         {suffix ? <span className="ml-2 font-sans text-[1.0625rem] font-medium tracking-normal text-ink-soft">{suffix}</span> : null}
       </dd>
@@ -242,9 +264,9 @@ function ContinueShelf({ items }: { items: ContinueItem[] }) {
   return (
     <div className="space-y-4">
       {withStory.length > 0 ? (
-        <div className="grid gap-5 xl:grid-cols-2 4xl:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3 3xl:grid-cols-4">
           {withStory.map((item) => (
-            <StoryCard key={item.id} story={item.story!} href={item.href} status="reading" page={item.page} total={item.total} />
+            <StoryCard key={item.id} story={item.story!} href={item.href} status="reading" page={item.page} total={item.total} sizes="(min-width: 1800px) 25vw, (min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw" />
           ))}
         </div>
       ) : null}
@@ -253,12 +275,12 @@ function ContinueShelf({ items }: { items: ContinueItem[] }) {
           {without.map((item) => (
             <li
               key={item.id}
-              className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-[var(--radius-card)] border border-line bg-paper px-5 py-4 sm:px-6"
+              className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-[var(--radius-card)] border border-white/10 bg-paper px-5 py-4 sm:px-6"
             >
               <div className="min-w-0">
                 <p className="font-display text-[1.2rem] font-semibold leading-tight text-ink">{item.title}</p>
                 {item.total > 0 ? (
-                  <p className="mt-0.5 text-sm text-ink-soft">
+                  <p className="mt-0.5 text-[0.9375rem] text-ink-soft">
                     Page {item.page} of {item.total}
                   </p>
                 ) : null}
@@ -276,9 +298,9 @@ function ContinueShelf({ items }: { items: ContinueItem[] }) {
 
 function EmptyShelf() {
   return (
-    <div className="flex flex-col items-start gap-5 rounded-[var(--radius-card)] border border-line bg-paper px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+    <div className="flex flex-col items-start gap-5 rounded-[var(--radius-card)] border border-white/10 bg-paper px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
       <div className="flex items-start gap-4">
-        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-palm-soft text-ink">
+        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-turmeric-soft text-turmeric">
           <BookOpen className="size-5" aria-hidden />
         </span>
         <div>
@@ -313,18 +335,18 @@ function LargerTextSwitch({ checked, onChange }: { checked: boolean; onChange: (
         aria-labelledby="larger-text-label"
         aria-describedby="larger-text-hint"
         onClick={() => onChange(!checked)}
-        className="grid h-11 w-16 shrink-0 place-items-center rounded-full"
+        className="grid h-11 w-16 shrink-0 place-items-center rounded-full focus-visible:outline-turmeric"
       >
         <span
           className={cn(
             "relative block h-7 w-12 rounded-full transition-colors",
-            checked ? "bg-indigo" : "bg-limewash-deep ring-1 ring-inset ring-line",
+            checked ? "bg-turmeric" : "bg-white/10 ring-1 ring-inset ring-white/35",
           )}
         >
           <span
             className={cn(
               "absolute top-1 left-1 size-5 rounded-full shadow-sm transition-transform",
-              checked ? "translate-x-5 bg-turmeric" : "bg-paper ring-1 ring-ink-faint/40",
+              checked ? "translate-x-5 bg-on-gold" : "bg-ink-soft",
             )}
           />
         </span>

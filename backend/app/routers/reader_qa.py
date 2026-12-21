@@ -829,6 +829,7 @@ async def ask_reader_question(
                 model=settings.sarvam_model,
                 temperature=0.2,
                 max_tokens=settings.reader_qa_max_tokens,
+                session_key=f"{user_id}:{story_id}",
             )
         except RuntimeError as exc:
             await firestore.refund_reader_qa_quota(user_id)
@@ -940,6 +941,7 @@ async def _stream_reader_answer(
             model=settings.sarvam_model,
             temperature=0.2,
             max_tokens=settings.reader_qa_max_tokens,
+            session_key=f"{user_id}:{story_id}",
         ):
             if saw_delimiter:
                 raw_tail += delta

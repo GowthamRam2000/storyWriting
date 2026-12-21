@@ -10,6 +10,8 @@ export default function PrivacyPage() {
       description="What personal data the site collects, why it needs it, and how you can ask for it to be corrected or deleted."
       updated={PRIVACY_UPDATED}
       current="/privacy/"
+      image="/images/empires/pallava-empire.jpg"
+      kicker="Your data"
       sections={PRIVACY_SECTIONS}
     >
       <PrivacyContent />

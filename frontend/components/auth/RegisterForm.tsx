@@ -225,7 +225,7 @@ export default function RegisterForm() {
         </SelectField>
 
         {isMinor && (
-          <fieldset className="space-y-5 rounded-[var(--radius-card)] border border-line bg-limewash-deep/60 p-4 sm:p-5">
+          <fieldset className="space-y-5 rounded-[var(--radius-card)] border border-turmeric/25 bg-turmeric-soft/30 p-4 sm:p-5">
             <legend className="sr-only">Parent or guardian details</legend>
             <div>
               <p aria-hidden className="font-display text-[1.2rem] font-semibold leading-tight text-ink">Parent or guardian details</p>

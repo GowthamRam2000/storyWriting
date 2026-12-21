@@ -1,121 +1,109 @@
 # Indian Empires — design system
 
-**Concept: the palm-leaf library.** For centuries, stories in India were written on palm-leaf manuscripts and copper plates. The site is a library of those stories, laid out along two thousand years of time. Readers are about **12–15**, so the register is *friendly young-adult*: illustration first, generous shapes, warm colour. It should never feel babyish (no mascot chatter, no rainbow text) or like a museum archive.
+**Concept: the title screen.** The site should feel like the opening of a big story-driven console game or a film: you arrive on key art, a title rises, you choose a world and enter it. Readers are about **12–15**, so it is epic and confident, never babyish and never a museum archive.
 
-The one bold element: **the empire paintings**, shown large in temple-niche arches and arranged as a timeline. Everything around them stays quiet so they carry the colour.
+The one bold element is **the painting**. Empire and story art runs full-bleed behind a title lockup; chrome is dark, quiet and translucent so the art carries all the colour. Reading itself stays calm: the cinema is in arriving, choosing and opening, not in the prose.
+
+**Where it is cinematic (set-pieces):** the home stage (`EmpireStage`), the empire hero, the story title card that opens the reader, auth screens, and transitions between them. **Where it is calm:** story prose, legal text, forms, lists.
 
 ## Colour
 
-Tokens live in `app/globals.css` (`@theme`). Tailwind v4 reads only that; there is no `tailwind.config.ts`.
+Tokens live in `app/globals.css` (`@theme`). Tailwind v4 reads only that. Token **names are roles kept from the previous system**, so read them by role, not by the word:
 
 | Token | Hex | Role |
 |---|---|---|
-| `indigo` | #1C2557 | Navbar, hero and feature bands. Indigo dye, the brand ground. |
-| `indigo-night` | #121838 | Footer, deepest layer, image gradients. |
-| `indigo-raised` | #283370 | Raised surfaces on indigo (hover, panels). |
-| `limewash` | #F1F2F6 | Page ground. Cool lime-wash, deliberately not cream. |
-| `limewash-deep` | #E4E6EF | Tracks, quiet chips, inset areas. |
-| `paper` | #FFFFFF | Cards and inputs on limewash. |
-| `turmeric` | #F0A81C | **The single action colour**: primary buttons, active markers, progress fill, focus on dark. |
-| `madder` | #A8322A | Bookmarks, destructive actions, errors. |
-| `palm` / `palm-soft` | #D9C79A / #F3EBD6 | Palm-leaf paper: placeholders, the reader's paper theme. |
-| `ink` | #1A2150 | Primary text on light grounds (13.6:1 on limewash). |
-| `ink-soft` | #4A5280 | Secondary text (6.7:1). |
-| `ink-faint` | #7A81A6 | Large or non-essential text only (3.8:1). Never body copy. |
-| `line` | #D8DBE7 | 1px borders and dividers. |
-| `on-dark` / `on-dark-soft` | #F5F6FB / #B8BEDC | Text on indigo (13.4:1 / 7.9:1). |
+| `limewash` | #0C0B0E | Page ground (obsidian). |
+| `limewash-deep` | #17161B | Inset areas, tracks, quiet chips. |
+| `paper` | #1A191F | Raised surfaces: cards, inputs, menus. |
+| `indigo` | #121116 | Bands. `indigo-night` #060608 is the deepest layer and the scrim colour. `indigo-raised` #24232B is hover/raised on a band. |
+| `turmeric` | #F2B441 | **The single action colour** (gold): primary buttons, the selected item, progress, focus. |
+| `on-gold` | #1A1408 | Text on a gold or madder fill. |
+| `madder` | #E0574B | Bookmarks, destructive fills, error borders. `madder-ink` #F28B80 is error and destructive **text**. |
+| `ink` / `on-dark` | #F4EFE6 | Primary text (ivory). |
+| `ink-soft` / `on-dark-soft` | #BDB7AB | Secondary text. |
+| `ink-faint` | #8E897F | Metadata only, never body copy. |
+| `line` | #2C2A33 | 1px borders and dividers. On art use `border-white/15`. |
+| `turmeric-soft`, `madder-soft`, `palm-soft` | dark tints | Tinted panels under ivory text. `palm` #7A6C4E is placeholder art. |
 
-**Era colours** are information, not decoration. Each marks one span of the timeline wherever an era appears (frieze, era chips, filters). Use `eraBand()`, `ERA_BANDS` and `ERA_CLASSES` from `lib/empires.ts`.
+**Era colours** mark one span of the timeline. `bg-era-*` is a vivid fill under **white** text; `era-*-soft` is a dark tint for chips with `text-era-*-ink` (the bright shade) on it; `text-era-*-ink` is also the era-coloured text on any dark ground. Always go through `ERA_CLASSES` in `lib/empires.ts`. Each empire also has its own `color`; use it as ambient light (a blurred glow, a gradient stop), never as text.
 
-| Band | Token | Span |
-|---|---|---|
-| Ancient | `era-ancient` #B94A2A (terracotta) | before 300 CE |
-| Classical | `era-classical` #0B7A6F (peacock) | 300–1200 |
-| Medieval | `era-medieval` #B8436E (lotus) | 1200–1700 |
-| Early modern | `era-modern` #3563C9 (blue) | 1700–1850 |
+### Contrast rules (hard, measure them)
 
-Each also has a `-soft` tint for chips, with text in the matching darker `-ink` shade (`text-era-ancient-ink` and so on, ≥ 6:1). The vivid colour only reaches about 4:1 on its own tint, so never put it there as text. On era fills, text is solid white: translucent white drops below AA. Every empire also carries its own `color` in `lib/empires.ts`; use it to tint that empire's page (hero gradient, accents), always paired with a contrast-safe text colour.
-
-### Contrast rules (hard, measured)
-
-- **Turmeric is never text on a light ground** (1.8:1). Use it as a fill under `ink` text (7.5:1), or as text on indigo (7.1:1).
-- **Madder is never used on indigo** (2.2:1). It works as text on light grounds (6.0:1) or as a fill under white text (6.7:1).
-- Era colours: white text on the fill, or the colour as text on limewash or paper (all ≥ 4.6:1). Never on indigo.
-- Text over photos or paintings always sits on a gradient scrim (`from-indigo-night/85`) or a solid chip, never bare.
-- Any element inside an indigo band gets the `.on-dark` class on its band container. That switches the focus ring to turmeric.
+- Body text ≥ 4.5:1, large text and UI boundaries ≥ 3:1. Measure; do not eyeball.
+- **Never put `text-ink`, `text-white` or `text-on-dark` on a gold fill.** Gold and madder fills take `text-on-gold`.
+- **Text over art always sits on a scrim** (`indigo-night` gradient at ≥ 0.75 alpha behind the text) or a solid/blurred chip. Never bare, however dark the painting looks.
+- No light surfaces. If you find `bg-white`, a light hex, or a pale tint under dark text, it is a leftover: convert it.
 
 ## Type
 
-- **Eczar** (`font-display`): headlines, empire and story titles, and **story prose in the reader**. Rosetta Type, drawn alongside Devanagari.
-- **Mukta** (`font-sans`): interface, body copy, labels. Ek Type, an Indian foundry.
-- Display utilities: `text-display-1` (hero, up to 120px), `text-display-2` (page titles), `text-display-3` (section titles). They are tight and large; the type itself is a design element.
-- Card titles: Eczar 1.3–1.6rem, semibold or bold, tracking −0.01 to −0.015em.
+- **Rozha One** (`font-title`, `text-title`, `text-display-1`, `text-display-2`): the lockup face. Empire names, story titles on title cards, page heroes. One weight (400); never fake-bold it. Indian Type Foundry.
+- **Eczar** (`font-display`): section and card titles (`text-display-3` and below), and **story prose in the reader**.
+- **Mukta** (`font-sans`): interface, body copy, labels.
+- `hud-label`: 13px tracked uppercase Mukta for **metadata only** (counters like `05 / 18`, era, years, "Chapter 3"). Never a sentence longer than ~8 words, never body copy, at most one or two per view.
 
 ### Readability (hard requirements)
 
-- Body copy is **17px** (`text-[1.0625rem]`, the body default) with line-height 1.55–1.7. Secondary text is at least **15px** (`text-[0.95rem]`). 13–14px (`text-sm`) is for metadata only. Nothing smaller than 13px.
-- Prose measure is **at most 70 characters** (`max-w-[68ch]` or similar). Never let a paragraph run the full page width.
-- Reader prose: Eczar, 18–22px depending on the reader's setting, line-height 1.65–1.8, 68ch measure (already in `.reader-story-prose`; keep it).
-- Sentence case everywhere. **No all-caps labels, no tracked-out eyebrows** above headings, no "A · B · C" meta strings, no "→" glued onto button text, no single accented word in a headline.
-- Left-align text by default. Centre only short single-line statements.
+- Body copy is **17px** with line-height 1.55–1.7. Secondary text ≥ **15px**. 13–14px is for metadata. Nothing smaller than 13px.
+- Prose measure **≤ 70 characters**.
+- Reader prose: Eczar, 18–22px, line-height 1.65–1.8, 68ch (`.reader-story-prose`; keep it). The reader keeps its own light and paper themes; the reader's reading surface is not forced dark.
+- Sentence case everywhere except `hud-label`. No "→" glued onto button text.
 
 ## Layout
 
-- **Supported canvas: 5–6-inch phones to 20-inch-plus monitors**, that is 360px (5-inch Android) and 390–430px (6-inch phones) up to 2560px wide, plus short landscape phones (about 740×360). Every screen must use the space at both ends: no cramped or clipped content at 360px (stack, shorten and wrap; no horizontal scroll; touch targets ≥ 44px), and no narrow column floating in empty space at 1600–2560px (grids add columns, art scales up, heroes fill the viewport). Prose measure (≤ 70ch) is the only thing that deliberately stays narrow, and wide layouts put art or side panels beside it instead of empty margin.
-- Width: `page-shell` (92vw, 64rem floor, 160rem cap) with `px-4 sm:px-6` **inside** it, so every edge lines up with the navbar. Breakpoints: Tailwind defaults plus `3xl` (1800px) and `4xl` (2400px). Grids add columns as the screen widens; never leave wide screens with a narrow column of content (prose measure is the exception).
-- Vertical rhythm: sections `py-16 md:py-24`; related blocks `gap-6`–`gap-10`.
-- Editorial and left-aligned, with asymmetric heroes (text on one side, art on the other).
+- **Supported canvas: 360px phones to 2560px monitors**, plus short landscape phones (about 740×360). No horizontal scroll, touch targets ≥ 44px, and wide screens are filled (art scales up, rails show more tiles, grids add columns).
+- Width: `page-shell` with `px-4 sm:px-6` inside it. Breakpoints: Tailwind defaults plus `3xl` (1800px) and `4xl` (2400px).
+- The navbar is sticky, 4rem tall and translucent. A stage that should run under it starts with `-mt-16` and pads its own content down.
+- **Stage anatomy** (copy `EmpireStage`): art layer → left-side scrim + floor scrim + vignette → empire-colour glow → content at the lower left (`hud-label` line, title, one-line description, primary action) → optional rail. Wrap in `film-grain`.
+- **Rails, not walls of cards.** Collections that browse sideways (empires, featured stories, chapters) are horizontal rails with scroll-snap; the selected or hovered tile gets `shadow-select`. Long lists a reader scans (all 20 stories) may stay a grid.
 
 ## Shape and surface
 
-- Radius hierarchy: **arch** (empire paintings only: `arch` on a 4:5 frame, `arch-tall` on 2:3) > **card** 20px (`rounded-[var(--radius-card)]`) > **control** 12px (buttons, inputs) > **chip** (`rounded-full`).
-- Resting cards are `bg-paper border border-line` with **no shadow**. `shadow-lift` is for hover and raised things; `shadow-float` is for menus, popovers and dialogs. Never put the same soft shadow under every card.
-- `blockprint-edge` (a stamped flower strip) marks where an indigo band meets the page. Use it only at those edges, at most once per band.
+- Radius: **card** 20px (`rounded-[var(--radius-card)]`) > tile 14px (`rounded-[0.875rem]`) > **control** 12px > **chip** full. The old `arch` shape is retired from new work.
+- Art tiles are **16:10 landscape** (key-art framing), with a bottom scrim when text overlays them.
+- Resting surfaces: `bg-paper border border-line`, or on art `bg-indigo-night/45 backdrop-blur-sm border border-white/15`. Shadows: `shadow-lift` (hover), `shadow-float` (menus, dialogs), `shadow-select` (the gold halo on the one selected thing).
+- `blockprint-edge` is retired; remove it where you touch it.
 
-## Components (copy these patterns)
+## Components
 
 | Pattern | File |
 |---|---|
-| Brand glyph | `components/brand/BrandMark.tsx` |
-| Buttons (`Button` for actions, `buttonVariants()` on `<Link>` for navigation) | `components/ui/button.tsx` |
-| Navbar (indigo, active marker, menus) | `components/layout/Navbar.tsx` |
-| Footer (indigo-night + block-print edge) | `components/layout/Footer.tsx` |
-| Empire tile (arch painting, era chip) | `components/empires/EmpireCard.tsx` |
-| Story tile (cover from page art, progress) | `components/stories/StoryCard.tsx` |
-| Loading | `components/ui/LeafLoader.tsx` |
-| Era and year helpers (`parseEra`, `byEra`, `eraBand`, `formatYear`) | `lib/empires.ts` |
-| Story helpers (`pageTotal`, `storyCover`, `StoryStatus`) | `lib/stories.ts` |
+| Home stage (reference set-piece) | `components/home/EmpireStage.tsx` |
+| WebGL key art, tile tilt | `components/fx/` |
+| Buttons | `components/ui/button.tsx` |
+| Navbar / Footer | `components/layout/` |
+| Empire tile | `components/empires/EmpireCard.tsx` |
+| Story tile | `components/stories/StoryCard.tsx` |
+| Era and year helpers | `lib/empires.ts` |
+| Story helpers (`pageTotal`, `storyCover`) | `lib/stories.ts` |
 
-Button variants: `primary` (turmeric fill, ink text, one per view where possible), `indigo`, `outline`, `ghost`, `outline-dark` and `ghost-dark` (on indigo), `danger`, `link`. **Anything that acts as a button has a visible boundary, either a fill or a border.** `ghost` and `ghost-dark` are only for icon buttons inside a toolbar or for rows inside a menu, never for a standalone labelled button. On top of a painting, use `outline-dark` with a translucent indigo backing (`bg-indigo-night/45 backdrop-blur-sm`). Sizes: `sm` 36px, `md` 44px, `lg` 56px. Touch targets are at least 44px on mobile.
+Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it starts or resumes reading), `outline` (translucent, for secondary actions on any ground), `outline-dark` (on art, add `bg-indigo-night/45 backdrop-blur-sm`), `ghost`/`ghost-dark` (icon buttons in toolbars and menu rows only), `danger`, `link`. Sizes `sm` 36px, `md` 44px, `lg` 56px.
 
 ## Imagery
 
-- Local empire art (`/images/empires/*.jpg`, 1280×720): use `next/image` with `fill` and an accurate `sizes`. Use `priority` only for above-the-fold images.
-- Story art comes from the backend image proxy: use a plain `<img loading="lazy">` with an `eslint-disable-next-line @next/next/no-img-element` comment explaining why. Use `storyCover()` for a story's cover.
-- Brand render: `/images/brand/palm-leaf-hero.webp` (open manuscript) and `/images/brand/palm-leaf-bundle.webp` (closed, for empty states). These come from Blender (`scripts/blender/palm_leaf.py`).
+- Empire art: `/images/empires/*.jpg`, **1280×720**. Full-bleed is an upscale, so always pair it with scrims and `film-grain`; use `object-[center_35%]` unless a painting needs another crop.
+- Story art is large (about 3 MB PNGs from the backend, or local files under `/images/stories/`). **In tiles and cards, always render it through `next/image`** with an accurate `sizes` so it is resized. `next/image` throws on hosts outside `next.config.ts` `remotePatterns`, so pass `unoptimized={!canOptimiseImage(src)}` (`lib/stories.ts`). The one exception is full-page art inside the reader, which may be a plain `<img>` because it can come from a local backend over http.
+- **WebGL key art:** `components/fx/KeyArtCanvas.tsx` (three.js) adds a noise dissolve between paintings, pointer parallax, drifting light, grain and embers. It is an enhancement layer only: keep the `next/image` underneath, place the canvas above it and below the scrims, and pass `focus` to match the image's `object-position`. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
+- **3D tilt:** art tiles that link somewhere spread `useTilt()` (`components/fx/useTilt.ts`) on their root, with `transform` in the tile's transition list.
 - Never show `nameNative`; the data is unreliable.
 
 ## Motion
 
-- One orchestrated moment per page at most (for example, the hero frieze settling in on load). No per-card entrance staggers, no wiggle, no float loops, no rotate-on-hover.
-- **Content is never gated behind scroll animations.** If JavaScript or animation fails, everything must still be visible. Remove `whileInView` reveals that start from `opacity: 0`.
-- Hover: image scales to 1.04 and the title gets a turmeric underline. That's all.
-- User-triggered motion (menus, page turns, dialogs) is welcome when it shows what changed. `prefers-reduced-motion` is honoured globally.
+- Motion is welcome where it tells the story: a slow push-in on key art (`ken-burns`), cross-fades between selections, a title rising (`title-rise`), page turns, a title card dissolving into the first page. Durations 300–700ms for UI, 1–1.5s for art cross-fades, ease `var(--ease-page)`.
+- **Content is never gated behind animation.** Anything that starts from `opacity: 0` must be a CSS animation with `both` fill or have `initial={false}`, so it is visible if JS or animation fails. No scroll-triggered reveals that hide content.
+- Anything that moves on its own for more than 5 seconds has a pause control (see the stage).
+- `prefers-reduced-motion` is honoured globally and by `useReducedMotion()`: no push-in, no auto-advance, instant cross-fades.
+- Hover on a tile: lift or `shadow-select`, image scale ≤ 1.04. No wiggle, no bounce.
 
 ## Voice
 
-Plain, specific, sentence case, written for a 13-year-old reader without talking down. Buttons say what happens ("Start reading", "Continue from page 4", "Sign in to read"). Empty and error states say what happened and what to do next. No "Oops!", no exclamation marks, no mascot chatter.
-
-**The owl** (`StoryOwl`) survives only as the reader's Q&A guide inside the reader. It is retired everywhere else, along with the panda loader (`LoadingDuel`) and `SpeechBubble`.
-
-## Retired tokens (don't use; remove them from files you touch)
-
-`saffron`, `candy*`, `sunshine*`, `sky*`, `mint*`, `grape*`, `cream*`, `parchment`, `indiaNavy`, `indiaGreen`, the empire-named colour tokens, `shadow-sticker*`, `shadow-soft`, `shadow-pop`, `text-rainbow`, `shimmer-kids`, `animate-wiggle`/`float`/`hop`/`wave-wing`/`sparkle-twinkle`/`z-float`, `font-baloo`. Use `font-display` instead of `font-baloo`. These get deleted from `globals.css` once nothing references them.
+Plain, specific, sentence case, written for a 13-year-old without talking down. Buttons say what happens ("Enter the Gupta Empire", "Continue from page 4", "Sign in to read"). Empty and error states say what happened and what to do next. No "Oops!", no exclamation marks, no mascot chatter. The owl (`StoryOwl`) lives only inside the reader's Q&A.
 
 ## Verifying UI work
 
 ```bash
-node scripts/ui-shot.mjs --url /empires/ --widths 360,390,768,1280,1600,1920,2560,740x360 --out <dir> --full --wait "main a"
+node scripts/ui-shot.mjs --url /empires/ --widths 360,390,768,1280,1920,2560,740x360 --out <dir> --full --wait "main a"
 ```
 
-This launches its own headless Chromium (safe to run in parallel), saves screenshots, and reports horizontal overflow, console errors and failed requests per width. Look at the screenshots. Then run `npx tsc --noEmit` and `npx eslint <your files>`.
+This launches its own headless Chromium (safe in parallel), saves screenshots, and reports horizontal overflow, console errors and failed requests per width. **Look at the screenshots.** Then `npx tsc --noEmit` and `npx eslint <your files>`.
+
+`app/globals.css` edits are sometimes served stale by the Turbopack dev server. After editing it, confirm the new rule is in the CSS chunk the page links; if not, tell the orchestrator rather than restarting the shared dev server yourself.
