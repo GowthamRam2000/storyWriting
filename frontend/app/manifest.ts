@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Indian Empires Story Book",
     short_name: "Indian Empires",
-    description: "Illustrated historical fiction set across 2,000 years of India's empires, written for young readers.",
+    description: "Illustrated historical fiction set across 2,000 years of India's empires, for readers of all ages.",
     start_url: "/",
     display: "standalone",
     background_color: "#0B0F2B",

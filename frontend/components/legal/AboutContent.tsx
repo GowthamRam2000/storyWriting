@@ -112,16 +112,16 @@ export default function AboutContent() {
     <>
       <h2 id="why-this-exists">Why this exists</h2>
       <p>
-        Indian Empires Story Book is a warm place for young readers to discover India&apos;s past
+        Indian Empires Story Book is a warm place for readers of all ages to discover India&apos;s past
         through imaginative stories. History should feel alive — not like a textbook, but like an
         adventure waiting to unfold. The aim is simple: spark curiosity, build pride in India&apos;s
-        heritage, and gently point children toward real history books and trusted resources.
+        heritage, and gently point readers toward real history books and trusted resources.
       </p>
 
       <h2 id="who-its-for">Who it&apos;s for</h2>
       <p>
-        This site is for <strong>young readers</strong>{" "}who love stories about kings, queens,
-        warriors, and the empires that shaped India. Whether you read alone or with a parent, every
+        This site is for <strong>readers of all ages</strong>{" "}who love stories about kings, queens,
+        warriors, and the empires that shaped India. Whether you read alone or as a family, every
         visit should feel safe and inspiring.
       </p>
       <p>

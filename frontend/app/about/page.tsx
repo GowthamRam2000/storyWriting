@@ -7,7 +7,7 @@ export default function AboutPage() {
   return (
     <ProsePage
       title="How the stories are made"
-      description="A safe, story-filled space for young readers to discover India's heritage."
+      description="A safe, story-filled space for readers of all ages to discover India's heritage."
       current="/about/"
       image="/images/empires/gupta-empire.jpg"
       kicker="How it works"

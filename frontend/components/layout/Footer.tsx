@@ -30,7 +30,7 @@ export default function Footer() {
               <span className="font-display text-[1.375rem] font-bold">Indian Empires</span>
             </Link>
             <p className="mt-3 text-[1.125rem] leading-relaxed text-on-dark">
-              Illustrated stories set across two thousand years of India, written for young readers.
+              Illustrated stories set across two thousand years of India, for readers of all ages.
             </p>
           </div>
 

@@ -188,7 +188,7 @@ export default function PrivacyContent() {
 
       <h2 id="children">11. Children</h2>
       <p>
-        The stories are written for young readers, so the site is built to work <strong>without collecting children&apos;s names, emails or questions</strong>. Under-18s can read everything but can&apos;t open an account or use the owl. Technical logs are the only data a child&apos;s visit leaves with me, and they are used only to run and protect the site.
+        The stories are for readers of all ages, and children read them too, so the site is built to work <strong>without collecting children&apos;s names, emails or questions</strong>. Under-18s can read everything but can&apos;t open an account or use the owl. Technical logs are the only data a child&apos;s visit leaves with me, and they are used only to run and protect the site.
       </p>
       <p>
         The age question comes before any other. If a child has opened an account anyway, a parent or guardian can write to <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a> to see or delete its data. If I learn of one myself, I will delete it.

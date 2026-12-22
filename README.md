@@ -2,9 +2,9 @@
 
 # Indian Empires — and what building it taught us about benchmarking frontier models
 
-**A children's storybook built with AI, and the accidental benchmark we found inside it.**
+**An illustrated storybook built with AI, and the accidental benchmark we found inside it.**
 
-<img src="docs/assets/hero.png" alt="Indian Empires — illustrated children's stories" width="720">
+<img src="docs/assets/hero.png" alt="Indian Empires — illustrated stories" width="720">
 
 </div>
 
@@ -14,7 +14,7 @@
 
 This repository is two things, and the second one surprised us more than the first.
 
-1. **A real product.** [Indian Empires](#the-product) is an illustrated children's storybook — historically grounded short stories set in the Chola, Pandya, Maurya, Gupta, Maratha, and two dozen other Indian empires and dynasties. It runs a FastAPI + LangGraph generation pipeline behind a Next.js reader, and it is going live as an actual book kids can read.
+1. **A real product.** [Indian Empires](#the-product) is an illustrated storybook for readers of all ages — historically grounded short stories set in the Chola, Pandya, Maurya, Gupta, Maratha, and two dozen other Indian empires and dynasties. It runs a FastAPI + LangGraph generation pipeline behind a Next.js reader, and it is going live as an actual book anyone can read.
 
 2. **An objective benchmark for creative writing** — which we did not set out to build. We set out to write *good* stories. In the attempt we learned that frontier models can't yet do that reliably, that their failures are surprisingly *specific*, and that specificity is exactly what makes long-form creative writing one of the better underused benchmarks for measuring frontier progress. This README is mostly about that.
 

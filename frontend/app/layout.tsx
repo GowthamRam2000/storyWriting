@@ -46,20 +46,20 @@ const lexend = Lexend({
 export const metadata: Metadata = {
   title: { default: "Indian Empires Story Book", template: "%s | Indian Empires" },
   description:
-    "Illustrated historical fiction set across 2,000 years of India's empires, written for young readers.",
+    "Illustrated historical fiction set across 2,000 years of India's empires, for readers of all ages.",
   keywords: [
     "Indian history",
     "historical fiction",
     "Chola empire",
     "Maurya empire",
     "Mughal empire",
-    "stories for children",
-    "stories for young readers",
+    "stories for all ages",
+    "illustrated stories",
   ],
   openGraph: {
     title: "Indian Empires Story Book",
     description:
-      "Illustrated historical fiction set across 2,000 years of India's empires, written for young readers.",
+      "Illustrated historical fiction set across 2,000 years of India's empires, for readers of all ages.",
     url: "https://indianempiresbook.com",
     siteName: "Indian Empires Story Book",
     locale: "en_IN",

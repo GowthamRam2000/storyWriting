@@ -55,7 +55,7 @@ export default function DisclaimerContent() {
 
       <h2 id="parents">6. For parents and teachers</h2>
       <p>
-        The stories are written for readers of about 10 to 16. Some include war, death, loss, punishment, hunger or unfair treatment, told without graphic detail. Children differ, so please look at a story first if you are unsure. You are the best judge of what suits a child in your care.
+        The stories are for all ages, though most suit readers from about 10 upwards. Some include war, death, loss, punishment, hunger or unfair treatment, told without graphic detail. Children differ, so please look at a story first if you are unsure. You are the best judge of what suits a child in your care.
       </p>
 
       <h2 id="owl">7. The owl can be wrong</h2>

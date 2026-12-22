@@ -15,7 +15,7 @@
 
 ## The approach
 
-The stories are for children, so the site avoids collecting children's data instead of trying to
+Children read these stories too, so the site avoids collecting children's data instead of trying to
 manage consent for it.
 
 - **Reading is open.** No account; place, bookmarks and settings stay in the browser.
