@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import re
 from collections import Counter
 from typing import Any
@@ -207,6 +208,12 @@ _ECHOED_IMAGE_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"\bwhite milk\b", "white milk"),
     (r"\bold teeth\b", "old teeth"),
 )
+
+
+def story_text_sha(pages: list[dict[str, Any]]) -> str:
+    """Identify the exact prose a review covered; page breaks do not count."""
+    words = " ".join(str(page.get("content") or "") for page in pages).split()
+    return hashlib.sha256(" ".join(words).encode()).hexdigest()[:16]
 
 
 def _tokenize(text: str) -> list[str]:

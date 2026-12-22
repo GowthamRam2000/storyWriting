@@ -20,6 +20,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "backend"))
 
@@ -763,6 +765,15 @@ def load_index_names(directory: Path) -> tuple[list[str], list[str]]:
     if not index_path.exists():
         return [], []
     text = index_path.read_text()
+    try:
+        stories = (yaml.safe_load(text) or {}).get("stories") or []
+    except yaml.YAMLError as exc:
+        print(f"WARNING: {index_path} is not valid YAML, so names are read line by line: {exc.problem}")
+        stories = []
+    if stories:
+        protagonists = [str(s["protagonist"]) for s in stories if s.get("protagonist")]
+        supporting = [str(n) for s in stories for n in s.get("supporting_names") or []]
+        return protagonists, protagonists + supporting
     protagonists = re.findall(r"(?m)^\s*protagonist:\s*([A-Za-z][A-Za-z\-']*)\s*$", text)
     supporting: list[str] = []
     for match in re.finditer(r"(?m)^\s*supporting_names:\s*\[(.*?)\]\s*$", text):
@@ -819,7 +830,8 @@ def gate_story(path: Path, empire_id: str, allow_images: bool = False) -> dict:
         if opening.startswith(weak) or f" {weak}" in opening[:80]:
             issues.append(f"weak opening phrase: {weak}")
 
-    banned = _banned_phrase_hits(full)
+    # The pipeline list also bans "remember that", which people say in letters and dialogue.
+    banned = [hit for hit in _banned_phrase_hits(full) if hit.lower() != "remember that"]
     if banned:
         issues.append(f"banned AI phrases ({len(banned)}): {', '.join(banned[:8])}")
 
@@ -948,7 +960,8 @@ def main() -> int:
     files = sorted(
         p
         for p in directory.glob("*.json")
-        if p.name != "QUALITY_REPORT.json" and not p.name.startswith("_")
+        if p.name not in {"QUALITY_REPORT.json", "IMAGE_PLAN.json"}
+        and not p.name.startswith("_")
     )
     if not files:
         print(f"No story JSON files found in {directory}")

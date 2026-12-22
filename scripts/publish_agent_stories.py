@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "backend"))
 
 from app.models.page import Page  # noqa: E402
 from app.models.story import QaReport, Story  # noqa: E402
+from app.pipeline.story_quality import story_text_sha  # noqa: E402
 from app.services.firestore import FirestoreService  # noqa: E402
 
 
@@ -59,6 +60,8 @@ def load_story(path: Path) -> Story:
                 image_description=p.get("image_description"),
             )
         )
+    if raw.get("qa_score") is None:
+        raise SystemExit(f"{path.name}: no qa_score; record the independent reader's score first")
     now = datetime.now(UTC)
     reviews = raw.get("reviews") or {}
     qa_reports = []
@@ -69,7 +72,7 @@ def load_story(path: Path) -> Story:
                 QaReport(
                     agent_name=f"{kind}_review",
                     model=str(review["model"]),
-                    score=float(review.get("score") or raw.get("qa_score") or 0.93),
+                    score=float(review.get("score") or raw["qa_score"]),
                     passed=True,
                     feedback=str(review.get("notes") or ""),
                 )
@@ -78,11 +81,10 @@ def load_story(path: Path) -> Story:
         qa_reports = [
             QaReport(
                 agent_name="agent_quality_gate",
-                model="grok-4.5+composer-2.5",
-                score=float(raw.get("qa_score") or 0.93),
+                model=str(raw.get("prose_model") or "not recorded"),
+                score=float(raw["qa_score"]),
                 passed=True,
-                feedback=raw.get("qa_feedback")
-                or "Indexed by Grok 4.5; prose by Composer 2.5; mechanical gate passed.",
+                feedback=raw.get("qa_feedback") or "Mechanical gate passed; no reader's review recorded.",
             )
         ]
     return Story(
@@ -96,7 +98,7 @@ def load_story(path: Path) -> Story:
         target_age=int(raw.get("target_age") or 12),
         pages=pages,
         cover_image_url=raw.get("cover_image_url"),
-        qa_score=float(raw.get("qa_score") or 0.93),
+        qa_score=float(raw["qa_score"]),
         qa_reports=qa_reports,
         generation_status="published",
         revision_count=int(raw.get("revision_count") or 0),
@@ -104,6 +106,17 @@ def load_story(path: Path) -> Story:
         updated_at=now,
         published_at=now,
     )
+
+
+def unreviewed_kinds(raw: dict) -> list[str]:
+    """Reviews that were given for an earlier text than the one being published."""
+    sha = story_text_sha(raw.get("pages") or [])
+    reviews = raw.get("reviews") or {}
+    return [
+        kind
+        for kind in ("literary", "historical")
+        if (reviews.get(kind) or {}).get("text_sha") not in (None, sha)
+    ]
 
 
 def preserve_existing_media(story: Story, existing: Story) -> int:
@@ -145,6 +158,9 @@ async def publish(empire_id: str, paths: list[Path], dry_run: bool) -> None:
             raise SystemExit(
                 f"{path.name}: empire_id {story.empire_id} != --empire {empire_id}"
             )
+        stale = unreviewed_kinds(json.loads(path.read_text()))
+        if stale:
+            print(f"  WARNING {path.name}: text changed since its {' and '.join(stale)} review")
         existing = await fs.get_story(story.id)
         preserved_images = (
             preserve_existing_media(story, existing) if existing is not None else 0
@@ -180,7 +196,8 @@ def main() -> int:
         paths = sorted(
             p
             for p in directory.glob("*.json")
-            if p.name != "QUALITY_REPORT.json" and not p.name.startswith("_")
+            if p.name not in {"QUALITY_REPORT.json", "IMAGE_PLAN.json"}
+            and not p.name.startswith("_")
         )
 
     report = directory / "QUALITY_REPORT.json"
