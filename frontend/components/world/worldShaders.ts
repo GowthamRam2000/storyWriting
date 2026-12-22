@@ -1,5 +1,5 @@
 /** GLSL for the relief, by night (uDay 0) and by day (uDay 1). MAX_FIRES must cover every empire in lib/empires.ts. */
-export const MAX_FIRES = 18;
+export const MAX_FIRES = 24;
 
 const NOISE = /* glsl */ `
   float hash(vec2 p) {

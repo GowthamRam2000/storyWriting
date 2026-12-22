@@ -54,7 +54,7 @@ The human operator retained the publish decision. A detector pass was necessary 
 
 Sol and Terra are part of the curated **agent-authored/editorial workflow**. They are not required to run the web application and are not silently called when a reader opens a story.
 
-The production pipeline is environment-driven and can assign different providers to outline generation, page writing, story repair, QA, image prompting, and illustration. The current example configuration uses Vertex AI/Gemini for structured planning and QA, GLM through Ollama for selected prose stages, and Sarvam for authenticated reader questions. See [`backend/cloudrun.env.example.yaml`](../backend/cloudrun.env.example.yaml).
+The automatic generation pipeline that once wrote stories inside the backend was retired in December 2026. The running product calls a model only for authenticated reader questions, which go to Sarvam. See [`backend/cloudrun.env.example.yaml`](../backend/cloudrun.env.example.yaml) for its settings.
 
 This separation matters:
 

@@ -245,6 +245,46 @@ const SCENES: Partial<Record<string, (hour: Hour) => ReactNode>> = {
       ))}
     </>
   ),
+  // Kanishka's stupa at Purushapura, with its mast of gilded rings, under the snow mountains.
+  "kushan-empire": (h) => (
+    <>
+      <path d="M-6 306 44 196l24 38 34-62 40 74 38-58 30 44 34-66 62 140Z" fill={h.far} />
+      <path d="M44 196l24 38-10 6-9-13-10 14-8-17ZM102 172l22 41-12-6-9 13-9-14-11 8ZM180 188l19 28-11-4-9 11-8-12-9 5ZM244 166l24 54-13-9-10 13-10-14-11 9Z" fill="#FFFFFF" opacity="0.85" />
+      <Tier top={228} foot={236} y={294} h={36} lit="#E9DCC8" shade="#A9948F" />
+      <path d="M32 290h236v6H32Z" fill="#FFF3DC" />
+      <Tier top={166} foot={172} y={258} h={33} lit="#E9DCC8" shade="#A9948F" />
+      <path d="M63 254h174v6H63Z" fill="#FFF3DC" />
+      <g fill="#7A5F6E">
+        {span(7).map((i) => (
+          <path key={i} d={`M${44 + i * 32.500} 326v-14q5-9 10 0v14Z`} opacity={i === 3 ? 0 : 1} />
+        ))}
+        {span(5).map((i) => (
+          <path key={i} d={`M${78 + i * 34} 286v-12q5-8 10 0v12Z`} opacity={i === 2 ? 0 : 1} />
+        ))}
+      </g>
+      <Tier top={112} foot={112} y={226} h={29} lit="#F6E8D0" shade="#B9A296" />
+      <path d="M92 222h116v5H92Z" fill="#C98A04" />
+      <Dome x={150} y={223} r={53} lit="#FFF3DC" shade="#CDB5A4" tall={0.96} />
+      <Tier top={34} foot={26} y={158} h={16} lit="#E9DCC8" shade="#A9948F" />
+      <path d="M150 160V44" stroke="#8A5A12" strokeWidth="4" strokeLinecap="round" />
+      {span(11).map((i) => {
+        const [w, y] = [52 - i * 3.800, 150 - i * 9];
+        return (
+          <g key={i}>
+            <path d={`M${150 - w / 2} ${y}q${w / 2} -9 ${w} 0Z`} fill="#FFCB45" />
+            <path d={`M150 ${y - 4.500}q${w * 0.3} 0 ${w / 2} 4.500H150Z`} fill="#DB8E12" />
+          </g>
+        );
+      })}
+      <path d="M150 46l20 6-20 7Z" fill="#3B46D9" />
+      <path d="M0 330h300v70H0Z" fill={h.near} />
+      <path d="M132 256h36l12 74h-60Z" fill="#FFF3DC" />
+      {span(8).map((i) => (
+        <path key={i} d={`M${130.500 - i * 1.500} ${265 + i * 8.500}h${39 + i * 3}`} stroke="#B9A296" strokeWidth="2" />
+      ))}
+      <path d="M120 330h60l34 70H86Z" fill="#FFF3DC" opacity="0.6" />
+    </>
+  ),
   // Amritsar, gilded in Ranjit Singh's reign, doubled in its pool.
   "sikh-empire": (h) => {
     const temple = (

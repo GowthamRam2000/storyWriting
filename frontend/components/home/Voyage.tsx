@@ -425,7 +425,9 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
 
         <div
           className={cn(
-            "relative z-20 transition-opacity duration-300 light:border-line light:bg-limewash light:lg:mt-5 light:lg:border-t",
+            // A hair short of solid. Behind a fully solid panel Chrome skips the map's
+            // hidden strip, but counts it from the wrong end and cuts off the north.
+            "relative z-20 transition-opacity duration-300 light:border-line light:bg-limewash/99 light:lg:mt-5 light:lg:border-t",
             diveId && "opacity-0",
           )}
         >

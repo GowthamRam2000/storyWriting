@@ -5,7 +5,7 @@ Usage:
   backend/.venv/bin/python scripts/publish_agent_stories.py --empire pallava-empire --dry-run
   backend/.venv/bin/python scripts/publish_agent_stories.py --empire pallava-empire
 
-Uses Settings + FirestoreService (ADC). Skips Gemini/Ollama/Kimi and images.
+Uses Settings + FirestoreService (ADC). Calls no model and skips images.
 """
 from __future__ import annotations
 

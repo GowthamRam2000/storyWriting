@@ -149,6 +149,15 @@ const EMBLEMS: Record<string, ReactNode> = {
       <path d="m8 14-3 1.500M18 24l-1.500 3" />
     </>
   ),
+  // The two-humped camel of the snow-mountain roads.
+  "kushan-empire": (
+    <>
+      <path d="M8 18.500c-.5-5 .5-9.500 3-9.500s2.500 4.500 4.500 4.500S17.500 9 20 9s3.500 4.500 3 9.500c-4 2.500-11 2.500-15 0Z" fill="currentColor" stroke="none" />
+      <path d="M22.500 17.500c3.500 1 4-2 4-5.500V7.500c0-2 3-2 4 .5" />
+      <path d="M9 18v9.500M13 20v7.500M18.500 20v7.500M22 18.500v9M8 15.500c-2 .5-2.500 2-2.500 4.500" />
+      <path d="M11 12.500v5M20 12.500v5" stroke="none" />
+    </>
+  ),
   // A kalgi, the jewelled plume of a Lahore turban.
   "sikh-empire": (
     <>

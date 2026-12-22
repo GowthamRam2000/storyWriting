@@ -199,6 +199,17 @@ export const empires: Empire[] = [
     icon: "satavahana-empire",
     imageUrl: "/images/empires/satavahana-empire.jpg",
   },
+  {
+    id: "kushan-empire",
+    name: "Kushan Empire",
+    region: "Bactria, Gandhara, Punjab, Mathura",
+    timePeriod: "c. 30 – 375 CE",
+    description:
+      "Grassland riders who ruled both sides of the snow mountains, where silk, gods and stories changed hands.",
+    color: "#3B46D9",
+    icon: "kushan-empire",
+    imageUrl: "/images/empires/kushan-empire.jpg",
+  },
 ];
 
 export type EraRange = { start: number; end: number };

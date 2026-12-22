@@ -9,7 +9,7 @@ Enforces length/anachronism checks plus Maratha-grade hygiene from the
 agent-story-author skill: meta hooks, paragraph loops, soft AI labels,
 immersion lectures, cross-file shared sentences, INDEX name uniqueness.
 
-Does NOT call Gemini/Ollama/Kimi.
+Does NOT call any model.
 """
 from __future__ import annotations
 
@@ -25,10 +25,10 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "backend"))
 
-from app.pipeline.nodes import (  # noqa: E402
-    _WEAK_OPENING_PHRASES,
-    _banned_phrase_hits,
-    _get_empire_anachronism_replacements,
+from app.pipeline.story_quality import (  # noqa: E402
+    WEAK_OPENING_PHRASES,
+    anachronism_replacements,
+    find_banned_phrases,
 )
 
 MIN_PAGES = 6
@@ -623,6 +623,41 @@ EMPIRE_META: dict[str, dict[str, object]] = {
             r"\bmatchlocks?\b",
         ],
     },
+    "kushan-empire": {
+        "name": "Kushan Empire",
+        "region": "Bactria, Gandhara, Punjab, Mathura",
+        "time_period": "c. 30 – 375 CE",
+        "tags": ["gandhara", "mathura", "bactria", "coins"],
+        "target_age": 13,
+        "extra_forbidden": [
+            r"\bchill?i(?:es)?\b",
+            r"\bpotato(?:es)?\b",
+            r"\btomato(?:es)?\b",
+            r"\bmaize\b",
+            r"\btobacco\b",
+            r"\btea\b",
+            r"\bchai\b",
+            r"\bcoffee\b",
+            r"\bpaper\b",
+            r"\bquill\b",
+            r"\bgunpowder\b",
+            r"\bmusket\b",
+            r"\bcannon\b",
+            r"\bstirrups?\b",
+            r"\bspinning wheel\b",
+            r"\bSilk Road\b",
+            r"\bminutes?\b",
+            r"\bhours?\b",
+            r"\bo'clock\b",
+            r"\bmiles?\b",
+            r"\binch(?:es)?\b",
+            r"\bnamaste\b",
+            r"\bPeshawar\b",
+            r"\bTaxila\b",
+            r"\bBalkh\b",
+            r"\bBegram\b",
+        ],
+    },
     "kakatiya-dynasty": {
         "name": "Kakatiya Dynasty",
         "region": "Telangana, Andhra Pradesh; Orugallu (Warangal), Motupalli",
@@ -823,15 +858,15 @@ def gate_story(path: Path, empire_id: str, allow_images: bool = False) -> dict:
         "time_period": meta["time_period"],
         "tags": meta["tags"],
     }
-    anach_res = _get_empire_anachronism_replacements(empire)
+    anach_res = anachronism_replacements(empire)
     full = "\n".join(p.get("content", "") for p in pages)
     opening = (pages[0].get("content", "")[:120].lower() if pages else "")
-    for weak in _WEAK_OPENING_PHRASES:
+    for weak in WEAK_OPENING_PHRASES:
         if opening.startswith(weak) or f" {weak}" in opening[:80]:
             issues.append(f"weak opening phrase: {weak}")
 
     # The pipeline list also bans "remember that", which people say in letters and dialogue.
-    banned = [hit for hit in _banned_phrase_hits(full) if hit.lower() != "remember that"]
+    banned = [hit for hit in find_banned_phrases(full) if hit.lower() != "remember that"]
     if banned:
         issues.append(f"banned AI phrases ({len(banned)}): {', '.join(banned[:8])}")
 

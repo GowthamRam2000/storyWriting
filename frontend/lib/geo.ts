@@ -29,6 +29,7 @@ export const SEATS: Record<string, Seat> = {
   "vijayanagara-empire": { place: "Hampi", lon: 76.46, lat: 15.34, side: "right" },
   "maratha-empire": { place: "Raigad", lon: 73.44, lat: 18.23, side: "right" },
   "sikh-empire": { place: "Lahore", lon: 74.34, lat: 31.55, side: "right" },
+  "kushan-empire": { place: "Purushapura", lon: 71.57, lat: 34.01, side: "right" },
   "pallava-empire": { place: "Kanchipuram", lon: 79.7, lat: 12.83, side: "right" },
   "ahom-kingdom": { place: "Garhgaon", lon: 94.75, lat: 26.94, side: "left" },
   "chera-dynasty": { place: "Muziris", lon: 76.2, lat: 10.15, side: "left" },

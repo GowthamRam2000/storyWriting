@@ -633,10 +633,20 @@ def test_admin_seed_empires_uses_admin_key_and_safe_dependency_override(
         "/admin/seed/empires", headers={"X-Admin-API-Key": "test-admin-key"}
     )
     assert response.status_code == 200
-    assert response.json()["seeded"] == 18
-    assert len(fake_firestore.empires) == 18
+    assert response.json()["seeded"] == 19
+    assert len(fake_firestore.empires) == 19
 
 
 def test_admin_seed_empires_forbidden_without_key(client: TestClient) -> None:
     response = client.post("/admin/seed/empires")
     assert response.status_code == 403
+
+
+def test_story_generation_endpoints_are_gone(client: TestClient) -> None:
+    headers = {"X-Admin-API-Key": "test-admin-key"}
+
+    generate = client.post("/admin/generate/empire/chola-empire", headers=headers)
+    status = client.get("/admin/status/any-job", headers=headers)
+
+    assert generate.status_code == 404
+    assert status.status_code == 404

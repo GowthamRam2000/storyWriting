@@ -132,6 +132,19 @@ const MOTIFS: Record<string, ReactNode> = {
       <path d="M2 20c6-4 11 4 20 0-6 6-12 0-20 0Z" {...solid} />
     </>
   ),
+  // The vine that Gandhara's carvers ran along every step and doorway.
+  "kushan-empire": (
+    <>
+      <path d="M12 0c8 4 8 8 0 12s-8 8 0 12" />
+      <path d="M12 12c-3-5-7-4-9-2 2 3 6 4 9 2ZM12 12c3 5 7 4 9 2-2-3-6-4-9-2Z" {...solid} />
+      <circle cx="6" cy="3.500" r="1.500" {...solid} />
+      <circle cx="9.200" cy="4" r="1.500" {...solid} />
+      <circle cx="7.600" cy="6.500" r="1.500" {...solid} />
+      <circle cx="18" cy="19" r="1.500" {...solid} />
+      <circle cx="14.800" cy="18.500" r="1.500" {...solid} />
+      <circle cx="16.400" cy="21.500" r="1.500" {...solid} />
+    </>
+  ),
   // Phulkari stitches.
   "sikh-empire": (
     <>
