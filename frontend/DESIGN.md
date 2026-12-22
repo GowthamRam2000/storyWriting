@@ -6,7 +6,7 @@
 
 | Screen | Its one job | What carries you onward |
 |---|---|---|
-| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 4,500 years; the capitals ruling that year burn on the 3D map. | The camera dives at the capital and its painting opens. |
+| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 4,500 years; the capitals ruling that year burn on the 3D map. The tour (`Play the tour`) glides from the first empire to the last and rests at each one long enough to read its line. | The camera dives at the capital and its painting opens. |
 | Empire (`StoryArc`) | **Which story.** Covers stand in an arc; one is in front, with the only title and button. | The cover grows, then settles onto page 1. |
 | Reader (`BookSpread`) | **Read.** An open book in a room lit by its own scene. | Finishing lights a lamp and offers the next story. |
 | Library | **Find one you already have in mind.** Search by story, empire or region, era chips, a wall of doorways. | The door opens to fill the screen. |

@@ -17,14 +17,14 @@ import { eraBand, parseEra, type EraBand } from "@/lib/empires";
 import { SEATS, emblemInk } from "@/lib/geo";
 import { prefetchEmpireDetail } from "@/lib/api";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
-import { FIRST_YEAR, LAST_YEAR, START_YEAR, trackOf, useVoyageStore, yearAt } from "@/stores/voyageStore";
+import { FIRST_YEAR, START_YEAR, trackOf, useVoyageStore, yearAt } from "@/stores/voyageStore";
 import { cn } from "@/lib/utils";
 
-const OPENING_MS = 6400;
+const OPENING_MS = 10000;
 /** The Indus cities stand alone for a moment before time starts to move. */
 const FIRST_LOOK_MS = 1300;
 /** The shortest time an empire stands in front during the opening. */
-const STEP_FORWARD_MS = 620;
+const STEP_FORWARD_MS = 950;
 const SLOW_MAP_MS = 3500;
 const OPENING_KEY = "indian-empires-opening";
 
@@ -44,13 +44,16 @@ function rememberOpening() {
   }
 }
 
-/** Years per second while time runs on its own. */
-const PLAY_SPEED = 55;
-const TRACK_PER_YEAR = trackOf(LAST_YEAR) - trackOf(LAST_YEAR - 1);
-/** How long each ruling empire stands in front while time runs. */
-const TURN_MS = 1600;
+/** The tour also rests here, between the Indus cities and the kingdoms after them. */
+const QUIET_YEAR = -1200;
+/** How long the tour rests at a stop: time to look, then to read the words at an easy pace. */
+const restFor = (words: string) => Math.max(4500, 1800 + words.split(/\s+/).length * 260);
+/** How long it takes to reach the next stop, `far` along the timeline. */
+const glideFor = (far: number) => (far > 0 ? Math.min(3400, Math.max(1500, far * 16000)) : 500);
 /** How long the camera falls before the picture opens over it. */
 const DIVE_LEAD_MS = 620;
+const QUIET_WORDS =
+  "The Indus cities have emptied and the next kingdoms are not yet named. No empire in this library ruled in this year.";
 
 /** Sky and shoreline light by the age of the year you are in. */
 const MOOD: Record<EraBand, string> = {
@@ -86,7 +89,6 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
     () => spans.filter(({ era }) => era && year >= era.start && year <= era.end).map((s) => s.empire),
     [spans, year],
   );
-  const rulingKey = ruling.map((e) => e.id).join();
   const elsewhen = useMemo(
     () =>
       spans
@@ -95,29 +97,11 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
     [spans, year],
   );
   // Whoever is chosen stays chosen while they still rule; otherwise the
-  // best-stocked shelf of the moment steps forward.
+  // best-stocked shelf of the moment steps forward. The tour picks for itself.
   const selected =
     ruling.find((e) => e.id === selectedId) ??
-    [...ruling].sort((a, b) => b.liveStoryCount - a.liveStoryCount)[0] ??
+    (playing ? null : [...ruling].sort((a, b) => b.liveStoryCount - a.liveStoryCount)[0]) ??
     null;
-
-  // While time runs, everyone who rules takes a turn in front: a newcomer at
-  // once, then whoever has waited longest.
-  const shownAt = useRef(new Map<string, number>());
-  useEffect(() => {
-    if (!playing || !ruling.length) return;
-    const show = (empire: LiveEmpire) => {
-      shownAt.current.set(empire.id, performance.now());
-      select(empire.id);
-    };
-    const newcomer = ruling.find((e) => !shownAt.current.has(e.id));
-    if (newcomer) show(newcomer);
-    const timer = setInterval(() => {
-      const waited = (e: LiveEmpire) => shownAt.current.get(e.id) ?? 0;
-      show(ruling.reduce((a, b) => (waited(b) < waited(a) ? b : a)));
-    }, TURN_MS);
-    return () => clearInterval(timer);
-  }, [playing, rulingKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // The opening: on a first visit time runs from the Indus cities to START_YEAR
   // while the camera comes down, and each new empire steps forward as it begins.
@@ -183,25 +167,65 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
     // `spans` is rebuilt when live counts arrive; restarting time for that would be a jolt.
   }, [opened, mapReady]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // The tour: glide to where each empire begins, rest there long enough to read
+  // about it, and go on to the next, from the Indus cities to the last kingdom.
+  const [restMs, setRestMs] = useState(0);
+  const reached = useRef(-1);
+  /** It ran to the end, so the next one begins again. */
+  const toured = useRef(false);
   useEffect(() => {
     if (!playing) return;
+    const stops = [
+      ...spans.flatMap(({ empire, era }) => (era ? [{ id: empire.id, year: era.start, words: empire.description }] : [])),
+      { id: null, year: QUIET_YEAR, words: QUIET_WORDS },
+    ].sort((a, b) => a.year - b.year);
+    const { year: now } = useVoyageStore.getState();
+    // Paused at a stop, it takes that one up again; moved elsewhere, it goes on from there.
+    let at = stops[reached.current]?.year === now ? reached.current : stops.findIndex((s) => s.year >= now);
+    if (now === START_YEAR || at < 0 || (toured.current && now === stops.at(-1)?.year)) at = 0;
+    toured.current = false;
     let raf = 0;
-    let last = performance.now();
-    let exact = trackOf(useVoyageStore.getState().year);
-    const step = (now: number) => {
-      exact += ((now - last) / 1000) * PLAY_SPEED * TRACK_PER_YEAR;
-      last = now;
-      if (exact >= 1) {
-        setYear(LAST_YEAR);
+    let rest: ReturnType<typeof setTimeout> | undefined;
+    const visit = () => {
+      const stop = stops[at];
+      if (!stop) {
+        toured.current = true;
         setPlaying(false);
         return;
       }
-      setYear(yearAt(exact));
+      const from = trackOf(useVoyageStore.getState().year);
+      const far = trackOf(stop.year) - from;
+      const arrive = () => {
+        reached.current = at;
+        setYear(stop.year);
+        const ms = restFor(stop.words ?? "");
+        setRestMs(ms);
+        rest = setTimeout(() => {
+          setRestMs(0);
+          at++;
+          visit();
+        }, ms);
+      };
+      if (stop.id) select(stop.id);
+      const glide = glideFor(Math.abs(far));
+      let begun = 0;
+      const step = (time: number) => {
+        begun ||= time;
+        const x = Math.min(1, (time - begun) / glide);
+        if (x >= 1) return arrive();
+        if (far) setYear(yearAt(from + far * (x * x * (3 - 2 * x))));
+        raf = requestAnimationFrame(step);
+      };
       raf = requestAnimationFrame(step);
     };
-    raf = requestAnimationFrame(step);
-    return () => cancelAnimationFrame(raf);
-  }, [playing, setYear]);
+    visit();
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(rest);
+      setRestMs(0);
+    };
+    // `spans` is rebuilt when live counts arrive, which must not start a stop again.
+  }, [playing, setYear, select]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => () => {
     if (diveTimer.current) clearTimeout(diveTimer.current);
@@ -235,6 +259,12 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
     window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   }, [selected?.id, year, reduceMotion]);
 
+  // The tour's empire is often the newest, so the last in a row that runs off the side.
+  useEffect(() => {
+    const chip = playing ? chosenChip.current : null;
+    chip?.closest("ul")?.scrollTo({ left: chip.offsetLeft - 16, behavior: "smooth" });
+  }, [playing, selected?.id]);
+
   const enter = (empire: LiveEmpire, event: React.MouseEvent) => {
     if (!shouldTravel(event) || !empire.imageUrl) return;
     event.preventDefault();
@@ -252,26 +282,32 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
   };
 
   // Holds the words' place before anyone rules, so the year does not jump about.
-  const told = selected ?? (opened ? null : (empires[0] ?? null));
+  const told =
+    selected ??
+    (playing && ruling.length ? (empires.find((e) => e.id === selectedId) ?? null) : opened ? null : (empires[0] ?? null));
   // During the opening only the year, the map and the timeline are on stage.
   const curtain = cn(
     "transition-[opacity,translate] duration-700 ease-page",
     !opened && "pointer-events-none translate-y-3 opacity-0 motion-reduce:translate-y-0 motion-reduce:opacity-100",
   );
-  const shift = wide ? { x: 0.17, y: -0.14 } : short ? { x: 0.2, y: -0.05 } : { x: 0, y: -0.27 };
+  const shift = wide ? { x: playing ? 0.2 : 0.17, y: -0.14 } : short ? { x: 0.2, y: -0.05 } : { x: 0, y: -0.27 };
 
   const playButton = reduceMotion ? null : (
     <button
       type="button"
-      onClick={() => {
-        if (!playing && year >= LAST_YEAR) setYear(FIRST_YEAR);
-        shownAt.current.clear();
-        setPlaying((v) => !v);
-      }}
-      aria-label={playing ? "Stop time" : "Let time run"}
-      className="grid size-14 shrink-0 place-items-center rounded-full border border-tint/25 bg-indigo-night/70 transition-[color,border-color,scale] duration-200 hover:scale-110 hover:border-turmeric hover:text-gold-ink active:scale-95 lg:mt-1 lg:size-12"
+      onClick={() => setPlaying((v) => !v)}
+      className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "relative overflow-hidden px-5 max-lg:bg-indigo-night/60")}
     >
       {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
+      {playing ? "Pause" : "Play the tour"}
+      {/* Fills while the tour rests, so a still year does not look stuck. */}
+      {restMs ? (
+        <span
+          className="absolute inset-x-0 bottom-0 h-1 origin-left bg-turmeric"
+          style={{ animation: `rail-progress ${restMs}ms linear both` }}
+          aria-hidden
+        />
+      ) : null}
     </button>
   );
 
@@ -312,10 +348,11 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
           fires={empires.map((e) => ({ id: e.id, color: e.color, power: ruling.includes(e) ? 1 : 0 }))}
           mood={moodOf(year)}
           spin={trackOf(year) * 4.1}
-          focusId={selected?.id}
+          focusId={playing ? selectedId : selected?.id}
           diveId={diveId}
           markers={markers}
           shift={shift}
+          close={playing}
           approach={opened ? 1 : trackOf(year) / trackOf(START_YEAR)}
           onReady={onMapReady}
         />
@@ -395,7 +432,8 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
                       "absolute flex w-[4.75rem] flex-col items-center gap-1.5 lg:w-[8.25rem] 3xl:w-[11rem] [@media(max-height:520px)]:hidden",
                       // Out towards the nearer edge of the map, clear of the other capitals.
                       // The far west turns inward: its edge is the screen's, or the words'.
-                      seat.lon > 90 || (seat.lon < 77 && seat.lon > 72) ? "right-8 origin-right lg:right-12" : "left-8 origin-left lg:left-12",
+                      // On the tour the camera is close enough for the words to be in the way of the rest.
+                      seat.lon > 90 || (seat.lon < 77 && seat.lon > 72 && !(playing && wide)) ? "right-8 origin-right lg:right-12" : "left-8 origin-left lg:left-12",
                       seat.lat > 23 ? "-top-10 lg:-top-14" : "bottom-[-2.25rem] lg:bottom-[-4rem]",
                       "motion-safe:animate-[plate-rise_600ms_var(--ease-bounce)_both]",
                     )}
@@ -435,7 +473,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
               Stories from India&apos;s past. Pick a year to begin.
             </p>
 
-            <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden")} aria-label="Empires ruling in this year">
+            <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden", playing && "lg:flex-nowrap lg:overflow-x-auto")} aria-label="Empires ruling in this year">
               {ruling.map((empire) => {
                 const chosen = empire.id === selected?.id;
                 return (
@@ -471,29 +509,35 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
 
             {ruling.length || !opened ? null : (
               <p className="mt-4 max-w-[46ch] text-[1rem] leading-relaxed text-on-dark sm:text-[1.1875rem] lg:mt-6">
-                The Indus cities have emptied and the next kingdoms are not yet named. No empire in this library ruled in this year.
+                {QUIET_WORDS}
               </p>
             )}
 
             {told ? (
-              <div className={cn("mt-4 lg:mt-6 lg:short:mt-3", curtain)}>
-                <p className="line-clamp-3 min-h-[2lh] max-w-[46ch] text-[1rem] leading-relaxed text-on-dark max-lg:portrait:[@media(max-height:700px)]:hidden sm:text-[1.1875rem] 3xl:text-[1.35rem] [@media(max-height:520px)]:hidden">
-                  {told.description}
-                </p>
-                <div className="mt-4 flex flex-wrap items-center gap-3 lg:mt-6 lg:short:mt-3">
-                  <Link
-                    href={`/empires/${told.id}/`}
-                    onClick={(e) => enter(told, e)}
-                    className={buttonVariants({ variant: "primary", size: "lg" })}
-                  >
-                    Fly to {SEATS[told.id]?.place ?? shortName(told.name)}
-                  </Link>
-                  {/* On a phone the timeline needs the whole width, so the button moves up here. */}
-                  {wide ? null : playButton}
-                  <ResumeLink />
-                </div>
-              </div>
+              <p
+                key={told.id}
+                className={cn(
+                  "mt-4 line-clamp-3 min-h-[2lh] max-w-[46ch] text-[1rem] leading-relaxed text-on-dark max-lg:portrait:[@media(max-height:700px)]:hidden sm:text-[1.1875rem] lg:mt-6 lg:short:mt-3 3xl:text-[1.35rem] [@media(max-height:520px)]:hidden",
+                  curtain,
+                  playing && "motion-safe:animate-[title-rise_600ms_var(--ease-page)_both]",
+                )}
+              >
+                {told.description}
+              </p>
             ) : null}
+            <div className={cn("mt-4 flex flex-wrap items-center gap-3 lg:mt-6 lg:short:mt-3", curtain)}>
+              {told ? (
+                <Link
+                  href={`/empires/${told.id}/`}
+                  onClick={(e) => enter(told, e)}
+                  className={buttonVariants({ variant: "primary", size: "lg" })}
+                >
+                  Fly to {SEATS[told.id]?.place ?? shortName(told.name)}
+                </Link>
+              ) : null}
+              {playButton}
+              <ResumeLink />
+            </div>
           </div>
         </div>
 
@@ -507,7 +551,6 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
         >
         {wide ? <div className={curtain}>{otherTimes}</div> : null}
         <div className="page-shell mt-5 flex items-start gap-3 px-4 pb-4 sm:gap-5 sm:px-6 lg:mt-4 lg:pb-5">
-          {wide ? playButton : null}
           <div className="min-w-0 flex-1">
             <TimeLoom empires={empires} year={year} selectedId={selected?.id ?? null} onYear={scrub} />
           </div>

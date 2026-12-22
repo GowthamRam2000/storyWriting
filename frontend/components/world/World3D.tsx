@@ -42,6 +42,8 @@ interface World3DProps {
   markers: RefObject<Map<string, HTMLElement>>;
   /** Moves the map off centre, as a fraction of the viewport, to clear text. */
   shift?: { x: number; y: number };
+  /** Lean in towards the focused capital, as the tour does. */
+  close?: boolean;
   /** 0 is high above the map, 1 is the usual place: the way down during the opening. */
   approach?: number;
   /** The map can be seen, in 3D or flat. */
@@ -64,6 +66,7 @@ export function World3D({
   diveId = null,
   markers,
   shift = { x: 0, y: 0 },
+  close = false,
   approach = 1,
   onReady,
   className,
@@ -72,9 +75,9 @@ export function World3D({
   const hostRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<"loading" | "live" | "flat">("loading");
   // The render loop reads the latest props from here, so nothing re-creates GL.
-  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day, approach, onReady });
+  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day, close, approach, onReady });
   useEffect(() => {
-    live.current = { fires, mood, spin, focusId, diveId, shift, day, approach, onReady };
+    live.current = { fires, mood, spin, focusId, diveId, shift, day, close, approach, onReady };
   });
 
   useEffect(() => {
@@ -323,15 +326,16 @@ export function World3D({
 
           const dive = p.diveId ? seats.get(p.diveId) : null;
           const focus = dive ?? (p.focusId ? seats.get(p.focusId) : null);
-          const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : 0.24;
+          const near = p.close && focus !== null && camera.aspect >= 0.75;
+          const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
           const above = still ? 0 : 1 - p.approach;
           const goal = {
             x: focus ? focus.x * pull : 0,
             z: focus ? focus.z * pull + (dive ? 0 : 0.6) : 0.6,
-            dist: dive ? 2.4 : homeDist * ((focus ? 0.93 : 1) + 0.55 * above),
+            dist: dive ? 2.4 : homeDist * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
             pitch: dive ? 0.42 : 0.72 + 0.3 * above,
           };
-          const rate = dive ? 3.4 : 1.7;
+          const rate = dive ? 3.4 : p.close ? 1.1 : 1.7;
           rig.x += (goal.x - rig.x) * ease(rate * 1.6);
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);
