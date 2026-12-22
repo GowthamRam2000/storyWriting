@@ -8,6 +8,7 @@ import { getFirebaseAuth } from "@/lib/firebase";
 import { useAuthStore } from "@/stores/authStore";
 import { followDevice } from "@/stores/themeStore";
 import { useUiStore } from "@/stores/uiStore";
+import { isReaderPath } from "@/lib/utils";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageTransition from "@/components/providers/PageTransition";
@@ -25,7 +26,7 @@ export default function ClientProviders({
   const { setUser, setInitialized } = useAuthStore();
   const kidsMode = useUiStore((s) => s.kidsMode);
   const pathname = usePathname();
-  const isReaderRoute = /^\/empires\/[^/]+\/story\/[^/]+\/?$/.test(pathname);
+  const isReaderRoute = isReaderPath(pathname);
 
   useEffect(() => {
     const auth = getFirebaseAuth();

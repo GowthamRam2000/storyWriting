@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible, Eczar, Lexend, Mukta, Rozha_One } from "next/font/google";
 import "./globals.css";
+import { SITE_LINE, SITE_NAME, SITE_URL } from "@/lib/site";
 import ClientProviders from "@/components/providers/ClientProviders";
 
 // Both faces come from Indian foundries (Rosetta / Ek Type) and were drawn
@@ -44,9 +45,9 @@ const lexend = Lexend({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Indian Empires Story Book", template: "%s | Indian Empires" },
-  description:
-    "Illustrated historical fiction set across 2,000 years of India's empires, for readers of all ages.",
+  metadataBase: SITE_URL ?? undefined,
+  title: { default: SITE_NAME, template: "%s | Indian Empires" },
+  description: SITE_LINE,
   keywords: [
     "Indian history",
     "historical fiction",
@@ -56,26 +57,11 @@ export const metadata: Metadata = {
     "stories for all ages",
     "illustrated stories",
   ],
-  openGraph: {
-    title: "Indian Empires Story Book",
-    description:
-      "Illustrated historical fiction set across 2,000 years of India's empires, for readers of all ages.",
-    url: "https://indianempiresbook.com",
-    siteName: "Indian Empires Story Book",
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Indian Empires Story Book",
-    description: "Illustrated stories from 2,000 years of India's empires.",
-  },
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
     apple: "/apple-icon.png",
   },
-  alternates: { canonical: "https://indianempiresbook.com" },
 };
 
 // Runs before the first paint, so a light page never flashes dark. Written out

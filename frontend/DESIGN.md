@@ -6,10 +6,10 @@
 
 | Screen | Its one job | What carries you onward |
 |---|---|---|
-| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 2,500 years; the capitals ruling that year burn on the 3D map. | The camera dives at the capital and its painting opens. |
+| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 4,500 years; the capitals ruling that year burn on the 3D map. | The camera dives at the capital and its painting opens. |
 | Empire (`StoryArc`) | **Which story.** Covers stand in an arc; one is in front, with the only title and button. | The cover grows, then settles onto page 1. |
 | Reader (`BookSpread`) | **Read.** An open book in a room lit by its own scene. | Finishing lights a lamp and offers the next story. |
-| Library | **Find one you already have in mind.** Search, era chips, a wall of doorways. | The door opens to fill the screen. |
+| Library | **Find one you already have in mind.** Search by story, empire or region, era chips, a wall of doorways. | The door opens to fill the screen. |
 | Profile | **What you have done.** The same map, lit where you finished a story. | Each lamp links to its empire. |
 
 - **Nothing is said twice.** A fact, a control or a list has one home. Before adding a section, find the screen whose job it is. No teaser rows of another screen's content.

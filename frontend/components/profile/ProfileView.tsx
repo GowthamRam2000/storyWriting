@@ -88,12 +88,12 @@ export function ProfileView({
   return (
     <main className="pb-16 md:pb-24">
       {/* The same night map as the home page, lit only where this reader has finished a story. */}
-      <section className="on-dark relative -mt-16 h-[min(46rem,92svh)] overflow-hidden bg-indigo-night text-on-dark max-md:h-[44rem]">
+      <section className="on-dark relative -mt-16 h-[min(46rem,92svh)] overflow-hidden bg-indigo-night text-on-dark max-md:h-[36rem]">
         <World3D
           fires={fires}
           mood="#2A3278"
           markers={markers}
-          shift={wide ? { x: 0.2, y: -0.02 } : { x: 0, y: -0.24 }}
+          shift={wide ? { x: 0.2, y: -0.02 } : { x: 0, y: -0.18 }}
           className="absolute inset-0"
         />
         <div className="light:hidden absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.85)_0%,rgb(var(--shade)/0.35)_40%,transparent_62%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.6)_0%,transparent_30%,transparent_55%,var(--color-limewash)_100%)]" aria-hidden />

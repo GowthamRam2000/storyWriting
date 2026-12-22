@@ -4,6 +4,9 @@ import { useEffect, useRef, useSyncExternalStore } from "react";
 import toast from "react-hot-toast";
 import { motion, useReducedMotion } from "framer-motion";
 import { X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { useNoticePending } from "@/components/legal/FirstStoryFictionNotice";
+import { isReaderPath } from "@/lib/utils";
 import { useUiStore } from "@/stores/uiStore";
 import { ACHIEVEMENTS, AchievementBadge } from "@/components/ui/Badge";
 
@@ -11,6 +14,9 @@ export default function AchievementToaster() {
   const achievements = useUiStore((s) => s.achievements);
   const toastedIds = useRef<Set<string> | null>(null);
   const reduceMotion = useReducedMotion();
+  // On a phone the toast would land on the notice's only button.
+  const noticePending = useNoticePending();
+  const waiting = isReaderPath(usePathname()) && noticePending;
   const hydrated = useSyncExternalStore(
     (notify) => {
       const stopHydrating = useUiStore.persist.onHydrate(notify);
@@ -31,6 +37,7 @@ export default function AchievementToaster() {
       toastedIds.current = new Set(achievements.map((a) => a.id));
       return;
     }
+    if (waiting) return;
 
     for (const a of achievements) {
       if (toastedIds.current.has(a.id)) continue;
@@ -64,7 +71,7 @@ export default function AchievementToaster() {
         { duration: 4500 },
       );
     }
-  }, [achievements, hydrated, reduceMotion]);
+  }, [achievements, hydrated, reduceMotion, waiting]);
 
   return null;
 }

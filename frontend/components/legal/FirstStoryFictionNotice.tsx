@@ -27,9 +27,14 @@ function hasRead(): boolean {
   }
 }
 
+/** True until this device has answered the notice. False on the server. */
+export function useNoticePending(): boolean {
+  return !useSyncExternalStore(subscribe, hasRead, () => true);
+}
+
 /** Shown once per device, before the first story, to every reader. */
 export default function FirstStoryFictionNotice() {
-  const open = !useSyncExternalStore(subscribe, hasRead, () => true);
+  const open = useNoticePending();
   const dialogRef = useRef<HTMLElement>(null);
   const reduceMotion = useReducedMotion();
 

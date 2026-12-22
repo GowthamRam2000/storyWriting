@@ -4,13 +4,12 @@ import { useMemo, useRef } from "react";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { formatYear, parseEra } from "@/lib/empires";
 import { emblemInk } from "@/lib/geo";
-import { FIRST_YEAR, LAST_YEAR } from "@/stores/voyageStore";
+import { FIRST_YEAR, FOLD_YEAR, LAST_YEAR, trackOf, yearAt } from "@/stores/voyageStore";
 import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
 
-const SPAN = LAST_YEAR - FIRST_YEAR;
-const at = (year: number) => ((year - FIRST_YEAR) / SPAN) * 100;
-const TICKS = [-500, 0, 500, 1000, 1500];
+const at = (year: number) => trackOf(year) * 100;
+const TICKS = [-2500, -500, 0, 500, 1000, 1500];
 
 /**
  * Time as a loom: every empire is a thread as long as its rule, packed into as
@@ -47,7 +46,7 @@ export function TimeLoom({
 
   const yearFrom = (clientX: number) => {
     const box = ref.current!.getBoundingClientRect();
-    return FIRST_YEAR + ((clientX - box.left) / box.width) * SPAN;
+    return yearAt(Math.min(1, Math.max(0, (clientX - box.left) / box.width)));
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
@@ -114,13 +113,16 @@ export function TimeLoom({
                 {ruling ? (
                   <span
                     className="absolute inset-y-0 left-0 rounded-full bg-tint/45 light:hidden"
-                    style={{ width: `${((year - start) / Math.max(1, end - start)) * 100}%` }}
+                    style={{ width: `${((at(year) - at(start)) / Math.max(0.01, at(end) - at(start))) * 100}%` }}
                   />
                 ) : null}
               </span>
             );
           })}
         </div>
+
+        {/* The fold: years before this are drawn closer together. */}
+        <span className="pointer-events-none absolute inset-y-0 border-l-2 border-dotted border-tint/30" style={{ left: `${at(FOLD_YEAR)}%` }} aria-hidden />
 
         {/* The shuttle */}
         <span className="pointer-events-none absolute inset-y-0 w-0" style={{ left: `${at(year)}%` }}>
@@ -133,7 +135,7 @@ export function TimeLoom({
 
       <div className="relative mt-1 h-6 text-sm font-medium text-on-dark sm:text-[1rem]" aria-hidden>
         {TICKS.map((t) => (
-          <span key={t} className="absolute -translate-x-1/2 tabular-nums" style={{ left: `${at(t)}%` }}>
+          <span key={t} className={cn("absolute tabular-nums", t < FOLD_YEAR ? "max-sm:hidden" : "-translate-x-1/2")} style={{ left: `${at(t)}%` }}>
             {t === 0 ? "1 CE" : formatYear(t)}
           </span>
         ))}

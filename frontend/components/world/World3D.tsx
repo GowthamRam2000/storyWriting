@@ -42,6 +42,10 @@ interface World3DProps {
   markers: RefObject<Map<string, HTMLElement>>;
   /** Moves the map off centre, as a fraction of the viewport, to clear text. */
   shift?: { x: number; y: number };
+  /** 0 is high above the map, 1 is the usual place: the way down during the opening. */
+  approach?: number;
+  /** The map can be seen, in 3D or flat. */
+  onReady?: () => void;
   className?: string;
 }
 
@@ -60,15 +64,17 @@ export function World3D({
   diveId = null,
   markers,
   shift = { x: 0, y: 0 },
+  approach = 1,
+  onReady,
   className,
 }: World3DProps) {
   const day = useThemeStore((s) => (s.theme === "light" ? 1 : 0));
   const hostRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<"loading" | "live" | "flat">("loading");
   // The render loop reads the latest props from here, so nothing re-creates GL.
-  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day });
+  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day, approach, onReady });
   useEffect(() => {
-    live.current = { fires, mood, spin, focusId, diveId, shift, day };
+    live.current = { fires, mood, spin, focusId, diveId, shift, day, approach, onReady };
   });
 
   useEffect(() => {
@@ -81,6 +87,7 @@ export function World3D({
     const goFlat = () => {
       if (disposed) return;
       setState("flat");
+      live.current.onReady?.();
       const place = () => {
         const box = host.getBoundingClientRect();
         const size = Math.min(box.width * 0.9, box.height * 0.8);
@@ -236,10 +243,15 @@ export function World3D({
           // A phone stands further back, or Delhi and Garhgaon fall off the edge.
           homeDist = camera.aspect < 0.75 ? 50 / camera.aspect : Math.max(45, 42 / Math.min(camera.aspect, 1.1));
         };
-        const ro = new ResizeObserver(resize);
-        ro.observe(host);
         resize();
-        rig.dist = homeDist * (reduce.matches ? 1 : 1.35);
+        const ro = new ResizeObserver(() => {
+          if (host.clientWidth === w && host.clientHeight === h) return;
+          resize();
+          // Resizing wipes the canvas; without this the map blinks out until the next frame.
+          renderer.render(scene, camera);
+        });
+        ro.observe(host);
+        rig.dist = homeDist * (reduce.matches ? 1 : 1.35 + 0.5 * (1 - live.current.approach));
 
         const onPointer = (e: PointerEvent) => {
           if (e.pointerType !== "mouse") return;
@@ -312,18 +324,19 @@ export function World3D({
           const dive = p.diveId ? seats.get(p.diveId) : null;
           const focus = dive ?? (p.focusId ? seats.get(p.focusId) : null);
           const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : 0.24;
+          const above = still ? 0 : 1 - p.approach;
           const goal = {
             x: focus ? focus.x * pull : 0,
             z: focus ? focus.z * pull + (dive ? 0 : 0.6) : 0.6,
-            dist: dive ? 2.4 : homeDist * (focus ? 0.93 : 1),
-            pitch: dive ? 0.42 : 0.72,
+            dist: dive ? 2.4 : homeDist * ((focus ? 0.93 : 1) + 0.55 * above),
+            pitch: dive ? 0.42 : 0.72 + 0.3 * above,
           };
           const rate = dive ? 3.4 : 1.7;
           rig.x += (goal.x - rig.x) * ease(rate * 1.6);
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);
           rig.pitch += (goal.pitch - rig.pitch) * ease(rate);
-          rig.yaw += ((still ? 0 : pointer.x * 0.07) - rig.yaw) * ease(2.5);
+          rig.yaw += ((still ? 0 : pointer.x * 0.07 - 0.5 * above) - rig.yaw) * ease(2.5);
           const sx = dive ? 0 : p.shift.x;
           const sy = dive ? 0 : p.shift.y;
           shiftNow.x += (sx - shiftNow.x) * ease(rate);
@@ -359,6 +372,7 @@ export function World3D({
           if (!announced) {
             announced = true;
             setState("live");
+            p.onReady?.();
           }
         };
         raf = requestAnimationFrame(frame);

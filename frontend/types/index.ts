@@ -24,6 +24,15 @@ export interface Story {
   readerQaStarters?: string[];
 }
 
+/** One line of the story index: enough to find a story by name. */
+export interface StoryIndexEntry {
+  id: string;
+  empireId: string;
+  title: string;
+  subtitle?: string | null;
+  genreTags?: string[];
+}
+
 export interface Empire {
   id: string;
   name: string;

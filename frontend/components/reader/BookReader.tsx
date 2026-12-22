@@ -458,6 +458,7 @@ export default function BookReader({
   // The title and end cards run full-bleed under a see-through HUD; pages get
   // the solid glass bar so the text never sits under chrome.
   const stage = shownView !== "reading";
+  const TitleTag = stage ? "p" : "h1";
   const progressValue = view === "title" ? 0 : view === "finished" ? totalPages : currentPage + 1;
   const progressPercent = totalPages > 0 ? (progressValue / totalPages) * 100 : 0;
   const statusLabel =
@@ -513,15 +514,15 @@ export default function BookReader({
             </Link>
             <span className="hidden h-6 w-px shrink-0 bg-tint/15 lg:block" aria-hidden />
             <div className="min-w-0 flex-1 px-1 lg:px-2">
-              {/* The cards carry the title themselves; the HUD keeps only the counter. */}
-              <p
+              {/* The cards carry the title as the page's heading themselves; the HUD keeps only the counter. */}
+              <TitleTag
                 className={cn(
                   "truncate font-display text-[1.0625rem] font-semibold leading-tight tracking-[-0.01em] sm:text-[1.15rem]",
                   stage && "sr-only",
                 )}
               >
                 {story.title}
-              </p>
+              </TitleTag>
               {/* The open book prints its own page number. */}
               <p className={cn("hud-label mt-0.5 truncate tabular-nums text-ink-soft", asBook && view === "reading" && "hidden")} aria-hidden>
                 {view === "reading" ? (

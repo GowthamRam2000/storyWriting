@@ -15,3 +15,8 @@ const twMerge = extendTailwindMerge({
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
+
+/** The story reader fills the screen, without the site's own bars. */
+export function isReaderPath(pathname: string): boolean {
+  return /^\/empires\/[^/]+\/story\/[^/]+\/?$/.test(pathname);
+}

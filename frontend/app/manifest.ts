@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SITE_LINE } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -6,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Indian Empires Story Book",
     short_name: "Indian Empires",
-    description: "Illustrated historical fiction set across 2,000 years of India's empires, for readers of all ages.",
+    description: SITE_LINE,
     start_url: "/",
     display: "standalone",
     background_color: "#0B0F2B",

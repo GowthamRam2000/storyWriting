@@ -1,6 +1,6 @@
 import { API_BASE, apiUrl } from "@/lib/backend-url";
 import { getFirebaseAuth } from "@/lib/firebase";
-import type { Story } from "@/types";
+import type { Story, StoryIndexEntry } from "@/types";
 
 export type ReaderQaTurn = { role: "user" | "assistant"; content: string };
 
@@ -379,6 +379,7 @@ export const api = {
     publicGet<{ items?: Story[]; stories?: Story[] }>(
       `/empires/${empireId}/stories?limit=${limit}${summary ? "&summary=true" : ""}`,
     ),
+  getStoryIndex: () => publicGet<{ items?: StoryIndexEntry[] }>("/story-index"),
   getStory: (id: string) => publicGet<Story>(`/stories/${id}`),
   askReaderQuestion: (storyId: string, body: ReaderQaRequest) =>
     apiFetch(`/stories/${storyId}/reader-qa`, {

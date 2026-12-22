@@ -2,6 +2,8 @@
 @import "tw-animate-css";
 
 @custom-variant light (&:is([data-theme="light"] *));
+/* Laptop screens, where the timeline must still clear the bottom edge. */
+@custom-variant short (@media (max-height: 54rem));
 
 @theme inline {
   /* Named so they sort after 2xl; arbitrary min-[…] variants lose to xl:/2xl: in v4. */
