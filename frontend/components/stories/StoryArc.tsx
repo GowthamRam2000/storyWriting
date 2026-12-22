@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { LampGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
+import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { StoryCover } from "@/components/stories/StoryCover";
 import { storyCover, type StoryStatus } from "@/lib/stories";
 import { pluck } from "@/lib/sound";
@@ -12,6 +13,8 @@ import type { Story } from "@/types";
 import { cn } from "@/lib/utils";
 
 const DRAG_STEP = 90;
+/** A quick swipe this long moves one story even if it never reached a full step. */
+const FLICK = 28;
 /** Covers further from the middle than this are not rendered. */
 const REACH = 4;
 
@@ -45,7 +48,10 @@ export function StoryArc({
   onNear?: (story: Story) => void;
 }) {
   const stageRef = useRef<HTMLDivElement>(null);
-  const drag = useRef<{ x: number; from: number; moved: boolean } | null>(null);
+  const rowRef = useRef<HTMLDivElement>(null);
+  const drag = useRef<{ x: number; from: number } | null>(null);
+  // Outlives the drag: a phone sends its click some time after the finger lifts.
+  const swiped = useRef(false);
   const [failed, setFailed] = useState<Set<string>>(() => new Set());
   const story = stories[index];
   const action = actionOf(story);
@@ -60,6 +66,19 @@ export function StoryArc({
     pluck(target);
     onIndex(target);
     onNear?.(stories[target]);
+  };
+
+  // The covers stay under the finger between steps; written straight to the
+  // element so a drag never re-renders.
+  const lean = (px: number) => {
+    const row = rowRef.current;
+    if (!row) return;
+    row.style.transition = px ? "none" : "";
+    row.style.transform = px ? `translate3d(${px.toFixed(1)}px, 0, 0)` : "";
+  };
+  const release = () => {
+    lean(0);
+    drag.current = null;
   };
 
   const frontCover = () => stageRef.current?.querySelector<HTMLImageElement>("[data-front] img") ?? null;
@@ -77,19 +96,28 @@ export function StoryArc({
         ref={stageRef}
         className="relative h-[calc(var(--cover-h)+1.5rem)] touch-pan-y overflow-x-clip [perspective:1400px]"
         onPointerDown={(e) => {
-          if (e.button === 0) drag.current = { x: e.clientX, from: index, moved: false };
+          swiped.current = false;
+          if (e.button === 0) drag.current = { x: e.clientX, from: index };
         }}
         onPointerMove={(e) => {
           const d = drag.current;
           if (!d) return;
           const steps = Math.round((d.x - e.clientX) / DRAG_STEP);
-          if (Math.abs(d.x - e.clientX) > 8) d.moved = true;
+          if (Math.abs(d.x - e.clientX) > 8) swiped.current = true;
           if (steps) go(d.from + steps);
+          if (swiped.current) lean((e.clientX - d.x + steps * DRAG_STEP) * 0.7);
         }}
-        onPointerUp={() => setTimeout(() => (drag.current = null))}
-        onPointerCancel={() => (drag.current = null)}
-        onPointerLeave={() => (drag.current = null)}
+        onPointerUp={(e) => {
+          const d = drag.current;
+          if (!d) return;
+          const swept = d.x - e.clientX;
+          if (Math.abs(swept) > FLICK && Math.round(swept / DRAG_STEP) === 0) go(d.from + Math.sign(swept));
+          release();
+        }}
+        onPointerCancel={release}
+        onPointerLeave={release}
       >
+        <div ref={rowRef} className="absolute inset-0 transition-transform duration-500 ease-page [transform-style:preserve-3d]">
         {stories.map((s, i) => {
           const raw = i - index;
           const half = stories.length / 2;
@@ -109,14 +137,13 @@ export function StoryArc({
               tabIndex={-1}
               aria-hidden
               onClick={(e) => {
-                if (drag.current?.moved) return e.preventDefault();
+                if (swiped.current) return e.preventDefault();
                 if (front) return onOpen(e, s, frontCover());
                 e.preventDefault();
                 go(i);
               }}
               className={cn(
-                "absolute left-1/2 top-0 block aspect-[3/4] w-[var(--cover)] rounded-[var(--radius-card)] transition-[transform,opacity,filter] duration-700 ease-page",
-                front ? "cursor-pointer" : "cursor-pointer hover:brightness-125",
+                "group absolute left-1/2 top-0 block aspect-[3/4] w-[var(--cover)] cursor-pointer rounded-[var(--radius-card)] transition-[transform,opacity,filter,translate] duration-700 ease-page motion-safe:hover:-translate-y-2",
               )}
               style={{
                 transform: front
@@ -129,23 +156,28 @@ export function StoryArc({
             >
               <span
                 className={cn(
-                  "absolute inset-0 overflow-hidden rounded-[inherit] bg-indigo-raised",
-                  front ? "shadow-[var(--shadow-book),0_0_0_3px_var(--color-ink)]" : "ring-1 ring-tint/20",
+                  "absolute inset-0 overflow-hidden rounded-[inherit] bg-indigo-raised transition-shadow duration-300",
+                  // The clear outline makes browsers smooth the edges of a turned card.
+                  "outline outline-1 outline-transparent",
+                  front
+                    ? "shadow-[var(--shadow-book),0_0_0_3px_var(--color-ink)] group-hover:shadow-[var(--shadow-book),0_0_0_4px_var(--color-turmeric)]"
+                    : "ring-1 ring-tint/20 group-hover:ring-2 group-hover:ring-turmeric",
                 )}
               >
-                <span className="font-title absolute inset-0 grid place-items-center text-7xl text-palm">{s.title[0]}</span>
+                {cover && !failed.has(s.id) ? null : <EmpirePlate empireId={s.empireId} seed={s.id} />}
                 {cover && !failed.has(s.id) ? (
                   <StoryCover
                     src={cover}
                     sizes="(min-width: 1800px) 620px, 410px"
                     onError={() => setFailed((prev) => new Set(prev).add(s.id))}
-                    className="object-cover"
+                    className="object-cover transition-transform duration-700 ease-page group-hover:scale-[1.05]"
                   />
                 ) : null}
               </span>
             </Link>
           );
         })}
+        </div>
       </div>
 
       <div className="mx-auto max-w-[46rem] text-center 3xl:max-w-[60rem]">
@@ -185,8 +217,8 @@ export function StoryArc({
                 aria-label={`${s.title}, ${st === "finished" ? "finished" : st === "reading" ? "started" : "not read yet"}`}
                 title={s.title}
                 className={cn(
-                  "grid h-11 w-9 place-items-center rounded-lg transition-[color,transform] sm:w-11",
-                  i === index ? "-translate-y-1 scale-125 text-on-dark" : "text-tint/45 hover:text-tint/90",
+                  "grid h-11 w-9 place-items-center rounded-lg transition-[color,translate,scale] duration-200 ease-page sm:w-11",
+                  i === index ? "-translate-y-1 scale-125 text-on-dark" : "text-tint/45 hover:-translate-y-1 hover:text-gold-ink",
                 )}
               >
                 <LampGlyph state={st === "finished" ? "lit" : st === "reading" ? "low" : "out"} className="size-6" />
@@ -204,7 +236,7 @@ function ArcButton({ label, children, ...props }: { label: string } & React.Comp
     <button
       type="button"
       aria-label={label}
-      className="grid size-14 shrink-0 place-items-center rounded-full border border-tint/25 bg-indigo-night/60 text-on-dark backdrop-blur-sm transition-colors hover:border-tint/60 hover:bg-indigo-raised disabled:opacity-30"
+      className="grid size-14 shrink-0 place-items-center rounded-full border border-tint/25 bg-indigo-night/60 text-on-dark backdrop-blur-sm light:bg-paper transition-[background-color,border-color,scale] duration-200 ease-page hover:scale-110 hover:border-turmeric hover:bg-indigo-raised active:scale-95 disabled:pointer-events-none disabled:opacity-30"
       {...props}
     >
       {children}

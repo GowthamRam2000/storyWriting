@@ -171,7 +171,11 @@ export default function EmpireDetailPage() {
   };
 
   return (
-    <main className="flex-1 bg-limewash">
+    <main
+      className="flex-1 bg-limewash light:bg-[var(--floor)]"
+      // By day each empire stands on a pale wash of its own dye.
+      style={{ "--floor": `color-mix(in srgb, ${empire.color || "#FFB627"} 17%, #F6FBFB)` } as React.CSSProperties}
+    >
       <EmpireHero empire={empire} capital={details.capital}>
         <section aria-label={`Stories from the ${empire.name}`}>
           {loading || !hydrated ? (

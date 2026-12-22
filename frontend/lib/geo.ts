@@ -58,13 +58,37 @@ export function toWorld(lon: number, lat: number): [number, number] {
 }
 
 /** An empire's emblem as a line drawing on the page: glowing by night, inked by day. */
-export const emblemInk = (hex?: string) => `color-mix(in oklab, ${lightOf(hex)} var(--emblem-hue), #161C4A)`;
+export const emblemInk = (hex?: string) => `color-mix(in srgb, ${lightOf(hex)} var(--emblem-hue), ${inkOf(hex)})`;
+
+/** The same dye, dark enough for a line or a word on a light page (4.5:1 on white). */
+function inkOf(hex = "#FFB627"): string {
+  const [h, s] = hslOf(hex);
+  let l = 0.5;
+  while (l > 0.2 && 1.05 / (luminance(h, s, l) + 0.05) < 4.8) l -= 0.01;
+  return `hsl(${Math.round(h)}, ${Math.round(s * 100)}%, ${Math.round(l * 100)}%)`;
+}
+
+function luminance(h: number, s: number, l: number): number {
+  const a = s * Math.min(l, 1 - l);
+  const channel = (n: number) => {
+    const k = (n + h / 30) % 12;
+    const v = l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1));
+    return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * channel(0) + 0.7152 * channel(8) + 0.0722 * channel(4);
+}
 
 /**
  * An empire's colour as light. Several stored colours are too dark to glow
- * (Mughal indigo, Vijayanagara green), so lift them while keeping the hue.
+ * (Mughal violet, Maurya red), so lift them while keeping the hue.
  */
 export function lightOf(hex = "#FFB627"): string {
+  const [h, s, l] = hslOf(hex);
+  return `hsl(${Math.round(h)}, ${Math.round(Math.max(s, 0.78) * 100)}%, ${Math.round(Math.max(l, 0.63) * 100)}%)`;
+}
+
+/** Hue in degrees, saturation and lightness 0 to 1. */
+function hslOf(hex: string): [number, number, number] {
   const n = parseInt(hex.slice(1), 16);
   const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => v / 255);
   const max = Math.max(r, g, b);
@@ -74,5 +98,5 @@ export function lightOf(hex = "#FFB627"): string {
   if (d) h = max === r ? ((g - b) / d + 6) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
   const l = (max + min) / 2;
   const s = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
-  return `hsl(${Math.round(h * 60)}, ${Math.round(Math.max(s, 0.72) * 100)}%, ${Math.round(Math.max(l, 0.66) * 100)}%)`;
+  return [h * 60, s, l];
 }

@@ -17,7 +17,9 @@ import { useThemeStore } from "@/stores/themeStore";
 import { cn } from "@/lib/utils";
 
 const EMBERS_PER_FIRE = 26;
-const MAX_DPR = 1.5;
+// Coasts and contour lines are drawn in the shader, where MSAA cannot help, so
+// they need the screen's real pixels. Phones are 3x; past 2x the gain is invisible.
+const MAX_DPR = 2;
 
 export interface WorldFire {
   id: string;
@@ -114,12 +116,10 @@ export function World3D({
           renderer.dispose();
           return;
         }
-        relief.minFilter = THREE.LinearFilter;
-        relief.generateMipmaps = false;
 
         const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
         const coarse = window.matchMedia("(pointer: coarse)").matches;
-        let dpr = Math.min(window.devicePixelRatio || 1, coarse ? 1.25 : MAX_DPR);
+        let dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
         renderer.setPixelRatio(dpr);
         const canvas = renderer.domElement;
         canvas.style.cssText = "position:absolute;inset:0;width:100%;height:100%;display:block";
@@ -127,6 +127,8 @@ export function World3D({
 
         const image = relief.image as HTMLImageElement;
         const heightAt = heightSampler(image);
+        const terrain = new THREE.CanvasTexture(enlarge(image));
+        terrain.anisotropy = Math.min(4, renderer.capabilities.getMaxAnisotropy());
 
         const scene = new THREE.Scene();
         const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 200);
@@ -164,7 +166,7 @@ export function World3D({
           fragmentShader: LAND_FRAG,
           transparent: true,
           uniforms: {
-            uRelief: { value: relief },
+            uRelief: { value: terrain },
             uTexel: { value: new THREE.Vector2(1 / image.width, 1 / image.height) },
             uTime,
             uFar: { value: 40 },
@@ -231,7 +233,8 @@ export function World3D({
           camera.aspect = w / h;
           skyMat.uniforms.uRes.value.set(w, h);
           // Fit the peninsula by whichever side of the screen is tighter.
-          homeDist = Math.max(45, 42 / Math.min(camera.aspect, 1.1));
+          // A phone stands further back, or Delhi and Garhgaon fall off the edge.
+          homeDist = camera.aspect < 0.75 ? 50 / camera.aspect : Math.max(45, 42 / Math.min(camera.aspect, 1.1));
         };
         const ro = new ResizeObserver(resize);
         ro.observe(host);
@@ -279,8 +282,8 @@ export function World3D({
           if (sampled < 90 && announced) {
             sampled++;
             if (dt > 0.045) slow++;
-            if (sampled === 90 && slow > 30 && dpr > 0.75) {
-              dpr = 0.75;
+            if (sampled === 90 && slow > 30 && dpr > 1) {
+              dpr = Math.max(1, dpr - 0.5);
               renderer.setPixelRatio(dpr);
               emberMat.uniforms.uPixel.value = dpr;
               resize();
@@ -308,7 +311,7 @@ export function World3D({
 
           const dive = p.diveId ? seats.get(p.diveId) : null;
           const focus = dive ?? (p.focusId ? seats.get(p.focusId) : null);
-          const pull = dive ? 1 : 0.24;
+          const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : 0.24;
           const goal = {
             x: focus ? focus.x * pull : 0,
             z: focus ? focus.z * pull + (dive ? 0 : 0.6) : 0.6,
@@ -372,6 +375,7 @@ export function World3D({
           [landGeo, emberGeo, sky.geometry].forEach((g) => g.dispose());
           [landMat, emberMat, skyMat].forEach((mat) => mat.dispose());
           relief.dispose();
+          terrain.dispose();
           renderer.dispose();
           renderer.forceContextLoss();
           canvas.remove();
@@ -390,7 +394,7 @@ export function World3D({
   }, [markers]);
 
   return (
-    <div ref={hostRef} aria-hidden className={cn("absolute inset-0 overflow-hidden bg-indigo-night light:bg-[#DCEBF8]", className)}>
+    <div ref={hostRef} aria-hidden className={cn("absolute inset-0 overflow-hidden bg-indigo-night light:bg-[#C7E9F3]", className)}>
       {state === "flat" ? (
         // The relief data reads as a dim map on its own once tinted and feathered.
         // eslint-disable-next-line @next/next/no-img-element -- fixed-size data texture, no resizing wanted
@@ -407,12 +411,29 @@ export function World3D({
       ) : null}
       <div
         className={cn(
-          "absolute inset-0 z-10 bg-indigo-night light:bg-[#DCEBF8] transition-opacity duration-1000",
+          "absolute inset-0 z-10 bg-indigo-night light:bg-[#C7E9F3] transition-opacity duration-1000",
           state === "loading" ? "opacity-100" : "opacity-0",
         )}
       />
     </div>
   );
+}
+
+/**
+ * The relief at twice its size, smoothed on the way up. The GPU only blends in
+ * straight lines between texels, which shows as facets along every coast.
+ */
+function enlarge(image: HTMLImageElement): HTMLCanvasElement {
+  const canvas = document.createElement("canvas");
+  canvas.width = image.width * 2;
+  canvas.height = image.height * 2;
+  const ctx = canvas.getContext("2d");
+  if (ctx) {
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+  }
+  return canvas;
 }
 
 /** Reads heights back from the relief image so markers and fires sit on the ground. */

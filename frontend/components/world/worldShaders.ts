@@ -64,9 +64,9 @@ export const LAND_FRAG = /* glsl */ `
   // only where the stories happen; the lands around are left as bare paper.
   // The fade follows mountains and is wide on purpose, so it is never a border.
   vec3 atlas(vec4 r, vec3 n, float grain) {
-    vec3 seaInk = vec3(0.863, 0.922, 0.973);
-    vec3 ink = vec3(0.16, 0.24, 0.47);
-    float px = max(fwidth(r.g), 0.0004);
+    vec3 seaInk = vec3(0.780, 0.914, 0.953);
+    vec3 ink = vec3(0.09, 0.27, 0.46);
+    float px = max(fwidth(r.g), 0.0012);
     float land = smoothstep(0.5 - px, 0.5 + px, r.g);
 
     float lon = mix(62.0, 100.0, vUv.x), lat = mix(4.0, 38.0, vUv.y);
@@ -76,26 +76,27 @@ export const LAND_FRAG = /* glsl */ `
     float told = smoothstep(1.4, -0.4, lat - north) * smoothstep(-0.6, 1.2, lon - west) * smoothstep(1.0, -0.6, lon - east);
 
     float hgt = r.r;
-    vec3 soil = mix(vec3(0.735, 0.820, 0.545), vec3(0.935, 0.815, 0.560), smoothstep(0.03, 0.16, hgt + grain * 0.03));
-    soil = mix(soil, vec3(0.850, 0.640, 0.450), smoothstep(0.18, 0.40, hgt + grain * 0.05));
+    vec3 soil = mix(vec3(0.565, 0.815, 0.560), vec3(0.985, 0.835, 0.500), smoothstep(0.03, 0.16, hgt + grain * 0.03));
+    soil = mix(soil, vec3(0.930, 0.580, 0.390), smoothstep(0.18, 0.40, hgt + grain * 0.05));
     soil = mix(soil, vec3(0.985, 0.985, 0.995), smoothstep(0.46, 0.74, hgt + grain * 0.08));
     float lam = max(dot(n, normalize(vec3(-0.62, 0.72, -0.48))), 0.0);
-    vec3 relief = soil * mix(0.66, 1.12, smoothstep(0.15, 0.98, lam));
-    relief = mix(relief, vec3(0.24, 0.52, 0.78), smoothstep(0.25, 0.7, r.b) * 0.85);
-    vec3 paper = vec3(0.945, 0.953, 0.968);
+    vec3 relief = soil * mix(vec3(0.62, 0.60, 0.74), vec3(1.10), smoothstep(0.15, 0.98, lam));
+    relief = mix(relief, vec3(0.10, 0.50, 0.78), smoothstep(0.25, 0.7, r.b) * 0.85);
+    vec3 paper = vec3(0.965, 0.965, 0.945);
     vec3 col = mix(seaInk, mix(paper, min(relief, 1.0), told), land);
 
     // Waterlines: the engraver's way to say sea, thinning as they leave the shore.
     float sd = (0.5 - r.g) * 2.0;
     float ring = abs(fract(sd * 22.0) - 0.5) / max(fwidth(sd * 22.0), 0.0001);
-    col = mix(col, vec3(0.45, 0.66, 0.85), (1.0 - smoothstep(0.0, 1.1, ring)) * smoothstep(0.17, 0.02, sd) * step(0.012, sd) * 0.55);
+    col = mix(col, vec3(0.27, 0.66, 0.80), (1.0 - smoothstep(0.0, 1.1, ring)) * smoothstep(0.17, 0.02, sd) * step(0.012, sd) * 0.55);
     float coast = 1.0 - smoothstep(0.6, 1.7, abs(r.g - 0.5) / px);
     return mix(col, ink, coast * mix(0.3, 0.9, max(told, step(lat, 21.0) * step(lon, 90.0))));
   }
 
   void main() {
     vec4 r = texture2D(uRelief, vUv);
-    float land = smoothstep(0.492, 0.508, r.g);
+    float shorePx = max(fwidth(r.g), 0.004);
+    float land = smoothstep(0.5 - shorePx, 0.5 + shorePx, r.g);
 
     // Normals from the texture, so ridges stay crisp beyond the mesh density.
     float e = 1.4;
@@ -104,12 +105,12 @@ export const LAND_FRAG = /* glsl */ `
     float grain = fbm(vPos.xz * 5.0) - 0.5;
     vec3 n = normalize(vec3(-hx * 7.0 + grain * 0.35, 1.0, hz * 7.0 + grain * 0.35));
 
-    // Moonlight from the north-west, over dye-blue ground.
+    // Moonlight from the north-west: teal lowlands, violet plateau, rose snow.
     vec3 moon = normalize(vec3(-0.62, 0.62, -0.48));
     float lam = max(dot(n, moon), 0.0);
     float hgt = r.r;
-    vec3 ground = mix(vec3(0.095, 0.145, 0.42), vec3(0.27, 0.17, 0.48), smoothstep(0.02, 0.2, hgt));
-    ground = mix(ground, vec3(0.62, 0.66, 0.92), smoothstep(0.42, 0.85, hgt + grain * 0.12));
+    vec3 ground = mix(vec3(0.040, 0.215, 0.400), vec3(0.300, 0.140, 0.470), smoothstep(0.02, 0.2, hgt));
+    ground = mix(ground, vec3(0.98, 0.70, 0.72), smoothstep(0.42, 0.85, hgt + grain * 0.12));
     vec3 landCol = ground * (0.42 + lam * 1.5);
     // Contour lines, like an engraved plate.
     float lines = abs(fract(vPos.y * 7.0) - 0.5) / max(fwidth(vPos.y * 7.0), 0.0001);
@@ -209,7 +210,7 @@ export const SKY_FRAG = /* glsl */ `
     float milky = fbm(vec2(ang * 1.4 + uSpin * 1.4, rad * 2.4)) * smoothstep(0.05, 0.6, up);
     col += mix(vec3(0.16, 0.16, 0.42), uMood, 0.3) * pow(milky, 2.0) * 0.5;
     // By day the sheet simply continues: same colour as the atlas sea.
-    col = mix(col, vec3(0.863, 0.922, 0.973), uDay);
+    col = mix(col, vec3(0.780, 0.914, 0.953), uDay);
     gl_FragColor = vec4(col, 1.0);
   }
 `;

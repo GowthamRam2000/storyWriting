@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
 const TRANSITION_S = 1.5;
-const MAX_DPR = 1.5;
+const MAX_DPR = 2;
 const EMBER_COUNT = 150;
 
 export type Weather = "embers" | "petals" | "rain";
@@ -255,10 +255,8 @@ export function KeyArtCanvas({
       } catch {
         return; // No WebGL: the image stack underneath stays.
       }
-      // Phones get one fragment per CSS pixel: the shader runs full-screen and
-      // the grain hides the difference.
-      const coarse = window.matchMedia("(pointer: coarse)").matches;
-      let dpr = Math.min(window.devicePixelRatio || 1, coarse ? 1 : MAX_DPR);
+      // An out-of-focus room has no edges to keep and takes 28 samples a pixel.
+      let dpr = Math.min(window.devicePixelRatio || 1, soft ? 1.25 : MAX_DPR);
       renderer.setPixelRatio(dpr);
       const canvas = renderer.domElement;
       canvas.style.cssText = "position:absolute;inset:0;width:100%;height:100%;display:block";
@@ -412,8 +410,8 @@ export function KeyArtCanvas({
           sampled++;
           if (now - lastFrame > 0.05) slowFrames++;
           if (sampled === 120 && slowFrames > 40) {
-            if (dpr > 0.75) {
-              dpr = 0.75;
+            if (dpr > 1) {
+              dpr = Math.max(1, dpr - 0.5);
               renderer.setPixelRatio(dpr);
               resize();
               sampled = 0;

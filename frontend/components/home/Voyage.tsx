@@ -10,6 +10,7 @@ import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
 import { World3D } from "@/components/world/World3D";
 import { TimeLoom } from "@/components/home/TimeLoom";
 import { ResumeLink } from "@/components/home/ResumeLink";
+import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { buttonVariants } from "@/components/ui/button";
 import { eraBand, parseEra, type EraBand } from "@/lib/empires";
@@ -158,7 +159,21 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
     }, DIVE_LEAD_MS);
   };
 
-  const shift = wide ? { x: 0.17, y: -0.07 } : short ? { x: 0.2, y: -0.05 } : { x: 0, y: -0.29 };
+  const shift = wide ? { x: 0.17, y: -0.07 } : short ? { x: 0.2, y: -0.05 } : { x: 0, y: -0.27 };
+
+  const playButton = reduceMotion ? null : (
+    <button
+      type="button"
+      onClick={() => {
+        if (!playing && year >= LAST_YEAR) setYear(FIRST_YEAR);
+        setPlaying((v) => !v);
+      }}
+      aria-label={playing ? "Stop time" : "Let time run"}
+      className="grid size-14 shrink-0 place-items-center rounded-full border border-tint/25 bg-indigo-night/70 transition-[color,border-color,scale] duration-200 hover:scale-110 hover:border-turmeric hover:text-gold-ink active:scale-95 lg:mt-1 lg:size-12"
+    >
+      {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
+    </button>
+  );
 
   return (
     <section
@@ -217,25 +232,48 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
               <span
                 className={cn(
                   "absolute grid size-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full",
-                  "before:absolute before:inset-1 before:rounded-full before:border before:border-current before:bg-indigo-night/75 before:transition-transform before:duration-300 group-hover:before:scale-110",
-                  chosen && "before:scale-125 before:border-2 before:bg-indigo-night/90",
+                  "before:absolute before:inset-1 before:rounded-full before:border before:border-current before:bg-indigo-night/75 before:transition-[scale,box-shadow] before:duration-300 before:ease-bounce group-hover:before:scale-[1.28] group-hover:before:shadow-[0_0_0_5px_color-mix(in_srgb,currentColor_28%,transparent),0_0_26px_color-mix(in_srgb,currentColor_60%,transparent)]",
+                  chosen && "before:scale-125 before:border-2 before:bg-indigo-night/90 light:before:bg-paper",
                 )}
                 style={{ color: emblemInk(empire.color) }}
               >
-                <EmpireEmblem id={empire.id} className={cn("relative transition-[width,height]", chosen ? "size-7" : "size-5")} />
+                <EmpireEmblem id={empire.id} className={cn("relative transition-[width,height,scale] duration-300 ease-bounce group-hover:scale-[1.18]", chosen ? "size-7" : "size-5")} />
               </span>
               <span
                 className={cn(
-                  "absolute whitespace-nowrap font-display text-[1rem] font-semibold [text-shadow:0_1px_3px_var(--color-indigo-night),0_0_14px_var(--color-indigo-night)] light:rounded-full light:bg-paper light:px-2 light:py-0.5 light:text-[0.95rem] light:leading-tight light:[text-shadow:none]",
+                  "absolute whitespace-nowrap font-display text-[1rem] font-semibold transition-[translate,color] duration-300 ease-page group-hover:text-gold-ink [text-shadow:0_1px_3px_var(--color-indigo-night),0_0_14px_var(--color-indigo-night)] light:rounded-full light:bg-paper light:px-2 light:py-0.5 light:text-[0.95rem] light:leading-tight light:[text-shadow:none]",
                   seat.side === "below" ? "left-0 top-6 -translate-x-1/2" : "top-0 -translate-y-1/2",
-                  seat.side === "right" && "left-7",
-                  seat.side === "left" && "right-7",
+                  seat.side === "right" && "left-7 group-hover:translate-x-1.5",
+                  seat.side === "left" && "right-7 group-hover:-translate-x-1.5",
                   // Smaller screens name the chosen capital on its button instead.
                   "max-lg:hidden",
+                  // The chosen capital is named under its drawing.
+                  chosen && "hidden",
                 )}
               >
                 {seat.place}
               </span>
+              {chosen && lit ? (
+                <span
+                  className={cn(
+                    "absolute flex w-[4.75rem] flex-col items-center gap-1.5 lg:w-[8.25rem] 3xl:w-[11rem] [@media(max-height:520px)]:hidden",
+                    // Out towards the nearer edge of the map, clear of the other capitals.
+                    seat.lon > 90 || seat.lon < 77 ? "right-8 origin-right lg:right-12" : "left-8 origin-left lg:left-12",
+                    seat.lat > 23 ? "-top-10 lg:-top-14" : "bottom-[-2.25rem] lg:bottom-[-4rem]",
+                    "motion-safe:animate-[plate-rise_600ms_var(--ease-bounce)_both]",
+                  )}
+                >
+                  <span
+                    className="relative block aspect-[3/4] w-full overflow-hidden rounded-b-[0.5rem] rounded-t-[999px] transition-[scale] duration-300 ease-bounce group-hover:scale-[1.06]"
+                    style={{ boxShadow: `0 0 0 3px ${emblemInk(empire.color)}, 0 18px 36px -12px rgb(7 10 31 / 0.6)` }}
+                  >
+                    <EmpirePlate empireId={empire.id} />
+                  </span>
+                  <span className="whitespace-nowrap font-display text-[1rem] font-semibold [text-shadow:0_1px_3px_var(--color-indigo-night),0_0_14px_var(--color-indigo-night)] light:rounded-full light:bg-paper light:px-2 light:py-0.5 light:text-[0.95rem] light:leading-tight light:[text-shadow:none] max-lg:hidden">
+                    {seat.place}
+                  </span>
+                </span>
+              ) : null}
             </button>
           );
         })}
@@ -266,18 +304,19 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
                     type="button"
                     aria-pressed={chosen}
                     onClick={() => select(empire.id)}
+                    style={{ "--dye": emblemInk(empire.color) } as React.CSSProperties}
                     className={cn(
-                      "inline-flex min-h-11 items-center gap-2 rounded-full border py-1 pl-2 pr-3.5 text-[0.95rem] font-semibold transition-colors",
+                      "group inline-flex min-h-11 items-center gap-2 rounded-full border py-1 pl-2 pr-3.5 text-[0.95rem] font-semibold transition-[color,background-color,border-color,translate,scale] duration-200 ease-page active:scale-95 motion-safe:hover:-translate-y-0.5",
                       chosen
                         ? "border-transparent bg-on-dark text-indigo-night"
-                        : "border-tint/20 bg-indigo-night/60 text-on-dark hover:border-tint/50 hover:bg-indigo-raised",
+                        : "border-tint/20 bg-indigo-night/60 text-on-dark hover:border-[var(--dye)] hover:bg-indigo-raised light:bg-paper",
                     )}
                   >
                     <span
                       className={cn("grid size-7 place-items-center rounded-full", chosen && "bg-indigo-night")}
                       style={{ color: emblemInk(empire.color) }}
                     >
-                      <EmpireEmblem id={empire.id} className="size-5" />
+                      <EmpireEmblem id={empire.id} className="size-5 transition-transform duration-300 ease-bounce group-hover:-rotate-12 group-hover:scale-125" />
                     </span>
                     {shortName(empire.name)}
                   </button>
@@ -288,7 +327,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
 
           {selected ? (
             <div className="mt-4 lg:mt-6">
-              <p className="line-clamp-3 min-h-[3lh] max-w-[46ch] text-[1.0625rem] leading-relaxed text-on-dark sm:text-[1.1875rem] lg:min-h-[2lh] 3xl:text-[1.35rem] [@media(max-height:520px)]:hidden">
+              <p className="line-clamp-3 min-h-[2lh] max-w-[46ch] text-[1rem] leading-relaxed text-on-dark sm:text-[1.1875rem] 3xl:text-[1.35rem] [@media(max-height:520px)]:hidden">
                 {selected.description}
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-3 lg:mt-6">
@@ -299,6 +338,8 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
                 >
                   Fly to {SEATS[selected.id]?.place ?? shortName(selected.name)}
                 </Link>
+                {/* On a phone the timeline needs the whole width, so the button moves up here. */}
+                {wide ? null : playButton}
                 <ResumeLink />
               </div>
             </div>
@@ -313,19 +354,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
         )}
       >
       <div className="page-shell mt-5 flex items-start gap-3 px-4 pb-4 sm:gap-5 sm:px-6 lg:pb-7 light:mt-0 light:pt-5">
-        {!reduceMotion ? (
-          <button
-            type="button"
-            onClick={() => {
-              if (!playing && year >= LAST_YEAR) setYear(FIRST_YEAR);
-              setPlaying((v) => !v);
-            }}
-            aria-label={playing ? "Stop time" : "Let time run"}
-            className="mt-1 grid size-12 shrink-0 place-items-center rounded-full border border-tint/25 bg-indigo-night/70 transition-colors hover:border-turmeric hover:text-gold-ink"
-          >
-            {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
-          </button>
-        ) : null}
+        {wide ? playButton : null}
         <div className="min-w-0 flex-1">
           <TimeLoom empires={empires} year={year} selectedId={selected?.id ?? null} onYear={scrub} />
         </div>

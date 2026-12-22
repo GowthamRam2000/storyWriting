@@ -79,12 +79,13 @@ export function StageBackdrop({
             className={cn("object-cover object-[center_35%]", push && "animate-[ken-burns_24s_ease-out_forwards]")}
           />
         ) : null}
+        <div className="glaze light:hidden absolute inset-0" aria-hidden />
         <div
-          className="light:hidden absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.92)_0%,rgb(var(--shade)/0.66)_36%,rgb(var(--shade)/0.12)_70%,rgb(var(--shade)/0.3)_100%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.5)_0%,rgb(var(--shade)/0.1)_14%,rgb(var(--shade)/0.74)_40%,rgb(var(--shade)/0.92)_62%,rgb(var(--shade)/0.97)_100%)]"
+          className="light:hidden absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.92)_0%,rgb(var(--shade)/0.62)_32%,transparent_66%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.5)_0%,rgb(var(--shade)/0.1)_14%,rgb(var(--shade)/0.74)_40%,rgb(var(--shade)/0.92)_62%,rgb(var(--shade)/0.97)_100%)]"
           aria-hidden
         />
         <div className="light:hidden absolute inset-x-0 bottom-0 h-[52%] bg-[linear-gradient(180deg,transparent,rgb(var(--shade)/0.86)_60%,var(--color-indigo-night))]" aria-hidden />
-        <div className="light:hidden absolute inset-0 bg-[radial-gradient(120%_90%_at_60%_40%,transparent_55%,rgb(var(--shade)/0.55))]" aria-hidden />
+        <div className="light:hidden absolute inset-0 bg-[radial-gradient(120%_90%_at_60%_40%,transparent_62%,rgb(var(--shade)/0.45))]" aria-hidden />
         {/* Under the HUD or back link at the top edge. */}
         <div className="light:hidden absolute inset-x-0 top-0 h-28 bg-[linear-gradient(180deg,rgb(var(--shade)/0.7),transparent)]" aria-hidden />
         <div

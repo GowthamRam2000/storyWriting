@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { ERA_BANDS, ERA_CLASSES, type EraBand } from "@/lib/empires";
 
 const chip =
-  "inline-flex h-11 items-center gap-2 rounded-full border px-4 text-[0.95rem] font-semibold transition-colors";
+  "inline-flex h-11 items-center gap-2 rounded-full border px-4 text-[0.95rem] font-semibold transition-[color,background-color,border-color,translate,scale] duration-200 ease-page active:scale-95 motion-safe:hover:-translate-y-0.5";
 
 /**
  * Era chips for the library. Each era chip carries its colour: a dot at rest,

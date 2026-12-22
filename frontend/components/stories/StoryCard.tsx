@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useTilt } from "@/components/fx/useTilt";
 import { Check, Clock, Lock } from "lucide-react";
 import type { Story } from "@/types";
+import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { StoryCover } from "@/components/stories/StoryCover";
 import { pageTotal, storyCover, type StoryStatus } from "@/lib/stories";
 
@@ -66,13 +67,7 @@ export function StoryCard({
       className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-paper outline-offset-4 transition-[box-shadow,border-color,transform] duration-300 ease-page hover:border-transparent hover:shadow-select focus-visible:border-transparent focus-visible:shadow-select motion-safe:hover:-translate-y-1"
     >
       <div className="relative aspect-[16/10] overflow-hidden bg-palm-soft">
-        {/* The letter sits underneath, so a slow or failed cover never leaves a blank tile. */}
-        <span
-          className="absolute inset-0 flex items-center justify-center font-title text-7xl text-palm"
-          aria-hidden
-        >
-          {story.title?.[0]?.toUpperCase()}
-        </span>
+        {showCover ? null : <EmpirePlate empireId={story.empireId} seed={story.id} />}
         {showCover && cover ? (
           <StoryCover
             src={cover}
@@ -82,6 +77,8 @@ export function StoryCard({
           />
         ) : null}
         <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,10,31,0.55)_0%,transparent_32%,transparent_62%,rgba(7,10,31,0.7)_100%)]" aria-hidden />
+
+        <span className="lamplight absolute inset-0" aria-hidden />
 
         <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           {chapter ? (

@@ -39,7 +39,7 @@ The table gives the dark values; the light ones sit beside them in the file.
 | `line` | #2F366E | 1px borders and dividers. On art use `border-tint/15`. |
 | `turmeric-soft`, `madder-soft`, `palm-soft` | dark tints | Tinted panels under ivory text. `palm` #5A62A8 is placeholder art. |
 
-**Era colours** mark one span of the timeline. `bg-era-*` is a vivid fill under **white** text; `era-*-soft` is a dark tint for chips with `text-era-*-ink` (the bright shade) on it; `text-era-*-ink` is also the era-coloured text on any dark ground. Always go through `ERA_CLASSES` in `lib/empires.ts`. Each empire also has its own `color`; use it as ambient light (a blurred glow, a gradient stop), never as text.
+**Era colours** mark one span of the timeline. `bg-era-*` is a vivid fill under **white** text; `era-*-soft` is a dark tint for chips with `text-era-*-ink` (the bright shade) on it; `text-era-*-ink` is also the era-coloured text on any dark ground. Always go through `ERA_CLASSES` in `lib/empires.ts`. Each empire also has its own `color`; one distinct dye each, so no two that ruled together look alike. Use it as light through `lightOf`, and for an emblem, line or word through `emblemInk`, which darkens it to 4.5:1 by day.
 
 ### Contrast rules (hard, measure them)
 
@@ -52,6 +52,8 @@ The table gives the dark values; the light ones sit beside them in the file.
 
 - The theme follows the device until the reader picks one (`stores/themeStore.ts`, `ThemeButton`). `SET_THEME` in `app/layout.tsx` applies it before first paint.
 - **Night glows, day is print.** By day nothing fades, blurs or shines: solid ground, clean edges, thin ink lines. Use the `light:` variant to remove a scrim, blur or glow; `--glow` (1 or 0) scales one inside a shadow.
+- **Daylight is a colour.** The ground is pale lagoon (`limewash` #E3F2F6) and white is only for things lying on it. An empire's page stands on a pale wash of its own dye (`--floor`), with its painting hung as a panorama and nothing laid over it.
+- **Darken a painting with `glaze`** (it multiplies), then add only the navy scrim the words need. Navy alone turns sunsets olive.
 - **Never wash a painting with a pale scrim.** By day either put the words on solid ground beside the picture (`Stage`, `EmpireHero`), or wrap picture and words in `.over-art`, which keeps the night palette in both themes (`AuthCard`, `ProsePage`, `StatusBand`).
 - The map mixes its two looks in `worldShaders.ts` with `uDay`. Lands outside the stories are left as bare paper; the fade is wide on purpose so it never reads as a border.
 
@@ -92,6 +94,7 @@ The table gives the dark values; the light ones sit beside them in the file.
 | Transition between screens | `components/fx/TravelVeil.tsx`, `stores/travelStore.ts` |
 | Open book, its room and page arc | `components/reader/BookSpread.tsx`, `ReadingRoom.tsx`, `HourArc.tsx` |
 | Story arc | `components/stories/StoryArc.tsx` |
+| Each empire's drawn plate | `components/stories/EmpirePlate.tsx` |
 | Empire emblems, lamp and tool glyphs | `components/icons/` |
 | Page turn | `components/reader/PageLeaf.tsx` |
 | Theme | `stores/themeStore.ts`, `components/layout/ThemeButton.tsx` |
@@ -114,7 +117,9 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - Empire art: `/images/empires/*.jpg`, **1280×720**. Full-bleed is an upscale, so always pair it with scrims and `film-grain`; use `object-[center_35%]` unless a painting needs another crop.
 - **Covers in the arc and on tiles** go through `StoryCover`, which uses small WebP copies in `public/images/covers`. After publishing stories, run `node scripts/make-covers.mjs --api <backend>` before deploying; without it a new cover still shows, but slowly the first time.
 - Story art is large (about 3 MB PNGs from the backend, or local files under `/images/stories/`). **In tiles and cards, always render it through `next/image`** with an accurate `sizes` so it is resized. `next/image` throws on hosts outside `next.config.ts` `remotePatterns`, so pass `unoptimized={!canOptimiseImage(src)}` (`lib/stories.ts`). The one exception is full-page art inside the reader, which may be a plain `<img>` because it can come from a local backend over http.
+- **Drawn plates:** `EmpirePlate` is one vector scene per empire: on the map at the chosen capital, beside the empire's name, behind a library door on hover, and in for any story without a painting. A new empire needs a scene there; until then it shows its emblem. Buildings and objects only, never gods or real people.
 - **WebGL key art:** `components/fx/KeyArtCanvas.tsx` relights a painting: the pointer is a lamp, brush strokes catch it, and `weather` adds embers, rain or petals from `lib/geo.ts`. `soft` and `grade` turn it into the reading room. It is an enhancement layer only: keep the `next/image` underneath and the scrims above. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
+- **Sharpness:** canvases render at up to 2x. Lines drawn in a shader get their width from `fwidth`; MSAA does not reach them.
 - **The map** (`World3D`) is real NASA relief baked into `public/images/world/relief.webp` (red height, green distance from the coast, blue rivers). Rivers are approximate and there are no borders: do not add any. Without WebGL it falls back to a flat map with the same buttons.
 - **3D tilt:** art tiles that link somewhere spread `useTilt()` (`components/fx/useTilt.ts`) on their root, with `transform` in the tile's transition list.
 - Never show `nameNative`; the data is unreliable.
@@ -125,6 +130,7 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - **Content is never gated behind animation.** Anything that starts from `opacity: 0` must be a CSS animation with `both` fill or have `initial={false}`, so it is visible if JS or animation fails. No scroll-triggered reveals that hide content.
 - Anything that moves on its own for more than 5 seconds has a pause control (see the stage).
 - `prefers-reduced-motion` is honoured globally and by `useReducedMotion()`: no push-in, no auto-advance, instant cross-fades.
+- **Hover** answers with light and a small lift: `sheen` on the gold button, `lamplight` under the pointer on pictures, the empire's dye around a door. Touch gets a slight press (`active:scale`) instead.
 - A page turns from its lifted corner: the crease, the mirrored back and the shading are computed per frame in `PageLeaf`, 900ms, and going back plays it in reverse.
 - Hover on a tile: lift or `shadow-select`, image scale ≤ 1.04. No wiggle, no bounce.
 - **Sound is off until asked for** (`SoundButton`): a tanpura drone, plucks and page rustle, synthesised in `lib/sound.ts`. A gamepad works as arrow keys and Enter (`GamepadKeys`).

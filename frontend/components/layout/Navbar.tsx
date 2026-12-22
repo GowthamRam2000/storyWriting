@@ -69,15 +69,15 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        "on-dark sticky top-0 z-50 w-full text-on-dark light:border-b light:border-line light:bg-limewash light:bg-none light:backdrop-blur-none",
+        "on-dark sticky top-0 z-50 w-full text-on-dark light:border-b light:border-line light:bg-paper light:bg-none light:backdrop-blur-none",
         // Over the map the bar disappears; everywhere else it is glass.
         pathname === "/" && !menuOpen ? "bg-gradient-to-b from-indigo-night/80 to-transparent" : "border-b border-tint/[0.06] bg-indigo-night/70 backdrop-blur-xl",
       )}
     >
       <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label="Main">
-        <Link href="/" className="flex items-center gap-3 rounded-lg" aria-label="Indian Empires, home">
-          <BrandMark className="size-9" />
-          <span className="font-display text-[1.35rem] font-bold leading-none tracking-[-0.01em]">
+        <Link href="/" className="group flex items-center gap-2.5 rounded-lg sm:gap-3" aria-label="Indian Empires, home">
+          <BrandMark className="size-9 shrink-0 transition-transform duration-300 ease-bounce group-hover:-rotate-6 group-hover:scale-110" />
+          <span className="whitespace-nowrap font-display text-[1.15rem] font-bold leading-none sm:text-[1.35rem] tracking-[-0.01em]">
             Indian Empires
           </span>
         </Link>
@@ -91,14 +91,17 @@ export default function Navbar() {
                 href={link.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "relative rounded-lg px-3.5 py-2 text-[0.95rem] font-semibold transition-colors",
+                  "group relative rounded-lg px-3.5 py-2.5 text-[0.95rem] font-semibold transition-colors",
                   active ? "text-on-dark" : "text-on-dark-soft hover:text-on-dark",
                 )}
               >
                 {link.label}
-                {active ? (
-                  <span className="absolute inset-x-3.5 -bottom-[13px] h-[3px] rounded-full bg-turmeric" />
-                ) : null}
+                <span
+                  className={cn(
+                    "absolute inset-x-3.5 -bottom-[11px] h-[3px] rounded-full bg-turmeric transition-transform duration-300 ease-page",
+                    !active && "scale-x-0 group-hover:scale-x-100",
+                  )}
+                />
               </Link>
             );
           })}

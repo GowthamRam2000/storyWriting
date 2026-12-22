@@ -7,12 +7,12 @@ import { cn } from "@/lib/utils"
 // button; use <Button> only for actions. Colour roles follow DESIGN.md:
 // gold is a fill under on-gold text.
 const buttonVariants = cva(
-  "inline-flex shrink-0 items-center justify-center gap-2 rounded-[var(--radius-control)] font-semibold whitespace-nowrap select-none transition-[background-color,border-color,color,box-shadow] duration-150 active:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-[1.1em]",
+  "inline-flex shrink-0 items-center justify-center gap-2 rounded-[var(--radius-control)] font-semibold whitespace-nowrap select-none transition-[background-color,border-color,color,box-shadow,translate,scale] duration-200 ease-page active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-[1.1em]",
   {
     variants: {
       variant: {
         primary:
-          "bg-turmeric text-on-gold shadow-[inset_0_-2px_0_rgba(0,0,0,0.18),0_10px_30px_-12px_rgba(255,182,39,0.6)] light:shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] hover:bg-[#FFC85C]",
+          "sheen bg-turmeric text-on-gold motion-safe:hover:-translate-y-0.5 shadow-[inset_0_-2px_0_rgba(0,0,0,0.18),0_10px_30px_-12px_rgba(255,182,39,0.6)] light:shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] hover:bg-[#FFC23F] hover:shadow-[inset_0_-2px_0_rgba(0,0,0,0.18),0_16px_30px_-14px_rgba(224,138,0,0.75)]",
         indigo: "bg-indigo text-on-dark hover:bg-indigo-raised",
         outline: "border border-tint/15 bg-tint/[0.04] text-ink hover:border-tint/35 hover:bg-tint/10",
         ghost: "text-ink hover:bg-limewash-deep",

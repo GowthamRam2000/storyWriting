@@ -122,24 +122,26 @@
 }
 [data-theme="light"] {
   color-scheme: light;
-  --color-indigo: #EBEFF8;
-  --color-indigo-night: #F3F6FC;
-  --color-indigo-raised: #DDE4F3;
-  --color-limewash: #F7F9FD;
-  --color-limewash-deep: #E9EDF5;
+  /* Daylight is a colour, not an absence: pale lagoon ground, and true white
+     only for the things that lie on it. */
+  --color-indigo: #D6EAF0;
+  --color-indigo-night: #E3F2F6;
+  --color-indigo-raised: #C6E0E9;
+  --color-limewash: #E3F2F6;
+  --color-limewash-deep: #D2E7EE;
   --color-paper: #FFFFFF;
   --color-turmeric-soft: #FFEBC4;
   --color-madder-soft: #FFE4DF;
   --color-madder-ink: #A3261A;
   --color-palm: #5A62A8;
-  --color-palm-soft: #E1E7FA;
+  --color-palm-soft: #D3E3F6;
   --color-ink: #161C4A;
-  --color-ink-soft: #444B78;
-  --color-ink-faint: #5F668F;
-  --color-line: #C5CFEB;
+  --color-ink-soft: #3B4470;
+  --color-ink-faint: #525A85;
+  --color-line: #A9CAD7;
   --color-on-dark: #161C4A;
-  --color-on-dark-soft: #444B78;
-  --color-gold-ink: #855000;
+  --color-on-dark-soft: #3B4470;
+  --color-gold-ink: #7D4A00;
   --color-tint: #1A2150;
   --color-era-ancient-soft: #FFE3D8;
   --color-era-classical-soft: #D3F3EE;
@@ -150,7 +152,7 @@
   --color-era-medieval-ink: #9A2354;
   --color-era-modern-ink: #2A4DB8;
   --title-glow: transparent;
-  --emblem-hue: 58%;
+  --emblem-hue: 0%;
   --recede: 0.3;
   --glow: 0;
   --shadow-lift: 0 1px 2px rgb(26 33 80 / 0.12), 0 20px 40px -20px rgb(26 33 80 / 0.38);
@@ -217,6 +219,9 @@
 
 html {
   scroll-behavior: smooth;
+  /* Pressed states are drawn; the browser's grey flash over them is not wanted. */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -295,6 +300,11 @@ body.kids-mode .text-xs {
 @keyframes rail-progress {
   from { transform: scaleX(0); }
   to { transform: scaleX(1); }
+}
+/* An empire's drawn plate standing up where it was called. */
+@keyframes plate-rise {
+  from { opacity: 0; transform: scale(0.3) rotate(-8deg); }
+  to { opacity: 1; transform: none; }
 }
 @keyframes title-rise {
   from { opacity: 0; transform: translate3d(0, 14px, 0); filter: blur(6px); }
@@ -405,6 +415,44 @@ body.kids-mode .text-xs {
   background-position: center;
   background-size: 28px 28px;
   height: 28px;
+}
+
+/* Darkens a painting the way a glaze does, by multiplying. A navy veil laid
+   over a sunset turns its yellows olive and its sun grey. */
+@utility glaze {
+  mix-blend-mode: multiply;
+  background-color: #B06A5C;
+}
+
+/* A lamp held over a picture: warm light that follows the pointer. Needs a
+   .group parent carrying --mx and --my (see useTilt). */
+@utility lamplight {
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: soft-light;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 30%), #FFF3D0 0%, rgb(255 214 130 / 0.7) 22%, transparent 62%);
+  transition: opacity 300ms var(--ease-page);
+  .group:hover &, .group:focus-visible & { opacity: 1; }
+}
+
+/* One pass of light across the main button when the pointer arrives. */
+@utility sheen {
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.55) 50%, transparent 65%);
+    translate: -110% 0;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    &:hover::after {
+      translate: 110% 0;
+      transition: translate 700ms var(--ease-page);
+    }
+  }
 }
 
 @utility shadow-lift {

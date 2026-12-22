@@ -3,7 +3,7 @@
 import { useMemo, useRef } from "react";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { formatYear, parseEra } from "@/lib/empires";
-import { lightOf } from "@/lib/geo";
+import { emblemInk } from "@/lib/geo";
 import { FIRST_YEAR, LAST_YEAR } from "@/stores/voyageStore";
 import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
@@ -91,13 +91,13 @@ export function TimeLoom({
         <div className="relative" style={{ height: `calc(${rows} * var(--row))` }}>
           {threads.map(({ empire, start, end, row }) => {
             const ruling = year >= start && year <= end;
-            const light = lightOf(empire.color);
+            const light = emblemInk(empire.color);
             return (
               <span
                 key={empire.id}
                 className={cn(
                   "absolute flex items-center rounded-full transition-[opacity,box-shadow] duration-300",
-                  ruling ? "opacity-100" : "opacity-35",
+                  ruling ? "opacity-100" : "opacity-45",
                 )}
                 style={{
                   left: `${at(start)}%`,
@@ -105,7 +105,7 @@ export function TimeLoom({
                   top: `calc(${row} * var(--row))`,
                   height: "calc(var(--row) - 4px)",
                   // Woven, not flat: fine cross-threads over the colour.
-                  background: `repeating-linear-gradient(90deg, rgb(7 10 31 / 0.28) 0 1px, transparent 1px 4px), color-mix(in oklab, ${light} calc(100% - 24% * (1 - var(--glow))), #161C4A)`,
+                  background: `repeating-linear-gradient(90deg, rgb(7 10 31 / 0.22) 0 1px, transparent 1px 4px), ${light}`,
                   boxShadow: ruling ? `0 0 calc(${empire.id === selectedId ? 22 : 12}px * var(--glow)) ${light}` : undefined,
                   outline: empire.id === selectedId && ruling ? "2px solid var(--color-ink)" : undefined,
                 }}
