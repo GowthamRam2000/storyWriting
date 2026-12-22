@@ -1,0 +1,318 @@
+id: chalukya-empire
+name: Chalukya Empire
+name_tamil: வாதாபி சாளுக்கியர்
+time_period: c. 543–753 CE
+region: Deccan (Karnataka core, much of Maharashtra)
+capital: Vatapi (Badami)
+overview: >
+  The Chalukyas ruled the Deccan from the red cliffs of Vatapi, today's Badami. They cut cave
+  temples into the rock, built stone halls at Ayyavole and Kisuvolal, stopped the northern
+  emperor Harsha, and fought the Pallavas of Kanchi for generations.
+period_context: >
+  Pulakeshin II held off Harsha and sent envoys to Persia. The Pallavas took Vatapi about 642;
+  Vikramaditya I won it back about 654-655. Vikramaditya II entered Kanchi in the 730s or 740s,
+  gave its temple gold back, and his two queens built twin temples at Kisuvolal.
+material_culture: >
+  Red sandstone split with iron wedges, stone roofs copied from timber, copper-plate grants,
+  gold gadyanas with a boar, war elephants, spears, palm-leaf letters, oil lamps, cotton cloth.
+settings_menu:
+  - "red cliffs, caves and tank of Vatapi"
+  - "Ayyavole, a town of masons, merchants and stone halls"
+  - "Kisuvolal, where the river turns north and kings are crowned"
+  - "spring-fed tank at Mahakota"
+  - "black-soil plains in the rains"
+  - "Kanchi, the rival capital"
+sensory_texture: >
+  Red dust, chisel noise, wet black mud, sesame and mustard oil, millet bread, curds, ginger,
+  pepper, sugar, betel leaf, mangoes. No chilli, potato, tomato, maize, groundnut or tea.
+speech_texture: >
+  Plain modern English. Common people speak Kannada, scholars Sanskrit, Kanchi people Tamil.
+tags:
+  - chalukya
+  - badami
+  - temples
+  - deccan
+story_count: 20
+
+# --- Research of 2026-12-22 (Sonnet 5.6 historian). Confidence and sources are marked. ---
+verified_facts: |
+  # Chalukyas of Badami (c. 543-753 CE): history check for 20 story ideas
+
+  Confidence: HIGH = retrieved text of a strong source states it (usually a search excerpt of the page, not the whole page). MED = secondary or weak page, or my inference from a source. NOT FOUND = searched, no support. Source codes such as [BEAL] are keyed to URLs at the end.
+
+  ## Read first (affects several stories)
+  - "Lad Khan" is a modern name, from a Muslim family who lived in the temple in the 19th century. No 7th-century character may use it. The military-commander story about the name is unsupported. HIGH [PRACHIN]
+  - Period names: Vatapi (Badami), Ayyavole (Aihole), Kisuvolal (Pattadakal), Lokeshvara (Virupaksha), Trailokeshvara (Mallikarjuna), Mahakota-tirtha (Mahakuta). HIGH [SHARMA][PTK-ASI][VAJ]
+  - Near the Badami, Aihole and Pattadakal sandstone hills the soil is red and sandy. Black cotton soil is on the plains. HIGH [CENSUS]
+  - "-amma" endings were used by men (sculptor Chengamma, donor Bennamma Somayaji). Do not read them as female. HIGH [PATTAR][PRACHIN]
+
+  ## The 20 ideas
+
+  ### 1. Drunk war elephants: SUPPORTED
+  - Xuanzang (Beal translation): the people of Mo-ho-la-ch'a make many hundreds of elephants drunk before battle; the king is Pulakeshi. HIGH [BEAL]
+  - Several hundred champion fighters also drink wine, and drums are beaten before the army. HIGH [BEAL]
+  - A defeated general is not punished but sent women's clothes. HIGH [BEAL]
+  - Harsha had not been able to subdue them. HIGH [BEAL]
+  - Invented: the brewer girl and the sober elephant. What the liquor was made of, and who brewed it: NOT FOUND.
+  - Sensitivity: alcohol and animal cruelty for 13-year-olds. Let the sober elephant be the point; do not glorify drinking.
+
+  ### 2. Timber copied in stone: PARTLY
+  - The so-called Lad Khan has a two-tier sloping stone slab roof with long narrow stone "logs" covering the joints. HIGH [ARTARCH][PRACHIN]
+  - Several scholars read this as copying a timber and thatch building; the reading is contested. HIGH [PRACHIN]
+  - The strips do a job: they cover joints against rain, like large roof tiles. HIGH [PRACHIN][MENON-MANTAPA]
+  - Its date is disputed (450 to 800 proposed); much current work says about 700. It is probably not "the earliest temple". HIGH [PRACHIN][DCL]
+  - Square hall, 16 pillars in four rows, pierced stone windows, river goddesses on porch pillars. HIGH [ASI-LK]
+  - No mortar in these temples; blocks sometimes held by iron clamps. MED [MICHELL-BOOK]
+  - Invented: the unemployed carpenter. Fix: set it c. 700; call it "the hall temple"; carpenters still had houses and furniture to make (the architect Sarvasiddhi's praise lists houses, carriages, seats, couches). HIGH [SARVA]
+
+  ### 3. Aihole inscription: SUPPORTED
+  - On the east wall of the Jain Meguti temple; date 634-635 CE; Sanskrit verse; 19 lines (last two added later), 37 verses; area about 4 ft 9 in by 2 ft; letters about 1/2 to 5/8 inch. HIGH [EI6]
+  - Verse 23: Harsha, with his war elephants fallen, lost his harsha (joy) through fear. HIGH [EI6][PRAMANA-A]
+  - Last verse: Ravikirti claims he has reached the fame of Kalidasa AND Bharavi. Name both. HIGH [EI6]
+  - Dates itself both as 3735 years after the Bharata war and Shaka 556. HIGH [EI6]
+  - Ravikirti built the temple and wrote the poem. Who cut the letters: NOT FOUND. The letter-cutter is invented.
+  - Treat Jain worship with respect.
+
+  ### 4. Eighteen-armed Shiva, Cave 1: SUPPORTED
+  - Carved on the rock face at the entrance of Cave 1; about 5 ft (1.5 m); 18 arms, nine a side. HIGH/MED [IMPART][BADAMI-DC][WP-CAVES]
+  - With him: Nandi, Ganesha, a drummer. HIGH [IMPART]
+  - He stands on a lotus; hands hold things including trident, axe, snake, a stringed instrument. MED [IIAS][WP-CAVES]
+  - Red sandstone cave, late 6th century; reached by steps with carved dwarf ganas. HIGH [IMPART][WP-CAVES]
+  - Popular claim: the arm pairs make 81 dance poses. Tell it as "people say".
+  - Nine children in a line giving 18 arms is invented and fits. Keep it playful, not mocking: Shiva is worshipped.
+
+  ### 5. Pallava capture and recovery: SUPPORTED
+  - Narasimhavarman I took Vatapi about 642; Pulakeshin II was probably killed. HIGH [DIK]
+  - His own inscription, in Pallava-Grantha letters, is on a rock behind the Mallikarjuna temple at Badami, dated his 13th year. HIGH [SII11]
+  - He took the title Vatapikonda ("taker of Vatapi"). HIGH [DIK]
+  - Vikramaditya I regained the kingdom about 654-655, helped by his mother's father, the Ganga king Durvinita. HIGH [SASTRI][DIK]
+  - His grants say he did it with his horse Chitrakantha and his sword, and took many blows on his armour. HIGH [GADVAL]
+  - Meanwhile Vijaya-Bhattarika, widow of his brother Chandraditya, issued grants. Whether the throne was empty is debated. HIGH [DIK]
+  - A girl born in the occupation would be about 12 at the recovery. Friendship is invented. The two would speak Tamil and Kannada.
+  - Sensitivity: the Pallava general Paranjothi is Siruttondar, one of the 63 Nayanmar saints revered by Tamil Shaivas. Do not show him or his men as looters or cruel. The story that he carried off the "Vatapi Ganapati" image is oral tradition with no record: legend only. HIGH [VATAPI-G]
+
+  ### 6. Vikramaditya II in Kanchi: SUPPORTED
+  - Kannada inscription on the back of a pillar in the hall of the Kailasanatha (Rajasimheshvara) temple: having taken Kanchi and seen the temple's wealth, he gave it back to the god. HIGH [EI3]
+  - It ends with a curse on anyone who destroys the letters or the gift. HIGH [EI3]
+  - Written by Anivaritapunyavallabha under an official, Vallabhadurjaya. HIGH [EI3]
+  - Vakkaleri plates: he entered Kanchi without destroying it, gave to the poor and to Brahmins, and returned heaps of gold to Rajasimheshvara and other temples. HIGH [VAKK][JANDIQUI]
+  - The Pallava king was Nandivarman (Nandipotavarman), who fled. About 733-744. HIGH [VAKK]
+  - The same plates say he carried off elephants, rubies, instruments and a banner, so "no plunder" applies to city and temples, not to the defeated king.
+  - Invented: the soldier's pocketed item. Kailasanatha is a living temple.
+
+  ### 7. Two queens at Pattadakal: SUPPORTED
+  - Lokamahadevi (senior) and Trailokyamahadevi (younger), sisters of the Haihaya (Kalachuri) family. HIGH [SHARMA][MICHELL-TH]
+  - Lokeshvara (Virupaksha, the larger) and Trailokeshvara (Mallikarjuna), side by side, about 740, marking victory over the Pallavas. HIGH [PTK-ASI][VIR-ASI]
+  - Inscriptions say Kanchi was taken three times. HIGH [VIR-ASI]
+  - Two master architects on the Lokeshvara: Gunda (north side) and Sarvasiddhi-achari (south side). HIGH [GUNDA][SARVA] A ready-made rivalry, though no quarrel is recorded.
+  - Gunda was given the title Tribhuvanacharya. HIGH [GUNDA]
+  - Mason marks, artisans' tally (attendance) marks and sketches survive at the quarries about 5 km north. HIGH [MENON-WEDGE]
+  - Invented: rival gangs. Avoid the inscription's caste-expulsion matter (the guild was pardoned); it touches living artisan communities.
+
+  ### 8. Malaprabha flows north: SUPPORTED
+  - About 1 km before Pattadakal the river turns from its easterly course and flows north. HIGH [WP-PTK]
+  - Temples stand on the left bank. A north-flowing river (uttaravahini) is held sacred. HIGH [PTK-ASI2]
+  - Kisuvolal means a valley of red soil; kings were crowned here. HIGH [PTK-ASI2]
+  - A child used to an east-flowing river would be misled: keep it local, near Pattadakal. Downstream here goes north.
+
+  ### 9. Kappe Arabhatta: SUPPORTED
+  - Cut on a cliff 10 to 12 ft above ground over the tank at Badami; about 40 by 34 inches; a ten-petalled lotus carved below. HIGH [KAPPE-K][IA10]
+  - About 700 CE (a museum board says 7th century). Ten lines, five stanzas: one Sanskrit shloka; three tripadi verses, among the earliest Kannada tripadis. HIGH [WP-KAPPE][KAPPE-K]
+  - Sense: loved by good people, shunned by bad; death is better than lost honour, since death hurts once and dishonour daily; good to the good, sweet to the sweet, hard on whoever troubles him; he is no other than Madhava; troubling him is like loosing a tied lion. HIGH [ZENODO][KAPPE-K]
+  - Name: "kappe" is Kannada for frog, but scholars take it as a family or group name; who he was (warrior or local holy man) is unknown. Do not give one meaning as fact. HIGH [KAPPE-K][IA10]
+
+  ### 10. Embassy to Khusrau II: SUPPORTED, small fix
+  - al-Tabari (Bosworth, vol. 5): "Furumisha, king of India" sent envoys in Khusrau's 36th regnal year (about 626). HIGH [TABARI]
+  - Bosworth takes this as Pulakeshin II; another reading is that it is a royal title. Say "probably". HIGH [TABARI]
+  - Each of the king's sons got presents and a letter. Son Sheroy got an elephant, a sword, a white falcon and a gold-woven brocade coat. HIGH [TABARI]
+  - His letter, in an Indian language, was marked "Keep the contents of this secret." Fix: that is the wording, not "open in private". HIGH [TABARI]
+  - Khusrau held it back, had an Indian scribe read it: it foretold Sheroy would be king. He resealed it and left it with Shirin. HIGH [TABARI]
+  - The account comes inside a speech by the deposed Khusrau to Sheroy, written down centuries later: tell it as "the Persian story says".
+  - The Ajanta "Persian embassy" painting link: not checked; do not claim it.
+
+  ### 11. Warning before revenge: SUPPORTED
+  - Xuanzang: tall, proud, grateful to helpers, relentless to enemies; they warn an enemy first, then both arm and fight with spears; they chase one who flees but spare one who submits. HIGH [BEAL]
+  - This describes "Maharashtra" as a whole, and where his capital was is disputed. Say "a visitor from China wrote". HIGH [BEAL]
+  - Also: men fond of learning; Buddhist monasteries and many temples side by side. HIGH [BEAL]
+
+  ### 12. Earth ramp or burying the temple: NOT FOUND for Chalukya sites
+  - No evidence found for ramps or earth burial at Badami, Aihole or Pattadakal.
+  - A general thesis says timber-and-sand ramps were used in Indian temple building and cites Thanjavur (11th century). MED [VARDIA]
+  - What is evidenced: sandstone split with iron/steel wedges in lens-shaped holes; a wedge and hammer found near Pattadakal; blocks shaped at the site; no mortar. HIGH [MENON-WEDGE][QUARRY]
+  - A 2018 study argues two Badami pavilions were cut from the very boulder they stand on, because blocks could not pass the 40 cm approach cleft. A hypothesis. HIGH [MENON-MANTAPA]
+  - Fix: let a child or old mason propose an earth slope as an idea, without saying it was the standard method.
+
+  ### 13. Vijjika answers Dandin: PARTLY (queen identification doubtful)
+  - A Sanskrit verse under the name Vijjika says Dandin, not knowing her, dark as a blue water-lily petal, wrongly called Sarasvati all white. HIGH [KARCZ]
+  - It answers the opening verse of Dandin's Kavyadarsha. HIGH [KARCZ]
+  - That she is Vijaya-Bhattarika is a guess; the names have different roots, and there is no evidence the queen wrote. HIGH [GEDDES][KARCZ]
+  - Chronology problem: Dandin worked at Kanchi about 680-720; the queen's grants are from the 650s. HIGH [DANDIN][DIK] (the clash is my inference, MED)
+  - Fix: make her "Vijjika the poet", without saying she was the queen; or have a teller say "some people think she was our queen".
+  - The verse has a skin-colour point: handle as pride, not comparison that runs anyone down.
+
+  ### 14. Mahakuta tank: SUPPORTED for today, antiquity unproven
+  - Temples round a walled, stepped tank (Vishnu-pushkarini) fed all year by a natural spring; cow-face spout. HIGH [KSTDC][VAJ]
+  - A small pavilion stands in the water; a linga shrine in one corner is reached by ducking under water. HIGH [KSTDC][ECOKATS]
+  - Already a Shaiva holy place in the 6th-8th centuries; a 692 grant was made there. HIGH [VAJ]
+  - The faced linga now in the pavilion is thought later than the Chalukyas; the pavilion may first have held a Garuda. Do not put the five-faced linga there in your story. MED [VAJ]
+  - Legend: Agastya destroyed the demons Vatapi and Ilvala here. HIGH as legend [RAY]
+  - The age of the underwater shrine: NOT FOUND. Tell it as "people say".
+  - Sensitivity and safety: living pilgrim site; do not reward a child for a dangerous breath-hold dive.
+
+  ### 15. Stone ladder: PARTLY
+  - A one-piece (monolithic) stone ladder in the porch of the so-called Lad Khan leads to a small square shrine on the roof. MED [PRACHIN, citing Cousens and Michell]
+  - The roof shrine faces east and has Vishnu and Surya figures and an unfinished third; it may be a later addition. MED [PRACHIN]
+  - Porch pillar shows the Chalukya boar with conch and wheel. HIGH [PRACHIN][GUPTE]
+  - Two Old Kannada inscriptions on the front wall record fees for family rites given to the "Five Hundred" of Aryapura (Aihole). HIGH [PRACHIN]
+  - Who climbed the ladder and why: invented. Never call the temple Lad Khan in period speech.
+
+  ### 16. Roar of the Sea: SUPPORTED
+  - Vakkaleri plates (757): from Nandivarman, Vikramaditya II took the instruments Katumukha ("harsh mouth") and Samudraghosha ("sea roar"), the skull-club (khatvanga) banner, fine elephants and rubies. HIGH [VAKK]
+  - Samudraghosha is called a musical instrument; "war drum" is a fair but unproven reading. MED [WP-V2]
+  - Vinayaditya's time also won drums (pataha, dhakka) from a northern campaign. HIGH [VAKK]
+  - Keep it to 733-744 or later. What became of the instruments: NOT FOUND.
+
+  ### 17. Eclipse grant under cloud: SUPPORTED
+  - Pulakeshin II, at Vatapi, 3rd year: village Makarappi given to the Brahmin Jyeshthasharman on a solar eclipse, Bhadrapada new moon (612 or 613), with poured water, to earn merit. HIGH [HYD]
+  - The grant curses anyone who takes the land back (born a black snake in a dry hollow tree). HIGH [HYD]
+  - Astronomers disagree which eclipse: the 612 one was not visible in India; the 613 one (23 July) would have been seen at Badami from about 9:38 to 12:53. MED, 19th-century calculation [IA16][IA20]
+  - Monsoon month, so cloud is very likely (my inference, MED).
+  - Present the rite respectfully; do not make the point that it was foolish.
+
+  ### 18. Sanskrit praise, Kannada business: PARTLY
+  - Badami pillar inscription of 699 (Jambulinga temple): lines 1-10 in Sanskrit, the grant terms (lines 10-15) in archaic Kannada, which the text calls the Prakrit (common) speech. It lists taxes in kind given for the shrine, set up by the king's mother Vinayavati. HIGH [KI1]
+  - Sanskrit genealogy with Kannada village boundaries is well attested for the neighbouring Western Gangas. MED [WGANGA]
+  - A Badami Chalukya example with Kannada boundaries: NOT FOUND.
+  - Grants usually open by praising the boar and the family. HIGH [EI25][HYD]
+  - Fix: have her read the Kannada part of the pillar (oil, sugar, taxes), or make it a village plate and keep boundaries general. A reading girl is plausible only if her family taught her (invented).
+
+  ### 19. Black soil and a stuck cart: PARTLY
+  - Deep black cotton soil covers most of Bagalkot district and holds water. HIGH [CENSUS]
+  - But close to the Badami-Aihole-Pattadakal sandstone hills it is red sandy soil. HIGH [CENSUS][GAZ]
+  - Stone came from local quarries, for Pattadakal about 5 km north. HIGH [MENON-WEDGE]
+  - How blocks or images were carried (cart, sledge, elephant): NOT FOUND.
+  - Fix: set the mud on a black-soil plain on a longer road; call the ox cart the story's choice, not a documented method. Carrying a finished image has not been checked; a rough block is safer. If it is a god image not yet consecrated, keep handling respectful.
+
+  ### 20. The boar banner speaks: PARTLY
+  - The boar (Varaha) was the family's sign, said to be gained by Narayana's favour; kings submit at the mere sight of it. HIGH [HYD]
+  - It appears on seals, coins and a temple pillar. HIGH [EI7][DIK][PRACHIN]
+  - A Tamil lexicon of about 800 (Divakaram) speaks of the Chalukyas' boar banner. MED [DIK]
+  - The banner their records boast of is the palidhvaja (rows of flags), won from a northern king under Vinayaditya. HIGH [VAKK]
+  - Battle choices: Harsha's elephants falling near the Reva (Narmada) side of the Vindhya [EI6]; or the capture of the Pallava banner [VAKK]. HIGH
+  - Later Rashtrakuta boast: their king turned the boar into a deer. MED [DIK]
+  - Legend: the god's gift and the boar lifting the Earth: tell as belief. Fix: call it "the boar sign on our banner". Varaha is worshipped; give it dignity.
+
+  ## A. Daily life
+  - Food (Xuanzang, about India generally): rice and grain, milk, butter, cream, soft sugar, sugar candy, mustard oil, grain cakes, ginger, mustard, melons, pumpkins; fish, mutton, deer; onion and garlic little eaten. HIGH as his report [XZ2]. Jains and many Brahmins would not eat meat (MED, general).
+  - Crops and goods in local records: millet (paid per land unit), paddy, oil from oil mills, sugar, betel leaves. HIGH [DIK][KADAMBI][GADVAL]. Cotton and sugarcane likely; jowar is today's staple (MED).
+  - Cloth (Xuanzang): unstitched cotton and wild silk, also hemp and goat wool; white favoured; men wrap at the waist and over the body; women's garment reaches the ground; flowers in hair, bracelets, necklaces. HIGH [XZ2]
+  - Houses (Xuanzang, general): roofs of rushes, branches, tiles or boards; walls plastered with lime and mud mixed with cow dung; flowers strewn. HIGH [XZ2]
+  - Lighting: oil lamps; oil mills gave a ladle of oil to temples. HIGH for oil gifts [DIK]; lamp shapes NOT FOUND.
+  - Money: gold gadyana; smaller dharana; rupaka (silver); pana. Gold coins with a boar and the name Vikrama. HIGH [DIK][PRACHIN]. Cowries and barter also (Xuanzang). HIGH [XZ2]
+  - Measures: nivartana and mattar (land), kolaga/kula (grain), sontige (ladle of oil), khanduga (paddy), peru (load). HIGH [DIK][KADAMBI][GADVAL]
+  - Time: water clock, a bowl or pot; unit ghatika, 24 minutes. HIGH [FLEET]. No mechanical clocks (MED).
+  - Transport: elephants, horses, ships (Aihole poem, attack on Puri) HIGH [PRAMANA-A]; walking and ox carts (MED, not checked).
+  - Writing: stone, copper plates, palm leaf, birch bark, slate-like boards (MED for boards). Kannada and Sanskrit in southern script. Paper was at most a rarity: Yijing (late 7th century) sent to China for it. HIGH [PAPER]
+  - Trade bodies: the "Five Hundred" of Ayyavole (Aihole); guilds of masons and musicians. HIGH [PRACHIN][SHARMA]
+
+  Did NOT exist or should not appear:
+  - Chilli, potato, tomato, maize, tobacco, groundnut, papaya: came with the Portuguese. HIGH [KGOV][SHAH]. One fringe paper claims otherwise; ignore. Today's local groundnut and maize fields must not appear. Use black pepper, ginger, mustard.
+  - Marigold (Tagetes): Mexican; leave it out. MED [INSA] (that paper itself argues for early arrival; weak).
+  - Tea: not a drink here. MED [ZANINI]
+  - Guns and cannon: much later. HIGH [CANNON]
+  - Paper: not in everyday use. HIGH [PAPER]
+  - Sugar DID exist. HIGH [XZ2]
+  - Glass DID exist, including bangles. HIGH [KANUNGO]
+
+  ## B. Names
+  Women (20). Royal ones are marked; later ones show the form is local but not of this period.
+  1 Chalabbe (gave pillars, Pattadakal) [SHARMA]; 2 Matibhodamma (pillar donor; the record calls her a courtesan) [SHARMA]; 3 Revamanchal (dancer family, avoid saying which) [SHARMA]; 4 Kuchipoti (same) [SHARMA]; 5 Vinayavati (royal) [KI1]; 6 Durlabhadevi (royal, c. 600) [SHARMA]; 7 Kumkumadevi (royal) [SHARMA]; 8 Kanchiyabbe (Ganga court, 771) [RAVEESH]; 9 Revakanimmadi [BKI]; 10 Singannanimmadi (date unknown) [BKI]; 11 Jakkiabbe (10th c.) [RAVEESH]; 12 Ankabbe (971) [EI34]; 13 Aychakabbe (1004) [SII11]; 14 Gundamabbe (c. 1007) [TUPUT]; 15-19 Jain nuns, 8th century: Anantamati, Gunamati, Prabhavati, Rajnimati, Damitamati [JAINBK]; 20 Ayyopoli (nun) [JAINBK].
+  For an ordinary village girl prefer -abbe forms (Chalabbe, Jakkiabbe, Aychakabbe). Nun names suit nuns only. Do not use Vinapoti (a king's named courtesan).
+
+  Men (20), mostly craftsmen's labels and inscriptions of the 6th-8th centuries [PATTAR unless noted]:
+  Gunda [GUNDA], Baladeva, Duggi, Chengamma, Pullappa, Paka, Damodara, Revadi, Devaputra, Kannappa, Gonadeva, Narasobba, Binjadi, Kolimanchi, Singamanchi, Aryamanchi, Kesava, Bhadukka, Kadapuda [SAHA], Bennamma [PRACHIN].
+
+  ## Dates, region, capitals, Tamil name
+  - c. 543 to 753 CE (last grant 757; Rashtrakutas took over). HIGH [TNT][VAKK]
+  - Deccan: Karnataka core, much of Maharashtra, reaching Gujarat and Andhra at times. HIGH [BEAL][SASTRI]
+  - Capital Vatapi (Badami); Pattadakal for coronations; Aihole a town of temples and merchants. HIGH [TNT][PTK-ASI2]
+  - Tamil: வாதாபி சாளுக்கியர் (also பாதாமி சாளுக்கியர்). HIGH [TAWIKI][TNT]
+
+  ## Community and faith flags
+  Siruttondar (Tamil Shaiva saint); Jain poet, temple and nuns; living temples at Mahakuta, Pattadakal (Virupaksha) and Kanchi; sculptor communities and the caste-expulsion record; courtesan (sule) donors; the "Lad Khan" name; keep Tamil and Kannada characters equally human; alcohol and elephants in story 1; diving risk in story 14.
+
+  ## Sources
+  [BEAL] https://mbingenheimer.net/tools/beal/xiyuji.html and https://www.wisdomlib.org/south-asia/book/buddhist-records-of-the-western-world-xuanzang/d/doc220269.html
+  [XZ2] https://www.payer.de/quellenkunde/quellen121.htm
+  [EI6] https://whatisindia.com/inscriptions/epigraphica_indica/vol6_1900-01/kielhorn.html
+  [PRAMANA-A] https://indike.org/pramana/inp.epigraphy.deccan.badami-calukya.aihole-temple-foundation-of-ravikirti-of-the*kielhorn1901~en-kielhorn
+  [PRACHIN] https://www.prachin.org/2026/11/lad-khan-temple-aihole.html
+  [ARTARCH] http://art-and-archaeology.com/india/aihole/lad01.html
+  [DCL] https://dcl.elevator.umn.edu/asset/viewAsset/56d170137d58aed50a8c41ab
+  [ASI-LK] http://www.asidharwadcircle.in/monument/the-temple-of-ladkhan/
+  [MICHELL-BOOK] https://ebin.pub/temple-architecture-and-art-of-the-early-chalukyas-badami-mahakuta-aihole-pattadakal-1nbsped-9383098333-9789383098330.html
+  [IMPART] https://imp-art.org/articles/badami-cave-1/
+  [BADAMI-DC] https://bagalkot.nic.in/en/tourist-place/badami-caves/
+  [WP-CAVES] https://en.wikipedia.org/wiki/Badami_Caves
+  [IIAS] https://www.iias.asia/sites/iias/files/nwl_article/2026-04/IIAS_NL102_2223.pdf
+  [DIK] https://archive.org/stream/in.ernet.dli.2015.99164/2015.99164.Political-History-Of-The-Chalukyas-Of-Badami_djvu.txt
+  [SII11] https://dharmalekha.info/south-indian-inscriptions/11-1
+  [SASTRI] https://archive.org/stream/in.ernet.dli.2015.461121/2015.461121.From-Prehistoric_djvu.txt
+  [GADVAL] https://library.bjp.org/jspui/bitstream/123456789/1910/39/epigraphia-indica-vol-10.pdf
+  [VATAPI-G] https://en.wikipedia.org/wiki/Vatapi_Ganapatim
+  [EI3] https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.kanchi-inscription-of-vikramaditya
+  [VAKK] https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.vakkaleri-plates-of-kirtivarman-ii-saka-samvat-679 (translation there is machine-made; Sanskrit checked against it by sense only)
+  [JANDIQUI] https://www.wisdomlib.org/jainism/book/yasastilaka-and-indian-culture-study/ocr/1474625/528
+  [WP-V2] https://en.wikipedia.org/wiki/Vikramaditya_II
+  [SHARMA] https://https-sage-cnpereading-com-443.webvpn1.xju.edu.cn/doi/10.1177/22308075251382983 (mirror of a SAGE article; verify before citing)
+  [MICHELL-TH] https://soas-repository.worktribe.com/OutputFile/413062
+  [PTK-ASI] https://asi.nic.in/pages/WorldHeritagePattadakal
+  [PTK-ASI2] https://web.archive.org/web/20101030081355/http:/asi.nic.in/asi_monu_whs_pattadakkal_intro.asp
+  [VIR-ASI] https://www.asidharwadcircle.in/the-virupaksha-temple-the-great-virupaksha-temple-in-use-pattadakal-district-bagalkote/
+  [GUNDA] https://www.wisdomlib.org/gallery/aihole-archaeological-museum/12965
+  [SARVA] https://www.wisdomlib.org/gallery/aihole-archaeological-museum/12963
+  [MENON-WEDGE] http://eprints.nias.res.in/1765/1/2018-Heritage-Srikumar-Menon.pdf
+  [MENON-MANTAPA] http://eprints.nias.res.in/1763/1/2018-Heritage-Srikumar-Menon-Badami.pdf
+  [QUARRY] https://www.wisdomlib.org/gallery/aihole-archaeological-museum/12954
+  [VARDIA] https://hdl.handle.net/1822/17470
+  [WP-PTK] https://en.wikipedia.org/wiki/Pattadakal
+  [KAPPE-K] https://shastriyakannada.org/database/english/inscriptions/BADAMI%20INSCRIPTION%20HTML.htm
+  [WP-KAPPE] https://en.wikipedia.org/wiki/Kappe_Arabhatta
+  [ZENODO] https://zenodo.org/records/376092
+  [IA10] https://jainqq.org/explore/032502/79
+  [TABARI] https://www.kalamullah.com/Books/The%20History%20Of%20Tabari/Tabari_Volume_05.pdf (pp. 389-390)
+  [KARCZ] https://iris.unica.it/bitstream/11584/340766/2/tesi%20di%20dottorato_Marta%20Karcz.pdf
+  [GEDDES] https://doi.org/10.14288/1.0371862
+  [DANDIN] https://en.wikipedia.org/wiki/Da%E1%B9%87%E1%B8%8Din and https://openscholar.huji.ac.il/sites/default/files/yigal_bronner/files/9780197642924_1.pdf
+  [KSTDC] https://kstdc.co/wp-content/uploads/2024/09/Karnataka-Travel-Guide.pdf
+  [ECOKATS] https://www.explorewithecokats.com/mahakuta-temples-karnataka/
+  [VAJ] https://qtanalytics.in/journals/index.php/IJHIR/article/download/488/353/779
+  [RAY] https://www.academia.edu/31935781/Creating_Religious_Identity_Archaeology_of_Early_Temples_in_the_Malaprabha_Valley
+  [GUPTE] https://archive.org/stream/in.ernet.dli.2015.127581/2015.127581.The-Art-And-Architecture-Of-Aihole_djvu.txt
+  [HYD] https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.copper-plate-grant-of-the-western-chalukya-dynasty-dated
+  [IA16] https://jainqq.org/explore/032508/123
+  [IA20] https://jainqq.org/pagetext/Indian-Antiquary_Vol_20/032512/11
+  [KI1] https://archive.org/stream/in.ernet.dli.2015.134777/2015.134777.Karnatak-Inscriptionsvol1_djvu.txt
+  [WGANGA] https://en-academic.com/dic.nsf/enwiki/1664257
+  [EI25] https://jainqq.org/pagetext/Epigraphia_Indica_Vol_25/032579/34
+  [EI7] https://whatisindia.com/inscriptions/epigraphica_indica/vol7_1902-03/fleet47.html
+  [CENSUS] https://censusindia.mha.gov.in/nada/index.php/catalog/582/download/1976/DH_2011_2902_PART_A_DCHB_BAGALKOT.pdf
+  [GAZ] https://archive.org/stream/in.ernet.dli.2015.48663/2015.48663.Bombay-Presidency-Vol-Xxviii1884_djvu.txt
+  [KADAMBI] https://doi.org/10.1016/s0022-3476(79)80377-7 (DOI shown by search looks wrong; thesis by H. Kadambi, 2011)
+  [FLEET] https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/xii-the-ancient-indian-waterclock/967F666B71590D20523E20478B0AF429
+  [PAPER] https://archive.org/stream/StudiesInIndianCulturalHistoryVolume3/SICH3_djvu.txt
+  [KGOV] https://karnataka.gov.in/new-page/Agriculture/en
+  [SHAH] https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/06-58_4.pdf
+  [INSA] https://insajournal.in/insaojs/index.php/proceedings/article/download/172/pdf
+  [ZANINI] http://www.aictea.it/risorse/pubblicazioni/Una_bevanda_cinese_per_il%20Buddha_Zanini.pdf
+  [CANNON] https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol4_2005_05_DEVELOPMENT%20OF%20CANNON%20TECHNOLOGY%20IN%20INDIA.pdf
+  [KANUNGO] https://doi.org/10.1080/02666030.2021.2001250
+  [PATTAR] https://www.temple-architecture.com/Download/Dr.Sheelakan_Pattar_2012.pdf
+  [SAHA] http://www.sahapedia.org/epigraphic-bearings-defiance-and-deviance-norms
+  [RAVEESH] https://uniselinus.education/sites/default/files/2023-05/revinahalli%20nanjegowda%20raveesh.pdf (weak)
+  [BKI] https://archive.org/stream/dli.csl.6861/6861_djvu.txt
+  [EI34] https://jainqq.org/explore/032588/101
+  [TUPUT] https://tuput.com/blog/attimabbe-danachintamani-of-lakkundi-the-brahma-jinalaya-inscription-of-1007-and-ranna-s-ajitapurana/
+  [JAINBK] https://archive.org/stream/in.ernet.dli.2015.65384/2015.65384.Jainism-In-Early-Medieval-Karnatka_djvu.txt
+  [TNT] https://www.brainkart.in/article/Chalukyas_33600/
+  [TAWIKI] https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BE%E0%AE%B3%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%AF%E0%AE%B0%E0%AF%8D

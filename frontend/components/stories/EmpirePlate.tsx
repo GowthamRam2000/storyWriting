@@ -285,6 +285,145 @@ const SCENES: Partial<Record<string, (hour: Hour) => ReactNode>> = {
       <path d="M120 330h60l34 70H86Z" fill="#FFF3DC" opacity="0.6" />
     </>
   ),
+  // The pillared bath at Mohenjo-daro, with the brick town stepping up behind.
+  "indus-valley": (h) => (
+    <>
+      {[[8, 214, 58, 60], [70, 196, 50, 78], [122, 178, 58, 96], [182, 200, 48, 74], [232, 216, 62, 58]].map(([x, y, w, t]) => (
+        <g key={x}>
+          <path d={`M${x} ${y}h${w}v${t}h${-w}Z`} fill="#C9764F" />
+          <path d={`M${x + w * 0.6} ${y}H${x + w}v${t}H${x + w * 0.6}Z`} fill="#F0B878" />
+          <path d={`M${x - 3} ${y - 6}h${w + 6}v7h${-w - 6}Z`} fill="#FFDDA6" />
+          <path d={`M${x + 9} ${y + 16}h7v11h-7ZM${x + w * 0.7} ${y + 16}h7v11h-7Z`} fill="#6B3440" />
+        </g>
+      ))}
+      <path d="M0 268h300v132H0Z" fill="#B2674A" />
+      {span(9).map((i) => (
+        <g key={i}>
+          <path d={`M${20 + i * 31} 252h13v46h-13Z`} fill="#A4543F" />
+          <path d={`M${28 + i * 31} 252h5v46h-5Z`} fill="#F3B57A" />
+        </g>
+      ))}
+      <path d="M8 242h284v12H8Z" fill="#FFDDA6" />
+      <path d="M8 254h284v4H8Z" fill="#6B3440" opacity="0.5" />
+      <path d="M40 298h220l40 92H0Z" fill="#E9A86C" />
+      <path d="M62 312h176l28 70H34Z" fill="#8A4840" />
+      <path d="M70 318h160l24 60H46Z" fill={h.water[1]} />
+      <path d="M70 318h160l7 18H63Z" fill={h.water[0]} opacity="0.7" />
+      {span(5).map((i) => <path key={i} d={`M${118 - i * 4} ${312 + i * 9}h${64 + i * 8}l3 7h${-70 - i * 8}Z`} fill={i % 2 ? "#D79460" : "#FFDCA4"} />)}
+    </>
+  ),
+  // A timber city gate of the Ganga plain, thatched and barrel-roofed.
+  "mahajanapadas": (h) => (
+    <>
+      {span(17).map((i) => (
+        <g key={i}>
+          <path d={`M${i * 18 - 2} 332v-78l8-13 8 13v78Z`} fill="#7A4A36" />
+          <path d={`M${i * 18 + 8} 254h4v78h-4Z`} fill="#D99258" opacity="0.6" />
+        </g>
+      ))}
+      <path d="M0 270h300v7H0ZM0 306h300v7H0Z" fill="#3C2230" />
+      <path d="M88 158h124v176H88Z" fill="#5A2F38" />
+      <path d="M118 334V214q32-40 64 0v120Z" fill="#FFCF8C" />
+      <path d="M126 334V220q24-28 48 0v114Z" fill="#FFF0C4" />
+      {[84, 184].map((x) => (
+        <g key={x}>
+          <path d={`M${x} 160h32v174h-32Z`} fill="#8A5238" />
+          <path d={`M${x + 20} 160h12v174h-12Z`} fill="#E09A5C" />
+          <path d={`M${x - 3} 186h38v6h-38ZM${x - 3} 226h38v6h-38Z`} fill="#3C2230" />
+        </g>
+      ))}
+      <path d="M72 152h156v12H72Z" fill="#3C2230" />
+      <path d="M76 152q-4-54 74-66q78 12 74 66Z" fill="#8E463A" />
+      <path d="M150 86q78 12 74 66h-34q2-44-40-66Z" fill="#E0843F" />
+      {span(7).map((i) => <path key={i} d={`M${90 + i * 20} 152q${(i - 3) * 4} -36 ${(3 - i) * 14} -62`} fill="none" stroke="#5A2F38" strokeWidth="2" opacity="0.6" />)}
+      {[118, 150, 182].map((x) => <path key={x} d={`M${x - 3} 92q3-14 3-20q0 6 3 20Z`} fill="#FFCB45" />)}
+      <path d="M0 332h300v68H0Z" fill={h.near} />
+      <path d="M118 332h64l46 68H72Z" fill="#E2AA72" opacity="0.85" />
+    </>
+  ),
+  // The Bhutanatha shrine at Badami, on its steps in the lake below the red cliffs.
+  "chalukya-empire": (h) => (
+    <>
+      <path d="M0 336V136l22-6 6-18h34l8 14 30-4 6 26 14 4v184Z" fill="#C9603F" />
+      <path d="M300 336V116l-24 4-10-14h-30l-6 22-26 6-4 30-12 6v166Z" fill="#E0804C" />
+      <path d="M18 150q6 90-2 186h12q2-90-10-186ZM62 140q8 90 0 196h14q-2-100-14-196ZM250 124q-8 100 2 212h12q-8-100-14-212ZM214 150q-6 90 0 186h10q-6-90-10-186Z" fill="#8F3B3A" opacity="0.6" />
+      <path d="M12 226h62v34H12Z" fill="#3A1A2C" />
+      <path d="M8 220h70v7H8ZM8 258h70v7H8Z" fill="#F0A870" />
+      {span(5).map((i) => <path key={i} d={`M${13 + i * 14} 226h5v34h-5Z`} fill="#D98456" />)}
+      <path d="M94 262h112v52H94Z" fill="#A8564A" />
+      <path d="M156 262h50v52h-50Z" fill="#F3B27C" />
+      <path d="M106 314v-34h12v34ZM128 314v-34h12v34ZM166 314v-34h12v34ZM186 314v-34h12v34Z" fill="#5A2638" />
+      <path d="M145 314v-38h15v38Z" fill="#FFCF7A" />
+      <path d="M86 254h128v9H86Z" fill="#FFDCAE" />
+      {span(5).map((i) => (
+        <g key={i}>
+          <Tier top={88 - i * 14} foot={96 - i * 14} y={238 - i * 18} h={17} lit="#F3B27C" shade="#C0705A" />
+          <path d={`M${100 + i * 7} ${234 - i * 18}h${100 - i * 14}v5h${-100 + i * 14}Z`} fill="#FFDCAE" />
+        </g>
+      ))}
+      <Dome x={150} y={163} r={19} lit="#FFDCAE" shade="#D99A70" tall={1.1} />
+      <path d="M150 143v-13" stroke="#FFCB45" strokeWidth="4" strokeLinecap="round" />
+      {span(4).map((i) => <path key={i} d={`M${78 - i * 9} ${313 + i * 7}h${144 + i * 18}v7h${-144 - i * 18}Z`} fill={i % 2 ? "#A8604C" : "#FFD3A0"} />)}
+      {waves(346, h.water[0], 0)}
+      {waves(366, h.water[1], 14)}
+    </>
+  ),
+  // The stepped brick shrine at Somapura, hung with clay plaques, over the wet fields.
+  "pala-empire": (h) => (
+    <>
+      {palm(22, 326, 116, h.near)}
+      {palm(284, 326, 140, h.near, -1)}
+      {[[236, 288, 44, 11], [176, 248, 40, 8], [120, 210, 38, 5], [72, 176, 34, 3]].map(([w, y, t, n]) => (
+        <g key={w}>
+          <Tier top={w} foot={w + 10} y={y} h={t} lit="#E88F56" shade="#B45A40" />
+          <path d={`M${146 - w / 2} ${y - 5}h${w + 8}v7h${-w - 8}Z`} fill="#FFD9A6" />
+          {span(n).map((i) => <path key={i} d={`M${150 - w / 2 + ((i + 0.5) * w) / n - 4} ${y + t * 0.42}h8v8h-8Z`} fill="#FFD9A6" />)}
+        </g>
+      ))}
+      <path d="M140 210v-22q10-14 20 0v22Z" fill="#4C2233" />
+      <path d="M106 173h88l-14-16h-60Z" fill="#C9643F" />
+      <Dome x={150} y={158} r={26} lit="#F0A066" shade="#B45A40" tall={1.1} />
+      <path d="M150 130V96" stroke="#FFCB45" strokeWidth="4" strokeLinecap="round" />
+      {span(4).map((i) => <path key={i} d={`M${137 + i * 3} ${126 - i * 7}q${13 - i * 3} -7 ${26 - i * 6} 0Z`} fill="#FFCB45" />)}
+      <path d="M130 248h40l20 84h-80Z" fill="#FFD9A6" />
+      {span(9).map((i) => <path key={i} d={`M${128 - i * 2} ${255 + i * 9}h${44 + i * 4}`} stroke="#A4604A" strokeWidth="2" />)}
+      <path d="M0 332h300v68H0Z" fill="#7DB85A" />
+      <path d="M0 342q150-8 300 0M0 354q150-8 300 0" fill="none" stroke="#4F8F48" strokeWidth="2.500" />
+      {waves(372, h.water[1], 6)}
+      <path d="M196 368q26 14 74 0q-6 18-20 18h-34q-14 0-20-18Z" fill="#2C1A33" />
+      <path d="M233 368v-44" stroke="#2C1A33" strokeWidth="3" />
+      <path d="M212 326q21-5 42 0q4 18-2 34q-19-5-38 0q4-18-2-34Z" fill="#FFF0D2" />
+    </>
+  ),
+  // Jaipur's Hawa Mahal, all window and no depth.
+  "amber-jaipur": (h) => (
+    <>
+      <path d="M0 330h300v70H0Z" fill={h.near} />
+      <path d="M20 330v-74h260v74Z" fill="#D9707A" />
+      {[[232, 274, 7], [232, 236, 7], [188, 198, 5], [122, 164, 3], [56, 132, 1]].map(([w, y, n], row) => (
+        <g key={y}>
+          <path d={`M${150 - w / 2} ${y}h${w}v40h${-w}Z`} fill="#E88088" />
+          <path d={`M${150 + w * 0.1} ${y}H${150 + w / 2}v40H${150 + w * 0.1}Z`} fill="#F7A69A" />
+          {span(n).map((i) => {
+            const x = 150 + (i - (n - 1) / 2) * 33;
+            return (
+              <g key={i}>
+                <path d={`M${x - 13} ${y + 32}v-18h26v18l-7 7h-12Z`} fill="#FBC0AC" />
+                <path d={`M${x - 15} ${y + 15}q2-17 15-20q13 3 15 20Z`} fill="#FFE1CC" />
+                <path d={`M${x} ${y - 5}v-6`} stroke="#FFCB45" strokeWidth="2.500" strokeLinecap="round" />
+                <path d={`M${x - 9} ${y + 30}v-11h5v11ZM${x - 2} ${y + 30}v-11h5v11ZM${x + 5} ${y + 30}v-11h5v11Z`} fill={(i + row) % 3 ? "#8C3A5A" : "#FFE08A"} />
+              </g>
+            );
+          })}
+        </g>
+      ))}
+      <path d="M18 312h264v6H18Z" fill="#FFE1CC" />
+      <path d="M134 332v-14q16-14 32 0v14Z" fill="#8C3A5A" />
+      <path d="M0 332h300v10H0Z" fill="#F7C9A8" />
+      {span(5).map((i) => <path key={i} d={`M${8 + i * 60} 372v-26q22-12 44 0v26Z`} fill={i % 2 ? "#E0A800" : "#C9322B"} opacity="0.9" />)}
+      {span(5).map((i) => <path key={i} d={`M${12 + i * 60} 372h36v14h-36Z`} fill="#4A2342" />)}
+    </>
+  ),
   // Amritsar, gilded in Ranjit Singh's reign, doubled in its pool.
   "sikh-empire": (h) => {
     const temple = (

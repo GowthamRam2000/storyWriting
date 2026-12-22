@@ -1,0 +1,448 @@
+empire_id: indus-valley
+target_age: 13
+pack_law:
+- 'Period: the city age, about 2600-1900 BCE; 18 is older, before the cities; 19 and 20 fall at the end. No date
+  is stated.'
+- Nobody alive can read the writing, so no story gives the meaning of a real inscription as fact.
+- No Indus personal name, city name or language survives. Every Indus name here is made up; cities are described,
+  never named.
+- No kings, armies or priests are asserted. No iron, coins, horses, camels, chilli, potato, tomato, maize, tea,
+  sugar or paper.
+stories:
+- file: 01_what_does_it_say.json
+  id: indus-what-does-it-say
+  title: What Does It Say?
+  subtitle: A bench is for sitting on. I didn't know that it was the plan
+  protagonist: Tibu
+  supporting_names:
+  - Ennu
+  - Mother Sabo
+  - Ruvi
+  - Bakko
+  setting: the north gate of a stone city on a salt island
+  teller: first-adult
+  voice: the man who sat on it, explaining himself before anybody has asked
+  premise: A gang loses the drawing for the great sign over the gate, puts it up in the order that looks nicest,
+    and finds that one sign was put there for somebody's son.
+  turn: he has it taken down at night to put the sign where his mother has been told to look, and she had found
+    him for herself on the first day
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a mother looking along a row of signs
+  lasting_cost: he loses eleven weeks of pay for a mistake that he has not made, and it was not needed
+  tone: comedy
+  genre_tags:
+  - humor
+  - writing
+- file: 02_the_brick_with_feet_in_it.json
+  id: indus-the-brick-with-feet-in-it
+  title: The Brick with Feet in It
+  subtitle: One cat. One dog. Six hundred wet bricks
+  protagonist: Pinna
+  supporting_names:
+  - Moro
+  - Hasha
+  setting: a brickyard by the river
+  teller: third-past
+  voice: a yard run by shouting; short scenes, exact brick counts, animals described as if they were customers
+  premise: A cat runs over the wet bricks with a dog behind it, and the fussiest buyer on the river likes that brick
+    best.
+  turn: he wants a whole floor of them, and the cat will not do it again
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: eleven grown people on their knees calling a cat
+  lasting_cost: a whole firing spoiled by everything except the cat
+  tone: farce
+  genre_tags:
+  - humor
+  - animals
+- file: 03_first_in.json
+  id: indus-first-in
+  title: First In
+  subtitle: Nobody was to touch the water. Everybody had a reason
+  protagonist: Dovu
+  supporting_names:
+  - Kesh
+  - Old Barra
+  setting: the great bath of the river city, the night before it opens
+  teller: third-past
+  voice: hushed, with footsteps in it; everyone whispers and everyone can be heard
+  premise: Nobody may get into the new bath before opening day, and a bricklayer has to know if it leaks.
+  turn: every one of them has crept in the night before, for a reason that sounded good
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: nineteen people in the dark, up to their necks
+  lasting_cost: the master bricklayer must say which of them was first, and it was him
+  tone: comedy
+  genre_tags:
+  - humor
+  - building
+- file: 04_ten_shekels_for_a_tooth.json
+  id: indus-ten-shekels-for-a-tooth
+  title: Ten Shekels for a Tooth
+  subtitle: He was glad to pay it. That was what worried the court
+  protagonist: Shusun
+  supporting_names:
+  - Urur
+  - Lu-Nanna
+  setting: a town in Sumer where people from the Indus have settled
+  teller: letter-or-document
+  voice: court tablets by a clerk who is not supposed to have opinions and cannot help it
+  premise: A foreigner is fined for breaking a man's tooth, and he asks for the fine to be written down twice.
+  turn: he never hit anybody; a man whose name is on a tablet can no longer be told that he does not live here
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a receipt hung on a wall
+  lasting_cost: ten shekels is what he had saved for the journey home
+  tone: comedy
+  genre_tags:
+  - humor
+  - law
+- file: 05_i_had_a_hole_made_in_me.json
+  id: indus-i-had-a-hole-made-in-me
+  title: I Had a Hole Made in Me
+  subtitle: I was there for all of it, and I have never been so bored
+  protagonist: the bead
+  supporting_names:
+  - Ishu
+  - Naram
+  setting: a bead workshop, a ship, a palace and somewhere dark
+  teller: object-or-animal
+  voice: a long red bead, vain, slow, who measures time in hands
+  premise: A bead tells how it was drilled, sold, given and worn, and where it was put.
+  turn: the one that it misses is not the queen but the girl who drilled it
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: waiting in the dark for a hand
+  lasting_cost: the girl never knew where it went
+  tone: tender
+  genre_tags:
+  - craft
+  - travel
+- file: 06_the_smallest_stone.json
+  id: indus-the-smallest-stone
+  title: The Smallest Stone
+  subtitle: She had never cheated anyone. She had only been wrong
+  protagonist: Hala
+  supporting_names:
+  - Bekku
+  - Jorra
+  setting: a market town on the plain
+  teller: third-past
+  voice: fair and dogged, lays each fact down like a weight in a pan
+  premise: A woman who has kept the market weights for thirty years finds that her smallest cube has a chip out
+    of it.
+  turn: she reckons up what she owes the whole town, and the town would much rather not be told
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a cube with one white corner
+  lasting_cost: no one will bring her a quarrel to settle again
+  tone: comedy
+  genre_tags:
+  - humor
+  - market
+- file: 07_what_comes_down.json
+  id: indus-what-comes-down
+  title: What Comes Down
+  subtitle: You can tell a lot about people. I had rather not
+  protagonist: Gullu
+  supporting_names:
+  - Ama Renn
+  - Sivvi
+  setting: the drains under a street in the river city
+  teller: first-adult
+  voice: a drain-cleaner, proud of her trade, who knows every house from below and is delicate about it
+  premise: The cleaner of the drains can tell what every house had for supper, and nothing has come down from the
+    finest one for nineteen days.
+  turn: they are too proud to be helped, so she blocks their drain, and the whole street has to let them in
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a drain with a smell of onions in it
+  lasting_cost: they never forgive her for the smell
+  tone: comedy
+  genre_tags:
+  - humor
+  - city
+- file: 08_the_house_under_the_house.json
+  id: indus-the-house-under-the-house
+  title: The House Under the House
+  subtitle: Grandmother kept asking who had moved the stairs
+  protagonist: Issu
+  supporting_names:
+  - Grandmother Olla
+  - Parri
+  setting: a house in the river city, built on top of an older one
+  teller: first-child
+  voice: a boy who digs, reports only depths and finds, and is not sorry
+  premise: A boy digging a drain comes down into a room, and his muddled grandmother knows where everything in it
+    is.
+  turn: she is not muddled; she has been giving directions for the house that is underneath
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a mud floor with a small foot in it
+  lasting_cost: the hole has to be filled in before the river rises
+  tone: tender
+  genre_tags:
+  - family
+  - digging
+- file: 09_stand_still.json
+  id: indus-stand-still
+  title: Stand Still
+  subtitle: He only wanted my arm. He got my opinion
+  protagonist: Vani
+  supporting_names:
+  - Nelu
+  - Dakka
+  setting: a bronze-caster's yard
+  teller: first-adult
+  voice: a tired woman with bangles from wrist to shoulder, who talks all the time that she is being drawn
+  premise: A caster needs somebody to stand still while he makes her in wax, and she has other things to do.
+  turn: the only good one is the one that he made when he had given up asking her
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: one hand on one hip
+  lasting_cost: the wax is melted away, and the bronze one goes to somebody else
+  tone: comedy
+  genre_tags:
+  - humor
+  - art
+- file: 10_half_an_animal.json
+  id: indus-half-an-animal
+  title: Half an Animal
+  subtitle: His brother had got the end with the face
+  protagonist: Rumo
+  supporting_names:
+  - Ketta
+  - Shai
+  setting: the seal-cutters' lane and a warehouse
+  teller: third-past
+  voice: brisk trading talk; the two halves of the story are told turn about
+  premise: Two brothers quarrel over their father's seal and break it, and each has to do business with his half.
+  turn: nobody has ever thought of forging the back end, so the back end is the one that people trust
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: two hands pressing one seal
+  lasting_cost: the crack shows in the clay for ever
+  tone: farce
+  genre_tags:
+  - humor
+  - trade
+- file: 11_the_cotton_sheep.json
+  id: indus-the-cotton-sheep
+  title: The Cotton Sheep
+  subtitle: It was a very white sheep. Bits of it came off
+  protagonist: Tammo
+  supporting_names:
+  - Ea-ili
+  - Bissi
+  setting: a trading island half-way to Sumer
+  teller: third-past
+  voice: deadpan; the liar is always polite and the narrator never says that he is lying
+  premise: A wool merchant's son, on his first voyage, will not believe that cloth grows on a bush, and wants to
+    buy the sheep.
+  turn: he has known since the night before, and has bought it to sell to a man he dislikes
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a goat shedding in the sun
+  lasting_cost: Tammo has to look after the goat
+  tone: farce
+  genre_tags:
+  - humor
+  - trade
+- file: 12_exactly_like_home.json
+  id: indus-exactly-like-home
+  title: Exactly Like Home
+  subtitle: No one who lived there had ever seen it
+  protagonist: Yemi
+  supporting_names:
+  - Orro
+  - Tash
+  setting: an outpost in the far north, by the blue-stone mountains
+  teller: third-present
+  voice: measuring and careful, in love with straight lines
+  premise: A small far-off town builds everything as it is done in the great city, and at last a visitor is coming
+    from there.
+  turn: the visitor has never been to the city either; he comes from the next small town, which copies this one
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a brick held against a brick
+  lasting_cost: she had saved all her questions for him
+  tone: comedy
+  genre_tags:
+  - humor
+  - travel
+- file: 13_two_nights_of_rain.json
+  id: indus-two-nights-of-rain
+  title: Two Nights of Rain
+  subtitle: A year of water was coming, and their house was in the way
+  protagonist: Lachu
+  supporting_names:
+  - Berro
+  - Nimma
+  setting: the tanks of the stone city on the salt island
+  teller: third-present
+  voice: urgent and wet, everything happening at once
+  premise: All of the year's water comes down in two nights, and the wall must be cut to save the tank.
+  turn: the only place where it can be cut is through her own family's house, and it is her father who has to choose
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: fish in the kitchen
+  lasting_cost: they are the family with no house in the year when nobody is thirsty
+  tone: adventure
+  genre_tags:
+  - water
+  - family
+- file: 14_a_small_buffalo.json
+  id: indus-a-small-buffalo
+  title: A Small Buffalo
+  subtitle: It was a small one when we set off
+  protagonist: Koli
+  supporting_names:
+  - Captain Surr
+  - Ubar
+  setting: a ship from the Indus to Sumer
+  teller: first-child
+  voice: a girl who measures everything against her own height, and is losing
+  premise: A girl is taken to sea to look after a buffalo calf that is a present for a king, and the voyage takes
+    most of a year.
+  turn: it has grown too big to come out of the boat, and the boat has to be taken off the buffalo
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a buffalo looking back over a wall
+  lasting_cost: the buffalo stays, and nobody there knows what it likes
+  tone: comedy
+  genre_tags:
+  - humor
+  - animals
+- file: 15_the_ship_in_the_field.json
+  id: indus-the-ship-in-the-field
+  title: The Ship in the Field
+  subtitle: They had come for one night. That was at the new moon
+  protagonist: Darru
+  supporting_names:
+  - Shipmaster Enzu
+  - Heti
+  setting: a port at the end of a long creek
+  teller: third-past
+  voice: unhurried, a small town being polite about guests who have stayed too long
+  premise: A ship comes in on the highest tide of the year and is left sitting in the mud, and its crew have to
+    be fed until the next one.
+  turn: the girl who reads the tides has known for a month that they could have gone, and has not said so
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a cooking pot returned clean
+  lasting_cost: she tells them, and they go
+  tone: comedy
+  genre_tags:
+  - humor
+  - sea
+- file: 16_he_won_our_stairs.json
+  id: indus-he-won-our-stairs
+  title: He Won Our Stairs
+  subtitle: Father had said that they were only stairs
+  protagonist: Timmi
+  supporting_names:
+  - Father Joshu
+  - Mister Gorr
+  setting: a side lane in the river city
+  teller: first-child
+  voice: a girl of eight arguing a case, with evidence
+  premise: Her father loses the staircase of their house at dice, and the winner comes round to sit on it.
+  turn: he has won stairs from half of the city, because he has nowhere to sit where anyone goes past
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: people saying excuse me on the way to bed
+  lasting_cost: her father still plays
+  tone: farce
+  genre_tags:
+  - humor
+  - family
+- file: 17_the_left_arm.json
+  id: indus-the-left-arm
+  title: The Left Arm
+  subtitle: He could make one in a day. This one took him nine
+  protagonist: Obu
+  supporting_names:
+  - Marru
+  - Sister Elin
+  setting: a shell-cutter's house by the sea and a burial ground
+  teller: third-past
+  voice: quiet and short of breath, stays with the hands
+  premise: A shell-cutter who has not spoken to his sister for years must make the bangle that she will be buried
+    in.
+  turn: it will not fit, because he has made it for the wrist that he remembers
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a white ring too small for anyone grown
+  lasting_cost: he is nine days too late
+  tone: sad
+  genre_tags:
+  - craft
+  - family
+- file: 18_both_ways.json
+  id: indus-both-ways
+  title: Both Ways
+  subtitle: One said north. One said east. They had one plough
+  protagonist: Sarro
+  supporting_names:
+  - Menno
+  - Uncle Tepp
+  setting: a field outside a small town, in the time before the great cities
+  teller: third-past
+  voice: two stubborn voices and an ox who is asked for his view
+  premise: Two women who cannot stand each other draw the same field, and neither will plough it in the other's
+    direction.
+  turn: ploughed both ways, it grows two crops, and now they have to agree who thought of it
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a field like a piece of cloth
+  lasting_cost: the ox does twice the work
+  tone: comedy
+  genre_tags:
+  - humor
+  - farming
+- file: 19_the_last_one_who_could.json
+  id: indus-the-last-one-who-could
+  title: The Last One Who Could
+  subtitle: She offered him three hundred signs. He wanted one
+  protagonist: Paru
+  supporting_names:
+  - Teacher Inzi
+  - Dobba
+  setting: a shrunken town, when nobody sends goods far away any more
+  teller: third-past
+  voice: dry and wide awake, an old teacher's pace
+  premise: An old woman is the last person in town who can read, and her only pupil wants to learn nothing but his
+    own name.
+  turn: he learns it, and puts it on everything, and she sees what the rest will look like to people who come after
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: one sign scratched on forty pots
+  lasting_cost: he never asks for a second one
+  tone: tender
+  genre_tags:
+  - writing
+  - teaching
+- file: 20_the_ferry.json
+  id: indus-the-ferry
+  title: The Ferry
+  subtitle: Two beads to cross. The river was extra
+  protagonist: Omru
+  supporting_names:
+  - Sella
+  - Little Jann
+  setting: a landing-place on a small river that comes later and lower each year
+  teller: first-adult
+  voice: a ferryman with his price list, who explains the river's absence as if it were late
+  premise: A ferryman goes on running his ferry in the year that the river does not come at all, and people go on
+    paying.
+  turn: they were paying to be asked how they were, and he finds out when he tries to charge a man who is leaving
+    for good
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a boat dragged after a cart
+  lasting_cost: he goes, and the landing stays there with its price list
+  tone: comedy
+  genre_tags:
+  - humor
+  - river

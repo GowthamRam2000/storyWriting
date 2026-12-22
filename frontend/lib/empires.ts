@@ -210,6 +210,61 @@ export const empires: Empire[] = [
     icon: "kushan-empire",
     imageUrl: "/images/empires/kushan-empire.jpg",
   },
+  {
+    id: "indus-valley",
+    name: "Indus Valley",
+    region: "Indus basin, Punjab, Gujarat",
+    timePeriod: "c. 2600 – 1900 BCE",
+    description:
+      "Brick cities with straight streets, covered drains and a script that nobody alive can read.",
+    color: "#B4532A",
+    icon: "indus-valley",
+    imageUrl: "/images/empires/indus-valley.jpg",
+  },
+  {
+    id: "mahajanapadas",
+    name: "Mahajanapadas",
+    region: "Ganga plain to Gandhara",
+    timePeriod: "c. 600 – 345 BCE",
+    description:
+      "Sixteen rival states of the Buddha's age, where coins, new towns and hard questions all began to travel.",
+    color: "#7A9A1E",
+    icon: "mahajanapadas",
+    imageUrl: "/images/empires/mahajanapadas.jpg",
+  },
+  {
+    id: "chalukya-empire",
+    name: "Chalukya Empire",
+    region: "Deccan, Karnataka",
+    timePeriod: "c. 543 – 753 CE",
+    description:
+      "Cliff-dwelling kings of Badami who carved gods from red rock and taught stone to stand like timber.",
+    color: "#D4483B",
+    icon: "chalukya-empire",
+    imageUrl: "/images/empires/chalukya-empire.jpg",
+  },
+  {
+    id: "pala-empire",
+    name: "Pala Empire",
+    region: "Bengal and Bihar",
+    timePeriod: "c. 750 – 1161 CE",
+    description:
+      "River kings of Bengal whose monasteries drew scholars from Tibet to Sumatra.",
+    color: "#1E9E6A",
+    icon: "pala-empire",
+    imageUrl: "/images/empires/pala-empire.jpg",
+  },
+  {
+    id: "amber-jaipur",
+    name: "Amber and Jaipur",
+    region: "Dhundhar, Rajasthan",
+    timePeriod: "c. 1100 – 1949 CE",
+    description:
+      "Hill-fort rulers who came down to the plain and laid out a city by the ruler and the stars.",
+    color: "#E0508A",
+    icon: "amber-jaipur",
+    imageUrl: "/images/empires/amber-jaipur.jpg",
+  },
 ];
 
 export type EraRange = { start: number; end: number };

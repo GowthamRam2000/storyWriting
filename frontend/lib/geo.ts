@@ -17,6 +17,8 @@ export const WEATHER: Record<string, "embers" | "petals" | "rain"> = {
   "chera-dynasty": "rain",
   "mughal-empire": "petals",
   "gupta-empire": "petals",
+  "pala-empire": "rain",
+  "amber-jaipur": "petals",
   "vijayanagara-empire": "petals",
   "mysore-kingdom": "petals",
 };
@@ -41,6 +43,11 @@ export const SEATS: Record<string, Seat> = {
   "rajput-mewar": { place: "Chittorgarh", lon: 74.65, lat: 24.89, side: "left" },
   "rashtrakuta-empire": { place: "Manyakheta", lon: 77.16, lat: 17.19, side: "right" },
   "satavahana-empire": { place: "Pratishthana", lon: 75.38, lat: 19.48, side: "right" },
+  "indus-valley": { place: "Mohenjo-daro", lon: 68.14, lat: 27.33, side: "right" },
+  "mahajanapadas": { place: "Rajagriha", lon: 85.42, lat: 25.03, side: "below" },
+  "chalukya-empire": { place: "Badami", lon: 75.68, lat: 15.92, side: "left" },
+  "pala-empire": { place: "Somapura", lon: 88.98, lat: 25.03, side: "right" },
+  "amber-jaipur": { place: "Amber", lon: 75.85, lat: 26.99, side: "left" },
 };
 
 /** Extent of public/images/world/relief.webp. R = height, G = distance to shore (0.5 is the coast), B = rivers. */

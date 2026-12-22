@@ -1,0 +1,250 @@
+id: pala-empire
+name: Pala Empire
+name_tamil: பாலப் பேரரசு
+time_period: c. 750–1161 CE
+region: Bengal and Bihar
+capital: several royal camps, among them Pataliputra, Mudgagiri and Ramavati
+overview: >
+  The Palas ruled the rivers and rice plains of Bengal and Bihar. An inscription says that the
+  people themselves chose the first of them, Gopala, to end a time when big fish ate small ones.
+  Their great monasteries drew students from Tibet and from across the sea.
+period_context: >
+  Gopala was chosen about 750. Dharmapala founded Vikramashila and Somapura; Devapala gave villages
+  to a monastery at Nalanda built by a king of Suvarnadvipa. About 1075 Divya took Varendra from
+  Mahipala II, and Ramapala later won it back. The Senas followed about 1161.
+material_culture: >
+  Mud houses on mud plinths, brick monasteries, clay plaques, palm-leaf books with tiny paintings,
+  lost-wax bronzes, fine cotton, boats of every size, cowrie shells for coins, clay oil lamps.
+settings_menu:
+  - "the gate and kitchens of Vikramashila"
+  - "Nalanda, with its rows of cells"
+  - "the great temple at Somapura covered with clay pictures"
+  - "a landing of earth, bamboo and timber on a wide river"
+  - "new land rising from the river"
+  - "a mud house on a mound in the rains"
+sensory_texture: >
+  River mud, husked rice, fish and mustard greens, gur, ripe mangoes, wet brick, lamp smoke,
+  frogs, conch shells. No chilli, potato, tomato, maize, tobacco, paper or tea.
+speech_texture: >
+  Plain modern English. Village people speak an early form of the eastern languages; scholars use Sanskrit.
+tags:
+  - pala
+  - bengal
+  - nalanda
+  - buddhism
+story_count: 20
+
+# --- Research of 2026-12-22 (Sonnet 5.6 historian). Confidence and sources are marked. ---
+verified_facts: |
+  # Palas of Bengal and Bihar: fact check for 20 story ideas
+
+  Tags: HIGH = read a page that says so. MED = excerpt, weak page, or my inference from a sourced fact. NOT FOUND = no source seen.
+
+  ## Source keys
+  - TAR = Taranatha, History of Buddhism in India (1608), tr. Chimpa and Chattopadhyaya: https://archive.org/stream/TaranathasHistoryOfBuddhismInIndia/Taranatha%E2%80%99s+History+of+Buddhism+in+India_djvu.txt
+  - BP = https://en.banglapedia.org/index.php/ (add the page name)
+  - NBU = North Bengal University PhD thesis: https://ir.nbu.ac.in/server/api/core/bitstreams/02a2d331-e4c0-4066-bd4c-34321be248f3/content
+  - EDL = Ghosh and Pal, Everyday Life in Early Bengal: https://www.academia.edu/37835056/Everyday_Life_in_Early_Bengal
+  - JOCBS = https://www.jocbs.org/index.php/jocbs/article/download/216/280
+
+  ## The 20 ideas
+
+  ### 1. Elected king killed each night. SUPPORTED as legend
+  - HIGH (TAR ch.28): Bengal had no king for years; chiefs elected one; a powerful nagini, a former queen, came at midnight in rakshasi form and killed him; the body was carried out in the morning.
+  - HIGH (TAR): afterwards a new king was chosen each morning, households taking turns.
+  - HIGH (TAR): a devotee of the goddess Cunda finds a family weeping because it is their son's turn, offers to go instead for payment, strikes the nagini with a small wooden club, survives seven days of re-election and is named Gopala.
+  - HIGH: the Khalimpur copper plate of Dharmapala says the people made Gopala king to end matsyanyaya, "the law of the fishes" (big eating small). Historians treat Taranatha's tale as a nursery story: https://archive.org/stream/in.ernet.dli.2015.148627/2015.148627.Dynastic-History-Of-Bengal_djvu.txt
+  - Legend: all of the demoness story, written about 850 years later.
+  - Fix: none needed if told as "a story they tell". A substitute fits the legend; the uncle must not be the one who defeats her (that is Gopala).
+
+  ### 2. Thousands of washermen for the army. PARTLY
+  - HIGH: Elliot and Dowson's 1867 translation of the Arabic account (dated 851) gives a kingdom "Ruhmi" with 50,000 elephants, campaigns only in winter, 10,000 to 15,000 men fulling and washing cloth, cotton fine enough to pass through a signet ring, cowries as money: https://indike.org/pramana/inf.isl.ar.rihla.akhbar-al-sin-wa-l-hind~en-elliot
+  - MED (excerpt): Mackintosh-Smith's 2014 translation reads the king as "Dahma" and gives 10,000 to 15,000 troops with no washermen: https://ebin.pub/two-arabic-travel-books-accounts-of-china-and-india-and-mission-to-the-volga-9781479844524.html
+  - HIGH: Masudi (10th century) reports, as an exaggeration some people make, that the army's fullers and washers alone are 10,000 to 15,000 (para 428): https://www.khalidilibrary.org/public/files/server/masudi.pdf
+  - The author is a traveller or merchant reporting hearsay. Ruhmi/Dahma = the Pala king is a modern identification (probably Dharmapala).
+  - A battle fought on washing day: NOT FOUND. It is invention.
+  - Fix: make it a boast traders pass round ("some say"), not a known army corps. Do not mock washermen as a community.
+
+  ### 3. Vikramashila's gatekeepers. PARTLY
+  - HIGH: Taranatha names six "gatekeeper" scholars (dvara-pandita) under king Chanaka, 955 to 983: Ratnakarashanti (east), Vagishvarakirti (west), Naropa (north), Prajnakaramati (south), Ratnavajra and Jnanashrimitra (centre): https://en.wikipedia.org/wiki/Vikramashila
+  - HIGH: the "six gatekeepers" idea comes mostly from Tibetan sources from about the 12th century, though an 11th-century colophon mentions four great ones: https://doi.org/10.4259/ibk.65.2_931
+  - MED: they are said to have tested would-be students and met outside debaters: https://archive.org/stream/in.ernet.dli.2015.205826/2015.205826.Indian-Teachers_djvu.txt
+  - HIGH (Wikipedia, citing the ASI dig): site is Antichak near Kahalgaon, Bhagalpur, on the Ganga; a square about 330 m a side with 208 cells, a cross-shaped brick stupa about 15 m high, terracotta plaques, a library building cooled by water. Founded by Dharmapala. ASI: https://web.archive.org/web/20161208173144/http:/asi.nic.in/asi_exca_imp_bihar.asp
+  - Delivery people being questioned: NOT FOUND.
+  - Fix: they are not doormen. The girl fears she will be questioned because of what people say, or one bored scholar asks her.
+
+  ### 4. Atisha goes to Tibet. SUPPORTED
+  - HIGH: envoy and translator Nagtso Tsultrim Gyalwa, about 27, came with Gya Tsondru Senge, sent by the lama-king Jangchub O of western Tibet, with gold (700 ounces): https://www.tibetanbuddhistencyclopedia.com/en/images/b/bd/Apple_2019_Atisa_Dipamkara_Illuminator_of_the_Awakened_Mind.pdf
+  - HIGH: abbot Ratnakara let him go on condition he return within three years; Nagtso pledged it: https://studybuddhism.com/en/tibetan-buddhism/spiritual-teachers/atisha/the-life-of-atisha
+  - HIGH (Apple): left in 1040, riding an elephant, with about 19 companions; Gya fell ill and died; reached Kathmandu 1041; about a year in Nepal.
+  - HIGH: war on the Nepal border and other events kept him from going back; died 1054 at Nyethang near Lhasa, aged 72: https://www.himalayanart.org/search/set.cfm?setID=5950
+  - Nuance: the pledge to the abbot was chiefly Nagtso's; Atisha also spoke of going on pilgrimage.
+  - Offence: revered by Tibetan Buddhists and in Bangladesh. Do not show him breaking his word lightly.
+
+  ### 5. Copyists' closing notes. PARTLY
+  - HIGH: a stock scribal verse says back, hips and neck are broken, the gaze fixed, the face bent; written with difficulty, guard it like your own child. Another says protect it from oil, water and loose binding and do not give it into a fool's hands. Another names water, fire, thieves and mice. Formigatti in https://library.oapen.org/bitstream/id/7bf8572b-ecec-466b-98aa-4a5e3d7ce1a1/9783110795271.pdf
+  - HIGH: these are inherited verses, not each copyist's own words. Seen there in later Nepalese copies (14th century on).
+  - These verses in a Pala-dated colophon: NOT FOUND.
+  - HIGH: Pala colophons give donor and regnal year, e.g. Cambridge Add.1464, year 5 of Mahipala, gift of the laywoman Ladaka/Ladoka, daughter of Bahubhuti: https://cudl.lib.cam.ac.uk/view/MS-ADD-01464
+  - HIGH: a year-39 Ramapala manuscript names its scribe, Vibhutideva, and gives month, day and weekday: https://www.academia.edu/15443672/A_Pancaraksa_Manuscript_from_Year_39_of_the_Reign_of_Ramapala
+  - Fix: the copyist writes "the old verse", not a joke of his own claimed as a real Pala note.
+
+  ### 6. Tiny paintings on palm leaf. SUPPORTED
+  - HIGH: early 12th-century Ashtasahasrika leaf 7 x 41.8 cm, painting 6.4 x 4.9 cm; opaque watercolour, carbon black ink: https://www.metmuseum.org/art/collection/search/74903
+  - HIGH: colours indigo blue, orpiment yellow, vermilion red, chalk white, lamp black, green mixed from indigo and orpiment; reed pen; usually no ground coat; cord holes; wooden covers, cloth wrapping, chests; paintings at chapter ends: https://cool.culturalheritage.org/coolaic/sg/bpg/annual/v28/bpga28-17.pdf
+  - HIGH (BP Pala_Painting): 5 to 7 lines a page; often three paintings about 6 x 7 cm (middle and two sides); leaves soaked about a month, dried, rubbed smooth with a conch.
+  - HIGH (BP): earliest dated set is year 6 of Mahipala I, Asiatic Society, 12 paintings.
+  - MED: writing came first, painters filled the spaces left.
+  - What hair the brushes were: NOT FOUND (do not say squirrel).
+  - Fix: none.
+
+  ### 7. Dhiman and Bitpalo. SUPPORTED as tradition
+  - HIGH (TAR ch.44): in the time of Dharmapala and Devapala, Dhiman of Varendra and his son Bitpalo worked in cast metal, carving and painting; their styles differed.
+  - HIGH (TAR): the son lived in Bhangala; cast images of both were called "eastern"; in painting the father's followers were the Eastern school, the son's the Madhyadesha (mostly Magadha) school: https://www.wisdomlib.org/history/book/indian-antiquary-journal/d/doc1898040.html
+  - HIGH: no work signed by either survives and archaeology has not confirmed them: https://www.academia.edu/43266236/Huntington_Pala_Sena_Schools_of_Sculpture_Pt_1_of_2
+  - MED: Pala-area bronzes (Kurkihar) were lost-wax cast: https://www.bmitpglobalnetwork.org/2020/10/15/kurkihar-bronzes-at-bihar-museum/
+  - A quarrel: NOT FOUND. Only a difference of style is recorded.
+  - Fix: tell the parting as invention; present the pair as remembered craftsmen.
+
+  ### 8. Somapura's clay plaques. PARTLY
+  - HIGH: the plaques are on the walls of the great central temple, not the monastery's outer wall: BP Paharpur; https://whc.unesco.org/en/list/322/
+  - HIGH: over 2,000 in place at excavation plus about 800 loose; usual size 36 cm high, 22 to 24 cm wide (Dikshit): https://rhinoresourcecenter.com/wp-content/uploads/2017/12/1516687446.pdf ; about 500 remain in place: https://easaa.org/wp-content/uploads/2018/01/08-breuil.pdf
+  - HIGH: men and women at work, snake, deer, lion, tiger, elephant, boar, monkey, jackal, rabbit, fish, goose, lotus, plantain.
+  - HIGH: Panchatantra scenes: the monkey pulling the wedge from a split beam; the lion looking into the well; mice gnawing an elephant free. No fixed order.
+  - HIGH: monastery about 280 m square, 177 cells, entrance on the north, founded by Dharmapala.
+  - Fix: "round the great temple in the middle of the monastery". Say "comic scenes"; "jokes" is our reading.
+
+  ### 9. Ramacharitam. SUPPORTED
+  - HIGH (BP Ramacharitam,_The): Sandhyakara Nandi of Varendra; father Prajapati Nandi was Ramapala's minister of peace and war; home Brihadbatu near Pundravardhana.
+  - HIGH: finished under Madanapala (c.1143 to 1162); about 215 to 220 verses; shlesha (double meaning) tells Rama's story and Ramapala's at once; losing Varendra to Divya matches losing Sita to Ravana.
+  - HIGH: the old commentary survives only to canto 2, verse 35, so part of the second meaning is now hard to recover.
+  - HIGH: the poet calls himself the Valmiki of the Kali age.
+  - Fix: none. Note it is court praise and takes the king's side.
+  - Offence: Rama and Sita are living faith; the poem casts the rebels in Ravana's role, so do not endorse that.
+
+  ### 10. Kaivarta revolt. PARTLY
+  - HIGH (BP Varendra_Rebellion): Mahipala II (c.1075 to 1080) was killed; Divya, a high royal officer, took Varendra; then his brother Rudoka, then Rudoka's son Bhima.
+  - HIGH: it was a rising of subordinate lords (samantas), not simply a caste rising.
+  - HIGH: Ramapala crossed the Ganga with a fleet; Bhima was captured on his elephant and later executed with his family (leave out): https://archive.org/stream/in.ernet.dli.2015.283660/2015.283660.The-Ramacaritam_djvu.txt
+  - HIGH: memorials include Dibar Dighi pond with its octagonal granite pillar (Naogaon); BP Dibar_Dighi_and_Kaivarta_Stambha. Bhimer Jangal embankment also keeps the name.
+  - "Divya was a fisherman": NOT FOUND, and wrong for the man himself.
+  - Offence, HIGH RISK: Kaivarta/Mahishya are living communities (very large in West Bengal), and many Mahishyas firmly reject a fishing past: https://indianexpress.com/article/research/the-mahishyas-of-bengal-a-caste-in-conflict-10038274/ ; some remember the rising with pride: https://en.wikipedia.org/wiki/Varendra_rebellion
+  - Fix: drop "fisherman's relative". Use "a distant relation of a great officer, Divya of the Kaivartas", with no joke about birth or trade.
+
+  ### 11. Charya riddle songs. SUPPORTED
+  - HIGH: song 2 (Kukkuripa): the she-tortoise is milked and the pail cannot hold it; the crocodile eats the tamarind off the tree; a thief takes an earring at midnight; by day the daughter-in-law fears a crow: https://archive.org/stream/caryagitikosa/SEN%20Cary%C4%81g%C4%ABtiko%E1%B9%A3a%20-%20Fascimile%20edition_djvu.txt
+  - HIGH: song 33: a house on a mound with no neighbour and no rice but daily guests; milk drawn cannot go back; the cow is barren; the thief is the watchman; the jackal fights the lion (same source).
+  - HIGH: about 47 to 50 songs, sung to named ragas; Haraprasad Shastri found the manuscript in Nepal in 1907, published 1916; composed about the 10th to 12th century; "twilight language" hides tantric meanings: https://archive.org/stream/ZBAVITELBengaliLiterature/ZBAVITEL%20Bengali%20Literature%20%281976%29_djvu.txt
+  - Fix: the boy takes them literally, an adult says they mean something deeper; do not treat them as mere nonsense.
+  - Offence: sacred songs of a living tradition; avoid the amorous lines; Bengali, Odia, Assamese and Maithili speakers all claim the language, so do not call it one people's.
+
+  ### 12. Balaputradeva's monastery at Nalanda. SUPPORTED
+  - HIGH: Devapala's Nalanda copper plate, year 39, found 1921 (Epigraphia Indica 17): https://jainqq.org/explore/032571/356 ; object 76.3 x 42.8 cm: https://www.museumsofindia.gov.in/repository/record/nat_del-47-51-22228
+  - HIGH: Balaputradeva, Shailendra king of Suvarnadvipa (family line from Java), built a monastery at Nalanda and asked through an envoy for support.
+  - HIGH: Devapala gave five villages: Nandivanaka, Manivataka, Natika and Hastigrama (Rajagriha district) and Palamaka (Gaya district).
+  - HIGH: the income was for offerings, shelter, robes, food, beds, medicine for sick monks, copying books and repairs; the messenger was Balavarman; the villages had mango and mahua trees.
+  - A named homesick monk, or Sumatran residents: NOT FOUND. The gift speaks of monks from all four quarters.
+  - Foods of Sumatra in that century: not researched. No chilli.
+  - Fix: call him king of Suvarnadvipa (Sumatra), of the Javanese Shailendra line.
+
+  ### 13. Chakrapanidatta's father and the royal kitchen. SUPPORTED
+  - HIGH (BP Chakrapani_Datta): 11th-century physician of Mayureshwar in Varendra; father Narayan Datta headed the kitchen of Nayapala (r. c.1038 to 1055).
+  - HIGH: he wrote Chikitsasamgraha (Chakradatta) and Dravyaguna, on the qualities of foods and plants.
+  - MED: brother Bhanu was a court physician; the father had ministerial rank: https://ijapr.in/index.php/ijapr/article/download/575/550
+  - Fix: none. The boy taster is invented. Give no caste; sources disagree.
+
+  ### 14. Mahipala's songs while husking. PARTLY
+  - HIGH: "dhan bhante Mahipaler git" (songs of Mahipala while husking paddy) is still said in rural Bengal (BP Mahipala_I).
+  - HIGH (BP Proverbs): it means going off into grand, off-the-point talk during a humble job; there is a twin saying with Shiva's songs, probably the older form.
+  - MED: Chaitanya Bhagavata (16th century) says people loved songs of Mahipala.
+  - HIGH: Mahipala I reigned about 995 to 1043; great tanks bear his name.
+  - MED: paddy was husked with a heavy hand pestle (NBU); women sang while husking (EDL). The foot-worked dhenki: NOT FOUND.
+  - Fix: in his own day it is not yet a proverb; if set later, it means talking off the point. Do not use surviving later ballad plots (unsuitable).
+
+  ### 15. New river land, two villages. SUPPORTED as plausible
+  - HIGH: the Nidhanpur plates (Sylhet, 7th century, renewing an older grant; before the Palas) record new land thrown up by two shifting rivers and give a different sharing rule for each: https://www.academia.edu/11957506/Boundary_Markers_in_the_Copper_plate_Charters_of_Kamarupa
+  - HIGH: the 5th-century Baigram plate orders boundaries fixed with lasting marks such as (pots of) chaff or charcoal, land measured with reeds: https://dharmalekha.info/texts/INSBengalCharters00049
+  - HIGH: the law book of Yajnavalkya (2.154-5, quoted there) says field boundary disputes are settled by neighbours, old people, herdsmen and nearby farmers, using mounds, charcoal, chaff, trees, dikes, anthills, trenches, bones, shrines. It is a law text, not a record of one case.
+  - HIGH: Bengal boundary clauses used pegs, ditches, ponds, named trees and field walking, usually listing east first: https://www.academia.edu/128738272/Boundary_Clauses_in_Bengal_Inscriptions_Revisiting_Sources
+  - MED: Pala officials and village leaders include kshetrapa (officer for cultivated land), gramapati (village head), mahattama (leading man).
+  - A Pala-dated quarrel over new river land: NOT FOUND.
+  - Fix: none. Good device: an elder remembers a buried pot of charcoal. Avoid later Persian revenue words.
+
+  ### 16. Cowries, and hermit crabs in the cargo. PARTLY
+  - HIGH (BP Coins): no Pala metal coins are securely known; accounts used silver units (purana, dramma) paid in cowries; table rate 1 silver purana = 1,280 cowries; cowries found at Paharpur; they came from the Maldives.
+  - HIGH (BP Cowrie): 4 = 1 ganda; 5 ganda = 1 budi; 4 budi = 1 pan (80); 16 pan = 1 kahan (1,280). Local tables varied.
+  - HIGH (mostly later descriptions): living snails gathered, buried in sand to rot out, washed, dried, packed in coconut-leaf bundles of 12,000, about 11 kg; traded for rice: https://bpb-us-e2.wpmucdn.com/sites.uci.edu/dist/6/3310/files/2018/04/A-supply-side-aspect-of-the-African-slave-trade-The-cowrie-production-and-exports-of-the-Maldives.pdf
+  - MED (excerpt): badly cleaned cargoes stank: https://www.cambridge.org/core/books/abs/shell-money-of-the-slave-trade/collection-transport-and-distribution/8FD6F6C6854945789894267492B2CB0A
+  - HIGH: hermit crabs hardly ever use cowrie shells (narrow slit): https://doi.org/10.18353/rcustacea.16.0_25 ; https://doi.org/10.60950/bgtl.1997.8.hatley.e
+  - Fix: the smell is from snails left rotting inside; or a single stray hermit crab in some other shell got bundled in.
+
+  ### 17. Shantideva recites at Nalanda. SUPPORTED as legend
+  - HIGH: mocked as "Bhusuku" for seeming only to eat, sleep and stroll; monks set him to recite, hoping to shame him: https://bodhicitta.tsadra.org/index.php/Articles/Shantideva_(From_But%C3%B6n%27s_History_of_Buddhism_in_India_and_Its_Spread_to_Tibet,_Translated_by_Lisa_Stein_and_Ngawang_Zangpo)
+  - HIGH: he asks whether they want something heard before or something new, recites the Bodhicharyavatara, and in chapter 9 rises into the sky while his voice goes on; his texts are found in his cell (same; https://plato.stanford.edu/entries/shantideva/).
+  - HIGH (SEP): he lived late 7th to mid-8th century, so mostly BEFORE Pala rule (c.750).
+  - Legend: nearly the whole life story; reliable facts are very few.
+  - Fix: set it "about the time the first Pala came to power" or earlier, told as legend; name no Pala king at it.
+  - Offence: revered in Tibetan Buddhism; do not ridicule him. Keep the nickname gentle.
+
+  ### 18. Bronzes hidden in bad times. SUPPORTED (Kurkihar), PARTLY (Nalanda)
+  - HIGH: 226 bronzes found at Kurkihar (27 km east of Gaya) in 1930 in one spot, probably buried in an emergency: https://jocbs.org/index.php/jocbs/article/download/90/110
+  - MED: packed in two large earthen jars, found by villagers digging bricks: https://www.livemint.com/mint-lounge/ideas/buddhsim-art-history-bihar-nalanda-111691754582607.html
+  - HIGH: inscriptions of about the 9th to 12th century; some donors came from Kanchi; now in Patna: https://en.wikipedia.org/wiki/Kurkihar_hoard
+  - HIGH: at Nalanda many bronzes came from monks' rooms, some gathered in one room with ash; not clearly a deliberate burial: https://archive.org/stream/in.ernet.dli.2015.35505/2015.35505.Annual-Report-Of-The-Archaeological-Survey-Of-India-1929-30_djvu.txt
+  - When and why Kurkihar's were buried: NOT FOUND.
+  - Fix: model it on Kurkihar. Name no enemy, faith or community as the danger.
+
+  ### 19. A crocodile under a landing stage. SUPPORTED
+  - HIGH: mugger up to 4.5 m, digs a hole nest, 25 to 30 eggs in the dry season, eats fish, turtles, birds, mammals; gharial up to 7 m, long thin snout, male has a knob (ghara), eats mainly fish, hardly leaves water: https://nmcg.nic.in/reptiles.aspx
+  - HIGH: muggers bask on mud banks, dig burrows, walk overland: https://www.iucncsg.org/365_docs/attachments/protarea/17_C-f8ad64af.pdf ; gape to cool: https://doi.org/10.20546/ijcmas.2018.710.379
+  - MED: forty years is possible but at the high end: https://kolkatazoo.in/web/zoo-reptiles (20 to 40); https://animaldiversity.org/accounts/Crocodylus_palustris/ (data poor).
+  - HIGH: Pala grants list a ferry/boat officer, tarika: https://eprints.soas.ac.uk/33700/1/11010463.pdf
+  - MED: ferry fares paid in cowries, as in the Charya songs (NBU).
+  - Brick or stone river ghats of the period: NOT FOUND.
+  - Fix: make the narrator a mugger, not a gharial, if it threatens goats or people; keep the landing of earth, bamboo and timber (my inference).
+
+  ### 20. Khona's sayings. PARTLY
+  - HIGH (BP Khana): she may never have existed; dates offered range from about 800 to 1200; sayings are oral, on weather, crops, house direction, food.
+  - Legend: daughter-in-law of Varahamihira (6th century), which clashes with those dates. Her tongue being cut is violent; leave it out.
+  - HIGH: the language heard today is much later; forms changed greatly: https://archive.org/stream/dli.calcutta.10231/cu_pub281_djvu.txt
+  - MED: the sayings even mention chilli, so later additions are certain (BP Agriculture).
+  - HIGH (BP): themes include stopping eating before you are full; rain timing in Agrahayan and Magh.
+  - Any Pala-period written record: NOT FOUND.
+  - Fix: the girl quotes "a saying old women call Khona's"; quote no modern Bengali verse as ancient.
+
+  ## A. Daily life
+  - Food (HIGH, EDL): rice above all, shali rice; new rice with curd and mustard greens; fish (rohu, magur, shol), dried fish in the east; black and long pepper, ginger, cumin, clove, nutmeg, asafoetida (a text of 1160). Rice with ghee, mourala fish and jute greens on a banana leaf is from a later verse (c.1300): http://www.sahapedia.org/our-food-their-food-historical-overview-of-the-bengali-platter
+  - Crops (HIGH, BP Agriculture; NBU): rice, barley, mustard, sugarcane (gur), pulses, cotton, betel, areca, coconut, mango, jackfruit, plantain, pomegranate, date, mahua, tamarind, bamboo, brinjal, radish, gourd, arum, turmeric.
+  - Cloth (MED, NBU): fine cotton; silk, linen, wild silk; men in short dhoti, women in ankle-length sari, upper wrap; palm-leaf earrings, vermilion, kajal.
+  - Houses: mud walls on mud plinths, bamboo, courtyard, kitchen, cowshed (HIGH, EDL); straw thatch (MED, NBU); burnt brick mainly monasteries and the rich (MED): https://doi.org/10.3329/jasbh.v70i2.87528
+  - Lighting and pots: clay oil lamps, large water jars (HIGH, EDL). Furniture: cane stools, fine mats (MED, NBU).
+  - Ornaments: glass beads and bangles (MED, NBU).
+  - Flowers (MED, NBU citing Ramacharita): ashoka, kesara, ketaka, malati, nagakeshara, lotus.
+  - Money: cowries; silver units for reckoning; barter (HIGH, BP Coins).
+  - Measures: land in kulyavapa and dronavapa, measured with reeds (HIGH, Baigram, earlier period); counting in ganda, pan, kahan (HIGH).
+  - Transport: boats and ferries (HIGH); carts, palanquins, elephants, horses (MED).
+  - Writing: palm leaf, reed pen, carbon ink; copper plates for grants; stone (HIGH). Script: early eastern (proto-Bengali) letters (MED).
+  - Time: monasteries such as Nalanda used a sinking-bowl water clock and drum or conch signals (MED, 7th-century report): https://archive.org/stream/in.ernet.dli.2015.544311/2015.544311.Buddhism-In_djvu.txt
+  - NOT yet there: chilli (after 1498, HIGH https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/06-58_4.pdf); potato (17th century, HIGH https://epubs.icar.org.in/index.php/IndFarm/article/view/151951); tobacco (1605, HIGH https://bmjpublichealth.bmj.com/content/bmjph/4/4/e004833.full.pdf); tomato (16th century, MED https://indianexpress.com/article/express-sunday-eye/tomato-prices-history-india-poison-apple-wilayati-baingan-8837222/); maize (MED https://doi.org/10.65959/eaa.760); tea as a daily drink (19th century; wild tea was used locally in the north-east, MED https://link.springer.com/article/10.1186/s42779-022-00129-4).
+  - Avoid (MED): paper (eastern books were on palm leaf; https://pustakalaya-org.github.io/vol22_manas_siksa/chapter12_manuscript_tradition.html).
+  - Avoid, not source-checked: guns, mechanical clocks, marigold, white refined sugar (say gur). Glass existed (see above); avoid glass windows and spectacles.
+
+  ## B. Names (attested; readings of medieval names are often uncertain)
+
+  Women (20)
+  - JOCBS donors: Gangaka, Gunamati (nun), Manju, Umaduka, Vikhaka, Duvajha, Gopali, Bhadevi, Vatuka, Gauka, Yekhoka, Jakhya, Apparika, Nattuka
+  - https://www.academia.edu/109121368 : Ajhuka, Muluka
+  - Manuscript donors (Pancaraksa article, key in idea 5): Ladoka, Tejoka, Mayuraka, Uddaka
+
+  Men (20)
+  - JOCBS: Iddaka, Dulapa, Gopalahino, Singeka, Maneka, Janu, Jambhalamitra (caravan leader)
+  - Engravers of grants, https://doi.org/10.24739/0002000668 and https://jainqq.org/pagetext/Epigraphia_Indica_Vol_14/032568/382 : Mankhadasa, Subhadasa, Vimaladasa, Dakkadasa, Jayadasa, Shashideva, Pushyaditya, Karnabhadra, Tathagatasara
+  - Pancaraksa article: Vibhutideva (scribe), Sevadhara (goldsmith), Ganjaka (his son)
+  - Kamauli grant (MED): Shridhara
+
+  ## Empire
+  - Dates: about 750 to 1161 CE (some carry a remnant to c.1175). Ruler dates differ by 10 to 20 years between books.
+  - Region: Bengal and Bihar, at times wider (Kannauj, Assam).
+  - Capitals and royal camps: Pataliputra, Mudgagiri (Munger), later Ramavati, founded by Ramapala. No single fixed capital (BP Pala_Rule).
+  - Main rulers (MED, approximate): Gopala 750-770; Dharmapala 781-821; Devapala 821-861; Mahipala I 995-1043; Nayapala 1038-1055; Mahipala II 1075-1080; Ramapala 1082-1124; Madanapala 1143-1162. Followed by the Senas.
+  - Tamil name: பாலப் பேரரசு (https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%B0%E0%AE%9A%E0%AF%81)

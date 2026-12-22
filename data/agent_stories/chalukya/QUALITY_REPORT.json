@@ -1,0 +1,347 @@
+{
+  "empire_id": "chalukya-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_sober_one.json",
+      "id": "chalukya-the-sober-one",
+      "title": "The Sober One",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        352,
+        381,
+        322,
+        344,
+        302,
+        346
+      ],
+      "total_words": 2047,
+      "issues": []
+    },
+    {
+      "file": "02_the_roof_that_remembers_wood.json",
+      "id": "chalukya-the-roof-that-remembers-wood",
+      "title": "The Roof That Remembers Wood",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        302,
+        357,
+        316,
+        349,
+        302,
+        333
+      ],
+      "total_words": 1959,
+      "issues": []
+    },
+    {
+      "file": "03_the_joke_on_the_wall.json",
+      "id": "chalukya-the-joke-on-the-wall",
+      "title": "The Joke on the Wall",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        324,
+        257,
+        322,
+        347,
+        367,
+        334
+      ],
+      "total_words": 1951,
+      "issues": []
+    },
+    {
+      "file": "04_nine_behind_nine.json",
+      "id": "chalukya-nine-behind-nine",
+      "title": "Nine Behind Nine",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        276,
+        375,
+        346,
+        282,
+        351,
+        354
+      ],
+      "total_words": 1984,
+      "issues": []
+    },
+    {
+      "file": "05_our_word_for_it.json",
+      "id": "chalukya-our-word-for-it",
+      "title": "Our Word for It",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        305,
+        298,
+        300,
+        308,
+        391,
+        290
+      ],
+      "total_words": 1892,
+      "issues": []
+    },
+    {
+      "file": "06_everything_was_given_back.json",
+      "id": "chalukya-everything-was-given-back",
+      "title": "Everything Was Given Back",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        349,
+        310,
+        359,
+        299,
+        309,
+        336
+      ],
+      "total_words": 1962,
+      "issues": []
+    },
+    {
+      "file": "07_mine_is_taller.json",
+      "id": "chalukya-mine-is-taller",
+      "title": "Mine Is Taller",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        296,
+        338,
+        351,
+        330,
+        305,
+        319
+      ],
+      "total_words": 1939,
+      "issues": []
+    },
+    {
+      "file": "08_the_river_goes_the_wrong_way.json",
+      "id": "chalukya-the-river-goes-the-wrong-way",
+      "title": "The River Goes the Wrong Way",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        325,
+        309,
+        290,
+        345,
+        307,
+        454
+      ],
+      "total_words": 2030,
+      "issues": []
+    },
+    {
+      "file": "09_good_to_the_good.json",
+      "id": "chalukya-good-to-the-good",
+      "title": "Good to the Good",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        328,
+        312,
+        330,
+        319,
+        269,
+        375
+      ],
+      "total_words": 1933,
+      "issues": []
+    },
+    {
+      "file": "10_keep_this_secret.json",
+      "id": "chalukya-keep-this-secret",
+      "title": "Keep This Secret",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        265,
+        301,
+        269,
+        289,
+        298,
+        442
+      ],
+      "total_words": 1864,
+      "issues": []
+    },
+    {
+      "file": "11_fair_warning.json",
+      "id": "chalukya-fair-warning",
+      "title": "Fair Warning",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        319,
+        332,
+        300,
+        343,
+        313,
+        370
+      ],
+      "total_words": 1977,
+      "issues": []
+    },
+    {
+      "file": "12_the_hill_that_was_a_temple.json",
+      "id": "chalukya-the-hill-that-was-a-temple",
+      "title": "The Hill That Was a Temple",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        320,
+        358,
+        341,
+        326,
+        358,
+        357
+      ],
+      "total_words": 2060,
+      "issues": []
+    },
+    {
+      "file": "13_not_all_white.json",
+      "id": "chalukya-not-all-white",
+      "title": "Not All White",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        275,
+        314,
+        323,
+        290,
+        324,
+        376
+      ],
+      "total_words": 1902,
+      "issues": []
+    },
+    {
+      "file": "14_what_is_under_the_water.json",
+      "id": "chalukya-what-is-under-the-water",
+      "title": "What Is Under the Water",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        300,
+        324,
+        335,
+        282,
+        347,
+        405
+      ],
+      "total_words": 1993,
+      "issues": []
+    },
+    {
+      "file": "15_the_ladder.json",
+      "id": "chalukya-the-ladder",
+      "title": "The Ladder",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        298,
+        264,
+        277,
+        305,
+        279,
+        463
+      ],
+      "total_words": 1886,
+      "issues": []
+    },
+    {
+      "file": "16_roar_of_the_sea.json",
+      "id": "chalukya-roar-of-the-sea",
+      "title": "Roar of the Sea",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        317,
+        326,
+        290,
+        324,
+        322,
+        368
+      ],
+      "total_words": 1947,
+      "issues": []
+    },
+    {
+      "file": "17_the_dark_at_noon.json",
+      "id": "chalukya-the-dark-at-noon",
+      "title": "The Dark at Noon",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        255,
+        333,
+        324,
+        322,
+        308,
+        389
+      ],
+      "total_words": 1931,
+      "issues": []
+    },
+    {
+      "file": "18_top_half_bottom_half.json",
+      "id": "chalukya-top-half-bottom-half",
+      "title": "Top Half, Bottom Half",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        304,
+        277,
+        278,
+        280,
+        274,
+        311
+      ],
+      "total_words": 1724,
+      "issues": []
+    },
+    {
+      "file": "19_stuck.json",
+      "id": "chalukya-stuck",
+      "title": "Stuck",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        284,
+        319,
+        323,
+        320,
+        313,
+        416
+      ],
+      "total_words": 1975,
+      "issues": []
+    },
+    {
+      "file": "20_i_was_looking_the_other_way.json",
+      "id": "chalukya-i-was-looking-the-other-way",
+      "title": "I Was Looking the Other Way",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        323,
+        271,
+        301,
+        300,
+        330,
+        360
+      ],
+      "total_words": 1885,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

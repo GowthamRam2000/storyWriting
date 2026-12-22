@@ -1,0 +1,449 @@
+empire_id: amber-jaipur
+target_age: 13
+pack_law:
+- Every story states or shows its date; what exists in the city changes with it (no Jaipur before 1727, no Hawa
+  Mahal before 1799).
+- Meenas, Chhipas, Bhats and Bengali priests are living communities; never mock them.
+- Shivaji, Shila Devi and Nahar Singh Bhomia are honoured; tell their legends as what people say.
+- Emperor and king quarrels are personal and political, never religious.
+- No litres, casualties or distances stated as fact where the sources disagree.
+stories:
+- file: 01_the_third_urn.json
+  id: amber-jaipur-the-third-urn
+  title: The Third Urn
+  subtitle: Two of them came home. I can tell you about the other
+  protagonist: Girdhari
+  supporting_names:
+  - Madhav the silversmith
+  - The old priest
+  setting: a steamer on the way to London, 1902
+  teller: first-adult
+  voice: a polisher with a bad conscience and a bucket
+  premise: The Maharaja sails to London with Ganges water in silver urns, and the man who polishes them spills some
+    of it.
+  turn: a storm comes and the sea has to be given an urn, and he is asked which one
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: an old man who will not drink from a silver cup
+  lasting_cost: he gave the sea the wrong urn and let a king go on drinking
+  tone: comedy, then uneasy
+  genre_tags:
+  - sea
+  - humor
+- file: 02_somebody_up_there.json
+  id: amber-jaipur-somebody-up-there
+  title: Somebody Up There
+  subtitle: There were nine hundred windows, and one of them laughed
+  protagonist: Motiram
+  supporting_names:
+  - Phula
+  - The voice
+  setting: the street below the new Hawa Mahal, 1799
+  teller: third-past
+  voice: street patter, quick and warm
+  premise: A seller of roasted gram discovers that somebody behind the stone lattice is laughing at his jokes, and
+    begins to work for that laugh.
+  turn: he learns that it has never been one person
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a man calling out his wares to an empty wall
+  lasting_cost: the best audience of his life goes, and he never saw a face
+  tone: comedy
+  genre_tags:
+  - humor
+  - friendship
+- file: 03_where_the_shadow_stops.json
+  id: amber-jaipur-where-the-shadow-stops
+  title: Where the Shadow Stops
+  subtitle: Five wise men looked. They got five answers
+  protagonist: Lalli
+  supporting_names:
+  - Grandfather Khusala
+  - The Maharaja
+  setting: the great stone sundial at Jaipur, in the 1730s
+  teller: third-present
+  voice: bright, exact, a small person among large ones
+  premise: The largest sundial in the world is ready, and nobody can agree where the edge of its shadow is, until
+    the mason's granddaughter picks up a straw.
+  turn: it can be found, but never quite held
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a girl chasing the edge of the dark with a straw
+  lasting_cost: she learns that there is no edge, and cannot stop looking
+  tone: curious, sunny
+  genre_tags:
+  - science
+  - building
+- file: 04_our_pond.json
+  id: amber-jaipur-our-pond
+  title: Our Pond
+  subtitle: It fell out of the sky. We have a paper to say so
+  protagonist: the village
+  supporting_names:
+  - Old Manak
+  - The surveyor
+  setting: a dry village out towards Chaksu, from 1720
+  teller: plural
+  voice: a village keeping its face perfectly straight
+  premise: The biggest cannon in the world is fired once, and a village a very long way off has a pond that needs
+    explaining.
+  turn: everybody comes to believe in the cannonball but the woman who dug the pond
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an old woman looking at a flag on a stick
+  lasting_cost: she dug it for nine years, and it belongs to a cannon
+  tone: comedy
+  genre_tags:
+  - humor
+  - water
+- file: 05_the_door_with_the_onion.json
+  id: amber-jaipur-the-door-with-the-onion
+  title: The Door with the Onion
+  subtitle: Every house was the same. That was the beauty of it
+  protagonist: Ladu
+  supporting_names:
+  - Grandmother
+  - The planner's clerk
+  setting: the new city of Jaipur, soon after 1727
+  teller: third-past
+  voice: a comedy of straight lines
+  premise: In the newest and straightest city in the world every door is alike, and Ladu's grandmother cannot find
+    her way home.
+  turn: the onion works so well that the whole street hangs one up
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a boy asleep on somebody else's step
+  lasting_cost: she never goes out alone again
+  tone: comedy
+  genre_tags:
+  - humor
+  - family
+- file: 06_it_has_to_be_the_toe.json
+  id: amber-jaipur-it-has-to-be-the-toe
+  title: It Has to Be the Toe
+  subtitle: Without me he is only a boy in a big turban
+  protagonist: Harlal
+  supporting_names:
+  - The boy
+  - The chamberlain
+  setting: Amber, on the day of a crowning, 1699
+  teller: first-adult
+  voice: a guard with great dignity and a sore foot
+  premise: A Mina guard must mark the new king's forehead with blood from his own toe, and the new king is eleven
+    and cannot bear blood.
+  turn: the boy asks him why it is done, and he tells him the truth
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a man limping up a hill to guard another man's gold
+  lasting_cost: his people gave the land away once and he has to give it again every time
+  tone: warm, then grave
+  genre_tags:
+  - kings
+  - history
+- file: 07_a_white_cat.json
+  id: amber-jaipur-a-white-cat
+  title: A White Cat
+  subtitle: It was a dreadful year for a person of my colour
+  protagonist: the cat
+  supporting_names:
+  - Bhanwar the painter
+  - The jeweller
+  setting: the bazaars of Jaipur in the years when the colours were tried
+  teller: object-or-animal
+  voice: vain, elegant, easily offended
+  premise: The Maharaja is trying out colours on the whole city, and a white cat who leans on walls has to put up
+    with every one.
+  turn: when it stops, she finds that nobody can see her
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a pink cat on a pink wall
+  lasting_cost: nobody ever again stops to say how white she is
+  tone: comedy
+  genre_tags:
+  - animals
+  - humor
+- file: 08_hold_still.json
+  id: amber-jaipur-hold-still
+  title: Hold Still
+  subtitle: I was the only one who moved. That is how you can tell it is me
+  protagonist: Kesar
+  supporting_names:
+  - The Maharaja
+  - Mahtab
+  setting: the picture room of the Jaipur palace, about 1865
+  teller: first-child
+  voice: a fidget, reporting on herself
+  premise: The Maharaja of Jaipur has a camera, and the most restless maid in the palace has to sit still while
+    he counts.
+  turn: the one that is spoiled is the only one that looks like anybody
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a blur on a piece of glass with no name on it
+  lasting_cost: her picture is kept for ever and her name is not
+  tone: comedy
+  genre_tags:
+  - art
+  - humor
+- file: 09_things_wrong_with_the_sea.json
+  id: amber-jaipur-things-wrong-with-the-sea
+  title: Things Wrong with the Sea
+  subtitle: A list, for my wife, who said I should not go
+  protagonist: Gokul
+  supporting_names:
+  - Father Manuel
+  - Sunder, his wife
+  setting: the road and the sea from Jaipur to Lisbon and back, 1727 to 1730
+  teller: letter-or-document
+  voice: a careful man making a list of complaints
+  premise: A star-reader is sent to Portugal to fetch the best tables of the sky, and keeps a list of everything
+    that is wrong on the way.
+  turn: he checks the famous tables and the moon is not where they say
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a man at an open window in the middle of the plain, listening for waves
+  lasting_cost: he proves that the great book is wrong and has nobody left to tell
+  tone: comedy, then wistful
+  genre_tags:
+  - travel
+  - science
+- file: 10_a_very_quiet_baby.json
+  id: amber-jaipur-a-very-quiet-baby
+  title: A Very Quiet Baby
+  subtitle: It had a shawl on, and nobody looked
+  protagonist: Shyama
+  supporting_names:
+  - Haripada the priest
+  - Neighbour Maya
+  setting: a lane in Amber, a few years after 1604
+  teller: third-past
+  voice: farce with a wet shawl
+  premise: A priest's wife from Bengal has not tasted fish for three years, and has to bring one home through the
+    most respectable lane in Amber.
+  turn: she is stopped at every door by people who want to see the baby
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: two neighbours on a wall, not mentioning it
+  lasting_cost: the taste is not the same
+  tone: farce
+  genre_tags:
+  - food
+  - humor
+- file: 11_the_heaviest_sweets_in_agra.json
+  id: amber-jaipur-the-heaviest-sweets-in-agra
+  title: The Heaviest Sweets in Agra
+  subtitle: I have carried a great many sweets. They do not breathe
+  protagonist: Bhola
+  supporting_names:
+  - Dhanna
+  - The guard
+  setting: a guarded house at Agra, August 1666
+  teller: first-adult
+  voice: a porter with a sore shoulder who notices weights
+  premise: Every evening the porters carry baskets of sweets past the guards, and one evening the basket is much
+    too heavy.
+  turn: the porter eats Ram Singh's bread, and Ram Singh has given his word that nobody will escape
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a porter putting down an empty basket
+  lasting_cost: his own master is ruined for it
+  tone: suspense
+  genre_tags:
+  - adventure
+  - courage
+- file: 12_the_kite_that_cut_the_kings.json
+  id: amber-jaipur-the-kite-that-cut-the-kings
+  title: The Kite That Cut the King's
+  subtitle: He sent to find out who had done it
+  protagonist: Gopali
+  supporting_names:
+  - Bhura
+  - The Maharaja
+  setting: the rooftops of Jaipur, in the 1860s
+  teller: third-past
+  voice: fast, windy, cheerful
+  premise: Somebody on a poor roof keeps cutting the string of the Maharaja's own kite, and he wants to know what
+    is on the thread.
+  turn: it is powdered glass, and the powder leads to a blue pot
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a blue pot with a thumbprint in it
+  lasting_cost: the family secret is given to a school
+  tone: adventure
+  genre_tags:
+  - craft
+  - kites
+- file: 13_a_flower_with_a_bite_out_of_it.json
+  id: amber-jaipur-a-flower-with-a-bite-out-of-it
+  title: A Flower with a Bite Out of It
+  subtitle: I have made the same mistake four hundred thousand times
+  protagonist: the printing block
+  supporting_names:
+  - Chandan
+  - Udai
+  setting: a printing yard at Sanganer, over a hundred years
+  teller: object-or-animal
+  voice: wooden, proud, rhythmical
+  premise: A printing block with a nick in one petal puts the same small mistake on four hundred thousand flowers.
+  turn: a cheap cloth comes from over the sea, with the bite in it
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a block used to prop open a window
+  lasting_cost: the mistake outlives the people who made it
+  tone: wry
+  genre_tags:
+  - craft
+  - trade
+- file: 14_the_wrong_moneylender.json
+  id: amber-jaipur-the-wrong-moneylender
+  title: The Wrong Moneylender
+  subtitle: They laughed till they cried. Then he took out the book
+  protagonist: Tiku
+  supporting_names:
+  - The man of many faces
+  - Seth Baghichand
+  setting: a village in Jaipur state, about 1890
+  teller: third-past
+  voice: a practical joke that gets out of hand
+  premise: A man of disguises has fooled the village for two weeks, so when the real moneylender comes everybody
+    claps.
+  turn: the village throws out the wrong man
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a village bowing to every stranger in case
+  lasting_cost: the best actor they ever saw can never come back
+  tone: farce
+  genre_tags:
+  - humor
+  - disguise
+- file: 15_the_small_flag.json
+  id: amber-jaipur-the-small-flag
+  title: The Small Flag
+  subtitle: It means that he is in. He was not in
+  protagonist: Nopal
+  supporting_names:
+  - The Maharaja
+  - Nopal's mother
+  setting: the roof of the palace at Jaipur, about 1735
+  teller: third-past
+  voice: conspiratorial, high up, windy
+  premise: The little flag flies over the palace when the king is at home, and one night the king asks the flag
+    boy to leave it up.
+  turn: he goes on asking, and then one night he does not come back in time
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a boy looking at a pole with one flag on it
+  lasting_cost: a friendship which could only happen while everybody thought that he was somewhere else
+  tone: light, tender
+  genre_tags:
+  - kings
+  - friendship
+- file: 16_not_the_steps_you_came_by.json
+  id: amber-jaipur-not-the-steps-you-came-by
+  title: Not the Steps You Came By
+  subtitle: The children say you cannot do it. Prem can count
+  protagonist: Prem
+  supporting_names:
+  - A girl called Manni
+  - Grandmother
+  setting: the stepwell at Amber
+  teller: third-present
+  voice: cool, odd, a little frightening
+  premise: Everyone says that you can never climb out of the stepwell by the steps that you went down, and Prem
+    goes down to prove them wrong.
+  turn: she comes up in the same place at a different time
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: an old woman who still has a bangle
+  lasting_cost: a friend she had for one afternoon, sixty years ago
+  tone: strange and gentle
+  genre_tags:
+  - mystery
+  - family
+- file: 17_one_of_them_is_crooked.json
+  id: amber-jaipur-one-of-them-is-crooked
+  title: One of Them Is Crooked
+  subtitle: He had set ten thousand mirrors. He knew what he was doing
+  protagonist: Jawahar
+  supporting_names:
+  - Sitaram the mirror-setter
+  - The Raja
+  setting: the mirror hall at Amber, about 1640
+  teller: third-past
+  voice: hushed, glittering, stubborn
+  premise: The new mirror hall turns one lamp into a sky full of stars, but there is one mirror that shows something
+    else.
+  turn: it shows the face of whoever is carrying the lamp
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a girl looking up at a ceiling as she goes out
+  lasting_cost: she has been seen, and it costs the man who arranged it
+  tone: wonder
+  genre_tags:
+  - art
+  - courage
+- file: 18_he_stacked_them_nicely.json
+  id: amber-jaipur-he-stacked-them-nicely
+  title: He Stacked Them Nicely
+  subtitle: Every morning the wall was down. He had put the stones in order of size
+  protagonist: the masons
+  supporting_names:
+  - Nahar Singh Bhomia
+  - Guman the foreman
+  setting: the ridge above Jaipur, 1734
+  teller: plural
+  voice: tired builders with great respect for good stacking
+  premise: Every night somebody takes down the new fort wall, and stacks the stones so neatly that the masons begin
+    to learn from him.
+  turn: they stop trying to drive him out and ask him what he wants
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: masons leaving one stone for somebody else to lay
+  lasting_cost: their wall carries his name, and nobody asks for theirs
+  tone: ghostly comedy
+  genre_tags:
+  - ghosts
+  - building
+- file: 19_the_year_of_fifty_six.json
+  id: amber-jaipur-the-year-of-fifty-six
+  title: The Year of Fifty-Six
+  subtitle: I was to bring her back with a calf
+  protagonist: Umed
+  supporting_names:
+  - Father
+  - Gori the cow
+  setting: a village near Malpura and the forest, 1899 to 1900
+  teller: first-child
+  voice: plain, careful, no complaining
+  premise: In the year when the rains fail, a boy is sent into the forest with the family's cow to keep her alive
+    until there is grass.
+  turn: he meets a family who have nothing, and she is the only thing that he has
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a boy coming home with a rope
+  lasting_cost: he comes home without her
+  tone: grave
+  genre_tags:
+  - family
+  - famine
+- file: 20_the_voice_of_amar_singh.json
+  id: amber-jaipur-the-voice-of-amar-singh
+  title: The Voice of Amar Singh
+  subtitle: My father swallowed him in the middle of the second fight
+  protagonist: Laad
+  supporting_names:
+  - Father
+  - Brother Kishan
+  setting: the roads and fairs of Jaipur state, about 1880
+  teller: first-child
+  voice: a puppet family's youngest, talking very fast
+  premise: The puppets speak through a little whistle in Father's mouth, and in the middle of the best scene he
+    swallows it.
+  turn: she has to be the voice, and the hero sounds like a girl
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: an old man moving his lips behind a curtain
+  lasting_cost: her father is never the voice again
+  tone: comedy
+  genre_tags:
+  - theatre
+  - family

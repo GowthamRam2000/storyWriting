@@ -158,6 +158,54 @@ const EMBLEMS: Record<string, ReactNode> = {
       <path d="M11 12.500v5M20 12.500v5" stroke="none" />
     </>
   ),
+  // A square seal: the one-horned animal under a line of signs.
+  "indus-valley": (
+    <>
+      <rect x="4" y="4" width="24" height="24" rx="2.500" />
+      <path d="M8 8.500v3M11.500 8.500l2 3M13.500 8.500l-2 3M17 8.500v3M19 8.500v3M22 11.500c0-4 3-4 3 0" strokeWidth="1.3" />
+      <path d="M8 24v-6.500c0-2 1-2.500 3-2.500h6.500l2-2.500 4.500 1.500v2.500l-3 .5v7h-2v-4.500h-7V24Z" fill="currentColor" stroke="none" />
+      <path d="M20.500 13c0-1.500 1.500-1.500 3.500-2" strokeWidth="1.3" />
+    </>
+  ),
+  // A punch-marked coin: a cut bit of silver, struck again and again.
+  "mahajanapadas": (
+    <>
+      <path d="M8.500 4h14L28 9.500v14L23.500 28H7.500L4 23V8Z" />
+      <circle cx="11.500" cy="11.500" r="2.200" fill="currentColor" stroke="none" />
+      <path d="M11.500 7v1.300M11.500 14.700V16M7 11.500h1.300M14.700 11.500H16M8.300 8.300l.9.9M13.800 13.800l.9.9M8.300 14.700l.9-.9M13.800 9.200l.9-.9" strokeWidth="1.3" />
+      <path d="M19 13.500c0-2 1.200-3 2.500-3s2.500 1 2.500 3M19 13.500h5" strokeWidth="1.3" />
+      <circle cx="20.500" cy="21" r="3.500" strokeWidth="1.3" />
+      <path d="M20.500 17.500v7M17 21h7" strokeWidth="1.3" />
+      <path d="M8 24c0-3 2-3 2-5.500 0 2.500 2.500 2.500 2.500 5.500Z" fill="currentColor" stroke="none" />
+    </>
+  ),
+  // Varaha, the boar of the Chalukya banner.
+  "chalukya-empire": (
+    <>
+      <path d="M4 17c1-5 6-8 12-7 1-2 2.500-3 4-3l-.3 3.500c3 1 5 3 5.800 5.500l3 1.500v2.500l-5 1c-1.500 1.300-3 2-5 2H8.500C5.500 22.500 4 20 4 17Z" fill="currentColor" stroke="none" />
+      <path d="M8 22v5M12 22.500V27M17 22.500V27M20.500 22v5" />
+      <path d="M24.500 20.500c2 0 3-1.500 2.500-4" />
+      <path d="M4 16c-1.500-1-1.500-3 .5-3.500M8 9l1-2.500M11.500 8l.5-2.500" strokeWidth="1.3" />
+    </>
+  ),
+  // A palm-leaf book, strung, with a painted square in its middle.
+  "pala-empire": (
+    <>
+      <path d="M2.500 8h27v5h-27ZM2.500 19.500h27v5h-27Z" />
+      <path d="M12.500 8h7v5h-7ZM12.500 19.500h7v5h-7Z" fill="currentColor" stroke="none" />
+      <path d="M8 13v6.500M24 13v6.500" />
+      <path d="M5 10.500h1M10 10.500h.5M22 10.500h.5M26.500 10.500h.5M5 22h1M10 22h.5M22 22h.5M26.500 22h.5" strokeWidth="1.3" />
+    </>
+  ),
+  // The great sundial of Jaipur: a stair to the sky and its curved scale.
+  "amber-jaipur": (
+    <>
+      <path d="M8 27V22L22 5v22Z" fill="currentColor" stroke="none" />
+      <path d="M3 17c0 6 5.500 10 13 10s13-4 13-10" />
+      <path d="M22 5h3M3 17h3M26 17h3M5 22l2-1M27 22l-2-1" />
+      <path d="M22 5V3" strokeWidth="1.3" />
+    </>
+  ),
   // A kalgi, the jewelled plume of a Lahore turban.
   "sikh-empire": (
     <>

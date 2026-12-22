@@ -1,0 +1,270 @@
+id: amber-jaipur
+name: Kachhwahas of Amber and Jaipur
+name_tamil: ஜெய்ப்பூர் இராச்சியம்
+time_period: c. 1100–1949 CE
+region: Dhundhar, north-east Rajasthan
+capital: Amber, then Jaipur from 1727
+overview: >
+  The Kachhwaha rajas ruled from the hill fort of Amber for almost six hundred years, and then one of
+  them drew a new city on the plain with a ruler. They served the Mughal emperors as generals and
+  kept their own ways at home. Their country is dry, bright and full of people who make things.
+period_context: >
+  Man Singh I and Mirza Raja Jai Singh commanded Mughal armies. Jai Singh II built Jaipur in 1727 and
+  its giant stone instruments for reading the sky. Pratap Singh built the Hawa Mahal in 1799. Ram
+  Singh II took photographs and had the city painted, and in 1902 Madho Singh II sailed to London
+  with water from the Ganges in silver urns.
+material_culture: >
+  Pink and yellow sandstone, lime plaster, mirror work, printed cotton, blue-glazed pots with no
+  potter's clay in them, camel carts, stepwells, kites, string puppets, brass and silver.
+settings_menu:
+  - "Amber palace above its lake"
+  - "the straight new bazaars of Jaipur"
+  - "the stone sundial of the Jantar Mantar"
+  - "the printing yards of Sanganer"
+  - "villages out towards Chaksu"
+  - "a steamer on the Red Sea"
+sensory_texture: >
+  Hot dust, lime wash, roasting gram, bajra bread, wet cotton drying, camel, brass, kites snapping,
+  drums. No village tea, no tomato or potato.
+speech_texture: >
+  Plain modern English. Time is told in watches and by the sun, not in minutes.
+tags:
+  - amber
+  - jaipur
+  - kachhwaha
+  - rajasthan
+story_count: 20
+
+# --- Research of 2026-12-22 (Sonnet 5.6 historian). Confidence and sources are marked. ---
+verified_facts: |
+  # Kachhwahas of Amber and Jaipur: history check
+
+  Confidence: HIGH = I read the page or text. MED = search excerpt, Wikipedia or weak page. NOT FOUND = looked, not found. INF = my inference or sum.
+
+  Source keys:
+  - [GAZ] Imperial Gazetteer of India vol. 13 (1908), "Jaipur State/City", pp. 382-402: https://www.burmalibrary.org/docs20/Imperial_Gazetteer_of_India-Vol.13-1908-ia-to.pdf (colonial; good for facts, biased on peoples)
+  - [TOD] Tod, Annals vol. 3: https://www.gutenberg.org/cache/epub/57376/pg57376-images.html
+  - [KAYE] Kaye, Astronomical Observatories of Jai Singh, with preface translation: https://archive.org/stream/in.ernet.dli.2015.70372/2015.70372.Astronomical-Observatories-Of-Jai-Singh_djvu.txt
+  - [RAJLOK] IOSR paper on the Jaipur royal household, from state Dastur Komwar registers: https://www.iosrjournals.org/iosr-jhss/papers/Vol6-issue3/C0631724.pdf
+
+  ## Ideas
+
+  ### 1. Ganges water urns, 1902. PARTLY
+  - HIGH Made for Madho Singh II's trip to Edward VII's coronation. Guinness: a pair, 1.6 m tall, 242.7 kg, 1,800 litres, maker "Gorind Narain", 1902. https://www.guinnessworldrecords.com/world-records/67131-largest-pieces-of-silverware (page does not make clear whether weight and capacity are each or for both)
+  - MED Made of melted silver coins by silversmiths Govind Ram and Madhav; other pages give 1894, two years' work, 14,000 coins, about 4,000 litres each. These conflict with Guinness. https://www.deccanherald.com/features/long-story-jaipur-jars-2400563
+  - MED Chartered ship SS Olympia; he would not use European water. https://www.rivermixer.com/a-royal-coronation-the-ganges-on-the-thames/
+  - HIGH 1902 visit itself: [GAZ].
+  - LEGEND: a third urn; priests told him to give one to the sea in a Red Sea storm; some retellings say it went over. Popular pages only, no primary source. https://thecsrjournal.in/?p=181497
+  - FIX: tell the lost urn as "people say". Give no litres, or say "thousands of litres".
+
+  ### 2. Hawa Mahal, 1799. SUPPORTED
+  - MED Built 1799 by Sawai Pratap Singh; architect Lal Chand Ustad; five storeys, about 15 m; red and pink sandstone; 953 small windows (jharokhas) with lattice; upper two floors reached by ramps. https://en.wikipedia.org/wiki/Hawa_Mahal
+  - MED Purpose: royal women watched street life and festivals unseen; windows also let air through. Same page; https://www.incredibleindia.gov.in/en/rajasthan/jaipur/hawa-mahal
+  - MED Teej and Gangaur processions run from the palace by Tripolia Bazaar to Chhoti Chaupar. I found nothing saying they passed Hawa Mahal. https://www.outlookindia.com/traveller/destinations/rajasthan-teej-in-jaipur/
+  - NOT FOUND: a source-given street name below it or any street-seller tradition. Seller is invention.
+  - Note: gas lamps and painted pink of 1876 are later than 1799.
+
+  ### 3. Great sundial, c. 1730s. PARTLY
+  - HIGH Samrat Yantra: triangular wall (gnomon) parallel to Earth's axis, a curved quadrant each side; scale marked to 2 seconds; shows local time. https://jantarmantar.org/learn/observatories/instruments/samrat/index.html
+  - HIGH The shadow edge is soft, spread over 6-7 of the 2-second marks (about 12-14 s, INF). A thin rod held about 1 cm above the scale helps find the edge. Same page.
+  - MED Gnomon 22.6 m high (others say 27 m, probably overall); shadow moves about 1 mm a second, "a hand's width a minute" (6 cm, INF sum). https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur
+  - HIGH Jai Singh gave up small brass instruments as inaccurate and built in "stone and lime". [KAYE]
+  - MED Water clock: copper bowl with a hole sinks in one ghati (24 min), 60 a day; drum or gong struck. https://en.wikipedia.org/wiki/Water_clock
+  - INF Local time was simply "the time" then; Jaipur (75 deg 50' E [GAZ]) runs about 27 min behind today's IST, which did not exist.
+  - NOT FOUND: any recorded test of this sundial against a water clock at Jaipur.
+  - FIX: the 2 seconds is the finest mark; a real eye reads it less exactly. No minutes-and-seconds talk by characters; use ghati and pala (24 s).
+
+  ### 4. Jaivana cannon, 1720. SUPPORTED (pond as legend)
+  - MED Cast 1720 at a Jaigarh foundry under Jai Singh II; barrel 6.15 m, about 50 tons; 100 kg powder, 50 kg ball; fired once, as a test. https://en.wikipedia.org/wiki/Jaivana_Cannon
+  - MED Carriage wheels 1.37 m, with removable 2.74 m travel wheels; floral carving, two peacocks in the middle, ducks at the rear, elephant figure near the muzzle. Same page.
+  - MED Range claims run from 11 to 40 km; a 22 km "towards Chaksu" also appears.
+  - LEGEND: ball reached Chaksu and dug a pond; same page calls this impossible. Also a legend of miscarriages from the noise; leave out.
+  - HIGH Chatsu (Chaksu) is listed as an old historical place in the state. [GAZ] MED about 40 km from Jaipur.
+  - Note: in 1720 Jaipur city did not yet exist; the capital was Amber.
+  - FIX: "the village says"; never state the range as fact.
+
+  ### 5. Planning Jaipur, 1727. SUPPORTED
+  - HIGH Founded 1728 per [GAZ]; [TOD] gives Samvat 1784 (1728). MED 1727 is the usual date. Use "in 1727".
+  - HIGH Vidyadhar, a Bengali colleague in Jai Singh's scientific work, is credited with the design (Tod calls him Jain; others say Brahmin, so omit caste or religion). [TOD]
+  - HIGH Main streets 111 feet wide, next 55, lanes 27.5; rectangular blocks; wall about 20 ft high, 9 ft thick, seven gates. [GAZ]
+  - MED Nine blocks, two for palace and state, seven for people; squares called chaupar (Badi, Choti, Ramganj); colonnaded shops; uniform facades on main streets. https://whc.unesco.org/en/list/1605/ (page refused my fetch; excerpt only)
+  - NOT FOUND: the text of an order to shopkeepers, or a penalty. "Had to match" is a fair reading of uniform facades; invent no law.
+  - MED Construction of main palaces, roads and square about four years. https://en.wikipedia.org/wiki/History_of_Jaipur
+
+  ### 6. Minas, c. 1100 to c. 1800. PARTLY (thumb is WRONG)
+  - HIGH At installation a Mina of Kalikoh marked the new ruler's forehead with blood "obtained by incision of the great toe". The custom had lapsed when Tod wrote (c. 1830). [TOD]
+  - HIGH Minas had "charge of the archives and treasure in Jaigarh", guarded the prince at night and the women's quarters. [TOD]
+  - HIGH Minas held much of the country in the 12th century; afterwards one of them marked the tika on a new chief of Amber. [GAZ] Amber taken from the Susawat Minas about 1150. [GAZ]
+  - LEGEND: Dhola Rae taken in by the Mina lord of Khoganw and then betraying him. [TOD]
+  - FIX: big toe, not thumb; set before 1800.
+  - SENSITIVE: Meenas are a large living community (Scheduled Tribe). Never use [TOD]/[GAZ] "criminal tribe", "marauder" language. Do not stage the legendary massacre or treachery as fact.
+
+  ### 7. Pink city, 1876. PARTLY
+  - MED Painted pink to welcome the Prince of Wales, early 1876, under Ram Singh II. https://en.wikipedia.org/wiki/History_of_Jaipur
+  - HIGH The Prince laid the Albert Hall foundation stone on 6 February 1876. [GAZ]
+  - MED Historian Tillotson: the city was already pinkish (imitating red sandstone); Ram Singh tried varying colours around 1868 and had returned to pink by 1870; 1876 freshened it. https://www.mentalfloss.com/article/542269/why-jaipurs-king-painted-his-city-pink-impress-prince-wales and https://rashikamittal.com/blogs/journal/why-jaipur-is-called-the-pink-city
+  - MED (weak) "Green and yellow were tried." https://www.raahexperiences.in/journal/why-is-jaipur-called-the-pink-city
+  - MED An 1877 rule keeping the old city pink; gerua (red earth) wash.
+  - FIX: set the colour trials years before the visit, or keep them vague ("they say").
+
+  ### 8. Ram Singh II photographer, c. 1860-1880. SUPPORTED
+  - HIGH Ruled 1835-1880; a photograph room, "photukhana"; wet-plate cameras, Voigtlander portrait lens, chemical box; prints mounted on card with his embossed seal; 1,941 glass negatives survive. https://www.sahapedia.org/art-n-soul-photographer-prince-jaipurs-sawai-ram-singh-ii
+  - HIGH Sitters included pardayats (concubines), maids and performers of the zenana; one named woman, Ram Sukee. Same page.
+  - MED Most sitters' names unknown; he did not photograph his queens; some sat many times in different dress. https://www.tandfonline.com/doi/abs/10.1080/03087290903283627
+  - INF Glass plate: coated, exposed and developed while wet; sitter holds still for seconds.
+  - FIX: the sitter should be a maid, performer or companion, not a queen.
+  - SENSITIVE: concubinage; for age 13 call her a woman of the palace household.
+
+  ### 9. Mission to Portugal, 1727-1730. SUPPORTED
+  - HIGH Jesuit Father Figueiredo of Goa visited Jaipur 1728 and led Jai Singh's scholars to Lisbon; an astrologer-astronomer Shaykh Asad Allah was in the mission (dated 1727). Back 1730 with tables of La Hire and Flamsteed, a vernier, micrometer, telescope, and the astronomer-physician Xavier da Silva Leitao, who stayed till his death in 1791. https://books.openedition.org/editionsehess/23217?lang=en
+  - HIGH Preface: he sent "several skilful persons along with Padre Manuel". [KAYE]
+  - HIGH Preface: European tables put the moon wrong by half a degree; eclipses came early or late by a quarter ghati, 15 palas (= 6 min, INF). Other planets' errors were smaller (MED). [KAYE]
+  - MED Scholars note Jai Singh's own tables borrow heavily from La Hire; Kaye says accept the claims of perfection with caution. https://rajeshkochhar.com/was-raja-jai-singh-a-plagiarist/
+  - FIX: none; say "he wrote that he found" the errors.
+
+  ### 10. Shila Devi, 1604. PARTLY (fish NOT FOUND)
+  - MED Man Singh I brought the image (a stone slab goddess) from Jessore, now Bangladesh, in 1604. https://en.wikipedia.org/wiki/Shila_Devi
+  - MED Priests are Bengali Brahmins to this day, said to descend from those who came with him. https://spaceoftrueindology.quora.com/SHILA-DEVI-OF-AMER-SHARED-SHAKTA-PARAMPARA-OF-BENGAL-AND-RAJASTHAN (weak)
+  - MED Goats and a buffalo were sacrificed at Navratri until 1975; now vegetarian offerings only. https://en.wikipedia.org/wiki/Amer_Fort
+  - LEGEND: goddess appears in Man Singh's dream after a defeat; stone raised from the sea; the tilted face.
+  - NOT FOUND: fish offered to Shila Devi, or priest family names.
+  - HIGH Minor rivers are dry in the hot months; a few tanks near the city. [GAZ] So fresh fish is possible but not everyday (INF).
+  - FIX: the fish is for the family's own table, longed for; never say the temple offers it. Present-day worship: avoid sacrifice detail.
+  - SENSITIVE: living temple and hereditary priests; most neighbours vegetarian Vaishnavas and Jains.
+
+  ### 11. Shivaji's escape, August 1666. SUPPORTED
+  - HIGH Ram Singh stood surety; Shivaji stayed in a house outside Agra's walls; police chief Fulad Khan set guards. https://en.wikisource.org/wiki/Shivaji_and_His_Times/Chapter_6 (Sarkar)
+  - HIGH Feigning illness, he sent sweets each evening to Brahmans, holy men and courtiers, in large baskets slung from a pole on two men's shoulders; after some days guards stopped searching. Same.
+  - HIGH 19 August: he and his son left in two baskets just after sunset among real ones; porters set them down at a lonely spot and were dismissed. Hiraji Farzand lay on the cot, one arm out with Shivaji's gold bracelet; next afternoon Hiraji walked out saying the patient needed quiet; guards later found the room empty. Same.
+  - HIGH Ram Singh was barred from court, lost rank and pay; later restored and sent to Assam. Same.
+  - MED Jaipur officers Parkaldas and Kalyandas wrote 68 letters on these events (Sarkar, Rajasthani Records). http://www.shivbharat.com/p/shivajis-visit-to-aurangzib-at-agra-sir.html
+  - MED Date also given 17 or 18; the basket method is disputed (bribery or disguise proposed). https://shreeshivchatrapati.blogspot.com/2009/03/18-escape-from-agra-route.html
+  - FIX: none; let porters or porter see only what he carries.
+  - SENSITIVE: Shivaji is deeply revered; no ridicule. Avoid Hindu-Muslim framing.
+
+  ### 12. Blue pottery, mainly 1860s on. PARTLY
+  - MED Dough: quartz powder, powdered glass, borax, gum (katira), saaji (soda), multani mitti (fuller's earth), water. One recipe: 40 kg quartz, 5-7 kg glass, 1 kg each of the rest. https://en.wikipedia.org/wiki/Blue_pottery_of_Jaipur and https://gaatha.org/Craft-of-India/documentation-blue-pottery/
+  - MED Rolled 4-5 mm, pressed in moulds packed with ash and pebbles (plaster moulds today), dried 1-2 days, sanded, painted (cobalt blue, copper green), glazed, fired once at low heat 4-5 hours, kiln cools 2-3 days; losses are part of the craft (INF).
+  - MED Under Ram Singh II artisans learnt from Delhi potters or Delhi potters came. Same page.
+  - HIGH School of Art opened 1868; pottery was taught. [GAZ]
+  - LEGEND: two potter brothers from Achnera kept cutting the king's kite with glass-coated string, so he invited them. https://offbeatpeak.com/destination/rajasthan/blue-pottery-jaipur/
+  - NOT FOUND: firing temperature; an exact teacher's name.
+  - FIX: say "no potter's clay". Multani mitti is itself a clay, so "no clay at all" is wrong. Set 1860s-1880s.
+
+  ### 13. Block printing, Sanganer or Bagru, 18th-19th c. SUPPORTED
+  - HIGH Sanganer and Bagru chintzes were the most characteristic Jaipur textiles; by 1908 cheap imported imitations cut sales. [GAZ]
+  - MED Sanganer: fine flowers on white. Blocks of teak or sheesham, soaked in mustard oil 10-15 days; outline block (rekh), fill block (datta), background (gad). https://www.incredibleindia.gov.in/en/rajasthan/sanganeri-hand-block-printing and https://gaatha.org/Craft-of-India/research-rajasthan-sanganeri-block-print/
+  - MED Black from scrap iron and jaggery; red from gum, alum and geru paste; cloth washed in river water. Same.
+  - MED Bagru: dabu mud-resist (clay, lime, gum, dusted with sawdust), indigo, darker grounds; Chhipa community printers. https://en.wikipedia.org/wiki/Bagru_print
+  - A nicked block leaving the same flaw each repeat is INF (plausible).
+  - FIX: none; do not mix Bagru mud-resist into a Sanganer workshop without saying.
+  - SENSITIVE: Chhipa is a living caste community.
+
+  ### 14. Bahurupiya, 19th to mid-20th c. SUPPORTED
+  All HIGH, study guide on the performer Hajari Bhand: http://www.der.org/resources/guides/hajari-bhand-of-rajasthan-study-guide.pdf
+  - Usually two disguises a day in a small village; stay one or two weeks.
+  - Kept a ledger of shopkeepers and households; on the last day came dressed as a moneylender (Bania) and "collected": money, rice, wheat, corn, by season.
+  - Families held territories of villages; trespassers paid a share.
+  - Disguises: Shiva, fakir, demon, pregnant cotton-carder woman, holy man. Stayed with caste-fellows or in a dharamsala.
+  - A Jaipur bahurupiya, Ramchandra (a Brahman), played a crocodile in the Udaipur palace lake.
+  - An old trick (Ibbetson 1881): ask money, be refused, then fool the same man to claim it.
+  - NOT FOUND: a fixed month-long cycle in Jaipur state. The evidence is mostly Mewar, 1930s-1980s.
+  - SENSITIVE: Bhand is a community name and also an insult; use "bahurupiya". Avoid impersonating gods for laughs.
+
+  ### 15. Sawai and the quarter flag, 1699 on. SUPPORTED
+  - HIGH Title given by the Mughal emperor, borne by descendants; means "one and a quarter". [GAZ] Jai Singh II succeeded 1699 [GAZ]; MED from Aurangzeb.
+  - MED A small extra flag flies above the main one on the Chandra Mahal; a sign the Maharaja is in residence. https://en.wikipedia.org/wiki/City_Palace,_Jaipur
+  - MED State flag: five colours (pancharanga).
+  - LEGEND: boy Jai Singh's clever answer when the emperor seized his hands.
+  - FIX: tell the hand-clasp as a story; the flag above is "a quarter-size flag" only as "people say" (exact size not checked).
+
+  ### 16. Panna Meena ka Kund. PARTLY (saying is folklore)
+  - MED Square stepwell at Amer, usually dated 16th century; criss-cross stairs on four sides; about eight levels; rainwater store and meeting place; women fetched water. https://atlasobscura.com/places/panna-meena-kund
+  - MED Saying: you cannot go down and come up by the same steps. Travel pages only; one attributes the line to Chand Baori instead. https://www.esamskriti.com/a/Rajasthan/Panna-Meena-ka-Kund-Jaipur.aspx
+  - HIGH Panna Miyan, a powerful palace officer (nazir) under Jai Singh II, existed. [RAJLOK] MED linking him to the kund.
+  - NOT FOUND: builder or exact date from any strong source.
+  - FIX: "the children say"; name no builder.
+
+  ### 17. Mirror hall at Amber, 17th c. SUPPORTED
+  - MED Sheesh Mahal/Jai Mandir has convex mirrors set in ceiling and walls, with colour foil and paint; candlelight scatters like stars; marble relief below. https://en.wikipedia.org/wiki/Amer_Fort
+  - MED Convex pieces shrink a flame to a point, so one flame shows many times.
+  - MED Indian convex mirror: blow a thin glass globe, coat inside with molten lead alloy, break or cut into pieces (studied at Kapadvanj, Gujarat). https://pure.au.dk/portal/en/publications/traditional-glass-mirror-making-in-kapadvanj-gujarat-india-and-an/
+  - MED Rajasthani name for cut-mirror inlay: thikri; set in lime plaster.
+  - NOT FOUND: who cut Amber's mirrors, where the glass came from (guides say Belgium, Venice), firm date. Additions by Mirza Raja Jai Singh (ruled 1621-67) are MED.
+  - FIX: say "the Raja's mirror hall"; do not name the glass's country.
+
+  ### 18. Nahargarh ghost, 1734. SUPPORTED as legend
+  - MED Fort begun 1734 by Jai Singh II, at first Sudarshangarh. Work was found undone each morning until the spirit of Nahar Singh Bhomia got a shrine and the fort his name. https://en.wikipedia.org/wiki/Nahargarh_Fort
+  - HIGH [GAZ] calls it "tiger fort", about 500 ft above the city, scarped on the city side.
+  - LEGEND: the whole haunting.
+  - FIX: none; he is a Bhomia (a local hero-spirit who guards land), with a shrine still honoured. Do not make him evil.
+
+  ### 19. Chhappaniya famine, 1899-1900. SUPPORTED (all HIGH [GAZ])
+  - Acute everywhere except Hindaun, Gangapur and Kot Kasim (scarcity only); worst in Malpura.
+  - 98 relief works, mostly irrigation; nearly 21 million person-days, Rs 19 lakh. Free relief in villages and a poorhouse in the capital.
+  - Forests opened to free grazing; the poor could cut and sell grass and firewood; land revenue remitted (12 lakh); seed/cattle loans (takavi).
+  - About 30,000 emigrants; 40 per cent of cattle died. Cultivated khalsa area fell from 1,310 (1895-6) to 765 sq miles.
+  - Followed by cholera and fever; 13,874 deaths inside the city walls in 1900.
+  - Wells watered most irrigated land (342 of 436 sq miles, 1903-4).
+  - INF "Chhappaniya" = Vikram year 1956. MED https://www.gktoday.in/chhappania-akal-1899-1900/
+  - NOT FOUND: a Jaipur death total. FIX: none; give no statewide deaths.
+
+  ### 20. Kathputli, set 19th c. SUPPORTED
+  - MED Bhat (Nat Bhat) puppeteer families; perform on the road in the dry season, farm after rains. https://www.outlookindia.com/travel/hands-of-life-rajasthan-s-age-old-craft-of-puppetry-news-195960
+  - MED Heads of mango wood, large painted eyes; cloth, wire, strings. Stage: two cots stood upright with bamboo tied across. Same.
+  - MED Bamboo-reed voice whistle (boli); women sing and narrate. https://en.wikipedia.org/wiki/Kathputli_(puppetry)
+  - MED Amar Singh Rathore (1613-1644), lord of Nagaur, stabbed the official Salabat Khan in Shah Jahan's court and died at Agra. https://en.wikipedia.org/wiki/Amar_Singh_Rathore
+  - LEGEND: his horse's leap from Agra fort and other play episodes.
+  - NOT FOUND: dholak specifically, or a documented Jaipur-state itinerary.
+  - SENSITIVE: Bhats are a living, often poor community; the play names a Muslim official as foe, keep it personal, not religious.
+
+  ## (A) Daily life
+
+  Food and crops (HIGH [GAZ] unless said): bajra, barley, jowar staples; wheat, gram, moong, moth, til, maize, cotton, sugar-cane, opium poppy; a little coarse rice in Gangapur. Camels ploughed in Shekhawati. Exports: salt, cotton, ghee, oilseeds, printed and woollen cloth, marble images, brass, lac bangles. Imports: sugar, rice, tobacco, cloth, hardware. [TOD]: autumn (kharif) and spring (rabi) harvests.
+
+  New crops and goods:
+  - Chilli: MED in India by mid-16th c. Fine for Amber after about 1600. Not before 1500. https://en.wikipedia.org/wiki/Indian_cuisine
+  - Potato, tomato: MED (weak) potato 17th c., tomato 18th c. or later; NOT FOUND for Rajasthan use. Leave out of village meals.
+  - Maize: HIGH grown by 1903. Not before 1500.
+  - Tobacco: MED from about 1600; HIGH imported by 1908.
+  - Tea: MED little drunk before the 1920s-30s campaigns. No village chai. https://www.deccanherald.com/features/tea-with-a-dash-of-unity-1170422.html
+  - Sugar: existed; jaggery for ordinary use (INF).
+  - Paper: MED Sanganer handmade paper by Kagzi families, brought or settled under Man Singh. https://site.outlookindia.com/traveller/regulars/rajasthan_the_paper_makers_of_sanganer/
+  - Marigold (Tagetes): MED from Mexico via Portuguese, 16th c. Avoid before 1600. https://livehistoryindia.com/story/living-culture/marigold-the-story-of-india-s-beloved-flower
+  - Glass: HIGH a telescope came from Lisbon in 1730 (see 9); mirror glass MED (see 17).
+  - Guns: cannon (1720); HIGH state still had old small guns and camel swivel guns c. 1905 [GAZ].
+  - Clocks: sundials, water clocks; NOT FOUND for mechanical clocks in common use. Keep them out before the 19th c.
+
+  Cloth (HIGH [RAJLOK], 1730s palace): ghagra, sari, blouse, dupatta, zari, mashru (silk-cotton), prints, pashmina shawl; cloth counted in thans and gaz. Turbans: NOT CHECKED.
+
+  Houses and light: HIGH sandstone, marble, limestone; mica-schist slabs for roofs [GAZ]. City gas lamps and, from 1874, piped water; before that wells and tanks, oil lamps (INF). [GAZ] Refuse tramway drawn by buffaloes (c. 1905).
+
+  Transport and post: camels, bullocks, carts; HIGH Rajputana-Malwa Railway; mails by camel and runner; opium merchants' heliograph to Shekhawati until about 1896; state post from about 1861. [GAZ]
+
+  Money and measures: HIGH state coins "Jharshahi" (mint mark a spray of six sprigs): gold mohur, rupee, smaller silver, copper; 102 Jharshahi rupees = 100 British in 1904. [GAZ] Annas and mohars in 1730s [RAJLOK]. Grain in seers per rupee; maund [GAZ]. Lakh. Time: ghati, pala.
+
+  Writing and language: HIGH Jaipuri/Dhundhari spoken; Persian, Sanskrit, Urdu taught; in 1901 only 4.7% of men and 0.1% of women literate; 11 girls' schools by 1904. [GAZ]
+
+  Not yet: before 1727 no Jaipur city; before 1799 no Hawa Mahal; before 1860s no photography at court; before 1876 no Albert Hall.
+
+  ## (B) Names
+
+  Women (attested in Jaipur records; none famous unless noted)
+  - HIGH [RAJLOK], Rajput daughters, 1720s-1760s, form "Bai X Kanwar": Vichitar, Laad, Laal, Amar, Kishan, Prem, Umaid, Maya, Achal, Dalail, Khushal, Sirdar, Jas, Sujan, Chandan.
+  - HIGH [RAJLOK], palace companions/servants, 18th-19th c.: Kesar, Jawahar, Mahtab, Manak, Bhurai, Pholai (the last two were powerful; better avoid as real persons), Rupa (a maid who became very powerful; same caution).
+  - HIGH Ram Sukee (photographed, c. 1860s-70s), sahapedia above.
+  - INF for village women, use the first element without title: Kesar, Rupa, Prem, Maya, Manak, Chandan, Laad, Amar. NOT FOUND: a register of commoner women's names.
+
+  Men
+  - HIGH [RAJLOK]: Fateh Kishen (priest), Mansaram (household steward), Gulam Singh (deputy), Baghichand (messenger), Jait Singh, Guman Singh, Devi Singh, Inder Singh, Sobhag Singh, Raghunath Singh, Ajab Singh, Nopal Singh, Bahadur Singh.
+  - MED court painters, 18th c. (search excerpt): Sahibram, Udai, Khusala, Sitaram, Hiranand. https://en.wikipedia.org/wiki/Ramji_(painter)
+  - MED 1666: Parkaldas, Kalyandas. 1900: Govind Ram, Madhav (silversmiths).
+  - HIGH bahurupiyas: Ramchandra (Jaipur), Hajari, Babulal (Mewar), study guide above. Do not reuse Hajari for a character like him.
+  - Titles: "Singh" for Rajput men mainly; traders and artisans use -chand, -ram, -das (INF).
+
+  ## Dynasty basics
+  - Name: Kachhwaha (Kachwaha) Rajputs; state of Amber, later Jaipur. Region Dhundhar, north-east Rajputana. HIGH [GAZ]
+  - Dates: from about 1100 (Dulha Rai at Dausa, c. 1128 [GAZ]; family lists give 11th c.) to 1949 (accession signed 7 April 1949, MED https://en.wikipedia.org/wiki/Jaipur_State).
+  - Capitals: Dausa; Khoh; Amber (c. 1150-1727); Jaipur (1727/28-1949).
+  - Rulers (MED, same page): Man Singh I 1589-1614; Jai Singh I (Mirza Raja) 1621-1667; Ram Singh I 1667-1688; Jai Singh II 1699-1743; Pratap Singh 1778-1803; Ram Singh II 1835-1880; Madho Singh II 1880-1922; Man Singh II 1922-1949.
+  - Tamil: கச்வாகா (Kachwaha); ஆம்பர் (Amber); ஜெய்ப்பூர் இராச்சியம் (Jaipur State). MED, as used on Tamil Wikipedia: https://ta.wikipedia.org/wiki/%E0%AE%9C%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AA%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D

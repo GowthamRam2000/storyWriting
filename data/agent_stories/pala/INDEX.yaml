@@ -1,0 +1,451 @@
+empire_id: pala-empire
+target_age: 13
+pack_law:
+- Period c. 750-1161 CE. Use Somapura, Nalanda, Vikramashila, Varendra, Suvarnadvipa; never modern country names
+  in the telling.
+- 'Kaivarta and Mahishya are living communities: no jokes about birth or trade.'
+- Atisha, Shantideva, Rama and Sita are revered by living people; legend is told as legend.
+- Money is cowries. No chilli, potato, tomato, maize, tobacco, paper or tea.
+stories:
+- file: 01_king_until_midnight.json
+  id: pala-king-until-midnight
+  title: King Until Midnight
+  subtitle: It was Uncle's turn, and he had only until dark
+  protagonist: Manju
+  supporting_names:
+  - Uncle Dulapa
+  - The stranger
+  setting: a frightened capital in Bengal before the first Pala king
+  teller: third-past
+  voice: an old tale told briskly, with a nervous man at the middle of it
+  premise: In the old tale every new king is dead by morning, and today it is the turn of Manju's uncle, who is
+    afraid of geese.
+  turn: with one day to do it in he turns out to be the best king they have ever had, and then somebody else is
+    king
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a man handing over a crown while still giving instructions
+  lasting_cost: the good he did in his one day goes down to somebody else's name
+  tone: comedy with a shiver
+  genre_tags:
+  - legend
+  - humor
+- file: 02_fifteen_thousand_shirts.json
+  id: pala-fifteen-thousand-shirts
+  title: Fifteen Thousand Shirts
+  subtitle: If you want to know the size of an army, count its washing
+  protagonist: Gauka
+  supporting_names:
+  - Singeka
+  - The man with the fishing rod
+  setting: a winter war camp on a river bank
+  teller: third-past
+  voice: brisk outdoor comedy, sleeves rolled up
+  premise: A spy is counting the army's washing, so the woman in charge of it makes nine hundred men look like fifteen
+    thousand.
+  turn: the king's own minister believes the number as well
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a very small army marching away to do the work of a large one
+  lasting_cost: the trick that saved them sends them off to a bigger war
+  tone: comedy with a sting
+  genre_tags:
+  - war
+  - humor
+- file: 03_what_have_you_come_for.json
+  id: pala-what-have-you-come-for
+  title: What Have You Come For?
+  subtitle: He had failed at the gate four times. The rice went straight in
+  protagonist: Janu
+  supporting_names:
+  - Umaduka
+  - The gatekeeper
+  setting: the gate and the kitchen of Vikramashila
+  teller: third-past
+  voice: patient and sly, a gate seen from both sides
+  premise: A young man who cannot get past the learned gatekeeper of a great monastery takes a job carrying in its
+    rice.
+  turn: he sees that he has been inside for four years
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a man in a gateway with a basket on his head and a question to answer
+  lasting_cost: whichever way he goes through that gate, he loses the other one
+  tone: wry
+  genre_tags:
+  - learning
+  - humor
+- file: 04_back_in_three_years.json
+  id: pala-back-in-three-years
+  title: Back in Three Years
+  subtitle: I gave you my word, and I am writing to explain
+  protagonist: Nagtso
+  supporting_names:
+  - Abbot Ratnakara
+  - The Master
+  setting: the road from Vikramashila over the snows
+  teller: letter-or-document
+  voice: one honest man's letters to the abbot he has made a promise to
+  premise: A Tibetan envoy promises the abbot of Vikramashila that he will bring back their best teacher in three
+    years, and writes to explain each delay.
+  turn: the last letter is to say that he cannot keep it, and there may be no one there to read it
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a letter sent to a man who may be dead, about another who is
+  lasting_cost: a promise broken by a man who meant every word of it
+  tone: tender
+  genre_tags:
+  - journey
+  - promise
+- file: 05_guard_it_like_your_child.json
+  id: pala-guard-it-like-your-child
+  title: Guard It Like Your Own Child
+  subtitle: The last page said so. He had six, so he knew how
+  protagonist: Singa the porter
+  supporting_names:
+  - Ladoka
+  - The copyist
+  setting: nine days of roads and rivers in Varendra
+  teller: third-present
+  voice: close to a large, simple, loving man
+  premise: A porter is given a holy book to carry, and told that its last page says to guard it like your own child,
+    and he does.
+  turn: he has to hand it over to a lady who shuts it in a chest
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a man rocking a bundle that is not there
+  lasting_cost: he has looked after something for nine days and must walk home without it
+  tone: warm comedy
+  genre_tags:
+  - journey
+  - books
+- file: 06_no_bigger_than_a_thumb.json
+  id: pala-no-bigger-than-a-thumb
+  title: No Bigger Than a Thumb
+  subtitle: I was only allowed to do the green
+  protagonist: Yekhoka
+  supporting_names:
+  - Master Subhadasa
+  - Father
+  setting: a painters' room by a monastery in Magadha
+  teller: first-child
+  voice: a small, exact, stubborn girl who notices edges
+  premise: A girl whose village has gone under the river mixes green for a painter of tiny pictures, and puts something
+    into one of them that she was not told to.
+  turn: her master has been doing the same thing for thirty years
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a book being tied shut
+  lasting_cost: the only picture of her home is in a book that nobody will open
+  tone: quiet
+  genre_tags:
+  - art
+  - childhood
+- file: 07_i_was_the_wax.json
+  id: pala-i-was-the-wax
+  title: I Was the Wax
+  subtitle: A father and a son, one statue, and I was in the middle
+  protagonist: the wax
+  supporting_names:
+  - Dhiman
+  - Bitpalo
+  setting: a casting shed in Varendra
+  teller: object-or-animal
+  voice: soft, sociable, knows it is going to be melted, speaks quickly
+  premise: A father and son who cannot agree about anything are shaping one wax figure between them, and it is the
+    wax that tells the story.
+  turn: it is the last thing on which both their thumbs were ever set, and it has to be melted out
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: warm wax running away in the dark
+  lasting_cost: the one thing that knew they were reconciled is the thing that is lost
+  tone: bright then dark
+  genre_tags:
+  - craft
+  - family
+- file: 08_the_wall_ran_out_of_gods.json
+  id: pala-the-wall-ran-out-of-gods
+  title: The Wall Ran Out of Gods
+  subtitle: They wanted two thousand pictures, all different
+  protagonist: the tile makers
+  supporting_names:
+  - Vatuka
+  - Dakka
+  - The brother in charge
+  setting: a tile yard beside the great temple at Somapura
+  teller: plural
+  voice: a yard full of potters, all talking about one old woman
+  premise: A gang making thousands of clay pictures for a temple runs out of ideas, and somebody's grandmother starts
+    telling them stories.
+  turn: she is forgetting the stories as fast as they make them, and nobody has kept the order
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: strangers making up a story from pictures in the wrong order
+  lasting_cost: two thousand pictures are left, and the stories that joined them are gone
+  tone: comedy with an ache
+  genre_tags:
+  - stories
+  - craft
+- file: 09_a_note_on_verse_thirty_five.json
+  id: pala-a-note-on-verse-thirty-five
+  title: A Note on Verse Thirty-Five
+  subtitle: Every line means two things. I am here to explain
+  protagonist: the commentator
+  supporting_names:
+  - Mother
+  - Bhima
+  setting: a scholar's desk at Ramavati
+  teller: letter-or-document
+  voice: dry learned notes that begin to tell the truth
+  premise: A scholar explains a poem in which every verse means two things, and the second meaning is a war that
+    he saw as a child.
+  turn: he will not explain the next verse, and he will not say why
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a page that stops
+  lasting_cost: half of a poem will never be understood again, and one man is to blame for it on purpose
+  tone: puzzle
+  genre_tags:
+  - mystery
+  - writing
+- file: 10_third_cousin_to_the_king.json
+  id: pala-third-cousin-to-the-king
+  title: Third Cousin to the King
+  subtitle: They had never met. That did not stop anybody
+  protagonist: Maneka
+  supporting_names:
+  - Nattuka
+  - The clerk
+  setting: a village on a bad road in Varendra
+  teller: third-past
+  voice: village comedy that turns serious in the last third
+  premise: When a distant cousin of the potter Maneka takes the throne, the whole district begins to bring him its
+    troubles.
+  turn: the throne changes hands again, and the village swears that he is nobody's cousin
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a man correcting a list that would have saved him
+  lasting_cost: he keeps his cousin and loses his house
+  tone: comedy, then courage
+  genre_tags:
+  - family
+  - courage
+- file: 11_the_tortoise_is_milked.json
+  id: pala-the-tortoise-is-milked
+  title: The Tortoise Is Milked
+  subtitle: He tried it. It cannot be done
+  protagonist: Bhusu
+  supporting_names:
+  - Jakhya
+  - Mother
+  - The singer
+  setting: a mud house on a mound in the rains
+  teller: third-present
+  voice: eye level with a literal-minded boy and his little sister
+  premise: A boy hears a singer's riddles and tries to do every one of them, starting with milking a tortoise.
+  turn: one of the riddles is about his own house
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a boy saying that he is full
+  lasting_cost: he knows now why his mother never sits down to eat
+  tone: funny, then not
+  genre_tags:
+  - childhood
+  - riddles
+- file: 12_a_hundred_beds.json
+  id: pala-a-hundred-beds
+  title: A Hundred Beds
+  subtitle: A king sent money for a hundred monks. One came
+  protagonist: Vira
+  supporting_names:
+  - Steward Karnabhadra
+  - Balavarman
+  setting: a new monastery at Nalanda
+  teller: third-past
+  voice: comedy of a very large, very clean, empty building
+  premise: A king from over the sea builds a splendid monastery at Nalanda for his monks, and only one of them ever
+    arrives.
+  turn: he fills it with everybody else, and so he can never leave it
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a ship's passenger who cannot find a bed
+  lasting_cost: he was only to stay for one winter
+  tone: comedy
+  genre_tags:
+  - monastery
+  - humor
+- file: 13_the_first_mouthful.json
+  id: pala-the-first-mouthful
+  title: The First Mouthful
+  subtitle: I have had one bite of everything and two bites of nothing
+  protagonist: Iddaka
+  supporting_names:
+  - Narayan Datta
+  - King Nayapala
+  setting: the royal kitchen of King Nayapala
+  teller: first-child
+  voice: a hungry expert with strong opinions on fish
+  premise: The boy who tastes the king's food is never allowed a second bite, until the king is put on gruel and
+    wants dinner described to him.
+  turn: he is so good at it that the king gets well
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a boy with one mouthful of something wonderful
+  lasting_cost: he had the king to himself for a month, and now he has only the spoon
+  tone: comedy
+  genre_tags:
+  - food
+  - humor
+- file: 14_to_come_to_the_point.json
+  id: pala-to-come-to-the-point
+  title: To Come to the Point
+  subtitle: I am going to tell you why the rice was late
+  protagonist: Duvajha
+  supporting_names:
+  - Apparika
+  - Old Muluka
+  setting: a husking yard at night, in the time after King Mahipala
+  teller: first-adult
+  voice: a talker who cannot keep to the subject, and knows exactly why
+  premise: A woman explaining why the wedding rice was not husked wanders off into everything else, because there
+    is one thing she does not want to say.
+  turn: she gets to the point
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a pestle beginning again
+  lasting_cost: her son is not coming back from the king's war
+  tone: funny, then sorrowful
+  genre_tags:
+  - family
+  - war
+- file: 15_the_island_that_belonged_to_us.json
+  id: pala-the-island-that-belonged-to-us
+  title: The Island That Belonged to Us
+  subtitle: And to them. That was the difficulty
+  protagonist: Shashi
+  supporting_names:
+  - Gramapati Dhano
+  - Bhadevi
+  - Officer Pushya
+  setting: new land in the middle of a wide river
+  teller: third-past
+  voice: a running quarrel seen from a boat
+  premise: The river throws up an island between two villages, and one side plants it with rice and the other side
+    plants it with mustard.
+  turn: it takes them three years to settle whose it is, and the river has not been told
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two villages in boats, looking at some water
+  lasting_cost: three harvests of quarrelling over what is not there
+  tone: comedy
+  genre_tags:
+  - river
+  - humor
+- file: 16_the_money_that_smelled.json
+  id: pala-the-money-that-smelled
+  title: The Money That Smelled
+  subtitle: You could tell who had paid whom with your eyes shut
+  protagonist: Muluki
+  supporting_names:
+  - Father Gopala the salt-seller
+  - Ganja
+  setting: a river market in Bengal
+  teller: third-past
+  voice: a detective story with a nose
+  premise: A cargo of badly cleaned cowries gets into the market, and suddenly everybody can smell where the money
+    has been.
+  turn: the smell leads to her own house
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a girl washing shells by the river at night
+  lasting_cost: she finds out what her father has been selling to feed them
+  tone: comedy with a sting
+  genre_tags:
+  - mystery
+  - market
+- file: 17_the_one_who_only_slept.json
+  id: pala-the-one-who-only-slept
+  title: The One Who Only Slept
+  subtitle: It was my joke. I built the chair
+  protagonist: Jaya
+  supporting_names:
+  - Bhusuku
+  - The old abbot
+  setting: Nalanda, about the time when the first Pala king was chosen
+  teller: first-adult
+  voice: an old monk owning up to something
+  premise: Some young monks at Nalanda build a very high seat, to make a fool of the laziest man in the house, and
+    ask him to preach from it.
+  turn: he does
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a man under an empty chair, listening
+  lasting_cost: he laughed at the one person he would have given anything to talk to
+  tone: legend, rueful
+  genre_tags:
+  - legend
+  - learning
+- file: 18_we_always_plough_round_it.json
+  id: pala-we-always-plough-round-it
+  title: We Always Plough Round It
+  subtitle: Nobody knows why. We will tell you what we do know
+  protagonist: the ploughmen
+  supporting_names:
+  - Gunamati
+  - Old Sabbai
+  setting: a village beside an old brick mound near Gaya
+  teller: plural
+  voice: a village answering a stranger's question, less and less certain
+  premise: A village tells how, on one night in bad times, its grandmothers helped an old nun to bury two hundred
+    and twenty-six bronze figures.
+  turn: the one who was to come back for them never did, and they have forgotten that there is anything there
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: an ox turning aside by itself
+  lasting_cost: two jars full of treasure are remembered only by a bend in a furrow
+  tone: mystery
+  genre_tags:
+  - secrets
+  - community
+- file: 19_under_the_landing.json
+  id: pala-under-the-landing
+  title: Under the Landing
+  subtitle: I know them all by their feet
+  protagonist: the crocodile
+  supporting_names:
+  - Tejoka
+  - Old Dhana the ferryman
+  setting: under a timber landing on a wide river
+  teller: object-or-animal
+  voice: an old mugger, patient, dry, not nearly as fierce as she says
+  premise: For forty years a crocodile has lived under a landing stage, listening to people say goodbye.
+  turn: she has been keeping count of the ones who do not come back
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a crocodile not taking a goat
+  lasting_cost: she waits for a pair of feet that will not come
+  tone: dry and tender
+  genre_tags:
+  - animals
+  - river
+- file: 20_as_khona_says.json
+  id: pala-as-khona-says
+  title: As Khona Says
+  subtitle: Old women believed it. So she made up some more
+  protagonist: Gangi
+  supporting_names:
+  - Grandfather Sevadhara
+  - Uddaka
+  setting: a farming village at the end of the dry season
+  teller: third-past
+  voice: quick, cheeky, with a proverb in every quarrel
+  premise: A girl who is tired of losing arguments finds that anything will be believed if you say that wise Khona
+    said it.
+  turn: the village sows its rice by one that she made up
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an old woman beaten with her own proverb
+  lasting_cost: a field of seed is lost, and nobody ever finds out why
+  tone: comedy
+  genre_tags:
+  - humor
+  - farming

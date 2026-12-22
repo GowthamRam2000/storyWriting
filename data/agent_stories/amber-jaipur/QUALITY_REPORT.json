@@ -1,0 +1,347 @@
+{
+  "empire_id": "amber-jaipur",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_third_urn.json",
+      "id": "amber-jaipur-the-third-urn",
+      "title": "The Third Urn",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        258,
+        291,
+        281,
+        265,
+        279,
+        322
+      ],
+      "total_words": 1696,
+      "issues": []
+    },
+    {
+      "file": "02_somebody_up_there.json",
+      "id": "amber-jaipur-somebody-up-there",
+      "title": "Somebody Up There",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        284,
+        314,
+        266,
+        288,
+        296,
+        335
+      ],
+      "total_words": 1783,
+      "issues": []
+    },
+    {
+      "file": "03_where_the_shadow_stops.json",
+      "id": "amber-jaipur-where-the-shadow-stops",
+      "title": "Where the Shadow Stops",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        272,
+        284,
+        250,
+        281,
+        288,
+        309
+      ],
+      "total_words": 1684,
+      "issues": []
+    },
+    {
+      "file": "04_our_pond.json",
+      "id": "amber-jaipur-our-pond",
+      "title": "Our Pond",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        280,
+        327,
+        270,
+        309,
+        291,
+        325
+      ],
+      "total_words": 1802,
+      "issues": []
+    },
+    {
+      "file": "05_the_door_with_the_onion.json",
+      "id": "amber-jaipur-the-door-with-the-onion",
+      "title": "The Door with the Onion",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        268,
+        273,
+        285,
+        263,
+        279,
+        327
+      ],
+      "total_words": 1695,
+      "issues": []
+    },
+    {
+      "file": "06_it_has_to_be_the_toe.json",
+      "id": "amber-jaipur-it-has-to-be-the-toe",
+      "title": "It Has to Be the Toe",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        266,
+        275,
+        252,
+        294,
+        273,
+        363
+      ],
+      "total_words": 1723,
+      "issues": []
+    },
+    {
+      "file": "07_a_white_cat.json",
+      "id": "amber-jaipur-a-white-cat",
+      "title": "A White Cat",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        202,
+        272,
+        288,
+        293,
+        243,
+        315
+      ],
+      "total_words": 1613,
+      "issues": []
+    },
+    {
+      "file": "08_hold_still.json",
+      "id": "amber-jaipur-hold-still",
+      "title": "Hold Still",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        310,
+        267,
+        250,
+        282,
+        319,
+        305
+      ],
+      "total_words": 1733,
+      "issues": []
+    },
+    {
+      "file": "09_things_wrong_with_the_sea.json",
+      "id": "amber-jaipur-things-wrong-with-the-sea",
+      "title": "Things Wrong with the Sea",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        249,
+        280,
+        297,
+        307,
+        263,
+        298
+      ],
+      "total_words": 1694,
+      "issues": []
+    },
+    {
+      "file": "10_a_very_quiet_baby.json",
+      "id": "amber-jaipur-a-very-quiet-baby",
+      "title": "A Very Quiet Baby",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        304,
+        233,
+        280,
+        294,
+        292,
+        332
+      ],
+      "total_words": 1735,
+      "issues": []
+    },
+    {
+      "file": "11_the_heaviest_sweets_in_agra.json",
+      "id": "amber-jaipur-the-heaviest-sweets-in-agra",
+      "title": "The Heaviest Sweets in Agra",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        286,
+        298,
+        283,
+        288,
+        289,
+        377
+      ],
+      "total_words": 1821,
+      "issues": []
+    },
+    {
+      "file": "12_the_kite_that_cut_the_kings.json",
+      "id": "amber-jaipur-the-kite-that-cut-the-kings",
+      "title": "The Kite That Cut the King's",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        309,
+        292,
+        259,
+        284,
+        289,
+        337
+      ],
+      "total_words": 1770,
+      "issues": []
+    },
+    {
+      "file": "13_a_flower_with_a_bite_out_of_it.json",
+      "id": "amber-jaipur-a-flower-with-a-bite-out-of-it",
+      "title": "A Flower with a Bite Out of It",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        282,
+        315,
+        285,
+        307,
+        276,
+        331
+      ],
+      "total_words": 1796,
+      "issues": []
+    },
+    {
+      "file": "14_the_wrong_moneylender.json",
+      "id": "amber-jaipur-the-wrong-moneylender",
+      "title": "The Wrong Moneylender",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        314,
+        267,
+        300,
+        325,
+        307,
+        320
+      ],
+      "total_words": 1833,
+      "issues": []
+    },
+    {
+      "file": "15_the_small_flag.json",
+      "id": "amber-jaipur-the-small-flag",
+      "title": "The Small Flag",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        317,
+        291,
+        326,
+        293,
+        294,
+        343
+      ],
+      "total_words": 1864,
+      "issues": []
+    },
+    {
+      "file": "16_not_the_steps_you_came_by.json",
+      "id": "amber-jaipur-not-the-steps-you-came-by",
+      "title": "Not the Steps You Came By",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        282,
+        295,
+        321,
+        300,
+        289,
+        364
+      ],
+      "total_words": 1851,
+      "issues": []
+    },
+    {
+      "file": "17_one_of_them_is_crooked.json",
+      "id": "amber-jaipur-one-of-them-is-crooked",
+      "title": "One of Them Is Crooked",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        321,
+        253,
+        281,
+        317,
+        305,
+        364
+      ],
+      "total_words": 1841,
+      "issues": []
+    },
+    {
+      "file": "18_he_stacked_them_nicely.json",
+      "id": "amber-jaipur-he-stacked-them-nicely",
+      "title": "He Stacked Them Nicely",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        258,
+        289,
+        319,
+        319,
+        343,
+        329
+      ],
+      "total_words": 1857,
+      "issues": []
+    },
+    {
+      "file": "19_the_year_of_fifty_six.json",
+      "id": "amber-jaipur-the-year-of-fifty-six",
+      "title": "The Year of Fifty-Six",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        339,
+        313,
+        272,
+        296,
+        349,
+        344
+      ],
+      "total_words": 1913,
+      "issues": []
+    },
+    {
+      "file": "20_the_voice_of_amar_singh.json",
+      "id": "amber-jaipur-the-voice-of-amar-singh",
+      "title": "The Voice of Amar Singh",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        329,
+        294,
+        269,
+        323,
+        238,
+        381
+      ],
+      "total_words": 1834,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

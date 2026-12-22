@@ -145,6 +145,51 @@ const MOTIFS: Record<string, ReactNode> = {
       <circle cx="16.400" cy="21.500" r="1.500" {...solid} />
     </>
   ),
+  // The crossing circles painted on Harappan jars.
+  "indus-valley": (
+    <>
+      <circle cx="0" cy="12" r="12" />
+      <circle cx="24" cy="12" r="12" />
+      <circle cx="12" cy="0" r="12" />
+      <circle cx="12" cy="24" r="12" />
+      <circle cx="12" cy="12" r="1.800" {...solid} />
+    </>
+  ),
+  // Marks struck on the first silver: a sun, a six-armed wheel, hills.
+  "mahajanapadas": (
+    <>
+      <circle cx="6.500" cy="6" r="2.300" {...solid} />
+      <path d="M6.500 1v1.300M6.500 9.700V11M1.500 6h1.300M10.200 6h1.300M3 2.500l.9.9M9.100 8.600l.9.9M3 9.500l.9-.9M9.100 3.400l.9-.9" strokeWidth="1.2" />
+      <path d="M17.500 7.500v9M13.600 9.700l7.800 4.600M13.600 14.300l7.800-4.600" />
+      <circle cx="17.500" cy="12" r="1.800" {...solid} />
+      <path d="M2 22c0-5 5-5 5 0 0-5 5-5 5 0ZM4.500 18c0-4 5-4 5 0" />
+    </>
+  ),
+  // Timber beam-ends, copied in stone along the eaves at Aihole.
+  "chalukya-empire": (
+    <>
+      <path d="M2 1h20M2 23h20" />
+      <path d="M5 5h6v6H5ZM13 13h6v6h-6Z" {...solid} />
+      <path d="M13 5h6v6h-6ZM5 13h6v6H5Z" />
+    </>
+  ),
+  // Lotus petals from the borders of a painted palm leaf.
+  "pala-empire": (
+    <>
+      <path d="M12 1c5 4 5 8 0 11-5-3-5-7 0-11Z" {...solid} />
+      <path d="M12 12C6 12 3 9 2.500 4 7 5 10 7 12 12ZM12 12c6 0 9-3 9.500-8C17 5 14 7 12 12Z" />
+      <path d="M12 12v12M12 19c-3 0-5-1-6-4M12 19c3 0 5-1 6-4" />
+    </>
+  ),
+  // The five-petalled booti of a Sanganer printing block.
+  "amber-jaipur": (
+    <>
+      {[0, 72, 144, 216, 288].map((a) => (
+        <path key={a} d="M12 9.500c-3-3-2.500-6 0-7.500 2.500 1.500 3 4.500 0 7.500Z" transform={`rotate(${a} 12 9.500)`} {...solid} />
+      ))}
+      <path d="M12 16v8M12 21c-3 .5-5-.5-6-3 3-.5 5 .5 6 3ZM12 21c3 .5 5-.5 6-3-3-.5-5 .5-6 3Z" />
+    </>
+  ),
   // Phulkari stitches.
   "sikh-empire": (
     <>
