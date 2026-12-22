@@ -17,19 +17,19 @@ shelf_bans:
 - the word eleven, "as though", "a sort of"
 - goats in more than three stories
 axis_table:
-- 01 | girl who leads a street gang | a small brother is stuck in the barrel of the biggest gun in Lahore | enemies are useful when you have one problem | farce | a gun with no fight left round it
+- 01 | the small brother in the gun, telling it himself | a small brother is stuck in the barrel of the biggest gun in Lahore | enemies are useful when you have one problem | farce | a gun with no fight left round it
 - 02 | new foot soldier, telling it himself | a regiment is drilled in French, which nobody speaks | obedience without understanding | farce | an old man dancing by himself
 - 03 | girl who calls the pattern to the weavers | a message is hidden where only one man will read it | a secret kept in public | tense | a patch of blue nobody ordered
 - 04 | ferry contractor's sharp daughter | holy men cross free, so everybody becomes holy | a rule meets the public | farce | one man who pays
 - 05 | girl with a wedding cloth in the making | what is sewn all day is undone every night | love says no by moonlight | wry | a flower left open
-- 06 | foreign officer's errand boy | a contract demands a beard the man cannot grow | dignity held on with glue | farce | a goat at a parade
+- 06 | the foreign officer, in letters to his sister | a contract demands a beard the man cannot grow | dignity held on with glue | farce | a goat at a parade
 - 07 | farm boy guarding a sealed heap | the grain may not be moved until the officer has come, and the rain will not wait | law against weather | tense | a roof with a hole in the shape of a village
 - 08 | salt-cutter's girl | lost in a mine with a blind pony who is not | knowing beats seeing | adventure | a pony standing at the light
 - 09 | money-changer's daughter | a false coin goes round the city and nobody will own to it | a small cheat has a long road | farce | a coin nailed to a counter
 - 10 | kitchen girl in a free kitchen | someone secretly does the worst job every night | shame looking for work | mystery | one pot left dirty
-- 11 | boastful farm boy, telling it himself | a boy lifts a calf every day while it grows | a promise gets heavier | tall-tale | a roof that says moo
+- 11 | the whole village, which bet on him | a boy lifts a calf every day while it grows | a promise gets heavier | tall-tale | a roof that says moo
 - 12 | letter-reader's granddaughter | the man who reads everybody's letters has been improving them | kind lies have readers too | tender | a letter read exactly
-- 13 | village boy with a small shed | five enormous horses have to stay the night | a present is somebody's dinner | funny | a hoofprint used as a bath
+- 13 | village boy who can write, in a claim form | five enormous horses have to stay the night | a present is somebody's dinner | funny | a hoofprint used as a bath
 - 14 | portrait-painter's apprentice | every sitter is painted from his good side | flattery leaves a hole | wry | a face looking straight at you
 - 15 | tea-house keeper's daughter | two feuding families come on the same day | peace by good housekeeping | tense | two cups drying
 - 16 | horse-groom's niece | one good horse must pass the muster nine times | loyalty painted on | farce | a horse that has to be washed
@@ -42,9 +42,9 @@ stories:
   id: sikh-the-boy-in-the-gun
   title: The Boy in the Gun
   subtitle: He went in head first. The general was coming at noon
-  protagonist: Ratni
+  protagonist: Chanda
   supporting_names:
-  - Chanda
+  - Ratni
   - Jodh
   - Waryam
   setting: the Delhi Gate of Lahore, where the great old gun lies
@@ -53,10 +53,14 @@ stories:
   - humor
   - city
   - friendship
+  teller: first-child
+  voice: "a very small literal spy who mostly hears and feels things, and reports them"
+  turn: "the peace is worse than the war, so the smallest one starts it again"
+  ending_move: joke-turn
   premise: Two gangs of children fight every day over who is king of the great gun. Then Ratni's little brother crawls down the barrel and cannot get out.
-  ending_signature: a gun with no fight left round it
+  ending_signature: a rotten melon in two halves
   who_is_wrong: Ratni, who dared him
-  lasting_cost: the war is over, and it was the best thing they had
+  lasting_cost: the gun will never fire, and he has made two enemies
 - file: 02_the_word_for_stop.json
   id: sikh-the-word-for-stop
   title: The Word for Stop
@@ -71,6 +75,10 @@ stories:
   - humor
   - army
   - family
+  teller: first-adult
+  voice: "an old soldier dictating, with orders to the scribe"
+  turn: "the word that nobody could teach is one that they all knew"
+  ending_move: keeps-silent
   premise: Dal joins the new foot regiments, where all the orders are in French. He learns forward, left and right. The day his grandfather comes to watch, nobody knows how to stop.
   ending_signature: an old man dancing by himself
   who_is_wrong: the whole regiment, politely
@@ -90,6 +98,10 @@ stories:
   - craft
   - family
   - secrets
+  teller: third-past
+  voice: "tense, sees in threads and counts"
+  turn: "the wrong blue in a border is a message"
+  ending_move: misses-it
   premise: Nobody may leave the loom-house while he owes the master money. Posh calls out the pattern to the weavers, and she has thought of a way to write to her brother.
   ending_signature: a patch of blue nobody ordered
   who_is_wrong: the master, and a debt that never gets smaller
@@ -109,6 +121,10 @@ stories:
   - humor
   - river
   - money
+  teller: third-past
+  voice: "sharp about money"
+  turn: "the one real holy man insists on paying"
+  ending_move: changed-habit
   premise: By old custom a holy man pays nothing on the ferry. When the toll goes up, the whole road discovers religion, and Nuri has to tell the true ones from the false.
   ending_signature: one man who pays
   who_is_wrong: everyone who put on ashes, and Nuri, once
@@ -128,6 +144,10 @@ stories:
   - family
   - craft
   - growing-up
+  teller: third-past
+  voice: "wry, moonlit"
+  turn: "the grandmother has been in on it from the first night"
+  ending_move: passes-on
   premise: When the flowered shawl is finished, Jiuni will have to be married. So every night she takes out what her grandmother sewed by day.
   ending_signature: a flower left open
   who_is_wrong: Jiuni, about who knows what
@@ -147,10 +167,14 @@ stories:
   - humor
   - army
   - animals
+  teller: letter-or-document
+  voice: "a stiff, vain, brave man writing home, who says he is well when he is not"
+  turn: "the man who can admit to a false beard can at last say what happened at the bridge"
+  ending_move: speaks-out
   premise: Every foreign officer must swear not to shave. Colonel Bonnet has kept his oath for a year and has nine hairs to show for it. Miran knows somebody with a goat.
-  ending_signature: a goat at a parade
+  ending_signature: a man who had stopped singing
   who_is_wrong: Miran, about how long glue lasts
-  lasting_cost: the best job he ever had
+  lasting_cost: his sister will read how her husband died
 - file: 07_nobody_may_touch_the_wheat.json
   id: sikh-nobody-may-touch-the-wheat
   title: Nobody May Touch the Wheat
@@ -166,8 +190,12 @@ stories:
   - farming
   - weather
   - village
+  teller: third-past
+  voice: "folk-tale plain, talks about mud as if it were people"
+  turn: "the village gives its own roofs to keep the grain dry"
+  ending_move: misses-it
   premise: The harvest is sealed until the tax clerk has seen it, and the clerk is three days late. Bhagta can see the storm. To touch the heap is a crime.
-  ending_signature: a roof with a hole in the shape of a village
+  ending_signature: a wall of hands with one place kept
   who_is_wrong: the rule, and the man who hides behind it
   lasting_cost: every roof in the village
 - file: 08_when_the_lamps_went_out.json
@@ -184,6 +212,10 @@ stories:
   - adventure
   - animals
   - courage
+  teller: third-past
+  voice: "dark, by touch and echo"
+  turn: "the blind pony is the only one who can see"
+  ending_move: repairs
   premise: The old blind pony is to be sold because she is no use. That same day the roof comes down between Rajji's father and the way out, and every lamp goes with it.
   ending_signature: a pony standing at the light
   who_is_wrong: the men who could see
@@ -203,6 +235,10 @@ stories:
   - humor
   - money
   - city
+  teller: object-or-animal
+  voice: "a lead coin, rueful about its own character"
+  turn: "everybody who cursed the coin had passed it on"
+  ending_move: changed-habit
   premise: Ishri takes one false rupee by mistake, and passes it on. So does the next person. By evening it has been round the whole of Lahore, and it is coming home.
   ending_signature: a coin nailed to a counter
   who_is_wrong: everybody, one after another
@@ -222,8 +258,12 @@ stories:
   - mystery
   - food
   - kindness
+  teller: third-past
+  voice: "a kitchen's, busy, full of proverbs"
+  turn: "the man she caught is a lord with something to be sorry for"
+  ending_move: keeps-silent
   premise: Forty black pots are left to soak each night, and each morning they are shining. Everyone says that it is a miracle. Rupo says that miracles do not leave a wet footprint.
-  ending_signature: one pot left dirty
+  ending_signature: thirty-nine black pots and one clean
   who_is_wrong: Rupo, who thinks finding out is the same as helping
   lasting_cost: he never comes again
 - file: 11_the_buffalo_on_the_roof.json
@@ -240,6 +280,10 @@ stories:
   - humor
   - animals
   - family
+  teller: plural
+  voice: "a village that bet on it and will not quite own up"
+  turn: "the way up was never the difficulty"
+  ending_move: misses-it
   premise: 'Gurdit reads his own fortune: if you carry a calf upstairs every day, you will be strong enough to carry a cow. Nobody tells him about coming down.'
   ending_signature: a roof that says moo
   who_is_wrong: Gurdit, and all who bet on him
@@ -259,6 +303,10 @@ stories:
   - words
   - family
   - secrets
+  teller: third-past
+  voice: "tender, reads between lines"
+  turn: "the widow liked the wrong letter better"
+  ending_move: misses-it
   premise: Jan's grandfather reads letters aloud for people who cannot. Now that she has learned to read, she looks over his shoulder.
   ending_signature: a letter read exactly
   who_is_wrong: her grandfather for thirty years, and Jan for one afternoon
@@ -278,10 +326,14 @@ stories:
   - humor
   - animals
   - village
+  teller: letter-or-document
+  voice: "an official claim form that keeps being interrupted by what really happened"
+  turn: "the money comes and there is nothing to buy with it"
+  ending_move: gives-up
   premise: Five of the largest horses in the world are on their way to Lahore as a present from another king. They get off the boat at Dial's village, hungry.
-  ending_signature: a hoofprint used as a bath
+  ending_signature: a bundle of grass and one bean
   who_is_wrong: kings, on the whole
-  lasting_cost: a winter without straw
+  lasting_cost: eight pairs of bullocks, and half the fields unsown
 - file: 14_the_good_side.json
   id: sikh-the-good-side
   title: The Good Side
@@ -297,6 +349,10 @@ stories:
   - art
   - truth
   - craft
+  teller: third-past
+  voice: "wry, an apprentice's eye"
+  turn: "the truthful portrait is the one that is kept"
+  ending_move: speaks-out
   premise: Kesar's master paints everybody from the better side. Then a soldier with half a face comes in, and asks to be painted from the front.
   ending_signature: a face looking straight at you
   who_is_wrong: the master, out of kindness
@@ -316,14 +372,18 @@ stories:
   - feud
   - family
   - courage
+  teller: first-adult
+  voice: "a street storyteller charging by the cushion"
+  turn: "the feud may not enter by either door"
+  ending_move: left-open
   premise: Two families have been at war for thirty years, and both like Saidu's tea. He keeps them on different days. Then there is an eclipse, and somebody loses count.
-  ending_signature: two cups drying
+  ending_signature: a story begun again for two sides at once
   who_is_wrong: two old men, about a goat
   lasting_cost: the door that has to be bricked up
 - file: 16_nine_men_one_horse.json
   id: sikh-nine-men-one-horse
   title: Nine Men, One Horse
-  subtitle: He was inspected nine times, and he passed them all
+  subtitle: He was inspected nine times, and he never forgot it
   protagonist: Bibo
   supporting_names:
   - Chuhar
@@ -336,10 +396,14 @@ stories:
   - humor
   - animals
   - army
+  teller: third-past
+  voice: "racing, breathless behind a hedge"
+  turn: "the horse remembers the trick and gives them away"
+  ending_move: passes-on
   premise: Every horseman must show a sound horse or lose his pay. Uncle Chuhar's troop has nine men and, just at present, one horse. Bibo has charge of the paint.
-  ending_signature: a horse that has to be washed
+  ending_signature: a small boy who wants to be painted too
   who_is_wrong: the troop, and a clerk who can count
-  lasting_cost: the horse, who is noticed
+  lasting_cost: half a year's pay, and the horse belongs to somebody else
 - file: 17_keep_blowing.json
   id: sikh-keep-blowing
   title: Keep Blowing
@@ -354,6 +418,10 @@ stories:
   - adventure
   - river
   - courage
+  teller: third-present
+  voice: "bodily, short of breath"
+  turn: "the one who always shouts has to be listened to"
+  ending_move: changed-habit
   premise: You cross the Indus lying on a blown-up buffalo skin. Half-way over, with a stranger's baby on her back, Bhari hears a small hiss.
   ending_signature: a sister who stops to listen
   who_is_wrong: her brother, who saw the hole
@@ -373,6 +441,10 @@ stories:
   - humor
   - festival
   - rivalry
+  teller: third-past
+  voice: "bright, up on the roofs"
+  turn: "the unbeatable string meets itself"
+  ending_move: speaks-out
   premise: On the day of the yellow kites, two rich rivals each believe that they have bought the only string that cannot be cut. Both of them bought it from Fatima's father.
   ending_signature: a kite nobody is holding
   who_is_wrong: her father, who cannot say no
@@ -391,8 +463,12 @@ stories:
   - humor
   - food
   - friendship
+  teller: third-past
+  voice: "deadpan about large appetites"
+  turn: "he comes back to pay what everybody else had forgiven"
+  ending_move: joke-turn
   premise: The blue-clad warriors take what they like in the bazaar and nobody argues. One sits down in Sinni's father's shop and stays for nineteen days.
-  ending_signature: a heavy steel ring on a sweet-shop nail
+  ending_signature: one anna still owing
   who_is_wrong: the whole street, about what he is waiting for
   lasting_cost: he pays, and it is too much
 - file: 20_a_crumb_of_gold.json
@@ -410,6 +486,10 @@ stories:
   - mystery
   - craft
   - friendship
+  teller: third-past
+  voice: "hushed, suspicious of everyone"
+  turn: "every one of them had some gold on him"
+  ending_move: changed-habit
   premise: The gold for the great shrine is counted leaf by leaf. One leaf is missing, and only four people were in the room.
   ending_signature: a speck that only shows at sunset
   who_is_wrong: four honest people, about one another

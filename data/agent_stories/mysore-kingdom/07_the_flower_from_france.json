@@ -10,10 +10,10 @@
     "palace"
   ],
   "target_age": 13,
-  "qa_score": 0.9,
+  "qa_score": 0.8,
   "qa_feedback": "Independent cold reader: 9.0/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
   "generation_status": "completed",
-  "revision_count": 1,
+  "revision_count": 2,
   "memory": {
     "protagonist_role": "garden boy",
     "main_setting": "the sultan's garden at Bangalore, about 1789",
@@ -27,13 +27,13 @@
   "pages": [
     {
       "number": 1,
-      "content": "It came from the King of France, and it was the size of a peppercorn, and they'd lost the label.\n\nThere had been thirty-six packets in the box. The sultan had written to Paris for them himself. He wanted everything for his garden at Bangalore, roses and cypresses and things to smell, and the King had sent him the best that there were. They'd been round the Cape in a storm. When the head gardener lifted off the lid, there was a lot of sea in there, and the names had all come off and turned into soup.\n\n\"Well, one of these is a lily,\" said Govinda. He was looking at the soup. \"One's a tulip. It says so here, or it might be 'turnip'.\"\n\nHe was the head gardener, and he'd been there since there was a garden. He was old and slow, with earth in all his wrinkles. Mari was the boy. He was twelve, and he did the watering. They planted everything, in thirty-six pots, and put them in the shade, and hoped.\n\nThirty-five of them died. They didn't care for the heat. But in the thirty-sixth pot there was one little green ear, and after a week it had two.\n\n\"This is it,\" said Govinda in a whisper. \"This is the one, whatever it is.\" And Mari was sent running for the superintendent.",
-      "word_count": 231
+      "content": "It came from the King of France, and it was the size of a peppercorn, and they'd lost the label.\n\nThere had been thirty-six packets in the box. The sultan had sent all the way to Paris for them. He wanted everything for his garden at Bangalore, roses and cypresses and things to smell, and the King had sent him the best that there were. They'd been round the Cape in a storm. When the head gardener lifted off the lid, there was a lot of sea in there, and the names had all come off and turned into soup. There had been two French gardeners to go with it. They'd got as far as Pondicherry, and lain down, and said that they weren't coming any farther.\n\n\"Well, one of these is a lily,\" said Govinda. He was looking at the soup. \"One's a tulip. It says so here, or it might be 'turnip'.\"\n\nHe was the head gardener, and he'd been there since there was a garden. He was old and slow, with earth in all his wrinkles. Mari was the boy. He was twelve, and he did the watering. They planted everything, in thirty-six pots, and put them in the shade, and hoped.\n\nThirty-five of them died. They didn't care for the heat. But in the thirty-sixth pot there was one little green ear, and after a week it had two.\n\n\"This is it,\" said Govinda in a whisper. \"This is the one, whatever it is.\" And Mari was sent running for the superintendent.",
+      "word_count": 260
     },
     {
       "number": 2,
-      "content": "I'll have to tell you about Lallu Sahib. He was the superintendent of the garden. He'd never planted anything himself. He came from the palace, and he wore white gloves, and he was a very fine speaker.\n\n\"Consider,\" said Lallu, walking round the pot. \"One king sends to another king. Does he send him something common? He does not! There were thirty-six, and this one alone was strong enough to live. It is the *lion* among them.\" He bent down as far as his coat would let him. \"What colour will it be?\"\n\n\"It hasn't said, sahib,\" said Govinda.\n\n\"Red,\" said Lallu. \"I should think that it'll be red.\"\n\nIt couldn't be left in a pot. It must have the best place in the whole garden, the round bed in front of the pavilion, where all the paths meet. There was something in it already. It was jasmine. It was the old thick kind, that climbs, and Govinda had planted it on the day that he was married. He used to pick one flower off it every evening to take home to his wife. She'd been dead for four years, and he still did, and put it in a cup.\n\n\"Have that out,\" said Lallu.\n\n\"It's a good jasmine, sahib,\" said Govinda.\n\n\"There's jasmine everywhere!\" said Lallu. \"Have you got another flower from the King of France?\"\n\nSo they dug it up. Govinda did it. He wouldn't let Mari help him. It took him a whole day, for the roots went down such a long way.",
-      "word_count": 257
+      "content": "The superintendent of the garden was called Lallu Sahib. He'd never planted anything himself. He came from the palace, and he wore white gloves, and he was a very fine speaker.\n\n\"Consider,\" said Lallu, walking round the pot. \"One king sends to another king. Does he send him something common? He does not! There were thirty-six, and this one alone was strong enough to live. It is the *lion* among them.\" He bent down as far as his coat would let him. \"What colour will it be?\"\n\n\"It hasn't said, sahib,\" said Govinda.\n\n\"Red,\" said Lallu. \"I should think that it'll be red.\"\n\nIt couldn't be left in a pot. It must have the best place in the whole garden, the round bed in front of the pavilion, where all the paths meet. There was something in it already. It was jasmine. It was the old thick kind, that climbs, and Govinda had planted it on the day that he was married. He used to pick one flower off it every evening to take home to his wife. She'd been dead for four years, and he still did, and put it in a cup.\n\n\"Have that out,\" said Lallu.\n\n\"It's a good jasmine, sahib,\" said Govinda.\n\n\"There's jasmine everywhere!\" said Lallu. \"Have you got another flower from the King of France?\"\n\nSo they dug it up. Govinda did it. He wouldn't let Mari help him. It took him a whole day, for the roots went down such a long way.",
+      "word_count": 251
     },
     {
       "number": 3,
@@ -52,20 +52,22 @@
     },
     {
       "number": 6,
-      "content": "The only one who hadn't laughed was Lallu. He came and found Govinda when it was getting dark. He'd taken off the coat. He stood about with his hands behind his back.\n\n\"You knew,\" he said. \"Didn't you?\"\n\n\"No, sahib,\" said Govinda. \"I never saw one before. I did think that it was a funny way for a flower to go on.\"\n\n\"You might have said so.\"\n\n\"You'd told them that it was red,\" said the old man. He was not being rude. He was only explaining how it had been.\n\nLallu Sahib looked at the round bed. There was a stump in the middle of it, and some trodden earth. The sentry had gone home and left his drum. \"You can put it back now,\" he said. \"The jasmine. I'll have it put in writing. It shall be there for ever.\"\n\n\"That's kind of you, sahib,\" said Govinda.\n\nHe didn't say any more than that. It was Mari who knew that there wasn't any jasmine to put back. They had planted it over by the wall, on the day that they'd dug it up. They'd given it dung, and shade, and Mari had carried water to it in his hands when nobody was looking. It hadn't got one leaf on it. You can't move them, not when they're as old as that. He'd said so himself, when he was digging, but only to the jasmine.\n\nThere are cabbages all over Bangalore these days. They do very well there. You can see them going in to market of a morning, whole carts of them, squeaking. But nobody ever did put anything in the round bed. Mari raked it. And in the evenings, when they'd locked up the tools, the old man used to go that way round, as he always had, on his way home to his supper. He'd stop there for a moment and put out his hand. Then he would remember, and wipe it down his side, as if it had only been to brush off a fly.",
-      "word_count": 340
+      "content": "The only one who hadn't laughed was Lallu. He came and found Govinda when it was getting dark. He'd taken off the coat. He stood about with his hands behind his back.\n\n\"You knew,\" he said. \"Didn't you?\"\n\n\"No, sahib,\" said Govinda. \"I never saw one before. I did think that it was a funny way for a flower to go on.\"\n\n\"You might have said so.\"\n\n\"You'd told them that it was red,\" said the old man. He was not being rude. He was only explaining how it had been.\n\nLallu Sahib looked at the round bed. There was a stump in the middle of it, and some trodden earth. The sentry had gone home and left his drum. \"You can put it back now,\" he said. \"The jasmine. I'll have it put in writing. It shall be there for ever.\"\n\n\"That's kind of you, sahib,\" said Govinda.\n\nHe didn't say any more than that. He never would have. It was Mari who said it.\n\n\"It's dead, sahib,\" said Mari.\n\nHe hadn't known that he was going to. They had planted it over by the wall, on the day that they'd dug it up. They'd given it dung, and shade, and he had carried water to it in his hands when nobody was looking. \"It hasn't got one leaf on it,\" he said. \"You can't move them when they're as old as that. He told you it was a good one. He planted it when he got *married*.\"\n\n\"That'll do, boy,\" said Govinda.\n\nLallu Sahib didn't make a speech. He opened his mouth, and there wasn't one in there. He looked at the old man's hands. Then he went away, and he forgot his coat.\n\nThey didn't see him for three days. People did talk of it, in the town. They said that the superintendent of the garden was going from door to door, in the lanes behind the market, with no gloves on, looking over people's walls. He'd been bitten by a goose. He kept on asking everyone the same thing. Had they known a gardener's wife? Had she ever given anybody a cutting?\n\nOn the fourth morning he came in at the gate, walking very carefully. He was carrying his good hat in front of him in both hands, and it was full of earth.\n\n\"There's a potter's widow,\" said Lallu. He was out of breath, and he had mud up to the knees. \"By the tank. She says that your wife gave it to her, the year of the floods. It's all over her roof. It's the same one. I made her swear to it.\" He held out the hat. There was a twig in it, about as long as a finger. It had three leaves.\n\nGovinda looked at it. He bent down, and he put his nose to it, though there was nothing there yet to smell.\n\n\"It'll be six or seven years,\" he said. \"Before there's enough for picking.\"\n\nHe was seventy. They both of them knew it.\n\n\"Well, then,\" said Lallu Sahib, and his voice cracked. \"We'd better not stand about.\" He got down on his knees in the round bed, in his silk trousers, and he began to dig. He'd never done it before in his life. He was using the silver watering can.\n\nGovinda watched him for as long as he could bear to.\n\n\"Not like *that*, sahib,\" he said.",
+      "word_count": 569
     }
   ],
   "reviews": {
     "literary": {
       "model": "claude-sonnet-5-6",
-      "score": 0.9,
-      "notes": "Score is from an independent cold reader (Sonnet 5.6), not the author. Story written and revised by claude-opus-5-6."
+      "score": 0.8,
+      "notes": "Independent cold reread (Sonnet 5.6) of the full revised story. Written and revised by claude-opus-5-6.",
+      "text_sha": "f88e22360bae0a56"
     },
     "historical": {
       "model": "claude-sonnet-5-6",
       "score": 0.9,
-      "notes": "Period audit and cold read against the fact sheet; one combined score, given before corrections."
+      "notes": "Claims checked against published sources (Sonnet 5.6) on 2026-12-22; doubtful ones were corrected or are plain invention.",
+      "text_sha": "f88e22360bae0a56"
     }
   }
 }

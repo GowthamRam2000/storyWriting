@@ -13,7 +13,7 @@
   "qa_score": 0.85,
   "qa_feedback": "Independent cold reader: 8.5/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
   "generation_status": "completed",
-  "revision_count": 1,
+  "revision_count": 2,
   "memory": {
     "protagonist_role": "card-painter's daughter",
     "main_setting": "a card-painter's shop, and a rest-house on the Mysore road",
@@ -47,8 +47,8 @@
     },
     {
       "number": 5,
-      "content": "I don't think you ever saw a man go up a tree so fast in a purple coat.\n\nThey got their money back. It was tipped out on the carpet, and everyone took what was theirs, and there was a bit of an argument about the farmer, who counted his four times, and cried, and wanted to kiss somebody. He went off home down the road at a run. Meenu sat up there on the wall and hugged her knees. She was so happy that she'd eaten three of the oranges. She had done that. It was *her*. She'd fixed it, with one brush, and nobody would ever know.\n\nThe fat man was going round on his knees, picking up the cards. He held one of them up to the light. \"It's lovely work,\" he said. \"You'd have to say that. Look at the scales on that fish.\" He turned it over. \"There's only one man could do a fish like that.\"\n\n\"That's Raghu's,\" said a carter. \"Raghu's, by the tank.\"\n\n\"I've got a pack of Raghu's,\" said the innkeeper.\n\nIt went very quiet.\n\n\"So've I,\" said someone else.\n\n\"I lost two bullocks,\" said an old man at the back. \"It was the year before last. I played with his cards.\" He got up slowly. \"I always wondered how that fellow did it.\"\n\nShe slid down off the wall. \"They're not!\" said Meenu. \"It was only *that* one! It's just the one pack, he never did it, he never would! It was me! I did it on purpose, so you'd catch him!\" But she'd a mouthful of orange, and she was only a child who had been selling fruit. No one was listening to her. They had their own cards out, those that had them. They were holding them up to the lamp, and tilting them.",
-      "word_count": 306
+      "content": "No man ever went up a tree so fast in a purple coat.\n\nThey got their money back. It was tipped out on the carpet, and everyone took what was theirs, and there was a bit of an argument about the farmer, who counted his four times, and cried, and wanted to kiss somebody. He went off home down the road at a run. Meenu sat up there on the wall and hugged her knees. She was so happy that she'd eaten three of the oranges. She had done that. It was *her*. She'd fixed it, with one brush, and nobody would ever know.\n\nThe fat man was going round on his knees, picking up the cards. He held one of them up to the light. \"It's lovely work,\" he said. \"You'd have to say that. Look at the scales on that fish.\" He turned it over. \"There's only one man could do a fish like that.\"\n\n\"That's Raghu's,\" said a carter. \"Raghu's, by the tank.\"\n\n\"I've got a pack of Raghu's,\" said the innkeeper.\n\nIt went very quiet.\n\n\"So've I,\" said someone else.\n\n\"I lost two bullocks,\" said an old man at the back. \"It was the year before last. I played with his cards.\" He got up slowly. \"I always wondered how that fellow did it.\"\n\nShe slid down off the wall. \"They're not!\" said Meenu. \"It was only *that* one! It's just the one pack, he never did it, he never would! It was me! I did it on purpose, so you'd catch him!\" But she'd a mouthful of orange, and she was only a child who had been selling fruit. No one was listening to her. They had their own cards out, those that had them. They were holding them up to the lamp, and tilting them.",
+      "word_count": 301
     },
     {
       "number": 6,

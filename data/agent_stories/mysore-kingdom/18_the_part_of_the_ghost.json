@@ -10,10 +10,10 @@
     "ghosts"
   ],
   "target_age": 13,
-  "qa_score": 0.95,
+  "qa_score": 0.9,
   "qa_feedback": "Independent cold reader: 9.5/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
   "generation_status": "completed",
-  "revision_count": 1,
+  "revision_count": 2,
   "memory": {
     "protagonist_role": "boy who is chosen to be the village ghost",
     "main_setting": "a village by the army road in the war of 1791",
@@ -27,8 +27,8 @@
   "pages": [
     {
       "number": 1,
-      "content": "I was a very good ghost. I'd like that to be understood. Whatever else they tell you about it, I was the best one that there's ever been in our village, and I was nine.\n\nWe needed one, because of the road.\n\nIt ran right by our tamarind tree, and that year there was a war on it. First the sultan's army went by, and they were hungry, and they took the hens. Then the English went by, going the other way, and they took the goats. Then it was the sultan's again. They were all perfectly polite. They used to stop under the tree, for the shade, and somebody would look across at us and say, \"That's a nice village.\" By the end of the hot weather we had one cow left between the lot of us, and we kept her in the headman's bedroom.\n\n\"If there was only some reason not to stop,\" said the headman.\n\n\"Snakes?\" said somebody.\n\n\"They'd shoot them.\"\n\n\"Plague?\"\n\n\"They'd burn us down.\"\n\nIt was old Gundamma who said it. She was shelling beans. \"Nobody ever stopped under a tree with a ghost in it,\" said Gundamma. Then all of them turned round, slowly, and looked at me.\n\nI was the thinnest.",
-      "word_count": 208
+      "content": "When I was nine I was dead for a whole season, every night except when it was raining. Whatever anybody else tells you, I was very good at it.\n\nWe needed one, because of the road.\n\nIt ran right by our tamarind tree, and that year there was a war on it. First the sultan's army went by, and they were hungry, and they took the hens. Then the English went by, going the other way, and they took the goats. Then it was the sultan's again. They were all perfectly polite. They used to stop under the tree, for the shade, and somebody would look across at us and say, \"That's a nice village.\" By the end of the hot weather we had one cow left between the lot of us, and we kept her in the headman's bedroom.\n\n\"If there was only some reason not to stop,\" said the headman.\n\n\"Snakes?\" said somebody.\n\n\"They'd shoot them.\"\n\n\"Plague?\"\n\n\"They'd burn us down.\"\n\nIt was old Gundamma who said it. She was shelling beans. \"Nobody ever stopped under a tree with a ghost in it,\" said Gundamma. Then all of them turned round, slowly, and looked at me.\n\nI was the thinnest.",
+      "word_count": 202
     },
     {
       "number": 2,
@@ -42,8 +42,8 @@
     },
     {
       "number": 4,
-      "content": "You will say, why didn't I stop? But there was still a war on. I did ask. \"One more month,\" said the headman, not looking at me straight. He didn't like to come too close.\n\nI'll tell you a thing that I've not told anyone. I had started to feel it myself. It's very quiet, up a tree in the last watch of the night. There'd be a bit of a mist. I'd look down, and I'd see these two white hands lying in my lap, and they didn't seem to be anybody's. I used to say my name out loud. I said it very softly, so as not to be overheard.\n\nOne night there was rain, and it was cold. There wasn't an army for twenty kos. I thought, *I'm going home.* I didn't stop to wash. I just wanted my mother. I ran the whole way, on my feathers, and she had the lamp lit, I could see it under the door. I pushed it open.\n\nShe was sitting there by the fire. She was mending my shirt.\n\nShe looked up, and I saw her see me. I've tried to forget it. I had flour all down me, and the soot had run. I hadn't made any noise. She didn't scream. She got up, with the shirt held in front of her, and backed away till there was only the wall. Her mouth was open.\n\n\"It's me,\" I said. \"Amma. It's cold.\"\n\nI'd had the bamboo in my mouth for six weeks. My voice had got into the habit. It came out all hollow.\n\n\"Take what you want,\" whispered my mother. She was looking straight at me. \"Take anything there is. There's rice there. Don't take my boy.\"",
-      "word_count": 290
+      "content": "You will say, why didn't I stop? But there was still a war on. I did ask. \"One more month,\" said the headman, not looking at me straight. He didn't like to come too close.\n\nHere's the part that I left out when I told my brother. I had started to feel it myself. It's very quiet, up a tree in the last watch of the night. There'd be a bit of a mist. I'd look down, and I'd see these two white hands lying in my lap, and they didn't seem to be anybody's. I used to say my name out loud. I said it very softly, so as not to be overheard.\n\nOne night there was rain, and it was cold. There wasn't an army for twenty kos. I thought, *I'm going home.* I didn't stop to wash. I just wanted my mother. I ran the whole way, on my feathers, and she had the lamp lit, I could see it under the door. I pushed it open.\n\nShe was sitting there by the fire. She was mending my shirt.\n\nShe looked up, and I saw her see me. I've tried to forget it. I had flour all down me, and the soot had run. I hadn't made any noise. She didn't scream. She got up, with the shirt held in front of her, and backed away till there was only the wall. Her mouth was open.\n\n\"It's me,\" I said. \"Amma. It's cold.\"\n\nI'd had the bamboo in my mouth for six weeks. My voice had got into the habit. It came out all hollow.\n\n\"Take what you want,\" whispered my mother. She was looking straight at me. \"Take anything there is. There's rice there. Don't take my boy.\"",
+      "word_count": 292
     },
     {
       "number": 5,
@@ -59,13 +59,15 @@
   "reviews": {
     "literary": {
       "model": "claude-sonnet-5-6",
-      "score": 0.95,
-      "notes": "Score is from an independent cold reader (Sonnet 5.6), not the author. Story written and revised by claude-opus-5-6."
+      "score": 0.9,
+      "notes": "Independent cold reread (Sonnet 5.6) of the full revised story. Written and revised by claude-opus-5-6.",
+      "text_sha": "bd3e90fbc6811fa8"
     },
     "historical": {
       "model": "claude-sonnet-5-6",
       "score": 0.95,
-      "notes": "Period audit and cold read against the fact sheet; one combined score, given before corrections."
+      "notes": "Claims checked against published sources (Sonnet 5.6) on 2026-12-22; doubtful ones were corrected or are plain invention.",
+      "text_sha": "bd3e90fbc6811fa8"
     }
   }
 }
