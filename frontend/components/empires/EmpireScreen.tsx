@@ -126,9 +126,9 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
   const storyHref = (story: Story) => `/empires/${empireId}/story/${story.id}/`;
   const actionOf = (story: Story) => {
     const status = statusOf(story);
-    // Opening from here goes straight to the page: the cover and title are already on screen.
+    // A new story starts with its opening; one already begun goes straight back to the page.
     const page = status === "reading" ? Math.max(1, progress[story.id]?.page ?? 1) : 1;
-    const href = `${storyHref(story)}?page=${page}`;
+    const href = status === "unread" ? storyHref(story) : `${storyHref(story)}?page=${page}`;
     return {
       href,
       label: status === "reading" ? `Continue from page ${page}` : status === "finished" ? "Read it again" : "Read this story",

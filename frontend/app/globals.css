@@ -313,6 +313,40 @@ body.kids-mode .text-xs {
   to { opacity: 1; transform: none; filter: none; }
 }
 
+/* A story's opening (TitleView). Each part rises on its cue; a story seen before
+   runs through them faster, and a key or touch brings in whatever is left. */
+[data-cue] {
+  animation: title-rise 900ms var(--ease-page) both;
+  animation-delay: calc(var(--at) * var(--pace, 1));
+}
+[data-opening="quick"] { --pace: 0.25; }
+[data-opening="now"] { --pace: 0; }
+[data-opening="held"] [data-cue] { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  [data-cue] { animation: none; }
+}
+
+/* Where its painting stands: above the words on a phone, beside them anywhere wider. */
+.title-art {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 64%;
+  overflow: hidden;
+  mask-image: linear-gradient(#000 55%, transparent);
+}
+@media (min-width: 48rem), (orientation: landscape) and (max-height: 520px) {
+  .title-art {
+    inset: 0 0 0 42%;
+    height: auto;
+    mask-image: linear-gradient(90deg, transparent, #000 32%);
+  }
+  .title-art[data-wide] { left: 24%; mask-image: linear-gradient(90deg, transparent, #000 48%); }
+}
+[data-theme="light"] .title-art { top: 3.5rem; mask-image: none; }
+@media (min-width: 48rem), (orientation: landscape) and (max-height: 520px) {
+  [data-theme="light"] .title-art { left: 50%; }
+}
+
 /* Oil catching: the flame on the end card. */
 @keyframes flame-catch {
   0% { transform: scale(0); opacity: 0; }

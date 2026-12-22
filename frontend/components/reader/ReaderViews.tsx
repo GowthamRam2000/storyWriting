@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from "react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Bookmark, Play, RotateCcw } from "lucide-react";
@@ -10,10 +10,12 @@ import { LampGlyph } from "@/components/icons/Glyphs";
 import { CHROME, FONT_SIZE_CLASS, faceClass, LINE_HEIGHT_CLASS, type ReaderThemeTokens } from "@/components/reader/readerTheme";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { buttonVariants } from "@/components/ui/button";
-import { ERA_BANDS, eraBand } from "@/lib/empires";
 import { storyCover } from "@/lib/stories";
 import { getCachedEmpireDetail } from "@/lib/api";
 import { renderStoryMarkdown } from "@/lib/safe-markdown";
+import { useNoticePending } from "@/components/legal/FirstStoryFictionNotice";
+import { TitleStage } from "@/components/reader/TitleStage";
+import { useTravelStore } from "@/stores/travelStore";
 import { StageBackdrop, StageContent, StoryArt } from "@/components/reader/Stage";
 import { OrnamentRule } from "@/components/reader/PageOrnament";
 import { cn } from "@/lib/utils";
@@ -72,11 +74,17 @@ const glassOutline = (size: "md" | "lg" = "lg") =>
     size === "lg" ? "h-auto min-h-14 py-3" : "h-auto min-h-11 py-2",
   );
 
+/** Stories whose opening has played since the page was loaded: it runs short the next time. */
+const openedThisVisit = new Set<string>();
+/** Longer than this, a summary is cut to a few lines so the painting keeps its room. */
+const SHORT_SUMMARY = 180;
+
 /**
- * The title card: the "press start" moment. The story's art fills the stage
- * with a slow push-in, the title rises, and one gold button begins (or
- * resumes) reading. Shown only when the reader opens a story without a
- * ?page= deep link; it never delays anything and Enter or Space begins.
+ * The title card: the "press start" moment. The painting comes alive first,
+ * then the title rises word by word and one gold button begins (or resumes)
+ * reading. Shown only when the reader opens a story without a ?page= deep
+ * link. Any key or touch brings everything in at once, and Enter or Space
+ * begins even before the button can be seen.
  */
 export function TitleView({
   story,
@@ -95,13 +103,37 @@ export function TitleView({
   onStart: () => void;
   onResume: (page: number) => void;
 }) {
-  const reduceMotion = useReducedMotion();
-  const cover = storyCover(story) || empireArt || null;
+  const keepStill = useReaderStore((s) => s.still);
+  const still = (useReducedMotion() ?? false) || keepStill;
+  const own = useArtFailure(storyCover(story));
+  const spare = useArtFailure(empireArt);
+  const cover = (!own.failed && storyCover(story)) || (!spare.failed && empireArt) || null;
   const coverAlt = story.pages?.find((p) => p.imageUrl === cover)?.imageDescription || "";
-  const art = useArtFailure(cover);
-  const pageCount = story.pages?.length || story.pageCount || 0;
-  const band = eraBand(timePeriod);
-  const eraLabel = band ? ERA_BANDS.find((b) => b.id === band)?.label : null;
+  const onArtError = cover === empireArt ? spare.onError : own.onError;
+
+  const noticePending = useNoticePending();
+  const travelling = useTravelStore((s) => s.trip !== null);
+  const [carried] = useState(travelling);
+  const play = !noticePending && !travelling;
+  const [seen] = useState(() => openedThisVisit.has(story.id));
+  const quick = seen || resumePage !== null;
+  const [hurry, setHurry] = useState(false);
+  useEffect(() => {
+    if (!play) return;
+    openedThisVisit.add(story.id);
+    const now = () => setHurry(true);
+    window.addEventListener("pointerdown", now, { once: true });
+    window.addEventListener("keydown", now, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", now);
+      window.removeEventListener("keydown", now);
+    };
+  }, [play, story.id]);
+  /** Rises on cue, `at` milliseconds into the opening. */
+  const cue = (at: number) => (still ? {} : { "data-cue": "", style: { "--at": `${at}ms` } as CSSProperties });
+  const words = story.title.split(/\s+/);
+  const titled = 2000 + words.length * 150;
+  const [wholeSummary, setWholeSummary] = useState(false);
   const primaryRef = useRef<HTMLButtonElement>(null);
 
   // Focus the way in, so Enter or Space begins through the button itself
@@ -111,27 +143,33 @@ export function TitleView({
   }, []);
 
   const meta = [
-    eraLabel,
     timePeriod,
     story.estimatedReadTimeMin ? `${story.estimatedReadTimeMin} min` : null,
-    pageCount ? `${pageCount} pages` : null,
   ].filter(Boolean);
 
   return (
     <article
       className="on-dark relative h-full min-h-0 overflow-hidden bg-indigo-night text-ink"
       aria-labelledby="reader-title"
+      data-opening={!play ? "held" : hurry ? "now" : quick ? "quick" : "slow"}
     >
-      <StageBackdrop
-        src={cover && !art.failed ? cover : null}
-        alt={coverAlt}
-        color={empireColor}
-        push={!reduceMotion}
-        onError={art.onError}
-      />
+      {cover ? (
+        <TitleStage
+          key={cover}
+          src={cover}
+          alt={coverAlt}
+          color={empireColor}
+          still={still}
+          play={play}
+          quick={quick}
+          carried={carried}
+          hurry={hurry}
+          onError={onArtError}
+        />
+      ) : null}
 
-      <StageContent>
-        <p className="hud-label flex flex-wrap items-center gap-x-3 gap-y-1.5">
+      <StageContent narrow>
+        <p className="hud-label flex flex-wrap items-center gap-x-3 gap-y-1.5" {...cue(1600)}>
           <span className="text-gold-ink">{empireName}</span>
           {meta.map((item) => (
             <span key={item} className="flex items-center gap-3 text-ink-soft">
@@ -144,18 +182,25 @@ export function TitleView({
         <h1
           id="reader-title"
           className={cn(
-            "text-title mt-4 text-balance motion-safe:animate-[title-rise_800ms_var(--ease-page)_both] sm:mt-5",
+            "text-title mt-4 text-balance sm:mt-5",
             "max-[420px]:text-[2.5rem]",
             "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[2.25rem]",
           )}
         >
-          {story.title}
+          {words.map((word, i) => (
+            <Fragment key={i}>
+              {i ? " " : null}
+              <span className="inline-block" {...cue(2000 + i * 150)}>
+                {word}
+              </span>
+            </Fragment>
+          ))}
         </h1>
         {story.subtitle ? (
           <p
+            {...cue(titled + 150)}
             className={cn(
               "mt-4 max-w-[48ch] text-[1.1875rem] leading-snug text-pretty text-ink/90 sm:text-[1.375rem]",
-              "motion-safe:animate-[title-rise_800ms_var(--ease-page)_120ms_both]",
               "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[1.0625rem]",
             )}
           >
@@ -163,7 +208,7 @@ export function TitleView({
           </p>
         ) : null}
 
-        <div className={cn("mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-9", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-4")}>
+        <div {...cue(titled + 500)} className={cn("mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-9", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-4")}>
           {resumePage ? (
             <>
               <button
@@ -191,10 +236,10 @@ export function TitleView({
             </button>
           )}
         </div>
-        <p className="mt-3 hidden text-[0.95rem] text-ink-soft lg:block">Space and the arrow keys turn the pages.</p>
+        <p {...cue(titled + 700)} className="mt-3 hidden text-[0.95rem] text-ink-soft lg:block">Space and the arrow keys turn the pages.</p>
 
         {bookmarkPages.length > 0 ? (
-          <nav aria-label="Your bookmarks" className="mt-6">
+          <nav aria-label="Your bookmarks" className="mt-6" {...cue(titled + 700)}>
             <p className="text-[0.95rem] font-semibold text-ink-soft">Your bookmarks</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {bookmarkPages.map((page) => (
@@ -209,17 +254,36 @@ export function TitleView({
           </nav>
         ) : null}
 
-        {story.summary ? (
-          <p className="mt-8 max-w-[62ch] border-t border-tint/15 pt-6 text-[1.0625rem] leading-relaxed text-pretty text-ink-soft">
-            {story.summary}
-          </p>
-        ) : null}
-        <Link
-          href="/disclaimer/"
-          className="mt-5 inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-current md:hidden"
+        <div
+          {...cue(titled + 900)}
+          className={cn("mt-3 max-w-[62ch] md:mt-8 md:border-t md:border-tint/15 md:pt-6", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2")}
         >
-          AI-written fiction
-        </Link>
+          {story.summary ? (
+            // On a phone the painting has the room until somebody asks for the summary.
+            <p
+              id="reader-summary"
+              className={cn("text-[1.0625rem] leading-relaxed text-pretty text-ink-soft", wholeSummary ? "max-md:mt-2" : "line-clamp-3 max-md:hidden")}
+            >
+              {story.summary}
+            </p>
+          ) : null}
+          <div className="flex flex-wrap items-center gap-x-6">
+            {story.summary ? (
+              <button
+                type="button"
+                aria-expanded={wholeSummary}
+                aria-controls="reader-summary"
+                onClick={() => setWholeSummary((v) => !v)}
+                className={cn(buttonVariants({ variant: "link" }), "min-h-11 text-[0.95rem]", story.summary.length <= SHORT_SUMMARY && "md:hidden")}
+              >
+                {wholeSummary ? "Show less" : "More about this story"}
+              </button>
+            ) : null}
+            <Link href="/disclaimer/" className={cn(buttonVariants({ variant: "link" }), "min-h-11 text-[0.95rem] md:hidden")}>
+              AI-written fiction
+            </Link>
+          </div>
+        </div>
       </StageContent>
     </article>
   );
@@ -505,7 +569,7 @@ export function FinishView({
 
           <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:justify-center">
             {next ? (
-              <Link href={`/empires/${story.empireId}/story/${next.id}/?page=1`} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "h-auto min-h-14 max-w-full py-3 whitespace-normal")}>
+              <Link href={`/empires/${story.empireId}/story/${next.id}/`} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "h-auto min-h-14 max-w-full py-3 whitespace-normal")}>
                 Read {next.title}
               </Link>
             ) : (

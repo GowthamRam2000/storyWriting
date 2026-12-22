@@ -103,7 +103,16 @@ export function StageBackdrop({
  * The text block carries its own soft scrim, so it stays on a dark ground
  * even when a long title or summary scrolls it over bright art.
  */
-export function StageContent({ children, top }: { children: ReactNode; top?: ReactNode }) {
+export function StageContent({
+  children,
+  top,
+  narrow = false,
+}: {
+  children: ReactNode;
+  top?: ReactNode;
+  /** Half the width, beside a whole painting rather than over a wide one. */
+  narrow?: boolean;
+}) {
   return (
     <div className="relative z-10 flex h-full flex-col overflow-y-auto scrollbar-thin">
       {top}
@@ -115,7 +124,14 @@ export function StageContent({ children, top }: { children: ReactNode; top?: Rea
           top ? "[@media(orientation:landscape)_and_(max-height:520px)]:pt-4" : "[@media(orientation:landscape)_and_(max-height:520px)]:pt-16",
         )}
       >
-        <div className="relative isolate max-w-[62rem] before:absolute before:-inset-x-8 before:-inset-y-6 before:-z-10 before:rounded-[3rem] before:bg-indigo-night/75 before:blur-2xl md:max-w-[min(62rem,60vw)] light:before:hidden light:max-md:-mx-5 light:max-md:max-w-none light:max-md:border-t light:max-md:border-line light:max-md:bg-indigo-night light:max-md:px-5 light:max-md:pt-6 light:sm:max-md:-mx-10 light:sm:max-md:px-10 light:md:max-w-[42vw]">
+        <div
+          className={cn(
+            "relative isolate max-w-[62rem] before:absolute before:-inset-x-8 before:-inset-y-6 before:-z-10 before:rounded-[3rem] before:bg-indigo-night/75 before:blur-2xl light:md:max-w-[42vw] light:before:hidden",
+            narrow
+              ? "md:max-w-[min(62rem,46vw)] light:max-md:portrait:-mx-5 light:max-md:portrait:max-w-none light:max-md:portrait:border-t light:max-md:portrait:border-line light:max-md:portrait:bg-indigo-night light:max-md:portrait:px-5 light:max-md:portrait:pt-6 light:sm:max-md:portrait:-mx-10 light:sm:max-md:portrait:px-10 [@media(orientation:landscape)_and_(max-height:520px)]:max-w-[44vw]"
+              : "md:max-w-[min(62rem,60vw)] light:max-md:-mx-5 light:max-md:max-w-none light:max-md:border-t light:max-md:border-line light:max-md:bg-indigo-night light:max-md:px-5 light:max-md:pt-6 light:sm:max-md:-mx-10 light:sm:max-md:px-10",
+          )}
+        >
           {children}
         </div>
       </div>
