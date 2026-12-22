@@ -1,6 +1,6 @@
-// Same glyph as app/icon.svg and components/brand/BrandMark.tsx: a palm-leaf
-// manuscript seen edge-on. Served here for clients that request /favicon.ico.
-const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#F0A81C"/><rect x="6" y="11" width="28" height="5.5" rx="2.75" fill="#1C2557" opacity=".38" transform="rotate(-9 20 14)"/><rect x="6" y="16.5" width="28" height="5.5" rx="2.75" fill="#1C2557" opacity=".62" transform="rotate(-3 20 19)"/><rect x="6" y="22" width="28" height="5.5" rx="2.75" fill="#1C2557"/><circle cx="12.5" cy="24.75" r="1.25" fill="#F0A81C"/><circle cx="27.5" cy="24.75" r="1.25" fill="#F0A81C"/><path d="M12.5 26c0 3.2 1.4 5.4 4 6.6" stroke="#1C2557" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>`;
+// Same glyph as app/icon.svg and components/brand/BrandMark.tsx: a book under a
+// lamp flame, in a doorway. Served here for clients that request /favicon.ico.
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#FFB627"/><path d="M24 4.500C13.500 9.800 7 17 7 26.500V41h34V26.500C41 17 34.500 9.800 24 4.500Z" fill="#161C4A"/><path d="M24 9.500c4.900 5.300 7 8.700 7 12.300a7 7 0 0 1-14 0c0-3.600 2.100-7 7-12.300Z" fill="#FFB627"/><path d="M24 17c2.300 2.700 3.300 4.300 3.300 6a3.300 3.300 0 0 1-6.600 0c0-1.700 1-3.300 3.300-6Z" fill="#FFF6E5"/><path d="M24 33.700c-3.400-2.500-7.900-3.500-13.200-3v6.200c5.300-.4 9.800.6 13.200 3.100 3.400-2.500 7.900-3.500 13.200-3.100v-6.200c-5.300-.5-9.800.5-13.200 3Z" fill="#FFF6E5"/><path d="M24 33.700V40" stroke="#161C4A" stroke-width="1.400"/></svg>`;
 
 export function GET() {
   return new Response(iconSvg, {

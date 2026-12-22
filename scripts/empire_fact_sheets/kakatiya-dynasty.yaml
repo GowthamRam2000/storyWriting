@@ -46,8 +46,8 @@ sensory_texture: >
   processions. The pulusu gets its heat from black pepper and dried ginger, not chili;
   no potato, no tomato, no tea.
 speech_texture: >
-  Strangers and elders are greeted as ayya (sir) or amma (madam); a respected elder's
-  name carries the suffix -garu. The king is maharaja or prabhu (lord); Rudrama Devi
+  Strangers and elders are greeted as ayya (sir) or amma (madam); the -garu honorific is
+  modern and is not used. The king is maharaja or prabhu (lord); Rudrama Devi
   ruled openly as monarch, some inscriptions even recording her under the male name
   Rudradeva rather than any queen-consort title. Kin terms: anna/akka (elder
   brother/sister), tammudu/chelli (younger brother/sister). A cry of shock is ayyo;
@@ -58,3 +58,135 @@ tags:
   - temples
   - warrior-queen
 story_count: 20
+
+# --- Audit of 2026-12-21 (Sonnet historian; web-verified where marked) ---
+# Confidence tags: HIGH = several sources or a primary inscription; MED = one
+# decent source or standard inference; LOW = tradition or a single weak source.
+# Writers enact HIGH and MED facts and stay vague about LOW ones.
+corrections_to_the_summary_above: >
+  The gateways' name "Kakatiya Kala Thoranam" is modern; characters say "the great
+  gateways". Rudrama Devi's battlefield role and exact dates are uncertain; she and
+  every ruler stay off-stage. Pakhal tank is credited to an officer under Ganapatideva,
+  date uncertain. Roads are red soil over granite, not laterite. Crucible steel (ukku)
+  and Krishna-valley diamond pits are only firmly documented later: a smith may prize
+  an ukku bar "from far away", and diamond work stays small-scale gravel washing.
+  Bathukamma and Bonalu are not safely period; do not use them.
+verified_facts: |
+  ## 1. MATERIAL FACTS A WRITER CAN ENACT
+
+  ### Water and tanks
+  - Tank = cheruvu (any tank); samudram = a big named tank (Rudra-samudram, Kesari-samudram); kunta = small pond-tank. HIGH
+  - Parts: bund = katta/kattu (earthen bank, often joined between natural hillocks); sluice = tumu (stone or wood plug, opened by a keeper to feed the channel); channel = kaluva; surplus weir / overflow = alugu (Telangana also kalingula). Terms HIGH as Telugu usage; that Kakatiya inscriptions use each word exactly: MED.
+  - Chain tanks: surplus from an upper tank runs to the next lower one. Layout HIGH; "Kakatiyas invented the chain" is MED (one official credits the earlier Choda/Chola-line predecessors).
+  - Tank-digging was religious merit (counted among the "seven acts" a donor could do) and an act of status for chiefs, merchants, and women of rich families. HIGH
+  - Maintenance: state, temples, chiefs and the village community shared it; inscriptions record endowments for bund and sluice repair. HIGH (general). A water distributor (neerati, "neeratigadu") ran the sluice and shared water between fields. MED (term attested in ayagar lists; Kakatiya date uncertain)
+  - Dasabandham: a tenure on tank land paying one-tenth of produce in return for keeping a tank and channels in repair. Said to be Kakatiya-era; sources are secondary. MED-LOW
+  - Soldiers who dug Rudra-samudram at Akunuru were tax-exempt for the work (inscription cited, c. 1172-73). MED
+  - Famous tanks: Pakhal (built by the officer Jagadala Mummadi under Ganapatideva; year given as 1213 by most pages, 1243 by one; treat as "early-to-mid 1200s"; bund ~13 km). Ramappa cheruvu (beside the temple, Palampet; built by Recherla Rudra's circle; exact date unknown, MED). Laknavaram ("13th century", no firm date; the "1213" and the "connected to Pakhal by canals" claims are LOW). Kesamudram (named from Kesari-samudram/Kesari-tataka, credited to Prola I, i.e. earlier than Ganapati). Bayyaram tank (built by Mailama, Ganapati's sister, fed by diverted stream). Chaundasamudram 1203 (general Chaundapa). About 5,000 upland tanks are attributed to chiefs under the Kakatiyas (Eaton). Dates for individual lakes: mostly MED-LOW.
+  - Water-sheds for travellers: chalivendram/chalipandiri (roadside drinking-water hut); stepwells: vavi/bavi. Rest-house terms are MED.
+
+  ### Warangal / Orugallu
+  - Name: Orugallu = "one rock" (a lone granite outcrop). HIGH. Capital moved from Hanamkonda to Orugallu around 1195 (exact date uncertain). MED
+  - Layers (outer to inner): ~12.5 km earthen/mud outer ring (MED), earthen curtain wall ~2.4 km across with moat ~46 m wide (Rudrama-era, MED), inner granite wall ~1.2 km across of dressed blocks fitted without mortar, ~9 m high, 45 rectangular bastions (MED). Dating of each layer: uncertain (Ganapati stone, later raised and strengthened). The fort was besieged in 1310 and fell in 1323 (no battle scenes please).
+  - Four free-standing gateways (locally charkamou, ~10 m high, twin pillars + lintel), at the central temple precinct. HIGH. "Kakatiya Kala Thoranam" is the modern name; do not put it in characters' mouths.
+  - Thousand Pillar temple, Hanamkonda: inscription dated 1163. HIGH.
+
+  ### Ramappa temple (Palampet)
+  - Inscription on a pillar: founded by general Recherla Rudra under Ganapatideva, Saka 1135 = 1213 CE. HIGH. "40 years to build": LOW.
+  - Named sculptor "Ramappa" is local tradition; no inscription names him; may be fictitious. LOW. Keep as legend if used.
+  - Materials: red/pink sandstone for the superstructure and platform; granite beams and columns; black dolerite for bracket figures and the polished sanctum plinth. HIGH. Star-shaped platform ~2 m high. HIGH
+  - Madanika bracket figures (dancing maidens) in dolerite, polished to a mirror finish; 12 madanikas plus 26 yali-on-elephant brackets. HIGH. Monolithic dolerite Nandi.
+  - Light "floating" bricks in the tower: density ~0.9 against ~2.2 for ordinary brick, so they float. HIGH that they exist; recipe disputed (clay with chaff, acacia, myrobalan, or burnt-out additive vs sawdust, per a 1915-16 report). MED-LOW on recipe.
+  - Sandbox foundation (pit ~3 m filled with sand to absorb tremors; some accounts add lime, jaggery and karakkaya/myrobalan): stated by UNESCO/ICOMOS and Kakatiya Heritage Trust; sand-model experiment supports damping. MED for sand; LOW for the "jaggery and karakkaya" recipe.
+
+  ### Motupalli port and trade
+  - Motupalli (also Desuyyakonda-pattana) pillar inscription, Saka 1166 = 1244-45 CE, an abhaya-sasana ("charter of safety") issued by Ganapatideva for sea merchants. HIGH on existence/date.
+  - Promised: protection of merchants from "all lands"; in case of shipwreck, only normal duty rather than seizure of the cargo; fixed uniform duty replacing many levies (commonly quoted as 1/30 of value, i.e. about 3.3%). MED (duty fraction from a secondary page; shipwreck clause from Epigraphia Indica 27 summary). Goods listed in the edict: exact list unverified, LOW. Writers should say "a stone pillar by the harbour road records the king's promise" and not recite duty tables.
+  - Imports commonly named: horses (Arabian), elephants (per secondary pages), copper and other metals, silk. LOW-MED. Exports: cotton cloth, diamonds, pepper and spices, iron and steel. MED.
+  - Marco Polo, c. 1290-93: calls the kingdom "Mutfili" and describes a widowed queen who ruled wisely for about forty years (identified with Rudrama Devi). Keep her off stage. HIGH on the passage, MED on identification.
+  - Market tolls in inscriptions: sunkam (toll/duty), addavatta-sunkam (market toll), gandhi-sunkam (perfume tax), revu-sunkam (ferry/port toll), angadi (shop/market), mudra (stamp of the merchant seal). MED
+
+  ### Diamonds
+  - Polo says Mutfili is the only source of diamonds, found in mountain valleys; the finest go to great kings. HIGH on text.
+  - Eagle-and-meat story (meat thrown into snake-filled valleys, eagles carry it up with stones stuck to it): LEGEND; Polo is retelling the old "Valley of Diamonds" tale also in Arabic sources. HIGH that it is legend.
+  - Real work: alluvial gravel along the Krishna (Kollur to Paritala belt). Pits dug to the gravel seam ~30 cm thick, rarely deeper than about 4 m because of groundwater; gravel washed in tanks, spread to dry, then sorted by eye under the sun; hereditary mining families under local patronage. The detailed account is Tavernier 1665; Kakatiya-era practice assumed similar. MED-LOW. "Golconda" as a diamond market is Qutb Shahi (16th-17th c.), not Kakatiya.
+
+  ### Iron and steel; cloth
+  - Primary iron smelting is widespread across northern Telangana (clay shaft furnace, charcoal, hand or foot bellows with clay nozzle, bloom hammered out by the kammari/blacksmith). MED-HIGH.
+  - Crucible steel ("ukku", the Telugu word behind "wootz"): Konasamudram has a hoard of 60 ingots, but the dating evidence is 16th century onwards; origins "unknown, possibly earlier". Kakatiya link: LOW. Safe handling: a smith's prized "ukku" bar from far away, not made in the village.
+  - Cloth: Polo praises Mutfili cloth as fine as spider's web. HIGH. Pit loom (maggam), cotton spun on a hand spindle (a spinning wheel, charkha, is not securely attested in the Deccan before the 14th century: MED). Natural dyes: indigo (neeli), turmeric, myrobalan, lac, madder/chay-root. MED. Weavers paid a yearly profession tax in Mellacheruvu inscription 1312 (merchants 1 mada, weavers 16 sinnas, shepherds 14). MED
+
+  ### Guilds, officers, tenure
+  - Merchant bodies: nakaramu (town merchants' assembly, Warangal 1228), pekkandru (town assemblies), Ayyavole-500 / Ainnurruvar (travelling guild with branches across the south), nanadesi, Vira-Balanja. MED-HIGH. "Komati" as a Kakatiya-era term: LOW (avoid). Eighteen Communities (Astadasa-praja) consent to tax remissions in 1308-1312 inscriptions. MED
+  - Village: Reddi (headman/magistrate, a status title), Karanam (accountant; income-expense registers; land records), Talari (watchman; guards crops at night). Ayagar village servants (blacksmith kammari, carpenter vaddrangi, potter kummari, washerman chakali, barber mangali, water-distributor neerati) held tax-free manyam land for hereditary service. Karanam/Reddi/Talari: MED (sources are student texts and blogs); ayagar system in this period: MED-LOW (it may be later). "Kapu" and "Senabova" not confirmed.
+  - Nayankara: chiefs held villages in lieu of salary and had to supply troops; Rudrama and Prataparudra expanded it. MED. Use as backdrop: "the village belongs to a nayaka's holding", no soldiers on stage.
+  - Tax terms: ari (land tax), pullari (grazing tax), kanika (royal share), pannu (headman's share; MED-LOW), illari (house tax), sunkam (duty). MED
+
+  ### Money, weights, time
+  - Coins: gold gadyana (about 3.5 g per one source; Lilavati puts it at 48 gunjas), gold mada (sometimes equal to gadyana, sometimes tenth of it), silver ruka, small gold chinna/sinna, with subdivisions visa (1/16) and haga (paga). Sources disagree on exact ratios; writers should not state equivalences. MED
+  - Small change in cowries: likely but unattested here. LOW
+  - Measures: grain putti/khanduga (large), mana (liquid/grain), adda, peruka (bulk sack), bhandi (cart-load); land marturu. MED
+  - Time: ghati (~24 min; sinking-bowl water clock), jamu (3-hour watch), Saka-year dating. HIGH for practice in India; MED for local terms.
+
+  ### Writing
+  - Palm leaf (tala-patra) written with iron stylus, ink rubbed into incisions; stone inscriptions (sasana) in Telugu and Sanskrit by stonemasons; copper plates for formal grants. HIGH. Paper not in ordinary use. The Telugu script is the early Kakatiya form (eastern Chalukya-style round letters). MED
+
+  ### Food and crops (what exists)
+  - Rice (vari) under tanks, jowar (sorghum), sajja (pearl millet), korralu (foxtail millet), pulses (pesara green gram, minumu black gram, kandi pigeon pea, ulava horse gram, senaga chickpea), sesame (nuvvulu), castor, cotton, sugarcane, turmeric, ginger, black pepper, long pepper, tamarind, jaggery (bellam), mango, jackfruit, banana, coconut (coast), betel leaf and areca, brinjal, gourds, drumstick. HIGH for pattern; each item native or pre-1200 attested.
+  - Not there (all New-World or later arrivals): chilli (16th c. via Portuguese; Telugu mirapa = "pepper-like"), potato (late 16th-19th), tomato, maize (16th-17th c., uncertain), tobacco (c. 1600), cashew (16th c.), pineapple, papaya, guava (17th c.), groundnut (16th c.), sweet potato, custard apple, sapota. HIGH. Tea as a drink: 19th c. Coffee: 17th c. legend (Baba Budan). HIGH
+  - Cooking oil: sesame, castor; coconut oil on the coast. Lamp: clay oil lamp (deepam), wick of cotton. HIGH
+  - Meals: rice with pulusu (tamarind stew) and pappu (dal), ghee, curd, buttermilk (challa), jowar roti on dry land. MED-HIGH
+
+  ### Dress, houses, transport, animals
+  - Dress: unstitched dhoti for men, with waist-cloth and shoulder cloth; women's saree drape and a breast cloth; heavy jewellery in the Ramappa figures; turbans plausible. HIGH from sculpture. Footwear: leather sandals, wooden paduka. MED
+  - Houses: mud or mud-brick on stone footing, thatch or clay-tile roofs around a courtyard with a raised verandah (pyal). MED
+  - Transport: bullock cart (bandi), pack-bullock caravans for long-haul trade, river crossing by cargo raft and round coracle (teppa/parisalu); coracle use on Godavari/Krishna is well attested later, assumed here: MED-LOW.
+  - Animals: oxen, buffalo, sheep (Polo: "largest sheep"), goat, dog, cat, peacock, parrot, monkey, imported horses; elephants only as the king's. HIGH
+
+  ### Performing arts
+  - Perini Sivatandavam: vigorous dance, said to be performed by men before war and before the temple; Jayapa Senani's treatise Nritta Ratnavali (keep him off stage) describes it; Ramappa sculpture shows the poses. HIGH on existence; drum details unconfirmed (his opening verse names damaru). Instruments: dolu, nagara/bheri (big drums), conch, bronze bells, cymbals, flute, veena. MED
+  - Folk forms safely period: pit-side songs of tank-digging, grinding-stone songs, harvest songs. MED (inferred)
+
+  ### Seasons and festivals
+  - Monsoon arrives mid-June in Telangana; kharif sowing June-July; harvest Oct-Dec; hot season Mar-May; ground dry and cracked before rain; peacocks call before the break. HIGH
+  - Festivals that are safe and neutral: Ugadi (new year), Sankranti harvest festival (Jan), lamp festival. MED. Bathukamma (flower-stack ritual): folk songs tie it to Rudrama; the only documentary lead is a single press report of a "Bathukamma ghat" inscription at Vadapalli; origin is contested. LOW; avoid unless the story needs a flower scene. Bonalu is Golconda-era (19th c. in its present form): avoid. HIGH
+anachronism_traps: |
+  ## 2. ANACHRONISM TRAPS
+  - Paper: palm leaf or cloth. Persian paper only arrives with Delhi Sultanate contact, after 1310.
+  - Guns, cannon, "powder": none until about 1400+.
+  - Chilli, potato, tomato, maize, tea, coffee, cashew, groundnut, papaya, guava, pineapple, tobacco: all later (see section 1). Heat comes from black and long pepper, ginger, mustard.
+  - "Hyderabad" (1591), "Golconda" as diamond market or fort (Qutb Shahi era; Kakatiya name is Golla-konda hill, minor), "Telangana" as a living political name (use Andhra-desa, Telingana/Tilinga loosely; characters say "our country around Orugallu").
+  - Sultan, Nizam, Mughal, zamindar, jagir, patwari, patel, sarpanch, tahsildar, dewan, rupee, paisa, anna (coin): all later. Use reddi/karanam, nayaka, gadyana, ruka.
+  - Clocks, minutes, "o'clock": use ghati, jamu, sunrise/sunset.
+  - Glass windows, mirrors of glass, spectacles: use shutters, bronze mirrors.
+  - "Namaste Hindu temple": avoid the word Hindu; avoid caste, religion as conflict. "Kakatiya Kala Thoranam" and "Ramappa" as a settled hero: modern names or legend.
+  - -garu honorific: modern; use ayya/amma/anna/akka. (The existing fact sheet uses -garu.)
+  - Samosa, biryani, sambar, jalebi, chai, upma as street food: later or doubtful. Use rice, pulusu, pappu, jaggery sweets, roasted grain.
+  - Saddle with iron stirrups and plate armour for horses: avoid detail.
+safe_names_note: >
+  Pattern-plausible commoner names (period suffixes on everyday Telugu words); none
+  could be checked against an inscription corpus. The INDEX uses only the subset
+  below, chosen for easy reading. Never add a name that is not on this list.
+safe_names_male: [Kondayya, Tippana, Rachaya, Gattayya, Chittayya, Mogilayya, Nimmanna, Jonnanna, Pullappa, Regappa, Muddappa, Dubbanna, Obbanna, Tamarayya, Ravulayya, Bommappa, Duggappa, Vilanna, Kodiyya, Mantayya, Giddappa, Pindanna, Erukanna, Gurranna, Guvanna, Marriyya, Mudiyya, Pesaranna, Bandoju, Korroju, Tanoju, Sirroju, Vaddoju, Peramoju, Kuntoju, Chetanna, Kanchippa, Gottippa, Ginnappa, Edladu, Kaluvadu, Penchadu, Sabbadu, Muttadu, Oddadu, Pasulappa, Uyyalappa, Nerellappa, Gorintappa, Boggadu, Yedoju, Ulavoju, Sontoju, Pogaroju, Miriyoju, Mekoju]
+safe_names_female: [Jajimma, Latamma, Ratnamma, Vennamma, Kokilamma, Thenakka, Benakka, Davikka, Munakka, Chelimma, Vasantamma, Mandaramma, Kasturimma, Jeevakka, Nalinakka, Suvarnakka, Chandanakka, Mamidikka, Panasakka, Sampengikka, Chamantikka, Bangarakka, Dhanamma, Seesamma, Sittamma, Nemalimma, Pagadamma, Tummakka, Usirimma, Gummimma, Gasikka, Chalikka, Kunchamma, Tolamma, Rottamma, Bidikka, Bhogamma, Mogamma, Dulamma, Gutikka, Lothamma, Karepamma]
+rejected_names: |
+  ## 4. REJECTED LIST
+  Rulers and royal family:
+  - Beta, Prola, Rudra, Rudradeva, Mahadeva, Ganapati/Ganapatideva, Ganapamba, Rudrama/Rudramadevi, Prataparudra, Mummadamma, Ruyyamma, Mailama/Mailamba (Ganapati's sister, built Bayyaram tank), Somamba, Kundamamba, Gundyana (feudatory ancestor): Kakatiya rulers and family.
+  Generals, ministers, officers, chiefs:
+  - Recherla (Rudra, Bethi Reddy, Singa): Recherla chiefs; Ramappa donor.
+  - Jayapa/Jaya (Jayapa Senani): commander and author of Nritta Ratnavali.
+  - Gona Ganna, Gona Budda Reddy: Telugu Ramayana author family; Kakatiya vassals; Budda.
+  - Annaya: Induluri Annayadeva, a general of Ganapati.
+  - Prasaditya: Kakatiya chief/minister; Malyala chiefs (Malyala Gundaya, Katayavema, Chaundapa).
+  - Ambadeva, Tripurari, Gangaya (Gangaya Sahini), Gundaya, Kapaya, Prolaya (Musunuri), Erraya (Erraya Lenka), Bollaya/Bolli (Bolli Nayaka), Chaundapa/Chaunda, Kata, Kota, Hemadri, Vitthala (Gona Vitthalanatha): Kayastha, Musunuri, Malyala, Kota-line chiefs and inscriptional officials.
+  - Jagadala Mummadi: Pakhal builder; keep off-stage.
+  Poets and writers:
+  - Tikkana, Palkuriki Somanatha, Nannaya, Nanne Choda, Vidyanatha, Baddena (Bhadra Bhupala), Ketana, Marana, Manchana, Errana, Peddana, Potana, Gopanna, Vemana, Annamayya, Shivadevayya: poets and authors of classical Telugu, or later famous figures.
+  Folk and village deities:
+  - Sammakka, Sarakka/Saralamma, Pagididda Raju, Jampanna, Pochamma, Yellamma, Mysamma, Maisamma, Mallanna, Mallaya, Komuravelli, Katta Maisamma, Katta, Renuka, Poleramma, Gangamma, Ankamma, Maremma, Peddamma, Muthyalamma/Mutyalamma, Beeranna, Kuppamba/Kuppamma: folk or village deities and heroes; variants rejected.
+  Deity epithets and widely known figures I considered and dropped:
+  - Hari, Rama, Ravi, Soma, Chenna (Chennakesava), Bhaga, Bhima/Bhimakka (epic), Venkanna, Subbanna, Lakshmayya, Lakkamma, Basavanna, Jakkana, Rajanna (Vemulawada), Madanna (Golconda ministers Akkanna-Madanna), Papanna (Sarvai Papanna), Veeranna, Sivayya, Eeranna, Nagamma (Palnadu minister), Vitthamma, Gouri, Tulasi, Bhumi, Kasi.
+  Other considered but dropped for similarity: Badinna (vs Baddena), Betappa (vs Beta), Senaganna (contains Ganna), Jillanna (vs Mallanna), Neelanna (vs Beeranna), Pachanna (vs Papanna), Tangamma (vs Gangamma), Mayyakka (vs Maisamma), Nerakka (vs Sarakka), Sarasimma (vs Saralamma), Echamma (vs Pochamma), Relamma (vs Yellamma), Jinkamma (vs Ankamma), Kakamma (vs Ankamma/Nagamma), Koyyamma (vs Ruyyamma), Ilakamma (vs Lakkamma), Anapamma (vs Ganapamba), Kanugamma (vs Gangamma), Mekamma (vs Mysamma), Pasamma (vs Maisamma), Beerimma (vs Beeranna), Cherlayya (vs Recherla), Gunnayya (vs Gundaya), Potinna (vs Potana), Harikanna (Hari), Gaddamanna, Sajjadu (reads as Arabic Sajjad), Usirakka (twin of an existing safe name), Dangamma (vs Gangamma).
+  Also set aside on second reading (deity or famous-figure echoes): Appanna, Yenkayya,
+  Thimmoju, Sokkayya, Nookappa, Paidimma, Sunkamma; and names with unkind meanings.

@@ -1,0 +1,367 @@
+{
+  "empire_id": "kakatiya-dynasty",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_third_plank.json",
+      "id": "kakatiya-the-third-plank",
+      "title": "The Third Plank",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        731,
+        761,
+        787,
+        783,
+        795,
+        812,
+        766
+      ],
+      "total_words": 5435,
+      "issues": []
+    },
+    {
+      "file": "02_what_the_sea_brought.json",
+      "id": "kakatiya-what-the-sea-brought",
+      "title": "What the Sea Brought",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        794,
+        800,
+        791,
+        795,
+        795,
+        800,
+        759
+      ],
+      "total_words": 5534,
+      "issues": []
+    },
+    {
+      "file": "03_the_stone_that_was_there.json",
+      "id": "kakatiya-the-stone-that-was-there",
+      "title": "The Stone That Was There",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        751,
+        738,
+        712,
+        735,
+        746,
+        778,
+        663
+      ],
+      "total_words": 5123,
+      "issues": []
+    },
+    {
+      "file": "04_bricks_that_float.json",
+      "id": "kakatiya-bricks-that-float",
+      "title": "Bricks That Float",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        766,
+        763,
+        693,
+        716,
+        689,
+        764,
+        677
+      ],
+      "total_words": 5068,
+      "issues": []
+    },
+    {
+      "file": "05_the_second_drum.json",
+      "id": "kakatiya-the-second-drum",
+      "title": "The Second Drum",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        754,
+        699,
+        748,
+        739,
+        751,
+        702,
+        653
+      ],
+      "total_words": 5046,
+      "issues": []
+    },
+    {
+      "file": "06_thread_too_fine.json",
+      "id": "kakatiya-thread-too-fine",
+      "title": "Thread Too Fine",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        731,
+        738,
+        749,
+        659,
+        649,
+        796,
+        664
+      ],
+      "total_words": 4986,
+      "issues": []
+    },
+    {
+      "file": "07_the_bar_from_far_away.json",
+      "id": "kakatiya-the-bar-from-far-away",
+      "title": "The Bar from Far Away",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        735,
+        699,
+        685,
+        689,
+        694,
+        685,
+        686
+      ],
+      "total_words": 4873,
+      "issues": []
+    },
+    {
+      "file": "08_one_more_crossing.json",
+      "id": "kakatiya-one-more-crossing",
+      "title": "One More Crossing",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        732,
+        710,
+        660,
+        734,
+        655,
+        773,
+        709
+      ],
+      "total_words": 4973,
+      "issues": []
+    },
+    {
+      "file": "09_fathers_nine_days.json",
+      "id": "kakatiya-fathers-nine-days",
+      "title": "Father's Nine Days",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        746,
+        678,
+        701,
+        650,
+        715,
+        680,
+        639
+      ],
+      "total_words": 4809,
+      "issues": []
+    },
+    {
+      "file": "10_the_swans_beak.json",
+      "id": "kakatiya-the-swans-beak",
+      "title": "The Swan's Beak",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        702,
+        692,
+        669,
+        669,
+        675,
+        690,
+        752
+      ],
+      "total_words": 4849,
+      "issues": []
+    },
+    {
+      "file": "11_forty_steps_east.json",
+      "id": "kakatiya-forty-steps-east",
+      "title": "Forty Steps East",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        783,
+        738,
+        701,
+        677,
+        671,
+        671,
+        670
+      ],
+      "total_words": 4911,
+      "issues": []
+    },
+    {
+      "file": "12_the_salt_road.json",
+      "id": "kakatiya-the-salt-road",
+      "title": "The Salt Road",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        778,
+        660,
+        775,
+        745,
+        808,
+        796,
+        692
+      ],
+      "total_words": 5254,
+      "issues": []
+    },
+    {
+      "file": "13_the_watchmans_daughter.json",
+      "id": "kakatiya-the-watchmans-daughter",
+      "title": "The Watchman's Daughter",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        663,
+        665,
+        637,
+        688,
+        636,
+        757,
+        663
+      ],
+      "total_words": 4709,
+      "issues": []
+    },
+    {
+      "file": "14_fish_day.json",
+      "id": "kakatiya-fish-day",
+      "title": "Fish Day",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        662,
+        678,
+        659,
+        654,
+        668,
+        652,
+        632
+      ],
+      "total_words": 4605,
+      "issues": []
+    },
+    {
+      "file": "15_the_blind_bullock.json",
+      "id": "kakatiya-the-blind-bullock",
+      "title": "The Blind Bullock",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        740,
+        635,
+        643,
+        637,
+        661,
+        663,
+        682
+      ],
+      "total_words": 4661,
+      "issues": []
+    },
+    {
+      "file": "16_one_blue_vat.json",
+      "id": "kakatiya-one-blue-vat",
+      "title": "One Blue Vat",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        640,
+        670,
+        700,
+        708,
+        715,
+        719,
+        727
+      ],
+      "total_words": 4879,
+      "issues": []
+    },
+    {
+      "file": "17_what_horses_eat.json",
+      "id": "kakatiya-what-horses-eat",
+      "title": "What Horses Eat",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        665,
+        666,
+        712,
+        636,
+        655,
+        674,
+        814
+      ],
+      "total_words": 4822,
+      "issues": []
+    },
+    {
+      "file": "18_honey_for_salt.json",
+      "id": "kakatiya-honey-for-salt",
+      "title": "Honey for Salt",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        691,
+        648,
+        670,
+        684,
+        647,
+        698,
+        674
+      ],
+      "total_words": 4712,
+      "issues": []
+    },
+    {
+      "file": "19_seven_wedges.json",
+      "id": "kakatiya-seven-wedges",
+      "title": "Seven Wedges",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        732,
+        667,
+        642,
+        690,
+        669,
+        714,
+        730
+      ],
+      "total_words": 4844,
+      "issues": []
+    },
+    {
+      "file": "20_the_sinking_bowl.json",
+      "id": "kakatiya-the-sinking-bowl",
+      "title": "The Sinking Bowl",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        701,
+        632,
+        650,
+        742,
+        654,
+        667,
+        769
+      ],
+      "total_words": 4815,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

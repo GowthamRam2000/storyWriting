@@ -12,12 +12,12 @@ const buttonVariants = cva(
     variants: {
       variant: {
         primary:
-          "bg-turmeric text-on-gold shadow-[inset_0_-2px_0_rgba(0,0,0,0.18),0_10px_30px_-12px_rgba(242,180,65,0.6)] hover:bg-[#F7C45F]",
+          "bg-turmeric text-on-gold shadow-[inset_0_-2px_0_rgba(0,0,0,0.18),0_10px_30px_-12px_rgba(255,182,39,0.6)] light:shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] hover:bg-[#FFC85C]",
         indigo: "bg-indigo text-on-dark hover:bg-indigo-raised",
-        outline: "border border-white/15 bg-white/[0.04] text-ink hover:border-white/35 hover:bg-white/10",
+        outline: "border border-tint/15 bg-tint/[0.04] text-ink hover:border-tint/35 hover:bg-tint/10",
         ghost: "text-ink hover:bg-limewash-deep",
-        "outline-dark": "border border-white/25 text-on-dark hover:border-white/45 hover:bg-white/10",
-        "ghost-dark": "text-on-dark hover:bg-white/10",
+        "outline-dark": "border border-tint/25 text-on-dark hover:border-tint/45 hover:bg-tint/10",
+        "ghost-dark": "text-on-dark hover:bg-tint/10",
         danger: "bg-madder text-on-gold hover:bg-[#EA6D62]",
         link: "h-auto px-0 text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink",
       },

@@ -52,6 +52,11 @@ def load_story(path: Path) -> Story:
                 number=int(p["number"]),
                 content=content,
                 word_count=int(p.get("word_count") or _word_count(content)),
+                image_url=p.get("image_url"),
+                image_placement=p.get("image_placement"),
+                image_prompt=p.get("image_prompt"),
+                image_alt_text=p.get("image_alt_text"),
+                image_description=p.get("image_description"),
             )
         )
     now = datetime.now(UTC)
@@ -90,6 +95,7 @@ def load_story(path: Path) -> Story:
         or ["historical-fiction", "young-readers"],
         target_age=int(raw.get("target_age") or 12),
         pages=pages,
+        cover_image_url=raw.get("cover_image_url"),
         qa_score=float(raw.get("qa_score") or 0.93),
         qa_reports=qa_reports,
         generation_status="published",

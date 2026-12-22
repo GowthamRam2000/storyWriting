@@ -54,7 +54,7 @@ export function ProsePage({
   return (
     <main className="flex-1">
       {/* Runs under the translucent navbar (-mt-16) like the other stages. */}
-      <header className="on-dark film-grain -mt-16 overflow-hidden bg-indigo-night text-on-dark">
+      <header className="over-art on-dark film-grain -mt-16 overflow-hidden bg-indigo-night text-on-dark">
         <div className="absolute inset-0" aria-hidden>
           <Image
             src={image}
@@ -62,10 +62,10 @@ export function ProsePage({
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[center_40%] opacity-60 motion-safe:animate-[ken-burns_30s_ease-out_forwards]"
+            className="object-cover object-[center_40%] opacity-60 light:opacity-100 motion-safe:animate-[ken-burns_30s_ease-out_forwards]"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,6,8,0.94)_0%,rgba(6,6,8,0.82)_45%,rgba(6,6,8,0.45)_100%)] max-md:bg-[linear-gradient(180deg,rgba(6,6,8,0.8)_0%,rgba(6,6,8,0.88)_100%)]" />
-          <div className="absolute inset-x-0 bottom-0 h-2/5 bg-[linear-gradient(180deg,transparent,#0C0B0E)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.94)_0%,rgb(var(--shade)/0.82)_45%,rgb(var(--shade)/0.45)_100%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.8)_0%,rgb(var(--shade)/0.88)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-2/5 bg-[linear-gradient(180deg,transparent,var(--color-limewash))]" />
         </div>
         <div
           className={cn(
@@ -74,7 +74,7 @@ export function ProsePage({
           )}
         >
           <div className="max-w-[52rem] motion-safe:animate-[title-rise_700ms_var(--ease-page)_both]">
-            <p className="hud-label text-turmeric">{kicker}</p>
+            <p className="hud-label text-gold-ink">{kicker}</p>
             <h1 className="text-display-2 mt-4 text-balance text-on-dark">{title}</h1>
             <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-on-dark/90 md:text-xl">{description}</p>
             {updated ? <p className="mt-5 text-[0.95rem] text-on-dark-soft">Last updated {updated}</p> : null}
@@ -100,14 +100,14 @@ export function ProsePage({
 
           <aside
             aria-label="Related pages"
-            className="space-y-6 border-t border-white/10 pt-8 lg:col-start-2 2xl:sticky 2xl:top-24 2xl:col-start-3 2xl:row-start-1 2xl:self-start 2xl:border-t-0 2xl:pt-0"
+            className="space-y-6 border-t border-tint/10 pt-8 lg:col-start-2 2xl:sticky 2xl:top-24 2xl:col-start-3 2xl:row-start-1 2xl:self-start 2xl:border-t-0 2xl:pt-0"
           >
-            <div className="rounded-[var(--radius-card)] border border-white/10 bg-paper p-5 sm:p-6">
+            <div className="rounded-[var(--radius-card)] border border-tint/10 bg-paper p-5 sm:p-6">
               <h2 className="font-display text-[1.2rem] font-semibold leading-tight text-ink">Related pages</h2>
               <ul className="mt-3 divide-y divide-line">
                 {related.map((p) => (
                   <li key={p.href}>
-                    <Link href={p.href} className="group block rounded-md py-3 focus-visible:outline-turmeric">
+                    <Link href={p.href} className="group block rounded-md py-3 focus-visible:outline-gold-ink">
                       <span className="font-semibold text-ink decoration-turmeric decoration-2 underline-offset-4 group-hover:underline">
                         {p.label}
                       </span>
@@ -117,14 +117,14 @@ export function ProsePage({
                 ))}
               </ul>
             </div>
-            <div className="rounded-[var(--radius-card)] border border-turmeric/25 bg-[linear-gradient(160deg,rgba(59,44,12,0.7),rgba(26,25,31,0.9))] p-5 sm:p-6">
+            <div className="rounded-[var(--radius-card)] border border-turmeric/25 bg-turmeric-soft p-5 sm:p-6">
               <h2 className="font-display text-[1.2rem] font-semibold leading-tight text-ink">Questions or a complaint?</h2>
               <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-soft">
                 Email Gowtham Ram M, who built and runs the site. Messages go straight to him.
               </p>
               <a
                 href="mailto:gowthamm161@gmail.com"
-                className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-md font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 [overflow-wrap:anywhere] hover:decoration-ink focus-visible:outline-turmeric"
+                className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-md font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 [overflow-wrap:anywhere] hover:decoration-ink focus-visible:outline-gold-ink"
               >
                 <Mail className="size-4 shrink-0 text-ink-soft" aria-hidden />
                 gowthamm161@gmail.com

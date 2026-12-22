@@ -60,7 +60,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <p className="mt-10 border-t border-white/10 pt-6 text-sm text-ink-faint">
+        <p className="mt-10 border-t border-tint/10 pt-6 text-sm text-ink-faint">
           © {new Date().getFullYear()} Indian Empires Story Book. The stories are fiction set in real history.
         </p>
       </div>

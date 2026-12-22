@@ -58,3 +58,195 @@ tags:
   - silk
   - resistance
 story_count: 20
+audit_notes: |
+  # Mysore pack: historian's notes (c. 1610-1868, weight 1650-1820)
+
+  ## 0. How to read this
+
+  Confidence: [H] standard scholarly statement or named primary source I am sure of; [M] secondary or sound inference; [L] plausible, unattested or contested. Use [L] only as background.
+
+  **(web)** = seen this session in search summaries (mostly Wikipedia, newspaper features, popular pages; no primary text read in full). Everything else is training knowledge and was NOT re-checked.
+
+  Key sources: Francis Buchanan, A Journey from Madras through Mysore, Canara and Malabar (tour 1800-01, printed 1807; the best window on ordinary work); Mark Wilks, Historical Sketches (1810-17); Kirmani's Persian history of Haidar and Tipu; Kirkpatrick, Select Letters of Tippoo Sultan (1811); Tipu's regulations (hukmnamas); Mysore Gazetteer. British writers had a motive to blacken Tipu; court writers to praise their patron.
+
+  ## 1. Errors and risks in mysore-kingdom.yaml
+
+  1. **Period 1761-1799** covers only Haidar and Tipu. The brief runs c. 1610-1868: Wodeyar kings, then Haidar (1761-82), Tipu (1782-99), restoration under Krishnaraja III with Purnaiah as diwan (1799-1810), direct British commission from 1831. Date every story; the sheet's "court Persian, rockets, Sarkar-e-Khudadad" is wrong outside 1782-99. (web for 1799, 1810, 1831) [H]
+  2. **"No palm-leaf manuscripts"**: wrong. Village and temple records and private books used palm leaf, and Kannada accountants and merchants used the *kadata*, a long blackened cloth folded like a book and written with soapstone, which can be rubbed out. (web for kadata) [H]
+  3. **"Paper records in Persian and Kannada"**: Persian at Tipu's court and in Muslim-run departments; most revenue work stayed in Kannada and Marathi. [M-H]
+  4. **"No pre-modern tools"**: meaningless or wrong; village life was entirely hand tools. [H]
+  5. **"First iron-cased rockets / first metal-cased in warfare"**: say "among the first effective iron-cased war rockets". The tube was iron, lashed to a bamboo shaft or sword. (web) [M]
+  6. **"Silk sericulture introduced"**: Tipu organised and spread mulberry rearing (from c. 1785-86, worm eggs sought via Bengal and Muscat/China); silk cloth was already woven and traded. "Mysore silk sarees" as a famous brand is 20th century (palace weaving factory 1912). (web for Tipu) [M]
+  7. **"Clockwork automata"**: Tipu's Tiger is worked by a hand crank that drives bellows and a small keyed organ, not clockwork. (web, V&A) [H]
+  8. **Coffee "shade-grown beans from Baba Budan"**: the planting legend (c. 1670) is tradition; before c. 1820-40 coffee was small garden or forest gathering around the Baba Budan hills, not estates, and not a village drink. (web) [M]
+  9. **Clothes**: ordinary Kannada men wore a waist cloth (panche/dhoti), shoulder cloth, rumaalu (head cloth), coarse wool *kambli*; women cotton sire. Silk for festivals and the well-off. Kurta/angarkha is mainly Muslim or court dress. The "Mysore peta" is the court turban of the later Wodeyar court. [M]
+  10. **"flintlock rifles"**: smooth-bore flintlock muskets for regulars; matchlocks, swords, pikes elsewhere. [H]
+  11. **"deerghayushmanbhava"**: a Sanskrit formula a Brahmin elder might use. A village elder says "nooru varsha baalu" (live a hundred years). [M]
+  12. **"Sahib or khan after rank"**: fine for Muslims only; Kannada officials are Rao, Ayya, Shetty, Gowda. [H]
+  13. **name_tamil** field for a Kannada kingdom: harmless, but no Tamil forms in dialogue. [H]
+  14. **Capital**: Srirangapatna 1610-1799; Mysore town after. (web) [H]
+
+  Risk in the existing pack: any 1780s "government coffee trade" or large grove should be read as fiction.
+
+  ## 2. What did not exist, or is wrong for the period
+
+  **Arrivals**
+  - Chilli: in Karnataka by the 1500s (Purandara Dasa mentions it). Everyday. (web) [H]
+  - Tobacco: from c. 1600; grown, chewed with betel, smoked in hookah or leaf roll. No cigarettes. [H]
+  - Maize: minor garden crop; not a staple. [M-L]
+  - Potato: a European-garden rarity around Bangalore c. 1800; a market crop later in the 19th century. [M]
+  - Tomato: avoid; spreads in the 19th century, mainly for Europeans. (web) [M]
+  - Coffee: beans from c. 1670 by tradition; household "filter coffee" is late 19th-20th century. [M]
+  - Tea: not a household drink. [H]
+  - Groundnut: avoid as everyday oil or snack; use sesame, castor. [M-L]
+  - Paper: present, costly, used by offices and the literate. [H]
+  - Print: none in ordinary life; a palace press (lithography) c. 1840 (web, date uncertain). [M]
+  - Clocks and watches: court, officers, rich curiosity; ordinary time by sun, gong, water bowl. [H]
+  - Spectacles: possible on an old scholar or trader, rare. [M]
+  - Matches: none. Flint and steel (chakmaki), embers borrowed in a potsherd. [H]
+  - Railway: Madras-Bangalore 1864 (web); Bangalore-Mysore 1882. Both after Krishnaraja III/at the edge. [H/M]
+  - Photography: from the 1850s (Linnaeus Tripe's views, 1854). Before that, painted portraits. [M]
+  - Telegraph, postage stamps: 1850s, British India. Mysore's own post ran to 1889. (web) [M]
+
+  **Never in this pack:** present Mysore Palace (1897-1912; web), Jaganmohan Palace before 1861, KRS dam and Brindavan Gardens (1920s-30s), St Philomena's church (1930s), Mysore sandal soap and oil factory (1916), Mysore pak as a named sweet (20th century court-kitchen story), masala dosa, harmonium, violin in village music, khaki, kerosene, sewing machine, bicycle.
+
+  **Words:** "Karnataka" as a state, "India/Indian" as a nationality, "freedom fighter", "secular", "Tiger of Mysore" in a villager's mouth (narrator only), "Seringapatam" (English only; say Srirangapattana/pattana), "Bangalore" in Kannada speech (Bengaluru), "school" with classes (use matha, maktab, or a teacher's verandah), "police" (talari, kotwal), "okay".
+
+  **Traps in the brief:**
+  - **Kheddah**: the stockade drive as a Mysore institution starts with G. P. Sanderson, 1873-74 (web). Haidar is said to have tried once, failed and cursed later attempts (web, one blog) [L]. In period: pit trapping and tame-elephant capture. [M]
+  - **Jamboo Savari** carrying the goddess's image in the howdah is post-1947; earlier the king rode. [M-H]
+  - **Channapatna toys**: Japanese techniques and Bavas Miyan are about 1900; "Tipu brought Persian artisans" is contested tradition. (web) Safe: a lathe turner making lac-coloured bangles, tops, containers. [M]
+
+  ## 3. Everyday facts with story problems
+
+  ### Palace, festival, games
+  1. 1610: Raja Wodeyar began the Navaratri-Dasara at Srirangapatna, with worship at a banni tree. (web) Problem: who fetches the banni leaves people give each other as "gold". [H/M]
+  2. Vajramushti bouts by the Jetti community, with a horn knuckle-piece; first blood signals the procession. (web) Problem: a young jetti who dreads drawing it, or whose head will not bleed. [M]
+  3. Jettis also served the palace between bouts, as attendants and suppliers. (web) Problem: a famous fighter on an errand for pickles. [L-M]
+  4. Ayudha puja: every tool, weapon, cart, ledger washed, marked and garlanded, and left idle. Problem: the one tool urgently needed. [H]
+  5. Bombe habba: households arrange dolls on steps, with the wooden royal pair (pattada gombe) given to a daughter at marriage. Children go house to house for sweets. Problem: a chipped king doll; which daughter takes the pair. Period depth [M].
+  6. The wooden palace rebuilt 1799-1803 had a dolls' gallery and a wrestling court (web: gallery and court; which version, unclear). [L-M]
+  7. Krishnaraja III (r. 1799-1868) devised board games and new ganjifa (chad) card games, 36 to 360 cards, and had them set out in the Sritattvanidhi. (web) Problem: one lost card ruins a deck; a painter's child gives a face away. [H/M]
+  8. Knight's-tour puzzles are painted and recorded at his court. (web: mural at Jaganmohan) Problem: a child solves it on a kitchen floor with tamarind seeds. [M]
+  9. Ganjifa cards were round, painted by hand, often by the same families who painted pictures with raised gold (gesso) work. [M]
+  10. Pagade (cross-board dice game) and chowka bara with cowries or seeds were household games. [H]
+  11. The vina of the Mysore style; court musicians under Krishnaraja III. (web) Problem: jackwood must season for years. [M]
+
+  ### Court, post, offices
+  12. Anche: Chikkadevaraja extended the post across the kingdom, 1672; Haidar developed it for intelligence. Runners in relays. (web) Problem: a sealed bag, a swollen stream, a runner who cannot read. [H for post, M for details]
+  13. Chikkadevaraja (r. 1673-1704) divided business into eighteen departments (attara kacheri) and was known for strict revenue. [M]
+  14. From about 1784 Tipu used a new calendar (Mauludi), luni-solar with new month and year names, counted from the Prophet's birth. (web) Problem: a wedding date, a loan due date, two clerks disagreeing. [H]
+  15. He renamed places: Mysore became Nazarbad, Chitradurga Farrukhyab Hissar, Devanahalli Yusufabad, Dindigul Khaliqabad. (web) Problem: a letter for a town nobody admits to living in. [M]
+  16. He issued coins with new names (Imami rupee, Haidari double rupee, Faruqi pagoda, Zohra 20-cash), and copper with an elephant. (web partly) Problem: a child is paid in a coin the grandmother will not accept. [M-H]
+  17. Tipu's library, about 2,000 volumes, many captured or gifted, many richly bound; carried to Calcutta and London after 1799. (web) Problem: a binder's child, a book with a pressed leaf left in it. [H]
+  18. Tipu wrote down his dreams in a private notebook. Keep offstage. [H]
+  19. His regulations (hukmnamas) went into great detail for officials. (web) Problem: an officer who obeys the letter. [M]
+
+  ### Palace marvels, workshops, foreigners
+  20. Buchanan saw four tigers chained in the passage to the palace's inner square; they were shot after 1799. (web) Problem: the boy who carries their meat; anyone who must walk past daily. [M-H]
+  21. The tiger-organ (c. 1793): a wooden tiger over a fallen European; crank gives growl and groan, keys play tunes. (web) Problem: a jammed reed. Handle the violence lightly. [H]
+  22. The tiger-stripe (bubri) was stamped on uniforms, guns, throne. Problem: a dyer whose stripes run. [H]
+  23. 1788: envoys to France asked for gardeners, clock, porcelain, glass and arms makers; some artisans and seeds came. (web) Problem: no shared language in the workshop; porcelain clay that cracks. [H for request, M for results]
+  24. Tipu encouraged paper, glass and watch or gun-lock making at his "factories". Success was patchy. [L-M]
+  25. A French corps and French officers served; villagers called Europeans parangi. [M]
+
+  ### Rockets and army
+  26. Rocket men: a few thousand under Tipu, about 200 to a brigade (cushoon). (web) Makers hammered soft iron tubes, packed powder, tied them to bamboo with rawhide. Problem: a damp charge; a father's tube that bursts. [M]
+  27. Taramandalpet ("star-cluster" quarter) workshops at Srirangapatna, Bangalore, Chitradurga, Bidanur. (web) Problem: cooking fires banned near powder. [M]
+  28. Hostage sons: two young princes lived with the British 1792-94, and villages paid towards the indemnity. Real people; use only the levy: a family gives a nose-ring. [H]
+
+  ### Animals
+  29. The royal cattle establishment (Benne Chavadi, "butter department") was renamed Amrit Mahal under Tipu (attribution varies); white-grey Hallikar-type draught bullocks that walked long marches. (web) Problem: a herder who names one, and it is chosen. [M]
+  30. Amrit mahal herds grazed reserved meadows (kaval) where village cattle were barred. Problem: the strayed cow. [M]
+  31. Wild elephants were trapped in pits; a calf in a pit is a problem for a whole hamlet. [M]
+
+  ### Forest, garden, crop
+  32. Sandalwood: Tipu made it a royal tree (c. 1792); the monopoly continued. The tree in your own yard is the sarkar's. (web) Problem: a storm breaks it; nobody dares use the branch. [H]
+  33. Areca gardens need shade, channels and years; palms are climbed and swung between at harvest. Problem: a climber's fear; a garden planted by a grandfather. [H]
+  34. Mysore betel leaf is grown on trained vines up living support trees; leaves are picked and packed by count. (web for GI) Problem: a wilting bundle before a wedding. [M]
+  35. Mysore mallige jasmine: buds picked before sunrise, sold by measure; strung, sold by the arm-length. Problem: whose arm is longer. [M]
+  36. Lalbagh, begun c. 1760 by Haidar in Bengaluru, expanded by Tipu with plants from Delhi, Lahore, Multan, then Mauritius, Cape, Persia, Turkey. (web) Problem: one living seedling out of a crate; a gardener's child eats the first fruit. [H/M]
+  37. Tipu wrote to his envoys for clove and nutmeg seedlings. (web) Problem: the plant that refuses the climate. [M]
+  38. Silkworm eggs travelled long distances and could hatch early on the road; rearing households avoided strong smells and noise near worms. Problem: a hatch with no leaves. [M]
+  39. Ragi was the staple: stored for years in pits under floor or street, eaten as mudde swallowed without chewing, with saaru. Problem: a forgotten pit; a guest who chews. [H]
+  40. Tanks (kere) with sluices; a village water-man (nirganti) opened them in turn; silt was dug for fields, bunds were everyone's duty. Problem: he is ill, or accused of favour. [M-H]
+  41. The barabaluti, twelve hereditary village servants (headman, accountant, watchman, smith, potter, washer and others), paid in grain at harvest. (web partly) Problem: one quits before threshing. [M-H]
+  42. Sugar: Buchanan reports a Lingayat family at Chinnapattana whose very fine white sugar recipe the head of house kept secret. (web) Problem: the head is ill and has two heirs. [M]
+  43. Drawn steel wire for instrument strings was made at Channapatna. (web, newspaper citing Buchanan) Problem: a string snaps before a performance. [M]
+  44. Iron and crucible steel were smelted in clay vessels with charcoal. Problem: a forest ban on fuel. [M]
+
+  ### River, town, hill
+  45. Srirangapatna is an island in the Kaveri, crossed by old bridges, fords and ferries; in monsoon the fords vanish. [H]
+  46. Coracles (harigolu): basket frame under hide, round, spun by one paddle; they carried people, goods and even guns. Problem: a novice who goes only in circles. [H]
+  47. The stone Wellesley Bridge, built 1802-04 under Purnaiah, took over from ferrymen. (web) Problem: what a ferry family does next. [H]
+  48. Chamundi hill: about 1,000 granite steps (1659) and the great Nandi (c. 1664) under Dodda Devaraja. (web) Problem: a vow to climb carrying a grandmother; a child who counts and gets a different number. [H/M]
+  49. 1793: Tipu pulled down Mysore's old palace and much of the fort to build Nazarbad nearby; after 1799 it was reversed. (web) Problem: whose stones are whose; moving house twice. [M]
+
+  ### After 1799
+  50. 1800-01: Buchanan walked the country asking prices, weights, castes, crops through interpreters. Problem: a proud household that exaggerates, or hides. (web for dates) [H]
+  51. Mackenzie's Mysore survey (1799-1810) with Indian assistants copying inscriptions; villagers feared surveys meant new tax. Problem: a child shows him the wrong stone. [M-H]
+  52. 1800 onward: Lambton's trigonometrical survey began near Bangalore with a 100-foot steel chain and a half-ton theodolite, sighting flags and lamps from hilltops. (web for chain and start) Problem: a flag post on someone's sacred rock; a night lamp mistaken for a spirit. [H/M]
+  53. Smallpox vaccine reached India 1802 and was carried arm to arm; Mysore's court promoted it, with a painted portrait of the young queen c. 1805; variolators and families resisted. (web) Problem: a child must carry it in her arm to the next town. [H/M]
+  54. Famine, smallpox and cholera (waves from 1817) emptied villages; vows to Mariamma. Edge use only. [H]
+  55. 1831: unrest in Nagar over revenue led to the British taking over administration. Cutcheries, new forms, English. Problem: a clerk's son learning the new numbers. (web for takeover) [H]
+
+  ## 4. Money, weights, distance, time
+
+  **Money** [M]: *varaha/hun* (gold pagoda; Kanthiraya pagoda from the mid-1600s; Haidar's Bahaduri), *hana* (fanam, small gold or silver; commonly 10 to a Kanthiraya pagoda), *kasu* (copper), *paise*, *rupayi* (silver). Cowries not current in Mysore per Buchanan (web). Tipu's names as above; British rupees spread after 1799; Mysore mint closed 1843 (web). Money-changer: shroff. Rates vary by town: do not state exact conversions in a story.
+
+  **Weights and measures** [M]: tola; seeru (seer); mana (maund); grain by volume: seeru, kolaga, khanduga (20 kolaga); heaped versus levelled measure. Land often reckoned by the seed it takes. Cloth by mola (elbow to fingertip) and maaru (arm span). Measures differed between markets.
+
+  **Distance** [M]: kos (about 2 miles), haradari (about 3 miles), "a shout's distance", a day's cart journey (about 10-15 miles).
+
+  **Time** [H/M]: ghalige (24 minutes), jaava (watch, 3 hours), water-bowl clock and gong at temples and guard posts, cockcrow, "lamp-lighting time". Months Chaitra to Phalguna; new year Ugadi; amavasya and hunnime; Muslim homes use Hijri and the five prayers; Tipu's Mauludi 1782-99 (date of start per sources: 1784).
+
+  ## 5. Speech, kin, sensitivities
+
+  **Kannada kin** [H]: appa, amma/avva, ajja, ajji, anna, akka, tamma, tangi, doddappa/doddamma (father's elder brother; mother's elder sister), chikkappa/chikkamma, maava, atte, sose (daughter-in-law), aliya (son-in-law), maga, magalu, mommaga.
+
+  **Dakhni Muslim homes** [M]: abba, amma/ammijan, apa (elder sister), bhai, dada/dadi, nana/nani, chacha, mamu, khala, phuppi, beta/beti.
+
+  **Address** [M]: ayya, swami, buddhi (old Mysore for "master"), gowdre, shettre, ustad, mistri, sahib; -ri for politeness; lo (to a boy), le (to a girl), familiar.
+
+  **Greetings** [H/M]: namaskara; "sharanu / sharanarthi" (Lingayat); "chennagiddira?"; "oota aayta?" (have you eaten?); salaam, "assalamu alaikum / wa alaikum assalam". Exclaim: aiyyo, ayyayyo, Shiva Shiva, Rama Rama, Ya Allah, bhale, shabash.
+
+  **Sensitivities**
+  - Tipu even-handedly: inventive, hard-working, fought the Company to his death; gave grants and protection to Sringeri (1791) and other temples; also forced deportations and conversions of Kodavas, Mangalore Christians and many in Malabar, and punished harshly. For age 13: show a ruler through ordinary effects (a good tank grant, a feared levy), never a verdict speech. No "hero" or "tyrant" label. [H]
+  - Wodeyar restoration is not "liberation" or "betrayal"; families felt both. British are people with their own interests, not cartoons. [M]
+  - No community as villain or victim-type: moneylender, clerk, soldier roles should vary across communities. Avoid caste names as insults or plot labels; untouchability, sati, slavery, devadasi life need care or omission. [M]
+  - Chamundeshwari, Ranganatha, Prophet: respectful, never invented words; no animal sacrifice scenes.
+  - Do not echo present-day Tipu politics or the Kaveri water dispute.
+
+  ## 6. Names
+
+  [M] plausibility from naming patterns, not from period registers. Avoids the 20 lead names of the existing pack. Supporting names there (name_map in INDEX.yaml) should also be checked before use.
+
+  **Kannada village, men (16):** Kempa, Kempaiah, Nanja, Puttaswamy, Putta, Javara, Mada, Chikka Thimma, Hanumanta, Venkata, Dasappa, Honnappa, Karigowda, Ramegowda, Siddappa, Mayanna
+  **Kannada village, women (14):** Puttamma, Kempamma, Honnamma (!), Nanjamma, Thayamma, Javaramma, Madamma, Sakamma, Bettamma, Lingamma, Kalamma, Mayamma, Sidamma, Rangi
+  **Lingayat (8):** Mallesha, Shivanna, Rudrayya, Chenna, Neelakanta; Gangamma, Parvatamma, Mallamma
+  **Brahmin and temple households (8):** Narahari, Srinivasa, Anantha, Subbaraya; Alamelu, Seetha, Janaki, Tulasi
+  **Jain (4):** Padmaraja, Brahmayya, Ananthamati, Jinadatta
+  **Dakhni Muslim, men (10):** Dastagir, Ghouse, Mohiuddin, Rahmatulla, Khasim, Mehboob, Yakub, Nasir, Sattar, Hussain
+  **Dakhni Muslim, women (8):** Amina, Halima, Sakina, Zainab, Rabia, Husainbi, Chand Bi (!), Mehrunnisa
+  **Children's pet names (6):** Putti, Chinnu, Kitti, Gundu, Bachcha, Munni
+
+  Count: 74. (!) = also a known historical person.
+
+  **Do not use** (real people): Haidar/Hyder, Tipu, Fatah, Abdul Khaliq, Muiz-ud-din, Karim Sahib (Haidar/Tipu family); Raja, Chamaraja, Kanthirava, Narasaraja, Devaraja, Chikkadevaraja, Krishnaraja, Lakshmi Ammanni, Devajammanni, Nanjaraja, Khande Rao, Purnaiah, Krishna Rao, Shamaiah, Mir Sadiq, Ghazi Khan, Sayyid Ghaffar, Qamar-ud-din; Tirumalarya, Sanchi Honnamma (court poet), Madakari Nayaka, Obavva, Keladi/Kittur Chennamma, Dhondia Wagh, Baba Budan, Bavas Miyan, Kavali Boriah/Lakshmaiah (Mackenzie's assistants), Veene Seshanna, Sambayya.
+
+  ## 7. Places: what stood when
+
+  - **Srirangapattana**: capital 1610-1799; island fort, Ranganathaswamy temple (old), Jumma Masjid (1780s), Daria Daulat summer palace (1784), Gumbaz (1780s), Ganjam suburb; fort stormed May 1799; bridge of 1804; afterwards a fever-ridden, emptying town. [H/M]
+  - **Mysuru (Mahisuru)**: fort and old palace; demolished 1793; Nazarbad; capital again from 1799; wooden palace c. 1800-1897. (web) [H/M]
+  - **Chamundi hill**: temple old; steps and Nandi mid-1600s; tower added under Krishnaraja III (c. 1827). [M]
+  - **Bengaluru**: mud fort then stone (Haidar, 1761 on); pete markets; Lalbagh from c. 1760; taken by Cornwallis 1791; Cantonment after 1809; British capital seat after 1831. [M-H]
+  - **Channapatna**: silk, lac turning, sugar, steel wire. **Ramanagara** was laid out as "Closepet" about 1800. [M]
+  - **Chitradurga**: hill fort; taken by Haidar 1779. **Nagar/Bidanur**: taken 1763, mint town. **Sira**, **Madhugiri**, **Devanahalli** (Tipu's birthplace), **Magadi**, **Savandurga** (hill fort stormed 1791). [M-H]
+  - **Manjarabad** star fort, 1792. **Melukote** (Cheluvanarayana temple, jewelled-crown festival). **Nanjangud**, **Talakadu** (temples in drifting sand), **Shravanabelagola** (Jain colossus), **Somanathapura** (old Hoysala temple), **Baba Budan hills**, **Kakanakote** forest (elephants). [H/M]
+  - **Kodagu (Coorg)**: its own kingdom until 1834, not Mysore except in war. **Mangalore**: coast, lost in 1799. [H]
+
+  ## 8. Open uncertainties
+
+  Coin exchange rates and wages; Mauludi start date; who renamed Amrit Mahal; origin and date of Channapatna turning; antiquity of the dolls custom in ordinary homes; kheddah curse; jetti rules in period; palace press date; potato and maize spread; Tipu factory output; vaccine portrait reading. Check any of these before it carries a plot. Buchanan is online (Heidelberg University scans) and was not read directly here.
+
+  ---

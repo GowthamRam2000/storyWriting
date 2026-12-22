@@ -46,7 +46,7 @@ export function AchievementBadge({ achievement, size = "md", locked = false, sho
           "relative grid shrink-0 place-items-center rounded-full",
           disc,
           locked
-            ? "bg-white/[0.04] text-ink-faint ring-1 ring-inset ring-white/15"
+            ? "bg-tint/[0.04] text-ink-faint ring-1 ring-inset ring-tint/15"
             : cn(fill, "shadow-[0_12px_28px_-12px_rgba(0,0,0,0.8),inset_0_-3px_0_rgba(0,0,0,0.22),inset_0_2px_0_rgba(255,255,255,0.18)]"),
         )}
         aria-hidden
@@ -54,7 +54,7 @@ export function AchievementBadge({ achievement, size = "md", locked = false, sho
         <span
           className={cn(
             "absolute inset-[5px] rounded-full border-2",
-            locked ? "border-dashed border-white/20" : "border-[var(--ring)]",
+            locked ? "border-dashed border-tint/20" : "border-[var(--ring)]",
           )}
         />
         {locked ? <Lock className={size === "sm" ? "size-5" : "size-6"} /> : <Icon className={icon} strokeWidth={2} />}

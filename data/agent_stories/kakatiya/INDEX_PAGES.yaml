@@ -1,0 +1,385 @@
+# L4 page contracts for stories 02–20. Read together with the matching entry in
+# INDEX.yaml (names, premise, who_is_wrong, lasting_cost, ending_signature, tone).
+# `memory` values are copied into the story JSON's memory block. `smiles` are two
+# moments that must be genuinely light. `friction` names who refuses what.
+# Each page line is the beat; expand in scene, never print these lines in prose.
+
+"02":
+  memory:
+    protagonist_role: "fisherman's son, 13, who mends nets and has never owned anything new"
+    central_object: "a sea-soaked bale of fine cotton cloth with a merchant's seal pressed in wax on its cord"
+    conflict_engine: "an old shore custom against a new royal promise to merchants; a poor family holding something that would change their year"
+    climax_mode: "Tippana carries the bale back along the beach in daylight, past every neighbour who kept theirs"
+    resolution_mode: "the merchant's agent counts it in without a word of thanks and asks where the others are"
+    ending_register: "wry; the neighbour who kept his prospers"
+    story_shape: "storm night, the morning after, three days of argument, and one scene a season later"
+  smiles: [Obbanna's running quarrel with a crab that lives in his boat, Vasantamma pricing the cloth by how many roofs it is worth]
+  friction: "Obbanna refuses to give back what the sea gave; Vasantamma refuses to choose between husband and son; Peramoju refuses to be shamed and says so cheerfully"
+  pages:
+    1: "Storm night; the hamlet on the beach with torches as a ship breaks on the bar; Tippana and his father haul a bale from the surf and are thrilled."
+    2: "Morning. The bale opened at home; cloth finer than anything they have touched; the roof is leaking onto it as they admire it. Plans."
+    3: "At the harbour road the criers read the pillar's promise again to the crowd; Tippana realises it describes last night exactly."
+    4: "Argument at home. Obbanna's case is strong (custom, poverty, the sea took his brother). Tippana cannot answer it and still cannot agree."
+    5: "Peramoju visits, friendly, with advice on how to sell quietly inland. Tippana sees how easy it would be."
+    6: "Tippana takes the bale back alone; the agent's flat count; the question about the other bales, which he does not answer."
+    7: "A season later, in scene. Rain through the roof; Peramoju's new hull on the beach; the offer of work; Obbanna accepts it."
+
+"03":
+  memory:
+    protagonist_role: "gravel-washer boy, 12, quick-fingered and convinced he is cleverer than he is"
+    central_object: "a rough diamond the size of a lentil, lost among drying gravel"
+    conflict_engine: "a small theft that needs a second secret to hide it, then a third"
+    climax_mode: "on his knees on the drying floor at noon, he is found by his aunt sorting pebbles one at a time"
+    resolution_mode: "he confesses to stealing something nobody can prove existed"
+    ending_register: "comic deflation"
+    story_shape: "one afternoon and the four increasingly desperate days after it"
+  smiles: [his excuses for being on the drying floor at night each worse than the last, Kuntoju the small cousin who "helps" by bringing him every shiny pebble in the yard]
+  friction: "Bangarakka refuses to believe any of his excuses; Tanoju refuses to be angry, which is harder to bear; Kuntoju refuses to stop helping"
+  pages:
+    1: "Washing gravel from the neighbour's share; the stone in his palm; the instant decision; he presses it into the drying floor with his heel."
+    2: "That evening the floor is raked level, as it is every evening. He had forgotten. Supper in agony."
+    3: "First night search by lamp; a watchman; the first excuse (a lost toe-ring he does not own)."
+    4: "Second and third days: he volunteers for every job near the floor; Kuntoju's helpful pebbles; Bangarakka watching."
+    5: "He begins to doubt it was a diamond at all, then to doubt it was ever there; comic low point."
+    6: "Noon. Bangarakka finds him. The confession, to the family whose share it was; Tanoju's calm."
+    7: "Water-carrier now. Evening, in scene; Tanoju's kindly question; Kuntoju still bringing pebbles."
+
+"04":
+  memory:
+    protagonist_role: "brick-moulder girl, 13, fastest hands in the yard and aware of it"
+    central_object: "rows of pale light-weight bricks drying under a palm-thatch shade"
+    conflict_engine: "a daily count that sets two cousins against each other, and a shortcut"
+    climax_mode: "the kiln is opened and a whole stack has cracked through; the blame lands on Chalikka's clay"
+    resolution_mode: "Ratnamma says which rows were hers and where they dried"
+    ending_register: "plain count, read aloud"
+    story_shape: "eight days from moulding to the opening of the kiln, and one evening after"
+  smiles: [the cousins' insults which are all about each other's bricks, a test brick floated in a water trough with the whole yard betting]
+  friction: "Chalikka refuses to race and wins on quality anyway; Mandaramma (their grandmother, who mixes the clay) refuses to change the drying days for anyone; Vaddoju refuses to guess whose fault it is"
+  pages:
+    1: "The evening count; Ratnamma ahead on number, Chalikka ahead on sound bricks. The floating-brick test and the bet."
+    2: "Why the bricks dry in shade for many days; Ratnamma's rows are behind after a rain; she moves them into the sun at midday."
+    3: "They look dry. She is pleased and a little unbearable. Mandaramma taps one and frowns but cannot say why."
+    4: "Loading the kiln; her sun-dried rows go into the middle; Chalikka notices their colour and is told to mind her own."
+    5: "The firing; three days of feeding; the cousins on night watch together, nearly friends."
+    6: "Opening. Cracked stack. Vaddoju and Mandaramma look first at the clay, which was Chalikka's mixing day. Ratnamma speaks."
+    7: "Evening count, in scene, with her loss named in it; Chalikka does not gloat, which is worse."
+
+"05":
+  memory:
+    protagonist_role: "troupe drummer, 14, steady and proud of being steady"
+    central_object: "the lead drum, and a seven-beat pattern that turns the dance"
+    conflict_engine: "a younger boy's plain superiority; no one at fault"
+    climax_mode: "Sirroju asks Mogilayya himself to say who should play on the festival night"
+    resolution_mode: "Mogilayya names Nimmanna, then teaches him the one turn he cannot get"
+    ending_register: "tender, unconsoled"
+    story_shape: "ten days of practice up to one festival night"
+  smiles: [the dancers' complaints about their feet, Nimmanna drumming on everything including a sleeping dog's water bowl]
+  friction: "Kasturimma (Mogilayya's mother, who feeds the troupe) refuses to hear that her son is second best; Sirroju refuses to decide for him; Nimmanna refuses to take the drum unless he is told to"
+  pages:
+    1: "Practice yard; Mogilayya keeps time; the water boy Nimmanna taps the pattern on a pot, better. One dancer turns his head."
+    2: "Sirroju tries Nimmanna on the second drum \"to rest your arms\". Everyone hears it. Jokes that do not land."
+    3: "Mogilayya practises alone at night until his hands blister; he gets better; it is not enough, and he can tell."
+    4: "Kasturimma confronts Sirroju over the cooking fire; adult argument about loyalty and years of service."
+    5: "Sirroju's question to Mogilayya. A long page; he answers."
+    6: "Nimmanna cannot get the turn into the seven-beat; Mogilayya teaches it, knee to knee, short-tempered and exact."
+    7: "Festival night, in scene. He holds the spare drum's strap at the back; the pattern goes past him, right."
+
+"06":
+  memory:
+    protagonist_role: "spinner, 13, with the finest draw in the village"
+    central_object: "a hank of cotton thread fine enough to pass through a finger-ring, and a pit loom strung with it"
+    conflict_engine: "pride in a skill that does not suit the work in hand"
+    climax_mode: "the warp parts for the ninth time with the merchant sitting on the verandah"
+    resolution_mode: "Dhanamma re-strings half the loom with her own thread overnight; the cloth goes out late and visibly two-handed"
+    ending_register: "skill put to someone else's measure"
+    story_shape: "twelve days of one order"
+  smiles: [Gummimma the neighbour who praises the thread loudly to annoy Dhanamma, Latamma testing fineness by threading it through her grandmother's nose-ring]
+  friction: "Dhanamma refuses to say the thread is good; Pindanna refuses to pay the full price for late patched cloth; Latamma refuses to admit it until the ninth break"
+  pages:
+    1: "Spinning in the doorway; the ring test; Gummimma's praise; Dhanamma says only \"it is thin\"."
+    2: "The merchant's order: plain, strong, by the new moon. Latamma is set to spin the weft and told the measure."
+    3: "She swaps her own fine thread into the warp while her mother is at the dye-pots, sure the cloth will be the best they have made."
+    4: "First breaks. Each one means crawling under to knot. She blames the loom, the damp, the comb."
+    5: "More breaks; the days run out; mother and daughter stop speaking; the neighbour stops praising."
+    6: "Pindanna arrives early. The ninth break in front of him. Dhanamma works through the night."
+    7: "The reduced payment, in scene; then Latamma at the spindle with the knotted measuring cord."
+
+"07":
+  memory:
+    protagonist_role: "smith's son, 13, who has pumped the bellows since he could stand"
+    central_object: "a short bar of dense grey steel from a far country, heavier than it looks"
+    conflict_engine: "curiosity about a thing held in trust"
+    climax_mode: "at the anvil alone, the bar crumbles like dry cake at the third blow"
+    resolution_mode: "the traveller returns; the family cannot match its worth; a term of work is agreed instead"
+    ending_register: "rueful, practical"
+    story_shape: "a month between the pledge and the traveller's return"
+  smiles: [Regappa naming the bar and talking to it, Tolamma (his grandmother) who judges all iron by biting it]
+  friction: "Duggappa refuses to let him touch it and refuses to explain why; Erukanna the traveller refuses coin he knows they do not have"
+  pages:
+    1: "A cart with a broken axle; the mend; the traveller short of coin leaves the bar. Regappa lifts it and cannot believe the weight."
+    2: "The bar on the high shelf. Everything he imagines making from it. His father's flat no."
+    3: "He learns what he can by asking sideways; nobody in the village knows how it is worked, which he takes for permission."
+    4: "His father away at a fair. The fire, the bellows, the colour he heats it to (too bright)."
+    5: "The blows; the crumbling; he tries to heat the pieces together, which is worse."
+    6: "His father's return; no shouting; the two of them weighing what is left."
+    7: "Erukanna comes back, in scene; the terms; Duggappa packs the tongs and keeps the good hammer."
+
+"08":
+  memory:
+    protagonist_role: "bow-pole girl, 14, on the family's cargo raft"
+    central_object: "a raft of lashed timber and bamboo with a steering sweep"
+    conflict_engine: "a rising river, a double fare, and a family split between experience and need"
+    climax_mode: "mid-river the raft is taken broadside; they cut the bullocks loose and ride it to a sandbar"
+    resolution_mode: "everyone alive on the wrong bank a day's walk downstream; the raft breaks up overnight"
+    ending_register: "silence that is harder than scolding"
+    story_shape: "one morning, one crossing, the walk home"
+  smiles: [the merchant Ulavoju's terror of water expressed as constant advice, Gurranna singing to calm the bullocks and frightening them more]
+  friction: "Rottamma refuses the crossing and will not be argued with; Gurranna refuses to lose the fare; Thenakka refuses to side with her grandmother"
+  pages:
+    1: "Dawn at the crossing; Rottamma reading the river by a marked post and the colour of the foam. Closed, she says."
+    2: "The merchant with six pack bullocks and a deadline; the double fare; Gurranna's sums aloud."
+    3: "Family argument. Thenakka, who is good and knows it, says they can do it. Rottamma walks away."
+    4: "Loading; pushing off; the first half goes well, and Thenakka is pleased with herself."
+    5: "The current takes them; a drifting tree; the raft swings broadside."
+    6: "Cutting the bullocks free; one does not make it; the sandbar; counting heads."
+    7: "Home on foot, in scene. Rottamma takes out her ear-studs and names the price of timber."
+
+"09":
+  memory:
+    protagonist_role: "potter's son, 13, a talker and a born trader of favours"
+    central_object: "a tally stick with nine notches that keeps growing"
+    conflict_engine: "his own cleverness, compounding"
+    climax_mode: "Yedoju the tally-keeper lays out pebbles to show him what he owes and to whom"
+    resolution_mode: "thirteen days, no appeal, and everyone he traded with holds him to it cheerfully"
+    ending_register: "comic"
+    story_shape: "thirteen days on the wall"
+  smiles: [each swap explained as a triumph, the menu of the wedding feast recited from memory]
+  friction: "Gasikka (a girl on the same gang, sharper than he is) refuses every one of his deals and is the only one who comes out ahead; Mantayya the gang leader refuses to let anyone off a promise"
+  pages:
+    1: "Arrival at the wall; baskets of earth up a ramp; he works out that nine days ends the day after the feast. Unacceptable."
+    2: "First swap: double loads today for a day off the end. It works. He is delighted."
+    3: "Second and third swaps, each sensible alone. Gasikka declines to join."
+    4: "The swaps begin to collide: he has promised the same night watch twice."
+    5: "He trades to cover the collision. Mantayya, amused, accepts every offer."
+    6: "Yedoju and the pebbles. Thirteen. Gasikka finishes her nine and goes home."
+    7: "Feast day, in scene, on the ramp with a basket, reciting the dishes."
+
+"10":
+  memory:
+    protagonist_role: "carver's apprentice, 14, in his third year"
+    central_object: "a frieze of twelve swans on a lintel block, each beak no longer than a finger joint"
+    conflict_engine: "one slip, and a master who chooses to hide it rather than report it"
+    climax_mode: "Ravulayya recuts the first matching beak in front of him without a word"
+    resolution_mode: "the overseer praises the row; nobody is caught"
+    ending_register: "uneasy success"
+    story_shape: "six days in the carving shed"
+  smiles: [Pasulappa the older apprentice who names every swan, Suvarnakka (the master's wife) feeding the shed and judging the swans as if they were poultry]
+  friction: "Ravulayya refuses to let him confess to the overseer; Kondayya refuses, once, to help recut and is told to hold the lamp; Pasulappa refuses to pretend he has not noticed"
+  pages:
+    1: "The row of swans nearly finished; Kondayya trusted with the eleventh beak; the chisel skids."
+    2: "He hides it under dust and waits to be found out. Nobody looks. A whole afternoon of that."
+    3: "He tells Ravulayya at night. The master looks for a long time and then measures the broken beak with a thread."
+    4: "Recutting begins: eleven good beaks shortened to match one bad one. Kondayya holds the lamp."
+    5: "Argument: Kondayya says tell the overseer. Ravulayya on what a reported fault costs a workshop. Both have a point."
+    6: "The overseer's inspection; praise; Pasulappa's sidelong look."
+    7: "Weeks later, in scene. A new boy gets the fine chisel; the lintel is hauled up."
+
+"11":
+  memory:
+    protagonist_role: "accountant's apprentice, 14, with the best hand in three villages"
+    central_object: "two palm leaves, the brittle old one and his clean copy, that disagree by twenty-six steps"
+    conflict_engine: "an honest slip that happens to enrich his own family"
+    climax_mode: "he paces the boundary aloud before both families"
+    resolution_mode: "the record is corrected; the well goes back; nobody thanks him"
+    ending_register: "family drama, cold"
+    story_shape: "from finding the slip to the pacing, five days"
+  smiles: [Kanchippa's habit of reading every record aloud in a singing voice, Nalinakka (Chittayya's sister) who can copy his handwriting and threatens to]
+  friction: "Giddappa refuses to believe it was a slip and then refuses to accept it was not his to keep; Kanchippa refuses to correct it quietly; Nalinakka refuses to let him burn the old leaf"
+  pages:
+    1: "Recopying brittle leaves on the verandah; the singing; Chittayya's pride in his letters. A leaf with a number half eaten by insects."
+    2: "Months on. His uncle is deepening a well and proudly shows it. Something about where it stands nags."
+    3: "He finds the old leaf. Fourteen, not forty. The moment of thinking no one else will ever look."
+    4: "He nearly burns it. Nalinakka. A sharp quiet scene between brother and sister."
+    5: "He tells Kanchippa, who is not angry about the slip and is immovable about the remedy."
+    6: "Telling his uncle; the argument; the labour already sunk in another man's ground."
+    7: "The pacing, in scene; the count stops; who walks away first."
+
+"12":
+  memory:
+    protagonist_role: "lead-bullock girl, 13, in a family of salt carriers"
+    central_object: "forty sacks of sea salt on twenty pack bullocks"
+    conflict_engine: "weather, and a confident girl's reading of a road"
+    climax_mode: "the dry river bed begins to run while the string is in it"
+    resolution_mode: "animals and people out; sacks soaked; what can be saved is saved"
+    ending_register: "flat weights at the gate"
+    story_shape: "four days on the road"
+  smiles: [the lead bullock who will only start walking if sung a particular wrong song, Bidikka (her aunt) rationing jaggery by the kos]
+  friction: "Tamarayya refuses twice and then says \"your road, your name on it\"; Mekoju the old drover refuses to hurry a bullock for anyone; Bidikka refuses to blame her afterwards, which she finds unbearable"
+  pages:
+    1: "Loading at the salt pans; the song; her pride in the lead animal."
+    2: "Second day. The sky. The fork ahead: long road with shelters, short road through the river bed."
+    3: "Her argument, and it is a good one. Tamarayya gives her the decision, deliberately."
+    4: "The river bed: fast going, dry sand, she is winning. Thunder up-country."
+    5: "Water comes down the bed. Getting twenty bullocks up a bank."
+    6: "Counting sacks in the rain; opening them to dry what can be dried on a rock shelf."
+    7: "The gate, in scene; each short weight called."
+
+"13":
+  memory:
+    protagonist_role: "watchman's daughter, 13, who walks the night round with him"
+    central_object: "the common seed store, a mud bin sealed with a clay stamp"
+    conflict_engine: "duty to her father against mercy to a friend, in a hungry month"
+    climax_mode: "the village meeting, where she says \"I saw someone at the door\" and everyone knows who"
+    resolution_mode: "the grain is replaced from the family's own seed; no punishment is spoken"
+    ending_register: "tender, hard"
+    story_shape: "the last three weeks before the rains"
+  smiles: [her father's dog who is afraid of the dark, the girls sharing one roasted millet cob grain by grain]
+  friction: "Kodiyya refuses to look away because the loss falls on his own grain share; Jeevakka refuses to ask her to lie and refuses to forgive her; Marriyya refuses to deny it"
+  pages:
+    1: "The night round with her father and the cowardly dog; the seal on the store checked by lamp."
+    2: "The lean month shown in small things; Jeevakka's house has stopped lighting its fire at noon."
+    3: "The seal is found re-pressed, badly. A measure gone. Her father must answer for it."
+    4: "She sees Marriyya at the door before dawn. He sees her."
+    5: "Days of carrying it. A scene with Jeevakka where nothing is said outright."
+    6: "The meeting. Her half-sentence. It is enough."
+    7: "Before sowing, in scene: the family loads a cart; then her father's round past the empty house."
+
+"14":
+  memory:
+    protagonist_role: "boy of the east hamlet, 12, the best hand-fisher of his age"
+    central_object: "a murrel as long as his arm, in knee-deep mud"
+    conflict_engine: "a rope across a drained tank and a fish that ignores it"
+    climax_mode: "he tackles the fish on the west side in front of both hamlets"
+    resolution_mode: "the elders rule; his hamlet loses the deep bank next time"
+    ending_register: "comic, unrepentant"
+    story_shape: "one day"
+  smiles: [the whole chase, grandmother Kunchamma's verdict on the fish's character]
+  friction: "Chetanna (a west-hamlet boy, his rival and friend) refuses to let it pass; Boggadu the elder refuses to laugh until the ruling is given; Kunchamma refuses to cook it badly out of spite"
+  pages:
+    1: "Dawn; the tank down to a brown pool; baskets, traps, the rope; the rules recited to children who know them."
+    2: "Fishing begins; Pullappa's skill; the first sight of the great fish, on his own side."
+    3: "It crosses. He stands at the rope. Chetanna grins at him from the other side."
+    4: "He holds out, in agony, while the west boys fail to catch it again and again."
+    5: "He goes over the rope. The chase, full length in mud."
+    6: "Caught. Silence, then uproar. The elders' ruling."
+    7: "Evening, in scene: Kunchamma cooks it for the west hamlet; he is allowed to smell it."
+
+"15":
+  memory:
+    protagonist_role: "oil-presser's daughter, 12, who feeds and talks to the bullocks"
+    central_object: "a wooden press with a worn circular groove, and the blind bullock who made it"
+    conflict_engine: "a broken beam and a family that can afford only one of two animals"
+    climax_mode: "the carter comes; Vennamma leads the old bullock out of the circle for the first time"
+    resolution_mode: "the sale goes through; the new beam is fitted"
+    ending_register: "tender"
+    story_shape: "nine days"
+  smiles: [the blind bullock stopping dead at exactly the spot where he was once fed a jaggery lump, Chandanakka (her mother) arguing with the sesame]
+  friction: "Bommappa refuses to sell the young bullock and is right; Vennamma refuses to speak to him for two days; Edladu the carter refuses to promise anything about how the old one will be used"
+  pages:
+    1: "The press turning; the bullock's exact circle; her job of scraping the oil cake. The beam cracks."
+    2: "What a new beam costs, reckoned at supper in measures of oil. The two animals named as sums."
+    3: "She proposes selling other things. Each is weighed and found too small. Her father is gentle and immovable."
+    4: "She tries to teach the young bullock the circle so the old one can be kept for ploughing instead; comedy and failure."
+    5: "The carter's visit to look; his honest answers."
+    6: "The leading out. The old bullock steps off the groove and stops, confused."
+    7: "New beam, in scene: the young bullock will not walk it alone; she takes the rope."
+
+"16":
+  memory:
+    protagonist_role: "dyer's son, 14, good at sums and at keeping peace"
+    central_object: "a shared indigo vat sunk in the ground, strongest after its night's rest"
+    conflict_engine: "two families' real needs and a fair plan that ignores how a vat works"
+    climax_mode: "on the third day the vat turns brown and sour and the cloth comes out streaked"
+    resolution_mode: "both families lose their orders; the old partnership cannot survive the accusations"
+    ending_register: "tender, bitter"
+    story_shape: "from the orders to the turning of the vat, nine days, and one scene two months later"
+  smiles: [the two grandfathers who have had the same argument about lime for forty years and enjoy it, Mamidikka betting him her share of sweets on whose cloth comes out darker]
+  friction: "Pesaranna (his father) refuses to give up the morning dips in a year with a big order; Sabbadu (the other family's head) refuses the same; both refuse Gattayya's turns and then, tired, accept"
+  pages:
+    1: "The lane; green cloth turning blue in the air; the two families at one vat; the grandfathers; orders arrive for both, darkest blue, same fortnight."
+    2: "Why the morning dips are the strong ones, shown at the vat. Both need them."
+    3: "Gattayya's plan: alternate cloth by cloth, dawn to dark. Both fathers dislike it equally, which he takes as proof of fairness."
+    4: "Two days of it; it works; the count is even to a cloth. The vat's froth thins and nobody says so."
+    5: "The third day; the smell; the liquor goes brown; cloth comes out streaked."
+    6: "Each family counts the other's dips; the accusations; dividing the stock."
+    7: "Two months later, in scene: two small vats, two pale lines of cloth; Mamidikka across the lane."
+
+"17":
+  memory:
+    protagonist_role: "groom's helper, 12, at the horse lines"
+    central_object: "a thin grey horse just off a ship"
+    conflict_engine: "pity acting against knowledge she does not have"
+    climax_mode: "the grey down in its stall at night, sweating; the foreign groom walking it for hours"
+    resolution_mode: "it lives, weakened; it is sold cheap; she is moved"
+    ending_register: "comic, then sober, then wry"
+    story_shape: "eight days from landing to sale"
+  smiles: [the sign-language between Chelimma and the foreign groom which goes wrong in both directions, the goats]
+  friction: "the foreign groom (unnamed, by role) refuses every treat she offers the horse; Vilanna refuses to overrule him; Sittamma (her mother, who cooks for the lines) refuses to give her more ghee and is talked round"
+  pages:
+    1: "Horses swung ashore in slings; the grey that will not eat; Chelimma decides it is hers to save."
+    2: "The foreign groom's signs: dry feed, little water, time. She thinks him hard."
+    3: "She brings boiled rice with ghee and jaggery in secret. The grey eats all of it. Triumph."
+    4: "Two more days of it; the horse brightens; she tells Vilanna, who is uneasy and busy."
+    5: "The night it goes down. She is the one who finds it."
+    6: "The groom's long night walking it; she walks beside him; morning, alive, hollow."
+    7: "The sale, in scene; then the goats, and Vilanna's morning remark."
+
+"18":
+  memory:
+    protagonist_role: "salt-trader's daughter, 13, at her first forest fair"
+    central_object: "a gourd measure of honey and a hand-sign that means one or two depending on who makes it"
+    conflict_engine: "a misunderstanding she alone has noticed, in her family's favour"
+    climax_mode: "at night she almost tells her father and decides morning will do"
+    resolution_mode: "at dawn the forest people's camp is empty"
+    ending_register: "funny and warm, then an absence"
+    story_shape: "one fair day, one night, one dawn, and the same day a year later"
+  smiles: [the two girls teaching each other rude animal noises, Tummakka (her aunt) bargaining in a language nobody present speaks]
+  friction: "Jonnanna refuses to believe a good bargain needs explaining; Penchadu (an older trader) refuses to get involved in \"counting other people's fingers\"; Kokilamma refuses, for one night, to spoil the day"
+  pages:
+    1: "Arrival at the clearing; salt and cloth laid out; the forest people appearing at the tree line; nobody shares a word."
+    2: "Trade by signs. Kokilamma and a honey-gatherer girl her age fall into a friendship of faces and noises."
+    3: "The big trade: her father's salt for their honey. The girl's sign. Jonnanna's pleased reading of it."
+    4: "Kokilamma works out what happened by watching the girl's sign again later for something else."
+    5: "Night. Her family celebrating the bargain. She nearly speaks."
+    6: "Dawn; she takes a gourd of salt and goes to the camp; cold ashes."
+    7: "A year on, in scene: the clearing, salt laid out, the tree line empty."
+
+"19":
+  memory:
+    protagonist_role: "wedge-and-water boy, 14, with a real gift for reading stone"
+    central_object: "a granite block marked with a line of seven wedge holes"
+    conflict_engine: "a talented boy's certainty against an old man's unease that he cannot quite explain"
+    climax_mode: "the wedges are driven in turn and the crack runs off the line"
+    resolution_mode: "no one hurt; the block is waste; the gang's pay is halved"
+    ending_register: "tense, then chastened"
+    story_shape: "three days on one block"
+  smiles: [Mudiyya the gang's joker timing the wedge blows to a song about his mother-in-law, Pagadamma (who brings the midday food) rating the gang's work by how much they eat]
+  friction: "Kaluvadu refuses to say the boy is wrong because he cannot show why, and refuses to stand where the boy tells him; Bandoju refuses to wait another day; Mudiyya refuses to take sides and bets on both"
+  pages:
+    1: "The quarry face; Bandoju reads a block's grain by wetting it; he has been right all month and the gang says so."
+    2: "The big block for the wall. He marks seven holes. Kaluvadu looks at the far end for a long time."
+    3: "Cutting the holes; the argument over the line; Kaluvadu's \"it turns, I think\" against Bandoju's reasons."
+    4: "The gang sides with the boy. Kaluvadu, overruled, quietly moves the men back from the downhill side."
+    5: "Wetting the wedges; the blows in turn; the sound changes."
+    6: "The crack runs off. The block shears and half of it goes downhill, through where men would have stood."
+    7: "Pay day, in scene, half measure; the next block; who holds the marking cord."
+
+"20":
+  memory:
+    protagonist_role: "gate gong-boy, 13, proud of never having missed a measure"
+    central_object: "a pierced copper bowl floating in a water jar, and a bronze gong"
+    conflict_engine: "one miscount, multiplied by a city that trusts the gong"
+    climax_mode: "the real hour arrives and he must strike again, correcting himself in public"
+    resolution_mode: "laughter mostly; the gate officer takes the mallet from him without anger"
+    ending_register: "comic"
+    story_shape: "one morning"
+  smiles: [the chain of small disasters, Ginnappa's delight at each one]
+  friction: "Ginnappa refuses to stop asking questions while Rachaya is counting; Bhogamma the milk-seller refuses to believe she is early and says the cows must be late; Oddadu the gate officer refuses to be angry and is not moved either"
+  pages:
+    1: "Before dawn at the gate; how the bowl works, shown by doing it; Ginnappa's questions; the miscount."
+    2: "The gong. The market wakes one measure early. Rachaya does not yet know."
+    3: "First consequences: the milk-seller, a shutter-maker, a wedding party setting out."
+    4: "He realises, by the shadow on a wall he has watched for two years. Panic. Options, all bad."
+    5: "More consequences, larger and sillier; the guard change with no relief."
+    6: "The true hour. He strikes it. The whole gate looks at him."
+    7: "Next dawn, in scene: Ginnappa with the mallet in both hands."

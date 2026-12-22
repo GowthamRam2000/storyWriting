@@ -1,0 +1,24 @@
+empire_id: ahom-kingdom
+existing_published_in_firestore: 0
+phase: published_to_firestore
+status: all_20_ahom_prose_stories_and_83_illustrations_published_live_to_firestore
+next_action: complete
+stories_planned: 20
+stories_drafted: 20
+stories_mechanical_pass: 20
+stories_literary_pass: 20
+stories_illustrated: 20
+stories_published: 20
+images_wired: 83
+efficiency:
+  unique_subagent_cap: 4
+  unique_subagents_created: 4
+  note: "Reusing the exact 4 persistent subagents created earlier in this conversation (0 new subagents spawned for Ahom batch)."
+  roster:
+    root_l4_and_gates: "main-agent (Gemini Carbon — L4 INDEX, Story 01 benchmark + Story 20, wave literary/visual QA, mechanical/similarity gates, and Firestore publish)"
+    illustrator: "1dcd5fa0-7f98-46e5-b513-910facb785c9 (image-generator / Nano Banana — reused across all 20 stories via send_message)"
+    writer_lane_a: "4cebb873-f68f-40ea-86fb-6332c4bdcd3a (self / Gemini Carbon — stories 02, 05, 08, 11, 14, 17 via send_message)"
+    writer_lane_b: "1f042e8d-6437-41b9-a988-386f9553a93f (self / Gemini Carbon — stories 03, 06, 09, 12, 15, 18 via send_message)"
+    writer_lane_c: "7e83a33c-b54d-4a16-94dd-500d91d1ce00 (self / Gemini Carbon — stories 04, 07, 10, 13, 16, 19 via send_message)"
+  reuse_roster_across_waves: true
+  bounded_reads: true

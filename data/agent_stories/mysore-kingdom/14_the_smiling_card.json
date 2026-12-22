@@ -1,0 +1,71 @@
+{
+  "id": "mysore-the-smiling-card",
+  "empire_id": "mysore-kingdom",
+  "title": "The Smiling Card",
+  "subtitle": "He could read them from the back. She had made sure of that",
+  "summary": "A gambler wants cards that only he can read from behind. Meenu paints them for him, and then paints them again, in kitchen yellow.",
+  "genre_tags": [
+    "humor",
+    "art",
+    "crime"
+  ],
+  "target_age": 13,
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader: 8.5/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
+  "generation_status": "completed",
+  "revision_count": 1,
+  "memory": {
+    "protagonist_role": "card-painter's daughter",
+    "main_setting": "a card-painter's shop, and a rest-house on the Mysore road",
+    "central_object": "a pack of round cards",
+    "conflict_engine": "a cheat orders a pack with secret marks, and the painter's girl does the marks",
+    "climax_mode": "marks that blush red",
+    "resolution_mode": "her father's cards are never trusted in that town",
+    "ending_register": "farce",
+    "story_shape": "a trap that catches two people"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "\"I want you to paint me a pack of cards,\" said the man in the purple coat, \"and I'd like to be able to see through the backs.\"\n\nHe said it perfectly pleasantly. He had shut the shop door first.\n\nRaghu was the best card-painter in three towns. They were round, those cards, no bigger than the lid of a jar, and he made them out of layers of cloth and glue, and painted each one with a brush that had four hairs in it. There were ninety-six in a pack. There were kings and ministers, and fish, and swords. The backs were all the same, a plain yellow, with a little wreath of leaves round the edge. It took him two months. He had a cough, and a daughter, and they owed rent on the shop.\n\n\"They all have to be the same behind, sahib,\" said Raghu. \"That's the point of them.\"\n\n\"Nearly the same,\" said the man. His name was Bhujanga. He chewed betel all the time, and his teeth were red, and he had rings on every finger. \"You could leave a leaf out. Or you'd put in a dot. Something that you would never notice unless someone had told you.\" He put a purse on the table. It made a lovely noise. \"That's half,\" he said.\n\n\"No,\" said Raghu. He had gone white, and he began coughing. He couldn't stop.\n\nMeenu was mixing the yellow. She was twelve. She looked at the purse, and she looked at the way that her father had to hold on to the table.\n\n\"I'll do it,\" said Meenu.",
+      "word_count": 270
+    },
+    {
+      "number": 2,
+      "content": "\"It's stealing,\" her father said to her that night.\n\n\"It's dots,\" said Meenu.\n\n\"Who d'you think he'll be playing with? It'll be carters, and people coming home from the market with the money for the seed.\" He lay there and looked at the roof. \"My father used to say that a card has only got one thing to sell,\" he told her. \"It doesn't tell.\"\n\nShe said that they'd be turned out by the New Year. She said that it wasn't *her* fault if people were stupid enough to play. And she went off and lit the lamp, and got down the smallest brush.\n\nShe did it with smiles. It was a tiny curved line, no longer than an eyelash, in among the leaves. If it was on the left of the wreath, then it was fish, and on the right was swords, and so on, all round. One smile was for a one. A smile with a dot over it was the king. She was extremely proud of it. She did it in the same yellow as the rest, so that you'd have to tilt it to the light. She'd done forty of them, and she was holding one up to the lamp to dry, when she thought about the money for the seed.\n\nIt wouldn't go away. He had a wife, this person, in her head. She had told him to be sure and come straight home.\n\n\"Oh, *bother*,\" said Meenu.\n\nShe put down the brush. She sat and thought for a long time. She was thinking about yellow. There are two ways of getting a yellow. There's a stone that you can grind, that costs a lot, and it'll stay the same until the end of the world. And there's turmeric, out of the kitchen.\n\nYou know what happens to turmeric. If you've ever washed a yellow cloth with the wrong sort of soap, you know. She was thinking about Bhujanga's fingers. She was thinking about what goes in betel, along with the nut and the leaf, a white paste that you scoop up out of a small tin with the end of your finger.\n\nIt's lime.\n\nShe threw out the forty, and she went to the kitchen for the turmeric jar, and she began again.",
+      "word_count": 379
+    },
+    {
+      "number": 3,
+      "content": "He was delighted with them. He tried them out right there on the counter. \"Seven of fish,\" he said, and turned it over. \"Minister of swords. Ha! King!\" He pinched her cheek, and she could smell the betel. \"They're smiling at me,\" said Bhujanga. \"The darlings!\" He paid the other half, and he gave her a silver bit for herself.\n\n\"Are you staying long in town, sahib?\" said Meenu.\n\n\"There's a rest-house out on the Mysore road,\" he said. \"It's market day tomorrow. I thought that I might find some friends there.\"\n\nHer father wouldn't touch the money. He wouldn't look at her. He just sat with his back to the room, cleaning a brush that was clean.\n\nSo she couldn't tell him. She wanted it to be a surprise. And there was another reason, which was that she wasn't absolutely sure that it would work.\n\nShe was at the rest-house by lamp-lighting, up on the wall of the well, with a basket of oranges to sell. It was packed. There were carters, and a couple of soldiers, and a fat man with a drum. In the middle, on a good carpet, was Bhujanga, in his purple. There was a young farmer sitting across from him. He had an honest red face, and a cloth bundle between his knees, and he was sweating.\n\nShe'd never seen him in her life. She knew him straight away.",
+      "word_count": 238
+    },
+    {
+      "number": 4,
+      "content": "He was losing. They all were. It was wonderful to watch. \"I should think you've got the king there, my friend,\" Bhujanga would say with a sigh, \"I'd better not,\" and he'd put down a fish. He never made a mistake. He helped himself to a betel leaf. He scooped up some lime, on the end of his finger, and smeared it on, and folded it and popped it in. Then he dealt.\n\nThe knot on the farmer's bundle came undone. He took something out, and he tied it up again. A little while later it came undone again.\n\n*Come on*, thought Meenu. *Come* on. She'd sold one orange. Perhaps it had been too thick. Perhaps she ought to have left off the gum. \"One more round,\" said Bhujanga. \"Your luck's sure to turn.\" He licked his thumb, and squared up the pack. The farmer had put his hand in the bundle, and he left it there, for he'd got to the bottom.\n\nThe fat man with the drum was leaning over. He was looking at the back of the card in Bhujanga's hand. He tipped his head on one side.\n\n\"That one's smiling,\" said the fat man.\n\n\"What?\" said Bhujanga.\n\n\"There's a little red mouth on it. Look. There. And there's one on that.\"\n\nIt was coming up like a blush. There was a small red curve, in among the yellow leaves, as bright as blood. There was another. Wherever he'd dealt, and wherever he had licked his thumb and pushed and patted and squared, they were opening, one after another. Some of them had a dot. In the light of that lamp the entire pack was lying there on the carpet, ninety-six of them, and grinning.\n\nYou could see people's lips moving. They weren't quick, but they'd all played cards.\n\n\"Left-hand side,\" said one of the soldiers slowly. \"Two smiles.\" He turned it over. \"Two of fish.\" He reached across, and picked up the next one. \"Right-hand side. With a dot.\" He didn't turn that over. He looked at Bhujanga. \"What've you got there, then?\" he said. \"Is it a king?\"",
+      "word_count": 356
+    },
+    {
+      "number": 5,
+      "content": "I don't think you ever saw a man go up a tree so fast in a purple coat.\n\nThey got their money back. It was tipped out on the carpet, and everyone took what was theirs, and there was a bit of an argument about the farmer, who counted his four times, and cried, and wanted to kiss somebody. He went off home down the road at a run. Meenu sat up there on the wall and hugged her knees. She was so happy that she'd eaten three of the oranges. She had done that. It was *her*. She'd fixed it, with one brush, and nobody would ever know.\n\nThe fat man was going round on his knees, picking up the cards. He held one of them up to the light. \"It's lovely work,\" he said. \"You'd have to say that. Look at the scales on that fish.\" He turned it over. \"There's only one man could do a fish like that.\"\n\n\"That's Raghu's,\" said a carter. \"Raghu's, by the tank.\"\n\n\"I've got a pack of Raghu's,\" said the innkeeper.\n\nIt went very quiet.\n\n\"So've I,\" said someone else.\n\n\"I lost two bullocks,\" said an old man at the back. \"It was the year before last. I played with his cards.\" He got up slowly. \"I always wondered how that fellow did it.\"\n\nShe slid down off the wall. \"They're not!\" said Meenu. \"It was only *that* one! It's just the one pack, he never did it, he never would! It was me! I did it on purpose, so you'd catch him!\" But she'd a mouthful of orange, and she was only a child who had been selling fruit. No one was listening to her. They had their own cards out, those that had them. They were holding them up to the lamp, and tilting them.",
+      "word_count": 306
+    },
+    {
+      "number": 6,
+      "content": "It's a small town. They didn't break his shutters. They were decent about it. They just came in, over the next week or so, one at a time, looking at their feet, and put a pack down on the counter. Would he mind taking these back? They weren't saying that there was anything wrong. It was the wife. She'd sooner not have them in the house.\n\nShe had told him all of it by then. He'd listened to her, right to the end. \"Turmeric,\" he said. He almost laughed. \"That's clever. That's a really clever thing, Meenu. I'd never have thought of it.\" He stroked her hair. He said that she'd saved a man's farm.\n\n\"But I'll *tell* them!\" she said. \"I'll go round to every house!\"\n\n\"They know you're a good girl,\" said her father. \"They'd say, 'Well, she would say that.'\"\n\nThere were seventeen packs. Some of them were older than she was. They'd been in people's families, and had come out at every wedding, and the edges had gone soft. He was going to clean them up, he said. He had the time. They might do for somebody a long way off.\n\nHe was working at the bench when she went in to say good night. He had got one of the oldest there, a king of swords. It was a beauty. He must have made it when his hands were steady. He had wiped the front. He ran his thumb round the edge of it, and smiled. She was just going to say something.\n\nHe turned it over. He held the back of it up to the lamp, and tilted it, first one way and then the other.\n\nThen he saw her standing there, and he put it down.",
+      "word_count": 293
+    }
+  ],
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Score is from an independent cold reader (Sonnet 5.6), not the author. Story written and revised by claude-opus-5-6."
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Period audit and cold read against the fact sheet; one combined score, given before corrections."
+    }
+  }
+}

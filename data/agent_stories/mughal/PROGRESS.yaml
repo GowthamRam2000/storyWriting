@@ -1,0 +1,46 @@
+empire_id: mughal-empire
+existing_published_in_firestore: 2
+existing_published_titles:
+  - "The Flaw in the Stone (Makrana marble quarry; reserved names: Kavi, Hameed, Bhola, Noori, Daulat)"
+  - "The Word Left Open (Lahore Persian copy-house, 1653; reserved names: Sadiq, Keshav, Karim, Amina, Hamid, Chandar, Bhan)"
+phase: published_to_firestore
+status: all_18_stories_and_76_illustrations_published_live_to_firestore_total_shelf_20
+next_action: complete
+stories_planned: 18
+stories_drafted: 18
+stories_mechanical_pass: 18
+stories_literary_pass: 18
+stories_illustrated: 18
+stories_published: 18
+total_pages: 130
+images_wired: 76
+completed_stories:
+  - { file: 01_the_cistern_at_fatehpur.json, id: mughal-the-cistern-at-fatehpur, pages: 8, illustrated_pages: [1, 3, 5, 6, 8], verdict: PASS }
+  - { file: 02_lapis_by_weight.json, id: mughal-lapis-by-weight, pages: 7, illustrated_pages: [1, 3, 5, 7], verdict: PASS }
+  - { file: 03_ice_from_sirmur.json, id: mughal-ice-from-sirmur, pages: 7, illustrated_pages: [1, 3, 5, 7], verdict: PASS }
+  - { file: 04_the_string_on_the_rabab.json, id: mughal-the-string-on-the-rabab, pages: 7, illustrated_pages: [1, 3, 6, 7], verdict: PASS }
+  - { file: 05_four_kos_to_sarai_nurmahal.json, id: mughal-four-kos-to-sarai-nurmahal, pages: 8, illustrated_pages: [1, 3, 5, 7, 8], verdict: PASS }
+  - { file: 06_cornelian_for_the_border.json, id: mughal-cornelian-for-the-border, pages: 7, illustrated_pages: [1, 4, 6, 7], verdict: PASS }
+  - { file: 07_the_zero_mark_on_the_ring.json, id: mughal-the-zero-mark-on-the-ring, pages: 7, illustrated_pages: [1, 5, 6, 7], verdict: PASS }
+  - { file: 08_two_bighas_of_melon.json, id: mughal-two-bighas-of-melon, pages: 7, illustrated_pages: [1, 5, 6, 7], verdict: PASS }
+  - { file: 09_lead_in_the_zari.json, id: mughal-lead-in-the-zari, pages: 8, illustrated_pages: [1, 2, 5, 6, 8], verdict: PASS }
+  - { file: 10_what_the_mahout_forgot.json, id: mughal-what-the-mahout-forgot, pages: 7, illustrated_pages: [1, 4, 5, 7], verdict: PASS }
+  - { file: 11_mango_grafts_at_darbhanga.json, id: mughal-mango-grafts-at-darbhanga, pages: 7, illustrated_pages: [1, 2, 5, 7], verdict: PASS }
+  - { file: 12_saltpetre_after_rain.json, id: mughal-saltpetre-after-rain, pages: 7, illustrated_pages: [1, 3, 6, 7], verdict: PASS }
+  - { file: 13_the_translated_sloka.json, id: mughal-the-translated-sloka, pages: 8, illustrated_pages: [1, 2, 5, 6, 8], verdict: PASS }
+  - { file: 14_carpet_knots_by_call.json, id: mughal-carpet-knots-by-call, pages: 7, illustrated_pages: [1, 5, 6, 7], verdict: PASS }
+  - { file: 15_one_horse_at_attock.json, id: mughal-one-horse-at-attock, pages: 7, illustrated_pages: [1, 4, 6, 7], verdict: PASS }
+  - { file: 16_saffron_at_pampur.json, id: mughal-saffron-at-pampur, pages: 7, illustrated_pages: [1, 5, 6, 7], verdict: PASS }
+  - { file: 17_rosewater_in_the_alembic.json, id: mughal-rosewater-in-the-alembic, pages: 7, illustrated_pages: [1, 5, 6, 7], verdict: PASS }
+  - { file: 18_glass_for_the_shish_mahal.json, id: mughal-glass-for-the-shish-mahal, pages: 7, illustrated_pages: [1, 5, 6, 7], verdict: PASS }
+efficiency:
+  unique_subagent_cap: 4
+  unique_subagents_created: 4
+  roster:
+    root_l4_and_gates: "main-agent (Gemini Carbon — L4 INDEX, pilot, wave literary/visual QA, and mechanical/similarity gates)"
+    illustrator: "1dcd5fa0-7f98-46e5-b513-910facb785c9 (image-generator / Nano Banana — all 18 stories / 76 illustrations via send_message)"
+    writer_lane_a: "4cebb873-f68f-40ea-86fb-6332c4bdcd3a (self / Gemini Carbon — stories 02, 05, 08, 11, 14, 17 complete)"
+    writer_lane_b: "1f042e8d-6437-41b9-a988-386f9553a93f (self / Gemini Carbon — stories 03, 06, 09, 12, 15, 18 complete)"
+    writer_lane_c: "7e83a33c-b54d-4a16-94dd-500d91d1ce00 (self / Gemini Carbon — stories 04, 07, 10, 13, 16 complete)"
+  reuse_roster_across_waves: true
+  bounded_reads: true

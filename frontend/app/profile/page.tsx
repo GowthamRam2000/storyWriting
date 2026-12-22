@@ -19,10 +19,13 @@ import { ConsentPanel, type ConsentSaveInput } from "@/components/profile/Consen
 
 const subscribeNothing = () => () => {};
 
-/** Fallback when a story could not be fetched; story ids carry their empire's id as a prefix. */
-function storyHref(storyId: string, story?: Story | null) {
-  const empireId = story?.empireId || empires.find((e) => storyId.startsWith(e.id))?.id || empires[0].id;
-  return `/empires/${empireId}/story/${storyId}/`;
+/** From the story, else what the reader remembered, else the id: older ids start with their empire's. */
+function empireOf(storyId: string, known: Record<string, string>, story?: Story | null): string | undefined {
+  return story?.empireId || known[storyId] || empires.find((e) => storyId.startsWith(e.id))?.id;
+}
+
+function storyHref(storyId: string, known: Record<string, string>, story?: Story | null) {
+  return `/empires/${empireOf(storyId, known, story) ?? empires[0].id}/story/${storyId}/`;
 }
 
 function formatMonthYear(value?: string | null): string | null {
@@ -36,6 +39,7 @@ export default function ProfilePage() {
   const { user, initialized, logout } = useAuthStore();
   const bookmarks = useReaderStore((s) => s.bookmarks);
   const progress = useReaderStore((s) => s.progress);
+  const storyEmpires = useReaderStore((s) => s.storyEmpires);
   const readerFinished = useReaderStore((s) => s.finishedStories);
   const uiFinished = useUiStore((s) => s.storiesFinished);
   const achievements = useUiStore((s) => s.achievements);
@@ -97,10 +101,16 @@ export default function ProfilePage() {
     [bookmarks],
   );
 
-  // One fetch per story id we need to show (in progress or bookmarked).
+  // Finished before empires were remembered: fetched once each to place its lamp.
+  const unplacedIds = useMemo(
+    () => [...finishedIds].filter((id) => !empireOf(id, storyEmpires)),
+    [finishedIds, storyEmpires],
+  );
+
+  // One fetch per story id we need to show (in progress, bookmarked or unplaced).
   const wantedKey = useMemo(
-    () => Array.from(new Set([...inProgressIds, ...bookmarkedIds])).sort().join(","),
-    [inProgressIds, bookmarkedIds],
+    () => Array.from(new Set([...inProgressIds, ...bookmarkedIds, ...unplacedIds])).sort().join(","),
+    [inProgressIds, bookmarkedIds, unplacedIds],
   );
 
   useEffect(() => {
@@ -144,7 +154,7 @@ export default function ProfilePage() {
     return {
       id,
       story,
-      href: storyHref(id, story),
+      href: storyHref(id, storyEmpires, story),
       title: story?.title || "A story in progress",
       page: Math.max(1, p.page),
       total: p.total || (story ? pageTotal(story) : 0),
@@ -157,11 +167,17 @@ export default function ProfilePage() {
     const pages = [...bookmarks[id]].sort((a, b) => a - b).map((p) => p + 1);
     return {
       id,
-      href: `${storyHref(id, stories[id])}?page=${pages[0]}`,
+      href: `${storyHref(id, storyEmpires, stories[id])}?page=${pages[0]}`,
       title: stories[id]?.title || "A bookmarked story",
       pages,
     };
   });
+
+  const lamps: Record<string, number> = {};
+  for (const id of finishedIds) {
+    const empireId = empireOf(id, storyEmpires, stories[id]);
+    if (empireId) lamps[empireId] = (lamps[empireId] ?? 0) + 1;
+  }
 
   const pagesRead = Object.values(progress).reduce((sum, p) => sum + Math.max(0, p.page), 0);
   const readingSince = formatMonthYear(getFirebaseAuth().currentUser?.metadata.creationTime);
@@ -193,6 +209,7 @@ export default function ProfilePage() {
     <ProfileView
       user={user}
       readingSince={readingSince}
+      lamps={lamps}
       stats={{
         finished: finishedIds.size,
         pagesRead,

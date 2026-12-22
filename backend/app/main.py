@@ -1,9 +1,11 @@
+import asyncio
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
 import structlog
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 
 from app.config import get_settings
 from app.routers import (
@@ -21,6 +23,17 @@ from app.utils.logging_config import configure_logging
 logger = structlog.get_logger()
 
 
+async def _warm_catalog_cache() -> None:
+    try:
+        from app.services.firestore import FirestoreService
+
+        fs = FirestoreService()
+        await fs.list_empires(limit=200, offset=0)
+        logger.info("app.cache_warmed")
+    except Exception as exc:
+        logger.debug("app.cache_warm_skipped", reason=str(exc))
+
+
 @asynccontextmanager
 async def lifespan(application: FastAPI) -> AsyncIterator[None]:
     settings = get_settings()
@@ -30,7 +43,12 @@ async def lifespan(application: FastAPI) -> AsyncIterator[None]:
         environment=settings.environment,
         debug=settings.debug,
     )
+    warm_task: asyncio.Task[None] | None = None
+    if settings.environment != "test":
+        warm_task = asyncio.create_task(_warm_catalog_cache())
     yield
+    if warm_task and not warm_task.done():
+        warm_task.cancel()
     logger.info("app.shutting_down")
 
 
@@ -46,6 +64,9 @@ app = FastAPI(
 
 settings = get_settings()
 
+# Response compression (70-80% smaller JSON responses)
+app.add_middleware(GZipMiddleware, minimum_size=500)
+
 # CORS
 app.add_middleware(
     CORSMiddleware,
@@ -54,6 +75,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.get("/health", include_in_schema=False)
+async def root_health() -> dict[str, str]:
+    return {"status": "ok"}
 
 # Routers
 app.include_router(health.router, prefix="/api/v1", tags=["health"])

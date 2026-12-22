@@ -8,6 +8,8 @@ substitutions:
   _NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: ""
   _NEXT_PUBLIC_FIREBASE_APP_ID: ""
   _NEXT_PUBLIC_FIRESTORE_DATABASE_ID: story
+  # Extra hostnames (comma-separated) the backend uses in story image URLs.
+  _NEXT_PUBLIC_IMAGE_HOSTS: ""
 
 steps:
   - name: gcr.io/cloud-builders/docker
@@ -33,6 +35,8 @@ steps:
       - NEXT_PUBLIC_FIREBASE_APP_ID=${_NEXT_PUBLIC_FIREBASE_APP_ID}
       - --build-arg
       - NEXT_PUBLIC_FIRESTORE_DATABASE_ID=${_NEXT_PUBLIC_FIRESTORE_DATABASE_ID}
+      - --build-arg
+      - NEXT_PUBLIC_IMAGE_HOSTS=${_NEXT_PUBLIC_IMAGE_HOSTS}
       - frontend
 
 images:

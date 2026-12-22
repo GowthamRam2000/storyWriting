@@ -52,13 +52,13 @@ function normaliseSelection(text: string): string {
  * messages are a gold-tinted bubble; the guide's answers a lighter glass.
  */
 const QA = {
-  shell: "on-dark border-white/12 bg-[#121116]/[0.94] text-[#F4EFE6] backdrop-blur-xl",
-  answer: "bg-white/[0.06] text-[#F4EFE6] border-white/10",
-  chip: "border-white/20 text-[#F4EFE6] hover:border-turmeric/70 hover:bg-white/[0.06]",
-  field: "border-white/15 bg-[#060608]/70 text-[#F4EFE6] focus-within:border-turmeric/80",
-  soft: "text-[#BDB7AB]",
-  quiet: "text-[#BDB7AB] hover:bg-white/10 hover:text-[#F4EFE6]",
-  userBubble: "border border-turmeric/30 bg-turmeric-soft text-[#F4EFE6]",
+  shell: "on-dark border-tint/12 bg-indigo/[0.94] text-ink backdrop-blur-xl light:border-line light:bg-paper",
+  answer: "bg-tint/[0.06] text-ink border-tint/10",
+  chip: "border-tint/20 text-ink hover:border-turmeric/70 hover:bg-tint/[0.06]",
+  field: "border-tint/15 bg-indigo-night/70 text-ink focus-within:border-turmeric/80",
+  soft: "text-ink-soft",
+  quiet: "text-ink-soft hover:bg-tint/10 hover:text-ink",
+  userBubble: "border border-turmeric/30 bg-turmeric-soft text-ink",
 };
 
 const MAX_FOLLOW_UPS = 3;
@@ -485,7 +485,7 @@ export function ReaderQaHelp({
 
   const panelBody = (
     <>
-          <div className="flex shrink-0 items-center gap-3 border-b border-white/10 bg-white/[0.04] py-2 pl-3 pr-1.5">
+          <div className="flex shrink-0 items-center gap-3 border-b border-tint/10 bg-tint/[0.04] py-2 pl-3 pr-1.5">
             <span className={cn("grid size-11 shrink-0 place-items-center rounded-full ring-2 ring-turmeric/60", CHROME.owlDisc)} aria-hidden>
               <StoryOwl
                 size={34}
@@ -496,7 +496,7 @@ export function ReaderQaHelp({
             </span>
             <div className="min-w-0 flex-1">
               <h2 className="truncate font-display text-[1.125rem] font-semibold leading-tight">{strings.panelTitle}</h2>
-              <p className="truncate text-sm text-[#BDB7AB]">{statusLine}</p>
+              <p className="truncate text-sm text-ink-soft">{statusLine}</p>
             </div>
             {messages.length > 0 && (
               <button
@@ -506,7 +506,7 @@ export function ReaderQaHelp({
                   setFollowUps([]);
                   clearChatHistory(story.id);
                 }}
-                className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-[#BDB7AB] transition-colors hover:bg-white/10 hover:text-[#F4EFE6]"
+                className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-ink-soft transition-colors hover:bg-tint/10 hover:text-ink"
                 aria-label={strings.clearChat}
                 title={strings.clearChat}
               >
@@ -516,7 +516,7 @@ export function ReaderQaHelp({
             <button
               type="button"
               onClick={closeChat}
-              className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] transition-colors hover:bg-white/10"
+              className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] transition-colors hover:bg-tint/10"
               aria-label={strings.closeChat}
             >
               <X className="size-5" />
@@ -649,7 +649,7 @@ export function ReaderQaHelp({
                 className={cn(
                   "mt-3 rounded-2xl px-4 py-3 text-[0.95rem]",
                   // Light rose on the dark madder tint: 12.4:1. Madder text there is 4.3:1.
-                  "border border-madder/50 bg-madder-soft text-[#FFD9D4]",
+                  "border border-madder/50 bg-madder-soft text-madder-ink",
                 )}
                 role="alert"
               >
@@ -690,7 +690,7 @@ export function ReaderQaHelp({
             </div>
           )}
 
-          <form onSubmit={handleSubmit} className="shrink-0 border-t border-white/10 px-3 pb-3 pt-2.5 sm:px-4">
+          <form onSubmit={handleSubmit} className="shrink-0 border-t border-tint/10 px-3 pb-3 pt-2.5 sm:px-4">
             {selection ? (
               <div className={cn("mb-2.5 flex items-start gap-1 rounded-[var(--radius-control)] border py-2 pl-3 pr-1", q.answer)}>
                 <div className="min-w-0 flex-1">
@@ -731,7 +731,7 @@ export function ReaderQaHelp({
                 maxLength={1200}
                 className={cn(
                   "max-h-[8.75rem] min-h-11 flex-1 resize-none overflow-y-auto bg-transparent px-2.5 py-2.5 text-[1.0625rem] leading-6 outline-none focus-visible:outline-none",
-                  "placeholder:text-[#BDB7AB]/80",
+                  "placeholder:text-ink-soft/80",
                 )}
                 placeholder={selection ? strings.selectionPlaceholder : strings.inputPlaceholder}
                 aria-label={strings.inputAriaLabel}
@@ -752,7 +752,7 @@ export function ReaderQaHelp({
               <button
                 type="submit"
                 disabled={!canSend}
-                className="grid size-11 shrink-0 place-items-center rounded-[0.6rem] bg-turmeric text-on-gold shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] transition-colors hover:bg-[#F7C45F] disabled:cursor-not-allowed disabled:opacity-45"
+                className="grid size-11 shrink-0 place-items-center rounded-[0.6rem] bg-turmeric text-on-gold shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] transition-colors hover:bg-[#FFC85C] disabled:cursor-not-allowed disabled:opacity-45"
                 aria-label={strings.sendAriaLabel}
               >
                 {loading ? <Loader2 className="size-5 animate-spin" /> : <Send className="size-5" />}

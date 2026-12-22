@@ -5,8 +5,9 @@ import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Bookmark, Play, RotateCcw } from "lucide-react";
 import type { Page, Story } from "@/types";
-import type { FontSize, LineHeight, Theme } from "@/stores/readerStore";
-import { CHROME, FONT_SIZE_CLASS, LINE_HEIGHT_CLASS, type ReaderThemeTokens } from "@/components/reader/readerTheme";
+import { useReaderStore, type TextPrefs, type Theme } from "@/stores/readerStore";
+import { LampGlyph } from "@/components/icons/Glyphs";
+import { CHROME, FONT_SIZE_CLASS, faceClass, LINE_HEIGHT_CLASS, type ReaderThemeTokens } from "@/components/reader/readerTheme";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { buttonVariants } from "@/components/ui/button";
 import { ERA_BANDS, eraBand } from "@/lib/empires";
@@ -20,8 +21,7 @@ export interface ReaderViewProps {
   story: Story;
   t: ReaderThemeTokens;
   theme: Theme;
-  fontSize: FontSize;
-  lineHeight: LineHeight;
+  prefs: TextPrefs;
   empireName: string;
   empireHref: string;
   timePeriod?: string;
@@ -57,7 +57,7 @@ function useArtFailure(url?: string | null) {
 function Vignette() {
   return (
     <span
-      className="pointer-events-none absolute inset-0 bg-[radial-gradient(125%_100%_at_50%_42%,transparent_58%,rgba(6,6,8,0.42))] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]"
+      className="pointer-events-none absolute inset-0 bg-[radial-gradient(125%_100%_at_50%_42%,transparent_58%,rgb(var(--shade)/0.42))] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]"
       aria-hidden
     />
   );
@@ -118,7 +118,7 @@ export function TitleView({
 
   return (
     <article
-      className="on-dark relative h-full min-h-0 overflow-hidden bg-[#060608] text-[#F4EFE6]"
+      className="on-dark relative h-full min-h-0 overflow-hidden bg-indigo-night text-ink"
       aria-labelledby="reader-title"
     >
       <StageBackdrop
@@ -131,10 +131,10 @@ export function TitleView({
 
       <StageContent>
         <p className="hud-label flex flex-wrap items-center gap-x-3 gap-y-1.5">
-          <span className="text-turmeric">{empireName}</span>
+          <span className="text-gold-ink">{empireName}</span>
           {meta.map((item) => (
-            <span key={item} className="flex items-center gap-3 text-[#D9D3C7]">
-              <span className="size-1 rounded-full bg-white/40" aria-hidden />
+            <span key={item} className="flex items-center gap-3 text-ink-soft">
+              <span className="size-1 rounded-full bg-tint/40" aria-hidden />
               {item}
             </span>
           ))}
@@ -153,7 +153,7 @@ export function TitleView({
         {story.subtitle ? (
           <p
             className={cn(
-              "mt-4 max-w-[48ch] text-[1.1875rem] leading-snug text-pretty text-[#F4EFE6]/90 sm:text-[1.375rem]",
+              "mt-4 max-w-[48ch] text-[1.1875rem] leading-snug text-pretty text-ink/90 sm:text-[1.375rem]",
               "motion-safe:animate-[title-rise_800ms_var(--ease-page)_120ms_both]",
               "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[1.0625rem]",
             )}
@@ -190,11 +190,11 @@ export function TitleView({
             </button>
           )}
         </div>
-        <p className="mt-3 hidden text-[0.95rem] text-[#BDB7AB] lg:block">Space and the arrow keys turn the pages.</p>
+        <p className="mt-3 hidden text-[0.95rem] text-ink-soft lg:block">Space and the arrow keys turn the pages.</p>
 
         {bookmarkPages.length > 0 ? (
           <nav aria-label="Your bookmarks" className="mt-6">
-            <p className="text-[0.95rem] font-semibold text-[#BDB7AB]">Your bookmarks</p>
+            <p className="text-[0.95rem] font-semibold text-ink-soft">Your bookmarks</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {bookmarkPages.map((page) => (
                 <li key={page}>
@@ -209,13 +209,13 @@ export function TitleView({
         ) : null}
 
         {story.summary ? (
-          <p className="mt-8 max-w-[62ch] border-t border-white/15 pt-6 text-[1.0625rem] leading-relaxed text-pretty text-[#D9D3C7]">
+          <p className="mt-8 max-w-[62ch] border-t border-tint/15 pt-6 text-[1.0625rem] leading-relaxed text-pretty text-ink-soft">
             {story.summary}
           </p>
         ) : null}
         <Link
           href="/disclaimer/"
-          className="mt-5 inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-[#F4EFE6] underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-current md:hidden"
+          className="mt-5 inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-current md:hidden"
         >
           AI-written fiction
         </Link>
@@ -227,8 +227,7 @@ export function TitleView({
 /** One page of the story; see the layout notes above SHEET. */
 export function PageView({
   t,
-  fontSize,
-  lineHeight,
+  prefs,
   page,
   pageNumber,
   totalPages,
@@ -253,7 +252,9 @@ export function PageView({
   const art = useArtFailure(page.imageUrl);
   const hasArt = Boolean(page.imageUrl && !art.failed);
   const alt = page.imageDescription || `Illustration for page ${pageNumber}`;
-  const html = useMemo(() => renderStoryMarkdown(page.content || ""), [page.content]);
+  // One object per page: React rewrites the markup whenever this changes identity,
+  // which would drop the reader's selection and the read-aloud highlight.
+  const html = useMemo(() => ({ __html: renderStoryMarkdown(page.content || "") }), [page.content]);
   const isLast = pageNumber >= totalPages;
 
   return (
@@ -266,8 +267,8 @@ export function PageView({
         t.focus,
         // The sheet's own font sets the ch unit, so the text column is sized to
         // the reader's 68ch measure at every text size.
-        "font-display",
-        FONT_SIZE_CLASS[fontSize],
+        faceClass(prefs),
+        FONT_SIZE_CLASS[prefs.fontSize],
         // From xl the page fills the book area; it never floats in empty space.
         "sm:max-w-[calc(68ch+6rem)] xl:max-w-none",
         hasArt && "[@media(orientation:landscape)_and_(max-height:520px)]:max-w-none [@media(orientation:landscape)_and_(max-height:520px)]:flex-row @min-[70rem]:flex-row",
@@ -279,7 +280,7 @@ export function PageView({
         // a wide book area (70rem+) or a short landscape phone: the left half.
         <div
           className={cn(
-            "relative hidden min-w-0 overflow-hidden bg-[#1A191F] xl:block xl:h-[42%] xl:shrink-0 @min-[70rem]:h-auto @min-[70rem]:flex-1",
+            "relative hidden min-w-0 overflow-hidden bg-paper xl:block xl:h-[42%] xl:shrink-0 @min-[70rem]:h-auto @min-[70rem]:flex-1",
             "[@media(orientation:landscape)_and_(max-height:520px)]:block [@media(orientation:landscape)_and_(max-height:520px)]:h-auto [@media(orientation:landscape)_and_(max-height:520px)]:max-w-[42%] [@media(orientation:landscape)_and_(max-height:520px)]:flex-1",
           )}
         >
@@ -287,7 +288,7 @@ export function PageView({
             src={page.imageUrl!}
             alt={alt}
             sizes="(min-width: 1280px) 60vw, 42vw"
-            className="object-cover"
+            className="object-cover object-[50%_25%]"
             onError={art.onError}
           />
           <Vignette />
@@ -310,6 +311,11 @@ export function PageView({
           />
         )}
         <div
+          data-prose-view=""
+          // Focusable, so the arrow keys can scroll it.
+          tabIndex={0}
+          role="group"
+          aria-label="Story text"
           className={cn(
             "min-h-0 flex-1 overflow-y-auto scrollbar-thin",
             // The shared thumb is white; on a light sheet it would vanish.
@@ -328,32 +334,29 @@ export function PageView({
             {hasArt ? (
               <div
                 className={cn(
-                  "relative mb-6 aspect-[16/10] overflow-hidden rounded-[var(--radius-card)] bg-[#1A191F] shadow-lift sm:mb-8 xl:hidden",
+                  "relative mb-6 aspect-[3/4] max-h-[62svh] w-full overflow-hidden rounded-[var(--radius-card)] bg-paper shadow-lift sm:mb-8 xl:hidden",
                   "[@media(orientation:landscape)_and_(max-height:520px)]:hidden",
                 )}
               >
+                <span data-travel-plate="" className="absolute inset-0" aria-hidden />
                 <StoryArt
                   src={page.imageUrl!}
                   alt={alt}
                   sizes="(min-width: 640px) 68ch, 100vw"
-                  className="object-cover"
+                  className="object-cover object-[50%_25%]"
                   onError={art.onError}
                 />
                 <Vignette />
               </div>
-            ) : (
-              // A quiet folio gives a text-only page a clear start.
-              <p className={cn("hud-label mb-5 font-sans sm:mb-7", t.soft)}>
-                Page {String(pageNumber).padStart(2, "0")}
-              </p>
-            )}
+            ) : null}
             <div
+              data-prose=""
               className={cn(
                 "reader-story-prose",
                 pageNumber === 1 && "reader-story-prose--opening",
-                LINE_HEIGHT_CLASS[lineHeight],
+                LINE_HEIGHT_CLASS[prefs.lineHeight],
               )}
-              dangerouslySetInnerHTML={{ __html: html }}
+              dangerouslySetInnerHTML={html}
             />
           </div>
         </div>
@@ -367,7 +370,7 @@ export function PageView({
             "[@media(orientation:landscape)_and_(max-height:520px)]:py-1.5",
             CHROME.bar,
             // Beats the sheet's navy ring (light themes), which would vanish on the dark bar.
-            "[&_:focus-visible]:outline-turmeric!",
+            "[&_:focus-visible]:outline-gold-ink!",
           )}
           aria-label="Page navigation"
         >
@@ -433,7 +436,7 @@ export function PageView({
   );
 }
 
-/** The end card: the last illustration as key art, what's next, and the way home. */
+/** The end card. Finishing a story lights its lamp; the row shows the rest of the shelf. */
 export function FinishView({
   story,
   empireName,
@@ -446,82 +449,81 @@ export function FinishView({
   const lastArt = [...(story.pages || [])].reverse().find((p) => p.imageUrl);
   const src = lastArt?.imageUrl || empireArt || null;
   const art = useArtFailure(src);
-  const pageCount = story.pages?.length || 0;
+  const finished = useReaderStore((s) => s.finishedStories);
   // Only what the empire page already cached: the end card adds no request.
-  const next = useMemo(() => {
-    const list = getCachedEmpireDetail(story.empireId)?.stories ?? [];
-    const index = list.findIndex((s) => s.id === story.id);
-    return index >= 0 ? (list[index + 1] ?? null) : null;
-  }, [story.empireId, story.id]);
+  const shelf = useMemo(() => getCachedEmpireDetail(story.empireId)?.stories ?? [], [story.empireId]);
+  const lit = shelf.filter((s) => s.id === story.id || finished.includes(s.id)).length;
+  const at = shelf.findIndex((s) => s.id === story.id);
+  const next =
+    [...shelf.slice(at + 1), ...shelf.slice(0, Math.max(0, at))].find((s) => !finished.includes(s.id)) ?? null;
 
   return (
     <article
-      className="on-dark relative h-full min-h-0 overflow-hidden bg-[#060608] text-[#F4EFE6]"
+      className="on-dark relative h-full min-h-0 overflow-hidden bg-indigo-night text-ink"
       aria-labelledby="reader-finished"
     >
-      <StageBackdrop
-        src={src && !art.failed ? src : null}
-        alt={lastArt?.imageDescription || ""}
-        color={empireColor}
-        push={false}
-        onError={art.onError}
-      />
+      <StageBackdrop src={src && !art.failed ? src : null} alt="" color={empireColor} push={false} onError={art.onError} />
 
-      <StageContent>
-        <p className="hud-label text-turmeric">
-          {empireName}
-          <span className="text-[#D9D3C7]"> · {pageCount} pages read</span>
-        </p>
-        <h1
-          id="reader-finished"
-          className={cn(
-            "text-title mt-4 motion-safe:animate-[title-rise_800ms_var(--ease-page)_both]",
-            "max-[420px]:text-[2.75rem]",
-            "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[2.25rem]",
-          )}
-        >
-          The end
-        </h1>
-        <p className={cn("mt-4 max-w-[48ch] font-display text-[1.375rem] leading-snug text-pretty sm:text-[1.625rem]", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-2 [@media(orientation:landscape)_and_(max-height:520px)]:text-[1.125rem]")}>
-          You finished {story.title}.
-        </p>
-        <p className="mt-2 max-w-[56ch] text-[1.0625rem] leading-relaxed text-[#D9D3C7]">
-          {next
-            ? `Up next from the ${empireName}: ${next.title}.`
-            : `The ${empireName} has more stories on its shelf, and every empire in the library has its own.`}
-        </p>
+      <div className="relative z-10 flex h-full flex-col overflow-y-auto scrollbar-thin">
+        <div className="m-auto flex w-full max-w-[52rem] flex-col items-center px-5 py-20 text-center [@media(max-height:520px)]:py-14">
+          <span className="relative grid size-40 place-items-center text-[#E08A3C] sm:size-52 [@media(max-height:520px)]:size-24" aria-hidden>
+            <span className="absolute inset-[-60%] rounded-full bg-[radial-gradient(closest-side,rgba(255,182,39,0.5),rgba(255,120,40,0.14)_55%,transparent)] motion-safe:animate-[flame-catch_1400ms_var(--ease-page)_300ms_both]" />
+            <svg viewBox="0 0 24 24" className="relative size-full overflow-visible">
+              <path d="M3 14.500h18c-.5 4-4 6-9 6s-8.500-2-9-6Z" fill="currentColor" />
+              <path d="M3 14.500h18c-.1.700-.3 1.400-.7 2H3.700c-.4-.600-.6-1.300-.7-2Z" fill="#FFC98A" />
+              <g className="[transform-origin:12px_13px] motion-safe:animate-[flame-catch_1100ms_var(--ease-page)_300ms_both]">
+                <g className="[transform-origin:12px_13px] motion-safe:animate-[flame-sway_2.600s_ease-in-out_1400ms_2]">
+                  <path d="M12 13.500C8.200 11.500 8 7.500 12 1.500c4 6 3.800 10 0 12Z" fill="#FF8A1F" />
+                  <path d="M12 13.200c-2.200-1.300-2.300-3.900 0-7.700 2.300 3.800 2.200 6.400 0 7.700Z" fill="#FFE08A" />
+                </g>
+              </g>
+            </svg>
+          </span>
 
-        <div className={cn("mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap", "[@media(orientation:landscape)_and_(max-height:520px)]:mt-4")}>
-          {next ? (
-            <Link
-              href={`/empires/${story.empireId}/story/${next.id}/`}
-              className={buttonVariants({ variant: "primary", size: "lg" })}
-            >
-              <Play className="size-5 fill-current" aria-hidden />
-              Next story
-            </Link>
-          ) : (
-            <Link href={empireHref} className={buttonVariants({ variant: "primary", size: "lg" })}>
+          <h1 id="reader-finished" className="text-title mt-4 text-balance text-[clamp(2.5rem,1.6rem+4vw,6rem)]!">
+            This lamp is yours
+          </h1>
+          <p className="mt-4 max-w-[46ch] font-display text-[1.25rem] leading-snug text-pretty sm:text-[1.5rem]">
+            You finished {story.title}
+            {shelf.length ? `. ${lit} of ${shelf.length} lamps are lit for the ${empireName}.` : "."}
+          </p>
+
+          {shelf.length ? (
+            <ul className="mt-5 flex max-w-[48rem] flex-wrap justify-center gap-1.5" aria-hidden>
+              {shelf.map((s) => (
+                <li key={s.id} className={s.id === story.id ? "scale-125 text-ink" : "text-tint/55"}>
+                  <LampGlyph state={s.id === story.id || finished.includes(s.id) ? "lit" : "out"} className="size-7" />
+                </li>
+              ))}
+            </ul>
+          ) : null}
+
+          <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:justify-center">
+            {next ? (
+              <Link href={`/empires/${story.empireId}/story/${next.id}/?page=1`} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "h-auto min-h-14 max-w-full py-3 whitespace-normal")}>
+                Read {next.title}
+              </Link>
+            ) : (
+              <Link href="/" className={buttonVariants({ variant: "primary", size: "lg" })}>
+                Back to the map
+              </Link>
+            )}
+            <Link href={empireHref} className={glassOutline()}>
               Choose another story
-              <ArrowRight aria-hidden />
             </Link>
-          )}
-          <Link href={next ? empireHref : "/empires/"} className={glassOutline()}>
-            {next ? `Back to the ${empireName}` : "Browse all empires"}
-          </Link>
+          </div>
+          <div className="mt-3 flex flex-wrap justify-center gap-3">
+            <button type="button" onClick={onBack} className={glassOutline("md")}>
+              <ArrowLeft aria-hidden />
+              Last page
+            </button>
+            <button type="button" onClick={onReadAgain} className={glassOutline("md")}>
+              <RotateCcw aria-hidden />
+              Read it again
+            </button>
+          </div>
         </div>
-
-        <div className="mt-4 flex flex-wrap gap-3">
-          <button type="button" onClick={onBack} className={glassOutline("md")}>
-            <ArrowLeft aria-hidden />
-            Back to the last page
-          </button>
-          <button type="button" onClick={onReadAgain} className={glassOutline("md")}>
-            <RotateCcw aria-hidden />
-            Read it again
-          </button>
-        </div>
-      </StageContent>
+      </div>
     </article>
   );
 }

@@ -1,0 +1,408 @@
+# Mysore Kingdom: agent-story pack INDEX (L4 contract). One writer (the main agent); one Sonnet scout for history and one cold read.
+# The earlier pipeline pack stays untouched in data/agent_stories/mysore/.
+empire_id: mysore-kingdom
+target_age: 13
+pages_per_story: 6
+words_per_page: natural length, pages broken at scene breaks (gate 200-850)
+pack_law:
+- 'Fun to read first: a clear want on page one, trouble by page two, real jokes.'
+- Write each story whole at its natural length; reread as a reader; run the checks last.
+- Haidar Ali, Tipu Sultan and other real people are never characters. "The sultan" is talked about, seen far off at most. Neither saint nor monster.
+- Hindu, Muslim, Christian and forest people live next door to one another. No community is the villain, and the English are not either.
+- 'Period: 1761-1799. Coffee is grown but is not a village drink. No tea, potato, tomato, matches, railway or photographs.'
+shelf_bans:
+- '"it is still there if you want to look" as an ending (at most once)'
+- counting as an ending
+- a "years later" coda in more than half the stories
+- the numbers nineteen, twenty-two and thirty-one
+- the word eleven, "as though", "a sort of"
+- goats in more than three stories
+- an object on a nail
+axis_table:
+- 01 | organ-pipe maker's boy | a mechanical tiger makes the wrong noise and nobody dares to say so | the truth is easier in a tiger's ear | farce | a growl with a secret in it
+- 02 | rocket-maker's apprentice, telling it himself | a rocket with a bent stick will not leave the inspector alone | showing off with fire | farce | a hole in a hat
+- 03 | postal runner's daughter | every town has been given a new name overnight | what a name holds | wry | an old name shouted down a road
+- 04 | silk-rearer's girl | forty thousand silkworms must have perfect quiet | a small mercy with a large bill | tender | a white moth on a grey head
+- 05 | wrestler's small sister | two enormous wrestlers are each trying to lose to the other | a kindness that will not lie down | farce | two men holding each other up
+- 06 | elephant-driver's daughter | one wild elephant calf is on the wrong side | a gate opened on purpose | tense | two sets of footprints
+- 07 | garden boy | a rare plant with a lost label is awaited by the whole court | grandeur, and soup | farce | a bare round bed
+- 08 | potter-surgeon's daughter | a man may have any nose he likes | a face to be known by | tender | a wax nose in a drawer
+- 09 | sandalwood carter's daughter | an officer goes from house to house by nose alone | the smell will not be hidden | farce | a girl who smells of nothing
+- 10 | toy-maker's apprentice | a rude toy is bought up by the man it makes fun of | the more he buys, the more they make | farce | one toy in a sickroom
+- 11 | bullock-drover's son | a boy's voice breaks, and three hundred bullocks stop | growing out of a gift | wry | a deep voice singing anyway
+- 12 | cook's daughter on the besieged island | two children swap dinners over a wall | the enemy is hungry too | tender | a tin spoon
+- 13 | daughter of a doll-keeping house | one place on the doll steps is always left bare | the silence that everybody keeps | mystery | a doll with a chipped foot
+- 14 | card-painter's daughter | a cheat orders a pack with secret marks, and the painter's girl does the marks | a crooked thing made straight | farce | a hand of cards nobody will play
+- 15 | hill planter's daughter, telling it herself | the monkeys have got into the coffee | a tall story with no sleep in it | tall-tale | one monkey, wide awake
+- 16 | deaf daughter of a veena-maker | the best ear in the workshop belongs to a girl who cannot hear | knowing by another road | tender | teeth on a tree
+- 17 | cart-passenger, telling it herself | a robber who is hopeless at it is given lessons by the people he robs | help of the wrong kind | farce | a road that is not safe any more
+- 18 | boy who is chosen to be the village ghost | a village invents a ghost to keep strangers out, and then begins to believe in it | a lie that comes home | funny | a plate of rice left under a tree
+- 19 | a whole class, telling it together | the pupils secretly run the school because the teacher can no longer see | loyalty in the plural | funny | a slate with nothing on it
+- 20 | tiger-keeper's daughter | the city has fallen and nobody has fed the sultan's tigers | somebody has to | tense | a key kept in a rice-jar
+stories:
+- file: 01_the_tiger_that_went_moo.json
+  id: mysore-the-tiger-that-went-moo
+  title: The Tiger That Went Moo
+  subtitle: It had cost a fortune, and it was meant to frighten people
+  protagonist: Nanja
+  supporting_names:
+  - Thimma
+  - Antoine
+  - Rangi
+  setting: the palace workshops of Srirangapatna
+  tone: farce
+  genre_tags:
+  - humor
+  - palace
+  - invention
+  premise: The palace workshop has built a wooden tiger that roars when you turn a handle. It does not roar. It moos. The sultan is coming on Friday.
+  ending_signature: a growl with a secret in it
+  who_is_wrong: the whole workshop, out of politeness
+  lasting_cost: he can never tell anyone where the growl came from
+- file: 02_the_rocket_that_came_back.json
+  id: mysore-the-rocket-that-came-back
+  title: The Rocket That Came Back
+  subtitle: They fly very straight, as a rule. I had cut the stick
+  protagonist: Kempa
+  supporting_names:
+  - Sabu
+  - Venkoba
+  setting: the rocket yard outside the fort
+  tone: farce
+  genre_tags:
+  - humor
+  - invention
+  - adventure
+  premise: A rocket goes where its stick tells it. Kempa has cut the stick crooked, and the inspector is running.
+  ending_signature: a hole in a hat
+  who_is_wrong: Kempa, by the width of a thumb
+  lasting_cost: his master takes the blame and three fingers' worth of trust
+- file: 03_nowhere_is_called_that.json
+  id: mysore-nowhere-is-called-that
+  title: Nowhere Is Called That
+  subtitle: The towns had all been told. Nobody had told the people
+  protagonist: Putti
+  supporting_names:
+  - Bhima
+  - Ningamma
+  setting: the post road between Srirangapatna and the hills
+  tone: wry
+  genre_tags:
+  - humor
+  - road
+  - words
+  premise: The sultan has given new names to the towns, the months, and the weights. Putti has a bag of letters to places that nobody has ever heard of.
+  ending_signature: an old name shouted down a road
+  who_is_wrong: the government, and Putti about one old woman
+  lasting_cost: a letter that comes too late by the length of a name
+- file: 04_they_are_eating.json
+  id: mysore-they-are-eating
+  title: They Are Eating
+  subtitle: They ate all night. You could hear it, like rain
+  protagonist: Gauri
+  supporting_names:
+  - Sakamma
+  - Siddappa
+  setting: a village given silkworm eggs by order
+  tone: tender
+  genre_tags:
+  - family
+  - craft
+  - animals
+  premise: The village has been sent silkworms, and rules. No noise, no smells, no onions. Then Gauri's grandmother asks what happens to them at the end.
+  ending_signature: a white moth on a grey head
+  who_is_wrong: everybody, by leaving the last rule until last
+  lasting_cost: the whole season's silk, and the chance of another
+- file: 05_please_throw_me.json
+  id: mysore-please-throw-me
+  title: Please Throw Me
+  subtitle: Each of them had promised to lose
+  protagonist: Chenni
+  supporting_names:
+  - Kala
+  - Basappa
+  - Lingaraju
+  setting: the wrestling ground at the autumn festival
+  tone: farce
+  genre_tags:
+  - humor
+  - festival
+  - friendship
+  premise: Kala has promised to lose for his friend's sake. His friend has promised the same. They are the two strongest men in the country and there are ten thousand people watching.
+  ending_signature: two men holding each other up
+  who_is_wrong: both of them, for the best of reasons
+  lasting_cost: they are never matched again
+- file: 06_the_gap_in_the_fence.json
+  id: mysore-the-gap-in-the-fence
+  title: The Gap in the Fence
+  subtitle: It took a thousand men to shut them in
+  protagonist: Kaali
+  supporting_names:
+  - Maara
+  - Jaya
+  setting: Haidar's one great elephant drive, in the Kakanakote forest
+  tone: tense
+  genre_tags:
+  - animals
+  - courage
+  - forest
+  premise: A whole herd has been driven into a ring of logs. Kaali's own tame elephant is the one that leads them in, and she has begun to refuse her food.
+  ending_signature: two sets of footprints
+  who_is_wrong: Kaali's father, who has always been told that it is a kindness
+  lasting_cost: the tame elephant goes too
+- file: 07_the_flower_from_france.json
+  id: mysore-the-flower-from-france
+  title: The Flower from France
+  subtitle: It had its own guard. It had its own umbrella
+  protagonist: Mari
+  supporting_names:
+  - Govinda
+  - Lallu
+  setting: the sultan's garden at Bangalore, about 1789
+  tone: farce
+  genre_tags:
+  - humor
+  - garden
+  - palace
+  premise: Seeds have come from the King of France, and the labels fell off at sea. One plant is growing larger every day. It must be the most splendid flower in the world. It is a cabbage.
+  ending_signature: a bare round bed
+  who_is_wrong: everyone who bowed to it
+  lasting_cost: an old gardener's jasmine, dug up to make room
+- file: 08_choose_your_nose.json
+  id: mysore-choose-your-nose
+  title: Choose Your Nose
+  subtitle: They made it out of his forehead. He only had to say what kind
+  protagonist: Thayi
+  supporting_names:
+  - Kallappa
+  - Dasa
+  setting: a potters' street, 1793, after the war
+  tone: tender
+  genre_tags:
+  - craft
+  - kindness
+  - war
+  premise: Thayi's father can make a man a new nose. Dasa the bullock-driver lost his in the war, and he keeps changing his mind about which one he wants.
+  ending_signature: a wax nose in a drawer
+  who_is_wrong: Dasa, about whose face he was missing
+  lasting_cost: his mother does not know him
+- file: 09_something_smells_nice.json
+  id: mysore-something-smells-nice
+  title: Something Smells Nice
+  subtitle: He could smell a stolen splinter through a wall
+  protagonist: Lingi
+  supporting_names:
+  - Ranga
+  - Mirza
+  setting: a village at the edge of the sandal forest
+  tone: farce
+  genre_tags:
+  - humor
+  - forest
+  - crime
+  premise: All sandalwood belongs to the government. Lingi has found a piece as long as her arm, and there is an inspector in the village with the best nose in Mysore.
+  ending_signature: a girl who smells of nothing
+  who_is_wrong: Lingi, and the nose, once
+  lasting_cost: a present that has to be burned
+- file: 10_the_generals_toy.json
+  id: mysore-the-generals-toy
+  title: The General's Toy
+  subtitle: He bought every one of them, so they made some more
+  protagonist: Hasan
+  supporting_names:
+  - Channa
+  - Timmi
+  setting: the toy-makers' street at Channapatna
+  tone: farce
+  genre_tags:
+  - humor
+  - toys
+  - craft
+  premise: Hasan carves a wooden general whose stomach goes up and down. The real general is furious, and he buys all of them so that nobody will see. It is the best week the street has ever had.
+  ending_signature: one toy in a sickroom
+  who_is_wrong: Hasan, about who was laughing
+  lasting_cost: it is not funny after he has seen the real one laugh
+- file: 11_the_song_they_knew.json
+  id: mysore-the-song-they-knew
+  title: The Song They Knew
+  subtitle: He sang it, and the bullocks went. One morning it came out wrong
+  protagonist: Bira
+  supporting_names:
+  - Muddanna
+  - Kencha
+  setting: the army road with the sultan's cattle
+  tone: wry
+  genre_tags:
+  - humor
+  - animals
+  - growing-up
+  premise: The army's cattle will only pull to Bira's song. In the middle of a river, in front of the guns, his voice goes from top to bottom and stays there.
+  ending_signature: a deep voice singing anyway
+  who_is_wrong: Bira, about whose song it was
+  lasting_cost: a smaller boy gets his place at the front
+- file: 12_dont_chew_it.json
+  id: mysore-dont-chew-it
+  title: Don't Chew It
+  subtitle: There is only one way to eat a ragi ball. He did not know it
+  protagonist: Sharada
+  supporting_names:
+  - Tom
+  - Kitta
+  setting: the walls of Srirangapatna, February 1792
+  tone: tender
+  genre_tags:
+  - war
+  - food
+  - friendship
+  premise: On one side of the ditch there is a drummer-boy with hard biscuit. On the other there is a girl with a ball of ragi. They have not a word in common.
+  ending_signature: a tin spoon
+  who_is_wrong: two armies
+  lasting_cost: she never learns if he got home
+- file: 13_the_empty_step.json
+  id: mysore-the-empty-step
+  title: The Empty Step
+  subtitle: There were nine steps of dolls, and one gap, and nobody would say
+  protagonist: Padmini
+  supporting_names:
+  - Kamala
+  - Seetha
+  - Venkamma
+  setting: a house in Srirangapatna at the festival of dolls
+  tone: mystery
+  genre_tags:
+  - mystery
+  - family
+  - festival
+  premise: Every year they set out the dolls, and every year there is an empty place on the third step. When Padmini asks why, somebody always needs her in the kitchen.
+  ending_signature: a doll with a chipped foot
+  who_is_wrong: three grown-ups, for sixteen years
+  lasting_cost: the one who left it empty does not live to see it filled
+- file: 14_the_smiling_card.json
+  id: mysore-the-smiling-card
+  title: The Smiling Card
+  subtitle: He could read them from the back. She had made sure of that
+  protagonist: Meenu
+  supporting_names:
+  - Raghu
+  - Bhujanga
+  setting: a card-painter's shop, and a rest-house on the Mysore road
+  tone: farce
+  genre_tags:
+  - humor
+  - art
+  - crime
+  premise: A gambler wants a pack of cards with tiny marks on the back that only he can read. Meenu paints them. Then she thinks about it, and paints them a little differently.
+  ending_signature: a hand of cards nobody will play
+  who_is_wrong: the gambler, and then Meenu
+  lasting_cost: her father's cards are never trusted in that town
+- file: 15_the_monkeys_who_would_not_sleep.json
+  id: mysore-the-monkeys-who-would-not-sleep
+  title: The Monkeys Who Would Not Sleep
+  subtitle: They had been at the coffee. They wished to talk about it
+  protagonist: Tunga
+  supporting_names:
+  - Bhadra
+  - Ajja
+  setting: the coffee slopes of Baba Budan's hills
+  tone: tall-tale
+  genre_tags:
+  - humor
+  - animals
+  - night
+  premise: Monkeys steal the red coffee cherries, eat them all, and do not close their eyes for nine nights. Neither does anybody else.
+  ending_signature: one monkey, wide awake
+  who_is_wrong: Tunga, who had the idea about the drum
+  lasting_cost: the coffee, and an old man's best friend
+- file: 16_the_wood_that_sings.json
+  id: mysore-the-wood-that-sings
+  title: The Wood That Sings
+  subtitle: She put her teeth against it and shut her eyes
+  protagonist: Kogile
+  supporting_names:
+  - Shivanna
+  - Bhagi
+  setting: a veena-maker's yard at Mysore
+  tone: tender
+  genre_tags:
+  - craft
+  - music
+  - family
+  premise: Kogile has been deaf since she was three. Her father builds veenas, and he cannot tell why the good ones are always the ones that she has bitten.
+  ending_signature: teeth on a tree
+  who_is_wrong: her father, about what to do with it
+  lasting_cost: a tree that they have both climbed
+- file: 17_the_worst_robber_in_the_ghats.json
+  id: mysore-the-worst-robber-in-the-ghats
+  title: The Worst Robber in the Hills
+  subtitle: He said please. We felt that he was not being firm enough
+  protagonist: Nagi
+  supporting_names:
+  - Mallesha
+  - Ajji
+  - Putta
+  setting: the forest road over the ghats
+  tone: farce
+  genre_tags:
+  - humor
+  - road
+  - crime
+  premise: The robber asks them politely for their money, and drops his knife. Nagi's grandmother cannot bear to see a thing done badly.
+  ending_signature: a road that is not safe any more
+  who_is_wrong: grandmother, who teaches him properly
+  lasting_cost: he gets good at it
+- file: 18_the_part_of_the_ghost.json
+  id: mysore-the-part-of-the-ghost
+  title: The Part of the Ghost
+  subtitle: The village needed a ghost. I was the thinnest
+  protagonist: Muniya
+  supporting_names:
+  - Chikka
+  - Gundamma
+  setting: a village by the army road in the war of 1791
+  tone: funny
+  genre_tags:
+  - humor
+  - war
+  - ghosts
+  premise: If there is a ghost in the tamarind tree the soldiers will not stop to steal the hens. So Muniya is given a sheet and some flour. He is much too good at it.
+  ending_signature: a plate of rice left under a tree
+  who_is_wrong: the village, and the ghost
+  lasting_cost: his own mother is afraid of him in the dark
+- file: 19_we_did_not_tell_on_master.json
+  id: mysore-we-did-not-tell-on-master
+  title: We Did Not Tell on Master
+  subtitle: He could not see us. We thought that he did not know we knew
+  protagonist: Subba
+  supporting_names:
+  - Lakshmi
+  - Kabir
+  - Dodda
+  setting: a veranda school in a small town
+  tone: funny
+  genre_tags:
+  - humor
+  - school
+  - friendship
+  premise: Old Master has gone blind, and he is hiding it. So we help him to hide it. Then an inspector comes with a book, and asks him to read.
+  ending_signature: a slate with nothing on it
+  who_is_wrong: the class, about who was fooling whom
+  lasting_cost: he never teaches again, and they had learned everything
+- file: 20_who_will_feed_the_tigers.json
+  id: mysore-who-will-feed-the-tigers
+  title: Who Will Feed the Tigers?
+  subtitle: The sultan was dead. The tigers had not been told
+  protagonist: Ayisha
+  supporting_names:
+  - Yusuf
+  - Raju
+  - Sundari
+  setting: Srirangapatna, the first week of May 1799
+  tone: tense
+  genre_tags:
+  - war
+  - animals
+  - courage
+  premise: The keepers have run away. There are four tigers in the palace yard, and they have had nothing for three days. Ayisha has a key, a goat, and an arm that will not stop shaking.
+  ending_signature: a key kept in a rice-jar
+  who_is_wrong: nobody. It is just what happens after
+  lasting_cost: the tigers are shot, all but the one she cannot tell about

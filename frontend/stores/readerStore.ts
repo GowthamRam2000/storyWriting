@@ -3,9 +3,9 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-export type Theme = "palm" | "day" | "night";
+export type Theme = "palm" | "day" | "night" | "contrast";
 
-export const THEMES: Theme[] = ["palm", "day", "night"];
+export const THEMES: Theme[] = ["night", "palm", "day", "contrast"];
 
 /**
  * Theme names before the palm-leaf redesign. They are still in some readers'
@@ -23,8 +23,30 @@ function toTheme(value: unknown): Theme {
   if ((THEMES as string[]).includes(value)) return value as Theme;
   return LEGACY_THEMES[value] ?? "palm";
 }
-export type FontSize = "sm" | "md" | "lg";
-export type LineHeight = "comfortable" | "normal" | "compact";
+export const FONT_SIZES = ["sm", "md", "lg", "xl", "xxl"] as const;
+export type FontSize = (typeof FONT_SIZES)[number];
+export type LineHeight = "loose" | "comfortable" | "normal" | "compact";
+/** Eczar, or one of two faces drawn to keep similar letters apart. */
+export type Typeface = "book" | "clear" | "wide";
+export type LetterSpacing = "normal" | "wide" | "wider";
+
+/** Everything that decides how the words are set. */
+export interface TextPrefs {
+  fontSize: FontSize;
+  lineHeight: LineHeight;
+  typeface: Typeface;
+  letterSpacing: LetterSpacing;
+}
+
+/** Help with reading, beyond the look of the text. */
+export interface ReadingAids {
+  /** Dims all but the lines being read. */
+  guide: boolean;
+  /** No turning leaves or drifting light, whatever the device setting says. */
+  still: boolean;
+  /** Speed of the read-aloud voice. */
+  voiceRate: number;
+}
 
 /** Furthest page reached in a story, so the library can show real progress. */
 export interface StoryProgress {
@@ -32,20 +54,34 @@ export interface StoryProgress {
   total: number;
 }
 
-interface ReaderState {
+/** The story open most recently, with enough to link back without a fetch. */
+export interface LastRead {
+  storyId: string;
+  empireId: string;
+  title: string;
+}
+
+/** On wide screens: two facing pages that turn, or one page that scrolls. */
+export type Layout = "book" | "scroll";
+
+interface ReaderState extends TextPrefs, ReadingAids {
+  setPrefs: (prefs: Partial<TextPrefs & ReadingAids>) => void;
+  lastRead: LastRead | null;
+  /** Empire of every story opened. Story ids do not always carry it. */
+  storyEmpires: Record<string, string>;
+  layout: Layout;
+  setLastRead: (lastRead: LastRead) => void;
+  setLayout: (layout: Layout) => void;
   currentPage: number;
-  fontSize: FontSize;
-  lineHeight: LineHeight;
-  theme: Theme;
+  /** Null until chosen: the page then follows the app, night or palm leaf. */
+  theme: Theme | null;
   bookmarks: Record<string, number[]>;
   finishedStories: string[];
   /** Keyed by story id. `currentPage` above is global and cannot serve this. */
   progress: Record<string, StoryProgress>;
   setPage: (page: number) => void;
   setProgress: (storyId: string, page: number, total: number) => void;
-  setFontSize: (size: FontSize) => void;
-  setLineHeight: (lh: LineHeight) => void;
-  setTheme: (theme: Theme) => void;
+  setTheme: (theme: Theme | null) => void;
   toggleBookmark: (storyId: string, page: number) => void;
   markFinished: (storyId: string) => void;
 }
@@ -53,11 +89,23 @@ interface ReaderState {
 export const useReaderStore = create<ReaderState>()(
   persist(
     (set, get) => ({
+      lastRead: null,
+      storyEmpires: {},
+      layout: "book",
+      setLastRead: (lastRead) =>
+        set({ lastRead, storyEmpires: { ...get().storyEmpires, [lastRead.storyId]: lastRead.empireId } }),
+      setLayout: (layout) => set({ layout }),
       currentPage: 1,
       fontSize: "md",
       lineHeight: "comfortable",
+      typeface: "book",
+      letterSpacing: "normal",
+      guide: false,
+      still: false,
+      voiceRate: 1,
+      setPrefs: (prefs) => set(prefs),
       // Night suits the dark title-screen frame; Palm and Day stay one tap away.
-      theme: "night",
+      theme: null,
       bookmarks: {},
       finishedStories: [],
       progress: {},
@@ -73,8 +121,6 @@ export const useReaderStore = create<ReaderState>()(
           },
         });
       },
-      setFontSize: (fontSize) => set({ fontSize }),
-      setLineHeight: (lineHeight) => set({ lineHeight }),
       setTheme: (theme) => set({ theme }),
       toggleBookmark: (storyId, page) => {
         const b = { ...get().bookmarks };
@@ -92,15 +138,17 @@ export const useReaderStore = create<ReaderState>()(
     }),
     {
       name: "indian-empires-reader",
-      version: 1,
+      version: 2,
       migrate: (persisted) => {
         const state = (persisted ?? {}) as Partial<ReaderState>;
-        return { ...state, theme: toTheme(state.theme) } as ReaderState;
+        const theme = state.theme == null ? null : toTheme(state.theme);
+        // Version 1 stored "night" for everyone who never chose; let those pages follow the app.
+        return { ...state, theme: theme === "night" ? null : theme } as ReaderState;
       },
       // Guards against a value written by an older tab after migration ran.
       merge: (persisted, current) => {
         const state = (persisted ?? {}) as Partial<ReaderState>;
-        return { ...current, ...state, theme: toTheme(state.theme ?? current.theme) };
+        return { ...current, ...state, theme: state.theme == null ? current.theme : toTheme(state.theme) };
       },
     },
   ),

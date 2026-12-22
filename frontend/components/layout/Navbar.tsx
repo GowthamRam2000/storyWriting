@@ -12,6 +12,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { AchievementBadge } from "@/components/ui/Badge";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { buttonVariants } from "@/components/ui/button";
+import { ThemeButton } from "@/components/layout/ThemeButton";
+import { SoundButton } from "@/components/layout/SoundButton";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -65,7 +67,13 @@ export default function Navbar() {
   };
 
   return (
-    <header className="on-dark sticky top-0 z-50 w-full border-b border-white/[0.06] bg-indigo-night/70 text-on-dark backdrop-blur-xl">
+    <header
+      className={cn(
+        "on-dark sticky top-0 z-50 w-full text-on-dark light:border-b light:border-line light:bg-limewash light:bg-none light:backdrop-blur-none",
+        // Over the map the bar disappears; everywhere else it is glass.
+        pathname === "/" && !menuOpen ? "bg-gradient-to-b from-indigo-night/80 to-transparent" : "border-b border-tint/[0.06] bg-indigo-night/70 backdrop-blur-xl",
+      )}
+    >
       <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label="Main">
         <Link href="/" className="flex items-center gap-3 rounded-lg" aria-label="Indian Empires, home">
           <BrandMark className="size-9" />
@@ -98,21 +106,24 @@ export default function Navbar() {
           {achievements.length > 0 && (
             <button
               onClick={() => setShowAchievements((v) => !v)}
-              className="ml-2 flex h-11 items-center gap-1.5 rounded-full border border-white/20 px-3 text-sm font-semibold text-on-dark transition hover:bg-white/10"
+              className="ml-2 flex h-11 items-center gap-1.5 rounded-full border border-tint/20 px-3 text-sm font-semibold text-on-dark transition hover:bg-tint/10"
               aria-label={`Achievements: ${achievements.length} unlocked`}
               aria-expanded={showAchievements}
             >
-              <Award className="size-4 text-turmeric" />
+              <Award className="size-4 text-gold-ink" />
               {achievements.length}
             </button>
           )}
+
+          <SoundButton className="ml-1" />
+          <ThemeButton />
 
           <div className="ml-3 flex items-center">
             {initialized && user ? (
               <div className="relative" ref={profileRef}>
                 <button
                   onClick={() => setProfileOpen((v) => !v)}
-                  className="flex items-center rounded-full p-0.5 transition hover:bg-white/10"
+                  className="flex items-center rounded-full p-0.5 transition hover:bg-tint/10"
                   aria-label="Open profile menu"
                   aria-expanded={profileOpen}
                   aria-haspopup="menu"
@@ -128,16 +139,16 @@ export default function Navbar() {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -6 }}
                       transition={{ duration: 0.14 }}
-                      className="absolute right-0 top-full mt-3 w-64 overflow-hidden rounded-[var(--radius-card)] border border-white/15 bg-paper/95 py-1.5 text-ink shadow-float backdrop-blur-xl"
+                      className="absolute right-0 top-full mt-3 w-64 overflow-hidden rounded-[var(--radius-card)] border border-tint/15 bg-paper/95 py-1.5 text-ink shadow-float backdrop-blur-xl"
                     >
-                      <div className="border-b border-white/10 px-4 pb-3 pt-2">
+                      <div className="border-b border-tint/10 px-4 pb-3 pt-2">
                         <p className="truncate font-semibold">{user.displayName || "Reader"}</p>
                         <p className="truncate text-[0.9375rem] text-ink-soft">{user.email}</p>
                       </div>
                       <Link
                         role="menuitem"
                         href="/profile/"
-                        className="flex min-h-11 items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-white/[0.06] focus-visible:bg-white/[0.06]"
+                        className="flex min-h-11 items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-tint/[0.06] focus-visible:bg-tint/[0.06]"
                       >
                         <User className="size-4 text-ink-soft" />
                         Your reading
@@ -165,9 +176,11 @@ export default function Navbar() {
           </div>
         </div>
 
+        <SoundButton className="ml-auto md:hidden" />
+        <ThemeButton className="md:hidden" />
         <button
           onClick={() => setMenuOpen((v) => !v)}
-          className="-mr-2 grid size-11 place-items-center rounded-lg transition hover:bg-white/10 md:hidden"
+          className="-mr-2 grid size-11 place-items-center rounded-lg transition hover:bg-tint/10 md:hidden"
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
         >
@@ -182,7 +195,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="overflow-hidden border-t border-white/10 bg-indigo-night md:hidden"
+            className="overflow-hidden border-t border-tint/10 bg-indigo-night md:hidden"
           >
             <div className="space-y-1 px-4 pb-5 pt-3">
               {NAV_LINKS.map((link) => (
@@ -190,7 +203,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   aria-current={link.match(pathname) ? "page" : undefined}
-                  className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-white/10 aria-[current=page]:bg-white/10"
+                  className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-tint/10 aria-[current=page]:bg-tint/10"
                 >
                   {link.label}
                 </Link>
@@ -199,7 +212,7 @@ export default function Navbar() {
                 <>
                   <Link
                     href="/profile/"
-                    className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-white/10"
+                    className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-tint/10"
                   >
                     Your reading
                   </Link>
@@ -232,7 +245,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -6 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -6 }}
-            className="absolute right-4 top-full mt-2 w-[min(24rem,calc(100vw-2rem))] rounded-[var(--radius-card)] border border-white/15 bg-paper/95 p-5 text-ink shadow-float backdrop-blur-xl md:right-24"
+            className="absolute right-4 top-full mt-2 w-[min(24rem,calc(100vw-2rem))] rounded-[var(--radius-card)] border border-tint/15 bg-paper/95 p-5 text-ink shadow-float backdrop-blur-xl md:right-24"
           >
             <h3 className="mb-4 font-display text-[1.2rem] font-semibold leading-tight">Your achievements</h3>
             <div className="grid grid-cols-3 gap-x-3 gap-y-5 pb-5">

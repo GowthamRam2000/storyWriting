@@ -52,7 +52,7 @@ export default function NavigationProgress() {
       {visible && (
         <motion.div
           aria-hidden
-          className="pointer-events-none fixed inset-x-0 top-0 z-[100] h-[3px] origin-left bg-turmeric shadow-[0_0_14px_rgba(242,180,65,0.75)]"
+          className="pointer-events-none fixed inset-x-0 top-0 z-[100] h-[3px] origin-left bg-turmeric shadow-[0_0_14px_rgba(255,182,39,0.75)]"
           initial={reduce ? { scaleX: 1, opacity: 1 } : { scaleX: 0, opacity: 1 }}
           animate={reduce ? { scaleX: 1, opacity: 1 } : { scaleX: [0, 0.4, 0.7, 0.9], opacity: 1 }}
           exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { scaleX: 1, opacity: 0, transition: { scaleX: { duration: 0.2 }, opacity: { duration: 0.25, delay: 0.15 } } }}

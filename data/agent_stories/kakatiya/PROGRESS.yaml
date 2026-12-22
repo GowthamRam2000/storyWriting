@@ -1,0 +1,23 @@
+empire_id: kakatiya-dynasty
+existing_published_in_firestore: 0
+phase: published
+status: 20/20 written, gate 20/20, pack similarity PASS; history+cold reads done on all 20 and fixes applied. Writer lanes stopped by the reader after wave 2 (stories 02-13); main agent wrote 01, 14-20 and rewrote 16 as an indigo-vat story after 04/16 kiln overlap (0.346).
+stories_planned: 20
+stories_drafted: 20
+stories_mechanical_pass: 20
+stories_literary_pass: 0
+stories_published: 0
+target_age: 13
+pages_per_story: 7
+completed_stories: []
+efficiency:
+  unique_subagent_cap: 4
+  unique_subagents_created: 4
+  roster:
+    root_l4_and_gates: "main agent (Claude Fable) — fact-sheet intake, INDEX, pilot, literary QA, gates"
+    historian_reader: "sonnet-scout (Sonnet 5.5) — name audit, history review, cold readability reads"
+    writer_lane_a: "opus-worker (Opus 5.5) — 02, 05, 08, 11, 14, 17, 20"
+    writer_lane_b: "opus-worker (Opus 5.5) — 03, 06, 09, 12, 15, 18"
+    writer_lane_c: "opus-worker (Opus 5.5) — 04, 07, 10, 13, 16, 19"
+  reuse_roster_across_waves: true
+  bounded_reads: true

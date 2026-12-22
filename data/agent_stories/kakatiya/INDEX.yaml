@@ -1,0 +1,519 @@
+# L4 INDEX — Kakatiya Dynasty (20 stories, 1163–1323 CE)
+# Stage: axis table and contracts for all 20; page-level beats for the pilot (01).
+# Page beats for 02–20 are added after the pilot is approved by the reader.
+# Writers expand entries exactly; they never invent premises or swap names.
+
+empire_id: kakatiya-dynasty
+target_age: 13
+pages_per_story: 7
+words_per_page: { min: 620, max: 820 }
+authored_by_pipeline: claude-fable-index + claude-opus-prose + claude-sonnet-history
+quality_bar: maratha-mysore-chera-peer, with readability as the first test
+fact_sheet: scripts/empire_fact_sheets/kakatiya-dynasty.yaml
+
+pack_law: >-
+  Ordinary working families around Orugallu and on the Motupalli coast. Rulers stay
+  off-stage. No battle scenes; no conflict built on religion or caste. None of the 20
+  runs the retired engine (official threatens family, child proves it by public test,
+  adult humiliated, reward given). In eight stories the protagonist is simply wrong.
+  Every ending keeps its cost in view, and the pack is not one mood: the `tone` field
+  is a contract.
+
+tone_spread: >-
+  funny 5 (03, 09, 14, 18, 20) · adventure/tense 5 (01, 02, 08, 12, 19) ·
+  tender 4 (05, 13, 15, 16) · workshop drama 6 (04, 06, 07, 10, 11, 17)
+
+axis_table:
+  # no | job and place | conflict engine | who is wrong / moral shape | tone | ending register
+  - "01 | sluice-keeper's daughter on a middle tank in a chain | late rain: open the sluice onto a friend's ripe field, or hold and risk the bank | she waits for permission one watch too long; both losses happen, smaller | tense, weather | a rule changed because of her"
+  - "02 | fisher boy at Motupalli | old custom says wreck goods are the finder's; the harbour pillar now says they are not | he is right and it costs his family the roof money while neighbours keep theirs | tense, then wry | a neighbour's new boat"
+  - "03 | gravel-washer boy at a Krishna diamond pit | he hides a stone found on another family's share, then loses it on the drying floor | wrong from the first minute; greed turned to farce | funny | a stone nobody ever finds"
+  - "04 | brick-moulder girl at the Palampet temple yard | she shortens the drying of the light bricks to win a count against her cousin | her shortcut cracks a kiln-load; owning it spares the cousin | workshop rivalry | a tally with her name beside the loss"
+  - "05 | drum boy for a Perini troupe | a younger player is plainly better | nobody is wrong; talent has a ceiling | tender, some comedy | he carries the drum he no longer plays"
+  - "06 | spinner girl in a weaver's house | her thread is so fine it will not stand the loom | pride in fineness ruins her mother's ordered cloth | mother–daughter drama | coarse thread, spun to order"
+  - "07 | smith's son at a village forge | a traveller pledges a bar of far-country steel; he works it like local iron | curiosity ruins what was only held in trust | workshop, rueful | two years' work at another man's forge"
+  - "08 | ferry girl on the Godavari | flood rising, a merchant pays double for one more crossing | grandmother refuses, uncle accepts; the girl sides with the uncle | adventure | a river with no raft on it"
+  - "09 | potter's son sent to do his father's labour days on the fort's earth wall | he trades and re-trades his days to get home early | every clever swap leaves him owing more | funny | he counts days on the wall while the feast is eaten at home"
+  - "10 | stone-carver's apprentice on a great gateway | he chips a swan's beak; the master recuts the whole row to hide it | concealment saves him and costs the master his design | workshop, uneasy | a row of short-beaked swans only two people can read"
+  - "11 | village accountant's apprentice | a copying slip in a boundary record favours his own uncle | correcting it is right and takes his uncle's well | family drama | a well on the wrong side of a line"
+  - "12 | pack-bullock girl on the salt road from the coast | rain coming; she picks the shorter road against the caravan leader | wrong about the road; the salt is half lost | road adventure with comedy | sacks weighed at the gate"
+  - "13 | village watchman's daughter | seed grain goes missing in the lean month and the thief is her friend | she tells half the truth; half is enough to end it | tender, hard | an empty house at the end of the lane"
+  - "14 | boy on fish day, when the tank is drained for repair | two hamlets each have a bank; a huge murrel crosses the line | he is wrong and delighted about it | funny | his hamlet fishes the shallow bank next year"
+  - "15 | oil-presser's daughter | the blind bullock that walks the press must be sold to mend the beam | nobody is wrong; a family cannot keep both | tender | a new bullock that will not learn the circle"
+  - "16 | dyer's son at a two-family indigo vat | who dips in the strong morning hours of a shared vat | each family is half right; fairness by turns exhausts the vat | tender, bitter | two small vats and a paler blue"
+  - "17 | groom's helper at the Motupalli horse landing | she feeds a seasick horse rich local feed against the foreign groom's word | kindness that is simply wrong | workshop, comic then sober | she is moved to the goats"
+  - "18 | trader's daughter at a forest-edge barter fair | a hand-sign for a measure is misread in her favour | she lets it stand for one night | funny, warm, then not | a fair the honey people do not come back to"
+  - "19 | wedge-and-water boy in a granite quarry | he insists the split line is true against an old cutter's doubt | wrong; the block breaks badly | tense | a gang paid for half a month"
+  - "20 | gong boy at a city gate, keeping the sinking-bowl measure | he strikes the hour a measure early | one mistake runs through a whole market morning | funny | his little brother holds the mallet"
+
+name_map_note: >-
+  Every name below is from the audited safe list in the fact sheet and is used once
+  in the pack. Protagonists: Jajimma, Tippana, Guvanna, Ratnamma, Mogilayya, Latamma,
+  Regappa, Thenakka, Dubbanna, Kondayya, Chittayya, Munakka, Benakka, Pullappa,
+  Vennamma, Gattayya, Chelimma, Kokilamma, Bandoju, Rachaya.
+
+stories:
+  - file: 01_the_third_plank.json
+    id: kakatiya-the-third-plank
+    title: The Third Plank
+    subtitle: One night of late rain, one sluice, and nobody home to say yes
+    summary: >-
+      When late rain fills the tank above her village, the sluice-keeper's daughter must
+      choose between flooding her best friend's ripe field and risking the bank that holds
+      the water back.
+    tone: tense, weather-driven; funny in the first two pages (the friendship, the bullfrog count)
+    pages_planned: 7
+    protagonist: Jajimma
+    supporting_names: [Davikka, Muddappa, Seesamma, Korroju]
+    cast_note: >-
+      Jajimma, 13, daughter of Muddappa, the neerati (water-distributor) who keeps the
+      tumu of the middle tank. Davikka, 13, her friend, whose family field lies first
+      below the sluice. Seesamma, Davikka's widowed mother. Korroju, the old bank-watcher
+      who has a bad knee and opinions.
+    setting: >-
+      a middle tank in a chain of three in the dry upland a day's walk from Orugallu,
+      the last days before the rice harvest; rain that should have ended a month ago
+    central_object: the three notched teak planks that close the stone sluice (tumu), numbered by cuts
+    protagonist_role: sluice-keeper's daughter who has held the lamp for her father a hundred times and never once lifted a plank herself
+    conflict_engine: >-
+      late rain and a full tank, with two claims that are both right: Seesamma's uncut
+      rice directly below the sluice, and the earth bank that protects every field
+    moral_shape: >-
+      waiting for someone else to say yes is also a choice; she acts one watch too late,
+      so the field is flooded AND the bank slumps, each less than it might have been
+    opening_mode: speech — Davikka betting her a jaggery lump that she cannot count the bullfrogs
+    story_shape: one afternoon, one night, the morning after, and a short scene twelve days later
+    climax_mode: >-
+      alone with Korroju at the sluice in the dark, she lifts the third plank herself
+      while Seesamma stands in the channel below, begging for one more hour to cut
+    resolution_mode: >-
+      nobody is punished; the village simply changes how the sluice is kept, and her
+      father agrees to it in front of her
+    ending_register: a rule changed because of her, said plainly
+    stakes: >-
+      if the planks stay in, the water tops the weak place in the bank and the whole
+      tank can go, taking every field below; if they come out, the channel runs full
+      onto Seesamma's ripe rice two days before it can be cut
+    character_arc: from a girl who knows every rule of the sluice and has never had to choose, to one who chose late and has to live beside the result
+    dialogue_friction: >-
+      Seesamma refuses to let the water come before her rice is cut and says so to a
+      child's face; Korroju refuses to lift a plank himself because it is not his
+      office and his knee will not hold; Muddappa, returning, refuses to say she did
+      right or wrong; Davikka refuses the jaggery
+    lasting_cost: >-
+      A third of Seesamma's rice is flattened and silted, and a stretch of the bank the
+      length of four men slumps and must be rebuilt by every house's labour before the
+      next rains. The sluice now needs two keepers present to open, so Muddappa shares
+      the office he held alone. Davikka still walks to the tank with her but now counts
+      her family's lost sheaves aloud.
+    ending_signature: >-
+      Twelve days later the two girls sit on the mended bank; Jajimma offers the jaggery
+      lump she owes from the bullfrog bet, and Davikka says, not unkindly, "Keep it.
+      We are forty sheaves short. I am counting those instead."
+    period_anchors:
+      - the tumu and its planks, the alugu (overflow) at the far end already running, the chain of tanks passing surplus downhill
+      - the neerati's office and the share of grain each field gives him at harvest
+      - rice within days of cutting, sickles being sharpened, a threshing floor swept and waiting
+      - time kept by watches of the night (jamu) and a lamp's oil
+    forbidden_reminders:
+      - no villain; Seesamma is frightened and right about her own field
+      - Jajimma must not be praised by any adult at the end; nobody says she was brave
+      - no official arrives to judge; no reward; no keepsake
+      - do not explain how chain tanks work in a paragraph; show the overflow already running
+    genre_tags: [historical-fiction, kakatiya, young-readers, tank-and-sluice]
+    pages:
+      - number: 1
+        beat: >-
+          The two girls on the bank at dusk, counting bullfrogs for a jaggery bet; the
+          tank is higher than Jajimma has ever seen it at harvest. Muddappa checks the
+          plank notches, tells her the upper tank's overflow has started, and leaves to
+          fetch the headman from the next village because opening the sluice onto ripe
+          fields needs the headman's word.
+        emotional_tone: light, quick, with one cold fact at the end
+        must_include: [the three planks and their cut marks, the bullfrog bet, wet rope that swells in the sluice groove]
+        dialogue_friction: Davikka refuses to accept the count ("that one croaked twice")
+        hook_out: he says he will be back before the second watch
+      - number: 2
+        beat: >-
+          Supper at Davikka's house below the bank. Seesamma is sharpening sickles and
+          planning the cut for the day after tomorrow, when the borrowed hands come.
+          Comedy of Davikka's small brother. Rain begins again on the thatch and nobody
+          says anything about it.
+        emotional_tone: warm household, unease under it
+        must_include: [sickles on a whetstone, the threshing floor swept, rice heads heavy enough to bend]
+        dialogue_friction: Seesamma refuses to cut early with only two pairs of hands, because unripe grain is half weight
+        hook_out: Jajimma walks home along the bank and the water is at her ankle where the path was dry
+      - number: 3
+        beat: >-
+          Second watch; her father is not back. Korroju comes with his lamp and shows
+          her the weak place, where the bank is seeping brown. He tells her what her
+          father would do. She says her father is not here and it is not her office.
+        emotional_tone: tightening
+        must_include: [seep water running muddy instead of clear, Korroju's knee, the lamp's oil used to measure the watch]
+        dialogue_friction: Korroju refuses to lift the planks ("I watch the bank. I do not open it. Your house opens it.")
+        hook_out: she decides to run for her father's road instead of the sluice
+      - number: 4
+        beat: >-
+          She runs the cart track toward the next village in the rain, a wasted errand:
+          the stream across the track is in flood and no one can cross from either side.
+          She shouts over it to nobody. She understands he cannot come, and how long she
+          has been gone.
+        emotional_tone: frantic, then very still
+        must_include: [the ford gone under, a bullock cart abandoned on the far side, her own voice not carrying]
+        dialogue_friction: a herdsman sheltering under a tree refuses to carry any message ("across that? ask the fish")
+        hook_out: she turns back; the third watch is beginning
+      - number: 5
+        beat: >-
+          Back at the sluice. The seep is worse and a slice of bank has slid. Seesamma
+          and Davikka are in the channel below with sickles and a lamp, cutting what
+          they can. Seesamma begs for an hour. Jajimma gives her part of it, and that
+          is the mistake. Then she lifts the first plank, the second, and the third.
+        emotional_tone: the hardest page
+        must_include: [the swollen rope, the weight of a wet plank, water going past Seesamma's knees]
+        dialogue_friction: Seesamma refuses to leave the channel; Davikka pulls her out by the arm
+        hook_out: the channel fills and the lamp below goes out
+      - number: 6
+        beat: >-
+          Morning. The tank is down a forearm's depth and holding. The slumped stretch
+          of bank is measured by pacing. The flattened third of the field is plain to
+          see. Muddappa comes home across the dropped stream. Men from six houses stand
+          on the bank and talk about what happened as if she were not there.
+        emotional_tone: flat daylight
+        must_include: [silt over the rice like a grey cloth, the bank paced out, her father's wet feet]
+        dialogue_friction: Muddappa refuses to tell her whether she did right; the headman says only that the sluice should not hang on one man's legs
+        hook_out: the headman proposes two keepers
+      - number: 7
+        beat: >-
+          Twelve days later, in scene. Every house has given labour to the bank; a
+          second keeper's mark is cut beside her father's on the sluice post. The girls
+          sit on the new earth. The jaggery, and Davikka's answer.
+        emotional_tone: quiet, unhealed, not cruel
+        must_include: [the second keeper's mark, raw earth on the bank, the forty sheaves]
+        dialogue_friction: Davikka refuses the jaggery
+        hook_out: closed
+
+  - file: 02_what_the_sea_brought.json
+    id: kakatiya-what-the-sea-brought
+    title: What the Sea Brought
+    subtitle: A wrecked ship, an old custom, and a new stone pillar on the harbour road
+    protagonist: Tippana
+    supporting_names: [Obbanna, Vasantamma, Peramoju]
+    setting: the fishing hamlet beside Motupalli harbour, the morning after a storm
+    tone: tense, then wry
+    premise: >-
+      A merchant ship breaks on the bar. By old custom whatever the sea throws up is the
+      finder's, and Tippana's father Obbanna has already carried home a bale of fine
+      cloth that would pay for a new roof. The harbour pillar now promises merchants
+      their wrecked goods back. Tippana heard the promise read aloud and cannot unhear it.
+    who_is_wrong: nobody on paper; Tippana is right and his neighbour Peramoju, who keeps his bale, prospers
+    lasting_cost: the bale goes back without thanks; the roof leaks another year; Peramoju builds a boat with what he kept and offers Obbanna work on it
+    ending_signature: Tippana bails rainwater from the sleeping corner while Peramoju's new hull is tarred on the beach below
+    genre_tags: [historical-fiction, kakatiya, young-readers, port-and-shipwreck]
+
+  - file: 03_the_stone_that_was_there.json
+    id: kakatiya-the-stone-that-was-there
+    title: The Stone That Was There
+    subtitle: He hid it for one afternoon. He has been looking for it ever since
+    protagonist: Guvanna
+    supporting_names: [Bangarakka, Tanoju, Kuntoju]
+    setting: a gravel pit and washing tank on the Krishna in the dry season
+    tone: funny; greed turning to farce
+    premise: >-
+      Washing gravel from another family's share of the pit, Guvanna sees a stone the
+      size of a lentil and puts it where no one will look: in the drying floor itself.
+      Then the floor is raked. The search that follows, in secret, among a hundred
+      thousand pebbles, with his aunt Bangarakka growing suspicious, is the story.
+    who_is_wrong: Guvanna, from the first minute
+    lasting_cost: the stone is never found; he confesses to a theft that gained him nothing and loses his place at the washing tank for the season
+    ending_signature: he is set to carrying water, and every evening the sorter Tanoju asks him, kindly, whether he has found it yet
+    genre_tags: [historical-fiction, kakatiya, young-readers, diamond-gravel]
+
+  - file: 04_bricks_that_float.json
+    id: kakatiya-bricks-that-float
+    title: Bricks That Float
+    subtitle: The lightest bricks in the country, and the girl who would not wait for them to dry
+    protagonist: Ratnamma
+    supporting_names: [Chalikka, Vaddoju, Mandaramma]
+    setting: the brickyard beside the new temple at Palampet, hot season
+    tone: workshop rivalry, comic until the kiln is opened
+    premise: >-
+      The tower bricks are made light enough to float, and they must dry slowly in
+      shade before firing. Ratnamma and her cousin Chalikka are counted against each
+      other every evening. Ratnamma moves her rows into the sun.
+    who_is_wrong: Ratnamma; the kiln-load cracks and the count is first blamed on Chalikka's clay
+    lasting_cost: a whole firing and its fuel are lost; she says whose rows they were, and her tally is kept separately for the rest of the season
+    ending_signature: the yard master Vaddoju reads the evening count aloud with her loss in it, every evening, without any unkindness at all
+    genre_tags: [historical-fiction, kakatiya, young-readers, temple-brickyard]
+
+  - file: 05_the_second_drum.json
+    id: kakatiya-the-second-drum
+    title: The Second Drum
+    subtitle: He has kept time for the dancers since he was nine. Now there is someone better
+    protagonist: Mogilayya
+    supporting_names: [Nimmanna, Kasturimma, Sirroju]
+    setting: a troupe of Perini dancers practising in a temple yard near Orugallu before a festival
+    tone: tender, with comedy in the practice yard
+    premise: >-
+      Mogilayya is a good drummer. Nimmanna, eleven, who joined to carry water, is a
+      better one, and everyone can hear it including Mogilayya. The troupe leader
+      Sirroju has to decide before the festival.
+    who_is_wrong: nobody
+    lasting_cost: he is moved to the second drum and then to carrying; he teaches Nimmanna the one pattern the boy cannot get
+    ending_signature: on the festival night he stands at the back holding the spare drum's strap while his pattern is played better than he played it
+    genre_tags: [historical-fiction, kakatiya, young-readers, perini-drum]
+
+  - file: 06_thread_too_fine.json
+    id: kakatiya-thread-too-fine
+    title: Thread Too Fine
+    subtitle: Finer than her mother's, finer than anyone's, and no use to the loom
+    protagonist: Latamma
+    supporting_names: [Dhanamma, Pindanna, Gummimma]
+    setting: a weaver's house with a pit loom in a cotton village, cool season
+    tone: mother–daughter drama, dry humour
+    premise: >-
+      Latamma spins on a hand spindle and has learned to draw a thread finer than her
+      mother Dhanamma can. A merchant's order for a plain strong cloth is on the loom.
+      She swaps in her own thread for the warp.
+    who_is_wrong: Latamma; fine is not the same as fit
+    lasting_cost: the warp breaks again and again, the cloth is late and patched, the merchant Pindanna pays less and orders elsewhere next season
+    ending_signature: she spins coarse thread to her mother's measure, and Dhanamma checks every hank against a knotted cord
+    genre_tags: [historical-fiction, kakatiya, young-readers, spindle-and-loom]
+
+  - file: 07_the_bar_from_far_away.json
+    id: kakatiya-the-bar-from-far-away
+    title: The Bar from Far Away
+    subtitle: It was left as a pledge. It was never his to heat
+    protagonist: Regappa
+    supporting_names: [Duggappa, Erukanna, Tolamma]
+    setting: a village forge on the cart road north of Orugallu
+    tone: workshop, rueful, with a boy's curiosity played for warmth
+    premise: >-
+      A traveller short of coin leaves a small bar of prized far-country steel as a
+      pledge for a mended axle. Regappa has never seen metal like it. Alone at the
+      forge, he heats it the way he heats village iron.
+    who_is_wrong: Regappa
+    lasting_cost: the bar crumbles under the hammer; when the traveller returns the family cannot make it good, and Regappa is bound for two years to the traveller's kinsman's forge
+    ending_signature: his father Duggappa packs his tongs for him and keeps back the good hammer
+    genre_tags: [historical-fiction, kakatiya, young-readers, village-forge]
+
+  - file: 08_one_more_crossing.json
+    id: kakatiya-one-more-crossing
+    title: One More Crossing
+    subtitle: The river is rising, the merchant will pay double, and Grandmother says no
+    protagonist: Thenakka
+    supporting_names: [Rottamma, Gurranna, Ulavoju]
+    setting: a cargo-raft crossing on the Godavari in the first week of the rains
+    tone: adventure
+    premise: >-
+      Grandmother Rottamma has read the river for fifty years and says the crossing is
+      closed. Uncle Gurranna needs the double fare. Thenakka, who poles the bow, backs
+      her uncle.
+    who_is_wrong: Thenakka and her uncle
+    lasting_cost: everyone lives; the raft and one of the merchant's bullocks are lost, and the family has no crossing to work until a new raft is built
+    ending_signature: Rottamma sells her gold ear-studs for timber and does not say what she thinks, which is worse
+    genre_tags: [historical-fiction, kakatiya, young-readers, river-crossing]
+
+  - file: 09_fathers_nine_days.json
+    id: kakatiya-fathers-nine-days
+    title: Father's Nine Days
+    subtitle: Nine days of carrying earth for the fort wall. He was sure he could make it six
+    protagonist: Dubbanna
+    supporting_names: [Mantayya, Gasikka, Yedoju]
+    setting: the earthen outer wall of Orugallu, where every village owes labour days
+    tone: funny
+    premise: >-
+      His father's leg is bad, so Dubbanna goes to do the family's nine days of basket
+      work. He means to be home for his sister's wedding feast. He begins trading:
+      a day for a double load, a double load for a night watch, a night watch for a
+      favour, until the tally-keeper Yedoju has to draw him a picture.
+    who_is_wrong: Dubbanna, every time, cheerfully
+    lasting_cost: he owes thirteen days instead of nine and misses the wedding
+    ending_signature: he carries a basket up the wall on the feast day, reciting what they are eating at home, dish by dish
+    genre_tags: [historical-fiction, kakatiya, young-readers, fort-wall-labour]
+
+  - file: 10_the_swans_beak.json
+    id: kakatiya-the-swans-beak
+    title: The Swan's Beak
+    subtitle: One slip of the chisel, and a row of twelve swans to match it
+    protagonist: Kondayya
+    supporting_names: [Ravulayya, Pasulappa, Suvarnakka]
+    setting: the carvers' shed below one of the great stone gateways at Orugallu
+    tone: workshop, uneasy
+    premise: >-
+      Kondayya breaks the beak of one swan in a carved row. His master Ravulayya,
+      without a word, recuts all twelve with shorter beaks so the row matches.
+    who_is_wrong: both; the concealment works
+    lasting_cost: the master's own design is gone from the stone for good, the overseer praises the row, and Kondayya is never again given a finishing chisel by Ravulayya
+    ending_signature: Kondayya roughs out blocks while a newer boy is handed the fine chisel, and the swans go up where everyone can see them
+    genre_tags: [historical-fiction, kakatiya, young-readers, stone-gateway]
+
+  - file: 11_forty_steps_east.json
+    id: kakatiya-forty-steps-east
+    title: Forty Steps East
+    subtitle: A boundary copied wrong, in his own hand, in his own uncle's favour
+    protagonist: Chittayya
+    supporting_names: [Kanchippa, Giddappa, Nalinakka]
+    setting: the village accountant's verandah, with palm-leaf land records and an iron stylus
+    tone: family drama
+    premise: >-
+      Recopying a brittle leaf, Chittayya wrote fourteen steps as forty. The slip puts
+      a good well inside his uncle Giddappa's field. His uncle has already deepened it.
+    who_is_wrong: Chittayya made the slip; correcting it is right and wrecks a season of his uncle's work
+    lasting_cost: the well returns to the neighbour; Giddappa's deepening was labour given to another man's land, and he stops coming to the house
+    ending_signature: the accountant Kanchippa has him pace the line aloud in front of both families, and the count stops fourteen steps from the well
+    genre_tags: [historical-fiction, kakatiya, young-readers, palm-leaf-records]
+
+  - file: 12_the_salt_road.json
+    id: kakatiya-the-salt-road
+    title: The Salt Road
+    subtitle: Twenty bullocks, forty sacks of salt, and a cloud the colour of slate
+    protagonist: Munakka
+    supporting_names: [Tamarayya, Bidikka, Mekoju]
+    setting: the pack-bullock road from the coast to Orugallu
+    tone: road adventure with comedy (a lead bullock with opinions)
+    premise: >-
+      Munakka walks the lead bullock. Rain is coming and salt melts. The caravan leader
+      Tamarayya wants the long road with shelters; she argues for the short road through
+      the dry river bed, and he lets her have it.
+    who_is_wrong: Munakka
+    lasting_cost: the river bed runs; half the salt is lost and the family's share of the trip is spent before they arrive
+    ending_signature: at the city gate the toll clerk weighs the sacks and calls out each short weight, one by one
+    genre_tags: [historical-fiction, kakatiya, young-readers, salt-caravan]
+
+  - file: 13_the_watchmans_daughter.json
+    id: kakatiya-the-watchmans-daughter
+    title: The Watchman's Daughter
+    subtitle: She knows who took the seed grain. She knows why
+    protagonist: Benakka
+    supporting_names: [Kodiyya, Jeevakka, Marriyya]
+    setting: a dry-land village in the lean month before the rains
+    tone: tender, hard
+    premise: >-
+      Her father Kodiyya is the village watchman and answers for anything stolen.
+      Seed grain is going from the common store, a little at a time. Benakka sees her
+      friend Jeevakka's brother Marriyya at the store door.
+    who_is_wrong: Benakka tells half of what she saw, meaning to be kind; half is enough
+    lasting_cost: the family is not punished, but cannot stay where everyone knows; they leave before sowing
+    ending_signature: the house at the end of the lane stands empty and Benakka's father walks his round past it every night
+    genre_tags: [historical-fiction, kakatiya, young-readers, village-watch]
+
+  - file: 14_fish_day.json
+    id: kakatiya-fish-day
+    title: Fish Day
+    subtitle: Once in six years the tank is drained. This year there is a fish as long as his arm
+    protagonist: Pullappa
+    supporting_names: [Chetanna, Kunchamma, Boggadu]
+    setting: a village tank drained for bank repair, with two hamlets each holding one side
+    tone: funny
+    premise: >-
+      Each hamlet fishes its own bank and a rope marks the middle. A murrel the length
+      of Pullappa's arm is on the wrong side of the rope. He goes after it.
+    who_is_wrong: Pullappa, and he knows it, and it is the best day of his life
+    lasting_cost: he catches it; the elders rule against his hamlet, which gets the shallow bank at the next draining, and his grandmother Kunchamma has to cook the fish for the other side
+    ending_signature: he is allowed to smell it
+    genre_tags: [historical-fiction, kakatiya, young-readers, tank-fishing]
+
+  - file: 15_the_blind_bullock.json
+    id: kakatiya-the-blind-bullock
+    title: The Blind Bullock
+    subtitle: He cannot see the press. He has never once stepped off the circle
+    protagonist: Vennamma
+    supporting_names: [Bommappa, Chandanakka, Edladu]
+    setting: a sesame-oil press in a village under a large tank
+    tone: tender
+    premise: >-
+      The old bullock that turns the press is blind and walks its circle perfectly.
+      The press beam has split. The family can pay for a new beam only by selling
+      an animal, and the young bullock is the one that can still plough.
+    who_is_wrong: nobody
+    lasting_cost: the blind bullock is sold to a carter; the young one will not walk the circle without someone leading it
+    ending_signature: Vennamma leads the new bullock round and round by a rope, all day, in the old one's groove
+    genre_tags: [historical-fiction, kakatiya, young-readers, oil-press]
+
+  - file: 16_one_blue_vat.json
+    id: kakatiya-one-blue-vat
+    title: One Blue Vat
+    subtitle: Two families, one vat, and only so many dips before it must sleep
+    protagonist: Gattayya
+    supporting_names: [Pesaranna, Mamidikka, Sabbadu]
+    setting: a dyers' lane by a stream, where two families share one sunk indigo vat
+    tone: tender, bitter
+    premise: >-
+      Two dyer families have shared one indigo vat for a generation. It dyes deepest in the
+      morning, after its night's rest. This year both have orders for the darkest blue.
+      Gattayya proposes they take turns, cloth by cloth, from dawn to dark, which is fair and
+      gives the vat no rest.
+    who_is_wrong: each family is half right; the fair plan fails
+    lasting_cost: the vat turns and both orders come out streaked grey; the stock is divided and each family raises a small vat that dyes paler
+    ending_signature: two lines of pale blue cloth dry on the lane where there was one line of dark
+    genre_tags: [historical-fiction, kakatiya, young-readers, indigo-dyers]
+
+  - file: 17_what_horses_eat.json
+    id: kakatiya-what-horses-eat
+    title: What Horses Eat
+    subtitle: The grey one will not touch dry grass. She knows something better
+    protagonist: Chelimma
+    supporting_names: [Vilanna, Sittamma, Gottippa]
+    setting: the horse lines at Motupalli, where horses come off ships thin and sick
+    tone: comic, then sober
+    premise: >-
+      A grey horse off the ship will not eat. The foreign groom, through signs, says
+      dry feed and patience. Chelimma, sorry for it, brings boiled rice with ghee and
+      jaggery, which it loves.
+    who_is_wrong: Chelimma
+    lasting_cost: the horse sickens badly, lives, and is sold at a third of its price; she is moved from the horse lines to the goats
+    ending_signature: the goats eat anything, and Vilanna the head groom tells her so every morning
+    genre_tags: [historical-fiction, kakatiya, young-readers, horse-landing]
+
+  - file: 18_honey_for_salt.json
+    id: kakatiya-honey-for-salt
+    title: Honey for Salt
+    subtitle: Nobody at the forest fair shares a language. Everybody shares a way of counting, nearly
+    protagonist: Kokilamma
+    supporting_names: [Jonnanna, Tummakka, Penchadu]
+    setting: a once-a-year barter fair at the forest edge, salt and cloth for honey and wax
+    tone: funny and warm, then not
+    premise: >-
+      Trade is by hand-signs. A honey-gatherer girl's sign for one measure is read by
+      Kokilamma's father Jonnanna as two. Kokilamma sees the mistake, and the two girls
+      have spent the whole day making each other laugh without a word in common.
+    who_is_wrong: Kokilamma, for one night
+    lasting_cost: she goes to put it right at dawn and the forest people have gone; the next year they do not come
+    ending_signature: her family sits at the fair ground with salt laid out and no one to trade with
+    genre_tags: [historical-fiction, kakatiya, young-readers, forest-fair]
+
+  - file: 19_seven_wedges.json
+    id: kakatiya-seven-wedges
+    title: Seven Wedges
+    subtitle: He has read the grain of a hundred stones. He is sure about this one
+    protagonist: Bandoju
+    supporting_names: [Kaluvadu, Mudiyya, Pagadamma]
+    setting: a granite quarry cutting blocks for the inner wall of Orugallu
+    tone: tense
+    premise: >-
+      Blocks are split with a line of wedges, wetted and driven in turn. Bandoju, quick
+      and praised, marks the line. Old Kaluvadu thinks the grain turns. The gang
+      follows the boy because the boy has been right all month.
+    who_is_wrong: Bandoju
+    lasting_cost: the block shears across; no one is hurt because Kaluvadu had moved the men back; the gang is paid for half a month
+    ending_signature: Kaluvadu marks the next line, slowly, and Bandoju carries the water
+    genre_tags: [historical-fiction, kakatiya, young-readers, granite-quarry]
+
+  - file: 20_the_sinking_bowl.json
+    id: kakatiya-the-sinking-bowl
+    title: The Sinking Bowl
+    subtitle: One gong, struck one measure early, and a whole market that believed it
+    protagonist: Rachaya
+    supporting_names: [Ginnappa, Bhogamma, Oddadu]
+    setting: a gate of Orugallu, where a boy watches a bowl sink in water and strikes the gong
+    tone: funny
+    premise: >-
+      Rachaya keeps the gate's time: a pierced copper bowl floats, fills, sinks, and he
+      strikes the gong. Arguing with his little brother Ginnappa, he miscounts and
+      strikes the market hour early. The story follows the mistake through the morning:
+      milk sold before it is brought, a wedding party at a shut house, a guard change
+      with no guards.
+    who_is_wrong: Rachaya
+    lasting_cost: nothing terrible, and he loses the post
+    ending_signature: Ginnappa, who is nine, holds the mallet with both hands and will not let him near the bowl
+    genre_tags: [historical-fiction, kakatiya, young-readers, gate-gong]

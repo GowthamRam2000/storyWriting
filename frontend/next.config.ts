@@ -29,7 +29,8 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "storage.googleapis.com" },
       ...backendImageHosts.map((hostname) => ({ protocol: "https" as const, hostname })),
     ],
-    formats: ["image/avif", "image/webp"],
+    // No AVIF: encoding it on request takes many seconds on the one-CPU server.
+    formats: ["image/webp"],
     minimumCacheTTL: 2592000,
   },
   trailingSlash: true,
@@ -41,6 +42,16 @@ const nextConfig: NextConfig = {
           {
             key: "Cache-Control",
             value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        // A repainted cover keeps its name, so browsers must ask again in time.
+        source: "/images/covers/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800, stale-while-revalidate=2592000",
           },
         ],
       },

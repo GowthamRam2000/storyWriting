@@ -72,3 +72,183 @@ speech_texture: >
   such as "Diwan" (minister) or "Kardar" (administrator), inherited from
   Mughal-era bureaucracy. Address forms cross faith lines freely, matching
   the empire's secular character — not a religiously exclusive court.
+audit_notes: |
+  # Sikh Empire pack: historian's notes (Punjab, 1799-1849)
+
+  ## 0. How to read this
+
+  Confidence: [H] standard scholarly statement or named primary source I am sure of; [M] secondary or sound inference; [L] plausible, unattested or contested. Use [L] only as background.
+
+  Evidence: **(web)** = seen this session in a search result (mostly Wikipedia, popular or secondary pages; no primary text was read in full). Everything else is from training knowledge of the named source and was NOT re-checked.
+
+  Key sources: Sohan Lal Suri, Umdat-ut-Tawarikh (court diary); Moorcroft and Trebeck, Travels (1819-25); Jacquemont, letters (1831); Burnes, Travels into Bokhara (1831-33); Hugel (1835-36); Vigne (1835-39); Osborne, Court and Camp of Runjeet Singh (1838); Emily Eden, Up the Country (1838-39); Honigberger, Thirty-Five Years in the East; J. S. Grewal, The Sikhs of the Punjab; Indu Banga, Agrarian System of the Sikhs; Fauja Singh Bajwa, Military System of the Sikhs. Travellers were Europeans with their own prejudices.
+
+  ## 1. Errors and risks in sikh-empire.yaml
+
+  1. **"tongas"**: the tonga is a later (British-period) vehicle and word. Use ekka (one-horse two-wheeler), bahli/rath (bullock carriage), doli (litter), camel, pony, boat. [M-H]
+  2. **"potato is established in the kitchen"**: wrong. Potato was a new, mostly European-garden and hill crop in north India then, not Punjabi household food. Remove. (web: secondary sources put wide Punjab cultivation under British rule) [H]
+  3. **Chilli**: established; fine. [H] **Makki di roti with sarson da saag** as the winter staple: maize was grown (hills, some districts) but its great spread in the plains is later; use wheat, barley, jowar, bajra, gram rotis; maize roti only occasionally. [M-L]
+  4. **"French and Italian generals (Ventura, Avitabile)"**: both examples are Italian. French: Allard and Court. None were there before 1822 (Ventura and Allard 1822; Avitabile and Court c. 1827). [H]
+  5. **"Maharaja Ranjit Singh (1801-1839) unified Punjab"**: took Lahore July 1799, proclaimed Maharaja April 1801, died June 1839. He did not rule the lands south/east of the Sutlej (under British protection from the 1809 Treaty of Amritsar). [H]
+  6. **"village on the Sutlej plains"**: the Sutlej was the frontier. A village there is a border village; a heartland village is better in the Bari, Rechna or Jech doabs. [H]
+  7. **"canal irrigation"**: the plains were mainly watered by wells with Persian wheels and by river flood; canals were few (the Hasli to Amritsar and Lahore; inundation canals around Multan). No canal colonies. [H]
+  8. **"Sikh Empire was secular"**: anachronistic. The state called itself Sarkar-i Khalsa, coins invoked the Gurus, cow slaughter was forbidden, and some mosques were put to military use; at the same time Muslims and Hindus held high office and festivals of all were patronised. Say "plural court", not "secular". [H]
+  9. **Name**: people said the Khalsa Sarkar, the Lahore Darbar, "the Sarkar". "Sikh Empire" and "Golden Temple" are narrator words; characters say Darbar Sahib or Harimandir. [M-H]
+  10. **"flintlock rifles"**: regular infantry carried smooth-bore flintlock muskets; irregulars and villagers carried matchlocks. Rifles were not general issue. [H]
+  11. **Greeting**: among Khalsa Sikhs the usual formal greeting is "Waheguru ji ka Khalsa, Waheguru ji ki Fateh"; "Sat Sri Akal" is heard, especially as the answering war cry, and as a greeting. Offer both. [M]
+  12. **Kin terms**: "Chacha" (father's younger brother) and "Massi" (mother's sister) are relations, not general words for elders. [H]
+  13. **"fine enough to pass through a ring"**: said of the finest plain pashmina or shahtoosh, not the heavy loom-figured (kani) shawls. [M]
+  14. **Peshawar**: not governed from Lahore throughout; tributary after 1823, directly annexed 1834. **Multan** from 1818; **Kashmir** 1819 to 1846 only. Date-gate every setting. [H]
+  15. "Persian and Punjabi ledgers": administration was in Persian; shopkeepers kept books in Lande/Mahajani scripts; Gurmukhi mainly religious. [M]
+  16. "Gurdwara langar... visitors of every faith" is right. "No pre-modern tools" in material_culture is meaningless or wrong: village life was entirely hand-tool. [H]
+
+  ## 2. What did not exist, or is wrong for the period
+
+  **Food**
+  - NO: tomato (not in Punjabi cooking), potato as staple, milk tea (household habit is later), bottled drinks in ordinary life, refined factory sugar, "butter chicken", "tandoori chicken", paneer-heavy restaurant dishes. [H/M]
+  - YES: wheat, barley, jowar, bajra, gram, lentils, rice (costlier; Kashmir's staple), mustard greens, radish, carrot, turnip, onion, garlic, chilli, black pepper, melons, mango (south), pomegranate, dates (Multan), ghee, lassi, curd, gur and shakkar, jalebi, laddu, barfi/pinni, halwa (karah parshad), naan and kulcha, neighbourhood tandoors, pickles. [H/M]
+  - Tea: YES in Kashmir (salt tea and kahwa; brick tea came via Ladakh) and among Pashtuns around Peshawar; NOT a village habit on the Punjab plains. No Kangra tea gardens until about 1849. (web) [H/M]
+  - Tobacco: grown, sold, smoked in hookahs by many Muslims and Hindus; **forbidden to Sikhs**, a strong taboo. No cigarettes. [H]
+
+  **Objects and technology**
+  - NO railway (Lahore-Amritsar 1860s), telegraph (1850s), postage stamps (1854), newspaper from Lahore (first Urdu weekly c. 1850), friction matches in ordinary use (flint, steel, kept embers), kerosene lamp (oil diya and torch), sewing machine, bicycle, steamboat on the Punjab rivers in ordinary life, permanent masonry bridges over the big rivers (ferries and boat bridges). [H/M]
+  - Photography: NONE before 1848-49; John McCosh's calotypes are the earliest known of Punjab (web). Portraits were painted. [H]
+  - Printing: books were handwritten. A mission press at Ludhiana, across the frontier, printed Gurmukhi from the mid 1830s; lithography was not an everyday Lahore thing. [M]
+  - **Harmonium: NO.** Kirtan used rabab, saranda, taus, dilruba-type bowed strings, pakhawaj/jori, cymbals. [H]
+  - Watches and clocks: a few among chiefs and Europeans; ordinary people used gongs, sun, prayer and watches of the night. Spectacles: available, uncommon. Telescopes: officers only. [M]
+  - Weapons: talwar, spear, shield, bow (still carried), chakram (quoit, Nihangs), matchlock (toradar), flintlock musket, heavy guns, camel swivel-gun (zamburak). Percussion caps only as a late trickle. Revolvers: NO for ordinary people. [H/M]
+  - Khaki: not until the British Corps of Guides (raised at Peshawar, 1846). Sikh regulars wore coloured jackets and turbans. [M]
+
+  **Words and notions to avoid:** "Sikh Empire" in mouths, "secular", "Punjabi nationalism", Khalistan or Partition echoes, "Nanakshahi calendar" (modern), "bhangra" as a staged troupe dance, "salwar kameez set" in modern cut (say suthan or salwar, kurta, chunni/dupatta), "okay", "school" with classes (use dharmsala, maktab, pathshala), "police" (kotwal, thanedar).
+
+  ## 3. Everyday facts usable in fiction (with story problems)
+
+  ### Court, news, law
+  1. A court diarist, Sohan Lal Suri, wrote up the Darbar day by day; news-writers elsewhere sent bulletins. Src: Umdat-ut-Tawarikh. Problem: a mistake written down is hard to take back. [H]
+  2. Ranjit Singh could not read or write much and had papers read to him; he had lost one eye to smallpox. Src: many travellers. [H]
+  3. Jacquemont found his questions endless, a hundred thousand of them. Src: Jacquemont. [M]
+  4. Ranjit Singh is said to have passed no death sentence, even for an attempt on him; robbery and repeat theft drew mutilation or fines. (web for the first; second from travellers) [M]
+  5. A surviving order of 1825 to the Lahore kotwal, Fakir Nuruddin, told him to report any improper order against a townsman, even one from the royal family. (web) [M]
+  6. The Lahore city watch: kotwal, mohalla headmen, gates shut at night. Problem: a child outside the gate at closing. [M]
+  7. Villages settled quarrels by panchayat; the kardar above them held revenue and police powers, and complaints against a bad kardar could reach the Darbar. Src: Banga. [H]
+  8. Visitors to the great gave nazar (a small gift, often coins); to come empty-handed was rude. [H]
+
+  ### Land, crops, water
+  9. Revenue was often taken as a share of the crop (batai) divided at the threshing floor, or estimated standing (kankut); until the officer came, the heap could not be moved. Src: Banga. Superb story problem: rain coming, officer late. [H]
+  10. New wells earned tax relief for some years, and the state advanced seed or cattle (taqavi) to restart land. Src: Banga. [M]
+  11. The Persian wheel: blindfolded bullocks, a chain of clay pots, a child sitting on the beam to keep them walking; the clicking ratchet told the whole village the well was working. [H]
+  12. Around Multan, Diwan Sawan Mal (governor 1821-44) was remembered for clearing and extending inundation canals and for justice to cultivators. [H]
+  13. Multan's trades: silk weaving, indigo, dates, blue-glazed tiles; its heat and dust were proverbial (the saying of dust, heat, beggars and graveyards). [M]
+
+  ### Kashmir shawls (only 1819-1846)
+  14. Figured kani shawls were not embroidered on: many small wooden bobbins (kani) were interlaced, row by row. [H]
+  15. The pattern was read from a written code (talim), sung or called out line by line to the weavers, who need not understand the drawing. Problem: one wrong call repeats. [H]
+  16. Large shawls were woven in pieces on several looms and joined invisibly by a needle-worker (rafugar). [H]
+  17. The wool (pashm) came from goats of Ladakh and Tibet, over the mountains; women sorted the coarse hair out by hand and spun it at home. Src: Moorcroft. [H]
+  18. The shawl department (Dag-shawl) stamped shawls and taxed them; an unstamped shawl could not be sold. Src: Moorcroft, later accounts (web for the tax). [M-H]
+  19. Weavers were tied to their master (karkhandar) by advances and debt and could be forbidden to leave him or the valley. (web) [H]
+  20. Wages: travellers report about half a rupee a day for a skilled man and 2 annas for a beginner in one account, 4 annas in another, much of it taken in tax (web, citing Vigne and others; figures conflict). [L-M]
+  21. Famine in the early 1830s drove thousands of Kashmiris down to Amritsar, Lahore and the hill towns, carrying looms and skill. (web; 1833 in most sources) [H]
+  22. The earthquake of 1828 and cholera that followed hit Srinagar. [M]
+  23. The Sikh governors restricted the call to prayer at times and closed the Jama Masjid of Srinagar (web; contested detail and duration). Sensitive: do not build a story on it. [M]
+  24. Governor Mihan Singh (1834-41) is remembered for bringing in grain and settling the valley after famine. [M]
+
+  ### Army, horses, foreigners
+  25. Ranjit Singh's regulars were paid monthly in cash, a novelty, often late and partly in kind or assignments. Src: Bajwa. Problem: the pay that does not come. [H]
+  26. Old horsemen mocked foot drill as a dancing show (raqs-i-luluan is the phrase usually quoted). Src: Bajwa and others. [M]
+  27. The model brigade (Fauj-i-Khas) drilled to French words of command under a tricolour-style flag. [M]
+  28. European officers' terms are said to have required them to leave beef and tobacco alone and not shave their beards. Src: Grey, European Adventurers. Problem: an officer's cook or servant and a smuggled pipe. [M]
+  29. Alexander Gardner, an artillery colonel of mysterious birth, wore a turban and suit of tartan. [H]
+  30. Honigberger, a physician from Transylvania, made medicines for the court and was also put to gunpowder work. Src: his memoir. [M]
+  31. In 1831 Burnes brought a present of English dray horses, far too big for local taste or need, up the Indus by boat and on to Lahore. (web for gift and river voyage) Great child's-eye event. [H]
+  32. The mare Laili, got from Peshawar after years of pressure and campaigning, was the Maharaja's darling. Src: Hugel, Osborne. [H] Keep as gossip.
+  33. Each horse in the irregular cavalry was described and branded and checked at muster; a man without a passing horse lost pay. [M]
+  34. Guns were cast in Lahore. The great old Zamzama (cast c. 1757) was taken by Ranjit Singh in 1802, hauled on campaigns, and once damaged was left at Lahore's Delhi Gate (c. 1818); in this period it is a resting giant children could climb, not yet "Kim's gun". [M]
+  35. After 1841 regiments elected their own committees (panches) who bargained with the government. Src: Grewal. Good for 1841-45 only. [H]
+  36. Avitabile at Peshawar (1834-43) was known for gallows at the gates and collective fines. (web; reputation partly anecdotal) [M]
+  37. In Peshawar, Pashtun villagers paid tribute under military escort; guards and forts, not ordinary policing. [H]
+
+  ### Town, trade, food, worship
+  38. Langar: all sit on the ground in one row (pangat) before eating; shoes off, head covered; kitchen work is offered service (seva), including washing others' dishes. [H]
+  39. Karah parshad (flour, ghee, sugar) is received with both hands cupped and shared equally with all. [H]
+  40. Gilding of the Harimandir with gilded copper plates went on for years (c. 1803-1830); craftsmen included Muslim and Sikh artisans. Problem: a lost offcut of gold leaf. [H for gilding, M for artisans]
+  41. Amritsar, not Lahore, was the great trading town: shawls, silks, salt, horses; Diwali and Baisakhi gatherings doubled as fairs for horses and cattle. [M]
+  42. Salt from Khewra was quarried in blocks and carried out on bullocks, camels and donkeys; the mine was in the hands of Raja Gulab Singh, a revenue prize. (web) [H for hands, M for carriers]
+  43. Kos by kos, state news and orders went by runner and rider (harkara, qasid); private letters went with travellers or hired messengers, often read aloud by a scribe. [M]
+  44. Ferries on the Ravi, Chenab and Sutlej were leased to contractors who took toll per head, load and animal; holy men and soldiers claimed exemption. Problem: who is a holy man? [M]
+  45. River crossing on inflated buffalo hides (mussucks) was common on hill rivers and the upper Indus and Sutlej. Src: Moorcroft. [H]
+  46. Basant: the court and troops wore yellow, and Lahore flew kites; Ranjit Singh and Moran are said to have flown them. (web) [M]
+  47. At Holi the Maharaja played with colour with his chiefs and guests, including Europeans. Src: traveller accounts. [M]
+  48. Hola Mohalla at Anandpur (mock fights the day after Holi): Anandpur lay at the edge of Lahore's sphere. Use "Nihangs showing horsemanship". [M]
+  49. Nihangs, in blue with tall turbans ringed with steel quoits, were famously ungovernable and demanded what they liked in the bazar. Src: travellers. [H]
+  50. Coins carried the leaf (a ber or pipal-like leaf) mark, and the "Moranshahi" rupee of c. 1805 was popularly linked to Moran by a peacock-feather or mirror mark; gossips talked about it. (web) [M]
+  51. A rupee's marks and wear mattered: money-changers (sarraf) took a discount on old or other-year coins. Problem: a child is paid in a coin the changer docks. [H]
+  52. The Lahore fort's neighbour, the Badshahi Mosque, served as magazine and camping ground in this period (web; extent contested). A quiet fact, not a grievance plot. [M]
+  53. Hazuri Bagh marble pavilion (1818) was where the Maharaja sometimes held court in the open. (web) [H]
+  54. Cholera came in waves (1817 onward), and families fled or kept fires and vows. [M]
+  55. Phulkari: women embroidered from the back of coarse homespun by counting threads, often for a daughter's wedding, begun years ahead. [H]
+  56. Girls and women spun at evening gatherings (trinjan), singing and competing. [H]
+
+  ## 4. Money, weights, distance, time
+
+  **Money** [M]
+  - Nanakshahi rupee (Amritsar and Lahore mints): silver, about 11 g (web). Reckoned as 16 annas; 1 anna = 4 pice (paisa), so 64 pice. Anna mostly a unit of account. Smaller: dhela (half pice), damri (quarter pice or so), cowries. Gold: mohur/ashrafi (gifts and hoards).
+  - Copper pice weighed and exchanged at a moving rate; several kinds of rupee circulated (Nanakshahi, Kashmiri Hari Singhi, Company sicca across the river) at different values.
+  - Scale: a foot soldier about 7-8 rupees a month; a labourer a few pice to 2 annas a day; a fine kani shawl hundreds of rupees or more. [L-M]
+
+  **Weights and measures** [M]
+  - ratti, masha, tola; chhatank (1/16 ser), ser, man (40 ser). **Kachcha and pakka** weights differ from town to town (a kachcha man was less than half a pakka man in places). Ready-made story problem.
+  - Grain also by volume measures (topa, pai). Cloth by the gaz (and the hath, forearm).
+  - Land: marla, kanal, bigha, ghumaon.
+
+  **Distance** [M]: kos (about 1.5-2 miles, "as far as a shout carries" sayings aside), karam (double pace), "a day's march".
+
+  **Time** [H]: ghari (24 min), pahar (3 h), amrit vela (last watch before dawn), sunrise, noon, five Muslim prayers, evening Rehras; gong struck at guard-houses. Calendar: Bikrami months (Chet, Vaisakh, Jeth, Harh, Sawan, Bhadon, Assu, Katak, Maghar, Poh, Magh, Phagun); sangrand (first of month); Hijri for Muslims.
+
+  ## 5. Speech, address, sensitivities
+
+  **Child's words** [H for Punjabi terms]
+  - Mother: maa, bebe, mai; Muslim homes amma/ammi. Father: bapu, pita ji (formal), lala (some homes), abba (Muslim).
+  - Grandparents: dada/dadi, nana/nani; "baba" also any old or holy man.
+  - Uncles/aunts: taya/tayi (father's elder brother), chacha/chachi (younger), bhua/phupher (father's sister/husband phuphar), mama/mami, massi/massar.
+  - Brother: veer, bhai, bhaji; sister: bhain, bibi.
+  - Employer: Sardar ji (Sikh chief/well-off), Shah ji (moneylender, shopkeeper), Lala ji (Hindu trader), Mian ji (Muslim elder, teacher), Khan sahib (Pashtun), ustad (craft), Diwan ji (official), Sahib for a European.
+  - Kashmiri: moj (mother), mol (father) [M]. Pashto: mor, plar [H]. Multani: amma, abba [M].
+
+  **Greetings and exclamations**
+  - "Waheguru ji ka Khalsa, Waheguru ji ki Fateh"; "Sat Sri Akal"; "Jo bole so nihal" (congregational). "Salam alaikum"/"wa alaikum salam". "Ram Ram", "Pairi paina" (I touch your feet).
+  - "Waheguru!", "Ya Allah!", "Hai Rabba!", "Hai maa!", "Shabash!", "Bismillah", "Inshallah", "Ardas" (formal prayer). [H/M]
+
+  **Sensitivities**
+  - Gurus and prophets: never characters, no invented words. Guru Granth Sahib: always treated as living presence (canopy, chaur, covered head, clean hands).
+  - Hair and turban: never a joke or a plaything; no casual cutting; no tobacco near a Sikh.
+  - Kashmiris, Pashtuns, Muslims, hill people: no one community as villain or victim. Avoid post-1849 echoes and modern politics.
+  - Real hard matters (cow-slaughter penalties, sati at royal funerals, court murders 1839-45, sale of girls, the two Anglo-Sikh wars, the Multan siege 1848-49): handle only at the edges for age 13.
+
+  ## 6. Names (70+) for ordinary people
+
+  [M] plausibility from naming patterns. Flag (!) = also a known person; fine for a commoner, do not make them resemble that person.
+
+  **Sikh men (18):** Gurdit Singh, Dal Singh, Mangal Singh, Jodh Singh, Karam Singh, Bhag Singh, Dial Singh, Sukha Singh (! 18th c. hero), Amar Singh, Hukam Singh, Chanda Singh, Waryam Singh, Gurmukh Singh (!), Nihal Singh (!), Surjan Singh, Thakur Singh, Deva Singh, Mohar Singh
+  **Sikh women (14):** Basant Kaur, Prem Kaur, Kishan Kaur, Hukam Kaur, Attar Kaur, Gulab Kaur, Bhago (! Mai Bhago), Malan, Ratni, Jiuni, Nihali, Dharmo, Sukhdei, Prasinni
+  **Punjabi Hindu (10):** men Devi Sahai, Sukh Dayal, Tulsi Ram, Bhagmal, Radha Kishan, Gobind Ram; women Ram Dei, Ishri, Thakri, Parbati
+  **Punjabi/Multani Muslim (16):** men Karim Bakhsh, Allah Ditta, Nur Muhammad, Ghulam Rasul, Jiwan, Fazal Din, Mehr Ali, Qadir Bakhsh, Gaman, Miran; women Bhagbhari, Sahib Jan, Rajji, Fatima, Zainab, Nur Bharri
+  **Kashmiri (10):** Muslim men Rasul Joo, Samad Bhat, Sidiq Wani, Ahmad Mir, Aziz Ganai; women Khatij, Posh, Fazi; Pandit man Tota Ram; Pandit woman Somavati
+  **Pashtun, Peshawar (7):** men Gul Muhammad, Mir Afzal, Bahadur Khan, Saidu; women Gul Bibi, Zarina, Bakhtawar
+
+  Count: 75.
+
+  **Do not use:** Ranjit, Kharak, Nau Nihal, Sher Singh, Duleep, Jind/Jindan, Chand Kaur, Sada Kaur, Mehtab Kaur, Daya Kaur, Raj Kaur, Moran, Hari Singh (Nalwa), Gulab/Dhian/Suchet/Hira Singh (Dogras), Jawahar, Lal Singh, Tej Singh, Sham Singh, Phula Singh, Desa/Lehna Singh (Majithia), Fateh Singh, Khushal Singh, Azizuddin/Nuruddin/Imamuddin, Dina Nath, Bhawani Das, Mohkam Chand, Sawan Mal, Mulraj, Mihan Singh, Zorawar, Dost Muhammad, Shah Shuja, Heer, Sohni, Sassi.
+
+  ## 7. Places, rulers, what stood when
+
+  **Rulers** [H]: Ranjit Singh 1799/1801-June 1839; Kharak Singh 1839 (set aside within months, died Nov 1840); Nau Nihal Singh (real power 1839-40, died Nov 1840); Chand Kaur 1840-41; Sher Singh Jan 1841-Sept 1843; Duleep Singh 1843-1849 (Jind Kaur regent to 1846). Wars 1845-46 and 1848-49; annexation 29 March 1849.
+
+  **Conquest dates** [H]: Lahore 1799; Amritsar 1805; Sutlej treaty 1809; Kangra fort 1809; Attock 1813; Koh-i-noor obtained 1813 (worn on an armlet); Multan 1818; Kashmir 1819; Nowshera 1823; Ladakh (Zorawar Singh) from 1834; Peshawar annexed 1834; Jamrud battle 1837; Kashmir ceded to Gulab Singh 1846.
+
+  **Lahore** [H/M]: walled city with gates (Delhi, Akbari, Yakki, Sheranwala/Khizri, Kashmiri, Masti, Roshnai, Taxali, Bhati, Mori, Lohari, Shah Alami, Mochi); Ranjit Singh repaired walls and added a ditch; the fort; Badshahi Mosque; Wazir Khan Mosque; Sunehri Mosque; Data Ganj Bakhsh shrine; Shalimar gardens; Hazuri Bagh pavilion (1818); Anarkali's tomb used as officers' quarters; Ravi then ran close to the fort in places [M]; Ranjit Singh's samadhi begun 1839, finished c. 1848. Hira Mandi takes its name from Hira Singh (1840s). NOT YET: Lahore museum, Mall road, railway station (1860s).
+  **Amritsar:** Harimandir in the sarovar with causeway; Akal Takht; Gobindgarh fort (strengthened from 1805-09); Ram Bagh garden and summer palace (from 1819); city walls (1820s on) [M]; bungas (hostels/towers of chiefs) around the tank. NOT YET: the clock tower (British), Khalsa College.
+  **Other towns:** Multan (fort, shrines of Bahauddin Zakariya and Rukn-i-Alam; much damaged 1848-49); Peshawar (Bala Hisar fort, Gor Khatri, where Avitabile lived; Jamrud fort from 1836-37); Srinagar (seven or so wooden bridges on the Jhelum, Jama Masjid, Shalimar and Nishat gardens, Hari Parbat fort, shawl quarters); Wazirabad, Gujranwala, Sialkot, Rawalpindi, Jhang, Pind Dadan Khan (salt), Kasur, Batala, Dera Ghazi Khan, Dera Ismail Khan. British side: Ludhiana, Ferozepur (cantonment from late 1830s).
+
+  ## 8. Open uncertainties
+  Wages and prices; kachcha/pakka ratios; European officers' contract terms; how strictly the no-death-penalty claim holds (governors did hang people); maize in the plains; Kashmiri kin words; runner/post organisation. Check before any of these carries a plot.

@@ -38,11 +38,11 @@ const PAINTINGS = [
 /** Three empire paintings fanned like chapter cards on the right of the title band (lg and up). */
 export function AboutArt() {
   return (
-    <div className="hidden items-end lg:flex" aria-hidden>
+    <div className="over-art hidden items-end lg:flex" aria-hidden>
       {PAINTINGS.map((p, i) => (
         <div
           key={p.src}
-          className={`relative aspect-[16/10] w-44 shrink-0 overflow-hidden rounded-[0.875rem] bg-indigo-raised ring-1 ring-white/15 xl:w-52 2xl:w-64 3xl:w-80 4xl:w-96 ${i > 0 ? "-ml-10 xl:-ml-12 2xl:-ml-14" : ""} ${p.tilt} ${i === 1 ? "shadow-select" : "shadow-float"}`}
+          className={`relative aspect-[16/10] w-44 shrink-0 overflow-hidden rounded-[0.875rem] bg-indigo-raised ring-1 ring-tint/15 xl:w-52 2xl:w-64 3xl:w-80 4xl:w-96 ${i > 0 ? "-ml-10 xl:-ml-12 2xl:-ml-14" : ""} ${p.tilt} ${i === 1 ? "shadow-select" : "shadow-float"}`}
         >
           <Image
             src={p.src}
@@ -51,7 +51,7 @@ export function AboutArt() {
             sizes="(min-width: 2400px) 384px, (min-width: 1800px) 320px, (min-width: 1536px) 256px, (min-width: 1280px) 208px, 176px"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_50%,rgba(6,6,8,0.55))]" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_50%,rgb(var(--shade)/0.55))]" />
         </div>
       ))}
     </div>
@@ -61,7 +61,7 @@ export function AboutArt() {
 /** The three-step sequence shown between the title band and the prose. */
 export function AboutSteps() {
   return (
-    <section aria-labelledby="steps-heading" className="border-b border-white/10">
+    <section aria-labelledby="steps-heading" className="border-b border-tint/10">
       <div className="page-shell px-4 py-12 sm:px-6 md:py-16">
         <h2 id="steps-heading" className="text-display-3 text-ink">
           How a story reaches the shelf
@@ -70,17 +70,17 @@ export function AboutSteps() {
           {STEPS.map((step, i) => (
             <li
               key={step.title}
-              className="relative overflow-hidden rounded-[var(--radius-card)] border border-white/10 bg-[linear-gradient(165deg,#1F1E25,#141318)] p-6 lg:p-7 2xl:p-8"
+              className="relative overflow-hidden rounded-[var(--radius-card)] border border-tint/10 light:border-line light:bg-paper light:bg-none bg-[linear-gradient(165deg,var(--color-indigo-raised),var(--color-paper))] p-6 lg:p-7 2xl:p-8"
             >
               {/* Oversized step numeral as a quiet watermark behind the card. */}
               <span
-                className="pointer-events-none absolute -right-2 -top-6 font-title text-[7rem] leading-none text-white/[0.04]"
+                className="pointer-events-none absolute -right-2 -top-6 font-title text-[7rem] leading-none text-tint/[0.04]"
                 aria-hidden
               >
                 {i + 1}
               </span>
               <span
-                className="relative flex size-11 items-center justify-center rounded-full bg-turmeric font-display text-xl font-bold text-on-gold shadow-[0_8px_24px_-8px_rgba(242,180,65,0.6)]"
+                className="relative flex size-11 items-center justify-center rounded-full bg-turmeric font-display text-xl font-bold text-on-gold shadow-[0_8px_24px_-8px_rgba(255,182,39,0.6)]"
                 aria-hidden
               >
                 {i + 1}

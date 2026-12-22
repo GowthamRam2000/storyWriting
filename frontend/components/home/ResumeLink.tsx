@@ -1,0 +1,31 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+import Link from "next/link";
+import { LampGlyph } from "@/components/icons/Glyphs";
+import { buttonVariants } from "@/components/ui/button";
+import { useReaderStore } from "@/stores/readerStore";
+import { cn } from "@/lib/utils";
+
+/** Straight back into the story the reader left open, if there is one. */
+export function ResumeLink() {
+  const hydrated = useSyncExternalStore(
+    (onChange) => useReaderStore.persist.onFinishHydration(onChange),
+    () => useReaderStore.persist.hasHydrated(),
+    () => false,
+  );
+  const last = useReaderStore((s) => s.lastRead);
+  const progress = useReaderStore((s) => (s.lastRead ? s.progress[s.lastRead.storyId] : undefined));
+  const finished = useReaderStore((s) => (s.lastRead ? s.finishedStories.includes(s.lastRead.storyId) : false));
+  if (!hydrated || !last || finished) return null;
+  const page = Math.max(1, progress?.page ?? 1);
+  return (
+    <Link
+      href={`/empires/${last.empireId}/story/${last.storyId}/?page=${page}`}
+      className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "max-w-full bg-indigo-night/60")}
+    >
+      <LampGlyph state="low" className="size-6" />
+      <span className="truncate">Back to {last.title}</span>
+    </Link>
+  );
+}

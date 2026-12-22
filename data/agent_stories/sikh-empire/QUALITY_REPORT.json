@@ -1,0 +1,347 @@
+{
+  "empire_id": "sikh-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_boy_in_the_gun.json",
+      "id": "sikh-the-boy-in-the-gun",
+      "title": "The Boy in the Gun",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        359,
+        377,
+        381,
+        448,
+        414,
+        454
+      ],
+      "total_words": 2433,
+      "issues": []
+    },
+    {
+      "file": "02_the_word_for_stop.json",
+      "id": "sikh-the-word-for-stop",
+      "title": "The Word for Stop",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        359,
+        395,
+        361,
+        356,
+        349,
+        328
+      ],
+      "total_words": 2148,
+      "issues": []
+    },
+    {
+      "file": "03_a_letter_in_the_shawl.json",
+      "id": "sikh-a-letter-in-the-shawl",
+      "title": "A Letter in the Shawl",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        422,
+        380,
+        466,
+        518,
+        463,
+        440
+      ],
+      "total_words": 2689,
+      "issues": []
+    },
+    {
+      "file": "04_a_boatload_of_saints.json",
+      "id": "sikh-a-boatload-of-saints",
+      "title": "A Boatload of Saints",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        337,
+        345,
+        339,
+        356,
+        314,
+        300
+      ],
+      "total_words": 1991,
+      "issues": []
+    },
+    {
+      "file": "05_every_night_she_unpicked_it.json",
+      "id": "sikh-every-night-she-unpicked-it",
+      "title": "Every Night She Unpicked It",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        381,
+        397,
+        385,
+        369,
+        379,
+        380
+      ],
+      "total_words": 2291,
+      "issues": []
+    },
+    {
+      "file": "06_the_colonels_beard.json",
+      "id": "sikh-the-colonels-beard",
+      "title": "The Colonel's Beard",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        378,
+        351,
+        327,
+        349,
+        359,
+        322
+      ],
+      "total_words": 2086,
+      "issues": []
+    },
+    {
+      "file": "07_nobody_may_touch_the_wheat.json",
+      "id": "sikh-nobody-may-touch-the-wheat",
+      "title": "Nobody May Touch the Wheat",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        385,
+        348,
+        369,
+        368,
+        360,
+        323
+      ],
+      "total_words": 2153,
+      "issues": []
+    },
+    {
+      "file": "08_when_the_lamps_went_out.json",
+      "id": "sikh-when-the-lamps-went-out",
+      "title": "When the Lamps Went Out",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        376,
+        400,
+        345,
+        327,
+        375,
+        313
+      ],
+      "total_words": 2136,
+      "issues": []
+    },
+    {
+      "file": "09_the_bad_rupee.json",
+      "id": "sikh-the-bad-rupee",
+      "title": "The Bad Rupee",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        361,
+        313,
+        303,
+        355,
+        366,
+        380
+      ],
+      "total_words": 2078,
+      "issues": []
+    },
+    {
+      "file": "10_who_is_washing_the_pots.json",
+      "id": "sikh-who-is-washing-the-pots",
+      "title": "Who Is Washing the Pots?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        296,
+        332,
+        360,
+        346,
+        355,
+        324
+      ],
+      "total_words": 2013,
+      "issues": []
+    },
+    {
+      "file": "11_the_buffalo_on_the_roof.json",
+      "id": "sikh-the-buffalo-on-the-roof",
+      "title": "The Buffalo on the Roof",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        328,
+        353,
+        379,
+        382,
+        392,
+        320
+      ],
+      "total_words": 2154,
+      "issues": []
+    },
+    {
+      "file": "12_what_the_letter_really_said.json",
+      "id": "sikh-what-the-letter-really-said",
+      "title": "What the Letter Really Said",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        276,
+        366,
+        366,
+        393,
+        381,
+        341
+      ],
+      "total_words": 2123,
+      "issues": []
+    },
+    {
+      "file": "13_the_gift_that_ate_everything.json",
+      "id": "sikh-the-gift-that-ate-everything",
+      "title": "The Gift That Ate Everything",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        289,
+        301,
+        286,
+        336,
+        355,
+        372
+      ],
+      "total_words": 1939,
+      "issues": []
+    },
+    {
+      "file": "14_the_good_side.json",
+      "id": "sikh-the-good-side",
+      "title": "The Good Side",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        355,
+        291,
+        379,
+        385,
+        412,
+        380
+      ],
+      "total_words": 2202,
+      "issues": []
+    },
+    {
+      "file": "15_the_house_with_two_doors.json",
+      "id": "sikh-the-house-with-two-doors",
+      "title": "The House with Two Doors",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        363,
+        369,
+        358,
+        409,
+        355,
+        378
+      ],
+      "total_words": 2232,
+      "issues": []
+    },
+    {
+      "file": "16_nine_men_one_horse.json",
+      "id": "sikh-nine-men-one-horse",
+      "title": "Nine Men, One Horse",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        361,
+        341,
+        362,
+        351,
+        362,
+        354
+      ],
+      "total_words": 2131,
+      "issues": []
+    },
+    {
+      "file": "17_keep_blowing.json",
+      "id": "sikh-keep-blowing",
+      "title": "Keep Blowing",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        368,
+        307,
+        318,
+        376,
+        379,
+        309
+      ],
+      "total_words": 2057,
+      "issues": []
+    },
+    {
+      "file": "18_the_string_that_could_not_lose.json",
+      "id": "sikh-the-string-that-could-not-lose",
+      "title": "The String That Could Not Lose",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        394,
+        329,
+        375,
+        375,
+        379,
+        358
+      ],
+      "total_words": 2210,
+      "issues": []
+    },
+    {
+      "file": "19_the_guest_in_blue.json",
+      "id": "sikh-the-guest-in-blue",
+      "title": "The Guest in Blue",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        293,
+        382,
+        369,
+        338,
+        361,
+        349
+      ],
+      "total_words": 2092,
+      "issues": []
+    },
+    {
+      "file": "20_a_crumb_of_gold.json",
+      "id": "sikh-a-crumb-of-gold",
+      "title": "A Crumb of Gold",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        314,
+        322,
+        307,
+        297,
+        321,
+        385
+      ],
+      "total_words": 1946,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

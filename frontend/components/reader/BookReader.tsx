@@ -1,16 +1,17 @@
 "use client";
 
-import { useState, useCallback, useEffect, useRef, useMemo, useSyncExternalStore } from "react";
+import { useState, useCallback, useEffect, useRef, useMemo } from "react";
+import toast from "react-hot-toast";
 import { motion, AnimatePresence, MotionConfig, useReducedMotion, type PanInfo } from "framer-motion";
 import {
   ArrowLeft,
+  ArrowRight,
+  Square,
   ChevronLeft,
   ChevronRight,
   Maximize,
   Minimize,
-  Bookmark,
   BookOpen,
-  Settings2,
   X,
 } from "lucide-react";
 import Link from "next/link";
@@ -22,7 +23,17 @@ import { getOwlStrings } from "@/components/reader/owlStrings";
 import { ReaderSettings } from "@/components/reader/ReaderSettings";
 import { TitleView, FinishView, PageView, type ReaderViewProps } from "@/components/reader/ReaderViews";
 import { CHROME, READER_THEMES } from "@/components/reader/readerTheme";
-import { fireConfetti } from "@/components/reader/Confetti";
+import { BookSpread, type BookHandle } from "@/components/reader/BookSpread";
+import { HourArc } from "@/components/reader/HourArc";
+import { ReadingRoom } from "@/components/reader/ReadingRoom";
+import { ListenGlyph, RibbonGlyph, TextGlyph } from "@/components/icons/Glyphs";
+import { ThemeButton } from "@/components/layout/ThemeButton";
+import { useThemeStore } from "@/stores/themeStore";
+import { SoundButton } from "@/components/layout/SoundButton";
+import { ReadingGuide } from "@/components/reader/ReadingGuide";
+import { useReadAloud } from "@/hooks/useReadAloud";
+import { useMediaQuery } from "@/hooks/useMediaQuery";
+import { useTravelStore } from "@/stores/travelStore";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { buttonVariants } from "@/components/ui/button";
 import { empires } from "@/lib/empires";
@@ -51,20 +62,12 @@ type SelectionChip = { text: string; x: number; y: number };
 
 const SWIPE_THRESHOLD = 80;
 
-function useMediaQuery(query: string): boolean {
-  return useSyncExternalStore(
-    (onChange) => {
-      const mq = window.matchMedia(query);
-      mq.addEventListener("change", onChange);
-      return () => mq.removeEventListener("change", onChange);
-    },
-    () => window.matchMedia(query).matches,
-    () => false,
-  );
-}
-
 /** Tailwind's lg breakpoint (64rem): from here Ask is a floating launcher bubble. */
 const DESKTOP_QUERY = "(min-width: 64rem)";
+/** Room for two facing pages of readable text. */
+const BOOK_QUERY = "(min-width: 70rem) and (min-height: 36rem)";
+/** Long enough for a leaf to land before the voice goes on. */
+const SETTLE_MS = 950;
 
 /**
  * Page turns slide and fade; moving between the title card, the pages and the
@@ -102,7 +105,7 @@ export default function BookReader({
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [qaOpen, setQaOpen] = useState(false);
-  const reduceMotion = useReducedMotion() ?? false;
+  const deviceReducesMotion = useReducedMotion() ?? false;
   const containerRef = useRef<HTMLDivElement>(null);
   const settingsButtonRef = useRef<HTMLButtonElement>(null);
   const qaLauncherRef = useRef<HTMLButtonElement>(null);
@@ -117,17 +120,27 @@ export default function BookReader({
   const {
     fontSize,
     lineHeight,
-    theme,
+    typeface,
+    letterSpacing,
+    guide,
+    still,
+    voiceRate,
+    theme: chosenTheme,
     setPage: savePage,
     setProgress: saveProgress,
-    setFontSize,
-    setLineHeight,
+    setPrefs,
     setTheme,
     toggleBookmark,
     bookmarks,
     markFinished,
     progress,
+    layout,
+    setLayout,
+    setLastRead,
   } = useReaderStore();
+
+  const light = useThemeStore((s) => s.theme === "light");
+  const theme = chosenTheme ?? (light ? "palm" : "night");
 
   const recordStoryFinished = useUiStore((s) => s.recordStoryFinished);
   const unlockAchievement = useUiStore((s) => s.unlockAchievement);
@@ -135,6 +148,19 @@ export default function BookReader({
   // Swipe only on touch screens, so desktop readers can still select text.
   const coarsePointer = useMediaQuery("(pointer: coarse)");
   const desktop = useMediaQuery(DESKTOP_QUERY);
+  const roomy = useMediaQuery(BOOK_QUERY);
+  const asBook = roomy && layout === "book";
+  const bookRef = useRef<BookHandle>(null);
+  const [withinPage, setWithinPage] = useState(0);
+  // Turning back from the ending reopens the book where it was closed.
+  const [fromEnd, setFromEnd] = useState(false);
+  const prefs = useMemo(
+    () => ({ fontSize, lineHeight, typeface, letterSpacing }),
+    [fontSize, lineHeight, typeface, letterSpacing],
+  );
+  const reduceMotion = deviceReducesMotion || still;
+  const arrive = useTravelStore((s) => s.arrive);
+  useEffect(() => arrive(), [arrive]);
 
   const storyId = story.id || "";
   const empire = empires.find((e) => e.id === story.empireId);
@@ -143,6 +169,10 @@ export default function BookReader({
   const isBookmarked = view === "reading" && (bookmarks[storyId] || []).includes(currentPage);
   const t = READER_THEMES[theme] ?? READER_THEMES.night;
   const resumePage = progress[storyId]?.page ?? 0;
+
+  useEffect(() => {
+    if (view === "reading" && storyId) setLastRead({ storyId, empireId: story.empireId, title: story.title });
+  }, [view, storyId, story.empireId, story.title, setLastRead]);
 
   useEffect(() => {
     if (view !== "reading") return;
@@ -263,12 +293,13 @@ export default function BookReader({
       return;
     }
     if (view !== "reading") return;
+    // The book turns its own leaves until this story page runs out.
+    if (bookRef.current?.turn(1)) return;
     if (currentPage >= totalPages - 1) {
       if (totalPages > 0) {
         markFinished(storyId);
         recordStoryFinished(storyId);
         unlockAchievement("first-story-finished");
-        fireConfetti();
         setDirection(1);
         setView("finished");
       }
@@ -280,7 +311,9 @@ export default function BookReader({
 
   const goPrev = useCallback(() => {
     setSelectionChip(null);
+    if (view === "reading" && bookRef.current?.turn(-1)) return;
     setDirection(-1);
+    setFromEnd(view === "finished");
     if (view === "finished") {
       setView("reading");
     } else if (view === "reading") {
@@ -288,6 +321,54 @@ export default function BookReader({
       else setView("title");
     }
   }, [view, currentPage]);
+
+  const aloud = useReadAloud({
+    getPage: () => {
+      const prose = containerRef.current?.querySelector<HTMLElement>("[data-prose]");
+      const box = prose?.closest<HTMLElement>("[data-prose-view]");
+      return prose && box ? { prose, view: box } : null;
+    },
+    rate: voiceRate,
+    onReach: (range) => {
+      if (bookRef.current) return bookRef.current.reach(range);
+      const box = containerRef.current?.querySelector<HTMLElement>("[data-prose-view]");
+      if (!box) return;
+      const at = range.getBoundingClientRect();
+      const seen = box.getBoundingClientRect();
+      if (at.top > seen.top + 24 && at.bottom < seen.bottom - 72) return;
+      box.scrollBy({ top: at.top - seen.top - seen.height * 0.3, behavior: reduceMotion ? "auto" : "smooth" });
+    },
+    onPageEnd: () => {
+      // The ending is the reader's to open, so the voice stops on the last page.
+      if (currentPage >= totalPages - 1) return false;
+      goNext();
+      return true;
+    },
+    onError: () => toast.error("This device couldn't start its reading voice. Check that a voice is installed, then try again."),
+  });
+  const { reading: isAloud, resync, stop: stopAloud } = aloud;
+
+  // Whatever moves the page (the voice reaching its end, a key, the arc), reading goes on from there.
+  const [aloudPage, setAloudPage] = useState(currentPage);
+  useEffect(() => {
+    if (aloudPage === currentPage) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- remembers the page the voice was last pointed at
+    setAloudPage(currentPage);
+    if (isAloud && view === "reading") resync(SETTLE_MS);
+  }, [aloudPage, currentPage, isAloud, view, resync]);
+  useEffect(() => {
+    if (view !== "reading") stopAloud();
+  }, [view, stopAloud]);
+
+  const turnByHand = useCallback(
+    (go: () => void) => {
+      go();
+      if (isAloud) resync(SETTLE_MS);
+    },
+    [isAloud, resync],
+  );
+  const handNext = useCallback(() => turnByHand(goNext), [turnByHand, goNext]);
+  const handPrev = useCallback(() => turnByHand(goPrev), [turnByHand, goPrev]);
 
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
@@ -304,17 +385,17 @@ export default function BookReader({
       // Space on a focused control must activate that control, not turn the page.
       if (e.key === " " && target?.closest("button, a, [role='button']")) return;
 
-      if (e.key === "ArrowRight" || e.key === " ") {
+      if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") {
         e.preventDefault();
-        goNext();
-      } else if (e.key === "ArrowLeft") {
+        handNext();
+      } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
         e.preventDefault();
-        goPrev();
+        handPrev();
       }
     };
     window.addEventListener("keydown", handleKey);
     return () => window.removeEventListener("keydown", handleKey);
-  }, [goNext, goPrev]);
+  }, [handNext, handPrev]);
 
   const toggleFullscreen = () => {
     if (!document.fullscreenElement) {
@@ -325,8 +406,8 @@ export default function BookReader({
   };
 
   const handleDragEnd = (_e: unknown, info: PanInfo) => {
-    if (info.offset.x < -SWIPE_THRESHOLD) goNext();
-    else if (info.offset.x > SWIPE_THRESHOLD) goPrev();
+    if (info.offset.x < -SWIPE_THRESHOLD) handNext();
+    else if (info.offset.x > SWIPE_THRESHOLD) handPrev();
   };
 
   const closeSettings = useCallback(() => setSettingsOpen(false), []);
@@ -334,7 +415,8 @@ export default function BookReader({
   // Which kind of change the next transition is: a page turn slides, a move
   // between the title card, the pages and the end card dissolves. Derived
   // during render (React's "storing information from previous renders").
-  const motionKey = view === "reading" ? `page-${currentPage}` : view;
+  // The book animates its own turns, so it stays mounted from page to page.
+  const motionKey = view === "reading" ? (asBook ? "page-book" : `page-${currentPage}`) : view;
   const [lastMotionKey, setLastMotionKey] = useState(motionKey);
   const [dissolve, setDissolve] = useState(false);
   // The layout (overlaid HUD, no gutters) follows the view on screen, which
@@ -350,11 +432,11 @@ export default function BookReader({
 
   if (!currentPageData) {
     return (
-      <div className="on-dark flex h-full min-h-0 items-center justify-center bg-[#060608] px-6 text-[#F4EFE6]">
+      <div className="on-dark flex h-full min-h-0 items-center justify-center bg-indigo-night px-6 text-ink">
         <div className="max-w-sm text-center">
-          <BookOpen className="mx-auto mb-4 size-10 text-[#BDB7AB]" aria-hidden />
+          <BookOpen className="mx-auto mb-4 size-10 text-ink-soft" aria-hidden />
           <p className="font-display text-[1.375rem] font-semibold">This story has no pages yet</p>
-          <p className="mt-2 text-[1.0625rem] text-[#BDB7AB]">Try another story from the {empireName}.</p>
+          <p className="mt-2 text-[1.0625rem] text-ink-soft">Try another story from the {empireName}.</p>
           <Link href={empireHref} className={cn(buttonVariants({ variant: "primary", size: "md" }), "mt-6")}>
             Back to the {empireName}
           </Link>
@@ -374,15 +456,16 @@ export default function BookReader({
       : view === "finished"
         ? "Finished"
         : `Page ${currentPage + 1} of ${totalPages}`;
+  const fraction =
+    view === "finished" ? 1 : view === "title" || !totalPages ? 0 : (currentPage + (asBook ? withinPage : 0.5)) / totalPages;
   const pad = (n: number) => String(n).padStart(2, "0");
-  const iconButton = cn(buttonVariants({ variant: "ghost", size: "icon" }), CHROME.ghost, "[&_svg]:size-5");
+  const iconButton = cn(buttonVariants({ variant: "ghost", size: "icon" }), CHROME.ghost, "[&_svg]:size-6");
 
   const viewProps: ReaderViewProps = {
     story,
     t,
     theme,
-    fontSize,
-    lineHeight,
+    prefs,
     empireName,
     empireHref,
     timePeriod: empire?.timePeriod,
@@ -391,17 +474,22 @@ export default function BookReader({
   };
 
   return (
-    <MotionConfig reducedMotion="user">
+    <MotionConfig reducedMotion={still ? "always" : "user"}>
       <div
         ref={containerRef}
-        className={cn("on-dark relative flex h-full min-h-0 w-full flex-col overflow-hidden text-[#F4EFE6]", t.ground)}
+        className={cn("on-dark relative flex h-full min-h-0 w-full flex-col overflow-hidden text-ink", t.ground)}
       >
+        {view === "reading" ? (
+          <ReadingRoom story={story} page={currentPage} fraction={fraction} fallbackArt={empire?.imageUrl} color={empire?.color} still={reduceMotion} />
+        ) : null}
         <header
           className={cn(
             "z-30 shrink-0",
             stage
-              ? "on-dark absolute inset-x-0 top-0 bg-[linear-gradient(180deg,rgba(6,6,8,0.8),rgba(6,6,8,0.35)_70%,transparent)] text-[#F4EFE6]"
-              : cn("relative border-b", CHROME.bar),
+              ? "on-dark absolute inset-x-0 top-0 bg-[linear-gradient(180deg,rgb(var(--shade)/0.8),rgb(var(--shade)/0.35)_70%,transparent)] text-ink light:border-b light:border-line light:bg-indigo-night light:bg-none"
+              : asBook
+                ? "on-dark relative"
+                : cn("relative border-b", CHROME.bar),
           )}
         >
           <div className="flex h-14 items-center gap-1 px-1.5 sm:gap-2 sm:px-3 [@media(orientation:landscape)_and_(max-height:520px)]:h-12">
@@ -413,7 +501,7 @@ export default function BookReader({
               <ArrowLeft aria-hidden />
               <span className="hidden text-[0.95rem] font-semibold lg:inline">{empireName}</span>
             </Link>
-            <span className="hidden h-6 w-px shrink-0 bg-white/15 lg:block" aria-hidden />
+            <span className="hidden h-6 w-px shrink-0 bg-tint/15 lg:block" aria-hidden />
             <div className="min-w-0 flex-1 px-1 lg:px-2">
               {/* The cards carry the title themselves; the HUD keeps only the counter. */}
               <p
@@ -424,10 +512,11 @@ export default function BookReader({
               >
                 {story.title}
               </p>
-              <p className="hud-label mt-0.5 truncate tabular-nums text-[#BDB7AB]" aria-hidden>
+              {/* The open book prints its own page number. */}
+              <p className={cn("hud-label mt-0.5 truncate tabular-nums text-ink-soft", asBook && view === "reading" && "hidden")} aria-hidden>
                 {view === "reading" ? (
                   <>
-                    <span className="text-turmeric">{pad(currentPage + 1)}</span> / {pad(totalPages)}
+                    <span className="text-gold-ink">{pad(currentPage + 1)}</span> / {pad(totalPages)}
                   </>
                 ) : view === "finished" ? (
                   "The end"
@@ -449,16 +538,36 @@ export default function BookReader({
             >
               AI fiction
             </Link>
+            {aloud.supported && view === "reading" ? (
+              <button
+                type="button"
+                onClick={aloud.toggle}
+                aria-pressed={isAloud}
+                aria-label="Read aloud"
+                title={isAloud ? "Stop reading aloud" : "Read this page aloud"}
+                className={cn(iconButton, "sm:w-auto sm:gap-2 sm:px-3", isAloud && "bg-turmeric text-on-gold hover:bg-[#FFC85C]")}
+              >
+                {isAloud ? <Square aria-hidden className="fill-current" /> : <ListenGlyph />}
+                <span className="hidden text-[0.95rem] font-semibold sm:inline" aria-hidden>
+                  {isAloud ? "Stop" : "Listen"}
+                </span>
+              </button>
+            ) : null}
+            {/* Phones keep the tanpura on the menu bar; here the row is for reading. */}
+            <span className="hidden sm:contents">
+              <SoundButton />
+              <ThemeButton />
+            </span>
             <button
               ref={settingsButtonRef}
               type="button"
               onClick={() => setSettingsOpen((v) => !v)}
-              className={cn(iconButton, settingsOpen && "bg-white/10")}
+              className={cn(iconButton, settingsOpen && "bg-tint/10")}
               aria-label="Reading settings"
               aria-haspopup="dialog"
               aria-expanded={settingsOpen}
             >
-              <Settings2 aria-hidden />
+              <TextGlyph />
             </button>
             <button
               type="button"
@@ -468,7 +577,7 @@ export default function BookReader({
               aria-label={isBookmarked ? `Remove bookmark from page ${currentPage + 1}` : `Bookmark page ${currentPage + 1}`}
               aria-pressed={isBookmarked}
             >
-              <Bookmark aria-hidden className={cn(isBookmarked && "fill-turmeric text-turmeric")} />
+              <RibbonGlyph filled={isBookmarked} className={cn(isBookmarked && "text-gold-ink")} />
             </button>
             <button
               type="button"
@@ -482,7 +591,7 @@ export default function BookReader({
           </div>
 
           <div
-            className={cn("absolute inset-x-0 -bottom-px h-[2px] bg-white/10", stage && "opacity-0")}
+            className={cn("absolute inset-x-0 -bottom-px h-[2px] bg-tint/10", (stage || asBook) && "opacity-0")}
             role="progressbar"
             aria-label="Reading progress"
             aria-valuemin={0}
@@ -491,7 +600,7 @@ export default function BookReader({
             aria-valuetext={view === "title" ? "Not started" : view === "finished" ? "Finished" : statusLabel}
           >
             <div
-              className="h-full rounded-r-full bg-turmeric shadow-[0_0_12px_rgba(242,180,65,0.55)] transition-[width] duration-500 ease-page"
+              className="h-full rounded-r-full bg-turmeric shadow-[0_0_12px_rgba(255,182,39,0.55)] transition-[width] duration-500 ease-page"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
@@ -500,11 +609,13 @@ export default function BookReader({
             {settingsOpen && (
               <ReaderSettings
                 theme={theme}
-                fontSize={fontSize}
-                lineHeight={lineHeight}
                 setTheme={setTheme}
-                setFontSize={setFontSize}
-                setLineHeight={setLineHeight}
+                prefs={prefs}
+                aids={{ guide, still, voiceRate }}
+                setPrefs={setPrefs}
+                hasVoice={aloud.supported}
+                layout={roomy ? layout : undefined}
+                setLayout={setLayout}
                 onClose={closeSettings}
                 triggerRef={settingsButtonRef}
               />
@@ -516,9 +627,11 @@ export default function BookReader({
           <div
             className={cn(
               "@container relative min-h-0 min-w-0 flex-1",
-              !stage && "sm:p-4 lg:px-20 lg:py-6 xl:p-6 [@media(orientation:landscape)_and_(max-height:520px)]:p-0",
+              !stage && asBook && "px-14 pb-1 pt-1 3xl:px-24",
+              !stage && !asBook && "sm:p-4 lg:px-20 lg:py-6 xl:p-6 [@media(orientation:landscape)_and_(max-height:520px)]:p-0",
             )}
           >
+            {guide && !stage ? <ReadingGuide onDark={t.onDark} arrows={asBook} /> : null}
             <AnimatePresence
               mode="wait"
               initial={false}
@@ -556,16 +669,77 @@ export default function BookReader({
                       setCurrentPage(0);
                       setView("title");
                     }}
-                    onBack={goPrev}
+                    onBack={handPrev}
                   />
+                ) : asBook ? (
+                  <div className="flex h-full flex-col">
+                    <article className="min-h-0 flex-1" aria-label={`Page ${currentPage + 1} of ${totalPages}`}>
+                      <BookSpread
+                        ref={bookRef}
+                        pages={pages}
+                        page={currentPage}
+                        t={t}
+                        prefs={prefs}
+                        reduceMotion={reduceMotion}
+                        openAtEnd={fromEnd}
+                        onSpread={setWithinPage}
+                      />
+                    </article>
+                    <nav
+                      aria-label="Page navigation"
+                      className={cn(
+                        "grid h-[4.75rem] shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-6",
+                      )}
+                    >
+                      <button
+                        type="button"
+                        onClick={handPrev}
+                        className={cn(buttonVariants({ variant: "outline-dark", size: "md" }), "justify-self-start bg-indigo-night/60 backdrop-blur-sm")}
+                      >
+                        <ArrowLeft aria-hidden />
+                        Back
+                      </button>
+                      <HourArc
+                        page={currentPage}
+                        total={totalPages}
+                        fraction={fraction}
+                        onPage={(p) => {
+                          setDirection(p > currentPage ? 1 : -1);
+                          setCurrentPage(p);
+                        }}
+                      />
+                      <div className="flex items-center gap-3 justify-self-end">
+                        <button
+                          ref={qaLauncherRef}
+                          type="button"
+                          onClick={() => {
+                            setQaUsed(true);
+                            setQaOpen((v) => !v);
+                          }}
+                          aria-expanded={qaOpen}
+                          aria-haspopup="dialog"
+                          className={cn("inline-flex h-11 items-center gap-2 rounded-full pl-1 pr-4 text-[0.95rem] font-semibold", CHROME.launcher)}
+                        >
+                          <span className={cn("grid size-9 place-items-center rounded-full", CHROME.owlDisc)} aria-hidden>
+                            <StoryOwl size={26} crown={false} pose="think" animate={false} />
+                          </span>
+                          {qaOpen ? "Close" : "Ask"}
+                        </button>
+                        <button type="button" onClick={handNext} className={cn(buttonVariants({ variant: "primary", size: "md" }), "min-w-28")}>
+                          {fraction >= 1 ? "Finish" : "Turn"}
+                          <ArrowRight aria-hidden />
+                        </button>
+                      </div>
+                    </nav>
+                  </div>
                 ) : (
                   <PageView
                     {...viewProps}
                     page={currentPageData}
                     pageNumber={currentPage + 1}
                     totalPages={totalPages}
-                    onPrev={goPrev}
-                    onNext={goNext}
+                    onPrev={handPrev}
+                    onNext={handNext}
                     showAsk={!desktop}
                     onAsk={openQa}
                     qaOpen={qaOpen}
@@ -577,8 +751,8 @@ export default function BookReader({
 
             {view === "reading" && (
               <>
-                <EdgeZone side="left" onClick={goPrev} />
-                <EdgeZone side="right" onClick={goNext} />
+                <EdgeZone wide={asBook} side="left" onClick={handPrev} />
+                <EdgeZone wide={asBook} side="right" onClick={handNext} />
               </>
             )}
           </div>
@@ -594,7 +768,7 @@ export default function BookReader({
             selection={attachedSelection}
             onSelectionClear={() => setAttachedSelection(null)}
           />
-          {desktop && (
+          {desktop && !(asBook && view === "reading") && (
             // Chat-widget launcher. It sits in the page's right margin above the
             // nav row (the text page reserves room for it), so it never covers
             // Next or the text.
@@ -652,7 +826,7 @@ export default function BookReader({
  * order and from assistive tech: the labelled buttons under the text do the
  * same job.
  */
-function EdgeZone({ side, onClick }: { side: "left" | "right"; onClick: () => void }) {
+function EdgeZone({ side, wide, onClick }: { side: "left" | "right"; wide: boolean; onClick: () => void }) {
   const Icon = side === "left" ? ChevronLeft : ChevronRight;
   return (
     <button
@@ -661,11 +835,12 @@ function EdgeZone({ side, onClick }: { side: "left" | "right"; onClick: () => vo
       aria-hidden
       onClick={onClick}
       className={cn(
-        "group absolute inset-y-0 z-10 hidden w-16 cursor-pointer items-center justify-center lg:flex xl:w-6 xl:[&_svg]:size-5",
+        "group absolute inset-y-0 z-10 hidden w-16 cursor-pointer items-center justify-center lg:flex",
+        wide ? "w-12 3xl:w-20" : "xl:w-6 xl:[&_svg]:size-5",
         side === "left" ? "left-0" : "right-0",
       )}
     >
-      <Icon className="size-8 text-[#BDB7AB] opacity-0 transition-opacity duration-150 group-hover:opacity-70" />
+      <Icon className="size-8 text-ink-soft opacity-0 transition-opacity duration-150 group-hover:opacity-70" />
     </button>
   );
 }

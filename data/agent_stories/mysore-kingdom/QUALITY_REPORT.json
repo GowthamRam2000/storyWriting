@@ -1,0 +1,347 @@
+{
+  "empire_id": "mysore-kingdom",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_tiger_that_went_moo.json",
+      "id": "mysore-the-tiger-that-went-moo",
+      "title": "The Tiger That Went Moo",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        298,
+        333,
+        244,
+        214,
+        382,
+        368
+      ],
+      "total_words": 1839,
+      "issues": []
+    },
+    {
+      "file": "02_the_rocket_that_came_back.json",
+      "id": "mysore-the-rocket-that-came-back",
+      "title": "The Rocket That Came Back",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        264,
+        278,
+        314,
+        239,
+        277,
+        287
+      ],
+      "total_words": 1659,
+      "issues": []
+    },
+    {
+      "file": "03_nowhere_is_called_that.json",
+      "id": "mysore-nowhere-is-called-that",
+      "title": "Nowhere Is Called That",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        358,
+        312,
+        232,
+        274,
+        294,
+        349
+      ],
+      "total_words": 1819,
+      "issues": []
+    },
+    {
+      "file": "04_they_are_eating.json",
+      "id": "mysore-they-are-eating",
+      "title": "They Are Eating",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        281,
+        377,
+        383,
+        351,
+        279,
+        234
+      ],
+      "total_words": 1905,
+      "issues": []
+    },
+    {
+      "file": "05_please_throw_me.json",
+      "id": "mysore-please-throw-me",
+      "title": "Please Throw Me",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        316,
+        308,
+        271,
+        339,
+        230,
+        256
+      ],
+      "total_words": 1720,
+      "issues": []
+    },
+    {
+      "file": "06_the_gap_in_the_fence.json",
+      "id": "mysore-the-gap-in-the-fence",
+      "title": "The Gap in the Fence",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        359,
+        336,
+        355,
+        355,
+        336,
+        339
+      ],
+      "total_words": 2080,
+      "issues": []
+    },
+    {
+      "file": "07_the_flower_from_france.json",
+      "id": "mysore-the-flower-from-france",
+      "title": "The Flower from France",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        231,
+        257,
+        298,
+        378,
+        310,
+        340
+      ],
+      "total_words": 1814,
+      "issues": []
+    },
+    {
+      "file": "08_choose_your_nose.json",
+      "id": "mysore-choose-your-nose",
+      "title": "Choose Your Nose",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        311,
+        334,
+        288,
+        252,
+        299,
+        333
+      ],
+      "total_words": 1817,
+      "issues": []
+    },
+    {
+      "file": "09_something_smells_nice.json",
+      "id": "mysore-something-smells-nice",
+      "title": "Something Smells Nice",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        287,
+        243,
+        307,
+        243,
+        369,
+        307
+      ],
+      "total_words": 1756,
+      "issues": []
+    },
+    {
+      "file": "10_the_generals_toy.json",
+      "id": "mysore-the-generals-toy",
+      "title": "The General's Toy",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        287,
+        249,
+        297,
+        332,
+        303,
+        350
+      ],
+      "total_words": 1818,
+      "issues": []
+    },
+    {
+      "file": "11_the_song_they_knew.json",
+      "id": "mysore-the-song-they-knew",
+      "title": "The Song They Knew",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        246,
+        251,
+        317,
+        325,
+        220,
+        383
+      ],
+      "total_words": 1742,
+      "issues": []
+    },
+    {
+      "file": "12_dont_chew_it.json",
+      "id": "mysore-dont-chew-it",
+      "title": "Don't Chew It",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        283,
+        293,
+        274,
+        346,
+        343,
+        312
+      ],
+      "total_words": 1851,
+      "issues": []
+    },
+    {
+      "file": "13_the_empty_step.json",
+      "id": "mysore-the-empty-step",
+      "title": "The Empty Step",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        233,
+        253,
+        341,
+        374,
+        369,
+        348
+      ],
+      "total_words": 1918,
+      "issues": []
+    },
+    {
+      "file": "14_the_smiling_card.json",
+      "id": "mysore-the-smiling-card",
+      "title": "The Smiling Card",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        270,
+        379,
+        238,
+        356,
+        306,
+        293
+      ],
+      "total_words": 1842,
+      "issues": []
+    },
+    {
+      "file": "15_the_monkeys_who_would_not_sleep.json",
+      "id": "mysore-the-monkeys-who-would-not-sleep",
+      "title": "The Monkeys Who Would Not Sleep",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        295,
+        316,
+        323,
+        329,
+        281,
+        259
+      ],
+      "total_words": 1803,
+      "issues": []
+    },
+    {
+      "file": "16_the_wood_that_sings.json",
+      "id": "mysore-the-wood-that-sings",
+      "title": "The Wood That Sings",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        259,
+        305,
+        279,
+        319,
+        368,
+        342
+      ],
+      "total_words": 1872,
+      "issues": []
+    },
+    {
+      "file": "17_the_worst_robber_in_the_ghats.json",
+      "id": "mysore-the-worst-robber-in-the-ghats",
+      "title": "The Worst Robber in the Hills",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        243,
+        272,
+        299,
+        287,
+        288,
+        295
+      ],
+      "total_words": 1684,
+      "issues": []
+    },
+    {
+      "file": "18_the_part_of_the_ghost.json",
+      "id": "mysore-the-part-of-the-ghost",
+      "title": "The Part of the Ghost",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        208,
+        248,
+        381,
+        290,
+        201,
+        283
+      ],
+      "total_words": 1611,
+      "issues": []
+    },
+    {
+      "file": "19_we_did_not_tell_on_master.json",
+      "id": "mysore-we-did-not-tell-on-master",
+      "title": "We Did Not Tell on Master",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        251,
+        306,
+        349,
+        350,
+        337,
+        335
+      ],
+      "total_words": 1928,
+      "issues": []
+    },
+    {
+      "file": "20_who_will_feed_the_tigers.json",
+      "id": "mysore-who-will-feed-the-tigers",
+      "title": "Who Will Feed the Tigers?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        275,
+        324,
+        360,
+        371,
+        362,
+        337
+      ],
+      "total_words": 2029,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

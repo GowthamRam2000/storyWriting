@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import asyncio
+from collections import OrderedDict
 from datetime import timedelta
 from urllib.parse import quote
 
@@ -12,6 +14,9 @@ from app.config import Settings, get_settings
 
 
 class StorageService:
+    _blob_cache: OrderedDict[str, tuple[bytes, str]] = OrderedDict()
+    _max_cached_blobs: int = 96
+
     def __init__(self, settings: Settings | None = None) -> None:
         self.settings = settings or get_settings()
         self._client: storage.Client | None = None
@@ -86,13 +91,27 @@ class StorageService:
         return bool(self.bucket.blob(blob_name).exists(self.client))
 
     async def download_blob(self, blob_name: str) -> tuple[bytes, str]:
-        blob = self.bucket.blob(blob_name)
-        try:
-            data = blob.download_as_bytes()
-        except NotFound:
-            raise FileNotFoundError(blob_name) from None
-        content_type = blob.content_type or "image/jpeg"
-        return data, content_type
+        cached = self._blob_cache.get(blob_name)
+        if cached is not None:
+            self._blob_cache.move_to_end(blob_name)
+            return cached
+
+        def _download() -> tuple[bytes, str]:
+            blob = self.bucket.blob(blob_name)
+            try:
+                data = blob.download_as_bytes()
+            except NotFound:
+                raise FileNotFoundError(blob_name) from None
+            content_type = blob.content_type or "image/jpeg"
+            return data, content_type
+
+        result = await asyncio.to_thread(_download)
+        if len(result[0]) <= 2 * 1024 * 1024:
+            self._blob_cache[blob_name] = result
+            self._blob_cache.move_to_end(blob_name)
+            while len(self._blob_cache) > self._max_cached_blobs:
+                self._blob_cache.popitem(last=False)
+        return result
 
     async def get_presigned_url(
         self, blob_name: str, expiration: int = 60 * 60 * 24 * 7

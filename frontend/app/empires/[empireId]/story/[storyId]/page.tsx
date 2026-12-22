@@ -16,6 +16,7 @@ import { LeafLoader } from "@/components/ui/LeafLoader";
 import { buttonVariants } from "@/components/ui/button";
 import type { Empire } from "@/types";
 import { useNavigationProgress } from "@/components/ui/NavigationProgress";
+import { useTravelStore } from "@/stores/travelStore";
 import { cn } from "@/lib/utils";
 
 const LOADING_PHRASES = [
@@ -44,8 +45,10 @@ function ReaderStage({
   children: React.ReactNode;
 }) {
   const reduceMotion = useReducedMotion();
+  const arrive = useTravelStore((s) => s.arrive);
+  useEffect(() => arrive(), [arrive]);
   return (
-    <main className="on-dark relative h-full min-h-0 overflow-hidden bg-[#060608] text-[#F4EFE6]">
+    <main className="on-dark relative h-full min-h-0 overflow-hidden bg-indigo-night text-ink">
       <StageBackdrop src={empire?.imageUrl || null} alt="" color={empire?.color} push={!reduceMotion} />
       <StageContent
         top={
@@ -54,7 +57,7 @@ function ReaderStage({
               href={backHref}
               className={cn(
                 buttonVariants({ variant: "outline-dark", size: "md" }),
-                "max-w-full gap-2 rounded-full border-white/15 bg-indigo-night/45 px-4 backdrop-blur-sm [&_svg]:size-5",
+                "max-w-full gap-2 rounded-full border-tint/15 bg-indigo-night/45 px-4 backdrop-blur-sm [&_svg]:size-5",
               )}
             >
               <ArrowLeft aria-hidden />
@@ -70,14 +73,14 @@ function ReaderStage({
 }
 
 const STAGE_LINK =
-  "inline-flex min-h-11 items-center text-[0.95rem] text-[#D9D3C7] underline decoration-turmeric decoration-2 underline-offset-4 hover:text-[#F4EFE6] hover:decoration-[#F4EFE6]";
+  "inline-flex min-h-11 items-center text-[0.95rem] text-ink-soft underline decoration-turmeric decoration-2 underline-offset-4 hover:text-ink hover:decoration-ink";
 
 // useSearchParams needs a Suspense boundary in a client page (Next 16).
 export default function StoryReaderPage() {
   return (
     <Suspense
       fallback={
-        <main className="flex h-full min-h-0 items-center justify-center bg-[#060608]">
+        <main className="flex h-full min-h-0 items-center justify-center bg-indigo-night">
           <LeafLoader label="Opening the story" onDark />
         </main>
       }
@@ -153,7 +156,7 @@ function StoryReader() {
 
   if (!initialized || (user && loading)) {
     return (
-      <main className="flex h-full min-h-0 items-center justify-center bg-[#060608]">
+      <main className="flex h-full min-h-0 items-center justify-center bg-indigo-night">
         <LeafLoader label={LOADING_PHRASES[phraseIndex]} onDark />
       </main>
     );
@@ -167,17 +170,17 @@ function StoryReader() {
   if (!user) {
     return (
       <ReaderStage empire={empire} backHref={backHref} backLabel={backLabel}>
-        <p className="hud-label text-turmeric">
+        <p className="hud-label text-gold-ink">
           {empire ? empire.name : "Indian Empires"}
-          {empire?.timePeriod ? <span className="text-[#D9D3C7]"> · {empire.timePeriod}</span> : null}
+          {empire?.timePeriod ? <span className="text-ink-soft"> · {empire.timePeriod}</span> : null}
         </p>
         <h1 className="mt-4 text-display-1 text-balance motion-safe:animate-[title-rise_800ms_var(--ease-page)_both] [@media(max-height:520px)]:mt-2 [@media(max-height:520px)]:text-[2.25rem]">
           Sign in to read
         </h1>
-        <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-[#F4EFE6]/90 sm:text-[1.25rem]">
+        <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-ink/90 sm:text-[1.25rem]">
           You need a free account to read the full stories.
         </p>
-        <p className="mt-2 max-w-[52ch] text-[1.0625rem] leading-relaxed text-[#D9D3C7]">
+        <p className="mt-2 max-w-[52ch] text-[1.0625rem] leading-relaxed text-ink-soft">
           If you are under 18, a parent or guardian approves your account.
         </p>
         <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap [@media(max-height:520px)]:mt-5">
@@ -212,9 +215,9 @@ function StoryReader() {
   if (error || !story) {
     return (
       <ReaderStage empire={empire} backHref={backHref} backLabel={backLabel}>
-        <p className="hud-label text-turmeric">{empire ? empire.name : "Indian Empires"}</p>
+        <p className="hud-label text-gold-ink">{empire ? empire.name : "Indian Empires"}</p>
         <h1 className="mt-4 text-display-2 text-balance">We couldn&apos;t open this story</h1>
-        <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-[#D9D3C7]">
+        <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-ink-soft">
           {error || "This story isn't in the library any more. Pick another one from the shelf."}
         </p>
         <Link href={backHref} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-7")}>

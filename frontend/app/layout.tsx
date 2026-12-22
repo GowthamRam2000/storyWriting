@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Eczar, Mukta, Rozha_One } from "next/font/google";
+import { Atkinson_Hyperlegible, Eczar, Lexend, Mukta, Rozha_One } from "next/font/google";
 import "./globals.css";
 import ClientProviders from "@/components/providers/ClientProviders";
 
@@ -25,6 +25,22 @@ const rozha = Rozha_One({
   variable: "--font-rozha",
   display: "swap",
   weight: "400",
+});
+
+// Reading aids chosen in the reader's settings: fetched only when picked.
+const atkinson = Atkinson_Hyperlegible({
+  subsets: ["latin"],
+  variable: "--font-atkinson",
+  display: "swap",
+  weight: ["400", "700"],
+  preload: false,
+});
+
+const lexend = Lexend({
+  subsets: ["latin"],
+  variable: "--font-lexend",
+  display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -57,19 +73,30 @@ export const metadata: Metadata = {
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
+    apple: "/apple-icon.png",
   },
   alternates: { canonical: "https://indianempiresbook.com" },
 };
 
+// Runs before the first paint, so a light page never flashes dark. Written out
+// here because it must not wait for the bundle; stores/themeStore.ts takes over.
+const SET_THEME = `(function(){var d=document.documentElement,t;try{t=localStorage.getItem("indian-empires-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";d.dataset.theme=t})()`;
+
 export const viewport: Viewport = {
-  themeColor: "#0C0B0E",
+  themeColor: "#0B0F2B",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className={`${eczar.variable} ${mukta.variable} ${rozha.variable}`}>
+    <html
+      lang="en-IN"
+      suppressHydrationWarning
+      className={`${eczar.variable} ${mukta.variable} ${rozha.variable} ${atkinson.variable} ${lexend.variable}`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: SET_THEME }} />
+      </head>
       <body className="min-h-screen antialiased flex flex-col bg-limewash text-ink font-sans">
         <ClientProviders>{children}</ClientProviders>
       </body>

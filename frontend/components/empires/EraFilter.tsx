@@ -27,7 +27,7 @@ export function EraFilter({
           chip,
           value === null
             ? "border-turmeric bg-turmeric text-on-gold"
-            : "border-white/15 bg-paper/70 text-ink backdrop-blur-sm hover:border-white/35",
+            : "border-tint/15 bg-paper/70 text-ink backdrop-blur-sm hover:border-tint/35",
         )}
       >
         All
@@ -45,7 +45,7 @@ export function EraFilter({
               chip,
               active
                 ? cn(classes.fill, "border-transparent")
-                : "border-white/15 bg-paper/70 text-ink backdrop-blur-sm hover:border-white/35",
+                : "border-tint/15 bg-paper/70 text-ink backdrop-blur-sm hover:border-tint/35",
             )}
           >
             <span className={cn("size-2.5 rounded-full", active ? "bg-white" : classes.dot)} aria-hidden />

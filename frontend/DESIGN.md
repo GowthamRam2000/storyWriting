@@ -1,29 +1,43 @@
 # Indian Empires — design system
 
-**Concept: the title screen.** The site should feel like the opening of a big story-driven console game or a film: you arrive on key art, a title rises, you choose a world and enter it. Readers are about **12–15**, so it is epic and confident, never babyish and never a museum archive.
+**Concept: one living world, crossed without a cut.** The site is a map (glowing by night, a printed atlas sheet by day) of the subcontinent, and everything else is a place on it. You choose a moment in time, fly down to a capital, meet the empire in its painting, pick up a story, and the cover you picked becomes the first page. Readers are about **12–15**, so it is epic and confident, never babyish and never a museum archive.
 
-The one bold element is **the painting**. Empire and story art runs full-bleed behind a title lockup; chrome is dark, quiet and translucent so the art carries all the colour. Reading itself stays calm: the cinema is in arriving, choosing and opening, not in the prose.
+## The journey
 
-**Where it is cinematic (set-pieces):** the home stage (`EmpireStage`), the empire hero, the story title card that opens the reader, auth screens, and transitions between them. **Where it is calm:** story prose, legal text, forms, lists.
+| Screen | Its one job | What carries you onward |
+|---|---|---|
+| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 2,500 years; the capitals ruling that year burn on the 3D map. | The camera dives at the capital and its painting opens. |
+| Empire (`StoryArc`) | **Which story.** Covers stand in an arc; one is in front, with the only title and button. | The cover grows, then settles onto page 1. |
+| Reader (`BookSpread`) | **Read.** An open book in a room lit by its own scene. | Finishing lights a lamp and offers the next story. |
+| Library | **Find one you already have in mind.** Search, era chips, a wall of doorways. | The door opens to fill the screen. |
+| Profile | **What you have done.** The same map, lit where you finished a story. | Each lamp links to its empire. |
+
+- **Nothing is said twice.** A fact, a control or a list has one home. Before adding a section, find the screen whose job it is. No teaser rows of another screen's content.
+- **Every move is one picture.** A link that opens on art calls `depart` (`stores/travelStore.ts`) with that art; the destination calls `arrive`. `TravelVeil` resizes the picture between the two and settles it on `[data-travel-plate]`. Modified clicks and reduced motion navigate normally.
+- **A lamp means a story**: unlit, low (started), lit (finished). Use `LampGlyph`, never a tick or percentage.
 
 ## Colour
 
-Tokens live in `app/globals.css` (`@theme`). Tailwind v4 reads only that. Token **names are roles kept from the previous system**, so read them by role, not by the word:
+Tokens live in `app/globals.css` (`@theme static`), with the values of each theme under `[data-theme]`. Always use a token, never a hex: a hex is right in one theme only. Token **names are roles kept from the previous system**, so read them by role, not by the word:
 
-| Token | Hex | Role |
+The table gives the dark values; the light ones sit beside them in the file.
+
+| Token | Dark | Role |
 |---|---|---|
-| `limewash` | #0C0B0E | Page ground (obsidian). |
-| `limewash-deep` | #17161B | Inset areas, tracks, quiet chips. |
-| `paper` | #1A191F | Raised surfaces: cards, inputs, menus. |
-| `indigo` | #121116 | Bands. `indigo-night` #060608 is the deepest layer and the scrim colour. `indigo-raised` #24232B is hover/raised on a band. |
-| `turmeric` | #F2B441 | **The single action colour** (gold): primary buttons, the selected item, progress, focus. |
-| `on-gold` | #1A1408 | Text on a gold or madder fill. |
-| `madder` | #E0574B | Bookmarks, destructive fills, error borders. `madder-ink` #F28B80 is error and destructive **text**. |
-| `ink` / `on-dark` | #F4EFE6 | Primary text (ivory). |
-| `ink-soft` / `on-dark-soft` | #BDB7AB | Secondary text. |
-| `ink-faint` | #8E897F | Metadata only, never body copy. |
-| `line` | #2C2A33 | 1px borders and dividers. On art use `border-white/15`. |
-| `turmeric-soft`, `madder-soft`, `palm-soft` | dark tints | Tinted panels under ivory text. `palm` #7A6C4E is placeholder art. |
+| `limewash` | #0B0F2B | Page ground (deep indigo). |
+| `limewash-deep` | #121739 | Inset areas, tracks, quiet chips. |
+| `paper` | #181D45 | Raised surfaces: cards, inputs, menus. |
+| `indigo` | #101537 | Bands. `indigo-night` #070A1F is the deepest layer and the scrim colour. `indigo-raised` #262C61 is hover/raised on a band. |
+| `turmeric` | #FFB627 | **The single action colour** (gold): primary buttons, the selected item, progress, focus. A fill, never text. |
+| `gold-ink` | #FFB627 | Gold as **text or icon**; a deep bronze by day so it stays readable. |
+| `tint` | white | Hairlines and faint fills (`border-tint/15`); indigo by day. Use it instead of `white/`. |
+| `on-gold` | #1B1230 | Text on a gold or madder fill. |
+| `madder` | #F0584A | Bookmarks, destructive fills, error borders. `madder-ink` #FF9C8E is error and destructive **text**. |
+| `ink` / `on-dark` | #FFF6E5 | Primary text (ivory). |
+| `ink-soft` / `on-dark-soft` | #C3C4DE | Secondary text. |
+| `ink-faint` | #9497BD | Metadata only, never body copy. |
+| `line` | #2F366E | 1px borders and dividers. On art use `border-tint/15`. |
+| `turmeric-soft`, `madder-soft`, `palm-soft` | dark tints | Tinted panels under ivory text. `palm` #5A62A8 is placeholder art. |
 
 **Era colours** mark one span of the timeline. `bg-era-*` is a vivid fill under **white** text; `era-*-soft` is a dark tint for chips with `text-era-*-ink` (the bright shade) on it; `text-era-*-ink` is also the era-coloured text on any dark ground. Always go through `ERA_CLASSES` in `lib/empires.ts`. Each empire also has its own `color`; use it as ambient light (a blurred glow, a gradient stop), never as text.
 
@@ -32,34 +46,41 @@ Tokens live in `app/globals.css` (`@theme`). Tailwind v4 reads only that. Token 
 - Body text ≥ 4.5:1, large text and UI boundaries ≥ 3:1. Measure; do not eyeball.
 - **Never put `text-ink`, `text-white` or `text-on-dark` on a gold fill.** Gold and madder fills take `text-on-gold`.
 - **Text over art always sits on a scrim** (`indigo-night` gradient at ≥ 0.75 alpha behind the text) or a solid/blurred chip. Never bare, however dark the painting looks.
-- No light surfaces. If you find `bg-white`, a light hex, or a pale tint under dark text, it is a leftover: convert it.
+- Never signal state with a coloured left edge or a half gradient on a card or notification. Use an even surface.
+
+### Two themes
+
+- The theme follows the device until the reader picks one (`stores/themeStore.ts`, `ThemeButton`). `SET_THEME` in `app/layout.tsx` applies it before first paint.
+- **Night glows, day is print.** By day nothing fades, blurs or shines: solid ground, clean edges, thin ink lines. Use the `light:` variant to remove a scrim, blur or glow; `--glow` (1 or 0) scales one inside a shadow.
+- **Never wash a painting with a pale scrim.** By day either put the words on solid ground beside the picture (`Stage`, `EmpireHero`), or wrap picture and words in `.over-art`, which keeps the night palette in both themes (`AuthCard`, `ProsePage`, `StatusBand`).
+- The map mixes its two looks in `worldShaders.ts` with `uDay`. Lands outside the stories are left as bare paper; the fade is wide on purpose so it never reads as a border.
 
 ## Type
 
 - **Rozha One** (`font-title`, `text-title`, `text-display-1`, `text-display-2`): the lockup face. Empire names, story titles on title cards, page heroes. One weight (400); never fake-bold it. Indian Type Foundry.
 - **Eczar** (`font-display`): section and card titles (`text-display-3` and below), and **story prose in the reader**.
 - **Mukta** (`font-sans`): interface, body copy, labels.
-- `hud-label`: 13px tracked uppercase Mukta for **metadata only** (counters like `05 / 18`, era, years, "Chapter 3"). Never a sentence longer than ~8 words, never body copy, at most one or two per view.
+- `hud-label`: 0.95rem semibold Mukta in sentence case, for **metadata only** (years, page counts). Never a small label above a heading that repeats it.
 
 ### Readability (hard requirements)
 
 - Body copy is **17px** with line-height 1.55–1.7. Secondary text ≥ **15px**. 13–14px is for metadata. Nothing smaller than 13px.
 - Prose measure **≤ 70 characters**.
-- Reader prose: Eczar, 18–22px, line-height 1.65–1.8, 68ch (`.reader-story-prose`; keep it). The reader keeps its own light and paper themes; the reader's reading surface is not forced dark.
-- Sentence case everywhere except `hud-label`. No "→" glued onto button text.
+- Reader prose starts in Eczar at 68ch (`.reader-story-prose`; keep it). The reader chooses size, line height, letter spacing, page colour (including high contrast) and letter shapes (Eczar, Atkinson Hyperlegible or Lexend) in `ReaderSettings`, with a live sample. All sizes are in rem.
+- Reading aids: **Listen** (`hooks/useReadAloud.ts`) reads with the device's voice and marks the sentence and word; the **line guide** (`ReadingGuide.tsx`); **Keep pages still** turns off page and room motion. Reader controls never fade out.
+- Sentence case everywhere. No "→" glued onto button text.
 
 ## Layout
 
 - **Supported canvas: 360px phones to 2560px monitors**, plus short landscape phones (about 740×360). No horizontal scroll, touch targets ≥ 44px, and wide screens are filled (art scales up, rails show more tiles, grids add columns).
 - Width: `page-shell` with `px-4 sm:px-6` inside it. Breakpoints: Tailwind defaults plus `3xl` (1800px) and `4xl` (2400px).
 - The navbar is sticky, 4rem tall and translucent. A stage that should run under it starts with `-mt-16` and pads its own content down.
-- **Stage anatomy** (copy `EmpireStage`): art layer → left-side scrim + floor scrim + vignette → empire-colour glow → content at the lower left (`hud-label` line, title, one-line description, primary action) → optional rail. Wrap in `film-grain`.
-- **Rails, not walls of cards.** Collections that browse sideways (empires, featured stories, chapters) are horizontal rails with scroll-snap; the selected or hovered tile gets `shadow-select`. Long lists a reader scans (all 20 stories) may stay a grid.
+- **Wide screens and laptops read a book.** From 70rem × 36rem the reader is `BookSpread`: facing pages set with CSS columns, never a scrollbar, art filling the left page, a leaf that turns. Type grows with the book so the measure holds. Smaller screens, and readers who choose "Scrolling page", get `PageView`.
 
 ## Shape and surface
 
-- Radius: **card** 20px (`rounded-[var(--radius-card)]`) > tile 14px (`rounded-[0.875rem]`) > **control** 12px > **chip** full. The old `arch` shape is retired from new work.
-- Art tiles are **16:10 landscape** (key-art framing), with a bottom scrim when text overlays them.
+- Radius: **card** 20px (`rounded-[var(--radius-card)]`) > tile 14px (`rounded-[0.875rem]`) > **control** 12px > **chip** full. Arches belong to the library doors only.
+- **Story art is painted 3:4 portrait.** Show it 3:4 or filling a page; if a crop is unavoidable use `object-[50%_25%]` so nobody loses their head. Empire paintings are landscape.
 - Resting surfaces: `bg-paper border border-line`, or on art `bg-indigo-night/45 backdrop-blur-sm border border-white/15`. Shadows: `shadow-lift` (hover), `shadow-float` (menus, dialogs), `shadow-select` (the gold halo on the one selected thing).
 - `blockprint-edge` is retired; remove it where you touch it.
 
@@ -67,22 +88,34 @@ Tokens live in `app/globals.css` (`@theme`). Tailwind v4 reads only that. Token 
 
 | Pattern | File |
 |---|---|
-| Home stage (reference set-piece) | `components/home/EmpireStage.tsx` |
+| Home: map, time, dive | `components/home/Voyage.tsx`, `TimeLoom.tsx`, `components/world/` |
+| Transition between screens | `components/fx/TravelVeil.tsx`, `stores/travelStore.ts` |
+| Open book, its room and page arc | `components/reader/BookSpread.tsx`, `ReadingRoom.tsx`, `HourArc.tsx` |
+| Story arc | `components/stories/StoryArc.tsx` |
+| Empire emblems, lamp and tool glyphs | `components/icons/` |
+| Page turn | `components/reader/PageLeaf.tsx` |
+| Theme | `stores/themeStore.ts`, `components/layout/ThemeButton.tsx` |
+| App icon | `components/brand/BrandMark.tsx` (copies: `app/icon.svg`, `app/favicon.ico/route.ts`, `app/apple-icon.png`, `public/icons/`) |
+| Capitals, weather, map projection | `lib/geo.ts` |
 | WebGL key art, tile tilt | `components/fx/` |
 | Buttons | `components/ui/button.tsx` |
 | Navbar / Footer | `components/layout/` |
-| Empire tile | `components/empires/EmpireCard.tsx` |
-| Story tile | `components/stories/StoryCard.tsx` |
+| Empire doorway | `components/empires/EmpireCard.tsx` |
+| Story tile (profile shelf) | `components/stories/StoryCard.tsx` |
 | Era and year helpers | `lib/empires.ts` |
 | Story helpers (`pageTotal`, `storyCover`) | `lib/stories.ts` |
 
 Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it starts or resumes reading), `outline` (translucent, for secondary actions on any ground), `outline-dark` (on art, add `bg-indigo-night/45 backdrop-blur-sm`), `ghost`/`ghost-dark` (icon buttons in toolbars and menu rows only), `danger`, `link`. Sizes `sm` 36px, `md` 44px, `lg` 56px.
 
+**Icons.** The brand mark is an open book under a lamp flame in a temple doorway. Toolbar and nav glyphs come from `components/icons/Glyphs.tsx` (24px grid, 1.75 stroke, one solid part); lucide is only for everyday controls such as close, search and chevrons.
+
 ## Imagery
 
 - Empire art: `/images/empires/*.jpg`, **1280×720**. Full-bleed is an upscale, so always pair it with scrims and `film-grain`; use `object-[center_35%]` unless a painting needs another crop.
+- **Covers in the arc and on tiles** go through `StoryCover`, which uses small WebP copies in `public/images/covers`. After publishing stories, run `node scripts/make-covers.mjs --api <backend>` before deploying; without it a new cover still shows, but slowly the first time.
 - Story art is large (about 3 MB PNGs from the backend, or local files under `/images/stories/`). **In tiles and cards, always render it through `next/image`** with an accurate `sizes` so it is resized. `next/image` throws on hosts outside `next.config.ts` `remotePatterns`, so pass `unoptimized={!canOptimiseImage(src)}` (`lib/stories.ts`). The one exception is full-page art inside the reader, which may be a plain `<img>` because it can come from a local backend over http.
-- **WebGL key art:** `components/fx/KeyArtCanvas.tsx` (three.js) adds a noise dissolve between paintings, pointer parallax, drifting light, grain and embers. It is an enhancement layer only: keep the `next/image` underneath, place the canvas above it and below the scrims, and pass `focus` to match the image's `object-position`. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
+- **WebGL key art:** `components/fx/KeyArtCanvas.tsx` relights a painting: the pointer is a lamp, brush strokes catch it, and `weather` adds embers, rain or petals from `lib/geo.ts`. `soft` and `grade` turn it into the reading room. It is an enhancement layer only: keep the `next/image` underneath and the scrims above. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
+- **The map** (`World3D`) is real NASA relief baked into `public/images/world/relief.webp` (red height, green distance from the coast, blue rivers). Rivers are approximate and there are no borders: do not add any. Without WebGL it falls back to a flat map with the same buttons.
 - **3D tilt:** art tiles that link somewhere spread `useTilt()` (`components/fx/useTilt.ts`) on their root, with `transform` in the tile's transition list.
 - Never show `nameNative`; the data is unreliable.
 
@@ -92,11 +125,13 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - **Content is never gated behind animation.** Anything that starts from `opacity: 0` must be a CSS animation with `both` fill or have `initial={false}`, so it is visible if JS or animation fails. No scroll-triggered reveals that hide content.
 - Anything that moves on its own for more than 5 seconds has a pause control (see the stage).
 - `prefers-reduced-motion` is honoured globally and by `useReducedMotion()`: no push-in, no auto-advance, instant cross-fades.
+- A page turns from its lifted corner: the crease, the mirrored back and the shading are computed per frame in `PageLeaf`, 900ms, and going back plays it in reverse.
 - Hover on a tile: lift or `shadow-select`, image scale ≤ 1.04. No wiggle, no bounce.
+- **Sound is off until asked for** (`SoundButton`): a tanpura drone, plucks and page rustle, synthesised in `lib/sound.ts`. A gamepad works as arrow keys and Enter (`GamepadKeys`).
 
 ## Voice
 
-Plain, specific, sentence case, written for a 13-year-old without talking down. Buttons say what happens ("Enter the Gupta Empire", "Continue from page 4", "Sign in to read"). Empty and error states say what happened and what to do next. No "Oops!", no exclamation marks, no mascot chatter. The owl (`StoryOwl`) lives only inside the reader's Q&A.
+Plain, specific, sentence case, written for a 13-year-old without talking down. Buttons say what happens ("Fly to Madurai", "Continue from page 4", "Sign in to read"). Empty and error states say what happened and what to do next. No "Oops!", no exclamation marks, no mascot chatter. The owl (`StoryOwl`) lives only inside the reader's Q&A.
 
 ## Verifying UI work
 

@@ -1,12 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { useTilt } from "@/components/fx/useTilt";
 import { Check, Clock, Lock } from "lucide-react";
 import type { Story } from "@/types";
-import { pageTotal, storyCover, type StoryStatus, canOptimiseImage } from "@/lib/stories";
+import { StoryCover } from "@/components/stories/StoryCover";
+import { pageTotal, storyCover, type StoryStatus } from "@/lib/stories";
 
 /** Default `sizes` for the empire page's chapter grid (1 → 2 → 3 → 4 → 5 columns). */
 const GRID_SIZES =
@@ -74,29 +74,26 @@ export function StoryCard({
           {story.title?.[0]?.toUpperCase()}
         </span>
         {showCover && cover ? (
-          <Image
+          <StoryCover
             src={cover}
-            alt=""
-            fill
             sizes={sizes}
-            unoptimized={!canOptimiseImage(cover)}
             onError={() => setFailedSrc(cover)}
-            className="object-cover transition-transform duration-700 ease-page group-hover:scale-[1.04] group-focus-visible:scale-[1.04]"
+            className="object-cover object-[50%_25%] transition-transform duration-700 ease-page group-hover:scale-[1.04] group-focus-visible:scale-[1.04]"
           />
         ) : null}
-        <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,6,8,0.55)_0%,transparent_32%,transparent_62%,rgba(6,6,8,0.7)_100%)]" aria-hidden />
+        <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,10,31,0.55)_0%,transparent_32%,transparent_62%,rgba(7,10,31,0.7)_100%)]" aria-hidden />
 
         <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           {chapter ? (
-            <span className="hud-label rounded-full border border-white/15 bg-indigo-night/60 px-3 py-1.5 tabular-nums text-on-dark backdrop-blur-sm">
+            <span className="hud-label rounded-full border border-tint/15 bg-indigo-night/60 px-3 py-1.5 tabular-nums text-on-dark backdrop-blur-sm">
               {String(chapter).padStart(2, "0")}
             </span>
           ) : (
             <span />
           )}
           {finished ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-indigo-night/60 px-2.5 py-1 text-sm font-semibold text-on-dark backdrop-blur-sm">
-              <Check className="size-4 text-turmeric" strokeWidth={3} aria-hidden />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-tint/15 bg-indigo-night/60 px-2.5 py-1 text-sm font-semibold text-on-dark backdrop-blur-sm">
+              <Check className="size-4 text-gold-ink" strokeWidth={3} aria-hidden />
               Read
             </span>
           ) : null}
@@ -104,7 +101,7 @@ export function StoryCard({
 
         {reading ? (
           <div
-            className="absolute inset-x-0 bottom-0 h-1.5 bg-white/20"
+            className="absolute inset-x-0 bottom-0 h-1.5 bg-tint/20"
             role="progressbar"
             aria-label={`${story.title}: ${percent}% read`}
             aria-valuenow={percent}
@@ -126,7 +123,7 @@ export function StoryCard({
 
         <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-4 text-sm text-ink-soft">
           {reading ? (
-            <span className="font-semibold text-turmeric">
+            <span className="font-semibold text-gold-ink">
               Page {current} of {pages}
             </span>
           ) : null}

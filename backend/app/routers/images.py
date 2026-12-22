@@ -30,6 +30,6 @@ async def get_story_image(
         content=data,
         media_type=content_type,
         headers={
-            "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
+            "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000"
         },
     )

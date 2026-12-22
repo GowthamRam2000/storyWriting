@@ -42,8 +42,8 @@ export function ConsentPanel({
   if (loading) {
     return (
       <div className="space-y-2.5" aria-busy="true" aria-label="Loading consent details">
-        <div className="h-4 w-48 rounded-full bg-white/10" />
-        <div className="h-4 w-64 max-w-full rounded-full bg-white/10" />
+        <div className="h-4 w-48 rounded-full bg-tint/10" />
+        <div className="h-4 w-64 max-w-full rounded-full bg-tint/10" />
       </div>
     );
   }
@@ -180,7 +180,7 @@ export function ConsentPanel({
             : "I confirm that I am 18 or older and agree to the Terms and Privacy Policy."}
         </CheckboxField>
 
-        <Button type="submit" variant="outline" disabled={saving} className="focus-visible:outline-turmeric">
+        <Button type="submit" variant="outline" disabled={saving} className="focus-visible:outline-gold-ink">
           {saving ? <Loader2 className="size-4 animate-spin" aria-hidden /> : null}
           Save consent details
         </Button>

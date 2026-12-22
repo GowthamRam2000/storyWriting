@@ -1,0 +1,916 @@
+# L4 INDEX — Ahom Kingdom Batch (20 Stories, 1228–1826 CE, Assam / Brahmaputra Valley)
+# Writers MUST expand these entries verbatim; never invent premises or swap names.
+
+empire_id: ahom-kingdom
+target_age: 14
+pages_per_story: 7-8
+words_per_page: { min: 620, max: 820 }
+authored_by_pipeline: agy-gemini-carbon-index-and-prose
+quality_bar: mysore-chera-rashtrakuta-mughal-peer
+fact_sheet: scripts/empire_fact_sheets/ahom-kingdom.yaml
+
+sensitivity_and_era_law: >-
+  Set across the pre-colonial Tai-Ahom Kingdom in the Brahmaputra valley (1228–1826 CE:
+  Charaideo, Garhgaon, Rangpur, Saraighat, Majuli, Sarthebari, Namdang, foothill duars;
+  reigning Swargadeos remain off-stage or referenced strictly by office title Swargadeo).
+  Zero communal hostility; organic synthesis of Tai-Ahom statecraft, paik khel service,
+  Vaishnavite satra/namghar culture, and hill-valley duar barter. Strictly forbid tea/chai,
+  potato, chili, tomato, coffee, goose-feather quills, and Victorian English weekday clichés.
+
+axis_uniqueness_rule: >-
+  Every story below has a distinct (conflict_engine, protagonist_role, moral_shape)
+  triple across 20 different Assamese crafts, ecologies, and paik institutions. None runs
+  the retired "corrupt broker -> public technical demo -> costless win" formula, and every
+  ending passes the Ending Test (lasting_cost physically visible, zero warm-token consolation).
+
+axis_table:
+  - "01 | patron pressure to scrape one stockade-loss line off damp sanchi bark | sanchi-pat bark curer & mahi ink girl    | leaving true line unscraped forfeits patron rice and outer drying racks"
+  - "02 | elder brother's hidden resin-plugged fire-crack in hollong war-boat   | Pandu naosaliya hull-charer & oar boy    | driving awl through brother's patch saves crew and puts both on unpaid timber"
+  - "03 | protagonist secretly feeds wet soalu leaves to fatten muga cocoons    | outdoor som-grove pellet-bow & tray girl | protagonist caused the flacherie; owning up saves cousin and downgrades silk"
+  - "04 | fourth paik got-mate faking sickness during emergency dike call-up    | underage plough-boy taking father's turn | reporting malingerer saves half nursery and severs three-generation neighbours"
+  - "05 | stale duck eggs & short sticky rice stretched in Rangpur karhal mortar| women's shell-lime & black-gram beater   | spading open own gang's chalky trough saves arch and docks gang's month salt"
+  - "06 | veteran bell-metal ojah's hidden deafness missing bronze cooling ring | Sarthebari twin-bellows & quench boy     | over-firing to help deaf uncle cracks xorai rim and steps uncle off hammer"
+  - "07 | false pass-toll rumour stampeded to corner Naga bamboo-tube brine salt| foothill duar barter-weigher girl        | speaking true toll-count aloud frees hill carrier and costs father's cart loan"
+  - "08 | mud paste hiding festering noose-gall on young makhna for bounty      | forest hatishal rope-greaser & grass boy | cutting tight neck-tie onto slack hobbles saves bull and loses sister's plot"
+  - "09 | rapid Brahmaputra bank-caving forcing early opening of pot clamp-kiln | Majuli wheel-less clay-beater girl       | drawing kiln early saves pots from river; 40 under-fired jars weep & lose berth"
+  - "10 | scrap-iron slag welded into hengdang sword spines after spoiled bloom | Charaideo bamboo-piston bellows boy      | refusing shallow bend-peg bends flawed blades safely and loses front forge"
+  - "11 | partisan skimping on rival actor's rattan mask-pin for Bhaona night   | split-bamboo & hengul mask-weaver boy    | protagonist's favouritism jams beak mid-play; quietly demoted to floor mats"
+  - "12 | white-ant gallery inside three-week-hauled nahor beam for maidam vault| Charaideo timber-sounder & earth rammer  | boring core exposes termites and sentences 20 exhausted men to 12 unpaid days"
+  - "13 | mother's debt-deal allowing zero-gap fry screen across beel spawn cut | kaibarta cast-net sinker-wrapper girl    | midnight knife frees roe-heavy rohu shoal; canoe impounded all summer"
+  - "14 | river-soaked black pepper bales flash-dried to pass Kaliabor customs  | Dhansiri bamboo-raft steersman boy       | splitting damp peppercorn saves landing mark and leaves mother's roof unthatched"
+  - "15 | beloved clerk-uncle waving contraband beeswax-weighted brass spouts   | Hadira Chowki hold-sounding boy          | placing heavy ewer on scale as rule requires demotes uncle to half-ration sweep"
+  - "16 | starving neighbour begging pure sali seed-topas vs weedy peddler seed | stilted-bhoral seed-paddy winnower girl  | locking pure seed and giving own eating-rice leaves 60 lean gruel days & chill"
+  - "17 | protagonist's secret squall flight breaking royal hawk's primary quill| sen-choa hawk-mews lure & bell boy       | admitting overnight vinegar-pin splice spares hawk and earns rattan & rat-shed"
+  - "18 | sunken cannon carriage snag left below low-water ferry track for speed| free-breath dubaru river-diver boy       | clearing submerged iron trunnion misses sunset barge, forfeits silver & hearing"
+  - "19 | stripping all swarming brood-lac off host kusum trees for dye weight  | Kopili forest lac-scraper & vat girl     | tying 12 brood-twigs high saves two-year colony, loses buffalo & hearth seat"
+  - "20 | shallow clay pier footing subsiding half a finger on Namdang bridge   | bamboo water-trough level tender boy     | brimming water-trough proves tilt; bridge saved while mother's cook-shed lost"
+
+name_map_note: >-
+  All 20 protagonist tokens and 80 supporting_names tokens (100 total) are single-word
+  personal names, globally unique across the entire 20-story pack. Titles and kinship
+  words (Bora, Saikia, Hazarika, Barua, Ojah, Deuta, Aai, Koka, Aaita, Khura, Baideo,
+  Kokai) may accompany names in dialogue/narration, never inside supporting_names.
+
+stories:
+  - file: 01_the_unscraped_sanchi_leaf.json
+    id: ahom-the-unscraped-sanchi-leaf
+    title: The Unscraped Sanchi Leaf
+    subtitle: One unguarded river bend inked in black mahi costs the winter paddy basket
+    summary: >-
+      In a chronicler's compound outside Garhgaon, fourteen-year-old bark-curer Junmoni is pressed
+      to scrape five damaging words off her grandfather's buranji leaf before royal sealing.
+    protagonist: Junmoni
+    supporting_names: [Bhuban, Sewali, Ratneswar, Maniram]
+    setting: a raised bamboo-and-timber likhakar (royal buranji chronicler) compound near Garhgaon during Kati (October) post-monsoon drying weather, 1664
+    central_object: a yellow harital-sized sanchi-pat (agarwood bark) folio inked in iron-free herbal mahi and bound between red-lacquered wooden kori-pat covers
+    stakes: court clerk Ratneswar promises two full baskets of winter joha paddy and renewal of elderly Bhuban's outer bark-seasoning grant if one clause naming his brother-in-law's deserted stockade bend disappears before tomorrow's archive chest closes; scraping cured sanchi bark falsifies an unalterable royal chronicle
+    conflict_engine: historical candour in a sacred royal buranji colliding with a frail scholar-household's dependence on a court clerk's grain patronage
+    protagonist_role: fourteen-year-old sanchi-bark scraper, cowrie-burnisher, and herbal mahi ink-boiler
+    moral_shape: terrified of winter hunger as Grandfather Bhuban's eyesight dims, Aunt Sewali persuades Junmoni to lift the tied bundle at midnight with a horn scraper and wet gourd-pulp; testing an offcut first, Junmoni sees that mahi soaked through harital leaves a ghostly bruised scar no re-burnishing hides without turning truth into visible forgery — she re-ties the unscraped leaf intact, losing Ratneswar's grain and watching rival scribe Maniram claim their outer drying racks
+    opening_mode: tactile craft friction — Junmoni rubs a smooth river cowrie hard across a strip of boiled, dew-bleached sanchi bark until the pale grain gleams tight enough to hold herbal ink without feathering
+    story_shape: four crisp Kati days from bark-polishing morning to the afternoon Maniram's boy carries away their outer bamboo racks
+    climax_mode: at morning witness reading before the royal gandhi chest seals, Ratneswar leans calm expecting a smoothed phrase, hears Bhuban recite the exact unguarded stockade bend off the untouched folio, and closes his tally-book without signing Bhuban's winter paddy warrant
+    resolution_mode: Ratneswar makes zero open threat — he simply reassigns the royal raw-bark allotment and outer seasoning frames to younger scribe Maniram down the lane while Sewali divides their remaining coarse red paddy into half-measures
+    ending_register: intact chronicle sealed away in wood, half-bare courtyard under the elephant-apple tree
+    character_arc: from thinking five quiet words on bark weigh less than a household's winter rice to understanding why buranji ink is brewed without iron so neither rust nor patron can eat it out
+    dialogue_friction: Ratneswar smoothly insists a night fog made the stockade loss nobody's fault and needs no name; Sewali fiercely refuses to let seventy-year-old Bhuban starve for dead river-mud; Bhuban refuses even to discuss court favours inside his writing verandah
+    lasting_cost: >-
+      Ratneswar cancels the winter joha-paddy warrant and transfers the royal raw-bark
+      allocation plus three outer bamboo seasoning frames to Maniram's yard; Sewali and
+      Junmoni drop back to scraping cheap horoscope bark-slips for village astrologers on half-meals.
+    ending_signature: >-
+      Under the ou-tenga tree Maniram's apprentice unties the three seasoned bamboo drying-racks
+      off their posts while indoors Bhuban pours two half-measures of coarse red rice into the clay pot and slides the wooden latch home.
+    period_anchors:
+      - Ahom buranji historical chronicles prepared on peeled, boiled, dew-cured sanchi (Aquilaria agallocha) bark burnished with cowrie and sized with yellow harital (orpiment)
+      - enduring non-corrosive herbal black mahi ink brewed in earthen pots from silikha (myrobalan), keharaj, soot, and cow-urine/dew, written with a bamboo/fern likhani pen
+      - post-1663 Garhgaon court audits recording commander conduct along Brahmaputra stockades without flattery
+    genre_tags: [historical-fiction, ahom, teen, buranji-chronicles]
+    pages:
+      - { number: 1, beat: "Morning bark-burnishing under the chang-ghar eaves: Bhuban dictates the Brahmaputra stockade entry onto cured sanchi-pat while Ratneswar visits offering winter joha paddy if one kinsman's name is omitted." }
+      - { number: 2, beat: "Bhuban refuses flatly and inks the exact bend and commander post; at the kitchen hearth Sewali shows Junmoni the nearly empty woven duli rice-bin and begs her to scrape five words before dawn." }
+      - { number: 3, beat: "Afternoon ink-boiling over slow embers: Bhuban teaches Junmoni why iron vitriol is banned from buranji mahi — because iron eats bark in fifty rains whereas true mahi outlives kings." }
+      - { number: 4, beat: "Third-watch midnight test: Junmoni unties the red braid on Folio Seven, tests horn-scraping and yellow harital re-sizing on a waste strip, and sees the unmistakable bruised scar forgery leaves in living bark." }
+      - { number: 5, beat: "Dawn confrontation at the water-steps where Sewali asks if the line is gone; Junmoni admits she retied the folio untouched, and Sewali turns silent back to the loom before court runners arrive." }
+      - { number: 6, beat: "Morning archive collation: Folio Seven is read and locked unaltered inside the wooden royal chest; Ratneswar politely withholds the paddy tally-slip and awards next quarter's bark quota to Maniram." }
+      - { number: 7, beat: "Quiet afternoon fallout: Maniram's boy carries the three outer bamboo drying-racks out the gate while Sewali measures half-cup coarse red paddy without speaking to Junmoni." }
+
+  - file: 02_four_oars_at_pandu.json
+    id: ahom-four-oars-at-pandu
+    title: Four Oars at Pandu
+    subtitle: Black dammar resin hides a fire-split prow until an awl goes through it
+    summary: >-
+      In the misty Pandu war-boat yard before Saraighat, fourteen-year-old Dambaru uncovers a brittle
+      hull split his exhausted elder brother plugged with black resin to clear their winter quota.
+    protagonist: Dambaru
+    supporting_names: [Kalia, Rupahi, Gajen, Haladhar]
+    setting: a frantic naosaliya royal war-boat construction spit behind the earthen ramparts at Pandu near Saraighat on the Brahmaputra, Puh (December) 1670
+    central_object: a fifty-foot single-trunk hollong-wood bachari war-boat fire-spread over wet straw and an iron caulking-awl poised over a resin-masked bow split
+    stakes: passing Boat Twelve at dawn float-muster frees twenty-year-old Kalia and Dambaru for paid river-patrol rations and sends four measures of salt home to widowed sister-in-law Rupahi; sending a fire-cracked prow out carrying a bronze swivel-gun guarantees the bow splits open under first recoil in mid-river
+    conflict_engine: war-mobilization quota exhaustion colliding with sibling loyalty when a hidden defect endangers forty oarsmen
+    protagonist_role: fourteen-year-old dugout hull-charer, wet-chaff fire tender, and nahor-wood oar-balancer
+    moral_shape: Kalia over-wedged the heated hollong thwarts at midnight after three sleepless shifts and sealed the resulting cross-grain split with black dhuna dammar resin and charcoal dust; discovering the seep under dawn ballast stones, Dambaru refuses Kalia's plea to bail quietly till muster passes and drives his iron testing-awl clean through the resin seam before master-boatwright Gajen — condemning both brothers to forty unpaid winter days felling replacement timber in the malarial Garo-foothill forest
+    opening_mode: smoky riverside heat — Dambaru rakes glowing rice-husk embers along the upturned belly of a hollowed hollong log while cold Brahmaputra fog drips off his woven japi hat
+    story_shape: three fog-bound Puh days from final hull-widening to marching south with felling axes while Haladhar's crew rows out
+    climax_mode: with Boat Twelve floating trim at the Pandu stake and Gajen reaching out his chalk-stick to mark the prow passed, Dambaru steps onto the forward thwart where the swivel-gun socket sits and pushes his iron awl wrist-deep through Kalia's black dhuna patch
+    resolution_mode: Gajen neither praises Dambaru nor whips Kalia in wartime — he marks Boat Twelve down to static shore-pontoon duty, puts rival crewman Haladhar onto the paid patrol roster, and sends both brothers upriver under axe-guard to cut a replacement trunk unpaid
+    ending_register: iron axes shouldered into cold hill-fog while forty oars strike river rhythm behind them
+    character_arc: from covering his older brother's exhausted shortcuts out of family gratitude to accepting shared punishment rather than send forty men out behind a rotten gun-mount
+    dialogue_friction: Kalia swears two iron staples added secretly next week in camp will hold the bow together; Rupahi begs both boys at the cook-shed not to forfeit patrol salt before Magh; Gajen refuses any half-credit on a hull that cannot bear bow-swivel recoil
+    lasting_cost: >-
+      Kalia loses his frontline oarsman stipend and patrol salt share; Haladhar takes their
+      berth while both brothers march forty unpaid winter days into the south hill-forests
+      hewing green hollong logs on bare boiled-rice rations, leaving Rupahi husking neighbours' paddy for salt.
+    ending_signature: >-
+      At the forest trail-head Dambaru shifts the heavy iron felling-axe onto his raw collarbone
+      two paces behind Kalia's silent back while down through the river mist Haladhar's steering-drum beats out across open water.
+    period_anchors:
+      - Ahom naosaliya boatyards hollowing and fire-widening single-trunk hollong and chambal logs into agile bachari war-boats before the 1671 Battle of Saraighat
+      - sealing dugout seams with boiled black dhuna (dammar resin), mustard oil, and pounded charcoal
+      - bow-mounted light bronze/iron swivel guns requiring solid cross-grain prow timber against recoil
+    genre_tags: [historical-fiction, ahom, teen, river-navy]
+    pages:
+      - { number: 1, beat: "Smoky dawn on the Pandu boat-spit: Gajen warns every crew that hulls failing tomorrow's gun-thwart float check forfeit patrol salt and draw unpaid hill-felling duty." }
+      - { number: 2, beat: "Evening steaming shift: Rupahi brings roasted rice-flake jalpan and admits their salt-bamboo tube is dry; exhausted Kalia sends Dambaru to sleep two hours while driving the final bow-spreader crossbeam." }
+      - { number: 3, beat: "Predawn trim check in slack creek water: Dambaru smells fresh piney dhuna under fresh soot beneath the forward gun-socket and feels cold river water weeping slow around a hairline cross-crack." }
+      - { number: 4, beat: "Reed-bank confrontation: Kalia admits the midnight loud crack when the wedge slipped and begs Dambaru to keep his palm over the bilge-scoop through Gajen's ten-minute float inspection." }
+      - { number: 5, beat: "Loading ballast stones to simulate the three-maund bow cannon: under nose-weight the hidden crack widens half a fingernail below waterline while Haladhar's sound boat passes cleanly next berth." }
+      - { number: 6, beat: "Gajen boards Boat Twelve with white pass-chalk raised; Kalia stares straight ahead on his oar; Dambaru kneels by the gun-post and drives his iron testing-awl straight through the fake resin rib." }
+      - { number: 7, beat: "Boat Twelve stripped to shore-bridge float; Rupahi ties plain dry rice in two banana-leaf bundles without tears; Kalia and Dambaru march into hill-fog with felling-axes as patrol drums fade." }
+
+  - file: 03_gold_thread_on_the_som_bough.json
+    id: ahom-gold-thread-on-the-som-bough
+    title: Gold Thread on the Som Bough
+    subtitle: Lush creek leaves fatten the fifth-stage worms and rot the golden reel
+    summary: >-
+      Hoping to beat a yarn-broker's harsh scale, thirteen-year-old muga watcher Mainao secretly
+      switches three trees of mature silkworms onto lush marsh foliage — ruining half the golden reel.
+    protagonist: Mainao
+    supporting_names: [Dalimi, Bhaben, Lakhimi, Nagen]
+    setting: an outdoor som-tree muga silkworm rearing grove (*somoni*) beside a raised bamboo stilt-house outside Sivasagar, Jeth (May) pre-monsoon heat, 1732
+    central_object: dry banana-leaf cocooning bundles (*jaloni*) holding damp, dark-spotted golden muga cocoons and a clay reeling-basin steaming with alkaline kolakhar ash-water
+    stakes: delivering twelve clean tolas of unbroken sun-gold muga warp thread clears Aunt Dalimi's loom-tax to broker Nagen and leaves enough golden yarn for Mainao's first festive riha cloth; broken-filament spotted cocoons drop to quarter-price coarse hand-spun waste
+    conflict_engine: protagonist's own impatient biological shortcut — Mainao is the culprit whose secret night feeding sickens the prime brood
+    protagonist_role: thirteen-year-old clay-pellet bow (*dhunuri*) bird-guard and bamboo worm-transfer tray tender
+    moral_shape: tired of Nagen mocking their small upland som-fed cocoons, Mainao secretly grafts bundles of juicy creek-bank soalu leaves onto three ripening trees over two nights to swell cocoon weight; when forty percent of those cocoons stain brown from gut-flux and snap repeatedly on older sister Lakhimi's reeling-spindle while Dalimi blames cousin Bhaben's night-watch dew tarp, Mainao brings out the stripped soalu stems from the ditch, saving Bhaben's share and forfeiting her own riha warp for two years
+    opening_mode: outdoor vigilance — Mainao snaps a sun-baked mud pellet from her split-bamboo bow to drive a drongo off Tree Four where three hundred translucent green muga caterpillars chew crisp som leaves
+    story_shape: nine sultry Jeth days from fifth-molt leaf scarcity to twisting dull waste floss by hand spindle
+    climax_mode: at the steaming kolakhar reeling-pot before broker Nagen, unbroken golden filament off Tree One snaps suddenly into gummy brown clumps the moment Lakhimi drops cocoons from Mainao's three fattened trees; as Dalimi turns furiously on Bhaben for letting rain wet the banana-leaf jaloni, Mainao lays the hidden creek-side soalu branches beside the ash-pot
+    resolution_mode: Nagen pays court warp-rate on only seven clean tolas and buys the ruined half at cheap coarse-floss rate, wiping out all surplus above tax; Dalimi spares Bhaben's meal-share and puts Mainao on boiled-cocoon waste carding all summer with zero riha loom-warp
+    ending_register: rough snapped waste-floss twisted across a bare knee while the main loom beams clean gold without her
+    character_arc: from mistaking plump wet weight for living strength to owning the ruin her secret shortcut brought onto another watcher's head
+    dialogue_friction: Dalimi warns early that soalu foliage builds big watery bodies fit only for early seed-stock, never crisp fifth-stage court filament; Bhaben angrily refuses to accept blame for wet banana leaves he tied dry; Nagen refuses to blend half-snapped single-throw thread into palace warp skeins
+    lasting_cost: >-
+      Half the Jeth harvest fails continuous reeling and sells as cheap hand-spun waste,
+      leaving zero surplus above Nagen's tax advance; Mainao forfeits her promised golden
+      riha cloth and spends the monsoon carding boiled waste-shells by hand instead of learning the throw-shuttle.
+    ending_signature: >-
+      Under the stilt-house floor while Lakhimi's shuttle clicks steady across bright pure warp
+      overhead, Mainao pulls grey-gold tangled waste-floss off a thorny boil-stick onto her wooden drop-spindle one short pinch at a time.
+    period_anchors:
+      - Upper Assam outdoor rearing of wild golden muga silkworms (Antheraea assamensis) on standing som trees guarded day and night with mud-pellet bamboo bows against birds and wasps
+      - distinct leaf properties of upland som (producing fine, strong golden filament) versus watery lowland soalu foliage and indoor dry banana-leaf jaloni cocoon frames
+      - degumming and reeling muga cocoons in simmering water softened with alkaline banana-peel ash (kolakhar) onto a wooden bhir spindle
+    genre_tags: [historical-fiction, ahom, teen, muga-silk]
+    pages:
+      - { number: 1, beat: "Hot Jeth morning in the somoni grove: pellet-bow guard against crows while upland som leaves thin out; broker Nagen warns light cocoons won't clear both tax advance and an extra riha length." }
+      - { number: 2, beat: "Dalimi forbids touching lush marsh soalu trees for fifth-stage worms; at dusk Mainao sees enormous fat leaves overhanging the creek and secretly feeds Tree Four, Five, and Six after dark." }
+      - { number: 3, beat: "Within two days the secret worms swell heavy and spin oversized cocoons inside Bhaben's dry banana-leaf jaloni frames; Mainao buries the stripped soalu twigs in mud and dreams of golden warp." }
+      - { number: 4, beat: "Fifth day indoor curing: faint sour damp smell rises from the three heavy jaloni bundles; Mainao spots dark rust-brown stains bleeding from inside twenty plump shells and hides them mid-basket." }
+      - { number: 5, beat: "Reeling morning over the kolakhar ash-pot: Tree One reels unbroken living gold; the first handful of oversized cocoons collapses into mushy snapping threads, and Dalimi accuses Bhaben of leaving roof-mats open." }
+      - { number: 6, beat: "Bhaben swears his thatch was bone-dry and prepares to walk off the farm; before Nagen's scale closes, Mainao fetches the buried creek-soalu branches and admits switching the fifth-stage feed." }
+      - { number: 7, beat: "Nagen takes the seven clean tolas against bare advance and discounts the rest as waste floss; Dalimi cancels Mainao's riha warp, and Mainao cards tangled waste shells beneath the stilt floor." }
+
+  - file: 04_the_fourth_shoulder_in_the_got.json
+    id: ahom-the-fourth-shoulder-in-the-got
+    title: The Fourth Shoulder in the Got
+    subtitle: One neighbour feigns flux by day and ploughs his high plot by moonlight
+    summary: >-
+      When flood-dike levy strikes their four-man paik unit with his father crippled, fourteen-year-old
+      Cheniram exposes a lifelong neighbour faking sickness — saving half their paddy and killing three generations of kinship.
+    protagonist: Cheniram
+    supporting_names: [Padumi, Dhaniram, Boloram, Tilak]
+    setting: a four-household paik got wet-rice hamlet beside a rising Dikhow river earthen embankment (*mathauri*), Ahar (June) monsoon onset, 1648
+    central_object: a notched split-bamboo paik service-tally stick and two heavy woven tokari mud-baskets on a bhaluka-bamboo shoulder yoke
+    stakes: under Ahom paik law each four-man got must keep one full pair of shoulders constantly on the royal flood-bund while the remaining mates transplant village paddy; with Tilak away hauling palace timber and father Dhaniram fever-lame, fourth partner Boloram's sudden "dysentery" forces fourteen-year-old Cheniram onto double bund-shifts while his own family's sali seedlings rot unplanted
+    conflict_engine: shared corvée burden inside a peasant paik got turning bitter when survival tempts one neighbour to cheat another's disabled roof
+    protagonist_role: fourteen-year-old plough-boy carrying underage substitute earth-baskets on the royal river dike
+    moral_shape: exhausted after three days heaving wet clay on the bund while their own nursery yellows, Cheniram slips home at fourth watch for dry bamboo bindings and catches "bedridden" Boloram briskly ploughing his own upland ridge behind muffled bullocks; refusing Boloram's panicked offer of two seed-baskets for silence, Cheniram brings local commander Bora's runner straight to the fresh hoof-tracks at dawn — forcing Boloram onto double penalty dike-turns so Cheniram gets five days home to plant half their field, while permanently severing two yards that shared plough-oxen and birth-fires for sixty years
+    opening_mode: mud and weight — Cheniram's bare heels skid down the rain-slick clay ramp of the Dikhow embankment under sixty seers of wet black silt while the overseer's bamboo gong beats double time
+    story_shape: seven rain-lashed Ahar days from emergency dike drum to planting thin seedlings alone without the shared bullock-yoke
+    climax_mode: standing ankle-deep in Boloram's freshly turned upland mud at first light with Boloram's mud-caked bullocks still steaming in the shed, Cheniram drops the offered basket of husked grain untouched onto the bund and points the Bora's clerk to the warm ploughshare
+    resolution_mode: Boloram is marched onto sixty days' penalty earthwork without pay; Boloram's wife pulls up the bamboo stepping-bridge connecting their two backyard ponds that very noon and recalls Boloram's half-ox from Dhaniram's single-animal plough pair
+    ending_register: one bullock unable to pull a heavy mud-plough alone, a boy dragging the wooden harrow with his own chest-rope
+    character_arc: from enduring unfair double labor to keep village peace to learning that enforcing fair law inside a small hamlet still costs the shared ox that pulls your own plough
+    dialogue_friction: Mother Padumi initially begs Cheniram not to accuse a got-brother without proof lest the Bora fine their whole unit; Boloram furiously claims a grown farmer's upland crop outweighs a lame man's late nursery; Dhaniram refuses to beg Boloram's wife for the shared second ox after the bridge comes up
+    lasting_cost: >-
+      Boloram's household pulls down the shared pond footbridge and withdraws their paired
+      plough-bullock permanently; owning only one ageing ox, Cheniram and Padumi miss planting
+      their lower twopuras before Ahar ends and harness Cheniram alongside the single beast to level the upper mud.
+    ending_signature: >-
+      Across the ditch where the split-bamboo footbridge used to rest stand two bare mud notches;
+      in the flooded upper bed Cheniram loops wet jute rope across his own bruised chest beside their lone bullock to drag the wooden teeth-harrow through heavy clay.
+    period_anchors:
+      - Ahom paik system organizing adult cultivators into four-man gots rotating three-month royal corvée (mul/dewal) while got-mates tilled the absent member's wet-rice land
+      - monsoon maintenance of critical earthen river embankments (mathauri/ali) under twenty-man Bora officers using woven bamboo tokari earth-baskets
+      - strict June–July (Ahar–Saon) transplanting window for sali wet-rice seedlings before nursery stalks grow woody
+    genre_tags: [historical-fiction, ahom, teen, paik-system]
+    pages:
+      - { number: 1, beat: "Rain-lashed Dikhow mathauri bund: Dhaniram's infected shin collapses on the mud ramp; Tilak is already away on timber duty, and fourth got-mate Boloram sends word he lies flat with bloody flux." }
+      - { number: 2, beat: "Fourteen-year-old Cheniram shoulders his father's bamboo yoke onto the bund to stop a default fine while Padumi watches their over-aged sali paddy seedlings turning yellow-tipped in the nursery bed." }
+      - { number: 3, beat: "Four brutal days of soaking clay-hauling under the Bora's measuring-rod; Cheniram's shoulders split raw while Boloram's yard stays shuttered behind high bamboo fencing." }
+      - { number: 4, beat: "Broken yoke-rope sends Cheniram creeping back down the back pond-path before cockcrow — catching 'dying' Boloram hale and Vigorous driving two muffled bullocks across his own high paddy strip by waning moon." }
+      - { number: 5, beat: "Hedge confrontation: Boloram blocks the stile, offers two baskets of clean grain and three days' stealth help next week if Cheniram stays quiet till Boloram's ridge is planted; Cheniram refuses." }
+      - { number: 6, beat: "Dawn inspection with the Bora's tally-runner: warm mud on the iron plough-tip and lathered bullock flanks expose the sham; Boloram is hauled off to double-shift breach work while Cheniram is released five days." }
+      - { number: 7, beat: "Back home the shared pond-plank is yanked out and the paired second bullock taken back; lower plot goes unplanted to weeds while Cheniram pulls half the harrow-bar in mud himself." }
+
+  - file: 05_duck_eggs_in_the_karhal.json
+    id: ahom-duck-eggs-in-the-karhal
+    title: Duck Eggs in the Karhal
+    subtitle: Short rice-gum and sun-rotted eggs leave seven-day brick mortar crumbling like chalk
+    summary: >-
+      Mixing organic shell-lime mortar for Rangpur's royal brickwork, fourteen-year-old Rupsikha
+      spades open her own aunt's compromised curing trough before a weak cornice arch is sealed.
+    protagonist: Rupsikha
+    supporting_names: [Jogeswar, Malati, Hemanta, Pitambar]
+    setting: the sunken stone-lined karhal organic-mortar curing pits beside rising flat-brick royal walls at Rangpur, Phagun (February) dry building season, 1704
+    central_object: a curing trough of creamy ita-karhal cement (burnt snail-shell lime, sticky bora-rice paste, black-gram mati-mah slime, gur, bel-fruit resin, and duck-egg albumen) and a seven-day test brick block
+    stakes: signing store-clerk Pitambar's full ration receipt for short-weight bora rice and foul cracked duck eggs keeps widowed Aunt Malati's six-woman beater crew on winter paddy pay; laying protein-starved karhal mortar into master-mason Jogeswar's corbelled brick cornice guarantees monsoon frost-spall and collapse
+    conflict_engine: storehouse supply-skimming trapping daily-paid women mortar-beaters between complicit silence and losing their winter trough-lease
+    protagonist_role: fourteen-year-old wooden-pestle black-gram mucilage beater and burnt snail-shell lime slaker
+    moral_shape: persuaded by Malati that extra wild jackfruit-sap and double beating will make up for Pitambar's stolen sticky-rice and spoiled duck eggs, Rupsikha helps cover Trough Three; seven days later, testing their hidden sample brick-pair behind the lime-kiln before junior mason Hemanta hoists Trough Three buckets onto the cornice scaffold, Rupsikha twists the bricks apart bare-handed — and drives an iron shovel into their own trough before Jogeswar's plumb-line crew, catching Pitambar's short stores while costing Malati's gang thirty days' docked paddy for signing the false receipt
+    opening_mode: rhythmic pounding and sting — white steam from slaking river-snail shells stings Rupsikha's wrists while six heavy sal-wood pestles thud in unison down the sticky black-gram trough
+    story_shape: nine dry Phagun days from short-measure store delivery to carrying plain river-sand baskets off the mortar roll
+    climax_mode: as Hemanta's hod-boys lower ropes to haul Trough Three's smooth-looking paste up to the gateway arch, Rupsikha steps onto the pit coping, snaps the seven-day test brick seam apart with two bare hands like dry biscuit before Ustad/Ojah Jogeswar, and dumps sour ash across their own mixed vat so none of it can be laid
+    resolution_mode: Jogeswar audits Pitambar's egg-baskets and bora-rice bins, marching Pitambar to the Barua's stocks; yet because Malati inked her thumb-cross onto Pitambar's full-delivery bamboo slip seven days earlier without reporting short measure, Jogeswar strips Malati's gang off skilled mortar-compounding onto half-ration raw brick-washing by the tank
+    ending_register: red brick-dust water chilling chapped shins while another women's crew beats fresh eggs in Trough Three
+    character_arc: from believing extra arm-sweat can cover an institutional short-weight lie to destroying her own week's labour rather than bury rotten cement inside a hundred-year wall
+    dialogue_friction: Pitambar threatens to hand Trough Three to the potter-lane widows the instant Malati questions his stinking egg-crates; Malati refuses to forfeit winter rice over three missing baskets of sticky paddy; Hemanta angrily resists halting his arch-course when his own masonry bonus rides on sunset closure
+    lasting_cost: >-
+      Malati's six-woman crew loses its skilled karhal-mixing berth and full paddy-and-salt
+      ration for the rest of the dry season, dropping to half-rate raw brick-scrubbing in cold
+      tank shallows while their week's unpaid Trough Three work is shovelled out as ditch fill.
+    ending_signature: >-
+      Knee-deep in red-stained tank shallows scrubbing kiln soot off flat bricks with coarse
+      coconut husk, Rupsikha hears the steady six-beat wooden pestle-chant rise from Trough Three under a new head-woman's call and does not look up the bank.
+    period_anchors:
+      - Ahom royal brick architecture under Swargadeo Rudra Singha at Rangpur using thin burnt flat bricks (chepta ita) bonded with legendary organic karhal mortar
+      - authentic karhal recipe combining burnt river-shell lime (chun), glutinous bora rice, black gram (mati-mah), cane jaggery (gur), wood-apple (bel) gum, and duck eggs cured in pits
+      - seven-day shear-and-ring curing tests used by master masons before lifting mortar batches to load-bearing arches
+    genre_tags: [historical-fiction, ahom, teen, masonry-craft]
+    pages:
+      - { number: 1, beat: "Slaking snail-shell lime at Rangpur pits: Pitambar delivers forty short-measure bora-rice seers and three crates of sun-sour marsh duck eggs, demanding Malati's thumb-notch for full count." }
+      - { number: 2, beat: "Malati signs rather than lose Trough Three to waiting widows; she and Rupsikha boil extra jackfruit latex and beat double shifts till midnight so the paste gleams thick as clotted cream." }
+      - { number: 3, beat: "Secret benchmark: Rupsikha bonds two flat chepta-ita bricks with a trowel of Trough Three paste behind the shell-kiln alongside Jogeswar's pure Trough One control pair." }
+      - { number: 4, beat: "Five days of rising red walls: Hemanta praises Trough Three's smooth buttery spread on low garden plinths and schedules Trough Three for tomorrow's high corbelled gatehouse arch." }
+      - { number: 5, beat: "Night six behind the kiln: Rupsikha strikes Jogeswar's control pair with an iron chisel and hears one solid bell-stone ring; she twists her own Trough Three pair and watches chalky lime shear loose bare-handed." }
+      - { number: 6, beat: "Predawn argument by the sleeping-shed: Malati begs Rupsikha to let Hemanta mix half Trough One into the buckets so nobody notices; Rupsikha knows a half-weak arch drops under Bhado rains." }
+      - { number: 7, beat: "First-drum scaffold hoist: Rupsikha snaps the cured test-bricks bare-handed before Jogeswar and spades hearth-ash across Trough Three; Pitambar's storeroom bins are seized short." }
+      - { number: 8, beat: "Clean judgment without mercy for the false receipt: Trough Three reassigned, week's tally struck zero, and Rupsikha scrubbing raw kiln-bricks knee-deep in cold red tank water beside silent Malati." }
+
+  - file: 06_bell_metal_at_sarthebari.json
+    id: ahom-bell-metal-at-sarthebari
+    title: Bell Metal at Sarthebari
+    subtitle: Two hammer-beats past cherry heat and a master's tongs pass down the anvil
+    summary: >-
+      At a five-man Sarthebari bell-metal forge, fourteen-year-old bellows-boy Nirmal over-fires
+      the charcoal pit trying to mask his veteran uncle's failing hearing — cracking a sacred xorai tray.
+    protagonist: Nirmal
+    supporting_names: [Ghanashyam, Bimala, Suren, Dharanidhar]
+    setting: a thatched kahar (bell-metal smith) forge-shed in Sarthebari hammering tin-copper kanh offering trays, Magh (January) winter fog, 1748
+    central_object: a glowing circular kanh bell-metal billet (78 parts copper, 22 parts tin) turned in iron pincers on a sunken stone anvil (*belmuri*) before cold-water quenching
+    stakes: completing two flawless high-pedestal xorai trays for merchant Dharanidhar clears winter tin-ingot credit and keeps fifty-eight-year-old Uncle Ghanashyam in the double-share master ojah seat; tin-rich kanh struck two beats after cooling past dull orange shatters like dry clay
+    conflict_engine: bodily aging of a master craftsman whose proud ears no longer catch the high metallic pitch-climb warning brittle bronze has cooled
+    protagonist_role: fourteen-year-old twin goatskin-bellows treadler (*aphuri*) and earthen quench-trough keeper
+    moral_shape: realizing forge-roar has deafened Ghanashyam to the sharp bright *ting* that tells an ojah to stop four hammers instantly, Nirmal conspires with Aunt Bimala to pump the charcoal pit white-hot before each lift so the billet stays soft two breaths longer; on the final thin dish-rim of the big xorai, white-hot over-firing burns tin brittle at the edge and Ghanashyam's two late blind taps split a jagged star-crack across the quench trough — forcing Ghanashyam to lay his master pincers in cousin Suren's lap and move back to cold hand-lathe scraping
+    opening_mode: synchronized iron thunder — four heavy hammers fall *dham-tak-tak-tak* in tight wheeling circle around Uncle Ghanashyam's turning iron tongs while Nirmal treads both goatskin bellows with bare heels
+    story_shape: six cold Magh mornings from hidden cracked rice-bowls to the old master sitting barefoot turning the wooden scraping-lathe cord
+    climax_mode: lifting the wide hammered xorai bowl from the fourth heat while Dharanidhar watches from the threshold, Nirmal drives the bellows too hot, sees pale tin-sweat bead white along the rim, shouts halt over the hammers — and watches deaf Ghanashyam call two extra finishing blows that split the bronze open with a pistol-crack inside the cold quench-tub
+    resolution_mode: zero villainy — Dharanidhar rejects the cracked xorai and charges raw tin shrinkage against the forge; Ghanashyam looks once at the split rim, sets the long master-tongs down beside twenty-four-year-old Suren's knee without an excuse, and takes the cold floor-lathe cord
+    ending_register: iron filings hissing off cold bronze in the dark corner while another man calls the anvil beat
+    character_arc: from thinking secret extra heat can prop up a beloved master past nature's limit to watching their well-meant trick ruin a thirty-seer casting and humble him publicly
+    dialogue_friction: Suren complains sharply on day two that two small bowls cracked because Uncle held them on stone past cooling-note; Bimala fiercely forbids Nirmal to shame her husband before a nephew hungry for head-share; Dharanidhar refuses soldered repair on a temple offering-vessel whose ring must sound unbroken
+    lasting_cost: >-
+      The cracked thirty-tola xorai dish must be remelted at six seers tin-loss charged to
+      household debt; Ghanashyam drops permanently from double-share head ojah to single-share
+      cold scraper-helper under Suren, and Nirmal treads night scrap-melts unpaid till Bohag.
+    ending_signature: >-
+      Up by the glowing hearth Suren taps his new master-tongs twice on the stone anvil to start
+      the four hammers; back in the dim rear doorway Ghanashyam pulls the leather bow-strap of the cold wooden kunda lathe without lifting his chin at the ring.
+    period_anchors:
+      - Sarthebari cooperative five-man kahar bell-metal workshops forging brittle high-tin bronze (kanh) strictly within a narrow red-orange thermal window
+      - acoustic anvil craft where the head ojah judges cooling elasticity by subtle rising hammer-pitch alongside glowing colour
+      - traditional Assamese footed offering vessels (xorai and bota) prized in namghars and noble houses for pure bell-like resonance
+    genre_tags: [historical-fiction, ahom, teen, bell-metal-craft]
+    pages:
+      - { number: 1, beat: "Dawn hammer-ring in Sarthebari: two thin kahi plates hair-crack at final rim-turn; cousin Suren mutters that Uncle Ghanashyam missed the high cooling-note twice." }
+      - { number: 2, beat: "Evening test behind the shed: Nirmal drops a small brass weight behind Ghanashyam's right ear and realizes forty years of anvil-din have eaten his uncle's high-pitch hearing." }
+      - { number: 3, beat: "Supper pact with Aunt Bimala: merchant Dharanidhar advances prime Malacca tin for twin satra xorai pedestals; Bimala begs Nirmal to blow slightly higher heat so Ghanashyam keeps ojah chair till spring." }
+      - { number: 4, beat: "First three forging rounds on the wide xorai flare: Nirmal pumps furious air through the bamboo tuyeres, buying Ghanashyam three extra soft beats per lift while burning double charcoal." }
+      - { number: 5, beat: "Thinning the outer lip while Dharanidhar steps in to watch: over-driven charcoal heat sweats silvery tin-beads along the red bronze rim — brittle hot-shortness that cannot bear late cold blows." }
+      - { number: 6, beat: "Nirmal shouts warning across the din; Ghanashyam neither hears the boy nor the hardened anvil ring, calls 'two more light!', and the quenched xorai dish splits a handspan wide in cold water." }
+      - { number: 7, beat: "Dharanidhar deducts remelt loss and moves the second xorai down-lane; Ghanashyam hands the master pincers cleanly to Suren and sits pulling the cold lathe cord in back shadow." }
+
+  - file: 07_salt_from_the_naga_path.json
+    id: ahom-salt-from-the-naga-path
+    title: Salt from the Naga Path
+    subtitle: One spoken truth at the foothill barter-clearing forfeits the buffalo cart
+    summary: >-
+      At an eastern foothill salt-barter clearing, fourteen-year-old Moina ruins a lowland trader's
+      false pass-closure rumour before hill salt-boilers dump their bamboo tubes cheap — costing her lame father his cart credit.
+    protagonist: Moina
+    supporting_names: [Bapuram, Jonali, Tali, Khagen]
+    setting: a stockaded foothill duar barter-hat (border market clearing) below the Naga brine-hills in eastern Assam, Aghon (November) dry trail opening, 1618
+    central_object: fire-scorched green bamboo cylinders (*chunga*) split open to reveal solid hard-boiled grey hill-brine salt cakes alongside heavy cream spun-eri winter cloths
+    stakes: lowland cart-broker Khagen promises Moina's lame father Bapuram ten cheap salt-cylinders and free return buffalo-cart haulage if Bapuram backs his lie that royal pass-guards close the hill gate at noon; hill elder Tali stands about to surrender forty weeks of mountain brine-boiling for half-measure dried fish
+    conflict_engine: predatory market rumour across a language barrier colliding with a poor plains trader's debt bondage to the rumour-monger
+    protagonist_role: fourteen-year-old dried-fish and eri-shawl scale-girl who knows hill-trade sign-counts and basic Naga barter speech
+    moral_shape: remembering how old hill-boiler Tali gave Bapuram and her dry taro and fire-shelter when Bapuram crushed his ankle on a monsoon washout two years back, Moina defies Bapuram's warning squeeze on her wrist, steps to the notched wooden pass-post, and translates the official Duaria guard's ten-day open-market notches aloud to Tali's hill file — breaking Khagen's panic price instantly, while enraged Khagen repossesses the leased buffalo cart on the spot and leaves lame Bapuram and Moina carrying six heavy bamboo salt-tubes ten miles home on their own backs
+    opening_mode: mountain trail arrival — down out of the blue bamboo mist file twelve hill men bent underplaited cane head-straps clinking forty blackened salt-cylinders while lowland fish-baskets stink sharp in the sun
+    story_shape: one tense market day and a bruising ten-mile dusk march down red forest ruts under head-straps
+    climax_mode: with Tali already laying his notched tally-cane across Khagen's short-measure fish mats before noon shadow touches the stump, Moina pulls her sleeve free of Bapuram's grip, walks to the royal toll-post, and counts the ten uncut white lime-bars aloud in hill barter tongue so every carrier halts unloading
+    resolution_mode: Tali unties his cane packs, trades fairly with three independent Majuli boatmen at full cloth-and-iron value, and presses one honest extra salt-tube onto Bapuram's mat — just before Khagen unhitches his two black buffaloes from Bapuram's rented cart-frame and drives off with their empty baskets
+    ending_register: plaited cane head-strap biting across a fourteen-year-old forehead beside a limping father in leech-mud
+    character_arc: from translating quietly for her father's profit margin to learning that spoiling a powerful broker's cheat drops his boot directly onto the weakest debtor in the clearing
+    dialogue_friction: Khagen smoothly tells Bapuram hill-men burn free forest wood and lose nothing selling fast; Bapuram begs Moina under his breath not to break his sole winter cart-lease when his bad ankle cannot walk loads; elder sister Jonali back at the ferry landing angrily asks how six backpacked tubes clear twelve tubes promised to village weavers
+    lasting_cost: >-
+      Khagen cancels Bapuram's winter buffalo-cart lease and forfeits his two-cloth wheel
+      deposit; restricted to what a lame man and fourteen-year-old girl can haul ten miles by
+      forehead-strap, they default half their village salt pledges and Jonali's winter eri shawl goes to settle cart arrears.
+    ending_signature: >-
+      Two miles above the plains ferry as dusk frogs wake in the cane-swamp, Moina shifts the
+      braided cane tump-line half an inch off the raw welt across her hairline and matches her short step to the slow thump of Bapuram's bamboo crutch in the mud.
+    period_anchors:
+      - Ahom eastern foothill duar markets where hill Naga brine-well boilers bartered bamboo-moulded salt cakes (hat-lon) for plains dried fish, eri silk cloth, rice, and iron hoes
+      - royal Duaria officials regulating pass days with lime-marked wooden tally-posts at border stockades
+      - forehead tump-line cane carrying-baskets versus lowland solid-wheel buffalo carts along forest tracks
+    genre_tags: [historical-fiction, ahom, teen, border-barter]
+    pages:
+      - { number: 1, beat: "Foothill duar clearing at sunrise: guard chalks ten open pass-days on the gatepost; broker Khagen quietly corners the three plains carts and tells lame Bapuram to echo a noon-closure scare." }
+      - { number: 2, beat: "Tali's hill salt-file descends with forty prime hard-boiled bamboo salt-tubes; Tali recognizes Bapuram's healed ankle warmly and lays out two sample split-bamboo salt loaves white as river quartz." }
+      - { number: 3, beat: "Khagen launches the rumour through a corrupt porter that troop movement shuts the pass at midday and confiscates unsold hill salt; panic ripples down the hill carriers who cannot carry heavy salt uphill." }
+      - { number: 4, beat: "Behind the rented buffalo cart Bapuram pleads with Moina to stay quiet ten minutes: ten cheap tubes on Khagen's cart saves Jonali's winter eri cloth and spares Bapuram's shattered ankle." }
+      - { number: 5, beat: "Khagen offers watered, sun-soured puthi fish at half-rate for Tali's whole forty-tube load; Tali hesitates, looks directly across at Moina's eyes to ask if the gate-post truly closes at noon." }
+      - { number: 6, beat: "Moina steps to the lime-marked gatepost and reads the ten uncut day-marks aloud in hill trade-speech; independent boatmen arrive up the creek to bid fair eri cloth, and Khagen unhitches Bapuram's buffaloes coldly." }
+      - { number: 7, beat: "Cart rolls away empty of their goods; six heavy salt-cylinders lashed into two cane back-frames; Jonali meets them stricken at the twilight ferry landing after ten miles on crutch and tump-line." }
+
+  - file: 08_the_khedda_rope_at_kaziranga.json
+    id: ahom-the-khedda-rope-at-kaziranga
+    title: The Khedda Rope at Kaziranga
+    subtitle: Bitter ash-mud hides a strangling throat-gall until the march-hobbles go on
+    summary: >-
+      In a forest elephant-catching stockade, thirteen-year-old rope-boy Bogai exposes a festering
+      neck-wound hidden under dark mud paste on a young tuskless bull — forfeiting the crew bounty his sister's land depends on.
+    protagonist: Bogai
+    supporting_names: [Joyram, Toradoi, Mahendra, Lambodar]
+    setting: a timber hatishal elephant-training stockade (*garh*) set in tall ikora reed-grass below the Karbi foothills near Kaziranga, Sot (March) dry-grass season, 1685
+    central_object: a thick three-ply wild-jute capture noose (*phand*) greased with lard and dark medicinal ash-mud packed over a swollen throat-burn on a young wild makhna bull
+    stakes: if royal Hatisar inspector Lambodar clears all six newly broken elephants onto the Garhgaon march roll today, head-nooser Mahendra's crew draws full spring capture-bounty — paying cook-helper Toradoi enough silver/paddy credit to redeem their father's mortgaged rice-field before Bohag; marching the feverish young makhna five stages tightly neck-lashed between two tame kunki cows will swell its infected windpipe shut on the road
+    conflict_engine: crew bounty solidarity versus hidden animal mutilation — saving a voiceless captive beast destroys an older sister's year of camp-fire smoke and land redemption
+    protagonist_role: thirteen-year-old jute-noose greaser, cane-hobble weaver, and tame kunki fodder-cutter
+    moral_shape: old mahout Joyram quietly warns Bogai that Mahendra jerked the jute slip-knot too high on the young makhna's windpipe during stockade capture and plastered black bitter-leaf mud over the hot pus-pocket; despite sister Toradoi begging Bogai by the cook-pots not to cross Mahendra before bounty tally, Bogai sponges warm turmeric-rinse straight across the bull's throat while unhooking the front neck-collar before Lambodar's inspection rod — baring the raw fist-wide abscess, quarantining the bull alive in forest camp, cancelling the flawless-lot bonus, and getting both Toradoi and Bogai dismissed off Mahendra's ration fire that same noon
+    opening_mode: reed-grass tension — perched behind tame decoy-cow elephant's ear, Bogai smells hot sweet rot rising beneath fresh black river-silt while the young tied makhna wheezes shallow through his trunk
+    story_shape: four smoky Sot days from post-capture tying-posts to walking out past the stockade ditch carrying an iron cook-ladle and zero bounty slip
+    climax_mode: as Lambodar taps five passed elephants onto the Garhgaon march-board and Mahendra keeps a broad palm casually screening the young makhna's mud-caked throat-crease, Bogai steps under the tame kunki's jaw with his wet banana-stem sponge and wipes three fingers of black camouflage mud clean off the yellow swelling
+    resolution_mode: Lambodar immediately orders the makhna unbound from travel-collars for thirty days' loose stockade poulticing under Joyram, strikes Mahendra's clean-six crew bounty off the warrant, and walks out; Mahendra neither beats Bogai near royal guards nor keeps a traitor's kin at his hearth — throwing Toradoi's woven clothes-basket outside the palisade gate before midday meal
+    ending_register: two siblings walking dry elephant-grass ruts past the mortgaged field stone they cannot clear
+    character_arc: from pride in belonging to a famed forest phandi crew to learning how quickly camp brotherhood turns cold when honesty empties eight men's pouches
+    dialogue_friction: Mahendra insists every wild makhna throws rope-swellings that dry out once marched hard on open road; Joyram refuses to speak first because two winter coughs leave him one complaint short of dismissal himself; Toradoi refuses to thank Bogai on the trail home when twelve months of scrubbing camp cauldrons buys zero clod of their father's paddy-bed
+    lasting_cost: >-
+      The cancelled six-head crew bonus wipes out Toradoi's promised bounty share and costs
+      both siblings their forest-camp places; their mortgaged paddy strip passes permanently
+      to the village lender at Bohag new year while Toradoi hires out husking rich houses' grain silently.
+    ending_signature: >-
+      Where the red footpath passes their father's old boundary betel-palm now hung with the
+      lender's knotted straw claim-wisp, Toradoi shifts her iron cooking-pot to her other hip without slowing or answering Bogai's offer to carry the bundle.
+    period_anchors:
+      - Ahom royal Hatisar elephant-catching khedda stockades and trained kunki decoy elephants working the Kaziranga–Karbi tall-grass corridors
+      - Hasti-vidyarnava veterinary knowledge distinguishing superficial rope-chafe from lethal throat-windpipe abscesses on newly noosed makhna (tuskless male) elephants
+      - braided wild-jute phand nooses, rattan ankle-hobbles, and clean-lot bounty warrants paid by royal elephant inspectors
+    genre_tags: [historical-fiction, ahom, teen, elephant-camp]
+    pages:
+      - { number: 1, beat: "Dawn inside the timber garh stockade: five young captives drink deep at the bamboo trough while the stout young makhna drops water unswallowed from his trunk with a whistling throat-wheeze." }
+      - { number: 2, beat: "Old Joyram lets Bogai feel the scorching hard swelling buried under Mahendra's cosmetic smear of black river-clay and char-ash right over the windpipe ring." }
+      - { number: 3, beat: "Bogai confronts Mahendra while greasing jute phand ropes; Mahendra snaps that untying the bull before Lambodar's Thursday—no, full-moon!—muster kills the whole crew's six-head clean bonus." }
+      - { number: 4, beat: "Evening by the smoky camp cauldrons: Toradoi counts on her fingers how her tenth-share bounty clears their dead father's paddy mortgage five days before Bohag forfeiture, begging Bogai to mind only grass." }
+      - { number: 5, beat: "Night watch beside the tie-posts: the makhna leans trembling against the cross-bar, unable to lie down without choking on the tight double neck-hawser; Joyram admits two marches will strangle him dead." }
+      - { number: 6, beat: "Morning muster before Inspector Lambodar: five bulls pass; as Mahendra leads the makhna past fast on short rope, Bogai wipes the black mud seam open with wet plantain fibre, exposing the raw abscess." }
+      - { number: 7, beat: "Bull saved into thirty-day poultice pen; crew bonus struck; Mahendra tosses their bundles outside the thorn-gate, and Toradoi walks past their lost betel-palm plot in stony silence." }
+
+  - file: 09_red_mahi_on_majuli_clay.json
+    id: ahom-red-mahi-on-majuli-clay
+    title: Red Mahi on Majuli Clay
+    subtitle: Drawn six hours early before the riverbank drops, forty curd-pots weep sour whey
+    summary: >-
+      As rising Brahmaputra floodwater chews toward their Majuli clamp-kiln, fourteen-year-old
+      potter Seuti helps pull two hundred ceremonial jars early — saving the load from drowning only to watch under-fired clay fail on the monastery porch.
+    protagonist: Seuti
+    supporting_names: [Nandeswar, Padmini, Rameswar, Golap]
+    setting: a wheel-less hand-beaten kumar pottery hamlet on an eroding southern silt bluff of Majuli river-island during Saon (July) peak Brahmaputra flood, 1715
+    central_object: a dome-shaped straw-and-ash open clamp-kiln (*pag-chali*) firing two hundred thin red-slipped curd-pots (*tekeli*) ten paces from a caving mud cliff
+    stakes: if they wait until morning for full vitrified red heat, overnight whirlpool undercutting (*gorakhohoniya*) threatens to drop the entire kiln and year's clay stock into four fathoms of boiling river; if they breach the ash-dome at midnight to load the twin-hull evacuation raft, under-baked inner pots look red outside while remaining porous enough to sweat and sour sacred festival curd
+    conflict_engine: inexorable Brahmaputra bank-caving forcing a split-second gamble between certain river loss and invisible firing incompleteness — zero malice anywhere
+    protagonist_role: fourteen-year-old wheel-less clay beater shaping thin *koloh* and *tekeli* walls with a wooden *pituni* paddle over a smooth river-anvil stone (*bolia-xil*)
+    moral_shape: Grandfather Nandeswar refuses to break kiln-seal before dawn soaking-heat finishes, swearing a Majuli kumar never delivers weeping clay to the satra; when a three-cubit bank slab thunders into dark water at third watch spraying foam onto the kiln skirt, Seuti sides urgently with Uncle Rameswar to rake open the glowing ash while Nandeswar sleeps exhausted in the boat — saving all two hundred pots ten minutes before the heated kiln-floor collapses into the river, then enduring silent ruin three days later when forty pale-cored inner pots sweat sour whey across the satra store-floor and transfer their hereditary festival pot-berth to upstream potter Golap
+    opening_mode: river roar and beating wood — *tap-tap-tap* goes Seuti's flat nahor-wood paddle thinning wet blue-black island clay over her left fist's smooth stone while thirty paces off another chunk of banana-grove bank booms into brown floodwater
+    story_shape: five turbulent Saon days from emergency clamp-firing on a shrinking spit to rebuilding a mud shed inland without the monastery curd-pot contract
+    climax_mode: two tense peaks — first raking smoking red pots onto wet banana stems aboard the rocking *mar-nao* raft by torchlight just as the black earth fissure swallows the hot kiln ring; second, three mornings later on the satra veranda, watching dark damp sweat-rings bloom halfway down forty inner-stack curd-pots while store-monk and rival potter Golap look on
+    resolution_mode: the satra storekeeper pays half-grain only on the hundred and sixty outer ring-pots that rang true and awards next month's permanent curd-vessel contract to high-bank potter Golap; Grandfather Nandeswar does not scold Seuti once — he simply breaks every soft-toned pot with his wooden mallet so none reaches village buyers under his mark
+    ending_register: red potsherds crushed back into grog-dust on borrowed inland mud
+    character_arc: from triumphant relief that quick midnight action outsmarted both the river and an old man's stubbornness to hearing the flat dull *thud* of porous clay that looked whole in the dark
+    dialogue_friction: Nandeswar warns that river takes one kiln whereas bad clay takes a family's name for twenty monsoons; Rameswar refuses to watch three months' rice sink into swirling brown water for four extra hours of ash-heat; Mother Padmini tries vainly at the satra steps to replace the forty sweating pots next week after new clay settles
+    lasting_cost: >-
+      Forty porous inner pots spoil festival curd and cost Nandeswar's house its thirty-year
+      hereditary satra curd-pot supply grain-stipend to Golap; stranded on rented high-ground
+      scrub inland, they pound their own forty ruined pots into temper-dust to beat cheap coarse water-pitchers for ferrymen.
+    ending_signature: >-
+      Behind their new tarped reed lean-to half a mile from the water, Nandeswar taps each
+      sweating red tekeli once against his knuckle — setting silent dull ones aside for Seuti's heavy wooden pestle to smash back into dry orange dust.
+    period_anchors:
+      - Majuli island female/family kumar potters beating paper-thin spherical vessels purely by hand with wooden pituni paddle and smooth stone anvil without a potter's wheel
+      - seasonal Brahmaputra gorakhohoniya bank-undercutting swallowing whole island hamlets and groves during July–August (Saon–Bhado) floods
+      - open straw-bamboo-and-ash clamp-kilns (pag-chali) and red iron-earth slip washes tested by fingernail pitch-ring before satra curd storage
+    genre_tags: [historical-fiction, ahom, teen, majuli-pottery]
+    pages:
+      - { number: 1, beat: "Roaring Saon flood eating thirty paces of Majuli bank since yesterday; Seuti finishes paddling red-ochre slip onto the two-hundredth satra curd-pot as Nandeswar lights the circular straw-and-ash clamp kiln." }
+      - { number: 2, beat: "Evening stake-watch: bamboo erosion markers drop one after another into boiling brown eddies; Golap poles past on his dry high-bank canoe offering half-price to buy their raw unbaked clay stock." }
+      - { number: 3, beat: "Midnight crack: the banana trees eight paces behind the smoking kiln tilt and vanish; Rameswar urges opening the ash dome now while Nandeswar tests glow-colour and orders four more hours till dawn." }
+      - { number: 4, beat: "Third-watch crisis while Nandeswar dozes exhausted on the moored twin-boat mar-nao: a hairline mud fissure opens two cubits from the fire-ring; Seuti grabs the long bamboo ash-rake beside Rameswar." }
+      - { number: 5, beat: "Blistering torchlight rescue: two hundred hot red pots hustled in wet plantain leaves aboard the twin boats; as they push off into black current, the glowing red kiln-bed caves hissing into the Brahmaputra." }
+      - { number: 6, beat: "Three mornings later at the satra store-veranda: outer pots ring clear bell-notes, then forty centre-stack pots filled overnight with buffalo curd bloom dark greasy whey-rings across the swept floor." }
+      - { number: 7, beat: "Hereditary satra stipend transferred to Golap; inland on rented high scrub, Nandeswar sound-tests every surviving jar and Seuti pounds the dull-ringing forty back into grog powder." }
+
+  - file: 10_the_curved_back_of_the_hengdang.json
+    id: ahom-the-curved-back-of-the-hengdang
+    title: The Curved Back of the Hengdang
+    subtitle: Full war-gauge on the bending post bows two slag-cored spines and costs the front hearth
+    summary: >-
+      In an iron-hills blade smithy below Charaideo, fourteen-year-old bellows-boy Pradip refuses
+      to set the proof-post shallow on three hengdang swords welded with dirty scrap-iron spines.
+    protagonist: Pradip
+    supporting_names: [Dinanath, Labanya, Bhadreswar, Kamal]
+    setting: a royal komar blade-forging shed near the Tiru bog-iron smelting hills south of Charaideo, Kati (October) dry muster week, 1669
+    central_object: three single-edged curved Ahom hengdang swords coated along their spines with refractory clay for plantain-water edge-quenching and a notched sal-wood proof-bending post
+    stakes: passing all ten contracted hengdang blades before Hazarika armoury officer Kamal clears master-smith Bhadreswar's charcoal debt and keeps widowed Labanya and Pradip at the paid front finishing-hearth; setting the bend-test pin two holes shallow passes three slag-seamed scrap spines that will snap clean across a trooper's parry in river combat
+    conflict_engine: ore-bloom shortage tempting a lease-holding master smith to laminate dirty plough-scrap inside war-blade spines while ordering his junior apprentice to rig the proof-peg
+    protagonist_role: fourteen-year-old twin hollow-bamboo piston-bellows (*bhati*) operator and spine-tempering clay plasterer
+    moral_shape: old charcoal-smelter Dinanath quietly shows Pradip the black cinder-line weeping along three spines forged after rain spoiled Tuesday's—no, tenth-day's—Tiru bloom; Labanya begs Pradip not to quarrel with Bhadreswar, who owns their hearth roof; when Kamal calls proof-bend on all ten blades and Bhadreswar orders Pradip to drop the iron stop-pin into the shallow civilian-dao hole under cover of sawdust, Pradip drives the pin deep into the full three-finger war-notch — watching two slag-backed blades kink crooked instead of springing true, saving frontier soldiers from brittle iron and getting Labanya and himself banished off the finishing forge out to smoky forest charcoal-pits all winter
+    opening_mode: rhythmic bamboo hiss and flying scale — Pradip pumps both feathered wooden plungers down the twin upright bamboo air-cylinders until yellow Tiru-iron sparks shower across Uncle/Master Bhadreswar's hammer
+    story_shape: five smoky Kati days from rain-spoiled iron bloom to carrying wet clay baskets out to the forest charcoal mounds
+    climax_mode: under officer Kamal's eyes at the notched sal-wood bending-post, Bhadreswar lays the eighth polished hengdang into the slot expecting the shallow cheat-pin; Pradip steps back revealing the iron pin seated full war-depth, Kamal leans his boot weight down, and the scrap-welded spine groans into a permanent crooked bow with a dry grey scale-flake popping off the weld
+    resolution_mode: Kamal confiscates the three defective blades unpaid, fines Bhadreswar six seers of clean Tiru bloom, and rides off; furious Bhadreswar neither strikes Pradip nor renews Labanya's hearth-bench — moving his own nephew onto the bamboo piston-bellows that afternoon and sending mother and son two miles into the sal scrub to tend earth-smothered charcoal clamps at half-paddy
+    ending_register: black charcoal dust deep in every palm-crease miles from the ring of finished steel
+    character_arc: from pride in his dead father's clay-tempering secret along a sword's spine to choosing black forest soot over letting his father's hearth-mark ride out on treacherous iron
+    dialogue_friction: Bhadreswar argues fiercely that soft scrap on the back rib cushions a hard Tiru-steel cutting edge well enough unless bent to foolish extremes; Dinanath refuses to lie about wet bloom yet warns he holds zero roof to shelter them; Labanya weeps zero tears afterward, telling Pradip coldly that dead fathers' pride does not roof a widow's rain-porch
+    lasting_cost: >-
+      Bhadreswar terminates Labanya and Pradip's front-smithy share, assigning their finishing
+      bench to his cousin's boy and relegating mother and son to isolated forest charcoal-burning
+      clamps at half-grain share through winter fog.
+    ending_signature: >-
+      Two miles inside the damp sal woods Pradip banks wet red turf over a smoking charcoal
+      mound with a flat wooden spade while faint on the evening wind comes the clean distant *ting-ting* of another boy's hammer on their old anvil.
+    period_anchors:
+      - Upper Assam Tiru and Bosa indigenous clay-furnace iron-smelting (*lo-sal*) and royal komar sword-forging khels near Charaideo
+      - upright twin hollow-bamboo piston bellows driven with feather-rimmed plungers — signature Northeast/Tai metallurgical technology distinct from lowland leather bags
+      - single-edged slightly curved Ahom hengdang blades differentially quenched in crushed banana-stem (kol-pat) water and flexed across notched hardwood proof-posts
+    genre_tags: [historical-fiction, ahom, teen, sword-forging]
+    pages:
+      - { number: 1, beat: "Twin bamboo piston-bellows roaring in the Charaideo smithy: night storm floods one Tiru bog-iron bloom short, leaving Bhadreswar three bars shy of Kamal's ten-sword levy." }
+      - { number: 2, beat: "Behind barred shutters Bhadreswar welds old brittle field-hoe scrap between thin clean cheek-plates for Blades Eight, Nine, and Ten; old Dinanath points out black slag-tears to Pradip." }
+      - { number: 3, beat: "Applying wet potter's clay along the ten spines before plantain-trough quenching: Pradip feels three spines ring dead and hollow under his horn scraper compared to seven singing pure-bloom blades." }
+      - { number: 4, beat: "Evening rice under the stilt-porch: Labanya stitches a burn-hole in Pradip's apron and warns him plainly that losing Bhadreswar's front hearth puts them out under forest thatch before Puh cold." }
+      - { number: 5, beat: "Dawn grinding and mirror-burnishing with river sand and wild lime juice hides the dark weld-seam; Bhadreswar quietly tells Pradip to pack sawdust over the war-hole and pin the proof-post shallow." }
+      - { number: 6, beat: "Officer Kamal arrives for ten-blade bend proof: seven spring back straight as split cane; on Blade Eight Pradip seats the stop-pin full war-gauge, and two slag-cored spines kink dead crooked." }
+      - { number: 7, beat: "Three blades rejected and bloom-fine levied; Bhadreswar clears Pradip's tools off the front bench before noon, and mother and son bank turf over smoking charcoal clamps deep in the sal scrub." }
+
+  - file: 11_bamboo_masks_at_bordowa.json
+    id: ahom-bamboo-masks-at-bordowa
+    title: Bamboo Masks at Bordowa
+    subtitle: One missing rattan jaw-pin jams Garuda's beak beneath the nine-wick arch
+    summary: >-
+      Weaving split-bamboo theatrical masks for an autumn Bhaona drama, thirteen-year-old Kanchan
+      favours a helpful older actor with extra cinnabar and skimps his rival's jaw-hinge — jamming the sacred play mid-entrance.
+    protagonist: Kanchan
+    supporting_names: [Harinarayan, Keteki, Jibeswar, Tankeswar]
+    setting: a satra namghar mask-making workshop (*mukha-sal*) on the north Brahmaputra plain preparing an Ankiya Bhaona night drama, Aahin (September) autumn clearing, 1724
+    central_object: a woven hexagonal split-jati-bamboo *mukha* mask plastered with cow-dung clay, *kuhila* sponge-wood pith, and bright red *hengul* cinnabar alongside a hinged wooden *Garuda* bird-beak
+    stakes: earning master-craftsman Harinarayan's nod after tonight's full-village Bhaona promotes thirteen-year-old Kanchan from plain bamboo-strip splitter to paid winter pigment-assistant supporting his blind grandmother Keteki; rigging a rival actor's mask-hinge betrays the impartial craft discipline of the prayer-hall
+    conflict_engine: protagonist's own partisan favouritism — repaying a charismatic benefactor by sabotaging a quiet rival's articulated bamboo mask
+    protagonist_role: thirteen-year-old hexagonal bamboo-mesh (*jali*) weaver and *hengul-haital* mineral pigment Muller
+    moral_shape: because flamboyant lead youth Jibeswar re-thatched blind Grandmother Keteki's leaking porch free in July, Kanchan caves to Jibeswar's whispered joke-request — brushing double-thick prized red *hengul* cinnabar onto Jibeswar's demon crown while replacing seasoned oiled rattan hinge-pins on awkward rival Tankeswar's *Garuda* beak with dry brittle reed-splints; under the blazing nine-wick *agnigarh* oil-arch before four hundred villagers, Tankeswar's beak snaps and jams ridiculously half-open mid-chant while Jibeswar's over-plastered brow sweats red streaks; backstage after closing prayer, quiet Harinarayan lifts the snapped dry reed pin out of the hinge without raising his voice or shaming the hall, and drops Kanchan permanently off mask-sculpture onto plain reed sitting-mat plaiting
+    opening_mode: split-cane precision — Kanchan draws a hair-thin green *jati*-bamboo ribbon between thumb and curved *kotari* knife, weaving six-sided air-light lattice wide enough to fit a dancing man's shoulders
+    story_shape: six clear Aahin days from bamboo-lattice framing through blazing Bhaona night to plaiting coarse floor-mats outside the closed pigment chest
+    climax_mode: as *khol* drums thunder the *Garuda* entry rhythm under the flaming bamboo *agnigarh* arch, Tankeswar pulls his inner chin-cord to clash the sacred eagle beak — a dry snap echoes up close, the un-oiled reed pin shears flat, and the lower painted jaw hangs skewed sideways across his chest for twenty mortifying bars while Jibeswar sweeps past smoothly
+    resolution_mode: Tankeswar finishes his dance steps without breaking sacred posture despite boys tittering along the side-mats; after dawn *mukti-mangal* blessing clears the hall, Harinarayan sets the sheared dry reed splint beside an oiled rattan pin on Kanchan's plank, locks the *hengul-haital* pigment box himself, and points Kanchan to the bundles of wet marsh-sedge for floor mats
+    ending_register: plain grey marsh-rushes plaited under the outer eaves while another boy grinds bright yellow haital indoors
+    character_arc: from confusing personal debt to a kind friend with license to tilt shared art to sitting alone with the cheapness of a secret trick nobody even needed to announce aloud
+    dialogue_friction: Jibeswar laughs off thinning the beak-cord as harmless green-room spice against a stiff dancer; Tankeswar refuses to blame the mask-bench aloud after coming off-stage red-eared; blind Grandmother Keteki touches Kanchan's silent hands next evening and refuses to pretend mat-weaving pays half what pigment-work promised
+    lasting_cost: >-
+      Harinarayan revokes Kanchan's winter pigment-and-sculpture apprenticeship and locks the
+      mineral-colour chest to a younger cousin; Kanchan spends the dry season plaiting plain
+      koth sitting-mats for bare rice-measure while Jibeswar avoids his eyes across the prayer-courtyard.
+    ending_signature: >-
+      Out under the windy outer verandah eaves while warm yellow haital stone grinds rhythmically
+      on the porphyry slab inside, Kanchan pulls coarse grey marsh-sedge tight across his bare big toe to square the corner of a plain sleeping-mat.
+    period_anchors:
+      - Assamese satra tradition of lightweight woven split-bamboo and cow-dung-clay theatrical masks (mukha-silpa) founded on Srimanta Sankardev's Ankiya Bhaona dramas
+      - articulated chin-cord beak and eye-hinges pinned with oiled flexible rattan versus brittle reed, painted in natural red hengul (cinnabar), yellow haital (orpiment), indigo, and lampblack
+      - open-sided thatched namghar performance beneath the multi-wick oil-flaming bamboo agnigarh archway to khol drum and bhor-tal cymbal cadence
+    genre_tags: [historical-fiction, ahom, teen, mask-craft]
+    pages:
+      - { number: 1, beat: "Inside the satra mukha-sal: Harinarayan assigns Kanchan final hinge-pinning and sizing on both Jibeswar's demon crown and quiet Tankeswar's articulated Garuda eagle-head." }
+      - { number: 2, beat: "Dusk walk home: Jibeswar carries Grandmother Keteki's firewood bundle cheerfully, then lingers by the gate asking Kanchan for extra glowing red hengul glaze and 'a stiff chin-string' on Tankeswar's bird." }
+      - { number: 3, beat: "Grinding golden haital and red hengul with wood-apple gum: Tankeswar visits humbly at noon to check jaw balance, trusting Kanchan completely to oil the twin rattan cheek-pivots." }
+      - { number: 4, beat: "Afternoon alone before curtain-hang: Kanchan lays extra rich cinnabar coat across Jibeswar's brows and slips two un-oiled dry pith-reed pins into Garuda's jaw-hinge instead of tough greased rattan." }
+      - { number: 5, beat: "Bhaona night under blazing nine-wick agnigarh lamps and booming khol drums: Jibeswar dazzles the mat-crowds; then Garuda leaps through the flame-arch and pulls the beak-snap cord." }
+      - { number: 6, beat: "Dry reed pin shears on second clap — painted lower beak dangles crooked across Tankeswar's throat through his whole solemn verse while Tankeswar holds every mudra unbroken through scattered laughter." }
+      - { number: 7, beat: "Dawn takedown behind the reed screen: Harinarayan lays the sheared dry reed splinter silently beside an oiled rattan pin on Kanchan's block, locks the colour-chest, and sets him plaiting coarse floor-mats." }
+
+  - file: 12_logs_for_the_maidam_vault.json
+    id: ahom-logs-for-the-maidam-vault
+    title: Logs for the Maidam Vault
+    subtitle: One augur-twist spills white-ant dust and keeps twenty tired haulers in winter mud
+    summary: >-
+      At the sacred Charaideo burial mounds, fourteen-year-old timber-sounder Dibakar drills into
+      a subtle pinhole on a three-week-hauled ironwood ridge-beam — exposing hidden termites that sentence his own bruised uncle's crew to twelve unpaid winter drag-days.
+    protagonist: Dibakar
+    supporting_names: [Guneswar, Champawati, Rudreswar, Tarun]
+    setting: the sacred royal maidam brick-and-earth burial-mound construction site in the misty foothills of Charaideo, Puh (December) solstice week, 1682
+    central_object: a forty-cubit squared *nahor* (*Mesua ferrea* ironwood) vault ceiling-beam dragged three weeks out of upper hills and an iron spiral spoon-augur
+    stakes: seating the great nahor ridge-beam over the inner brick chamber before tomorrow's auspicious moon dismisses twenty exhausted forest haulers (including Uncle Guneswar's torn shoulder) home with full winter paddy-and-blanket bonus; sealing live white-ant (*uipok*) galleries under fifty feet of compacted Charaideo clay rots the sacred chamber roof hollow within twenty rains
+    conflict_engine: unsparing structural permanence on a sacred monument colliding with the physical exhaustion of twenty cold, hungry timber-haulers one day from going home
+    protagonist_role: fourteen-year-old bronze-mallet timber sounder, underwater seasoning-trench keeper, and pebble-drainage rammer
+    moral_shape: gang-overseer Rudreswar spots five tiny mud-plugged pinholes inside a sap-knot on the butt end of the great beam after rolling it out of the soak-trench and orders Dibakar to sear them black with boiling *gurjan* wood-oil and wax before royal architect Tarun arrives; torn because Aunt Champawati brought salve for Uncle Guneswar's bleeding drag-harness sores, Dibakar listens with his ear against the wet timber during noon hush, hears faint dry ticking deep inside the heartwood, and twists his iron spoon-augur three fingers up the underside as Tarun approaches — spilling pale chewed termite frass and three blind white workers onto the clean brick sill, scrapping the beam and locking all twenty cursing haulers into twelve unpaid frost-bound days dragging a hill spare
+    opening_mode: ironwood weight in cold mist — forty bare mud-caked calves strain together along twin rattan drag-cables as the black forty-cubit nahor trunk groans out of the Charaideo soaking trench onto greased sal rollers
+    story_shape: five bone-chilling Puh days from raising the great beam onto stone trestles to leaning into wet rattan drag-ropes again on frozen forest ruts
+    climax_mode: with red ceremonial cloth already folded ready to drape the ridge-beam and twenty haulers tying up their bedding rolls by the camp-shed, Tarun lifts his brass-bound sounding mallet to tap the top face while Dibakar kneels underneath and gives his hidden spoon-augur one final wrench — dropping a palmful of damp pale honeycomb dust and wriggling white ants across Tarun's white cotton hem
+    resolution_mode: Tarun orders the forty-cubit log rolled down into the firewood ditch, cancels the timely-completion blanket-and-paddy grant, and dispatches Rudreswar's exact same twenty-man khel back up the Dikhow gorge tomorrow dawn to haul a standing upland nahor tree for bare boiled bamboo-shoot rations
+    ending_register: nineteen silent backs turned away from one cook-pot in the freezing reed camp
+    character_arc: from revering timber-sounding as clean technical skill to bearing the crushing social freeze of nineteen exhausted working men whose homecoming your honest augur cancelled
+    dialogue_friction: Rudreswar swears airless clay fifty cubits deep suffocates any stray ant inside dense nahor ironwood; Guneswar begs Dibakar quietly by the medicine pot not to go hunting ghosts when three more days in leather drag-straps will cripple his left arm; Tarun refuses to grant haulers a single extra grain-basket for replacing timber their own felling-crew chose poorly upstream
+    lasting_cost: >-
+      All twenty haulers forfeit their winter blanket-and-paddy promptness grant and spend
+      twelve freezing unpaid days dragging an upland replacement log; Uncle Guneswar's torn
+      shoulder stiffens permanently crooked, and nineteen camp-mates refuse to sit beside Dibakar's fire-stone.
+    ending_signature: >-
+      At fifth-watch frost around the camp embers nineteen men take their bamboo gruel-tubes to
+      the far log in dead silence, while Dibakar wraps wet gunny sacking doubly over Guneswar's swollen left collarbone before stepping into the front drag-loop himself.
+    period_anchors:
+      - Charaideo royal maidam hemispherical burial vaults combining inner timber/brick chambers, octagonal perimeter walls, and multi-layered compacted clay-and-river-pebble drainage domes
+      - Ahom structural reliance on dense iron-hard nahor (Mesua ferrea) and sal beams water-seasoned in trenches against sub-tropical white-ant devastation
+      - manual twenty-to-forty-man khel roller-and-rattan forest timber haulage in hill terrain where elephants could not turn tight defiles
+    genre_tags: [historical-fiction, ahom, teen, charaideo-maidam]
+    pages:
+      - { number: 1, beat: "Rolling the forty-cubit black nahor ridge-beam out of the Charaideo water-trench onto stone dressing-trestles; Uncle Guneswar winces hiding raw bleeding harness-welts across his shoulder." }
+      - { number: 2, beat: "Trimming the butt tenon: Rudreswar uncovers five mud-sealed pinholes inside a sunken knot and orders hot gurjan oil and beeswax rubbed over them before architect Tarun rides up tomorrow." }
+      - { number: 3, beat: "Champawati visits the outer camp barrier bringing turmeric-fat poultice and counting how tomorrow's completion paddy-and-wool bonus carries Guneswar idle till spring healing." }
+      - { number: 4, beat: "Midday hush while adze-men eat: Dibakar presses his ear flat against the wet squared timber using a hollow bamboo listening-tube and hears the unmistakable dry rustle of living jaws deep in a hollow pith-pipe." }
+      - { number: 5, beat: "Twilight argument by the tool-rack: Dibakar warns Rudreswar and Guneswar the inner core is piped three cubits deep; Rudreswar threatens to break Dibakar's mallet-wrist if he touches an augur near twenty men's home-pass." }
+      - { number: 6, beat: "Sleepless frost night watching the massive hemispherical maidam earth-rings waiting open: Dibakar weighs forty winters of collapsing tomb roof against his uncle's torn shoulder." }
+      - { number: 7, beat: "Morning chamber-sealing muster: haulers pack blankets; Tarun approaches with sounding-hammer; Dibakar bores three inches up the shaded belly-seam and spills live white-ant honeycomb across the brick plinth." }
+      - { number: 8, beat: "Beam rolled into scrap-ditch, bonus struck off the roll, camp silent as stone against Dibakar; predawn departure back up frozen hill-ruts with Dibakar taking the lead harness-loop beside crippled Guneswar." }
+
+  - file: 13_two_nets_in_the_beel.json
+    id: ahom-two-nets-in-the-beel
+    title: Two Nets in the Beel
+    subtitle: Six slashed rattan ties free the spawning rohu and chain the family canoe till autumn
+    summary: >-
+      At a Kamrup floodplain wetland sluice, thirteen-year-old fisher-girl Tulasi cuts open a
+      tax-lessee's illegal fine-mesh fry barrier she helped her debt-bound mother stake — saving the spawning run and losing their boat all summer.
+    protagonist: Tulasi
+    supporting_names: [Madhab, Sarumai, Hareswar, Prabhat]
+    setting: an oxbow wetland fishery lake (*beel*) joined by a narrow reed-lined spawning creek (*jan*) to the rising Brahmaputra in Kamrup, Bohag (April) thunder-flood week, 1692
+    central_object: a zero-gap fine-split bamboo barrier screen (*bana*) staked illegally across the spawning throat and a twelve-cubit sewn-plank *dingi* fishing canoe
+    stakes: letting fish-lessee Prabhat keep his fine-mesh trap across their creek-mouth for four thunder-nights clears widowed Sarumai's entire winter boat-cess arrears and saves their plank dingi canoe; blocking upward-swimming roe-heavy mother *rohu* and *chital* at first April flood leaves the whole twenty-family inner *beel* barren through autumn and starves old Uncle Madhab's legal wide-mesh traps
+    conflict_engine: short-term debt relief from predatory resource extraction colliding with the ecological commons an entire fishing hamlet eats from
+    protagonist_role: thirteen-year-old terracotta net-sinker wrapper, bamboo trap-tyer, and smoked-fish rack tender
+    moral_shape: grateful at first when Prabhat crosses off three baskets of winter arrears in return for silent night access to their creek bank, Tulasi helps stake his tight double-woven *bana* screen in the dark; two nights later, wading out by lightning-glare to clear drift-hyacinth and feeling hundreds of bursting silver roe-mothers suffocating crushed in mud before spawning while Uncle Madhab pulls up empty inner *polo* cages wondering if the river died, Tulasi dives under the swirling brown throat with her curved gutting-blade and slices six bottom rattan lashing-cords open — watching the silver shoal surge safely into the wide *beel* and watching Prabhat padlock their sole plank canoe onto his dry jetty next dawn against the reinstated debt
+    opening_mode: April thunder and red water — first warm *bordoisila* rain turns the narrow feeder-creek rust-brown, waking river-fish smell that sets every heron along the *beel* screaming
+    story_shape: five stormy Bohag days from midnight screen-staking to wading chest-deep through mud-leeches without a boat
+    climax_mode: waist-deep in cold black thunderstorm current at third watch while Prabhat's watchman Hareswar shelters under a palm-leaf hut fifty paces off, Tulasi takes one deep breath, ducks beneath the groaning bowed bamboo screen where trapped silver flanks hammer her ribs, and saws six thick underwater rattan ties clean through against the stake-foot
+    resolution_mode: dawn reveals the lower third of the illegal screen flapping slack and zero roe-fish left in Prabhat's pocket-net; Prabhat makes no public complaint about an unlawful fine-mesh screen before village elders — he simply tears up Sarumai's unsigned debt waiver, adds four baskets rattan-damage interest, and chains Sarumai's plank dingi canoe bow-high on his mud bank till Kati
+    ending_register: cold marsh-mud up to bare thighs casting a short hand-net ten yards from shore while their dry canoe bakes upside-down on the lessee's bank
+    character_arc: from thinking four nights of blocked water hurts nobody in a wide lake to paying with her own family's dry hull so twenty hearths find fingerlings in autumn reeds
+    dialogue_friction: Sarumai fiercely insists rich lessees skim the river downstream anyway so two poor women needn't martyr their only boat; Uncle Madhab refuses to believe any kaibarta neighbour on the creek would choke mother-fish carrying ten thousand eggs apiece; watchman Hareswar laughs off dead floating fry as crow-food
+    lasting_cost: >-
+      Prabhat revokes the debt-clearance and chains Sarumai's plank dingi canoe onto his dry
+      landing through the entire six-month monsoon season; barred from deep-water cast-netting,
+      Sarumai and Tulasi wade leech-thick shallows pulling tiny puthi minnows in hand-scoops for half-measure paddy.
+    ending_signature: >-
+      Up on Prabhat's grassy landing their upturned black dingi hull dries white-ribbed in noon
+      glare behind an iron chain, while fifty yards out in chest-deep reed-water Tulasi plucks a marsh leech off her wrist and swings the wet hand-scoop again.
+    period_anchors:
+      - Brahmaputra floodplain beel oxbow-lake ecology where first April (Bohag) thunder-freshets trigger mass upstream spawning runs of rohu, bahu, and chital through narrow jan channels
+      - traditional Assamese kaibarta customary taboo against zero-gap fine-mesh bana barriers across spawning throats during egg-bearing weeks versus legal wide-spaced bamboo traps (polo, jakoi, chepa)
+      - tarred sewn-plank and dugout dingi canoes as a fishing household's sole deep-water capital asset
+    genre_tags: [historical-fiction, ahom, teen, river-fishery]
+    pages:
+      - { number: 1, beat: "First Bohag thunder-squall swells the feeder creek: lessee Prabhat visits Widow Sarumai's stilt-porch offering full boat-tax cancellation for four quiet nights staking his fine-mesh screen at her bend." }
+      - { number: 2, beat: "After dark Tulasi helps watchman Hareswar tie the hair-tight bamboo bana across the channel throat; inner gap is narrower than a child's little finger, trapping even thumb-sized fry." }
+      - { number: 3, beat: "Morning two on the wide inner beel: old Uncle Madhab lifts six empty bamboo traps in bewilderment and shares his last roasted goroi fish with Tulasi, worrying sandbars choked the river mouth." }
+      - { number: 4, beat: "Afternoon sorting behind Hareswar's reed fence: forty baskets of gasping roe-heavy mother fish — orange egg-sacs spilling wasted into mud — packed onto Prabhat's bullock-carts while dead fingerlings rot." }
+      - { number: 5, beat: "Supper quarrel over the clay stove: Tulasi begs her mother to pull two panels before tomorrow's main run; Sarumai points at their patched dingi hull and forbids touching one rattan tie." }
+      - { number: 6, beat: "Midnight storm-gust drives Hareswar indoors; Tulasi wades into the roaring creek, dives beneath the thrashing silver wall of trapped mother rohu, and slashes six bottom rattan ties wide open." }
+      - { number: 7, beat: "Dawn inspection finds cut rattan and empty pocket-net; Prabhat tears the waiver and chains their dingi high on his mud bank; Tulasi and Sarumai wade chest-deep dragging hand-scoops in silence." }
+
+  - file: 14_black_pepper_on_the_dhansiri.json
+    id: ahom-black-pepper-on-the-dhansiri
+    title: Black Pepper on the Dhansiri
+    subtitle: Dry wrinkled skin over a river-soaked pith turns twelve royal jars grey by Kati
+    summary: >-
+      Poling a bamboo spice-raft down the Dhansiri to Kaliabor customs, fourteen-year-old Ranjit
+      exposes four wet-hearted bales of black pepper his crew flash-dried over cane smoke after hitting a snag.
+    protagonist: Ranjit
+    supporting_names: [Kandarpa, Nirupama, Umesh, Bhogeswar]
+    setting: a sixty-bamboo freight raft (*bhel*) shooting swollen bends of the Dhansiri river toward Kaliabor royal spice-customs jetty, Bhado (August) late-flood current, 1655
+    central_object: twelve double-stitched *tokou*-palm-spathe bales of wrinkled black foothill *jaluk* peppercorns — four secretly flash-roasted outside over smoky reed-fire while damp at the core
+    stakes: passing all twelve pepper bales as first-grade dry *jaluk* at Kaliabor jetty pays elder cousin Kandarpa and Ranjit enough silver/salt credit to buy new *tokou*-palm roof-thatch for Ranjit's mother Nirupama before autumn storms; sealing damp-pith pepper inside the royal storehouse stoneware jars breeds grey *vekur* mould through fifty neighboring bales inside two weeks
+    conflict_engine: cargo accident concealed by superficial cosmetic drying — loyalty to an older cousin whose steering error soaked the bales versus contaminating royal spice stores under their village landing-mark
+    protagonist_role: fourteen-year-old stern sweep-oar boy and waxed *tokou*-leaf spice-bale stitcher
+    moral_shape: when Kandarpa misjudges an eddy and rips the raft's port corner across a drowned *simul* snag, soaking four lower pepper bales for an hour before beaching, senior raft-master Umesh spreads the wet corns over fast hot reed-fires all night so the outer black skins wrinkle crisp and rubs mustard-oil sheen over them while soft grey moisture stays locked inside the white inner pith; at Kaliabor weigh-shed, seeing customs *Barua*-deputy Bhogeswar test only an upper dry bale and dip his seal-stick for full village clearance, Ranjit pulls the four double-knotted bottom bales off the scale-stack and splits two oil-shiny corns open with his thumbnail — saving their village ghat from autumn mould-ban, dropping four bales to quarter-rate wet-pickle salvage, and leaving Kandarpa and himself returning upriver on bare poling-food with zero thatch-money for Nirupama's leaking roof
+    opening_mode: swollen brown current and snapping bamboo — Ranjit throws his whole skinny weight across the stern *bhaluka*-bamboo sweep-oar as yellow Dhansiri whirlpools suck their loaded spice-raft toward a half-drowned silk-cotton trunk
+    story_shape: four wet Bhado days from river-snag beaching to walking home empty-handed beneath dripping rotten roof-eaves
+    climax_mode: under the high thatched Kaliabor customs roof with Bhogeswar's clerk already marking *twelve dry maunds, Golaghat ghat* onto sanchi tally, Ranjit steps in front of the porter's hook, rolls four bottom-stitched bales aside, and cracks three glossy peppercorns under his flat knife-blade on the weighing stone so damp grey meal smears across the dry slate
+    resolution_mode: Bhogeswar waves off Umesh's claim of morning river-mist, downgrades the four wet-hearted bales to cheap garrison vinegar-pickle mash at one-fourth tally, and clears the eight sound bales without fining the village mark; Umesh deducts the entire three-quarters loss straight off Kandarpa and Ranjit's steering-share before casting off
+    ending_register: clay catch-pots set out under a leaking palm-thatch roof when evening rain starts
+    character_arc: from covering up his admired older cousin's river slip around a midnight sandbar fire to refusing to hide rot that spreads through honest growers' bales in dark jars
+    dialogue_friction: Umesh swears palace kitchen-slaves grind twenty villages' pepper together before Bhado ends anyway; Kandarpa pleads that one mistimed oar-stroke shouldn't leave Aunt Nirupama sleeping under dripping rafters all autumn; Nirupama says zero harsh word when they return empty, quietly shifting her weaving-frame clear of the three roof leaks
+    lasting_cost: >-
+      Umesh charges the entire four-bale downgrade against Kandarpa and Ranjit's raft-share,
+      wiping out four months of foothill gathering and leaving zero coin or paddy for new tokou
+      roof-leaves; Kandarpa signs onto a distant winter boat-gang alone to work off the snag debt.
+    ending_signature: >-
+      When evening rain drums across their sagged brown roof-thatch, Ranjit sets three chipped
+      earthenware pots beneath the steady ceiling drips beside his mother's shifted loom-frame while Kandarpa ties his lone blanket roll by the post.
+    period_anchors:
+      - Dhansiri river sixty-pole bamboo freight rafts (bhel) floating foothill black pepper (jaluk), long-pepper (pipoli), and lac down to the strategic Ahom river-fort and customs post at Kaliabor
+      - waterproof cargo wrapping using broad leathery tokou-palm leaf spathes, wild cane stitching, and dammar pitch
+      - traditional pepper-buyer pith test crushing corns under flat iron/thumbnail to distinguish bone-dry rattle from flash-scorched wet cores that breed vekur mould in sealed jars
+    genre_tags: [historical-fiction, ahom, teen, spice-rafting]
+    pages:
+      - { number: 1, beat: "Shooting the swollen Dhansiri Narrows: Kandarpa misreads a boil-eddy, tearing four lower tokou-wrapped pepper bales across a submerged simul root before Ranjit levers the stern free onto a sandbar." }
+      - { number: 2, beat: "Sandbar salvage at dusk: four bales have drunk muddy river water clear to the middle; Umesh forbids logging wet loss and orders dry reed-fires built long down the shingle spit." }
+      - { number: 3, beat: "All-night flash-roasting on woven trays: outer black skins shrivel dark and hard again; Ranjit bites one cooled berry at dawn and tastes clammy doughy white starch trapped inside the crisp shell." }
+      - { number: 4, beat: "Rubbing three drops of mustard oil across the flash-dried corns to fake mature sheen before re-stitching identical tokou wrappers; Kandarpa begs Ranjit to think of his mother's rotten roof-leaves." }
+      - { number: 5, beat: "Mooring at bustling Kaliabor customs ghat where Brahmaputra meets Dhansiri hills; Bhogeswar tells another boatman how two mouldy bales last season got an entire upstream ghat barred for a year." }
+      - { number: 6, beat: "Scale inspection: Umesh stacks two true dry bales on top; Bhogeswar pinches only the top sack and nods pass; Ranjit pulls the four double-knotted bales out and crushes their damp grey cores on stone." }
+      - { number: 7, beat: "Four bales cut to quarter-rate pickle stock; Umesh docks their whole season share; back in the village rain ticks through rotten palm thatch into three clay floor-pots while Kandarpa packs away." }
+
+  - file: 15_brass_pipe_at_hadira_chowki.json
+    id: ahom-brass-pipe-at-hadira-chowki
+    title: Brass Pipe at Hadira Chowki
+    subtitle: Three extra seers of beeswaxed silver inside a water-ewer drop a kind uncle to the broom
+    summary: >-
+      At the western Bengal-border customs jetty of Hadira Chowki, fourteen-year-old hold-sounder
+      Hemdhar discovers unstamped silver sealed inside brass ewers his own gentle clerk-uncle agreed to wave past.
+    protagonist: Hemdhar
+    supporting_names: [Lakshminath, Giribala, Nabin, Sadananda]
+    setting: the western Ahom river-customs barrier at Hadira Chowki (Kandahar Chowki) opposite Goalpara where Bengal salt-sloops anchor for royal audit, Magh (January) river-fog, 1756
+    central_object: twelve cast-brass spouted ablution ewers (*badna/kalah*) with false double-soldered bases weighted with contraband Bengal silver coins and coral set in yellow beeswax
+    stakes: quietly setting Bengal merchant Sadananda's straw-packed brass crate onto the "inspected household utensils" plank lets Uncle Lakshminath keep two gifted lengths of fine Dacca muslin for his daughter's spring *toloni biya* feast and preserves Hemdhar's sheltered clerk-berth under his roof; letting un-minted foreign bullion slip past the Duaria Barua's western barrier violates the strictest Ahom border law
+    conflict_engine: quiet domestic corruption — the person skimming the border gate is not a cruel stranger, it is the kind, soft-spoken uncle who taught the protagonist to read and shelters him
+    protagonist_role: fourteen-year-old iron sounding-rod carrier and customs weigh-beam runner
+    moral_shape: lifting one "empty" brass spout-ewer out of Sadananda's cabin crate while clearing bilge-boards, Hemdhar feels three dead seers of bottom weight and smells warm beeswax under fresh solder; at supper Aunt Giribala shows him the folded white muslin lengths and begs him simply to stack Sadananda's crate behind the salt-baskets tomorrow; next morning when senior examiner Nabin conducts random tenth-crate balance audit on Jetty Two, Hemdhar neither shouts accusation against his uncle nor hides the crate behind salt — he lifts the crate straight onto Nabin's iron scale-platform as dock sequence requires, watching Nabin prise open the wax-filled false base, seize Sadananda's sloop, and quietly strip grey-faced Lakshminath off jetty-clerking down to half-ration rear storehouse sweeping
+    opening_mode: river-fog and iron rod — Hemdhar thrusts his six-cubit graduated iron sounding-pike straight down through fifty maunds of white Bengal sea-salt inside a moored *bajra* barge until the tip clicks clean oak keel-plank
+    story_shape: four fog-white Magh days from cabin discovery to eating cold rice alone at the boatmen's bench while Uncle sweeps dry husks indoors
+    climax_mode: on foggy Jetty Two as Nabin calls "next cabin parcel on the beam!" and Uncle Lakshminath's reed pen trembles half an inch above the cleared-utensil line waiting for Hemdhar to slide Crate Four behind the weighed salt-sacks, Hemdhar hooks both hands under the straw-corded crate and sets it square onto Nabin's iron pan — sending the ten-seer counterweight slamming upward against the cross-bar
+    resolution_mode: Nabin cracks the false brass bottom with a cold chisel, spilling beeswaxed Bengal *sicca* rupees and red coral across the planks; knowing Lakshminath pre-initialled the cabin manifest as tin-light hollow brass, Nabin spares an old colleague public stocks only by cancelling his mohrir ink-seal on the spot, cutting his stipend to sweeper's rice, and transferring Hemdhar out of his uncle's quarters to the cold guard-shed
+    ending_register: dry bamboo broom-strokes behind a closed reed wall, untouched bowl set outside the step
+    character_arc: from revering his gentle scholar-uncle as cleaner than rough river-guards to discovering how softly respectable poverty compromises itself — and how coldly obedience to plain rule breaks a roof from inside
+    dialogue_friction: Sadananda chuckles that twelve coins melted in wax steal zero salt off the Swargadeo's river; Giribala asks fiercely whether a fourteen-year-old orphan brought up on his uncle's rice intends to strip his cousin's wedding cloth for strangers' laws; Lakshminath never curses Hemdhar afterward — he simply turns his back whenever Hemdhar passes the archive broom-closet
+    lasting_cost: >-
+      Lakshminath loses his customs mohrir ink-horn and half his monthly paddy allowance,
+      returning the Dacca muslin and postponing his daughter's feast indefinitely; Giribala bars
+      Hemdhar from their family stilt-house, leaving him sleeping on a cold cane mat in the outer boat-watch shed.
+    ending_signature: >-
+      Passing the rear archive veranda at dusk with his iron sounding-rod on his shoulder,
+      Hemdhar hears the slow dry *swish-swish* of a split-bamboo broom inside the dark salt-shed and sees Uncle Lakshminath pull the reed door shut rather than take his sewa.
+    period_anchors:
+      - Hadira Chowki (Kandahar Chowki) at the Manas–Brahmaputra confluence, strict sole western customs gateway between Bengal merchants and the Ahom kingdom under the Duaria Barua
+      - Ahom monetary control requiring foreign Bengal silver bullion/coins to be declared and re-struck into octagonal Ahom rajmohari tankas rather than smuggled inland
+      - iron cargo sounding-rods and tare-weight utensil checks against hollow-base brassware smuggling aboard river bajras
+    genre_tags: [historical-fiction, ahom, teen, border-customs]
+    pages:
+      - { number: 1, beat: "Foggy morning on Hadira Chowki pontoon jetty: sounding salt-holds aboard Bengal merchant Sadananda's sloop while gentle Uncle Lakshminath tallies manifests on sanchi strips." }
+      - { number: 2, beat: "Shifting a cabin straw-crate of twelve 'empty' cast-brass ewers out of bilge-spray: Hemdhar lifts one pot by the spout, feels three heavy seers in its base, and scrapes fresh yellow beeswax off new solder." }
+      - { number: 3, beat: "Quiet walk home through reed-lanes: Hemdhar mentions the heavy ewer privately to Lakshminath; his uncle goes pale, stops under a betel palm, and asks him softly to leave Crate Four off tomorrow's beam." }
+      - { number: 4, beat: "Evening lamp inside the chang-ghar: Aunt Giribala unfolds two shimmering lengths of white Dacca muslin gifted by Sadananda and pleads with Hemdhar not to ruin his cousin's spring ceremony." }
+      - { number: 5, beat: "Sleepless fog night listening to river-chains creak: Senior Auditor Nabin sends dawn runner announcing unscheduled tenth-lot tare checks across all three Goalpara-bound barges." }
+      - { number: 6, beat: "Jetty Two audit: Crate Four comes up in line; Lakshminath lowers his eyes waiting for Hemdhar to kick it behind weighed salt; Hemdhar lifts Crate Four onto Nabin's pan, popping the counterweight skyward." }
+      - { number: 7, beat: "False brass bottoms chiselled open on the planks; Sadananda's sloop impounded; Lakshminath's ink-horn revoked for the broom-shed, and Hemdhar shut out onto a cold guard-barracks mat." }
+
+  - file: 16_new_rice_under_the_bhoral.json
+    id: ahom-new-rice-under-the-bhoral
+    title: New Rice Under the Bhoral
+    subtitle: Three pure seed-globes locked high above sixty winter days of broken-rice gruel
+    summary: >-
+      After flood and levy leave their Narayanpur hamlet short, fourteen-year-old seed-keeper Jonaki
+      refuses a hungry neighbour her pure sali seed-bundles when his promised spring replacement carries field-choking wild rice — giving away half her own house's winter food instead.
+    protagonist: Jonaki
+    supporting_names: [Thaneswar, Ambika, Purna, Ghana]
+    setting: a raised rat-baffled bamboo-and-mud granary (*bhoral*) courtyard in a flood-scoured wet-rice village near Narayanpur, Aghon–Puh harvest close, 1638
+    central_object: three braided straw seed-globes (*topa/morai*) of pure hand-picked golden *sali* seed-paddy versus peddler Purna's river-sack speckled with black-awned shattering wild *uri-dhan*
+    stakes: lending two pure seed-*topas* for neighbour Ghana's hungry children to husk today — on Ghana's oath to replace them before *Jeth* from boat-peddler Purna's cheap grain — preserves village goodwill and keeps Widow Ambika's own winter eating-bin full; sowing Purna's *uri-dhan*-contaminated seed next June infests their muddy clay beds with self-shattering red weed-rice for five straight harvests
+    conflict_engine: immediate neighbourly compassion colliding with unforgiving seed-agronomy — refusing bad seed looks like cruel hoarding even when you empty half your own cooking-pot instead
+    protagonist_role: fourteen-year-old panicle-by-panicle seed-paddy (*kothiya*) selector and smoked straw-*topa* braider
+    moral_shape: when flooded neighbour Ghana brings three village elders to beg two of Jonaki's three pure forty-seer seed-*topas* for winter husking and displays boat-peddler Purna's advance token for spring seed replacement, Mother Ambika starts up the *bhoral* notched log to hand them down; having just inspected Purna's mooring-barge and found one grain in six bristling with the barbed black awn of wild shattering *uri-dhan*, Jonaki blocks the *bhoral* ladder, proves the weed-awn on a white winnowing fan (*kula*), locks all three pure seed-globes inside the inner smoke-rack so next June's fields stay clean for *both* houses — and then measures half of their own scarce husked winter eating-rice into Ghana's sack, condemning Grandfather Thaneswar, Ambika, and herself to two freezing months of thin once-a-day broken-rice *jao* gruel while stung, humiliated Ghana still refuses their *Na-khowa* harvest greeting
+    opening_mode: winnowing rhythm — *whup-shhh, whup-shhh* goes fourteen-year-old Jonaki's U-shaped woven bamboo *kula* fan, tossing light hollow chaff onto the breezy courtyard mud while pure heavy *sali* gold drops plumb at her toes
+    story_shape: six crisp Puh days from hand-braiding three pure seed-globes to scraping thin broken-rice *jao* broth out of a half-empty clay pot
+    climax_mode: at the foot of the raised *bhoral* posts before three elders as Ghana accuses a widow's girl of hoarding next summer's straw while children chew boiled taro-stems, Jonaki tips a sample cup from Purna's river-boat across her clean bamboo *kula*, picks out nineteen barbed black-awned *uri-dhan* seeds in thirty breaths, locks the *bhoral* wooden bar over the three pure *topas*, and drags out their own indoor husked eating-basket to split dead in half on the earth
+    resolution_mode: the elders instantly recognize field-killing *uri-dhan* and forbid Ghana from bringing Purna's seed into village bunds; Ghana takes the half-basket of Ambika's own eating-rice to feed his children yet cannot forgive the public exposure of his cheap peddler-bond — walking out stiff-necked without touching betel while Ambika sweeps up their halved winter bin
+    ending_register: watery broken-rice gruel boiled with wild fern-tops at dusk, three untouched seed-globes safe in wood-smoke overhead
+    character_arc: from quiet pride in her grandfather's pure *kothiya* panicle-selection eye to bearing both physical winter hunger and a neighbour's wounded pride to keep two fields unpoisoned
+    dialogue_friction: Ghana angrily insists hungry stomachs in Puh cannot wait on picky girls counting black whiskers on June seed; Purna shrugs at the river landing that flood-years mix all valley straw alike; Ambika warns Jonaki tonight over watery gruel that saving next autumn's field makes February nights mighty long for seventy-year-old Thaneswar
+    lasting_cost: >-
+      Giving away half their own husked winter rice to spare the seed-topas drops Jonaki,
+      Ambika, and frail Grandfather Thaneswar onto a single daily bowl of watery broken-rice
+      gruel and boiled dhekia ferns through Magh and Phagun, while shamed Ghana cuts off shared fence-mending and pond speech.
+    ending_signature: >-
+      High above the smoky kitchen rack hang the three tightly braided straw seed-globes
+      unbroken; down by the low embers Jonaki stirs two cupped handfuls of broken rice-grits into four bowls of boiling water and scrapes the wet bamboo measure clean.
+    period_anchors:
+      - Assamese stilted bamboo-and-plaster bhoral granaries mounted on mushroom-capped wooden rat-baffle posts above flood-damp
+      - meticulous panicle-by-panicle women's selection of pure sali kothiya seed sealed inside smoke-cured braided straw topa/morai globes
+      - dread of wild shattering red/black-awned weedy rice (uri-dhan / jhora-dhan) whose seeds drop into mud before sickle-harvest and infest wet paddies for years
+    genre_tags: [historical-fiction, ahom, teen, rice-agronomy]
+    pages:
+      - { number: 1, beat: "Sealing the third braided straw seed-topa above the smoky hearth after a lean flood-shortened Aghon harvest; only four baskets of husked eating-rice sit in the indoor duli bin for winter." }
+      - { number: 2, beat: "Down at the river ghat boat-peddler Purna moors a barge of cheap lower-marsh seed-paddy; Jonaki rolls a palmful across her shawl and spots barbed dark awns of shattering wild uri-dhan." }
+      - { number: 3, beat: "Neighbour Ghana arrives after royal levy-collectors clear his damaged crib, asking Ambika for two pure seed-topas to husk now against his signed slip for two spring baskets off Purna's boat." }
+      - { number: 4, beat: "Private porch plea: Jonaki warns Ghana quietly about Purna's uri-dhan; desperate and proud, Ghana snaps that she is inventing weeds to hoard grain and fetches three elderly village medhis." }
+      - { number: 5, beat: "Ambika wavers under elders' eyes and steps toward the bhoral notched climbing-log; Grandfather Thaneswar sits weak from winter cough, leaving the winnowing fan in Jonaki's hands." }
+      - { number: 6, beat: "Courtyard proof on the bamboo kula: nineteen barbed uri-dhan grains laid out so every elder steps back; Jonaki bars the seed-loft, carries out their own husked winter food-rice, and divides it half-and-half." }
+      - { number: 7, beat: "Ghana carries the clean food-rice home without thanking her or turning at the gate; Magh frost settles in as Jonaki boils watery once-a-day broken-rice gruel beneath three safe seed-globes." }
+
+  - file: 17_hawk_bells_at_rangghar_field.json
+    id: ahom-hawk-bells-at-rangghar-field
+    title: Hawk Bells at Rangghar Field
+    subtitle: One vinegar-rusted feather pin loosens in April rain before the royal lure swings
+    summary: >-
+      In the royal hawk-mews outside Rangpur, fourteen-year-old lure-boy Bikram secretly flies
+      a prize hawk in a spring gust and cracks a wing-quill — facing up to his overnight splice before high-wind trials dash the bird down.
+    protagonist: Bikram
+    supporting_names: [Durlabh, Sumitra, Rajani, Mohiram]
+    setting: the royal sen-choa khel (falconry mews) bamboo perches behind the Rupahi-Pathar sports field at Rangpur before Bohag Bihu flights, April 1746
+    central_object: a fierce female *konwari* peregrine/goshawk (*sen*) wearing tuned silver *ghungura* ankle-bells and a cracked third right primary flight-feather spliced (*imped*) on a three-sided vinegar-rusted iron needle
+    stakes: keeping quiet during morning muster lets Bikram and nineteen-year-old cousin Rajani advance together onto silver-jesses field rank before Chief Falconer Mohiram; releasing the hawk into wet *bordoisila* gale-gusts twelve hours after an un-set rust splice risks the third primary twisting sideways mid-stoop and pitching a fifty-rupee royal bird crippled into marsh-reed pariah dogs
+    conflict_engine: protagonist's own reckless pride and secret repair — owning an unauthorized flight before nature punishes the bird instead of the boy
+    protagonist_role: fourteen-year-old leather-lure swinger, pigeon-meat washer, and silver hawk-bell (*ghungura*) solder-tuner
+    moral_shape: stung when Mohiram passes him over for Rajani on the meadow flight-line, Bikram slips the prize young female hawk off her padded bamboo cadge behind the *koroi* trees while Uncle Durlabh is at grain-store, gets caught by a sudden black *bordoisila* squall-gust, and cracks her third right outer primary against a branch; panicked Rajani helps him secretly imp a matched moulted quill onto the shaft at midnight using a triangular iron pin dipped in sour *thekera*-fruit vinegar so rust swells the pith tight — except three days are needed for iron rust to lock dry horn, and dawn breaks squally and wet; as Mohiram orders high-wind marsh-heron flights off the pavilion mound, Bikram steps out of line and names his own broken quill before the hood comes off, saving the hawk's wing, taking ten sharp rattan strokes across his calves, and dropping back to cleaning droppings and rat-traps in the dark rear mews all year while Rajani walks out onto the field alone
+    opening_mode: bell-note and talon-grip — *chink-chink* ring the tiny twin silver *ghungura* bells tuned a fourth apart as the hooded female *sen* shifts her yellow scales hard across Bikram's triple-layered elk-hide gauntlet
+    story_shape: forty-eight taut Bohag hours from forbidden afternoon wind-cast through midnight feather-imping to limping back to the dark moulting-shed
+    climax_mode: out on the wet green expanse below the brick amphitheatre pavilion as *bordoisila* rain-wind whips banners horizontal and Mohiram reaches to slip the leather hood-braces off the female hawk for a vertical heron climb, Bikram steps squarely before the perch-block and points to the hair-thin splice seam hidden three fingers up her third right primary
+    resolution_mode: Mohiram parts the wet barbs with his thumb, feels the twelve-hour iron pin twist loose under two ounces of finger-pressure, hoods the bird safely back onto the sheltered rest-block, orders ten rattan cuts laid across Bikram's calves behind the mews fence for unauthorized unhooding, and strips Bikram off field-gauntlet roster to back-shed mucking while sparing Rajani because Bikram claims sole hand on both flight and needle
+    ending_register: scraping white lime-droppings off bamboo perches indoors while distant field-drums cheer high stoops outside
+    character_arc: from resenting cautious mentorship as an insult to his wrists to taking rattan stripes on his own legs rather than let a wild wing pay for his vanity in high wind
+    dialogue_friction: Uncle Durlabh refuses on day one to let a fourteen-year-old cast an unseasoned bird before Bohag storm-winds settle; Rajani fiercely begs Bikram at dawn not to confess when ninety-nine times out of a hundred a tight triangular pin holds flat glides; Mother Sumitra bathes his welted calves silently with warm neem water that night and tells him plainly they lost four baskets of field-allowance grain besides skin
+    lasting_cost: >-
+      Bikram receives ten rattan strokes, loses his field-gauntlet promotion and four-basket
+      Bohag flight allowance, and spends twelve months scraping indoor mews-mats and setting
+      rat-deadfalls while cousin Rajani rides out with the silver-jesses field retinue.
+    ending_signature: >-
+      Inside the windowless mud moulting-house Bikram scrapes dry lime off the lower bamboo
+      perch-pole with a flat horn blade, pausing not a heartbeat when three quick bronze drum-taps across the meadow signal Rajani's bird climbing into open sky.
+    period_anchors:
+      - Ahom royal sen-choa khel falconry corps maintaining trained hawks and falcons for spring field trials on Rupahi-Pathar beside Rangpur's Rang Ghar pavilion
+      - traditional triangular soft-iron imping needles wetted with sour garcinia/thekera acid to rust-lock matched moulted flight primaries over three dry days
+      - violent April bordoisila pre-monsoon nor'wester wind-and-rain squalls sweeping the upper Brahmaputra plain around Bohag Bihu
+    genre_tags: [historical-fiction, ahom, teen, royal-falconry]
+    pages:
+      - { number: 1, beat: "Morning lure-practice behind the Rangpur mews: Chief Falconer Mohiram names cousin Rajani to carry the prime young female sen at Thursday—no, Bihu-eve!—trials while keeping Bikram on bell-soldering." }
+      - { number: 2, beat: "Afternoon grain-run leaves the rear grove empty: stung by pride, Bikram unhoods the female hawk on a forty-yard creance cord behind the koroi trees just as a black bordoisila gust roars off the river." }
+      - { number: 3, beat: "Wind slams the tethered bird sideways through thorny twigs; Bikram hauls her safe onto glove and goes ice-cold finding her crucial third right wing-primary buckled and split half through the hollow shaft." }
+      - { number: 4, beat: "Midnight oil-wick behind latched mat walls: terrified Rajani finds an exact last-autumn moulted primary in Durlabh's cedar feather-tube and helps Bikram cut and imp it on a sour thekera-dipped triangular iron pin." }
+      - { number: 5, beat: "Uncle Durlabh once taught them rust-imping needs seventy-two dry hours to bite horn solid; before dawn, cold April drizzle soaks the thatch and gusting crosswinds bend bamboo tops double." }
+      - { number: 6, beat: "Meadow flight-line below the brick pavilion: Mohiram rejects low partridge runs and orders high-wind vertical heron stoops; Bikram feels dampness loosening the fresh splice and steps forward before hood-slip." }
+      - { number: 7, beat: "Mohiram twists the wet spliced feather loose with two fingers, hoods the hawk safe, deals ten rattan cuts behind the fence, and sends Bikram back to scraping dark moulting-perches." }
+
+  - file: 18_the_sunken_cannon_at_dikhowmukh.json
+    id: ahom-the-sunken-cannon-at-dikhowmukh
+    title: The Sunken Cannon at Dikhowmukh
+    subtitle: Four freezing hours clearing an underwater iron snag costs sunset silver and one ear
+    summary: >-
+      Diving three icy fathoms at the Dikhow-Brahmaputra confluence, fourteen-year-old free-diver Manik
+      refuses to haul up a sunken cannon barrel while leaving its jagged iron carriage spiking the night ferry channel.
+    protagonist: Manik
+    supporting_names: [Paniram, Kusum, Jogendra, Hiranya]
+    setting: a twin-boat salvage pontoon (*mar-nao*) anchored over a submerged sand-ledge at Dikhowmukh confluence, Phagun (February) snow-melt chill, 1673
+    central_object: a twelve-maund banded wrought-iron Ahom *bartop* cannon barrel tangled three fathoms down in a capsized gun-boat's iron-spiked oak trunnion carriage and thick braided *bet* rattan lifting-hawsers
+    stakes: cutting free and winching up the bare iron cannon tube before sunset pickup by armoury officer Hiranya's tow-barge earns salvage-master Jogendra's crew eight silver rajmohari coins plus double salt — saving widowed Kusum's brass betel-stand from pawn; leaving the shattered iron-horned carriage pinned upright four feet below low-water surface directly inside the night rice-boat channel guarantees ripped dugout hulls in dark fog
+    conflict_engine: invisible underwater hazard known only to the freezing diver below deck versus above-water deadline greed
+    protagonist_role: fourteen-year-old free-breath *dubaru* river-diver and wet-rattan toggle splicer
+    moral_shape: five dives down in zero-visibility brown snow-melt current where only fingertips see, Manik discovers the iron trunnion-horns of the broken gun-bed jutting upward like spear-blades into the ferry fairway; when Jogendra orders him to slice the upper rattan collar and haul bare barrel alone before Hiranya's sunset horn blows, Manik wedges his toggle-rope simultaneously under *both* gun-tube and spiked carriage-frame so neither rises without dragging the lethal snag clear of the channel — taking four brutal extra hours of ballast-rock heaving and twelve deep-pressure dives that burst blood from his left ear, missing Hiranya's sunset promptness barge, forfeiting every coin of speed-bounty, and leaving Manik half-deaf on his left side eating plain rice while Kusum pawns her brass *bota*
+    opening_mode: breath-hold and dark river-pressure — Manik grips a twenty-seer river boulder against his bare ribs, drops feet-first into freezing brown Dikhowmukh swirl, and feels cold water hammer both eardrums black before his toes touch sunken timber
+    story_shape: one relentless Phagun day from dawn sounding-lead strike to paddling into dark reeds after the royal tow-barge sails past unpaid
+    climax_mode: blue-lipped and bleeding a thin red thread from his left ear onto his shoulder after Dive Nine while Hiranya's royal tow-barge blows its departure buffalo-horn three bends upstream, Manik surfaces beside the *mar-nao* gunwale, refuses Jogendra's tossed iron cutting-dao to sever the lower carriage-line, and dives straight back down with the second rattan toggle to drag the spiked iron bed clear into deep dead-water pit
+    resolution_mode: barrel and jagged iron carriage finally break clear onto the sand-flat twenty minutes after Hiranya's tow-barge sweeps past downstream without waiting; next morning the ordinary slow store-boat collects the gun at flat base-grain ration with zero silver bonus, Jogendra docks Manik's dive-share to bare paddy for defying deck knife-orders, and Kusum carries her heirloom bell-metal *bota* to the village *mahajan*
+    ending_register: muffled half-heard fire-crackle on the left side, empty wooden shelf where the brass betel-stand stood
+    character_arc: from diving to win a grown man's silver dive-share for his mother's shelf to enduring cold dark water nobody above ever witnesses so night boatmen never strike hidden iron
+    dialogue_friction: Jogendra snarls that river sand buries old boat-wrecks inside two weeks without boys playing river-god; older line-tender Paniram begs Manik after blood spots his ear-lobe not to dive twelve feet again for strangers' dugouts; Kusum presses warm mustard-oil garlic cotton gently against his ringing left ear that night and says nothing when he looks at the bare wall-shelf
+    lasting_cost: >-
+      Missing Hiranya's sunset barge forfeits the eight-coin silver salvage bonus and leaves
+      Manik docked to plain rice-measure; Kusum pawns her wedding bell-metal bota tray to clear
+      winter salt debt, and deep-water pressure damage leaves Manik's left ear permanently dulled to quiet speech.
+    ending_signature: >-
+      Sitting on his bamboo stool with his good right ear turned toward the low hearth so he
+      can hear rice-water simmer, Manik watches firelight catch the bare dust-ring on the mud shelf where his mother's brass bota rested for sixteen winters.
+    period_anchors:
+      - Dikhowmukh strategic naval confluence linking Garhgaon/Rangpur timber-and-ordnance yards to the main Brahmaputra fairway
+      - twin-dugout mar-nao salvage pontoons raising sunken wrought-iron bartop cannons by flooding hulls low with river-stone ballast, cinching braided bet rattan hawsers taut, and throwing stones overboard for buoyancy lift
+      - free-breath dubaru divers descending weighted with smooth stones in silt-blind snow-melt currents
+    genre_tags: [historical-fiction, ahom, teen, river-salvage]
+    pages:
+      - { number: 1, beat: "Dawn lead-line strike at cold Dikhowmukh eddy: Manik makes three stone-weighted free dives into blind brown current and locates the capsized twelve-maund iron bartop barrel." }
+      - { number: 2, beat: "Armoury officer Hiranya poles past heading upstream, promising eight silver rajmohari coins bonus if the bare barrel sits lashed high on the sand-spit when his tow-barge drops back at sunset." }
+      - { number: 3, beat: "Dive Five clearing silt around the breech: Manik's numb fingers trace two jagged iron trunnion-straps and oak cheek-bolts jutting four feet under low-water surface square in the night ferry gut." }
+      - { number: 4, beat: "Deck dispute over the charcoal warming-pot: Manik warns Jogendra that cutting the barrel loose leaves an iron hull-ripper under dark water; Jogendra orders bare-tube cut only to beat sunset." }
+      - { number: 5, beat: "Old line-man Paniram quietly slips Manik the spare heavy rattan toggle-loop; sharp needle pain stabs Manik's left ear on Dive Eight as he cross-bridles carriage-snag and barrel into one lift." }
+      - { number: 6, beat: "Ballast-jettison lift stalls heavy on the snagged carriage; Jogendra thrusts down a curved dao ordering the lower rope cut as Hiranya's horn sounds upstream; bleeding from one ear, Manik dives to lever the snag off." }
+      - { number: 7, beat: "Fairway dragged clean into dead-water pit twenty minutes after Hiranya sails past; bonus lost, dive-share docked, brass bota gone off the wall-shelf, and left ear ringing dull by the fire." }
+
+  - file: 19_red_lac_on_the_kopili.json
+    id: ahom-red-lac-on-the-kopili
+    title: Red Lac on the Kopili
+    subtitle: Twelve swarming brood-twigs tied out of reach save the trees and forfeit the plough-buffalo
+    summary: >-
+      In a Kopili forest lac-resin camp, fourteen-year-old Bornali ties twelve swarming brood-lac
+      branches high out of her uncle's pruning reach so their six host trees do not go sterile — leaving their dye-wash four seers short of redeeming his plough-buffalo.
+    protagonist: Bornali
+    supporting_names: [Chandra, Phulmati, Debeswar, Harakanta]
+    setting: a forest-edge *laha* (stick-lac resin and crimson dye) scraping and washing shed along the Kopili valley in central Assam, Kati (October) brood-swarm week, 1710
+    central_object: ruby-encrusted living *kusum*-tree brood-lac twigs (*ari-laha*) teeming with pinhead crimson nymphs versus crushed, alum-precipitated square red *laha-ranga* dye cakes
+    stakes: stripping and boiling every single encrusted twig off all six *kusum* host trees today yields ten full seers of rich crimson dye-cake for lowland factor Harakanta — redeeming Uncle Debeswar's pledged plough-buffalo before winter *bahu* tilling; boiling un-swarmed brood twigs leaves all six trees dead of scale-seed for two full years
+    conflict_engine: short-horizon debt desperation stripping living biological seed-stock that a late mother spent years nurturing
+    protagonist_role: fourteen-year-old *kusum*-bough climber, stick-lac scraper, and wooden-trough crimson dye-cake treader
+    moral_shape: Uncle Debeswar agrees to Harakanta's premium offer for ten seers of un-swarmed *ari* crimson dye-cake — richest in red liquor precisely because millions of unborn red nymphs are boiled inside the resin — and orders Bornali and cousin Chandra to strip all six trees bare at dawn; remembering her late mother Phulmati carrying living brood-twigs three days in wet bamboo tubes to seed this grove, Bornali climbs the three tallest eastern crowns before daybreak, cuts twelve swarming brood-sticks, and lashes them forty feet high onto fresh tender shoots out of pole-hook reach before bringing down only empty spawned *phunki* resin shells — dropping their pressed dye-cake weight from ten seers to six, forfeiting Debeswar's buffalo redemption till next autumn, and earning exiled silence on the cold outer porch all winter
+    opening_mode: crimson bark alive in morning sun — forty feet up in the smooth grey fork of the mother *kusum* tree, Bornali's thumbnail touches a thumb-thick crust of ruby *laha* resin and watches tiny red dots begin marching outward like living dust toward fresh green bark
+    story_shape: five bright Kati days from first larval emergence pore to pressing six lonely red cakes while Harakanta leads his pack-oxen away
+    climax_mode: at the stone alum-trough when pressed crimson dye-mud weighs out four full seers shy of Harakanta's ten-seer buffalo-release mark and bewildered Debeswar stares up toward the stripped middle limbs wondering how six rich trees threw pale *phunki* water, Bornali points forty feet up into the sun-glare where twelve plaited cane ties hold swarming red brood-twigs safe across unreached top shoots
+    resolution_mode: Debeswar grabs the long bamboo pruning-hook in fury, finds the top forks ten feet beyond reach on slender whip-branches no grown man's weight can climb, and lowers the pole as Harakanta pays six seers flat and keeps the buffalo bond locked till next Kartik/Kati; Debeswar neither beats his dead sister's child nor lets her sit inside his kitchen threshold again till spring
+    ending_register: red lac-stain ingrained purple-dark into bare heels on a cold outer bamboo step, empty buffalo-tether post in the yard
+    character_arc: from climbing docilely for an uncle who took her in after her mother's fever to protecting slow multi-year forest life at the price of becoming an unwelcome mouth under his roof
+    dialogue_friction: Harakanta smilingly explains that court silk-dyers in Garhgaon pay double for rich un-hatched *ari* red and care nothing which forest tree stands bare next year; timid cousin Chandra refuses to climb with Bornali at predawn yet refuses to climb up and cut her high ties down either; Debeswar tells Bornali coldly that two-year trees do not pull an iron plough through November clay
+    lasting_cost: >-
+      Four missing seers of crimson dye leave Debeswar three silver coins short of clearing his
+      pledged plough-buffalo for another full year, forcing him and Chandra to dig winter mustard
+      beds by hand-hoe while Bornali eats cold leftover rice outside on the firewood step all winter.
+    ending_signature: >-
+      Out by the empty wooden buffalo-post Debeswar chops dry clods by hand-spade until dusk;
+      when Chandra sets a small bell-metal bowl of cold rice outside the latched kitchen sill, Bornali eats with crimson-dyed fingers tucked beneath her shawl and does not knock.
+    period_anchors:
+      - Assam Kopili and foothill forest cultivation of stick-lac (laha) insects on kusum and moj/ber host trees for both crimson silk-dye cakes and shellac resin
+      - critical biological distinction between un-swarmed dye-heavy ari lac (which kills next season's brood) and spawned phunki stick-lac harvested after tying brood-twigs onto fresh shoots
+      - foot-treading crushed stick-lac in warm water troughs and precipitating square crimson dye cakes with alum and wild acidic plant juices
+    genre_tags: [historical-fiction, ahom, teen, lac-forestry]
+    pages:
+      - { number: 1, beat: "High in the mother kusum crown: Bornali sees tiny yellow-white swarm vents opening on the ruby resin crust — three warm mornings left before millions of red nymphs emerge." }
+      - { number: 2, beat: "Factor Harakanta inspects the grove and offers enough advance-clearance to release Debeswar's pledged plough-buffalo Friday—no, on full-moon hat!—if delivered ten seers of un-swarmed ari dye-cake." }
+      - { number: 3, beat: "Evening argument by the soaking tubs: Bornali reminds Debeswar how her late mother Phulmati left twelve brood-twigs every Kati or a stripped tree stood barren two years; Debeswar orders clean-cut dawn harvest." }
+      - { number: 4, beat: "Fifth-watch starlight climb: Bornali scales the whip-thin uppermost forks no heavy man or thirty-foot bamboo hook can reach, tying twelve swarming brood-sticks onto tender new shoots with split cane." }
+      - { number: 5, beat: "Two days of pounding, warm-water foot-treading in crimson vats, and alum-settling: empty spawned phunki resin yields clear shellac wax yet throws barely half the deep red dye sediment." }
+      - { number: 6, beat: "Full-moon weigh-in before Harakanta's scale: dry crimson cakes tip six seers instead of ten; Bornali points forty feet up into the sunlit crown where living red nymphs stream onto new green bark." }
+      - { number: 7, beat: "Harakanta pays six seers only and keeps the buffalo bond; Debeswar digs winter clods by hand-hoe beside the empty tether-post while Bornali eats cold rice alone outside the latched kitchen sill." }
+
+  - file: 20_the_drum_line_at_namdang.json
+    id: ahom-the-drum-line-at-namdang
+    title: The Drum Line at Namdang
+    subtitle: Brimming water spills off the subsiding north pier and shuts down a mother's cook-shed
+    summary: >-
+      At the stone-bridge quarry over the Namdang river, fourteen-year-old level-boy Nilambar lays
+      a sixty-foot brimming bamboo water-trough across both piers to expose a subsiding clay footing — saving the monolithic bridge and costing his mother's camp cook-shed.
+    protagonist: Nilambar
+    supporting_names: [Baneswar, Damayanti, Kritiram, Upendra]
+    setting: the royal stone-cutting and bridge-foundation cofferdam across the rocky Namdang river near Rangpur, Sot (March) spring freshet week, 1703
+    central_object: a forty-cubit halved giant-bamboo water-trough level (*jol-pona*) grooved dead-even from end to end and forty dry *simul*-wood quarry-splitting wedges
+    stakes: letting imported brick-arch overseer Upendra cap the north bridge abutment today on compact red clay without excavating six deeper cubits to tilted bedrock protects Nilambar's mother Damayanti's paid thirty-man camp cook-shed contract; resting a single-slab solid sandstone highway bridge on river-clay guarantees the north arch-shoulder cracks open under first *Ahar* boulder-flood
+    conflict_engine: local empirical stone-craft knowledge colliding with an outside overseer's schedule arrogance while the protagonist's widowed mother feeds the camp at the overseer's pleasure
+    protagonist_role: fourteen-year-old bamboo water-trough level carrier, plumb-line tender, and dry *simul*-wedge quarry soaker
+    moral_shape: veteran local stone-master Baneswar warns after a night hill-shower that Upendra's north clay-seated footing settled half a finger overnight, yet Upendra confiscates Baneswar's cord-sight and threatens to clear every local *paik* relative off camp rations if anyone delays royal inspector Kritiram's noon sign-off; despite Mother Damayanti pleading over her steaming black-gram cauldrons not to cross the man who signs her firewood and rice chits, Nilambar carries Baneswar's forty-cubit split-bamboo water-level onto the twin temporary timber trestles as Kritiram dismounts and fills it brimming to both end-lips — watching clear river water pour in an unmistakable steady ribbon over the sunken north rim alone, compelling eight deep cubits of rock excavation that makes the Namdang stone bridge stand three hundred years while Upendra dismisses Damayanti's cook-hearth before sunset and puts Nilambar ankle-deep bailing icy coffer-seepage with a split gourd
+    opening_mode: dry wood swelling inside living rock — Nilambar pours warm water down forty bone-dry *simul*-wood wedges hammered along a twenty-cubit foothill sandstone ledge until the expanding wood splits six hundred maunds of stone with one deep subterranean *boom*
+    story_shape: six gritty Sot days from night-freshet settlement crack to bailing black mud-water at the bottom of the deepened rock pit
+    climax_mode: under bright noon glare as Kritiram leans from his saddle ready to authorise hoisting the first cyclopean stone span onto Upendra's neat-looking north pier, Nilambar and old Baneswar brace the forty-cubit halved-bamboo trough level across the mid-stream timber staging and tip two brass *kalah* pitchers into the centre — everyone on both banks watching silent as the south lip holds dry half a thumb below rim while water spills streaming off the dropped north abutment
+    resolution_mode: Kritiram dismounts, drives an iron bar two cubits into soft red clay beneath Upendra's bottom block, orders the entire north pier dismantled down to bare tilted sandstone bedrock, and docks Upendra's speed-grant; retaining day-hire authority over camp kitchens, humiliated Upendra pays off Damayanti's lentil-shed that evening to hire his own clerk's kin and demotes Nilambar from level-bench to bottom-pit sump-bailer till rains
+    ending_register: icy groundwater numbing bare ankles eight cubits down a dark rock trench while smoke rises from another woman's cook-fire on the bank
+    character_arc: from pride in precision water-levelling that cannot lie by half a barleycorn to standing inside the cold muddy hole that honest measurement dug under his own household pot
+    dialogue_friction: Upendra sneers that Bengal brick-piers stand fifty winters on rammed river-silt without hill-masons digging to China; Baneswar refuses to sign a false plumb-board yet admits an old paik stone-cutter holds zero power to save a widow's cook-fire; Damayanti packs her iron ladles onto a hand-barrow without weeping, telling Nilambar plain water always runs downhill onto poor people's toes
+    lasting_cost: >-
+      Upendra terminates Damayanti's thirty-man camp cook-shed ration contract that same evening
+      and strips Nilambar off Baneswar's instrument bench down to cold night-shift cofferdam
+      water-bailing at bare single-paik rice until the deep bedrock socket is pinned.
+    ending_signature: >-
+      Eight cubits down inside the dark bedrock coffer-trench Nilambar scoops seeping black river-chill
+      into a wooden bucket by torchlight, smelling roasted cumin drifting off the high bank where another cook's ladle clangs against the iron pot.
+    period_anchors:
+      - construction of the historic 1703 Namdang Stone Bridge near Rangpur under Swargadeo Rudra Singha — cut from solid sandstone spans pinned onto living river bedrock with karhal mortar and iron dowels
+      - premodern Assamese giant-bamboo halved water-trough levels (jol-pona) achieving hair-fine horizontal accuracy across wide river spans where taut cords sagged
+      - dry wood-wedge hydration quarrying splitting massive Nagaland-foothill sandstone blocks without black-powder shattering
+    genre_tags: [historical-fiction, ahom, teen, stone-bridge]
+    pages:
+      - { number: 1, beat: "Foothill quarry morning: Nilambar hydrates forty dry simul wedges to split a giant Namdang span-block; down at the river pier, overseer Upendra halts excavation six cubits short of bedrock on stiff red clay." }
+      - { number: 2, beat: "Old stone-master Baneswar warns Upendra that spring boulder-spates scour clay out beneath smooth stone; Upendra pulls rank, citing dry-season completion orders before April rains." }
+      - { number: 3, beat: "Overnight hill thunderstorm sends three feet of brown spate booming against both piers; at dawn Nilambar checks a hidden charcoal hairline on the north timber shore and measures half a finger of sinkage." }
+      - { number: 4, beat: "Upendra knocks down the marked timber shore claiming drift-logs bumped it and locks Baneswar's plumb-frame; at the camp cook-shed Damayanti begs Nilambar not to risk their first debt-free winter." }
+      - { number: 5, beat: "Night five behind the bamboo tool-hut: Baneswar and Nilambar true the inner nodes of a forty-cubit giant bhaluka-bamboo culm split lengthwise so water stands dead level from lip to lip." }
+      - { number: 6, beat: "Evening threat: Upendra tells Damayanti directly at ration weigh-out that if local stone-men delay Royal Inspector Kritiram's noon bridge-capping tomorrow, he clears every local hearth off the bank." }
+      - { number: 7, beat: "Noon inspection across the river: Kritiram prepares to sign off; Nilambar and Baneswar set the forty-cubit bamboo trough across both pier-caps and pour — water streams steadily over the sunken north end alone." }
+      - { number: 8, beat: "Kritiram probes soft clay and orders eight-cubit bedrock tear-down; before dusk Upendra shutters Damayanti's cook-fire and drops Nilambar to ankle-deep night bailing in the freezing bedrock pit." }

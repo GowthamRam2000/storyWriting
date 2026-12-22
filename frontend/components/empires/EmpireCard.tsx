@@ -1,23 +1,25 @@
 "use client";
 
+import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useTilt } from "@/components/fx/useTilt";
-import { BookOpen, Hourglass } from "lucide-react";
+import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import type { LiveEmpire } from "@/hooks/useLiveEmpires";
 import { prefetchEmpireDetail } from "@/lib/api";
+import { lightOf } from "@/lib/geo";
+import { shouldTravel, useTravelStore } from "@/stores/travelStore";
 import { cn } from "@/lib/utils";
-import { ERA_CLASSES, eraBand } from "@/lib/empires";
 
 /**
- * A world-select tile: the empire's painting as 16:10 key art, its name over a
- * floor scrim. Empires still waiting on stories keep their tile, dimmed and
- * labelled, so the timeline reads as complete.
+ * A doorway into an empire: its painting seen through an arch, its emblem on
+ * the threshold. Choosing it walks through; the same painting opens to fill
+ * the screen. Empires still waiting on stories have their door shut to.
  */
 export function EmpireCard({
   empire,
   priority = false,
-  sizes = "(min-width: 2400px) 18vw, (min-width: 1800px) 23vw, (min-width: 1024px) 30vw, (min-width: 640px) 46vw, 92vw",
+  sizes = "(min-width: 2400px) 14vw, (min-width: 1800px) 16vw, (min-width: 1280px) 19vw, (min-width: 1024px) 24vw, (min-width: 640px) 31vw, 47vw",
 }: {
   empire: LiveEmpire;
   priority?: boolean;
@@ -25,23 +27,32 @@ export function EmpireCard({
 }) {
   const soon = empire.status === "soon";
   const count = empire.liveStoryCount;
-  const band = eraBand(empire.timePeriod);
-
-  const handlePrefetch = soon ? undefined : () => prefetchEmpireDetail(empire.id);
-
+  const door = useRef<HTMLSpanElement>(null);
+  const depart = useTravelStore((s) => s.depart);
   const tilt = useTilt<HTMLAnchorElement>();
+  const handlePrefetch = soon ? undefined : () => prefetchEmpireDetail(empire.id);
+  const href = `/empires/${empire.id}/`;
+
   return (
     <Link
-      href={`/empires/${empire.id}/`}
+      href={href}
       onMouseEnter={handlePrefetch}
       onFocus={handlePrefetch}
+      onClick={(e) => {
+        if (!empire.imageUrl || !door.current || !shouldTravel(e)) return;
+        e.preventDefault();
+        depart({ href, image: empire.imageUrl, origin: { kind: "rect", rect: door.current.getBoundingClientRect() } });
+      }}
       {...tilt}
-      className={cn(
-        "group relative isolate flex aspect-[16/10] min-h-[13.5rem] w-full flex-col justify-end overflow-hidden rounded-[0.875rem] bg-indigo-raised transition-[box-shadow,transform] duration-300 ease-page hover:shadow-select focus-visible:shadow-select focus-visible:outline-none motion-safe:hover:-translate-y-1 motion-safe:focus-visible:-translate-y-1",
-        soon ? "border border-dashed border-white/20" : "ring-1 ring-white/10",
-      )}
+      className="group block rounded-[0.875rem] text-center focus-visible:outline-offset-8"
     >
-      <span className="absolute inset-0 -z-10" aria-hidden>
+      <span
+        ref={door}
+        className={cn(
+          "relative isolate block aspect-[3/4] overflow-hidden rounded-b-[0.5rem] rounded-t-[999px] bg-indigo-raised shadow-lift transition-shadow duration-500 group-hover:shadow-select group-focus-visible:shadow-select",
+          soon && "opacity-60",
+        )}
+      >
         {empire.imageUrl ? (
           <Image
             src={empire.imageUrl}
@@ -50,52 +61,30 @@ export function EmpireCard({
             sizes={sizes}
             priority={priority}
             className={cn(
-              "object-cover object-[center_35%] transition-[transform,opacity,filter] duration-700 ease-page group-hover:scale-[1.04] group-focus-visible:scale-[1.04]",
-              soon && "opacity-40 saturate-[0.3] group-hover:opacity-60 group-focus-visible:opacity-60",
+              "object-cover transition-transform duration-[1200ms] ease-page group-hover:scale-[1.12] group-focus-visible:scale-[1.12]",
+              soon && "saturate-[0.3]",
             )}
           />
         ) : null}
-        <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,6,8,0.3)_0%,transparent_26%,rgba(6,6,8,0.78)_62%,rgba(6,6,8,0.95)_100%)]" />
-        {/* The empire's colour as a low glow on the floor, never as text. */}
+        <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,10,31,0.15)_0%,transparent_30%,transparent_55%,rgba(7,10,31,0.85)_100%)]" />
+        {/* The depth of the wall, seen around the opening. */}
+        <span className="absolute inset-0 rounded-[inherit] shadow-[inset_0_0_0_1px_rgba(255,246,229,0.18),inset_10px_12px_26px_rgba(7,10,31,0.75),inset_-6px_0_18px_rgba(7,10,31,0.5)]" />
         <span
-          className="absolute -bottom-1/2 -left-1/4 size-[90%] rounded-full opacity-0 blur-[60px] transition-opacity duration-500 group-hover:opacity-35 group-focus-visible:opacity-35"
-          style={{ backgroundColor: empire.color || "#F2B441" }}
+          className="absolute inset-x-0 bottom-0 h-1/2 opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100"
+          style={{ background: `radial-gradient(70% 80% at 50% 100%, ${lightOf(empire.color || "#FFB627")}, transparent)`, mixBlendMode: "screen" }}
+          aria-hidden
+        />
+        <EmpireEmblem
+          id={empire.id}
+          className="absolute bottom-[7%] left-1/2 size-[24%] -translate-x-1/2 text-[#FFF6E5] drop-shadow-[0_2px_8px_rgba(7,10,31,0.9)]"
         />
       </span>
-
-      <span
-        className={cn(
-          "absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm font-semibold backdrop-blur-sm sm:right-4 sm:top-4",
-          soon ? "border-white/15 bg-indigo-night/70 text-on-dark-soft" : "border-white/15 bg-indigo-night/60 text-on-dark",
-        )}
-      >
-        {soon ? (
-          <>
-            <Hourglass className="size-3.5" aria-hidden />
-            Stories on the way
-          </>
-        ) : (
-          <>
-            <BookOpen className="size-3.5 text-turmeric" aria-hidden />
-            {count} {count === 1 ? "story" : "stories"}
-          </>
-        )}
-      </span>
-
-      <span className="relative block p-4 sm:p-5 3xl:p-6">
-        <span className="flex items-center gap-2">
-          {band ? <span className={cn("size-2 shrink-0 rounded-full", ERA_CLASSES[band].dot)} aria-hidden /> : null}
-          <span className="hud-label truncate text-on-dark-soft">{empire.timePeriod}</span>
-        </span>
-        <h3
-          className={cn(
-            "mt-2 font-display text-[1.5rem] font-bold leading-[1.05] tracking-[-0.015em] 3xl:text-[1.75rem]",
-            soon ? "text-on-dark/85" : "text-on-dark",
-          )}
-        >
-          {empire.name}
-        </h3>
-        <span className="mt-1.5 block truncate text-[0.95rem] text-on-dark-soft">{empire.region}</span>
+      <h3 className="mt-4 text-balance font-display text-[1.2rem] font-bold leading-[1.1] tracking-[-0.01em] text-ink sm:text-[1.4rem] 3xl:text-[1.6rem]">
+        {empire.name}
+      </h3>
+      <span className="mt-1.5 block text-[0.95rem] leading-snug text-ink-soft">{empire.timePeriod}</span>
+      <span className={cn("mt-0.5 block text-[0.95rem] leading-snug", soon ? "text-ink-faint" : "text-gold-ink")}>
+        {soon ? "Stories on the way" : `${count} ${count === 1 ? "story" : "stories"}`}
       </span>
     </Link>
   );

@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import type { ReactNode, SyntheticEvent } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
@@ -16,6 +16,7 @@ export function StoryArt({
   priority = false,
   className,
   onError,
+  onSize,
 }: {
   src: string;
   alt: string;
@@ -23,9 +24,14 @@ export function StoryArt({
   priority?: boolean;
   className?: string;
   onError?: () => void;
+  /** Natural size, once the picture has loaded. */
+  onSize?: (width: number, height: number) => void;
 }) {
+  const onLoad = onSize
+    ? (e: SyntheticEvent<HTMLImageElement>) => onSize(e.currentTarget.naturalWidth, e.currentTarget.naturalHeight)
+    : undefined;
   if (src.startsWith("/")) {
-    return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={className} onError={onError} />;
+    return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={className} onError={onError} onLoad={onLoad} />;
   }
   return (
     // eslint-disable-next-line @next/next/no-img-element -- story art is served by the backend image proxy, not a static asset
@@ -36,13 +42,15 @@ export function StoryArt({
       decoding="async"
       fetchPriority={priority ? "high" : undefined}
       onError={onError}
+      onLoad={onLoad}
     />
   );
 }
 
 /**
- * Full-bleed key art behind a set-piece card (the title and end cards). Scrims
- * follow the EmpireStage recipe: a reading side on the left, a floor, a
+ * Key art behind a set-piece card (the title and end cards). By day it is a
+ * plate facing the words, cut clean; at night it is full-bleed under scrims.
+ * Those scrims are a reading side on the left, a floor, a
  * vignette, and the empire's colour as light from below.
  */
 export function StageBackdrop({
@@ -60,7 +68,7 @@ export function StageBackdrop({
 }) {
   return (
     <div className="absolute inset-0">
-      <div className="film-grain size-full overflow-hidden">
+      <div className="film-grain size-full overflow-hidden light:absolute light:inset-0 light:max-md:bottom-[30%] light:size-auto light:md:left-[52%]">
         {src ? (
           <StoryArt
             src={src}
@@ -72,16 +80,16 @@ export function StageBackdrop({
           />
         ) : null}
         <div
-          className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,6,8,0.92)_0%,rgba(6,6,8,0.66)_36%,rgba(6,6,8,0.12)_70%,rgba(6,6,8,0.3)_100%)] max-md:bg-[linear-gradient(180deg,rgba(6,6,8,0.5)_0%,rgba(6,6,8,0.1)_14%,rgba(6,6,8,0.74)_40%,rgba(6,6,8,0.92)_62%,rgba(6,6,8,0.97)_100%)]"
+          className="light:hidden absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.92)_0%,rgb(var(--shade)/0.66)_36%,rgb(var(--shade)/0.12)_70%,rgb(var(--shade)/0.3)_100%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.5)_0%,rgb(var(--shade)/0.1)_14%,rgb(var(--shade)/0.74)_40%,rgb(var(--shade)/0.92)_62%,rgb(var(--shade)/0.97)_100%)]"
           aria-hidden
         />
-        <div className="absolute inset-x-0 bottom-0 h-[52%] bg-[linear-gradient(180deg,transparent,rgba(6,6,8,0.86)_60%,#060608)]" aria-hidden />
-        <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_60%_40%,transparent_55%,rgba(0,0,0,0.55))]" aria-hidden />
+        <div className="light:hidden absolute inset-x-0 bottom-0 h-[52%] bg-[linear-gradient(180deg,transparent,rgb(var(--shade)/0.86)_60%,var(--color-indigo-night))]" aria-hidden />
+        <div className="light:hidden absolute inset-0 bg-[radial-gradient(120%_90%_at_60%_40%,transparent_55%,rgb(var(--shade)/0.55))]" aria-hidden />
         {/* Under the HUD or back link at the top edge. */}
-        <div className="absolute inset-x-0 top-0 h-28 bg-[linear-gradient(180deg,rgba(6,6,8,0.7),transparent)]" aria-hidden />
+        <div className="light:hidden absolute inset-x-0 top-0 h-28 bg-[linear-gradient(180deg,rgb(var(--shade)/0.7),transparent)]" aria-hidden />
         <div
-          className="absolute -bottom-[30%] -left-[10%] size-[70%] rounded-full opacity-20 blur-[120px]"
-          style={{ backgroundColor: color || "#F2B441" }}
+          className="light:hidden absolute -bottom-[30%] -left-[10%] size-[70%] rounded-full opacity-20 blur-[120px]"
+          style={{ backgroundColor: color || "#FFB627" }}
           aria-hidden
         />
       </div>
@@ -106,7 +114,7 @@ export function StageContent({ children, top }: { children: ReactNode; top?: Rea
           top ? "[@media(orientation:landscape)_and_(max-height:520px)]:pt-4" : "[@media(orientation:landscape)_and_(max-height:520px)]:pt-16",
         )}
       >
-        <div className="relative isolate max-w-[62rem] before:absolute before:-inset-x-8 before:-inset-y-6 before:-z-10 before:rounded-[3rem] before:bg-[#060608]/75 before:blur-2xl md:max-w-[min(62rem,60vw)]">
+        <div className="relative isolate max-w-[62rem] before:absolute before:-inset-x-8 before:-inset-y-6 before:-z-10 before:rounded-[3rem] before:bg-indigo-night/75 before:blur-2xl md:max-w-[min(62rem,60vw)] light:before:hidden light:max-md:-mx-5 light:max-md:max-w-none light:max-md:border-t light:max-md:border-line light:max-md:bg-indigo-night light:max-md:px-5 light:max-md:pt-6 light:sm:max-md:-mx-10 light:sm:max-md:px-10 light:md:max-w-[42vw]">
           {children}
         </div>
       </div>

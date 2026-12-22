@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 // white/35 keeps the field edge at 3:1 against the dark panels it sits on; the
 // gold focus ring is set here because these fields also render outside .on-dark.
 export const inputClass =
-  "h-12 w-full rounded-[var(--radius-control)] border border-white/35 bg-indigo-night/70 px-4 text-[1.0625rem] text-ink transition-[border-color,box-shadow] placeholder:text-ink-faint hover:border-white/55 focus:border-turmeric focus:shadow-[0_0_0_3px_rgba(242,180,65,0.28)] focus-visible:outline-none aria-[invalid=true]:border-madder aria-[invalid=true]:focus:shadow-[0_0_0_3px_rgba(224,87,75,0.3)] [&>option]:bg-paper [&>option]:text-ink";
+  "h-12 w-full rounded-[var(--radius-control)] border border-tint/55 bg-indigo-night/70 px-4 text-[1.0625rem] text-ink transition-[border-color,box-shadow] placeholder:text-ink-faint hover:border-tint/75 focus:border-turmeric focus:shadow-[0_0_0_3px_rgba(255,182,39,0.28)] focus-visible:outline-none aria-[invalid=true]:border-madder aria-[invalid=true]:focus:shadow-[0_0_0_3px_rgba(224,87,75,0.3)] [&>option]:bg-paper [&>option]:text-ink";
 
 /** Error text colour: madder lifted to clear 4.5:1 on madder-soft and on the dark panels. */
 const ERROR_TEXT = "text-madder-ink";
@@ -137,7 +137,7 @@ export function PasswordField({
         <button
           type="button"
           onClick={() => setVisible((v) => !v)}
-          className="absolute right-0.5 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-[0.625rem] text-ink-soft transition-colors hover:text-ink focus-visible:outline-turmeric"
+          className="absolute right-0.5 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-[0.625rem] text-ink-soft transition-colors hover:text-ink focus-visible:outline-gold-ink"
           aria-label={visible ? "Hide password" : "Show password"}
           aria-pressed={visible}
         >
@@ -210,7 +210,7 @@ export function CheckboxField({
           onChange={(e) => onChange(e.target.checked)}
           aria-invalid={error ? true : undefined}
           aria-describedby={errorId}
-          className="mt-[0.2rem] size-5 shrink-0 cursor-pointer rounded accent-turmeric focus-visible:outline-turmeric"
+          className="mt-[0.2rem] size-5 shrink-0 cursor-pointer rounded accent-turmeric focus-visible:outline-gold-ink"
         />
         <label htmlFor={id} className="flex-1 cursor-pointer py-0.5 text-[0.95rem] leading-relaxed text-ink-soft">
           {children}
@@ -243,7 +243,7 @@ export function GoogleButton({ onClick, disabled, children }: { onClick: () => v
       size="lg"
       onClick={onClick}
       disabled={disabled}
-      className="w-full bg-indigo-night/50 text-[1.0625rem] focus-visible:outline-turmeric"
+      className="w-full bg-indigo-night/50 text-[1.0625rem] focus-visible:outline-gold-ink"
     >
       <svg className="size-5" viewBox="0 0 24 24" aria-hidden>
         <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4" />

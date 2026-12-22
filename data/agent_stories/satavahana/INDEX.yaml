@@ -1,0 +1,406 @@
+# Satavahana Empire — agent-story pack INDEX (L4 contract)
+# 20 stories for readers of about 13. Ordinary people only; no ruler on stage.
+# Written by one writer (the main agent). History audit and cold reads by one Sonnet reader.
+empire_id: satavahana-empire
+target_age: 13
+pages_per_story: 7
+words_per_page: "640-800 (gate 620-820)"
+
+pack_law:
+  - Readability first; paragraphs not one-liners; speech on every page; at least two real smiles per story.
+  - No vindication engine. The protagonist may be wrong. Costs stay visible in the last two sentences.
+  - Names only from the audited lists in scripts/empire_fact_sheets/satavahana-empire.yaml.
+  - Period law. Prakrit-speaking Deccan; address words bhante, setthi, svami, amma, tata; money is the kahapana; westerners are Yavanas; no images of the Buddha, only stupa, wheel, tree and empty seat; no palm-leaf or paper writing (boards and rock); no named festivals; time by the sun, the lamp and the season.
+
+# Habits the cold reader found across the Kakatiya shelf. Banned here, since both packs share one library.
+shelf_bans:
+  - an elder who answers a fault by not scolding, as the ending's engine
+  - a last sentence built on "nobody" or "no one"
+  - an ending where someone walks away, past, or takes another road (allowed once, in 17)
+  - a cost that is a demotion to carrying water or other menial work
+  - an ending that repeats the story's opening line
+  - pebbles or a tally stick as the spine of the plot
+  - jaggery as reward or comfort; goats as comic wreckers; a scolding grandmother with a ladle
+  - floods, bullocks swept away, kilns opened, a count read aloud by a clerk
+  - the phrases 'for a long time', 'That was all.', 'did not shout' and 'Nobody laughed' more than once a story
+
+tone_spread:
+  funny: ["01", "02", "03", "10", "13", "19", "20"]
+  tender: ["04", "05", "08", "15", "16"]
+  tense: ["07", "11", "17", "18"]
+  workshop_or_wry: ["06", "09", "12", "14"]
+
+# number | protagonist_role | conflict_engine | moral_shape | tone | ending image
+axis_table:
+  - "01 | bamboo-worker's daughter | a finished thing that cannot leave the house it was made in | the work or the doorway; one must be cut | funny | a wide plain doorway that lets the rain in"
+  - "02 | porter boy on the coast pass | fear that a sealed jar is leaking, and the cure for the fear | checking was the damage | funny | another jar sloshing, and not looking"
+  - "03 | rubble-carrier at a cave cutting | a joke oracle taken seriously by a stranger | a lie that cost someone else his oxen | funny then sober | the finished hall's echo in his own voice"
+  - "04 | younger sister of a new nun | a sister who has chosen a silence of her own | love that must stop asking | tender | a chipped alms bowl, filled without looking up"
+  - "05 | die-cutter's son at a coin workshop | a father's failing eyes hidden by a son's good work | the truth rewards the son and retires the father | tender | a thumb reading a coin"
+  - "06 | weaver's daughter in a deposit-holding family | sacred money borrowed for a family need | a small private loan from a public trust | wry | the rock still names them"
+  - "07 | bead-sorter's apprentice | a true verdict given in the wrong place | truth without care | tense, social | the bead put into the master's hand"
+  - "08 | rest-house keeper's daughter | a sick foreign boy left for a season | friendship with an end date | tender | counting wagons in his words and sticking at seven"
+  - "09 | girl interpreter at the port | kindness added in translation | peace built on words nobody said | funny then cold | two men bargaining exactly"
+  - "10 | perfumer's daughter | an invention that works too well | pride in novelty | funny | a sealed pot under the bench"
+  - "11 | smelter's daughter in the hills | a family secret shown to a friend | trust given past what was hers to give | tense | a basket of ore carried past the spoiled bank"
+  - "12 | rice-pounding girl who makes verses | a verse carried off and improved by others | making something means losing it | wry | singing it their way"
+  - "13 | potter's son who makes toy carts | selling his best work to his rival before the race | need against pride | funny, bittersweet | second place behind his own cart"
+  - "14 | cotton-toll keeper's daughter | one exception that becomes a claim | mercy to one is a rule for all | comic then hard | lifting the share off the old man's cart"
+  - "15 | letter-cutter's apprentice at the great shrine | a gift too small to buy the space for a name | a kindness that can never be shown | tender | a girl reading every slab but one"
+  - "16 | coconut climber's son afraid of height | a family trade his body refuses | no one wrong | tender-comic | his small sister at the top of the palm"
+  - "17 | novice at a hill monastery in a dry year | the travellers' cistern and a thirsty village | rule against mercy; both lose something | tense | a caravan taking the other road"
+  - "18 | mahout's nephew at a timber yard | an elephant in its dangerous season | the animal or the living | tense | oxen dragging a log slowly"
+  - "19 | gardener's son who carries the monks' rice | a monkey that knows the hill's law | a rule that forbids the easy answer | funny | an open hand at the turn of the steps"
+  - "20 | weights-keeper's daughter | a market weight lost in a game | a small loss made permanent | funny | a town known for its short measure"
+
+name_map_note: >
+  Every name below is from the audited safe lists. No name repeats across the pack, and none
+  appears in the Kakatiya pack. Monks are "the thera" or "bhante" and stay unnamed; Yavanas
+  carry the Prakrit trade-names the port gave them or stay unnamed.
+
+stories:
+  - file: 01_the_basket_and_the_door.json
+    id: satavahana-the-basket-and-the-door
+    title: The Basket and the Door
+    subtitle: They wove the biggest basket anyone had ordered. They wove it indoors
+    protagonist: Kamika
+    supporting_names: [Gola, Utara, Tisaka, Dhamaka]
+    setting: a bamboo-workers' house in the town below the hill, in the rains
+    tone: funny
+    premise: >-
+      The monastery on the hill orders a grain basket as tall as a man, to be ready when the
+      rains end. It is too wet to weave outside, so the family weaves it in the front room.
+      It is finished, and it is wider than the door their grandfather carved.
+    who_is_wrong: the whole family, cheerfully; Kamika measured the basket and nobody measured the door
+    lasting_cost: the carved doorway is cut out to let the basket through; the new opening is wide and plain
+    ending_signature: rain blows in through the new doorway onto the place where her grandmother sits
+    genre_tags: [historical-fiction, satavahana, young-readers, bamboo-workers]
+
+  - file: 02_the_jar_that_sloshed.json
+    id: satavahana-the-jar-that-sloshed
+    title: The Jar That Sloshed
+    subtitle: Two porters, one sealed wine jar from over the sea, and a very long climb
+    protagonist: Bhoda
+    supporting_names: [Kutila, Varana, Pusaka]
+    setting: the steep pass between the coast and the plateau, cut into steps
+    tone: funny
+    premise: >-
+      Bhoda and his cousin Kutila carry a sealed Yavana wine jar up the pass on a pole. Halfway
+      up Bhoda hears it slosh more than it did at the bottom. He is sure it is leaking. There
+      is only one way to look.
+    who_is_wrong: Bhoda; the jar was never leaking
+    lasting_cost: a broken seal makes a full jar worth half; both boys carry for the merchant without pay until the rains
+    ending_signature: the next jar sloshes too, all the way up, and he has to keep climbing and not look
+    genre_tags: [historical-fiction, satavahana, young-readers, mountain-pass]
+
+  - file: 03_the_hall_that_answers.json
+    id: satavahana-the-hall-that-answers
+    title: The Hall That Answers
+    subtitle: The half-cut cave gives back whatever you shout. For a sweet, it gives advice
+    protagonist: Jayila
+    supporting_names: [Sihila, Mulaka, Nandaka]
+    setting: a great pillared hall being cut into a cliff above a caravan road
+    tone: funny, then sober
+    premise: >-
+      Jayila carries rubble out of a half-cut cave hall with a famous echo. He and his friend
+      Sihila start a game: travellers ask the hall a question, and a hidden voice answers.
+      A ploughman asks whether to sell his oxen and turn trader.
+    who_is_wrong: Jayila
+    lasting_cost: the ploughman has sold his oxen before Jayila confesses; a season's wage does not buy them back
+    ending_signature: the finished hall answers the monks' chanting, and Jayila hears only himself
+    genre_tags: [historical-fiction, satavahana, young-readers, rock-cut-cave]
+
+  - file: 04_her_sisters_bowl.json
+    id: satavahana-her-sisters-bowl
+    title: Her Sister's Bowl
+    subtitle: Bodhika used to braid her hair. Now she has none, and will not say a word
+    protagonist: Nagila
+    supporting_names: [Bodhika, Sulasa, Samala]
+    setting: a ploughman's house in a village under a hill of nuns' cells
+    tone: tender
+    premise: >-
+      Nagila's older sister Bodhika goes up the hill to join the nuns. She comes down every
+      morning with a bowl and lowered eyes, and will not speak. Nagila tries every trick she
+      has. Then she learns the nuns have no rule of silence; her sister made this one herself.
+    who_is_wrong: nobody; Bodhika keeps silent because one word from home would bring her down the hill
+    lasting_cost: Nagila stops trying to make her speak, which is the only gift her sister wants and the hardest one
+    ending_signature: she learns her sister's bowl by a chip on its rim, and fills it without looking up
+    genre_tags: [historical-fiction, satavahana, young-readers, nuns-and-family]
+
+  - file: 05_the_die_cutters_eyes.json
+    id: satavahana-the-die-cutters-eyes
+    title: The Die-Cutter's Eyes
+    subtitle: His father cuts the stamp for every small coin in the district, and can no longer see it
+    protagonist: Vasula
+    supporting_names: [Haridata, Mitrasena, Rupika, Kosika]
+    setting: a coin workshop in a town on the Godavari, striking small lead and copper coins
+    tone: tender
+    premise: >-
+      Vasula's father cuts the dies that stamp an elephant on the district's small coins. His
+      sight is going. For half a year Vasula has cut them at night and his father has carried
+      them in as his own. Then a die comes out better than any his father ever made.
+    who_is_wrong: both, out of love
+    lasting_cost: the workshop keeps the son and ends the father's work; his elephant is on no new coin
+    ending_signature: his father reads each new coin with his thumb and says what is wrong with the elephant
+    genre_tags: [historical-fiction, satavahana, young-readers, coin-workshop]
+
+  - file: 06_the_name_on_the_wall.json
+    id: satavahana-the-name-on-the-wall
+    title: The Name on the Wall
+    subtitle: A thousand coins that are not theirs, lent to their looms for ever
+    protagonist: Lalika
+    supporting_names: [Ahila, Dhanamita, Ravaka]
+    setting: a weavers' quarter at Govardhana, below the caves
+    tone: wry
+    premise: >-
+      A donor's gift for the monks is lodged for ever with the weavers' guild, in the hands of
+      Lalika's father. It buys the yarn; the looms turn it into cloth; each rains the monks
+      get their robes out of the gain. A rock inscription says so. Her brother's marriage
+      needs money this month, only this month, and the yarn can wait.
+    who_is_wrong: her father Ahila, with Lalika's help at the counting
+    lasting_cost: the looms stand idle a month and the robe cloth comes four lengths short; the guild puts the deposit in another house
+    ending_signature: the rock at the cave still says the money is in her father's hands, and she can read
+    genre_tags: [historical-fiction, satavahana, young-readers, weavers-guild]
+
+  - file: 07_glass.json
+    id: satavahana-glass
+    title: Glass
+    subtitle: She can tell a true stone from a false one at a glance. She says so at a glance, too
+    protagonist: Chitrika
+    supporting_names: [Chavata, Todaka, Pingala]
+    setting: a bead-maker's shop at Pratishthana, where carnelian is sorted for the western ships
+    tone: tense, social
+    premise: >-
+      Chitrika is learning to tell carnelian, agate and Yavana glass apart. Her friend
+      Pingala's mother brings the family's great red bead to be valued before a marriage is
+      settled. Chitrika knows what it is the moment the light goes through it, and says so,
+      with the shop full.
+    who_is_wrong: Chitrika, for where and how she said a true thing
+    lasting_cost: the marriage talks cool, and Pingala has not forgiven her
+    ending_signature: Pingala brings the bead back to sell as glass, and puts it in the master's hand, not hers
+    genre_tags: [historical-fiction, satavahana, young-readers, bead-makers]
+
+  - file: 08_the_boy_the_caravan_left.json
+    id: satavahana-the-boy-the-caravan-left
+    title: The Boy the Caravan Left
+    subtitle: He has a fever, no word of their speech, and a caravan that cannot wait
+    protagonist: Sagarika
+    supporting_names: [Torika, Vimala, Senanha]
+    setting: a four-roomed travellers' rest-house on the wagon road to the coast
+    tone: tender
+    premise: >-
+      A caravan leaves a feverish Yavana boy at the rest-house Sagarika's mother keeps, with
+      coins for his food and a promise to come back after the rains. The family cannot say his
+      name, so they call him Torika. He gets well. The rains end.
+    who_is_wrong: neither child
+    lasting_cost: the caravan returns and he goes; she is left with half a language and half a game
+    ending_signature: she counts the wagons of the next caravan in his words, and gets stuck at seven, with him not there to give her eight
+    genre_tags: [historical-fiction, satavahana, young-readers, caravan-rest-house]
+
+  - file: 09_what_she_said_he_said.json
+    id: satavahana-what-she-said-he-said
+    title: What She Said He Said
+    subtitle: Her uncle and the Yavana shipmaster like each other very much, thanks to her
+    protagonist: Puse
+    supporting_names: [Mahika, Kantika, Setapharana]
+    setting: the cotton sheds on the waterfront at Kalyana
+    tone: funny, then cold
+    premise: >-
+      Puse picked up Yavana speech on the waterfront and interprets between her uncle Mahika, a
+      cotton dealer, and a shipmaster the port calls Setapharana. Each says rude things about
+      the other. She turns every one into a compliment. They become great friends.
+    who_is_wrong: Puse, kindly
+    lasting_cost: the shipmaster learns enough of their speech to hear a real sentence; the friendship does not survive it
+    ending_signature: the two men bargain through a hired interpreter who gives every word exactly
+    genre_tags: [historical-fiction, satavahana, young-readers, port-interpreter]
+
+  - file: 10_the_scent_of_everything.json
+    id: satavahana-the-scent-of-everything
+    title: The Scent of Everything
+    subtitle: Her father makes three perfumes. She has thought of a fourth
+    protagonist: Pavika
+    supporting_names: [Somayasa, Lachinika, Venuvasa]
+    setting: a perfumer's house in a market town, grinding roots and resins
+    tone: funny
+    premise: >-
+      Pavika's father makes the same three scents his father made. She secretly blends a new
+      one from flowers and honey-sweet gum for her cousin Lachinika's wedding procession. It
+      is the loveliest thing anyone has smelled. Every bee on the plateau agrees.
+    who_is_wrong: Pavika
+    lasting_cost: her cousin goes to her wedding with one eye swollen shut, and the fourth scent can never be opened again
+    ending_signature: the sealed pot under the bench, the best thing she has made, and her hands grinding costus
+    genre_tags: [historical-fiction, satavahana, young-readers, perfumers]
+
+  - file: 11_red_earth.json
+    id: satavahana-red-earth
+    title: Red Earth
+    subtitle: Her family can make iron out of a hillside. Only they know which hillside
+    protagonist: Harika
+    supporting_names: [Lohita, Mamada, Kumbhaka]
+    setting: an iron-smelters' hamlet in the hills above a ploughing village
+    tone: tense
+    premise: >-
+      Harika's family smelts iron from a red earth they dig at a place they tell no one.
+      Her friend Mamada, from the plough village below, wonders aloud where ploughshares come
+      from. Harika, proud, shows him.
+    who_is_wrong: Harika
+    lasting_cost: the villagers dig the bank for themselves and spoil it; the smelters fetch ore from a day away, and Harika is one of the backs that carry it
+    ending_signature: a basket of red earth on her head, and the spoiled bank to walk past twice each trip
+    genre_tags: [historical-fiction, satavahana, young-readers, iron-smelters]
+
+  - file: 12_the_verse.json
+    id: satavahana-the-verse
+    title: The Verse
+    subtitle: She made it up at the rice mortar. By the cold season it belonged to everyone
+    protagonist: Somika
+    supporting_names: [Ghosaka, Bhaduka, Gopala]
+    setting: a farming village on the wagon road to Pratishthana
+    tone: wry
+    premise: >-
+      Somika makes verses to keep time at the rice mortar. A travelling reciter hears one, asks
+      for it again, and carries it to the city. Months later it comes back along the road,
+      sung by strangers, with the village well turned into a lotus pool.
+    who_is_wrong: Somika a little, for wanting both to be heard and to be owed
+    lasting_cost: the verse is no longer hers, the changed version is the one people prefer, and her own brother sings it that way
+    ending_signature: she is asked to sing "the lotus one" and sings it their way, because hers now sounds wrong
+    genre_tags: [historical-fiction, satavahana, young-readers, verse-makers]
+
+  - file: 13_his_own_cart.json
+    id: satavahana-his-own-cart
+    title: His Own Cart
+    subtitle: He makes the fastest clay cart in the potters' lane, and he has just sold it
+    protagonist: Ramanaka
+    supporting_names: [Budhila, Chulika, Kahutara]
+    setting: a potters' lane at Tagara, where children race clay toy carts down the ramp
+    tone: funny, bittersweet
+    premise: >-
+      The potters' children race toy carts of fired clay. Ramanaka has made the best one he
+      ever will. His rival Budhila offers real coins for it, in the very days Ramanaka's father
+      cannot pay for firewood. Ramanaka sells, and builds another in four days.
+    who_is_wrong: nobody; need beat pride
+    lasting_cost: he comes second, behind the cart he made
+    ending_signature: Budhila says, in front of everyone, whose hands made the winner, and it does not help
+    genre_tags: [historical-fiction, satavahana, young-readers, potters-lane]
+
+  - file: 14_wet_cotton.json
+    id: satavahana-wet-cotton
+    title: Wet Cotton
+    subtitle: Her father let one soaked cart through without the toll. Just one
+    protagonist: Nadika
+    supporting_names: [Sivapala, Vadhuka, Virasena]
+    setting: the toll shed of a cotton market town on the black-soil plain, at harvest
+    tone: comic, then hard
+    premise: >-
+      Every cart of cotton that enters the market town leaves a share in the toll bin. Nadika
+      talks her father into letting old Vadhuka through free, once, because rain caught his
+      cart on the road and wet cotton is worth little. By the next morning it has rained on
+      every cart in the district, under a clear sky.
+    who_is_wrong: Nadika and her father, kindly
+    lasting_cost: the share must be taken from everyone again, Vadhuka first, and Nadika is sent to take it; her father makes up the missing day from their own store
+    ending_signature: she lifts the share off the old man's cart herself, and he watches her count it
+    genre_tags: [historical-fiction, satavahana, young-readers, cotton-toll]
+
+  - file: 15_a_space_for_six_letters.json
+    id: satavahana-a-space-for-six-letters
+    title: A Space for Six Letters
+    subtitle: Rich donors get a whole slab of the great shrine. She has enough for nothing at all
+    protagonist: Isalaka
+    supporting_names: [Upala, Nagadata, Sanghaka]
+    setting: the stone-cutters' yard at the great shrine of Dhanyakataka
+    tone: tender
+    premise: >-
+      Isalaka cuts donors' names into the pale limestone slabs of the great shrine. A girl his
+      own age, Upala, brings three small coins to have her dead brother's name cut. It is not
+      a tenth of the price of a slab. Isalaka finds a space six letters wide, on the foot of
+      another donor's slab.
+    who_is_wrong: Isalaka, for promising what he could not show
+    lasting_cost: the foot of the slab goes down into its socket in the pavement; the name is on the shrine and under the ground, and he cannot tell her
+    ending_signature: she walks round the shrine reading every slab, each visit, and he watches her pass the place
+    genre_tags: [historical-fiction, satavahana, young-readers, shrine-stone-yard]
+
+  - file: 16_the_rope_maker.json
+    id: satavahana-the-rope-maker
+    title: The Rope-Maker
+    subtitle: His father climbs forty palms a day. He cannot get past the height of a door
+    protagonist: Gamalaka
+    supporting_names: [Bhutila, Kapanika, Salila]
+    setting: a coconut grove on the coast near Surparaka
+    tone: tender, comic
+    premise: >-
+      Gamalaka's family has climbed coconut palms for longer than the grove has had an owner.
+      He goes dizzy at twice his own height. He is very good at twisting husk fibre into
+      rope, which is work for the ground.
+    who_is_wrong: nobody
+    lasting_cost: his father climbs alone and is getting old; his little sister Salila takes the climbing loop
+    ending_signature: he tests her rope a second time, with her already halfway up
+    genre_tags: [historical-fiction, satavahana, young-readers, coconut-grove]
+
+  - file: 17_the_travellers_cistern.json
+    id: satavahana-the-travellers-cistern
+    title: The Travellers' Cistern
+    subtitle: The water in the rock is for monks and for the road. His village is neither
+    protagonist: Revanaka
+    supporting_names: [Dhanika, Agimita, Uttaraka]
+    setting: a hill monastery with rock-cut cisterns above a wagon road, in a failed-rains year
+    tone: tense
+    premise: >-
+      Revanaka is a novice whose task is the rock cistern cut for the monks and for travellers.
+      The rains have failed and the well in his own village, below the hill, is mud. His
+      mother comes to the foot of the steps with empty jars.
+    who_is_wrong: both the rule and the boy, a little
+    lasting_cost: the cistern is too low when the big caravan comes; it goes thirsty and afterwards takes the other road
+    ending_signature: the dust of the caravan on the far road, and the steps to the river to climb again
+    genre_tags: [historical-fiction, satavahana, young-readers, hill-monastery]
+
+  - file: 18_the_day_he_would_not_kneel.json
+    id: satavahana-the-day-he-would-not-kneel
+    title: The Day He Would Not Kneel
+    subtitle: Eleven months of the year the elephant does whatever a boy asks
+    protagonist: Kodakha
+    supporting_names: [Bhadrasama, Velidata, Cetika]
+    setting: a timber camp at the edge of the forest, where a lord's elephant drags logs to the river
+    tone: tense
+    premise: >-
+      Kodakha helps his uncle keep the elephant that hauls timber for the lord who holds the
+      forest. Once a year the bull turns dangerous and must be chained and kept quiet. This
+      year the chain has worn thin, the camp is full of people, and the overseer wants the
+      logs moved before the river drops.
+    who_is_wrong: the overseer for the order, Kodakha for the gate
+    lasting_cost: Kodakha lets the bull go to the forest rather than see it speared; the camp has no elephant and his uncle no trade
+    ending_signature: six oxen take a morning to drag one log to the river, and his uncle walks behind them with a stick
+    genre_tags: [historical-fiction, satavahana, young-readers, timber-elephant]
+
+  - file: 19_the_monkeys_share.json
+    id: satavahana-the-monkeys-share
+    title: The Monkey's Share
+    subtitle: On the monks' hill no living thing may be struck, trapped or frightened. The monkey knows this
+    protagonist: Mantalaka
+    supporting_names: [Sanghadina, Nandika]
+    setting: a gardener's plot at the foot of a cliff of monks' cells, with a troop of monkeys above
+    tone: funny
+    premise: >-
+      Mantalaka, the gardener's son, carries the monks' midday rice up the cliff steps in a
+      covered basket. The hill has one law for everyone who works on it. One old monkey has
+      learned exactly what that law forbids, and helps itself. Mantalaka tries everything the
+      law allows.
+    who_is_wrong: Mantalaka, for thinking he could win
+    lasting_cost: peace is bought with his own midday cake, every day, for as long as he carries the basket
+    ending_signature: the monkey holds out its hand before he has reached the turn of the steps, and he is hungry by then
+    genre_tags: [historical-fiction, satavahana, young-readers, monastery-monkeys]
+
+  - file: 20_five_stones.json
+    id: satavahana-five-stones
+    title: Five Stones
+    subtitle: The market's weights are the best throwing stones in the town
+    protagonist: Sundarika
+    supporting_names: [Bhayila, Rohamita, Paloka]
+    setting: the weighing shed of a market town on the wagon road, kept by the corn-dealers' guild
+    tone: funny
+    premise: >-
+      Sundarika's father keeps the market's five stone weights, which are true and round and
+      fit the hand. She and her friend Bhayila borrow them for a tossing game by the drain.
+      Four come back.
+    who_is_wrong: Sundarika
+    lasting_cost: the new-cut stone is a hair light, it cannot be proved either way, and the town's measure is never quite trusted again
+    ending_signature: a carter two towns away asks for his grain by any measure but theirs
+    genre_tags: [historical-fiction, satavahana, young-readers, market-weights]

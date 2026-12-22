@@ -1,0 +1,367 @@
+{
+  "empire_id": "satavahana-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_basket_and_the_door.json",
+      "id": "satavahana-the-basket-and-the-door",
+      "title": "The Basket and the Door",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        708,
+        756,
+        746,
+        763,
+        724,
+        753,
+        723
+      ],
+      "total_words": 5173,
+      "issues": []
+    },
+    {
+      "file": "02_the_jar_that_sloshed.json",
+      "id": "satavahana-the-jar-that-sloshed",
+      "title": "The Jar That Sloshed",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        717,
+        764,
+        791,
+        745,
+        764,
+        774,
+        766
+      ],
+      "total_words": 5321,
+      "issues": []
+    },
+    {
+      "file": "03_the_hall_that_answers.json",
+      "id": "satavahana-the-hall-that-answers",
+      "title": "The Hall That Answers",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        748,
+        765,
+        780,
+        772,
+        750,
+        771,
+        774
+      ],
+      "total_words": 5360,
+      "issues": []
+    },
+    {
+      "file": "04_her_sisters_bowl.json",
+      "id": "satavahana-her-sisters-bowl",
+      "title": "Her Sister's Bowl",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        756,
+        755,
+        804,
+        780,
+        745,
+        777,
+        804
+      ],
+      "total_words": 5421,
+      "issues": []
+    },
+    {
+      "file": "05_the_die_cutters_eyes.json",
+      "id": "satavahana-the-die-cutters-eyes",
+      "title": "The Die-Cutter's Eyes",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        753,
+        790,
+        796,
+        733,
+        772,
+        756,
+        706
+      ],
+      "total_words": 5306,
+      "issues": []
+    },
+    {
+      "file": "06_the_name_on_the_wall.json",
+      "id": "satavahana-the-name-on-the-wall",
+      "title": "The Name on the Wall",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        755,
+        776,
+        720,
+        735,
+        761,
+        757,
+        788
+      ],
+      "total_words": 5292,
+      "issues": []
+    },
+    {
+      "file": "07_glass.json",
+      "id": "satavahana-glass",
+      "title": "Glass",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        755,
+        741,
+        811,
+        748,
+        785,
+        740,
+        719
+      ],
+      "total_words": 5299,
+      "issues": []
+    },
+    {
+      "file": "08_the_boy_the_caravan_left.json",
+      "id": "satavahana-the-boy-the-caravan-left",
+      "title": "The Boy the Caravan Left",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        740,
+        763,
+        742,
+        782,
+        752,
+        783,
+        755
+      ],
+      "total_words": 5317,
+      "issues": []
+    },
+    {
+      "file": "09_what_she_said_he_said.json",
+      "id": "satavahana-what-she-said-he-said",
+      "title": "What She Said He Said",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        777,
+        797,
+        797,
+        782,
+        765,
+        736,
+        728
+      ],
+      "total_words": 5382,
+      "issues": []
+    },
+    {
+      "file": "10_the_scent_of_everything.json",
+      "id": "satavahana-the-scent-of-everything",
+      "title": "The Scent of Everything",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        768,
+        804,
+        750,
+        721,
+        796,
+        750,
+        730
+      ],
+      "total_words": 5319,
+      "issues": []
+    },
+    {
+      "file": "11_red_earth.json",
+      "id": "satavahana-red-earth",
+      "title": "Red Earth",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        752,
+        802,
+        749,
+        784,
+        795,
+        723,
+        725
+      ],
+      "total_words": 5330,
+      "issues": []
+    },
+    {
+      "file": "12_the_verse.json",
+      "id": "satavahana-the-verse",
+      "title": "The Verse",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        707,
+        734,
+        697,
+        709,
+        785,
+        766,
+        737
+      ],
+      "total_words": 5135,
+      "issues": []
+    },
+    {
+      "file": "13_his_own_cart.json",
+      "id": "satavahana-his-own-cart",
+      "title": "His Own Cart",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        741,
+        765,
+        793,
+        759,
+        751,
+        720,
+        768
+      ],
+      "total_words": 5297,
+      "issues": []
+    },
+    {
+      "file": "14_wet_cotton.json",
+      "id": "satavahana-wet-cotton",
+      "title": "Wet Cotton",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        742,
+        764,
+        715,
+        690,
+        691,
+        733,
+        742
+      ],
+      "total_words": 5077,
+      "issues": []
+    },
+    {
+      "file": "15_a_space_for_six_letters.json",
+      "id": "satavahana-a-space-for-six-letters",
+      "title": "A Space for Six Letters",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        750,
+        704,
+        704,
+        712,
+        710,
+        740,
+        772
+      ],
+      "total_words": 5092,
+      "issues": []
+    },
+    {
+      "file": "16_the_rope_maker.json",
+      "id": "satavahana-the-rope-maker",
+      "title": "The Rope-Maker",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        733,
+        790,
+        740,
+        742,
+        807,
+        741,
+        798
+      ],
+      "total_words": 5351,
+      "issues": []
+    },
+    {
+      "file": "17_the_travellers_cistern.json",
+      "id": "satavahana-the-travellers-cistern",
+      "title": "The Travellers' Cistern",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        744,
+        754,
+        738,
+        764,
+        736,
+        758,
+        791
+      ],
+      "total_words": 5285,
+      "issues": []
+    },
+    {
+      "file": "18_the_day_he_would_not_kneel.json",
+      "id": "satavahana-the-day-he-would-not-kneel",
+      "title": "The Day He Would Not Kneel",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        727,
+        767,
+        746,
+        805,
+        741,
+        804,
+        808
+      ],
+      "total_words": 5398,
+      "issues": []
+    },
+    {
+      "file": "19_the_monkeys_share.json",
+      "id": "satavahana-the-monkeys-share",
+      "title": "The Monkey's Share",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        724,
+        714,
+        722,
+        717,
+        720,
+        748,
+        786
+      ],
+      "total_words": 5131,
+      "issues": []
+    },
+    {
+      "file": "20_five_stones.json",
+      "id": "satavahana-five-stones",
+      "title": "Five Stones",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        758,
+        733,
+        756,
+        759,
+        756,
+        784,
+        759
+      ],
+      "total_words": 5305,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

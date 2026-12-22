@@ -1,0 +1,416 @@
+# Sikh Empire: agent-story pack INDEX (L4 contract). One writer (the main agent); one Sonnet reader for history and cold reads.
+empire_id: sikh-empire
+target_age: 13
+pages_per_story: 6
+words_per_page: natural length, pages broken at scene breaks (gate 200-850)
+pack_law:
+- 'Fun to read first: a clear want on page one, trouble by page two, real jokes.'
+- Write each story whole at its natural length; reread as a reader; run the checks last.
+- No Guru, prophet or ruler as a character. The Sarkar is only talked about. Scripture is treated with reverence.
+- Hair, turban and tobacco are never a joke about a Sikh.
+- No community is the villain. Neighbours are neighbours.
+- 'Period: 1799-1849. No tea on the plains, no potato or tomato, no harmonium, matches, railway or photographs.'
+shelf_bans:
+- counting or tallying as an ending
+- a world that believes the wrong thing as an ending (at most twice)
+- a child scolded who was right all along (at most twice)
+- the word eleven, "as though", "a sort of"
+- goats in more than three stories
+axis_table:
+- 01 | girl who leads a street gang | a small brother is stuck in the barrel of the biggest gun in Lahore | enemies are useful when you have one problem | farce | a gun with no fight left round it
+- 02 | new foot soldier, telling it himself | a regiment is drilled in French, which nobody speaks | obedience without understanding | farce | an old man dancing by himself
+- 03 | girl who calls the pattern to the weavers | a message is hidden where only one man will read it | a secret kept in public | tense | a patch of blue nobody ordered
+- 04 | ferry contractor's sharp daughter | holy men cross free, so everybody becomes holy | a rule meets the public | farce | one man who pays
+- 05 | girl with a wedding cloth in the making | what is sewn all day is undone every night | love says no by moonlight | wry | a flower left open
+- 06 | foreign officer's errand boy | a contract demands a beard the man cannot grow | dignity held on with glue | farce | a goat at a parade
+- 07 | farm boy guarding a sealed heap | the grain may not be moved until the officer has come, and the rain will not wait | law against weather | tense | a roof with a hole in the shape of a village
+- 08 | salt-cutter's girl | lost in a mine with a blind pony who is not | knowing beats seeing | adventure | a pony standing at the light
+- 09 | money-changer's daughter | a false coin goes round the city and nobody will own to it | a small cheat has a long road | farce | a coin nailed to a counter
+- 10 | kitchen girl in a free kitchen | someone secretly does the worst job every night | shame looking for work | mystery | one pot left dirty
+- 11 | boastful farm boy, telling it himself | a boy lifts a calf every day while it grows | a promise gets heavier | tall-tale | a roof that says moo
+- 12 | letter-reader's granddaughter | the man who reads everybody's letters has been improving them | kind lies have readers too | tender | a letter read exactly
+- 13 | village boy with a small shed | five enormous horses have to stay the night | a present is somebody's dinner | funny | a hoofprint used as a bath
+- 14 | portrait-painter's apprentice | every sitter is painted from his good side | flattery leaves a hole | wry | a face looking straight at you
+- 15 | tea-house keeper's daughter | two feuding families come on the same day | peace by good housekeeping | tense | two cups drying
+- 16 | horse-groom's niece | one good horse must pass the muster nine times | loyalty painted on | farce | a horse that has to be washed
+- 17 | river-crosser's daughter | a leaking skin float in the middle of the Indus | two people and one breath | adventure | a sister who stops to listen
+- 18 | kite-string maker's daughter | the unbeatable string has been sold to both sides | a promise made twice | funny | a kite nobody is holding
+- 19 | sweet-seller's daughter | a warrior comes in to eat and does not leave | fear looks foolish from close to | funny | a heavy steel ring on a sweet-shop nail
+- 20 | gilder's boy | one square of gold leaf has gone missing | suspicion weighs more than gold | tender | a speck that only shows at sunset
+stories:
+- file: 01_the_boy_in_the_gun.json
+  id: sikh-the-boy-in-the-gun
+  title: The Boy in the Gun
+  subtitle: He went in head first. The general was coming at noon
+  protagonist: Ratni
+  supporting_names:
+  - Chanda
+  - Jodh
+  - Waryam
+  setting: the Delhi Gate of Lahore, where the great old gun lies
+  tone: farce
+  genre_tags:
+  - humor
+  - city
+  - friendship
+  premise: Two gangs of children fight every day over who is king of the great gun. Then Ratni's little brother crawls down the barrel and cannot get out.
+  ending_signature: a gun with no fight left round it
+  who_is_wrong: Ratni, who dared him
+  lasting_cost: the war is over, and it was the best thing they had
+- file: 02_the_word_for_stop.json
+  id: sikh-the-word-for-stop
+  title: The Word for Stop
+  subtitle: They had learned the French for everything else
+  protagonist: Dal
+  supporting_names:
+  - Karam
+  - Mohar
+  setting: a drill ground outside Lahore about 1823
+  tone: farce
+  genre_tags:
+  - humor
+  - army
+  - family
+  premise: Dal joins the new foot regiments, where all the orders are in French. He learns forward, left and right. The day his grandfather comes to watch, nobody knows how to stop.
+  ending_signature: an old man dancing by himself
+  who_is_wrong: the whole regiment, politely
+  lasting_cost: a grandfather who will not laugh at it any more, because he will not come
+- file: 03_a_letter_in_the_shawl.json
+  id: sikh-a-letter-in-the-shawl
+  title: A Letter in the Shawl
+  subtitle: She sang out the wrong colours on purpose
+  protagonist: Posh
+  supporting_names:
+  - Samad
+  - Rasul
+  - Aziz
+  setting: a shawl loom-house in Srinagar and a mending shop in Amritsar, about 1833
+  tone: tense
+  genre_tags:
+  - craft
+  - family
+  - secrets
+  premise: Nobody may leave the loom-house while he owes the master money. Posh calls out the pattern to the weavers, and she has thought of a way to write to her brother.
+  ending_signature: a patch of blue nobody ordered
+  who_is_wrong: the master, and a debt that never gets smaller
+  lasting_cost: her father sends her down the road and stays
+- file: 04_a_boatload_of_saints.json
+  id: sikh-a-boatload-of-saints
+  title: A Boatload of Saints
+  subtitle: Holy men travelled free. There were suddenly a great many
+  protagonist: Nuri
+  supporting_names:
+  - Jiwan
+  - Gobind
+  - Ditta
+  setting: a ferry on the Chenab
+  tone: farce
+  genre_tags:
+  - humor
+  - river
+  - money
+  premise: By old custom a holy man pays nothing on the ferry. When the toll goes up, the whole road discovers religion, and Nuri has to tell the true ones from the false.
+  ending_signature: one man who pays
+  who_is_wrong: everyone who put on ashes, and Nuri, once
+  lasting_cost: the one real saint has to swim
+- file: 05_every_night_she_unpicked_it.json
+  id: sikh-every-night-she-unpicked-it
+  title: Every Night She Unpicked It
+  subtitle: Her grandmother could not think why it was never finished
+  protagonist: Jiuni
+  supporting_names:
+  - Nihali
+  - Dittu
+  - Mohna
+  setting: a village in the Bari doab
+  tone: wry
+  genre_tags:
+  - family
+  - craft
+  - growing-up
+  premise: When the flowered shawl is finished, Jiuni will have to be married. So every night she takes out what her grandmother sewed by day.
+  ending_signature: a flower left open
+  who_is_wrong: Jiuni, about who knows what
+  lasting_cost: three years of an old woman's eyesight
+- file: 06_the_colonels_beard.json
+  id: sikh-the-colonels-beard
+  title: The Colonel's Beard
+  subtitle: It was in his contract. It was not on his chin
+  protagonist: Miran
+  supporting_names:
+  - Bonnet
+  - Fazal
+  - Thakri
+  setting: a foreign officer's house in Lahore, about 1828
+  tone: farce
+  genre_tags:
+  - humor
+  - army
+  - animals
+  premise: Every foreign officer must swear not to shave. Colonel Bonnet has kept his oath for a year and has nine hairs to show for it. Miran knows somebody with a goat.
+  ending_signature: a goat at a parade
+  who_is_wrong: Miran, about how long glue lasts
+  lasting_cost: the best job he ever had
+- file: 07_nobody_may_touch_the_wheat.json
+  id: sikh-nobody-may-touch-the-wheat
+  title: Nobody May Touch the Wheat
+  subtitle: The officer was late. The rain was not
+  protagonist: Bhagta
+  supporting_names:
+  - Dharmo
+  - Hukam
+  - Sahai
+  setting: a threshing floor in the Rechna doab
+  tone: tense
+  genre_tags:
+  - farming
+  - weather
+  - village
+  premise: The harvest is sealed until the tax clerk has seen it, and the clerk is three days late. Bhagta can see the storm. To touch the heap is a crime.
+  ending_signature: a roof with a hole in the shape of a village
+  who_is_wrong: the rule, and the man who hides behind it
+  lasting_cost: every roof in the village
+- file: 08_when_the_lamps_went_out.json
+  id: sikh-when-the-lamps-went-out
+  title: When the Lamps Went Out
+  subtitle: In the dark there was only one of them who was not blind
+  protagonist: Rajji
+  supporting_names:
+  - Gaman
+  - Qadir
+  setting: the salt mine at Khewra
+  tone: adventure
+  genre_tags:
+  - adventure
+  - animals
+  - courage
+  premise: The old blind pony is to be sold because she is no use. That same day the roof comes down between Rajji's father and the way out, and every lamp goes with it.
+  ending_signature: a pony standing at the light
+  who_is_wrong: the men who could see
+  lasting_cost: the pony cannot live in the sun
+- file: 09_the_bad_rupee.json
+  id: sikh-the-bad-rupee
+  title: The Bad Rupee
+  subtitle: It was the only honest thing to do, so nobody did it
+  protagonist: Ishri
+  supporting_names:
+  - Dayal
+  - Rahim
+  - Basanti
+  setting: the bazaar of Lahore
+  tone: farce
+  genre_tags:
+  - humor
+  - money
+  - city
+  premise: Ishri takes one false rupee by mistake, and passes it on. So does the next person. By evening it has been round the whole of Lahore, and it is coming home.
+  ending_signature: a coin nailed to a counter
+  who_is_wrong: everybody, one after another
+  lasting_cost: a friend who trusted her change
+- file: 10_who_is_washing_the_pots.json
+  id: sikh-who-is-washing-the-pots
+  title: Who Is Washing the Pots?
+  subtitle: Every morning they were clean. Nobody had cleaned them
+  protagonist: Rupo
+  supporting_names:
+  - Malan
+  - Deva
+  - Thakur
+  setting: a gurdwara kitchen in a small town
+  tone: mystery
+  genre_tags:
+  - mystery
+  - food
+  - kindness
+  premise: Forty black pots are left to soak each night, and each morning they are shining. Everyone says that it is a miracle. Rupo says that miracles do not leave a wet footprint.
+  ending_signature: one pot left dirty
+  who_is_wrong: Rupo, who thinks finding out is the same as helping
+  lasting_cost: he never comes again
+- file: 11_the_buffalo_on_the_roof.json
+  id: sikh-the-buffalo-on-the-roof
+  title: The Buffalo on the Roof
+  subtitle: Going up was no trouble. She was only small then
+  protagonist: Gurdit
+  supporting_names:
+  - Bhago
+  - Amar
+  setting: a village near Gujranwala
+  tone: tall-tale
+  genre_tags:
+  - humor
+  - animals
+  - family
+  premise: 'Gurdit reads his own fortune: if you carry a calf upstairs every day, you will be strong enough to carry a cow. Nobody tells him about coming down.'
+  ending_signature: a roof that says moo
+  who_is_wrong: Gurdit, and all who bet on him
+  lasting_cost: the house
+- file: 12_what_the_letter_really_said.json
+  id: sikh-what-the-letter-really-said
+  title: What the Letter Really Said
+  subtitle: He read it beautifully. It was not what was written
+  protagonist: Jan
+  supporting_names:
+  - Nur
+  - Attar
+  - Nihal
+  setting: a letter-writer's mat in the bazaar of Wazirabad
+  tone: tender
+  genre_tags:
+  - words
+  - family
+  - secrets
+  premise: Jan's grandfather reads letters aloud for people who cannot. Now that she has learned to read, she looks over his shoulder.
+  ending_signature: a letter read exactly
+  who_is_wrong: her grandfather for thirty years, and Jan for one afternoon
+  lasting_cost: a mother who stops asking for the letters
+- file: 13_the_gift_that_ate_everything.json
+  id: sikh-the-gift-that-ate-everything
+  title: The Gift That Ate Everything
+  subtitle: They were for the king. They only stopped for the night
+  protagonist: Dial
+  supporting_names:
+  - Sukhdei
+  - Bhagmal
+  - Tufail
+  setting: a village on the Ravi in the summer of 1831
+  tone: funny
+  genre_tags:
+  - humor
+  - animals
+  - village
+  premise: Five of the largest horses in the world are on their way to Lahore as a present from another king. They get off the boat at Dial's village, hungry.
+  ending_signature: a hoofprint used as a bath
+  who_is_wrong: kings, on the whole
+  lasting_cost: a winter without straw
+- file: 14_the_good_side.json
+  id: sikh-the-good-side
+  title: The Good Side
+  subtitle: The rule was simple. Never paint what they do not mention
+  protagonist: Kesar
+  supporting_names:
+  - Kishan
+  - Mangal
+  - Parbati
+  setting: a painter's shop in Lahore
+  tone: wry
+  genre_tags:
+  - art
+  - truth
+  - craft
+  premise: Kesar's master paints everybody from the better side. Then a soldier with half a face comes in, and asks to be painted from the front.
+  ending_signature: a face looking straight at you
+  who_is_wrong: the master, out of kindness
+  lasting_cost: a picture nobody will collect
+- file: 15_the_house_with_two_doors.json
+  id: sikh-the-house-with-two-doors
+  title: The House with Two Doors
+  subtitle: One family came on odd days, and the other on even. Then the sun went out
+  protagonist: Zarina
+  supporting_names:
+  - Saidu
+  - Afzal
+  - Bahadur
+  setting: a tea-house in the storytellers' street of Peshawar
+  tone: tense
+  genre_tags:
+  - feud
+  - family
+  - courage
+  premise: Two families have been at war for thirty years, and both like Saidu's tea. He keeps them on different days. Then there is an eclipse, and somebody loses count.
+  ending_signature: two cups drying
+  who_is_wrong: two old men, about a goat
+  lasting_cost: the door that has to be bricked up
+- file: 16_nine_men_one_horse.json
+  id: sikh-nine-men-one-horse
+  title: Nine Men, One Horse
+  subtitle: He was inspected nine times, and he passed them all
+  protagonist: Bibo
+  supporting_names:
+  - Chuhar
+  - Tulsi
+  - Toofan
+  - Lakha
+  setting: a cavalry muster ground near Sialkot
+  tone: farce
+  genre_tags:
+  - humor
+  - animals
+  - army
+  premise: Every horseman must show a sound horse or lose his pay. Uncle Chuhar's troop has nine men and, just at present, one horse. Bibo has charge of the paint.
+  ending_signature: a horse that has to be washed
+  who_is_wrong: the troop, and a clerk who can count
+  lasting_cost: the horse, who is noticed
+- file: 17_keep_blowing.json
+  id: sikh-keep-blowing
+  title: Keep Blowing
+  subtitle: There was a hole in it no bigger than a grain of millet
+  protagonist: Bhari
+  supporting_names:
+  - Gamu
+  - Sardaro
+  setting: the Indus above Attock
+  tone: adventure
+  genre_tags:
+  - adventure
+  - river
+  - courage
+  premise: You cross the Indus lying on a blown-up buffalo skin. Half-way over, with a stranger's baby on her back, Bhari hears a small hiss.
+  ending_signature: a sister who stops to listen
+  who_is_wrong: her brother, who saw the hole
+  lasting_cost: her brother will not go on the water again
+- file: 18_the_string_that_could_not_lose.json
+  id: sikh-the-string-that-could-not-lose
+  title: The String That Could Not Lose
+  subtitle: Father had promised it to only one customer. Twice
+  protagonist: Fatima
+  supporting_names:
+  - Karim
+  - Jaimal
+  - Bhagat
+  setting: the rooftops of Lahore at the spring festival
+  tone: funny
+  genre_tags:
+  - humor
+  - festival
+  - rivalry
+  premise: On the day of the yellow kites, two rich rivals each believe that they have bought the only string that cannot be cut. Both of them bought it from Fatima's father.
+  ending_signature: a kite nobody is holding
+  who_is_wrong: her father, who cannot say no
+  lasting_cost: his name for a true word
+- file: 19_the_guest_in_blue.json
+  id: sikh-the-guest-in-blue
+  title: The Guest in Blue
+  subtitle: He ordered everything, and he sat down to wait for it
+  protagonist: Sinni
+  supporting_names:
+  - Radhu
+  - Dhanna
+  setting: a sweet-shop in Amritsar
+  tone: funny
+  genre_tags:
+  - humor
+  - food
+  - friendship
+  premise: The blue-clad warriors take what they like in the bazaar and nobody argues. One sits down in Sinni's father's shop and stays for nineteen days.
+  ending_signature: a heavy steel ring on a sweet-shop nail
+  who_is_wrong: the whole street, about what he is waiting for
+  lasting_cost: he pays, and it is too much
+- file: 20_a_crumb_of_gold.json
+  id: sikh-a-crumb-of-gold
+  title: A Crumb of Gold
+  subtitle: It weighed less than a breath. It turned everybody into a thief
+  protagonist: Ahmad
+  supporting_names:
+  - Hasan
+  - Surjan
+  - Zainab
+  setting: the workshops of the gilders at Amritsar
+  tone: tender
+  genre_tags:
+  - mystery
+  - craft
+  - friendship
+  premise: The gold for the great shrine is counted leaf by leaf. One leaf is missing, and only four people were in the room.
+  ending_signature: a speck that only shows at sunset
+  who_is_wrong: four honest people, about one another
+  lasting_cost: a friendship swept up with the dust

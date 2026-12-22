@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@custom-variant light (&:is([data-theme="light"] *));
+
 @theme inline {
   /* Named so they sort after 2xl; arbitrary min-[…] variants lose to xl:/2xl: in v4. */
   --breakpoint-3xl: 112.5rem;
@@ -12,49 +14,6 @@
   --font-heading: var(--font-eczar), Georgia, serif;
   /* Title face for the big lockups only (empire and story titles, heroes). */
   --font-title: var(--font-rozha), var(--font-eczar), Georgia, serif;
-
-  /* ---- Title-screen palette (DESIGN.md has the contrast role rules).
-     Token names are kept from the palm-leaf system so every screen follows;
-     the names describe roles, not hues: limewash = page ground, paper = raised
-     surface, indigo = band, ink = text. ---- */
-  --color-indigo: #121116;
-  --color-indigo-night: #060608;
-  --color-indigo-raised: #24232B;
-  --color-limewash: #0C0B0E;
-  --color-limewash-deep: #17161B;
-  --color-paper: #1A191F;
-  --color-turmeric: #F2B441;
-  --color-turmeric-soft: #3B2C0C;
-  --color-madder: #E0574B;
-  --color-madder-soft: #3A1613;
-  /* Error and destructive text: plain madder is only ~4.3:1 on its own tint. */
-  --color-madder-ink: #F28B80;
-  --color-palm: #7A6C4E;
-  --color-palm-soft: #221E16;
-  --color-ink: #F4EFE6;
-  --color-ink-soft: #BDB7AB;
-  --color-ink-faint: #8E897F;
-  --color-line: #2C2A33;
-  --color-on-dark: #F4EFE6;
-  --color-on-dark-soft: #BDB7AB;
-  /* Text on a gold or madder fill. Ivory ink would vanish there. */
-  --color-on-gold: #1A1408;
-
-  /* Era colours mark one span of the timeline wherever an era appears.
-     Fill = the vivid colour under white text. -soft = a dark tint for chips,
-     -ink = the bright shade used for era-coloured text on dark grounds. */
-  --color-era-ancient: #B94A2A;
-  --color-era-ancient-soft: #3A1B10;
-  --color-era-classical: #0B7A6F;
-  --color-era-classical-soft: #0B2E2A;
-  --color-era-medieval: #B8436E;
-  --color-era-medieval-soft: #3A1524;
-  --color-era-modern: #3563C9;
-  --color-era-modern-soft: #14244A;
-  --color-era-ancient-ink: #F2A283;
-  --color-era-classical-ink: #6FD6C8;
-  --color-era-medieval-ink: #F29BBB;
-  --color-era-modern-ink: #9DB9F5;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -86,10 +45,8 @@
 
   /* One raised shadow, used only for things lifted off the page (menus,
      dialogs, a hovered card) — resting cards use a 1px line instead. */
-  --shadow-lift: 0 1px 2px rgba(0, 0, 0, 0.4), 0 22px 44px -18px rgba(0, 0, 0, 0.75);
-  --shadow-float: 0 2px 6px rgba(0, 0, 0, 0.5), 0 32px 70px -20px rgba(0, 0, 0, 0.85);
   /* The gold halo on whatever is currently selected (rail tile, focused card). */
-  --shadow-select: 0 0 0 2px #F2B441, 0 18px 50px -12px rgba(242, 180, 65, 0.45);
+  --shadow-select: 0 0 0 2px #FFB627, 0 18px 50px -12px rgba(255,182,39, 0.45);
 
 
   --ease-page: cubic-bezier(0.22, 1, 0.36, 1);
@@ -97,28 +54,165 @@
   --ease-wobble: cubic-bezier(0.68, -0.55, 0.27, 1.55);
 }
 
-:root {
+/* Not inline: every utility must read the variable, so a theme can change it. */
+@theme static {
+  /* ---- Title-screen palette (DESIGN.md has the contrast role rules).
+     Token names are kept from the palm-leaf system so every screen follows;
+     the names describe roles, not hues: limewash = page ground, paper = raised
+     surface, indigo = band, ink = text. ---- */
+  --color-indigo: #101537;
+  --color-indigo-night: #070A1F;
+  --color-indigo-raised: #262C61;
+  --color-limewash: #0B0F2B;
+  --color-limewash-deep: #121739;
+  --color-paper: #181D45;
+  --color-turmeric: #FFB627;
+  --color-turmeric-soft: #46301F;
+  --color-madder: #F0584A;
+  --color-madder-soft: #471A2C;
+  /* Error and destructive text: plain madder is only ~4.3:1 on its own tint. */
+  --color-madder-ink: #FF9C8E;
+  --color-palm: #5A62A8;
+  --color-palm-soft: #1C2152;
+  --color-ink: #FFF6E5;
+  --color-ink-soft: #C3C4DE;
+  --color-ink-faint: #9497BD;
+  --color-line: #2F366E;
+  --color-on-dark: #FFF6E5;
+  --color-on-dark-soft: #C3C4DE;
+  /* Text on a gold or madder fill. Ivory ink would vanish there. */
+  --color-on-gold: #1B1230;
+
+  /* Gold as text or a line icon. On the light ground the fill gold is only
+     1.7:1, so words use this darker one. */
+  --color-gold-ink: #FFB627;
+  /* Hairlines and washes at low opacity: white by night, indigo by day. */
+  --color-tint: #FFFFFF;
+
+  /* Era colours mark one span of the timeline wherever an era appears.
+     Fill = the vivid colour under white text. -soft = a dark tint for chips,
+     -ink = the bright shade used for era-coloured text on dark grounds. */
+  --color-era-ancient: #C4451F;
+  --color-era-ancient-soft: #43192A;
+  --color-era-classical: #087C72;
+  --color-era-classical-soft: #0A3547;
+  --color-era-medieval: #C2386F;
+  --color-era-medieval-soft: #431A48;
+  --color-era-modern: #3A62DB;
+  --color-era-modern-soft: #1A2C70;
+  --color-era-ancient-ink: #FFA680;
+  --color-era-classical-ink: #5FE3D0;
+  --color-era-medieval-ink: #FF9DC4;
+  --color-era-modern-ink: #A5BEFF;
+}
+
+/* Night and day. Names are roles, so a screen never asks which one is on.
+   Words go over a painting only inside .over-art, which is night in both themes:
+   pictures keep their full colour, and daylight never turns them to fog. */
+:root, [data-theme="dark"] {
   color-scheme: dark;
-  --background: #0C0B0E;
-  --foreground: #F4EFE6;
-  --card: #1A191F;
-  --card-foreground: #F4EFE6;
-  --popover: #1A191F;
-  --popover-foreground: #F4EFE6;
-  --primary: #F2B441;
-  --primary-foreground: #1A1408;
-  --secondary: #24232B;
-  --secondary-foreground: #F4EFE6;
-  --muted: #17161B;
-  --muted-foreground: #BDB7AB;
-  --accent: #F2B441;
-  --accent-foreground: #1A1408;
-  --destructive: #E0574B;
-  --border: #2C2A33;
-  --input: #2C2A33;
-  --ring: #F2B441;
+  --shade: 7 10 31;
+  --title-glow: rgb(0 0 0 / 0.55);
+  --emblem-hue: 100%;
+  --recede: 1;
+  --glow: 1;
+  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.4), 0 22px 44px -18px rgb(0 0 0 / 0.75);
+  --shadow-float: 0 2px 6px rgb(0 0 0 / 0.5), 0 32px 70px -20px rgb(0 0 0 / 0.85);
+  --shadow-book: 0 50px 110px -30px rgb(0 0 0 / 0.85);
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --color-indigo: #EBEFF8;
+  --color-indigo-night: #F3F6FC;
+  --color-indigo-raised: #DDE4F3;
+  --color-limewash: #F7F9FD;
+  --color-limewash-deep: #E9EDF5;
+  --color-paper: #FFFFFF;
+  --color-turmeric-soft: #FFEBC4;
+  --color-madder-soft: #FFE4DF;
+  --color-madder-ink: #A3261A;
+  --color-palm: #5A62A8;
+  --color-palm-soft: #E1E7FA;
+  --color-ink: #161C4A;
+  --color-ink-soft: #444B78;
+  --color-ink-faint: #5F668F;
+  --color-line: #C5CFEB;
+  --color-on-dark: #161C4A;
+  --color-on-dark-soft: #444B78;
+  --color-gold-ink: #855000;
+  --color-tint: #1A2150;
+  --color-era-ancient-soft: #FFE3D8;
+  --color-era-classical-soft: #D3F3EE;
+  --color-era-medieval-soft: #FFE0EC;
+  --color-era-modern-soft: #DFE8FF;
+  --color-era-ancient-ink: #9C3212;
+  --color-era-classical-ink: #07635B;
+  --color-era-medieval-ink: #9A2354;
+  --color-era-modern-ink: #2A4DB8;
+  --title-glow: transparent;
+  --emblem-hue: 58%;
+  --recede: 0.3;
+  --glow: 0;
+  --shadow-lift: 0 1px 2px rgb(26 33 80 / 0.12), 0 20px 40px -20px rgb(26 33 80 / 0.38);
+  --shadow-float: 0 2px 6px rgb(26 33 80 / 0.14), 0 30px 64px -22px rgb(26 33 80 / 0.45);
+  --shadow-book: 0 44px 90px -34px rgb(26 33 80 / 0.6);
+}
+
+.over-art {
+  color-scheme: dark;
+  color: var(--color-ink);
+  --color-indigo: #101537;
+  --color-indigo-night: #070A1F;
+  --color-indigo-raised: #262C61;
+  --color-limewash: #0B0F2B;
+  --color-limewash-deep: #121739;
+  --color-paper: #181D45;
+  --color-turmeric-soft: #46301F;
+  --color-madder-soft: #471A2C;
+  --color-madder-ink: #FF9C8E;
+  --color-palm: #5A62A8;
+  --color-palm-soft: #1C2152;
+  --color-ink: #FFF6E5;
+  --color-ink-soft: #C3C4DE;
+  --color-ink-faint: #9497BD;
+  --color-line: #2F366E;
+  --color-on-dark: #FFF6E5;
+  --color-on-dark-soft: #C3C4DE;
+  --color-gold-ink: #FFB627;
+  --color-tint: #FFFFFF;
+  --color-era-ancient-soft: #43192A;
+  --color-era-classical-soft: #0A3547;
+  --color-era-medieval-soft: #431A48;
+  --color-era-modern-soft: #1A2C70;
+  --color-era-ancient-ink: #FFA680;
+  --color-era-classical-ink: #5FE3D0;
+  --color-era-medieval-ink: #FF9DC4;
+  --color-era-modern-ink: #A5BEFF;
+  --title-glow: rgb(0 0 0 / 0.55);
+  --emblem-hue: 100%;
+}
+
+:root, [data-theme] {
+  --background: var(--color-limewash);
+  --foreground: var(--color-ink);
+  --card: var(--color-paper);
+  --card-foreground: var(--color-ink);
+  --popover: var(--color-paper);
+  --popover-foreground: var(--color-ink);
+  --primary: var(--color-turmeric);
+  --primary-foreground: var(--color-on-gold);
+  --secondary: var(--color-indigo-raised);
+  --secondary-foreground: var(--color-ink);
+  --muted: var(--color-limewash-deep);
+  --muted-foreground: var(--color-ink-soft);
+  --accent: var(--color-turmeric);
+  --accent-foreground: var(--color-on-gold);
+  --destructive: var(--color-madder);
+  --border: var(--color-line);
+  --input: var(--color-line);
+  --ring: var(--color-turmeric);
   --radius: 0.75rem;
-  --ink: #F4EFE6;
+  --ink: var(--color-ink);
 }
 
 html {
@@ -152,7 +246,7 @@ body {
     border-radius: 6px;
   }
   .on-dark :focus-visible {
-    outline-color: var(--color-turmeric);
+    outline-color: var(--color-gold-ink);
   }
 }
 
@@ -207,6 +301,19 @@ body.kids-mode .text-xs {
   to { opacity: 1; transform: none; filter: none; }
 }
 
+/* Oil catching: the flame on the end card. */
+@keyframes flame-catch {
+  0% { transform: scale(0); opacity: 0; }
+  45% { transform: scale(1.35, 1.5); opacity: 1; }
+  70% { transform: scale(0.88, 0.92); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes flame-sway {
+  0%, 100% { transform: rotate(-2deg) scaleY(1); }
+  30% { transform: rotate(3deg) scaleY(1.07); }
+  65% { transform: rotate(-3deg) scaleY(0.95); }
+}
+
 @keyframes leaf-lift {
   0%, 100% { transform: translateX(0) rotate(0deg); }
   40% { transform: translateX(10px) rotate(-3deg); }
@@ -236,15 +343,12 @@ body.kids-mode .text-xs {
   }
 }
 
-/* Small tracked label, the "HUD" line above a title or beside a counter.
-   Metadata only, never a sentence. */
+/* Metadata line (years, page counters). Sentence case; never a sentence. */
 @utility hud-label {
   font-family: var(--font-sans);
-  font-size: 0.8125rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  line-height: 1.25;
 }
 
 /* The cinematic title lockup: Rozha One, very large, with a soft drop so it
@@ -255,7 +359,7 @@ body.kids-mode .text-xs {
   font-size: clamp(2.75rem, 1.2rem + 6.4vw, 9rem);
   line-height: 0.92;
   letter-spacing: -0.01em;
-  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.55);
+  text-shadow: 0 2px 30px var(--title-glow);
 }
 
 /* Display type. Rozha One for the two largest sizes, Eczar below. */
@@ -323,17 +427,17 @@ body.kids-mode .text-xs {
   .text-balance { text-wrap: balance; }
   .writing-vertical { writing-mode: vertical-rl; text-orientation: mixed; }
 
-  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.22) transparent; }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: color-mix(in oklab, var(--color-tint) 28%, transparent) transparent; }
   .scrollbar-thin::-webkit-scrollbar { width: 4px; }
   .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
-  .scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); border-radius: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: color-mix(in oklab, var(--color-tint) 28%, transparent); border-radius: 4px; }
 
   .shimmer {
     background: linear-gradient(
       100deg,
-      rgba(255, 255, 255, 0.03) 30%,
-      rgba(255, 255, 255, 0.12) 50%,
-      rgba(255, 255, 255, 0.03) 70%
+      color-mix(in oklab, var(--color-tint) 3%, transparent) 30%,
+      color-mix(in oklab, var(--color-tint) 12%, transparent) 50%,
+      color-mix(in oklab, var(--color-tint) 3%, transparent) 70%
     );
     background-size: 200% 100%;
     animation: shimmer-sweep 1.4s ease-in-out infinite;
@@ -406,6 +510,17 @@ body.kids-mode .text-xs {
     padding: 0.15em 0.4em;
     border-radius: 0.25rem;
     color: var(--color-ink);
+  }
+
+  /* Read-aloud. Marks are painted over the text, so nothing reflows; the text
+     colour is set with each fill because a highlight must stay readable in
+     every page theme. */
+  ::highlight(read-sentence) {
+    background-color: rgb(255 182 39 / 0.3);
+  }
+  ::highlight(read-word) {
+    background-color: #ffb627;
+    color: #1b1230;
   }
 
   /* Story and chat markdown typography without the optional typography plugin. */
@@ -488,4 +603,11 @@ body.kids-mode .text-xs {
     font-style: italic;
     color: var(--color-ink-soft);
   }
+}
+
+/* Changing the light: day spreads out from the switch, like a lamp uncovered. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }

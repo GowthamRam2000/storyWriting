@@ -1,0 +1,335 @@
+{
+  "empire_id": "mughal-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_cistern_at_fatehpur.json",
+      "id": "mughal-the-cistern-at-fatehpur",
+      "title": "The Cistern at Fatehpur",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        814,
+        739,
+        781,
+        806,
+        779,
+        796,
+        741,
+        759
+      ],
+      "total_words": 6215,
+      "issues": []
+    },
+    {
+      "file": "02_lapis_by_weight.json",
+      "id": "mughal-lapis-by-weight",
+      "title": "Lapis by Weight",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        770,
+        799,
+        782,
+        800,
+        775,
+        785,
+        738
+      ],
+      "total_words": 5449,
+      "issues": []
+    },
+    {
+      "file": "03_ice_from_sirmur.json",
+      "id": "mughal-ice-from-sirmur",
+      "title": "Ice from Sirmur",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        752,
+        739,
+        710,
+        735,
+        721,
+        736,
+        779
+      ],
+      "total_words": 5172,
+      "issues": []
+    },
+    {
+      "file": "04_the_string_on_the_rabab.json",
+      "id": "mughal-the-string-on-the-rabab",
+      "title": "The String on the Rabab",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        738,
+        796,
+        770,
+        796,
+        765,
+        756,
+        773
+      ],
+      "total_words": 5394,
+      "issues": []
+    },
+    {
+      "file": "05_four_kos_to_sarai_nurmahal.json",
+      "id": "mughal-four-kos-to-sarai-nurmahal",
+      "title": "Four Kos to Sarai Nurmahal",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        778,
+        754,
+        798,
+        761,
+        768,
+        731,
+        726,
+        720
+      ],
+      "total_words": 6036,
+      "issues": []
+    },
+    {
+      "file": "06_cornelian_for_the_border.json",
+      "id": "mughal-cornelian-for-the-border",
+      "title": "Cornelian for the Border",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        702,
+        782,
+        696,
+        693,
+        751,
+        678,
+        750
+      ],
+      "total_words": 5052,
+      "issues": []
+    },
+    {
+      "file": "07_the_zero_mark_on_the_ring.json",
+      "id": "mughal-the-zero-mark-on-the-ring",
+      "title": "The Zero Mark on the Ring",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        727,
+        796,
+        772,
+        732,
+        786,
+        785,
+        784
+      ],
+      "total_words": 5382,
+      "issues": []
+    },
+    {
+      "file": "08_two_bighas_of_melon.json",
+      "id": "mughal-two-bighas-of-melon",
+      "title": "Two Bighas of Melon",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        712,
+        712,
+        677,
+        726,
+        734,
+        731,
+        703
+      ],
+      "total_words": 4995,
+      "issues": []
+    },
+    {
+      "file": "09_lead_in_the_zari.json",
+      "id": "mughal-lead-in-the-zari",
+      "title": "Lead in the Zari",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        730,
+        795,
+        777,
+        771,
+        792,
+        771,
+        727,
+        725
+      ],
+      "total_words": 6088,
+      "issues": []
+    },
+    {
+      "file": "10_what_the_mahout_forgot.json",
+      "id": "mughal-what-the-mahout-forgot",
+      "title": "What the Mahout Forgot",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        702,
+        794,
+        776,
+        660,
+        740,
+        786,
+        681
+      ],
+      "total_words": 5139,
+      "issues": []
+    },
+    {
+      "file": "11_mango_grafts_at_darbhanga.json",
+      "id": "mughal-mango-grafts-at-darbhanga",
+      "title": "Mango Grafts at Darbhanga",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        724,
+        694,
+        639,
+        693,
+        704,
+        720,
+        708
+      ],
+      "total_words": 4882,
+      "issues": []
+    },
+    {
+      "file": "12_saltpetre_after_rain.json",
+      "id": "mughal-saltpetre-after-rain",
+      "title": "Saltpetre After Rain",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        678,
+        684,
+        686,
+        741,
+        693,
+        694,
+        661
+      ],
+      "total_words": 4837,
+      "issues": []
+    },
+    {
+      "file": "13_the_translated_sloka.json",
+      "id": "mughal-the-translated-sloka",
+      "title": "The Translated Sloka",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        682,
+        708,
+        714,
+        696,
+        700,
+        729,
+        633,
+        661
+      ],
+      "total_words": 5523,
+      "issues": []
+    },
+    {
+      "file": "14_carpet_knots_by_call.json",
+      "id": "mughal-carpet-knots-by-call",
+      "title": "Carpet Knots by Call",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        718,
+        797,
+        743,
+        719,
+        759,
+        802,
+        687
+      ],
+      "total_words": 5225,
+      "issues": []
+    },
+    {
+      "file": "15_one_horse_at_attock.json",
+      "id": "mughal-one-horse-at-attock",
+      "title": "One Horse at Attock",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        672,
+        673,
+        693,
+        692,
+        729,
+        727,
+        753
+      ],
+      "total_words": 4939,
+      "issues": []
+    },
+    {
+      "file": "16_saffron_at_pampur.json",
+      "id": "mughal-saffron-at-pampur",
+      "title": "Saffron at Pampur",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        726,
+        767,
+        704,
+        699,
+        758,
+        770,
+        706
+      ],
+      "total_words": 5130,
+      "issues": []
+    },
+    {
+      "file": "17_rosewater_in_the_alembic.json",
+      "id": "mughal-rosewater-in-the-alembic",
+      "title": "Rosewater in the Alembic",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        774,
+        726,
+        740,
+        740,
+        743,
+        728,
+        678
+      ],
+      "total_words": 5129,
+      "issues": []
+    },
+    {
+      "file": "18_glass_for_the_shish_mahal.json",
+      "id": "mughal-glass-for-the-shish-mahal",
+      "title": "Glass for the Shish Mahal",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        714,
+        769,
+        730,
+        742,
+        768,
+        774,
+        714
+      ],
+      "total_words": 5211,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

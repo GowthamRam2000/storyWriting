@@ -1,107 +1,67 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
-import { KeyArtCanvas } from "@/components/fx/KeyArtCanvas";
 import Link from "next/link";
-import { ArrowLeft, MapPin } from "lucide-react";
-import type { Empire } from "@/types";
+import { KeyArtCanvas } from "@/components/fx/KeyArtCanvas";
+import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
+import { MapGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
+import { WEATHER, emblemInk } from "@/lib/geo";
+import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
-import { ERA_BANDS, ERA_CLASSES, eraBand } from "@/lib/empires";
 
 /**
- * The empire's title screen: its painting full-bleed under the navbar, the
- * name as a title lockup at the lower left, and one primary action. Same
- * layering as the home `EmpireStage` (art → scrims → colour glow → content).
- * The page decides the action, so this stays presentational.
+ * An empire's own screen: its painting is the room, its name is over the door,
+ * and `children` (the stories) stand on the floor. The map sentence that
+ * brought the reader here is not repeated; this adds what the map did not say.
  */
-export function EmpireHero({
-  empire,
-  actions,
-  footnote,
-}: {
-  empire: Empire;
-  /** The primary (and optional secondary) action, already resolved for auth and progress. */
-  actions?: ReactNode;
-  /** A short line under the actions, e.g. the signed-out note for under-18 readers. */
-  footnote?: ReactNode;
-}) {
-  const band = eraBand(empire.timePeriod);
-  const bandLabel = band ? ERA_BANDS.find((b) => b.id === band)?.label : null;
-
+export function EmpireHero({ empire, capital, children }: { empire: Empire; capital?: string; children: ReactNode }) {
+  const facts = [empire.timePeriod, empire.region, capital && `ruled from ${capital}`].filter(Boolean).join(", ");
   return (
     <section
       aria-labelledby="empire-title"
-      className="on-dark film-grain relative -mt-16 flex min-h-[max(36rem,min(86svh,72rem))] flex-col justify-end overflow-hidden bg-indigo-night text-on-dark 3xl:min-h-[max(44rem,min(84svh,80rem))] [@media(max-height:520px)]:min-h-svh"
+      className="on-dark relative -mt-16 flex min-h-svh flex-col overflow-hidden bg-indigo-night text-on-dark"
     >
-      <div className="absolute inset-0" aria-hidden>
+      {/* By day the painting is a frieze across the top and the stories stand on plain floor. */}
+      <div className="over-art absolute inset-0 light:bottom-auto light:h-[clamp(17rem,46svh,34rem)] light:overflow-hidden" aria-hidden>
         {empire.imageUrl ? (
-          <Image
-            src={empire.imageUrl}
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-[center_35%] motion-safe:animate-[ken-burns_26s_ease-out_forwards]"
-          />
+          <>
+            <Image src={empire.imageUrl} alt="" fill priority sizes="100vw" className="object-cover object-[center_35%]" />
+            <KeyArtCanvas images={[empire.imageUrl]} index={0} tint={empire.color} weather={WEATHER[empire.id]} />
+          </>
         ) : null}
-        {empire.imageUrl ? <KeyArtCanvas images={[empire.imageUrl]} index={0} tint={empire.color} /> : null}
-        {/* The empire's colour as light under the scrims, so text never sits on the tint itself. */}
-        <div
-          className="absolute -bottom-[30%] -left-[10%] size-[70%] rounded-full opacity-50 blur-[120px]"
-          style={{ backgroundColor: empire.color || "#F2B441" }}
-        />
-        {/* Scrims: a reading side on the left (a floor on phones), a floor into the page, a vignette. */}
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,6,8,0.94)_0%,rgba(6,6,8,0.82)_40%,rgba(6,6,8,0.4)_62%,rgba(6,6,8,0.1)_80%,rgba(6,6,8,0.3)_100%)] max-lg:bg-[linear-gradient(180deg,rgba(6,6,8,0.45)_0%,rgba(6,6,8,0.05)_14%,rgba(6,6,8,0.7)_36%,rgba(6,6,8,0.92)_58%,rgba(6,6,8,0.98)_100%)]" />
-        <div className="absolute inset-x-0 bottom-0 h-[42%] bg-[linear-gradient(180deg,transparent,rgba(12,11,14,0.85)_62%,#0C0B0E)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_62%_38%,transparent_55%,rgba(0,0,0,0.55))]" />
+        {/* The upper painting stays open; the floor goes dark for the stories. */}
+        <div className="light:hidden absolute inset-0 bg-[linear-gradient(180deg,rgb(var(--shade)/0.78)_0%,rgb(var(--shade)/0.42)_24%,rgb(var(--shade)/0.42)_44%,rgb(var(--shade)/0.9)_68%,var(--color-limewash)_100%)]" />
+        <div className="light:hidden absolute inset-0 bg-[radial-gradient(90%_70%_at_0%_0%,rgb(var(--shade)/0.8),transparent)]" />
+        <div className="absolute inset-0 hidden bg-[linear-gradient(180deg,rgb(var(--shade)/0.82)_0%,rgb(var(--shade)/0.6)_52%,rgb(var(--shade)/0.12)_100%)] light:block" />
       </div>
 
-      {/* On narrow screens the lockup's height varies, so its scrim rides on the content itself (≥0.8 from the back link down). */}
-      <div className="page-shell relative z-10 px-4 pb-12 pt-24 max-lg:bg-[linear-gradient(180deg,transparent,rgba(6,6,8,0.82)_4.75rem)] sm:px-6 md:pb-16 md:pt-28 3xl:pb-24 [@media(max-height:520px)]:pb-8 [@media(max-height:520px)]:pt-20">
-        <Link
-          href="/empires/"
-          className={cn(
-            buttonVariants({ variant: "outline-dark", size: "md" }),
-            "bg-indigo-night/45 px-4 backdrop-blur-sm hover:bg-indigo-night/65",
-          )}
-        >
-          <ArrowLeft aria-hidden />
-          All empires
-        </Link>
-
-        <div className="mt-8 max-w-[64rem] motion-safe:animate-[title-rise_700ms_var(--ease-page)_both] md:mt-12 [@media(max-height:520px)]:mt-5">
-          <p className="hud-label flex flex-wrap items-center gap-x-4 gap-y-2">
-            {band && bandLabel ? (
-              <span className="flex items-center gap-2 text-on-dark">
-                <span className={cn("size-2 rounded-full", ERA_CLASSES[band].dot)} aria-hidden />
-                {bandLabel} age
-              </span>
-            ) : null}
-            {empire.timePeriod ? <span className="tabular-nums text-turmeric">{empire.timePeriod}</span> : null}
-          </p>
-
-          <h1 id="empire-title" className="text-title mt-4 text-balance text-on-dark">
-            {empire.name}
-          </h1>
-
-          {empire.description ? (
-            <p className="mt-5 max-w-[52ch] text-[1.125rem] leading-relaxed text-on-dark/90 max-sm:line-clamp-3 sm:text-[1.25rem] 3xl:text-[1.4rem] [@media(max-height:520px)]:hidden">
-              {empire.description}
-            </p>
-          ) : null}
-          <p className="mt-3 flex items-center gap-2 text-[0.95rem] text-on-dark-soft">
-            <MapPin className="size-4 shrink-0" aria-hidden />
-            {empire.region}
-          </p>
-
-          {actions ? (
-            <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:items-center">
-              {actions}
-            </div>
-          ) : null}
-          {footnote ? <div className="mt-4 max-w-[52ch] text-[0.95rem] leading-relaxed text-on-dark-soft">{footnote}</div> : null}
+      <div className="over-art page-shell relative z-10 flex items-start justify-between gap-6 px-4 pt-20 sm:px-6">
+        <div className="flex min-w-0 items-center gap-4 sm:gap-5">
+          <span
+            className="hidden size-20 shrink-0 place-items-center rounded-full border-2 border-current bg-indigo-night/80 sm:grid 3xl:size-28"
+            style={{ color: emblemInk(empire.color) }}
+            aria-hidden
+          >
+            <EmpireEmblem id={empire.id} className="size-12 3xl:size-16" />
+          </span>
+          <div className="min-w-0">
+            <h1 id="empire-title" className="font-title text-balance text-[clamp(2.1rem,1.4rem+2.6vw,5.5rem)] leading-[0.98]">
+              {empire.name}
+            </h1>
+            <p className="mt-1.5 max-w-[70ch] text-[1rem] leading-snug text-on-dark sm:text-[1.0625rem] 3xl:text-[1.25rem]">{facts}</p>
+          </div>
         </div>
+        <Link
+          href="/"
+          className={cn(buttonVariants({ variant: "outline-dark", size: "md" }), "shrink-0 bg-indigo-night/60 backdrop-blur-sm max-sm:w-11 max-sm:px-0")}
+          aria-label="Back to the map"
+        >
+          <MapGlyph className="size-6" />
+          <span className="max-sm:hidden">Map</span>
+        </Link>
       </div>
+
+      <div className="relative z-10 flex flex-1 flex-col justify-center px-4 pb-8 pt-6">{children}</div>
     </section>
   );
 }

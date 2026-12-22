@@ -54,7 +54,7 @@ export function TableOfContents({ sections }: { sections: TocSection[] }) {
   }, [sections]);
 
   const list = (
-    <ol className="border-l border-white/10">
+    <ol className="border-l border-tint/10">
       {sections.map((s) => {
         const current = s.id === active;
         return (
@@ -63,10 +63,10 @@ export function TableOfContents({ sections }: { sections: TocSection[] }) {
               href={`#${s.id}`}
               aria-current={current ? "location" : undefined}
               className={cn(
-                "-ml-px flex min-h-11 items-center border-l-[3px] py-1.5 pl-4 pr-2 text-[0.95rem] leading-snug transition-colors [overflow-wrap:anywhere] focus-visible:outline-turmeric",
+                "-ml-px flex min-h-11 items-center border-l-[3px] py-1.5 pl-4 pr-2 text-[0.95rem] leading-snug transition-colors [overflow-wrap:anywhere] focus-visible:outline-gold-ink",
                 current
                   ? "border-turmeric bg-gradient-to-r from-turmeric/10 to-transparent font-semibold text-ink"
-                  : "border-transparent text-ink-soft hover:border-white/30 hover:text-ink",
+                  : "border-transparent text-ink-soft hover:border-tint/30 hover:text-ink",
               )}
             >
               {s.title}
@@ -79,8 +79,8 @@ export function TableOfContents({ sections }: { sections: TocSection[] }) {
 
   return (
     <>
-      <details className="group rounded-[var(--radius-card)] border border-white/15 bg-paper lg:hidden">
-        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 rounded-[var(--radius-card)] px-5 font-semibold text-ink focus-visible:outline-turmeric [&::-webkit-details-marker]:hidden">
+      <details className="group rounded-[var(--radius-card)] border border-tint/15 bg-paper lg:hidden">
+        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 rounded-[var(--radius-card)] px-5 font-semibold text-ink focus-visible:outline-gold-ink [&::-webkit-details-marker]:hidden">
           On this page
           <ChevronDown className="size-5 text-ink-soft transition-transform group-open:rotate-180" aria-hidden />
         </summary>

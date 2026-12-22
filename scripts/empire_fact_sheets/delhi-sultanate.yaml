@@ -67,3 +67,229 @@ speech_texture: >
   as Hazrat, craftsmen calling their master Ustad. Common exclamations: "Ya
   Allah!" (invoking God in surprise or distress) and "Shabash!" (well done).
   Royal and noblewomen were addressed as Begum.
+audit_notes: |
+  # Delhi Sultanate pack: historian's notes (1206-1526, mainly Delhi)
+
+  ## 0. How to read this
+
+  Confidence: [H] standard scholarly statement or a named primary source I am sure of; [M] secondary, or a sound inference; [L] plausible, unattested, or contested. Use [L] only as background, never as a stated fact.
+
+  Evidence: **(web)** = I saw it this session in a search result or fetched page (mostly Wikipedia, ORIAS Berkeley, an online Rihla rendering; none is a scholarly edition). Everything else is from my training knowledge of the named source and was NOT re-checked. Page numbers are deliberately not given.
+
+  Key sources: Barani, Tarikh-i Firuz Shahi (B); Ibn Battuta, Rihla, in India 1333-42 (IB); Afif, Tarikh-i Firuz Shahi (A); Amir Khusrau (AK); Fawa'id al-Fu'ad, table talk of Nizamuddin, 1308-22 (FF); Babur, Baburnama, 1526 onward (BN); Irfan Habib on medieval technology (H); Simon Digby, War-horse and Elephant (D); K. M. Ashraf, Life and Conditions of the People of Hindustan (Ash).
+
+  Date-gate everything. 320 years is long: a fact from 1340 is not automatically true in 1220 or 1500.
+
+  ## 1. Errors and risks in delhi-sultanate.yaml
+
+  1. "Razia Sultana": she ruled as **Sultan** Raziyya (1236-1240). "Sultana" means a sultan's wife; in-world speakers would say Sultan or Sultan Raziyya. [H]
+  2. "Paper introduced from Central Asia" is fine; in ordinary administrative use from the 13th century. Paper was not universal: merchants' and village accounts could still use cloth, wooden boards and, in some regions, palm leaf or birch bark. "No palm-leaf manuscripts" is safe for Delhi Persian offices only. [M]
+  3. "Indo-Islamic architecture: arches, domes": the early buildings (Quwwat-ul-Islam screen c. 1199, Iltutmish's tomb c. 1235) use **corbelled** arches. The first true arch in Delhi is usually given as Balban's tomb (c. 1287); the first fully developed true dome/arch showpiece is the Alai Darwaza (1311). A mason in 1220 does not build a true arch. [H]
+  4. "Red sandstone and marble": most ordinary and much royal building, especially Tughlaq and Lodi, is **grey Delhi quartzite rubble in lime mortar, plastered**, with sandstone or marble as facing. [H]
+  5. "Azaan from minarets": most Delhi mosques of the period had no tall minarets; the call came from a roof, wall or doorway. The Qutb Minar is the great exception. [M]
+  6. "Qutb Minar started by Aibak": begun c. 1199 (before the Sultanate), upper storeys added under Iltutmish (1220s); struck by lightning 1368/69 and the top rebuilt by Firoz Shah; today's cupola arrangement is not original. A story on the "building site" must fall c. 1199-1230. [H]
+  7. "Guns appeared late (Panipat 1526)": correct that field artillery and matchlocks in Delhi's story arrive with Babur. But naphtha throwers, incendiaries, stone-throwing machines (manjaniq) and some gunpowder fireworks or rockets came earlier. [M]
+  8. "Foods arrive decades after this period ends, only after Portuguese contact": Portuguese contact (1498; Goa 1510) is inside the period. The point is that New World crops had not reached Delhi by 1526. [H]
+  9. "Naan, kebabs, saffron pulao" is court or bazaar food. Ordinary people ate coarse bread of millet, barley or wheat, pulses, khichri, greens, onions, buttermilk. [H]
+  10. "Huzoor / Janab" sounds Mughal to British-era. Period Persian prefers khwaja, khudawand (master, lord), malik for a noble, khudawand-i 'alam for the sultan. Huzoor is not wrong as Persian but should be rare. [M]
+  11. "Begum" for any noblewoman: a Turkic title, used narrowly then; bibi, khatun, khanam are safer. [M]
+  12. "Peshwaz": a term and cut mostly associated with Mughal dress. Use long tunic/shift, lehnga or ghaghra, wrap, veil (chadar, orhni). [M]
+  13. Alauddin's price controls are not a feature of the whole era: roughly c. 1303-1316, and they lapsed after his death. The "market inspector's household" must sit there. (web) [H]
+  14. "Capital: Delhi" is not constant: Lahore and Budaun feature early; Muhammad bin Tughlaq shifted much of the court to Daulatabad (1327); Sikandar Lodi made Agra his seat (c. 1506). (web) [H]
+  15. "Girl apprenticed to a qawwal's family": professional women singers and dancers existed, but attached to courts and entertainment; a girl in a devotional qawwal lineage is an invention. Make her a daughter who learns at home. [L]
+  16. "Iqta-holder" holds a transferable **revenue assignment**, not owned land; villagers deal with his agents and with the village head (khut, muqaddam, chaudhuri). Avoid "zamindar". [H]
+  17. "Alauddin Khilji": scholarly spelling Khalji. Minor.
+
+  ## 2. What did not exist, or is wrong for the period
+
+  **Crops and foods: NO** chilli, capsicum, potato, sweet potato (mark NO), tomato, maize, groundnut, cashew, guava, papaya, pineapple, custard apple (debated; avoid), sapota, tobacco (arrives c. 1600), New World pumpkin and beans, cauliflower and cabbage as common vegetables, coffee (not a drink in India yet), tea (no Delhi tea habit). [H]
+  **Heat came from** black pepper, long pepper, ginger, mustard. [H]
+  **YES:** wheat, barley, rice, millets (jowar), chickpea, lentil, mung, sesame, mustard, sugarcane, mango, melon, watermelon, cucumber, gourd, onion, garlic, carrot, turnip, spinach-type greens, brinjal, lemon, orange, jamun, jackfruit, banana, ghee, curd, betel and areca, asafoetida, saffron (costly). (web for many, via IB) [H]
+  **Sweets:** sugar (khand), crystal candy (misri), halwa, laddu, sanbusak (samosa; stuffed with minced meat, nuts, spice; IB) [H, web]; jalebi (Persian zulabiya; Indian mentions by the 15th century) [M]; almond-and-honey fried cakes (web, IB). NO rasgulla, gulab jamun under that name, kulfi (Mughal), barfi (uncertain, avoid), "biryani" as a word. **Ice:** do not put ice in ordinary hands; cool water came from porous earthen jars. [M]
+
+  **Objects**
+  - Paper: YES, 13th century onward; see facts 1-4. [H]
+  - Spinning wheel (charkha): spreads in the 13th-14th century; first clear Indian literary mention c. 1350 (Isami, set in Raziyya's time: a good woman sits at her wheel). Before c. 1250 use the hand spindle. (web) [H]
+  - Cotton carder's bow: YES. [H]
+  - Draw-loom / pit-loom: pit-loom yes. [M]
+  - Persian wheel: geared saqiya spreads in the north-west during the period; BN describes it at Lahore and Dipalpur, and says Delhi-Agra lands used bucket-and-bullock (charas) instead. So in a Delhi village prefer the **leather bucket hauled by oxen**. [H]
+  - Spectacles: NO for ordinary people (no secure Indian evidence before the 16th century). [H]
+  - Mechanical clock: NO. Telescope: NO. Compass for ordinary use: NO.
+  - Glass window panes: NO; stone screens (jali), wooden shutters, cloth hangings. Glass bottles exist, costly. [M]
+  - Matchlock, hand-gun: NO in Delhi before 1526. Cannon: NO as a Delhi weapon before Babur. [M-H]
+  - Weapons YES: curved and straight swords, composite bow, bamboo longbow, lance, mace, dagger, mail, helmet, shield of hide, elephants, manjaniq. [H]
+  - Fireworks: avoid before c. 1400; after that rare court display [L]. Rockets as war device [L].
+  - Kites (paper): no secure Delhi evidence; verse mentions elsewhere are debated. Treat as L; do not build a story on one. [L]
+  - Pigeon keeping: YES as letter and pastime birds; Alauddin's court had a royal pigeon-house whose child servants were used in market tests (web). Competitive flocks as a Delhi street sport: [M].
+  - Playing cards (ganjifa): NO before the 1520s (BN, 1527, sends a set to Sind). (web) [H]
+  - Chess (shatranj), pachisi/chaupar, nard: YES. Cockfights, ram fights, wrestling, polo (elite): YES. [M-H]
+  - Hammam (bath house) and public bakeries in towns: YES (web). Hookah: NO. Soap: some coarse soap; ordinary washing used soapnut, gram flour, clay. [M]
+  - Pens: reed (qalam), ink of lampblack and gum. NO quill, pencil, printed anything, envelopes with stamps. [H]
+
+  **Coins and words that are wrong:** rupee (Sher Shah, 1540s), anna, paisa as coin name (avoid), mohur (Mughal usage), paper money. [H]
+  **Words and titles to avoid:** Urdu (language name, 18th c.), Mughal court terms (mansabdar, subahdar), zamindar (avoid), sitar and tabla (18th c.), harkara and dak-wallah (later flavour), kos minar (Sher Shah and after), sahib in the colonial sense, namaste as a casual hello [M], "Hindu-Muslim community" phrasing.
+  **Words that are good:** bazar, mandi, mohalla, sarai, hauz, baoli, kotwal, muhtasib (inspector of morals and weights), shahna (market superintendent), barid (news-writer, spy), qazi, hakim, ustad, shagird, murid, pir, khanqah, langar-khana, madrasa, maktab, karkhana, iqta, kharaj, patwari (accounts exist under Alauddin), muqaddam, khut, sahu/shah (banker), sarraf (money-changer), dallal (broker), banjara/karwani (grain carriers).
+
+  **Transport:** bullock cart, pack ox, camel, pony (tattu), horse (dear), elephant (royal), palanquin (doli, dola), boats and boat ferries on the Yamuna. No permanent masonry bridge over the Yamuna at Delhi. [M]
+  **Timekeeping:** pahar and ghari by water bowl and gong; prayer calls; shadow. No hours, minutes, seconds. [H]
+
+  ## 3. Everyday facts usable in fiction (with story problems)
+
+  ### Paper, books, letters
+  1. Delhi made and traded paper; fine "Syrian" paper was the prized grade and there were coarser local grades. Src: AK; Ikram summary "Delhi centre of a considerable paper market" (web). [M]
+  2. Paper was plentiful enough by the 14th century to wrap sugar sweets: an Amir Khusrau glossary entry gives shakkar paich as both a sweet and a sugar-wrapping paper (web). The stronger claim "Delhi sweet-sellers wrapped goods in old documents" I could not verify. [L-M]
+  3. Paper was still costly for a poor family: written sheets could be washed or scraped and reused, and margins filled. Src: general Persianate practice. Problem: a child washes the wrong sheet. [M]
+  4. Books were copied by hand for pay; a devout poor man could live by copying the Quran. A borrowed book had to be copied before it went back. Src: FF and Sufi biographical literature. [M]
+  5. Important documents were witnessed and written: IB describes appointments made by written deeds witnessed by a qazi and notaries (web). [H]
+  6. Petitioners at Delhi could use professional letter-writers; most villagers could not read Persian. Src: Ash. [M]
+
+  ### Post, spies, roads
+  7. Foot post (dawa): three relay stations to the mile; the runner carried the bag in one hand and a rod with copper bells in the other so the next man heard him and was ready. Src: IB (web). [H]
+  8. Horse post (uluq): stations about four miles apart; the foot post was often quicker. Src: IB (web). [H]
+  9. The runners also carried fruit from Khurasan for the sultan, and even men under arrest on a litter. Src: IB (web, secondary quotation). Problem: the runner's child hides a bruised melon. [M]
+  10. News of IB's arrival at the Indus reached Delhi in about five days, while the journey took some fifty. (web) [M]
+  11. Barids and secret informers reported prices and gossip daily; three separate reports on the grain market were compared and a mismatch got the superintendent punished. Src: B (web). [H]
+
+  ### Alauddin's markets (c. 1303-1316 only)
+  12. Fixed grain prices per man: wheat 7.5 jitals, barley 4, rice 5, gram and pulses 5, moth 3. Src: B (web). [H]
+  13. Each mohalla's grocers got a daily grain allowance in drought; a buyer could take only half a man at once. Src: B/Firishta (web). Problem: a big family, one buyer. [M-H]
+  14. The cloth market (Sera-i Adl) near the Budaun Gate opened in the morning and goods could be sold only there; costly cloth needed a permit according to rank and income. Src: B (web for permit; gate location from memory). [H]
+  15. Child servants from the royal pigeon-house were sent out to buy things as test purchases; a short-weighing shopkeeper had flesh cut from him to double the missing weight. Src: B (web). Too violent to show; use as a rumour adults mutter. [M: chronicler's claim]
+  16. Horse dealers and brokers were banned from fixing prices together; offenders were jailed in distant forts. Src: B/Firishta (web). [M]
+  17. A fat goat or sheep was fixed at 10-12 jitals; a milch buffalo at 10-12 tankas; a small pony (tattu) 10-25 tankas. Src: B (web). [H]
+  18. Grain carriers (karwani, banjaras) were made to give sureties and settle with families along the Yamuna; a gang shared liability. Src: B (web). [M]
+  19. Enslaved people, including children, were openly sold at listed prices beside animals (web). Handle with great care; do not decorate it. [H]
+
+  ### Water
+  20. Hauz Shamsi (Iltutmish, c. 1230) and Hauz-i Alai (Alauddin, later called Hauz Khas) were great rain-fed tanks; when the water drew down, people planted sugarcane, cucumbers and melons on the bed. Src: IB (web). Problem: the line between two families' beds moves with the water. [H]
+  21. Hauz Khas had a two-storey stone pavilion in the middle, reached by boat when full, on foot when dry; holy men stayed there. Src: IB (web). [H]
+  22. Stepwells (baoli, vav) served travellers and neighbourhoods; the Palam baoli was built in 1276 by a merchant-householder named Uddhara, with an inscription in Sanskrit that praises Balban's reign. Src: Palam Baoli inscription. [H]
+  23. The Nizamuddin baoli was dug 1321-22 while Ghiyasuddin was building Tughlaqabad; legend says labourers were forbidden to work there and came by night, and when oil was withheld the water itself burned in the lamps. Src: shrine tradition; a legend. Use only as something people tell. [L]
+  24. A water carrier with a skin bag (bhishti/saqqa) sprinkled lanes and sold drinks; saqqa is the period-safe word. [M]
+  25. Firoz Shah cut canals from the Yamuna and Sutlej and charged a water tax on those who used them. Src: A; Futuhat. [H]
+
+  ### Time, night, order
+  26. Day and night had 8 pahars; a ghari (about 24 minutes) was measured by a copper bowl with a hole, floated in a tub; when it sank the watchman struck a gong. Src: BN, A (web for mechanism). [H]
+  27. Firoz Shah set up a public gong-clock (tas-i ghariyal) at Firozabad and took pride in it. Src: A. Problem: the boy minding the bowl dozes and the whole quarter eats at the wrong time in Ramzan. [M]
+  28. The kotwal had charge of the city by night: watchmen, fires, thieves, drunkards. Src: Ash; B on Delhi's kotwals. [H]
+  29. City gates shut at night; IB counts many gates, with the Budaun gate the greatest, a grain market within the Mandvi gate and gardens by the Gul gate. Src: IB (web). Problem: caught outside at dusk. [H]
+  30. Grain was stored in chambers associated with the city wall; IB says he saw very old stored rice or millet brought out blackened but still edible. Src: IB (from memory). [M]
+
+  ### Trades and craft
+  31. Royal karkhanas employed thousands (silk weavers, gold embroiderers); Muhammad bin Tughlaq's gave out robes twice a year. Src: al-Umari via Ash; (web for weaver numbers). [M]
+  32. Masons left marks on dressed stones, and Qutb Minar inscriptions record names of workmen and overseers, including repair masons in Firoz's time (Nana, Salha among names usually cited). Src: Qutb inscriptions. [M]
+  33. Lime mortar was strengthened with crushed brick and organic matter; a lime kiln or a mortar mill worked by a bullock is a safe scene. [M]
+  34. The great mosque's stones were joined with lead seals and no wood, IB noticed (web). [M]
+  35. Older temple pillars and stones were reused in the first mosque; keep it matter-of-fact or leave it out (see sensitivities). [H]
+  36. The mint-master under Alauddin, Thakkura Pheru, a Jain, wrote a book on assaying coins, listing coin types and their silver content; money-changers tested coins by touchstone. Src: Pheru, Dravya-Pariksha, 1318. [H]
+  37. When Muhammad bin Tughlaq made brass/copper tokens pass as silver tankas (c. 1329-32), B says every house became a mint; later the government took them back and heaps lay at the fort. (web) [H]
+  38. Town dwellers often sent food to communal bakers or bought cooked food; larger towns had bath houses. Src: Ikram (web). [M]
+  39. The nanbai (bread-baker) and butcher were recognised trades with their own lanes. [M]
+  40. Cotton carders walked lanes twanging the bow to refill quilts before winter. [M]
+
+  ### Food and hospitality
+  41. IB's court meal order: sugared sherbet first, then thin round breads, slabs of meat, ghee cakes with almond and honey, meat with green ginger, sanbusak, rice with chicken, sweets, barley-water, then betel. (web) Problem: a new servant serves the sherbet last. [H]
+  42. IB says mung with rice and ghee was an everyday breakfast (khichri). (web) [H]
+  43. Millet was a common food, sometimes cooked with buffalo milk (web). [M]
+  44. Betel (pan) offered on parting was a courtesy; refusing it insulted the host. Src: IB, AK. [H]
+  45. Nizamuddin's kitchen rule: what came in was given out, not stored for tomorrow; food arrived as unasked gifts (futuh). A story told of him: after three days without food, a bowl of khichri arrived at the door. (web, popular retelling of FF) [M]
+  46. At the mausoleum of Sultan Qutb-ud-din Mubarak Khalji, which IB managed, the daily allotment of flour and meat for staff and travellers was raised to many maunds in famine. (web) [M]
+
+  ### Play, festival, punishment, strangeness
+  47. Elephants in royal processions shot or threw coins into the crowd from small catapults. (web, IB) [H]
+  48. Holi-type colour play, Diwali lamps, Eid fairs, Shab-e-barat lamps and sweets, and a Basant (spring mustard-flower) custom linked by tradition to Khusrau and Nizamuddin. The Basant story is tradition. [M/L]
+  49. Sikandar Lodi forbade the yearly spear processions for Salar Masud and restricted women's visits to shrines; Firoz had earlier forbidden women's shrine outings too. Src: Tarikh-i Daudi, Futuhat. Problem only as background. [M]
+  50. Under Ibrahim Lodi, goods were famously cheap but coin was scarce: one bahloli is said to have bought about 10 mans of grain, 5 sers of ghee or 10 yards of cloth, and to have covered a horseman and attendant from Delhi to Agra. Src: Tarikh-i Daudi (web). Problem: grain to spare, no coin for a debt. [M]
+  51. Delhi winter: men wore quilted cotton; even the poor could afford padded garments in Alauddin's time, one Sufi recalled (web, Khair al-Majalis). [M]
+  52. In 1327 residents ordered to Daulatabad were paid for their houses and given days to leave; a herald proclaimed it. (web, IB; he exaggerates the emptiness) [M]
+  53. Firoz Shah ran an office for the unemployed, a hospital with free treatment, and a marriage-help bureau for poor Muslim families' daughters. Src: A; (web for first two). [H]
+  54. Moving the Ashokan pillar (1367): wrapped in reed and raw silk/skins, laid on a cart with 42 wheels, pulled by thousands, floated down the Yamuna on boats. Src: A (web for wrapping and boats; wheel count from memory). Great child's-eye event. [H for the event, M for numbers]
+  55. Sons of soldiers inherited posts under Firoz; a horse had to pass muster and be branded (dagh) and riders described (chehra) from Alauddin's time, so men tried to borrow a good horse for inspection day. Src: B, A. Excellent story problem. [H]
+  56. Horses were imported from Central Asia and by sea; Indian-bred horses were thought poorer and a groom's work fed on grain and even ghee mashes. Src: D, IB. [M]
+
+  ## 4. Money, weights, distance, time
+
+  **Money** [H for names, M for ratios]
+  - Silver tanka: about 1 tola of silver (c. 11 g). Jital: the small billon/copper coin of daily shopping. 1 tanka = usually reckoned 48 jitals; Firishta says 50 for Alauddin (web). Pick one per story and do not compute fine change.
+  - Gold tanka: worth about 10 silver (ratio moved). Lodi era: **bahloli** and **sikandari** copper-billon coins; do not state exchange rates.
+  - Small change below the jital: fals (copper); cowries in some markets, more in Bengal. [M]
+  - Scale: a soldier's pay under Alauddin 234 tankas a year (web); an ordinary labourer's family dealt in jitals.
+
+  **Weights** [M]
+  - 1 man = 40 sir. The sultanate man is estimated at c. 11.5 kg (Habib) to c. 15 kg (Satish Chandra) (web), so 1 sir = about 290-375 g. Do not convert in-story.
+  - Small: tola (c. 11-12 g), masha, ratti (red seed, used by goldsmiths).
+
+  **Distances** [M]
+  - kos (Persian karoh): about 3-3.5 km, varying; gaz (yard; Sikandar Lodi's gaz became a standard, a bit under 1 yard); bigha and biswa for land; "a bowshot"; "a day's march".
+
+  **Time** [H]
+  - ghari (~24 min), pal; pahar (~3 hours): "first watch of the night", "second watch of the day".
+  - Muslims: the five prayers as markers; Hijri lunar months; Friday; Ramzan.
+  - Others: Vikram Samvat months (Chaitra ... Phalguna; in speech Chait, Baisakh, Sawan, Phagun), tithi, festivals. Weekday names exist in both.
+
+  ## 5. Speech, address, sensitivities
+
+  **Family** (Hindavi; child's voice) [M]
+  - Mother: mai, maa, amma. Father: baap, baba, abba (Muslim homes). Persian-educated homes: madar, pidar (formal).
+  - Grandparents: dada/dadi (paternal), nana/nani (maternal).
+  - Aunts and uncles: chacha/chachi, mama/mami, mausi, bua/phuphi; khala and khalu (Muslim homes).
+  - Elder brother: bhai, bhaiya; Turkic-Afghan homes may use lala [L]. Elder sister: bahin, apa (Turkic; L-M).
+  - Employer/master: khwaja, khudawand, malik (noble), sahu or seth (merchant), chaudhuri or muqaddam (headman), ustad (craft, music), shaikh or pir (Sufi), pandit (learned Brahmin), "maalik" colloquially.
+  - Women: bibi, khatun, khanam (rank); by relation "so-and-so's mother" among neighbours.
+
+  **Greetings and exclamations**
+  - "As-salamu alaikum" / "wa alaikum as-salam" [H]. Hindus: "Ram Ram" [L-M for date], feet-touching to elders ("pai lagun") [M], folded hands.
+  - Bismillah (before starting or eating), Inshallah, Alhamdulillah, Mashallah, Ya Allah, Tauba [H]. "Arre!", "Hai!", "Hai maiya!" [M]. "Shabash" [M].
+  - AK wrote verse in both Persian and Hindavi; many "Khusrau riddles" sung today are of doubtful date. Do not quote them as his. [M]
+
+  **Sensitivities**
+  - No depiction of the Prophet; no invented revelation. Living shrines (Nizamuddin, Bakhtiyar Kaki): no invented miracles or speech for the saints.
+  - Temple demolition and reuse, jizya, sati, slavery, the sack of Delhi by Timur (December 1398), caste exclusion: real; do not build a 13-year-old's story on them without care, and never as one community against another.
+  - Muslims were not one group: Turks, Tajiks, Afghans, Abyssinians, Indian converts, with sharp class snobbery (B despised low-born appointees). Hindus and Jains were bankers, mint-masters, brokers, scribes, village heads.
+  - Pork never in Muslim homes; beef a serious matter for many Hindus and Jains; wine banned by Alauddin and by piety. Jains: no eating after dark, care for small life. Left hand not used for food. Shoes off at mosque, temple, shrine.
+  - Elite women often secluded; working women moved freely. Do not veil every woman.
+
+  ## 6. Names (70+) for ordinary people
+
+  M = Muslim, H = Hindu, J = Jain. Most are [M] plausibility from naming patterns, not attested for a specific commoner. Flag (!) = shared with a notable person; usable for a commoner but consider.
+
+  **Muslim men (20):** Karim, Saleh, Sulaiman, Yusuf, Idris, Habib, Latif, Rahmat, Shaban, Ramazan, Ayyub, Ismail, Musa, Bashir, Rajab, Adam, Ishaq, Qasim, Piru, Fattu
+  **Muslim women (16):** Zainab, Halima, Amina, Maryam, Sakina, Khadija, Safiya, Jamila, Latifa, Shirin, Gulbahar, Dilshad, Zuhra, Sharifa, Hajra, Nasrin
+  **Hindu men (18):** Dhanu, Bhola, Hira, Mohan, Sahdev, Gopal, Jaitu, Lakhan, Mangal, Somu, Deda, Pithu, Bhima, Visal, Kesho, Madan, Sukha, Harpal
+  **Hindu women (18):** Lachhmi, Rupa, Sona, Champa, Dhani, Phulla, Rali, Somai, Jasodha, Kamli, Punni, Hansa, Lali, Tulsi, Maina (!heroine of Chandayan, 1379), Nihali, Gomti, Palho
+  **Jain (8):** men Jinadas, Padmasi, Sahaja, Dhanraj, Jagsi; women Nayaki, Sirade, Manju
+
+  Count: 80.
+
+  **Do not use** (rulers, great figures): Aibak, Iltutmish, Raziyya, Balban, Jalaluddin, Alauddin, Mubarak, Khusrau (!both poet and usurper), Ghiyas, Muhammad as a lead name, Firoz, Nasir/Nasiruddin, Khizr (Khan), Bahlul, Sikandar, Ibrahim, Daulat Khan, Kafur, Qabul, Yaqub (market officer), Nizam/Nizamuddin, Farid, Bakhtiyar, Qutb, Hamid/Hamiduddin, Daud (poet of Chandayan), Kamal (Sufi IB knew), Umar (Alauddin's son), Chhajju (rebel noble), Hemu, Ratan, Pheru, Uddhara, Devaldi/Deval, Kamala Devi, Padmini, Mira, Kabir, Nanak, Namdev, Ravidas.
+
+  ## 7. Places, rulers, and what stood when
+
+  ### Rulers (dates CE) [H]
+  - Mamluk: Qutb-ud-din Aibak 1206-1210; Aram Shah 1210-11; Iltutmish 1211-1236; Rukn-ud-din Firuz 1236; Raziyya 1236-1240; Bahram 1240-42; Alauddin Masud 1242-46; Nasiruddin Mahmud 1246-66; Balban 1266-87; Kaiqubad 1287-90; Kayumars 1290.
+  - Khalji: Jalaluddin 1290-96; Alauddin 1296-1316; Shihabuddin Umar 1316; Mubarak Shah 1316-20; Khusrau Khan 1320.
+  - Tughlaq: Ghiyasuddin 1320-25; Muhammad bin Tughlaq 1325-51; Firoz Shah 1351-88; several short, contested reigns 1388-1394; Nasiruddin Mahmud 1394-1413.
+  - Sayyid: Khizr Khan 1414-21; Mubarak Shah 1421-34; Muhammad Shah 1434-45; Alam Shah 1445-51.
+  - Lodi: Bahlul 1451-89; Sikandar 1489-1517; Ibrahim 1517-26.
+
+  ### Stood from (approx.) [H unless marked]
+  - Before 1206: Lal Kot / Rai Pithora's walled city; the iron pillar; Anang Tal and Suraj Kund (outside) [M]; the first congregational mosque (begun 1192; the name "Quwwat-ul-Islam" is later usage [M]).
+  - c. 1199-1230: Qutb Minar rising; mosque screen and extension.
+  - c. 1230: Hauz Shamsi; Gandhak ki baoli [M]; Sultan Ghari (1231).
+  - c. 1235: Iltutmish's tomb. After 1240: Raziyya's grave.
+  - 1276: Palam baoli. c. 1287: Balban's tomb.
+  - 1280s-90s: Kilokhri riverside palace town.
+  - c. 1303: Siri fortified. 1311: Alai Darwaza. 1311-16: Alai Minar begun, abandoned as a stump. Hauz-i Alai by then.
+  - c. 1312 onward: Jamaat Khana mosque at Ghiyaspur [M]. 1321-25: Tughlaqabad and Ghiyasuddin's tomb. 1321-22: Nizamuddin baoli. 1325: Nizamuddin dies.
+  - c. 1326-27: Jahanpanah wall joining old Delhi and Siri (incomplete per IB). Bijay Mandal, Satpula weir [M].
+  - 1354: Firozabad (Kotla) begun. c. 1352: madrasa and tombs on Hauz Khas. 1367: Ashokan pillar raised there. 1370s-80s: Khirki, Begumpur [M, dating debated], Kalan Masjid (1387); Chiragh Delhi tomb (c. 1370s).
+  - 1398: Timur sacks the city.
+  - 1430s-40s: Sayyid octagonal tombs (Mubarakpur, Muhammad Shah).
+  - c. 1490-1500s: Bara Gumbad. c. 1506: Rajon ki baoli [M, web]. c. 1505: Moth ki Masjid [M]. c. 1517-18: Sikandar Lodi's tomb.
+  - **NOT YET:** Purana Qila as seen (1530s-40s), Humayun's tomb (1560s-70s), Red Fort and Shahjahanabad, Jama Masjid, Chandni Chowk (all 1640s-50s), Turkman/Ajmeri/Kashmiri gates, Safdarjung tomb, Jantar Mantar, Najafgarh, Barapula bridge (1621).
+
+  ### Period place names
+  Delhi (Dihli), old Delhi (Dihli-i kuhna), Siri, Tughlaqabad, Jahanpanah, Firozabad, Kilokhri, Ghiyaspur, Indrapat, Palam, Mahipalpur [M], Hauz Rani, the river Jaun (Yamuna), the Ridge (kohi, hills), Baran (Bulandshahr), Kol (Aligarh), Meerut, Amroha, Budaun, Hansi, Sarsuti (Sirsa), Hisar-i Firoza (after 1354), Multan, Lahore, Deogir/Daulatabad, Agra.
+
+  ## 8. Open uncertainties
+  Kite and pigeon sport dates; jalebi before 1450; fireworks before 1400; exact man/sir; tanka-jital ratio; facts 30, 32, 54 (numbers) are from memory and should be checked before a story turns on them.

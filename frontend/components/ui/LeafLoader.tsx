@@ -11,7 +11,7 @@ export function LeafLoader({ label, className, onDark = false }: { label: string
         {[0, 1, 2].map((i) => (
           <span
             key={i}
-            className="block h-2.5 w-24 rounded-full bg-turmeric shadow-[0_0_18px_-4px_rgba(242,180,65,0.6)] animate-[leaf-lift_1.2s_ease-in-out_infinite]"
+            className="block h-2.5 w-24 rounded-full bg-turmeric shadow-[0_0_18px_-4px_rgba(255,182,39,0.6)] animate-[leaf-lift_1.2s_ease-in-out_infinite]"
             style={{ animationDelay: `${i * 0.15}s`, opacity: 0.95 - i * 0.28 }}
           />
         ))}
