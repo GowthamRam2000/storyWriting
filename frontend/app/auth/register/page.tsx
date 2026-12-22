@@ -18,8 +18,8 @@ export default async function RegisterPage(props: {
 
   return (
     <AuthCard
-      title="Create your reader account"
-      subtitle="Free to read. Your place in every story is saved."
+      title="Create an account"
+      subtitle="Reading never needs one. An account lets you ask the owl about a story."
       empireId="chola-empire"
       objectPosition="35% 50%"
       line="Bronze, stone and sea: the Chola stories start here."

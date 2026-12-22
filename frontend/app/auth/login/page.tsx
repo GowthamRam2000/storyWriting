@@ -19,14 +19,14 @@ export default async function LoginPage(props: {
   return (
     <AuthCard
       title="Sign in"
-      subtitle="Pick up your stories where you left them."
+      subtitle="For readers who ask the owl questions. Every story is open without signing in."
       empireId="vijayanagara-empire"
       line="Two thousand years of stories, waiting where you left off."
       footer={
         <p>
           New here?{" "}
           <Link href={registerHref} className={buttonVariants({ variant: "link" })}>
-            Create a reader account
+            Create an account
           </Link>
         </p>
       }

@@ -7,7 +7,7 @@ export default function PrivacyPage() {
   return (
     <ProsePage
       title="Privacy Policy"
-      description="What personal data the site collects, why it needs it, and how you can ask for it to be corrected or deleted."
+      description="You can read without giving us your name. This page covers what the site keeps, why, and how to delete it."
       updated={PRIVACY_UPDATED}
       current="/privacy/"
       image="/images/empires/pallava-empire.jpg"

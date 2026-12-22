@@ -16,6 +16,7 @@ from app.dependencies import (
     verify_firebase_token,
 )
 from app.main import app
+from app.middleware import reset_rate_limits
 from app.models.empire import Empire
 from app.models.page import Page
 from app.models.story import Story
@@ -26,6 +27,10 @@ from app.services.firestore import LIVE_STORY_STATUSES
 
 class FakeFirestoreService:
     def __init__(self) -> None:
+        self.user_profiles: dict[str, dict[str, Any]] = {
+            "user-1": {"ageBand": "18_plus", "consentVersion": "2026-12"}
+        }
+        self.deleted_users: list[str] = []
         self.empires: dict[str, Empire] = {
             "chola-empire": Empire(
                 id="chola-empire",
@@ -128,14 +133,22 @@ class FakeFirestoreService:
         user_id: str,
         *,
         daily_limit: int = 30,
+        site_daily_limit: int = 1000,
         now: datetime | None = None,
     ) -> dict[str, object]:
         usage_date = (now or datetime.now(UTC)).date().isoformat()
         key = f"{user_id}:{usage_date}"
         count = self.reader_qa_usage.get(key, 0)
-        if count >= daily_limit:
+        site_count = sum(
+            used
+            for used_key, used in self.reader_qa_usage.items()
+            if used_key.endswith(usage_date)
+        )
+        site_full = site_count >= site_daily_limit
+        if count >= daily_limit or site_full:
             return {
                 "allowed": False,
+                "site_full": site_full and count < daily_limit,
                 "count": count,
                 "limit": daily_limit,
                 "remaining": 0,
@@ -160,6 +173,16 @@ class FakeFirestoreService:
         usage_date = (now or datetime.now(UTC)).date().isoformat()
         key = f"{user_id}:{usage_date}"
         self.reader_qa_usage[key] = max(0, self.reader_qa_usage.get(key, 0) - 1)
+
+    async def get_user_profile(self, user_id: str) -> dict[str, Any] | None:
+        return self.user_profiles.get(user_id)
+
+    async def delete_user_data(self, user_id: str) -> int:
+        self.deleted_users.append(user_id)
+        return 1
+
+    async def delete_reader_qa_thread(self, user_id: str, story_id: str) -> None:
+        self.reader_qa_threads.pop(f"{user_id}__{story_id}", None)
 
     async def get_reader_qa_thread(
         self, user_id: str, story_id: str
@@ -202,6 +225,11 @@ class FakeFirestoreService:
 
 
 class FakeAuthService:
+    deleted: list[str] = []
+
+    async def delete_user(self, uid: str) -> None:
+        self.deleted.append(uid)
+
     async def verify_token(self, token: str) -> dict[str, object]:
         if token != "valid-token":
             return {"uid": "", "email": "", "verified": False}
@@ -211,6 +239,7 @@ class FakeAuthService:
 @pytest.fixture(autouse=True)
 def reset_reader_qa_caches() -> Iterator[None]:
     reader_qa._reset_caches()
+    reset_rate_limits()
     yield
     reader_qa._reset_caches()
 

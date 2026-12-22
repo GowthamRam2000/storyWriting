@@ -10,7 +10,6 @@ import { empires } from "@/lib/empires";
 import { api, getCachedEmpireDetail, prefetchStory } from "@/lib/api";
 import { storyCover, type StoryStatus } from "@/lib/stories";
 import { cn } from "@/lib/utils";
-import { useAuthStore } from "@/stores/authStore";
 import { useReaderStore } from "@/stores/readerStore";
 import { useNavigationProgress } from "@/components/ui/NavigationProgress";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -23,7 +22,6 @@ export default function EmpireDetailPage() {
   const params = useParams<{ empireId: string }>();
   const empireId = params?.empireId;
   const empire = empires.find((e) => e.id === empireId);
-  const { user, initialized } = useAuthStore();
 
   const [stories, setStories] = useState<Story[]>([]);
   // Starts true so the first paint is the loader, not a false "no stories".
@@ -144,8 +142,6 @@ export default function EmpireDetailPage() {
     );
   }
 
-  const selfHref = `/empires/${empireId}/`;
-  const signedOut = initialized && !user;
   const overviewParagraphs = (details.overview || empire.description || "")
     .split(/\n\s*\n/)
     .map((p) => p.trim())
@@ -156,7 +152,6 @@ export default function EmpireDetailPage() {
     // Opening from here goes straight to the page: the cover and title are already on screen.
     const page = status === "reading" ? Math.max(1, progress[story.id]?.page ?? 1) : 1;
     const href = `${storyHref(story)}?page=${page}`;
-    if (!user) return { href: `/auth/login/?redirect=${encodeURIComponent(href)}`, label: "Sign in to read" };
     return {
       href,
       label: status === "reading" ? `Continue from page ${page}` : status === "finished" ? "Read it again" : "Read this story",
@@ -164,7 +159,7 @@ export default function EmpireDetailPage() {
   };
   const openStory = (event: React.MouseEvent, story: Story, cover: HTMLImageElement | null) => {
     const image = cover?.currentSrc || storyCover(story);
-    if (!user || !cover || !image || !shouldTravel(event)) return;
+    if (!cover || !image || !shouldTravel(event)) return;
     event.preventDefault();
     prefetchStory(story.id);
     depart({ href: actionOf(story).href, image, origin: { kind: "rect", rect: cover.getBoundingClientRect() } });
@@ -201,20 +196,8 @@ export default function EmpireDetailPage() {
                 statusOf={statusOf}
                 actionOf={actionOf}
                 onOpen={openStory}
-                onNear={user ? (story) => prefetchStory(story.id) : undefined}
+                onNear={(story) => prefetchStory(story.id)}
               />
-              {signedOut ? (
-                <p className="mx-auto mt-3 max-w-[62ch] text-center text-[0.95rem] leading-relaxed text-on-dark-soft">
-                  You need a free account to open a story.{" "}
-                  <Link
-                    href={`/auth/register/?redirect=${encodeURIComponent(selfHref)}`}
-                    className="font-semibold text-on-dark underline decoration-turmeric decoration-2 underline-offset-4"
-                  >
-                    Create one
-                  </Link>
-                  . Readers under 18 should ask a parent or guardian first.
-                </p>
-              ) : null}
             </>
           )}
         </section>

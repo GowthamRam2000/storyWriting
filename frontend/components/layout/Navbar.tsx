@@ -17,6 +17,7 @@ import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
   { href: "/empires/", label: "Library", match: (p: string) => p.startsWith("/empires") },
+  { href: "/profile/", label: "Your reading", match: (p: string) => p.startsWith("/profile") },
   { href: "/about/", label: "About", match: (p: string) => p.startsWith("/about") },
 ];
 
@@ -148,11 +149,11 @@ export default function Navbar() {
                       </div>
                       <Link
                         role="menuitem"
-                        href="/profile/"
+                        href="/profile/#account"
                         className="flex min-h-11 items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-tint/[0.06] focus-visible:bg-tint/[0.06]"
                       >
                         <User className="size-4 text-ink-soft" />
-                        Your reading
+                        Your account
                       </Link>
                       <button
                         role="menuitem"
@@ -170,7 +171,7 @@ export default function Navbar() {
                 </AnimatePresence>
               </div>
             ) : (
-              <Link href="/auth/login/" className={buttonVariants({ variant: "primary", size: "sm" })}>
+              <Link href="/auth/login/" className={buttonVariants({ variant: "outline-dark", size: "sm" })}>
                 Sign in
               </Link>
             )}
@@ -210,12 +211,6 @@ export default function Navbar() {
               ))}
               {initialized && user ? (
                 <>
-                  <Link
-                    href="/profile/"
-                    className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-tint/10"
-                  >
-                    Your reading
-                  </Link>
                   <button
                     onClick={() => {
                       setMenuOpen(false);
@@ -229,7 +224,7 @@ export default function Navbar() {
               ) : (
                 <Link
                   href="/auth/login/"
-                  className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-3 w-full")}
+                  className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "mt-3 w-full")}
                 >
                   Sign in
                 </Link>

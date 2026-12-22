@@ -125,9 +125,9 @@ export default function AboutContent() {
         visit should feel safe and inspiring.
       </p>
       <p>
-        <strong>Accounts for users under 18 require a parent or guardian.</strong>{" "}If you are under
-        18, please sign up only with your parent&apos;s or guardian&apos;s knowledge and approval.
-        Children&apos;s privacy matters here, and the site follows India&apos;s data protection laws.
+        <strong>You don&apos;t need an account to read.</strong>{" "}Every story is open, and your page and
+        bookmarks stay on your own device. Accounts are only for adults who want to ask the owl
+        questions, so the site never needs a child&apos;s name or email.
       </p>
 
       <h2 id="how-stories-are-made">How stories are made</h2>
@@ -161,7 +161,7 @@ export default function AboutContent() {
           <Link href="/terms/">Terms &amp; Conditions</Link>: rules for using the platform
         </li>
         <li>
-          <Link href="/privacy/">Privacy Policy</Link>: how your data is handled
+          <Link href="/privacy/">Privacy Policy</Link>: what is kept, and how to delete it
         </li>
         <li>
           <Link href="/disclaimer/">Disclaimer</Link>: what these stories are (and are not)

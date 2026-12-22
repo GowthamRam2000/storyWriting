@@ -8,7 +8,6 @@ import { useReducedMotion } from "framer-motion";
 import BookReader from "@/components/reader/BookReader";
 import { Story } from "@/types";
 import { empires } from "@/lib/empires";
-import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
 import { api, getCachedStory } from "@/lib/api";
 import { StageBackdrop, StageContent } from "@/components/reader/Stage";
@@ -28,7 +27,7 @@ const LOADING_PHRASES = [
 ];
 
 /**
- * A stage for the reader's messages (sign in, couldn't open): the empire's
+ * A stage for the reader's messages (couldn't open): the empire's
  * painting full-bleed behind scrims and grain, the message at the lower left.
  * The route is a fixed-height screen, so the art layer stays put and the
  * content layer scrolls on short landscape phones.
@@ -72,9 +71,6 @@ function ReaderStage({
   );
 }
 
-const STAGE_LINK =
-  "inline-flex min-h-11 items-center text-[0.95rem] text-ink-soft underline decoration-turmeric decoration-2 underline-offset-4 hover:text-ink hover:decoration-ink";
-
 // useSearchParams needs a Suspense boundary in a client page (Next 16).
 export default function StoryReaderPage() {
   return (
@@ -98,7 +94,6 @@ function StoryReader() {
   const startPage = Number.isInteger(requestedPage) && requestedPage > 0 ? requestedPage : null;
   const empire = empires.find((e) => e.id === empireId);
   const empireName = empire?.name || "empire";
-  const { user, initialized } = useAuthStore();
   const recordStoryOpened = useUiStore((s) => s.recordStoryOpened);
   const start = useNavigationProgress((s) => s.start);
   const done = useNavigationProgress((s) => s.done);
@@ -109,7 +104,7 @@ function StoryReader() {
   const [phraseIndex, setPhraseIndex] = useState(0);
 
   useEffect(() => {
-    if (!storyId || !user) return;
+    if (!storyId) return;
     let cancelled = false;
     const key = `story-${storyId}`;
 
@@ -144,7 +139,7 @@ function StoryReader() {
       cancelled = true;
       done(key);
     };
-  }, [storyId, user, recordStoryOpened, start, done]);
+  }, [storyId, recordStoryOpened, start, done]);
 
   useEffect(() => {
     if (!loading) return;
@@ -154,7 +149,7 @@ function StoryReader() {
     return () => window.clearInterval(id);
   }, [loading]);
 
-  if (!initialized || (user && loading)) {
+  if (loading) {
     return (
       <main className="flex h-full min-h-0 items-center justify-center bg-indigo-night">
         <LeafLoader label={LOADING_PHRASES[phraseIndex]} onDark />
@@ -162,55 +157,8 @@ function StoryReader() {
     );
   }
 
-  const redirect = `/empires/${empireId}/story/${storyId}/${startPage ? `?page=${startPage}` : ""}`;
-
   const backHref = empire ? `/empires/${empireId}/` : "/empires/";
   const backLabel = empire ? empire.name : "All empires";
-
-  if (!user) {
-    return (
-      <ReaderStage empire={empire} backHref={backHref} backLabel={backLabel}>
-        <p className="hud-label text-gold-ink">
-          {empire ? empire.name : "Indian Empires"}
-          {empire?.timePeriod ? <span className="text-ink-soft"> · {empire.timePeriod}</span> : null}
-        </p>
-        <h1 className="mt-4 text-display-1 text-balance motion-safe:animate-[title-rise_800ms_var(--ease-page)_both] [@media(max-height:520px)]:mt-2 [@media(max-height:520px)]:text-[2.25rem]">
-          Sign in to read
-        </h1>
-        <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-ink/90 sm:text-[1.25rem]">
-          You need a free account to read the full stories.
-        </p>
-        <p className="mt-2 max-w-[52ch] text-[1.0625rem] leading-relaxed text-ink-soft">
-          If you are under 18, a parent or guardian approves your account.
-        </p>
-        <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap [@media(max-height:520px)]:mt-5">
-          <Link
-            href={`/auth/login/?redirect=${encodeURIComponent(redirect)}`}
-            className={buttonVariants({ variant: "primary", size: "lg" })}
-          >
-            Sign in
-          </Link>
-          <Link
-            href={`/auth/register/?redirect=${encodeURIComponent(redirect)}`}
-            className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "bg-indigo-night/45 backdrop-blur-sm")}
-          >
-            Create a free account
-          </Link>
-        </div>
-        <p className="mt-6 flex flex-wrap gap-x-6 gap-y-1">
-          <Link href="/about/" className={STAGE_LINK}>
-            About
-          </Link>
-          <Link href="/terms/" className={STAGE_LINK}>
-            Terms
-          </Link>
-          <Link href="/disclaimer/" className={STAGE_LINK}>
-            Disclaimer
-          </Link>
-        </p>
-      </ReaderStage>
-    );
-  }
 
   if (error || !story) {
     return (

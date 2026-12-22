@@ -6,8 +6,11 @@ import {
   signInWithEmailAndPassword,
   signInWithPopup,
   GoogleAuthProvider,
+  deleteUser,
+  getAdditionalUserInfo,
 } from "firebase/auth";
 import { getFirebaseAuth } from "@/lib/firebase";
+import { safeRedirect } from "@/lib/redirect";
 import { Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FormAlert, GoogleButton, OrDivider, PasswordField, TextField, authErrorMessage } from "@/components/auth/fields";
@@ -22,7 +25,7 @@ export default function LoginForm() {
   const [errorSource, setErrorSource] = useState<"email" | "google" | null>(null);
   const [loading, setLoading] = useState(false);
   const searchParams = useSearchParams();
-  const redirect = searchParams.get("redirect") || "/";
+  const redirect = safeRedirect(searchParams.get("redirect"));
 
   const onSuccess = useCallback(() => {
     window.location.href = redirect;
@@ -55,6 +58,14 @@ export default function LoginForm() {
       const auth = getFirebaseAuth();
       const provider = new GoogleAuthProvider();
       const cred = await signInWithPopup(auth, provider);
+      // Google makes an account for anyone who signs in. A new one has skipped
+      // the age question and the terms, so it is removed straight away.
+      if (getAdditionalUserInfo(cred)?.isNewUser) {
+        await deleteUser(cred.user);
+        setError("You don't have an account yet. Choose “Create an account” below.");
+        setErrorSource("google");
+        return;
+      }
       const token = await cred.user.getIdToken();
       localStorage.setItem("id_token", token);
       onSuccess();

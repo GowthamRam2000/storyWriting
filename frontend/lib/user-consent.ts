@@ -1,86 +1,40 @@
 import { doc, getDoc, setDoc } from "firebase/firestore";
 import { getFirebaseDb } from "@/lib/firebase";
-import type { AgeBand, UserConsentProfile } from "@/types/user-consent";
+import type { UserConsentProfile } from "@/types/user-consent";
 
-export const CONSENT_VERSION = "2026-07";
-export const FICTION_NOTICE_VERSION = "2026-07";
+/**
+ * Version of the Terms and Privacy Policy a reader agreed to. The server refuses
+ * owl questions on anything older (`reader_qa_min_consent_version`).
+ */
+export const CONSENT_VERSION = "2026-12";
+export const FICTION_NOTICE_VERSION = "2026-12";
 
-export const AGE_BAND_LABELS: Record<AgeBand, string> = {
-  under_13: "Under 13",
-  "13_17": "13–17",
-  "18_plus": "18 or older",
-};
+/** What stands between a signed-in reader and asking the owl a question. */
+export type AccountStep = "minor" | "consent" | "email" | "ready";
 
-export function isMinorAgeBand(ageBand: AgeBand): boolean {
-  return ageBand === "under_13" || ageBand === "13_17";
+export function accountStep(profile: UserConsentProfile | null, emailVerified: boolean): AccountStep {
+  // Set on accounts made before December 2026, when under-18s could sign up.
+  if (profile?.ageBand && profile.ageBand !== "18_plus") return "minor";
+  if (profile?.ageBand !== "18_plus" || (profile.consentVersion ?? "") < CONSENT_VERSION) return "consent";
+  return emailVerified ? "ready" : "email";
 }
 
-export function maskEmail(email: string): string {
-  const at = email.indexOf("@");
-  if (at <= 0) return email;
-  return `${email[0]}***${email.slice(at)}`;
-}
-
-export interface SaveUserConsentInput {
-  uid: string;
-  displayName: string;
-  email: string;
-  ageBand: AgeBand;
-  parentName?: string;
-  parentEmail?: string;
-}
-
-export async function saveUserConsentProfile(
-  input: SaveUserConsentInput,
-): Promise<void> {
+export async function saveAdultConsent(input: { uid: string; displayName: string; email: string }): Promise<void> {
   const now = new Date().toISOString();
-  const isMinor = isMinorAgeBand(input.ageBand);
-
   const data: UserConsentProfile = {
     displayName: input.displayName,
     email: input.email,
-    ageBand: input.ageBand,
-    isMinor,
+    ageBand: "18_plus",
+    isMinor: false,
+    adultAffirmedAt: now,
     consentVersion: CONSENT_VERSION,
     updatedAt: now,
   };
-
-  if (isMinor) {
-    data.parentName = input.parentName;
-    data.parentEmail = input.parentEmail;
-    data.parentConsentAt = now;
-  } else {
-    data.adultAffirmedAt = now;
-  }
-
-  const db = getFirebaseDb();
-  await setDoc(doc(db, "users", input.uid), data, { merge: true });
+  await setDoc(doc(getFirebaseDb(), "users", input.uid), data, { merge: true });
 }
 
-export async function getUserConsentProfile(
-  uid: string,
-): Promise<UserConsentProfile | null> {
-  const db = getFirebaseDb();
-  const snap = await getDoc(doc(db, "users", uid));
+export async function getUserConsentProfile(uid: string): Promise<UserConsentProfile | null> {
+  const snap = await getDoc(doc(getFirebaseDb(), "users", uid));
   if (!snap.exists()) return null;
   return snap.data() as UserConsentProfile;
-}
-
-export async function hasAcknowledgedCurrentFictionNotice(uid: string): Promise<boolean> {
-  const profile = await getUserConsentProfile(uid);
-  return profile?.fictionNoticeVersion === FICTION_NOTICE_VERSION;
-}
-
-export async function acknowledgeCurrentFictionNotice(uid: string): Promise<void> {
-  const now = new Date().toISOString();
-  const db = getFirebaseDb();
-  await setDoc(
-    doc(db, "users", uid),
-    {
-      fictionNoticeVersion: FICTION_NOTICE_VERSION,
-      fictionNoticeAcknowledgedAt: now,
-      updatedAt: now,
-    },
-    { merge: true },
-  );
 }

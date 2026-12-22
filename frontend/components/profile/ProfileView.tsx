@@ -59,9 +59,10 @@ export function ProfileView({
   largerText,
   onLargerTextChange,
   onSignOut,
-  consent,
+  account,
 }: {
-  user: ProfileUser;
+  /** Null when signed out: the shelf is kept on the device, so it still works. */
+  user: ProfileUser | null;
   readingSince?: string | null;
   /** Finished stories per empire id. */
   lamps: Record<string, number>;
@@ -73,9 +74,9 @@ export function ProfileView({
   largerText: boolean;
   onLargerTextChange: (value: boolean) => void;
   onSignOut: () => void;
-  consent: ReactNode;
+  account: ReactNode;
 }) {
-  const name = user.displayName?.trim() || "Reader";
+  const name = user?.displayName?.trim() || (user ? "Reader" : "Your reading");
   const wide = useMediaQuery("(min-width: 48rem)");
   const markers = useRef(new Map<string, HTMLElement>());
   const lit = useMemo(() => empires.filter((e) => lamps[e.id]), [lamps]);
@@ -123,7 +124,7 @@ export function ProfileView({
         </ul>
         <div className="page-shell pointer-events-none relative z-10 flex h-full flex-col justify-end px-4 pb-14 sm:px-6 md:justify-center md:pb-0">
           <div className="max-w-[34rem] 3xl:max-w-[44rem] light:max-md:-mx-4 light:max-md:-mb-14 light:max-md:max-w-none light:max-md:border-t light:max-md:border-line light:max-md:bg-limewash light:max-md:px-4 light:max-md:pb-8 light:max-md:pt-5 light:sm:max-md:-mx-6 light:sm:max-md:px-6">
-            <Avatar user={user} />
+            {user ? <Avatar user={user} /> : null}
             <h1 className="text-display-1 mt-5 break-words text-on-dark">{name}</h1>
             <p className="mt-3 max-w-[30ch] font-display text-[1.25rem] leading-snug text-on-dark/90 sm:text-[1.5rem]">
               {lit.length
@@ -131,7 +132,7 @@ export function ProfileView({
                 : "Finish a story and its lamp lights up here."}
             </p>
             <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-[0.95rem] text-on-dark-soft sm:text-[1.0625rem]">
-              {user.email ? <p className="break-all">{user.email}</p> : null}
+              {user?.email ? <p className="break-all">{user.email}</p> : null}
               {readingSince ? <p>Reading since {readingSince}</p> : null}
             </div>
           </div>
@@ -232,20 +233,35 @@ export function ProfileView({
             </h2>
             <div className="mt-6 divide-y divide-tint/10 rounded-[var(--radius-card)] border border-tint/10 bg-paper">
               <LargerTextSwitch checked={largerText} onChange={onLargerTextChange} />
-              <div className="px-5 py-5 sm:px-6">
-                <h3 className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">Age and consent</h3>
-                <div className="mt-3">{consent}</div>
+              <div id="account" className="scroll-mt-24 px-5 py-5 sm:px-6">
+                <h3 className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">Account</h3>
+                <div className="mt-3">
+                  {account ?? (
+                    <p className="max-w-[60ch] text-[0.95rem] leading-relaxed text-ink-soft">
+                      You&apos;re reading without an account, and you don&apos;t need one. Adults can{" "}
+                      <Link
+                        href="/auth/login/?redirect=%2Fprofile%2F"
+                        className="font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink"
+                      >
+                        sign in
+                      </Link>{" "}
+                      to ask the owl questions.
+                    </p>
+                  )}
+                </div>
               </div>
               <div className="flex flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-6">
-                <p className="text-[0.95rem] text-ink-soft">Your progress stays saved on this device.</p>
-                <Button
-                  variant="outline"
-                  onClick={onSignOut}
-                  className="text-madder-ink hover:border-madder/50 hover:bg-madder-soft focus-visible:outline-gold-ink"
-                >
-                  <LogOut aria-hidden />
-                  Sign out
-                </Button>
+                <p className="text-[0.95rem] text-ink-soft">Your bookmarks and the pages you&apos;ve read are saved on this device only.</p>
+                {user ? (
+                  <Button
+                    variant="outline"
+                    onClick={onSignOut}
+                    className="text-madder-ink hover:border-madder/50 hover:bg-madder-soft focus-visible:outline-gold-ink"
+                  >
+                    <LogOut aria-hidden />
+                    Sign out
+                  </Button>
+                ) : null}
               </div>
             </div>
           </section>

@@ -18,6 +18,7 @@ import Link from "next/link";
 import { Story } from "@/types";
 import { useReaderStore } from "@/stores/readerStore";
 import { useUiStore } from "@/stores/uiStore";
+import { useAuthStore } from "@/stores/authStore";
 import { ReaderQaHelp } from "@/components/reader/ReaderQaHelp";
 import { getOwlStrings } from "@/components/reader/owlStrings";
 import { ReaderSettings } from "@/components/reader/ReaderSettings";
@@ -211,11 +212,12 @@ export default function BookReader({
     setQaOpen(true);
   }, []);
 
+  const signedIn = useAuthStore((s) => s.user !== null);
   // The title page uses page 1's starters; reading uses the current page's.
   const starterPage = view === "reading" ? currentPage + 1 : 1;
   const starterKey = `${story.id}:${starterPage}`;
   useEffect(() => {
-    if (!qaUsed || !story.id || starterCache[starterKey] || startersInFlight.current.has(starterKey)) return;
+    if (!qaUsed || !signedIn || !story.id || starterCache[starterKey] || startersInFlight.current.has(starterKey)) return;
     startersInFlight.current.add(starterKey);
     fetchStarters(story.id, starterPage)
       .then((list) => {
@@ -226,7 +228,7 @@ export default function BookReader({
         // Starters are optional; the fallback chips stay. Allow a later retry.
       })
       .finally(() => startersInFlight.current.delete(starterKey));
-  }, [qaUsed, story.id, starterKey, starterPage, starterCache, fetchStarters]);
+  }, [qaUsed, signedIn, story.id, starterKey, starterPage, starterCache, fetchStarters]);
   const pageStarters = starterCache[starterKey];
 
   // "Ask about this": follow text selections inside the current page's prose.

@@ -1,72 +1,37 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { BookOpenCheck, ExternalLink, Loader2 } from "lucide-react";
+import { BookOpenCheck, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  acknowledgeCurrentFictionNotice,
-  FICTION_NOTICE_VERSION,
-  hasAcknowledgedCurrentFictionNotice,
-} from "@/lib/user-consent";
-import { useAuthStore } from "@/stores/authStore";
+import { FICTION_NOTICE_VERSION } from "@/lib/user-consent";
 
-const storageKey = (uid: string) =>
-  `indian-empires-fiction-notice:${uid}:${FICTION_NOTICE_VERSION}`;
+const STORAGE_KEY = `indian-empires-fiction-notice:${FICTION_NOTICE_VERSION}`;
 
-export default function FirstLoginFictionNotice() {
-  const user = useAuthStore((state) => state.user);
-  const initialized = useAuthStore((state) => state.initialized);
-  const pathname = usePathname();
-  const [openForUid, setOpenForUid] = useState<string | null>(null);
-  const [saving, setSaving] = useState(false);
+// Holds the answer for this visit when the browser refuses to store it.
+let readThisVisit = false;
+const listeners = new Set<() => void>();
+
+function subscribe(onChange: () => void) {
+  listeners.add(onChange);
+  return () => listeners.delete(onChange);
+}
+
+function hasRead(): boolean {
+  if (readThisVisit) return true;
+  try {
+    return window.localStorage.getItem(STORAGE_KEY) === "read";
+  } catch {
+    return false;
+  }
+}
+
+/** Shown once per device, before the first story, to every reader. */
+export default function FirstStoryFictionNotice() {
+  const open = !useSyncExternalStore(subscribe, hasRead, () => true);
   const dialogRef = useRef<HTMLElement>(null);
-  // Captured before opening: autoFocus moves focus into the dialog during
-  // commit, before any effect could read what was focused.
-  const restoreFocusRef = useRef<HTMLElement | null>(null);
   const reduceMotion = useReducedMotion();
-  const isAuthRoute = pathname.startsWith("/auth/");
-  const open = Boolean(user && openForUid === user.uid && !isAuthRoute);
-
-  useEffect(() => {
-    if (!initialized || !user || isAuthRoute) {
-      return;
-    }
-
-    let active = true;
-    const rememberFocus = () => {
-      restoreFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-    };
-    const checkNotice = async () => {
-      if (window.localStorage.getItem(storageKey(user.uid)) === "acknowledged") {
-        return;
-      }
-
-      try {
-        const acknowledged = await hasAcknowledgedCurrentFictionNotice(user.uid);
-        if (!active) return;
-        if (acknowledged) {
-          window.localStorage.setItem(storageKey(user.uid), "acknowledged");
-        } else {
-          rememberFocus();
-          setOpenForUid(user.uid);
-        }
-      } catch (noticeError) {
-        console.error("Failed to check fiction notice acknowledgement", noticeError);
-        if (active) {
-          rememberFocus();
-          setOpenForUid(user.uid);
-        }
-      }
-    };
-
-    void checkNotice();
-    return () => {
-      active = false;
-    };
-  }, [initialized, isAuthRoute, user]);
 
   useEffect(() => {
     if (!open) return;
@@ -74,28 +39,20 @@ export default function FirstLoginFictionNotice() {
     document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = previousOverflow;
-      restoreFocusRef.current?.focus();
     };
   }, [open]);
 
-  const acknowledge = async () => {
-    if (!user || saving) return;
-    setSaving(true);
+  const acknowledge = () => {
+    readThisVisit = true;
     try {
-      await acknowledgeCurrentFictionNotice(user.uid);
-    } catch (noticeError) {
-      console.warn(
-        "Fiction notice acknowledgement was saved on this device only",
-        noticeError,
-      );
-    } finally {
-      window.localStorage.setItem(storageKey(user.uid), "acknowledged");
-      setOpenForUid(null);
-      setSaving(false);
+      window.localStorage.setItem(STORAGE_KEY, "read");
+    } catch {
+      /* storage blocked: the notice returns next visit */
     }
+    listeners.forEach((notify) => notify());
   };
 
-  // Consent gate: there is deliberately no Escape or backdrop dismissal, since
+  // There is deliberately no Escape or backdrop dismissal, since
   // closing without acknowledging would only bring the notice back next visit.
   // Tab is kept inside the dialog instead.
   const trapFocus = (event: React.KeyboardEvent<HTMLElement>) => {
@@ -159,14 +116,12 @@ export default function FirstLoginFictionNotice() {
               <div className="px-5 py-6 sm:px-8 sm:py-7">
                 <div id="fiction-notice-description" className="max-w-[60ch] space-y-4 text-[1.0625rem] leading-relaxed text-ink">
                   <p>
-                    The stories and illustrations on Indian Empires are{" "}
-                    <strong className="font-semibold">AI-generated works of historical fiction</strong>. They are
-                    inspired by real empires, places, and cultures, but characters, conversations, events, and
-                    images may be invented, simplified, or inaccurate.
+                    These stories and pictures are{" "}
+                    <strong className="font-semibold">historical fiction made with AI</strong>. The empires are real.
+                    Many of the people, conversations and events are imagined, and some details may be wrong.
                   </p>
                   <p className="rounded-[var(--radius-control)] bg-tint/[0.07] px-4 py-3 font-semibold">
-                    Please do not treat these stories as historical facts or use them as a replacement for
-                    textbooks, museums, libraries, or other trusted sources.
+                    Enjoy them as stories. For schoolwork or facts, check a history book, a museum or a library.
                   </p>
                 </div>
 
@@ -181,9 +136,8 @@ export default function FirstLoginFictionNotice() {
                     <ExternalLink className="size-4" aria-hidden />
                     <span className="sr-only">(opens in a new tab)</span>
                   </Link>
-                  <Button type="button" size="lg" autoFocus onClick={acknowledge} disabled={saving} className="disabled:cursor-wait">
-                    {saving && <Loader2 className="size-5 animate-spin" aria-hidden />}
-                    {saving ? "Saving" : "I understand, start reading"}
+                  <Button type="button" size="lg" autoFocus onClick={acknowledge}>
+                    Start reading
                   </Button>
                 </div>
               </div>

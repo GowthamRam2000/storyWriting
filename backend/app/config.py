@@ -150,6 +150,11 @@ class Settings(BaseSettings):
     sarvam_max_requests_per_minute: int = Field(default=40, ge=1, le=600)
     sarvam_timeout_seconds: float = Field(default=90.0, ge=5.0)
     reader_qa_daily_limit: int = Field(default=30, ge=1, le=500)
+    # Ceiling for all readers together, so fake accounts cannot run up a bill.
+    reader_qa_site_daily_limit: int = Field(default=1000, ge=1, le=100_000)
+    # Oldest consent record that may use the owl. Keep in step with
+    # CONSENT_VERSION in frontend/lib/user-consent.ts.
+    reader_qa_min_consent_version: str = Field(default="2026-12")
     reader_qa_max_tokens: int = Field(default=4096, ge=128, le=4096)
     # Smallest token batch flushed to the SSE client; also the lookahead used to
     # withhold the machine-only <<<OWL_META>>> tail from the streamed answer.
@@ -301,6 +306,11 @@ class Settings(BaseSettings):
 
     # CORS
     cors_origins: str = Field(default="http://localhost:3000")
+
+    # Per visitor address and per server instance. Generous enough for a class
+    # of readers behind one school connection.
+    public_requests_per_minute: int = Field(default=300, ge=1)
+    public_stories_per_hour: int = Field(default=600, ge=1)
 
     # Admin
     admin_api_key: str = Field(default="")

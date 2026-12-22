@@ -11,6 +11,7 @@ import {
   useSyncExternalStore,
 } from "react";
 import { createPortal } from "react-dom";
+import toast from "react-hot-toast";
 import { AnimatePresence, motion } from "framer-motion";
 import { Send, Loader2, X, Trash2, Volume2, Mic, ChevronDown } from "lucide-react";
 import {
@@ -22,6 +23,8 @@ import {
 } from "@/lib/api";
 import { renderSafeMarkdown } from "@/lib/safe-markdown";
 import { getOwlStrings } from "@/components/reader/owlStrings";
+import { useOwlAccess } from "@/components/reader/useOwlAccess";
+import { OwlGate } from "@/components/reader/OwlGate";
 import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
 import { type Theme } from "@/stores/readerStore";
@@ -131,6 +134,7 @@ export function ReaderQaHelp({
   onSelectionClear,
 }: ReaderQaHelpProps) {
   const { user } = useAuthStore();
+  const access = useOwlAccess(open);
   const unlockAchievement = useUiStore((s) => s.unlockAchievement);
   const chatHistory = useUiStore((s) => s.chatHistory);
   const setChatHistory = useUiStore((s) => s.setChatHistory);
@@ -225,7 +229,7 @@ export function ReaderQaHelp({
 
   useEffect(() => {
     if (open) inputRef.current?.focus({ preventScroll: true });
-  }, [open, selection]);
+  }, [open, selection, access]);
 
   const onScroll = () => {
     const el = messagesRef.current;
@@ -498,13 +502,17 @@ export function ReaderQaHelp({
               <h2 className="truncate font-display text-[1.125rem] font-semibold leading-tight">{strings.panelTitle}</h2>
               <p className="truncate text-sm text-ink-soft">{statusLine}</p>
             </div>
-            {messages.length > 0 && (
+            {access === "ready" && messages.length > 0 && (
               <button
                 type="button"
                 onClick={() => {
                   setMessages([]);
                   setFollowUps([]);
                   clearChatHistory(story.id);
+                  api.clearReaderThread(story.id).catch((err) => {
+                    console.error("Failed to clear conversation:", err);
+                    toast.error("Cleared on this device, but our copy wasn't deleted. Try again in a moment.");
+                  });
                 }}
                 className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-ink-soft transition-colors hover:bg-tint/10 hover:text-ink"
                 aria-label={strings.clearChat}
@@ -523,6 +531,10 @@ export function ReaderQaHelp({
             </button>
           </div>
 
+          {access !== "ready" ? (
+            <OwlGate access={access} strings={strings} />
+          ) : (
+          <>
           <div
             ref={messagesRef}
             onScroll={onScroll}
@@ -758,7 +770,10 @@ export function ReaderQaHelp({
                 {loading ? <Loader2 className="size-5 animate-spin" /> : <Send className="size-5" />}
               </button>
             </div>
+            <p className={cn("mt-2 text-sm leading-snug", q.soft)}>{strings.aiNotice}</p>
           </form>
+          </>
+          )}
     </>
   );
 

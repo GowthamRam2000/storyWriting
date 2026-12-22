@@ -1,157 +1,194 @@
 import type { TocSection } from "@/components/legal/TableOfContents";
 
-export const TERMS_UPDATED = "July 2026";
+export const TERMS_UPDATED = "22 December 2026";
 
 export const TERMS_SECTIONS: TocSection[] = [
-  { id: "definitions", title: "1. Definitions" },
-  { id: "nature-of-the-platform", title: "2. Nature of the Platform & Absolute Disclaimer of Liability" },
-  { id: "no-endorsement-of-views", title: "3. No Endorsement of Views" },
-  { id: "user-eligibility-parental-consent", title: "4. User Eligibility & Parental Consent" },
-  { id: "intellectual-property-limited-licence", title: "5. Intellectual Property & Limited Licence" },
-  { id: "user-data-consent", title: "6. User-Generated Data and Consent to Processing" },
-  { id: "ai-transparency", title: "7. AI Transparency" },
-  { id: "third-party-services", title: "8. Third-Party Services & No Warranty" },
-  { id: "limitation-of-liability-indemnification", title: "9. Limitation of Liability & Indemnification" },
-  { id: "dispute-resolution-governing-law", title: "10. Dispute Resolution, Governing Law & Forum" },
-  { id: "grievance-officer-contact", title: "11. Grievance Officer & Contact" },
-  { id: "severability-entire-agreement", title: "12. Severability & Entire Agreement" },
-  { id: "modifications", title: "13. Modifications" },
+  { id: "who-we-are", title: "1. Who runs this site" },
+  { id: "agreeing", title: "2. Agreeing to these terms" },
+  { id: "fiction", title: "3. The stories are fiction" },
+  { id: "accounts", title: "4. Accounts are for adults" },
+  { id: "owl", title: "5. The owl is an AI" },
+  { id: "allowed", title: "6. What you may do" },
+  { id: "not-allowed", title: "7. What you may not do" },
+  { id: "complaints", title: "8. Copyright and content complaints" },
+  { id: "no-promises", title: "9. No promises about the site" },
+  { id: "liability", title: "10. Limits on my responsibility" },
+  { id: "misuse-costs", title: "11. If your misuse causes me loss" },
+  { id: "disputes", title: "12. Law and disputes" },
+  { id: "changes", title: "13. Changes to these terms" },
+  { id: "general", title: "14. Everything else" },
+  { id: "contact", title: "15. Contact and grievances" },
 ];
 
 export default function TermsContent() {
   return (
     <>
-      <h2 id="definitions">1. Definitions</h2>
-      <ul>
-        <li><strong>&ldquo;Platform&rdquo;</strong>{" "}means the Indian Empires Story Book website and all associated services.</li>
-        <li><strong>&ldquo;Developer&rdquo;</strong>{" "}means Gowtham Ram M, the sole proprietor / individual developer operating this Platform.</li>
-        <li><strong>&ldquo;User&rdquo;</strong>{" "}means any person who accesses, browses, or registers on the Platform.</li>
-        <li><strong>&ldquo;Content&rdquo;</strong>{" "}means all text, stories, images, and materials displayed on the Platform.</li>
-        <li><strong>&ldquo;Third-Party Services&rdquo;</strong>{" "}means Firebase, Google Cloud, and AI generation services.</li>
-      </ul>
 
-      <h2 id="nature-of-the-platform">2. Nature of the Platform & Absolute Disclaimer of Liability</h2>
+      <h2 id="who-we-are">1. Who runs this site</h2>
       <p>
-        <strong>ALL STORIES ARE AI-GENERATED WORKS OF FICTION.</strong>{" "}The Platform does not claim historical accuracy, factual correctness, or scholarly rigour. Characters, events, dialogues, and depictions are entirely algorithmic outputs created by artificial intelligence models.
+        Indian Empires Story Book is made and run by <strong>Gowtham Ram M</strong>, one independent developer in Chennai, Tamil Nadu, India. In these terms, “I”, “me” and “we” mean Gowtham Ram M, and “the site” means this website, its stories, pictures and maps, and the question-answering owl.
       </p>
       <p>
-        The Developer acts solely as a <strong>technical intermediary</strong>{" "}who operates the software pipeline. The Developer does not author, edit, endorse, fact-check, or guarantee any Content. The Developer exercises <strong>no editorial control</strong>{" "}over AI-generated outputs.
-      </p>
-      <p>
-        <strong>TO THE MAXIMUM EXTENT PERMITTED BY LAW</strong>, the Developer disclaims all liability for:
-      </p>
-      <ul>
-        <li>Any historical inaccuracies, anachronisms, or misrepresentations in stories.</li>
-        <li>Any offence, distress, or emotional reaction caused by fictional Content.</li>
-        <li>Any reliance placed by Users or third parties on Content as historical fact.</li>
-        <li>Any indirect, consequential, exemplary, or punitive damages.</li>
-        <li>Third-party AI service failures, hallucinations, or harmful outputs.</li>
-      </ul>
-      <p>
-        The User expressly acknowledges that reliance on Content for academic, religious, political, or historical purposes is entirely at the User&apos;s own risk. See also our <a href="/disclaimer/">Disclaimer</a>.
+        The site is a personal project. It is free, has no advertising and sells nothing.
       </p>
 
-      <h2 id="no-endorsement-of-views">3. No Endorsement of Views</h2>
+      <h2 id="agreeing">2. Agreeing to these terms</h2>
       <p>
-        The Platform is religiously and politically neutral. Depiction of any empire, dynasty, ruler, religion, or cultural practice in a story does <strong>not</strong>{" "}constitute endorsement, criticism, or promotion by the Developer. AI-generated portrayals are stochastic outputs and do not reflect the Developer&apos;s beliefs.
+        By using the site you agree to these terms. If you open an account, you agree to them by ticking the box when you sign up. If you don&apos;t agree, please don&apos;t use the site.
+      </p>
+      <p>
+        <strong>If you are under 18,</strong> read with the permission of a parent or guardian. The adult who lets a child use the site agrees to these terms for that child, and decides whether the stories suit them.
       </p>
 
-      <h2 id="user-eligibility-parental-consent">4. User Eligibility & Parental Consent</h2>
+      <h2 id="fiction">3. The stories are fiction</h2>
       <p>
-        The Platform is designed for <strong>young readers</strong>. <strong>Accounts for users under 18 require a parent or guardian</strong>{" "}to provide consent during registration. By registering, the User (or their parent/guardian on their behalf) confirms legal capacity to enter into binding agreements under Indian law.
+        The stories and pictures are <strong>historical fiction made with artificial intelligence</strong>. AI models draft them under my direction, and I choose, revise and publish them. They are set among real empires, but characters, conversations and events are often imagined and details can be wrong.
       </p>
       <p>
-        For users under 18, the Platform implements <strong>pragmatic parental consent (Option 2 under the DPDP Rules, 2025)</strong>: the registering user declares their age band, provides a parent or guardian&apos;s name and email address, and affirms that the parent or guardian has approved use of the Platform. This affirmation, along with a timestamp and consent version identifier, is recorded at registration.
-      </p>
-      <p>
-        <strong>DigiLocker or Rule 10 identity-token verification is not yet implemented</strong>{" "}on this Platform. Verifiable digital parental consent via DigiLocker or equivalent government-issued identity tokens is planned as a future enhancement. Until then, the Platform relies on the declarative consent process described above.
-      </p>
-      <p>
-        The Developer reserves the right to suspend or terminate accounts of users who misrepresent age, provide false guardian information, or otherwise breach these Terms.
+        Don&apos;t rely on them for schoolwork, exams, research, or any religious, legal or political purpose. The <a href="/disclaimer/">Disclaimer</a> explains this in full and is part of these terms.
       </p>
 
-      <h2 id="intellectual-property-limited-licence">5. Intellectual Property & Limited Licence</h2>
+      <h2 id="accounts">4. Accounts are for adults</h2>
       <p>
-        All software, code, UI/UX designs, and platform infrastructure are the exclusive property of the Developer. AI-generated stories and images are <strong>produced by third-party models</strong>; the Developer makes no proprietary claim to the underlying model weights or training data.
-      </p>
-      <p>
-        The User is granted a <strong>revocable, non-exclusive, non-transferable, personal licence</strong>{" "}to read Content <strong>solely through the Platform interface</strong>. The User may not:
+        Anyone can read every story without an account. An account only adds the owl, and you must be <strong>18 or older</strong> to open one. When you do, you agree to:
       </p>
       <ul>
-        <li>Scrape, download, bulk-copy, or archive Content.</li>
-        <li>Redistribute, publish, perform, or display Content publicly.</li>
-        <li>Create derivative works, adaptations, or translations.</li>
-        <li>Reverse-engineer the generation pipeline or API.</li>
-        <li>Use automated tools (bots, scripts) to access the Platform.</li>
+        <li>
+          give your true age and an email address that belongs to you;
+        </li>
+        <li>
+          keep your password to yourself, and tell me if you think someone else has used your account;
+        </li>
+        <li>
+          have one account, and not open others to get around a limit.
+        </li>
       </ul>
       <p>
-        Breach of this clause entitles the Developer to immediate termination, injunctive relief, and statutory damages under the <strong>IT Act, 2000</strong>{" "}(Section 43, 66) and the <strong>Copyright Act, 1957</strong>.
+        A parent may ask the owl questions together with their child, and is responsible for what is typed. If I learn that an account belongs to someone under 18, I will close it and delete its data. You can delete your own account at any time from your profile.
       </p>
 
-      <h2 id="user-data-consent">6. User-Generated Data and Consent to Processing</h2>
+      <h2 id="owl">5. The owl is an AI</h2>
       <p>
-        By registering, the User <strong>consents</strong>{" "}to the collection, processing, and storage of personal data as detailed in the Privacy Policy, including: name, email, password/authentication credentials, age band, parent/guardian name and email (for users under 18), consent metadata (affirmation, timestamp, consent version), reading progress, bookmarks, and story Q&amp;A interactions.
+        Pranzita, the owl, is a computer program. Its answers are written by an AI model run by Sarvam AI, and no person checks them before you see them. They can be wrong, out of date or incomplete, and they are not advice of any kind.
       </p>
       <p>
-        This consent is obtained freely, with full knowledge, and for specific lawful purposes under the <strong>Digital Personal Data Protection Act, 2023</strong>{" "}and the <strong>Digital Personal Data Protection Rules, 2025</strong>.
-      </p>
-      <p>
-        The User acknowledges that Firebase (Google) acts as a <strong>Data Processor</strong>{" "}and that data may be stored in India (asia-south1 / Mumbai) and other jurisdictions with adequate safeguards.
+        Please don&apos;t type names, addresses, health details or anything else private. There is a daily limit for each account and another for the whole site, and I may change or switch off the owl at any time.
       </p>
 
-      <h2 id="ai-transparency">7. AI Transparency</h2>
+      <h2 id="allowed">6. What you may do</h2>
       <p>
-        Story content is generated by <strong>third-party artificial intelligence models</strong>. The Developer does not train AI models on User personal data. AI models may produce inaccurate, inconsistent, or unexpected outputs (&ldquo;hallucinations&rdquo;). The Developer makes no warranty as to the accuracy, appropriateness, or suitability of AI-generated Content.
-      </p>
-
-      <h2 id="third-party-services">8. Third-Party Services & No Warranty</h2>
-      <p>
-        The Platform relies on Google Firebase (Auth, Firestore, Storage), Google Cloud, and AI generation APIs. The Developer provides <strong>no warranty</strong>{" "}as to the uptime, accuracy, or security of these third-party services. The Developer is <strong>not liable</strong>{" "}for service interruptions, data loss, or security breaches originating from third-party infrastructure.
-      </p>
-      <p>
-        The Platform is provided <strong>&ldquo;AS IS&rdquo; and &ldquo;AS AVAILABLE&rdquo;</strong>{" "}without warranties of any kind, express or implied, including merchantability, fitness for purpose, or non-infringement.
-      </p>
-
-      <h2 id="limitation-of-liability-indemnification">9. Limitation of Liability & Indemnification</h2>
-      <p>
-        <strong>To the fullest extent permitted by Indian law:</strong>
+        The stories, pictures, maps, design and name of the site belong to me or are used with permission, and are protected by copyright and other laws. I give you a personal, free permission to:
       </p>
       <ul>
-        <li>The Developer&apos;s total aggregate liability shall not exceed <strong>INR 5,000 (Five Thousand Rupees)</strong>, fixed and non-negotiable, regardless of whether the Platform is used free of charge or otherwise. No User has paid or will be required to pay any fee for access; therefore, the liability cap is expressly fixed at INR 5,000 and shall not be reduced to zero by operation of any &ldquo;amount paid&rdquo; clause.</li>
-        <li>The Developer shall <strong>not</strong>{" "}be liable for any loss of profits, data, goodwill, or business interruption.</li>
-        <li>The Developer shall <strong>not</strong>{" "}be liable for any delay or failure caused by events beyond reasonable control (force majeure).</li>
+        <li>
+          read the stories, have them read aloud, and share links to them;
+        </li>
+        <li>
+          show or read them to a class, family or library group, as long as nobody is charged;
+        </li>
+        <li>
+          quote a short passage in a review, lesson or article, naming the site.
+        </li>
       </ul>
       <p>
-        The User agrees to <strong>indemnify, defend, and hold harmless</strong>{" "}the Developer from any claim, loss, liability, or expense (including legal fees) arising from: (a) breach of these Terms, (b) misuse of the Platform, (c) violation of third-party rights, or (d) reliance on Content.
+        I can withdraw this permission from anyone who breaks these terms. The site&apos;s source code is separate and has its own open-source licence, which does not cover the stories or pictures.
       </p>
 
-      <h2 id="dispute-resolution-governing-law">10. Dispute Resolution, Governing Law & Forum</h2>
+      <h2 id="not-allowed">7. What you may not do</h2>
+      <ul>
+        <li>
+          Copy, download in bulk, republish, translate, adapt, sell or print the stories or pictures without my written permission.
+        </li>
+        <li>
+          <strong>Use any part of the site to train, test or build an AI system or a dataset.</strong> I expressly reserve all rights over text and data mining, including under Article 4 of the EU Directive on Copyright in the Digital Single Market.
+        </li>
+        <li>
+          Use bots, scrapers or other automated tools on the site, except ordinary search engines that follow its robots.txt file.
+        </li>
+        <li>
+          Get around, or try to get around, the age question, daily limits, speed limits or security of the site.
+        </li>
+        <li>
+          Try to make the owl produce harmful, hateful, sexual or illegal content, reveal its instructions, or do work unrelated to the stories.
+        </li>
+        <li>
+          Present the stories as true history, or use them to insult or stir up hatred against any person, religion, caste, community or region.
+        </li>
+        <li>
+          Break any law, harm anyone, or overload or damage the site.
+        </li>
+      </ul>
       <p>
-        These Terms are governed by the laws of the <strong>Republic of India</strong>. Any dispute shall first be attempted to be resolved through <strong>good-faith negotiation</strong>{" "}for 30 days. If unresolved, the dispute shall be submitted to <strong>binding arbitration</strong>{" "}under the Arbitration and Conciliation Act, 1996, with a sole arbitrator appointed by the Developer. The seat of arbitration shall be <strong>Chennai, Tamil Nadu</strong>, and the language shall be English.
-      </p>
-      <p>
-        Notwithstanding the above, the Developer retains the right to seek <strong>injunctive or equitable relief</strong>{" "}in any competent court. Subject to arbitration, the <strong>exclusive jurisdiction</strong>{" "}for all disputes shall be the courts at Chennai, Tamil Nadu.
+        I may slow, block or close access for anyone who does these things, and may take legal action or report it where the law allows.
       </p>
 
-      <h2 id="grievance-officer-contact">11. Grievance Officer & Contact</h2>
+      <h2 id="complaints">8. Copyright and content complaints</h2>
       <p>
-        <strong>Grievance Officer:</strong>{" "}Gowtham Ram M<br />
-        <strong>Email:</strong>{" "}gowthamm161@gmail.com<br />
-        <strong>Address:</strong>{" "}Chennai, Tamil Nadu, India<br />
-        <strong>Response Time:</strong>{" "}Acknowledgment within 48 hours; resolution within 30 days.
+        If you think something here copies your work, is unlawful or is hurtful, write to <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a> with the subject “Content complaint”. Please include the story title or link, what is wrong, and how to reach you. For copyright, also say what your work is and confirm that you own it or act for the owner.
       </p>
       <p>
-        For complaints under the <strong>IT Rules, 2021</strong>{" "}(Intermediary Guidelines and Digital Media Ethics Code), contact the Grievance Officer at the email above. For content-related complaints, use the subject line: <code>[Content Complaint] &lt;story title or empire&gt;</code>.
+        I will reply within 48 hours and aim to settle the matter within 30 days. I may take something down while I look into it, and doing so is not an admission that the complaint is right.
       </p>
 
-      <h2 id="severability-entire-agreement">12. Severability & Entire Agreement</h2>
+      <h2 id="no-promises">9. No promises about the site</h2>
       <p>
-        If any provision is held invalid, the remainder shall continue in full force. These Terms constitute the entire agreement between the User and the Developer regarding the Platform, superseding all prior communications.
+        The site is offered free, <strong>“as is” and “as available”</strong>. As far as the law allows, I make no promise that it is accurate, free of errors, always working, secure against every attack, or right for a particular purpose. I may change, pause or close the site, or remove a story, without notice.
+      </p>
+      <p>
+        The site depends on services run by others, including Google and Sarvam AI, and links to other websites. I don&apos;t control them and am not responsible for them.
       </p>
 
-      <h2 id="modifications">13. Modifications</h2>
+      <h2 id="liability">10. Limits on my responsibility</h2>
       <p>
-        The Developer may modify these Terms at any time. Material changes shall be notified by email or in-app notice. <strong>Continued use after changes constitutes binding acceptance.</strong>{" "}If the User does not agree, they must immediately cease using the Platform and request account deletion.
+        As far as the law allows, I am not liable for:
+      </p>
+      <ul>
+        <li>
+          anything you do, or don&apos;t do, because of a story or an answer from the owl;
+        </li>
+        <li>
+          offence or upset caused by fiction set in a violent and unequal past;
+        </li>
+        <li>
+          lost data, bookmarks, time, profit or opportunity, or any indirect loss;
+        </li>
+        <li>
+          faults, delays or outages, or the acts of other companies or users.
+        </li>
+      </ul>
+      <p>
+        If I am found liable despite this, my total responsibility to you is limited to <strong>₹1,000 or the amount you paid to use the site, whichever is higher</strong>. The site is free, and these limits are part of what makes it possible for one person to offer it.
+      </p>
+      <p>
+        <strong>Nothing here takes away rights the law says cannot be taken away.</strong> That includes liability for fraud, for death or injury caused by negligence, my duties under data protection law, and the rights of consumers.
+      </p>
+
+      <h2 id="misuse-costs">11. If your misuse causes me loss</h2>
+      <p>
+        If you are an adult and you break section 7 on purpose, you agree to cover the reasonable losses and costs this causes me, including claims made against me by others because of it. This does not apply to children or to honest mistakes.
+      </p>
+
+      <h2 id="disputes">12. Law and disputes</h2>
+      <p>
+        Please write to me first. Most problems can be sorted out by email, and we both agree to try for 30 days before going to court.
+      </p>
+      <p>
+        These terms are governed by the laws of India, and the courts at Chennai, Tamil Nadu, have exclusive jurisdiction. If you are a consumer living elsewhere, you keep any protection, and any right to use your local courts, that your own country&apos;s law does not allow a contract to remove.
+      </p>
+
+      <h2 id="changes">13. Changes to these terms</h2>
+      <p>
+        I may update these terms, and the date at the top shows when. If a change matters to account holders, I will ask you to agree again before you next use the owl. Other changes apply when they are published.
+      </p>
+
+      <h2 id="general">14. Everything else</h2>
+      <p>
+        If a court finds one part of these terms invalid, the rest still stands. If I don&apos;t enforce something straight away, I can still do so later. You can&apos;t pass your rights under these terms to someone else. These terms, the Privacy Policy and the Disclaimer are the whole agreement between us about the site.
+      </p>
+
+      <h2 id="contact">15. Contact and grievances</h2>
+      <p>
+        <strong>Grievance Officer:</strong> Gowtham Ram M, Chennai, Tamil Nadu, India. Email <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a>. I will reply within 48 hours and aim to settle complaints within 30 days.
       </p>
     </>
   );

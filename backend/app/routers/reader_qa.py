@@ -23,6 +23,7 @@ from app.dependencies import (
     get_sarvam_client,
     get_settings_dep,
     verify_firebase_token,
+    verify_owl_reader,
 )
 from app.models.base import to_camel
 from app.models.empire import Empire
@@ -729,17 +730,11 @@ async def _persist_thread(
 async def ask_reader_question(
     story_id: Annotated[str, Path(min_length=1, max_length=160)],
     body: ReaderQaRequest,
-    token: Annotated[dict[str, object], Depends(verify_firebase_token)],
+    user_id: Annotated[str, Depends(verify_owl_reader)],
     firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
     sarvam: Annotated[SarvamClient, Depends(get_sarvam_client)],
     settings: Annotated[Settings, Depends(get_settings_dep)],
 ) -> ReaderQaResponse | StreamingResponse:
-    user_id = str(token.get("uid") or "")
-    if not user_id:
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Invalid authentication token",
-        )
     if not settings.sarvam_api_key:
         raise HTTPException(
             status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
@@ -749,11 +744,17 @@ async def ask_reader_question(
     quota = await firestore.consume_reader_qa_quota(
         user_id,
         daily_limit=settings.reader_qa_daily_limit,
+        site_daily_limit=settings.reader_qa_site_daily_limit,
     )
     if not quota["allowed"]:
         raise HTTPException(
             status_code=status.HTTP_429_TOO_MANY_REQUESTS,
-            detail="Daily Q&A limit reached",
+            detail=(
+                "Pranzita has answered as many questions as it can today. "
+                "Please come back tomorrow."
+                if quota.get("site_full")
+                else "Daily Q&A limit reached"
+            ),
         )
 
     story = await firestore.get_story(story_id)
@@ -1243,24 +1244,37 @@ async def _generate_page_starters(
     return starters
 
 
+@router.delete(
+    "/stories/{story_id}/reader-qa/thread", status_code=status.HTTP_204_NO_CONTENT
+)
+async def clear_reader_qa_thread(
+    story_id: Annotated[str, Path(min_length=1, max_length=160)],
+    token: Annotated[dict[str, object], Depends(verify_firebase_token)],
+    firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
+) -> None:
+    """Delete the saved conversation. Open to every account, whatever its age."""
+    user_id = str(token.get("uid") or "")
+    if not user_id:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Invalid authentication token",
+        )
+    await firestore.delete_reader_qa_thread(user_id, story_id)
+
+
 @router.get(
     "/stories/{story_id}/reader-qa/starters",
     response_model=ReaderQaStartersResponse,
 )
 async def get_reader_qa_page_starters(
     story_id: Annotated[str, Path(min_length=1, max_length=160)],
-    token: Annotated[dict[str, object], Depends(verify_firebase_token)],
+    user_id: Annotated[str, Depends(verify_owl_reader)],
     firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
     sarvam: Annotated[SarvamClient, Depends(get_sarvam_client)],
     settings: Annotated[Settings, Depends(get_settings_dep)],
     page: Annotated[int, Query(ge=1, le=64)] = 1,
 ) -> ReaderQaStartersResponse:
     """Page-specific starter questions. Free: never touches the daily quota."""
-    if not str(token.get("uid") or ""):
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Invalid authentication token",
-        )
     story: Story | None = None
     try:
         story = await firestore.get_story(story_id)

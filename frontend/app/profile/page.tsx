@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import { useRouter } from "next/navigation";
 import { signOut } from "firebase/auth";
 import { useAuthStore } from "@/stores/authStore";
 import { useReaderStore } from "@/stores/readerStore";
@@ -10,12 +9,13 @@ import { empires } from "@/lib/empires";
 import { apiUrl } from "@/lib/backend-url";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { pageTotal } from "@/lib/stories";
-import { getUserConsentProfile, saveUserConsentProfile } from "@/lib/user-consent";
+import { api } from "@/lib/api";
+import { getUserConsentProfile, saveAdultConsent } from "@/lib/user-consent";
 import type { UserConsentProfile } from "@/types/user-consent";
 import type { Story } from "@/types";
 import { LeafLoader } from "@/components/ui/LeafLoader";
 import { ProfileView, type BookmarkItem, type ContinueItem } from "@/components/profile/ProfileView";
-import { ConsentPanel, type ConsentSaveInput } from "@/components/profile/ConsentPanel";
+import { AccountPanel } from "@/components/profile/AccountPanel";
 
 const subscribeNothing = () => () => {};
 
@@ -45,20 +45,13 @@ export default function ProfilePage() {
   const achievements = useUiStore((s) => s.achievements);
   const kidsMode = useUiStore((s) => s.kidsMode);
   const setKidsMode = useUiStore((s) => s.setKidsMode);
-  const router = useRouter();
   // Everything here comes from localStorage or Firebase; render it only on the
   // client so the server markup (the loader) and first paint agree.
   const mounted = useSyncExternalStore(subscribeNothing, () => true, () => false);
   const [consentProfile, setConsentProfile] = useState<UserConsentProfile | null>(null);
   const [consentLoading, setConsentLoading] = useState(true);
+  const [consentFailed, setConsentFailed] = useState(false);
   const [stories, setStories] = useState<Record<string, Story | null>>({});
-
-  useEffect(() => {
-    if (!initialized) return;
-    if (!user) {
-      router.push(`/auth/login/?redirect=${encodeURIComponent("/profile/")}`);
-    }
-  }, [user, initialized, router]);
 
   useEffect(() => {
     if (!user) return;
@@ -66,12 +59,13 @@ export default function ProfilePage() {
 
     const loadConsent = async () => {
       setConsentLoading(true);
+      setConsentFailed(false);
       try {
         const profile = await getUserConsentProfile(user.uid);
         if (!cancelled) setConsentProfile(profile);
       } catch (err) {
         console.error("Failed to load consent profile:", err);
-        if (!cancelled) setConsentProfile(null);
+        if (!cancelled) setConsentFailed(true);
       } finally {
         if (!cancelled) setConsentLoading(false);
       }
@@ -140,10 +134,10 @@ export default function ProfilePage() {
     };
   }, [wantedKey]);
 
-  if (!mounted || !initialized || !user) {
+  if (!mounted || !initialized) {
     return (
       <main className="flex min-h-[60vh] items-center justify-center px-4">
-        <LeafLoader label={initialized && !user ? "Taking you to sign in" : "Loading your reading"} />
+        <LeafLoader label="Loading your reading" />
       </main>
     );
   }
@@ -194,15 +188,17 @@ export default function ProfilePage() {
     }
   };
 
-  const saveConsent = async (input: ConsentSaveInput) => {
-    if (!user.email) throw new Error("Account has no email address.");
-    await saveUserConsentProfile({
-      uid: user.uid,
-      displayName: user.displayName || "Reader",
-      email: user.email,
-      ...input,
-    });
+  const agree = async () => {
+    if (!user) return;
+    await saveAdultConsent({ uid: user.uid, displayName: user.displayName || "Reader", email: user.email ?? "" });
     setConsentProfile(await getUserConsentProfile(user.uid));
+  };
+
+  const deleteAccount = async () => {
+    await api.deleteAccount();
+    // The conversations with the owl are part of the account; the pages read are not.
+    useUiStore.setState({ chatHistory: {} });
+    await handleLogout();
   };
 
   return (
@@ -223,13 +219,18 @@ export default function ProfilePage() {
       largerText={kidsMode}
       onLargerTextChange={setKidsMode}
       onSignOut={handleLogout}
-      consent={
-        <ConsentPanel
-          loading={consentLoading}
-          profile={consentProfile}
-          canSave={Boolean(user.email)}
-          onSave={saveConsent}
-        />
+      account={
+        user ? (
+          <AccountPanel
+            loading={consentLoading}
+            failed={consentFailed}
+            profile={consentProfile}
+            email={user.email}
+            emailVerified={Boolean(user.emailVerified)}
+            onAgree={agree}
+            onDelete={deleteAccount}
+          />
+        ) : null
       }
     />
   );

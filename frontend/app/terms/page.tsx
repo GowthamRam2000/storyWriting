@@ -7,7 +7,7 @@ export default function TermsPage() {
   return (
     <ProsePage
       title="Terms & Conditions"
-      description="The rules for using Indian Empires, written for readers and their parents or guardians."
+      description="The rules for using Indian Empires, in plain words, for readers and their parents."
       updated={TERMS_UPDATED}
       current="/terms/"
       image="/images/empires/mysore-kingdom.jpg"

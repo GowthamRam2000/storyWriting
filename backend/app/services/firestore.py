@@ -18,6 +18,8 @@ from app.models.story import Story
 from app.models.user import UserProgress
 
 LIVE_STORY_STATUSES = {"published", "completed"}
+# Counts every reader's questions together. Firebase uids are longer, so it cannot clash.
+READER_QA_SITE_USAGE_ID = "site"
 
 
 def _is_live_story_data(data: dict[str, Any]) -> bool:
@@ -522,26 +524,32 @@ class FirestoreService:
         user_id: str,
         *,
         daily_limit: int = 30,
+        site_daily_limit: int = 1000,
         now: datetime | None = None,
     ) -> dict[str, Any]:
-        """Reserve one Q&A question for a user for the UTC day."""
+        """Reserve one Q&A question for a user, and for the site, for the UTC day."""
         usage_date = (now or datetime.now(UTC)).date().isoformat()
-        doc_ref = self.db.collection("readerQaUsage").document(
-            f"{user_id}:{usage_date}"
-        )
+        usage = self.db.collection("readerQaUsage")
+        doc_ref = usage.document(f"{user_id}:{usage_date}")
+        site_ref = usage.document(f"{READER_QA_SITE_USAGE_ID}:{usage_date}")
         transaction = self.db.transaction()
 
         @firestore.transactional
         def update_in_transaction(transaction: Any) -> dict[str, Any]:
             snapshot = doc_ref.get(transaction=transaction)
-            data = snapshot.to_dict() if snapshot.exists else {}
+            site_snapshot = site_ref.get(transaction=transaction)
+            data = (snapshot.to_dict() or {}) if snapshot.exists else {}
+            site_data = (site_snapshot.to_dict() or {}) if site_snapshot.exists else {}
             count = int(data.get("count", 0) or 0)
-            if count >= daily_limit:
+            site_count = int(site_data.get("count", 0) or 0)
+            site_full = site_count >= site_daily_limit
+            if count >= daily_limit or site_full:
                 return {
                     "allowed": False,
+                    "site_full": site_full and count < daily_limit,
                     "count": count,
                     "limit": daily_limit,
-                    "remaining": 0,
+                    "remaining": max(0, daily_limit - count),
                     "date": usage_date,
                 }
 
@@ -556,6 +564,16 @@ class FirestoreService:
             if not snapshot.exists:
                 payload["created_at"] = firestore.SERVER_TIMESTAMP
             transaction.set(doc_ref, payload, merge=True)
+            transaction.set(
+                site_ref,
+                {
+                    "date": usage_date,
+                    "count": site_count + 1,
+                    "limit": site_daily_limit,
+                    "updated_at": firestore.SERVER_TIMESTAMP,
+                },
+                merge=True,
+            )
             return {
                 "allowed": True,
                 "count": next_count,
@@ -644,25 +662,65 @@ class FirestoreService:
     ) -> None:
         """Refund one reserved Q&A question after a model/service failure."""
         usage_date = (now or datetime.now(UTC)).date().isoformat()
-        doc_ref = self.db.collection("readerQaUsage").document(
-            f"{user_id}:{usage_date}"
-        )
+        usage = self.db.collection("readerQaUsage")
+        refs = [
+            usage.document(f"{user_id}:{usage_date}"),
+            usage.document(f"{READER_QA_SITE_USAGE_ID}:{usage_date}"),
+        ]
         transaction = self.db.transaction()
 
         @firestore.transactional
         def update_in_transaction(transaction: Any) -> None:
-            snapshot = doc_ref.get(transaction=transaction)
-            if not snapshot.exists:
-                return
-            data = snapshot.to_dict() or {}
-            count = max(0, int(data.get("count", 0) or 0) - 1)
-            transaction.set(
-                doc_ref,
-                {
-                    "count": count,
-                    "updated_at": firestore.SERVER_TIMESTAMP,
-                },
-                merge=True,
-            )
+            # Firestore wants every read in a transaction before its first write.
+            snapshots = [ref.get(transaction=transaction) for ref in refs]
+            for ref, snapshot in zip(refs, snapshots, strict=True):
+                if not snapshot.exists:
+                    continue
+                data = snapshot.to_dict() or {}
+                transaction.set(
+                    ref,
+                    {
+                        "count": max(0, int(data.get("count", 0) or 0) - 1),
+                        "updated_at": firestore.SERVER_TIMESTAMP,
+                    },
+                    merge=True,
+                )
 
         update_in_transaction(transaction)
+
+    async def delete_reader_qa_thread(self, user_id: str, story_id: str) -> None:
+        doc_id = self.reader_qa_thread_id(user_id, story_id)
+        await asyncio.to_thread(
+            self.db.collection("readerQaThreads").document(doc_id).delete
+        )
+
+    # ------------------------------------------------------------------
+    # Accounts
+    # ------------------------------------------------------------------
+    async def get_user_profile(self, user_id: str) -> dict[str, Any] | None:
+        """Return the age and consent record the reader saved for themselves."""
+        doc = await asyncio.to_thread(
+            self.db.collection("users").document(user_id).get
+        )
+        return (doc.to_dict() or {}) if doc.exists else None
+
+    async def delete_user_data(self, user_id: str) -> int:
+        """Delete everything stored about one reader. Returns documents removed."""
+
+        def _delete() -> int:
+            refs = {}
+            for collection in ("progress", "readerQaThreads", "readerQaUsage"):
+                query = self.db.collection(collection).where(
+                    filter=FieldFilter("user_id", "==", user_id)
+                )
+                for doc in query.stream():
+                    refs[doc.reference.path] = doc.reference
+            # Last, so a failure part-way leaves the profile and can be retried.
+            for collection in ("bookmarks", "progress", "users"):
+                ref = self.db.collection(collection).document(user_id)
+                refs[ref.path] = ref
+            for ref in refs.values():
+                ref.delete()
+            return len(refs)
+
+        return await asyncio.to_thread(_delete)

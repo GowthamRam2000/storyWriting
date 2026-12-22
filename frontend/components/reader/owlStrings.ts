@@ -30,6 +30,15 @@ export interface OwlStrings {
   askAboutSelection: string;
   fallbackStarters: (empireLabel: string) => string[];
   signInRequired: string;
+  /** Always shown above the question box: the reader is talking to a machine. */
+  aiNotice: string;
+  gateSignedOutTitle: string;
+  gateSignedOutBody: string;
+  gateConsentTitle: string;
+  gateConsentBody: string;
+  gateMinorTitle: string;
+  gateMinorBody: string;
+  gateEmailTitle: string;
   quotaReachedError: string;
   quotaSleepTitle: string;
   quotaSleepBody: string;
@@ -84,6 +93,15 @@ const en: OwlStrings = {
     `How did people live in the ${empireLabel}?`,
   ],
   signInRequired: "Sign in to ask a question about this story.",
+  aiNotice: "Pranzita is an AI and can be wrong. Please don't type personal details.",
+  gateSignedOutTitle: "Asking needs an adult's account",
+  gateSignedOutBody:
+    "Pranzita is an AI guide, so questions are for account holders aged 18 and over. Reading together? A parent can sign in and ask with you. The story itself is open to everyone.",
+  gateConsentTitle: "One thing before you ask",
+  gateConsentBody: "Our terms and privacy policy have changed. Look them over in your profile, then come back to your question.",
+  gateMinorTitle: "Questions are now for adults' accounts",
+  gateMinorBody: "Every story is still open to you, with no account needed. Ask a parent if you'd like to put a question to Pranzita together.",
+  gateEmailTitle: "Confirm your email first",
   quotaReachedError:
     "You have used all of today's questions. You can ask more tomorrow.",
   quotaSleepTitle: "That's all the questions for today",

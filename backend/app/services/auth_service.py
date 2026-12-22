@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import asyncio
+
 import firebase_admin
 from firebase_admin import auth
 
@@ -35,3 +37,10 @@ class AuthService:
             "verified": decoded.get("email_verified", False),
             "claims": decoded,
         }
+
+    async def delete_user(self, uid: str) -> None:
+        """Delete the sign-in account. One that is already gone counts as done."""
+        try:
+            await asyncio.to_thread(auth.delete_user, uid)
+        except auth.UserNotFoundError:
+            return

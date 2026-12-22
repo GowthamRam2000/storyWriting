@@ -6,9 +6,12 @@ import structlog
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
+from fastapi.responses import PlainTextResponse
 
 from app.config import get_settings
+from app.middleware import RateLimitMiddleware
 from app.routers import (
+    account,
     admin,
     auth,
     empires,
@@ -67,6 +70,9 @@ settings = get_settings()
 # Response compression (70-80% smaller JSON responses)
 app.add_middleware(GZipMiddleware, minimum_size=500)
 
+# Added before CORS so a refusal still carries the headers the browser needs.
+app.add_middleware(RateLimitMiddleware)
+
 # CORS
 app.add_middleware(
     CORSMiddleware,
@@ -81,6 +87,13 @@ app.add_middleware(
 async def root_health() -> dict[str, str]:
     return {"status": "ok"}
 
+
+@app.get("/robots.txt", include_in_schema=False)
+async def robots() -> PlainTextResponse:
+    # Search engines should index the website, not the raw API.
+    return PlainTextResponse("User-agent: *\nDisallow: /\n")
+
+
 # Routers
 app.include_router(health.router, prefix="/api/v1", tags=["health"])
 app.include_router(empires.router, prefix="/api/v1", tags=["empires"])
@@ -88,5 +101,6 @@ app.include_router(stories.router, prefix="/api/v1", tags=["stories"])
 app.include_router(images.router, prefix="/api/v1", tags=["images"])
 app.include_router(progress.router, prefix="/api/v1", tags=["progress"])
 app.include_router(reader_qa.router, prefix="/api/v1", tags=["reader-qa"])
+app.include_router(account.router, prefix="/api/v1", tags=["account"])
 app.include_router(auth.router, prefix="/api/v1", tags=["auth"])
 app.include_router(admin.router, prefix="/admin", tags=["admin"])

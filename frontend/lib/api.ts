@@ -214,6 +214,7 @@ async function apiFetch(path: string, options?: RequestInit, retried = false) {
     const body = await res.json().catch(() => ({}));
     throw new Error(body.detail || `API error: ${res.status}`);
   }
+  if (res.status === 204) return null;
   return res.json();
 }
 
@@ -388,6 +389,10 @@ export const api = {
   /** Page-aware opening questions. Always 200; `starters` may be empty. No quota cost. */
   getReaderQaStarters: (storyId: string, page: number) =>
     apiFetch(`/stories/${storyId}/reader-qa/starters?page=${encodeURIComponent(page)}`) as Promise<ReaderQaStarters>,
+  /** Deletes the conversation the server keeps for this story. */
+  clearReaderThread: (storyId: string) => apiFetch(`/stories/${storyId}/reader-qa/thread`, { method: "DELETE" }),
+  /** Deletes the signed-in account and everything stored with it. */
+  deleteAccount: () => apiFetch("/me", { method: "DELETE" }),
   getProgress: (storyId: string) => apiFetch(`/me/progress/${storyId}`),
   saveProgress: (storyId: string, page: number, completed: boolean) =>
     apiFetch(`/me/progress/${storyId}`, {

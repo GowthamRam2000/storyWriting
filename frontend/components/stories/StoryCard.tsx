@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useTilt } from "@/components/fx/useTilt";
-import { Check, Clock, Lock } from "lucide-react";
+import { Check, Clock } from "lucide-react";
 import type { Story } from "@/types";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { StoryCover } from "@/components/stories/StoryCover";
@@ -24,7 +24,6 @@ export function StoryCard({
   status,
   page,
   total,
-  locked = false,
   showStatus = true,
   onPrefetch,
   chapter,
@@ -36,8 +35,6 @@ export function StoryCard({
   /** Current page (1-based) when status is "reading". */
   page?: number;
   total?: number;
-  /** Signed out: the card leads to sign-in instead of the reader. */
-  locked?: boolean;
   /** False until client state hydrates, so SSR and first paint agree. */
   showStatus?: boolean;
   /** Speculative story prefetch on hover/focus so opening the reader is instant. */
@@ -131,12 +128,6 @@ export function StoryCard({
             </span>
           ) : null}
           {pages && !reading ? <span>{pages} pages</span> : null}
-          {locked ? (
-            <span className="ml-auto inline-flex items-center gap-1.5 font-semibold text-ink">
-              <Lock className="size-3.5" aria-hidden />
-              Sign in to read
-            </span>
-          ) : null}
         </div>
       </div>
     </Link>

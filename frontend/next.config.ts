@@ -37,6 +37,11 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        // Machine-readable "no text and data mining", which EU copyright law recognises.
+        source: "/:path*",
+        headers: [{ key: "tdm-reservation", value: "1" }],
+      },
+      {
         source: "/images/:path*",
         headers: [
           {

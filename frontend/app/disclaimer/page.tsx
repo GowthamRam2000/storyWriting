@@ -7,7 +7,7 @@ export default function DisclaimerPage() {
   return (
     <ProsePage
       title="Disclaimer"
-      description="Every story here is AI-generated historical fiction. This page explains what that means and what it doesn't."
+      description="Every story here is historical fiction made with AI. This page explains what that means."
       updated={DISCLAIMER_UPDATED}
       current="/disclaimer/"
       image="/images/empires/rashtrakuta-empire.jpg"

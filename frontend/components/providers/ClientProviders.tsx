@@ -15,7 +15,7 @@ import TravelVeil from "@/components/fx/TravelVeil";
 import GamepadKeys from "@/components/providers/GamepadKeys";
 import NavigationProgress from "@/components/ui/NavigationProgress";
 import AchievementToaster from "@/components/ui/AchievementToaster";
-import FirstLoginFictionNotice from "@/components/legal/FirstLoginFictionNotice";
+import FirstStoryFictionNotice from "@/components/legal/FirstStoryFictionNotice";
 
 export default function ClientProviders({
   children,
@@ -39,6 +39,7 @@ export default function ClientProviders({
             email: firebaseUser.email,
             displayName: firebaseUser.displayName,
             photoURL: firebaseUser.photoURL,
+            emailVerified: firebaseUser.emailVerified,
           });
         } catch (error) {
           console.error("Failed to refresh Firebase token", error);
@@ -67,7 +68,7 @@ export default function ClientProviders({
       <TravelVeil />
       <GamepadKeys />
       <AchievementToaster />
-      <FirstLoginFictionNotice />
+      {isReaderRoute ? <FirstStoryFictionNotice /> : null}
       <Toaster
         // While reading, toasts stay off the first lines and above the page controls.
         position={isReaderRoute ? "bottom-left" : "top-right"}

@@ -1,95 +1,85 @@
 # Legal Compliance Guide
 
-> **This document is for internal reference only and does not constitute legal advice.** Consult a qualified lawyer for compliance decisions specific to your situation.
+> **Internal reference, not legal advice.** Have a qualified lawyer read the public pages.
+> Law checked on 22 December 2026.
 
 ## Operator
 
 | Field | Value |
 |-------|-------|
-| Operator | Gowtham Ram M |
-| Grievance Officer | Gowtham Ram M |
+| Operator, Grievance Officer and data contact | Gowtham Ram M |
 | Email | gowthamm161@gmail.com |
 | Address | Chennai, Tamil Nadu, India |
-| Acknowledgment SLA | 48 hours |
-| Resolution SLA | 30 days |
+| First reply | 48 hours |
+| Resolution | 30 days |
 
-## Applicable Law
+## The approach
 
-- **Digital Personal Data Protection Act, 2023** (DPDP Act)
-- **Digital Personal Data Protection Rules, 2025** (DPDP Rules)
-- **Information Technology Act, 2000** and **IT Rules, 2021** (Intermediary Guidelines and Digital Media Ethics Code)
+The stories are for children, so the site avoids collecting children's data instead of trying to
+manage consent for it.
 
-## Live (Phase 1 — July 2026)
+- **Reading is open.** No account; place, bookmarks and settings stay in the browser.
+- **Accounts are 18+** and only add the owl. A birth month and year are asked before anything
+  else, checked in the browser and never stored or sent.
+- **The owl needs** a confirmed email, an adult record and the current consent version. The server
+  enforces all three (`verify_owl_reader` in `backend/app/dependencies.py`).
+- **Google sign-in** on the sign-in page removes a brand-new account at once, because it would have
+  skipped the age question and the terms.
+- **Deletion** is self-service: profile → Account → Delete my account (`DELETE /api/v1/me`).
 
-| Item | Status | Location |
-|------|--------|----------|
-| About page | Live | `/about/` |
-| Disclaimer page | Live | `/disclaimer/` |
-| Terms & Conditions | Live | `/terms/` |
-| Privacy Policy | Live | `/privacy/` |
-| Grievance Officer details | Live | Terms §11, Privacy §13 |
-| Young-reader audience framing | Live | About, Terms §4, Privacy §5 |
-| Under-18 parent/guardian requirement | Live | Terms §4, Privacy §5, RegisterForm |
-| Option-2 pragmatic parental consent (UI + Firestore) | Live | RegisterForm → `users/{uid}` |
-| Data inventory (actual fields) | Live | Privacy §3 |
-| AI transparency disclosure | Live | Terms §7, Privacy §11, Disclaimer |
-| DigiLocker / Rule 10 disclaimer (not yet implemented) | Live (policy) | Terms §4, Privacy §5 |
-| Content complaint email template | Live | Terms §11, Privacy §13, Disclaimer §7 |
-| IT Rules 2021 grievance path | Live | Terms §11, Privacy §13 |
-| DPDP Board escalation mention | Live | Privacy §13 |
-| Legal typography (`.legal-prose`) | Live | `globals.css` |
-| Navbar About link | Live | `Navbar.tsx` |
-| Footer legal links (About, Disclaimer, Terms, Privacy) | Live | `Footer.tsx` |
-| Homepage About teaser + Disclaimer link | Live | `page.tsx` |
+## Data inventory
 
-## Phase 2 (Not Yet Implemented)
+| Data | Where | Kept until |
+|------|-------|-----------|
+| Name, email, `ageBand`, `adultAffirmedAt`, `consentVersion` | Firestore `users/{uid}` (US) | Account deleted |
+| Sign-in details | Firebase Authentication (US) | Account deleted, then up to 180 days at Google |
+| Last 20 owl messages per story | Firestore `readerQaThreads` (US) | Conversation cleared or account deleted |
+| Questions per day | Firestore `readerQaUsage` (US) | Account deleted |
+| Site-wide questions per day | `readerQaUsage/site:{date}` | Holds no personal data |
+| IP address, path, browser | Cloud Run logs | 30 days |
+| IP address for speed limits | Server memory | Up to about an hour of use, or a restart |
+| Place, bookmarks, badges, settings, conversation copy | Reader's browser | Reader clears it |
 
-| Item | Notes |
-|------|-------|
-| DigiLocker / Rule 10 identity-token verification | Verifiable digital parental consent for users under 18. Policy explicitly states this is a future enhancement. |
-| Cookie consent banner | Analytics cookies disclosed in Privacy §10; no interactive banner yet. |
-| Account deletion UX | Privacy §7 describes 30-day purge; no self-service delete button in profile yet. |
-| Consent version bump workflow | When Terms/Privacy change materially, re-prompt users and increment `consentVersion`. |
-| Data Principal rights self-service | Access/correction/erasure via email only; no in-app request form. |
+Sent to Sarvam AI: the question, story context, recent conversation and a hashed session id.
 
-## Consent Model (Option 2)
+## Abuse limits
 
-Under DPDP Rules 2025, the Platform uses **pragmatic parental consent**:
+| Limit | Default | Setting |
+|-------|---------|---------|
+| Owl questions per account per day | 30 | `READER_QA_DAILY_LIMIT` |
+| Owl questions for the whole site per day | 1,000 | `READER_QA_SITE_DAILY_LIMIT` |
+| API requests per visitor per minute | 300 | `PUBLIC_REQUESTS_PER_MINUTE` |
+| Stories per visitor per hour | 600 | `PUBLIC_STORIES_PER_HOUR` |
 
-1. User declares age band at registration.
-2. If under 18: parent/guardian name + email required.
-3. User affirms parent/guardian approval.
-4. System records: affirmation text, timestamp, `consentVersion`.
+Visitor limits are counted separately by each server instance. They slow copying; they cannot stop it.
 
-**Not implemented:** DigiLocker token exchange or government ID verification (Rule 10).
+## Law this is built around
 
-## Data Inventory (as disclosed)
+| Law | Position |
+|-----|----------|
+| India: DPDP Act 2023 and Rules 2025 | Main duties apply from **13 May 2027**. A child is anyone under 18, and their data needs verifiable parental consent. |
+| India: IT Act 2000, 2011 privacy rules | Apply until then. |
+| India: IT Rules 2021, amended 2026 | AI-labelling duties are aimed at intermediaries and realistic audio or pictures. Label any future narration as AI. |
+| India: Consumer Protection Act 2019 | One-sided terms can be struck down as unfair, so the terms avoid them. |
+| US: COPPA, amended rule in force 22 April 2026 | No personal data from under-13s beyond logs used to run the site. |
+| EU: AI Act Article 50, from 2 August 2026 | The owl's window always says it is an AI. |
+| EU and UK: GDPR | Rights, legal bases and transfers are covered in the Privacy Policy. |
 
-| Field | Purpose |
-|-------|---------|
-| name | Display, account |
-| email | Auth, communication |
-| password / auth credentials | Authentication (Firebase) |
-| ageBand | Age gating, consent routing |
-| parentName, parentEmail | Under-18 consent (Option 2) |
-| consent metadata | Affirmation, timestamp, consentVersion |
-| reading progress | Sync across devices |
-| bookmarks | User preference |
-| Q&A interactions | Reader feature, daily limits |
+## Known gaps
 
-## Content Complaint Process
+- **Logs from May 2027.** DPDP Rule 8 asks for certain data and logs to be kept for at least a year.
+  Logs are kept 30 days today. Decide with a lawyer before May 2027, then update the Privacy Policy.
+- **COPPA and a child-directed site.** A site aimed mainly at children cannot always rely on an age
+  question. The position here is that accounts and the owl are offered to adults only.
+- **EU or UK representative (GDPR Article 27).** None appointed. The site is not aimed at those
+  countries, but it can be read there. Revisit if many account holders come from them.
+- **Sarvam AI.** Its policy allows training on inputs unless opted out. Opt out in the Sarvam
+  dashboard, and confirm its under-18 terms.
+- **Age is self-declared.** Nothing proves it.
 
-1. User emails `gowthamm161@gmail.com`.
-2. Subject: `[Content Complaint] <story title or empire>`.
-3. Grievance Officer acknowledges within 48 hours.
-4. Resolution within 30 days per IT Rules 2021.
+## When the terms or privacy policy change
 
-## Review Checklist (before launch / after changes)
-
-- [ ] All four legal pages render and link to each other
-- [ ] Footer and navbar links resolve
-- [ ] "Last updated: July 2026" is current
-- [ ] No overclaim on DigiLocker or verifiable consent
-- [ ] Data inventory matches actual Firestore schema
-- [ ] Grievance Officer contact is reachable
-- [x] RegisterForm collects age band + parent/adult consent and writes `users/{uid}`
+1. Update the date in `*_UPDATED` in the page's content file.
+2. If account holders must agree again, raise `CONSENT_VERSION` in `frontend/lib/user-consent.ts`
+   **and** `reader_qa_min_consent_version` in `backend/app/config.py`, and deploy both.
+3. Check the data inventory above against the code.
