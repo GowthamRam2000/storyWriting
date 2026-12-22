@@ -13,7 +13,6 @@ import { AchievementBadge } from "@/components/ui/Badge";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { buttonVariants } from "@/components/ui/button";
 import { ThemeButton } from "@/components/layout/ThemeButton";
-import { SoundButton } from "@/components/layout/SoundButton";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -118,7 +117,6 @@ export default function Navbar() {
             </button>
           )}
 
-          <SoundButton className="ml-1" />
           <ThemeButton />
 
           <div className="ml-3 flex items-center">
@@ -179,8 +177,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        <SoundButton className="ml-auto md:hidden" />
-        <ThemeButton className="md:hidden" />
+        <ThemeButton className="ml-auto md:hidden" />
         <button
           onClick={() => setMenuOpen((v) => !v)}
           className="-mr-2 grid size-11 place-items-center rounded-lg transition hover:bg-tint/10 md:hidden"

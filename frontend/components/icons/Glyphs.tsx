@@ -30,19 +30,6 @@ export function LampGlyph({ className, state = "lit" }: Props & { state?: "lit" 
   );
 }
 
-/** Music under the story. */
-export function SoundGlyph({ className, on = true }: Props & { on?: boolean }) {
-  return (
-    <svg {...base} className={className}>
-      <path d="M9 17.500V6.200L19.500 4v11.300" />
-      <path d="M9 10 19.500 7.800" />
-      <ellipse cx="6.300" cy="17.700" rx="2.900" ry="2.400" fill={on ? "currentColor" : "none"} />
-      <ellipse cx="16.800" cy="15.500" rx="2.900" ry="2.400" fill={on ? "currentColor" : "none"} />
-      {on ? null : <path d="M3.500 3.500 20.500 21" />}
-    </svg>
-  );
-}
-
 /** Day: the sun as temple carvers cut it, a disc with petal rays. */
 export function SunGlyph({ className }: Props) {
   return (

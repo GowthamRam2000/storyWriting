@@ -23,13 +23,12 @@ import { getOwlStrings } from "@/components/reader/owlStrings";
 import { ReaderSettings } from "@/components/reader/ReaderSettings";
 import { TitleView, FinishView, PageView, type ReaderViewProps } from "@/components/reader/ReaderViews";
 import { CHROME, READER_THEMES } from "@/components/reader/readerTheme";
-import { BookSpread, type BookHandle } from "@/components/reader/BookSpread";
+import { BookSpread, type Board, type BookHandle } from "@/components/reader/BookSpread";
 import { HourArc } from "@/components/reader/HourArc";
 import { ReadingRoom } from "@/components/reader/ReadingRoom";
 import { ListenGlyph, RibbonGlyph, TextGlyph } from "@/components/icons/Glyphs";
 import { ThemeButton } from "@/components/layout/ThemeButton";
 import { useThemeStore } from "@/stores/themeStore";
-import { SoundButton } from "@/components/layout/SoundButton";
 import { ReadingGuide } from "@/components/reader/ReadingGuide";
 import { useReadAloud } from "@/hooks/useReadAloud";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
@@ -154,6 +153,8 @@ export default function BookReader({
   const [withinPage, setWithinPage] = useState(0);
   // Turning back from the ending reopens the book where it was closed.
   const [fromEnd, setFromEnd] = useState(false);
+  // The board the book opens from next; cleared once open, so changing the layout does not replay it.
+  const [openFrom, setOpenFrom] = useState<Board | null>("front");
   const prefs = useMemo(
     () => ({ fontSize, lineHeight, typeface, letterSpacing }),
     [fontSize, lineHeight, typeface, letterSpacing],
@@ -283,6 +284,7 @@ export default function BookReader({
   const openAt = useCallback((page: number) => {
     setDirection(1);
     setCurrentPage(page);
+    setOpenFrom("front");
     setView("reading");
   }, []);
 
@@ -300,8 +302,12 @@ export default function BookReader({
         markFinished(storyId);
         recordStoryFinished(storyId);
         unlockAchievement("first-story-finished");
-        setDirection(1);
-        setView("finished");
+        const finish = () => {
+          setDirection(1);
+          setView("finished");
+        };
+        if (bookRef.current) bookRef.current.close("back", finish);
+        else finish();
       }
       return;
     }
@@ -315,9 +321,11 @@ export default function BookReader({
     setDirection(-1);
     setFromEnd(view === "finished");
     if (view === "finished") {
+      setOpenFrom("back");
       setView("reading");
     } else if (view === "reading") {
       if (currentPage > 0) setCurrentPage((p) => p - 1);
+      else if (bookRef.current) bookRef.current.close("front", () => setView("title"));
       else setView("title");
     }
   }, [view, currentPage]);
@@ -553,9 +561,7 @@ export default function BookReader({
                 </span>
               </button>
             ) : null}
-            {/* Phones keep the tanpura on the menu bar; here the row is for reading. */}
             <span className="hidden sm:contents">
-              <SoundButton />
               <ThemeButton />
             </span>
             <button
@@ -676,12 +682,16 @@ export default function BookReader({
                     <article className="min-h-0 flex-1" aria-label={`Page ${currentPage + 1} of ${totalPages}`}>
                       <BookSpread
                         ref={bookRef}
+                        story={story}
+                        color={empire?.color}
                         pages={pages}
                         page={currentPage}
                         t={t}
                         prefs={prefs}
                         reduceMotion={reduceMotion}
                         openAtEnd={fromEnd}
+                        openFrom={openFrom}
+                        onOpened={() => setOpenFrom(null)}
                         onSpread={setWithinPage}
                       />
                     </article>

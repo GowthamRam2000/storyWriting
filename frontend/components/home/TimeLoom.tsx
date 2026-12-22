@@ -131,7 +131,7 @@ export function TimeLoom({
         </span>
       </div>
 
-      <div className="relative mt-1 h-5 text-sm font-medium text-on-dark-soft" aria-hidden>
+      <div className="relative mt-1 h-6 text-sm font-medium text-on-dark sm:text-[1rem]" aria-hidden>
         {TICKS.map((t) => (
           <span key={t} className="absolute -translate-x-1/2 tabular-nums" style={{ left: `${at(t)}%` }}>
             {t === 0 ? "1 CE" : formatYear(t)}

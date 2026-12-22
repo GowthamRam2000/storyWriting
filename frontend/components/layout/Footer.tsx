@@ -29,18 +29,18 @@ export default function Footer() {
               <BrandMark className="size-9" />
               <span className="font-display text-[1.375rem] font-bold">Indian Empires</span>
             </Link>
-            <p className="mt-3 text-[0.95rem] leading-relaxed text-on-dark-soft">
+            <p className="mt-3 text-[1.125rem] leading-relaxed text-on-dark">
               Illustrated stories set across two thousand years of India, written for young readers.
             </p>
           </div>
 
           {LINK_GROUPS.map((group) => (
             <nav key={group.heading} aria-label={group.heading}>
-              <h2 className="font-sans text-sm font-semibold text-ink-faint">{group.heading}</h2>
+              <h2 className="font-display text-[1.25rem] font-semibold text-on-dark">{group.heading}</h2>
               <ul className="mt-2">
                 {group.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="inline-flex min-h-11 items-center rounded text-[0.95rem] text-on-dark-soft transition-colors hover:text-on-dark">
+                    <Link href={link.href} className="inline-flex min-h-11 items-center rounded text-[1.125rem] text-on-dark decoration-turmeric decoration-2 underline-offset-4 hover:underline">
                       {link.label}
                     </Link>
                   </li>
@@ -50,17 +50,17 @@ export default function Footer() {
           ))}
 
           <div>
-            <h2 className="font-sans text-sm font-semibold text-ink-faint">Write to us</h2>
+            <h2 className="font-display text-[1.25rem] font-semibold text-on-dark">Write to us</h2>
             <a
               href="mailto:gowthamm161@gmail.com"
-              className="mt-2 inline-flex min-h-11 items-center break-all rounded text-[0.95rem] text-on-dark-soft transition-colors hover:text-on-dark"
+              className="mt-2 inline-flex min-h-11 items-center rounded text-[1.125rem] text-on-dark decoration-turmeric decoration-2 underline-offset-4 [overflow-wrap:anywhere] hover:underline"
             >
               gowthamm161@gmail.com
             </a>
           </div>
         </div>
 
-        <p className="mt-10 border-t border-tint/10 pt-6 text-sm text-ink-faint">
+        <p className="mt-10 border-t border-tint/10 pt-6 text-[1.0625rem] leading-relaxed text-on-dark-soft">
           © {new Date().getFullYear()} Indian Empires Story Book. The stories are fiction set in real history.
         </p>
       </div>

@@ -61,7 +61,7 @@ export function toWorld(lon: number, lat: number): [number, number] {
 export const emblemInk = (hex?: string) => `color-mix(in srgb, ${lightOf(hex)} var(--emblem-hue), ${inkOf(hex)})`;
 
 /** The same dye, dark enough for a line or a word on a light page (4.5:1 on white). */
-function inkOf(hex = "#FFB627"): string {
+export function inkOf(hex = "#FFB627"): string {
   const [h, s] = hslOf(hex);
   let l = 0.5;
   while (l > 0.2 && 1.05 / (luminance(h, s, l) + 0.05) < 4.8) l -= 0.01;

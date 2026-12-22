@@ -8,7 +8,6 @@ import { buttonVariants } from "@/components/ui/button";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { StoryCover } from "@/components/stories/StoryCover";
 import { storyCover, type StoryStatus } from "@/lib/stories";
-import { pluck } from "@/lib/sound";
 import type { Story } from "@/types";
 import { cn } from "@/lib/utils";
 
@@ -63,7 +62,6 @@ export function StoryArc({
     // A full shelf is a ring, so the arc always has neighbours on both sides.
     const target = ring ? (next + stories.length) % stories.length : Math.min(stories.length - 1, Math.max(0, next));
     if (target === index) return;
-    pluck(target);
     onIndex(target);
     onNear?.(stories[target]);
   };

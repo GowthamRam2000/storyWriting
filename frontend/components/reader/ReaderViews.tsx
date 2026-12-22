@@ -15,6 +15,7 @@ import { storyCover } from "@/lib/stories";
 import { getCachedEmpireDetail } from "@/lib/api";
 import { renderStoryMarkdown } from "@/lib/safe-markdown";
 import { StageBackdrop, StageContent, StoryArt } from "@/components/reader/Stage";
+import { OrnamentRule } from "@/components/reader/PageOrnament";
 import { cn } from "@/lib/utils";
 
 export interface ReaderViewProps {
@@ -226,6 +227,9 @@ export function TitleView({
 
 /** One page of the story; see the layout notes above SHEET. */
 export function PageView({
+  story,
+  theme,
+  empireColor,
   t,
   prefs,
   page,
@@ -358,6 +362,7 @@ export function PageView({
               )}
               dangerouslySetInnerHTML={html}
             />
+            {theme === "contrast" ? null : <OrnamentRule empireId={story.empireId} color={empireColor} onDark={t.onDark} />}
           </div>
         </div>
 

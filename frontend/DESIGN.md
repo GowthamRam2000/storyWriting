@@ -118,6 +118,7 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - **Covers in the arc and on tiles** go through `StoryCover`, which uses small WebP copies in `public/images/covers`. After publishing stories, run `node scripts/make-covers.mjs --api <backend>` before deploying; without it a new cover still shows, but slowly the first time.
 - Story art is large (about 3 MB PNGs from the backend, or local files under `/images/stories/`). **In tiles and cards, always render it through `next/image`** with an accurate `sizes` so it is resized. `next/image` throws on hosts outside `next.config.ts` `remotePatterns`, so pass `unoptimized={!canOptimiseImage(src)}` (`lib/stories.ts`). The one exception is full-page art inside the reader, which may be a plain `<img>` because it can come from a local backend over http.
 - **Drawn plates:** `EmpirePlate` is one vector scene per empire: on the map at the chosen capital, beside the empire's name, behind a library door on hover, and in for any story without a painting. A new empire needs a scene there; until then it shows its emblem. Buildings and objects only, never gods or real people.
+- **Page borders:** `PageOrnament` prints one repeat per empire (`MOTIFS`) down the outer margin and along the top, with the emblem in the corners. It stays inside the margin, under no words, and the high-contrast page has none. A new empire needs a motif there.
 - **WebGL key art:** `components/fx/KeyArtCanvas.tsx` relights a painting: the pointer is a lamp, brush strokes catch it, and `weather` adds embers, rain or petals from `lib/geo.ts`. `soft` and `grade` turn it into the reading room. It is an enhancement layer only: keep the `next/image` underneath and the scrims above. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
 - **Sharpness:** canvases render at up to 2x. Lines drawn in a shader get their width from `fwidth`; MSAA does not reach them.
 - **The map** (`World3D`) is real NASA relief baked into `public/images/world/relief.webp` (red height, green distance from the coast, blue rivers). Rivers are approximate and there are no borders: do not add any. Without WebGL it falls back to a flat map with the same buttons.
@@ -131,9 +132,11 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - Anything that moves on its own for more than 5 seconds has a pause control (see the stage).
 - `prefers-reduced-motion` is honoured globally and by `useReducedMotion()`: no push-in, no auto-advance, instant cross-fades.
 - **Hover** answers with light and a small lift: `sheen` on the gold button, `lamplight` under the pointer on pictures, the empire's dye around a door. Touch gets a slight press (`active:scale`) instead.
+- **The book opens and shuts** on its boards (`BookCover`): the front when a story starts, the back when it ends. A picture travelling in from the last screen lands on the cover first. Turning a page while it opens skips the rest.
+- **While time runs on the map**, each ruling empire takes a turn in front (`TURN_MS`); choosing one stops the clock.
 - A page turns from its lifted corner: the crease, the mirrored back and the shading are computed per frame in `PageLeaf`, 900ms, and going back plays it in reverse.
 - Hover on a tile: lift or `shadow-select`, image scale ≤ 1.04. No wiggle, no bounce.
-- **Sound is off until asked for** (`SoundButton`): a tanpura drone, plucks and page rustle, synthesised in `lib/sound.ts`. A gamepad works as arrow keys and Enter (`GamepadKeys`).
+- A gamepad works as arrow keys and Enter (`GamepadKeys`).
 
 ## Voice
 
