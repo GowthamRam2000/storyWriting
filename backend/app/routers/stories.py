@@ -6,8 +6,8 @@ from fastapi import APIRouter, Depends, HTTPException, Path, Response, status
 from pydantic import BaseModel
 
 from app.dependencies import get_firestore_service
-from app.models.story import Story
-from app.services.firestore import FirestoreService
+from app.models.story import Story, StoryIndexItem
+from app.services.firestore import LIVE_STORY_STATUSES, FirestoreService
 
 router = APIRouter()
 
@@ -21,17 +21,42 @@ class StoryPageResponse(BaseModel):
     image_url: str | None
 
 
-@router.get("/stories/{story_id}", response_model=Story)
+class StoryIndexResponse(BaseModel):
+    items: list[StoryIndexItem]
+
+
+async def _live_story(firestore: FirestoreService, story_id: str) -> Story:
+    item = await firestore.get_story(story_id)
+    # A story taken off its shelf must not stay readable at its old address.
+    if item is None or item.generation_status not in LIVE_STORY_STATUSES:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND, detail="Story not found"
+        )
+    return item
+
+
+@router.get("/story-index", response_model=StoryIndexResponse)
+async def get_story_index(
+    response: Response,
+    firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
+) -> StoryIndexResponse:
+    """Titles and tags of every live story, for the library's search box."""
+    items = await firestore.list_story_index()
+    response.headers["Cache-Control"] = PUBLIC_CACHE_HEADER
+    return StoryIndexResponse(items=items)
+
+
+@router.get(
+    "/stories/{story_id}",
+    response_model=Story,
+    response_model_exclude={"qa_reports", "failure_reason"},
+)
 async def get_story(
     story_id: str,
     response: Response,
     firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
 ) -> Story:
-    item = await firestore.get_story(story_id)
-    if item is None:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND, detail="Story not found"
-        )
+    item = await _live_story(firestore, story_id)
     response.headers["Cache-Control"] = PUBLIC_CACHE_HEADER
     return item
 
@@ -43,11 +68,7 @@ async def get_story_page(
     response: Response,
     firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
 ) -> StoryPageResponse:
-    item = await firestore.get_story(story_id)
-    if item is None:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND, detail="Story not found"
-        )
+    item = await _live_story(firestore, story_id)
     if page_number > len(item.pages):
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND, detail="Page not found"

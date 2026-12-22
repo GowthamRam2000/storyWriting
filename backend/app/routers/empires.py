@@ -16,6 +16,16 @@ router = APIRouter()
 PUBLIC_CACHE_HEADER = "public, max-age=60, stale-while-revalidate=300"
 
 
+# Notes for whoever writes the stories; no page shows them.
+WRITERS_NOTES = {
+    "period_context",
+    "material_culture",
+    "settings_menu",
+    "sensory_texture",
+    "speech_texture",
+}
+
+
 def _to_story_summary(story: Story) -> Story:
     """Return a lightweight shelf-card copy with pages and QA reports stripped.
 
@@ -52,7 +62,11 @@ class EmpireDetailResponse(BaseModel):
     stories: list[Story]
 
 
-@router.get("/empires", response_model=EmpireListResponse)
+@router.get(
+    "/empires",
+    response_model=EmpireListResponse,
+    response_model_exclude={"items": {"__all__": WRITERS_NOTES}},
+)
 async def list_empires(
     response: Response,
     firestore: Annotated[FirestoreService, Depends(get_firestore_service)],
@@ -64,7 +78,11 @@ async def list_empires(
     return EmpireListResponse(items=items, total=total, limit=limit, offset=offset)
 
 
-@router.get("/empires/{empire_id}", response_model=EmpireDetailResponse)
+@router.get(
+    "/empires/{empire_id}",
+    response_model=EmpireDetailResponse,
+    response_model_exclude={"empire": WRITERS_NOTES},
+)
 async def get_empire(
     empire_id: str,
     response: Response,

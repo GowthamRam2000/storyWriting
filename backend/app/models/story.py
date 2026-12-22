@@ -50,6 +50,18 @@ class QaReport(BaseModel):
         return cls.model_validate(payload)
 
 
+class StoryIndexItem(BaseModel):
+    """Just enough of a story to find it by name."""
+
+    model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
+
+    id: str
+    empire_id: str
+    title: str
+    subtitle: str | None = None
+    genre_tags: list[str] = Field(default_factory=list)
+
+
 class Story(BaseModel):
     model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
 

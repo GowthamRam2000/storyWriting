@@ -19,7 +19,7 @@ from app.main import app
 from app.middleware import reset_rate_limits
 from app.models.empire import Empire
 from app.models.page import Page
-from app.models.story import Story
+from app.models.story import Story, StoryIndexItem
 from app.models.user import UserProgress
 from app.routers import reader_qa
 from app.services.firestore import LIVE_STORY_STATUSES
@@ -80,6 +80,9 @@ class FakeFirestoreService:
     async def create_empire(self, empire: Empire) -> None:
         self.empires[empire.id] = empire
 
+    async def upsert_empire_content(self, empire: Empire) -> None:
+        self.empires[empire.id] = empire
+
     async def get_empire(self, empire_id: str) -> Empire | None:
         return self.empires.get(empire_id)
 
@@ -98,6 +101,13 @@ class FakeFirestoreService:
 
     async def get_story(self, story_id: str) -> Story | None:
         return self.stories.get(story_id)
+
+    async def list_story_index(self) -> list[StoryIndexItem]:
+        return [
+            StoryIndexItem(id=s.id, empire_id=s.empire_id, title=s.title)
+            for s in self.stories.values()
+            if s.generation_status in LIVE_STORY_STATUSES
+        ]
 
     async def list_stories_by_empire(
         self,

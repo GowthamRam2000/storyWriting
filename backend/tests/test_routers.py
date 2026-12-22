@@ -633,8 +633,8 @@ def test_admin_seed_empires_uses_admin_key_and_safe_dependency_override(
         "/admin/seed/empires", headers={"X-Admin-API-Key": "test-admin-key"}
     )
     assert response.status_code == 200
-    assert response.json()["seeded"] == 19
-    assert len(fake_firestore.empires) == 19
+    assert response.json()["seeded"] == 24
+    assert len(fake_firestore.empires) == 24
 
 
 def test_admin_seed_empires_forbidden_without_key(client: TestClient) -> None:
@@ -650,3 +650,58 @@ def test_story_generation_endpoints_are_gone(client: TestClient) -> None:
 
     assert generate.status_code == 404
     assert status.status_code == 404
+
+
+def _retire(fake_firestore: FakeFirestoreService) -> None:
+    story = fake_firestore.stories["story-1"]
+    fake_firestore.stories["story-1"] = story.model_copy(
+        update={"generation_status": "retired"}
+    )
+
+
+def test_retired_story_is_not_served(
+    client: TestClient, fake_firestore: FakeFirestoreService
+) -> None:
+    _retire(fake_firestore)
+
+    assert client.get("/api/v1/stories/story-1").status_code == 404
+    assert client.get("/api/v1/stories/story-1/pages/1").status_code == 404
+    assert client.get("/api/v1/story-index").json() == {"items": []}
+
+
+def test_story_index_carries_no_story_text(client: TestClient) -> None:
+    data = client.get("/api/v1/story-index").json()
+
+    assert data["items"] == [
+        {
+            "id": "story-1",
+            "empireId": "chola-empire",
+            "title": "The Bronze Messenger",
+            "subtitle": None,
+            "genreTags": [],
+        }
+    ]
+
+
+def test_public_empires_leave_out_the_writers_notes(client: TestClient) -> None:
+    listed = client.get("/api/v1/empires").json()["items"][0]
+    detail = client.get("/api/v1/empires/chola-empire?summary=true").json()["empire"]
+
+    for empire in (listed, detail):
+        assert empire["overview"]
+        assert "settingsMenu" not in empire
+        assert "periodContext" not in empire
+
+
+def test_progress_outside_a_story_is_refused(
+    client: TestClient, fake_firestore: FakeFirestoreService
+) -> None:
+    for body in ({"lastPageRead": 900}, {"lastPageRead": -1}, {"bookmarks": [900]}):
+        assert client.patch("/api/v1/me/progress/story-1", json=body).status_code == 422
+    assert fake_firestore.progress == {}
+
+
+def test_blank_admin_key_never_opens_admin(client: TestClient) -> None:
+    get_settings().admin_api_key = ""
+    response = client.post("/admin/seed/empires", headers={"X-Admin-API-Key": ""})
+    assert response.status_code == 403

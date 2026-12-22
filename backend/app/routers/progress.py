@@ -6,7 +6,7 @@ from fastapi import APIRouter, Depends
 from pydantic import AliasChoices, BaseModel, ConfigDict, Field
 
 from app.dependencies import get_firestore_service, verify_firebase_token
-from app.models.user import UserNote, UserProgress
+from app.models.user import MAX_STORY_PAGES, UserNote, UserProgress
 from app.services.firestore import FirestoreService
 
 router = APIRouter()
@@ -34,13 +34,17 @@ class ProgressPatchRequest(BaseModel):
 
     last_page_read: int | None = Field(
         default=None,
+        ge=0,
+        le=MAX_STORY_PAGES,
         validation_alias=AliasChoices("last_page_read", "lastPageRead", "page"),
     )
     is_completed: bool | None = Field(
         default=None,
         validation_alias=AliasChoices("is_completed", "isCompleted", "completed"),
     )
-    bookmarks: list[int] | None = None
+    bookmarks: (
+        list[Annotated[int, Field(ge=0, le=MAX_STORY_PAGES)]] | None
+    ) = Field(default=None, max_length=MAX_STORY_PAGES + 1)
 
 
 @router.get("/me/progress/{story_id}", response_model=ProgressGetResponse)
@@ -64,7 +68,12 @@ async def get_progress(
 
 
 class ProgressPostRequest(ProgressPatchRequest):
-    story_id: str = Field(validation_alias=AliasChoices("story_id", "storyId"))
+    story_id: str = Field(
+        min_length=1,
+        max_length=160,
+        pattern=r"^[\w-]+$",
+        validation_alias=AliasChoices("story_id", "storyId"),
+    )
 
 
 @router.patch("/me/progress/{story_id}", response_model=ProgressGetResponse)

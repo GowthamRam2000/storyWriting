@@ -30,7 +30,8 @@ class AuthService:
 
     async def verify_token(self, token: str) -> dict[str, object]:
         """Verify a Firebase ID token and return the decoded claims."""
-        decoded = auth.verify_id_token(token)
+        # Fetches Google's signing certificates when its copy runs out.
+        decoded = await asyncio.to_thread(auth.verify_id_token, token)
         return {
             "uid": decoded["uid"],
             "email": decoded.get("email", ""),

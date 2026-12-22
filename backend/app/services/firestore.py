@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import time
+from collections.abc import Awaitable, Callable
 from datetime import UTC, datetime
 from typing import Any
 
@@ -14,12 +15,15 @@ from google.cloud.firestore_v1 import FieldFilter, Increment
 
 from app.config import Settings, get_settings
 from app.models.empire import Empire
-from app.models.story import Story
+from app.models.story import Story, StoryIndexItem
 from app.models.user import UserProgress
 
 LIVE_STORY_STATUSES = {"published", "completed"}
 # Counts every reader's questions together. Firebase uids are longer, so it cannot clash.
 READER_QA_SITE_USAGE_ID = "site"
+STORY_INDEX_CACHE_KEY = "story-index"
+# The index reads every story once, so it is kept longer than the shelves.
+STORY_INDEX_TTL_SEC = 1800.0
 
 
 def _is_live_story_data(data: dict[str, Any]) -> bool:
@@ -35,6 +39,7 @@ class FirestoreService:
     _db: firestore_client.Client | None = None
     _read_cache: dict[str, tuple[float, Any]] = {}
     _cache_ttl_sec: float = 300.0
+    _loading: dict[str, asyncio.Task[Any]] = {}
 
     def __init__(self, settings: Settings | None = None) -> None:
         self.settings = settings or get_settings()
@@ -58,6 +63,22 @@ class FirestoreService:
         cls._read_cache[key] = (time.monotonic() + ttl, value)
 
     @classmethod
+    async def _load_once(cls, key: str, load: Callable[[], Awaitable[Any]]) -> Any:
+        """Run `load` once for readers who miss the cache at the same moment."""
+        task = cls._loading.get(key)
+        if task is None or task.done():
+            task = asyncio.ensure_future(load())
+            cls._loading[key] = task
+
+            def forget(finished: asyncio.Task[Any]) -> None:
+                if cls._loading.get(key) is finished:
+                    del cls._loading[key]
+
+            task.add_done_callback(forget)
+        # Shielded: one reader leaving must not cancel the load for the others.
+        return await asyncio.shield(task)
+
+    @classmethod
     def invalidate_cache(cls, *, empire_id: str | None = None, story_id: str | None = None) -> None:
         if empire_id is None and story_id is None:
             cls._read_cache.clear()
@@ -66,6 +87,7 @@ class FirestoreService:
             key
             for key in cls._read_cache
             if key.startswith("empires:list:")
+            or key == STORY_INDEX_CACHE_KEY
             or (empire_id and (key == f"empire:{empire_id}" or key.startswith(f"stories:{empire_id}:")))
             or (story_id and key == f"story:{story_id}")
         ]
@@ -114,15 +136,19 @@ class FirestoreService:
         """
         doc_ref = self.db.collection("empires").document(empire.id)
         payload = empire.to_firestore()
-        if doc_ref.get().exists:
-            for protected in (
-                "published_story_count",
-                "cover_image_url",
-                "color_palette",
-                "created_at",
-            ):
-                payload.pop(protected, None)
-        doc_ref.set(payload, merge=True)
+
+        def _write() -> None:
+            if doc_ref.get().exists:
+                for protected in (
+                    "published_story_count",
+                    "cover_image_url",
+                    "color_palette",
+                    "created_at",
+                ):
+                    payload.pop(protected, None)
+            doc_ref.set(payload, merge=True)
+
+        await asyncio.to_thread(_write)
         self.invalidate_cache(empire_id=empire.id)
 
     async def get_empire(self, empire_id: str) -> Empire | None:
@@ -155,7 +181,13 @@ class FirestoreService:
         cached = self._cache_get(cache_key)
         if cached is not None:
             return cached
+        return await self._load_once(
+            cache_key, lambda: self._load_empires(cache_key, limit, offset)
+        )
 
+    async def _load_empires(
+        self, cache_key: str, limit: int, offset: int
+    ) -> tuple[list[Empire], int]:
         def _fetch_page() -> list[Empire]:
             docs = (
                 self.db.collection("empires")
@@ -255,14 +287,49 @@ class FirestoreService:
         cached = self._cache_get(cache_key)
         if cached is not None:
             return cached
-        doc = await asyncio.to_thread(
-            self.db.collection("stories").document(story_id).get
-        )
-        if not doc.exists:
-            return None
-        story = Story.from_firestore(doc.id, doc.to_dict() or {})
-        self._cache_set(cache_key, story)
-        return story
+
+        async def _load() -> Story | None:
+            doc = await asyncio.to_thread(
+                self.db.collection("stories").document(story_id).get
+            )
+            if not doc.exists:
+                return None
+            story = Story.from_firestore(doc.id, doc.to_dict() or {})
+            self._cache_set(cache_key, story)
+            return story
+
+        return await self._load_once(cache_key, _load)
+
+    async def list_story_index(self) -> list[StoryIndexItem]:
+        """Every live story's title and tags, without its pages, for searching."""
+        cached = self._cache_get(STORY_INDEX_CACHE_KEY)
+        if cached is not None:
+            return cached
+
+        def _fetch() -> list[StoryIndexItem]:
+            docs = (
+                self.db.collection("stories")
+                .where(
+                    filter=FieldFilter(
+                        "generation_status", "in", sorted(LIVE_STORY_STATUSES)
+                    )
+                )
+                .select(["empire_id", "title", "subtitle", "genre_tags"])
+                .stream()
+            )
+            items = []
+            for doc in docs:
+                data = doc.to_dict() or {}
+                if data.get("empire_id") and data.get("title"):
+                    items.append(StoryIndexItem(id=doc.id, **data))
+            return sorted(items, key=lambda item: item.title)
+
+        async def _load() -> list[StoryIndexItem]:
+            items = await asyncio.to_thread(_fetch)
+            self._cache_set(STORY_INDEX_CACHE_KEY, items, STORY_INDEX_TTL_SEC)
+            return items
+
+        return await self._load_once(STORY_INDEX_CACHE_KEY, _load)
 
     async def list_stories_by_empire(
         self,
@@ -300,10 +367,14 @@ class FirestoreService:
             stories.sort(key=lambda item: item.title)
             return stories
 
-        all_items = await asyncio.to_thread(_fetch_all)
-        self._cache_set(cache_key, all_items)
-        for item in all_items:
-            self._cache_set(f"story:{item.id}", item)
+        async def _load() -> list[Story]:
+            stories = await asyncio.to_thread(_fetch_all)
+            self._cache_set(cache_key, stories)
+            for item in stories:
+                self._cache_set(f"story:{item.id}", item)
+            return stories
+
+        all_items = await self._load_once(cache_key, _load)
         return all_items[offset : offset + limit], len(all_items)
 
     async def update_story(self, story_id: str, data: dict[str, Any]) -> None:
@@ -336,14 +407,19 @@ class FirestoreService:
     # ------------------------------------------------------------------
     async def get_progress(self, user_id: str, story_id: str) -> UserProgress | None:
         doc_id = f"{user_id}:{story_id}"
-        doc = self.db.collection("progress").document(doc_id).get()
+        doc = await asyncio.to_thread(
+            self.db.collection("progress").document(doc_id).get
+        )
         if not doc.exists:
             return None
         return UserProgress.from_firestore(doc.to_dict() or {})
 
     async def save_progress(self, progress: UserProgress) -> None:
         doc_id = f"{progress.user_id}:{progress.story_id}"
-        self.db.collection("progress").document(doc_id).set(progress.to_firestore())
+        await asyncio.to_thread(
+            self.db.collection("progress").document(doc_id).set,
+            progress.to_firestore(),
+        )
 
     async def list_progress_by_user(
         self, user_id: str, limit: int = 100

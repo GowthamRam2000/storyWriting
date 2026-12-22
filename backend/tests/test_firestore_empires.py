@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 from typing import Any
 
 import pytest
@@ -163,3 +164,36 @@ async def test_list_empires_hydrates_live_counts_per_empire(
     assert by_id["chola-empire"].story_count == 20
     assert by_id["pandya-dynasty"].published_story_count == 0
     assert by_id["pandya-dynasty"].story_count == 3
+
+
+@pytest.mark.asyncio
+async def test_readers_arriving_together_share_one_load() -> None:
+    calls = 0
+
+    async def load() -> str:
+        nonlocal calls
+        calls += 1
+        await asyncio.sleep(0.01)
+        return "loaded"
+
+    results = await asyncio.gather(
+        *(FirestoreService._load_once("shared", load) for _ in range(5))
+    )
+
+    assert results == ["loaded"] * 5
+    assert calls == 1
+    await asyncio.sleep(0)
+    assert "shared" not in FirestoreService._loading
+
+
+@pytest.mark.asyncio
+async def test_a_failed_load_is_tried_again() -> None:
+    async def fail() -> None:
+        raise RuntimeError("database away")
+
+    async def work() -> str:
+        return "ok"
+
+    with pytest.raises(RuntimeError):
+        await FirestoreService._load_once("flaky", fail)
+    assert await FirestoreService._load_once("flaky", work) == "ok"

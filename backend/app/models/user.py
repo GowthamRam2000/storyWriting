@@ -7,6 +7,9 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from app.models.base import to_camel
 
+# Matches the page limit of the public story routes.
+MAX_STORY_PAGES = 24
+
 
 def utc_now() -> datetime:
     return datetime.now(UTC)
@@ -25,7 +28,7 @@ class UserProgress(BaseModel):
 
     user_id: str
     story_id: str
-    last_page_read: int = Field(default=0, ge=0, le=12)
+    last_page_read: int = Field(default=0, ge=0, le=MAX_STORY_PAGES)
     is_completed: bool = False
     bookmarks: list[int] = Field(default_factory=list)
     notes: list[UserNote] = Field(default_factory=list)

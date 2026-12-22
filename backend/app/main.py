@@ -1,5 +1,6 @@
 import asyncio
 from collections.abc import AsyncIterator
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
 
 import structlog
@@ -46,6 +47,11 @@ async def lifespan(application: FastAPI) -> AsyncIterator[None]:
         environment=settings.environment,
         debug=settings.debug,
     )
+    # Database calls wait on the network in threads. One CPU gets only five by
+    # default, which made the empire list (a count per empire) queue behind itself.
+    asyncio.get_running_loop().set_default_executor(
+        ThreadPoolExecutor(max_workers=32, thread_name_prefix="io")
+    )
     warm_task: asyncio.Task[None] | None = None
     if settings.environment != "test":
         warm_task = asyncio.create_task(_warm_catalog_cache())
@@ -57,7 +63,7 @@ async def lifespan(application: FastAPI) -> AsyncIterator[None]:
 
 app = FastAPI(
     title="Indian Empires Story Book",
-    description="AI-generated historical fiction stories for ages 12–16.",
+    description="AI-generated historical fiction stories for readers of all ages.",
     version="0.1.0",
     docs_url="/docs",
     redoc_url="/redoc",

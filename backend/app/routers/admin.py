@@ -37,7 +37,7 @@ async def seed_empires(
 
     names: list[str] = []
     for empire in empires:
-        await firestore.create_empire(empire)
+        await firestore.upsert_empire_content(empire)
         names.append(empire.name)
 
     return SeedEmpiresResponse(seeded=len(names), empires=names)
