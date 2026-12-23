@@ -152,7 +152,7 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - **Hover** answers with light and a small lift: `sheen` on the gold button, `lamplight` under the pointer on pictures, the empire's dye around a door. Touch gets a slight press (`active:scale`) instead.
 - **The book opens and shuts** on its boards (`BookCover`): the front when a story starts, the back when it ends. A picture travelling in from the last screen lands on the cover first. Turning a page while it opens skips the rest.
 - **While time runs on the map**, each ruling empire takes a turn in front (`TURN_MS`); choosing one stops the clock.
-- A page turns from its lifted corner: the crease, the mirrored back and the shading are computed per frame in `PageLeaf`, 900ms, and going back plays it in reverse.
+- A page turns from its lifted corner: the crease, the mirrored back and the shading are computed per frame in `PageLeaf`, 900ms, and going back plays it in reverse. A reader can also take the sheet by its outer edge (a mouse) or anywhere on the page (a finger) and carry it: the held spot stays under the hand, the page changes only once it is let go past the spine, and the rustle (`lib/paper-sound.ts`) can be turned off in the reading settings. Words must stay selectable, so a mouse takes hold only in the margin.
 - Hover on a tile: lift or `shadow-select`, image scale ≤ 1.04. No wiggle, no bounce.
 - A gamepad works as arrow keys and Enter (`GamepadKeys`).
 

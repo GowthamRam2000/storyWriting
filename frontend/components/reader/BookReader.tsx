@@ -128,6 +128,7 @@ export default function BookReader({
     letterSpacing,
     guide,
     still,
+    pageSound,
     voiceRate,
     theme: chosenTheme,
     setPage: savePage,
@@ -385,6 +386,15 @@ export default function BookReader({
   const handNext = useCallback(() => turnByHand(goNext), [turnByHand, goNext]);
   const handPrev = useCallback(() => turnByHand(goPrev), [turnByHand, goPrev]);
 
+  const pulled = (dir: 1 | -1, page: number | null) => {
+    if (page === null) return dir === 1 ? handNext() : handPrev();
+    setSelectionChip(null);
+    setDirection(dir);
+    setFromEnd(false);
+    setCurrentPage(page);
+    if (isAloud) resync(SETTLE_MS / 3);
+  };
+
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
@@ -563,7 +573,7 @@ export default function BookReader({
           theme={theme}
           setTheme={setTheme}
           prefs={prefs}
-          aids={{ guide, still, voiceRate }}
+          aids={{ guide, still, pageSound, voiceRate }}
           setPrefs={setPrefs}
           hasVoice={aloud.supported}
           layout={roomy ? layout : undefined}
@@ -712,7 +722,8 @@ export default function BookReader({
                 initial="enter"
                 animate="center"
                 exit="exit"
-                drag={coarsePointer ? "x" : false}
+                // The open book has its own way of being pulled.
+                drag={coarsePointer && (!asBook || reduceMotion || view !== "reading") ? "x" : false}
                 dragDirectionLock
                 dragConstraints={{ left: 0, right: 0 }}
                 dragElastic={0.2}
@@ -754,6 +765,8 @@ export default function BookReader({
                         openFrom={openFrom}
                         onOpened={() => setOpenFrom(null)}
                         onSpread={setWithinPage}
+                        pageSound={pageSound}
+                        onPull={pulled}
                       />
                     </article>
                     <nav

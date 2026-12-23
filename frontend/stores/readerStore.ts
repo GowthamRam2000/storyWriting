@@ -44,6 +44,8 @@ export interface ReadingAids {
   guide: boolean;
   /** No turning leaves or drifting light, whatever the device setting says. */
   still: boolean;
+  /** The rustle of a page pulled by hand. */
+  pageSound: boolean;
   /** Speed of the read-aloud voice. */
   voiceRate: number;
 }
@@ -102,6 +104,7 @@ export const useReaderStore = create<ReaderState>()(
       letterSpacing: "normal",
       guide: false,
       still: false,
+      pageSound: true,
       voiceRate: 1,
       setPrefs: (prefs) => set(prefs),
       // Night suits the dark title-screen frame; Palm and Day stay one tap away.

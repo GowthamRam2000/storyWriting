@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type Ref } from "react";
+import { useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type Ref } from "react";
 import type { Page, Story } from "@/types";
 import type { TextPrefs } from "@/stores/readerStore";
 import { BOOK_FONT_CLASS, LINE_HEIGHT_CLASS, READER_THEMES, faceClass, type ReaderThemeTokens } from "@/components/reader/readerTheme";
 import { BookCover } from "@/components/reader/BookCover";
-import { PageLeaf } from "@/components/reader/PageLeaf";
+import { PageLeaf, type Hand } from "@/components/reader/PageLeaf";
+import { hush, rustle, settle } from "@/lib/paper-sound";
 import { OrnamentRule, PageOrnament } from "@/components/reader/PageOrnament";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { StoryArt } from "@/components/reader/Stage";
@@ -132,6 +133,13 @@ export type Board = "front" | "back";
 
 type Place = { page: number; spread: number };
 type Turn = { from: Place & { spreads: number }; dir: 1 | -1; id: number };
+/** A sheet in the reader's hand: nothing has changed page until it is let go past the spine. */
+type Pull = Turn & { to: Place & { spreads: number } };
+
+/** How far in from the outer edge a mouse takes hold of the paper. The words start further in. */
+const GRIP = 40;
+/** The corner that lifts to show it can be pulled. */
+const EAR = 84;
 
 /**
  * An open book for wide screens. Each story page is typeset across facing
@@ -152,6 +160,8 @@ export function BookSpread({
   openFrom = null,
   onOpened,
   onSpread,
+  pageSound,
+  onPull,
   ref,
 }: {
   story: Story;
@@ -169,6 +179,9 @@ export function BookSpread({
   onOpened?: () => void;
   /** Reports how far through the current story page the reader is, 0 to 1. */
   onSpread?: (fraction: number) => void;
+  pageSound: boolean;
+  /** The reader pulled a sheet over. `page` is the story page it opened on, or null past either end. */
+  onPull: (dir: 1 | -1, page: number | null) => void;
   ref?: Ref<BookHandle>;
 }) {
   const bookRef = useRef<HTMLDivElement>(null);
@@ -279,6 +292,115 @@ export function BookSpread({
     setTurning({ from: shown.current, dir, id: turnId.current });
   };
 
+  const [pull, setPull] = useState<Pull | null>(null);
+  const hand = useRef<Hand | null>(null);
+  const drag = useRef<{ id: number; dir: 1 | -1; x: number; y: number; reachBy: number; held: boolean; last: { x: number; y: number; t: number; v: number } } | null>(null);
+  const pageIn = (dir: 1 | -1): Pull["to"] | null => {
+    const next = spread + dir;
+    if (next >= 0 && next < spreads) return { page, spread: next, spreads };
+    const other = page + dir;
+    if (!pages[other]) return null;
+    const count = layouts[other]?.spreads ?? 1;
+    return { page: other, spread: dir === 1 ? 0 : count - 1, spreads: count };
+  };
+  /** Takes hold of the outer edge at height `y`. False where there is no sheet to turn. */
+  const take = (dir: 1 | -1, y: number) => {
+    const to = pageIn(dir);
+    if (!to) return false;
+    hand.current = { grip: Math.min(box.h, Math.max(0, y)), at: [(dir * box.w) / 2, Math.min(box.h, Math.max(0, y))] };
+    turnId.current += 1;
+    setTurning(null);
+    setPull({ from: { page, spread, spreads }, to, dir, id: turnId.current });
+    return true;
+  };
+  const letGo = (over: boolean) => {
+    if (!hand.current || hand.current.fall || !pull) return;
+    hand.current.fall = over === (pull.dir === 1) ? "over" : "back";
+  };
+  const landed = (over: boolean) => {
+    if (!pull) return;
+    if (over === (pull.dir === 1)) {
+      if (pageSound) settle();
+      if (pull.to.page !== page && pull.dir === -1) landAtEnd.current = true;
+      if (pull.to.page === page) setSpread(pull.to.spread);
+      onPull(pull.dir, pull.to.page);
+    }
+    // One frame more, so the live page has painted before the sheet lying on it goes.
+    requestAnimationFrame(() => requestAnimationFrame(() => setPull((cur) => (cur?.id === pull.id ? null : cur))));
+  };
+  const busy = !!cover || travelling || !box.w || reduceMotion;
+  const spot = (e: ReactPointerEvent) => {
+    const book = bookRef.current!.getBoundingClientRect();
+    return { x: e.clientX - book.left, y: e.clientY - book.top };
+  };
+  /** Which outer edge the mouse is on, if any. */
+  const edgeAt = ({ x, y }: { x: number; y: number }): 1 | -1 | 0 => (y < 0 || y > box.h ? 0 : x > box.w - GRIP ? 1 : x < GRIP ? -1 : 0);
+
+  const onPointerDown = (e: ReactPointerEvent) => {
+    if (busy || e.button || !e.isPrimary || (pull && hand.current?.fall)) return;
+    const at = spot(e);
+    const mouse = e.pointerType === "mouse";
+    const dir = mouse ? edgeAt(at) : 0;
+    if (mouse && !dir) return;
+    if (mouse) {
+      e.preventDefault();
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    drag.current = { id: e.pointerId, dir: dir || 1, x: at.x, y: at.y, reachBy: 1, held: false, last: { ...at, t: e.timeStamp, v: 0 } };
+  };
+  const onPointerMove = (e: ReactPointerEvent) => {
+    if (busy) return;
+    const at = spot(e);
+    const d = drag.current;
+    if (!d) {
+      if (e.pointerType !== "mouse" || e.buttons) return;
+      const edge = edgeAt(at);
+      e.currentTarget.toggleAttribute("data-grip", !!edge);
+      // The lower corners curl up under the mouse: this paper can be pulled.
+      const ear = at.y > box.h - EAR && at.y < box.h && (at.x > box.w - EAR ? 1 : at.x < EAR ? -1 : 0);
+      if (!pull && ear && !turning && take(ear, box.h)) hand.current!.at = [ear * (box.w / 2 - 34), box.h - 22];
+      else if (pull && !hand.current?.fall && ear !== pull.dir) letGo(false);
+      return;
+    }
+    if (d.id !== e.pointerId) return;
+    const [dx, dy] = [at.x - d.x, at.y - d.y];
+    const dt = Math.max(1, e.timeStamp - d.last.t);
+    d.last = { ...at, t: e.timeStamp, v: d.last.v * 0.6 + ((at.x - d.last.x) / dt) * 0.4 };
+    if (!d.held) {
+      if (Math.hypot(dx, dy) < 6) return;
+      const touch = e.pointerType !== "mouse";
+      if (touch) {
+        if (Math.abs(dx) < Math.abs(dy) || window.getSelection()?.toString()) return void (drag.current = null);
+        d.dir = dx < 0 ? 1 : -1;
+        e.currentTarget.setPointerCapture(e.pointerId);
+      }
+      // Held by the edge the paper keeps to the hand; taken from the middle it has to go further to get over.
+      const room = d.dir === 1 ? d.x : box.w - d.x;
+      d.reachBy = box.w / Math.max(box.w * 0.45, room);
+      d.held = true;
+      if (!take(d.dir, d.y)) return;
+    }
+    if (!hand.current || hand.current.fall) return;
+    hand.current.at = [(d.dir * box.w) / 2 + dx * d.reachBy, hand.current.grip + (at.y - d.y)];
+    if (pageSound) rustle(Math.abs(d.last.v));
+  };
+  const onPointerUp = (e: ReactPointerEvent) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    drag.current = null;
+    if (!d.held) return letGo(false);
+    const gone = (d.last.x - d.x) * -d.dir * d.reachBy;
+    // A hand that stopped before letting go did not flick.
+    const flick = e.timeStamp - d.last.t > 90 ? 0 : d.last.v * -d.dir;
+    const over = e.type !== "pointercancel" && (flick > 0.45 || (flick > -0.45 && gone > box.w * 0.42));
+    if (over) navigator.vibrate?.(8);
+    if (pull) letGo(over);
+    else if (over) onPull(d.dir, null);
+  };
+  useEffect(() => {
+    if (!pageSound) hush();
+  }, [pageSound]);
+
   useImperativeHandle(ref, () => ({
     close(board, then) {
       if (reduceMotion) then();
@@ -287,6 +409,9 @@ export function BookSpread({
     turn(dir) {
       // Shutting: nothing more to turn. Still opening: get on with it.
       if (cover?.then) return true;
+      // A sheet is in the reader's hand, or still coming down.
+      if (pull && drag.current) return true;
+      setPull(null);
       if (cover) opened();
       const next = spread + dir;
       if (next >= 0 && next < spreads) {
@@ -334,7 +459,22 @@ export function BookSpread({
   );
 
   return (
-    <div data-book="" className="relative mx-auto h-full w-full max-w-[104rem] 4xl:max-w-[132rem]">
+    <div
+      data-book=""
+      className={cn(
+        "relative mx-auto h-full w-full max-w-[104rem] 4xl:max-w-[132rem] data-grip:cursor-grab data-grip:active:cursor-grabbing",
+        // A sideways finger is a hand on the page, not a scroll.
+        !reduceMotion && "touch-pan-y",
+      )}
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerCancel={onPointerUp}
+      onPointerLeave={(e) => {
+        e.currentTarget.removeAttribute("data-grip");
+        if (!drag.current) letGo(false);
+      }}
+    >
       {/* The block of pages beneath, thinning on the right as the story is read. */}
       <PageBlock side="left" amount={(page + spread / spreads) / pages.length} t={t} />
       <PageBlock side="right" amount={1 - (page + spread / spreads) / pages.length} t={t} />
@@ -379,6 +519,20 @@ export function BookSpread({
           earlier={turning.dir === 1 ? printed(from, from.spreads) : printed(here, spreads)}
           later={turning.dir === 1 ? printed(here, spreads) : printed(from, from.spreads)}
           onDone={() => setTurning((cur) => (cur?.id === turning.id ? null : cur))}
+        />
+      ) : null}
+      {pull && box.w ? (
+        <PageLeaf
+          key={`pull-${pull.id}`}
+          forward={pull.dir === 1}
+          half={box.w / 2}
+          height={box.h}
+          paperClass={cn(t.page, t.text)}
+          onDark={t.onDark}
+          earlier={pull.dir === 1 ? printed(pull.from, pull.from.spreads) : printed(pull.to, pull.to.spreads)}
+          later={pull.dir === 1 ? printed(pull.to, pull.to.spreads) : printed(pull.from, pull.from.spreads)}
+          hand={hand}
+          onDone={landed}
         />
       ) : null}
       {cover && box.w ? (

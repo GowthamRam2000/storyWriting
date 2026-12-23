@@ -197,6 +197,14 @@ export function ReaderSettings({
             checked={aids.still}
             onChange={(still) => setPrefs({ still })}
           />
+          {layout === "book" ? (
+            <Toggle
+              label="Page sounds"
+              hint="A soft rustle when you pull a page over."
+              checked={aids.pageSound}
+              onChange={(pageSound) => setPrefs({ pageSound })}
+            />
+          ) : null}
         </div>
         {layout ? (
           <Segmented
