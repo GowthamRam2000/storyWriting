@@ -313,6 +313,67 @@ body.kids-mode .text-xs {
   to { opacity: 1; transform: none; filter: none; }
 }
 
+@property --words { syntax: "<length>"; inherits: true; initial-value: 300px; }
+/* Home on a phone (TimeStream): paintings, then the year in the sky, then the
+   same buildings again in front of it, all driven by --away (stops from here)
+   and --wash (how much of a painting has risen). */
+.stream-stage { position: absolute; inset: 0; z-index: 0; isolation: isolate; overflow: hidden; container-type: size; transition: --words 500ms var(--ease-page); }
+.stream-stage > * { --year: min(42cqw, 21cqh); --year-top: calc(4.4rem + var(--year) * 0.2); --year-foot: calc(var(--year-top) + var(--year) * 0.82); }
+.stream-stop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to top, #000 calc(var(--wash) * 135% - 35%), transparent calc(var(--wash) * 135%));
+}
+.stream-art {
+  --w: calc(118cqh * 16 / 9);
+  position: absolute;
+  top: -9cqh;
+  left: clamp(100cqw - var(--w), 50cqw - var(--w) * var(--focus), 0px);
+  width: var(--w);
+  height: 118cqh;
+  transform: translateY(calc(var(--away) * 7cqh)) scale(1.02);
+}
+.stream-front {
+  /* Never over the top of the year, however tall the building. */
+  mask-image: var(--front), linear-gradient(transparent calc(9cqh + var(--year-foot) - var(--year) * 0.3), #000 calc(9cqh + var(--year-foot) - var(--year) * 0.12));
+  mask-mode: luminance, alpha;
+  mask-size: 200% 100%, 100% 100%;
+  mask-position: 0 0;
+  mask-repeat: no-repeat;
+  mask-composite: intersect;
+}
+.stream-dusk { position: absolute; inset: 0; z-index: 90; background: linear-gradient(rgb(var(--shade) / 0.62), rgb(var(--shade) / 0.2) 30%, transparent 46%); }
+.stream-year {
+  position: absolute;
+  z-index: 95;
+  inset: var(--year-top) 0 auto;
+  text-align: center;
+  font-size: var(--year);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  text-shadow: 0 0.02em 0.14em rgb(var(--shade) / 0.45);
+}
+.stream-age { position: absolute; bottom: 100%; left: 0; right: 0; font-size: 0.16em; letter-spacing: 0.02em; line-height: 1.2; }
+.stream-ground {
+  position: absolute;
+  inset: 0;
+  z-index: 200;
+  background: linear-gradient(to top, var(--color-indigo-night) 2rem, color-mix(in srgb, var(--color-indigo-night) 90%, transparent) calc(var(--words) * 0.6), color-mix(in srgb, var(--color-indigo-night) 78%, transparent) var(--words), transparent calc(var(--words) + 20cqh));
+}
+.stream-words, .stream-hint { transition: opacity 500ms var(--ease-page), translate 700ms var(--ease-page); }
+.stream-hint { animation: stream-nudge 2.2s var(--ease-page) 1s 2; }
+@keyframes stream-nudge { 50% { transform: translateY(-0.5rem); } }
+.stream[data-end] .stream-rail { opacity: 0; visibility: hidden; }
+@media (max-width: 47.99rem) and (orientation: portrait) {
+  body:has(.stream) footer:not(.stream *) { display: none; }
+}
+/* While the years fall away on a first visit, only they are on stage. */
+.stream[data-falling] :is(.stream-words, .stream-rail, ol a, ol button, .stream-hint) { opacity: 0; }
+.stream[data-falling] .stream-art { filter: brightness(0.35) saturate(0.6); }
+.stream .stream-art { transition: filter 1200ms var(--ease-page); }
+.stream .stream-rail, .stream ol a, .stream ol button { transition: opacity 600ms var(--ease-page), scale 200ms; }
+
 /* A story's opening (TitleView). Each part rises on its cue; a story seen before
    runs through them faster, and a key or touch brings in whatever is left. */
 [data-cue] {

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Pause, Play } from "lucide-react";
+import { GalleryVertical, Pause, Play } from "lucide-react";
 import type { LiveEmpire } from "@/hooks/useLiveEmpires";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
@@ -17,33 +17,17 @@ import { eraBand, parseEra, type EraBand } from "@/lib/empires";
 import { SEATS, emblemInk } from "@/lib/geo";
 import { prefetchEmpireDetail } from "@/lib/api";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
-import { FIRST_YEAR, START_YEAR, trackOf, useVoyageStore, yearAt } from "@/stores/voyageStore";
+import { FIRST_YEAR, START_YEAR, hasSeenOpening, rememberOpening, trackOf, useVoyageStore, yearAt } from "@/stores/voyageStore";
 import { cn } from "@/lib/utils";
 
+/** The bar across the top of every page. */
+const HEADER_PX = 64;
 const OPENING_MS = 10000;
 /** The Indus cities stand alone for a moment before time starts to move. */
 const FIRST_LOOK_MS = 1300;
 /** The shortest time an empire stands in front during the opening. */
 const STEP_FORWARD_MS = 950;
 const SLOW_MAP_MS = 3500;
-const OPENING_KEY = "indian-empires-opening";
-
-function hasSeenOpening(): boolean {
-  try {
-    return localStorage.getItem(OPENING_KEY) === "seen";
-  } catch {
-    return false;
-  }
-}
-
-function rememberOpening() {
-  try {
-    localStorage.setItem(OPENING_KEY, "seen");
-  } catch {
-    // Private browsing: it plays again next time.
-  }
-}
-
 /** The tour also rests here, between the Indus cities and the kingdoms after them. */
 const QUIET_YEAR = -1200;
 /** How long the tour rests at a stop: time to look, then to read the words at an easy pace. */
@@ -69,7 +53,17 @@ const moodOf = (year: number) => MOOD[eraBand(year < 0 ? `${-year} BCE` : `${yea
  * the capitals that were ruling then; choosing one flies the camera down into
  * it and out onto that empire's own screen.
  */
-export function Voyage({ empires }: { empires: LiveEmpire[] }) {
+export function Voyage({
+  empires,
+  waiting = false,
+  onTimeline,
+}: {
+  empires: LiveEmpire[];
+  /** The screen is not known yet: fetch no 3D and start no clock, in case this is a phone. */
+  waiting?: boolean;
+  /** On a phone: back to the paintings. */
+  onTimeline?: () => void;
+}) {
   const { year, selectedId, opened, setYear, select, setOpened } = useVoyageStore();
   const reduceMotion = useReducedMotionPref();
   const wide = useMediaQuery("(min-width: 64rem)");
@@ -108,7 +102,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
   const [mapReady, setMapReady] = useState(false);
   const onMapReady = useCallback(() => setMapReady(true), []);
   useEffect(() => {
-    if (opened) return;
+    if (waiting || opened) return;
     if (hasSeenOpening() || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setOpened();
       return;
@@ -132,7 +126,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
       window.removeEventListener("keydown", stop);
       window.removeEventListener("wheel", stop);
     };
-  }, [opened, setOpened, setYear, select, onMapReady]);
+  }, [waiting, opened, setOpened, setYear, select, onMapReady]);
 
   useEffect(() => {
     if (opened || !mapReady) return;
@@ -292,11 +286,30 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
   );
   const shift = wide ? { x: playing ? 0.2 : 0.17, y: -0.14 } : short ? { x: 0.2, y: -0.05 } : { x: 0, y: -0.27 };
 
+  // An upright screen gives the map whatever the words leave free, measured rather
+  // than guessed: phones with the same width differ by 200px in height.
+  const words = useRef<HTMLDivElement>(null);
+  const upright = !wide && !short;
+  const [band, setBand] = useState<{ top: number; bottom: number } | null>(null);
+  useEffect(() => {
+    const el = words.current;
+    const section = el?.closest("section");
+    if (!upright || !el || !section) return;
+    const measure = () => {
+      const bottom = Math.round(el.getBoundingClientRect().top - section.getBoundingClientRect().top);
+      setBand((was) => (was?.bottom === bottom ? was : { top: HEADER_PX, bottom }));
+    };
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    ro.observe(section);
+    return () => ro.disconnect();
+  }, [upright]);
+
   const playButton = reduceMotion ? null : (
     <button
       type="button"
       onClick={() => setPlaying((v) => !v)}
-      className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "relative overflow-hidden px-5 max-lg:bg-indigo-night/60")}
+      className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "relative overflow-hidden px-5 max-[24rem]:px-4 max-lg:bg-indigo-night/60")}
     >
       {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
       {playing ? "Pause" : "Play the tour"}
@@ -344,7 +357,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
         aria-labelledby="voyage-title"
         className="on-dark relative -mt-16 flex min-h-[calc(100svh-2.75rem)] flex-col max-lg:portrait:min-h-[max(calc(100svh-2.75rem),42rem)] lg:min-h-svh overflow-hidden bg-indigo-night text-on-dark"
       >
-        <World3D
+        {waiting ? null : <World3D
           fires={empires.map((e) => ({ id: e.id, color: e.color, power: ruling.includes(e) ? 1 : 0 }))}
           mood={moodOf(year)}
           spin={trackOf(year) * 4.1}
@@ -353,9 +366,10 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
           markers={markers}
           shift={shift}
           close={playing}
+          band={upright ? band : null}
           approach={opened ? 1 : trackOf(year) / trackOf(START_YEAR)}
           onReady={onMapReady}
-        />
+        />}
 
         {/* Quiet ground under the words; the map keeps the rest of the screen. */}
         <div
@@ -457,11 +471,11 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
         {/* The question and its answer */}
         <div
           className={cn(
-            "page-shell pointer-events-none relative z-20 flex flex-1 flex-col justify-end px-4 pt-20 lg:short:pt-16 transition-opacity duration-300 sm:px-6 lg:justify-center",
+            "page-shell pointer-events-none relative z-20 flex flex-1 flex-col justify-end px-4 pt-20 max-lg:portrait:pt-[min(19.5rem,40svh)] lg:short:pt-16 transition-opacity duration-300 sm:px-6 lg:justify-center",
             diveId && "opacity-0",
           )}
         >
-          <div className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:-mx-4 light:max-lg:max-w-none light:max-lg:rounded-t-[1.5rem] light:max-lg:border-t light:max-lg:border-line light:max-lg:bg-limewash light:max-lg:px-4 light:max-lg:pt-5 light:sm:max-lg:-mx-6 light:sm:max-lg:px-6">
+          <div ref={words} className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:-mx-4 light:max-lg:max-w-none light:max-lg:rounded-t-[1.5rem] light:max-lg:border-t light:max-lg:border-line light:max-lg:bg-limewash light:max-lg:px-4 light:max-lg:pt-5 light:sm:max-lg:-mx-6 light:sm:max-lg:px-6">
             <h1 id="voyage-title" className="font-display">
               <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">Who ruled in</span>
               <span className="font-title mt-1 flex items-baseline gap-[0.12em] text-[min(clamp(4.5rem,2rem+9vw,13rem),21svh)] lg:short:text-[16svh] leading-[0.86] tabular-nums tracking-[-0.02em]">
@@ -517,7 +531,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
               <p
                 key={told.id}
                 className={cn(
-                  "mt-4 line-clamp-3 min-h-[2lh] max-w-[46ch] text-[1rem] leading-relaxed text-on-dark max-lg:portrait:[@media(max-height:700px)]:hidden sm:text-[1.1875rem] lg:mt-6 lg:short:mt-3 3xl:text-[1.35rem] [@media(max-height:520px)]:hidden",
+                  "mt-4 line-clamp-3 min-h-[2lh] max-w-[46ch] text-[1rem] leading-relaxed text-on-dark max-lg:portrait:[@media(max-height:780px)]:hidden sm:text-[1.1875rem] lg:mt-6 lg:short:mt-3 3xl:text-[1.35rem] [@media(max-height:520px)]:hidden",
                   curtain,
                   playing && "motion-safe:animate-[title-rise_600ms_var(--ease-page)_both]",
                 )}
@@ -530,12 +544,19 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
                 <Link
                   href={`/empires/${told.id}/`}
                   onClick={(e) => enter(told, e)}
-                  className={buttonVariants({ variant: "primary", size: "lg" })}
+                  className={cn(buttonVariants({ variant: "primary", size: "lg" }), "max-[24rem]:px-4")}
                 >
                   Fly to {SEATS[told.id]?.place ?? shortName(told.name)}
                 </Link>
               ) : null}
-              {playButton}
+              {onTimeline ? (
+                <button type="button" onClick={onTimeline} className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "px-5 bg-indigo-night/60")}>
+                  <GalleryVertical className="size-5" aria-hidden />
+                  Paintings
+                </button>
+              ) : (
+                playButton
+              )}
               <ResumeLink />
             </div>
           </div>
@@ -564,7 +585,7 @@ export function Voyage({ empires }: { empires: LiveEmpire[] }) {
 }
 
 /** "Rajput Kingdoms (Mewar)" → "Mewar"; "Chola Empire" → "Chola". */
-function shortName(name: string): string {
+export function shortName(name: string): string {
   const inner = name.match(/\((.+)\)/)?.[1];
   return inner ?? name.replace(/\s+(Empire|Dynasty|Kingdom|Kingdoms)$/i, "");
 }

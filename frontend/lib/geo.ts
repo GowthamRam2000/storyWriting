@@ -50,6 +50,22 @@ export const SEATS: Record<string, Seat> = {
   "amber-jaipur": { place: "Amber", lon: 75.85, lat: 26.99, side: "left" },
 };
 
+/** Where the subject stands across each landscape painting, 0 left to 1 right, for an upright crop. Unlisted: the middle. */
+export const PAINTING_FOCUS: Record<string, number> = {
+  "ahom-kingdom": 0.42,
+  "chola-empire": 0.3,
+  "delhi-sultanate": 0.36,
+  "gupta-empire": 0.28,
+  "kakatiya-dynasty": 0.6,
+  "kushan-empire": 0.45,
+  "maratha-empire": 0.22,
+  "maurya-empire": 0.25,
+  "pallava-empire": 0.72,
+  "pandya-dynasty": 0.42,
+  "rajput-mewar": 0.3,
+  "satavahana-empire": 0.44,
+};
+
 /** Extent of public/images/world/relief.webp. R = height, G = distance to shore (0.5 is the coast), B = rivers. */
 export const RELIEF = { src: "/images/world/relief.webp", lon0: 62, lon1: 100, lat0: 4, lat1: 38 };
 /** One world unit is a degree of latitude; longitude is squeezed for the middle of the map. */

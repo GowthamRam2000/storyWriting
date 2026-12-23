@@ -44,6 +44,8 @@ interface World3DProps {
   shift?: { x: number; y: number };
   /** Lean in towards the focused capital, as the tour does. */
   close?: boolean;
+  /** The clear strip the land must fit, in pixels from the top; for upright screens, where words cover the rest. */
+  band?: { top: number; bottom: number } | null;
   /** 0 is high above the map, 1 is the usual place: the way down during the opening. */
   approach?: number;
   /** The map can be seen, in 3D or flat. */
@@ -67,6 +69,7 @@ export function World3D({
   markers,
   shift = { x: 0, y: 0 },
   close = false,
+  band = null,
   approach = 1,
   onReady,
   className,
@@ -75,9 +78,9 @@ export function World3D({
   const hostRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<"loading" | "live" | "flat">("loading");
   // The render loop reads the latest props from here, so nothing re-creates GL.
-  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day, close, approach, onReady });
+  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day, close, band, approach, onReady });
   useEffect(() => {
-    live.current = { fires, mood, spin, focusId, diveId, shift, day, close, approach, onReady };
+    live.current = { fires, mood, spin, focusId, diveId, shift, day, close, band, approach, onReady };
   });
 
   useEffect(() => {
@@ -254,7 +257,7 @@ export function World3D({
           renderer.render(scene, camera);
         });
         ro.observe(host);
-        rig.dist = homeDist * (reduce.matches ? 1 : 1.35 + 0.5 * (1 - live.current.approach));
+        rig.dist = homeDist * (reduce.matches ? 1 : live.current.band ? 1.1 : 1.35 + 0.5 * (1 - live.current.approach));
 
         const onPointer = (e: PointerEvent) => {
           if (e.pointerType !== "mouse") return;
@@ -327,12 +330,15 @@ export function World3D({
           const dive = p.diveId ? seats.get(p.diveId) : null;
           const focus = dive ?? (p.focusId ? seats.get(p.focusId) : null);
           const near = p.close && focus !== null && camera.aspect >= 0.75;
+          const strip = p.band ? Math.max(120, p.band.bottom - p.band.top) : 0;
+          // How far back the land from Kashmir to Kanyakumari fits the strip.
+          const home = strip ? Math.max(homeDist, (30 * h) / strip) : homeDist;
           const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
           const above = still ? 0 : 1 - p.approach;
           const goal = {
             x: focus ? focus.x * pull : 0,
             z: focus ? focus.z * pull + (dive ? 0 : 0.6) : 0.6,
-            dist: dive ? 2.4 : homeDist * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
+            dist: dive ? 2.4 : home * ((near ? 0.8 : focus ? 0.93 : 1) + (strip ? 0.08 : 0.55) * above),
             pitch: dive ? 0.42 : 0.72 + 0.3 * above,
           };
           const rate = dive ? 3.4 : p.close ? 1.1 : 1.7;
@@ -340,9 +346,9 @@ export function World3D({
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);
           rig.pitch += (goal.pitch - rig.pitch) * ease(rate);
-          rig.yaw += ((still ? 0 : pointer.x * 0.07 - 0.5 * above) - rig.yaw) * ease(2.5);
+          rig.yaw += ((still ? 0 : pointer.x * 0.07 - (strip ? 0.12 : 0.5) * above) - rig.yaw) * ease(2.5);
           const sx = dive ? 0 : p.shift.x;
-          const sy = dive ? 0 : p.shift.y;
+          const sy = dive ? 0 : p.band ? (p.band.top + p.band.bottom) / 2 / h - 0.5 : p.shift.y;
           shiftNow.x += (sx - shiftNow.x) * ease(rate);
           shiftNow.y += (sy - shiftNow.y) * ease(rate);
 

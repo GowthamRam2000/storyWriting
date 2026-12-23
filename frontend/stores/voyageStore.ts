@@ -54,3 +54,21 @@ export const useVoyageStore = create<VoyageState>((set) => ({
   select: (selectedId) => set({ selectedId }),
   setOpened: () => set({ opened: true }),
 }));
+
+const OPENING_KEY = "indian-empires-opening";
+
+export function hasSeenOpening(): boolean {
+  try {
+    return localStorage.getItem(OPENING_KEY) === "seen";
+  } catch {
+    return false;
+  }
+}
+
+export function rememberOpening() {
+  try {
+    localStorage.setItem(OPENING_KEY, "seen");
+  } catch {
+    // Private browsing: it plays again next time.
+  }
+}
