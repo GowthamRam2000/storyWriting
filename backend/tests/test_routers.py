@@ -178,7 +178,7 @@ def test_reader_qa_builds_story_context_server_side(client: TestClient) -> None:
     assert "Kannan waited near the bronze workshop" in packed_context
     assert "Page 2:" in packed_context
     assert "client-supplied invention" not in packed_context
-    assert "You are Pranzita" in packed_context
+    assert "You are Lolita" in packed_context
 
 
 def test_reader_qa_clamps_page_number_to_story_page_count(client: TestClient) -> None:

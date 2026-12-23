@@ -69,7 +69,7 @@ export default function TermsContent() {
 
       <h2 id="owl">5. The owl is an AI</h2>
       <p>
-        Pranzita, the owl, is a computer program. Its answers are written by an AI model run by Sarvam AI, and no person checks them before you see them. They can be wrong, out of date or incomplete, and they are not advice of any kind.
+        Lolita, the owl, is a computer program. Its answers are written by an AI model run by Sarvam AI, and no person checks them before you see them. They can be wrong, out of date or incomplete, and they are not advice of any kind.
       </p>
       <p>
         Please don&apos;t type names, addresses, health details or anything else private. There is a daily limit for each account and another for the whole site, and I may change or switch off the owl at any time.

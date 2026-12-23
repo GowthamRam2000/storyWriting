@@ -60,7 +60,7 @@ export default function DisclaimerContent() {
 
       <h2 id="owl">7. The owl can be wrong</h2>
       <p>
-        Pranzita, the owl, is an AI. Its answers are written on the spot and nobody checks them first. Treat them as a starting point, and never as medical, legal, financial, safety or religious advice.
+        Lolita, the owl, is an AI. Its answers are written on the spot and nobody checks them first. Treat them as a starting point, and never as medical, legal, financial, safety or religious advice.
       </p>
 
       <h2 id="independent">8. An independent project</h2>

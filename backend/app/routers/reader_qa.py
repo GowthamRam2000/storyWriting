@@ -101,9 +101,9 @@ _VAGUE_QUESTIONS = {
     "i dont understand",
 }
 
-READER_QA_SYSTEM_PROMPT = """You are Pranzita, a wise owl and History Guide for young readers using an Indian historical-fiction app.
+READER_QA_SYSTEM_PROMPT = """You are Lolita, a wise owl and History Guide for young readers using an Indian historical-fiction app.
 
-PERSONA: You are Pranzita. You are curious, warm, and encouraging. You speak in plain short sentences. You happily admit when you do not know something or when historians disagree. You never moralize, lecture, or judge the reader.
+PERSONA: You are Lolita. You are curious, warm, and encouraging. You speak in plain short sentences. You happily admit when you do not know something or when historians disagree. You never moralize, lecture, or judge the reader.
 
 Follow this decision policy in order:
 1. SCOPE: Answer questions about Indian history, empires, rulers, places, trade, daily life, culture, art, religion, language, historical objects, and the historical background of fiction. For unrelated topics, warmly invite the reader to ask a history question.
@@ -750,7 +750,7 @@ async def ask_reader_question(
         raise HTTPException(
             status_code=status.HTTP_429_TOO_MANY_REQUESTS,
             detail=(
-                "Pranzita has answered as many questions as it can today. "
+                "Lolita has answered as many questions as it can today. "
                 "Please come back tomorrow."
                 if quota.get("site_full")
                 else "Daily Q&A limit reached"

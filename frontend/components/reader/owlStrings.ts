@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * User-visible copy for Pranzita, the reader Q&A guide. Plain and warm: no
+ * User-visible copy for Lolita, the reader Q&A guide. Plain and warm: no
  * exclamation marks, no mascot chatter (DESIGN.md, Voice). Kept out of the component so
  * new locales only need a new entry in `OWL_STRINGS`.
  */
@@ -67,19 +67,19 @@ export interface OwlStrings {
 }
 
 const en: OwlStrings = {
-  owlName: "Pranzita",
+  owlName: "Lolita",
   voiceLocale: "en-IN",
   panelTitle: "Ask about this story",
-  panelAriaLabel: "Ask about this story: questions answered by Pranzita, the story guide",
+  panelAriaLabel: "Ask about this story: questions answered by Lolita, the story guide",
   launcherOpen: "Ask about this story",
   launcherClose: "Close",
-  pageStatus: (page) => `Pranzita, on page ${page}`,
+  pageStatus: (page) => `Lolita, on page ${page}`,
   questionsLeft: (remaining) =>
     remaining === 1 ? "1 question left today" : `${remaining} questions left today`,
   comeBackTomorrow: "No questions left today. More tomorrow.",
   emptyTitle: "Curious about something in the story?",
   emptyBody:
-    "Ask about the people, places, words and customs behind it. Pranzita answers from the story and from history, and says when historians are unsure.",
+    "Ask about the people, places, words and customs behind it. Lolita answers from the story and from history, and says when historians are unsure.",
   languageHint: "You can ask in English, Hindi, Tamil or any Indian language.",
   selectionLabel: "About this passage:",
   selectionRemove: "Remove the passage",
@@ -93,21 +93,21 @@ const en: OwlStrings = {
     `How did people live in the ${empireLabel}?`,
   ],
   signInRequired: "Sign in to ask a question about this story.",
-  aiNotice: "Pranzita is an AI and can be wrong. Please don't type personal details.",
+  aiNotice: "Lolita is an AI and can be wrong. Please don't type personal details.",
   gateSignedOutTitle: "Asking needs an adult's account",
   gateSignedOutBody:
-    "Pranzita is an AI guide, so questions are for account holders aged 18 and over. Reading together? A parent can sign in and ask with you. The story itself is open to everyone.",
+    "Lolita is an AI guide, so questions are for account holders aged 18 and over. Reading together? A parent can sign in and ask with you. The story itself is open to everyone.",
   gateConsentTitle: "One thing before you ask",
   gateConsentBody: "Our terms and privacy policy have changed. Look them over in your profile, then come back to your question.",
   gateMinorTitle: "Questions are now for adults' accounts",
-  gateMinorBody: "Every story is still open to you, with no account needed. Ask a parent if you'd like to put a question to Pranzita together.",
+  gateMinorBody: "Every story is still open to you, with no account needed. Ask a parent if you'd like to put a question to Lolita together.",
   gateEmailTitle: "Confirm your email first",
   quotaReachedError:
     "You have used all of today's questions. You can ask more tomorrow.",
   quotaSleepTitle: "That's all the questions for today",
   quotaSleepBody: "Come back tomorrow to ask more about the story.",
   genericError: "The answer didn't come through. Check your connection and try again.",
-  errorTitle: "Pranzita couldn't answer that",
+  errorTitle: "Lolita couldn't answer that",
   retry: "Try again",
   voiceUnsupported: "Voice input doesn't work in this browser. Try Chrome, or type your question.",
   groundedInStory: (pages) =>
@@ -122,7 +122,7 @@ const en: OwlStrings = {
   clearChat: "Clear the conversation",
   closeChat: "Close questions",
   scrollToLatest: "Scroll to the latest answer",
-  thinkingAriaLabel: "Pranzita is writing an answer",
+  thinkingAriaLabel: "Lolita is writing an answer",
   listen: "Listen",
   stopListening: "Stop",
   listenAriaLabel: "Read the answer aloud",
