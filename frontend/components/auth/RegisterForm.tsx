@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
@@ -40,6 +40,8 @@ const linkClass = "font-semibold text-ink underline decoration-turmeric decorati
 
 export default function RegisterForm() {
   const [step, setStep] = useState<"age" | "details" | "confirm">("age");
+  // Each step is shorter or longer than the last, so it starts from its own top.
+  useEffect(() => window.scrollTo({ top: 0, behavior: "instant" }), [step]);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");

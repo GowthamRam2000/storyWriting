@@ -11,6 +11,7 @@ import { useUiStore } from "@/stores/uiStore";
 import { isReaderPath } from "@/lib/utils";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { PhoneDock } from "@/components/layout/PhoneDock";
 import PageTransition from "@/components/providers/PageTransition";
 import TravelVeil from "@/components/fx/TravelVeil";
 import GamepadKeys from "@/components/providers/GamepadKeys";
@@ -101,6 +102,8 @@ export default function ClientProviders({
         {isReaderRoute ? children : <PageTransition>{children}</PageTransition>}
       </div>
       {!isReaderRoute && <Footer />}
+      {/* Reading and signing in have the whole screen; both have their own way back. */}
+      {isReaderRoute || pathname?.startsWith("/auth/") ? null : <PhoneDock />}
     </>
   );
 }

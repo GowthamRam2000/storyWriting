@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname, useSearchParams } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { ConfirmEmail } from "@/components/auth/ConfirmEmail";
 import { buttonVariants } from "@/components/ui/button";
@@ -13,11 +13,11 @@ import { useAuthStore } from "@/stores/authStore";
 import { cn } from "@/lib/utils";
 
 /** Stands in for the conversation until the reader's account can ask questions. */
-export function OwlGate({ access, strings }: { access: Exclude<OwlAccess, "ready">; strings: OwlStrings }) {
+export function OwlGate({ access, page, strings }: { access: Exclude<OwlAccess, "ready">; page: number; strings: OwlStrings }) {
   const email = useAuthStore((s) => s.user?.email) ?? "";
   const pathname = usePathname();
-  const page = useSearchParams().get("page");
-  const redirect = encodeURIComponent(page ? `${pathname}?page=${page}` : pathname);
+  // Back to this very page with the owl still listening.
+  const redirect = encodeURIComponent(`${pathname}?page=${page}&ask=1`);
 
   if (access === "checking") {
     return (

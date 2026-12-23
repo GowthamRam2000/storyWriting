@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { KeyArtCanvas } from "@/components/fx/KeyArtCanvas";
 import type { ReactNode } from "react";
+import { BackButton } from "@/components/auth/BackButton";
 import { empires } from "@/lib/empires";
 
 interface AuthCardProps {
@@ -34,7 +35,8 @@ export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50
   const glow = empire?.color || "#FFB627";
 
   return (
-    <main className="relative isolate min-h-[calc(100dvh-4rem)] overflow-x-clip bg-limewash lg:grid lg:grid-cols-[minmax(0,1.15fr)_minmax(30rem,1fr)] 3xl:grid-cols-[minmax(0,1.4fr)_minmax(34rem,1fr)]">
+    <main className="on-dark relative isolate min-h-[calc(100dvh-4rem)] phone:flex phone:min-h-svh phone:flex-col phone:bg-paper overflow-x-clip bg-limewash lg:grid lg:grid-cols-[minmax(0,1.15fr)_minmax(30rem,1fr)] 3xl:grid-cols-[minmax(0,1.4fr)_minmax(34rem,1fr)]">
+      <BackButton />
       {/* Key art. Absolute behind the form on phones; its own sticky column at lg. */}
       <div className="absolute inset-x-0 top-0 -z-10 h-[min(68svh,34rem)] lg:relative lg:inset-auto lg:z-auto lg:h-auto">
         <div className="h-full lg:sticky lg:top-16 lg:h-[calc(100svh-4rem)] lg:min-h-[34rem]">
@@ -78,16 +80,16 @@ export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50
         </div>
       </div>
 
-      <section className="relative flex justify-center px-4 pb-14 pt-[clamp(7.5rem,26svh,13rem)] sm:px-6 lg:items-center lg:px-10 lg:py-16 xl:px-14 [@media(max-height:520px)]:pt-24">
-        <div className="w-full max-w-[30rem]">
+      <section className="relative flex justify-center px-4 pb-14 pt-[clamp(3rem,11svh,6rem)] md:pt-[clamp(7.5rem,26svh,13rem)] sm:px-6 phone:mt-auto phone:px-0 phone:pb-0 phone:pt-[clamp(6rem,24svh,15rem)] lg:items-center lg:px-10 lg:py-16 xl:px-14 [@media(max-height:520px)]:pt-24">
+        <div className="w-full max-w-[30rem] phone:max-w-none">
           {name ? (
-            <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-tint/15 bg-indigo-night/70 light:bg-paper px-3.5 py-1.5 backdrop-blur-sm lg:hidden">
+            <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-tint/15 bg-indigo-night/70 light:bg-paper px-3.5 py-1.5 backdrop-blur-sm max-md:hidden lg:hidden">
               <span className="size-2 rounded-full" style={{ backgroundColor: glow }} aria-hidden />
               <span className="hud-label text-on-dark-soft">{name}</span>
             </p>
           ) : null}
 
-          <div className="on-dark rounded-[var(--radius-card)] border border-tint/[0.12] bg-paper/95 p-5 shadow-float backdrop-blur-xl min-[400px]:p-6 sm:p-8 lg:bg-paper/80 light:bg-paper">
+          <div className="on-dark rounded-[var(--radius-card)] border border-tint/[0.12] bg-paper/95 p-5 shadow-float phone:rounded-b-none phone:rounded-t-[1.75rem] phone:border-0 phone:pb-[max(1.5rem,env(safe-area-inset-bottom))] backdrop-blur-xl sm:p-8 lg:bg-paper/80 light:bg-paper">
             <h1 className="text-display-3 text-ink">{title}</h1>
             <p className="mt-2 text-[1.0625rem] leading-relaxed text-ink-soft">{subtitle}</p>
 

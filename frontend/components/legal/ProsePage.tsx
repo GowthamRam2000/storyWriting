@@ -54,7 +54,7 @@ export function ProsePage({
   return (
     <main className="flex-1">
       {/* Runs under the translucent navbar (-mt-16) like the other stages. */}
-      <header className="over-art on-dark film-grain -mt-16 overflow-hidden bg-indigo-night text-on-dark">
+      <header className="over-art on-dark film-grain -mt-16 phone:mt-0 overflow-hidden bg-indigo-night text-on-dark">
         <div className="absolute inset-0" aria-hidden>
           <Image
             src={image}

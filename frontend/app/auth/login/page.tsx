@@ -21,7 +21,7 @@ export default async function LoginPage(props: {
       title="Sign in"
       subtitle="For readers who ask the owl questions. Every story is open without signing in."
       empireId="vijayanagara-empire"
-      line="Four thousand years of stories, waiting where you left off."
+      line="Two and a half thousand years of stories, waiting where you left off."
       footer={
         <p>
           New here?{" "}

@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type RefObject } from "react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Bookmark, Play, RotateCcw } from "lucide-react";
@@ -305,6 +305,8 @@ export function PageView({
   onAsk,
   qaOpen,
   qaLauncherRef,
+  barsAway = false,
+  tools,
 }: ReaderViewProps & {
   page: Page;
   pageNumber: number;
@@ -316,6 +318,10 @@ export function PageView({
   onAsk: () => void;
   qaOpen: boolean;
   qaLauncherRef: RefObject<HTMLButtonElement | null>;
+  /** Phones: the bars have slid off to leave the page to the words. */
+  barsAway?: boolean;
+  /** Phones: buttons that live in the top bar elsewhere. */
+  tools?: { listen: ReactNode; settings: ReactNode };
 }) {
   const art = useArtFailure(page.imageUrl);
   const hasArt = Boolean(page.imageUrl && !art.failed);
@@ -392,7 +398,7 @@ export function PageView({
         >
           <div
             className={cn(
-              "mx-auto max-w-[68ch] px-5 pb-10 pt-5 sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16",
+              "mx-auto max-w-[68ch] px-5 pb-10 pt-5 phone:pb-28 phone:pt-[4.75rem] sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16",
               "[@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:pt-4",
               // The spread's text page runs to the screen edge; keep the right
               // margin clear for the floating Ask launcher.
@@ -438,6 +444,9 @@ export function PageView({
             "grid shrink-0 grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-center gap-2 border-t px-3 py-3 font-sans sm:gap-3 sm:px-6",
             "[@media(orientation:landscape)_and_(max-height:520px)]:py-1.5",
             CHROME.bar,
+            "phone:absolute phone:inset-x-0 phone:bottom-0 phone:pb-[max(0.75rem,env(safe-area-inset-bottom))] phone:transition-transform phone:duration-300 phone:ease-page",
+            tools && "phone:flex phone:justify-between phone:gap-1",
+            barsAway && "phone:translate-y-full phone:focus-within:translate-y-0",
             // Beats the sheet's navy ring (light themes), which would vanish on the dark bar.
             "[&_:focus-visible]:outline-gold-ink!",
           )}
@@ -458,6 +467,7 @@ export function PageView({
             <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{pageNumber === 1 ? "Title page" : "Previous"}</span>
           </button>
 
+          {tools?.listen}
           {showAsk ? (
             <button
               ref={qaLauncherRef}
@@ -484,13 +494,14 @@ export function PageView({
           ) : (
             <span aria-hidden />
           )}
+          {tools?.settings}
 
           <button
             type="button"
             onClick={onNext}
             className={cn(
               buttonVariants({ variant: "primary", size: "lg" }),
-              "h-12 justify-self-end px-4 sm:h-14 sm:px-7",
+              "h-12 justify-self-end px-4 max-[389px]:px-3 max-[389px]:[&_svg]:hidden sm:h-14 sm:px-7",
               "[@media(orientation:landscape)_and_(max-height:520px)]:h-11",
             )}
           >
@@ -532,6 +543,8 @@ export function FinishView({
       aria-labelledby="reader-finished"
     >
       <StageBackdrop src={src && !art.failed ? src : null} alt="" color={empireColor} push={false} onError={art.onError} />
+      {/* By day the painting has nothing over it, but on a phone the words stand where it is. */}
+      <div className="absolute inset-0 hidden bg-[linear-gradient(180deg,transparent_8%,color-mix(in_srgb,var(--color-indigo-night)_88%,transparent)_38%,var(--color-indigo-night)_55%)] light:phone:block" aria-hidden />
 
       <div className="relative z-10 flex h-full flex-col overflow-y-auto scrollbar-thin">
         <div className="m-auto flex w-full max-w-[52rem] flex-col items-center px-5 py-20 text-center [@media(max-height:520px)]:py-14">

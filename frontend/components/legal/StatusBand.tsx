@@ -26,7 +26,7 @@ export function StatusBand({
   return (
     <main
       className={cn(
-        "over-art on-dark film-grain -mt-16 flex min-h-[max(34rem,100svh)] flex-col justify-end overflow-hidden bg-indigo-night text-on-dark",
+        "over-art on-dark film-grain -mt-16 phone:mt-0 flex min-h-[max(34rem,100svh)] flex-col justify-end overflow-hidden bg-indigo-night text-on-dark",
         className,
       )}
     >

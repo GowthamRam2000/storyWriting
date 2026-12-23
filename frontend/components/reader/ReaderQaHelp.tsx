@@ -12,7 +12,7 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import toast from "react-hot-toast";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useDragControls } from "framer-motion";
 import { Send, Loader2, X, Trash2, Volume2, Mic, ChevronDown } from "lucide-react";
 import {
   api,
@@ -24,6 +24,9 @@ import {
 import { renderSafeMarkdown } from "@/lib/safe-markdown";
 import { getOwlStrings } from "@/components/reader/owlStrings";
 import { useOwlAccess } from "@/components/reader/useOwlAccess";
+import { useKeyboardBox } from "@/hooks/useKeyboardBox";
+import { usePhone } from "@/hooks/usePhone";
+import { FLICKED_AWAY, PULLED_AWAY } from "@/components/ui/Sheet";
 import { OwlGate } from "@/components/reader/OwlGate";
 import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
@@ -135,6 +138,9 @@ export function ReaderQaHelp({
 }: ReaderQaHelpProps) {
   const { user } = useAuthStore();
   const access = useOwlAccess(open);
+  const keyboard = useKeyboardBox(open && variant === "sheet");
+  const phone = usePhone() && variant === "sheet";
+  const drag = useDragControls();
   const unlockAchievement = useUiStore((s) => s.unlockAchievement);
   const chatHistory = useUiStore((s) => s.chatHistory);
   const setChatHistory = useUiStore((s) => s.setChatHistory);
@@ -224,7 +230,10 @@ export function ReaderQaHelp({
     if (!visible) return;
     const el = messagesRef.current;
     if (!el) return;
-    el.scrollTop = el.scrollHeight;
+    // The newest question goes to the top, so a long answer is read from its first line.
+    const asked = el.querySelectorAll<HTMLElement>("[data-asked]");
+    const latest = asked[asked.length - 1];
+    el.scrollTop = latest ? latest.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop - 12 : 0;
   }, [visible, messages, loading, streamText]);
 
   useEffect(() => {
@@ -489,7 +498,13 @@ export function ReaderQaHelp({
 
   const panelBody = (
     <>
-          <div className="flex shrink-0 items-center gap-3 border-b border-tint/10 bg-tint/[0.04] py-2 pl-3 pr-1.5">
+          <div
+            className={cn("relative flex shrink-0 items-center gap-3 border-b border-tint/10 bg-tint/[0.04] py-2 pl-3 pr-1.5", phone && "touch-none pt-5")}
+            onPointerDown={(e) => {
+              if (phone && !(e.target as HTMLElement).closest("button")) drag.start(e);
+            }}
+          >
+            {phone ? <span className="absolute left-1/2 top-2 h-1.5 w-11 -translate-x-1/2 rounded-full bg-tint/25" aria-hidden /> : null}
             <span className={cn("grid size-11 shrink-0 place-items-center rounded-full ring-2 ring-turmeric/60", CHROME.owlDisc)} aria-hidden>
               <StoryOwl
                 size={34}
@@ -532,7 +547,7 @@ export function ReaderQaHelp({
           </div>
 
           {access !== "ready" ? (
-            <OwlGate access={access} strings={strings} />
+            <OwlGate access={access} page={currentPageNumber} strings={strings} />
           ) : (
           <>
           <div
@@ -581,6 +596,7 @@ export function ReaderQaHelp({
                 return (
                   <div
                     key={`${message.role}-${index}`}
+                    data-asked={isUser || undefined}
                     className={cn("flex", isUser ? "justify-end" : "justify-start", grouped ? "pt-1" : "pt-3 first:pt-0")}
                   >
                     <div className={cn("flex max-w-[88%] flex-col gap-1", isUser ? "items-end" : "items-start")}>
@@ -693,7 +709,7 @@ export function ReaderQaHelp({
           </div>
 
           {followUps.length > 0 && !loading && messages[messages.length - 1]?.role === "assistant" && (
-            <div className="flex shrink-0 flex-wrap gap-2 px-3 pb-2 sm:px-4">
+            <div className={cn("flex shrink-0 gap-2 px-3 pb-2 sm:px-4", phone ? "scrollbar-none overflow-x-auto pt-2 *:shrink-0" : "flex-wrap")}>
               {followUps.map((chip) => (
                 <button key={chip} type="button" onClick={() => askQuestion(chip)} className={chipClass}>
                   {chip}
@@ -770,7 +786,7 @@ export function ReaderQaHelp({
                 {loading ? <Loader2 className="size-5 animate-spin" /> : <Send className="size-5" />}
               </button>
             </div>
-            <p className={cn("mt-2 text-sm leading-snug", q.soft)}>{strings.aiNotice}</p>
+            <p className={cn("mt-2 text-sm leading-snug", q.soft, keyboard && "hidden")}>{strings.aiNotice}</p>
           </form>
           </>
           )}
@@ -792,19 +808,28 @@ export function ReaderQaHelp({
           data-reader-qa="true"
           role="dialog"
           aria-label={strings.panelAriaLabel}
-          initial={variant === "window" ? { opacity: 0, scale: 0.94 } : { opacity: 0, y: 16 }}
+          initial={variant === "window" ? { opacity: 0, scale: 0.94 } : phone ? { y: "100%" } : { opacity: 0, y: 16 }}
           animate={variant === "window" ? { opacity: 1, scale: 1 } : { opacity: 1, y: 0 }}
-          exit={variant === "window" ? { opacity: 0, scale: 0.94 } : { opacity: 0, y: 12 }}
-          transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+          drag={phone ? "y" : false}
+          dragControls={drag}
+          dragListener={false}
+          dragConstraints={{ top: 0, bottom: 0 }}
+          dragElastic={{ top: 0, bottom: 0.9 }}
+          onDragEnd={(_, info) => {
+            if (info.offset.y > PULLED_AWAY || info.velocity.y > FLICKED_AWAY) closeChat();
+          }}
+          exit={variant === "window" ? { opacity: 0, scale: 0.94 } : phone ? { y: "100%" } : { opacity: 0, y: 12 }}
+          transition={{ duration: phone ? 0.34 : 0.18, ease: [0.22, 1, 0.36, 1] }}
           className={cn(
             "fixed z-[80] flex flex-col overflow-hidden border font-sans shadow-float",
             variant === "window"
               ? // Sits above the launcher bubble, which itself sits above the page's nav row,
                 // so Previous and Next stay reachable while the window is open.
                 "bottom-[13.25rem] right-6 h-[min(640px,calc(100dvh-3.5rem-14.25rem))] w-[min(24rem,calc(100vw-2rem))] origin-bottom-right rounded-[var(--radius-card)]"
-              : "inset-x-2 bottom-[calc(0.5rem+env(safe-area-inset-bottom))] h-[min(640px,calc(100dvh-4.5rem))] rounded-[var(--radius-pop)] sm:inset-x-auto sm:bottom-4 sm:right-4 sm:w-[26rem]",
+              : "inset-x-2 bottom-[calc(0.5rem+env(safe-area-inset-bottom))] h-[min(640px,calc(100dvh-4.5rem))] rounded-[var(--radius-pop)] sm:inset-x-auto sm:bottom-4 sm:right-4 sm:w-[26rem] phone:inset-x-0 phone:bottom-0 phone:h-[min(82dvh,44rem)] phone:w-auto phone:rounded-b-none phone:pb-[env(safe-area-inset-bottom)]",
             q.shell,
           )}
+          style={keyboard ? { top: keyboard.top + 8, bottom: "auto", height: keyboard.height - 8 } : undefined}
           onClick={(event) => event.stopPropagation()}
           onKeyDown={keyHandler}
         >

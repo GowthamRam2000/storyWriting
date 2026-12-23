@@ -2,7 +2,7 @@
 
 import { useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
-import { Bookmark, BookCheck, BookOpen, Hourglass, LogOut, Trophy, type LucideIcon } from "lucide-react";
+import { Bookmark, BookCheck, BookOpen, ChevronRight, Hourglass, LogOut, Trophy, type LucideIcon } from "lucide-react";
 import type { Story } from "@/types";
 import type { AchievementId } from "@/stores/uiStore";
 import { StoryCard } from "@/components/stories/StoryCard";
@@ -13,6 +13,7 @@ import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { World3D } from "@/components/world/World3D";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { empires } from "@/lib/empires";
+import { ThemeButton } from "@/components/layout/ThemeButton";
 import { cn } from "@/lib/utils";
 
 export type ProfileUser = {
@@ -88,7 +89,7 @@ export function ProfileView({
   return (
     <main className="pb-16 md:pb-24">
       {/* The same night map as the home page, lit only where this reader has finished a story. */}
-      <section className="on-dark relative -mt-16 h-[min(46rem,92svh)] overflow-hidden bg-indigo-night text-on-dark max-md:h-[36rem]">
+      <section className="on-dark relative -mt-16 phone:mt-0 h-[min(46rem,92svh)] overflow-hidden bg-indigo-night text-on-dark max-md:h-[36rem] phone:h-[26rem]">
         <World3D
           fires={fires}
           mood="#2A3278"
@@ -139,8 +140,8 @@ export function ProfileView({
         </div>
       </section>
 
-      <div className="page-shell px-4 sm:px-6">
-        <section aria-labelledby="stats-title" className="pt-2 md:pt-4 light:md:pt-10">
+      <div className="page-shell px-4 phone:flex phone:flex-col sm:px-6">
+        <section aria-labelledby="stats-title" className="phone:pt-10 pt-2 md:pt-4 light:md:pt-10">
           <h2 id="stats-title" className="sr-only">
             Your reading in numbers
           </h2>
@@ -157,7 +158,7 @@ export function ProfileView({
           </dl>
         </section>
 
-        <section aria-labelledby="continue-title" className="pt-14 md:pt-20">
+        <section aria-labelledby="continue-title" className="phone:-order-1 phone:pt-2 pt-14 md:pt-20">
           <h2 id="continue-title" className="text-display-3 text-ink">
             Continue reading
           </h2>
@@ -232,6 +233,10 @@ export function ProfileView({
               Settings
             </h2>
             <div className="mt-6 divide-y divide-tint/10 rounded-[var(--radius-card)] border border-tint/10 bg-paper">
+              <div className="hidden items-center justify-between gap-4 px-5 py-3 phone:flex">
+                <p className="text-[1.0625rem] font-semibold text-ink">Light theme</p>
+                <ThemeButton />
+              </div>
               <LargerTextSwitch checked={largerText} onChange={onLargerTextChange} />
               <div id="account" className="scroll-mt-24 px-5 py-5 sm:px-6">
                 <h3 className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">Account</h3>
@@ -266,6 +271,26 @@ export function ProfileView({
             </div>
           </section>
         </div>
+
+        {/* The footer's links, for phones, which have no footer. */}
+        <nav aria-label="About this site" className="hidden pt-12 phone:block">
+          <h2 className="text-display-3 text-ink">About this site</h2>
+          <ul className="mt-4 divide-y divide-tint/10 rounded-[var(--radius-card)] border border-tint/10 bg-paper">
+            {[
+              { href: "/about/", label: "How the stories are made" },
+              { href: "/disclaimer/", label: "Disclaimer" },
+              { href: "/terms/", label: "Terms" },
+              { href: "/privacy/", label: "Privacy" },
+            ].map(({ href, label }) => (
+              <li key={href}>
+                <Link href={href} className="flex min-h-14 items-center justify-between px-5 text-[1.0625rem] font-semibold text-ink">
+                  {label}
+                  <ChevronRight className="size-5 text-ink-soft" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
     </main>
   );

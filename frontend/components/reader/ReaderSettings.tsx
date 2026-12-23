@@ -104,11 +104,13 @@ export function ReaderSettings({
       transition={{ duration: 0.14 }}
       className={cn(
         "absolute right-2 top-full z-40 mt-2 max-h-[calc(100dvh-4.5rem)] w-[min(25rem,calc(100vw-1rem))] overflow-y-auto rounded-[var(--radius-pop)] font-sans scrollbar-thin focus:outline-none sm:right-4",
+        // On a phone it rises from the foot, and the page above it is the sample.
+        "phone:fixed phone:inset-x-0 phone:bottom-0 phone:top-auto phone:mt-0 phone:max-h-[62svh] phone:w-full phone:rounded-b-none phone:pb-[env(safe-area-inset-bottom)]",
         CHROME.panel,
       )}
     >
       {/* Stays in view while the controls scroll beneath it. */}
-      <div className={cn("sticky top-0 z-10 grid h-28 place-items-center overflow-hidden border-b border-tint/15 px-5 text-center [@media(max-height:520px)]:h-20", t.page, t.text)} aria-hidden>
+      <div className={cn("sticky top-0 z-10 grid h-28 place-items-center overflow-hidden border-b border-tint/15 px-5 text-center phone:hidden [@media(max-height:520px)]:h-20", t.page, t.text)} aria-hidden>
         <p className={cn(faceClass(prefs), FONT_SIZE_CLASS[prefs.fontSize], LINE_HEIGHT_CLASS[prefs.lineHeight])}>
           The river bent here, and the road bent with it.
         </p>

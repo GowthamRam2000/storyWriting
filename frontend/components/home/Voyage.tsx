@@ -28,10 +28,10 @@ const FIRST_LOOK_MS = 1300;
 /** The shortest time an empire stands in front during the opening. */
 const STEP_FORWARD_MS = 950;
 const SLOW_MAP_MS = 3500;
-/** How long the tour rests at a stop: time to look, then to read the words at an easy pace. */
-const restFor = (words: string) => Math.max(3000, 1000 + words.split(/\s+/).length * 180);
+/** The tour gives every empire the same two seconds, the way there included. */
+const STOP_MS = 2000;
 /** How long it takes to reach the next stop, `far` along the timeline. */
-const glideFor = (far: number) => (far > 0 ? Math.min(2200, Math.max(900, far * 10000)) : 400);
+const glideFor = (far: number) => (far > 0 ? Math.min(900, Math.max(600, far * 8000)) : 300);
 /** How long the camera falls before the picture opens over it. */
 const DIVE_LEAD_MS = 620;
 
@@ -166,7 +166,7 @@ export function Voyage({
   useEffect(() => {
     if (!playing) return;
     const stops = spans
-      .flatMap(({ empire, era }) => (era ? [{ id: empire.id, year: era.start, words: empire.description }] : []))
+      .flatMap(({ empire, era }) => (era ? [{ id: empire.id, year: era.start }] : []))
       .sort((a, b) => a.year - b.year);
     const { year: now } = useVoyageStore.getState();
     // Paused at a stop, it takes that one up again; moved elsewhere, it goes on from there.
@@ -184,10 +184,11 @@ export function Voyage({
       }
       const from = trackOf(useVoyageStore.getState().year);
       const far = trackOf(stop.year) - from;
+      const glide = glideFor(Math.abs(far));
       const arrive = () => {
         reached.current = at;
         setYear(stop.year);
-        const ms = restFor(stop.words ?? "");
+        const ms = STOP_MS - glide;
         setRestMs(ms);
         rest = setTimeout(() => {
           setRestMs(0);
@@ -196,7 +197,6 @@ export function Voyage({
         }, ms);
       };
       select(stop.id);
-      const glide = glideFor(Math.abs(far));
       let begun = 0;
       const step = (time: number) => {
         begun ||= time;
@@ -350,7 +350,7 @@ export function Voyage({
     <>
       <section
         aria-labelledby="voyage-title"
-        className="on-dark relative -mt-16 flex min-h-[calc(100svh-2.75rem)] flex-col max-lg:portrait:min-h-[max(calc(100svh-2.75rem),42rem)] lg:min-h-svh overflow-hidden bg-indigo-night text-on-dark"
+        className="on-dark relative -mt-16 phone:mt-0 flex min-h-[calc(100svh-2.75rem)] flex-col max-lg:portrait:min-h-[max(calc(100svh-2.75rem),42rem)] phone:min-h-[max(calc(100svh-var(--dock)),38rem)] lg:min-h-svh overflow-hidden bg-indigo-night text-on-dark"
       >
         {waiting ? null : <World3D
           fires={empires.map((e) => ({ id: e.id, color: e.color, power: ruling.includes(e) ? 1 : 0 }))}
@@ -470,7 +470,7 @@ export function Voyage({
             diveId && "opacity-0",
           )}
         >
-          <div ref={words} className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:-mx-4 light:max-lg:max-w-none light:max-lg:rounded-t-[1.5rem] light:max-lg:border-t light:max-lg:border-line light:max-lg:bg-limewash light:max-lg:px-4 light:max-lg:pt-5 light:sm:max-lg:-mx-6 light:sm:max-lg:px-6">
+          <div ref={words} className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:portrait:-mx-4 light:max-lg:portrait:max-w-none light:max-lg:portrait:rounded-t-[1.5rem] light:max-lg:portrait:border-t light:max-lg:portrait:border-line light:max-lg:portrait:bg-limewash light:max-lg:portrait:px-4 light:max-lg:portrait:pt-5 light:sm:max-lg:portrait:-mx-6 light:sm:max-lg:portrait:px-6">
             <h1 id="voyage-title" className="font-display">
               <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">Who ruled in</span>
               <span className="font-title mt-1 flex items-baseline gap-[0.12em] text-[min(clamp(4.5rem,2rem+9vw,13rem),21svh)] lg:short:text-[16svh] leading-[0.86] tabular-nums tracking-[-0.02em]">
@@ -478,9 +478,12 @@ export function Voyage({
                 <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}?</span>
               </span>
             </h1>
-            <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain)}>
-              Stories from India&apos;s past. Pick a year to begin.
-            </p>
+            {/* From the paintings the reader knows what this is, and the map needs the room. */}
+            {onTimeline ? null : (
+              <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain)}>
+                Stories from India&apos;s past. Pick a year to begin.
+              </p>
+            )}
 
             <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden", playing && "lg:flex-nowrap lg:overflow-x-auto")} aria-label="Empires ruling in this year">
               {ruling.map((empire) => {

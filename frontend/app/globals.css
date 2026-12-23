@@ -4,6 +4,8 @@
 @custom-variant light (&:is([data-theme="light"] *));
 /* Laptop screens, where the timeline must still clear the bottom edge. */
 @custom-variant short (@media (max-height: 54rem));
+/* A phone held upright has its own layouts. usePhone.ts holds the same rule. */
+@custom-variant phone (@media (max-width: 47.99rem) and (orientation: portrait));
 
 @theme inline {
   /* Named so they sort after 2xl; arbitrary min-[…] variants lose to xl:/2xl: in v4. */
@@ -317,6 +319,7 @@ body.kids-mode .text-xs {
 /* Home on a phone (TimeStream): paintings, then the year in the sky, then the
    same buildings again in front of it, all driven by --away (stops from here)
    and --wash (how much of a painting has risen). */
+:root { --dock: 0px; }
 .stream-stage { position: absolute; inset: 0; z-index: 0; isolation: isolate; overflow: hidden; container-type: size; transition: --words 500ms var(--ease-page); }
 .stream-stage > * { --year: min(42cqw, 21cqh); --year-top: calc(4.4rem + var(--year) * 0.2); --year-foot: calc(var(--year-top) + var(--year) * 0.82); }
 .stream-stop {
@@ -337,8 +340,7 @@ body.kids-mode .text-xs {
 .stream-front {
   /* Never over the top of the year, however tall the building. */
   mask-image: var(--front), linear-gradient(transparent calc(9cqh + var(--year-foot) - var(--year) * 0.3), #000 calc(9cqh + var(--year-foot) - var(--year) * 0.12));
-  mask-mode: luminance, alpha;
-  mask-size: 200% 100%, 100% 100%;
+  mask-size: 100% 100%;
   mask-position: 0 0;
   mask-repeat: no-repeat;
   mask-composite: intersect;
@@ -361,12 +363,23 @@ body.kids-mode .text-xs {
   z-index: 200;
   background: linear-gradient(to top, var(--color-indigo-night) 2rem, color-mix(in srgb, var(--color-indigo-night) 90%, transparent) calc(var(--words) * 0.6), color-mix(in srgb, var(--color-indigo-night) 78%, transparent) var(--words), transparent calc(var(--words) + 20cqh));
 }
+/* A story's painting on the phone deck, melting into the floor under its words. */
+.deck-art {
+  height: min(80%, 133vw);
+  backface-visibility: hidden;
+  mask-image: linear-gradient(#000 46%, transparent 94%);
+}
+/* The 3D stage (TimeFlight) covers the plain one, which keeps its pictures loaded underneath. */
+.stream-flight { position: absolute; inset: 0; z-index: 190; opacity: 0; transition: opacity 260ms; }
+.stream[data-flying] .stream-flight { opacity: 1; }
+.stream[data-flying] .stream-ground { opacity: calc(1 - var(--gone, 0) * 0.85); }
+.stream[data-diving] :is(.stream-words, .stream-rail, ol a, ol button, .stream-hint, .stream-ground) { opacity: 0; transition-duration: 300ms; }
 .stream-words, .stream-hint { transition: opacity 500ms var(--ease-page), translate 700ms var(--ease-page); }
 .stream-hint { animation: stream-nudge 2.2s var(--ease-page) 1s 2; }
 @keyframes stream-nudge { 50% { transform: translateY(-0.5rem); } }
-.stream[data-end] .stream-rail { opacity: 0; visibility: hidden; }
 @media (max-width: 47.99rem) and (orientation: portrait) {
-  body:has(.stream) footer:not(.stream *) { display: none; }
+  :root:has(.phone-dock) { --dock: calc(3.875rem + env(safe-area-inset-bottom)); }
+  body { padding-bottom: var(--dock); }
 }
 /* While the years fall away on a first visit, only they are on stage. */
 .stream[data-falling] :is(.stream-words, .stream-rail, ol a, ol button, .stream-hint) { opacity: 0; }

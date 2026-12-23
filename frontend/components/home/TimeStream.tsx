@@ -7,21 +7,26 @@ import { useRouter } from "next/navigation";
 import { ChevronUp, Pause, Play } from "lucide-react";
 import type { LiveEmpire } from "@/hooks/useLiveEmpires";
 import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
-import Footer from "@/components/layout/Footer";
+import { BrandMark } from "@/components/brand/BrandMark";
 import { ResumeLink } from "@/components/home/ResumeLink";
+import { TimeFlight } from "@/components/home/TimeFlight";
 import { shortName } from "@/components/home/Voyage";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { MapGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
-import { formatYear, parseEra } from "@/lib/empires";
+import { eraBand, formatYear, parseEra } from "@/lib/empires";
 import { PAINTING_FOCUS, SEATS, emblemInk } from "@/lib/geo";
 import { prefetchEmpireDetail } from "@/lib/api";
+import { useThemeStore } from "@/stores/themeStore";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
 import { FIRST_YEAR, hasSeenOpening, rememberOpening, useVoyageStore } from "@/stores/voyageStore";
 import { cn } from "@/lib/utils";
 
-/** Long enough to look at a painting and read its two lines. */
-const REST_MS = 4200;
+/** The tour gives every empire two seconds, the flight there included. */
+const STOP_MS = 2000;
+const FLIGHT_MS = 1000;
+/** The camera goes into the painting before its page opens over it. */
+const DIVE_LEAD_MS = 420;
 /** The first visit falls back through time to the oldest city. */
 const FALL_MS = 3200;
 
@@ -77,8 +82,26 @@ export function TimeStream({
   /** The rail is under a thumb. */
   const [held, setHeld] = useState(false);
   const [falling, setFalling] = useState(false);
+  /** The 3D stage is drawing; the plain one under it rests. */
+  const [flying, setFlying] = useState(false);
+  const [diving, setDiving] = useState(false);
+  const place = useRef(0);
+  const yearNow = useRef(FIRST_YEAR);
+  const light = useThemeStore((s) => s.theme === "light");
+  const flights = useMemo(
+    () => stops.map(({ empire, era }) => ({
+      id: empire.id,
+      image: empire.imageUrl!,
+      focus: PAINTING_FOCUS[empire.id] ?? 0.5,
+      color: empire.color ?? "#FFB627",
+      year: era.start,
+      band: eraBand(empire.timePeriod) ?? ("medieval" as const),
+    })),
+    [stops],
+  );
 
   const showYear = useCallback((year: number) => {
+    yearNow.current = year;
     if (digits.current) digits.current.textContent = String(Math.max(1, Math.abs(Math.round(year))));
     if (age.current) age.current.textContent = year < 0 ? "BCE" : "CE";
   }, []);
@@ -89,8 +112,7 @@ export function TimeStream({
     if (!el || !stage.current || !el.clientHeight) return;
     const down = el.scrollTop / el.clientHeight;
     const at = Math.min(stops.length - 1, Math.max(0, down));
-    // Past the last painting is the foot of the page, which wants no controls over it.
-    stage.current.parentElement?.toggleAttribute("data-end", down > stops.length - 0.8);
+    place.current = at;
     const from = Math.floor(at);
     const part = at - from;
     stage.current.querySelectorAll<HTMLElement>("[data-stop]").forEach((layer) => {
@@ -104,6 +126,9 @@ export function TimeStream({
     el.querySelectorAll<HTMLElement>(":scope > ol > li").forEach((li, i) => {
       li.style.opacity = String(Math.max(0, 1 - Math.abs(i - down) * 4));
     });
+    // The ground thins while a gate goes by; the words are already gone.
+    const mid = Math.abs(at - Math.round(at));
+    stage.current.style.setProperty("--gone", String(Math.min(1, Math.max(0, (mid - 0.24) / 0.16))));
     const a = stops[from].era.start;
     const b = stops[Math.min(stops.length - 1, from + 1)].era.start;
     showYear(a + (b - a) * part * part * (3 - 2 * part));
@@ -208,27 +233,63 @@ export function TimeStream({
     setYear(here.era.start + Math.min(25, (here.era.end - here.era.start) / 4));
   }, [active, here?.empire.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // The tour moves the list itself: browsers scroll too fast for a gate to be seen going by.
   useEffect(() => {
-    if (!playing) return;
-    const timer = setTimeout(() => {
-      if (index >= stops.length - 1) setPlaying(false);
-      else goTo(index + 1, true);
-    }, REST_MS);
-    return () => clearTimeout(timer);
-  }, [playing, index, stops.length, goTo]);
-  const togglePlay = () => {
-    if (!playing) goTo(index >= stops.length - 1 ? 0 : index + 1, true);
-    setPlaying((v) => !v);
-  };
+    const el = scroller.current;
+    if (!playing || !el) return;
+    let raf = 0;
+    let to = Math.round(place.current) + 1;
+    if (to >= stops.length) {
+      el.scrollTo({ top: 0, behavior: "instant" });
+      to = 1;
+    }
+    let from = to - 1;
+    let begun = 0;
+    // Snapping would pull each step of the flight back to where it began.
+    el.style.scrollSnapType = "none";
+    const step = (now: number) => {
+      raf = requestAnimationFrame(step);
+      begun ||= now;
+      const x = Math.min(1, (now - begun) / FLIGHT_MS);
+      if (from !== to) {
+        el.scrollTop = (from + (to - from) * (x < 0.5 ? 2 * x * x : 1 - 2 * (1 - x) ** 2)) * el.clientHeight;
+        if (x === 1) from = to;
+      }
+      if (now - begun < STOP_MS) return;
+      if (to >= stops.length - 1) return setPlaying(false);
+      begun += STOP_MS;
+      to++;
+    };
+    raf = requestAnimationFrame(step);
+    return () => {
+      cancelAnimationFrame(raf);
+      el.style.scrollSnapType = "";
+    };
+  }, [playing, stops.length]);
+  const togglePlay = () => setPlaying((v) => !v);
 
+  // Back from the page that was entered, the painting is where it was.
+  const leaving = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => {
+    if (leaving.current) clearTimeout(leaving.current);
+  }, []);
   const enter = (empire: LiveEmpire, event: React.MouseEvent) => {
     prefetchEmpireDetail(empire.id);
     if (!shouldTravel(event) || !empire.imageUrl) return;
     event.preventDefault();
+    if (diving) return;
+    const image = empire.imageUrl;
     const box = event.currentTarget.getBoundingClientRect();
     const href = `/empires/${empire.id}/`;
     router.prefetch(href);
-    depart({ href, image: empire.imageUrl, origin: { kind: "point", x: box.left + box.width / 2, y: box.top + box.height / 2 } });
+    if (!flying) {
+      depart({ href, image, origin: { kind: "point", x: box.left + box.width / 2, y: box.top + box.height / 2 } });
+      return;
+    }
+    setDiving(true);
+    leaving.current = setTimeout(() => {
+      depart({ href, image, origin: { kind: "point", x: window.innerWidth / 2, y: window.innerHeight * 0.44 } });
+    }, DIVE_LEAD_MS);
   };
 
   // The rail: a thumb slides along the empires, evenly spaced however long they lasted.
@@ -256,7 +317,9 @@ export function TimeStream({
     <section
       aria-labelledby="stream-title"
       data-falling={falling || undefined}
-      className="stream on-dark relative isolate -mt-16 h-svh min-h-[34rem] overflow-hidden bg-indigo-night text-on-dark"
+      data-flying={flying || undefined}
+      data-diving={diving || undefined}
+      className="stream on-dark relative isolate -mt-16 phone:mt-0 h-[calc(100svh-var(--dock))] min-h-[32rem] overflow-hidden bg-indigo-night text-on-dark"
     >
       <h1 id="stream-title" className="sr-only">Stories from India&apos;s past, in the order of time</h1>
 
@@ -278,24 +341,27 @@ export function TimeStream({
         {stops.map(({ empire }, i) =>
           Math.abs(i - index) > 1 ? null : (
             <div key={empire.id} data-stop={i} className="stream-stop" style={{ "--focus": PAINTING_FOCUS[empire.id] ?? 0.5, "--away": i, "--wash": i ? 0 : 1, zIndex: 100 + i, visibility: i ? "hidden" : undefined } as React.CSSProperties}>
-              <div className="stream-art stream-front" style={{ "--front": `url(${empire.imageUrl!.replace(/\.jpg$/, "-front.webp")})` } as React.CSSProperties}>
+              <div className="stream-art stream-front" style={{ "--front": `url(${empire.imageUrl!.replace(/\.jpg$/, "-cut.webp")})` } as React.CSSProperties}>
                 <Painting empire={empire} eager={i < index + 2} />
               </div>
             </div>
           ),
         )}
+        {active && !reduceMotion ? (
+          <TimeFlight stops={flights} place={place} fallingYear={yearNow} falling={falling} diving={diving} light={light} onLive={setFlying} />
+        ) : null}
         <div className="stream-ground" />
       </div>
 
       <div
         ref={scroller}
-        className="scrollbar-none absolute inset-0 z-10 snap-y snap-mandatory overflow-y-auto"
+        className="scrollbar-none absolute inset-0 z-10 touch-pan-y snap-y snap-mandatory overflow-y-auto"
         onPointerDown={() => setPlaying(false)}
         onWheel={() => setPlaying(false)}
       >
         <ol>
           {stops.map(({ empire, era }, i) => (
-            <li key={empire.id} className="flex h-svh min-h-[34rem] snap-start snap-always flex-col justify-end px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] pr-16" data-here={i === index || undefined}>
+            <li key={empire.id} className="flex h-[calc(100svh-var(--dock))] min-h-[32rem] snap-start snap-always flex-col justify-end px-5 pb-5 pr-16" data-here={i === index || undefined}>
               <div className="stream-words">
                 <p className="flex items-center gap-2 text-[1rem] font-semibold">
                   <span style={{ color: emblemInk(empire.color) }}>
@@ -338,11 +404,14 @@ export function TimeStream({
             </li>
           ))}
         </ol>
-        {/* One thing scrolls here, so the page's own footer gives way to this one. */}
-        <div className="snap-end"><Footer /></div>
       </div>
 
-      <div className="stream-rail absolute bottom-[max(1.5rem,env(safe-area-inset-bottom))] right-0 z-20 flex w-14 flex-col items-center gap-3">
+      <p className="over-art pointer-events-none absolute left-5 top-4 z-20 flex items-center gap-2.5 font-display text-[1.125rem] font-bold leading-none text-on-dark">
+        <BrandMark className="size-8" />
+        Indian Empires
+      </p>
+
+      <div className="stream-rail absolute bottom-5 right-0 z-20 flex w-14 flex-col items-center gap-3">
         <div
           ref={rail}
           role="slider"

@@ -33,6 +33,7 @@ import { useThemeStore } from "@/stores/themeStore";
 import { ReadingGuide } from "@/components/reader/ReadingGuide";
 import { useReadAloud } from "@/hooks/useReadAloud";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
+import { usePhone } from "@/hooks/usePhone";
 import { useTravelStore } from "@/stores/travelStore";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { buttonVariants } from "@/components/ui/button";
@@ -47,6 +48,8 @@ interface BookReaderProps {
   /** 0-based page to open on. */
   initialPage?: number;
   initialView?: ReaderView;
+  /** Open the questions straight away: the reader has just signed in to ask one. */
+  initialAsk?: boolean;
   /**
    * Page-aware Ask starters for a 1-based page. Defaults to the reader-qa
    * starters endpoint; injectable so previews and tests can run without auth.
@@ -95,6 +98,7 @@ export default function BookReader({
   story,
   initialPage = 0,
   initialView = "title",
+  initialAsk = false,
   fetchStarters = fetchStartersFromApi,
 }: BookReaderProps) {
   const pages = useMemo(() => story.pages || [], [story.pages]);
@@ -104,14 +108,14 @@ export default function BookReader({
   const [direction, setDirection] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const [qaOpen, setQaOpen] = useState(false);
+  const [qaOpen, setQaOpen] = useState(initialAsk);
   const deviceReducesMotion = useReducedMotion() ?? false;
   const containerRef = useRef<HTMLDivElement>(null);
   const settingsButtonRef = useRef<HTMLButtonElement>(null);
   const qaLauncherRef = useRef<HTMLButtonElement>(null);
   const wasQaOpen = useRef(false);
   // Starters are fetched only once the reader has opened Ask this session.
-  const [qaUsed, setQaUsed] = useState(false);
+  const [qaUsed, setQaUsed] = useState(initialAsk);
   const [starterCache, setStarterCache] = useState<Record<string, string[]>>({});
   const startersInFlight = useRef(new Set<string>());
   const [selectionChip, setSelectionChip] = useState<SelectionChip | null>(null);
@@ -148,6 +152,7 @@ export default function BookReader({
   // Swipe only on touch screens, so desktop readers can still select text.
   const coarsePointer = useMediaQuery("(pointer: coarse)");
   const desktop = useMediaQuery(DESKTOP_QUERY);
+  const phone = usePhone();
   const roomy = useMediaQuery(BOOK_QUERY);
   const asBook = roomy && layout === "book";
   const bookRef = useRef<BookHandle>(null);
@@ -420,6 +425,43 @@ export default function BookReader({
     else if (info.offset.x > SWIPE_THRESHOLD) handPrev();
   };
 
+  // On a phone the bars get out of the way of the words: down the page they
+  // leave, and a scroll back up, a tap or the end of the page returns them.
+  const [barsAway, setBarsAway] = useState(false);
+  useEffect(() => {
+    const box = containerRef.current;
+    if (!phone || !box) return;
+    let last = 0;
+    const onScroll = (e: Event) => {
+      const el = e.target as HTMLElement;
+      if (!el.matches?.("[data-prose-view]")) return;
+      const y = el.scrollTop;
+      const atEdge = y < 48 || el.scrollHeight - y - el.clientHeight < 96;
+      if (atEdge) setBarsAway(false);
+      else if (Math.abs(y - last) < 8) return;
+      else setBarsAway(y > last);
+      last = y;
+    };
+    const onTap = (e: MouseEvent) => {
+      const el = e.target as HTMLElement;
+      if (!el.closest("[data-prose-view]") || el.closest("a, button") || window.getSelection()?.toString()) return;
+      setBarsAway((away) => !away);
+    };
+    box.addEventListener("scroll", onScroll, true);
+    box.addEventListener("click", onTap);
+    return () => {
+      box.removeEventListener("scroll", onScroll, true);
+      box.removeEventListener("click", onTap);
+    };
+  }, [phone]);
+  // A new page starts with its bars showing.
+  const [barsPage, setBarsPage] = useState(currentPage);
+  if (barsPage !== currentPage) {
+    setBarsPage(currentPage);
+    setBarsAway(false);
+  }
+  const away = phone && barsAway && !settingsOpen && !qaOpen;
+
   const closeSettings = useCallback(() => setSettingsOpen(false), []);
 
   // Which kind of change the next transition is: a page turn slides, a move
@@ -484,6 +526,55 @@ export default function BookReader({
     empireArt: empire?.imageUrl,
   };
 
+  // On a phone these two move from the top bar to the thumb's end of the screen.
+  const dockTools = phone && view === "reading";
+  const listenButton = aloud.supported && view === "reading" ? (
+    <button
+      type="button"
+      onClick={aloud.toggle}
+      aria-pressed={isAloud}
+      aria-label="Read aloud"
+      title={isAloud ? "Stop reading aloud" : "Read this page aloud"}
+      className={cn(iconButton, "sm:w-auto sm:gap-2 sm:px-3", isAloud && "bg-turmeric text-on-gold hover:bg-[#FFC85C]")}
+    >
+      {isAloud ? <Square aria-hidden className="fill-current" /> : <ListenGlyph />}
+      <span className="hidden text-[0.95rem] font-semibold sm:inline" aria-hidden>
+        {isAloud ? "Stop" : "Listen"}
+      </span>
+    </button>
+  ) : null;
+  const settingsButton = (
+    <button
+      ref={settingsButtonRef}
+      type="button"
+      onClick={() => setSettingsOpen((v) => !v)}
+      className={cn(iconButton, settingsOpen && "bg-tint/10")}
+      aria-label="Reading settings"
+      aria-haspopup="dialog"
+      aria-expanded={settingsOpen}
+    >
+      <TextGlyph />
+    </button>
+  );
+  const settingsPanel = (
+    <AnimatePresence>
+      {settingsOpen && (
+        <ReaderSettings
+          theme={theme}
+          setTheme={setTheme}
+          prefs={prefs}
+          aids={{ guide, still, voiceRate }}
+          setPrefs={setPrefs}
+          hasVoice={aloud.supported}
+          layout={roomy ? layout : undefined}
+          setLayout={setLayout}
+          onClose={closeSettings}
+          triggerRef={settingsButtonRef}
+        />
+      )}
+    </AnimatePresence>
+  );
+
   return (
     <MotionConfig reducedMotion={still ? "always" : "user"}>
       <div
@@ -500,7 +591,12 @@ export default function BookReader({
               ? "on-dark absolute inset-x-0 top-0 bg-[linear-gradient(180deg,rgb(var(--shade)/0.8),rgb(var(--shade)/0.35)_70%,transparent)] text-ink light:border-b light:border-line light:bg-indigo-night light:bg-none"
               : asBook
                 ? "on-dark relative"
-                : cn("relative border-b", CHROME.bar),
+                : cn(
+                    "relative border-b transition-transform duration-300 ease-page phone:absolute phone:inset-x-0 phone:top-0",
+                    // What is left showing is the gold line of how far along the reader is.
+                    away && "phone:-translate-y-[calc(100%-2px)] phone:focus-within:translate-y-0",
+                    CHROME.bar,
+                  ),
           )}
         >
           <div className="flex h-14 items-center gap-1 px-1.5 sm:gap-2 sm:px-3 [@media(orientation:landscape)_and_(max-height:520px)]:h-12">
@@ -532,7 +628,7 @@ export default function BookReader({
                 ) : view === "finished" ? (
                   "The end"
                 ) : (
-                  `${pad(totalPages)} pages`
+                  `${totalPages} pages`
                 )}
               </p>
               <p className="sr-only" aria-live="polite">
@@ -549,35 +645,11 @@ export default function BookReader({
             >
               AI fiction
             </Link>
-            {aloud.supported && view === "reading" ? (
-              <button
-                type="button"
-                onClick={aloud.toggle}
-                aria-pressed={isAloud}
-                aria-label="Read aloud"
-                title={isAloud ? "Stop reading aloud" : "Read this page aloud"}
-                className={cn(iconButton, "sm:w-auto sm:gap-2 sm:px-3", isAloud && "bg-turmeric text-on-gold hover:bg-[#FFC85C]")}
-              >
-                {isAloud ? <Square aria-hidden className="fill-current" /> : <ListenGlyph />}
-                <span className="hidden text-[0.95rem] font-semibold sm:inline" aria-hidden>
-                  {isAloud ? "Stop" : "Listen"}
-                </span>
-              </button>
-            ) : null}
+            {dockTools ? null : listenButton}
             <span className="hidden sm:contents">
               <ThemeButton />
             </span>
-            <button
-              ref={settingsButtonRef}
-              type="button"
-              onClick={() => setSettingsOpen((v) => !v)}
-              className={cn(iconButton, settingsOpen && "bg-tint/10")}
-              aria-label="Reading settings"
-              aria-haspopup="dialog"
-              aria-expanded={settingsOpen}
-            >
-              <TextGlyph />
-            </button>
+            {dockTools ? null : settingsButton}
             <button
               type="button"
               onClick={() => toggleBookmark(storyId, currentPage)}
@@ -614,23 +686,9 @@ export default function BookReader({
             />
           </div>
 
-          <AnimatePresence>
-            {settingsOpen && (
-              <ReaderSettings
-                theme={theme}
-                setTheme={setTheme}
-                prefs={prefs}
-                aids={{ guide, still, voiceRate }}
-                setPrefs={setPrefs}
-                hasVoice={aloud.supported}
-                layout={roomy ? layout : undefined}
-                setLayout={setLayout}
-                onClose={closeSettings}
-                triggerRef={settingsButtonRef}
-              />
-            )}
-          </AnimatePresence>
+          {phone ? null : settingsPanel}
         </header>
+        {phone ? settingsPanel : null}
 
         <div className="flex min-h-0 flex-1">
           <div
@@ -753,6 +811,8 @@ export default function BookReader({
                     totalPages={totalPages}
                     onPrev={handPrev}
                     onNext={handNext}
+                    barsAway={away}
+                    tools={dockTools ? { listen: listenButton, settings: settingsButton } : undefined}
                     showAsk={!desktop}
                     onAsk={openQa}
                     qaOpen={qaOpen}

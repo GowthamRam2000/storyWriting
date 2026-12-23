@@ -69,7 +69,7 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        "on-dark sticky top-0 z-50 w-full text-on-dark light:border-b light:border-line light:bg-paper light:bg-none light:backdrop-blur-none",
+        "phone:hidden on-dark sticky top-0 z-50 w-full text-on-dark light:border-b light:border-line light:bg-paper light:bg-none light:backdrop-blur-none",
         // Over the map the bar disappears; everywhere else it is glass.
         pathname === "/" && !menuOpen ? "bg-gradient-to-b from-indigo-night/80 to-transparent" : "border-b border-tint/[0.06] bg-indigo-night/70 backdrop-blur-xl",
       )}

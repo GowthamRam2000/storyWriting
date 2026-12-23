@@ -21,7 +21,7 @@ const LINK_GROUPS = [
 
 export default function Footer() {
   return (
-    <footer className="on-dark w-full border-t border-line bg-indigo-night text-on-dark">
+    <footer className="phone:hidden on-dark w-full border-t border-line bg-indigo-night text-on-dark">
       <div className="page-shell px-4 py-12 sm:px-6 md:py-16">
         <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div className="max-w-sm">

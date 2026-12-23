@@ -9,13 +9,18 @@ import { WEATHER, emblemInk } from "@/lib/geo";
 import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
 
+/** When and where, in one line. */
+export function empireFacts(empire: Empire, capital?: string) {
+  return [empire.timePeriod, empire.region, capital && `ruled from ${capital}`].filter(Boolean).join(", ");
+}
+
 /**
  * An empire's own screen: its painting is the room, its name is over the door,
  * and `children` (the stories) stand on the floor. The map sentence that
  * brought the reader here is not repeated; this adds what the map did not say.
  */
 export function EmpireHero({ empire, capital, children }: { empire: Empire; capital?: string; children: ReactNode }) {
-  const facts = [empire.timePeriod, empire.region, capital && `ruled from ${capital}`].filter(Boolean).join(", ");
+  const facts = empireFacts(empire, capital);
   return (
     <section
       aria-labelledby="empire-title"

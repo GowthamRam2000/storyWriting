@@ -2,7 +2,7 @@
 
 import { useParams, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, RefreshCw } from "lucide-react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
 import BookReader from "@/components/reader/BookReader";
@@ -56,7 +56,7 @@ function ReaderStage({
               href={backHref}
               className={cn(
                 buttonVariants({ variant: "outline-dark", size: "md" }),
-                "max-w-full gap-2 rounded-full border-tint/15 bg-indigo-night/45 px-4 backdrop-blur-sm [&_svg]:size-5",
+                "max-w-full gap-2 rounded-full border-tint/15 bg-indigo-night/85 px-4 light:bg-paper [&_svg]:size-5",
               )}
             >
               <ArrowLeft aria-hidden />
@@ -90,7 +90,8 @@ function StoryReader() {
   const params = useParams<{ empireId: string; storyId: string }>();
   const { empireId, storyId } = params;
   // ?page=N (1-based) opens straight at that page, e.g. from a bookmark.
-  const requestedPage = Number(useSearchParams().get("page"));
+  const search = useSearchParams();
+  const requestedPage = Number(search.get("page"));
   const startPage = Number.isInteger(requestedPage) && requestedPage > 0 ? requestedPage : null;
   const empire = empires.find((e) => e.id === empireId);
   const empireName = empire?.name || "empire";
@@ -102,6 +103,7 @@ function StoryReader() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [phraseIndex, setPhraseIndex] = useState(0);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (!storyId) return;
@@ -122,12 +124,15 @@ function StoryReader() {
     const fetchStory = async () => {
       try {
         setLoading(true);
+        setError("");
         const data = await api.getStory(storyId);
         if (cancelled) return;
         setStory(data);
         recordStoryOpened(storyId);
       } catch (err) {
         if (cancelled) return;
+        // The library answered, and has no such story: trying again would not help.
+        if (err instanceof Error && err.message === "Story not found") return;
         setError("The story didn't load. Check your connection and try again in a moment.");
         console.error(err);
       } finally {
@@ -141,7 +146,7 @@ function StoryReader() {
       cancelled = true;
       done(key);
     };
-  }, [storyId, recordStoryOpened, start, done]);
+  }, [storyId, attempt, recordStoryOpened, start, done]);
 
   useEffect(() => {
     if (!loading) return;
@@ -170,10 +175,18 @@ function StoryReader() {
         <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-ink-soft">
           {error || "This story isn't in the library any more. Pick another one from the shelf."}
         </p>
-        <Link href={backHref} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-7")}>
-          <ArrowLeft aria-hidden />
-          {empire ? `Back to the ${empireName}` : "Browse all empires"}
-        </Link>
+        <div className="mt-7 flex flex-wrap gap-3">
+          {error ? (
+            <button type="button" onClick={() => setAttempt((n) => n + 1)} className={buttonVariants({ variant: "primary", size: "lg" })}>
+              <RefreshCw aria-hidden />
+              Try again
+            </button>
+          ) : null}
+          <Link href={backHref} className={buttonVariants({ variant: error ? "outline-dark" : "primary", size: "lg" })}>
+            <ArrowLeft aria-hidden />
+            {empire ? `Back to the ${empireName}` : "Browse all empires"}
+          </Link>
+        </div>
       </ReaderStage>
     );
   }
@@ -186,6 +199,7 @@ function StoryReader() {
         story={story}
         initialPage={startPage ? startPage - 1 : 0}
         initialView={startPage ? "reading" : "title"}
+        initialAsk={startPage !== null && search.get("ask") === "1"}
       />
     </main>
   );

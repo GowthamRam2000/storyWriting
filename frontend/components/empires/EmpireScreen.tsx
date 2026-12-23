@@ -13,7 +13,9 @@ import { useNavigationProgress } from "@/components/ui/NavigationProgress";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { LeafLoader } from "@/components/ui/LeafLoader";
 import { StoryArc } from "@/components/stories/StoryArc";
-import { EmpireHero } from "@/components/empires/EmpireHero";
+import { StoryDeck } from "@/components/stories/StoryDeck";
+import { usePhone } from "@/hooks/usePhone";
+import { EmpireHero, empireFacts } from "@/components/empires/EmpireHero";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
 
 export function EmpireScreen({ empire }: { empire: Empire }) {
@@ -27,6 +29,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
   const [details, setDetails] = useState<{ overview?: string; capital?: string }>({});
   // Null until the reader moves the arc; until then it rests on the story to read next.
   const [picked, setPicked] = useState<number | null>(null);
+  const phone = usePhone();
   const depart = useTravelStore((s) => s.depart);
   const arrive = useTravelStore((s) => s.arrive);
   const start = useNavigationProgress((s) => s.start);
@@ -142,28 +145,49 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
     depart({ href: actionOf(story).href, image, origin: { kind: "rect", rect: cover.getBoundingClientRect() } });
   };
 
+  // What stands where the stories go until there are some. Null once there are.
+  const waiting = loading || !hydrated ? (
+    <LeafLoader label="Fetching the stories" className="py-24" onDark />
+  ) : error ? (
+    <div className="mx-auto max-w-[36rem] rounded-[var(--radius-card)] bg-indigo-night/85 px-6 py-10 text-center">
+      <h2 className="text-display-3">{error}</h2>
+      <p className="mt-2 text-[1.0625rem] text-on-dark-soft">The connection may have dropped. Check it and try again.</p>
+      <Button variant="outline" className="mt-6" onClick={() => setAttempt((n) => n + 1)}>
+        <RefreshCw aria-hidden />
+        Try again
+      </Button>
+    </div>
+  ) : stories.length === 0 ? (
+    <ComingSoon empire={empire} />
+  ) : null;
+
   return (
     <main
       className="flex-1 bg-limewash light:bg-[var(--floor)]"
       // By day each empire stands on a pale wash of its own dye.
       style={{ "--floor": `color-mix(in srgb, ${empire.color || "#FFB627"} 17%, #F6FBFB)` } as React.CSSProperties}
     >
+      {/* The server cannot tell a phone from a laptop, so it sends both. */}
+      <div className="hidden phone:block">
+        <StoryDeck
+          key={waiting ? "waiting" : "deck"}
+          empire={empire}
+          facts={empireFacts(empire, details.capital)}
+          about={overviewParagraphs}
+          stories={phone && !waiting ? stories : []}
+          start={restingIndex}
+          statusOf={statusOf}
+          actionOf={actionOf}
+          onOpen={openStory}
+          onNear={(story) => prefetchStory(story.id)}
+        >
+          {waiting}
+        </StoryDeck>
+      </div>
+      {phone ? null : <div className="phone:hidden">
       <EmpireHero empire={empire} capital={details.capital}>
         <section aria-label={`Stories from the ${empire.name}`}>
-          {loading || !hydrated ? (
-            <LeafLoader label="Fetching the stories" className="py-24" onDark />
-          ) : error ? (
-            <div className="mx-auto max-w-[36rem] rounded-[var(--radius-card)] bg-indigo-night/85 px-6 py-10 text-center">
-              <h2 className="text-display-3">{error}</h2>
-              <p className="mt-2 text-[1.0625rem] text-on-dark-soft">The connection may have dropped. Check it and try again.</p>
-              <Button variant="outline" className="mt-6" onClick={() => setAttempt((n) => n + 1)}>
-                <RefreshCw aria-hidden />
-                Try again
-              </Button>
-            </div>
-          ) : stories.length === 0 ? (
-            <ComingSoon empire={empire} />
-          ) : (
+          {waiting ?? (
             <>
               <h2 className="sr-only">Choose a story</h2>
               <StoryArc
@@ -179,8 +203,9 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
           )}
         </section>
       </EmpireHero>
+      </div>}
 
-      <section aria-labelledby="about-heading" className="page-shell px-4 pb-20 pt-14 sm:px-6 md:pb-28 md:pt-20">
+      <section aria-labelledby="about-heading" className="page-shell phone:hidden px-4 pb-20 pt-14 sm:px-6 md:pb-28 md:pt-20">
         <div className="grid gap-x-16 gap-y-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           <h2 id="about-heading" className="text-display-2 text-ink">
             The real {empire.name}

@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useNoticePending } from "@/components/legal/FirstStoryFictionNotice";
+import { usePhone } from "@/hooks/usePhone";
 import { cn, isReaderPath } from "@/lib/utils";
 import { useUiStore } from "@/stores/uiStore";
 import { ACHIEVEMENTS, AchievementBadge } from "@/components/ui/Badge";
@@ -28,7 +29,9 @@ export default function AchievementToaster() {
     const timer = setTimeout(() => setOpenedPath(path), AFTER_OPENING_MS);
     return () => clearTimeout(timer);
   }, [inStory, noticePending, path]);
-  const waiting = inStory && openedPath !== path;
+  // A phone has no margin to show it in, so there it waits for the story to be put down.
+  const phone = usePhone();
+  const waiting = inStory && (phone || openedPath !== path);
   const hydrated = useSyncExternalStore(
     (notify) => {
       const stopHydrating = useUiStore.persist.onHydrate(notify);

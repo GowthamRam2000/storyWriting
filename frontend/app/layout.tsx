@@ -70,6 +70,7 @@ const SET_THEME = `(function(){var d=document.documentElement,t;try{t=localStora
 
 export const viewport: Viewport = {
   themeColor: "#0B0F2B",
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
