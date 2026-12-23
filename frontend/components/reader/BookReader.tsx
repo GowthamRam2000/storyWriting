@@ -24,6 +24,8 @@ import { getOwlStrings } from "@/components/reader/owlStrings";
 import { ReaderSettings } from "@/components/reader/ReaderSettings";
 import { TitleView, FinishView, PageView, type ReaderViewProps } from "@/components/reader/ReaderViews";
 import { CHROME, READER_THEMES } from "@/components/reader/readerTheme";
+import { PhoneBook, PhoneTrail } from "@/components/reader/PhoneBook";
+import { PhoneFinish } from "@/components/reader/PhoneFinish";
 import { BookSpread, type Board, type BookHandle } from "@/components/reader/BookSpread";
 import { LookInside, type Looking } from "@/components/reader/LookInside";
 import { HourArc } from "@/components/reader/HourArc";
@@ -160,6 +162,10 @@ export default function BookReader({
   const asBook = roomy && layout === "book";
   const bookRef = useRef<BookHandle>(null);
   const [withinPage, setWithinPage] = useState(0);
+  /** Phones: a painting stands behind the top bar. */
+  const [overScene, setOverScene] = useState(false);
+  /** This reading was the one that finished the story. */
+  const [fresh, setFresh] = useState(false);
   // Turning back from the ending reopens the book where it was closed.
   const [fromEnd, setFromEnd] = useState(false);
   // The board the book opens from next; cleared once open, so changing the layout does not replay it.
@@ -309,6 +315,7 @@ export default function BookReader({
     if (bookRef.current?.turn(1)) return;
     if (currentPage >= totalPages - 1) {
       if (totalPages > 0) {
+        setFresh(!useReaderStore.getState().finishedStories.includes(storyId));
         markFinished(storyId);
         recordStoryFinished(storyId);
         unlockAchievement("first-story-finished");
@@ -448,6 +455,7 @@ export default function BookReader({
       const el = e.target as HTMLElement;
       if (!el.matches?.("[data-prose-view]")) return;
       const y = el.scrollTop;
+      box.style.setProperty("--read", String(Math.min(1, y / Math.max(1, el.scrollHeight - el.clientHeight - 24))));
       const atEdge = y < 48 || el.scrollHeight - y - el.clientHeight < 96;
       if (atEdge) setBarsAway(false);
       else if (Math.abs(y - last) < 8) return;
@@ -472,6 +480,7 @@ export default function BookReader({
     setBarsPage(currentPage);
     setBarsAway(false);
   }
+  useEffect(() => containerRef.current?.style.setProperty("--read", "0"), [currentPage]);
   const away = phone && barsAway && !settingsOpen && !qaOpen;
 
   const closeSettings = useCallback(() => setSettingsOpen(false), []);
@@ -480,7 +489,7 @@ export default function BookReader({
   // between the title card, the pages and the end card dissolves. Derived
   // during render (React's "storing information from previous renders").
   // The book animates its own turns, so it stays mounted from page to page.
-  const motionKey = view === "reading" ? (asBook ? "page-book" : `page-${currentPage}`) : view;
+  const motionKey = view === "reading" ? (asBook ? "page-book" : phone ? "page-phone" : `page-${currentPage}`) : view;
   const [lastMotionKey, setLastMotionKey] = useState(motionKey);
   const [dissolve, setDissolve] = useState(false);
   // The layout (overlaid HUD, no gutters) follows the view on screen, which
@@ -599,15 +608,18 @@ export default function BookReader({
         <header
           className={cn(
             "z-30 shrink-0",
-            stage
+            phone && view === "finished"
+              ? "over-art absolute inset-x-0 top-0 bg-[linear-gradient(180deg,rgb(3_4_12/0.75),transparent)] text-ink"
+              : stage
               ? "on-dark absolute inset-x-0 top-0 bg-[linear-gradient(180deg,rgb(var(--shade)/0.8),rgb(var(--shade)/0.35)_70%,transparent)] text-ink light:border-b light:border-line light:bg-indigo-night light:bg-none"
               : asBook
                 ? "on-dark relative"
                 : cn(
                     "relative border-b transition-transform duration-300 ease-page phone:absolute phone:inset-x-0 phone:top-0",
-                    // What is left showing is the gold line of how far along the reader is.
-                    away && "phone:-translate-y-[calc(100%-2px)] phone:focus-within:translate-y-0",
-                    CHROME.bar,
+                    // What is left showing is the trail of how far along the reader is.
+                    away && "phone:-translate-y-[calc(100%-1.0625rem)] phone:focus-within:translate-y-0",
+                    phone && overScene ? "over-art border-transparent text-ink" : CHROME.bar,
+                    phone && "transition-[translate,transform,background-color]",
                   ),
           )}
         >
@@ -684,7 +696,7 @@ export default function BookReader({
           </div>
 
           <div
-            className={cn("absolute inset-x-0 -bottom-px h-[2px] bg-tint/10", (stage || asBook) && "opacity-0")}
+            className={cn("absolute inset-x-0 -bottom-px h-[2px] bg-tint/10", (stage || asBook || phone) && "opacity-0")}
             role="progressbar"
             aria-label="Reading progress"
             aria-valuemin={0}
@@ -698,6 +710,7 @@ export default function BookReader({
             />
           </div>
 
+          {phone && !stage ? <PhoneTrail page={currentPage} total={totalPages} /> : null}
           {phone ? null : settingsPanel}
         </header>
         {phone ? settingsPanel : null}
@@ -726,8 +739,8 @@ export default function BookReader({
                 initial="enter"
                 animate="center"
                 exit="exit"
-                // The open book has its own way of being pulled.
-                drag={coarsePointer && (!asBook || reduceMotion || view !== "reading") ? "x" : false}
+                // The open book and the phone's leaves have their own way of being pulled.
+                drag={coarsePointer && !(phone && view !== "title") && (!asBook || reduceMotion || view !== "reading") ? "x" : false}
                 dragDirectionLock
                 dragConstraints={{ left: 0, right: 0 }}
                 dragElastic={0.2}
@@ -742,6 +755,18 @@ export default function BookReader({
                     bookmarkPages={[...(bookmarks[storyId] || [])].sort((a, b) => a - b).map((p) => p + 1)}
                     onStart={() => openAt(0)}
                     onResume={(page) => openAt(page - 1)}
+                  />
+                ) : view === "finished" && phone ? (
+                  <PhoneFinish
+                    {...viewProps}
+                    still={reduceMotion}
+                    fresh={fresh}
+                    onBack={handPrev}
+                    onReadAgain={() => {
+                      setDirection(-1);
+                      setCurrentPage(0);
+                      setView("title");
+                    }}
                   />
                 ) : view === "finished" ? (
                   <FinishView
@@ -821,6 +846,28 @@ export default function BookReader({
                       </div>
                     </nav>
                   </div>
+                ) : phone ? (
+                  <PhoneBook
+                    story={story}
+                    pages={pages}
+                    page={currentPage}
+                    t={t}
+                    theme={theme}
+                    prefs={prefs}
+                    color={empire?.color}
+                    still={reduceMotion}
+                    barsAway={away}
+                    onPull={pulled}
+                    onPrev={handPrev}
+                    onNext={handNext}
+                    onLook={setLooking}
+                    onScene={setOverScene}
+                    listen={listenButton}
+                    settings={settingsButton}
+                    onAsk={openQa}
+                    qaOpen={qaOpen}
+                    qaLauncherRef={qaLauncherRef}
+                  />
                 ) : (
                   <PageView
                     {...viewProps}
@@ -829,9 +876,7 @@ export default function BookReader({
                     totalPages={totalPages}
                     onPrev={handPrev}
                     onNext={handNext}
-                    barsAway={away}
                     onLook={setLooking}
-                    tools={dockTools ? { listen: listenButton, settings: settingsButton } : undefined}
                     showAsk={!desktop}
                     onAsk={openQa}
                     qaOpen={qaOpen}

@@ -183,8 +183,14 @@ function shadowOf(THREE: Three, renderer: WebGLRenderer, built: BufferGeometry, 
 
 export interface City {
   group: Group;
+  /** How high its tallest roof stands, in the model's own units. */
+  top: number;
   /** 0 is a bare place on the map, 1 the town standing. */
   raise: (k: number) => void;
+  /** Lays the town course by course: 0 is bare ground, 1 the finished town. */
+  build: (k: number) => void;
+  /** How many of its lamps and windows are alight at night, 0 to 1, and how bright the moon is beside the usual 1. */
+  kindle: (share: number, moon?: number) => void;
   /** 0 night, 1 day. */
   light: (day: number, time: number) => void;
   /** The picture in the gate, and which part across it matters most. */
@@ -215,6 +221,10 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
 
   const uDay = { value: 1 };
   const uTime = { value: 0 };
+  // Far above any roof: a town is whole unless somebody asks to see it built.
+  const uCourse = { value: 1e3 };
+  const uLit = { value: 1 };
+  const uMoon = { value: 1 };
   const built = keep(new THREE.BufferGeometry());
   const place = new THREE.InterleavedBuffer(file.place, 4);
   built.setAttribute("position", new THREE.InterleavedBufferAttribute(place, 3, 0));
@@ -234,6 +244,9 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
       uniforms: {
         uDay,
         uTime,
+        uCourse,
+        uLit,
+        uMoon,
         uSun: { value: new THREE.Vector3(...SUN).normalize() },
         uGrain: { value: grain.texture },
         uShade: { value: shadow.depth },
@@ -293,15 +306,16 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
     transparent: true,
     depthWrite: false,
     blending: THREE.AdditiveBlending,
-    uniforms: { uDay, uTime, uPixel: { value: pixel() } },
+    uniforms: { uDay, uTime, uCourse, uLit, uPixel: { value: pixel() } },
     vertexShader: /* glsl */ `
-      uniform float uDay; uniform float uTime; uniform float uPixel; varying float vA;
+      uniform float uDay; uniform float uTime; uniform float uPixel; uniform float uCourse; uniform float uLit; varying float vA;
       void main() {
         vec4 mv = modelViewMatrix * vec4(position, 1.0);
         gl_Position = projectionMatrix * mv;
         // Sized by the town, which is drawn small on the map.
         gl_PointSize = clamp(uPixel * 95.0 * length(modelMatrix[0].xyz) / -mv.z, 3.0 * uPixel, 40.0 * uPixel);
         vA = (1.0 - uDay) * (0.8 + 0.2 * sin(uTime * 6.0 + position.x * 31.0 + position.z * 17.0));
+        vA *= step(position.y, uCourse) * step(fract(sin(dot(position.xz, vec2(12.9898, 78.233))) * 43758.5453), uLit);
       }`,
     fragmentShader: /* glsl */ `
       varying float vA;
@@ -312,8 +326,21 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
   lamps.renderOrder = 4;
   group.add(lamps);
 
+  let top = 0;
+  for (let i = 1; i < file.place.length; i += 4) top = Math.max(top, file.place[i]);
+  top *= 8 / 32766;
+
   return {
     group,
+    top,
+    build(k) {
+      uCourse.value = k >= 1 ? 1e3 : k * (top + 0.5) - 0.1;
+      door.visible = k > 0.35;
+    },
+    kindle(share, moon = 1) {
+      uLit.value = share;
+      uMoon.value = moon;
+    },
     raise(k) {
       const up = Math.max(0.001, k);
       town.scale.y = door.scale.y = lamps.scale.y = up;

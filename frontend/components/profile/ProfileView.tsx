@@ -10,8 +10,10 @@ import { ALL_ACHIEVEMENTS, AchievementBadge } from "@/components/ui/Badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { LeafLoader } from "@/components/ui/LeafLoader";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
+import { CardAlbum } from "@/components/profile/CardAlbum";
 import { World3D } from "@/components/world/World3D";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
+import { usePhone } from "@/hooks/usePhone";
 import { empires } from "@/lib/empires";
 import { ThemeButton } from "@/components/layout/ThemeButton";
 import { cn } from "@/lib/utils";
@@ -79,6 +81,7 @@ export function ProfileView({
 }) {
   const name = user?.displayName?.trim() || (user ? "Reader" : "Your reading");
   const wide = useMediaQuery("(min-width: 48rem)");
+  const phone = usePhone();
   const markers = useRef(new Map<string, HTMLElement>());
   const lit = useMemo(() => empires.filter((e) => lamps[e.id]), [lamps]);
   const fires = useMemo(
@@ -178,7 +181,13 @@ export function ProfileView({
           </dl>
         </section>
 
-        <section aria-labelledby="continue-title" className="phone:-order-1 phone:pt-2 pt-14 md:pt-20">
+        {phone ? (
+          <div className="-order-1">
+            <CardAlbum lamps={lamps} />
+          </div>
+        ) : null}
+
+        <section aria-labelledby="continue-title" className="phone:-order-2 phone:pt-2 pt-14 md:pt-20">
           <h2 id="continue-title" className="text-display-3 text-ink">
             Continue reading
           </h2>

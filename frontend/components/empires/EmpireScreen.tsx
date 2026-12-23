@@ -170,12 +170,12 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
       {/* The server cannot tell a phone from a laptop, so it sends both. */}
       <div className="hidden phone:block">
         <StoryDeck
-          key={waiting ? "waiting" : "deck"}
           empire={empire}
           facts={empireFacts(empire, details.capital)}
           about={overviewParagraphs}
           stories={phone && !waiting ? stories : []}
-          start={restingIndex}
+          active={phone}
+          next={restingIndex}
           statusOf={statusOf}
           actionOf={actionOf}
           onOpen={openStory}

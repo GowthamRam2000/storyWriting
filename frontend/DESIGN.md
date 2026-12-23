@@ -19,7 +19,11 @@ It is its own design, not the laptop made small. **Up and down moves through tim
 
 - The rule is `phone:` in `globals.css` and `usePhone()` in code; the two must match. Prefer the CSS one: the server cannot tell a phone, so the hook is false until the page wakes.
 - There is no top bar and no footer. `PhoneDock` has the three places (Journey, Library, You) and sets `--dock`, its height; a full-screen page is `100svh - var(--dock)`. The theme switch and the footer's links live on You. Inside a story and while signing in there is no dock, only a way back.
-- An empire is `StoryDeck`: one story to a screen, turned like the faces of a box. The list of all stories and the empire's history rise in a `Sheet`.
+- An empire is `StoryDeck`, turned like the faces of a box. **The first face is its capital, held in the hand** (`CityInHand`): the same Blender city as the flight on a laptop, laid stone by stone while the stories load, turned with a thumb, leaning with the phone. Each finished story hangs a sky lamp over it and lights more of its windows. Then one story to a screen. All the stories (as painted cards) and the empire's history rise in a `Sheet`.
+- **Reading is `PhoneBook`**: a leaf hinged on the left edge that follows the thumb, with the next part already lying under it. A painting opens its part edge to edge and the words rise over it. The strokes at the top are the parts; the current one fills as its words go by.
+- **The end is `PhoneFinish`**: the painting goes dark, the finger carries the flame, and lighting the lamp gives the colours back. "Light it for me" does the same with one press; reduced motion and stories finished before go straight to the lit state.
+- **A story is a painted card** (`PaintedCard`): ink until it is finished, then coloured with a gilt edge. Never show a card as won for any other reason. The album is on You (`CardAlbum`).
+- `LivePainting` gives any painting on screen depth for about five seconds, or for as long as the phone is being tilted, then stops drawing. The city stops the same way.
 - `Sheet` is the only pop-up shape: from the foot, pulled down to close. The owl and the reading settings follow it.
 - While reading, both bars leave on the way down the page and come back on the way up, on a tap, or at the end.
 - The home stage in 3D is `TimeFlight` (three.js): gates, lamps and a causeway between the paintings. It is an enhancement over the plain paintings of `TimeStream`, which stay when WebGL, data or motion say no.
@@ -114,6 +118,7 @@ The table gives the dark values; the light ones sit beside them in the file.
 | Transition between screens | `components/fx/TravelVeil.tsx`, `stores/travelStore.ts` |
 | Open book, its room and page arc | `components/reader/BookSpread.tsx`, `ReadingRoom.tsx`, `HourArc.tsx` |
 | Story arc, and the phone's deck of stories | `components/stories/StoryArc.tsx`, `StoryDeck.tsx` |
+| Phone: capital in the hand, book, ending, cards | `components/world/CityInHand.tsx`, `components/reader/PhoneBook.tsx`, `PhoneFinish.tsx`, `components/stories/PaintedCard.tsx`, `components/profile/CardAlbum.tsx` |
 | Phone tab bar and pull-up sheet | `components/layout/PhoneDock.tsx`, `components/ui/Sheet.tsx` |
 | Each empire's drawn plate | `components/stories/EmpirePlate.tsx` |
 | Empire emblems, lamp and tool glyphs | `components/icons/` |

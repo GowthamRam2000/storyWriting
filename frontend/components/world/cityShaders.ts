@@ -73,6 +73,7 @@ export const GRAIN_FRAG = /* glsl */ `
 
 export const SHADE_VERT = /* glsl */ `
   attribute vec4 aDay; attribute vec4 aNight;
+  uniform float uCourse;
   varying vec3 vN; varying vec3 vP; varying vec3 vSky; varying vec3 vLamp; varying vec2 vKind; varying vec3 vEye;
   ${UNPACK}
   void main() {
@@ -83,12 +84,16 @@ export const SHADE_VERT = /* glsl */ `
     vLamp = aNight.rgb * aNight.rgb * 3.0;
     vKind = vec2(aDay.a * 255.0, aNight.a);
     vEye = (cameraPosition - modelMatrix[3].xyz) / length(modelMatrix[0].xyz);
-    gl_Position = projectionMatrix * modelViewMatrix * vec4(vP, 1.0);
+    // While the town is being built, stones come down onto the course being laid.
+    vec3 at = vP;
+    if (vKind.x < 15.5 || vKind.x > 17.5) at.y += 0.9 * pow(smoothstep(uCourse - 0.45, uCourse + 0.25, vP.y), 2.0);
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(at, 1.0);
   }`;
 
 export const SHADE_FRAG = /* glsl */ `
   uniform float uDay; uniform float uTime; uniform vec3 uSun; uniform sampler2D uGrain;
   uniform highp sampler2DShadow uShade; uniform mat4 uShadeAt; uniform float uShadeTexel; uniform vec3 uInk[22];
+  uniform float uCourse; uniform float uLit; uniform float uMoon;
   varying vec3 vN; varying vec3 vP; varying vec3 vSky; varying vec3 vLamp; varying vec2 vKind; varying vec3 vEye;
 
   ${CUT}
@@ -114,6 +119,10 @@ export const SHADE_FRAG = /* glsl */ `
   void main() {
     int kind = int(vKind.x + 0.5);
     if (beyondLeaf()) discard;
+    // The course being laid is ragged, and still hot from the work.
+    bool lies = kind == 16 || kind == 17;
+    float laid = lies ? 1.0 : uCourse - vP.y + (hash(floor(vP.xz * 7.0) + floor(vP.y * 9.0)) - 0.5) * 0.34;
+    if (laid < 0.0) discard;
     float tone = vKind.y;
     // Never quite black: some light finds its way under any eave.
     vec3 sky = max(vSky, vec3(0.085, 0.09, 0.10));
@@ -247,13 +256,13 @@ export const SHADE_FRAG = /* glsl */ `
     day += gloss * (kind == 4 ? ink : vec3(1.0)) * (pow(max(dot(n, half_), 0.0), rough) * sun * 7.0 + shine * (kind == 4 ? 0.7 : 0.35 * fres) * min(vec3(1.0), vSky));
 
     float flick = 0.93 + 0.07 * sin(uTime * 6.0 + vP.x * 5.0 + vP.z * 4.0);
-    vec3 night = base * (vLamp * 2.0 * flick * pit + vec3(0.052, 0.072, 0.165) * (0.35 + 0.65 * max(dot(n, normalize(vec3(0.5, 0.7, 0.2))), 0.0)) * min(vec3(1.0), vSky));
+    vec3 night = base * (vLamp * mix(0.16, 2.0, uLit) * flick * pit + vec3(0.052, 0.072, 0.165) * uMoon * (0.35 + 0.65 * max(dot(n, normalize(vec3(0.5, 0.7, 0.2))), 0.0)) * min(vec3(1.0), vSky));
     if (kind == 4) night += ink * vLamp * 0.8;
     if (kind == 13) {
       // Lit rooms behind the windows.
       vec2 bars = abs(fract(uv * vec2(38.0, 30.0)) - 0.5);
       float open_ = smoothstep(0.42, 0.36, max(bars.x, bars.y));
-      night += vec3(1.9, 0.86, 0.26) * (0.45 + 0.55 * hash(floor(vP.xz * 3.0) + tone)) * mix(0.35, 1.0, open_) * flick;
+      night += step(hash(floor(vP.xz * 5.0) + floor(vP.y * 4.0)), uLit) * vec3(1.9, 0.86, 0.26) * (0.45 + 0.55 * hash(floor(vP.xz * 3.0) + tone)) * mix(0.35, 1.0, open_) * flick;
       day = mix(day, day * 0.4, open_);
     }
     vec3 col = mix(night, day, uDay);
@@ -271,6 +280,7 @@ export const SHADE_FRAG = /* glsl */ `
     col = mix(col, mix(vec3(0.03, 0.04, 0.12), vec3(0.60, 0.68, 0.70), uDay), haze);
     // Film-like: bright stone rolls off instead of going flat white.
     col *= mix(1.25, 0.70, uDay);
+    col += vec3(0.95, 0.30, 0.04) * pow(1.0 - smoothstep(0.0, 0.26, laid), 1.6) * (lies ? 0.0 : 1.0);
     col = mix(vec3(dot(col, vec3(0.30, 0.59, 0.11))), col, 0.86);
     col = clamp((col * (2.51 * col + 0.03)) / (col * (2.43 * col + 0.59) + 0.14), 0.0, 1.0);
     gl_FragColor = vec4(pow(col, vec3(0.4545)), alpha);

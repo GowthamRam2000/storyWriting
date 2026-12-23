@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type RefObject } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from "react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Bookmark, Play, RotateCcw } from "lucide-react";
@@ -306,8 +306,6 @@ export function PageView({
   onAsk,
   qaOpen,
   qaLauncherRef,
-  barsAway = false,
-  tools,
   onLook,
 }: ReaderViewProps & {
   page: Page;
@@ -320,10 +318,6 @@ export function PageView({
   onAsk: () => void;
   qaOpen: boolean;
   qaLauncherRef: RefObject<HTMLButtonElement | null>;
-  /** Phones: the bars have slid off to leave the page to the words. */
-  barsAway?: boolean;
-  /** Phones: buttons that live in the top bar elsewhere. */
-  tools?: { listen: ReactNode; settings: ReactNode };
   /** The reader wants the picture up close. */
   onLook: (picture: Looking) => void;
 }) {
@@ -409,7 +403,7 @@ export function PageView({
         >
           <div
             className={cn(
-              "mx-auto max-w-[68ch] px-5 pb-10 pt-5 phone:pb-28 phone:pt-[4.75rem] sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16",
+              "mx-auto max-w-[68ch] px-5 pb-10 pt-5 sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16",
               "[@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:pt-4",
               // The spread's text page runs to the screen edge; keep the right
               // margin clear for the floating Ask launcher.
@@ -456,9 +450,6 @@ export function PageView({
             "grid shrink-0 grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-center gap-2 border-t px-3 py-3 font-sans sm:gap-3 sm:px-6",
             "[@media(orientation:landscape)_and_(max-height:520px)]:py-1.5",
             CHROME.bar,
-            "phone:absolute phone:inset-x-0 phone:bottom-0 phone:pb-[max(0.75rem,env(safe-area-inset-bottom))] phone:transition-transform phone:duration-300 phone:ease-page",
-            tools && "phone:flex phone:justify-between phone:gap-1",
-            barsAway && "phone:translate-y-full phone:focus-within:translate-y-0",
             // Beats the sheet's navy ring (light themes), which would vanish on the dark bar.
             "[&_:focus-visible]:outline-gold-ink!",
           )}
@@ -479,7 +470,6 @@ export function PageView({
             <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{pageNumber === 1 ? "Title page" : "Previous"}</span>
           </button>
 
-          {tools?.listen}
           {showAsk ? (
             <button
               ref={qaLauncherRef}
@@ -506,7 +496,6 @@ export function PageView({
           ) : (
             <span aria-hidden />
           )}
-          {tools?.settings}
 
           <button
             type="button"

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { motion, useReducedMotion } from "framer-motion";
 import { BookGlyph, LampGlyph, MapGlyph } from "@/components/icons/Glyphs";
 import { cn } from "@/lib/utils";
 
@@ -17,6 +18,7 @@ const TABS = [
  */
 export function PhoneDock() {
   const pathname = usePathname() || "/";
+  const still = useReducedMotion();
   return (
     <nav
       aria-label="Main"
@@ -34,8 +36,12 @@ export function PhoneDock() {
               here ? "text-on-dark" : "text-on-dark-soft",
             )}
           >
-            <span className={cn("grid h-7 w-14 place-items-center rounded-full transition-colors duration-300", here && "bg-turmeric text-on-gold [&_path[stroke=none]]:fill-madder")}>
-              <Glyph className="size-6" />
+            <span className={cn("relative grid h-7 w-14 place-items-center transition-colors duration-300", here && "text-on-gold [&_path[stroke=none]]:fill-madder")}>
+              {here ? (
+                // One gold marker that slides to wherever the reader has gone.
+                <motion.span layoutId="dock-here" className="absolute inset-0 rounded-full bg-turmeric" transition={still ? { duration: 0 } : { type: "spring", stiffness: 420, damping: 34 }} />
+              ) : null}
+              <Glyph className="relative size-6" />
             </span>
             {label}
           </Link>

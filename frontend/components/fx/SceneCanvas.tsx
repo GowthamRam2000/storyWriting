@@ -234,6 +234,7 @@ export function SceneCanvas({
         const resize = () => {
           const [w, h] = [host.clientWidth, host.clientHeight];
           if (!w || !h) return;
+          stale = true;
           renderer.setSize(w, h, false);
           painted.uRes.value.set(w * dpr, h * dpr);
           dusty.uTall.value = Math.min(h, 1100);
@@ -248,6 +249,7 @@ export function SceneCanvas({
         let raf = 0;
         let last = 0;
         let announced = false;
+        let stale = true;
         let sampled = 0;
         let slow = 0;
         const [centre, aim, cam, lean, spot] = [home.clone(), home.clone(), new THREE.Vector2(), new THREE.Vector2(), new THREE.Vector2(0.5, 0.6)];
@@ -278,6 +280,9 @@ export function SceneCanvas({
             }
           }
           const on = live.current.active;
+          // Asleep it is exactly the plain picture, so there is nothing to draw.
+          if (!on && announced && !stale && lens.uIn.value === 0) return;
+          stale = false;
           const { x, y, at, zoom, hand } = look.current;
           const ease = (k: number) => 1 - Math.exp(-dt * k);
           lens.uIn.value += ((on ? 1 : 0) - lens.uIn.value) * ease(on ? 3.2 : 6);

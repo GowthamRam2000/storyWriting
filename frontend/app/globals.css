@@ -773,3 +773,69 @@ body.kids-mode .text-xs {
   animation: none;
   mix-blend-mode: normal;
 }
+
+/* A story as a painted card (PaintedCard): plain edge until it is won, then gilt. */
+.painted-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
+  pointer-events: none;
+}
+.painted-card--won::after {
+  box-shadow: inset 0 0 0 2px #FFB627, inset 0 0 0 5px rgb(7 10 31 / 0.55), inset 0 0 0 6px rgb(255 224 138 / 0.75);
+}
+.won-card { perspective: 60rem; }
+.won-card__leaf {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 220ms ease-out;
+  animation: card-turn 1100ms var(--ease-page) backwards;
+}
+.won-card__face, .won-card__back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 0.9rem;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: 0 0 60px -6px rgb(255 182 39 / 0.5), 0 24px 50px -18px rgb(0 0 0 / 0.8);
+}
+.won-card__back { transform: rotateY(180deg); border: 2px solid #FFB627; }
+.won-card__sheen {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: soft-light;
+  background: linear-gradient(105deg, transparent 40%, rgb(255 236 170 / 0.9) 49%, rgb(255 255 255 / 0.95) 51%, transparent 60%) var(--sheen, 100%) 0 / 300% 100% no-repeat;
+  transition: background-position 220ms ease-out;
+}
+@keyframes card-turn {
+  from { transform: translateY(3rem) scale(0.72) rotateY(-540deg); opacity: 0; }
+  30% { opacity: 1; }
+}
+
+/* The end of a story on a phone (PhoneFinish): colour shows only near the finger's flame, then spreads from the wick. */
+.finger-light {
+  -webkit-mask-image: radial-gradient(circle 10.5rem at var(--fx) calc(var(--fy) - 1.5rem), #000 12%, rgb(0 0 0 / 0.55) 45%, transparent);
+  mask-image: radial-gradient(circle 10.5rem at var(--fx) calc(var(--fy) - 1.5rem), #000 12%, rgb(0 0 0 / 0.55) 45%, transparent);
+}
+.finger-flame {
+  position: absolute;
+  left: var(--fx);
+  top: var(--fy);
+  width: 1.75rem;
+  height: 2.9rem;
+  margin: -4.1rem 0 0 -0.875rem;
+  transform-origin: 50% 100%;
+  filter: drop-shadow(0 0 22px rgb(255 170 50 / 0.9));
+  pointer-events: none;
+}
+@keyframes lamp-spread {
+  from { clip-path: circle(0 at var(--wx) var(--wy)); filter: brightness(2.2) saturate(1.4); }
+  60% { filter: brightness(1.25) saturate(1.1); }
+  to { clip-path: circle(150% at var(--wx) var(--wy)); filter: none; }
+}
