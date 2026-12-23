@@ -281,15 +281,15 @@ export function Voyage({
   );
   const shift = wide ? { x: playing ? 0.2 : 0.17, y: -0.14 } : short ? { x: 0.2, y: -0.05 } : { x: 0, y: -0.27 };
 
-  // An upright screen gives the map whatever the words leave free, measured rather
-  // than guessed: phones with the same width differ by 200px in height.
+  // The map gets whatever the words (upright) or the timeline (wide) leave free, measured
+  // rather than guessed: phones with the same width differ by 200px in height.
   const words = useRef<HTMLDivElement>(null);
-  const upright = !wide && !short;
+  const timeline = useRef<HTMLDivElement>(null);
   const [band, setBand] = useState<{ top: number; bottom: number } | null>(null);
   useEffect(() => {
-    const el = words.current;
+    const el = wide ? timeline.current : words.current;
     const section = el?.closest("section");
-    if (!upright || !el || !section) return;
+    if (short || !el || !section) return;
     const measure = () => {
       const bottom = Math.round(el.getBoundingClientRect().top - section.getBoundingClientRect().top);
       setBand((was) => (was?.bottom === bottom ? was : { top: HEADER_PX, bottom }));
@@ -298,7 +298,7 @@ export function Voyage({
     ro.observe(el);
     ro.observe(section);
     return () => ro.disconnect();
-  }, [upright]);
+  }, [wide, short]);
 
   const playButton = reduceMotion ? null : (
     <button
@@ -374,7 +374,7 @@ export function Voyage({
           markers={markers}
           shift={shift}
           close={playing}
-          band={upright ? band : null}
+          band={short ? null : band}
           approach={opened ? 1 : trackOf(year) / trackOf(START_YEAR)}
           onReady={onMapReady}
         />}
@@ -566,12 +566,14 @@ export function Voyage({
               ) : (
                 playButton
               )}
-              <ResumeLink />
+              {/* The paintings screen already offers it, and here the timeline needs the room. */}
+              {onTimeline ? null : <ResumeLink />}
             </div>
           </div>
         </div>
 
         <div
+          ref={timeline}
           className={cn(
             // A hair short of solid. Behind a fully solid panel Chrome skips the map's
             // hidden strip, but counts it from the wrong end and cuts off the north.

@@ -25,7 +25,7 @@ It is its own design, not the laptop made small. **Up and down moves through tim
 
 - **Nothing is said twice.** A fact, a control or a list has one home. Before adding a section, find the screen whose job it is. No teaser rows of another screen's content.
 - **Every move is one picture.** A link that opens on art calls `depart` (`stores/travelStore.ts`) with that art; the destination calls `arrive`. `TravelVeil` resizes the picture between the two and settles it on `[data-travel-plate]`. Modified clicks and reduced motion navigate normally.
-- **A lamp means a story**: unlit, low (started), lit (finished). Use `LampGlyph`, never a tick or percentage.
+- **A lamp shows how far a story has got**: unlit, low (started), lit (finished). Use `LampGlyph`, never a tick or percentage. A button that opens a story carries the open book (`BookGlyph`): nobody reads a lamp as "story" on sight.
 
 ## Colour
 

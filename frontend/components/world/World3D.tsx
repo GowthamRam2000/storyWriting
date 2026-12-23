@@ -16,9 +16,10 @@ import {
 import { useThemeStore } from "@/stores/themeStore";
 import { cn } from "@/lib/utils";
 
-// An upright phone shows the land from the snows (z of 36°N) to the tip of Sri Lanka
-// (5.8°N), with this many pixels of sea to spare.
+// The map shows the land from the snows to the tip of Sri Lanka (5.8°N), with this many
+// pixels of sea to spare. A wide screen lets the highest snows go, to keep the land large.
 const FIT_NORTH = toWorld(0, 36)[1];
+const FIT_NORTH_WIDE = toWorld(0, 34)[1];
 const FIT_SOUTH = toWorld(0, 5.8)[1];
 const FIT_AIR = 16;
 const EMBERS_PER_FIRE = 26;
@@ -262,7 +263,7 @@ export function World3D({
           renderer.render(scene, camera);
         });
         ro.observe(host);
-        rig.dist = homeDist * (reduce.matches ? 1 : live.current.band ? 1.1 : 1.35 + 0.5 * (1 - live.current.approach));
+        rig.dist = homeDist * (reduce.matches ? 1 : camera.aspect < 0.75 ? 1.1 : 1.35 + 0.5 * (1 - live.current.approach));
 
         const onPointer = (e: PointerEvent) => {
           if (e.pointerType !== "mouse") return;
@@ -335,7 +336,8 @@ export function World3D({
           const dive = p.diveId ? seats.get(p.diveId) : null;
           const focus = dive ?? (p.focusId ? seats.get(p.focusId) : null);
           const near = p.close && focus !== null && camera.aspect >= 0.75;
-          const strip = p.band ? Math.max(120, p.band.bottom - p.band.top) : 0;
+          const strip = p.band && !near ? Math.max(120, p.band.bottom - p.band.top) : 0;
+          const upright = strip > 0 && camera.aspect < 1;
           // Near land looks bigger than far land, so the fit is measured on screen:
           // where the snows and the tip of Lanka fall now, and how far back fits both.
           let home = homeDist;
@@ -343,7 +345,7 @@ export function World3D({
           if (strip && !dive) {
             camera.clearViewOffset();
             camera.updateMatrixWorld();
-            const north = ((1 - projected.set(rig.x, 0, FIT_NORTH).project(camera).y) / 2) * h;
+            const north = ((1 - projected.set(rig.x, 0, upright ? FIT_NORTH : FIT_NORTH_WIDE).project(camera).y) / 2) * h;
             const south = ((1 - projected.set(rig.x, 0, FIT_SOUTH).project(camera).y) / 2) * h;
             mid = (north + south) / 2 / h - 0.5;
             home = Math.max(homeDist * 0.93, (rig.dist * (south - north)) / (strip - FIT_AIR));
@@ -353,7 +355,7 @@ export function World3D({
           const goal = {
             x: focus ? focus.x * pull : 0,
             z: focus ? focus.z * pull + (dive ? 0 : 0.6) : 0.6,
-            dist: dive ? 2.4 : strip ? home * (1 + 0.08 * above) : home * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
+            dist: dive ? 2.4 : strip ? home * (1 + (upright ? 0.08 : 0.55) * above) : home * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
             pitch: dive ? 0.42 : 0.72 + 0.3 * above,
           };
           const rate = dive ? 3.4 : p.close ? 2.6 : 1.7;
@@ -361,9 +363,9 @@ export function World3D({
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);
           rig.pitch += (goal.pitch - rig.pitch) * ease(rate);
-          rig.yaw += ((still ? 0 : pointer.x * 0.07 - (strip ? 0.12 : 0.5) * above) - rig.yaw) * ease(2.5);
+          rig.yaw += ((still ? 0 : pointer.x * 0.07 - (upright ? 0.12 : 0.5) * above) - rig.yaw) * ease(2.5);
           const sx = dive ? 0 : p.shift.x;
-          const sy = dive ? 0 : p.band ? (p.band.top + p.band.bottom) / 2 / h - 0.5 - mid : p.shift.y;
+          const sy = dive ? 0 : p.band && strip ? (p.band.top + p.band.bottom) / 2 / h - 0.5 - mid : p.shift.y;
           shiftNow.x += (sx - shiftNow.x) * ease(rate);
           shiftNow.y += (sy - shiftNow.y) * ease(rate);
 

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, ChevronLeft, List } from "lucide-react";
-import { LampGlyph } from "@/components/icons/Glyphs";
+import { BookGlyph, LampGlyph } from "@/components/icons/Glyphs";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { buttonVariants } from "@/components/ui/button";
 import { Sheet } from "@/components/ui/Sheet";
@@ -133,7 +133,6 @@ export function StoryDeck({
         >
           {stories.map((story, i) => {
             const near = Math.abs(i - index) <= 1;
-            const status = statusOf(story);
             const action = actionOf(story);
             const cover = storyCover(story);
             const picture = cover && !failed.has(story.id);
@@ -166,7 +165,7 @@ export function StoryDeck({
                     onClick={(e) => onOpen(e, story, e.currentTarget.closest("li")?.querySelector("img") ?? null)}
                     className={cn(buttonVariants({ variant: "primary", size: "lg" }), "pointer-events-auto mt-4 w-full")}
                   >
-                    <LampGlyph state={LAMP[status]} className="size-6 [&_path[stroke=none]]:fill-madder" />
+                    <BookGlyph className="size-6" />
                     {action.label}
                   </Link>
                 </div>

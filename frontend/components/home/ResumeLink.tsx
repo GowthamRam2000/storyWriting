@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import Link from "next/link";
-import { LampGlyph } from "@/components/icons/Glyphs";
+import { BookGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
 import { empires } from "@/lib/empires";
 import { useReaderStore } from "@/stores/readerStore";
@@ -25,8 +25,8 @@ export function ResumeLink() {
       href={`/empires/${last.empireId}/story/${last.storyId}/?page=${page}`}
       className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "max-w-full bg-indigo-night/60")}
     >
-      <LampGlyph state="low" className="size-6" />
-      <span className="truncate">Back to {last.title}</span>
+      <BookGlyph className="size-6 shrink-0" />
+      <span className="truncate">Continue “{last.title}”</span>
     </Link>
   );
 }

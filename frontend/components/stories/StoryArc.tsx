@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { LampGlyph } from "@/components/icons/Glyphs";
+import { BookGlyph, LampGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { StoryCover } from "@/components/stories/StoryCover";
@@ -54,7 +54,6 @@ export function StoryArc({
   const [failed, setFailed] = useState<Set<string>>(() => new Set());
   const story = stories[index];
   const action = actionOf(story);
-  const status = statusOf(story);
 
   const ring = stories.length > REACH * 2;
 
@@ -194,7 +193,7 @@ export function StoryArc({
             onClick={(e) => onOpen(e, story, frontCover())}
             className={cn(buttonVariants({ variant: "primary", size: "lg" }), "min-w-52")}
           >
-            <LampGlyph state={status === "finished" ? "lit" : status === "reading" ? "low" : "out"} className="size-6 [&_path[stroke=none]]:fill-madder" />
+            <BookGlyph className="size-6" />
             {action.label}
           </Link>
           <ArcButton label="Next story" disabled={!ring && index === stories.length - 1} onClick={() => go(index + 1)}>
