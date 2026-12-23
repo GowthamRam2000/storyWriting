@@ -127,7 +127,7 @@ export function StoryCard({
               {story.estimatedReadTimeMin} min
             </span>
           ) : null}
-          {pages && !reading ? <span>{pages} pages</span> : null}
+          {pages && !reading ? <span>{pages} parts</span> : null}
         </div>
       </div>
     </Link>

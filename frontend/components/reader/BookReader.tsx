@@ -505,7 +505,7 @@ export default function BookReader({
   const progressPercent = totalPages > 0 ? (progressValue / totalPages) * 100 : 0;
   const statusLabel =
     view === "title"
-      ? `${totalPages} pages`
+      ? `${totalPages} parts`
       : view === "finished"
         ? "Finished"
         : `Part ${currentPage + 1} of ${totalPages}`;
@@ -628,7 +628,7 @@ export default function BookReader({
                 ) : view === "finished" ? (
                   "The end"
                 ) : (
-                  `${totalPages} pages`
+                  `${totalPages} parts`
                 )}
               </p>
               <p className="sr-only" aria-live="polite">

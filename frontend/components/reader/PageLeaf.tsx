@@ -5,6 +5,8 @@ import { useEffect, useLayoutEffect, useRef, type CSSProperties, type ReactNode 
 const TURN_MS = 900;
 /** How high the corner is lifted on its way over, as a share of the page width. */
 const LIFT = 0.15;
+/** Side of the square that is stretched into the shadow along the sheet's edge. */
+const EDGE = 100;
 
 type Point = [number, number];
 
@@ -66,7 +68,8 @@ export function PageLeaf({
   const front = useRef<HTMLDivElement>(null);
   const under = useRef<HTMLDivElement>(null);
   const back = useRef<HTMLDivElement>(null);
-  const cast = useRef<HTMLDivElement>(null);
+  const fold = useRef<HTMLDivElement>(null);
+  const edge = useRef<HTMLDivElement>(null);
   const roll = useRef<HTMLDivElement>(null);
   const done = useRef(onDone);
   useEffect(() => {
@@ -117,20 +120,24 @@ export function PageLeaf({
           away,
           w * 2,
           h,
-          [[0, dark * 0.55], [reach * 0.18, 0.02 * height01], [reach, 0], [reach * 2.2, deep * 0.2 * height01]],
+          [[0, dark * 0.16], [reach * 0.4, 0.02 * height01], [reach, 0], [reach * 2.2, deep * 0.2 * height01]],
           "8 8 28",
         );
         const gleam = shadeFrom(crease, away, w * 2, h, [[reach * 0.12, 0], [reach * 0.42, shine * height01], [reach * 0.95, 0]], "255 255 255");
         roll.current.style.background = `${gleam}, ${roll.current.style.background}`;
       }
-      if (cast.current) {
-        // Falls on the page being uncovered, and past the free edge on the page being covered.
-        const free: Point = onBook([r11 * w + r12 * (h / 2) + k * n[0], r12 * w + r22 * (h / 2) + k * n[1]]);
-        const outward: Point = [r11, r12];
-        cast.current.style.background = [
-          shadeFrom(crease, n, w * 2, h, [[-1, 0], [0, dark], [reach * 0.5, dark * 0.35], [reach * 1.5, 0]], "4 5 20"),
-          shadeFrom(free, outward, w * 2, h, [[-2, 0], [0, deep * 0.8 * height01], [18 + reach * 0.35, 0]], "4 5 20"),
-        ].join(", ");
+      // Both shadows end where the paper does. Drawn as endless gradients they ran on as a dark streak over both pages.
+      if (fold.current) {
+        fold.current.style.clipPath = clip(lifted.map(onBook));
+        fold.current.style.background = shadeFrom(crease, n, w * 2, h, [[-1, 0], [0, dark * 0.42], [reach * 0.6, dark * 0.2], [reach * 1.8, 0]], "4 5 20");
+      }
+      if (edge.current) {
+        // The outer edge of the sheet, as much of it as is off the page, carried over with it.
+        const from = lifted.reduce((least, [x, y]) => (x > w - 0.5 ? Math.min(least, y) : least), h);
+        const [ex, ey] = onBook([r11 * w + r12 * from + k * n[0], r12 * w + r22 * from + k * n[1]]);
+        const [sx, sy] = [(18 + reach * 0.35) / EDGE, (h - from) / EDGE];
+        edge.current.style.transform = `matrix(${r11 * sx}, ${r12 * sx}, ${r12 * sy}, ${r22 * sy}, ${ex}, ${ey})`;
+        edge.current.style.opacity = (deep * 0.8 * height01).toFixed(3);
       }
     };
 
@@ -152,7 +159,8 @@ export function PageLeaf({
 
   const pageBox: CSSProperties = { width: half, height };
   const face = (content: ReactNode, side: "left" | "right") => (
-    <div className={`absolute inset-0 overflow-hidden ${paperClass}`}>
+    // Isolated: a page's own shadow and number must never rise above the sheet passing over it.
+    <div className={`isolate absolute inset-0 overflow-hidden ${paperClass}`}>
       <div className="absolute inset-y-0" style={{ width: half * 2, left: side === "left" ? 0 : -half }}>
         {content}
       </div>
@@ -174,7 +182,14 @@ export function PageLeaf({
       <div ref={front} className="absolute top-0" style={{ ...pageBox, left: half }}>
         {face(earlier, "right")}
       </div>
-      <div ref={cast} className="absolute inset-0" />
+      <div ref={fold} className="absolute inset-0" />
+      <div className="absolute inset-0 overflow-hidden">
+        <div
+          ref={edge}
+          className="absolute left-0 top-0 origin-top-left bg-[linear-gradient(90deg,rgb(4_5_20),transparent)] will-change-transform [mask-image:linear-gradient(transparent,#000_22%,#000_94%,transparent)]"
+          style={{ width: EDGE, height: EDGE }}
+        />
+      </div>
       <div ref={back} className="absolute left-0 top-0 origin-top-left will-change-transform" style={pageBox}>
         {face(later, "left")}
       </div>
