@@ -69,7 +69,7 @@ export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50
                   style={{ fontSize: "clamp(3.5rem, 1.2rem + 4.6vw, 8rem)" }}
                   aria-hidden
                 >
-                  {name ? lockupName(name) : "Indian Empires"}
+                  {name ? lockupName(name) : "Tales of Indian Empires"}
                 </p>
                 <p className="mt-5 max-w-[34ch] font-display text-[1.3rem] font-medium leading-snug text-on-dark/90 xl:text-[1.45rem] 3xl:text-[1.7rem]">
                   {line}

@@ -1,10 +1,10 @@
 <div align="center">
 
-# Indian Empires — and what building it taught us about benchmarking frontier models
+# Tales of Indian Empires — and what building it taught us about benchmarking frontier models
 
 **An illustrated storybook built with AI, and the accidental benchmark we found inside it.**
 
-<img src="docs/assets/hero.png" alt="Indian Empires — illustrated stories" width="720">
+<img src="docs/assets/hero.png" alt="Tales of Indian Empires — illustrated stories" width="720">
 
 </div>
 
@@ -14,13 +14,13 @@
 
 This repository is two things, and the second one surprised us more than the first.
 
-1. **A real product.** [Indian Empires](#the-product) is an illustrated storybook for readers of all ages — historically grounded short stories set in the Chola, Pandya, Maurya, Gupta, Maratha, and two dozen other Indian empires and dynasties. It runs a FastAPI backend behind a Next.js reader, and it is going live as an actual book anyone can read.
+1. **A real product.** [Tales of Indian Empires](#the-product) is an illustrated storybook for readers of all ages — historically grounded short stories set in the Chola, Pandya, Maurya, Gupta, Maratha, and two dozen other Indian empires and dynasties. It runs a FastAPI backend behind a Next.js reader, and it is going live as an actual book anyone can read.
 
 2. **An objective benchmark for creative writing** — which we did not set out to build. We set out to write *good* stories. In the attempt we learned that frontier models can't yet do that reliably, that their failures are surprisingly *specific*, and that specificity is exactly what makes long-form creative writing one of the better underused benchmarks for measuring frontier progress. This README is mostly about that.
 
 ## Built with GPT Sol and GPT Terra
 
-Indian Empires also became an experiment in **human-directed, multi-agent creative work**. Two specialized GPT collaborators played distinct roles in the curated authoring path:
+Tales of Indian Empires also became an experiment in **human-directed, multi-agent creative work**. Two specialized GPT collaborators played distinct roles in the curated authoring path:
 
 - **GPT Sol — story architect and lead writer.** Sol helped turn an empire, occupation, place, and historical constraint into a complete dramatic premise; drafted and repaired long-form prose; and protected character motivation, scene momentum, and earned endings across multiple pages.
 - **GPT Terra — adversarial editor and verifier.** Terra challenged convenient plot turns, continuity gaps, period-breaking language, weak emotional payoffs, repeated AI phrasing, political or religious sensitivity, and illustrations that did not match their scenes.
@@ -107,7 +107,7 @@ Honest about where this stands:
 
 ## <a name="the-product"></a>The product
 
-Indian Empires is a working full-stack app, not a demo:
+Tales of Indian Empires is a working full-stack app, not a demo:
 
 - **Backend** — FastAPI, Sarvam for reader questions, Gemini image models for illustration, Firestore + Cloud Storage for persistence, deployed on Cloud Run.
 - **Frontend** — a Next.js reader with a page-turning book UI, auth, and progress tracking.
@@ -175,7 +175,7 @@ For a deeper setup and operating guide, see:
 ## License
 
 - **Code** is released under the [MIT License](LICENSE).
-- **Creative content is not.** The story text, generated illustrations, and empire artwork in `benchmark/`, `frontend/public/`, and the live product are © the author, all rights reserved — see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). The stories are a product; please don't redistribute them. The *method*, detectors included, is yours to use and extend.
+- **Creative content is not.** The story text, generated illustrations, and empire artwork in `data/agent_stories/`, `benchmark/`, `frontend/public/`, and the live product are © the author, all rights reserved — see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). The stories are a product; please don't redistribute them. The *method*, detectors included, is yours to use and extend.
 
 ## A note to reviewers
 

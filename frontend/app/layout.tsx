@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible, Eczar, Lexend, Mukta, Rozha_One } from "next/font/google";
 import "./globals.css";
-import { SITE_LINE, SITE_NAME, SITE_URL } from "@/lib/site";
+import { HOME_TITLE, SITE_LINE, SITE_URL } from "@/lib/site";
 import ClientProviders from "@/components/providers/ClientProviders";
 
 // Both faces come from Indian foundries (Rosetta / Ek Type) and were drawn
@@ -46,7 +46,7 @@ const lexend = Lexend({
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL ?? undefined,
-  title: { default: SITE_NAME, template: "%s | Indian Empires" },
+  title: { default: HOME_TITLE, template: "%s | Tales of Indian Empires" },
   description: SITE_LINE,
   keywords: [
     "Indian history",
@@ -84,7 +84,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: SET_THEME }} />
       </head>
-      <body className="min-h-screen antialiased flex flex-col bg-limewash text-ink font-sans">
+      <body className="min-h-screen phone:min-h-svh antialiased flex flex-col bg-limewash text-ink font-sans">
         <ClientProviders>{children}</ClientProviders>
       </body>
     </html>

@@ -75,10 +75,10 @@ export default function Navbar() {
       )}
     >
       <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label="Main">
-        <Link href="/" className="group flex items-center gap-2.5 rounded-lg sm:gap-3" aria-label="Indian Empires, home">
+        <Link href="/" className="group flex items-center gap-2.5 rounded-lg sm:gap-3" aria-label="Tales of Indian Empires, home">
           <BrandMark className="size-9 shrink-0 transition-transform duration-300 ease-bounce group-hover:-rotate-6 group-hover:scale-110" />
           <span className="whitespace-nowrap font-display text-[1.15rem] font-bold leading-none sm:text-[1.35rem] tracking-[-0.01em]">
-            Indian Empires
+            Tales of Indian Empires
           </span>
         </Link>
 

@@ -170,7 +170,7 @@ function StoryReader() {
   if (error || !story) {
     return (
       <ReaderStage empire={empire} backHref={backHref} backLabel={backLabel}>
-        <p className="hud-label text-gold-ink">{empire ? empire.name : "Indian Empires"}</p>
+        <p className="hud-label text-gold-ink">{empire ? empire.name : "Tales of Indian Empires"}</p>
         <h1 className="mt-4 text-display-2 text-balance">We couldn&apos;t open this story</h1>
         <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-ink-soft">
           {error || "This story isn't in the library any more. Pick another one from the shelf."}

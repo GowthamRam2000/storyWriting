@@ -5,7 +5,8 @@ export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Indian Empires Story Book",
+    name: "Tales of Indian Empires",
+    // As much as fits under an icon on a phone.
     short_name: "Indian Empires",
     description: SITE_LINE,
     start_url: "/",

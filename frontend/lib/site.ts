@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 
-export const SITE_NAME = "Indian Empires Story Book";
+export const SITE_NAME = "Tales of Indian Empires";
+/** The home page in a tab or a search result, where the name alone does not say what is here. */
+export const HOME_TITLE = "Tales of Indian Empires: illustrated historical fiction";
 export const SITE_LINE =
   "Illustrated historical fiction from two and a half thousand years of India's past, for readers of all ages.";
 const SITE_ART = "/images/empires/vijayanagara-empire.jpg";
@@ -22,13 +24,13 @@ export function pageMeta({
   path,
   image = SITE_ART,
 }: {
-  /** Leave out on the home page, which carries the site's own name. */
+  /** Leave out on the home page, which has HOME_TITLE. */
   title?: string;
   description?: string;
   path: string;
   image?: string;
 }): Metadata {
-  const heading = title ?? SITE_NAME;
+  const heading = title ?? HOME_TITLE;
   // Shared links need whole addresses, so without a known site there is no picture.
   const images = SITE_URL ? [image] : undefined;
   return {

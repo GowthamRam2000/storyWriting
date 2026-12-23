@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const empire = empires.find((e) => e.id === empireId);
   if (!empire) return {};
   return pageMeta({
-    title: empire.name,
+    title: `${empire.name} stories`,
     description: `Stories from the ${empire.name}, ${empire.timePeriod}. ${empire.description}`,
     path: `/empires/${empire.id}/`,
     image: empire.imageUrl,
