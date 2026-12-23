@@ -7,17 +7,16 @@
       "id": "pandya-the-horse-that-would-not-land",
       "title": "The Horse That Would Not Land",
       "ok": true,
-      "pages": 7,
+      "pages": 6,
       "page_words": [
-        885,
-        852,
-        788,
-        777,
-        780,
-        768,
-        781
+        298,
+        283,
+        288,
+        312,
+        310,
+        343
       ],
-      "total_words": 5631,
+      "total_words": 1834,
       "issues": []
     },
     {
@@ -25,17 +24,16 @@
       "id": "pandya-her-brothers-oar",
       "title": "Her Brother's Oar",
       "ok": true,
-      "pages": 7,
+      "pages": 6,
       "page_words": [
-        1091,
-        1037,
-        912,
-        860,
-        835,
-        794,
-        851
+        245,
+        251,
+        242,
+        273,
+        268,
+        458
       ],
-      "total_words": 6380,
+      "total_words": 1737,
       "issues": []
     },
     {
@@ -43,18 +41,16 @@
       "id": "pandya-the-bullock-he-was-sure-of",
       "title": "The Bullock He Was Sure Of",
       "ok": true,
-      "pages": 8,
+      "pages": 6,
       "page_words": [
-        891,
-        902,
-        866,
-        779,
-        866,
-        812,
-        895,
-        768
+        266,
+        255,
+        267,
+        357,
+        382,
+        295
       ],
-      "total_words": 6779,
+      "total_words": 1822,
       "issues": []
     },
     {
@@ -62,17 +58,16 @@
       "id": "pandya-the-loom-she-took",
       "title": "The Loom She Took",
       "ok": true,
-      "pages": 7,
+      "pages": 6,
       "page_words": [
-        949,
-        861,
-        864,
-        950,
-        810,
-        806,
-        926
+        250,
+        275,
+        277,
+        289,
+        278,
+        366
       ],
-      "total_words": 6166,
+      "total_words": 1735,
       "issues": []
     },
     {
@@ -80,17 +75,16 @@
       "id": "pandya-the-sea-she-never-saw",
       "title": "The Sea She Never Saw",
       "ok": true,
-      "pages": 7,
+      "pages": 6,
       "page_words": [
-        1106,
-        941,
-        1032,
-        873,
-        887,
-        881,
-        777
+        264,
+        287,
+        271,
+        285,
+        278,
+        339
       ],
-      "total_words": 6497,
+      "total_words": 1724,
       "issues": []
     },
     {
@@ -98,18 +92,254 @@
       "id": "pandya-honey-from-the-high-rocks",
       "title": "Honey from the High Rocks",
       "ok": true,
-      "pages": 8,
+      "pages": 6,
       "page_words": [
-        931,
-        936,
-        913,
-        800,
-        969,
-        781,
-        813,
-        773
+        303,
+        245,
+        319,
+        294,
+        232,
+        462
       ],
-      "total_words": 6916,
+      "total_words": 1855,
+      "issues": []
+    },
+    {
+      "file": "07_a_sieve_full_of_sand.json",
+      "id": "e99801d9-0500-43c3-b5f2-21179e2e533c",
+      "title": "A Sieve Full of Sand",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        327,
+        285,
+        351,
+        313,
+        340,
+        387
+      ],
+      "total_words": 2003,
+      "issues": []
+    },
+    {
+      "file": "08_balas_lost_pearl.json",
+      "id": "93bc517e-4264-44ce-8f6e-97d9430654c6",
+      "title": "Bala's Lost Pearl",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        307,
+        285,
+        292,
+        321,
+        292,
+        337
+      ],
+      "total_words": 1834,
+      "issues": []
+    },
+    {
+      "file": "09_the_brine_sieving_of_korkai.json",
+      "id": "0121fb82-dda7-48a5-a8c5-a8aa1f2e210e",
+      "title": "The Brine-Sieving of Korkai",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        244,
+        309,
+        284,
+        298,
+        254,
+        346
+      ],
+      "total_words": 1735,
+      "issues": []
+    },
+    {
+      "file": "10_the_broken_net_mender.json",
+      "id": "a4f8f903-f4ac-4170-a301-c42b3c2d1020",
+      "title": "The Broken Net-Mender",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        291,
+        332,
+        256,
+        333,
+        321,
+        357
+      ],
+      "total_words": 1890,
+      "issues": []
+    },
+    {
+      "file": "11_the_elephants_footprint.json",
+      "id": "3265be61-bed2-47c7-b421-298bbc6551f8",
+      "title": "The Elephant's Footprint",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        235,
+        284,
+        310,
+        301,
+        359,
+        334
+      ],
+      "total_words": 1823,
+      "issues": []
+    },
+    {
+      "file": "12_the_ink_of_the_bitter_neem.json",
+      "id": "ce354f26-089f-47eb-83c4-c92bb48cca90",
+      "title": "The Ink of the Bitter Neem",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        324,
+        318,
+        361,
+        297,
+        362,
+        416
+      ],
+      "total_words": 2078,
+      "issues": []
+    },
+    {
+      "file": "13_the_pearl_drillers_breath.json",
+      "id": "381fe44a-cf0b-433d-aecf-fbb77016ab22",
+      "title": "The Pearl-Driller's Breath",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        275,
+        263,
+        286,
+        288,
+        330,
+        373
+      ],
+      "total_words": 1815,
+      "issues": []
+    },
+    {
+      "file": "14_the_ring_of_the_temple_stone.json",
+      "id": "a779d13f-61ef-40ac-b731-0060a628be58",
+      "title": "The Ring of the Temple Stone",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        274,
+        290,
+        292,
+        316,
+        337,
+        312
+      ],
+      "total_words": 1821,
+      "issues": []
+    },
+    {
+      "file": "15_the_scent_of_the_sangam.json",
+      "id": "77788c14-c5e5-485b-aadb-d309effdc9b2",
+      "title": "The Scent of the Sangam",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        232,
+        269,
+        293,
+        273,
+        283,
+        440
+      ],
+      "total_words": 1790,
+      "issues": []
+    },
+    {
+      "file": "16_the_sluice_stones_weight.json",
+      "id": "362fb8b0-6a53-4113-a1a4-2e8a3c0b5b0b",
+      "title": "The Sluice-Stone's Weight",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        320,
+        289,
+        250,
+        362,
+        382,
+        624
+      ],
+      "total_words": 2227,
+      "issues": []
+    },
+    {
+      "file": "17_the_smolder_of_the_golden_vetiver.json",
+      "id": "37caee90-f078-413c-a214-77f1339412db",
+      "title": "The Smolder of the Golden Vetiver",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        237,
+        340,
+        311,
+        272,
+        353,
+        387
+      ],
+      "total_words": 1900,
+      "issues": []
+    },
+    {
+      "file": "18_the_thunderbolt_plaster.json",
+      "id": "b1573aa4-da1f-4eaf-b095-24caf29bcc18",
+      "title": "The Thunderbolt Plaster",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        274,
+        293,
+        317,
+        285,
+        332,
+        422
+      ],
+      "total_words": 1923,
+      "issues": []
+    },
+    {
+      "file": "19_the_yazhs_true_chord.json",
+      "id": "63aac51a-49e2-4358-87ea-47fc8ce91fde",
+      "title": "The Yazh's True Chord",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        311,
+        293,
+        343,
+        298,
+        298,
+        379
+      ],
+      "total_words": 1922,
+      "issues": []
+    },
+    {
+      "file": "20_to_measure_the_wind.json",
+      "id": "998bc0bd-18db-4cc0-8d61-56f1067db93e",
+      "title": "To Measure the Wind",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        349,
+        295,
+        335,
+        313,
+        295,
+        603
+      ],
+      "total_words": 2190,
       "issues": []
     }
   ],
