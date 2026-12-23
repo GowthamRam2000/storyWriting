@@ -119,9 +119,26 @@ def unreviewed_kinds(raw: dict) -> list[str]:
     ]
 
 
-def preserve_existing_media(story: Story, existing: Story) -> int:
-    """Carry published media and stable timestamps into a text-only repair."""
+def preserve_existing_media(
+    story: Story, existing: Story, art_pages: list[int] | None = None
+) -> int:
+    """Carry published media and stable timestamps into a text-only repair.
+
+    Paintings stay on their page number, unless the retelling has moved its scenes:
+    art_pages then names the page for each published painting, in order.
+    """
     existing_pages = {page.number: page for page in existing.pages}
+    if art_pages is not None:
+        painted = sorted(
+            (page for page in existing.pages if page.image_url),
+            key=lambda page: page.number,
+        )
+        if len(painted) != len(art_pages):
+            raise SystemExit(
+                f"{story.id}: art_pages names {len(art_pages)} pages "
+                f"but {len(painted)} are painted"
+            )
+        existing_pages = dict(zip(art_pages, painted, strict=True))
     preserved_images = 0
     for page in story.pages:
         existing_page = existing_pages.get(page.number)
@@ -158,12 +175,15 @@ async def publish(empire_id: str, paths: list[Path], dry_run: bool) -> None:
             raise SystemExit(
                 f"{path.name}: empire_id {story.empire_id} != --empire {empire_id}"
             )
-        stale = unreviewed_kinds(json.loads(path.read_text()))
+        raw = json.loads(path.read_text())
+        stale = unreviewed_kinds(raw)
         if stale:
             print(f"  WARNING {path.name}: text changed since its {' and '.join(stale)} review")
         existing = await fs.get_story(story.id)
         preserved_images = (
-            preserve_existing_media(story, existing) if existing is not None else 0
+            preserve_existing_media(story, existing, raw.get("art_pages"))
+            if existing is not None
+            else 0
         )
         print(
             f"{'[dry-run] ' if dry_run else ''}"

@@ -93,11 +93,11 @@ class Story(BaseModel):
     def derive_counts(self) -> Story:
         if self.pages:
             self.page_count = len(self.pages)
-            if self.estimated_read_time_min <= 0:
-                words = sum(
-                    page.word_count or len(page.content.split()) for page in self.pages
-                )
-                self.estimated_read_time_min = max(1, round(words / 220))
+            # Never trust the stored value: older documents all say 15.
+            words = sum(
+                page.word_count or len(page.content.split()) for page in self.pages
+            )
+            self.estimated_read_time_min = max(1, round(words / 220))
         return self
 
     def to_firestore(self) -> dict[str, Any]:

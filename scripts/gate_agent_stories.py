@@ -159,11 +159,6 @@ EMPIRE_META: dict[str, dict[str, object]] = {
         "time_period": "300 BCE – 1100 CE",
         "tags": ["muziris", "pepper", "roman-trade", "tamil"],
         "target_age": 14,
-        # Like Pandya, this pack predates the agent pipeline and uses a long
-        # page (median 1000 words). Holding new stories to the 620-820 default
-        # would make them read as stunted beside their shelf-mates.
-        "min_words": 780,
-        "max_words": 1200,
         "extra_forbidden": [
             r"\bchili\b",
             r"\bchilli\b",
@@ -202,12 +197,6 @@ EMPIRE_META: dict[str, dict[str, object]] = {
         "time_period": "600 – 1300 CE",
         "tags": ["madurai", "pearl", "tamil", "sangam"],
         "target_age": 14,
-        # This pack was written with a longer page than the agent-authored
-        # packs (median 930 words), so new stories are held to the surviving
-        # pack's own shape rather than the 620-820 default, which would make
-        # them read as stunted next to their shelf-mates.
-        "min_words": 760,
-        "max_words": 1180,
         "extra_forbidden": [
             r"\bchili\b",
             r"\bchilli\b",

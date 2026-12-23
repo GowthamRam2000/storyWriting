@@ -1,6 +1,9 @@
 import importlib.util
+import json
 from datetime import UTC, datetime
 from pathlib import Path
+
+import pytest
 
 from app.models.page import Page
 from app.models.story import Story
@@ -60,3 +63,42 @@ def test_preserve_existing_media_matches_pages_by_number() -> None:
     assert repaired.cover_image_url == "gs://bucket/cover.png"
     assert repaired.created_at == created_at
     assert repaired.published_at == published_at
+
+
+def _story(*pages: Page) -> Story:
+    return Story(id="s", empire_id="chola-empire", title="T", pages=list(pages))
+
+
+def test_art_pages_move_paintings_in_order() -> None:
+    existing = _story(
+        Page(number=4, content="d", image_url="gs://bucket/second.png"),
+        Page(number=1, content="a", image_url="gs://bucket/first.png"),
+        Page(number=2, content="b"),
+    )
+    retold = _story(*(Page(number=n, content="new") for n in (1, 2, 3)))
+
+    assert PUBLISHER.preserve_existing_media(retold, existing, [2, 3]) == 2
+    assert [page.image_url for page in retold.pages] == [
+        None,
+        "gs://bucket/first.png",
+        "gs://bucket/second.png",
+    ]
+    with pytest.raises(SystemExit):
+        PUBLISHER.preserve_existing_media(retold, existing, [2])
+
+
+def test_load_story_counts_reading_time(tmp_path: Path) -> None:
+    path = tmp_path / "01_story.json"
+    path.write_text(
+        json.dumps(
+            {
+                "id": "s",
+                "empire_id": "chola-empire",
+                "title": "T",
+                "qa_score": 0.9,
+                "pages": [{"number": 1, "content": "word " * 1980}],
+            }
+        )
+    )
+
+    assert PUBLISHER.load_story(path).estimated_read_time_min == 9
