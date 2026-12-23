@@ -1,293 +1,580 @@
-# Opus INDEX — Chola batch (6 replacement stories, text only, secular economy framing)
-# Writers MUST expand these entries; do not invent new premises.
 empire_id: chola-empire
 target_age: 14
-pages_per_story: 6-10
-words_per_page: { min: 620, max: 820 }
-authored_by_pipeline: opus-index + sonnet-prose + opus-edit
-quality_bar: gupta-grade
-fact_sheet: scripts/empire_fact_sheets/chola-empire.yaml
-
-# ---------------------------------------------------------------------------
-# WHY THIS INDEX WAS REWRITTEN — read before adding a seventh story.
-#
-# The first version of this pack varied opening_mode, climax_mode,
-# resolution_mode, ending_register and ending_signature, and I checked all five.
-# It still produced six versions of one story, because three axes were constant
-# and were not on the checklist:
-#
-#   conflict_engine   all six = "an honest number against pressure to falsify it"
-#   protagonist_role  all six = a young person holding a record
-#   moral_shape       all six = tells the truth, pays for it
-#
-# Varying the ending gesture while holding the spine fixed does not produce
-# variety. Those three axes are now first-class and MUST be unique across the
-# pack. A checklist only catches what is on it.
-#
-# Verify with: scripts/check_pack_similarity.py --dir data/agent_stories/chola \
-#   --background data/agent_stories/gupta data/agent_stories/pallava ...
-# ---------------------------------------------------------------------------
-
-axis_uniqueness_rule: >-
-  No two stories in this pack may share a conflict_engine, a protagonist_role, or
-  a moral_shape. Not every story is a test of honesty: some have no moral test at
-  all, some end with the protagonist partly at fault and never told, one ends with
-  the protagonist choosing self-interest and not being punished for it. A pack in
-  which every child is brave and truthful is a pack with one story in it.
-
-axis_table:
-  # story | conflict_engine        | protagonist_role      | moral_shape
-  - "01 | scarcity allocation, no villain | keeper of the sluice key | no moral test; two just claims, one gate"
-  - "02 | an irreversible physical error  | apprentice engraver      | tells the truth and pays for it"
-  - "03 | physical danger, time pressure  | rope-hand on the wharf   | competence, not honesty; nobody lies"
-  - "04 | loss that cannot be undone      | a carter on a flooded road | partly at fault, and never told so"
-  - "05 | procedure defeats truth         | rod-carrier on a survey  | right, and it changes nothing"
-  - "06 | loyalty against self-interest   | a young deckhand         | takes the better berth, and is not punished"
-
-name_map_note: >-
-  Every name below is reserved and globally unique across the pack. A supporting name in
-  one story is never a protagonist in another. These 6 stories join 14 surviving Chola
-  stories, and NONE of the following already-used names may appear anywhere: Maran, Arul,
-  Ponni, Valan, Anguvai, Nallammai, Angu, Kadan, Nila, Sena, Sengamalam, Senthan, Kathir,
-  Vadivu, Ammani, Nallan, Meenavan, Arasu, Alagi, Vallimalar, Somu, Karu, Semmakkalam,
-  Kiran, Bomman, Kani, Velu, Amaithiyan, Thulir, Aruvi, Kalimuthu, Puvanan, Panai, Nenjan,
-  Vaigarai, Aatral, Poovizhi, Iniyan, Puyal, Malar, Poongodi, Thiraviyan, Porumaiyan,
-  Panimalar, Kavin, Mugilan, Ezhilan, Malarkodi, Ilavenil, Ponmalai, Thiyagan, Neethan,
-  Arivan, Vanmathi, Nidhulan, Kalaichelvan, Vembu, Kanmalar. Speech: Appa, Amma, Anna,
-  Akka, Ayya, Udaiyar (lord), Kanakkan (accountant) — never -ji / Sir / Mr / Mrs / namaste.
-  No real historical figures, ever; the court is "the court", "the royal order".
-
-secular_framing_note: >-
-  Temples appear as ECONOMY — landholder, employer, creditor, grain store, customer — and
-  never as devotion. Write wages, accounts, contracts, inspection, and disputed bills.
-  Never write prayer, ritual, puja, deities, priests, offerings, or pilgrimage; never say
-  what a casting depicts; never use sacred / holy / blessed / shrine / sanctum / altar.
-
-banned_ending_note: >-
-  The 25 earlier Chola stories nearly all ended on a hand closing around a warm, smooth,
-  or worn tool. NO story in this batch may end that way. Each `ending_signature` below
-  specifies a different closing move; deliver it.
-
-cross_pack_note: >-
-  Chola, Pandya and Chera were adjacent Tamil kingdoms sharing a coast, a language, trade
-  routes and craft traditions, and Chola later held Pandya territory outright. Shared
-  subject matter between these packs is HISTORICALLY CORRECT and is not a defect: pearl
-  fishery, shell-working, salt pans, Kaveri irrigation and the eastern sea trade belong in
-  more than one of them, and Korkai may appear in any of them. Do not invent distinctions
-  the period did not have in order to look different from a neighbouring pack.
-  What must NOT be duplicated across packs is a specific STORY or a TITLE FORMULA: no two
-  stories anywhere may share a title, and avoid echoing another pack's title shape (there
-  are already a "To Measure the Wind" and a "To Measure the Sand", and four titles built on
-  "Breath"). Same industry, different story, different title.
-
+pack_law:
+- 'Period: about 985-1070. Kings stay off stage.'
+- No chilli, potato, tomato, maize, groundnut, marigold, paper, clocks, minutes, miles or feet. Distances in hands,
+  spans, steps and days.
+- No Coromandel, no Bay of Bengal. Srivijaya never raids this coast. No tiger-face magic, no curses.
+- Bystanders laugh, quarrel and are busy; officials are people with problems, not crooks to be shown up.
 stories:
-  - file: 01_the_gate_and_the_two_fields.json
-    id: chola-the-gate-and-the-two-fields
-    title: The Gate and the Two Fields
-    subtitle: The tank is low, the order says both villages, and the sluice only turns one way
-    summary: >-
-      Thamarai's family holds the sluice key. In the third dry month the tank will feed the
-      upper fields or the lower ones, not both, and the assembly's written order names them
-      both without saying which comes first.
-    protagonist: Thamarai
-    supporting_names: [Nesan, Panban]
-    setting: an irrigation tank on the Kaveri plain at the end of the hot season; the masonry sluice and its wooden key, a falling waterline marked on the bund stone, cracked upper fields and green lower ones
-    stakes: whichever side does not get the water loses the year's crop entirely, and both have paid the same water dues
-    conflict_engine: scarcity allocation with no villain — two just claims and one gate
-    protagonist_role: keeper of the sluice key, not a record-keeper
-    moral_shape: no moral test; she must choose between two right answers and live in the village afterwards
-    opening_mode: motion — she is chipping the week's mark into the bund stone and the water is below last week's line
-    story_shape: four days of falling water, each day narrowing the choice
-    climax_mode: she turns the key, on her own judgement, before the assembly can meet
-    resolution_mode: the assembly ratifies what she did and blames her for doing it early
-    ending_register: correct, resented, and permanent
-    character_arc: from wanting the order to tell her what to do to accepting that it never could
-    dialogue_friction: her father tells her to wait for the assembly; Panban of the upper fields asks her, reasonably, why his family is the one that starves
-    lasting_cost: >-
-      The upper fields fail and Panban's household leaves for wage work on the coast for a
-      year; her family keeps the key but is never again asked to speak at the assembly, and
-      Thamarai is the one who has to walk past the dry fields every day.
-    ending_signature: >-
-      Dusk at the sluice with the water running one way, she and Panban stand on opposite
-      sides of the channel and neither of them says anything at all — an ending on silence
-      between two people who are both right.
-    period_anchors:
-      - irrigation tanks and masonry sluices opened by written village order and closed by argument
-      - the waterline marked week by week on the bund stone through the hot dry months
-      - water dues paid in paddy measures whether the water arrives or not
-    genre_tags: [historical-fiction, chola, teen, irrigation]
-
-  - file: 02_the_plate_that_cannot_be_uncut.json
-    id: chola-the-plate-that-cannot-be-uncut
-    title: The Plate That Cannot Be Un-Cut
-    subtitle: A wrong village name is already punched into copper, and the cart leaves at noon
-    summary: >-
-      Sudarkodi spots a boundary clause naming the wrong village on a signed copper charter.
-      Metal cannot be un-cut, the despatch cart is loading, and the punch that made the error
-      was not hers.
-    protagonist: Sudarkodi
-    supporting_names: [Vairam, Kadalan]
-    setting: a copper-plate engraver's workshop in a delta market town; sheet copper on a sand bed, punches and hammers, the ring-binding forge, a bullock cart waiting in the yard
-    stakes: a charter with a wrong boundary is a land dispute for three generations, and admitting it costs the workshop a standing commission
-    conflict_engine: an irreversible physical error whose author outranks the person who found it
-    protagonist_role: apprentice engraver
-    moral_shape: tells the truth and pays for it
-    opening_mode: motion — she is weighing the finished plates for despatch when a place-name stops her hand
-    story_shape: four hours against a departing cart
-    climax_mode: she stands in front of the loaded cart at the yard gate and will not move
-    resolution_mode: the master admits the punch was his, and buys the correction out of her wages
-    ending_register: an unequal bargain, accepted with open eyes
-    character_arc: from protecting the master's reputation to pricing what her own silence would have cost
-    dialogue_friction: the master tells her the clause is close enough; the carter refuses to wait and demands to be paid for the day either way
-    lasting_cost: >-
-      A year of her wage is docked to pay for the re-cut plate and the carter's lost day, the
-      workshop loses the next charter to a rival house, and the master never says in front of
-      anyone else that the error was his.
-    ending_signature: >-
-      In the yard at dusk with the cart unloaded, the two of them agree out loud on the terms
-      of what she will be paid and not paid — a bargain struck on unequal terms, spoken.
-    period_anchors:
-      - copper charters punched letter by letter into sheet metal; a wrong letter scraps the plate
-      - plates strung on a ring and sealed, weighed before despatch
-      - a boundary clause names villages, tanks and channels as the marks of the grant
-    genre_tags: [historical-fiction, chola, teen, copper-charter]
-
-  - file: 03_the_anchor_drags.json
-    id: chola-the-anchor-drags
-    title: The Anchor Drags
-    subtitle: A loaded ship is coming ashore sideways and there are four hands on the warp
-    summary: >-
-      A squall takes the harbour at Nagapattinam before dawn and a laden vessel starts
-      dragging toward the bar. Ilavan is on the warp line. Nobody is lying, nobody is
-      cheating, and the ship is still moving.
-    protagonist: Ilavan
-    supporting_names: [Thozhan, Kanaga]
-    setting: the Nagapattinam waterfront in a pre-dawn squall at the turn of the northeast monsoon; warp lines, bollard stones, a laden ship swinging, surf on the bar, lamps that will not stay lit
-    stakes: if she takes the bar she breaks up, and the men on her deck cannot swim to a lee shore in that water
-    conflict_engine: physical danger against time — the sea, not a person, is the antagonist
-    protagonist_role: rope-hand on the wharf, no record and no authority
-    moral_shape: competence rather than honesty; nobody lies and the cost is physical
-    opening_mode: dialogue friction — someone tells him to let go of the line and he does not let go
-    story_shape: ninety minutes of one squall, told nearly in real time
-    climax_mode: they lose the warp and have to take a second line out through the surf to catch her
-    resolution_mode: the ship is saved and Thozhan's hand is crushed between line and bollard doing it
-    ending_register: a win with a body-shaped hole in it
-    character_arc: from doing what he is told on a rope to understanding what the rope is doing
-    dialogue_friction: Kanaga the harbour officer orders the line cut to save the wharf; Thozhan overrules her and is not entitled to
-    lasting_cost: >-
-      Thozhan loses two fingers and the grip that made him worth hiring, so the wharf gang
-      takes a boy in his place at half the wage; the ship's owner pays for the lost warp and
-      nothing else, and Ilavan is the one who has to tell Thozhan's family before noon.
-    ending_signature: >-
-      Full daylight on the wharf, the ship riding safe, and Ilavan walks up the lane to a
-      house where nobody knows yet — an ending on a walk toward bad news, mid-step.
-    period_anchors:
-      - the northeast monsoon closes this coast Oct-Dec and squalls come before dawn
-      - plank-built hulls caulked with coir and pitch; a bar of surf across the harbour mouth
-      - warp lines to bollard stones, worked by hired wharf gangs paid by the tide
-    genre_tags: [historical-fiction, chola, teen, harbour]
-
-  - file: 04_the_road_under_water.json
-    id: chola-the-road-under-water
-    title: The Road Under Water
-    subtitle: She took the low road because it was faster, and the paddy is at the bottom of it
-    summary: >-
-      Mullai drives her family's bullock cart on the delta run. She takes the low road with
-      the rain coming, loses the load and nearly the animals, and no one ever tells her that
-      the choice was hers.
-    protagonist: Mullai
-    supporting_names: [Anban, Thiran]
-    setting: the cart road between a delta village and the coast road junction during the first heavy rain; a bullock cart of sacked paddy, a low ford, black cotton soil that turns to grease, a wheel down to the hub
-    stakes: the load is the household's whole share of the harvest and it is owed to a creditor on a fixed day
-    conflict_engine: a loss that cannot be undone and cannot be paid back
-    protagonist_role: a carter driving her family's animals
-    moral_shape: she is partly at fault, the adults decide not to say so, and she has to live inside their kindness
-    opening_mode: motion — the near-side wheel drops and the cart goes over at the ford
-    story_shape: one night and the following day, the loss then the reckoning
-    climax_mode: she chooses to cut the traces and save the bullocks, letting the sacks go
-    resolution_mode: the family absorbs the debt and treats it as bad weather; nobody names her decision
-    ending_register: forgiven in a way that does not feel like forgiveness
-    character_arc: from wanting to be told it was not her fault to realising nobody will ever say either way
-    dialogue_friction: Anban asks her twice which road she took and accepts the answer both times without comment; Thiran the creditor is perfectly reasonable and that is worse
-    lasting_cost: >-
-      Eleven sacks are lost and the debt rolls to the next harvest at a higher share, the
-      older bullock never works a full day again, and Mullai is quietly not sent on the
-      coast run any more, which no one explains to her.
-    ending_signature: >-
-      Morning at the ford with the water down, she watches Anban hand the creditor a tally
-      and neither of them looks at her — an ending on being left out of a conversation.
-    period_anchors:
-      - black cotton soil turns to grease in the first heavy rain and carts bog to the hub
-      - paddy moved in sacks by bullock cart to the coast road in the harvest season
-      - a debt rolled to the next harvest is repaid in a larger share of the crop
-    genre_tags: [historical-fiction, chola, teen, cart-road]
-
-  - file: 05_where_the_river_put_it.json
-    id: chola-where-the-river-put-it
-    title: Where the River Put It
-    subtitle: He measures the same field three times and gets three answers
-    summary: >-
-      Nilavan carries the measuring rod for a boundary survey after the Kaveri shifts its
-      channel. Two villages hold written orders for the same thirty kuli, and his rod keeps
-      giving a different number.
-    protagonist: Nilavan
-    supporting_names: [Anbu, Amudha]
-    setting: a re-cut Kaveri bank after the northeast monsoon; a strip of new silt between two villages, measuring rods, boundary stones lying where the water left them, both headmen present with palm-leaf orders
-    stakes: thirty kuli of fresh silt is the best land either village will see in a decade
-    conflict_engine: a procedure that defeats a true measurement
-    protagonist_role: rod-carrier on a survey party
-    moral_shape: right, and it changes nothing
-    opening_mode: motion — the rod goes down in soft ground and he has to start the run again
-    story_shape: three measuring runs over two days, each producing a different total
-    climax_mode: he measures it a third time in front of both parties and reports the third figure instead of averaging
-    resolution_mode: the older survey is upheld though everyone standing there knows it is wrong
-    ending_register: procedure beats truth and everyone goes home
-    character_arc: from thinking the rod settles arguments to seeing what the rod is actually for
-    dialogue_friction: the surveyor tells him to write the mean of the three; the losing headman asks him directly whether the rod lied
-    lasting_cost: >-
-      The thirty kuli go to the village with the older order, the losing village loses its
-      river frontage and will pay for water it used to take, and the surveyor stops sending
-      him on contested runs because he says what he measured.
-    ending_signature: >-
-      Standing on the disputed strip with the judgement read and both parties walking off, he
-      is asked once more to sign the averaged figure and says no out loud — a refusal, spoken.
-    period_anchors:
-      - land measured in rods and kuli, boundaries fixed to tanks, channels and stones
-      - the Kaveri re-cuts its own banks in the northeast monsoon and voids the marks
-      - a written order on palm leaf outranks the ground it describes
-    genre_tags: [historical-fiction, chola, teen, land-survey]
-
-  - file: 06_the_better_berth.json
-    id: chola-the-better-berth
-    title: The Better Berth
-    subtitle: There is one place on the eastern run and two of them want it
-    summary: >-
-      Thenmozhi and Thunivan have crewed together since they were small. One berth on the
-      eastern voyage comes free, she is offered it, and taking it means he stays on the
-      coasting boats for another three years.
-    protagonist: Thenmozhi
-    supporting_names: [Thunivan, Vanpugazh]
-    setting: a guild wharf at the turn of the winter wind; a deep-water ship taking on crew for the eastern run, the coasting boats she and Thunivan have always worked, a shed where the berth list is read out
-    stakes: the eastern run pays four times a coasting share and makes a career; the list is read once
-    conflict_engine: loyalty against self-interest, between equals, with no villain anywhere
-    protagonist_role: a young deckhand off the coasting boats
-    moral_shape: she takes it, does not repent, and the story does not punish her for it
-    opening_mode: dialogue friction — Thunivan asks her outright whether she has been offered it and she does not answer
-    story_shape: the two days between the offer and the list being read
-    climax_mode: she says yes to Vanpugazh in front of him rather than behind his back
-    resolution_mode: she sails; he does not; the friendship does not survive and neither of them pretends otherwise
-    ending_register: an honest, unsentimental parting
-    character_arc: from believing she can take it without cost to him to accepting that she cannot, and taking it anyway
-    dialogue_friction: Thunivan never asks her to refuse it, which she finds harder than if he had; Vanpugazh assumes she will take it and is unbothered either way
-    lasting_cost: >-
-      Thunivan stays three more years on the coasting boats and marries into a family there;
-      when she comes back on the second voyage he is civil and nothing more, and the thing
-      they had as children is simply over.
-    ending_signature: >-
-      On the wharf with the wind up and the ship warping out, she says goodbye first and he
-      lets her — an ending on a parting that neither of them softens.
-    period_anchors:
-      - the eastern run sails on the winter wind and waits for nothing
-      - guild crew lists read aloud at the wharf shed; a share of the voyage, not a wage
-      - coasting boats work the Coromandel shore year-round for a fraction of a deep-water share
-    genre_tags: [historical-fiction, chola, teen, sea-trade]
+- file: 01_the_gate_and_the_two_fields.json
+  id: chola-the-gate-and-the-two-fields
+  title: The Gate and the Two Fields
+  protagonist: Thamarai
+  supporting_names:
+  - Kottan
+  - Perumal
+  - Nakkan
+  setting: a village tank in the third dry month, about 1020
+  teller: third-past
+  voice: close to a girl who thinks in fingers of water; short, dry, counts instead of complaining
+  premise: The tank holds enough for one village. The written order names two.
+  turn: half to each would have watered neither, so she picks the channel that doesn't leak, which is not her friend's
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a boy walking home along a dry channel
+  lasting_cost: the upper crop is dead and her friend does not stop at the sluice any more
+  tone: grave
+  genre_tags:
+  - water
+  - choice
+  history:
+  - village assemblies ran tank committees
+  - stone sluices worked by a plug on a rod
+  - the painted screw gate is loosely a rod
+  art:
+  - girl with folded arms leans on a stone, lame man sits by her, boy walks up the path
+  - girl's hands on the gate screw, official in the doorway, boy pleading
+  - evening, girl from behind, water in one channel, boy walking away
+- file: 02_the_plate_that_cannot_be_uncut.json
+  id: chola-the-plate-that-cannot-be-uncut
+  title: The Plate That Cannot Be Un-Cut
+  protagonist: the fourth plate
+  supporting_names:
+  - Sudarkodi
+  - Muttan
+  - Kesavan
+  setting: a copper-engraver's shed near Thanjavur, about 1015
+  teller: object-or-animal
+  voice: a copper plate, vain about its polish and appalled by its spelling
+  premise: A wrong village has been cut into a royal land grant, and a royal grant with a scar on it is taken for
+    a forgery.
+  turn: the correction is cut at the foot of the plate, and the correction has a mistake in it as well
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a line of very small letters getting smaller
+  lasting_cost: the plate is wrong for ever and knows it
+  tone: comedy
+  genre_tags:
+  - humor
+  - writing
+  history:
+  - land grants on ringed copper plates with a seal
+  - sasana engravers
+  - wrong letters on real plates were beaten flat and recut, which leaves a scar
+  - the fear of looking forged is the story's
+  art:
+  - girl holds a plate up to the light, man beside her, engraver with mallet
+  - girl and engraver cut a plate
+  - evening, girl marks the last plate, engraver arguing, men waiting
+- file: 03_the_anchor_drags.json
+  id: chola-the-anchor-drags
+  title: The Anchor Drags
+  protagonist: Ilavan
+  supporting_names:
+  - Sirangan
+  - Angai
+  setting: the harbour of Nagapattinam, a storm before dawn, about 1025
+  teller: first-adult
+  voice: a harbour man of fifty owning up to one night when he was fourteen; plain, no excuses
+  premise: A loaded ship is dragging on to the bar and eight people have the rope.
+  turn: somebody let go; the old man says it was him, but his palms are burned raw and the boy's are clean
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: two clean palms
+  lasting_cost: the old man never held a rope again, and took the blame to his grave
+  tone: thriller
+  genre_tags:
+  - sea
+  - guilt
+  history:
+  - Nagapattinam as a Chola port
+  - coir rope
+  - no lighthouse needed
+  art:
+  - boy and men hauling a rope at night in rain, woman with lamp
+  - woman with lamp points from the quay, men in a small boat, split bollard
+  - grey morning, old man with bandaged hand, woman standing, heap of rope
+- file: 04_the_road_under_water.json
+  id: chola-the-road-under-water
+  title: The Road Under Water
+  protagonist: Vanji
+  supporting_names:
+  - Valliyammai
+  - Sattan
+  setting: the delta road in the north-east monsoon, about 1030
+  teller: third-past
+  voice: close to a driver who hears a question nobody asks; tight, physical
+  premise: She took the low road to save half a day and the paddy is at the bottom of it. Everyone blames the rain.
+  turn: the assembly will let the family off the tax for a flood on the high road, and has written it down that
+    way
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a clerk putting a row of dots over a word
+  lasting_cost: the family owes the whole load and her father won't look at her
+  tone: drama
+  genre_tags:
+  - honesty
+  - road
+  history:
+  - remission for flooded crops is recorded
+  - for a cartload it is the story's invention
+  - a wrong letter on a leaf was dotted, not scraped
+  - bullock carts
+  - marker posts are plausible
+  art:
+  - cart tipped in a flood, girl at the oxen, man on a porch waves
+  - family round one lamp, girl apart on the step
+  - after the water, three men with leaves, girl leads the oxen
+- file: 05_where_the_river_put_it.json
+  id: chola-where-the-river-put-it
+  title: Where the River Put It
+  protagonist: Aniyan
+  supporting_names:
+  - Tiruvan
+  - Kuppan
+  - Alli
+  setting: fields by the Kaveri after it changed its bed, about 1010
+  teller: third-past
+  voice: close to a careful boy who trusts numbers and is being let down by them
+  premise: He measures one field three times and gets three answers.
+  turn: the two villages use rods of different lengths, so both papers are true; and the third man's field is under
+    the river
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a man in a doorway asking where he should write to
+  lasting_cost: a man has no field and there is no column for that
+  tone: mystery
+  genre_tags:
+  - measuring
+  - river
+  history:
+  - Chola land survey under Rajaraja
+  - rods of different spans were used in different places
+  - rivers shifted
+  art:
+  - boy pulls a pole from black mud, two men behind, scribe
+  - boy walks the pole over a field, crowd, standing stones
+  - evening, boy writes, girl strings leaves, ragged man in the doorway
+- file: 06_the_better_berth.json
+  id: chola-the-better-berth
+  title: The Better Berth
+  protagonist: Kuvalai
+  supporting_names:
+  - Thunivan
+  - Achan
+  setting: a coasting harbour in the Chola country, about 1025
+  teller: third-present
+  voice: two people who finish each other's sentences until one sentence neither will finish
+  premise: One place on the long eastern voyage, and two friends who want it.
+  turn: the clerk asks each of them who is better; she tells the truth and he doesn't
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a thrown rope that he doesn't throw back
+  lasting_cost: three years, and a friend who was not ready to hear it
+  tone: bittersweet
+  genre_tags:
+  - sea
+  - friendship
+  history:
+  - voyages to Kadaram and Srivijaya on the monsoon
+  - merchant guilds
+  - women on such ships are not recorded, the story is invented
+  art:
+  - girl and young man load a sack on a cart at the harbour
+  - girl stands before a clerk writing leaves
+  - girl on the departing boat with coiled rope, small figure waving on the quay
+- file: 07_a_shadow_on_the_vimana.json
+  id: 16841018-56b9-4cc6-bd05-a39917e522b3
+  title: A Shadow on the Vimana
+  protagonist: Aruvi
+  supporting_names:
+  - Tulir
+  - Accountant Tiruvadi
+  setting: the great temple site at Gangaikonda Cholapuram, about 1030
+  teller: third-past
+  voice: close to a girl who keeps the tally and finds grown men very funny
+  premise: The money has stopped and the masons are sent home unpaid.
+  turn: her father has carved the paymaster's face on a fat little imp, sixty hands up, and only a paid mason can
+    take it off
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an imp with one ear shorter than the other
+  lasting_cost: the wall is never finished and they walk home for forty days
+  tone: comedy
+  genre_tags:
+  - humor
+  - building
+  history:
+  - ganas (dwarf attendants) are carved on Chola temples
+  - Gangaikonda Cholapuram under Rajendra I
+  art:
+  - carver at work, girl beside him, official standing over them
+  - girl points at carved slabs, accountant with leaves
+  - girl rolls up a mat, father packs a box of tools into a hand cart
+- file: 08_a_sluice_gate_made_of_granite.json
+  id: 27a70e37-24fa-47b3-ad86-34105789f002
+  title: A Sluice-Gate Made of Granite
+  protagonist: Kalimuttu
+  supporting_names:
+  - Panai
+  - Nenjan
+  setting: a delta village planning a canal, about 1040
+  teller: third-past
+  voice: close to a boy learning everything again with his left hand; sentences that stop and start
+  premise: His right hand is crushed, his father's canal is laughed at, and he makes a model of clay to prove his
+    father right.
+  turn: the model proves his father wrong
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a father's hand on a shoulder, pouring water again
+  lasting_cost: his hand does not mend, and his father's best idea is mud
+  tone: drama
+  genre_tags:
+  - water
+  - family
+  history:
+  - granite sluices
+  - silting on the inner side of bends
+  art:
+  - block of stone swinging on ropes, boy with bandaged arm runs, father at a small frame
+  - boy with bandaged hand and father sit on the edge of a dry cut
+  - boy pours water into a clay model, man's hand on his shoulder
+- file: 09_an_iron_stylus_in_the_silt.json
+  id: 2f7ac652-cb2e-4ca8-8230-cd29b19bf5fc
+  title: An Iron Stylus in the Silt
+  protagonist: Poovizhi
+  supporting_names:
+  - Iniyan
+  - Kosan
+  setting: a canal village on the Vennar, about 1035
+  teller: first-adult
+  voice: an elder sister, bossy, exact and fond, telling it long afterwards
+  premise: The sluice is cracked, she has dropped her stylus in the flood, and the only ruler left is her little
+    brother.
+  turn: the stone is cut to the height of the boy, takes four months to come, and by then he has grown
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a woman standing beside a gate as high as an eleven-year-old
+  lasting_cost: he went to sea and the gate is all she has of that height
+  tone: bittersweet
+  genre_tags:
+  - family
+  - building
+  history:
+  - granite split with a row of iron wedges
+  - iron stylus on palm leaf
+  art:
+  - boy with tall pole in brown flood, injured man on a cot, girl with leaves on the bank
+  - girl and mason in a quarry, wedges in the rock
+  - boy, girl, two men by a full stone channel, pole and sheaf on the grass
+- file: 10_kaveris_muddy_feet.json
+  id: 9d970a4e-b447-4649-b51e-5cf8015cd9d0
+  title: Kaveri's Muddy Feet
+  protagonist: the hundred lamps
+  supporting_names:
+  - Kaniyal
+  - Vadivu
+  setting: a potter's yard at Thiruvaiyaru, the week of Karthigai
+  teller: plural
+  voice: a hundred clay lamps speaking together, cheerful, not very bright, never agreeing on the number
+  premise: A potter's girl in a hurry has a hundred lamps to dry in a river fog.
+  turn: she dries some by the fire to save time, and those are the ones that drink their own oil
+  ending_move: crowd-acts
+  returns_to_start: true
+  ending_signature: a basket of broken lamps tipped back in the river
+  lasting_cost: a lamp has one night
+  tone: tender
+  genre_tags:
+  - craft
+  - festival
+  history:
+  - Karthigai lamp festival is mentioned in Tamil poems and Chola inscriptions
+  - clay lamps fired in a small kiln
+  art:
+  - girl sets out rows of bowls in mist, father, small boy with jug
+  - girl alone at the wheel at night, ring of lamps, fire
+  - morning at the temple, girl bends over a heap of used lamps, woman prays
+- file: 11_the_ballast_of_kodikkarai.json
+  id: e66f3e57-8ea4-43aa-95ab-e3074a21ecf4
+  title: The Ballast of Kodikkarai
+  protagonist: Uppili
+  supporting_names:
+  - Tiyagan
+  - Deputy Marudur
+  setting: the salt marsh at Kodikkarai, about 1050
+  teller: letter-or-document
+  voice: reports from a junior harbour officer to his chief, each one more dignified and less truthful
+  premise: An officer has run his chief's boat aground in a salt-maker's channel and would rather not say so.
+  turn: the last report is dictated by the salt girl, who has taken charge of his stylus
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a signature with somebody else's spelling
+  lasting_cost: a season's salt is spoiled and he has to carry baskets for it
+  tone: farce
+  genre_tags:
+  - humor
+  - salt
+  history:
+  - Chola salt pans are recorded at Marakkanam, here placed at Kodikkarai by invention
+  - hollow logs as floats
+  - spring tides at new and full moon
+  art:
+  - girl knee-deep in mud, boy poling a boat behind
+  - girl and cousin seal hollow logs, officer holds a leaf
+  - officer writes on his knee while the girl sits and talks, cousin behind
+- file: 12_the_bitter_root_vat.json
+  id: 6d272101-c3c0-4a43-9a8a-7d8139bef323
+  title: The Bitter-Root Vat
+  protagonist: Vallimalar
+  supporting_names:
+  - Mutthachi
+  - Nandan
+  setting: the dye yards of Kumbakonam, about 1060
+  teller: third-past
+  voice: close to a girl who has been lying kindly for two years and is tired
+  premise: Her grandmother mixes the red for the temple flags and has not been able to see red for two years.
+  turn: the grandmother has known all along, and has been tasting the vat to find out what the girl won't tell her
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a red tongue
+  lasting_cost: the flags of two festivals were brown and the whole street knew
+  tone: warm
+  genre_tags:
+  - craft
+  - honesty
+  history:
+  - chay root (Oldenlandia) as the south Indian red dye with alum
+  - it grew wild in sandy soil
+  art:
+  - girl and old woman at a big vat of purple-red
+  - girl alone at night in a wood grinding roots, monkeys, cloth on a frame
+  - dawn, man with small brass pan at a stone block, girl, second man
+- file: 13_the_breath_of_the_casting_pit.json
+  id: bf8076ba-b2e1-4fb9-98d3-9f7e351cab3c
+  title: The Breath of the Casting Pit
+  protagonist: Kanmalar
+  supporting_names:
+  - Sirutondan
+  - Master Somaditta
+  setting: a bell foundry in Thanjavur, about 1012
+  teller: third-past
+  voice: close to someone who listens to clay; tense, few adjectives
+  premise: The bronze is melted, the whole street is watching, and the mould is breathing.
+  turn: rain has got into the pit since the firing and the mould has drunk it, the only proof is to break it, and
+    it is her own three months' work
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a broken mould with the flowers inside it
+  lasting_cost: the bell is a year late and the flowers on it are somebody else's
+  tone: thriller
+  genre_tags:
+  - craft
+  - courage
+  history:
+  - lost-wax and mould casting
+  - damp moulds explode
+  - bronze bells recorded in Chola gifts
+  art:
+  - girl packing a clay mould, master with arms up, boy by the furnace
+  - girl and boy at the edge of the steaming pit, he empties a bundle of tubes, master watches
+  - finished bell, man, boy and girl smiling with a box of small tools
+- file: 14_the_crescent_saw_of_korkai.json
+  id: 9d2b3e91-184d-447a-9d1c-ea6d623347f0
+  title: The Crescent Saw of Korkai
+  protagonist: Sangan
+  supporting_names:
+  - Sembi
+  - Aruvayi
+  setting: the silted-up old port of Korkai under Chola rule, about 1030
+  teller: third-past
+  voice: close to a boy who is very good and would like that to be noticed
+  premise: An order for twenty perfect shell bangles, and only nineteen shells.
+  turn: he fills a crack so well that nobody can see it, and it goes to a bride
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a small scratch cut on purpose
+  lasting_cost: he marks every fault he sells, and sells less
+  tone: drama
+  genre_tags:
+  - craft
+  - honesty
+  history:
+  - chank bangle cutting at Korkai
+  - Chola viceroys in the Pandya country from about 1020
+  art:
+  - old man grinds a shell, another stands by, sea
+  - boy saws a conch with a curved saw
+  - man holds up a small scale, woman and boy, rings and saw on the table
+- file: 15_the_fire_spout_of_pazhaiyarai.json
+  id: c12f71f9-9c57-41f1-9662-a7359470bc55
+  title: The Fire-Spout of Pazhaiyarai
+  protagonist: Anguvai
+  supporting_names:
+  - Nallammai
+  - Overseer Tevan
+  setting: a brick temple going up at Pazhaiyarai, about 1000
+  teller: third-past
+  voice: close to a younger sister with a grudge and a good eye
+  premise: Her sister has made the most beautiful rain-spout in the country, and it can't spit.
+  turn: the tongue is what everyone admires and the tongue is what blocks the water
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a tongueless beast spitting over a wall
+  lasting_cost: the tongue is gone and her sister works at the other end of the scaffold for a month
+  tone: comedy
+  genre_tags:
+  - sisters
+  - building
+  history:
+  - beast-headed water spouts on temples
+  - terracotta fired in a clamp
+  - Pazhaiyarai a Chola palace town
+  art:
+  - two sisters on bamboo scaffolding, one mixes clay, one shapes a beast's head
+  - sisters work at the broken beast on the ground among shards
+  - rain, water arches from the beast's mouth, sisters watch, man writes
+- file: 16_the_glass_drawers_breath.json
+  id: 3b26ee24-1555-433b-acc8-aa563e625bcf
+  title: The Glass-Drawer's Breath
+  protagonist: Ammani
+  supporting_names:
+  - Kizhavan
+  - Factor Arivan
+  setting: a glass village near Karaikal, about 1040
+  teller: third-past
+  voice: quick and public, like somebody telling it in the street the same evening
+  premise: Ten thousand beads by dark. She will have to pull the longest glass thread anyone has seen.
+  turn: the thread goes out of the door, down the street and over the village boundary, and two villages want the
+    tax on it
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a whole street standing on one leg
+  lasting_cost: it snaps, and nobody will ever believe the length
+  tone: farce
+  genre_tags:
+  - humor
+  - craft
+  history:
+  - drawn glass tubes were pulled about ten metres
+  - the length here is a tall story
+  - the village is invented
+  art:
+  - girl and old man at a glowing furnace mouth
+  - girl walks off pulling a long red thread of glass, man tends the fire
+  - river shore, stone cut with two fishes, girl points, old man, red-faced man, another man arguing
+- file: 17_the_iron_in_the_pad.json
+  id: 7e8e0811-5789-4543-aff0-e48c29801a82
+  title: The Iron in the Pad
+  protagonist: Arumbu
+  supporting_names:
+  - Attan
+  - Marthandan the elephant
+  - Overseer Kari Nayan
+  setting: the elephant lines at Gangaikonda Cholapuram, about 1035
+  teller: third-past
+  voice: close to a girl who does the frightening part of somebody else's job
+  premise: The elephant is lame and dangerous, says the old keeper, and nobody is to go near him.
+  turn: the elephant isn't dangerous; the keeper has been afraid of him since the rains, and has to say so to save
+    him
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: an elephant hook held out at the full length of an arm
+  lasting_cost: forty years of being the man who was afraid of nothing
+  tone: drama
+  genre_tags:
+  - animals
+  - courage
+  history:
+  - elephant stables
+  - foot injuries
+  - the goad (thotti)
+  art:
+  - girl with grass, old man, helper with pole, elephant in the lines
+  - woman with an open chest and girl by lamplight
+  - elephant with one bandaged foot raised, iron nail on a cloth, girl and men
+- file: 18_the_keel_song_of_the_varuna.json
+  id: 3300ed3c-5f4a-4c5b-8537-90b84fa13666
+  title: The Keel-Song of the Varuna
+  protagonist: Udumban
+  supporting_names:
+  - Captain Vikraman
+  - Panimalai
+  setting: a Chola ship bound east, about 1025
+  teller: first-child
+  voice: a bilge boy who knows wood by ear and trusts nothing said on deck
+  premise: A ship's keel hums. He has listened to it for nineteen days.
+  turn: on the twentieth night it stops
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a captain lying down in bilge water
+  lasting_cost: the boy can't sleep on land, where nothing hums
+  tone: thriller
+  genre_tags:
+  - sea
+  - listening
+  history:
+  - Chola voyages of 1025
+  - stitched and pegged ships
+  - no named ship or battle claimed as fact
+  art:
+  - boy lies with his ear to the keel in the hold
+  - stormy deck, boy, woman, captain pointing
+  - calm deck, carpenter with a mallet, boy and captain
+- file: 19_the_lime_burners_yellow.json
+  id: dff6d3c4-71d3-4008-babf-572243126b0f
+  title: The Lime-Burner's Yellow
+  protagonist: Karuppi
+  supporting_names:
+  - Ottan
+  - Painter Tirumalai
+  setting: the dark passage in the great temple at Thanjavur, about 1009
+  teller: third-past
+  voice: close to a lime girl who thinks painters are babies, and one of them is not
+  premise: The colour has to go on while the plaster is wet, and the old painter has become slower than plaster.
+  turn: she lays him a smaller patch each day, until the last one is the size of a face
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a wet patch with a face on it and no eyes yet
+  lasting_cost: we don't learn whether he finished
+  tone: elegy
+  genre_tags:
+  - art
+  - patience
+  history:
+  - Chola murals in the ambulatory of the Brihadisvara temple
+  - painted on damp lime plaster (Barrett), though some call it lime secco
+  - turmeric turns red with lime, so the yellow must be earth
+  art:
+  - girl rakes lime, boy stirs a pot
+  - dark passage, girl on a scaffold with a paddle, old painter shouting, boy below
+  - girl with paddle, painter's hand on a pale green wall, official with sticks
+- file: 20_the_weavers_blue_indigo.json
+  id: e846cd2a-8dbf-4363-b47c-9931fbd9e2cf
+  title: The Weaver's Blue Indigo
+  protagonist: Kavin
+  supporting_names:
+  - Ezhil
+  - Tatta
+  - Guildsman Nampi
+  setting: the dyers' lane at Kanchipuram, about 1045
+  teller: first-child
+  voice: a boy detective who announces every conclusion and is wrong four times
+  premise: Somebody has poured neem oil into Ezhil's vat, and Father is blamed.
+  turn: the culprit has blue feet and belongs to the judge
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: blue paw prints across a judge's best cloth
+  lasting_cost: half the festival cloth is spoiled and Father still isn't thanked
+  tone: comedy
+  genre_tags:
+  - humor
+  - mystery
+  history:
+  - indigo fermentation vats
+  - neem oil lamps
+  - Kanchipuram as a weaving town
+  art:
+  - three men quarrel by the vats, all with blue hands
+  - boy, old man carding cotton, cat asleep, small boy
+  - boy lifts pale cloth from the blue vat, fat man and children watch
