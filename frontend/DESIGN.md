@@ -7,6 +7,7 @@
 | Screen | Its one job | What carries you onward |
 |---|---|---|
 | Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 2,500 years; the capitals ruling that year burn on the 3D map. The tour (`Play the tour`) glides from the first empire to the last and rests about two seconds at each. | The camera flies down through the clouds, once round the capital and in at its gate, where its painting is. |
+| Travel through time (`/time`, `TimeTravel`) | **How they rose and fell.** An ordinary long page, one section per empire; where it is scrolled to decides the year, and the map behind follows with glows and ships. | The same flight to a capital. |
 | Empire (`StoryArc`) | **Which story.** Covers stand in an arc; one is in front, with the only title and button. | The cover grows, then settles onto page 1. |
 | Reader (`BookSpread`) | **Read.** An open book in a room lit by its own scene. | Finishing lights a lamp and offers the next story. |
 | Library | **Find one you already have in mind.** Search by story, empire or region, era chips, a wall of doorways. | The door opens to fill the screen. |
@@ -24,7 +25,7 @@ It is its own design, not the laptop made small. **Up and down moves through tim
 - The home stage in 3D is `TimeFlight` (three.js): gates, lamps and a causeway between the paintings. It is an enhancement over the plain paintings of `TimeStream`, which stay when WebGL, data or motion say no.
 
 - **Nothing is said twice.** A fact, a control or a list has one home. Before adding a section, find the screen whose job it is. No teaser rows of another screen's content.
-- **The flight to a capital** (`components/world/flight.ts`, started by `World3D`'s `dive`) takes 4.2 s the first time in a visit, 2.8 s after that and 2.6 s on a phone. The mouse, or a finger, looks around; a click, tap or key skips it. The picture in the gate is drawn exactly where `TravelVeil` will draw it, so keep the two crops the same (`cover`, 50% 25%). Reduced motion goes straight to the page.
+- **The flight to a capital** (`components/world/flight.ts`, `useCapitalFlight.tsx`; started by `World3D`'s `dive`) takes 4.2 s the first time in a visit, 2.8 s after that and 2.6 s on a phone. The mouse, or a finger, looks around; a click, tap or key skips it. The picture in the gate is drawn exactly where `TravelVeil` will draw it, so keep the two crops the same (`cover`, 50% 25%). Reduced motion goes straight to the page.
 - **The towns** (`components/world/city.ts`) show the kind of building an age and region is known for, not a survey of the real place. A new empire needs a line in `PLANS`, or it gets the Gupta temple.
 - **Every move is one picture.** A link that opens on art calls `depart` (`stores/travelStore.ts`) with that art; the destination calls `arrive`. `TravelVeil` resizes the picture between the two and settles it on `[data-travel-plate]`. Modified clicks and reduced motion navigate normally.
 - **A lamp shows how far a story has got**: unlit, low (started), lit (finished). Use `LampGlyph`, never a tick or percentage. A button that opens a story carries the open book (`BookGlyph`): nobody reads a lamp as "story" on sight.
@@ -107,6 +108,7 @@ The table gives the dark values; the light ones sit beside them in the file.
 |---|---|
 | Home on an upright phone: paintings in the order of time | `components/home/TimeStream.tsx` |
 | Home everywhere else, and the phone's second view: map, time, dive | `components/home/Voyage.tsx`, `TimeLoom.tsx`, `components/world/` |
+| Travel through time | `components/time/TimeTravel.tsx`, `components/world/ships.ts` |
 | Transition between screens | `components/fx/TravelVeil.tsx`, `stores/travelStore.ts` |
 | Open book, its room and page arc | `components/reader/BookSpread.tsx`, `ReadingRoom.tsx`, `HourArc.tsx` |
 | Story arc, and the phone's deck of stories | `components/stories/StoryArc.tsx`, `StoryDeck.tsx` |
@@ -142,7 +144,7 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - **Home on a phone** (`TimeStream`, styles `.stream-*`) is its own design, not the map made small. One empire fills the screen and a swipe up goes forward in time. The year stands in the sky behind the buildings, cut out by `-cut.webp` (from `make-depth.mjs`; real transparency, because Safari ignores grey masks), and rolls with the thumb; at most the foot of it is hidden. An ordinary scroll-snap list of real links drives everything. The rail on the right jumps, the play button runs the tour, and any touch stops it. A first visit falls back from this year to the first kingdom in about three seconds. `HomeScreen` picks the home. A new empire whose subject is off centre needs an entry in `PAINTING_FOCUS` (`lib/geo.ts`).
 - **WebGL key art:** `components/fx/KeyArtCanvas.tsx` relights a painting: the pointer is a lamp, brush strokes catch it, and `weather` adds embers, rain or petals from `lib/geo.ts`. `soft` and `grade` turn it into the reading room. It is an enhancement layer only: keep the `next/image` underneath and the scrims above. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
 - **Sharpness:** canvases render at up to 2x. Lines drawn in a shader get their width from `fwidth`; MSAA does not reach them.
-- **The map** (`World3D`) is real NASA relief baked into `public/images/world/relief.webp` (red height, green distance from the coast, blue rivers). Rivers are approximate and there are no borders: do not add any. Without WebGL it falls back to a flat map with the same buttons.
+- **The map** (`World3D`) is real NASA relief baked into `public/images/world/relief.webp` (red height, green distance from the coast, blue rivers). Rivers are approximate and there are no borders: do not add any. On `/time` each empire instead glows softly over the lands where it was felt (`REACH` in `lib/geo.ts`: a rough middle, half-width and the years of its height). The glow has no edge and the page says it is not a border; keep both true. A new empire needs a line there. Ships (`components/world/ships.ts`) sail only in the years a route is well known for. Without WebGL it falls back to a flat map with the same buttons.
 - **3D tilt:** art tiles that link somewhere spread `useTilt()` (`components/fx/useTilt.ts`) on their root, with `transform` in the tile's transition list.
 - Never show `nameNative`; the data is unreliable.
 

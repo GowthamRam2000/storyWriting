@@ -10,7 +10,6 @@ import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { ResumeLink } from "@/components/home/ResumeLink";
 import { TimeFlight } from "@/components/home/TimeFlight";
-import { shortName } from "@/components/home/Voyage";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { MapGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
@@ -20,7 +19,7 @@ import { prefetchEmpireDetail } from "@/lib/api";
 import { useThemeStore } from "@/stores/themeStore";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
 import { FIRST_YEAR, hasSeenOpening, rememberOpening, useVoyageStore } from "@/stores/voyageStore";
-import { cn } from "@/lib/utils";
+import { cn, shortName } from "@/lib/utils";
 
 /** The tour gives every empire two seconds, the flight there included. */
 const STOP_MS = 2000;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { PAINTING_FOCUS, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
+import { PAINTING_FOCUS, REACH, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
 import {
   EMBER_FRAG,
   EMBER_VERT,
@@ -13,6 +13,7 @@ import {
   SKY_FRAG,
   SKY_VERT,
 } from "@/components/world/worldShaders";
+import type { Ships } from "@/components/world/ships";
 import type { Flight, startFlight } from "@/components/world/flight";
 import { useThemeStore } from "@/stores/themeStore";
 import { cn } from "@/lib/utils";
@@ -33,6 +34,8 @@ export interface WorldFire {
   color?: string;
   /** 0 (dark) to 1 (burning); the world eases towards it. */
   power: number;
+  /** 0 to 1 of its widest reach (REACH in lib/geo.ts), drawn as a glow over the land. */
+  reach?: number;
 }
 
 interface World3DProps {
@@ -57,6 +60,8 @@ interface World3DProps {
   band?: { top: number; bottom: number } | null;
   /** 0 is high above the map, 1 is the usual place: the way down during the opening. */
   approach?: number;
+  /** The year for the ships at sea; without one the sea stays empty. */
+  seaYear?: number;
   /** The map can be seen, in 3D or flat. */
   onReady?: () => void;
   className?: string;
@@ -81,6 +86,7 @@ export function World3D({
   close = false,
   band = null,
   approach = 1,
+  seaYear,
   onReady,
   className,
 }: World3DProps) {
@@ -88,9 +94,9 @@ export function World3D({
   const hostRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<"loading" | "live" | "flat">("loading");
   // The render loop reads the latest props from here, so nothing re-creates GL.
-  const live = useRef({ fires, mood, spin, focusId, dive, shift, day, close, band, approach, onReady, onLanded });
+  const live = useRef({ fires, mood, spin, focusId, dive, shift, day, close, band, approach, seaYear, onReady, onLanded });
   useEffect(() => {
-    live.current = { fires, mood, spin, focusId, dive, shift, day, close, band, approach, onReady, onLanded };
+    live.current = { fires, mood, spin, focusId, dive, shift, day, close, band, approach, seaYear, onReady, onLanded };
   });
 
   useEffect(() => {
@@ -181,6 +187,13 @@ export function World3D({
         const uDay = { value: live.current.day };
         const uFirePos = { value: firePos };
         const uFireColor = { value: fireColor };
+        const uReach = {
+          value: Array.from({ length: MAX_FIRES }, (_, i) => {
+            const area = REACH[live.current.fires[i]?.id];
+            const [x, z] = area ? toWorld(area.lon, area.lat) : [0, 0];
+            return new THREE.Vector4(x, z, 0.01, 0);
+          }),
+        };
 
         const landGeo = new THREE.PlaneGeometry(WORLD_W, WORLD_H, coarse ? 200 : 320, coarse ? 190 : 306);
         landGeo.rotateX(-Math.PI / 2);
@@ -198,6 +211,8 @@ export function World3D({
             uDay,
             uFirePos,
             uFireColor,
+            uReach,
+            uSpread: { value: live.current.fires.some((f) => f.reach !== undefined) ? 1 : 0 },
           },
         });
         const land = new THREE.Mesh(landGeo, landMat);
@@ -284,6 +299,12 @@ export function World3D({
         });
         io.observe(host);
 
+        let ships: Ships | null = null;
+        if (live.current.seaYear !== undefined) {
+          import("@/components/world/ships").then((m) => {
+            if (!torn) ships = m.launchShips(THREE, scene);
+          }, () => undefined);
+        }
         let flight: Flight | null = null;
         let left = false;
         let grounded = false;
@@ -333,12 +354,18 @@ export function World3D({
           p.fires.slice(0, MAX_FIRES).forEach((fire, i) => {
             const boost = fire.id === p.focusId ? 1.3 : 1;
             firePos[i].z += (fire.power * boost - firePos[i].z) * ease(4.5);
+            const spread = uReach.value[i];
+            const wide = fire.reach ?? 0;
+            spread.w += ((wide > 0 ? (fire.id === p.focusId ? 1 : 0.7) : 0) - spread.w) * ease(3);
+            if (wide > 0) spread.z += (Math.max(0.6, (REACH[fire.id]?.r ?? 2) * wide) - spread.z) * ease(3);
           });
           const m = new THREE.Color(p.mood).convertLinearToSRGB();
           moodGoal.set(m.r, m.g, m.b);
           moodVec.lerp(moodGoal, ease(2));
           // At once: the switch already sweeps the new light across the screen.
           uDay.value = p.day;
+
+          ships?.step(still ? 0 : dt, p.seaYear ?? NaN, p.day, camera.aspect < 0.75 ? 1.5 : 0.95);
 
           const before = spinNow;
           spinNow += (p.spin - spinNow) * ease(6);
@@ -468,6 +495,7 @@ export function World3D({
           ro.disconnect();
           io.disconnect();
           flight?.dispose();
+          ships?.dispose();
           warm?.dispose();
           window.removeEventListener("pointermove", onPointer);
           canvas.removeEventListener("webglcontextlost", onLost);

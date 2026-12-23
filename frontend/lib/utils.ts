@@ -20,3 +20,9 @@ export function cn(...inputs: ClassValue[]) {
 export function isReaderPath(pathname: string): boolean {
   return /^\/empires\/[^/]+\/story\/[^/]+\/?$/.test(pathname);
 }
+
+/** "Rajput Kingdoms (Mewar)" → "Mewar"; "Chola Empire" → "Chola". */
+export function shortName(name: string): string {
+  const inner = name.match(/\((.+)\)/)?.[1];
+  return inner ?? name.replace(/\s+(Empire|Dynasty|Kingdom|Kingdoms)$/i, "");
+}

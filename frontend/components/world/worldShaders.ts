@@ -54,6 +54,9 @@ export const LAND_FRAG = /* glsl */ `
   uniform float uDay;
   uniform vec3 uFirePos[${MAX_FIRES}];
   uniform vec3 uFireColor[${MAX_FIRES}];
+  /** How far each empire was felt: middle, radius, strength. Only read while uSpread is above 0. */
+  uniform vec4 uReach[${MAX_FIRES}];
+  uniform float uSpread;
   varying vec2 vUv;
   varying vec3 vPos;
   varying float vDist;
@@ -166,6 +169,30 @@ export const LAND_FRAG = /* glsl */ `
     vec3 night = mix(vec3(0.030, 0.043, 0.135), uMood * 0.30, 0.35);
     col = mix(col, night, fog * 0.75);
     col = mix(col, atlas(r, n, grain), uDay);
+
+    // Reach is a glow with no edge: the lands of these empires were never one clear line.
+    if (uSpread > 0.0) {
+      vec3 tint = vec3(0.0);
+      float sum = 0.0, bare = 1.0;
+      float drift = fbm(vPos.xz * 0.55 + uTime * 0.02) - 0.5;
+      for (int i = 0; i < ${MAX_FIRES}; i++) {
+        vec4 at = uReach[i];
+        if (at.w < 0.004) continue;
+        float k = smoothstep(1.3, 0.2, length(vPos.xz - at.xy) / at.z + drift * 0.7) * at.w;
+        tint += uFireColor[i] * k;
+        sum += k;
+        bare *= 1.0 - k * 0.85;
+      }
+      if (sum > 0.001) {
+        tint /= sum;
+        float k = (1.0 - bare) * land * uSpread;
+        vec3 lit = col + tint * k * (0.22 + 0.62 * lam);
+        // Deeper than the lamp's own colour, which would only bleach the printed land.
+        vec3 ink = tint * tint * 0.95;
+        vec3 dyed = mix(col, col * 0.30 + ink * (0.42 + 0.55 * lam), k * 0.88);
+        col = mix(lit, dyed, uDay);
+      }
+    }
     gl_FragColor = vec4(col, edge.x * edge.y);
   }
 `;

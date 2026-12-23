@@ -6,6 +6,7 @@ const LINK_GROUPS = [
     heading: "Read",
     links: [
       { href: "/empires/", label: "The library" },
+      { href: "/time/", label: "Travel through time" },
       { href: "/about/", label: "How the stories are made" },
     ],
   },

@@ -16,6 +16,9 @@ interface VoyageState {
   opened: boolean;
   /** A flight down to a capital has been watched, so the next ones are shorter. */
   hasFlown: boolean;
+  /** How far down /time the reader got, in pixels, so coming back from an empire lands there. */
+  timeScroll: number;
+  setTimeScroll: (y: number) => void;
   setYear: (year: number) => void;
   select: (id: string | null) => void;
   setOpened: () => void;
@@ -44,6 +47,8 @@ export const useVoyageStore = create<VoyageState>((set) => ({
   selectedId: null,
   opened: false,
   hasFlown: false,
+  timeScroll: 0,
+  setTimeScroll: (timeScroll) => set({ timeScroll }),
   setYear: (year) => set((s) => ({ year: realYear(year, s.year) })),
   select: (selectedId) => set({ selectedId }),
   setOpened: () => set({ opened: true }),

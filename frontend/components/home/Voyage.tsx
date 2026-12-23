@@ -2,23 +2,21 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { GalleryVertical, Pause, Play } from "lucide-react";
+import { ChevronsDown, GalleryVertical, Pause, Play } from "lucide-react";
 import type { LiveEmpire } from "@/hooks/useLiveEmpires";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
 import { World3D } from "@/components/world/World3D";
+import { FlightTitle, useCapitalFlight } from "@/components/world/useCapitalFlight";
 import { TimeLoom } from "@/components/home/TimeLoom";
 import { ResumeLink } from "@/components/home/ResumeLink";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { buttonVariants } from "@/components/ui/button";
-import { eraBand, parseEra, type EraBand } from "@/lib/empires";
-import { SEATS, emblemInk } from "@/lib/geo";
-import { prefetchEmpireDetail } from "@/lib/api";
-import { shouldTravel, useTravelStore } from "@/stores/travelStore";
+import { parseEra } from "@/lib/empires";
+import { SEATS, emblemInk, moodOf } from "@/lib/geo";
 import { FIRST_YEAR, START_YEAR, hasSeenOpening, rememberOpening, trackOf, useVoyageStore, yearAt } from "@/stores/voyageStore";
-import { cn } from "@/lib/utils";
+import { cn, shortName } from "@/lib/utils";
 
 /** The bar across the top of every page. */
 const HEADER_PX = 64;
@@ -32,20 +30,6 @@ const SLOW_MAP_MS = 3500;
 const STOP_MS = 2000;
 /** How long it takes to reach the next stop, `far` along the timeline. */
 const glideFor = (far: number) => (far > 0 ? Math.min(900, Math.max(600, far * 8000)) : 300);
-/** The flight down to a capital: the first of a visit takes in the view, and a phone's is always short. */
-const FLIGHT_S = { first: 4.2, again: 2.8, phone: 2.6 };
-/** If the flight does not arrive, the picture opens over the map instead. */
-const PATIENCE_MS = 1600;
-
-/** Sky and shoreline light by the age of the year you are in. */
-const MOOD: Record<EraBand, string> = {
-  ancient: "#E8612E",
-  classical: "#12B5A2",
-  medieval: "#DB4B8C",
-  modern: "#4F7BFF",
-};
-const moodOf = (year: number) => MOOD[eraBand(year < 0 ? `${-year} BCE` : `${year} CE`) ?? "medieval"];
-
 /**
  * Home. The subcontinent at night, and one handle: the year. Moving it lights
  * the capitals that were ruling then; choosing one flies the camera down into
@@ -62,16 +46,13 @@ export function Voyage({
   /** On a phone: back to the paintings. */
   onTimeline?: () => void;
 }) {
-  const { year, selectedId, opened, hasFlown, setYear, select, setOpened, setFlown } = useVoyageStore();
+  const { year, selectedId, opened, setYear, select, setOpened } = useVoyageStore();
   const reduceMotion = useReducedMotionPref();
   const wide = useMediaQuery("(min-width: 64rem)");
   const short = useMediaQuery("(max-height: 520px)");
-  const router = useRouter();
-  const depart = useTravelStore((s) => s.depart);
   const [playing, setPlaying] = useState(false);
-  const [dive, setDive] = useState<{ id: string; image: string; seconds: number; href: string; place: string } | null>(null);
+  const { dive, enter: fly, land } = useCapitalFlight();
   const markers = useRef(new Map<string, HTMLElement>());
-  const diveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const spans = useMemo(
     () => empires.map((empire) => ({ empire, era: parseEra(empire.timePeriod) })),
@@ -218,10 +199,6 @@ export function Voyage({
     // `spans` is rebuilt when live counts arrive, which must not start a stop again.
   }, [playing, setYear, select]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  useEffect(() => () => {
-    if (diveTimer.current) clearTimeout(diveTimer.current);
-  }, []);
-
   const scrub = useCallback(
     (next: number) => {
       setPlaying(false);
@@ -257,28 +234,7 @@ export function Voyage({
   }, [playing, selected?.id]);
 
   const enter = (empire: LiveEmpire, event: React.MouseEvent) => {
-    if (!shouldTravel(event) || !empire.imageUrl) return;
-    event.preventDefault();
-    if (dive) return;
-    const href = `/empires/${empire.id}/`;
-    const image = empire.imageUrl;
-    setPlaying(false);
-    const seconds = wide ? (hasFlown ? FLIGHT_S.again : FLIGHT_S.first) : FLIGHT_S.phone;
-    setFlown();
-    setDive({ id: empire.id, image, seconds, href, place: SEATS[empire.id]?.place ?? shortName(empire.name) });
-    prefetchEmpireDetail(empire.id);
-    router.prefetch(href);
-    diveTimer.current = setTimeout(() => land(false, { href, image }), seconds * 1000 + PATIENCE_MS);
-  };
-  /** Inside the gate the picture fills the window already; from anywhere else it opens from the middle. */
-  const land = (inside: boolean, to: { href: string; image: string } | null = dive) => {
-    if (!to) return;
-    if (diveTimer.current) clearTimeout(diveTimer.current);
-    depart({
-      href: to.href,
-      image: to.image,
-      origin: inside ? { kind: "window" } : { kind: "point", x: window.innerWidth / 2, y: window.innerHeight / 2 },
-    });
+    if (fly(empire, event)) setPlaying(false);
   };
 
   // Holds the words' place before anyone rules, so the year does not jump about.
@@ -367,6 +323,10 @@ export function Voyage({
           </li>
         ))}
       </ul>
+      <Link href="/time/" className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "mt-5 bg-indigo-night/60 max-md:w-full lg:mt-0 lg:min-h-11 lg:shrink-0 lg:px-4 lg:py-1 lg:text-[1rem]")}>
+        <ChevronsDown className="size-5" aria-hidden />
+        Scroll through time
+      </Link>
     </div>
   );
 
@@ -488,21 +448,7 @@ export function Voyage({
           })}
         </div>
 
-        {dive ? (
-          <button
-            type="button"
-            autoFocus
-            onClick={() => land(false)}
-            className="absolute inset-0 z-30 flex cursor-default touch-none flex-col items-center justify-end gap-1 bg-[linear-gradient(0deg,rgb(7_10_31/0.78),rgb(7_10_31/0.45)_20%,transparent_44%)] pb-[max(2.5rem,8svh)] motion-safe:animate-[scrim-in_700ms_ease-out_300ms_both] text-center outline-none"
-          >
-            <span className="font-title text-[clamp(3rem,2rem+5vw,7rem)] leading-none text-[#FFF6E5] [text-shadow:0_2px_4px_rgb(7_10_31/0.6),0_0_40px_rgb(7_10_31/0.75)] motion-safe:animate-[title-rise_900ms_var(--ease-page)_500ms_both]">
-              {dive.place}
-            </span>
-            <span className="text-[1rem] font-medium text-[#FFF6E5] [text-shadow:0_1px_3px_rgb(7_10_31/0.9),0_0_12px_rgb(7_10_31/0.8)] motion-safe:animate-[title-rise_900ms_var(--ease-page)_800ms_both]">
-              {wide ? "Move the mouse to look around. Click to skip" : "Tap to skip"}
-            </span>
-          </button>
-        ) : null}
+        {dive ? <FlightTitle place={dive.place} onSkip={() => land(false)} /> : null}
 
         {/* The question and its answer */}
         <div
@@ -621,10 +567,4 @@ export function Voyage({
       {wide ? null : <div className="on-dark bg-indigo-night text-on-dark"><div className={curtain}>{otherTimes}</div></div>}
     </>
   );
-}
-
-/** "Rajput Kingdoms (Mewar)" → "Mewar"; "Chola Empire" → "Chola". */
-export function shortName(name: string): string {
-  const inner = name.match(/\((.+)\)/)?.[1];
-  return inner ?? name.replace(/\s+(Empire|Dynasty|Kingdom|Kingdoms)$/i, "");
 }

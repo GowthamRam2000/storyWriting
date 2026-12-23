@@ -1,3 +1,5 @@
+import { eraBand, type EraBand } from "@/lib/empires";
+
 /**
  * Where each empire is marked on the world: its seat of power, following
  * `capital` in scripts/empire_fact_sheets. One seat stands for a whole empire;
@@ -49,6 +51,37 @@ export const SEATS: Record<string, Seat> = {
   "amber-jaipur": { place: "Amber", lon: 75.85, lat: 26.99, side: "left" },
 };
 
+/**
+ * How far each empire was felt at its height, for the glow on /time: the rough
+ * middle and half-width of its lands in degrees, and the years of that height.
+ * Broad on purpose. It is drawn as light without an edge and is not a border.
+ */
+export const REACH: Record<string, { lon: number; lat: number; r: number; height: [number, number] }> = {
+  "mahajanapadas": { lon: 82, lat: 26, r: 5, height: [-500, -360] },
+  "maurya-empire": { lon: 79, lat: 23.5, r: 10.5, height: [-265, -232] },
+  "satavahana-empire": { lon: 77, lat: 18.3, r: 4.8, height: [80, 190] },
+  "kushan-empire": { lon: 73.5, lat: 31, r: 6.4, height: [110, 220] },
+  "chera-dynasty": { lon: 76.5, lat: 10.6, r: 1.9, height: [50, 230] },
+  "pandya-dynasty": { lon: 78.4, lat: 10.4, r: 3, height: [1250, 1310] },
+  "chola-empire": { lon: 79.4, lat: 12.2, r: 4.6, height: [1010, 1120] },
+  "pallava-empire": { lon: 79.4, lat: 13, r: 2.8, height: [630, 730] },
+  "gupta-empire": { lon: 81, lat: 25.3, r: 7.4, height: [385, 470] },
+  "chalukya-empire": { lon: 76.2, lat: 16.8, r: 4.6, height: [615, 740] },
+  "pala-empire": { lon: 86.6, lat: 25, r: 4.6, height: [790, 860] },
+  "rashtrakuta-empire": { lon: 76.4, lat: 18.6, r: 5.6, height: [800, 960] },
+  "hoysala-empire": { lon: 76.4, lat: 13.2, r: 2.4, height: [1120, 1300] },
+  "kakatiya-dynasty": { lon: 79.6, lat: 17.2, r: 3, height: [1200, 1318] },
+  "delhi-sultanate": { lon: 77.8, lat: 26, r: 7.2, height: [1300, 1350] },
+  "rajput-mewar": { lon: 74.2, lat: 24.9, r: 1.9, height: [1440, 1530] },
+  "amber-jaipur": { lon: 75.8, lat: 27, r: 1.7, height: [1600, 1750] },
+  "ahom-kingdom": { lon: 94, lat: 26.8, r: 2.2, height: [1670, 1780] },
+  "vijayanagara-empire": { lon: 77.2, lat: 14, r: 4.3, height: [1430, 1560] },
+  "mughal-empire": { lon: 78, lat: 26, r: 9.4, height: [1600, 1710] },
+  "maratha-empire": { lon: 76.3, lat: 20.5, r: 6, height: [1740, 1800] },
+  "mysore-kingdom": { lon: 76.5, lat: 13, r: 2.5, height: [1780, 1796] },
+  "sikh-empire": { lon: 73.6, lat: 32.2, r: 3.3, height: [1820, 1845] },
+};
+
 /** Where the subject stands across each landscape painting, 0 left to 1 right, for an upright crop. Unlisted: the middle. */
 export const PAINTING_FOCUS: Record<string, number> = {
   "ahom-kingdom": 0.42,
@@ -64,6 +97,15 @@ export const PAINTING_FOCUS: Record<string, number> = {
   "rajput-mewar": 0.3,
   "satavahana-empire": 0.44,
 };
+
+/** Sky and shoreline light by the age of the year you are in. */
+const MOOD: Record<EraBand, string> = {
+  ancient: "#E8612E",
+  classical: "#12B5A2",
+  medieval: "#DB4B8C",
+  modern: "#4F7BFF",
+};
+export const moodOf = (year: number) => MOOD[eraBand(year < 0 ? `${-year} BCE` : `${year} CE`) ?? "medieval"];
 
 /** Extent of public/images/world/relief.webp. R = height, G = distance to shore (0.5 is the coast), B = rivers. */
 export const RELIEF = { src: "/images/world/relief.webp", lon0: 62, lon1: 100, lat0: 4, lat1: 38 };

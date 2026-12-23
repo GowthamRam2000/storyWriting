@@ -11,6 +11,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/",
     "/empires/",
     "/about/",
+    "/time/",
     ...empires.map((e) => `/empires/${e.id}/`),
     ...(await fetchStoryIndex()).map((s) => `/empires/${s.empireId}/story/${s.id}/`),
   ];
