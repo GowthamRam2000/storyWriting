@@ -84,11 +84,13 @@ export function RibbonGlyph({ className, filled = false }: Props & { filled?: bo
   );
 }
 
-export function MapGlyph({ className }: Props) {
+/** The journey and its map. A compass, since no outline of India is accurate at this size. */
+export function CompassGlyph({ className }: Props) {
   return (
     <svg {...base} className={className}>
-      <path d="M8 3.500 6 8l2 4 2.500 6 1.500 3 2-4 1-5 4-3 2-1-3-1.500-4-.5-2-3Z" />
-      <circle cx="11.500" cy="10.500" r="1.600" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="12" r="9" />
+      <path d="M16.200 7.800 13.800 13.800 7.800 16.200 10.200 10.200Z" />
+      <path d="M16.200 7.800 13.800 13.800 10.200 10.200Z" fill="currentColor" />
     </svg>
   );
 }

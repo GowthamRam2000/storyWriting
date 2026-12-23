@@ -95,36 +95,17 @@ export const LAND_FRAG = /* glsl */ `
   ${NOISE}
   float tile(vec2 p) { return texture2D(uNoise, p / 16.0).r; }
 
-  /** Distance from India's boundary: 0.5 on it, more inside. */
-  uniform sampler2D uIndia;
-
   /** 1 for the wide sheet round the subcontinent, 0 for the subcontinent itself. */
   uniform float uOuter;
   /** 0 until the wide sheet has loaded, then up to 1. */
   uniform float uAround;
-
-  // x: 1 inside India, 0 outside. y: the line. z: a wider, softer band round it.
-  // The coast has its own ink, so the line is only drawn on land.
-  vec3 homeland(vec2 uv, float shore) {
-    if (uOuter > 0.5) return vec3(0.0);
-    float s = texture2D(uIndia, uv).r - 0.5;
-    float px = max(fwidth(s), 0.0008);
-    float wide = max(px * 0.6, 0.011);
-    float dry = smoothstep(0.51, 0.55, shore);
-    return vec3(
-      smoothstep(-px, px, s),
-      (1.0 - smoothstep(wide, wide + px * 1.2, abs(s))) * dry,
-      (1.0 - smoothstep(wide, wide * 3.2 + px, abs(s))) * dry
-    );
-  }
 
   float heightAt(vec2 uv) {
     return pow(texture2D(uRelief, uv).r, ${HEIGHT_POWER}) * ${HEIGHT_SCALE};
   }
 
   // Daylight: an atlas sheet. One flat sea, inked coasts, and relief printed
-  // only where the stories happen; the lands around are left as bare paper.
-  // The fade follows mountains and is wide on purpose, so it is never a border.
+  // alike over every land: no country is marked, by a line or by a colour.
   vec3 atlas(vec4 r, vec3 n, float grain) {
     vec3 seaInk = vec3(0.780, 0.914, 0.953);
     vec3 ink = vec3(0.09, 0.27, 0.46);
@@ -132,9 +113,6 @@ export const LAND_FRAG = /* glsl */ `
     float land = smoothstep(0.5 - px, 0.5 + px, r.g);
 
     float lon = vPos.x / ${LON_SCALE.toFixed(4)} + 81.0, lat = 21.0 - vPos.z;
-    // The lands beyond India are printed fainter, but all the way.
-    vec3 home = homeland(vUv, r.g);
-    float told = mix(0.44, 1.0, home.x);
 
     float hgt = r.r;
     vec3 soil = mix(vec3(0.565, 0.815, 0.560), vec3(0.985, 0.835, 0.500), smoothstep(0.03, 0.16, hgt + grain * 0.03));
@@ -147,17 +125,14 @@ export const LAND_FRAG = /* glsl */ `
     vec3 relief = soil * mix(vec3(0.62, 0.60, 0.74), vec3(1.10), smoothstep(0.15, 0.98, lam));
     relief = mix(relief, vec3(0.10, 0.50, 0.78), smoothstep(0.25, 0.7, r.b) * 0.85);
     vec3 paper = vec3(0.965, 0.965, 0.945);
-    vec3 col = mix(seaInk, mix(paper, min(relief, 1.0), told), land);
-
-    col = mix(col, paper, home.z * 0.55);
-    col = mix(col, ink, home.y * 0.8);
+    vec3 col = mix(seaInk, mix(paper, min(relief, 1.0), 0.86), land);
 
     // Waterlines: the engraver's way to say sea, thinning as they leave the shore.
     float sd = (0.5 - r.g) * 2.0;
     float ring = abs(fract(sd * 22.0) - 0.5) / max(fwidth(sd * 22.0), 0.0001);
     col = mix(col, vec3(0.27, 0.66, 0.80), (1.0 - smoothstep(0.0, 1.1, ring)) * smoothstep(0.17, 0.02, sd) * step(0.012, sd) * 0.55);
     float coast = 1.0 - smoothstep(0.6, 1.7, abs(r.g - 0.5) / px);
-    return mix(col, ink, coast * mix(0.3, 0.9, told * told));
+    return mix(col, ink, coast * 0.75);
   }
 
   // The same land from just above it: fields and woods instead of a printed sheet, going pale with distance.
@@ -208,9 +183,6 @@ export const LAND_FRAG = /* glsl */ `
     float lines = abs(fract(vPos.y * 7.0) - 0.5) / max(fwidth(vPos.y * 7.0), 0.0001);
     landCol += uMood * 0.10 * (1.0 - smoothstep(0.0, 1.4, lines)) * smoothstep(0.05, 0.2, vPos.y);
 
-    vec3 home = homeland(vUv, r.g);
-    landCol *= mix(0.55, 1.0, home.x);
-
     // Rivers carry a moving glint downstream.
     float river = r.b;
     float glint = 0.55 + 0.45 * sin((vPos.x * 1.7 + vPos.z * 1.3) * 3.0 - uTime * 1.6);
@@ -247,7 +219,6 @@ export const LAND_FRAG = /* glsl */ `
     float strongest = max(fire.r, max(fire.g, fire.b));
     vec3 glow = fire * (1.0 - exp(-strongest * 1.1)) / max(strongest, 0.001);
     col += glow * 0.85;
-    col += vec3(1.0, 0.80, 0.50) * (home.y * 0.55 + home.z * 0.12);
 
     // Slow cloud shadow, so the land is never still.
     float cloud = tile(vPos.xz * 0.16 + vec2(uTime * 0.012, uTime * 0.004));

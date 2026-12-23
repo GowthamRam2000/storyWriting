@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
-import { BookGlyph, LampGlyph, MapGlyph } from "@/components/icons/Glyphs";
+import { BookGlyph, CompassGlyph, LampGlyph } from "@/components/icons/Glyphs";
 import { cn } from "@/lib/utils";
 
 const TABS = [
-  { href: "/", label: "Journey", Glyph: MapGlyph, match: (p: string) => p === "/" },
+  { href: "/", label: "Journey", Glyph: CompassGlyph, match: (p: string) => p === "/" },
   { href: "/empires/", label: "Library", Glyph: BookGlyph, match: (p: string) => p.startsWith("/empires") },
   { href: "/profile/", label: "You", Glyph: LampGlyph, match: (p: string) => p.startsWith("/profile") },
 ];

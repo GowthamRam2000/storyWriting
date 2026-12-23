@@ -107,9 +107,8 @@ const MOOD: Record<EraBand, string> = {
 };
 export const moodOf = (year: number) => MOOD[eraBand(year < 0 ? `${-year} BCE` : `${year} CE`) ?? "medieval"];
 
-/** Extent of public/images/world/relief.webp. R = height, G = distance to shore (0.5 is the coast), B = rivers.
- *  india.webp, over the same ground, is the distance to India's boundary (scripts/make-outline.py). */
-export const RELIEF = { src: "/images/world/relief.webp", india: "/images/world/india.webp", lon0: 62, lon1: 100, lat0: 4, lat1: 38 };
+/** Extent of public/images/world/relief.webp. R = height, G = distance to shore (0.5 is the coast), B = rivers. */
+export const RELIEF = { src: "/images/world/relief.webp", lon0: 62, lon1: 100, lat0: 4, lat1: 38 };
 /** One world unit is a degree of latitude; longitude is squeezed for the middle of the map. */
 export const LON_SCALE = 0.93;
 export const WORLD_W = (RELIEF.lon1 - RELIEF.lon0) * LON_SCALE;

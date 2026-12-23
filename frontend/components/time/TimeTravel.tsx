@@ -302,7 +302,7 @@ const Chapters = memo(function Chapters({
         <div className={words}>
           <h1 className="font-display text-[clamp(1.6rem,1.2rem+1.6vw,2.6rem)] font-bold leading-tight">Travel through twenty-five centuries</h1>
           <p className="mt-3 text-[1.0625rem] leading-relaxed md:max-lg:portrait:max-w-[25rem] lg:text-[1.1875rem]">
-            {wide ? "Scroll" : "Swipe up"} and watch the empires rise, spread and fade. Each glow shows roughly how far an empire was felt. It is not a border; the line is India today.
+            {wide ? "Scroll" : "Swipe up"} and watch the empires rise, spread and fade. Each glow shows roughly how far an empire was felt. It is not a border.
           </p>
           <ChevronDown className="mt-4 size-9 text-gold-ink motion-safe:animate-bounce motion-safe:[animation-iteration-count:4]" aria-hidden />
         </div>

@@ -148,15 +148,9 @@ export function World3D({
           return;
         }
         const loader = new THREE.TextureLoader();
-        const [relief, india] = await Promise.all([
-          loader.loadAsync(RELIEF.src),
-          // Without it the map still works, just with no outline.
-          loader.loadAsync(RELIEF.india).catch(() => new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1)),
-        ]);
-        india.needsUpdate = true;
+        const relief = await loader.loadAsync(RELIEF.src);
         if (disposed) {
           relief.dispose();
-          india.dispose();
           renderer.dispose();
           return;
         }
@@ -225,7 +219,6 @@ export function World3D({
           transparent: true,
           uniforms: {
             uRelief: { value: terrain },
-            uIndia: { value: india },
             uSite: { value: new THREE.Vector4(0, 0, 0, 0) },
             uTexel: { value: new THREE.Vector2(1 / image.width, 1 / image.height) },
             uOuter: { value: 0 },
@@ -596,7 +589,6 @@ export function World3D({
           [landMat, emberMat, skyMat].forEach((mat) => mat.dispose());
           relief.dispose();
           grains.dispose();
-          india.dispose();
           if (around) {
             around.geometry.dispose();
             const mat = around.material as import("three").ShaderMaterial;

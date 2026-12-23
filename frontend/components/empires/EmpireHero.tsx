@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { KeyArtCanvas } from "@/components/fx/KeyArtCanvas";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
-import { MapGlyph } from "@/components/icons/Glyphs";
+import { CompassGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
 import { WEATHER, emblemInk } from "@/lib/geo";
 import type { Empire } from "@/types";
@@ -47,7 +47,7 @@ export function EmpireHero({ empire, capital, children }: { empire: Empire; capi
           className={cn(buttonVariants({ variant: "outline-dark", size: "md" }), "shrink-0 bg-indigo-night/60 backdrop-blur-sm max-sm:w-11 max-sm:px-0")}
           aria-label="Back to the map"
         >
-          <MapGlyph className="size-6" />
+          <CompassGlyph className="size-6" />
           <span className="max-sm:hidden">Map</span>
         </Link>
       </div>

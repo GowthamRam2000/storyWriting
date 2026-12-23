@@ -11,7 +11,7 @@ import { BrandMark } from "@/components/brand/BrandMark";
 import { ResumeLink } from "@/components/home/ResumeLink";
 import { TimeFlight } from "@/components/home/TimeFlight";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
-import { MapGlyph } from "@/components/icons/Glyphs";
+import { CompassGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
 import { eraBand, formatYear, parseEra } from "@/lib/empires";
 import { PAINTING_FOCUS, SEATS, emblemInk } from "@/lib/geo";
@@ -366,8 +366,7 @@ export function TimeStream({
                   <span style={{ color: emblemInk(empire.color) }}>
                     <EmpireEmblem id={empire.id} className="size-6" />
                   </span>
-                  {/* The start is in the sky; here only how long it lasted. */}
-                  <span className="sr-only">{formatYear(era.start)} </span>Until {formatYear(era.end)}{era.end > 0 ? " CE" : ""}
+                  From {formatYear(era.start)} till {formatYear(era.end)}{era.end > 0 ? " CE" : ""}
                 </p>
                 <h2 className={cn("font-title mt-2 text-balance", shortName(empire.name).length > 11 ? "text-[clamp(2rem,10vw,3rem)]" : "text-[clamp(2.4rem,12vw,3.6rem)]", "leading-[1.02]")}>{shortName(empire.name)}</h2>
                 <p className="mt-3 max-w-[34ch] text-[1.0625rem] leading-relaxed">{empire.description}</p>
@@ -388,7 +387,7 @@ export function TimeStream({
                   aria-label={`See ${shortName(empire.name)} on the map`}
                   className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "w-14 shrink-0 bg-indigo-night/45 px-0 backdrop-blur-sm")}
                 >
-                  <MapGlyph className="size-6" />
+                  <CompassGlyph className="size-6" />
                 </button>
               </div>
               {i === 0 ? (
@@ -407,7 +406,7 @@ export function TimeStream({
 
       <p className="over-art pointer-events-none absolute left-5 top-4 z-20 flex items-center gap-2.5 font-display text-[1.125rem] font-bold leading-none text-on-dark">
         <BrandMark className="size-8" />
-        Indian Empires
+        Tales of Indian Empires
       </p>
 
       <div className="stream-rail absolute bottom-5 right-0 z-20 flex w-14 flex-col items-center gap-3">

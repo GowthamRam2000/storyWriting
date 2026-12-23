@@ -2,7 +2,7 @@
 
 Heights are Terrain Tiles (github.com/tilezen/joerd, credited on /about/), zoom 5, columns 19-26 and rows 10-16, saved as
 <x>-<y>.png from s3.amazonaws.com/elevation-tiles-prod/terrarium/5/<x>/<y>.png. Shores are
-Natural Earth's; see make-outline.py for that file. Then:
+Natural Earth's (public domain): ne_10m_admin_0_countries_ind.geojson from github.com/nvkelso/natural-earth-vector. Then:
 
     uv run --with numpy,scipy,pillow scripts/make-around.py <folder of tiles> <file.geojson>
 """
