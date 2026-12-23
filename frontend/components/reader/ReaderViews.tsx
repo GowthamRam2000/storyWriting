@@ -14,6 +14,7 @@ import { storyCover } from "@/lib/stories";
 import { getCachedEmpireDetail } from "@/lib/api";
 import { renderStoryMarkdown } from "@/lib/safe-markdown";
 import { useNoticePending } from "@/components/legal/FirstStoryFictionNotice";
+import { LookChip, type Looking } from "@/components/reader/LookInside";
 import { TitleStage } from "@/components/reader/TitleStage";
 import { useTravelStore } from "@/stores/travelStore";
 import { StageBackdrop, StageContent, StoryArt } from "@/components/reader/Stage";
@@ -307,6 +308,7 @@ export function PageView({
   qaLauncherRef,
   barsAway = false,
   tools,
+  onLook,
 }: ReaderViewProps & {
   page: Page;
   pageNumber: number;
@@ -322,6 +324,8 @@ export function PageView({
   barsAway?: boolean;
   /** Phones: buttons that live in the top bar elsewhere. */
   tools?: { listen: ReactNode; settings: ReactNode };
+  /** The reader wants the picture up close. */
+  onLook: (picture: Looking) => void;
 }) {
   const art = useArtFailure(page.imageUrl);
   const hasArt = Boolean(page.imageUrl && !art.failed);
@@ -330,6 +334,12 @@ export function PageView({
   // which would drop the reader's selection and the read-aloud highlight.
   const html = useMemo(() => ({ __html: renderStoryMarkdown(page.content || "") }), [page.content]);
   const isLast = pageNumber >= totalPages;
+  const lookChip = (
+    <LookChip
+      className="absolute bottom-3 right-3 z-10"
+      onClick={(e) => onLook({ src: page.imageUrl!, alt, from: e.currentTarget.parentElement!.getBoundingClientRect() })}
+    />
+  );
 
   return (
     <article
@@ -366,6 +376,7 @@ export function PageView({
             onError={art.onError}
           />
           <Vignette />
+          {lookChip}
         </div>
       )}
 
@@ -421,6 +432,7 @@ export function PageView({
                   onError={art.onError}
                 />
                 <Vignette />
+                {lookChip}
               </div>
             ) : null}
             <div

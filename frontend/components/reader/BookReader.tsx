@@ -25,6 +25,7 @@ import { ReaderSettings } from "@/components/reader/ReaderSettings";
 import { TitleView, FinishView, PageView, type ReaderViewProps } from "@/components/reader/ReaderViews";
 import { CHROME, READER_THEMES } from "@/components/reader/readerTheme";
 import { BookSpread, type Board, type BookHandle } from "@/components/reader/BookSpread";
+import { LookInside, type Looking } from "@/components/reader/LookInside";
 import { HourArc } from "@/components/reader/HourArc";
 import { ReadingRoom } from "@/components/reader/ReadingRoom";
 import { ListenGlyph, RibbonGlyph, TextGlyph } from "@/components/icons/Glyphs";
@@ -108,6 +109,7 @@ export default function BookReader({
   const [direction, setDirection] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [looking, setLooking] = useState<Looking | null>(null);
   const [qaOpen, setQaOpen] = useState(initialAsk);
   const deviceReducesMotion = useReducedMotion() ?? false;
   const containerRef = useRef<HTMLDivElement>(null);
@@ -398,7 +400,7 @@ export default function BookReader({
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
-      if (target?.closest("[data-reader-qa='true']")) return;
+      if (target?.closest("[data-reader-qa='true'], dialog")) return;
       if (e.key === "Escape") setSelectionChip(null);
 
       const isTyping =
@@ -700,6 +702,8 @@ export default function BookReader({
         </header>
         {phone ? settingsPanel : null}
 
+        {looking ? <LookInside {...looking} title={story.title} still={reduceMotion} onClose={() => setLooking(null)} /> : null}
+
         <div className="flex min-h-0 flex-1">
           <div
             className={cn(
@@ -767,6 +771,7 @@ export default function BookReader({
                         onSpread={setWithinPage}
                         pageSound={pageSound}
                         onPull={pulled}
+                        onLook={setLooking}
                       />
                     </article>
                     <nav
@@ -825,6 +830,7 @@ export default function BookReader({
                     onPrev={handPrev}
                     onNext={handNext}
                     barsAway={away}
+                    onLook={setLooking}
                     tools={dockTools ? { listen: listenButton, settings: settingsButton } : undefined}
                     showAsk={!desktop}
                     onAsk={openQa}

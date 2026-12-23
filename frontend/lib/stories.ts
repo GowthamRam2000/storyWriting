@@ -20,13 +20,21 @@ export function storyCover(story: Story): string | null {
   );
 }
 
+const PAGE_ART = /\/images\/(?:stories\/)?([\w-]+)\/([\w-]+)\/(?:pages\/|page-)(\d+)\.jpg(?:\?|$)/;
+
 /**
  * Where scripts/make-covers.mjs puts the small copies of a cover, without the
  * width and extension. Null for art that script does not handle.
  */
 export function coverFile(src: string): string | null {
-  const match = src.match(/\/images\/(?:stories\/)?([\w-]+)\/([\w-]+)\/(?:pages\/|page-)(\d+)\.jpg(?:\?|$)/);
+  const match = src.match(PAGE_ART);
   return match ? `/images/covers/${match[1]}/${match[2]}-${match[3]}` : null;
+}
+
+/** What stands in front in a story page's picture, made by scripts/make-depth.mjs --api. */
+export function sceneFile(src: string): string | null {
+  const match = src.match(PAGE_ART);
+  return match ? `/images/scenes/${match[1]}/${match[2]}-${match[3]}.webp` : null;
 }
 
 // Mirrors images.remotePatterns in next.config.ts. next/image throws on any

@@ -5,6 +5,7 @@ import type { Page, Story } from "@/types";
 import type { TextPrefs } from "@/stores/readerStore";
 import { BOOK_FONT_CLASS, LINE_HEIGHT_CLASS, READER_THEMES, faceClass, type ReaderThemeTokens } from "@/components/reader/readerTheme";
 import { BookCover } from "@/components/reader/BookCover";
+import { LeaningArt, LookChip, type Looking } from "@/components/reader/LookInside";
 import { PageLeaf, type Hand } from "@/components/reader/PageLeaf";
 import { hush, rustle, settle } from "@/lib/paper-sound";
 import { OrnamentRule, PageOrnament } from "@/components/reader/PageOrnament";
@@ -162,6 +163,7 @@ export function BookSpread({
   onSpread,
   pageSound,
   onPull,
+  onLook,
   ref,
 }: {
   story: Story;
@@ -182,6 +184,8 @@ export function BookSpread({
   pageSound: boolean;
   /** The reader pulled a sheet over. `page` is the story page it opened on, or null past either end. */
   onPull: (dir: 1 | -1, page: number | null) => void;
+  /** The reader wants a picture up close. */
+  onLook: (picture: Looking) => void;
   ref?: Ref<BookHandle>;
 }) {
   const bookRef = useRef<HTMLDivElement>(null);
@@ -501,7 +505,7 @@ export function BookSpread({
                 </div>
               ))}
             </div>
-            <Typeset {...typeset} place={here} live plate={!cover} proseRef={proseRef} onArtError={markFailed} onArtSize={markSize} />
+            <Typeset {...typeset} place={here} live leans={!reduceMotion && !turning && !pull} onLook={onLook} plate={!cover} proseRef={proseRef} onArtError={markFailed} onArtSize={markSize} />
             {folio(here, spreads)}
             <Gutter t={t} />
           </>
@@ -600,13 +604,16 @@ type TypesetProps = {
   layouts: Layout[];
   /** The one readable copy; leaves use inert duplicates. */
   live?: boolean;
+  /** Pictures gain depth under a mouse. */
+  leans?: boolean;
+  onLook?: (picture: Looking) => void;
   proseRef?: Ref<HTMLDivElement>;
   onArtError: (url: string) => void;
   onArtSize?: (url: string, width: number, height: number) => void;
 };
 
 /** One story page set in book columns and slid to the wanted spread. */
-function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts, empireId, color, decorated, live = false, plate = false, proseRef, onArtError, onArtSize }: TypesetProps) {
+function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts, empireId, color, decorated, live = false, plate = false, leans = false, onLook, proseRef, onArtError, onArtSize }: TypesetProps) {
   const page = pages[place.page];
   if (!page) return null;
   const layout = layouts[place.page];
@@ -631,7 +638,8 @@ function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts
       >
         {artUrl ? (
           <div
-            className="absolute left-0 top-0 overflow-hidden"
+            // Above the text columns, whose box runs on over the picture.
+            className="group/art absolute left-0 top-0 z-[1] overflow-hidden"
             style={{ width: half, height: artH }}
             data-travel-plate={plate && place.spread === 0 ? "" : undefined}
           >
@@ -645,6 +653,15 @@ function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts
               className="object-cover object-[50%_25%]"
               onError={() => onArtError(artUrl)}
               onSize={onArtSize && ((w, h) => onArtSize(artUrl, w, h))}
+            />
+            {leans ? <LeaningArt key={`lean-${artUrl}`} src={artUrl} /> : null}
+            {/* A mouse finds it by coming near; a finger cannot, so there it is always printed. */}
+            <LookChip
+              className="absolute bottom-4 right-4 pointer-fine:opacity-0 pointer-fine:transition-opacity pointer-fine:group-hover/art:opacity-100 pointer-fine:focus-visible:opacity-100"
+              onClick={
+                onLook &&
+                ((e) => onLook({ src: artUrl, alt: page.imageDescription || `Illustration for part ${place.page + 1}`, from: e.currentTarget.parentElement!.getBoundingClientRect() }))
+              }
             />
           </div>
         ) : null}

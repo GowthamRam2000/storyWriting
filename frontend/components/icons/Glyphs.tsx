@@ -111,3 +111,14 @@ export function ScrollGlyph({ className }: Props) {
     </svg>
   );
 }
+
+/** Look inside: a doorway standing in a frame, with a way through it. */
+export function LookGlyph({ className }: Props) {
+  return (
+    <svg {...base} className={className}>
+      <rect x="3" y="3" width="18" height="18" rx="2.500" />
+      <path d="M8 21v-8.500a4 4 0 0 1 8 0V21" />
+      <circle cx="12" cy="13.500" r="1.600" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
