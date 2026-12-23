@@ -8,6 +8,8 @@
 //
 // Each <picture>-front.webp is two greys side by side: the crisp outline of
 // what is in front, then the same shape spread and softened, used as depth.
+// Each empire painting also gets <picture>-cut.webp: that outline as real
+// transparency, for the phone home's CSS mask, since Safari ignores grey ones.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -20,6 +22,22 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const IMAGES = join(HERE, "../public/images");
 const force = process.argv.includes("--force");
 
+const EMPIRES = join(IMAGES, "empires");
+
+async function makeCuts() {
+  for (const f of readdirSync(EMPIRES).filter((f) => f.endsWith("-front.webp"))) {
+    const to = join(EMPIRES, f.replace(/-front\.webp$/, "-cut.webp"));
+    if (existsSync(to) && !force) continue;
+    const { width, height } = await sharp(join(EMPIRES, f)).metadata();
+    const size = { width: width / 2, height };
+    const outline = await sharp(join(EMPIRES, f)).extract({ left: 0, top: 0, ...size }).greyscale().raw().toBuffer();
+    await sharp({ create: { ...size, channels: 3, background: "#000" } })
+      .joinChannel(outline, { raw: { ...size, channels: 1 } })
+      .webp({ quality: 70, alphaQuality: 80, effort: 6 })
+      .toFile(to);
+  }
+}
+
 const pictures = [
   ...readdirSync(join(IMAGES, "covers"), { recursive: true })
     .filter((f) => f.endsWith("-960.webp"))
@@ -29,6 +47,7 @@ const pictures = [
     .map((f) => ({ from: join(IMAGES, "empires", f), to: join(IMAGES, "empires", f.replace(/\.jpg$/, "-front.webp")) })),
 ].filter((p) => force || !existsSync(p.to));
 if (!pictures.length) {
+  await makeCuts();
   console.log("Every picture has its depth already.");
   process.exit(0);
 }
@@ -64,3 +83,5 @@ try {
   rmSync(work, { recursive: true });
 }
 console.log(`${pictures.length} written; something stands in front in ${found} of them`);
+
+await makeCuts();

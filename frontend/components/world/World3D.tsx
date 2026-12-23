@@ -332,7 +332,7 @@ export function World3D({
           const near = p.close && focus !== null && camera.aspect >= 0.75;
           const strip = p.band ? Math.max(120, p.band.bottom - p.band.top) : 0;
           // How far back the land from Kashmir to Kanyakumari fits the strip.
-          const home = strip ? Math.max(homeDist, (30 * h) / strip) : homeDist;
+          const home = strip ? Math.max(homeDist, (34 * h) / strip) : homeDist;
           const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
           const above = still ? 0 : 1 - p.approach;
           const goal = {
@@ -341,7 +341,7 @@ export function World3D({
             dist: dive ? 2.4 : home * ((near ? 0.8 : focus ? 0.93 : 1) + (strip ? 0.08 : 0.55) * above),
             pitch: dive ? 0.42 : 0.72 + 0.3 * above,
           };
-          const rate = dive ? 3.4 : p.close ? 1.6 : 1.7;
+          const rate = dive ? 3.4 : p.close ? 2.6 : 1.7;
           rig.x += (goal.x - rig.x) * ease(rate * 1.6);
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);
