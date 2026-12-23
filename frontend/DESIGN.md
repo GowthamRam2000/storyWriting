@@ -6,11 +6,22 @@
 
 | Screen | Its one job | What carries you onward |
 |---|---|---|
-| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 2,500 years; the capitals ruling that year burn on the 3D map. The tour (`Play the tour`) glides from the first empire to the last and rests at each one long enough to read its line. | The camera dives at the capital and its painting opens. |
+| Home (`Voyage`) | **When and where.** Drag the loom of ribbons through 2,500 years; the capitals ruling that year burn on the 3D map. The tour (`Play the tour`) glides from the first empire to the last and rests about two seconds at each. | The camera dives at the capital and its painting opens. |
 | Empire (`StoryArc`) | **Which story.** Covers stand in an arc; one is in front, with the only title and button. | The cover grows, then settles onto page 1. |
 | Reader (`BookSpread`) | **Read.** An open book in a room lit by its own scene. | Finishing lights a lamp and offers the next story. |
 | Library | **Find one you already have in mind.** Search by story, empire or region, era chips, a wall of doorways. | The door opens to fill the screen. |
 | Profile | **What you have done.** The same map, lit where you finished a story. | Each lamp links to its empire. |
+
+### On a phone held upright
+
+It is its own design, not the laptop made small. **Up and down moves through time, sideways moves through stories and pages, and what you press sits under your thumb.** Every state and move is drawn in `docs/PHONE_JOURNEY.md`; keep it true when a screen changes.
+
+- The rule is `phone:` in `globals.css` and `usePhone()` in code; the two must match. Prefer the CSS one: the server cannot tell a phone, so the hook is false until the page wakes.
+- There is no top bar and no footer. `PhoneDock` has the three places (Journey, Library, You) and sets `--dock`, its height; a full-screen page is `100svh - var(--dock)`. The theme switch and the footer's links live on You. Inside a story and while signing in there is no dock, only a way back.
+- An empire is `StoryDeck`: one story to a screen, turned like the faces of a box. The list of all stories and the empire's history rise in a `Sheet`.
+- `Sheet` is the only pop-up shape: from the foot, pulled down to close. The owl and the reading settings follow it.
+- While reading, both bars leave on the way down the page and come back on the way up, on a tap, or at the end.
+- The home stage in 3D is `TimeFlight` (three.js): gates, lamps and a causeway between the paintings. It is an enhancement over the plain paintings of `TimeStream`, which stay when WebGL, data or motion say no.
 
 - **Nothing is said twice.** A fact, a control or a list has one home. Before adding a section, find the screen whose job it is. No teaser rows of another screen's content.
 - **Every move is one picture.** A link that opens on art calls `depart` (`stores/travelStore.ts`) with that art; the destination calls `arrive`. `TravelVeil` resizes the picture between the two and settles it on `[data-travel-plate]`. Modified clicks and reduced motion navigate normally.
@@ -69,7 +80,7 @@ The table gives the dark values; the light ones sit beside them in the file.
 - Body copy is **17px** with line-height 1.55–1.7. Secondary text ≥ **15px**. 13–14px is for metadata. Nothing smaller than 13px.
 - Prose measure **≤ 70 characters**.
 - Reader prose starts in Eczar at 68ch (`.reader-story-prose`; keep it). The reader chooses size, line height, letter spacing, page colour (including high contrast) and letter shapes (Eczar, Atkinson Hyperlegible or Lexend) in `ReaderSettings`, with a live sample. All sizes are in rem.
-- Reading aids: **Listen** (`hooks/useReadAloud.ts`) reads with the device's voice and marks the sentence and word; the **line guide** (`ReadingGuide.tsx`); **Keep pages still** turns off page and room motion. Reader controls never fade out.
+- Reading aids: **Listen** (`hooks/useReadAloud.ts`) reads with the device's voice and marks the sentence and word; the **line guide** (`ReadingGuide.tsx`); **Keep pages still** turns off page and room motion. Reader controls never fade out on a timer.
 - Sentence case everywhere. No "→" glued onto button text.
 
 ## Layout
@@ -94,7 +105,8 @@ The table gives the dark values; the light ones sit beside them in the file.
 | Home everywhere else, and the phone's second view: map, time, dive | `components/home/Voyage.tsx`, `TimeLoom.tsx`, `components/world/` |
 | Transition between screens | `components/fx/TravelVeil.tsx`, `stores/travelStore.ts` |
 | Open book, its room and page arc | `components/reader/BookSpread.tsx`, `ReadingRoom.tsx`, `HourArc.tsx` |
-| Story arc | `components/stories/StoryArc.tsx` |
+| Story arc, and the phone's deck of stories | `components/stories/StoryArc.tsx`, `StoryDeck.tsx` |
+| Phone tab bar and pull-up sheet | `components/layout/PhoneDock.tsx`, `components/ui/Sheet.tsx` |
 | Each empire's drawn plate | `components/stories/EmpirePlate.tsx` |
 | Empire emblems, lamp and tool glyphs | `components/icons/` |
 | Page turn | `components/reader/PageLeaf.tsx` |
@@ -122,7 +134,7 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 - **Page borders:** `PageOrnament` prints one repeat per empire (`MOTIFS`) down the outer margin and along the top, with the emblem in the corners. It stays inside the margin, under no words, and the high-contrast page has none. A new empire needs a motif there.
 - **A story's opening:** `components/reader/LivingPainting.tsx` (canvas), `TitleStage.tsx` (where the painting stands; shapes in `.title-art`) and `TitleView` (the words, each on a `data-cue`). By night a lamp lights the figures, then the room; by day the colour soaks up through the paper. It waits for the first-story notice and for a travelling picture to land, runs short for a story already seen this visit or half read, and any key or touch brings everything in at once. Unread stories are linked without `?page=` so that they open here; half-read ones go straight to their page. The painting keeps swaying gently afterwards: "Keep pages still" in the reading settings, and reduced motion, turn all of it off and show the plain picture.
 - **Depth for the opening** comes from `<picture>-front.webp` beside each cover and empire painting: outline of what stands in front on the left half, softened depth on the right. After `make-covers.mjs`, or after adding an empire painting, run `node scripts/make-depth.mjs` (macOS only: it uses Apple's Vision). Without the file the picture still opens, but moves as one flat sheet.
-- **Home on a phone** (`TimeStream`, styles `.stream-*`) is its own design, not the map made small. One empire fills the screen and a swipe up goes forward in time. The year stands in the sky behind the buildings, using the same `-front.webp` outlines, and rolls with the thumb; at most the foot of it is hidden. An ordinary scroll-snap list of real links drives everything. The rail on the right jumps, the play button runs the tour, and any touch stops it. A first visit falls back from this year to the first kingdom in about three seconds. `HomeScreen` picks the home; phones never download three.js on this page unless they ask for the map. The footer is the last stop of the same list, so only one thing scrolls. A new empire whose subject is off centre needs an entry in `PAINTING_FOCUS` (`lib/geo.ts`).
+- **Home on a phone** (`TimeStream`, styles `.stream-*`) is its own design, not the map made small. One empire fills the screen and a swipe up goes forward in time. The year stands in the sky behind the buildings, cut out by `-cut.webp` (from `make-depth.mjs`; real transparency, because Safari ignores grey masks), and rolls with the thumb; at most the foot of it is hidden. An ordinary scroll-snap list of real links drives everything. The rail on the right jumps, the play button runs the tour, and any touch stops it. A first visit falls back from this year to the first kingdom in about three seconds. `HomeScreen` picks the home. A new empire whose subject is off centre needs an entry in `PAINTING_FOCUS` (`lib/geo.ts`).
 - **WebGL key art:** `components/fx/KeyArtCanvas.tsx` relights a painting: the pointer is a lamp, brush strokes catch it, and `weather` adds embers, rain or petals from `lib/geo.ts`. `soft` and `grade` turn it into the reading room. It is an enhancement layer only: keep the `next/image` underneath and the scrims above. It turns itself off for reduced motion, data saver, lost contexts and slow GPUs.
 - **Sharpness:** canvases render at up to 2x. Lines drawn in a shader get their width from `fwidth`; MSAA does not reach them.
 - **The map** (`World3D`) is real NASA relief baked into `public/images/world/relief.webp` (red height, green distance from the coast, blue rivers). Rivers are approximate and there are no borders: do not add any. Without WebGL it falls back to a flat map with the same buttons.
