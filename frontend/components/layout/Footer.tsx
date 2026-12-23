@@ -28,7 +28,7 @@ export default function Footer() {
           <div className="max-w-sm">
             <Link href="/" className="inline-flex min-h-11 items-center gap-3 rounded-lg">
               <BrandMark className="size-9" />
-              <span className="font-display text-[1.375rem] font-bold">Indian Empires</span>
+              <span className="font-display text-[1.375rem] font-bold">Tales of Indian Empires</span>
             </Link>
             <p className="mt-3 text-[1.125rem] leading-relaxed text-on-dark">
               Illustrated stories set across two and a half thousand years of India, for readers of all ages.
@@ -62,7 +62,8 @@ export default function Footer() {
         </div>
 
         <p className="mt-10 border-t border-tint/10 pt-6 text-[1.0625rem] leading-relaxed text-on-dark-soft">
-          © {new Date().getFullYear()} Indian Empires Story Book. The stories are fiction set in real history.
+          © {new Date().getFullYear()} Gowtham Ram M, Tales of Indian Empires. All rights reserved. The stories and pictures are fiction made with AI, set in
+          real history.
         </p>
       </div>
     </footer>

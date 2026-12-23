@@ -6,8 +6,8 @@ import type { UserConsentProfile } from "@/types/user-consent";
  * Version of the Terms and Privacy Policy a reader agreed to. The server refuses
  * owl questions on anything older (`reader_qa_min_consent_version`).
  */
-export const CONSENT_VERSION = "2026-12";
-export const FICTION_NOTICE_VERSION = "2026-12";
+export const CONSENT_VERSION = "2026-12-24";
+export const FICTION_NOTICE_VERSION = "2026-12-24";
 
 /** What stands between a signed-in reader and asking the owl a question. */
 export type AccountStep = "minor" | "consent" | "email" | "ready";

@@ -125,6 +125,10 @@ export default function FirstStoryFictionNotice() {
                     <strong className="font-semibold">historical fiction made with AI</strong>. The empires are real.
                     Many of the people, conversations and events are imagined, and some details may be wrong.
                   </p>
+                  <p>
+                    They are told with respect. Nothing here is meant to insult any faith, community, region or person
+                    from history.
+                  </p>
                   <p className="rounded-[var(--radius-control)] bg-tint/[0.07] px-4 py-3 font-semibold">
                     Enjoy them as stories. For schoolwork or facts, check a history book, a museum or a library.
                   </p>

@@ -113,7 +113,7 @@ export default function AboutContent() {
     <>
       <h2 id="why-this-exists">Why this exists</h2>
       <p>
-        Indian Empires Story Book is a warm place for readers of all ages to discover India&apos;s past
+        Tales of Indian Empires is a warm place for readers of all ages to discover India&apos;s past
         through imaginative stories. History should feel alive — not like a textbook, but like an
         adventure waiting to unfold. The aim is simple: spark curiosity, build pride in India&apos;s
         heritage, and gently point readers toward real history books and trusted resources.
@@ -122,8 +122,8 @@ export default function AboutContent() {
       <h2 id="who-its-for">Who it&apos;s for</h2>
       <p>
         This site is for <strong>readers of all ages</strong>{" "}who love stories about kings, queens,
-        warriors, and the empires that shaped India. Whether you read alone or as a family, every
-        visit should feel safe and inspiring.
+        warriors, and the empires that shaped India. You can read alone or as a family. Some
+        stories include war, loss or unfair treatment, so look at one first if you are choosing for a child.
       </p>
       <p>
         <strong>You don&apos;t need an account to read.</strong>{" "}Every story is open, and your page and
@@ -134,8 +134,8 @@ export default function AboutContent() {
       <h2 id="how-stories-are-made">How stories are made</h2>
       <p>
         Every story here is <strong>AI-generated fiction</strong>. Artificial intelligence weaves
-        historical settings — empires, eras, and cultures — into engaging narratives meant for young
-        minds.
+        historical settings — empires, eras, and cultures — into stories for readers of all ages. The
+        pictures are made with AI too.
       </p>
       <p>
         These tales are inspired by real historical periods, but characters, dialogues, and specific
@@ -158,11 +158,11 @@ export default function AboutContent() {
       <h2 id="the-map">The map</h2>
       <p>
         Heights beyond India come from{" "}
-        <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a> on
+        <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>{" "}on
         Amazon&apos;s open data, which draws on ETOPO1, GMTED2010 and SRTM (courtesy of the U.S. Geological
-        Survey and NOAA). Coasts and India&apos;s outline come from{" "}
-        <a href="https://www.naturalearthdata.com/">Natural Earth</a>. The outline is India today, for finding
-        your way; these empires had other borders.
+        Survey and NOAA). Coasts come from{" "}
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>. The map shows land and
+        sea, not countries or borders. The <Link href="/disclaimer/#pictures-maps">Disclaimer</Link>{" "}says more.
       </p>
 
       <h2 id="important-information">Important information</h2>
