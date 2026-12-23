@@ -89,7 +89,7 @@ export const LAND_FRAG = /* glsl */ `
     float east = 92.6 + max(lat - 21.0, 0.0) * 0.62;
     float told = smoothstep(1.4, -0.4, lat - north) * smoothstep(-0.6, 1.2, lon - west) * smoothstep(1.0, -0.6, lon - east);
     // Jammu, Kashmir and Ladakh, printed whole: up to Gilgit, the Siachen and Aksai Chin.
-    float crown = length(max(abs(vec2(lon - 76.5, lat - 34.4)) - vec2(3.8, 2.7), 0.0));
+    float crown = length(max(abs(vec2(lon - 76.5, lat - 34.4)) - vec2(3.8, 2.7), 0.0) * vec2(1.0, lat > 34.4 ? 4.5 : 1.0));
     told = max(told, smoothstep(2.6, 0.2, crown));
     // And Arunachal Pradesh in the north-east.
     float dawn = length(max(abs(vec2(lon - 94.4, lat - 28.0)) - vec2(2.9, 1.4), 0.0));
@@ -99,6 +99,9 @@ export const LAND_FRAG = /* glsl */ `
     vec3 soil = mix(vec3(0.565, 0.815, 0.560), vec3(0.985, 0.835, 0.500), smoothstep(0.03, 0.16, hgt + grain * 0.03));
     soil = mix(soil, vec3(0.930, 0.580, 0.390), smoothstep(0.18, 0.40, hgt + grain * 0.05));
     soil = mix(soil, vec3(0.985, 0.985, 0.995), smoothstep(0.46, 0.74, hgt + grain * 0.08));
+    // The Vale of Kashmir: green, and too narrow for the relief to show it by height alone.
+    vec2 vale = mat2(0.77, -0.64, 0.64, 0.77) * (vec2((lon - 74.85) * 0.83, lat - 33.95));
+    soil = mix(soil, vec3(0.500, 0.790, 0.470), smoothstep(1.15, 0.7, length(vale / vec2(0.46, 1.05)) + grain * 0.12));
     float lam = max(dot(n, normalize(vec3(-0.62, 0.72, -0.48))), 0.0);
     vec3 relief = soil * mix(vec3(0.62, 0.60, 0.74), vec3(1.10), smoothstep(0.15, 0.98, lam));
     relief = mix(relief, vec3(0.10, 0.50, 0.78), smoothstep(0.25, 0.7, r.b) * 0.85);
@@ -216,7 +219,8 @@ export const LAND_FRAG = /* glsl */ `
     col *= 0.82 + 0.3 * smoothstep(0.3, 0.65, cloud);
 
     // Fade into the night at the horizon and at the edge of the data.
-    vec2 edge = smoothstep(vec2(0.0), vec2(0.09), vUv) * smoothstep(vec2(0.0), vec2(0.09), 1.0 - vUv);
+    // The sheet ends just past the Karakoram, so its top edge fades late or Ladakh goes with it.
+    vec2 edge = smoothstep(vec2(0.0), vec2(0.09), vUv) * smoothstep(vec2(0.0), vec2(0.09, 0.026), 1.0 - vUv);
     float fog = smoothstep(uFar * 0.72, uFar * 1.28, vDist);
     vec3 night = mix(vec3(0.030, 0.043, 0.135), uMood * 0.30, 0.35);
     col = mix(col, night, fog * 0.75);

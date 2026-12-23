@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Bookmark, BookCheck, BookOpen, ChevronRight, Hourglass, LogOut, Trophy, type LucideIcon } from "lucide-react";
 import type { Story } from "@/types";
@@ -86,14 +86,33 @@ export function ProfileView({
     [lamps],
   );
 
+  // The whole land shows, clear of the header above and of the words where they sit below it.
+  const stage = useRef<HTMLElement>(null);
+  const words = useRef<HTMLDivElement>(null);
+  const [band, setBand] = useState<{ top: number; bottom: number } | null>(null);
+  useEffect(() => {
+    const el = stage.current;
+    const text = words.current;
+    if (!el || !text) return;
+    const measure = () => {
+      const top = parseFloat(getComputedStyle(el).marginTop) < 0 ? 64 : 8;
+      setBand({ top, bottom: wide ? el.clientHeight - 16 : Math.round(text.getBoundingClientRect().top - el.getBoundingClientRect().top) });
+    };
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    ro.observe(text);
+    return () => ro.disconnect();
+  }, [wide]);
+
   return (
     <main className="pb-16 md:pb-24">
       {/* The same night map as the home page, lit only where this reader has finished a story. */}
-      <section className="on-dark relative -mt-16 phone:mt-0 h-[min(46rem,92svh)] overflow-hidden bg-indigo-night text-on-dark max-md:h-[36rem] phone:h-[26rem]">
+      <section ref={stage} className="on-dark relative -mt-16 phone:mt-0 h-[min(46rem,92svh)] overflow-hidden bg-indigo-night text-on-dark max-md:h-[36rem] phone:h-[26rem]">
         <World3D
           fires={fires}
           mood="#2A3278"
           markers={markers}
+          band={band}
           shift={wide ? { x: 0.2, y: -0.02 } : { x: 0, y: -0.18 }}
           className="absolute inset-0"
         />
@@ -124,7 +143,7 @@ export function ProfileView({
           ))}
         </ul>
         <div className="page-shell pointer-events-none relative z-10 flex h-full flex-col justify-end px-4 pb-14 sm:px-6 md:justify-center md:pb-0">
-          <div className="max-w-[34rem] 3xl:max-w-[44rem] light:max-md:-mx-4 light:max-md:-mb-14 light:max-md:max-w-none light:max-md:border-t light:max-md:border-line light:max-md:bg-limewash light:max-md:px-4 light:max-md:pb-8 light:max-md:pt-5 light:sm:max-md:-mx-6 light:sm:max-md:px-6">
+          <div ref={words} className="max-w-[34rem] 3xl:max-w-[44rem] light:max-md:-mx-4 light:max-md:-mb-14 light:max-md:max-w-none light:max-md:border-t light:max-md:border-line light:max-md:bg-limewash light:max-md:px-4 light:max-md:pb-8 light:max-md:pt-5 light:sm:max-md:-mx-6 light:sm:max-md:px-6">
             {user ? <Avatar user={user} /> : null}
             <h1 className="text-display-1 mt-5 break-words text-on-dark">{name}</h1>
             <p className="mt-3 max-w-[30ch] font-display text-[1.25rem] leading-snug text-on-dark/90 sm:text-[1.5rem]">

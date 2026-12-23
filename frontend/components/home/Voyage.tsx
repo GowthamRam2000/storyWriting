@@ -254,9 +254,9 @@ export function Voyage({
   const timeline = useRef<HTMLDivElement>(null);
   const [band, setBand] = useState<{ top: number; bottom: number } | null>(null);
   useEffect(() => {
-    const el = wide ? timeline.current : words.current;
+    const el = wide || short ? timeline.current : words.current;
     const section = el?.closest("section");
-    if (short || !el || !section) return;
+    if (!el || !section) return;
     const measure = () => {
       const bottom = Math.round(el.getBoundingClientRect().top - section.getBoundingClientRect().top);
       setBand((was) => (was?.bottom === bottom ? was : { top: HEADER_PX, bottom }));
@@ -346,7 +346,7 @@ export function Voyage({
           markers={markers}
           shift={shift}
           close={playing}
-          band={short ? null : band}
+          band={band}
           approach={opened ? 1 : trackOf(year) / trackOf(START_YEAR)}
           onReady={onMapReady}
         />}

@@ -20,12 +20,14 @@ import { cn } from "@/lib/utils";
 
 // The map shows the land from the snows of Ladakh and the Karakoram (37.1°N), as high as they
 // stand, to the tip of Sri Lanka (5.8°N), with this many pixels of sea to spare.
-const FIT_NORTH = toWorld(0, 37.1)[1];
+const FIT_NORTH = toWorld(0, 37.9)[1];
 const FIT_PEAKS = HEIGHT_SCALE * 0.6;
 const FIT_SOUTH = toWorld(0, 5.8)[1];
 /** The far side of Arunachal Pradesh, which an upright tablet would cut off. */
 const FIT_EAST = toWorld(97.4, 27.5);
 const FIT_AIR = 16;
+/** How steeply the map is looked down on. Any flatter, and the Himalaya hides Kashmir behind it. */
+const PITCH = 0.98;
 const EMBERS_PER_FIRE = 26;
 // Coasts and contour lines are drawn in the shader, where MSAA cannot help, so
 // they need the screen's real pixels. Phones are 3x; past 2x the gain is invisible.
@@ -266,7 +268,7 @@ export function World3D({
         scene.add(embers);
 
         // Camera rig: a point on the ground, a distance and a pitch, all eased.
-        const rig = { x: 0, z: 0, dist: 46, pitch: 0.72, yaw: 0 };
+        const rig = { x: 0, z: 0, dist: 46, pitch: PITCH, yaw: 0 };
         const shiftNow = { x: live.current.shift.x, y: live.current.shift.y };
         const pointer = { x: 0, y: 0 };
         let w = 1;
@@ -457,7 +459,7 @@ export function World3D({
             x: focus ? focus.x * pull : 0,
             z: focus ? focus.z * pull + 0.6 : 0.6,
             dist: strip ? home * (1 + (upright ? 0.08 : 0.55) * above) : home * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
-            pitch: 0.72 + 0.3 * above,
+            pitch: PITCH + 0.16 * above,
           };
           const rate = p.close ? 2.6 : 1.7;
           rig.x += (goal.x - rig.x) * ease(rate * 1.6);
