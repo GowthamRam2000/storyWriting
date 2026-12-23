@@ -1,0 +1,78 @@
+{
+  "id": "7e6671b5-bb45-4901-bc9f-3d0539ffeef7",
+  "empire_id": "maratha-empire",
+  "title": "Read What Is on the Page",
+  "subtitle": "A letter to be read aloud to Savitri, by somebody honest",
+  "summary": "Ratan writes letters home for men who can't write, and he improves them. He's very good at it. Now one of those men is dead, and there's something that his widow ought to know about the doves.",
+  "genre_tags": [
+    "love",
+    "sad",
+    "letters"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "letter-writer",
+    "main_setting": "a sarai at Ujjain under the Shindes, 1790s",
+    "central_object": "a double-patched saddlebag",
+    "conflict_engine": "a widow who loves letters her husband didn't say",
+    "climax_mode": "the scribe stops improving",
+    "resolution_mode": "a dead man's own words are set down",
+    "ending_register": "comic, then sad",
+    "story_shape": "confessional letter"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "To Savitri, wife of Keso the horseman, at the house by the dyers' tank in Chanderi.\n\nThis is from Ratan, who writes letters at Puranmal's sarai in Ujjain. You've met me once, for about as long as it takes a funeral to go by. I was wearing a dark blue shawl.\n\nI know that you can't read this. Somebody is going to have to read it to you, the schoolmaster, or the priest, or perhaps a boy like me. So before I start, I want to say something to him.\n\nWhoever you are, please read what is on the page. Please don't leave out anything because you think that it'll upset her. Don't put in anything because you think it'd sound better. I know that you'll want to. I've been doing it for four years, and I'm very good at it, and that's what this letter is about.\n\nNow, Savitri.\n\nI'm sixteen. I'm the only person at the sarai who can write a good hand. There are two hundred men in and out of here every week, with camels and horses, and nearly all of them have got a mother or a wife. They sit down beside me by the cook's fire, and they tell me what to say, and I charge them two coppers. When there's an answer I read it out to them, and I charge one. Bhola the cook lets me keep my ink on his bench. He's the first person I should have listened to. He used to hear me reading out letters, with his arms folded and a frown on his face, and one day he said to me, \"Does it really say that?\"\n\n\"More or less,\" I said.\n\n\"I thought so,\" said Bhola. \"I never met a camel-man's mother yet who said 'the moon of my remembrance.'\"\n\nI told him that it was called style.\n\nYou have to understand how they talk. A man will ride three days to get here, and he hasn't seen his wife in a year, and he sits down, and I dip the pen, and he says, \"Tell her I'm all right.\" And then he looks at the fire. And that's the whole of the letter! I couldn't charge two coppers for that. So I began to help them.",
+      "word_count": 380
+    },
+    {
+      "number": 2,
+      "content": "Your husband first sat down by me two years ago last winter. You'll know what he looked like, but I'd like to put it down. He was a big man with a small voice. He had a grey horse, and he'd got a saddlebag with two patches on it, a blue one and a red. He told me that the blue patch was yours and that the red was his, and that anyone could see the difference. They could, too. His looked as if he'd done it with a tent-peg.\n\nHe said, \"It's to my wife. She doesn't think much of me.\"\n\nI asked him why.\n\n\"I'm never there,\" said Keso. \"And when I'm there I don't say anything. She says it's like being married to a gatepost.\"\n\nI thought, *Well, I can do something about that.*\n\nThis is what I wrote, that first time. You've still got it, so you can lay it down beside this one and look. \"Light of my house, the road is long, but my thoughts are swifter than any horse, and every evening they fly to your door like doves.\"\n\nHe asked me to read it over to him. When I'd got to the doves he looked at me rather anxiously. \"Is that how it's done?\" he said.\n\nI told him it was exactly how it was done.\n\nAnd you wrote back! I expect somebody wrote it for you. You said that you'd never have thought that he had it in him. You said you'd had it read to you three times, and your sister had cried. I read that to Keso, and he turned red all over, right down his neck. He didn't say anything for a long while. He gave the grey horse half of his own bread.\n\n\"She liked the doves,\" he said.\n\nSo after that there was no stopping me. I gave you the lotus, and the lonely sentry with the stars for company. I gave you that piece about how your name was written on the inside of his eyelids. It was the best work I'd ever done. Bhola said that it made him feel ill. Other men used to come over and listen. And every time, when I'd finished, Keso would nod, and he'd say, \"That's very good. That's a lot better than what I said.\"\n\nI never once told you what he said.",
+      "word_count": 396
+    },
+    {
+      "number": 3,
+      "content": "I've got to tell you about the end now. I'll do it quickly.\n\nHe came in at the end of the rains with a fever on him. He'd ridden with it for three days. We put him in the room over the arch, where there's a bit of a breeze, and Bhola made him broth. He was there for thirty days. He didn't make a fuss. He told me that the saddlebag was for you. But there was a man here called Lakhmichand, who sells horses, and Keso had owed him for the grey since the spring. Lakhmichand stood at the foot of that bed and looked at the bag the whole time. He'd told Puranmal that nobody was to open it until he'd been paid. He had a seal put on.\n\nSo when they carried your husband down to the river, I had the bag under my shawl.\n\nI'd sent word to you the first night. You'd come the whole way from Chanderi in the back of a grain cart, with your little girl. You got here an hour too late, and somebody pointed you out to me, standing at the side of the road while the bier went by, with your white cloth over your head. There were potters' kilns smoking, and donkeys, and a troop of cavalry that wanted to get by, and nobody was looking at us. I got down on one knee, in the middle of all that, and I slit open the old seam behind the red patch, where he kept things. I gave you what was there. There were your letters. There was the anklet, with the bells, that he'd bought in the silver market for your daughter. He'd been carrying it round with him since the spring, because he couldn't make up his mind if it was too big.\n\nShe put her hand on it. She didn't take it. She looked at you first to see if it was allowed.\n\nAnd you said to me, \"Are you the one who wrote for him?\"\n\nI said yes.\n\n\"He never said a thing to me in nine years,\" you told me, \"and then he sent me those. I'd got them by heart. I was going to say to him, when he came home, that I'd been wrong about him.\" You were holding the letters against your neck. You said, \"At least I had two years of really knowing him.\"\n\nAnd I said, \"Yes. He was a great talker.\"\n\nThat was the last lie I told you, and I think that it was the worst.",
+      "word_count": 430
+    },
+    {
+      "number": 4,
+      "content": "You didn't have two years of knowing him. You had two years of me. I was fourteen when Keso first sat down by me, and I'd never been in love with anybody. I got the doves out of a song.\n\nI haven't been able to sleep. I said so to Bhola. I said, \"She's happier thinking that it was him. It'd be cruel to tell her.\" Bhola was cutting up onions. He said, \"Who'd it be cruel to?\"\n\nI said, \"To her.\"\n\n\"She thinks that she got a letter from her husband,\" said Bhola, \"and she's never had one. I'd want to know.\" Then he said, \"Do you remember any of what he did say?\"\n\nI was going to tell him that I didn't. It was always so dull! It was all about the horse. I used to sit there with my pen in the air, waiting for him to finish, so that I could get on with it. But the fact is that I've got a very good memory. You need it in this trade. I sat down that night by the fire, and I shut my eyes, and I tried to hear him, that small voice, and Bhola banging his pots. And it started to come. I wrote it down as fast as I could. I didn't change it. I kept wanting to change it. I had to sit on my hand.\n\nSo here they are. They're all his. I've put them in order, as near as I can. Where he told me to leave something out, I've put that as well.\n\nI ought to warn you that there aren't any doves.",
+      "word_count": 274
+    },
+    {
+      "number": 5,
+      "content": "The first time, he said:\n\n\"Tell her I'm all right. Tell her the grey's off his feed, but he's picking up. It's cold. I've got the blue shirt on under the other one. Tell her that the patch has held. Tell her I looked at it. No, don't put that, it sounds as if I'd nothing to do.\"\n\nIn the spring he said:\n\n\"There's a woman here at the well who laughs like her. It isn't her, of course. I went and looked. Don't put that in, she'll wonder what I'm doing at the well. Say that I'm all right.\"\n\nAnd then he said, \"How would you say it if you'd like somebody to know that you've heard a thing and you turned round?\" I told him that I'd see what I could do. That was where I put the bit with the lotus.\n\nThis is from the hot weather:\n\n\"Ask if the step's been mended. I meant to do it. I think of that step. When I'm on watch I go through it, how I'd do it. I'd take out the cracked one, and turn it, and bed it in sand. Tell her not to carry water over that step until I've done it. She goes too fast. She always did go too fast, it's how I noticed her. I don't suppose that's any use to you.\"\n\nI said, \"Not really.\"\n\nIn the rains he said:\n\n\"I've counted the wells from here to home, there's twenty-four, or there's twenty-three and a dry one. I say them over. I can tell you what's by every one. There's a white dog at the ninth. I don't know what you could make of that.\"\n\nI made it, \"Not all the leagues of Malwa can divide us.\"\n\nAnd once when I'd got everything ready, he didn't say anything at all. We sat there until the fire was nearly out. I was cross with him, because I'd got other people waiting. At last he said, \"Does she ask what I look like when I'm thinking? She used to say to me, 'What are you thinking about, you old gatepost?' And I'd say, 'Nothing.' Well, it wasn't nothing.\"\n\n\"What was it, then?\" I said, with my pen ready.\n\nHe went red. \"It was mostly her,\" he said. \"But you can't put that. You put something good.\"",
+      "word_count": 391
+    },
+    {
+      "number": 6,
+      "content": "There's one more, and then I've finished.\n\nIt was the last letter he sent you. It was the one with the eyelids in it. He'd heard that he might be given leave after the harvest. He was as near to being excited as I ever saw him. He'd brushed the grey till it shone, and he'd got the anklet out, and he was jingling it on his thumb. \"Tell her that I'll be coming by the low road,\" he said. \"I'll be there about lamp-lighting. Tell her that when I get to the top of the lane I'm going to whistle.\"\n\nI asked him what for.\n\nHe told me that you like to look as if you haven't been waiting. He said that whenever he used to come home, you'd be busy with something, and you'd look round and say, \"Oh, it's you.\" But one time he'd come up from behind, by the tank, and he'd seen you. You were standing in the doorway. You'd got your hand up over your eyes, and you were looking down the road the other way, and you'd been there so long that the lamp had gone out in your hand.\n\nHe never told you that he'd seen that. He said that he'd gone all the way back to the top of the lane, on his toes, leading the horse. And he'd whistled. And he gave you time to go in, and get hold of a broom.\n\n\"So tell her I'll whistle,\" said Keso. \"Then she'll have time to be sweeping.\"\n\nI was laughing. I thought that it was just a funny story. I'd got the pen in my hand, and I said, \"Shall I put that in?\"\n\nHe thought about it. He turned the anklet round, and it rang.\n\n\"No,\" he said. \"Don't put that. She'd know that I'd seen her.\" And after a bit he said, \"I'd like her to know that I saw her. But don't put it.\"\n\nSo I didn't. I've put it now.\n\nWritten at Ujjain, by Ratan. Nothing has been added.",
+      "word_count": 343
+    }
+  ],
+  "art_pages": [
+    1,
+    3
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 9.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.95,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 9.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "90673cd72b0ae6b5"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23; wrong or doubtful ones were corrected. All the people and incidents are invented.",
+      "text_sha": "90673cd72b0ae6b5"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "rajput-salt-crust-at-sambhar",
+  "empire_id": "rajput-mewar",
+  "title": "The Most Honest Boy in Sambhar",
+  "subtitle": "I saw what my uncle put in those sacks, and I said so",
+  "summary": "The most honest boy in Sambhar has seen what his uncle is putting at the bottom of the salt sacks. He knows exactly what an honest boy ought to do about it, and there is a whole market waiting to hear.",
+  "genre_tags": [
+    "suspense",
+    "family"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a boy who has never told a lie",
+    "main_setting": "the salt pans at Sambhar and the south road",
+    "central_object": "sacks that are grey at the bottom",
+    "conflict_engine": "he sees half of a secret and tells all of it",
+    "climax_mode": "he cuts the sacks open before the crowd",
+    "resolution_mode": "he takes the next year's sacks out himself",
+    "ending_register": "dry and unforgiving",
+    "story_shape": "a man telling on the boy he was"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "The boy I am going to tell you about was fourteen, and had never told a lie, and used to mention it.\n\nI'll call him that, the boy, for as long as I can. It's easier to see him from a distance. If you sang, and asked him whether he had liked it, he told you. He once walked two miles back along a road to return a cowrie that a man had dropped, and then he followed the man about for the rest of the day in case anyone should want to hear of it. \"There goes the most honest boy in Sambhar,\" people said, when he went by. He heard what they said. How they said it he did not notice, and I would notice that now.\n\nSambhar is a lake, though in summer you'd hardly think so. It is a skin of water on a plain of mud, and the sun drinks the water and leaves the salt. All through the hot months the family stood out on the pans with wooden scrapers, pulling the white stuff into heaps, in a glare so strong that they worked with their eyes shut. There were three of them, his mother Dhapu, his uncle Kalu, and himself. He always knew where his mother was. She wore two heavy silver anklets that had been her grandmother's, and wherever she went on that lake you could hear them. *Ching, ching*.\n\nIt was the best season anybody could remember. The whole village's salt was to go south in one caravan, two hundred bullocks, with Pema and his people to drive it. If it got through, every debt in the place would be paid. If it did not, the moneylender would have the pans.\n\nPema came to look it over. I can see him getting down off his mare and shaking the dust out of his moustache. He looked at the heaps, and he looked for some time along the south road, to where it goes in among the rocks.\n\n\"They've had three this month,\" he said to Uncle Kalu.\n\n\"Who have?\" said the boy.\n\nThe two men turned and looked at him. Then my uncle asked Pema how his mother was.",
+      "word_count": 368
+    },
+    {
+      "number": 2,
+      "content": "Everyone knew that there were robbers on the south road. Nobody knew who they were. They came from all over, soldiers whose war had finished and farmers whose land had blown away, and they lived up in the rocks. What frightened people was that they were never surprised. They knew which day a caravan would come, and how many men were with it. It was said that they kept a magician.\n\nTwo nights before the loading the boy woke and saw that his uncle's mat was empty.\n\nThere was a light behind the reed screen where the sacks were stored, and a sound of pounding, very dull, as if someone had laid a cloth over the thing he was hitting. The boy went across the yard barefoot and looked in. His uncle was breaking up gypsum. It is the grey stuff that comes up in lumps from the bed of the lake, and it is no use to anybody; you throw it on the path. One of the big double sacks stood open in front of him, and he was shovelling this grey muck into the belly of it. When it was nearly full he put in white salt on the top, to about the depth of a hand. A row of others stood behind him, finished.\n\nThe boy must have made some sound.\n\n\"Come in,\" said Uncle Kalu, \"and don't stand in the light. Can you still do that stitch?\"\n\nHe was given the bone needle. He knelt down, with his heart going like a drum, and he sewed. I have never been able to get over that. He sewed up two of them before he said a word.\n\n\"Uncle. That isn't salt.\"\n\n\"No.\"\n\n\"But people are going to think it is.\"\n\n\"I hope so,\" said my uncle. He was a big, slow, quiet man, and he did not look in the least like a thief. The boy remembers thinking how cunning that was of him. \"Now listen to me. You're not to say anything about this. I know what I'm asking, and I know who I'm asking. If anybody wants to know what's in there, it's salt.\"\n\n\"Why?\"\n\nUncle Kalu opened his mouth. He looked at the boy, and thought about it, and closed it again.\n\n\"Ask me in ten days,\" he said.",
+      "word_count": 385
+    },
+    {
+      "number": 3,
+      "content": "He ought to have told me. He said so himself, later. But look at it from where he was sitting, with a nephew who couldn't be trusted with what there was for dinner.\n\nAnd the boy ought to have thought. He did think. He lay on his mat the whole of the next day and did nothing else, and what he thought about was himself. He saw poor people who had saved up for salt, and their faces when they got down as far as the grey. He saw that he was the only person in the world who knew. He wept over it, a little; he was sorry that such a thing should have fallen on someone so young. It never came into his head to ask why a man who wanted to cheat his customers would need to fill two hundred sacks and have half the village help him. For they were all at it. There had been a light behind every screen in the lane. He had seen that, going back to bed, and he had only thought: how terrible, they are *all* wicked.\n\nMy mother knew that something was wrong. She laid her palm on his forehead to feel if it was hot.\n\n\"You're very quiet,\" she said. \"Have you done something?\"\n\n\"No,\" said the boy. \"I haven't done *anything*.\"\n\n\"Well, that's good.\"\n\n\"Mother,\" he said, \"if you knew that somebody in your own family was doing wrong, would you say so?\"\n\nShe put down the pot, *ching*, and came and sat beside him.\n\n\"I'd ask them about it,\" she said. \"Then I'd go away and count to a hundred. And then I would ask them again.\"\n\nHe thought it a feeble sort of answer. I remember that he was rather disappointed in her.",
+      "word_count": 298
+    },
+    {
+      "number": 4,
+      "content": "They loaded at noon, in the open, by the road.\n\nIt was all done very loudly. The scales had been hung up on three tall poles where they could be seen from a long way off, and there must have been a hundred people standing about. Pema had borrowed every spare bullock within a day's walk. He had a pen behind his ear, and he sang out the weights as if he were calling cattle. He told everyone that they would be on the south road by dark. He told them twice. \"Whiter than my teeth!\" said Pema, slapping the sacks as my uncle swung them up, three pairs together. \"Look at that! Whiter than my teeth!\"\n\nOn a wall at the edge of the crowd sat a man with a bit of straw in his mouth. He was a stranger. He had a thin brown dog.\n\nThe boy was frightened. I should like him to have that much. His legs shook as he walked out in front of all those people. My uncle saw him coming, and saw the little knife, and understood; he let go of the rope and stepped in front of him with his arms spread. \"Bheru,\" he said, not loudly. \"*No*.\" And I went under his arm.\n\nThere. I can't keep it up. It was me.\n\n\"This isn't salt!\" I shouted. \"They're cheating you! Look!\"\n\nI cut the bottom seams of three sacks, one after another. It came out in wet grey lumps on to the clean white cloth, and went on coming, and made a heap. I looked round at Pema. I thought that he would be so grateful.\n\nHe had taken the pen from behind his ear to write down a weight, and he was still holding it in the air. All the colour had gone out of him. He was not looking at the sacks. He was looking past me, at the wall.\n\nThe man with the straw had stood up. He had quite a pleasant face. He nodded to me, as you'd nod to somebody who had saved you a long walk, and whistled to his dog, and went away between the houses. He did not hurry until he was round the corner. Then we heard the horse.",
+      "word_count": 377
+    },
+    {
+      "number": 5,
+      "content": "\"What is it?\" I said. \"What have I done?\"\n\nIt was so quiet that you could hear the salt ticking in the sun. Pema had sat down on the ground. It was my uncle who told me. He was not angry. He had not the time for it; he was already untying the mare.\n\n\"The real salt went last night,\" he said. \"By the lake road. All of it, the whole village's. My cousin's boys have it, nine of them, with sticks, and they'll be in the soft sand by now.\" He got up into the saddle. I don't think that he had been on a horse ten times in his life. \"This was for that fellow on the wall. This was so that they'd sit up there in the rocks and wait for us, tonight and tomorrow and the day after. And now you've told him.\"\n\n\"Nobody said! Nobody *told* me!\"\n\n\"No,\" said Uncle Kalu. \"Your mother said that I should. I was afraid that you'd tell people.\" He looked down at the grey heap on the cloth, and his face did something that I have never been able to describe; it was very nearly a laugh. \"I was afraid,\" he said, \"that you'd get up in the middle of the market and say it out loud.\"\n\nHe rode off along the lake with his elbows flapping, and Pema and four others went after him on whatever they could catch.\n\nHe got there first, by an hour. Nobody could have saved the salt. But he got the boys off the road and up a gully in the dark, eight of them, and then he went back for the ninth, who had stayed to cut the bullocks loose. There were about thirty riders. One of them rode him down. I don't suppose that the man even saw him.\n\nThey carried him home in a blanket. The leg was broken in two places, and it was set by somebody who mended carts.",
+      "word_count": 331
+    },
+    {
+      "number": 6,
+      "content": "So that was a season's work for a whole village, and I had undone it in three stitches.\n\nNobody struck me. I used to walk close to people so that they could. They had too much else to think about. The moneylender was very civil, and gave us until the new moon, and everyone went into their houses and looked round to see what they owned.\n\nMy mother went down the lane to the pawnbroker one day at noon. I was out on the far pan. It is the bad one, where the water turns pink and what you get for your trouble is grit; I had been put there by myself, with an old scraper that had a split in it. My uncle sat under the thorn bush on the bank, with his leg out in front of him, mending a strap. The good scraper lay next to him, the metal one, as clean as a plate. He could no longer use it. He liked to have it by.\n\nI was listening for her. I had my back to the lane, and I thought that I should hear her at the corner, as I had every day of my life. I thought that she was being a long time. And then there was a shadow on the salt, and she was standing beside me.\n\nI looked at her feet. Round each ankle there was a ring where the skin was quite white. She had worn them since her wedding. It was like seeing something that ought to have been covered.\n\n\"Well, that's that,\" said my mother. \"Move over. You're leaving half of it behind.\"\n\nYou will want to know what I said. I had always been so good at it, at coming straight out with things. I went on raking, and she bent down and took the other end.\n\nFor years after that she would come up behind me, or come into the house at night, and I would not know, and I'd start as if somebody had fired a gun.",
+      "word_count": 342
+    },
+    {
+      "number": 7,
+      "content": "People remarked on how quiet I had become.\n\nThe next year there was salt again. There always is; it takes no interest. The village meant to do as it had done before, one lot by night and one by day, and it was talked over in our yard with the gate shut. I stood at the back, holding my uncle's stick for him.\n\n\"It wants somebody with the false one that they would never suspect,\" said Pema. Nobody spoke, and then one after another they all turned round.\n\n\"He'd never do it,\" said someone.\n\n\"I should think he's the only one of us who could,\" said my uncle.\n\nI took it out. I had forty bullocks, and a small boy to help me, and we went along the south road in broad day with our bells on. I had filled those sacks and sewn them up myself, grey to the neck and a hand's depth of white. The real salt had gone the other way in the night, and my mother was walking beside it.\n\nIt was very hot. The road goes in between the rocks there, and turns, and at the turn there is a well. A man was sitting on the edge of it with his feet hanging. It was not the same man. He had a straw in his mouth, though. I suppose that it's something to do.\n\n\"That's a nice lot of beasts,\" he said. \"Where are you from?\"\n\n\"Sambhar.\"\n\n\"Ah. Sambhar.\" He seemed to be trying to call something to mind. He got down and strolled along the line, and laid his hand on one of the sacks, and pressed it. \"They tell a story about a boy up there,\" he said. \"What have you got in these?\"\n\nI looked him in the face. I had supposed that it would feel like falling. I found that I was listening for something, and there was nothing to hear but bullock bells.\n\n\"Salt,\" I said. \"It's the best there is. Do you want to look?\"",
+      "word_count": 338
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "bbae51a28a007d30"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented. Less certain: the walled-in girl in 02 comes from stepwell legends told in Gujarat; the rule about who holds the rope in 06 is recorded in the Nilgiris; the hidden grain at Chittor in 10 is invented; Mandalgarh in 17 was probably under Mughal rule by 1605.",
+      "text_sha": "bbae51a28a007d30"
+    }
+  }
+}

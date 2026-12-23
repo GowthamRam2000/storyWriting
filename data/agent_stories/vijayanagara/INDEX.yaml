@@ -1,0 +1,594 @@
+empire_id: vijayanagara-empire
+target_age: 12
+pack_law:
+- 'Period 1336-1646. No chilli, potato, tomato, maize, tobacco, tea, paper in daily use or glass lanterns: "a lamp"
+  where a painting shows a lantern.'
+- The city is Vijayanagara in the telling. Real kings stay offstage.
+- Lives and faiths are never the joke. Invented rules and villages are listed as invented under history.
+- 'At most three stories about a cheat, a false measure or a flaw: 07, 05 and 14.'
+- 'No narrator opens by announcing what he ruined: 14 does that.'
+stories:
+- file: 01_out_of_the_same_pan.json
+  id: b3ceddf0-9e6f-4f11-bac0-ab218cece45c
+  title: Out of the Same Pan
+  subtitle: We had not spoken to them for thirty years, and it was going very well
+  replaces: Night Pressing
+  protagonist: Maada
+  supporting_names:
+  - Puttavva
+  - Sanni
+  - Nagavva
+  - Somanna
+  - Hariyanna
+  setting: two cane villages on either side of a ford near the Tungabhadra, about 1510
+  teller: plural
+  voice: a whole village gossiping at once, proud, unfair and always correcting itself
+  premise: A village whose cane press has snapped must ask the village across the ford, which it has hated for thirty
+    years for a reason that nobody tells the same way twice.
+  turn: old Sanni, posted at the ford to stop the carts, climbs up on the first one, because the enemy headman is
+    married to her sister
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: two villages bellowing over which of two stacks is better, when both came out of one pan
+  lasting_cost: the feud starts again over a tax grade, and the sisters have to take sides
+  tone: warm farce
+  genre_tags:
+  - feud
+  - humor
+  - harvest
+  history:
+  - 'Cane and rich irrigated gardens round the city: Sewell/Paes https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Village crafts and produce were taxed: https://en.wikipedia.org/wiki/Society_of_the_Vijayanagara_Empire'
+  - The two villages, the feud and the grading are invented
+- file: 02_one_splash.json
+  id: d12eeb7e-395e-41c1-970b-fc22b6819b71
+  title: One Splash
+  subtitle: If the stone had been a little smaller, it would have been ours
+  replaces: One Seed Over
+  protagonist: Veera
+  supporting_names:
+  - Gangamma
+  - Obalesu
+  - The grain merchant
+  setting: a diamond-washing camp on the Krishna, about 1535
+  teller: first-adult
+  voice: an old man telling a crime he has never told, in short careful sentences, leaving gaps where he is ashamed
+  premise: Two sieve boys find a diamond one seed too heavy to keep, because the big ones belong to the king, so they
+    decide to make it smaller.
+  turn: it splits clean into two matching halves, and a stone with a fresh broken face can never be shown to anybody
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: two arms go back in the dark, and there is one splash
+  lasting_cost: two friends who each know that one of them has lied, and never say so
+  tone: crime story, tight and uneasy
+  genre_tags:
+  - heist
+  - friendship
+  - suspense
+  history:
+  - 'Nuniz: every diamond above twenty mangelins went to the king: https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Diamonds do cleave; cleaving in India is reported by Tavernier in the 1600s, so here it is a lucky or unlucky
+    blow and not a skill: https://en.wikipedia.org/wiki/Golconda_diamonds'
+- file: 03_i_did_not_step_on_anybody.json
+  id: 7120a904-0559-4c3d-8338-4e452ef08e99
+  title: I Did Not Step on Anybody
+  subtitle: An elephant explains
+  replaces: Quiet Hands
+  protagonist: Airava
+  supporting_names:
+  - Lakkamma
+  - Chenna
+  - Masana
+  setting: the royal elephant lines and the river at Vijayanagara, before a Mahanavami about 1520
+  teller: object-or-animal
+  voice: a young elephant who hears through his feet, thinks he is training the people, and has no word for sorry
+  premise: A young war elephant who is frightened of drums must stand still in the great procession or be sent to
+    haul timber, and he believes it is the small people who need teaching.
+  turn: the one who is most frightened of the fire is the old man, and he once rode the mother whom Airava remembers
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a trunk laid round two shaking hands until they stop
+  lasting_cost: the mother is still dead, the old man will not ride again, and another man is thanked for the work
+  tone: comic, then tender
+  genre_tags:
+  - animal narrator
+  - elephants
+  - festival
+  history:
+  - 'Elephants in the Mahanavami arena, with torches, rockets and fireworks after dark: Paes https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Elephants sense vibration through feet and trunk: https://kqed.org/science/1926248/how-elephants-listen-with-their-feet'
+  - Long memory for a dead mother is a storyteller's licence
+- file: 04_pepper_more_or_less.json
+  id: 5a3bd8de-8863-4951-9b1e-5b83fa693d94
+  title: Pepper, More or Less
+  subtitle: I solved the case in one morning. I had the wrong case
+  replaces: The Doubled Stitch
+  protagonist: Timma
+  supporting_names:
+  - Annappa
+  - Ali
+  - Kesava
+  setting: a toll shed on a ghat road up from the west coast, about 1525
+  teller: first-child
+  voice: a self-appointed detective of thirteen who numbers his clues and gets every one of them wrong
+  premise: A toll-keeper's son who longs to catch a smuggler hides in a hay cart and sees a man packing river sand
+    into a pepper sack.
+  turn: 'the sand is keeping something alive: rooted pepper vines, which the coast lord lets nobody carry over the
+    hills'
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: his father, who has never written a false word, holding his stylus over a clean leaf
+  lasting_cost: the first lie in nineteen years of honest books is written for the boy, and he watches it done
+  tone: mystery comedy
+  genre_tags:
+  - mystery
+  - smuggling
+  - father and son
+  history:
+  - 'Pepper is raised from rooted runners and cuttings: https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_pepper.html'
+  - 'The tale that a coast king let the vines go but said nobody could take his rains is legend: https://keralafolklore.com/kerala-njattuvela-blog.html'
+  - 'Gate tolls were rented out to contractors: Nuniz https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - A ban on carrying vines is invented, and is one coast lord's own rule
+- file: 05_the_girl_with_the_ear.json
+  id: 7c072633-2496-48c9-bb0f-6d53595965fe
+  title: The Girl with the Ear
+  subtitle: She found the crack in the pillar. Nobody asked how it got there
+  replaces: The Dull Note
+  protagonist: Ganga
+  supporting_names:
+  - Virupanna
+  - The temple architect
+  setting: a granite yard in a temple town a day from Vijayanagara, about 1530
+  teller: third-past
+  voice: close and fidgety, always half a step ahead of being caught
+  premise: A girl cracks her uncle's best pillar by accident, pretends to discover the crack, and becomes famous for
+    her wonderful ear.
+  turn: she is sent to test every pillar in the new hall and has to choose which ones to condemn
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: her uncle turning his good side to her, because he has been deaf on the other for years
+  lasting_cost: the hall stands on forty pillars that nobody has ever truly listened to
+  tone: comedy that tightens
+  genre_tags:
+  - humor
+  - lies
+  - temple building
+  history:
+  - 'Granite yali pillars and musical pillars of the period: https://en.wikipedia.org/wiki/Vijayanagara_architecture'
+  - The loose stone ball in a yali's mouth is well known in South Indian temples; date at Vijayanagara not confirmed,
+    so the text makes no claim of a first
+- file: 06_the_colour_of_bad_weather.json
+  id: 012b5c00-ba4f-473a-85f3-e0a61264b391
+  title: The Colour of Bad Weather
+  subtitle: It was the worst cloth they had ever made, and everybody wanted it
+  replaces: The Vat That Slept
+  protagonist: Honnamma
+  supporting_names:
+  - Sankavva
+  - Machakka
+  - Narasimha Setti
+  setting: a dyers' yard on the Tungabhadra within sight of the city, about 1520
+  teller: third-past
+  voice: brisk and wicked about clothes, with an ear for how people sell things
+  premise: Rain gets into a dyer's oldest vat and turns fifty cloths a horrible grey-green, so the neighbour says
+    that it is the new fashion.
+  turn: the court falls in love with it, and it can only be made again by killing a good vat every time
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a girl feeling that the new roof is tight, while next door Machakka pulls hers down and sings
+  lasting_cost: they stay poor and exactly as good as they were, and the liar next door gets rich
+  tone: satire with a sad streak
+  genre_tags:
+  - humor
+  - fashion
+  - craft
+  history:
+  - 'Dyers judge a fermenting vat by smell, taste and the blue flower on top, and vats are easily upset: https://publications.mingei.org/blue-gold/essays/essay-3-aud-sc/'
+  - 'Rich coloured cloths at court: Paes https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - The fashion is invented
+- file: 07_one_heap.json
+  id: 446c9dd8-9311-40cf-a63e-f29b687fba95
+  title: One Heap
+  subtitle: The king took a coin for every heap. So how many heaps should you have?
+  replaces: Twenty-Two Heaps
+  protagonist: Yelli
+  supporting_names:
+  - Nallan
+  - Karuppan
+  - Pechi
+  - Sendan
+  - The assessor
+  setting: salt pans on the Tamil coast under Vijayanagara, about 1500
+  teller: third-past
+  voice: a tall tale told with a perfectly straight face, getting bigger by the page
+  premise: A salt village pays a coin for every heap, and a girl works out that two heaps raked into one would save
+    a coin, and nobody can think of a reason to stop.
+  turn: the other half of the rule is one heap for the king, whatever its size, and they have only the one
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a new order from the capital, read aloud among the pans
+  lasting_cost: most of the year's salt goes back into the sea, two bullocks are sold, and twenty-one heaps must feed
+    a hundred and fifty people
+  tone: tall tale
+  genre_tags:
+  - tall tale
+  - humor
+  - salt
+  history:
+  - 'Salt-making was taxed in this region: Indian Antiquary 45 (1916) https://jainqq.org/explore/032537/78'
+  - The rate and the rule about heaps are invented and told as a tall tale
+- file: 08_how_the_tune_ends.json
+  id: 4d479856-130f-4a72-ae23-c94448e2653b
+  title: How the Tune Ends
+  subtitle: There was one bit that his grandfather would not teach him
+  replaces: Two Pipes at Dawn
+  protagonist: Sambayya
+  supporting_names:
+  - Kondayya
+  - Ellamma
+  setting: the emptying city of Vijayanagara, the year after the battle of 1565
+  teller: third-past
+  voice: grave and plain, an old man's day, with no word raised
+  premise: An old temple piper who means to stay behind in a ruined city teaches his grandson the procession tune,
+    and keeps telling him that there is one part still to come.
+  turn: 'there is no last part: it was only ever finished by the car coming home, and there is no car now'
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: an old man in an empty street, listening to a pipe get smaller
+  lasting_cost: the boy goes for good, and the tune has never been finished in that street again
+  tone: sad
+  genre_tags:
+  - music
+  - farewell
+  - war
+  history:
+  - 'A village was granted in 1552 to a piper for two nagasvarams and two drums: https://smahadevan.in/nadabheri/mallari'
+  - The mallari belongs to the god's procession; not proved for this date, so the text says only "the procession tune"
+  - 'Defeat and flight in 1565: https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+- file: 09_the_dead_mare.json
+  id: 52a3be0f-5c53-44d3-8a2d-50ca6a7acadd
+  title: The Dead Mare
+  subtitle: The king paid for dead horses. All he asked for was the tail
+  replaces: Under the New Burn
+  protagonist: Ranga
+  supporting_names:
+  - Devanna
+  - The farrier
+  - The counting man
+  setting: the horse pens at Bhatkal, about 1488
+  teller: third-past
+  voice: quick, warm and practical, a boy who talks to horses and is short with people
+  premise: A fevered old mare is to be killed on the beach, but the king pays for dead horses if he is sent the tail,
+    so a boy sends him the tail.
+  turn: everyone has his money, and Ranga has a live horse to hide that is easy to describe
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a counting man who has seen the mare quite well and writes her down as dead
+  lasting_cost: the trick is copied up and down the coast, so there is a stranger at the pens for good, and the mare
+    can only be let out after dark
+  tone: caper with a heart
+  genre_tags:
+  - horses
+  - heist
+  - humor
+  history:
+  - 'Nuniz on an earlier king (Narasimha, died about 1491): horses bought dead or alive, and for those that died at
+    sea "they brought him the tail only": https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Bhatkal as a horse port: https://www.deccanherald.com/sunday-herald/confluence-faiths-677840.html'
+- file: 10_did_i_shut_it.json
+  id: 74dedb6c-fa46-4fdd-bdea-b09ec4421236
+  title: Did I Shut It?
+  subtitle: Somebody was stealing the water. I sat up to see who
+  replaces: Water by Turns
+  protagonist: Chinnamma
+  supporting_names:
+  - Kampanna
+  - Malli Gowda
+  - Bommanna
+  setting: a tank village in the Tungabhadra valley in a dry year, about 1540
+  teller: first-child
+  voice: a grave, exact girl who says what happened and leaves out how she felt
+  premise: In a drought somebody opens the village sluice every night, and the sluice-keeper's daughter hides under
+    the tamarind to catch him.
+  turn: 'the neighbour at the gate is closing it: the one who forgets, night after night, is her father'
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a peg moved one hole, and a question that he has asked already
+  lasting_cost: she has to say it before the whole village, and he loses the gate and goes on forgetting that he has
+  tone: quiet and painful
+  genre_tags:
+  - family
+  - drought
+  - mystery
+  history:
+  - 'Sinking bowls timed irrigation shares in India: https://ms.copernicus.org/articles/12/203/2021/ms-12-203-2021.pdf'
+  - 'The great tanks and channels: https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+- file: 11_grandfather_as_a_deposit.json
+  id: 90c6b0b1-bea5-4384-af56-3f30e0e00918
+  title: Grandfather as a Deposit
+  subtitle: We could have the fish if we left something valuable behind
+  replaces: Where the Terns Were Feeding
+  protagonist: Chandri
+  supporting_names:
+  - Marappa
+  - Ponni
+  - The two headmen
+  setting: two fishing beaches either side of a river mouth on the east coast, about 1505
+  teller: third-past
+  voice: cross and loving, all from the side of a girl who has work to do
+  premise: A hungry fishing village may have one haul in its neighbour's water if it leaves a hostage, so Chandri's
+    grandfather, the biggest liar on the coast, offers himself.
+  turn: 'he has not been able to see the birds for a year: what he has been staring at is a widow on the other beach'
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: an old man waving with all his might at the wrong bit of the shore
+  lasting_cost: she goes home without him, to a beach where nobody will ever believe a story again
+  tone: love story seen from the side
+  genre_tags:
+  - love
+  - fishing
+  - humor
+  history:
+  - 'Fishing was taxed and waters were claimed: https://jainqq.org/explore/032537/78'
+  - Terns feeding over driven shoals is common observation
+  - The villages and their bargain are invented
+- file: 12_i_wanted_to_smell_nice.json
+  id: 6c40be59-5dc0-4f7f-ad97-5bd560e92fe0
+  title: I Wanted to Smell Nice
+  subtitle: I only meant to burn a small piece of the hill
+  replaces: Every Trunk Counted
+  protagonist: Sakavva
+  supporting_names:
+  - Kariya
+  - Doddanna
+  - Chowdi
+  setting: a dry ridge village beside a reserved sandal grove, about 1615
+  teller: first-adult
+  voice: an unrepentant grandmother telling you how to commit a crime, and interrupting herself to complain
+  premise: An old woman who has guarded the king's sandalwood all her life wants one log of it for her own funeral,
+    so she lights a very small fire.
+  turn: the fire does not stay small, and the only one counting the trunks is her own honest grandson
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a log rolled back on to the pile, and a boy saying the number
+  lasting_cost: the village must plant sixty-two trees that nobody there will live to cut, and she will burn on thornwood
+    like everybody else
+  tone: macabre comedy
+  genre_tags:
+  - heist
+  - humor
+  - grandmother
+  history:
+  - 'A king of this line was burned with sandal and aloes in 1614: Barradas https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Sandal needs a host plant and about thirty years for useful heartwood: https://apps.worldagroforestry.org/treedb2/speciesprofile.php/docs/policydocument.pdf?Spid=1481'
+  - No source for a royal monopoly this early, so this is one grove reserved for the king
+- file: 13_let_the_bullocks_go.json
+  id: fff1c4c6-daee-44be-a278-a735759edf56
+  title: Let the Bullocks Go
+  subtitle: The river was shut. Uncle opened it
+  replaces: The Closed Crossing
+  protagonist: Mallavva
+  supporting_names:
+  - Bhima
+  - Honnakka
+  - Kencha
+  - The merchant
+  setting: a ferry landing on the Tungabhadra in flood, about 1525
+  teller: third-present
+  voice: breathless and wet, one short run of time with no room to look round
+  premise: Two ferry brothers have not spoken since their father died, and when one of them shuts the river the other
+    takes a rich man out on it to prove him wrong.
+  turn: what can save them is the two bullocks that the merchant refuses to let go
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: one brother taking the rope and tying their dead father's knot again
+  lasting_cost: the good boat is smashed, the bales are gone, and the two of them must share what is left
+  tone: adventure
+  genre_tags:
+  - river
+  - danger
+  - brothers
+  history:
+  - 'Paes: round boats of cane covered with leather carry fifteen or twenty, and oxen for the most part swim across:
+    https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+- file: 14_the_whisker_on_the_boar.json
+  id: cccba8c9-fdd6-476f-89c1-76514b8f7cce
+  title: The Whisker on the Boar
+  subtitle: The best boar in the empire had something on his face
+  replaces: The Whisker on the Boar
+  locked: true
+  protagonist: Nagoji
+  supporting_names:
+  - Isvaroja
+  - Ammani
+  - Tirumalappa
+  - Kondoja
+  setting: the mint quarter of Vijayanagara, about 1515
+  teller: first-adult
+  voice: a dry craftsman looking back, funny about boars and hard on himself
+  premise: The finest gold coin in the city has a tiny flaw, and then coins without the flaw turn up in the bazaar.
+  turn: he proves which coins are true, tells one neighbour how, and the forger puts the flaw in
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the last whiskered coin going out to buy the oil
+  lasting_cost: the best work of his uncle's life is melted, and he talked it away himself
+  tone: wry, then quiet
+  genre_tags:
+  - historical fiction
+  - counterfeit mystery
+  history:
+  - Approved text; not touched in this pass
+- file: 15_nothing_wrong_with_his_shoulder.json
+  id: d1069503-804c-5fb3-9c63-6677a6d41992
+  title: There's Nothing Wrong with His Shoulder
+  subtitle: He held the left one on Monday and the right one on Tuesday
+  replaces: The Weigh-In Morning
+  protagonist: Akkamma
+  supporting_names:
+  - Hampa
+  - Gauri
+  - Bairoja
+  setting: a small wrestling house in the city, six days before the Mahanavami bouts, about 1535
+  teller: third-past
+  voice: blunt and sisterly, with a good eye for how bodies move
+  premise: The best young wrestler in the house is only pretending to be hurt, and his sister, who oils the boards
+    and has never been let into the pit, sets out to prove it.
+  turn: she proves it by throwing him, and this time the arm is really broken
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a father who has not turned round yet, asking who taught her that throw
+  lasting_cost: the house loses its one chance in ten years, and her brother's arm will not go straight again
+  tone: comedy that lands hard
+  genre_tags:
+  - wrestling
+  - siblings
+  - contest
+  history:
+  - 'Paes: bouts severe enough to break teeth and put out eyes, with men carried off speechless: https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Nuniz: the king "has also women who wrestle": https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+- file: 16_two_missed_mornings.json
+  id: 9f4e155b-0590-40c8-8b00-201e4e45ddcb
+  title: Two Missed Mornings
+  subtitle: Somebody was drowning their flowers
+  replaces: Before the Dawn Bell
+  protagonist: Sidda
+  supporting_names:
+  - Chennamma
+  - Marulasidda
+  - Vithoba
+  setting: a jasmine garden below a shrine near Vijayanagara, about 1530
+  teller: third-past
+  voice: loyal and headlong, seeing everything except the thing in front of him
+  premise: If the family misses the dawn garland twice it loses the right to give it for ever, and Sidda is sure that
+    the man next door has been drowning their jasmine.
+  turn: he saves the garland by a heroic run in the dark, and sees from his mother's face that she was the one who
+    let the water in
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a lamp lit at midnight on the other side of the wall
+  lasting_cost: her grandmothers' right goes to another name, and Sidda had loved it
+  tone: adventure with a turn in the last yard
+  genre_tags:
+  - family
+  - secrets
+  - night run
+  history:
+  - 'Waterlogged jasmine dies of black root rot: https://gardenerspath.com/plants/flowers/jasmine-diseases/'
+  - Temple service as a held right is general to the period; this one and its two-morning rule are invented
+- file: 17_how_do_you_put_it_out.json
+  id: 4d0eccd6-f97e-4db2-8469-4a005a1f5e3a
+  title: How Do You Put It Out?
+  subtitle: There was a signal for raiders. There was no signal for sorry
+  replaces: Dry Wood
+  protagonist: Hanuma
+  supporting_names:
+  - Gunji
+  - Aliya
+  setting: a watch-hill on the northern border, about 1510
+  teller: third-present
+  voice: fast and horrified, everything happening at once
+  premise: With nothing dry to burn but his own roof, a boy lights the beacon to warn of raiders, and it is a wedding
+    party.
+  turn: the next hill lights up, and the one after that, all the way to the king's army, and nobody has ever thought
+    of a way to take it back
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a line that may be dust or may be mist, and his sister asking him if it is
+  lasting_cost: the family lives under the sky, and he will never again be sure
+  tone: a mistake that grows
+  genre_tags:
+  - adventure
+  - humor
+  - frontier
+  history:
+  - 'Watch-towers on hills over the roads: https://www.newworldencyclopedia.org/entry/Ancient_City_of_Vijayanagara'
+  - 'Lighted brands used as a night signal between troops: Firishtah in https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - No source for a chain of beacon hills here, so the chain is invented
+- file: 18_nineteen_tiles.json
+  id: cd206d06-0482-54fb-b9d7-5c4cc81b6b9c
+  title: Nineteen Tiles
+  subtitle: He would put them back as soon as the rain stopped
+  replaces: The Back Slope of the Roof
+  protagonist: Muddamma
+  supporting_names:
+  - Kalloja
+  - Gopaya
+  setting: a potters' lane under the city hills, about 1525
+  teller: third-past
+  voice: deadpan, counting everything, like a sum that will not come out
+  premise: A potter who is nineteen tiles short for the town's new hall borrows them off a neighbour's roof in the
+    middle of the night.
+  turn: the neighbour wakes up wet and does the same to the next house, and so on, all the way round the lane
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a robbed man who can only say that he had a dry night
+  lasting_cost: the hole stays all through the rains, because nobody in the lane can complain without owning up
+  tone: farce
+  genre_tags:
+  - farce
+  - night
+  - neighbours
+  history:
+  - 'Tiled and flat-roofed houses in the city are described by travellers: https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - The lane and its mould, which makes one size of tile for everybody, are invented
+- file: 19_somebody_by_the_sluice.json
+  id: a9c2b6a0-f3c3-59ec-a2b0-601b877abcda
+  title: Somebody by the Sluice
+  subtitle: Kamakka was blind, so why did she keep asking who that was?
+  replaces: Leaf-Back
+  protagonist: Obanna
+  supporting_names:
+  - Kamakka
+  - Sanjeeva
+  - Mudda
+  - Rayasam Venkatadri
+  setting: betel gardens on a canal near the city, about 1540
+  teller: third-past
+  voice: low and careful, a ghost story told with the lamp turned down
+  premise: A boy's blind grandmother begins to see a woman standing by the water, and the betel vines turn black wherever
+    she has stood, one row nearer to the house each time.
+  turn: the woman once came to that gate in a hungry year and was sent off without so much as a leaf, and it was Kamakka
+    who sent her
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: the laughing carter not laughing, and asking who is with the dead woman
+  lasting_cost: Kamakka walks on with somebody he cannot see, and does not wake next day
+  tone: ghost story
+  genre_tags:
+  - ghost story
+  - grandmother
+  - guilt
+  history:
+  - 'Betel offered to guests and at court: Paes https://www.gutenberg.org/cache/epub/3310/pg3310.txt'
+  - 'Betel gardens treated as near-sacred ground: https://archive.org/download/biostor-160770/biostor-160770.pdf'
+  - Leaf spot and rot in wet corners are ordinary, so the story never settles which it was
+- file: 20_claim_for_expenses.json
+  id: 49f1d593-a303-531d-a260-4ac97b1ab04c
+  title: Claim for Expenses
+  subtitle: 'Item: eleven coins, being a bribe. See below'
+  replaces: Turn and Turn, As the Water Serves
+  protagonist: Lingi
+  supporting_names:
+  - Appayya
+  - Konda
+  - Yerra
+  - Sayana
+  setting: the record office at Chandragiri and a tank village two days north, about 1606
+  teller: letter-or-document
+  voice: an official claim that keeps bursting its margins, stiff at first and then not
+  premise: A copyist's daughter writes out his expenses for copying a set of royal copper plates that will settle
+    a quarrel over water, and explains every item.
+  turn: the copyist is asked what colour a coat is, and he cannot see it, so the true copy is worth nothing
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: the last item, in which the writer signs her own name
+  lasting_cost: nobody is left to pay it, and by signing it she ends her father's work
+  tone: comic document with a sore heart
+  genre_tags:
+  - letters
+  - journey
+  - late empire
+  history:
+  - 'Royal seat at Chandragiri under Venkata II, moving towards Vellore about 1607: https://jainqq.org/explore/032573/122'
+  - 'Copper-plate grants of the line: Epigraphia Indica 3 https://whatisindia.com/inscriptions/epigraphica_indica/vol3/epigraphiaindica238.html'
+  - This grant and the water quarrel are invented

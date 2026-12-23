@@ -1,0 +1,84 @@
+{
+  "id": "rajput-water-on-the-katar-edge",
+  "empire_id": "rajput-mewar",
+  "title": "The Worst Daggers in Mewar",
+  "subtitle": "Two men meant to kill each other by the full moon, and both had come to the best smith",
+  "summary": "Suraj has sworn to kill Dalpat, Dalpat has sworn to kill Suraj, and each of them has crept out in disguise to order a dagger from the best smith in the fort. Then a very small customer comes in and asks an awkward question.",
+  "genre_tags": [
+    "humor",
+    "honour"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a bellows boy who worships his master",
+    "main_setting": "the armourer's forge at Kumbhalgarh",
+    "central_object": "two terrible daggers",
+    "conflict_engine": "a duel over whose grandfather ran away first",
+    "climax_mode": "both blades are tried in front of everyone",
+    "resolution_mode": "two enemies are united by a worse one",
+    "ending_register": "loud, with a hush at the end",
+    "story_shape": "a comic ballad with a price"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "Hear how Suraj of the orange coat swore to have the life of Dalpat of the green, and how Dalpat of the green coat swore to have it back!\n\nTwo moustaches had Kumbhalgarh in those days, and the rest were eyebrows. Suraj's went up and Dalpat's went out. Eagles had tried to nest in the one, and washing had been dried upon the other. Friends from the cradle were these two, one dish, one blanket, one quarrel with everybody else; and friends they would have died, had not some fool at the winter feast stood up and mentioned the battle at the ford.\n\nSixty years gone was that battle, and both their grandfathers fought in it. All men agreed that both their grandfathers, at a certain point in the afternoon, left. The question was which of them left *first*.\n\n\"Yours,\" said Suraj.\n\n\"I think you'll find it was yours,\" said Dalpat.\n\n\"Mine went to fetch help!\"\n\n\"He must have been very fast. He was home before the help was.\"\n\nOut went the lamps! Over went the dish! Nine men it took to hold them, and four of those to sit on Suraj. And before the moon was down they had sworn it, with their hands in the fire, or near the fire: they would meet at the full moon on the western wall, with daggers, to the death, for the honour of two old gentlemen who had both died in bed.\n\nThen Jasa the bard was sent for, since a thing like that is wasted without one. Tall was Jasa, and grave, and thin as a heron in a dry year. He looked at Suraj. He looked at Dalpat.\n\n\"Which of you is going to win?\" he said. \"I ask because of the rhymes.\"\n\n\"I am,\" said Suraj and Dalpat.\n\n\"Quite so,\" said Jasa; and he went home, and composed one of each.",
+      "word_count": 313
+    },
+    {
+      "number": 2,
+      "content": "Now one man, and one only, made daggers fit for such a night, and that was Natha, who was as old as the gate and twice as hard to open. Forty years he had made blades, and never a blade of his had broken. One went through a door. One went through a door with a man leaning on it. They said that he put a prayer in the iron, and if you asked him, he said no, he put in charcoal.\n\nChhagan swung the hammer for him, Chhagan with arms like other men's legs. And Gopal pumped the bellows, fourteen years old, black to the ears, and so devoted to that old man that if Natha had called the moon a cheese, Gopal would have gone to fetch the bread.\n\nDawn on Monday, and a knock at the door. In came Suraj with his coat over his head.\n\n\"The best you have ever made,\" he whispered. \"And not a word to Dalpat.\"\n\n\"Certainly,\" said Natha.\n\nDusk on Monday, and a knock at the door. In came a milkman. As a milkman he was perfect in every way, except for the moustache.\n\n\"The best you have *ever* made,\" he hissed. \"And not a word to Suraj!\"\n\n\"Of course not,\" said Natha.\n\nAnd then what a fire there was! The wind came howling off the hill and the sparks went up to meet it. Pump, Gopal! Strike, Chhagan! And out of the coals old Natha drew it, red as a cherry, two bars, a crosspiece, and a blade like a tiger's tooth, and down it went into the trough, and the trough *screamed*.\n\n\"That's the one!\" yelled Gopal. \"That's the best you ever did! Which of them's it for?\"\n\nNatha turned it this way and that way in the light.\n\n\"It's a beauty,\" he said, and never did a man say so more sadly. \"Somebody will be dead of that by Thursday.\"",
+      "word_count": 321
+    },
+    {
+      "number": 3,
+      "content": "Now on the Tuesday came a customer who could walk in under the bench.\n\nFive years old he was, in an orange coat, with his hands behind him and a moustache drawn on in soot. He watched the fire. He watched it so long that he forgot to shut his mouth.\n\n\"Is my father's done?\" he said.\n\n\"Who's your father?\" said Natha, as though there could be any doubt.\n\n\"He's having a fight,\" said the small boy. \"With Uncle Dalpat. I'm not supposed to know. Is it a good one? Is it good *enough*?\"\n\n\"It is very good,\" said Natha.\n\n\"That's all right, then.\" He pushed a cinder about with his toe. \"Only, Uncle Dalpat came here too,\" he said. \"I saw him being a milkman. And I expect you made him a good one as well, because you're the best there is. So I was thinking.\" He frowned until the soot cracked. \"If they're *both* good enough,\" he said, \"then what happens?\"\n\nChhagan of the mighty arms looked at his feet. The wind got in under the door and stirred the ashes.\n\n\"Uncle Dalpat does my horse for me,\" the small boy explained. \"He's the horse.\"\n\nDown went the old man's hammer, and down went the old man after it, one knee and then the other, until his white beard was level with the black moustache.\n\n\"What does your father say about it?\" said Natha.\n\n\"He says it's honour.\"\n\n\"Ah,\" said Natha. Long he looked at the lovely thing on the bench, with the firelight running up and down it. \"Go home,\" he said, \"and tell nobody that you came. I'll see to it that they're good enough.\"\n\nAnd when the orange coat had gone off up the lane he rose, and shut the door, and shot the bolt.\n\n\"Chhagan,\" he said, \"where did we put that scrap?\"",
+      "word_count": 309
+    },
+    {
+      "number": 4,
+      "content": "Shame, shame on the forge of Natha, and pull the shutters to! For they melted old bucket that night. They melted hinges. They took the sweepings of the floor. Chhagan hit it as you'd hit a snake, to have it over, and looked at nobody. The fire was wrong and the heat was wrong; and where bar joins blade, where a baby knows that you want it white hot and clean as milk, old Natha put them together at a dull red with the dirt still on, and he *hummed*.\n\nGopal bent over the anvil, and his heart stood still. Across the grip ran a line, thin and grey as a hair.\n\n\"It hasn't joined!\" he cried. \"Master, look, it's only stuck! You could snap it with your hands!\"\n\n\"Do you think so?\" said Natha.\n\n\"The first time he hits anything it'll come off!\"\n\n\"Dear me,\" said Natha. \"I'm getting old. Put a bit of polish on that, will you?\"\n\nHe's going blind, thought Gopal, he's going blind and he doesn't know! He turned to Chhagan; and Chhagan all at once began to hammer very loudly upon the other one, and there was a line across that as well.\n\nThen Gopal crept in under the bellows and wept, and it was black, what he wept. And lying there with his nose in the soot he remembered the soot on another face, and the words that had been spoken over it. *I'll see to it that they're good enough*. Up he sat, so fast that he rang his head on the bellows like a bell.\n\nGood enough for *what*?\n\nBy the dying fire sat Natha, with those two horrible things across his knees, rubbing them with oil until they shone like the moon on water.\n\n\"Master,\" whispered Gopal, \"they'll say that you can't make a dagger.\"\n\n\"They will,\" said Natha. \"I've turned it over, and I see no way round. If I refuse, they'll go to another smith. And if they learn that I did it on purpose, then they're two fools tricked by an old man, and they'll have to begin again.\" He breathed on a blade and wiped it. \"So you're not to tell,\" he said. \"Not next year. Not when you're as old as I am. Give me your hand on it.\"\n\nAnd Gopal gave him his hand.",
+      "word_count": 390
+    },
+    {
+      "number": 5,
+      "content": "Now it is Wednesday, and tonight is the moon. *Early* on Wednesday came a knock, and in walked the orange coat to fetch his dagger.\n\nAnd a knock; and in walked the milkman.\n\nThey looked at each other for one breath.\n\n\"I was just passing,\" said Suraj.\n\n\"*Milk*,\" said Dalpat.\n\nThen it broke! Then they had it all again, the ford and the grandfathers, the help and how long it was in coming; and half the fort ran to hear, and there were people on the roofs, and people on the people. Jasa the bard paced into the yard with a poem under each arm and took up a good position. And behind the skirts of the orange coat, holding on tight, was a small boy who had been made to wash his face.\n\n\"Gentlemen!\" said Natha. Four times he had to say it. \"You'll want to see them tried.\"\n\nIn that yard stood a block of old sal wood, hard as a miser. You drove in the point, you leaned on the grip, and a blade of Natha's held. It had always held. Gopal took up the first, and his palms were so wet that it swam in them. He looked at the old man. Straight as a spear stood Natha, with his chin up.\n\nIn went the point, a finger deep. And Gopal twisted.\n\n*Crack!*\n\nThere in his hand was the handle. There in the wood was the blade, and it wagged.\n\nYou could have heard a flea sit down.\n\n\"That's *mine*!\" said Dalpat, and he went as white as his milk. And slowly, slowly, under the moustache that went up, there dawned an enormous smile. \"Oh, bad luck!\" said Suraj. \"Oh, what a pity! Never mind, old fellow. Try mine, boy!\"\n\nSo Gopal tried his.\n\n*Crack!*",
+      "word_count": 299
+    },
+    {
+      "number": 6,
+      "content": "Side by side they stood in the wood, those two blades, and wagged at each other.\n\n\"I was going to fight with that,\" said Suraj slowly. \"Tonight. In front of *everyone*.\"\n\n\"So was I!\" said Dalpat.\n\n\"I'd have been standing there with a *handle*!\"\n\n\"They'd have laughed! They'd have laughed at my *grandchildren*!\"\n\n\"Forty, I paid him!\"\n\n\"He told me it was *fifty*!\"\n\nAnd they turned. Oh, it was fine to see, it was like the sun coming up on two hills at once! Shoulder to shoulder they turned, orange by green, for they had found somebody worse.\n\n\"You call yourself a *smith*?\" roared Suraj.\n\n\"I wouldn't stir my *dinner* with it!\" bellowed Dalpat.\n\nUp one side of that old man they went, and down the other. Tinker, they called him. Tinker's donkey, they called him; and the flea on the tinker's donkey. When Dalpat ran out of breath then Suraj took it up, and when Suraj saw a good bit coming he held out a hand to Dalpat to come in on it with him. Insulted, both of them! By the same man, on the same morning! What are cradles to that? What is one dish? And there stood Natha before all Kumbhalgarh with his hands hanging down, and said that he was sorry. He thought that it must be his eyes.\n\nMen were in that yard whose lives had hung on blades of his. He saw them look down at their belts, and begin to wonder.\n\n\"I can't possibly kill you tonight,\" said Suraj, wiping his brow. \"I'm too upset.\"\n\n\"My dear fellow,\" said Dalpat, \"come home and eat something.\"\n\nAnd away they went down the hill, still shouting, with a small boy swinging between them by the arms, and his feet never touching the ground. Jasa the bard looked after them. He looked at his two poems, and sighed, and dropped them in the trough. Then long and hard he looked at the smith, for he was nobody's fool, was Jasa; and he opened his mouth; and he shut it; and he bowed to the ground.\n\nAnd he went home and made a third.",
+      "word_count": 357
+    },
+    {
+      "number": 7,
+      "content": "A great song is that third one. You can stamp to it. \"The Worst Daggers in Mewar\" is what it's called, and they were bawling it at the gate within the week, and in Marwar within the month.\n\nAfter that came no more knocks. Shut were the doors of Natha, and cold was the chimney. Chhagan had seven children to feed, and went to the other forge, and nobody could blame him; and when he came by with the iron on his shoulder he came by fast, and looked in front of him, for if once he had looked at Gopal he would have said something.\n\nAnd Gopal? Who wants a boy that was taught by Natha? Down in the charcoal yard they let him squat in the wind, with a big flat sieve, and shake cinders. It went up his nose and down his neck. His own mother said good evening to the door by mistake. But from the yard he could see the forge, and when his work was done he used to go up the lane in the dusk and sit with his back against the bolted wood.\n\nOne evening down the lane they came, orange and green, arm in arm, with a good dinner inside them. They came that way every evening; it agreed with them. They were bringing a cousin from out of town who had never heard it.\n\n\"*There!*\" cried Suraj, flinging out his arm. \"There's the very door!\"\n\n\"Tell him about the handle,\" said Dalpat.\n\n\"No, no, *you* tell it. You do it so beautifully.\"\n\nSo Dalpat told it. He did the crack. He did the old man's face. The cousin had to hold on to the wall; and off they went down the hill, singing, all three, and on Dalpat's shoulders rode someone in a small orange coat, very late for him to be up, kicking to go faster.\n\nThere was a lump of charcoal in Gopal's fist. When he opened his fingers it was powder.\n\n\"Is that the song?\" said a voice behind him, through the crack of the door.\n\n\"Yes, Master.\"\n\n\"How many verses has it got?\"\n\n\"Eleven,\" said Gopal. \"There's a new one about your eyes.\"\n\nThe wind went up the lane, and banged a shutter, and came back.\n\n\"Hum me the tune,\" said Natha.",
+      "word_count": 386
+    }
+  ],
+  "art_pages": [
+    2,
+    4,
+    5,
+    7
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "88e90a433b4bc105"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented. Less certain: the walled-in girl in 02 comes from stepwell legends told in Gujarat; the rule about who holds the rope in 06 is recorded in the Nilgiris; the hidden grain at Chittor in 10 is invented; Mandalgarh in 17 was probably under Mughal rule by 1605.",
+      "text_sha": "88e90a433b4bc105"
+    }
+  }
+}

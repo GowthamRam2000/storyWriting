@@ -1,0 +1,84 @@
+{
+  "id": "mughal-lapis-by-weight",
+  "empire_id": "mughal-empire",
+  "title": "Too Much Blue",
+  "subtitle": "Being the report of the storekeeper Farid upon a most suspicious honesty",
+  "summary": "Farid keeps the stores for the emperor's painters, and in nineteen years he has never opened a jar without finding something missing. Now he has weighed the blue that costs more than gold, and there is far too much of it.",
+  "genre_tags": [
+    "comedy",
+    "mystery"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a suspicious storekeeper",
+    "main_setting": "a painting workshop in the rains",
+    "central_object": "a jar of deep blue",
+    "conflict_engine": "more of it than the books allow",
+    "climax_mode": "the colour-man is made to explain the sky",
+    "resolution_mode": "he is dismissed and the pale blue goes with him",
+    "ending_register": "dry, then rueful",
+    "story_shape": "an inquiry that finds the wrong thing"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "*To the Superintendent of the Stores at Agra, from Farid, who keeps the colours for the painters. In confidence.*\n\nI have the honour to report a crime. I regret that I cannot yet say what it is.\n\nAs you know, I have kept these stores for nineteen years. In that time I have never opened a jar and found in it what the book said I would find. There is always less. Gold leaf goes home in turbans. Red goes home on ladies' lips. I once lost a whole ox-horn of glue, and I found it holding up a shelf in my own cousin's kitchen. I expect it. I allow for it. I may say that I have become rather good at it.\n\nOn Monday I weighed the blue.\n\nI mean the real blue, the stone blue, that comes over the mountains from Badakhshan on a mule. I need not tell you what we pay for it. There are officers in the army who cost less. It is kept in a stone jar with my seal on the lid, and it is prepared for the painters by one person only, Ustad Bhagwati, who has been in the workshop since before I came to it, and who is about seventy, and never says good morning.\n\nThe book said that there should be eleven tolas in the jar.\n\nI emptied it out on to the pan. I put on weights. I put on some more weights. I sent the boy out of the room, and began again.\n\nThere were forty-one.\n\nI have locked the door and I am writing this with my back against it. I have been robbed in every way that a man can be. I have never before been robbed *upwards*. There are thirty tolas of the costliest colour in Hindustan sitting in my jar with no business to be there, and somebody put them in, and I mean to find out what he is after.",
+      "word_count": 329
+    },
+    {
+      "number": 2,
+      "content": "*Tuesday.*\n\nI went to look at them at work. I said that I had come about the damp.\n\nThey sit on the verandah on the courtyard side, out of the rain, with two lamps lit in the wall, it is so dark at present. There are three of them. The girl Tara was at the back, rubbing paper with a stone to get a shine on it. She is of no interest. The other girl, Zoya, is fourteen or so, and has a red scarf. She does the washing out.\n\nI asked her to explain it to me as if I were a child. She did, rather too readily.\n\nYou grind the stone. That gives you a powder, and it is grey, and most disappointing. So you knead the powder up into a dough, with wax and gum, and then you hold the dough under water, and squeeze. She was doing it as she spoke. The blue comes out between your fingers and the dirt stays in the wax. The first time you squeeze, it is like the middle of the night. The second time it is not so dark. The third is hardly blue at all. \"It's sort of a sigh,\" said the girl Zoya. I have written down her exact words.\n\n\"And which do you send to the painters?\" I said.\n\n\"He sends it,\" she said, and she looked round at Ustad Bhagwati.\n\nHe was filling a shell. You will know the shells, with the gold rims. They are for the finest work, for the skies in the big court scenes. He had a dish by his elbow of the first washing, and I never saw such a colour, it was like looking down a well. He did not touch it. He was taking up a watery sort of paste out of the third dish, and packing that into the shell, very carefully, with his little finger.\n\nI had the painters' order in my sleeve. It said, *blue of the first quality.*\n\nI did not speak. I have learned not to. But I believe that I see it now. He sends them the bad, and he keeps the good. That part is quite usual. What I cannot account for is that he keeps it in *my jar*.",
+      "word_count": 379
+    },
+    {
+      "number": 3,
+      "content": "*Thursday, very early.*\n\nI have caught the girl.\n\nI came down before it was light. I had had an idea about the wax. When the dough is finished with, it is rolled into a ball and thrown in a basket, and I had taken one out of the basket on Tuesday night and slept with it under my pillow. My reasoning was this. If they were hiding blue, they would hide it in that. I cut it in half. There was nothing in it but dirt.\n\nSo I came along the verandah in bare feet, with the ball in my hand, to put it back, and there she was. She was on her knees at the low table with the scales out, and a row of cups. She had the whole basket of old wax there. She was squeezing them out again.\n\nShe went perfectly white.\n\n\"What are you stealing?\" I said.\n\n\"Nothing!\" she said. \"There's a bit left in them. If you do it with warm water. There's always a bit left, and it seems such a waste, and I thought if I got here early—\"\n\n\"And what do you do with it?\"\n\nShe pointed at the box.\n\nI had it out. I weighed it. It came to nearly two mashas, of a middling blue. I asked her how long this had been going on, and she said since the winter. I asked her where it all went. She said that it went in the jar, of course. Where else would it go?\n\nI have had a very trying night, and I am afraid that I sat down on the step.\n\nI said, \"Child, do you understand that you've been putting it *in*?\"\n\nShe said she was very sorry.\n\nI asked if Ustad Bhagwati knew. She said that he had told her not to bother, there was too much of it as it was. Then she put her blue hand over her mouth, and I could get nothing more out of her.\n\n*Too much of it.* I ask you to note that.",
+      "word_count": 343
+    },
+    {
+      "number": 4,
+      "content": "*Saturday.*\n\nI have now watched him for two days from behind a pillar, and I set down here what I saw.\n\nHe comes when the others come. He takes off his shoes. He looks at the sky for as long as it takes to say a prayer, and then he sits down with his back to it. He grinds. At noon he eats two pieces of bread and gives the crumbs to a pair of pigeons, who come for them, right in under the arch. He does not talk to them either.\n\nThis afternoon he had the red out. It had stopped raining for a moment, and there was a gap over the east wall. He was looking at that. I looked at it as well, but I could not see anything in it, it was only a gap. And while his eyes were up there his elbow caught the bottle of gum, and over it went. The girl was across that table on her knees with a cloth before I had so much as drawn a breath. She saved the red. \"Ustad!\" she said. \"You're not looking!\"\n\n\"I *was* looking,\" he said.\n\nBut I had seen what he did with the other hand. He had put it on the lid of his weight-box. It was just for a moment. People do that with a purse, in a crowd.\n\nI waited till they had gone. I have a key to everything. I opened it.\n\nThere were the weights, all correct. Under the weights there was a cloth, and under the cloth there were papers, dozens and dozens of them, folded up small, and in every one of them was a pinch of the first blue. He had written on the outside. I took them to the lamp. *For the durbar picture. Not used. For the lake at Mandu. Not used. For the birthday, the sky behind the elephants. Not used.*\n\nThere were nine years of them. I sat there with my lap full. He had not got round to putting those ones back.\n\nYou will remember that I said I had never been robbed upwards. I should like to withdraw the word \"robbed.\" I do not know what to put instead.",
+      "word_count": 372
+    },
+    {
+      "number": 5,
+      "content": "*Sunday.*\n\nI asked him straight out. I had the papers in front of me on a tray.\n\n\"They ask you for the dark,\" I said. \"They've been asking you for the dark for nine years. You've been sending them the pale, and saying nothing, and hiding the difference in my jar. *Why?*\"\n\n\"Because it's wrong,\" said Ustad Bhagwati.\n\nI said, what was wrong?\n\n\"They put it on the sky,\" he said.\n\nI should explain that it was the longest speech I had ever had from him, and it went on. He got up. He took hold of me by the sleeve, which nobody does, and walked me out from under the arch to the middle of the courtyard. We stood in a puddle. It had cleared a little. \"Look at it,\" he said.\n\nI looked.\n\n\"What colour is it?\"\n\nI said that it was blue.\n\n\"*Is* it?\" he said.\n\nI looked again. I do not know when I had last done it. One sees that it is there. It was a kind of grey, with something behind the grey, and it got paler as it came down, and just over the wall there was hardly any colour in it at all, it was like the inside of a shell. I said so. I felt a great fool. The girl Tara had come out to stare.\n\n\"Seventy years I've lived under that,\" said Ustad Bhagwati. \"It's never been the colour they want. Not at noon. Not in the hot weather. They want it like a sapphire, so that everyone can see what it cost. I'm not going to do it. I send them a sky, and they put it on, and they've never once noticed. They get praised for it.\" He let go of my sleeve and gave it a sort of brush. \"There was a gentleman from Persia last winter who asked them how they did it. How did they get that tenderness? *Practice*, they told him.\"\n\nI asked him why he had not told anybody.\n\n\"Nobody asked,\" he said. \"You did, just now. It's the first time.\"",
+      "word_count": 348
+    },
+    {
+      "number": 6,
+      "content": "*Wednesday.*\n\nThe matter was heard this afternoon, on the verandah, in the rain. It was heard by Munshi Nizam, since you were good enough to send him. I gave my evidence.\n\nI would like it to be recorded that there was nothing missing. I said so three times. I said that in nineteen years I had never come across an honester man, or one who was more trouble. Munshi Nizam was very fair. He said that it was no question of honesty. An order had been given for the first blue, and something else had been sent, and it had been done for nine years, and on purpose. If a colour-man may decide what colour a thing is, he said, then where does it stop?\n\nI could not tell him.\n\nThey asked Ustad Bhagwati if he would send what he was asked for from now on. He thought it over. He gave it real thought, one could see him trying to. \"No,\" he said.\n\nSo Munshi Nizam picked the little weights out of the box, and held them in his palm, and I wrote them down on the list. The old man folded up his knee-cloth. He put his brushes in their case, and he put the case under his arm. He walked by us with his back very straight, and by the girl, who was standing at her stone with her hands all blue. I thought he would say something to her. He looked out at the rain instead, and as he passed me I heard him say, \"Lead.\"\n\nI believe that he meant the colour.\n\nThe forty-one tolas have gone up to the treasury. It has been remarked on. I am to have a robe of honour for it, and I would be grateful if it could be a plain one.",
+      "word_count": 306
+    },
+    {
+      "number": 7,
+      "content": "*Three weeks later.*\n\nThis is not about a crime. I find that I am in some difficulty, and I would be glad of instructions.\n\nThe painters have had the first blue since the day that he went, as much as they want of it. They have finished the big court scene. I was called up to see it. There are a hundred and six people in it, and an elephant, and behind them all there is a sky like an enamelled plate. It is magnificent, and you cannot look at anything else. It comes down on the heads of those people like a lid.\n\nEverybody stood about. Nobody said that there was anything the matter. But this morning I had a slip of paper down from the chief painter himself, and I copy it here.\n\n*Send us the old blue, as before.*\n\nI took it to the girl Zoya, as she is all we have. I said, \"It's the third washing, isn't it? The sigh?\" She said yes; and she did a third washing for me; and we carried it out into the yard and looked at it, and looked up, and it was not right. It was only weak. She did it again and put in a little of the second. She tried it with white. We have been at it for four days. She says that he used to put in something else, out of his sleeve, and he would stand with his back to her when he did it, and she always thought that he was sneezing.\n\nI sent to his house. They have let the room. He has gone to a married daughter's, two days off, or it may be three. Nobody had written down the village.\n\nI have entered the order in the book, under her name, since there has to be a name. She says she cannot do it, and I have told her that they want it by Friday.\n\nShe asked me what colour I thought it ought to be. There is a space for that on the form. I have left it blank for the present, and I have been outside twice.",
+      "word_count": 360
+    }
+  ],
+  "art_pages": [
+    2,
+    3,
+    4,
+    6
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "a31d390967c6a458"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented, apart from the saffron trial in 16, which is told in Jahangir's memoirs. Less certain: ice boats running to Agra (03, better attested for Delhi), the seep in 01, and the inspector's rule in 19, which is invented.",
+      "text_sha": "a31d390967c6a458"
+    }
+  }
+}

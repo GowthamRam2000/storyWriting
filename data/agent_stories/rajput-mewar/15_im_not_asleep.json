@@ -1,0 +1,84 @@
+{
+  "id": "rajput-silver-wire-on-the-gota-frame",
+  "empire_id": "rajput-mewar",
+  "title": "I’m Not Asleep",
+  "subtitle": "You hear a lot from behind a screen",
+  "summary": "Kishan has been ill since the rains. Everybody thinks that he's asleep behind his bamboo screen, so they say what they really mean. And now he knows what his honest sister has agreed to do, and that it's because of him.",
+  "genre_tags": [
+    "family",
+    "drama"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a sick boy who listens",
+    "main_setting": "a ribbon-maker's house in Udaipur",
+    "central_object": "a bottle of sour medicine",
+    "conflict_engine": "his medicine is being paid for with false silver",
+    "climax_mode": "he gets out of bed in the dark",
+    "resolution_mode": "his sister tells the buyer the truth",
+    "ending_register": "small and brave",
+    "story_shape": "a thing overheard and acted on"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "Three knocks and a cough is the doctor's boy. Anklets with one bell missing, that's Bhuri from next door, come to borrow. Bare feet, quick, and they stop to straighten something: that's Sita. Bare feet, slow, and a hand along the wall is my mother.\n\nLeather shoes that creak are Chandu.\n\nMy name's Kishan. I'm eight, and I have been ill since the rains. I lie on a string bed at the back of the shop with a bamboo screen in front of me, so the dust won't get on my chest. It's a very old screen. It has slits. If I put my eye against one I can see a piece of the shop about as wide as a finger, but mostly I don't bother. I listen. You can hear nearly everything, if you breathe slowly and keep your mouth shut. \"He's asleep,\" they say. \"Poor lamb.\" And then they say what they were going to say.\n\nI never told them that I was asleep. I just never told them that I wasn't.\n\nIt is always the same in the morning. *Zzzzzip* is Sita pulling the wire. She puts her heel against the post, and she pulls it through a hole in an iron plate, and then through a smaller hole, and a smaller one, until it's as thin as a hair and it sings. Then *tik-tik-tik* is her hammer, making it flat. And *clack, shh, clack, shh* is my mother at the loom, putting the silver in with the red silk. That's what we make. It is silver ribbon, for the edges of brides.\n\n*Creak, creak*.\n\n\"Good morning, good morning,\" says Chandu. \"And how's the little one?\"\n\n\"Asleep,\" says my mother.\n\nI heard him put down something on Sita's anvil. One. Two. Three. They were bobbins, but they made the wrong noise. They should go *tup*. These went *tink*.",
+      "word_count": 313
+    },
+    {
+      "number": 2,
+      "content": "Sita heard it too. I know, because the hammer stopped.\n\nI put my eye to the slit. There was the sun coming in at the door, and there was my sister's hand. She'd pulled off a bit of the new wire. She bent it. It didn't want to bend, it jumped back. She bent it again and it snapped, and she held the end of it up in the light, very close.\n\n\"It's yellow,\" said Sita.\n\n\"Is it?\" said Chandu.\n\n\"It's yellow inside. It's brass! It's got a skin of silver on it no thicker than, than spit!\"\n\nI could see his orange turban, and his knees. He was squatting on our little stool. He has a nice voice. It's like warm oil. He pushed the three bobbins back across to her with one finger.\n\n\"It's for the Rawat's daughter's wedding,\" said Chandu. \"Three yards for the veil. They'll see it by lamplight, once, on a girl who's looking at the floor. Who's going to snap it?\"\n\n\"I would know,\" said Sita.\n\n\"I'm not asking you to say anything. I'm asking you to weave.\" He let that lie. I could hear him rubbing his thumb along the edge of the stool. \"I was at the doctor's yesterday,\" he said. \"I paid him for the month. That's four months, now. I was glad to do it. I'm fond of the boy.\" Another rub. \"But it's a dear thing, that syrup. I can't do it on what I make out of *honest* ribbon. Nobody could.\"\n\n*Clack*, went the loom, and there wasn't any *shh*.\n\nI have to tell you what my sister's like. When she was six she found a copper in the road, and she sat down next to it till it got dark, in case someone should come. She's fourteen now, and she hasn't got any better.\n\n\"No,\" she said.\n\n\"Think about it,\" said Chandu.\n\nAnd that would have been all right. It would have been all over. But I'd been holding in a cough, and it got out.",
+      "word_count": 339
+    },
+    {
+      "number": 3,
+      "content": "It was a long one. It went on until I could see colours. When it was finished it was so quiet out there that I could hear a fly.\n\n\"Leave them,\" said Sita. It didn't sound like her.\n\n*Creak, creak, creak*. He stopped by the door. \"You're a good girl,\" said Chandu, and I think he meant it, which is worse.\n\nShe did the whole of it in two days. *Zzzip. Tik-tik*. She never sang. She always sings when it's going well. My mother wove, and once in the middle of the night they stopped for a rest, and I heard my mother say, \"It's only the once,\" and Sita say, \"Yes.\" Then my mother said, \"I'd do it. You know that I would. I'd do it for either of you.\" Sita said, \"I know, Mother.\" After that somebody was crying, very carefully, so as not to wake me up. I couldn't tell which of them it was. I'd never not been able to tell before.\n\nI lay there. I'm good at that.\n\nI thought about how it goes down. The syrup, I mean. It's brown, and it comes in a clay bottle. It's got tamarind in it, and salt, and something that tastes like a shoe, and it's so sour that your ears move. I get two spoons of it in the morning and two at night. I'd never thought where it came from. It was just there, on the ledge, next to the big brass water-pot that was Grandmother's.\n\nOnce I spilled some on that pot, down the side. I didn't tell anybody. In the morning there was a long green dribble where it had gone, like something that a snail had done.\n\nI thought about that for quite some time.\n\nThen I listened. There was my mother: she whistles, a bit, on the way out. There was Sita, flat, like a plank. And there was the ribbon. That didn't make any noise at all. It was on the anvil with a cloth round it. It was going to be fetched in the morning.",
+      "word_count": 348
+    },
+    {
+      "number": 4,
+      "content": "I hadn't walked since Dussehra.\n\nYou put down one foot. The floor's farther away than you remember. Then you wait until it stops going up and down. I went along the wall, like my mother. It's nine steps to the ledge, for a person who's well. I counted twenty-six. The bottle clinked, and I stood there with it against my chest, and my heart was making so much noise that I thought it would wake the street.\n\nMy mother stopped whistling.\n\nShe turned over. She started again.\n\nI got to the anvil and I sat down on the floor, because I had to. I undid the cloth. You could see it even in the dark, it was like a piece of the moon that someone had ironed. It was the loveliest that they'd ever made. That made me feel terrible. Sita had put all of her good work into it, and it was only the wire that was lying.\n\nI pulled out the cork with my teeth. I tipped the bottle, and I put my finger in, and I wiped it along the end of the ribbon. I did about as long as my hand. I did it twice. I had some on my lip, and it was as sour as anything.\n\nI thought, that's tomorrow's. I'm putting tomorrow's medicine on a wedding.\n\nAnd then I did the cloth up again, and I went back, thirty-one steps. I fell down once, but I did it on my hands, and that hardly makes a sound. I got the blanket up to my chin. I was wet all over. I breathed in, and I breathed out, slowly.\n\n\"Kishan?\" said Sita's voice in the dark. \"Are you awake?\"\n\nI breathed in, and I breathed out.",
+      "word_count": 294
+    },
+    {
+      "number": 5,
+      "content": "At noon there were eight feet, all in step, and a big soft bump. That's a palanquin. Then there were heels. *Tock, tock, tock*. I hadn't ever heard those before. I didn't like them.\n\n\"I am Fuli,\" said a voice like a pair of scissors. \"I do the buying for the Rawat's house. I'm told that you have three yards.\"\n\n*Creak, creak, creak*. That was Chandu, very quick. \"The finest in Udaipur,\" he said. \"Show her, Sita. Pure silver. It's so pure that it's soft!\"\n\nI had my eye at the slit. I saw the white cloth go down, and the ribbon come out across it, all shining, over and over. My mother made a little proud noise. She couldn't help it. It ran on to the end.\n\n\"What's that?\" said Fuli.\n\nIt was green. It was a nasty, furry green, about as long as my hand.\n\n\"Damp!\" said Chandu. \"It's nothing! It's a bit of damp. It's been a wet year. We'll cut that off, and—\"\n\n\"Silver goes black,\" said Fuli. \"I've been cleaning it for thirty years. I have never known it to go green.\"\n\nI saw my sister's hand. It was flat on her knee, and it wasn't moving. She could have said anything. She could have said that she'd spilt something. She's clever, and there was time. I saw her look at the green, and smell it. She bent right down and *smelled* it. And then she turned her head slowly, and she looked at the screen.\n\nI shut my eye.\n\nThere were bare feet, quick. They came right up to the other side of the bamboo, to the ledge, and there was a clink. They went back. When I looked again she was kneeling down with some of my syrup in a saucer.\n\n\"It does this,\" said Sita. She dipped a rag in it, and she dabbed it along the good part. Her voice was shaking, but she got it all out. \"If you wait then it'll come up all the way along. It's brass. It's only silver on the top. I knew it was. I made it.\"\n\n\"*Girl!*\" said Chandu.\n\nThey waited. You wouldn't believe how long it takes. I could hear the bearers outside, spitting. I heard my mother's breath go in, and not come out.\n\n\"Yes,\" said Fuli. \"There it is.\"",
+      "word_count": 389
+    },
+    {
+      "number": 6,
+      "content": "There was a good deal of noise after that, and nearly all of it was Chandu. He said that he'd been deceived. He said that he'd been *kind*. \"Four months!\" he said. \"I've kept that child alive for four months!\" That was true, you know. He had. He went off down the street, *creak*, *creak*, and he was still saying it at the corner.\n\nFuli didn't say very much. The heels went to the door. They stopped there.\n\n\"You could have told me that it was damp,\" she said.\n\n\"Yes,\" said Sita.\n\n\"I might have believed it.\" *Tock*, *tock*. \"I can't buy from you,\" said Fuli. \"You see that. I can't ever buy from this shop, not after what's been in it.\" And then the big bump, going up, and the eight feet. She'd sounded sorry, for a pair of scissors.\n\nIt's evening now. We've got one lamp, and it's so small that it ticks. I'm listening.\n\n*Thup*. That's my mother, putting down something on the ledge. It's the water-pot. It ought to go *dnnnng*, and you can hear it for ages. But this one is clay. Grandmother's went out this afternoon, under somebody's arm, and I heard it bump against the door as if it didn't want to go.\n\nIt'll be enough for one more bottle, my mother says. Then they'll have to see.\n\nAnd there's a new sound. It goes *frrrp*, *frrrp*. That's Sita with a bit of red cotton round her big toe, twisting cord, for the edges of ordinary people. It's a copper for ten yards. She isn't singing. But she isn't *not* singing, like she was before.\n\n\"It was the damp,\" says my mother in a low voice. \"It must have got in under the cloth. I can't understand it.\"\n\n*Frrrp*.\n\n\"Yes,\" says Sita. \"I expect it was.\"",
+      "word_count": 304
+    },
+    {
+      "number": 7,
+      "content": "\"At any rate he slept through it,\" says my mother. \"All that shouting. He never stirred.\"\n\n\"No,\" says Sita.\n\n\"He's not to know. I don't want him to know about any of it. He'd only think that it was his fault.\" There's a hand along the wall. She's straightening the bottle on its ledge. \"He's to think that it just comes,\" says my mother.\n\nI breathe in. I breathe out.\n\nI'm really very good at this. I could go on for years. I could hear about the pot, and how many coppers there are in the jar, and what the doctor said to them outside the door, that time when they came back in and were so cheerful. I know what he said. I've known since the rains stopped. I've been lying here and knowing it all by myself, and they have been out there, and knowing it by themselves, with a bit of bamboo in between.\n\n*Frrrp*. And then it stops.\n\n\"There's not as much in this as there was,\" says my mother slowly. She must be holding it up to the lamp. \"I only opened it yesterday. Sita, have you been...?\"\n\nSita doesn't answer. I can hear her not answering. She never told anyone a lie in her life until this week, and then she had to do it twice.\n\nIf I put my eye to the slit I'd be able to see them. I don't. I've found a place in the screen near the edge where the string's gone. If you pushed there, it would fold.\n\nI'll cough, I expect. I generally do.\n\n\"I'm not asleep,\" I say.",
+      "word_count": 271
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "4905521e0e6e5acb"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented. Less certain: the walled-in girl in 02 comes from stepwell legends told in Gujarat; the rule about who holds the rope in 06 is recorded in the Nilgiris; the hidden grain at Chittor in 10 is invented; Mandalgarh in 17 was probably under Mughal rule by 1605.",
+      "text_sha": "4905521e0e6e5acb"
+    }
+  }
+}

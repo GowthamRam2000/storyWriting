@@ -1,0 +1,85 @@
+{
+  "id": "mughal-lead-in-the-zari",
+  "empire_id": "mughal-empire",
+  "title": "As Far as Asirgarh",
+  "subtitle": "One bar of silver, one thread, and my brother's mouth",
+  "summary": "Firoz's brother has bet that one bar of silver can be pulled into a thread long enough to reach the fort at Asirgarh, seven kos away. He never loses. But it was Firoz's bench he bet, and it is Firoz who has to watch what it does to his hands.",
+  "genre_tags": [
+    "contest",
+    "brothers"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a wire-drawer's younger brother, telling it when old",
+    "main_setting": "Burhanpur, 1634",
+    "central_object": "a gilded bar pulled through smaller and smaller holes",
+    "conflict_engine": "a bet on a thread to Asirgarh",
+    "climax_mode": "he cuts the wire in the night",
+    "resolution_mode": "the bench is carried off",
+    "ending_register": "breathless",
+    "story_shape": "a race against somebody who won't stop"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "My brother Mansur would bet on anything, he'd bet on which of two flies would leave a wall, he bet our neighbour that his own wife would have a girl, and she had a girl, and the neighbour paid up and was happy about it, because that was Mansur, you handed him the money and you were laughing while you did it. And he never lost, not once, not a big one. So when he came in that night with his turban crooked and said, \"Firoz, how far is it to Asirgarh?\" my stomach went straight through the floor, and I hadn't even heard the rest.\n\n\"Seven kos,\" I said.\n\n\"Dhanji says seven kos.\"\n\n\"It *is* seven kos. What have you done?\"\n\nWe made gold thread, which isn't gold, it's silver with a skin of gold on it, and this is how it goes: you take a bar as thick as your thumb, and a steel plate full of holes, each hole a hair smaller than the one before, and you wax the bar and point the end and put it through the first hole and pull, and out it comes, thinner and longer, and then the next hole, and the next, until it's finer than anything on your head, and a man hammers it flat and winds it round silk and it goes on some lady's hem and she never looks at it. I was fifteen. I was sitting at my bench with the bar in one hand and the plate in the other, and I say my bench because my father left it to me, by name, on his last day, with its great spoked wheel as high as my chest, and there was Mansur in the doorway tossing a lump of yellow beeswax up in the air and catching it.\n\n\"One bar,\" said Mansur. \"Forty tolas. I told him I could pull it out in one thread, *one*, no joins, and tie the end to our door, and walk, and I'd still be holding the other end when I got to Asirgarh. And he said I couldn't! In front of everyone!\"\n\n\"What did you bet him?\"\n\nHe dropped the beeswax.\n\n\"Don't look like that,\" he said. \"It's only till I win.\"\n\nIt was my bench.",
+      "word_count": 378
+    },
+    {
+      "number": 2,
+      "content": "We ran round to old Vasant to ask if it could be done, or Mansur ran, and I ran after him telling him to stop. Vasant was the flattener, he had an anvil the size of a brick on a tree stump, and he had sat behind it for so many years that the two of them were the same shape. He took a bit of wire off my wheel, as fine as I could pull it, and he went along it with his hammer, so quick and so light that it was like rain starting, and then he lifted up the end, and there it hung from his fingers, a gold ribbon you could hardly see, going up and down when he breathed.\n\n\"How many yards do you get from a tola?\" he said.\n\n\"Four hundred,\" I said. \"Four-fifty, once.\"\n\nHe shut his eyes, he could do sums, Vasant. \"You want six hundred,\" he said, \"and you want it every time, forty tolas, never a break. That gets you to the fort and leaves you enough to tie a bow. Your father did six hundred.\"\n\n\"There you are!\" said Mansur.\n\n\"He did it once. He did about a hand's length.\"\n\n\"But it *can* be done!\"\n\n\"I dare say a man could walk to the moon,\" said Vasant, \"if it's only the once,\" and he went back to his tapping, but it was too late, he had said it could be done, and I looked at Mansur, and Mansur had his mouth a little open and was looking at that ribbon as if it was a girl, and I thought, oh, we're in for it now, and we were.\n\nHe had until the next new moon, twenty-six days. And every evening of the twenty-six, round came Dhanji the money-lender in his clean white clothes with his scroll under his arm, to stand there and be pleasant. He was never anything else, he said what a treat it was to see young people so keen.",
+      "word_count": 338
+    },
+    {
+      "number": 3,
+      "content": "And the first ten days were the best of my life, I won't lie about it, I have had a wife and four children since and they know, I've told them.\n\nThe whole street was in it! Everybody had money on, there were people sitting along the wall with their legs hanging down, and children yelling out the turns, because we measured it by the wheel, two yards to a turn, and it was twelve thousand turns from our door to Asirgarh, and we had a string nailed up with a knot in it for every kos. Mansur pulled and I waxed and fed the plate, and when it was thick it took the both of us and Vasant hanging on to our belts, and somebody brought sweets and somebody's uncle made a song up, and it went, it went like honey, down through the big holes and down through the middle ones, singing, it does sing when it comes through, one tiny high note, and every night there was more, and Mansur held the coil up with the lamp behind it and shouted, \"Where are we?\" and they all roared, \"The river!\" or \"The mango trees!\" or \"The first milestone!\"\n\nYou lose a bit of skin, I should have put that in. You have to run it between your finger and thumb the whole time, to feel if there's a lump coming, and when it's thick that's nothing, but the finer it gets the more it cuts, so you do an hour, and you stop, and put butter on, and somebody else does an hour.\n\nMansur didn't stop. I'd say, \"Let me,\" and he'd say, \"In a minute,\" because he could feel it, he said, and if he let go he'd lose the feel. By the twelfth day there were rags on eight of his fingers, and by the fifteenth he couldn't hold a cup, his wife had to hold it for him, and he laughed so much at that that it went all down his front.\n\n\"Where are we?\" he yelled.\n\n\"Halfway!\" they roared.\n\nBut it was the thick half, and he knew it, and I knew it, and they didn't.",
+      "word_count": 363
+    },
+    {
+      "number": 4,
+      "content": "Then the night of the twenty-second, and nobody on the wall. They had stopped coming, it's not so much fun when there's a smell. There was him and there was me and one lamp, him on one side of the big wheel and me on the other, and he had his hand spread flat on the spokes to push it round, because his fingers wouldn't close on the handle any more, and between us on a sheet of paper were the two coils, and one of them was bright, it lay there like a ring of light, that was the early part, and the other one was dark.\n\nI thought it was the lamp doing it. I picked the coil up and looked, and it wasn't the lamp.\n\n\"It'll wash off,\" said Mansur.\n\n\"You've got to stop.\"\n\n\"There's under two kos left. I can see the *gate*, Firoz.\" He was burning, his eyes were like glass. \"You don't know what it's like, I can feel it going through, it's never once broken, not once, I'm the only man in Burhanpur who could do it—\"\n\n\"You can't feel anything!\" I said. \"I saw you! You put your thumb on the lamp just now and you never even noticed!\"\n\nHe looked at his thumb.\n\n\"Give him the bench,\" I said. \"It's mine, and I don't want it. Let him have it.\"\n\n\"It's not about the *bench*,\" said my brother, and he put his other hand up on the wheel and pulled it round, and he made a noise when he did it, and I don't believe he knew, and the wire sang, and he pulled it round again. I was fifteen, I had thought all my life that he was the cleverest man in the world, and I sat there across from him and I counted, because I had worked out how many turns there were still to go, and it was three thousand, one hundred and six.",
+      "word_count": 327
+    },
+    {
+      "number": 5,
+      "content": "He went to sleep two hours before dawn, sitting up, with his cheek against the post. His wife came out and looked at him, and looked at me. She had tied up his hands that evening, and there was one finger she wouldn't let me see. She said nothing at all, she took the lamp and went in again, and I was in the dark.\n\nBut I knew where everything was. It was my bench.\n\nIt was stretched tight between the wheel and the plate, and I put out my hand and there it was, so fine that it was more like a coldness than a wire, and I felt along it, all that way, I thought, all those people roaring, the river, the mango trees, and I had it laid across the edge of the bench and the little chisel in my other hand, and I thought, wake him up, you could wake him up and ask him one more time.\n\nAnd he would have said, \"In a minute.\"\n\nIt made no noise. I was so sure there would be a noise. It just wasn't tight any more, and then the whole coil let go behind it, and I heard it slide off the wheel in the dark, whispering, round after round after round of it, down on to the floor, and it went on for so long that I stood there with my teeth shut and thought it would never finish.\n\nI put the chisel down. I ought to have hidden it, I've thought about that since, but I was no sort of criminal, I put it down right there on the bench, and I went and lay on my mat with my face to the wall and held one hand with the other, because they had started to shake so hard that I could hear it.",
+      "word_count": 309
+    },
+    {
+      "number": 6,
+      "content": "He didn't shout. I heard him get up, and I heard him stop.\n\nWhen I came out he had the lamp, though it was nearly day, he was holding it between his two bandages like a bear with a pot, and the wire was all over the ground, a great shining heap, like something combed out of a horse. He had found the two ends. He was crouching there with one across each wrist, bringing them up close to the light.\n\nNow, when a wire breaks it stretches first, it goes thin, right at the last moment, and so you get a little point on it, on both sides, as fine as a wasp's sting. A wire-drawer's baby could tell you that. If it's cut, it's square.\n\nHe looked at one end, and he looked at the other end, and he looked for so long that the flame began to smoke. And then he looked at the bench, and there was the chisel, and there was my hand next to it, I hadn't noticed that I was standing there.\n\n\"Mansur,\" I said.\n\n\"It snapped,\" said Mansur.\n\nHe said it with no face on him at all, I had never seen that face with nothing going on in it, and by then Dhanji was at the gate, he was always up with the birds, and half the neighbours behind him, all of them craning in.\n\n\"It broke, did it?\" said Dhanji. \"Oh, what a pity. And so close!\"\n\n\"It snapped,\" said Mansur, louder, and shut his bandages over the ends. \"There was a flaw in it, it could have happened to anybody!\" And he laughed, only it came out a bit late. \"Well! There goes the bench!\"\n\nAnd he never said one other word about it. Thirty-one years he lived after that, and I would be sitting with him of an evening, and he'd turn his head and look at me, and I'd think, now, he's going to say it now.",
+      "word_count": 332
+    },
+    {
+      "number": 7,
+      "content": "They came for it at noon. I had tried to wind up the wire, to save what we could of the silver, and I'd done it bare-handed, like a fool, so by then my hands were tied up in rags as well, and we stood there like a pair of puddings.\n\nIt wouldn't go through the door! My father had built it in there. It took four porters, and they had it on its side, and the wheel caught on the frame and brought a great lump of plaster down, and Dhanji said not to worry, not to worry, and ticked something off on his scroll. I stood with my back against the wall. There were four holes in the floor where the legs had been, quite clean and square, with beeswax trodden in round them, and I kept looking into them, one after another, I don't know what I thought I'd see.\n\nI went to work for Vasant, and I was never any good at it. And Mansur had two fingers on his left hand, after that, that he could feel things with, and the rest were like wood, he couldn't have told you if he was holding a wire or a rope, and he carried water for the dyers till he was old. He carried it on his shoulders.\n\nBut that day, that noon, they had it out in the lane, and it was going away down the hill on its side with the wheel turning slowly round all by itself and the sun flashing on the spokes, and everybody had come out to look, and Mansur was at the back of the yard by the water jar, and I couldn't turn round. I was waiting for him to say it in front of them all. I heard him come up behind me. I could smell the butter on his hands.\n\n\"Dhanji!\" he bawled.\n\nDhanji turned at the corner, very pleasantly.\n\n\"I'll bet you,\" my brother shouted, \"I'll bet you anything you like that they drop it before the bridge!\"",
+      "word_count": 343
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    4,
+    6,
+    7
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "9fb942ff9e97aec9"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented, apart from the saffron trial in 16, which is told in Jahangir's memoirs. Less certain: ice boats running to Agra (03, better attested for Delhi), the seep in 01, and the inspector's rule in 19, which is invented.",
+      "text_sha": "9fb942ff9e97aec9"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "443c5ef7-d409-4a3e-ac01-5be24aaf0f1f",
+  "empire_id": "mughal-empire",
+  "title": "Shut the Door, It's Freezing",
+  "subtitle": "From the day-book of Karim, who only wanted to be paid",
+  "summary": "Karim keeps a bookshop in Lahore, a bad temper, and a careful account of everything that goes wrong. This week a sleepy boy has copied out a wise man's talk, every word of it, including one that was not meant to be there. The customer thinks it is the best line in the book.",
+  "genre_tags": [
+    "humor",
+    "books"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a bookshop owner's day-book",
+    "main_setting": "Lahore, winter 1653",
+    "central_object": "a wise man's talk copied from notes",
+    "conflict_engine": "the copyist writes down everything he hears",
+    "climax_mode": "the customer finds a deep meaning",
+    "resolution_mode": "the truth costs them the fee",
+    "ending_register": "short-tempered and comic",
+    "story_shape": "the mistake finds its own readers"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "**Day-book of Karim, bookseller and binder, by the Delhi Gate, Lahore.**\n\n*Saturday.* Cold. Ink froze. Bought charcoal, 4 coppers. Robbery.\n\n*Sunday.* Colder. Sold nothing. Mended the hinge of the shutter. It does not shut now at all.\n\n*Monday.* A customer! Munshi Hamid, of the revenue office. Fur collar, sad eyes, writes poetry (did not ask to see it). Went last month to hear a certain wise old man talk in a garden. Will not say who, as the old man dislikes a fuss. It was all about how to live. Hamid much moved. Could not remember a word of it by the time he had found his shoes.\n\nWants it copied out fair, sixteen leaves, gold border, red headings, for his desk. Will pay 20 rupees. TWENTY. Have told him that nothing would be easier.\n\nIt would be easier if anybody here had been listening.\n\n*Later.* Keshav was there! My assistant. Went in for the free soup, and stayed for the talk, and wrote notes on the back of our paper bill. I have seen the notes. They look as if a hen had been killed on them. Only Keshav can read them. Very well: Keshav shall read them out, and Sadiq shall write them down. Sadiq has the best hand in Lahore. He is fifteen. He has no other qualities.\n\nReckoning. In: 20 rupees, when finished. Out: paper 2, gold 3, Amina for the headings 1 and a half, boys' dinners 1. Leaves 12 and a half. New shutter, 2. New charcoal. Possibly a coat.\n\n*Tuesday.* Have looked at coats.",
+      "word_count": 262
+    },
+    {
+      "number": 2,
+      "content": "*Wednesday.* Began. Will describe the shop, so that whoever finds me frozen will know how it was.\n\nSadiq on the mat, ruling lines, in two shawls and my hat. Amina beside him with the red. She has done one heading, ON PATIENCE. It is as neat as a seed. She asks for nothing and does not talk, and I wish there were six of her. Myself at the back, sewing. Keshav in the doorway with a bundle of leather on his shoulder, not bringing it in. The doorway, with nothing in it but Keshav.\n\n\"You've ruled that crooked,\" says Keshav.\n\n\"I haven't,\" says Sadiq.\n\n\"You have. It's going downhill. It's like your face.\"\n\nThis is how they show affection. It wastes about an hour each day.\n\nI have explained the method to them. Keshav reads. Sadiq writes what he hears. He is not to think about it. I was very firm with him on that point, since last time he thought, and we had a book of medicine with a joke in it. \"Just write *what he says*,\" I said. \"Every word. Nothing else.\"\n\nSadiq said yes. He has a cold. He was up half the night with the baby at his brother's. His eyes are like two boiled eggs.\n\n*Evening.* Six leaves done. Beautiful. I could cry. Keshav reads in a sing-song, with his eyes on his bill and one foot on the door-frame. Sadiq's pen follows, scratch, scratch, and after an hour or so I do not believe that either of them was there. It was like watching two people carry a plank in their sleep.\n\nLamp oil, 2 coppers. Frost on the inside of the wall.",
+      "word_count": 281
+    },
+    {
+      "number": 3,
+      "content": "*Thursday.* Nine leaves more. One to go. Gold laid on, very handsome. Wind from the north. A customer opened the door, and looked at us, and went away and left it open. Keshav shouted at him.\n\n*Friday.* FINISHED. Sixteen leaves. Pressed them under the big stone, and myself on top.\n\n*Saturday.* Delivered. Am writing this down with a shaking hand, and it isn't the cold.\n\nTook it to Hamid in the Shalimar Gardens, where he goes to be melancholy. He was in the outer court, by the wall. It was late, and the light was coming in low and yellow over the frost. I had Keshav with me, to carry. Hamid turned over the leaves. He said that it was a noble hand. He said that the red was like drops of something. He got to the eleventh leaf, and he stopped.\n\nHe read it. He put his fingers against his forehead. He read it again, with his lips moving, and he looked up at the bare trees; and I saw that there were tears in his eyes.\n\n\"This,\" said Munshi Hamid. \"*This*. I do not remember this at all. How can I have sat there, and not heard it?\"\n\n\"Which is that, Munshi?\" I said. I was thinking about coats.\n\nHe read it out to us. He has a fine voice.\n\n\"*The heart is a house with one door. Many will come to it, and most of them will be cold. Be patient with them. Shut the door, it's freezing.*\"\n\nI looked at Keshav, and Keshav was looking at a tree.",
+      "word_count": 262
+    },
+    {
+      "number": 4,
+      "content": "*Saturday, continued. Had to go out for more ink.*\n\n\"The *turn* in it!\" says Hamid. He had taken hold of my arm. \"Do you see what he does? He says, be patient, be open, let them come. And we are all nodding. And then he turns on us! *Shut the door!* For one can be too kind. One can stand there with one's door open for ever, till there is nothing left in the house to give. I have done that. That is my entire life.\" He had to stop for a moment. \"And *it's freezing*. He could have said, *the world is cruel*. Any poet would. No. *It's freezing*. So plain!\"\n\nI said it was very plain.\n\nWhat does one do? I put it to the reader. There were 20 rupees in his sleeve; I could see the shape of them. He was happy. I don't suppose that he is happy more than twice a year. The old man was not there to complain. I had already opened my mouth, and what was going to come out of it was, \"Yes, Munshi, we thought so too.\"\n\n\"He didn't say that,\" says Keshav.\n\nOh, that boy.\n\n\"He didn't say the bit about the door,\" says Keshav. He had gone as red as a heading. He was moving his hands about, trying to show it. \"That was me. I said that. It was on Thursday. Somebody'd left it open, and I'd got to the end of the line, and I just shouted it out. And Sadiq put it in. He writes down whatever you say. I'm sorry. It isn't wisdom. It was just cold.\"\n\nA crow got up out of a tree, and thought better of it, and sat down again.",
+      "word_count": 290
+    },
+    {
+      "number": 5,
+      "content": "*Sunday.* To finish.\n\nHamid did not shout. I wish that they would shout. He looked at the leaf for a while. It was still a very handsome leaf. He took out his handkerchief, and wiped his eyes, and folded it again.\n\n\"I see,\" he said. \"I thought it was meant for me.\"\n\nHe would not have it. I offered to do that page again. I offered to do all sixteen. He said no, he would only ever look for the place. He said that we were not to blame, and that we had been very honest. He said it to Keshav. He gave me the bundle back, and he went off by himself down the long path beside the water, which was frozen, and his collar was turned up.\n\nReckoning. In: nothing. Out: 7 and a half rupees, and the coat.\n\n*Monday.* Have said what I had to say to Sadiq. It took an hour. \"I told you to write what he said!\" \"I *did*,\" said Sadiq. It is a point.\n\nI have asked him if he did not notice. He had written, *Be patient with them*. He had written, *Shut the door, it's freezing*. Did it not strike him as sudden? He thought about it, and he blew his nose. \"I thought it was good,\" he said. \"I thought, that's the first bit of it I've really understood.\"\n\nI asked Amina. She'd had that leaf by her all of Thursday, to do the red. She turned pink. She told me that she had read it out to her mother.\n\nLeaf 11 is on the shelf. I had meant to burn it. It has 3 rupees' worth of gold round it, or a sixteenth part of that, and I do not burn gold.",
+      "word_count": 293
+    },
+    {
+      "number": 6,
+      "content": "*Tuesday.* Colder than ever. Both boys on the mat, sharing one lap-board and my hat, practising straight lines upon the back of leaf 11, since it's good paper. I have ruled that nobody is to speak in this shop while a pen is moving. They speak with their elbows. The line has a bump in it. \"That's you,\" \"That's *you*.\" There was some laughing. I pretended not to hear, and brought the work-roll up to date. Under *Hamid* I have put, *Returned. Door.*\n\n*Wednesday.* No customers.\n\n*Thursday.* No customers. Amina's money, 1 and a half. She said to leave it until spring. I said certainly not, and gave it to her. Sold my second-best knife.\n\n*Friday.* Saw Hamid across the street. He bowed. He has bought a copy of somebody else's, from the man by the mosque. I am told that it is full of mistakes.\n\n*Saturday.* Something odd.\n\nA person came in this morning whom I'd never seen before. Big man, a carter, I should say, ice in his beard. He stood on one leg and then on the other. He said was this the place where they'd got the writing?\n\nI said that it was a bookshop; we had a good deal of writing.\n\nNo, he said, it was a particular piece. His wife had had it from a woman at the well. That was Amina's mother. It was about how you were to be patient, and have everybody in. And then there was the other part. He didn't read, himself. But his wife had her two brothers living with them. They had come for a week. It was three years ago. And she wanted to know, how much would it be to have it done quite large, with a bit of red, so as to go up on the wall?\n\n\"Which part of it?\" I said.\n\nHe looked over his shoulder, and he pushed the shutter to, as far as it would go.\n\n\"Just the bit about the door,\" he said.\n\nQuoted him 2 rupees. There are four more waiting.",
+      "word_count": 346
+    }
+  ],
+  "art_pages": [
+    2,
+    4,
+    6
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "b4726d71f320307b"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented, apart from the saffron trial in 16, which is told in Jahangir's memoirs. Less certain: ice boats running to Agra (03, better attested for Delhi), the seep in 01, and the inspector's rule in 19, which is invented.",
+      "text_sha": "b4726d71f320307b"
+    }
+  }
+}

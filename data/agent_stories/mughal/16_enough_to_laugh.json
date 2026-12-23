@@ -1,0 +1,84 @@
+{
+  "id": "mughal-saffron-at-pampur",
+  "empire_id": "mughal-empire",
+  "title": "Enough to Laugh",
+  "subtitle": "Uncle Nabi said it was the flowers",
+  "summary": "Everybody knows that saffron makes you laugh. Zooni's uncle laughs from the first day of the picking until the last, and says it is the flowers. Then a merchant comes to the field who wants a great deal of it, all at once, and does not mind if it is spoiled.",
+  "genre_tags": [
+    "dark",
+    "family"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a girl from a saffron village",
+    "main_setting": "Pampur and Srinagar, a cold autumn",
+    "central_object": "a quarter seer in one lot",
+    "conflict_engine": "a merchant who will take the spoiled saffron",
+    "climax_mode": "he tells them what it was for",
+    "resolution_mode": "the uncle stops laughing",
+    "ending_register": "grave and cold",
+    "story_shape": "a glad thing that is found to be otherwise"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "For eleven months of the year there was nothing to see at Pampur but bare brown ground. Then one night in the autumn the flowers came up, all together, without any leaves, and in the morning the whole plain was purple as far as the hills.\n\nThey had to be picked before the sun was on them. Zooni was fourteen, and she had been doing it since she could walk. You went along bent double with a basket, and took each flower between two fingers, and by noon you could not straighten your back; and then you sat down, and the real work began, because in every flower there were three red threads, and it was only the threads that anybody wanted. Her mother, Posha, could do it without looking. The purple part was thrown away in heaps.\n\nIt was cold, and it hurt, and it was the happiest time of the year, and this was on account of her uncle Nabi.\n\nUncle Nabi laughed. He was a grey, quiet man in the ordinary way, who worried about the roof. But on the first morning of the picking he would put his face down into the first full basket and breathe in, and when he came up again he would be laughing. He could not say at what. He laughed at the crows. He laughed at his own feet. Before long they would all have caught it, up and down the rows, old women and children and people two fields away who had not heard the joke, and there had not been one.\n\n\"It's the flowers!\" he would say, wiping his eyes. \"It isn't me! Everybody knows it, it's in the books! You can't be sad on saffron. If you ate a whole basket of it you'd die laughing!\"\n\nHe was in the middle of saying it that year when a stout man in a green coat got down from a horse at the edge of the field. He had two mules behind him, and a purse in his hand, and he stood and watched them for a little while.\n\n\"Is that so?\" he said.\n\nUncle Nabi stopped, and looked past him at the sky. It had turned black over the mountains.",
+      "word_count": 372
+    },
+    {
+      "number": 2,
+      "content": "The man's name was Samad, and he bought for people in the city. He wanted saffron, a quarter of a seer of it, and he wanted it in one lot.\n\nPosha put down the flower that she was holding. \"A *quarter*?\" she said.\n\nIt takes more than a hundred flowers to make as much as would lie on a small coin. For a quarter of a seer you would need above twenty-seven thousand. It was very nearly all that they would have left to them, since half of every crop at Pampur went to the government.\n\n\"By the end of the month,\" said Samad. \"I will give you five rupees.\" That was twice the price. He seemed to be uneasy, and kept passing the purse from one hand into the other. \"I don't need it to be the best. I'd sooner have it all together from one house, that is all, and nobody talking.\"\n\n\"What's it for?\" said Zooni.\n\n\"It's for a gentleman of the court. It is for a kind of medicine.\"\n\n\"What's the matter with him?\"\n\n\"With whom?\" said Samad.\n\n\"The one who's ill.\"\n\nHe looked at her for a moment. It was a wide, soft face, and she thought that he was going to answer. \"It's going to rain,\" he said. \"You had better get those in.\"\n\nThey picked until they could not see, and by lantern after that. The rain came on in the night, and what was left in the ground was beaten flat. But they had eleven baskets standing in the kitchen. All of the next day they sat round them on the floor and pulled out the threads, and Uncle Nabi laughed so much over the five rupees that he had to be sent outside. They would mend the roof with it. They would buy a ewe. He came in again with the wet running off his cap and said that the hens looked like a row of tax collectors, and that set them all going once more.",
+      "word_count": 336
+    },
+    {
+      "number": 3,
+      "content": "Saffron has to be dried on the same day, or it rots. In good weather it can be done in the sun. When there was no sun it was done in the loft, over charcoal, on hair sieves hung up from the beams; and somebody had to sit with it all through the night, and see that the fire was clean and low. That week it was Zooni.\n\nThere were nine sieves. The threads lay on them as thin as grass, and the whole loft had begun to smell as it did only then, like honey and iron and hay. She turned them with a feather. The rain was loud on the shingles over her head. She was thinking about the man who was ill. She wondered if he was sad, and if it was that; if you could be so sad that nothing would do except a quarter of a seer of the best saffron in the world, and then you would take it, and sit up in bed, and begin.\n\nShe must have closed her eyes.\n\nIt was the smell that woke her. Somebody had put a branch in with the charcoal, a crooked one, still green, and it had been lying there at the edge of the brazier until it caught. It was pouring out thick yellow smoke. It was going straight up through the sieves.\n\nShe got to it with the tongs. She dragged out the branch and ran with it to the hatch and threw it into the rain, and it hissed all the way down. She flung open the shutters. She stood in the freezing wind and fanned at the sieves with her own gown, and wept, and fanned. When it was light enough she went along and smelled each of them. Five were clean. The threads on the other four were just as red as they had been before, and as fine, and they stank like an old hearth.\n\n\"He said it needn't be the best,\" Uncle Nabi said, when he had been told. He tried to say it cheerfully.\n\n\"He won't take that,\" said Posha. \"Nobody'd put that in his mouth.\"",
+      "word_count": 359
+    },
+    {
+      "number": 4,
+      "content": "They walked into Srinagar with it in the first snow. Samad had a house by one of the wooden bridges, with a verandah over the river, and there was a brass scale there, and a ewer of water, and a sheet of paper with the coins already laid out.\n\nPosha made two heaps. She was an honest woman, and she had decided to say it before he did. \"That's clean,\" she said. \"That's not. It was in the smoke. I'll make up the weight with some that we'd kept back for the house, and you can have the bad for nothing, for the dye.\"\n\nHe took a pinch from the second heap and laid it on his palm, and poured a few drops on it from the ewer. The yellow ran out along the lines of his hand. That was as it should be. Then he leaned forward and held out the hand to her, so that she could smell it, and she smelled it, and turned her face away.\n\n\"I know,\" said Posha. \"I am sorry.\"\n\n\"But does it do any harm to it?\" said Samad.\n\n\"It ruins it.\"\n\n\"I mean to the strength. Is it still as strong? Would it still do whatever it does?\"\n\n\"I suppose so,\" she said. She was puzzled. \"But he'll taste it. It'll be like eating a chimney. Whoever it is, he won't be able to get it down.\"\n\n\"That doesn't matter,\" said Samad.\n\nHe swept the two heaps together with the side of his hand. Zooni saw him do it. There was all their good saffron, the five clean sieves of it, going in under the other, and he tipped the paper up, and it slid down into the pan. The pan sank. He added a thread or two, and took one off. He was very exact.\n\n\"Forty misqals,\" he said. \"That is what was asked for.\" And he counted the five rupees into her mother's lap. He did not look at any of them. His palm was still wet, and yellow, and he was holding it a little away from his coat.",
+      "word_count": 351
+    },
+    {
+      "number": 5,
+      "content": "In that country, when the snow has closed the passes, people have nothing to do but visit. He came in the deep of the winter. He had been to see somebody farther up the valley, he said, and it had begun to get dark; but it was not on the road from anywhere, and they gave him the place by the fire and wondered at it.\n\nHe asked after the roof. He drank some hot milk. Uncle Nabi was in good spirits, and told him the one about the hens.\n\n\"You said that it was in the books,\" said Samad.\n\n\"What was?\"\n\n\"That it makes you laugh. That if you had enough of it, you would die of it.\"\n\n\"Oh, that!\" said Uncle Nabi. \"So it is. Everybody knows that.\"\n\n\"Yes,\" said Samad. \"The gentleman had read it, too. It was in a book of medicine. It was read out in front of the king.\" He was looking into his bowl. \"And the king was curious to know if it was true. He has a great interest in that kind of thing. So they sent to the prison for a man who had been condemned. They gave him a quarter of a seer, all in one day, and they stood round and waited.\"\n\nThe fire shifted. Posha had her hand on Zooni's knee, and Zooni felt it close.\n\n\"Ours,\" said Posha.\n\n\"It was not proved with the first quarter,\" he said. \"So on the next day they gave him twice as much. I had to go to another house for that.\"\n\n\"What did he do?\" said Zooni.\n\n\"I've told you what I was told.\"\n\n\"But did he laugh?\"\n\nSamad moved the bowl round between his hands. They were clean. He looked as though he had been carrying the thing about from house to house all the winter, and had not found anywhere that he could put it down.\n\n\"He never even smiled,\" he said.",
+      "word_count": 324
+    },
+    {
+      "number": 6,
+      "content": "He went soon after that. He had left some more coins on the edge of the hearth, and they did not see them until he had gone.\n\n\"What happened to him?\" said Zooni. \"Afterwards. The man.\"\n\n\"He didn't say,\" said Posha.\n\n\"You could have asked.\"\n\n\"So could you,\" said her mother.\n\nIt was quite dark in the window. The snow had come up as far as the sill, and in the room there was no light but the fire. Posha sat with the coins next to her and did not touch them. Zooni stood with her forehead against the frame. She was thinking of the smoke. She had cried about it because it was spoiled, and because of the money. She had not thought that there would be somebody who had to eat it, a spoonful at a time, with people watching his face.\n\nOverhead there were steps. Uncle Nabi had gone up to the loft, saying that he would see to the sieves, although there was nothing to see to in the middle of winter. They heard him take them down off their hooks one after another. It took him a long while. Then his boots came down through the hatch, and the rest of him, feeling for each rung, with the nine sieves held under one arm, and he reached up and pulled the trapdoor shut above his head. He stood holding on to the ladder.\n\n\"I tell everybody that,\" he said. \"I've said that every year of my life. I had it from my father.\" He looked at the two of them. His face was quite grey. \"I said it to *him*. He was standing there in the field, and I said it.\"\n\n\"It was in a book, Nabi,\" said Posha. \"They had it from a book.\"\n\n\"Yes,\" said Uncle Nabi. \"Yes. So he said.\"\n\nHe put the sieves down against the wall, where they would be in everybody's way, and he sat down with his back to them.",
+      "word_count": 332
+    },
+    {
+      "number": 7,
+      "content": "The flowers came up again in the autumn, in one night, as they always did.\n\nIt was a fine year for them. There was no wind, and the sky was as blue as a plate, and the whole plain down to the river was one colour. They went out while it was still half dark, all the families, each to its own strip, and spread themselves along the rows. For some time nobody spoke. You could hear the stems break. Zooni had not noticed before that it was a thing that you could hear.\n\nPeople straightened up, now and then, and glanced across to their field. They had begun to do it on the first morning, when the baskets were full; they rested their hands on their backs, and turned round, and waited, with their faces ready. Uncle Nabi was at the far end with his cap pulled down. He picked a flower and put it in the basket. He picked another one. He was working very carefully and well.\n\nThere was a small boy from the next strip who had only that year been thought old enough to be of use. He had lost interest by the second row. He had sat down on the ridge with a flower in his lap, and he had pulled it apart and got out the three red threads, and laid them on his tongue; and now he was sitting quite still, with his eyes wide open, and his hands on his knees.\n\n\"What are you doing?\" said Zooni.\n\n\"I'm waiting,\" said the boy.\n\nHe waited. He looked up at the sky, and at the crows, and over towards the old man with the basket.\n\n\"When does it start?\" he said.",
+      "word_count": 288
+    }
+  ],
+  "art_pages": [
+    1,
+    3,
+    4,
+    6
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "2fca110c25f1fa95"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented, apart from the saffron trial in 16, which is told in Jahangir's memoirs. Less certain: ice boats running to Agra (03, better attested for Delhi), the seep in 01, and the inspector's rule in 19, which is invented.",
+      "text_sha": "2fca110c25f1fa95"
+    }
+  }
+}

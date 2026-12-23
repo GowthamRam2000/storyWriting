@@ -1,863 +1,610 @@
-# L4 INDEX — Mughal Empire Batch (18 New Stories, Classical Period 1556–1658 CE)
-# Joins 2 existing published stories in Firestore to complete the 20-story shelf.
-# Writers MUST expand these entries verbatim; never invent premises or swap names.
-
 empire_id: mughal-empire
 target_age: 14
-pages_per_story: 7-8
-words_per_page: { min: 620, max: 820 }
-authored_by_pipeline: agy-gemini-carbon-index-and-prose
-quality_bar: mysore-chera-rashtrakuta-peer
-fact_sheet: scripts/empire_fact_sheets/mughal-empire.yaml
-
-existing_shelf_note: >-
-  Two Mughal stories are already live in Firestore and excluded from all domains,
-  plots, and character names below:
-  (1) "The Flaw in the Stone" — Makrana marble quarry water-boy; reserved names:
-      Kavi, Hameed, Bhola, Noori, Daulat.
-  (2) "The Word Left Open" — Lahore Persian copy-house calligraphy & quote-certainty
-      dispute (1653); reserved names: Sadiq, Keshav, Karim, Amina, Hamid, Chandar, Bhan.
-
-sensitivity_and_era_law: >-
-  Strictly Classical Mughal (1556–1658 CE: Akbar, Jahangir, Shah Jahan eras; real
-  monarchs stay off-stage). Zero religious conflict, temple/mosque disputes,
-  conversion framing, communal binaries, or Aurangzeb-era settings. Conflicts arise
-  from water scarcity, debt, aging bodies, family ambition, weather, contracts,
-  and craft limits inside composite working neighbourhoods.
-
-axis_uniqueness_rule: >-
-  Every story below has a distinct (conflict_engine, protagonist_role, moral_shape)
-  triple. None runs the retired "corrupt official/broker -> public technical test
-  -> villain banished -> costless win" formula, and every ending passes the Chera
-  Ending Test (no warm-object keepsake, no elder's proud nod, no consolation light).
-
-axis_table:
-  - "01 | shrinking ridge cistern split between palace lift and kin's dye-vats | baoli bullock-lift boy & mortar patcher | delaying repair buys kin 3 days and costs father the Lahore march hire"
-  - "02 | aging master colourist's failing eyesight mis-grading lapis wash     | back-bench pigment washer girl          | saving the folio pensions a forty-year master to coarse ochre silence"
-  - "03 | grounded grain hull trapping melting Himalayan ice barge in hot wind | hired Yamuna ice-barge deckhand         | right seamanship prevents capsize and still melts cargo below pay weight"
-  - "04 | thin gut rabab string hidden to fake slides in cousin audition       | non-singing gut-string tender girl      | partisan silence causes public string snap and splits the family hearth"
-  - "05 | dead Kabul merchant's mule seized for real serai fodder arrears      | highway caravanserai fodder-weigher     | lawful debt recovery strips a grieving younger brother of his mount home"
-  - "06 | protagonist's own over-heated lac stick crazing carnelian petals     | pietra dura bow-wheel cutter boy        | protagonist caused the ruin; owning up spares a peer and drops him to grit"
-  - "07 | Delhi wedding deadline vs true Burhanpur latitude on brass astrolabe | foundry scale-divider apprentice        | unauthorized overnight accuracy forfeits bonus and costs a co-worker's job"
-  - "08 | post-flood shifted river silt measured fairly across seeded melon bed| Yamuna sandbar watcher girl             | two poor families both right by custom; friendship dies across reed stakes"
-  - "09 | silver spike tempting elder brother to draw copper-heavy zari core   | junior kalabattu wire-drawer            | refusing future tarnish forces moneylender debt and sale of second bench"
-  - "10 | half-blind retired baggage tusker and aging mahout hiding bad hip    | fil-khana grass-cutter & chain washer   | honest safety answer separates old man and elephant with no villain at all"
-  - "11 | hailstorm tempting early cut of unknit mango inarching grafts        | orchard clay-pot grafter girl           | reporting only 19 fused saplings loses half the trench lease without praise"
-  - "12 | October cloudburst ruining shora boil & borrowed neighbours' fuel    | saltpetre ash-filter tender boy         | re-boiling meets spec and costs the family their own shed rafters to repay"
-  - "13 | unresolved Sanskrit dual gloss vs smooth Persian line for stipend    | Benares grammarian's granddaughter      | secret clean fair-copy is torn up; stipend lost and draft chest locked"
-  - "14 | fever-shifted knot row buried 30 lines down a talim-called carpet    | thirteen-year-old talim chant-caller    | shared silent compensation leaves corner out of square; demoted to selvedge"
-  - "15 | warm hock-wash exposing splint-lameness on acquaintance's mare       | Attock ferry hoof-parer & tally boy     | obeying ordinary yard rule drops a desperate trooper to foot-pay on the spot"
-  - "16 | frost gamble drying mongra saffron indoors vs safe wet-bloom sale    | Pampur karewa dawn stigma-picker        | backing mother's dry-out leads to green-bark smoke taint and uncle's exit"
-  - "17 | predawn fatigue blowing a clay steam-lute on damask rose cohobation  | Kannauj still condenser-tender girl     | pure exhaustion vents top-note into thin air; second copper deg unmounted"
-  - "18 | letting night damp spot tin foil to stop sister's toxic silvering    | Agra convex mirror-globe scorer boy     | saves sister's trembling hands and costs her independence purse and speech"
-
-name_map_note: >-
-  All 18 protagonist tokens and 72 supporting_names tokens (90 total) are single-word
-  personal names, globally unique across the entire batch and disjoint from existing
-  Mughal stories and historical royals. Titles (Ustad, Mirza, Darogha, Munshi) may
-  precede names in prose dialogue/narration when natural, never inside supporting_names.
-
+pack_law:
+- Period 1556-1658. Akbar, Jahangir and Shah Jahan stay offstage and do only what is recorded.
+- No chilli, potato, tomato, tea, coffee or printing. Paper and glass are fine. No Aurangzeb.
+- Hindu and Muslim neighbours share these yards; nobody's faith or community is the joke.
+- Money is the copper dam, 40 to a silver rupee.
+- Every painted scene is kept; the paintings line says where, by old page number.
+- Only 05, 06 and 15 may turn on a cheat or a flaw.
 stories:
-  - file: 01_the_cistern_at_fatehpur.json
-    id: mughal-the-cistern-at-fatehpur
-    title: The Cistern at Fatehpur
-    subtitle: Ten dry days before the court marches north, one seep feeds two houses
-    summary: >-
-      At Fatehpur Sikri in 1584, fourteen-year-old Tariq finds the lower cistern crack
-      keeping his aunt's dye-vats alive by starving the water-lift his father's march hire depends on.
-    protagonist: Tariq
-    supporting_names: [Salima, Govind, Murad, Roshan]
-    setting: the lower terraced baoli water-lift and red-sandstone aqueduct troughs on the dry ridge edge of Fatehpur Sikri, late summer 1584, as imperial workshops pack for the Lahore march
-    central_object: a salt-crusted chuna mortar seam behind the third settling trough of the lower cistern
-    stakes: if the lower cistern falls below the intake bucket-chain mark before muster, Murad's bullock pair is struck from the paid Lahore baggage train; if the seep into the tail-culvert is mortared shut immediately, Salima's last contracted indigo rinse dries out spoiled in the vats
-    conflict_engine: shrinking ridge water table split between the imperial lift gauge and an aunt's tail-water dye vats — scarcity and divided kin loyalty, with no villain
-    protagonist_role: Persian-wheel bullock-driver's son and chuna-mortar trough patcher
-    moral_shape: delaying an honest repair buys three days for one branch of the family, shifts real loss onto his father and the bazaar water-carts, and leaves both households short when finally sealed
-    opening_mode: physical friction — Murad's lead bullock balks on the wheel ramp as wooden pots come up half-air from the dropping well shaft
-    story_shape: nine dry days from the first short bucket-turn to the morning the Lahore baggage drums leave without them
-    climax_mode: Tariq mixes slaked lime, pounded brick surkhi, and jaggery mortar before dawn on the fourth day to seal the culvert seep himself, only to find Govind measuring the fresh patch against three days of missing lift tallies
-    resolution_mode: no shouting or punishment — Govind records the exact three-day shortfall on the lift roll, disqualifying Murad's team from the royal march hire while Salima salvages only two-thirds of her cloth lot
-    ending_register: plain arithmetic in an emptying city
-    character_arc: from thinking a quiet three-day delay can split one shrinking cistern between two obligations to facing that hidden time spends someone else's livelihood
-    dialogue_friction: Murad refuses to hear about lower-lane dyers while trying to qualify his aging bullocks for the Lahore march; Salima refuses to dump half-rinsed indigo cloth that carries four borrowed silver rupiya; Roshan angrily challenges why bazaar jar-fillers are waiting two extra hours at the spout
-    lasting_cost: >-
-      Murad's bullock pair is passed over for the Lahore march roster, forcing him to sell
-      one bullock at cattle-market price as workshops shutter down the ridge; Salima loses
-      her final rinse lot and still owes four silver rupiya to the cloth factor; Tariq hauls
-      single-animal brackish well water in the half-empty lower town without Salima's old warmth.
-    ending_signature: >-
-      As the distant naqqara drums of the northbound baggage train fade off the ridge,
-      Murad unhooks the off-side bullock's yoke pin for market while Salima counts four
-      chalked debt strokes on her doorframe and tells Tariq only which morning cart to meet.
-    period_anchors:
-      - multi-stage Persian-wheel (rahat) and terraced baoli lifts raising water up Fatehpur Sikri's sandstone ridge
-      - waterproof chuna mortar compounded from slaked lime, crushed burnt-brick surkhi, and jaggery syrup
-      - 1584–1585 court departure from water-stressed Fatehpur Sikri toward Lahore, emptying attached karkhanas
-    genre_tags: [historical-fiction, mughal, teen, waterworks]
-    pages:
-      - number: 1
-        beat: Bucket-pots on the lower baoli wheel come up spitting air at midday; Govind notches the intake gauge rod two fingers below target while Murad pushes the bullocks harder to prove his team fit for the Lahore march list; Roshan complains at the bazaar spout about short jar fills.
-        dialogue_friction: Roshan accuses Murad of shorting the lower spout; Murad snaps that palace workshop quotas come off the top trough before any lane cart drinks.
-        must_include: [wooden gear-teeth greased with castor oil, iron gauge-pin on wet red sandstone, rope-galled bullock hump]
-      - number: 2
-        beat: Sent down the shaded culvert inspection steps with a trowel and lime bucket to check evaporation loss, Tariq traces a cool wet line behind the third settling basin — an old hair-crack bleeding steady clean water into the abandoned overflow drain that feeds Aunt Salima's dyers' lane.
-        dialogue_friction: Murad at home refuses Salima's request for even one spare night-barrel, telling his sister a Ridge city emptying out has no room for sentiment.
-        must_include: [white salt crust along chuna mortar, pounded brick surkhi dust, clay oil chiragh in the damp masonry gallery]
-      - number: 3
-        beat: Tariq goes down to Salima's courtyard before plastering the crack and sees eight indigo-dyed cotton bolts steeping in stone rinse-tanks fed solely by that sudden trickle; Salima shows him the factor's stamped paper — three more days of clean rinse clears twelve rupiya, stopping today blackens and rots the lot.
-        dialogue_friction: Salima flatly refuses when Tariq warns the trickle comes off his father's measured trough — she asks whether Murad's march wage will feed her roof once the court leaves Fatehpur empty.
-        must_include: [indigo froth on stone vat rims, Persian factor's advance slip on coarse paper, stained knuckles rubbed with sesame oil]
-      - number: 4
-        beat: Tariq leaves a dry stone wedged loosely over the crack instead of laying chuna mortar, telling Murad the trough joints above the steps are sound; over two scorching days the cistern drops another finger-width, forcing Murad to walk the bullocks an extra night watch while Roshan's waiting cart-boys quarrel at the dry lower tap.
-        dialogue_friction: Govind questions Tariq on why an intact settling basin is losing night head faster than the sun accounts for, rejecting Tariq's claim that dry sandstone is drinking it.
-        must_include: [tallied chalk strokes on the lift arch, cracked leather water-buckets on the chain, parched bullock tongues at the fodder crib]
-      - number: 5
-        beat: On the third afternoon the groundwater drops below the lower wheel lip for an hour; Murad's older bullock stumbles on the steep earth ramp from double shifts, scraping its hock, and Roshan discovers damp earth around Salima's tail-drain ditch when every bazaar trough is bone-dry.
-        dialogue_friction: Roshan confronts Tariq in the lane and refuses to stay quiet if the morning jar-carts come up empty again.
-        must_include: [scraped bullock hock dabbed with turmeric-and-oil paste, wet black mud in a sun-cracked drain, empty brass waterdegchis stacked at the gate]
-      - number: 6
-        beat: Tariq confronts Salima at dusk: two vats of cloth are rinsed and hung, one heavy third vat still needs another day; Salima begs twelve more hours until tomorrow noon, and Tariq refuses, carrying his mortar pan, surkhi, and jaggery-lime paste down to the culvert before fourth watch.
-        dialogue_friction: Salima refuses to help him lift the inspection slab or light his lamp, telling him plainly that three bolts ruined tomorrow are four silver coins she does not own.
-        must_include: [sticky gur-lime chuna beaten with a wooden paddle, iron pointing trowel scraping wet stone, half-rinsed cloth smelling of sour fermented dye]
-      - number: 7
-        beat: As Tariq finishes burnishing the tight mortar seal at grey dawn, Govind and Murad descend the steps with the iron measuring plumb; Govind reads the three-day wet stain below the fresh pink surkhi patch, understands the delay without needing a confession, and enters the exact lost volume on the lift roll before the march clerk arrives.
-        dialogue_friction: Murad tries to argue that the basin holds tight now and his bullocks can still pull march carts; Govind answers evenly that a lift watch with three unexplained short nights does not get signed onto the Emperor's road train.
-        must_include: [pink surkhi-lime smear hardening against dark wet sandstone, reed qalam crossing a line in the lift register, lead bullock's ribs heaving at the post]
-      - number: 8
-        beat: Four mornings later the court baggage train rolls down off the Fatehpur ridge to naqqara kettle-drums while shutters go up along the workshops; Salima delivers two clean bundles and takes a four-rupiya deduction on the salt-streaked third, and Murad unyokes the younger bullock to sell before fodder prices spike in the shrinking town.
-        dialogue_friction: Tariq offers his aunt his own summer copper savings toward her four-rupiya shortfall; Salima refuses the coins without softening and names only the brackish lower well cart he must haul from at sunrise.
-        must_include: [unhooked wooden yoke pin laid on the cart tongue, four white chalk debt-strokes inside a doorway, distant naqqara kettle-drums fading toward the plain]
-
-  - file: 02_lapis_by_weight.json
-    id: mughal-lapis-by-weight
-    title: Lapis by Weight
-    subtitle: Three washes of Badakhshan stone and an old colourist who cannot see the grey
-    summary: >-
-      In Agra's painting workshop, pigment-washer Zoya realizes master colourist Bhagwati's
-      dimming eyes have mis-graded pale third-wash lapis for an imperial border shell.
-    protagonist: Zoya
-    supporting_names: [Farid, Bhagwati, Nizam, Tara]
-    setting: the stone-grinding verandah behind the imperial taswirkhana at Agra Fort, monsoon overcast of 1614
-    central_object: three porcelain saucer-shells of washed Badakhshan ultramarine graded by brass tola weights
-    stakes: letting the grey-cast wash reach the master painter ruins a six-month album folio; re-sorting the shells before the clerk exposes that Bhagwati's cataracts can no longer read wet blue tone
-    conflict_engine: an aging master colourist's failing eyesight inside a workshop that pays strictly by active bench skill
-    protagonist_role: fourteen-year-old lapis-washer and paper-agate burnisher who never holds a brush
-    moral_shape: covering for an elder yesterday makes today's correction unavoidable, rescuing the painting while ending the old man's forty-year seat at the colour table
-    opening_mode: action — Zoya kneads crushed lapis out of warm resin-and-wax dough in lye water while Bhagwati calls the wrong shell first-grade
-    story_shape: five monsoon days across one stone allotment and one folio delivery
-    climax_mode: Zoya switches the mislabelled shell on the clerk's tray in front of Nizam and admits why the weight tally no longer matches first-wash yield
-    resolution_mode: the folio border is saved; Nizam quietly moves Bhagwati off fine blues to grinding coarse red geru ochre with first-year boys
-    ending_register: intact painting, severed mentorship
-    character_arc: from hiding an elder's blur out of gratitude to learning that mercy postponed becomes a public stripping of rank
-    dialogue_friction: Tara warns Zoya not to touch a graded tray signed by a senior; Bhagwati testily refuses Zoya's suggestion to carry the shells out into fuller courtyard glare; Farid demands full first-wash weight or a docked stone account
-    lasting_cost: >-
-      Bhagwati loses his colourist's stipend supplement and moves to the noisy outer ochre
-      mortars; he never speaks across the verandah to Zoya's mat again, and Zoya stays on
-      raw stone-washing under Farid's stricter weighings.
-    ending_signature: >-
-      Bhagwati sets his small brass balance weights one by one onto Nizam's palm, notes
-      the old nick on the quarter-tola piece to the clerk, and walks past Zoya's muller without turning his head.
-    period_anchors:
-      - Badakhshan lapis lazuli extracted by kneading powdered stone inside resin-wax-oil paste under alkaline water
-      - multilayered burnished wasli paper polished on stone with a smooth agate mohra
-      - pigment shells (sadaf) issued by exact tola and masha weight in the imperial taswirkhana
-    genre_tags: [historical-fiction, mughal, teen, pigment-craft]
-    pages:
-      - { number: 1, beat: "Monsoon gloom on the grinding porch; Bhagwati grades pale second-kneading lapis into the gold-rimmed imperial shell while Zoya sees the chalky grey cast immediately." }
-      - { number: 2, beat: "Zoya tries to coax Bhagwati into re-checking by brighter awning light; he bristles and seals the weight slip; Tara warns Zoya that challenging him costs an old widower his bench." }
-      - { number: 3, beat: "Zoya secretly steals an hour at dawn to re-wash reserve tailings hoping to top up true deep blue without changing his tally, coming up two mashas short." }
-      - { number: 4, beat: "Test brushstroke on scrap wasli dries flat and muddy; Farid inspects stone waste and questions why raw Badakhshan lump weight does not match the deep-blue sediment." }
-      - { number: 5, beat: "Bhagwati squints inches from a cinnabar saucer and spills gum-arabic water; he knows his eyes are going and begs Zoya without naming it to leave the signed tray alone until autumn." }
-      - { number: 6, beat: "Nizam arrives to carry the sky-wash upstairs for the album border; Zoya steps forward, withdraws the gold-rimmed shell, and states the true second-wash grade and short weight aloud." }
-      - { number: 7, beat: "The true small shell goes upstairs; Bhagwati's brass scale is reassigned at afternoon muster, leaving him at the outer red-earth mortar in unbroken silence." }
-
-  - file: 03_ice_from_sirmur.json
-    id: mughal-ice-from-sirmur
-    title: Ice from Sirmur
-    subtitle: Opening the felt hatch saves the river hull and melts the crew's pay
-    summary: >-
-      Pinned behind a grounded grain boat in a May loo wind, deckhand Arman opens the
-      insulated ice hold to keep a listing Yamuna barge upright — and watches their pay drain as meltwater.
-    protagonist: Arman
-    supporting_names: [Jalal, Harpal, Shama, Latif]
-    setting: a straw-and-felt insulated fast river barge descending the Yamuna toward Agra's royal baraf-khana ice-pits during May loo winds, 1638
-    central_object: stitched sheep-felt hatch blankets sealing compressed Sirmur mountain snow blocks packed in rice husk
-    stakes: keeping the hold sealed while pinned broadside to hot current risks rolling the shifting melt-heavy cargo; unsealing to re-stack lets forty-degree desert wind strip four maunds off pay weight
-    conflict_engine: physics of melting cargo and an eighteen-hour river blockage — a right seamanship call that still costs the crew
-    protagonist_role: fifteen-year-old hired river deckhand with no share in the hull
-    moral_shape: a correct decision prevents a wreck, nobody disputes his judgment, and the weigh-beam still docks half the crew's seasonal run wages
-    opening_mode: motion — the steering sweep kicks hard as a grounded wheat hull blocks the deep cut ahead and meltwater sloshes under the floorboards
-    story_shape: thirty-six hours on the river from sandbar jam to the night weigh-beam at Agra's ice pit
-    climax_mode: with Jalal ashore arguing tow-ropes, Arman cuts the clay-sealed hatch lashing against Harpal's fury to lever two sliding ice blocks back to centreline before wake swells roll the gunwale under
-    resolution_mode: the barge arrives upright at Agra; the pit clerk weighs net solid block minus husk tare and deducts four melted maunds straight from crew wages
-    ending_register: dry ledger after wet labour
-    character_arc: from believing competent seamanship earns credit for saved cargo to learning contracts pay only what reaches the scale solid
-    dialogue_friction: Harpal refuses to break the clay hatch seal because every thumb-width of hot air eats his family's flour money; Shama at the riverbank rope-gang refuses to haul their light barge around the wheat boat out of turn; Latif at the ice-pit refuses to credit river delay without a sealed toll pass
-    lasting_cost: >-
-      The crew forfeits half their trip silver plus felt-rewrapping deductions; Harpal quits
-      river runs for brick-kiln hauling, and Arman signs two unpaid bailer trips to clear his
-      share of the unsealed hatch loss.
-    ending_signature: >-
-      Latif calls out the final net maund figure at the pit mouth, snaps the Persian receipt
-      book shut, and blows out the tallow scale-lantern while Arman is still wringing brown husk water from the felt.
-    period_anchors:
-      - winter snow cut in Sirmur foothills and rushed downriver on fast boats insulated with rice husk and stitched felt
-      - subterranean brick-lined baraf-khana ice storage pits at Agra and Delhi
-      - dry May loo wind across exposed Yamuna sandbanks
-    genre_tags: [historical-fiction, mughal, teen, river-freight]
-    pages:
-      - { number: 1, beat: "Rounding a low May bend, a grounded grain boat blocks the channel; hot loo wind hits the moored ice barge while bilge water underneath turns icy." }
-      - { number: 2, beat: "Jalal wades upstream to negotiate tow-priority with Shama's haulers, ordering Arman and Harpal not to touch the clay-luted hatch seams under any pretext." }
-      - { number: 3, beat: "Uneven sun on the starboard planks melts one flank faster; packed snow blocks shift inside the rice husk, giving the low gunwale a dangerous two-finger list." }
-      - { number: 4, beat: "Passing cattle-ferry wake nearly swamps the listed rail; Harpal insists on bailing bilge blind rather than opening the felt; Arman calculates another slide rolls them." }
-      - { number: 5, beat: "Arman slices the clay-and-twine seal, drops into freezing steam with an iron crow, and re-centres the slick blocks while hot wind pours across the exposed husk for twenty minutes." }
-      - { number: 6, beat: "The channel clears at dusk; they row double-stroke all night down to Agra's river-wall pit while the bilge trough runs steadily colder and fuller." }
-      - { number: 7, beat: "At the torchlit weigh-beam outside the baraf-khana, solid blocks weigh four maunds short; Latif enters the exact wage deduction without disputing that the boat would have sunk." }
-
-  - file: 04_the_string_on_the_rabab.json
-    id: mughal-the-string-on-the-rabab
-    title: The String on the Rabab
-    subtitle: A thinner gut gauge slides sweet in the courtyard and snaps in the hall
-    summary: >-
-      Gut-string tender Rehana keeps quiet when her favourite cousin strings his rabab thin
-      to hide a stiffened finger — until the audition hall breaks both the string and the house.
-    protagonist: Rehana
-    supporting_names: [Qasim, Damodar, Bilqis, Sohrab]
-    setting: a Gwalior-trained kalawant musicians' courtyard in Agra preparing for a nobleman's monsoon mehfil appointment, 1592
-    central_object: a hank of undersized three-strand sheep-gut treble string oiled with almond grease to mimic four-strand gauge
-    stakes: one permanent accompanist retainer will feed the whole joint courtyard through winter; Qasim plays plain and heavy while Sohrab's recovering left hand needs thin gut to fake fast meend glides
-    conflict_engine: cousin rivalry after joint-fever injury and a partisan string-maker's complicity
-    protagonist_role: thirteen-year-old non-singing gut-spinner and tanpura drone-keeper
-    moral_shape: staying silent to help the person you love win dishonestly humiliates him far worse than stopping him at home, and costs the entire household the seat
-    opening_mode: speech and tactile check — Rehana feels the light three-strand twist between calloused thumb and forefinger on Sohrab's pegbox and hears him tell Uncle Damodar it is standard gauge
-    story_shape: six days from string-twisting frame to the morning the joint courtyard hearth is bricked in half
-    climax_mode: mid-jor acceleration in the patron's carpeted hall, damp monsoon air swells and frays the over-tensioned three-strand gut until it parts with a dry whip-crack across the skin belly
-    resolution_mode: an outside player from Delhi takes the retainer; neither cousin is hired, and Bilqis demands separate grain accounts and a brick partition across the shared kitchen porch
-    ending_register: quiet masonry dividing one courtyard
-    character_arc: from mistaking loyalty for hiding a flaw to watching her protection turn a recoverable limp into permanent public shame
-    dialogue_friction: Sohrab fiercely refuses Qasim's offer to swap to the slower bass accompaniment part; Bilqis accuses Damodar of favouring his dead brother's son over her own; Damodar refuses to inspect a senior pupil's pegs like a child's
-    lasting_cost: >-
-      The retainer goes outside the house; Sohrab hangs his rabab unstrung in its cloth bag
-      for the season, and a waist-high brick wall splits the courtyard well-path and kitchen
-      hearth into two separate households.
-    ending_signature: >-
-      Damodar stretches chalked mason's twine from the neem trunk past the well curb, snaps
-      one white line across the flagstones they used to tune on, and asks Bilqis which side keeps the big iron griddle.
-    period_anchors:
-      - mulberry-wood rabab with parchment goat-skin belly and hand-spun twisted sheep-gut strings
-      - Gwalior dhrupad and instrumental kalawant lineages serving Akbar-era Agra courts
-      - monsoon humidity swelling gut strings and slackening skin soundboards mid-performance
-    genre_tags: [historical-fiction, mughal, teen, court-music]
-    pages:
-      - { number: 1, beat: "Rehana checks peg tension before morning riyaz and feels three-strand thin gut disguised with almond oil on Sohrab's main melody peg after his fever-stiffened finger dragged yesterday." }
-      - { number: 2, beat: "Confronted at the drying rack, Sohrab admits four-strand gauge tears his slow finger on fast glides and begs three days of quiet until his knuckle loosens." }
-      - { number: 3, beat: "Household trial before Uncle Damodar: Sohrab's thin string sings effortlessly past Qasim's heavier, honest phrasing; Damodar names Sohrab for Friday's patron sitting while Bilqis challenges the decision." }
-      - { number: 4, beat: "Heavy Thursday rain drops pitch; Rehana twists a proper four-strand replacement and lays it on Sohrab's mat; he hands it back uncut and tells her not to meddle." }
-      - { number: 5, beat: "In the patron's hall, torch heat and wet wind fight the skin belly; Sohrab cranks the peg a quarter-turn higher between movements despite Rehana's warning glance from the tanpura mat." }
-      - { number: 6, beat: "During the fast jhala strokes the thin gut frays white and snaps loud across the parchment; Qasim cannot rescue an unaccompanied solo instrument, and the patron signs the Delhi guest." }
-      - { number: 7, beat: "Back home the silence hardens into property division: grain jars weighed apart, Sohrab's rabab bagged on a high peg, and chalked twine snapped across the courtyard stones." }
-
-  - file: 05_four_kos_to_sarai_nurmahal.json
-    id: mughal-four-kos-to-sarai-nurmahal
-    title: Four Kos to Sarai Nurmahal
-    subtitle: A dead trader's unpaid fodder tally and the boy who arrives two days late
-    summary: >-
-      When an ailing Kabul fruit-carrier dies owing twelve days of gram and straw at her mother's
-      serai stall, Malti helps sell his best mule — one day before his young brother walks through the gate.
-    protagonist: Malti
-    supporting_names: [Kausar, Baldev, Irfan, Janki]
-    setting: an arched brick caravanserai four kos off the Agra–Lahore royal highway shaded by neem trees and kos minars, autumn 1622
-    central_object: a notched wooden fodder-tally board recording twelve days of crushed gram, bhusa straw, and chamber oil against Vault Seven
-    stakes: Kausar owes the serai contractor quarter-rent by new moon and cannot survive eating a twelve-day default; the dead carrier's sixteen-year-old brother Irfan arrives from Sirhind needing that lead mule to haul the perishable apricot load home
-    conflict_engine: lawful survival collection by a poor widow colliding with a bereaved brother arriving forty-eight hours after custom sale
-    protagonist_role: fourteen-year-old fodder-weigher and gate-tally keeper
-    moral_shape: Kausar and Malti break no law and take not one copper dam above their true bill, yet exact fairness strips a stranded boy of his animal and cannot be undone once the buyer rides west
-    opening_mode: dialogue and inventory — serai guard Baldev breaks the clay seal on Vault Seven at sunrise while Kausar holds up twelve days of unpaid gram notches
-    story_shape: four days inside one highway caravanserai gate from sealed chamber to northbound cart departure
-    climax_mode: Irfan arrives dusty on foot offering to work off half the bill or leave one apricot pannier if they return his brother's steady lead mule — which Malti personally led out to Janki's horse-dealer string yesterday noon
-    resolution_mode: Janki has already marched three stages toward Multan; Kausar hands Irfan the tiny copper surplus left after serai dues and fodder, which buys only space on a slow bullock cart
-    ending_register: clean accounts that taste like theft
-    character_arc: from fierce satisfaction at defending her mother's unpaid labour against official delay to discovering that being wholly within your rights does not wash the human damage off your hands
-    dialogue_friction: Baldev insists gate tax and vault watch fees eat first cut before any fodder woman sees a coin; Janki bargains hard on the mule's worn teeth and refuses a three-day buyback clause; Irfan refuses Kausar's cooked evening meal while taking every single copper counted from the sale slip
-    lasting_cost: >-
-      The quarter-rent is paid and their stall keeps its arch, while Irfan trudges north on foot
-      behind a hired ox-cart with two remaining panniers going soft in the sun; Malti gives up
-      calling northbound Kabul strings at the east gate and weighs grain inside the dark storeroom.
-    ending_signature: >-
-      Kausar drops three remaining copper dams into the earthen till-pot, sweeps dried apricot
-      stones out of Vault Seven onto the gravel, and hangs the planed clean tally board back on its iron nail.
-    period_anchors:
-      - fortified Mughal highway caravanserais with vaulted perimeter cells, central well, Mosque/well yard, and resident bhatiyari/fodder-keepers
-      - brick kos minar distance towers marking the Agra–Lahore badshahi sadak
-      - Kabul mule strings hauling dried apricots, almonds, and raisins packed in woven goat-hair khurjin panniers
-    genre_tags: [historical-fiction, mughal, teen, royal-highway]
-    pages:
-      - { number: 1, beat: "Vault Seven opens after the lone Kabul trader dies of fever; Baldev inventories three panniers and two mules while Malti presents the notched twelve-day gram-and-straw board." }
-      - { number: 2, beat: "Quarter-rent collector warns Kausar her fodder arch goes to another tenant on new-moon morning if three silver rupiya are not down; Baldev says unclaimed beasts wait three sunsets, then sell." }
-      - { number: 3, beat: "Malti waters and combs the big bay lead mule so it fetches full price rather than distress scrap, arguing Janki up to a fair figure that clears vault dues, rent, and small surplus." }
-      - { number: 4, beat: "Sale sealed at fourth sunset; Malti refuses Janki's joke about keeping the brass bridle bell, packs it carefully with the dead man's woollen cap, and watches Janki ride west." }
-      - { number: 5, beat: "Next midday sixteen-year-old Irfan limps under the east iwan arch carrying his brother's twin tally stick, delayed two days by a flooded ford at Sirhind." }
-      - { number: 6, beat: "Confrontation at the fodder scale: Irfan sees the empty tether ring, reads the Persian sale receipt, refuses Kausar's offer of their own thin pack-donkey for two stages, and demands only exact legal accounting." }
-      - { number: 7, beat: "Malti runs two kos west hoping Janki halted at the river crossing, finds only cold cooking-ash, and returns empty-handed before dark." }
-      - { number: 8, beat: "At dawn Irfan loads the remaining panniers onto a slow hired cart, takes the exact copper balance and brass bell without eating their bread, and walks north; Kausar planes the tally board clean." }
-
-  - file: 06_cornelian_for_the_border.json
-    id: mughal-cornelian-for-the-border
-    title: Cornelian for the Border
-    subtitle: Six poppy petals seated on an over-heated stick crack three days late
-    summary: >-
-      Rushing to match senior piece-counts in an Agra inlay yard, bow-wheel cutter Danish
-      over-heats his shellac dop-stick — and faces the cracked marble panel when another boy is blamed.
-    protagonist: Danish
-    supporting_names: [Mohan, Zubaida, Ghulam, Pratap]
-    setting: a parchinkari (pietra dura) stone-slicing yard near Agra's river docks cutting Cambay carnelian and yellow jasper for tomb border panels, 1641
-    central_object: a wooden lac-tipped dop-stick charred dark where carnelian slices were mounted too hot over the brazier
-    stakes: six hairline-crazed poppy petals fracture only after white lime-and-casein putty sets inside a carved marble dado; letting apprentice Pratap take the blame for coarse emery grit saves Danish's wheel cushion and docks Pratap's meal wage
-    conflict_engine: protagonist's own impatience and hidden thermal shortcut — he is the culprit, not the investigator
-    protagonist_role: fourteen-year-old bow-driven emery-wheel stone slicer
-    moral_shape: confidently cuts a corner, watches it fail three days later inside finished marble, speaks up so an innocent co-worker is not fined, and serves out the full demotion himself
-    opening_mode: action — Danish presses a red Cambay carnelian pebble into smoking shellac too hot to touch with bare thumb so he can finish twenty petals before dusk bell
-    story_shape: five days from rushed evening quota to the cold chisel picking shattered red stone back out of white marble
-    climax_mode: when Ustad Mohan holds up the washed grit pan to dock Pratap for contaminated corundum sand, Danish turns over his own charred dop-stick showing the scorched resin ring
-    resolution_mode: Pratap keeps his grit-washer pay; Mohan lifts Danish's bow-wheel off its pegs and puts him on the iron mortar pounding river corundum at half-rate until six replacement stones are paid off
-    ending_register: split palms at the grit mortar, cushion taken by another boy
-    character_arc: from mistaking speed without immediate breakage for mastery to paying the slow price of hidden heat inside hard stone
-    dialogue_friction: Zubaida at home pushes Danish to bring home full cutter's piece-coin before winter quilt-buying; Ghulam warns him hot lac drinks stone moisture and laughs off Danish's boast; Pratap angrily refuses Danish's quiet attempt to slip him two copper dams before owning up publicly
-    lasting_cost: >-
-      Danish loses his wheel seat for the whole winter quarter, drops to half-wage corundum
-      pounding with stone-replacement deductions taken every Friday, and watches Pratap move
-      up onto the junior slicing cushion he vacated.
-    ending_signature: >-
-      Mohan sets the small gut-strung bow-drill beside Pratap's knee while Danish measures
-      three iron cups of raw black corundum gravel into the pounding mortar and begins the count.
-    period_anchors:
-      - Mughal parchinkari (pietra dura) cutting translucent Cambay carnelian on a horizontal bow-driven copper/lead wheel fed wet corundum-emery paste
-      - shellac (lakha) cement dop-sticks heated over charcoal to hold tiny gem petals during bevel grinding
-      - fine white lime-and-curd/gum setting putty expanding slightly as inlays cure inside undercut marble cavities
-    genre_tags: [historical-fiction, mughal, teen, pietra-dura]
-    pages:
-      - { number: 1, beat: "Friday dusk race: Danish heats his shellac dop-stick smoking hot to seat six final Cambay carnelian poppy petals fast and hit senior piece-tally." }
-      - { number: 2, beat: "The bevelled petals polish translucent and pass Ghulam's template gauge; Zubaida celebrates the extra piece-coppers at home while Danish hides a scorched blister." }
-      - { number: 3, beat: "Monday setting: petals sink cleanly into undercut marble scroll hollows under white putty; Danish begins eyeing the finer jasper stem patterns." }
-      - { number: 4, beat: "Wednesday morning unwrapping: curing tension splits four of the six red petals along invisible internal heat-crazes right inside the finished border slab." }
-      - { number: 5, beat: "Mohan suspects stray quartz gravel in Pratap's washed #3 emery bowl; Pratap protests fiercely; Danish tries to hand Pratap coin privately in the lane and gets shoved off." }
-      - { number: 6, beat: "Before Friday wage-deductions are inked, Danish produces the scorched dop-stick and explains the smoking lac; Mohan tests one spare petal from that stick and snaps it with a fingernail." }
-      - { number: 7, beat: "Six ruined petals are painstakingly picked out with fine steel points; Pratap takes the junior wheel cushion while Danish moves back to the heavy iron grit-mortar." }
-
-  - file: 07_the_zero_mark_on_the_ring.json
-    id: mughal-the-zero-mark-on-the-ring
-    title: The Zero Mark on the Ring
-    subtitle: Engraved right for Burhanpur and delivered three hours late for the silver bonus
-    summary: >-
-      In a Lahore astrolabe foundry, apprentice Nabeel recuts a brass latitude plate overnight
-      for the Deccan camp where it will actually be used — costing his workshop the dawn bonus and a workman's berth.
-    protagonist: Nabeel
-    supporting_names: [Suraj, Humaira, Yaqub, Trilochan]
-    setting: a brass-casting and mathematical-instrument karkhana near Lahore's citadel bazaar casting lost-wax astrolabes (usturlab), winter 1645
-    central_object: a reversible engraved brass tympan disc (safiha) scribed with altitude arcs for Lahore/Delhi on one face and Burhanpur on the blank reverse
-    stakes: the nobleman's household steward pays a ten-rupiya punctuality bonus only if the cased usturlab reaches the dawn wedding litter; leaving only a northern latitude plate inside means the instrument misreads watch-hours by half a ghari when the nobleman marches south to Burhanpur next week
-    conflict_engine: commercial delivery contract indifferent to function colliding with an instrument-maker's knowledge of where the tool is going
-    protagonist_role: fourteen-year-old brass arc-divider's apprentice (never use the word 'degrees' — use arc-notches, parts, and finger-marks)
-    moral_shape: Nabeel and Suraj quietly engrave the southern face overnight and miss first-gate departure by two hours; the instrument is true, the steward docks the ten-rupiya bonus without opening the case, and Uncle Yaqub has to lay off Trilochan for lack of winter brass stock
-    opening_mode: precision work interrupted — Nabeel's steel graver slips half a hair when the steward's runner bangs the shutter demanding delivery before morning naubat
-    story_shape: twenty-eight hours from courier notice through an all-night oil-lamp recut to afternoon winter layoff
-    climax_mode: they reach the nobleman's serai courtyard as mules are already strapped; the steward accepts the velvet-wrapped brass usturlab, refuses even to lift the rete pin to inspect the Burhanpur plate, and strikes the ten-rupiya promptness line off the voucher
-    resolution_mode: base fee barely clears charcoal and tax arrears; without the ten-rupiya bonus for winter sheet-brass, Yaqub tells hired turner Trilochan there is no bench work until Phalguna
-    ending_register: an accurate instrument riding south unopened, an empty lathe bench left behind
-    character_arc: from assuming proud craftsmanship forces even indifferent buyers to respect truth to seeing another man pay for his unasked perfectionism
-    dialogue_friction: Yaqub explicitly forbids touching the reverse face because the voucher specifies only Delhi curves; Humaira warns that winter sheet-brass depends on that ten-rupiya promptness line; Trilochan does not scold Nabeel when let go — he simply refuses Nabeel's offer to split apprentice food-money
-    lasting_cost: >-
-      The ten-rupiya punctuality bonus is forfeited; sheet-brass purchase is cancelled for
-      two months; Trilochan loses his winter turning berth and walks out with his tool-roll,
-      leaving Nabeel polishing old repair stock at a cold hearth.
-    ending_signature: >-
-      Trilochan ties his oiled-leather graver roll with raw hemp twine, sets the shop's
-      brass centre-pin back on the anvil without raising his eyes, and steps out into the winter lane.
-    period_anchors:
-      - Lahore's famed 17th-century Mughal brass usturlab (astrolabe) workshops engraving Persian star names and city-specific latitude safiha plates
-      - watch-time reckoned in gharis and pahars, dependent on latitude-specific horizon arcs
-      - bow-lathe brass turning and steel burin scale-division (no word 'degrees' or 'etching')
-    genre_tags: [historical-fiction, mughal, teen, astronomy-craft]
-    pages:
-      - { number: 1, beat: "Finishing polish on a commissioned brass usturlab; baggage groom mentions the recipient Mirza rides not to Delhi but straight to Burhanpur camp after tomorrow's nikah." }
-      - { number: 2, beat: "Nabeel checks the single safiha plate inside: cut only for northern skies; Yaqub refuses to recut the blank back because the dawn courier bonus buys their winter brass sheet." }
-      - { number: 3, beat: "Humaira tallies charcoal and copper-zinc debt at supper, showing base fee alone leaves zero coin to keep hired turner Trilochan employed through winter." }
-      - { number: 4, beat: "Late night in the cold shop: Nabeel persuades senior apprentice Suraj to help lay out Burhanpur horizon arcs with compasses and steel burin on the blank reverse." }
-      - { number: 5, beat: "Cold stiffens their fingers; one azimuth curve has to be burnished out and re-incised by tallow lamp, pushing assembly past the first morning drum." }
-      - { number: 6, beat: "Running breathlessly to the departure yard two hours past dawn: steward signs base receipt, crosses out the ten-rupiya promptness bonus, and packs the case unopened into a saddle-chest." }
-      - { number: 7, beat: "Back at the foundry, Yaqub counts the short silver bag in silence and gives Trilochan notice before sunset; Trilochan packs his roll and leaves." }
-
-  - file: 08_two_bighas_of_melon.json
-    id: mughal-two-bighas-of-melon
-    title: Two Bighas of Melon
-    subtitle: The Yamuna moved the sandbar and the measuring chain follows the water
-    summary: >-
-      After autumn floods shift a Yamuna silt flat outside Delhi, thirteen-year-old Champa
-      watches customary river measurement split her family's manured melon beds — and end her closest friendship.
-    protagonist: Champa
-    supporting_names: [Gopal, Rashida, Usman, Kamla]
-    setting: exposed sandy kachhar river-bed melon beds along a receding Yamuna loop south of Delhi, spring 1601
-    central_object: a thirty-three-yard knotted hemp jarib revenue chain staked with split bamboo pegs across damp river sand
-    stakes: Gopal spent all winter carrying city night-soil and river-weed manure into thirty trenches before survey; widow Rashida's upstream strip washed completely into deep water and river custom grants water-edge accretions to the eroded frontage
-    conflict_engine: two poor cultivating families holding irreconcilable fair claims — labour already sunk into soil versus customary river-shift law administered honestly
-    protagonist_role: thirteen-year-old reed-windbreak watcher and water-pot carrier
-    moral_shape: there is no villain and patwari Usman takes no bribe; the chain lands right down the middle of sprouted vines, both houses stay hungry, and Champa and Kamla lose the sisterhood they grew up in
-    opening_mode: physical collision — Kamla pulls up Champa's corner reed windbreak before dawn because the retreating water-channel puts that wet sand inside her mother's frontage
-    story_shape: ten spring days from first sprouting melon runners to the knotted jarib stake-line
-    climax_mode: during patwari Usman's measurement, Champa tries to hide how far east the deep low-water thread actually shifted by piling brushwood screen over the wet cut — and Kamla silently walks straight into the ankle-deep channel so the surveyor sees true water edge
-    resolution_mode: Usman splits the emerged flat strictly by wet-thread custom, granting fourteen manured trenches to Rashida while deducting half a year's manure-labour credit off her revenue share
-    ending_register: ten paces apart at the same river dip, zero words spoken
-    character_arc: from believing shared childhood can survive between two mothers fighting over winter flour to learning scarcity makes accurate lines permanent walls
-    dialogue_friction: Gopal refuses Rashida's early offer to share third-basket fruit if he cedes the frontage entry; Rashida refuses to sign away her eroded plot's legal water-right for one season's melons; Usman refuses both families' pleas to bend the chain around planted trenches
-    lasting_cost: >-
-      Fourteen sprouted, manured melon trenches pass permanently onto Rashida's survey line;
-      Gopal kills an extra month hauling brick-earth to replace expected market silver, and
-      Champa and Kamla water adjacent rows all summer without speaking beyond boundary counts.
-    ending_signature: >-
-      Usman ties the thirty-sixth bamboo peg into the wet silt, calls the halved bigha
-      figure into his paper ledger to Gopal's turned back, and rolls up the hemp chain while both girls pick up their water pots without looking across the cord.
-    period_anchors:
-      - Yamuna kachhar (riverbed silt-island) dry-season melon and cucumber cultivation manured in hand-dug sand trenches
-      - Mughal patwari village land measurement using bamboo-linked or knotted hemp jarib ropes adjusted annually for alluvial darya-burd / baramad river shifts
-      - thatched sarkanda reed windbreaks shielding young runners from blowing March sand
-    genre_tags: [historical-fiction, mughal, teen, river-agriculture]
-    pages:
-      - { number: 1, beat: "Dawn on the sandbar: Kamla shifts a sarkanda reed screen six paces west; Gopal and Rashida clash over where September's flood stole bank and dropped new silt." }
-      - { number: 2, beat: "Champa and Kamla meet covertly at the willow scrub carrying water pots, trying to invent a fruit-sharing compromise neither parent will listen to." }
-      - { number: 3, beat: "At home Gopal shows his raw shoulder calluses from forty winter baskets of city manure sunk into those eastern trenches and forbids Champa to yield an inch." }
-      - { number: 4, beat: "Rashida shows Kamla and Champa the patwari's old tax slip: if she surrenders water-frontage claim once, her washed-away upper plot leaves them landless next autumn." }
-      - { number: 5, beat: "Night before survey: Champa drags dry drift-brush over the shallow eastern trickle to make the old bank look like live water; Kamla spots her footprints at first light." }
-      - { number: 6, beat: "Patwari Usman unrolls the knotted jarib chain; Kamla steps barefoot into the hidden wet cut without accusing Champa aloud, forcing the chain straight across fourteen sprouted beds." }
-      - { number: 7, beat: "Stakes driven down the middle of green runners; reduced bigha tax inked; the two girls dip pots ten paces apart in flat silence." }
-
-  - file: 09_lead_in_the_zari.json
-    id: mughal-lead-in-the-zari
-    title: Lead in the Zari
-    subtitle: Pure silver core saves the guild mark and sells the second draw-bench
-    summary: >-
-      When Surat silver jumps mid-commission, wire-drawer Firoz refuses his elder brother's order
-      to hide copper-heavy core wire inside court gold thread — plunging their own house into debt.
-    protagonist: Firoz
-    supporting_names: [Dhanji, Sakina, Mansur, Vasant]
-    setting: a kalabattu (gold-wrapped silver wire thread) wire-drawing house in Burhanpur supplying Mughal court brocade looms, 1634
-    central_object: a hardened steel jantri draw-plate pierced with forty diminishing holes and a bar of base-alloyed silver
-    stakes: drawing Mansur's copper-stretched bar clears their fixed-price brocade deadline debt-free today and tarnishes black inside folded court robes next monsoon; insisting on pure silver forces a high-interest bullion loan from sarraf Dhanji
-    conflict_engine: sudden raw-silver price spike trapping an under-capitalized family workshop between future tarnish and immediate debt
-    protagonist_role: fifteen-year-old kalabattu wire-drawer pulling heavy crank-drum tongs under his older brother
-    moral_shape: no outside villain — Firoz blocks his brother's alloy shortcut by refusing to anneal and draw the adulterated bar, forcing a clean silver purchase that saves their stamp and costs the household its second draw-bench and their sister's dowry year
-    opening_mode: sensory craft — Firoz bites the tail of a newly forged silver rod before annealing and feels the hard copper-heavy spring against his teeth
-    story_shape: eight days from delayed Surat bullion caravan to the afternoon porters carry their second draw-bench across the lane
-    climax_mode: at midnight annealing before final hair-draw, Firoz quenches and notches the adulterated ingot with the cold chisel so it cannot pass uninterrupted through the fine jantri ruby/steel holes, leaving Mansur no path except Dhanji's morning silver loan
-    resolution_mode: the finished kalabattu spools pass salt-steam tarnish check at the karkhana weigh-room; that same evening Dhanji claims their second timber draw-bench as collateral pledge and takes weekly interest off their single remaining drum
-    ending_register: clean gold thread delivered, half-stripped workshop floor
-    character_arc: from thinking craft honesty is a clean stand against temptation to carrying the daily domestic weight of the debt his honesty forced on his brother and sister
-    dialogue_friction: Mansur argues furiously that great karkhana brokers squeeze small drawers dry on fixed advances and deserve no charity; sister Sakina refuses to pretend losing another year's marriage chest does not hurt her; Vasant at the silk-wrapping spindle refuses to wind mixed-batch wire that could cost him his wrapper's eyesight reputation
-    lasting_cost: >-
-      Two years of weekly sarraf interest eat their margin; the second timber draw-bench goes
-      across the lane to Dhanji's nephew; Sakina's marriage talks are postponed a year, and
-      Mansur puts Firoz on silent night-shift heavy drawing on the single remaining drum.
-    ending_signature: >-
-      Two hired coolies angle the second teak draw-bench sideways through the street frame,
-      gouging a thumb-wide chunk of white lime off the jamb that neither brother bends to pick up.
-    period_anchors:
-      - Burhanpur and Ahmedabad Mughal kalabattu/zari wire-drawing pulling hot-gilded silver rods down to hair thickness through perforated steel jantri plates
-      - silk-core wrapping (badla/kalabattu) tested against sulfur/damp tarnish before court brocade weaving
-      - sarraf bullion-changers advancing pure silver bar (chandi) against workshop tool pledges
-    genre_tags: [historical-fiction, mughal, teen, zari-weaving]
-    pages:
-      - { number: 1, beat: "Surat silver caravan arrives ten days late at higher bullion rate; Mansur brings home a discounted alloy bar with extra copper core under heavier gold leaf." }
-      - { number: 2, beat: "Coarse draw-holes go smoothly, hiding the alloy under burnished gold skin, while Vasant feels stiffer spring on the flattening anvil and warns Firoz privately." }
-      - { number: 3, beat: "At supper Mansur lays out the arithmetic: pure silver costs twelve rupiya more than the fixed karkhana advance; Sakina's wedding brassware sits half-paid in the corner." }
-      - { number: 4, beat: "Firoz tests a scrap wrapping from last year's damp cloth chest at the dyer's steam-pot — copper-heavy core blooms green-black through thin gilding within weeks of monsoon." }
-      - { number: 5, beat: "Firoz pleads with Mansur to take Dhanji's short silver loan for the final six border bobbins; Mansur refuses to put a sarraf's thumb on their house." }
-      - { number: 6, beat: "Midnight at the charcoal annealing pan: Firoz scores the alloy rod across its grain so fine drawing snaps, forcing Mansur to sign Dhanji's pure-silver note at sunrise." }
-      - { number: 7, beat: "Forty-eight hours of blistered double-shift drawing on one drum finishes pure-core spools that pass the court clerk's weigh-scale without remark." }
-      - { number: 8, beat: "Friday evening settlement: Dhanji's porters unbolt and carry out the second teak draw-bench as loan security while Sakina shuts the empty dowry trunk." }
-
-  - file: 10_what_the_mahout_forgot.json
-    id: mughal-what-the-mahout-forgot
-    title: What the Mahout Forgot
-    subtitle: An old baggage tusker blind on the right and the driver hiding his stiff hip
-    summary: >-
-      In Agra's convalescent elephant lines, thirteen-year-old grass-cutter Birju cannot shield
-      both an aging half-blind tusker and the old mahout hiding his failing hip after a near-trampling at the ford.
-    protagonist: Birju
-    supporting_names: [Sikandar, Phoolan, Dilshad, Ratan]
-    setting: the outer convalescent picket of the imperial fil-khana along the Yamuna meadows below Agra, winter 1618
-    central_object: a heavy iron picket ankle-chain wrapped in oiled jute rags and a worn short ankush hook Sikandar can no longer lift above shoulder height
-    stakes: retired Deccan baggage tusker Sher-Dil has clouded over blind in his right eye while sixty-year-old mahout Sikandar hides a locked hip; keeping quiet risks another stable-boy getting crushed on the blind flank, while speaking separates a man and beast who marched twenty years together
-    conflict_engine: bodily aging of both handler and elephant under strict stable-yard safety rules — zero malice or villainy anywhere
-    protagonist_role: thirteen-year-old meadow grass-cutter and chain-rag washer at the bottom of the fil-khana roll
-    moral_shape: Birju tells the plain truth after Ratan is pinned against the stone watering ramp; nobody is fined or scolded, yet sensible yard reassignment separates Sikandar and the tusker permanently
-    opening_mode: quiet bodily tell — Birju boosts Sikandar's left boot up the elephant's folded foreleg before dawn muster so the stable clerk does not see the old man's hip give out
-    story_shape: nine winter mornings from hidden mounting boosts to the chalked reassignment post
-    climax_mode: a stray washerman's donkey bolts up the tusker's blind right side at the river ford, Sikandar's hip locks as he reaches across the neck, Ratan is grazed into mud against the ramp wall, and Darogha Dilshad asks Birju directly whether the old bull startled blind-side twice last week too
-    resolution_mode: Dilshad speaks gently to Sikandar, pensions him onto seated harness-stitching inside the dry tack shed, and shifts the tusker to slow fort-ditch stone-roller work under a young driver who uses a sharper hook
-    ending_register: humane administration that breaks an old man's heart quietly
-    character_arc: from thinking small secret helps can hold off time for someone who taught him everything to realizing safety leaves no corner for the bond it severs
-    dialogue_friction: Sikandar fiercely refuses his daughter-in-law Phoolan's plea to ask for light tack-room pension before someone is hurt; Ratan angrily refuses to keep quiet after bruising two ribs at the ford; Dilshad refuses Birju's request to let Sikandar still feed the tusker evening sugarcane mash at the new ditch picket
-    lasting_cost: >-
-      The tusker is moved half a kos away to the fort-moat roller gang under an unfamiliar
-      driver; Sikandar sits stitching leather girths inside a windowless tack shed out of sight
-      of the river meadow, and stops asking Birju how much green bajra the big bull ate.
-    ending_signature: >-
-      Dilshad rubs out the old stall mark on the stone trough pillar, chalks a fresh four in
-      its place for a young cow-elephant, and tells Birju to drop both grass bundles there instead of the neem picket.
-    period_anchors:
-      - Mughal imperial fil-khana graded pickets (khasa, baggage halqa) with regulated daily grain-and-sugarcane ratib rations
-      - mahout-and-charkhi (assistant grass/chain boy) pairs assigned per elephant
-      - padded jute ankle-tethers and riverbank scrubbing stones along the Yamuna meadows
-    genre_tags: [historical-fiction, mughal, teen, elephant-stables]
-    pages:
-      - { number: 1, beat: "Predawn fog at the river picket: Birju secretly braces Sikandar's stiff left hip to mount while keeping always to the old tusker's seeing left eye." }
-      - { number: 2, beat: "Phoolan brings warm millet roti and begs Sikandar to apply for tack-shed leather stitching before winter muster; Sikandar refuses to let a stranger drive his bull." }
-      - { number: 3, beat: "First warning: the tusker swings his trunk hard when a fodder cart rattles up his blind right flank, knocking over brass ration pans; Birju and Sikandar smooth over the tracks." }
-      - { number: 4, beat: "Birju learns the whistle-and-shoulder-tap signals Sikandar invented to warn the blind side, believing the two of them can manage every ford crossing alone." }
-      - { number: 5, beat: "At the crowded midday river ramp a bolted donkey spooks the blind right flank; Sikandar's hip locks mid-turn, and water-boy Ratan is slammed into river mud with bruised ribs." }
-      - { number: 6, beat: "Inspection at the tether post: Dilshad tests the milky right eye with a waved cloth and asks Birju straight whether the spilled ration pans three days back were the same blind turn." }
-      - { number: 7, beat: "No punishment, only clean transfer: tusker led off under a brisk young mahout to the fort ditch rollers; Sikandar seated with awl and wax thread in the closed tack room; new number chalked on the empty trough." }
-
-  - file: 11_mango_grafts_at_darbhanga.json
-    id: mughal-mango-grafts-at-darbhanga
-    title: Mango Grafts at Darbhanga
-    subtitle: Nineteen healed unions on the cart and twenty-one left uncut on the scaffolds
-    summary: >-
-      After April hail strips their Tirhut orchard nursery, fourteen-year-old grafter Nargis
-      refuses her mother's plan to sever unhealed mango grafts early for the Agra relay count.
-    protagonist: Nargis
-    supporting_names: [Keshari, Fazal, Tulsi, Imran]
-    setting: an imperial mango-propagation nursery near Darbhanga (Tirhut) raising clay-potted inarched saplings on bamboo stages, late spring 1597
-    central_object: clay water-pots lashed into high bamboo platforms where living scion shoots are bound wax-and-cloth against wild rootstock stems
-    stakes: delivering forty severed potted saplings to courier clerk Fazal secures the full annual orchard inam lease; severing twenty-one late re-binds a week before their cambium callus knits guarantees they shrivel dead ten days down the hot road to Agra
-    conflict_engine: unseasonable April hailstorm colliding with a fixed caravan pickup date — honest horticulture versus saving the household land lease
-    protagonist_role: fourteen-year-old clay-pot inarching grafter and pot-waterer
-    moral_shape: Nargis refuses to notch and sever the twenty-one unhealed stems on the eve of pickup, reporting nineteen true trees; Fazal pays strictly per potted tree loaded, applauds nothing, and reassigns half their irrigated trench to turnip-and-melon sharecroppers
-    opening_mode: aftermath in motion — Nargis climbs a wet bamboo scaffold at first light picking hail-snapped clay pots and torn scion bindings out of mud
-    story_shape: eleven spring days from hailstorm morning to the half-empty bullock-litter departure
-    climax_mode: sent up into the trees before dawn with the curved grafting knife to cut forty pots loose, Nargis unwraps test cloth on tree twenty, sees raw unbridged green bark, reties twenty-one bindings intact, and brings only nineteen pots down to the road gate
-    resolution_mode: Keshari does not countermand her in front of Fazal once the nineteen are set in straw; Fazal crosses out the forty-tree stipend line, pays nineteen-fortieths, and transfers the south orchard strip to Imran's vegetable plough
-    ending_register: nineteen living trees rolling west, sixteen empty scaffolds pulled down for kindling
-    character_arc: from hoping skilled hands after a storm can outrun tree time to accepting the bare half-lease left when a tree cannot be lied into rooting
-    dialogue_friction: Keshari argues fiercely that half the caravan saplings die of dust between Bihar and Agra every year anyway and no clerk digs up why; orchard elder Tulsi refuses to lend three spare healed pots from his own quota; Fazal refuses Keshari's plea for a twenty-day second pickup cart
-    lasting_cost: >-
-      Stipend drops below half; the irrigated south trench reverts to vegetable tenants next
-      month to clear winter seed-grain debt, and Nargis dismantles sixteen bamboo grafting
-      stages into hearth firewood.
-    ending_signature: >-
-      Fazal tallies nineteen potted saplings onto the straw-padded litter, draws one diagonal
-      ink stroke across the blank lower half of the receipt, and signals the carter on while Keshari reties her headcloth without looking at the road.
-    period_anchors:
-      - Akbar-era Tirhut/Darbhanga (Lakhi Bagh corridor) grafted mango cultivation using approach-grafting (inarching) with suspended clay pots watered daily by hand
-      - cow-dung, red clay, and beeswax-cloth graft bindings tested by progressive V-notching below the union before final severance
-      - cushioned bullock-litters relaying named orchard varieties across subahs
-    genre_tags: [historical-fiction, mughal, teen, horticulture]
-    pages:
-      - { number: 1, beat: "Dawn after freak hail: shattered hanging pots and snapped grafts litter the orchard; only nineteen early March unions survived intact on the upper boughs." }
-      - { number: 2, beat: "Emergency re-binding of twenty-one lower shoots; Tulsi next door refuses to loan spare fused pots because hail trimmed his count too." }
-      - { number: 3, beat: "Advance runner confirms Fazal's relay cart arrives in nine days with no second wagon; Keshari calculates less than thirty-two trees forfeits the south water-trench lease." }
-      - { number: 4, beat: "Day eight test-notch: nineteen early unions hold turgid leaves after half-cut, while the twenty-one hail replacements droop within an hour of shallow scoring." }
-      - { number: 5, beat: "Night argument by the soaking pots: Keshari tells Nargis to sever all forty before sunrise while dew keeps leaves stiff through inspection; Nargis refuses and Keshari hands her the curved knife saying the south trench sits on that blade." }
-      - { number: 6, beat: "Grey dawn in the branches: Nargis severs nineteen healed unions, re-wraps clay poultice tightly around the twenty-one unknit stems left attached to mother branches, and carries nineteen pots to the gate." }
-      - { number: 7, beat: "Fazal counts nineteen, inks the diagonal cancel line, pays exact partial coin, and stakes Imran's boundary peg at the south channel while Nargis unties empty bamboo stages." }
-
-  - file: 12_saltpetre_after_rain.json
-    id: mughal-saltpetre-after-rain
-    title: Saltpetre After Rain
-    subtitle: Dry weavers' stalks boil the grey salt white and leave the shed unroofed
-    summary: >-
-      After an October cloudburst floods their Patna nitre beds, boiler-boy Madhav and his family
-      burn borrowed winter hearth-fuel to refine contaminated saltpetre — eating their payout and roof rafters.
-    protagonist: Madhav
-    supporting_names: [Bashir, Sugandha, Harish, Wajid]
-    setting: earthen shora (saltpetre) leaching mounds and copper boiling pans on the Ganga outskirts of Patna, late October 1631
-    central_object: a shallow riveted copper boiling pan crusted with grey common-salt scum and bundles of dry arhar-pulse stalks borrowed from neighbouring weavers
-    stakes: delivering grey khar-tainted crystals fails the royal magazine flame-snap test and blacklists the yard; re-dissolving and boiling a second time burns sixty bundles of dry arhar stalks borrowed from neighbour Wajid's winter cooking stack
-    conflict_engine: unseasonable rain diluting earth-scrapings plus fuel arithmetic — meeting magazine purity eats every copper earned and still leaves fuel owed to neighbours
-    protagonist_role: fourteen-year-old ash-filter tender and brine-float boy
-    moral_shape: no cheat and no villain — Uncle Harish over-promises fuel repayment to save the batch, the second boil passes the magazine flare test cleanly, and the family strips bamboo rafters off their own boiling lean-to so neighbours do not freeze
-    opening_mode: urgency in mud — Madhav trenches furiously with an iron hoe as brown October rain-wash breaches the earthen nitre-leaching bund
-    story_shape: six days from flooded earth-filters through double night-boil to winter fuel settlement
-    climax_mode: first cool-down crystallizes dull grey and sputters damp yellow on red charcoal instead of clean violet-white flash; Madhav backs Sugandha's call to re-dissolve the whole trough overnight using the last borrowed arhar bundles while Harish admits the payout cannot buy replacement dry stalks at post-rain bazaar prices
-    resolution_mode: white needle crystals pass magazine weigh-in at flat contract rate with zero rain allowance; back in the lane Bashir and Harish untie seasoned bamboo poles off half their own shed roof to settle Wajid's missing hearth fuel before December fog
-    ending_register: clean white shora shipped downriver, cold sky open through half a roof
-    character_arc: from thinking passing the magazine flare test settles the crisis to learning a working lane remembers borrowed cooking-wood harder than imperial receipts
-    dialogue_friction: Wajid lends dry arhar stalks only on hard weight-for-weight dry return within five days, refusing damp silver excuses; Harish wants to hide ten seers of grey lower-pan crystal under clean top needles and Sugandha flatly refuses; Bashir refuses to short Wajid's scale by even two seers
-    lasting_cost: >-
-      Net cash profit after wet-earth loss and fuel price spike drops near zero; six seasoned
-      bamboo rafters and thatch mats come off their boiling lean-to to clear Wajid's fuel
-      scale, leaving Madhav tending winter brine vats under open river fog.
-    ending_signature: >-
-      Bashir lays fourteen seers of bought stalks on Wajid's beam-scale, reads the six-seer
-      drop short, and climbs the lean-to ladder with his sickle to cut two dry bamboo rafters loose from their own eaves.
-    period_anchors:
-      - Bihar/Patna nunia earth-leaching yards percolating nitrous soil through wood-ash beds into copper evaporation pans for Mughal gunpowder stores
-      - purity tested by throwing dry white needle crystals (kalmi shora) onto live glowing charcoal to check crisp flare without crackling common salt (khar)
-      - agricultural stalk-fuel (arhar/mustard stems) hoarded across floodplains after late rains
-    genre_tags: [historical-fiction, mughal, teen, saltpetre-refining]
-    pages:
-      - { number: 1, beat: "Late October downpour breaches the drying nitre mounds; weak muddy liquor drains into the earthen troughs while their own brushwood stack soaks wet." }
-      - { number: 2, beat: "Harish persuades weaver neighbour Wajid to lend sixty bundles of dry winter arhar-stalk hearth fuel on strict five-day dry-weight return." }
-      - { number: 3, beat: "Thirty-hour first boil leaves dull, damp-feeling grey crystals heavy with dissolved earth-salt; charcoal flare test crackles orange instead of flashing clean." }
-      - { number: 4, beat: "Harish argues for packing grey base under dry top needles; Sugandha and Madhav prove the magazine probe-iron draws straight from sack bottom." }
-      - { number: 5, beat: "Second dissolve-and-skim night boil consumes every remaining borrowed bundle; pure long white kalmi shora needles form in the cooling vats by dawn." }
-      - { number: 6, beat: "Magazine clerk passes the batch at standard rate with zero storm allowance; post-rain bazaar fuel prices have doubled, buying back only fourteen of twenty owed stalk-weight units." }
-      - { number: 7, beat: "Evening weigh-back in the lane: rather than leave Wajid's hearth short, Bashir and Madhav strip dry bamboo rafters off half their own shed roof to square the scale." }
-
-  - file: 13_the_translated_sloka.json
-    id: mughal-the-translated-sloka
-    title: The Translated Sloka
-    subtitle: One smooth Persian sentence pays the mason and betrays two meanings
-    summary: >-
-      In 1656 Benares, grammarian's granddaughter Vasudha secretly copies out a simplified
-      single-meaning gloss so her household wins a Persian translation stipend — until her grandfather hears it read back.
-    protagonist: Vasudha
-    supporting_names: [Nilkanth, Masood, Revati, Ghiyas]
-    setting: a river-cracked sandstone verandah above a quiet Benares ghat during Sanskrit-to-Persian Upanishadic translation sittings, monsoon end 1656
-    central_object: a folded rough-paper Persian draft sheet carrying two incompatible marginal glosses and an iron key to Nilkanth's wooden manuscript box
-    stakes: visiting compiler Ghiyas pays the extra thirty-rupiya commentary grant only for clean, self-contained chapter glosses ready for court binding; Aunt Revati needs those thirty rupiya before winter to rebuild their slumped river-side foundation wall, while grandfather Nilkanth refuses to collapse a verse's deliberate double sense into one neat moral
-    conflict_engine: scholarly fidelity to an irreducible two-meaning verse colliding with a precarious household's need for foundation stone before next flood
-    protagonist_role: fourteen-year-old ink-boiler, reference-slip finder, and fair-hand helper in a Sanskrit pandit's house
-    moral_shape: Vasudha takes Revati's practical side and slips the smoother one-way gloss onto Munshi Masood's clean sheet; Nilkanth catches the flattened line at final oral read-back, tears the fair leaf calmly across, restores the knotty dual note, and loses the commentary grant as warned
-    opening_mode: speech friction across two languages — Nilkanth stops Masood's reed qalam mid-line because the Persian noun chooses 'breath' where the Sanskrit holds both 'breath' and 'restraint' together
-    story_shape: seven days of verandah sittings from cracked-plinth mason estimate to the locked manuscript chest
-    climax_mode: at the final morning collation before Ghiyas seals the satchel, Masood reads back the clean fair page Vasudha prepared; Nilkanth hears the missing second sense in three syllables, asks Vasudha once whose hand trimmed the margin, and tears the fair sheet down the crease
-    resolution_mode: Ghiyas pays only the small base verse-sitting fee and drops Nilkanth's commentary appendix from the bound packet; raw sal timber props go under the cracked verandah instead of dressed stone, and Nilkanth keeps the book-chest key himself
-    ending_register: intact intellectual honesty inside a visibly tilting room
-    character_arc: from thinking a tiny invisible trim rescues stubborn old age from poverty to discovering she broke the one trust inside the house that treated her as a mind rather than an errand-girl
-    dialogue_friction: Revati bluntly confronts her father-in-law over eating pride while river damp splits the lower masonry; Masood warns gently but firmly that Ghiyas will simply buy smooth notes from another pandit three ghats north; Nilkanth refuses both comfort and anger when he takes back his key
-    lasting_cost: >-
-      The thirty-rupiya commentary appendix is dropped; the slumped lower room stays propped
-      with rough sal poles instead of mason's stone, and Nilkanth locks his wooden text-box
-      himself every dusk instead of leaving the iron key on Vasudha's ink shelf.
-    ending_signature: >-
-      Revati sets a small brass oil-lamp beside the unmended crack in the verandah step while
-      Nilkanth turns the iron key in his book-chest, slips it inside his wool shawl, and goes indoors without asking Vasudha to sand the last page.
-    period_anchors:
-      - 1650s Benares oral Sanskrit-to-Persian Upanishadic translation sessions (pandit parsing into spoken Hindavi while a Persian munshi drafts on paper with a reed qalam)
-      - gallnut-and-lampblack ink boiled in small brass pots and blotted with fine river sand
-      - riverfront sandstone house plinths undermined by high Ganga monsoon scour
-    genre_tags: [historical-fiction, mughal, teen, translation-circle]
-    pages:
-      - { number: 1, beat: "Verandah sitting: Nilkanth halts Masood's Persian rendering over a compound holding two opposed senses; downstairs, a mason probes their flood-undermined plinth crack." }
-      - { number: 2, beat: "Revati hears the mason's twenty-eight-rupiya stone estimate and clashes with Nilkanth at midday meal when he refuses to trim disputed marginalia for Ghiyas." }
-      - { number: 3, beat: "Compiler Ghiyas inspects progress, stating plainly that unresolved double-gloss margins get cut from the thirty-rupiya appendix fee before the courier rides." }
-      - { number: 4, beat: "Masood privately shows Vasudha how four trimmed words make the Persian read like silk; Vasudha weighs the widening floor crack below her sleeping mat." }
-      - { number: 5, beat: "While preparing evening reference slips with Nilkanth's chest key, Vasudha copies out the single-sense fair sheet for Masood's transcription bundle, omitting the thorny second branch." }
-      - { number: 6, beat: "Final read-back before Ghiyas: Masood recites the smooth line; Nilkanth freezes, asks Vasudha one quiet question, tears the fair sheet cleanly in half, and dictates the full unresolved contradiction." }
-      - { number: 7, beat: "Ghiyas pays base sitting coins only and cuts the appendix; rough timber props are wedged under the cracked lintel instead of stone." }
-      - { number: 8, beat: "Dusk cleanup: ink-pots washed, cracked plinth unmended, and Nilkanth pocketing the iron chest key himself without anger or forgiveness." }
-
-  - file: 14_carpet_knots_by_call.json
-    id: mughal-carpet-knots-by-call
-    title: Carpet Knots by Call
-    subtitle: Thirty rows buried above a fever slip and half a finger out of square
-    summary: >-
-      Sitting middle stool on a Lahore pile loom, thirteen-year-old talim-caller Shahnaz agrees
-      with three older weavers to hide a feverish knot error rather than rip back three days' flour money.
-    protagonist: Shahnaz
-    supporting_names: [Barkat, Lajwanti, Naseem, Kundan]
-    setting: a high-beamed qalin (pile carpet) loom hall in Lahore weaving Pashmina-and-wool floral medallion rugs to chanted talim script, winter 1625
-    central_object: a gridded paper talim chant-strip and a crescent-curved iron carpet knife (chhura) beating down asymmetrical Persian knots
-    stakes: pulling out thirty packed weft shoots across four weavers' widths costs everyone three unpaid days during winter flour-price highs; fudging warp counts silently up the next forty rows risks pulling the outer border guard-stripe half a finger askew when cut off tension
-    conflict_engine: a buried collective mistake under piece-rate poverty — solidarity in hiding an error turns brittle once the finished rug hits flat flagstones
-    protagonist_role: thirteen-year-old middle-bench knot-tier and sung talim-caller setting the beam's rhythm
-    moral_shape: Shahnaz spots Lajwanti's twelve shifted madder knots, lets the older women persuade her to step-compensate in her calls rather than starve the bench for three days, and takes the sharp demotion when the cut carpet relaxes slightly crooked on the inspection bricks
-    opening_mode: rhythmic work breaking — mid-chant on row hundred-and-forty, Shahnaz's iron comb meets Lajwanti's scrolling vine half a warp-pair too close to her own crimson stem
-    story_shape: nine winter days from discovering the thirty-row offset to cutting the rug down off the rollers
-    climax_mode: cut free from heavy warp tension and slapped flat across courtyard bricks, the left border corner lifts and pulls half a finger inward where the hidden compensation squeezed warp threads — Kundan drops the rug from dais grade to corridor second-class on the spot
-    resolution_mode: all four take a quarter-coin markdown on final cut-off pay; Lajwanti stays silent when Barkat blames unsteady central talim calling and shifts Naseem onto Shahnaz's centre calling-stool
-    ending_register: quiet complicity decaying into unspoken betrayal on the same bench
-    character_arc: from proud relief at protecting a sick neighbour's three-day wage through clever chant adjustments to learning shared secrets evaporate when blame costs money
-    dialogue_friction: Lajwanti begs the bench not to rip out thirty beaten rows when her sick child needs goat-milk coin; Naseem insists compensation only works if nobody breathes a word to Ustad Barkat; Kundan at the courtyard measuring-rod refuses Barkat's excuse that damp winter wool shrank unevenly
-    lasting_cost: >-
-      Final piece-payout is docked one-fourth across the beam; Shahnaz loses her caller's
-      two-dam daily supplement and moves to silent outer-edge selvedge wrapping while Lajwanti
-      sits two cubits away without owning the lower row.
-    ending_signature: >-
-      Naseem chants the opening line of a new border talim from Shahnaz's old centre cushion
-      while Shahnaz binds coarse brown goat-hair cord up the left selvedge warp without answering the call.
-    period_anchors:
-      - Lahore Mughal qalin carpet looms worked by four-to-six weavers side-by-side following melodic coded talim notation called aloud from the centre stool
-      - asymmetrical (Senneh/Persian) wool knots cut with curved chhura blade and slammed tight with heavy iron-toothed panja comb
-      - finished carpets cut off vertical timber rollers and squared flat on courtyard bricks against stretching distortion
-    genre_tags: [historical-fiction, mughal, teen, carpet-weaving]
-    pages:
-      - { number: 1, beat: "Mid-morning chant: Shahnaz discovers Lajwanti's vine stem drifted twelve knots inward two days ago while Lajwanti worked through chill-fever." }
-      - { number: 2, beat: "Noon hush while Barkat is out: ripping back thirty beaten rows means zero piece-advance Friday; Lajwanti and Naseem press Shahnaz to slip single-knot offsets into her calls." }
-      - { number: 3, beat: "Three days of covert compensation: Shahnaz alters her sung counts in her head while reading the paper talim straight whenever Barkat walks behind the stool." }
-      - { number: 4, beat: "Under heavy roller tension the palmette realigns cleanly to the eye; Shahnaz believes their secret stitch-math beat the warp." }
-      - { number: 5, beat: "Shearing and cut-down day: warp threads severed off the upper beam; once tension releases on flat courtyard bricks, the left border guard-band draws inward half a finger." }
-      - { number: 6, beat: "Buyer's measurer Kundan lays his straightedge along the selvedge, downgrades the piece to hallway second-rate, and Barkat demands to know how the centre chant lost warp count." }
-      - { number: 7, beat: "Lajwanti stares into her lap and says nothing; Shahnaz refuses to inform on her after agreeing to the cover-up, loses her calling stool to Naseem, and binds plain goat-hair edge cord." }
-
-  - file: 15_one_horse_at_attock.json
-    id: mughal-one-horse-at-attock
-    title: One Horse at Attock
-    subtitle: Warm water takes the river mud off a splint-lame hock at branding muster
-    summary: >-
-      At the Attock Indus ferry muster yard, fourteen-year-old hoof-parer Zafar washes cold mud
-      off an old trooper's bay mare as yard rule requires — exposing deep lameness that drops the man to foot-pay.
-    protagonist: Zafar
-    supporting_names: [Teja, Ruqayya, Haider, Bansi]
-    setting: the imperial dagh-o-mahalli horse-inspection and branding yard beside the Indus boat-bridge at Attock, spring 1589
-    central_object: a wooden bucket of warm hoof-wash water and a double-mark iron dagh brand glowing in charcoal
-    stakes: trooper Teja (who once carried Zafar's dead uncle off a Kabul pass) packed cold Indus clay onto his Turki mare's fore-cannon splint to numb a nod through thirty paces of cobble trot-out; skipping the warm wash breaks Zafar's single yard rule and sends a breaking mount onto the Peshawar gorge relay
-    conflict_engine: strict dagh muster verification colliding with an aging cavalryman one failed horse-check away from infantry destitution
-    protagonist_role: fourteen-year-old holding-yard hoof-washer and descriptive-roll (chehra) helper
-    moral_shape: Zafar does not report Teja in words — he simply refuses to fake a dry brush-off and washes all four legs with warm kettle-water as ordered; warmth restores feeling, the mare nods three steps onto the stones, and Teja loses mounted pay before noon
-    opening_mode: tactile discovery — Zafar scrapes dried grey Indus silt off a bay mare's inner cannon bone and feels unnatural river-ice chill over a hot bony splint ridge
-    story_shape: one muster day from dawn picket line to dusk across the rocking Indus pontoon boats
-    climax_mode: called next to clerk Haider's cobble lane, Teja holds Zafar's wrist over the warm wash-bucket asking only a dry rag wipe; Zafar pulls free, sponges warm water down both forelegs, and watches the mare drop her head on every right stride across the stones
-    resolution_mode: Haider refuses the dagh renewal stamp without drama, strikes Teja's horse-allowance off the pay-certificate, and Bansi buys Teja's Turki saddle at half-price behind the forge so Teja can clear yard forage dues
-    ending_register: iron saddle-rings clinking onto a pawn peg above the river roar
-    character_arc: from thinking family debt to an old comrade means looking past a small yard rule to realizing a gorge road and a horse's bone do not bend for gratitude
-    dialogue_friction: Teja asks quietly how three months of light garrison riding hurts anyone once the stamp dries; Ruqayya at the yard cook-fire reminds Zafar what happened to the last relay boy whose passed mount went down on the Khyber track; Bansi haggles Teja's silver-inlaid stirrups down coldly once the reject chalk hits the mare's croup
-    lasting_cost: >-
-      Teja drops from mounted trooper stipend to bare foot-guard pay, pawns his saddle and
-      bridle at half-worth to clear ferry grain arrears, and crosses the Attock boat-bridge
-      carrying a cloth bundle without returning Zafar's salaam.
-    ending_signature: >-
-      Bansi hooks Teja's bought-in Turki saddle over the iron peg behind the smithy wall
-      and chalks double what he paid across the bare wooden cantle.
-    period_anchors:
-      - Akbar's dagh-o-mahalli dual horse-branding and descriptive roll (chehra) system preventing lame or borrowed cavalry mounts
-      - the seasonal boat-bridge (pul-i-kishti) chained across the swift Indus narrows beneath Attock Fort
-      - Turki and Iraqi cavalry mounts graded by stride soundness on stone trot-lanes before frontier pay issue
-    genre_tags: [historical-fiction, mughal, teen, frontier-cavalry]
-    pages:
-      - { number: 1, beat: "Dawn muster line above the Indus roar: Zafar recognizes trooper Teja leading an aging bay Turki mare caked high to the knees in wet river clay." }
-      - { number: 2, beat: "Scraping dry crust in the holding stall, Zafar feels packed cold poultice clay masking heat over a deep inner splint on the off-foreleg." }
-      - { number: 3, beat: "Teja admits the mare needs six quiet summer weeks off stone and begs Zafar to dry-brush her legs so cold numbness carries her thirty paces past Haider's desk." }
-      - { number: 4, beat: "At the yard hearth Ruqayya heats wash-kettles and mentions the broken courier boy brought back last week after a unsound relay horse stumbled on the gorge ledge." }
-      - { number: 5, beat: "Haider calls Teja's roll number and orders standard warm wash against dye and poultice fraud; Teja grips Zafar's forearm once over the steaming bucket." }
-      - { number: 6, beat: "Zafar sponges warm water clean down all four legs; feeling returns before the third cobble marker, the mare nods lame, and Haider draws the cancel stroke across mounted allowance." }
-      - { number: 7, beat: "Afternoon settlement: mare sold to a lowland pack-carter, saddle pawned cheap to Bansi, and Teja walking west across the boat-bridge planks without turning at Zafar's salaam." }
-
-  - file: 16_saffron_at_pampur.json
-    id: mughal-saffron-at-pampur
-    title: Saffron at Pampur
-    subtitle: One smoking clay brazier in the frost loft and seven willow sieves carried down
-    summary: >-
-      On Kashmir's Pampur plateau, fourteen-year-old Zooni backs her mother's gamble to dry pure
-      saffron stigmas indoors during hard frost — until green-bark charcoal smoke taints a third of the trays.
-    protagonist: Zooni
-    supporting_names: [Nabi, Posha, Samad, Tashi]
-    setting: high dry karewa saffron terraces at Pampur above the Jhelum in Mughal Kashmir during late-October frost bloom, 1620
-    central_object: stacked woven-willow drying sieves hung above low earthen kangri/charcoal braziers in a shuttered timber loft
-    stakes: Srinagar broker Samad offers safe low coin today for raw damp purple blossoms by basket weight; stripping and indoor-drying pure red mongra threads doubles value if dry birch-charcoal holds clean, and ruins aroma if damp wood smoke touches oil-rich threads
-    conflict_engine: sudden three-night frost forcing a split household decision between safe low-margin wet sale and high-risk indoor curing with scarce clean charcoal
-    protagonist_role: fourteen-year-old dawn crocus picker and night brazier-watcher
-    moral_shape: Uncle Nabi warns their clean charcoal sack is two nights short and urges taking Samad's wet price; Zooni sides fiercely with her mother Posha, stretches the last brazier night with damp-cored willow charcoal bought from Tashi, taints five trays with wood-tar bitterness, and nets less coin than Nabi's safe offer while breaking up the family land-pool
-    opening_mode: freezing action — Zooni snaps purple crocus heads into her willow apron before dawn sun can wilt the red three-forked stigmas in frost-stiff fingers
-    story_shape: five freezing days from peak third-flush picking to Uncle Nabi carrying his seven willow sieves down the loft ladder
-    climax_mode: at Srinagar weigh-in Samad rubs three dried red threads in warm water on his palm, smells faint acrid willow-tar on five loft-corner trays, separates them at kitchen-grade half-price, and pays out six rupiya less than his Tuesday raw-flower bid
-    resolution_mode: back at Pampur, Nabi neither gloats nor shouts — he settles winter salt tax to the dam, dissolves their shared three-bed pooling pact, and carries his half of the drying sieves to his own storehouse
-    ending_register: clean arithmetic and a closed loft trapdoor before winter snow
-    character_arc: from mistaking her uncle's caution for cowardice to tasting how thin the margin is when poor households gamble without reserve fuel
-    dialogue_friction: Nabi refuses to risk January millet credit on uncertain brazier fuel; Posha refuses to keep selling whole blossoms cheap so Srinagar brokers pocket the drying double; Tashi warns honestly at the wood-pile that his last sack came from river-Edge willow kilns and refuses blame afterward
-    lasting_cost: >-
-      Five tainted trays sell at half-rate, leaving net yield six rupiya below the rejected
-      wet-flower bid; Nabi withdraws his three karewa strips and plough-oxen from their joint
-      cultivation pool, leaving Posha and Zooni hiring spring tilling on credit.
-    ending_signature: >-
-      Nabi lifts his seven woven-willow drying frames off the loft pegs, counts them aloud
-      at the top rung so both women hear the split is exact, and pulls the cedar trapdoor down behind his head.
-    period_anchors:
-      - Pampur elevated karewa clay-silt beds in Mughal Kashmir harvested at freezing dawn before sunlight softens purple saffron blossoms
-      - hand-pinching pure red three-pronged stigma tips (mongra/shahi) apart from yellow style (lachha) and drying over gentle smokeless charcoal sieves
-      - Srinagar wholesale factors testing dried saffron by warm-water colour release and rubbed palm aroma
-    genre_tags: [historical-fiction, mughal, teen, saffron-harvest]
-    pages:
-      - { number: 1, beat: "Bitter October dawn on the karewa terrace: heavy third flush fills baskets before hard frost locks the clods; broker Samad rides out offering quick low silver for whole wet flowers." }
-      - { number: 2, beat: "Threshold dispute: Nabi checks the half-empty birch-charcoal sack and votes wet sale; Posha and Zooni outvote him two-to-one to pinch and cure pure mongra indoors." }
-      - { number: 3, beat: "Thirty hours of numb-fingered stigma stripping by oil lamp until forty willow sieves glow crimson in the shuttered timber loft." }
-      - { number: 4, beat: "Night two frost deepens; birch charcoal runs thin at midnight; Zooni buys Tashi's cheaper willow-branch charcoal sack despite his warning of occasional green heartwood knots." }
-      - { number: 5, beat: "Third-watch doze: one unburnt green knot smoulders pale blue smoke under the north sieve rack for half an hour before Zooni wakes coughing and throws it out into snow-frost." }
-      - { number: 6, beat: "At Samad's carpet in Srinagar: warm-water rub catches wood-tar note on twelve tolas from the north rack; Samad splits the lot and pays out six rupiya under Tuesday's safe offer." }
-      - { number: 7, beat: "Quiet evening division at Pampur: coins counted, jointbed pact ended, and Nabi carrying his seven willow sieves down the ladder before winter closes in." }
-
-  - file: 17_rosewater_in_the_alembic.json
-    id: mughal-rosewater-in-the-alembic
-    title: Rosewater in the Alembic
-    subtitle: One uncooled bamboo pipe at fourth watch vents a season's damask oil into night air
-    summary: >-
-      Tending predawn copper stills in Kannauj, exhausted fourteen-year-old Sudha lets cooling-trough
-      water warm past touch — blowing a clay lute seam that vents their second kuppi of rose attar into thin air.
-    protagonist: Sudha
-    supporting_names: [Majeed, Kalawati, Anwar, Deendayal]
-    setting: a brick-furnace deg-and-bhapka perfumery yard in Kannauj distilling dawn-picked damask roses over sandalwood oil for Agra merchants, April 1615
-    central_object: a clay-luted copper still neck (deg), cotton-wrapped bamboo condenser tube (chonga), and long-necked copper receiver (bhapka) submerged in a stone water-trough
-    stakes: dry winds shortened the damask rose flush to nine mornings; filling both contracted leather kuppi flasks requires four faultless night cohobations without losing a breath of volatile steam
-    conflict_engine: biological exhaustion against unforgiving hydro-distillation physics — zero villainy, pure human fatigue at fourth watch
-    protagonist_role: fourteen-year-old multani-clay lute wrapper and cooling-trough water changer
-    moral_shape: Sudha insists she can take the second half of night watch alone so weary Aunt Kalawati sleeps; her head drops for twenty breaths beside the warm brick arch, trough water heats, back-pressure pops a thumb-sized blowhole in the multani clay collar, and escaped rose vapour can never be gathered back out of the dark trees
-    opening_mode: sensory heat and touch — Sudha presses her wet cheek against the submerged copper bhapka shoulder in the dark trough to judge by skin alone whether well-water must be bucketed in
-    story_shape: four sleepless April nights of petal-stills ending at noon before an unmounted furnace arch
-    climax_mode: waking to the sudden sweet, terrifying flood of hot damask fragrance filling the open yard instead of staying trapped inside cold copper, Sudha slaps wet clay onto scalding brass with bare blistered fingers twenty minutes too late
-    resolution_mode: morning decanting yields barely a film on the second sandalwood base; Agra factor Anwar accepts one full kuppi, cancels the second advance, and furnace-owner Majeed unmounts the leased second copper deg before midday
-    ending_register: sweet-smelling yard dirt that pays nothing, one cold black furnace hole
-    character_arc: from proud certainty that willpower alone outlasts sleep to enduring the quiet un-scolded ruin of an irreversible watch lapse
-    dialogue_friction: Kalawati warns at midnight that fourth-watch stillness tricks every young watcher into thinking the fire has dropped; Anwar refuses Kalawati's offer to make up volume next month with jasmine-over-sandalwood; Majeed refuses to leave an unpaid copper deg sitting idle through khus grass season
-    lasting_cost: >-
-      The second kuppi fails oil-weight gravity test and forfeits their advance deposit; Majeed
-      lifts the leased second copper deg out of its brick collar for another distiller, cutting
-      the household down to a single small still for summer khus roots.
-    ending_signature: >-
-      Deendayal chips baked grey multani clay off the empty brick furnace ring into a shard
-      basket while one open hearth gapes black and cold beside the single remaining copper pot.
-    period_anchors:
-      - Kannauj traditional deg-and-bhapka hydro-distillation sealing copper lids with multani mitti clay and wet cotton strips
-      - angled hollow bamboo condenser pipe wrapped in coir/twine leading vapour into a sandalwood-oil-charged receiver resting in hand-bucketed well water
-      - camel-hide kuppi flasks decanted after night settling to skim condensed floral oil
-    genre_tags: [historical-fiction, mughal, teen, perfumery]
-    pages:
-      - { number: 1, beat: "Dawn petal weigh-in: hot dry winds shrink sack deliveries from the rose gardens; Kalawati calculates zero margin for steam loss across the final two night cohobations." }
-      - { number: 2, beat: "Luting the twin copper degs with beaten multani clay and cotton band; Majeed reminds them lease coin on the second big deg falls due when Anwar seals flasks Friday." }
-      - { number: 3, beat: "Third straight broken night: Kalawati stumbles hauling well buckets at second watch; Sudha stubbornly sends her indoors to lie down for two hours." }
-      - { number: 4, beat: "Fourth-watch hush: fire settles low and steady, lulling Sudha on the warm brick lip; cooling trough slowly warms around the submerged bhapka until uncondensed vapour builds pressure." }
-      - { number: 5, beat: "A soft hiss and overpowering wave of hot damask rose wakes the yard — clay collar has blown behind the bamboo pipe joint; Sudha burns two fingers re-luting, knowing the top oil already vented." }
-      - { number: 6, beat: "Settling and glass-drop check before Anwar: Still One yields thick golden sandal-rose attar; Still Two floats pale and thin, missing contract density." }
-      - { number: 7, beat: "Kalawati neither strikes nor consoles her; Anwar seals one kuppi and cancels the second; Majeed's men lever the second copper deg out of its cold brick seat." }
-
-  - file: 18_glass_for_the_shish_mahal.json
-    id: mughal-glass-for-the-shish-mahal
-    title: Glass for the Shish Mahal
-    subtitle: Open wind-slats cloud the tin foil and cost an older sister the purse she chose
-    summary: >-
-      Seeing closed-room mercury-tin fumes shake his sister Nasreen's hands, fourteen-year-old
-      glass-scorer Rafi unlatches high river shutters overnight — ruining the dry silvering contract she fiercely refused to give up.
-    protagonist: Rafi
-    supporting_names: [Girdhari, Nasreen, Khurshid, Puran]
-    setting: a convex mirror-mosaic (aina-kari / shish-kari) glassblowing and tin-amalgam silvering workshop in Agra, pre-monsoon humidity of June 1636
-    central_object: thin blown-glass spheres coated inside with molten tin-and-quicksilver amalgam and a wooden latch-pole on the high river-side clerestory slats
-    stakes: four closed-shutter days finishing two hundred silvered globes earns seventeen-year-old Nasreen double piece-silver she has saved all year for her own independent loom-share; four more days breathing hot quicksilver vapour in a sealed room worsens the fine tremor already spilling water from her brass cup
-    conflict_engine: rescuing an older sibling against her explicit consent — bodily harm versus a young woman's earned economic autonomy
-    protagonist_role: fourteen-year-old hot-iron glass-globe scorer and gypsum-plaster carrier
-    moral_shape: Nasreen knows the tremor is starting and deliberately chooses four hard days for the silver purse; Rafi unlatches the high river vents before dawn rain-wind so dampness blooms grey spots across laid tin sheets, forcing Ustad Girdhari to transfer silvering to Khurshid's open-verandah yard — saving Nasreen's hands and earning her cold, lucid refusal to forgive him
-    opening_mode: domestic tell — Nasreen tries twice to thread a brass nose-ring wire at breakfast, hides her trembling right fingers inside her dupatta when Rafi notices, and walks straight to the closed silvering room
-    story_shape: six muggy June days from Girdhari's rush-rate offer to Friday copper-pile payout on the lime sill
-    climax_mode: morning shutters open onto forty grey-clouded tin sheets ruined by pre-monsoon river damp through the unhooked upper vents; when Girdhari blames careless locking and cancels indoor silvering in their yard, Nasreen sees fresh lime dust on Rafi's latch-pole sleeve and makes him admit it face to face on the roof stairs
-    resolution_mode: Nasreen does not betray Rafi to Girdhari (which would get them both beaten and dismissed), yet refuses every word of his health justification — telling him plainly he stole four days of her own choice and dropped them both back onto copper-paid dry glass scoring
-    ending_register: steadier hands, severed sibling speech, two small piles of plain cutter's coppers
-    character_arc: from righteous certainty that saving someone's body excuses overriding their will to sitting inside the cold silence of a sister whose agency he broke for her own good
-    dialogue_friction: Nasreen fiercely rejects Rafi's plea to step out of the amalgam room, explaining that plain lozenge-scoring coppers never free a girl from eating off a master's floor; old silverer Puran shrugs off his own loose teeth and trembling thumb as normal trade tax; Girdhari refuses Khurshid's offer to split the sub-contract half-and-half once damp hits his inner room
-    lasting_cost: >-
-      The double-rate silvering contract shifts permanently down the street to Khurshid's
-      covered porch; both siblings drop back to low-rate dry lozenge scoring, Nasreen's
-      loom-share savings stall six rupiya short, and she eats evening roti alone on the upper steps all monsoon.
-    ending_signature: >-
-      At Friday dusk Girdhari counts plain glass-scorer's copper dams into two separate little
-      stacks on the limewashed sill, and Nasreen sweeps hers into her dupatta corner without glancing toward Rafi's fingers.
-    period_anchors:
-      - Shah Jahan-era Agra shish-kari / aina-kari mirror-mosaic craft blowing thin glass spheres, coating interiors with tin-mercury (qalai/para) amalgam, and snapping scored globes into curved lozenges set in wet gach gypsum plaster
-      - occupational quicksilver-vapour tremor ('hatter/silverer's shake') and loosened gums in closed premodern amalgam rooms
-      - extreme sensitivity of beaten tin-foil amalgam sheets to June pre-monsoon river humidity
-    genre_tags: [historical-fiction, mughal, teen, mirror-mosaic]
-    pages:
-      - { number: 1, beat: "Breakfast tell: Nasreen's right fingers tremor pouring water; at the workshop Girdhari announces double piece-silver for two hundred globes silvered behind sealed shutters before monsoon damp arrives." }
-      - { number: 2, beat: "Old Puran jokes through loose teeth while pouring amalgam; Rafi confronts Nasreen in the yard alleyway, and she furiously forbids him to mention her hand or block her purse." }
-      - { number: 3, beat: "Two stifling closed-door days: Nasreen reaches ninety globes, her evening handwriting and spoon-grip visibly shaking harder while she counts four silver rupiya closer to her loom share." }
-      - { number: 4, beat: "Rafi asks Girdhari whether the pots can move under the courtyard awning; Girdhari snaps that one river gust dulls beaten tin sheet to lead-grey waste." }
-      - { number: 5, beat: "Muggy third midnight before first rain-squall: Rafi takes the long bamboo latch-pole and hooks open three high river-facing clerestory vents above the locked amalgam store." }
-      - { number: 6, beat: "Dawn inspection: humid wind has spotted the laid tin foil grey; Girdhari curses the faulty upper catch, shifts the remaining globes to Khurshid's open-porch crew, and Nasreen spots white clerestory lime on Rafi's shoulder." }
-      - { number: 7, beat: "Roof-stair confrontation where Nasreen keeps his secret from Girdhari while rejecting his paternalism; Friday dusk payout of small cutter's coppers in two separate piles." }
+- file: 01_not_while_theres_water.json
+  id: mughal-the-cistern-at-fatehpur
+  title: Not While There's Water
+  subtitle: The whole town was leaving. His aunt was doing the washing
+  protagonist: Tariq
+  supporting_names:
+  - Murad
+  - Govind
+  - Aunt Salima
+  - Roshan
+  setting: Fatehpur Sikri, summer 1585, the last days before the court marches
+  teller: third-past
+  voice: "slow, full sentences, very fair to both of two stubborn people"
+  premise: Everyone is packing to follow the court, but Tariq's aunt the dyer says she isn't going anywhere while
+    there's water in her tanks.
+  turn: he creeps under the hill at night and stops her water himself, so that she will have to come, and she stays
+    all the same
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a knotted rag of coppers pushed back over a doorstep with one toe
+  lasting_cost: "four bolts are ruined and she is left in an emptying town, and it was he who stopped her water"
+  tone: a quarrel, tender and hard
+  genre_tags:
+  - family
+  - quarrel
+  history:
+  - 'Akbar left Fatehpur in 1585 and the town lived on afterwards on textiles and indigo: https://doi.org/10.1093/acprof:oso/9780198084037.003.0010'
+  - 'Water was raised in stages by ox-driven Persian wheels, with vaulted chambers beside the wells: https://rezavisblastfromthepast.co.in/2018/04/18/chah-ba-chah-the-technique-of-water-lifting-at-fathpur-sikri/'
+  - The seep that feeds a dyer's tanks is invented.
+  paintings: 1 the wheel; 3 Salima reads out her order; 5 Roshan has mud on his leg because he has been down there
+    too and knows; 6 Tariq seals the seam; 8 the doorstep
+- file: 02_too_much_blue.json
+  id: mughal-lapis-by-weight
+  title: Too Much Blue
+  subtitle: Being the report of the storekeeper Farid upon a most suspicious honesty
+  protagonist: Farid
+  supporting_names:
+  - Zoya
+  - Ustad Bhagwati
+  - Tara
+  - Munshi Nizam
+  setting: the painting workshop at Agra, in the rains, reign of Jahangir
+  teller: letter-or-document
+  voice: "a pompous written report, no contractions, by a man who expects thieves and slowly loses his footing"
+  premise: The storekeeper of the painters' colours checks the blue that costs more than gold and finds that there
+    is more of it than there ought to be.
+  turn: the old colour-man has been saving it for years because he thinks real skies are pale, and everybody has
+    been praising the pale ones
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: an order for "the old blue, as before", addressed to a girl who does not know how he made it
+  lasting_cost: he is put out for it, and he took the recipe with him
+  tone: dry comedy that turns rueful
+  genre_tags:
+  - comedy
+  - mystery
+  history:
+  - 'Lapis came from Badakhshan and was costly; ultramarine is washed out in grades: https://www.vam.ac.uk/articles/how-to-make-paint-pigments-from-stones'
+  - 'Workshops employed people only to prepare colours and burnish paper: https://archive.org/stream/dli.ministry.25950/ignca-798-rb_djvu.txt'
+  - The wax-dough method is attested for Persia and Europe; for Agra it rests on the paintings.
+  paintings: 1 Zoya kneads, Bhagwati fills a shell with pale paste; 3 Farid comes at dawn with the ball of wax;
+    5 the spilt gum and the hand on the weight-box; 7 Bhagwati walks out
+- file: 03_something_in_the_ice.json
+  id: mughal-ice-from-sirmur
+  title: Something in the Ice
+  subtitle: The more it melted, the better you could see it
+  protagonist: Arman
+  supporting_names:
+  - Jalal
+  - Harpal
+  - Latif
+  setting: an ice boat coming down the Yamuna to Agra in May, reign of Shah Jahan
+  teller: first-adult
+  voice: "spare and practical, a boatman who tells you the work and lets the grief stand by itself"
+  premise: "Three men have a boatload of snow to get to Agra before it melts, and there is something dark inside one of the blocks."
+  turn: the clumsy new hand is no boatman; he cut that snow himself last winter, and he knows what his son pushed
+    into it
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a clerk shutting his book on a weight of nothing and blowing out the lamp
+  lasting_cost: they let the whole cargo and a season's pay run into the river for a toy with three legs
+  tone: a mystery that becomes sad
+  genre_tags:
+  - mystery
+  - river
+  history:
+  - 'Porters carried snow and ice from Sirmur to the Yamuna, then rafts, then boats to the capital: https://archive.org/stream/badshahnamaabdulhamidlahori/BADSHAHNAMA-ABDULHAMID%20LAHORI_djvu.txt'
+  - 'Ice came by land and water and sold at 2-3 sers a rupee: https://famineanddearth.exeter.ac.uk/displayhtml.html?id=fp_00128_en_ainiakbari_vol01'
+  - That account is of the 1650s and of Delhi; carrying it on to Agra is an extension.
+  paintings: 1 stuck behind the wheat boat; 3 the boat leans and Harpal is blamed; 5 they open the hold; 7 Harpal
+    walks off with a bundle, the blanket is wrung out
+- file: 04_the_same_note.json
+  id: mughal-the-string-on-the-rabab
+  title: The Same Note, All Day
+  subtitle: Nobody ever asked the girl who played it
+  protagonist: Rehana
+  supporting_names:
+  - Sohrab
+  - Qasim
+  - Uncle Damodar
+  - Aunt Bilqis
+  setting: a musicians' house at Agra, 1592
+  teller: first-child
+  voice: "deadpan; a girl who hears the pitch of everything, slammed pots included"
+  premise: Rehana plays one note behind two brilliant cousins, and when the family splits the courtyard down the
+    middle with a chalk line, both halves want her.
+  turn: when the string breaks in front of the great lord the only thing left going is her one note, and that is
+    what he praises
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a tanpura set down square on a chalk line
+  lasting_cost: the line stays, and her favourite cousin has not forgiven her for being heard
+  tone: a family farce with a bruise in it
+  genre_tags:
+  - music
+  - family
+  history:
+  - 'Gut-strung rabab, and tambur as a drone, at Akbar''s court: https://www.academia.edu/181183731/The_Tanpura_in_Transition_Evidence_from_Medieval_Texts_and_Intercultural_Painting_Traditions'
+  - Women's part in such a household ensemble is taken from the paintings.
+  paintings: 1 practice; 3 Bilqis has thrown down her pestle; 6 Damodar takes the broken rabab from Sohrab; 7 the
+    chalk line
+- file: 05_he_died_owing.json
+  id: mughal-four-kos-to-sarai-nurmahal
+  title: He Died Owing
+  subtitle: Twenty days of fodder, and such beautiful last words
+  protagonist: Malti
+  supporting_names:
+  - Kausar
+  - Baldev
+  - Janki
+  - Irfan
+  setting: an inn on the Lahore road near Nurmahal, October 1622
+  teller: third-past
+  voice: "long rolling sentences at first, like a story told at an inn, and then short ones"
+  premise: A charming Kabul trader dies at the inn owing twelve days' fodder, Malti weeps for him and sells his
+    mule, and then his brother comes for the goods.
+  turn: at a cold camp fire she finds out that he dies at every inn on the road, and that this time it has cost
+    him his best mule
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: 'a bundle of bread held out: "It''s for your brother. He''ll be hungry."'
+  lasting_cost: she held his hand all night while he died, and he let her
+  tone: comedy of a con, with real hurt
+  genre_tags:
+  - trickster
+  - road
+  history:
+  - 'Jahangir ordered that a dead man''s goods be left to his heirs and nobody interfere: https://www.gutenberg.org/files/53674/53674-h/53674-h.htm'
+  - 'Inns had a gate-keeper who shut the gate at sunset, and women who served travellers: https://sarmaya.in/reads/mughal-sarais-where-caravans-cultures-mingled/'
+  - The trick is invented.
+  paintings: 1 the two tallies are matched; 3 the mule is sold to Janki; 5 Irfan kneels with cap, bell and tally;
+    7 the cold ashes; 8 the gate at dawn
+- file: 06_on_the_back.json
+  id: mughal-cornelian-for-the-border
+  title: On the Back of a Petal
+  subtitle: He had signed the best ones. Nobody was ever going to know
+  protagonist: Danish
+  supporting_names:
+  - Ghulam
+  - Ustad Mohan
+  - Pratap
+  setting: a stone-inlay shed by the river at Agra, 1641, cutting flowers for the great tomb
+  teller: third-past
+  voice: "clipped and ironic, very close to a boy who thinks the world of himself"
+  premise: No cutter may sign the flowers on the great tomb, so Danish scratches his name on the backs, where only
+    the marble will ever see it.
+  turn: he cannot read, and the boy he sneered at has taught him to write the wrong name
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: the only word he can write, in the grit beside the mortar
+  lasting_cost: the best petals he will ever cut belong to somebody else for good, and so does his seat
+  tone: comic comeuppance
+  genre_tags:
+  - craft
+  - humor
+  history:
+  - 'The names of the inlay workers are not known, while the calligrapher Amanat Khan did sign: https://ranasafvi.com/for-the-queens-paradise-taj-mahals-exquisite-floral-inlay-work/
+    and https://tajmahal.gov.in/calligraphy.aspx'
+  - 'Dozens of pieces go to one flower: https://gia.edu/gems-gemology/fall-2019-era-of-the-taj-mahal-and-mughals'
+  - Names on the backs are invented.
+  paintings: 1 Danish at the brazier; 4 the split poppies; 6 a petal snaps along the letters; 7 Pratap at the wheel
+    and Danish at the mortar
+- file: 07_past_the_brick_kilns.json
+  id: mughal-the-zero-mark-on-the-ring
+  title: Past the Brick Kilns
+  subtitle: He knew where a hundred and twenty cities were. He had been to one
+  protagonist: Nabeel
+  supporting_names:
+  - Suraj
+  - Trilochan
+  - Uncle Yaqub
+  setting: an astrolabe maker's shop at Lahore, December 1645
+  teller: third-past
+  voice: "eager and running ahead of itself, all exclamations and questions, until it goes flat"
+  premise: Nabeel engraves the places of cities he will never see, until he thinks of a way to make somebody send
+    him to one.
+  turn: he keeps back the one small pin that holds the astrolabe together, so that he will be sent after it, and
+    they send a man who hates travelling
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a man who has never wanted to go anywhere tying up his tools, and saying whose work the boy
+    will be doing
+  lasting_cost: he has sent the wrong person six months down the road in winter, and has that man's work to do as
+    well as his own
+  tone: comic longing
+  genre_tags:
+  - journey
+  - mischief
+  history:
+  - 'Lahore astrolabes carry lists of cities; one of 1637-8 has 120, with Burhanpur at 20;30 and Lahore at 31;50:
+    https://srsarma.in/pdf/articles/2014_Abbasi_Sarma_An_Astrolabe_by_Muhammad_Muqim.pdf'
+  - 'A pin through the middle, held by a wedge called the horse, keeps the parts together: https://srsarma.in/catalogue/docs/A_Descriptive_Catalogue_of_Indian_Astronomical_%20Instruments_Abridged_Version.pdf'
+  paintings: 1 the letter says Burhanpur; 5 caught at dawn still cleaning the plate; 6 Nabeel loses his nerve and
+    tries to stop the bag; 7 the pin on the anvil, and Trilochan packing
+- file: 08_until_the_melons_were_ripe.json
+  id: mughal-two-bighas-of-melon
+  title: Until the Melons Were Ripe
+  subtitle: They only had to hate each other until June
+  protagonist: Champa
+  supporting_names:
+  - Kamla
+  - Gopal
+  - Rashida
+  - Patwari Usman
+  setting: a sandbank in the Yamuna below Delhi, spring 1601
+  teller: third-past
+  voice: "instructions for cheating the tax man, going quieter page by page"
+  premise: The village measurer will not write down land that is being fought over, so two best friends agree to
+    have a feud until the melons are ripe.
+  turn: one of the insults turns out to be true, and after that it is hard to say which of them are pretending
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: two girls fetching water ten steps apart, and nobody at all on the bank to see them
+  lasting_cost: the melons are saved and the friendship may not be
+  tone: a game that goes wrong
+  genre_tags:
+  - friendship
+  - river
+  history:
+  - 'Melons are sown in manured trenches in the river sand with reed screens and picked before the rains: https://epubs.icar.org.in/index.php/IndHort/article/view/135858'
+  - That this measurer leaves quarrelled land for later is his own laziness, and is not presented as a law.
+  paintings: 1 the first fight, badly acted; 5 Champa scoops a channel by night to give them something to fight
+    about; 6 Kamla stands in it before the measurer; 7 the two water pots
+- file: 09_as_far_as_asirgarh.json
+  id: mughal-lead-in-the-zari
+  title: As Far as Asirgarh
+  subtitle: One bar of silver, one thread, and my brother's mouth
+  protagonist: Firoz
+  supporting_names:
+  - Mansur
+  - Vasant
+  - Dhanji
+  setting: a gold-wire drawer's yard at Burhanpur, 1634
+  teller: first-adult
+  voice: "breathless run-on sentences; a man still astonished by his brother"
+  premise: His brother bets a moneylender that they can draw one bar of silver into a single thread long enough
+    to reach the fort on the hill, thirteen miles off.
+  turn: they are nearly there when Firoz cuts it, because his brother's hands are finished and his brother will
+    not stop
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: "the draw-bench going off down the hill with its wheel turning, and a voice from the yard offering Dhanji another bet"
+  lasting_cost: the bench he lost was his own, and his brother has never once asked him why
+  tone: tall tale and brotherly disaster
+  genre_tags:
+  - contest
+  - brothers
+  history:
+  - 'A bar of 40-60 tolas is gilded and drawn; one tola makes 600-1,200 yards: https://dsal.uchicago.edu/books/DSAL0001_1910/'
+  - 'The same work described at Burhanpur: https://www.e-rara.ch/zut/content/pagetext/6728268'
+  - 40 tolas at 600 yards is about 21.9 km; Asirgarh is about 20 km away.
+  paintings: 1 the gilded bar; 2 Vasant tests a ribbon; 5 the quarrel over two coils; 6 the cut thread and the chisel;
+    8 the bench goes
+- file: 10_the_elephant_remembered.json
+  id: mughal-what-the-mahout-forgot
+  title: The Elephant Remembered
+  subtitle: One of them knew all the words
+  protagonist: Birju
+  supporting_names:
+  - Sikandar
+  - Ratan
+  - Darogha Dilshad
+  setting: the elephant lines at Agra, December 1618
+  teller: third-present
+  voice: "hushed and plain, present tense, walking pace, watching hands and feet"
+  premise: The old driver has begun to forget the words of command, and the elephant has begun to cover up for him.
+  turn: when he shouts the wrong word on the crowded ramp the elephant disobeys and saves a boy, and is going to
+    be condemned for disobeying
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: an old man stitching a strap to fit an elephant whose name he has to ask
+  lasting_cost: he saved the elephant by telling the truth, and lost him by it
+  tone: tender and frightening
+  genre_tags:
+  - elephant
+  - old-age
+  history:
+  - 'Drivers, helpers, inspections and fines for elephants: https://persian.packhum.org/text/000702051/all'
+  - That a disobedient elephant would be sent away is this officer's decision in the story.
+  paintings: 1 Birju heaves Sikandar up in the fog; 4 the whistle, and the dogs; 5 the ramp; 7 the harness shed
+- file: 11_how_should_i_know.json
+  id: mughal-mango-grafts-at-darbhanga
+  title: How Should I Know?
+  subtitle: The best mango in Tirhut needed a name by morning
+  protagonist: Nargis
+  supporting_names:
+  - Kulsum
+  - Ustad Tulsi
+  - Imran
+  - Munshi Fazal
+  setting: a mango orchard in Tirhut, April 1597, when trees were wanted for the emperor's great orchard
+  teller: third-past
+  voice: "a mock chronicle, long and ironic, with everybody talking at once"
+  premise: The emperor's clerk wants the best mango in the district and has to write down its name, and the whole
+    village has a name to suggest.
+  turn: "Nargis wants it called after her dead father, and the night before the clerk comes her mother tells her how her father got it"
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: nineteen little trees going down the road, every one of them labelled "How Should I Know"
+  lasting_cost: she cannot say his name, because the man he took it from is standing there
+  tone: farce with a catch in the throat
+  genre_tags:
+  - humor
+  - village
+  history:
+  - 'Akbar is said to have had an orchard of a hundred thousand mango trees near Darbhanga; this is tradition: https://www.aramcoworld.com/articles/2022/mango-the-emperors-new-fruit'
+  - 'Mangoes have been named after odd accidents: https://www.tbsnews.net/node/105982'
+  - Seedlings in pots are bound to a branch until the two grow together.
+  paintings: 1 after the hail; 2 Nargis asks old Tulsi; 5 the knife and what it was used for; 7 the cart leaves
+    and Imran stakes his ditch
+- file: 12_it_was_the_river.json
+  id: mughal-saltpetre-after-rain
+  title: It Was the River
+  subtitle: I only said it once
+  protagonist: Madhav
+  supporting_names:
+  - Sugandha
+  - Bashir
+  - Uncle Harish
+  - Wajid
+  setting: a saltpetre yard beside the Ganga at Patna, October 1631
+  teller: first-child
+  voice: "a confession in fragments that keeps stopping to correct itself"
+  premise: In a storm Madhav digs a ditch that floods the weaver next door, and when he's asked who did it he blames
+    the river.
+  turn: the whole lane believes him, and packs up and moves out before the river can come again
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: "a queue of neighbours, and an old man starting to take down the wall as well as the roof"
+  lasting_cost: there is no roof on the shed, winter is coming, and he has to look at it
+  tone: a mistake that grows
+  genre_tags:
+  - humor
+  - neighbours
+  history:
+  - 'Saltpetre was made from earth after the rains and boiled down in pans: https://archive.org/stream/in.ernet.dli.2015.107881/2015.107881.Studies-In-Economic-Life-In-Mughal-India_djvu.txt'
+  - 'Good saltpetre flames when it is thrown on hot coals: same source.'
+  - Patna had saltpetre by 1632 but it was thought poor; imperial buying there is not claimed.
+  paintings: 1 the storm and the ditch; 3 the spoilt salt; 6 the good salt flames, and Harish is praying; 7 paying
+    Wajid by weight with the roof
+- file: 13_between_two_old_men.json
+  id: mughal-the-translated-sloka
+  title: Between Two Old Men
+  subtitle: Each of them trusted her with the pens
+  protagonist: Vasudha
+  supporting_names:
+  - Pandit Nilkanth
+  - Munshi Masood
+  - Revati
+  - Compiler Ghiyas
+  setting: a house over the river at Benares, October 1656, while the Upanishads are being put into Persian
+  teller: third-past
+  voice: "grave and exact, no contractions, quietly angry"
+  premise: One old man knows only Sanskrit and the other only Persian, and the girl who fills their ink-pots has
+    picked up both.
+  turn: she mends their page by night, and in the morning everybody admires it and nobody can say who wrote it
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a key going into a shawl, and a girl with clean ink-pots who already has the book by heart
+  lasting_cost: her page is torn in two, the chest is locked against her, and the floor is still sinking
+  tone: quiet and fierce
+  genre_tags:
+  - learning
+  - secret
+  history:
+  - 'Dara Shikoh had fifty Upanishads put into Persian with scholars from Benares, finished in 1657: https://brill.com/downloadpdf/view/journals/jrat/10/1/article-p56_3.pdf'
+  - 'Such work went through spoken explanation: http://www.columbia.edu/itc/mealac/pollock/sks/papers/Ganeri(migratingtexts).pdf'
+  - Work done in a Benares house, and this family, are invented. The text is treated with respect.
+  paintings: 1 the two men stuck on a word; 2 the hole under the house; 5 Vasudha writes by lamplight; 6 the page
+    is torn; 8 the key
+- file: 14_two_red_one_blue.json
+  id: mughal-carpet-knots-by-call
+  title: Two Red, One Blue
+  subtitle: We tie whatever we are told
+  protagonist: Shahnaz
+  supporting_names:
+  - Lajwanti
+  - Naseem
+  - Ustad Barkat
+  - Munshi Kundan
+  setting: a carpet shed at Lahore, winter 1625
+  teller: plural
+  voice: "the women on the bench speaking together, nosy, and disagreeing about what they noticed"
+  premise: Shahnaz sings out the pattern for the weavers, and Naseem gets her to sing a few extra words for the
+    young man on the other side of the wall.
+  turn: the measurer checks the carpet by singing it back off the knots, and from over the wall a young man answers
+    him
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: an apology tied into the border of a carpet, one red, one red, one blue
+  lasting_cost: Shahnaz took the blame, and has lost the middle seat and is laughed at for a sweetheart she never
+    had
+  tone: a love story seen from the side
+  genre_tags:
+  - love
+  - craft
+  history:
+  - 'Lahore made fine carpets, and patterns of this kind were surely woven from written knot-by-knot instructions:
+    https://archive.org/stream/FlowersUnderfootIndianCarpetsOfTheMughalEra_12/Flowers_Underfoot_Indian_Carpets_of_the_Mughal_Era_djvu.txt'
+  - 'Calling the knots aloud to a tune is well recorded, but later: https://ajammc.com/2020/11/30/rugs-soundscapes-rural-kashan/'
+  paintings: 1 they find the extra knots; 5 Kundan sings off the back; 6 Shahnaz speaks up alone; 7 Naseem calls
+    from the cushion
+- file: 15_there_are_two_of_her.json
+  id: mughal-one-horse-at-attock
+  title: There Are Two of Her
+  subtitle: A man with two horses is paid more than a man with one
+  protagonist: the mare
+  supporting_names:
+  - Zafar
+  - Teja
+  - Ruqayya
+  - Munshi Haider
+  setting: the horse muster at Attock fort, spring 1589
+  teller: object-or-animal
+  voice: "a dignified, footsore mare who uses no contractions and judges everybody by smell"
+  premise: An old trooper has one horse and draws pay for two, so on inspection day he brings the same mare round
+    twice, once muddy and once washed.
+  turn: 'the clerk sees through it at once and agrees with him: there are two of her, so she can carry two loads'
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: "one mare on the boat bridge with two horses' baggage, letting her master go in front on foot"
+  lasting_cost: she has two brands on her and the war in front of her
+  tone: farce told by the horse
+  genre_tags:
+  - animal
+  - humor
+  history:
+  - 'A two-horse trooper drew 800 dams a month and a one-horse trooper 600: https://archive.org/stream/in.ernet.dli.2015.77297/2015.77297.The-Mansabdari-System-And-The-Mughal-Army_djvu.txt'
+  - 'Horses were described and branded on the right thigh, at one time with numbers, and men did hire horses to
+    pass: https://archive.org/stream/in.ernet.dli.2015.529980/2015.529980.ain-i-akbari_djvu.txt'
+  - 'A bridge of boats at Attock, taken up in summer: https://en.wikisource.org/wiki/Encyclop%C3%A6dia_Britannica,_Ninth_Edition/Attock'
+  paintings: 1 the mare arrives in mud; 4 hot water and gossip; 6 washed, and Haider holds up two fingers; 7 over
+    the bridge
+- file: 16_enough_to_laugh.json
+  id: mughal-saffron-at-pampur
+  title: Enough to Laugh
+  subtitle: Uncle Nabi said it was the flowers
+  protagonist: Zooni
+  supporting_names:
+  - Posha
+  - Uncle Nabi
+  - Samad
+  setting: the saffron fields at Pampur in Kashmir, late in the reign of Jahangir
+  teller: third-past
+  voice: "grave and cold, in full plain sentences, with one person in it who laughs"
+  premise: A merchant wants a quarter of a seer of saffron, all at once, and does not mind when they spoil it with
+    smoke.
+  turn: it is to be fed to a condemned man, because a book says that so much saffron will make anyone laugh to death
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: "a small boy with saffron on his tongue, waiting for it to start"
+  lasting_cost: Uncle Nabi used to laugh all through the picking, and now he does not
+  tone: a chill that comes slowly
+  genre_tags:
+  - dark
+  - family
+  history:
+  - 'Jahangir''s memoirs, in the later continuation: a convicted man was given a quarter seer (40 misqals) and next
+    day double, and did not smile: https://dn790006.ca.archive.org/0/items/jahangirnamamemo00jaha/jahangirnamamemo00jaha_djvu.txt'
+  - 'Saffron grew only at Pampur, and sold at about Rs 10 a seer: https://www.gutenberg.org/cache/epub/53716/pg53716-images.html'
+  - Who picked and sold that saffron is invented.
+  paintings: 1 the merchant in the field; 5 the smoking branch; 6 the wet yellow palm; 7 Nabi brings down the sieves
+- file: 17_what_does_it_smell_of.json
+  id: mughal-rosewater-in-the-alembic
+  title: What Does It Smell Of?
+  subtitle: I was the only one in Kannauj who had to ask
+  protagonist: Sudha
+  supporting_names:
+  - Deendayal
+  - Aunt Kalawati
+  - Munshi Anwar
+  setting: a scent-maker's yard at Kannauj, April 1615
+  teller: first-child
+  voice: "blunt short statements; everything described by touch and by other people's faces"
+  premise: Sudha works in a perfume yard and has never been able to smell anything, and has never told anybody.
+  turn: the still leaks in the night and the whole street wakes up before she does; and what is left in the jar
+    smells of something nobody has ever sold
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: her aunt with a drop on her wrist, trying to say what rain smells of, and getting cross
+  lasting_cost: the roses and the big still are gone, and everybody knows now
+  tone: warm, funny, found out
+  genre_tags:
+  - secret
+  - family
+  history:
+  - 'Rose oil was a new discovery of Jahangir''s reign: https://www.gutenberg.org/files/53674/53674-h/53674-h.htm'
+  - 'The still-man judges by the feel of the receiver under water: http://www.sahapedia.org/technologies-of-perfumery-india-overview-and-the-case-of-kannauj'
+  - 'Baked clay is distilled at Kannauj for the smell of rain; its age is not known, so nobody here is said to have
+    invented it: https://thebetterindia.com/59606/scent-rain-mitti-attar-kannauj/'
+  paintings: 1 her hand on the receiver; 5 the leak, and Aunt with her face up; 6 the pale jar; 7 Deendayal chips
+    off the baked clay to put it in the pot
+- file: 18_four_days_with_the_door_shut.json
+  id: mughal-glass-for-the-shish-mahal
+  title: Four Days with the Door Shut
+  subtitle: Her brother thought she needed rescuing
+  protagonist: Rafi
+  supporting_names:
+  - Nasreen
+  - Ustad Girdhari
+  - Puran
+  setting: a mirror workshop at Agra, June, while the Shish Mahal is being made
+  teller: third-present
+  voice: "quick present-tense fragments, a small brother talking himself into it"
+  premise: His sister has volunteered to be locked in the silvering room for four days, and Rafi, who can hear her
+    singing in there, decides that something is very wrong.
+  turn: nothing was wrong; there are nine of them at home in one room, and it was the first time in her life that
+    she had been alone
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a boy in the rain keeping twenty steps behind
+  lasting_cost: the work is spoiled and gone to another shop, and she is back in the one room with the nine of them
+  tone: funny, then sorry
+  genre_tags:
+  - siblings
+  - humor
+  history:
+  - 'The Shish Mahal at Agra has mirror mosaic and was built in the 1630s: https://frontline.thehindu.com/arts-and-culture/heritage/mughal-bastion/article26099622.ece'
+  - 'Mirror pieces came from thin blown globes silvered inside: https://anjalisrinivasan.com/wp-content/uploads/2024/06/03_e.pdf'
+  - Tin and quicksilver on a table, as painted, is known from Venice and only possible for Agra, so the telling
+    stays vague about it.
+  paintings: 1 Nasreen steps forward; 5 Rafi hooks open the shutter; 6 the spoilt sheets and the whitewash on his
+    shoulder; 7 pay, and the rain
+- file: 19_one_block_cracked.json
+  id: 2b8f5260-d3f1-4ee4-88e0-516f8268e6e9
+  title: One Block, Cracked
+  subtitle: I could draw anything. That was the trouble
+  protagonist: Kavi
+  supporting_names:
+  - Hameed
+  setting: the marble quarries at Makrana, in the 1630s, when all the good stone went to Agra
+  teller: first-adult
+  voice: "an old draughtsman holding forth to guests, who lowers his voice when he gets to Hameed"
+  premise: A quarry boy who draws so well that men hit his scorpions with sticks is caught by the overseer everybody
+    fears.
+  turn: the overseer does not beat him; he asks him, very low, whether he can draw a crack
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: 'an inspector writing it down: one block, cracked; one boy'
+  lasting_cost: Hameed got his stone for the grave, and Kavi never lived at home again
+  tone: tall tale with a grave in it
+  genre_tags:
+  - art
+  - adventure
+  history:
+  - 'Shah Jahan''s orders of 1632 and 1637 called for Makrana marble, carts and stone-cutters: https://bgm.revistas.csic.es/index.php/bgm/article/download/773/750/4051'
+  - No order forbidding a private grave-stone is known; in the story it is the inspector who takes every sound block.
+  paintings: 1 Kavi sees two men put a block away; 4 the hand on the shoulder and the staff on the drawn scorpion;
+    7 the mallet, the crack, and soot on his hands
+- file: 20_shut_the_door.json
+  id: 443c5ef7-d409-4a3e-ac01-5be24aaf0f1f
+  title: Shut the Door, It's Freezing
+  subtitle: From the day-book of Karim, who only wanted to be paid
+  protagonist: Sadiq
+  supporting_names:
+  - Keshav
+  - Amina
+  - Karim
+  - Munshi Hamid
+  setting: a copy-shop at Lahore, winter 1653
+  teller: letter-or-document
+  voice: "a shopkeeper's day-book, telegraphic, with sums and temper"
+  premise: Keshav reads a holy man's talk aloud while Sadiq, half asleep, writes down every word he hears, including
+    the ones about the door.
+  turn: the gentleman who ordered it thinks that "shut the door, it's freezing" is the deepest thing in the book
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a stranger at the shop asking for a copy of the bit about the door
+  lasting_cost: the gold leaf is wasted and the fee is lost, and nobody will ever get the sentence out again
+  tone: farce
+  genre_tags:
+  - humor
+  - books
+  history:
+  - 'Baba Lal''s talks with Dara Shikoh at Lahore in 1653, held in Hindi and written up in Persian: https://www.iranicaonline.org/articles/dara-sokoh/'
+  - 'The surviving copies differ from one another a good deal: https://doi.org/10.82308/22408'
+  - The holy man in the story is left unnamed and the sentence is invented; the joke is on the copyists and the
+    customer.
+  paintings: 1 morning in the shop; 4 Hamid reads the page at Shalimar and Keshav explains; 8 the two boys share
+    a practice line on the back of it

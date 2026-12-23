@@ -1,0 +1,84 @@
+{
+  "id": "0c21a849-98de-4c76-ba07-bdf0efab49f8",
+  "empire_id": "maratha-empire",
+  "title": "Men Are Asking for You",
+  "subtitle": "She tipped it out on purpose",
+  "summary": "There are soldiers coming up the lane, stopping at every door, following drops of blood. The man they want is behind Noor's wet cloth. All she has is one bowl of very expensive red paint.",
+  "genre_tags": [
+    "adventure",
+    "justice",
+    "art"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "painter's daughter",
+    "main_setting": "a cloth-painter's lane in Shahjahanabad (Delhi), first days of January 1772",
+    "central_object": "a bowl of red pigment",
+    "conflict_engine": "a hunted man hidden in a workshop",
+    "climax_mode": "he gives himself up",
+    "resolution_mode": "the hunters say what they wanted",
+    "ending_register": "tense and bitter",
+    "story_shape": "chase in one street"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "Noor sees the blood before she sees the man.\n\nIt's the wrong red, that's why. She's a painter's daughter, and she's been grinding red since before it was light, down on the floor with the big stone, rolling and rolling, with her sleeves pushed up. She's got it to the wrists. There's a basin of water beside the stone, to wet it with, and whenever she stops for a rest she can see her own face in there looking back at her, with a smear on its chin. \"Finer,\" her father says, from his table, without turning round. He can hear it. So she rolls it again. It's got to be as smooth as cream. It's the best red in the lane. It comes from the south, wrapped in three cloths, and he sold his winter coat for it.\n\n\"Now it's done,\" says Farid at last. \"Now run.\"\n\nSo she runs. She's sixteen, and she's late. She's got the pattern for the border rolled up under her arm, and she's running it across to the printer, because there are only two days left. The Emperor's coming home. He's been gone from Delhi for thirteen years, with one army or another in the way, and on the sixth of January he's going to ride in at the gate. There have been so many soldiers in this city since Noor was born that people don't ask any more whose they are. They only ask which way they're going. This time it's Mahadji Shinde's Marathas who are bringing him, and the whole street's got to have something hung out of its windows.\n\nSo when she sees three drops of blood on the step of the spice shop, round and bright and not a bit like paint, they aren't her business. She steps over them.",
+      "word_count": 301
+    },
+    {
+      "number": 2,
+      "content": "And then a man falls out of the wall. That's how it looks. There's a big flowered curtain hanging by the spice-seller's door, and he's been holding himself up by it, and he slides down it, quite slowly, until he's sitting on the ground among the sacks. He's got a stick. He's got a rag round his shin, and it's soaked. His eyes are open, but they aren't looking at anything.\n\n\"Not here!\" says the spice-seller. \"Oh, no. No, no. You can't do that here!\"\n\nThe man's lips move. Noor bends down.\n\n\"Are they coming?\" he says.\n\nShe looks back down the lane. At the far end, over the heads and the baskets, there are three men with swords on. They're stopping at each door. One of them's looking at the ground.\n\n\"Who are they?\" says Noor.\n\n\"Shinde's,\" says the man. \"They've been asking for me. They asked at the ferry, and then they were asking at the well.\" He's trying to get up. The stick slips. \"Three days. I've not done anything. I never touched it, it was the rope that went—\"\n\n\"What's your name?\"\n\n\"Girdhari.\"\n\n\"What did you do?\"\n\n\"I carried,\" says Girdhari.\n\nYou can tell that from his neck. He's a porter, he's got the lump there that they all have. She ought to go. She's sixteen, and she's in a hurry, and anybody in the lane could tell her what happens to people who get mixed up with soldiers. Her uncle was mixed up with some, the year she was five. They were Afghans, that time. All he'd done was tell them the way.\n\nWhen men with swords go from door to door asking for you by name, there isn't any good reason for it. She's never in her life heard of a good one.\n\nShe puts her arm under his. He weighs almost nothing, for somebody who carries. Her hands leave red all over his shirt.\n\n\"I didn't see you,\" says the spice-seller. He's got his eyes shut tight, and he's pushing the curtain back over his doorway with both hands. \"Go on. Quick! I'm not looking. I never saw a thing.\"\n\nIt's forty steps to her father's door. He does the whole forty on one leg and a stick, and he doesn't make a sound, but she can hear him breathe. She's dropped the pattern somewhere. She thinks about it, and goes on.\n\nIt isn't until they're at the door that she looks back at where they've walked. And there it is, all the way up the lane, right to the step. There's a spot, and a spot, and a spot.",
+      "word_count": 437
+    },
+    {
+      "number": 3,
+      "content": "\"No,\" says her father.\n\n\"Just until they've gone.\"\n\n\"No, Noor.\" Farid's a thin, exact man, who can draw a line as long as his arm without lifting the brush. He's holding a brush now. He hasn't put it down. Behind him the long cloth's hanging from wall to wall on its cords, forty hands of it, nearly done, with red flowers and black stems and a border that's still blank. \"Do you know what they'd do to this place? Do you know what we *owe* on this?\"\n\n\"He's hurt!\"\n\n\"I can see that he's hurt! He's hurt on my floor!\"\n\nThe man called Girdhari's holding on to the doorpost. \"I'll go,\" he says. \"The young lady was very good. Have you got a back way?\"\n\nThey haven't. There's a wall.\n\nThen there's a voice outside, further down. It's not shouting. It's a polite sort of voice, and rather hoarse. \"A man with a stick,\" it's saying. \"Has anybody seen a man with a bad leg? He's called Girdhari.\" There's a mumble, and it says, \"No? There's blood here on your step, brother.\" And after that the spice-seller, very shrill: \"Chickens! I've been killing chickens!\"\n\nFarid looks at the man. He looks at the man's foot, and it's shaking so that the heel knocks on the floor. Noor watches her father's face. She can see him doing the sum. She's seen him do it all her life, with rice and with rent, and it's always come out no.\n\nHe puts down the brush.\n\n\"Behind the cloth,\" he says. \"Right at the back. Stand on the bench, so they won't see your feet.\"\n\nAnd he goes himself to hold up the wet edge, so that it won't be smudged.",
+      "word_count": 287
+    },
+    {
+      "number": 4,
+      "content": "So that's the man. But it isn't the blood.\n\nNoor's got a rag, and she's down on her knees. She's done the floor. But outside the door there's the step. It's white stone. There's one long smear, and a splash, and half the print of a bare foot. She's scrubbing at it. It goes pink, and it spreads.\n\nShe can hear their boots.\n\n\"It leads up here,\" says somebody.\n\nShe's going to cry, and there isn't time. She looks round for water, and there's only the basin. Water's no good. Water'll make it look exactly like what it is, a girl washing blood off a doorstep. There's got to be some reason for a step to be red. It's got to be so red that no one would think of asking about it.\n\nIt's right in front of her. It's in its bowl by the grinding stone, where she left it. It's four days' grinding. It's her father's coat. It's all the red there is for the whole of the border, and there isn't any more of it nearer than Agra, and if there were they couldn't buy it.\n\nShe doesn't decide. Her hands do. She picks up the bowl, and carries it to the door, and turns it over.\n\nIt doesn't come out at once. It hangs there, and then it all goes, down over the step. Then she lets go of the bowl as well, so that there'll be something broken to look at, and she sits down in the middle of it. It's thick as cream. It runs across the white stone, and down, and over the edge into the lane. It takes the smear, and the splash, and the foot. A long tongue of it goes back the other way, under the door, and she's forgotten about that. It gets to the end of the cloth where it's lying in a fold on the bricks. She sees the whole corner of it, flowers and all, go dark.\n\nThere's no sound from her father at all.\n\nAnd a pair of boots comes up the lane, and stops just short.\n\n\"Oh, dear,\" says the polite voice. \"Was that expensive?\"",
+      "word_count": 361
+    },
+    {
+      "number": 5,
+      "content": "He's an old soldier, with a grey moustache and a yellow coat, and there's a green sash round it with a roll of paper stuck in. He's got a cough. There are two young ones behind him who look as if they've been walking for a week. He looks at the step. He looks at Noor, sitting there in the middle with red to the elbows, howling. She hasn't got to pretend to.\n\n\"We're looking for a man,\" he says to Farid over her head.\n\n\"There's no man here,\" says Farid. He's come to the door. There's no colour in him at all. \"There's only us. You can see how we are.\"\n\n\"He'll have had a stick. There was blood the whole way up from the corner.\" The officer's looking down at the red. It's still moving. He puts out the toe of his boot, and then he thinks better of it. \"Well, there's no telling now,\" he says. And he sighs. It goes right down to his belt. \"I'm the officer of the road. I've got to have him before the sixth. I'm not to go in at that gate until I do.\"\n\nNoor's stopped crying. She's listening.\n\n\"He's not here,\" says her father again.\n\n\"Then I'll have to trouble you to come along with me,\" the old man says. \"I'm sorry. But I've got to show them that I tried, you see, and I've followed him right up to your door. You can put your thumb to it that he wasn't found. It's only at the camp. It'll be two days, with the crowds.\"\n\n\"Two *days?* But the cloth—\"\n\n\"I'm sorry,\" says the officer. One of the young ones steps forward.\n\nEveryone knows about going along to the camp. Her uncle was only going along to the camp. Noor gets up. She takes hold of her father's sleeve, and she makes it red. And she hasn't any idea at all what she's going to do.\n\n\"Here,\" says somebody.",
+      "word_count": 330
+    },
+    {
+      "number": 6,
+      "content": "He's come out by himself. He's come all the way from the back, round the end of the wet cloth, holding it off him with his elbow so as not to spoil it. He's got his stick. He stops on the threshold, where the red begins. He's got one bare foot on the clean stone, and there's nowhere to put the other one down.\n\n\"It's not them,\" says Girdhari. \"They didn't know me. I pushed in.\"\n\n\"That's a lie,\" says Noor. She goes and stands next to him. She hadn't known that she was going to do that, either. The paint's cold between her toes. \"I brought him. He couldn't walk. He was on the ground, and I brought him in here, and my father told me not to.\"\n\n\"Noor,\" says Farid.\n\n\"Well, you did.\"\n\nThe porter's holding out both his hands to the officer. He's got them close together, with the wrists turned up. He's looking away, over the roofs, like you'd look when somebody's going to pull out your tooth.\n\nThe old man stares at the hands.\n\n\"What's he doing?\" he says to one of the young ones.\n\n\"I think he wants you to tie him, sir.\"\n\n\"What for?\"\n\nNobody seems to know.\n\n\"Are you Girdhari?\" says the officer. He's got the paper out of his sash. \"Porter? You were carrying the kitchen chests, from the river? You had a rope go, and one of them came down on you?\"\n\n\"I never touched what was in it,\" says Girdhari. \"I never even looked.\"\n\n\"It was pans,\" says the officer. He runs his finger down the page. There's a line of crosses all down one side, and there's one place that's empty. \"Eleven days,\" he reads. \"And they've put you down for the twelfth, since you'd begun it. They all have to be settled with before the Emperor goes in. That's the order. There's not to be one man standing at that gate with his hand out, saying that he carried the Emperor home and never got paid for it. I've done two hundred and six.\" He's undoing a purse. \"I've been after you for *three days!* What in God's name did you run away for?\"",
+      "word_count": 367
+    },
+    {
+      "number": 7,
+      "content": "It's very quiet in the doorway.\n\n\"There were men asking for me,\" says Girdhari.\n\n\"I was asking for you!\"\n\n\"You had swords.\"\n\n\"Well, of course we've got—\" The officer looks down at his sword, as if somebody'd just hung it on him. \"I told them,\" he says. \"I told everybody. At the ferry, and the well. I said, 'Tell him that Shinde's men are looking for him.' Didn't they say so?\"\n\n\"Yes,\" says Girdhari. \"They all said so.\"\n\nHe's started to shake. It begins in the bad leg and it goes up. Noor gets her shoulder under his arm. She's near enough to see the shin, where the rag's slipped, and she wishes she hadn't seen it. There's something under the skin there that isn't in the right place. He'd have been lying by the river, three days ago, with a broken leg. And if he'd only lain there, somebody would have come along the bank with a purse and a list. They'd have set it. He's walked on it instead, from the river to Delhi, and all round Delhi, at night, on a stick.\n\n\"You'll want to get that seen to,\" says the officer. He's seen it as well. He says it too late, and he knows that he does, and he goes red under his grey moustache. \"I could send someone. It might not be—\" He coughs. \"Well. Hold out your hand.\"\n\nHe counts it out in coppers. He does it aloud. The young ones watch, and Farid does, and in the doorway across the street the flowered curtain has opened by about the width of an eye. It's twelve days' money. It isn't very much. It looks like more, because it's all in small coins, and they keep on slipping. Girdhari can't close his fingers. They've been crooked round a rope for so many years that they won't close any further. Noor has to put her own hand round them, and hold them shut for him, and it all goes red, the coins and everything.\n\n\"That's the lot,\" says the officer. \"That's two hundred and seven.\" He draws a cross in the empty place. He doesn't go, though. He's looking at the broken bowl, and at the corner of the great cloth, with its ruined flowers. And then he looks at the step.\n\n\"You might have asked me what I wanted,\" he says to her.\n\n\"Yes,\" says Noor.\n\nShe thinks about it. She tries to think of anyone she knows who would have.\n\nHe rubs the stone with the side of his boot, and looks at the boot. \"Will it come off?\" he says.\n\n\"No,\" says Noor. \"It's very good red.\"",
+      "word_count": 444
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    6
+  ],
+  "qa_score": 0.8,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.8,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "4aa885bf57afdb3a"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23; wrong or doubtful ones were corrected. All the people and incidents are invented.",
+      "text_sha": "4aa885bf57afdb3a"
+    }
+  }
+}

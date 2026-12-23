@@ -1,0 +1,89 @@
+{
+  "id": "kakatiya-the-swans-beak",
+  "empire_id": "kakatiya-dynasty",
+  "title": "One a Night",
+  "subtitle": "He broke the first one. He didn't touch the second",
+  "summary": "Kondayya breaks the beak off a stone swan and hides what he has done. The next morning a second swan has lost its beak, and he didn't do that one. The morning after, there's a third. Somebody is coming to the shed at night.",
+  "genre_tags": [
+    "mystery",
+    "craft",
+    "stone"
+  ],
+  "target_age": 13,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "an apprentice carver with a broken beak in his waistband",
+    "main_setting": "the carvers' shed below the great gateways at Orugallu",
+    "central_object": "a lintel with twelve swans on it",
+    "conflict_engine": "somebody else is breaking what he broke first",
+    "climax_mode": "he sits up to catch the culprit and it is his master",
+    "resolution_mode": "he is forgiven and he is never trusted again",
+    "ending_register": "cold and exact",
+    "story_shape": "a hunt for a culprit by a culprit"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "There were twelve swans on the lintel, and at noon on the fourth day before the raising every one of them had a beak.\n\nThey were Ravulayya's swans. Anyone in Orugallu could have told you so. Other masters carved a swan with its neck folded and its beak tucked safe against its breast, where nothing could hit it. Ravulayya's stretched. They walked along the stone one behind another with their necks out and their long beaks open, each one reaching for the tail of the next, and between the tip of the beak and the tail in front there was a gap of clear air no thicker than a leaf. No one else had dared it. The stone would go up on the last of the great gateways, and people would look at it from underneath for as long as there were people.\n\nThe master had gone across the yard to measure the pillars. He had left the finishing of the eleventh swan to Kondayya, who was fourteen and the best of his apprentices, and he had left him the fine chisel to do it with.\n\nThere is a sort of grain in that granite that is as hard as iron. The chisel met one. It skidded.\n\nThe sound was very small. Something hopped into the dust next to Kondayya's knee.\n\nHe did not move. He did what anybody does, which is to look at the place and wait for it to have not happened. The front half of the beak was gone. There was a raw white patch, sparkling, about as large as his thumbnail.\n\nHe looked up. Pasulappa, the other apprentice, was at the whetstone by the wall with his back turned. Suvarnakka, the master's wife, was coming over from the cook fires with the rice basket on her hip. She was still some thirty steps away and the sun was in her eyes.\n\nKondayya put out his hand and closed it on the thing in the dust. When Suvarnakka reached the shed he was brushing the stone with a handful of straw, and there was a sack lying across the last two swans to keep the grit off.\n\n\"You're pale,\" she said.\n\n\"It's the heat, amma,\" said Kondayya.",
+      "word_count": 371
+    },
+    {
+      "number": 2,
+      "content": "He would tell him in the morning. He had decided that before he had finished chewing. The master would come early, and they'd be alone, and he would say it at once.\n\nThe master did come early. They were not alone. Pasulappa was there already, and a stone-setter had walked over from the ramp, and all three of them were standing in front of the lintel with their heads bent.\n\n\"When was this done?\" Ravulayya was saying.\n\nKondayya's ears began to sing. He went closer. He had his mouth open to begin. Then he saw that the sack was still lying where he had left it, at the far end, across the last two swans, and that nobody was looking there. They were looking at the fourth.\n\nThe fourth swan had no beak. It had been taken off just behind the nostril. The broken place was white and fresh, and there was a little spill of dust on the timber under it.\n\n\"I never touched it!\" said Pasulappa. \"I was the last one out and it was whole. Kondayya, you saw it. It was whole last night, wasn't it?\"\n\n\"Yes,\" said Kondayya truthfully.\n\nHe counted. He was a careful boy, and in fright he became more careful still. The fourth and the eleventh. He had broken one and there were two. So another person had been in this shed between dusk and dawn; and if that person had lifted the sack, there was somebody walking about in Orugallu this morning who knew.\n\nRavulayya wasn't shouting. He laid one finger on the break, as you would on a child's bruise, and then he studied them one by one: the setter, and Pasulappa, and Kondayya. He took a little longer over Kondayya, or it seemed so.\n\n\"Has anybody got anything to tell me?\" he said.\n\nA cart was going by outside. It had a loose wheel, and they heard every turn of it.\n\n\"No, master,\" said Pasulappa.\n\n\"No, master,\" said Kondayya.",
+      "word_count": 330
+    },
+    {
+      "number": 3,
+      "content": "These were the facts, as he set them out for himself that day, while he pretended to sharpen tools that were sharp already.\n\nThe beak hadn't been knocked off by accident in the dark. A blow from the side would have taken the neck with it. This had been done with a chisel, straight down, by someone who knew just how the grain ran.\n\nNothing had been stolen. The good hammers were on their pegs.\n\nThe gate of the yard was watched. So it was someone from inside.\n\nAs to who that might be, there were four possibilities. There was Pasulappa. He was two years older than Kondayya, and slower, and he had wanted the fine chisel and had not been given it. There was the shed on the north side, whose master had carved folded swans for thirty years, and did not like being laughed at. There was the setter, who had said that necks like those would snap when the ropes went on, and who'd enjoy being right. And there was Suvarnakka, whom nobody could suspect. But when she filled the lamp that evening she held it up to the light and frowned.\n\n\"I filled this yesterday,\" she said. \"Who's been burning my oil?\"\n\nKondayya did not sleep much. He had the broken tip tied in the end of his waist cloth, where it dug into him whichever way he lay. He'd put it to himself that there was no sense in confessing now. If he owned up to the eleventh, he would certainly be blamed for the fourth. It wouldn't even be the truth. He'd be helping the real culprit to get away.\n\nIt was an excellent argument, and he went through it a number of times.\n\nIn the morning it was the ninth swan.",
+      "word_count": 298
+    },
+    {
+      "number": 4,
+      "content": "This time the officer of works came down himself, with a cloth held to his nose against the dust.\n\n\"Two days,\" he said, \"and I've forty haulers eating their heads off, and a ramp that will wash away if it rains. What am I looking at? Is it a swan or a duck?\"\n\n\"It's a swan,\" said Ravulayya.\n\n\"It was. And who's doing it?\"\n\nThere was no answer. The officer let his eyes go round the shed. He saw a master with a grey face, and one apprentice, the small one, standing up as stiff as a post; and he saw another who was big, and sullen, with red ears, and who looked at the ground.\n\n\"That one,\" said the officer. \"What's he got against you?\"\n\n\"Nothing,\" said Ravulayya.\n\n\"He was the last out, both nights. The gate man says so. Put him in the store tonight and lock the door. If there's another beak gone in the morning, I'll say that I'm sorry. If there's not, he'll be whipped out at the gate, and he can go and carve buttermilk pots.\"\n\nPasulappa's mouth had come open. He did not look sullen any longer. He looked like somebody who's been hit with a plank. \"I've been here for *six years*,\" he said. He turned to Kondayya, of all people. \"Tell them. You sit next to me. Tell them I wouldn't.\"\n\nIt was the moment to say it. It would never be easier than it was then and it was getting harder with every breath. Kondayya could feel the tip of the beak against his hip.\n\n\"I'm sure that he didn't do it,\" he said.\n\nIt was the truth again. He'd told nothing but the truth for two days. The officer shrugged, and they took Pasulappa away across the yard, with a hand on each of his arms.\n\nKondayya noticed that the master wasn't watching them go. He was looking at the floor beside the eleventh swan. He seemed to be studying the dust.",
+      "word_count": 333
+    },
+    {
+      "number": 5,
+      "content": "There was one thing left to do, and he did it. When the shed was empty that night he came back and got in behind the uncut blocks in the corner. He had a mallet. He was going to catch the man himself. Then Pasulappa would be let out, and the culprit would be led off, and when everyone was happy, and thanking him, there might be some way to mention the eleventh.\n\nHe heard the gong for the first watch, and the second. A rat went by. The gateway stood up black against the stars, with the ramp of earth leaning on it.\n\nSome time before dawn there were footsteps. They weren't creeping. They came across the yard at an ordinary pace, a bit heavily. Someone lifted the cloth at the front of the shed, and put a lamp down on the floor, and grunted as he lowered himself beside it. There was the clink of a chisel against a stone.\n\nKondayya's hand was slippery on the mallet. He leaned out by the width of one eye.\n\nThe man had his back to him. He'd stretched a knotted thread from the first swan's eye to the end of its beak, and he was marking it with his thumb. He set his chisel. He waited, as you wait for somebody to finish a sentence, and then he struck it once, quite lightly, and the long beak dropped off into his palm.\n\nHe turned to put it down. The lamp shone up into his face, and it was Ravulayya.\n\nHe was crying. It didn't get in the way of his work. The tears ran down into his moustache, and he sniffed, and measured with the thread, and moved along on his haunches to the second swan.\n\nKondayya must have made a noise.\n\n\"You may as well come out of there,\" said the master without looking round. \"I could use somebody to hold the lamp.\"",
+      "word_count": 323
+    },
+    {
+      "number": 6,
+      "content": "He held the lamp. His hand shook, and the light went up and down over the stone, and Ravulayya waited for it to be still.\n\n\"Why?\" said Kondayya. It wasn't much more than a breath.\n\n\"One short beak's a mistake,\" said Ravulayya. *Tick,* went the chisel. \"Twelve's a style.\"\n\n\"You knew. You've known since the first day.\"\n\n\"There were crumbs in the dust by the eleventh. There were none on the sack. I looked under it when you had all gone to bed.\" He blew on the stone. \"I sat down here then, and thought about it. I could have called you out of your blanket. But I thought, no. He's a good boy, he'll come. He'll be there in the morning before I've got my sandals off. So I did the fourth one.\"\n\n\"But why the *fourth?*\"\n\n\"So that you'd have company,\" Ravulayya said.\n\nHe moved along. He measured. His knees cracked as he settled.\n\n\"They'd all have to be done in any case, you see. There wasn't another way to mend it. I could have done the lot that same night. But it'd have been finished then, and nobody would have asked you anything. I thought I'd do just one. I'd ask who had something to tell me, and you would tell me.\" *Tick.* \"You didn't. Well, a boy's frightened, I was fourteen once myself. So I came back, and I did another one.\"\n\nKondayya couldn't look at him. He looked at the swans. They'd had such an air of going somewhere. The ones that were finished had neat, short, sensible beaks, like anyone's.\n\n\"One a night,\" said Ravulayya. \"I was hoping that I wouldn't have to use them all. And today I watched them take Pasulappa by the arms, and I was sure. I said to myself, *now*.\" He wiped his nose on his wrist. \"Hold it higher, please. I can't see the line.\"\n\n\"I'll tell them,\" said Kondayya. \"I'll tell them now, this minute, I'll go to the officer—\"\n\n\"Yes, you will,\" said the master. \"Hold the lamp first.\"",
+      "word_count": 343
+    },
+    {
+      "number": 7,
+      "content": "He told them. It turned out to take about six breaths. The officer of works said that if the swans all matched he didn't care who had been at them. Pasulappa was let out of the store. He came back and sat down at his whetstone, and he moved the whetstone, so that it was on the other side of the shed.\n\nNobody whipped Kondayya. Nobody raised a hand to him. Ravulayya went over to the rack while the others were at their rice, and took the fine chisel from the place where it hung, over Kondayya's mat. He wrapped it up in a piece of cloth. He gave Kondayya the roughing point, and the big mallet, and showed him a block that needed squaring. He was perfectly kind about it. He even told him to mind his wrists.\n\nOn the day of the raising there wasn't a cloud. Forty men were on the ropes, all the way up the ramp, and the women had the big pots going below for when it was done. The lintel went up on its rollers by a hand's breadth at a time. From the yard you could still tell that they were swans.\n\nKondayya was crossing behind the crowd with the heavy tools on his shoulder. Ravulayya stood out in front in his white cloth, looking up. Beside him was a new boy. His name was Penchadu, and he was eight or nine, somebody's nephew, and he had come the day before. The master's hand was on the top of his head. The boy was holding something upright in his fist, very carefully, as you'd carry a lit wick, and it was the fine chisel.\n\nKondayya stood there with the load on his shoulder. He'd been waiting, he realized, for the master to be angry with him. He had been looking forward to it. He understood now that it had been over for days.",
+      "word_count": 321
+    },
+    {
+      "number": 8,
+      "content": "He put down the tools and he ran.\n\nHe went up the side of the ramp, on the loose earth, past the haulers with their heads down and the ropes creaking in their fists. Somebody swore at him. At the top there was a platform of poles, and wind, and all the roofs of Orugallu, and the setter was there with his bar, crouching by the head of the pillar. They had spread a bed of wet lime on the bearing stone, no thicker than a finger, to let the lintel slide home. It was as white as curds. The great dark end of the beam was hanging over it already, an arm's length off, and coming.\n\n\"Get back!\" said the setter. \"Do you want to lose that hand?\"\n\nKondayya was tearing at the end of his waist cloth. The knot had been wet and dried so many times that it was like a pebble. He got his teeth to it.\n\n\"Haul!\" they were shouting down there. \"And haul!\"\n\nIt came undone. The beak lay on his palm. It was as long as the top joint of his finger. It was very finely made, open a little way, with the line of the lip just curling back. He'd never really looked at it. In all those nights he had only felt it.\n\nHe could see the lintel from here as nobody would ever see it again, close, from the side, with the sun lying along it. The twelve swans came toward him over the edge, one after another, with their necks stretched out. They'd nothing to reach with. Between each one and the next there was a gap now that you could put three fingers in.\n\n\"*Haul!*\"\n\nHe leaned over, and dropped the thing into the lime, and it went in and left a small dent. Then the setter had him by the back of the neck, and the shadow slid across, and all the weight of it came down.",
+      "word_count": 330
+    }
+  ],
+  "art_pages": [
+    1,
+    5,
+    7
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "d20c410e1df31443"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 02: the Motupalli pillar (1244-45) does promise wrecked merchants their cargo beyond the fixed duty; the rate of one in thirty comes from secondary sources. 17: Marco Polo says foreign horse merchants were glad for the king horses to die, but he says it of the Tamil coast, not of Motupalli. 04: the light bricks of the Ramappa temple are real, but the one old analysis found suggests sawdust, so rice husk is a popular account and not established. The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 follows a tradition about the Perini dance; 06 the harm to spinners eyes is recorded for Dhaka, much later; 02 the rule on ownerless goods, and the working customs in 08, 09, 12 and 18, are inferred or made up.",
+      "text_sha": "d20c410e1df31443"
+    }
+  }
+}

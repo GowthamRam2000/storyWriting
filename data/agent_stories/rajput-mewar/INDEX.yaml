@@ -1,0 +1,585 @@
+empire_id: rajput-mewar
+target_age: 14
+pack_law:
+- Period 1451 to 1605. No chilli, potato, tomato, maize, tobacco, tea, matches or glass lanterns.
+- Ranas, Man Singh, Akbar and Bahadur Shah stay offstage. No battle is described. Jauhar is not shown, used or hinted
+  at for effect.
+- Bhil, Banjara, Charan, Chhipa and shepherd families are ordinary people with the best lines. No community is the
+  villain, and robbers belong to no named people.
+- No faith, god or rite is the joke.
+- 'The Gogunda paintings show a glass lantern: the text says lamp.'
+stories:
+- file: 01_which_basket.json
+  id: rajput-the-cold-retort-at-zawar
+  title: Which Basket?
+  subtitle: Eighteen flasks of ore. Or possibly of wedding sweets
+  protagonist: Ratan
+  supporting_names:
+  - Bhimsi
+  - Hansa
+  - Kesar
+  - Narpat
+  setting: the zinc furnaces at Zawar, winter 1462
+  teller: third-past
+  voice: a straight-faced teller who lets the disaster get worse one polite remark at a time
+  premise: The furnace is fed with little grey balls of ore, Aunt Hansa has been drying little grey millet sweets
+    for a wedding, and Ratan has loaded the furnace out of the wrong basket.
+  turn: the bride's family have been handed the ore balls out of the other basket, and each of them has secretly
+    got rid of hers (a sleeve, a mud wall, the dog, a pair of shoes) and praised them warmly, because they think
+    it is the custom of the house; nobody swallows one, and the reader knows from the first page that they are poison
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: the bride's aunt, offered the right sweets at last, putting them up her sleeve
+  lasting_cost: half a firing of metal is gone, and Ratan, who was to have gone up on the furnace, stays down in
+    the clay yard for good
+  tone: farce
+  genre_tags:
+  - humor
+  - family
+  history:
+  - 'Zawar charge was ore, charcoal and a little salt rolled into small balls with dung; 36 brinjal-shaped retorts
+    stood in a six by six array, upside down, over a cool chamber: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol53_2_2018__Art02.pdf'
+  - 'Fifteenth-century furnaces and spent retorts: https://www.academia.edu/27362091/'
+- file: 02_the_girl_in_the_wall.json
+  id: rajput-seven-steps-under-the-baori
+  title: The Girl in the Wall
+  subtitle: Everybody knew why you mustn’t touch the seventh landing
+  protagonist: Panna
+  supporting_names:
+  - Sukhia
+  - Duda
+  - Champa
+  setting: a stepwell east of Chittor, a dry summer, 1451
+  teller: third-past
+  voice: a ghost story told quietly by someone who does not believe in ghosts, and stops to listen
+  premise: There is a patch in the stepwell that nobody may touch, because a girl was walled up behind it to make
+    the water come, and Panna, who mends the walls and is afraid of nothing, can hear her breathing.
+  turn: there is no girl, only water, and the story turns out to have been the one thing that kept people from breaking
+    the wall and letting the whole well run out
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a girl who does not believe in ghosts pressing a broken bangle into wet lime
+  lasting_cost: the well is a pit of mud till the rains, and Panna, who told the truth, has to put the lie back
+  tone: ghost story
+  genre_tags:
+  - mystery
+  - ghost-story
+  history:
+  - 'Legends of a sacrifice made so that a stepwell would fill (Madhavav, Gujarat); told here of an unnamed, invented
+    well as village talk: https://en.wikipedia.org/wiki/Madhavav'
+- file: 03_a_piece_for_everybody.json
+  id: rajput-white-stone-on-the-sledge
+  title: A Piece for Everybody
+  subtitle: He could haul anything. He just couldn’t say no
+  protagonist: Sajan
+  supporting_names:
+  - Teja
+  - Bhopal
+  - The eight haulers
+  setting: the road from the white quarries in the north to a temple in Mewar, 1474
+  teller: third-past
+  voice: a long-road teller, sunburnt and unhurried, counting villages and promises
+  premise: Hauling a great white stone to a temple, Sajan can't say no to anybody, and by the time they arrive he
+    has promised a chip of it to every village on the road.
+  turn: he has to split the stone to keep his word, it costs the haulers their pay, and when he shares the chips
+    out on the way home there is one person too many
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: an old blind woman holding out her hand at the first village, which is now the last
+  lasting_cost: eight men go home unpaid because of him, and the first no of his life goes to the one who deserved
+    it least
+  tone: journey
+  genre_tags:
+  - journey
+  - humor
+  history:
+  - 'Ranakpur itself is of nearer marble, from Sonana and Sewadi, so the temple in this story is an unnamed one:
+    https://www.jainsamaj.org/content.php?url=TheAdinathaTempleOfRanakpur'
+  - 'Big blocks on rollers made perhaps five kilometres a day, so the haul takes more than forty days and not twelve:
+    https://www.brihadeeswara.com/facts/how-was-it-built'
+- file: 04_your_hand_over_your_mouth.json
+  id: rajput-the-indigo-stamp-at-akola
+  title: Your Hand over Your Mouth
+  subtitle: I’ve something to say to you, Meera. It’s only forty-six years late
+  protagonist: Lalita
+  supporting_names:
+  - Meera
+  - Gordhan
+  - Bansi
+  setting: the block printers’ yard at Akola by the Berach river, 1488, told long afterwards
+  teller: first-adult
+  voice: an old woman talking straight to another old woman, circling the thing and coming back to it
+  premise: When they were girls Meera watered Lalita's paste to spoil her work, and owned up in front of everyone,
+    and was put out to break clay for it, and Lalita is telling her what she has never told her.
+  turn: Lalita had watched her do it through the reeds, and had printed the cloth all the same, so as to be rid
+    of her
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: two old women with their feet in the river
+  lasting_cost: Meera lost her place at the tables, and it was not given back
+  tone: confession
+  genre_tags:
+  - friendship
+  - drama
+  history:
+  - 'Dabu: river mud, lime, gum and pounded chaff, sieved and pressed on with blocks, then indigo and washing: https://imp-art.org/articles/dabu/'
+  - 'Akola printers, the Chhipa, and the Berach river: https://globalinch.org/craft/hand-block-printing-of-akola-rajasthan/'
+- file: 05_the_most_honest_boy_in_sambhar.json
+  id: rajput-salt-crust-at-sambhar
+  title: The Most Honest Boy in Sambhar
+  subtitle: I saw what my uncle put in those sacks, and I said so
+  protagonist: Bheru
+  supporting_names:
+  - Kalu
+  - Dhapu
+  - Pema
+  setting: the salt pans at Sambhar, 1509
+  teller: first-adult
+  voice: a man who was very pleased with himself at fourteen, telling it against that boy without mercy
+  premise: Bheru sees his uncle fill the bottoms of the salt sacks with grey rubbish, and being the most honest
+    boy in Sambhar he cuts them open in front of the whole market.
+  turn: 'the sacks were meant to be robbed: they were the false caravan, to draw the robbers off the real one, and
+    there is a man in the crowd who gets up and goes'
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a stranger asking what is in the sacks, and the most honest boy in Sambhar telling him
+  lasting_cost: the season’s salt is taken, his mother sells her silver anklets towards it, and a good man limps
+  tone: suspense
+  genre_tags:
+  - suspense
+  - family
+  history:
+  - 'Banjaras carried the salt of Rajasthan in bulk on pack-bullocks and saw to their own safety: https://journal.iias.ac.in/ojs/index.php/shss/article/view/1496'
+  - 'Caravans ambushed on these roads: https://www.gutenberg.org/files/57376/57376-h/57376-h.htm'
+  - 'Brine at Sambhar turns pink and red with algae: https://archive.org/stream/in.ernet.dli.2015.149160/2015.149160.The-Sambhar-Lake-Salt-Source_djvu.txt'
+  - The robbers belong to no named people
+- file: 06_thats_my_knife.json
+  id: rajput-cliff-honey-on-the-kumbhal-ridge
+  title: That’s My Knife
+  subtitle: A bad moment to be recognised
+  protagonist: Dholia
+  supporting_names:
+  - Punja
+  - Nathu
+  setting: a cliff below Kumbhalgarh, spring 1574
+  teller: third-present
+  voice: breathless, close to the rock, everything happening now; the jokes are shouted
+  premise: Dholia is hanging on a rope ladder forty cubits down a cliff full of bees when the man who is holding
+    the ladder looks over the edge and says, that's my knife.
+  turn: two years ago Punja drove his own brother out of the village for stealing it; he had left it behind a comb
+    himself, and Dholia found it there a year ago and told nobody
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a knife held out handle first in another man’s doorway
+  lasting_cost: nobody in the hamlet will hold his rope now, and the brother may not want to come home
+  tone: danger
+  genre_tags:
+  - adventure
+  - suspense
+  history:
+  - 'Rock-bee cliffs, bark ropes, leaf smoke and wooden or bamboo knives; the ladder is held only by a man you can
+    trust: https://honeyportal.keystone-foundation.org/honey-collection-method/ (Nilgiri custom, so no rule is claimed
+    for the Bhils)'
+  - The Bhil families here are skilled, funny and in the right as often as anyone
+- file: 07_somebody_at_the_window.json
+  id: rajput-red-lac-on-the-vasli-leaf
+  title: Somebody at the Window
+  subtitle: She wasn’t in the picture yesterday
+  protagonist: Kanku
+  supporting_names:
+  - Devji
+  - Phuli
+  - The ustad
+  setting: the painters’ verandah at Chavand, 1592
+  teller: third-past
+  voice: 'soft and exact, a painter’s eye: where things are in a room and what colour'
+  premise: A little girl in red, a bit older each time, keeps turning up in the corners of the court's finished
+    paintings, and Kanku means to find out who is putting her there.
+  turn: it is her uncle, painting his dead daughter, in cheap red because he would not steal the good, and Kanku's
+    own clever test shows that the cheap red turns black
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: how long have I got her for?
+  lasting_cost: she will go dark in every picture, and he would not have known it but for Kanku
+  tone: mystery, then sad
+  genre_tags:
+  - mystery
+  - family
+  history:
+  - 'Chavand was the capital 1585 to 1609 and had a painter named Nasiruddin (Nisardi), whose set is dated 1605:
+    https://collections.vam.ac.uk/item/O120643/saramga-ragini-painting-nasiruddin/'
+  - 'Red lead darkens and blackens in paintings, on manuscripts often to lead sulphide: https://www.lrmh.fr/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=208807&parentDocumentId=87040&skipCopyright=true&skipWatermark=true'
+  - 'The ustad of the paintings is close to the real man: he only sketches, lectures and shuts the shutters'
+- file: 08_three_shoes.json
+  id: rajput-three-shoes-for-the-marwari-colt
+  title: Three Shoes
+  subtitle: Nobody’s horse loses that many shoes
+  protagonist: Jodha
+  supporting_names:
+  - Uda
+  - Rami
+  - Sakta
+  - Bhomia
+  setting: a stud farm on the plains of Mewar, winter 1575
+  teller: first-child
+  voice: a cross younger brother who reports everything and understands about half of it
+  premise: Uda's colt has cast a shoe eight times since the rains, and Jodha, who has to work the bellows each time,
+    is sure that Uda is up to something.
+  turn: Uda pulls the shoes off himself, because the well by the forge is where Jodha's sister fetches the water
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: 'a horse going by outside: clink, clink, clink, and a soft one'
+  lasting_cost: Jodha takes the blame for the colt’s bad foot, and the forge, and the horse he loved, go to somebody
+    else
+  tone: love story seen from the side
+  genre_tags:
+  - humor
+  - love-story
+  history:
+  - 'Nailed horseshoes and shoeing-smiths in India, and the bruised or pricked sole: https://archive.org/stream/farasnamaerangin00saaduoft/farasnamaerangin00saaduoft_djvu.txt'
+  - 'Horseshoeing in Mughal India, A. J. Qaisar, 1992: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol27_2_2_AJQaisar.pdf
+    (abstract seen; read before writing)'
+- file: 09_the_complaint_of_kana.json
+  id: rajput-the-blind-sluice-at-pichola
+  title: The Complaint of Kana, Who Grows Melons
+  subtitle: Taken down word for word, as he insisted
+  protagonist: Kana
+  supporting_names:
+  - Sajni
+  - Raghav
+  - Harji
+  - The scribe
+  setting: below the dam of Lake Pichola at Udaipur, summer 1564
+  teller: letter-or-document
+  voice: a furious man dictating numbered grievances, with short dry notes by the scribe who has to write them
+  premise: Kana is making a formal complaint against the girl who shut the sluice and killed his melons, item by
+    item, with nothing left out.
+  turn: to complain properly he has to say where he was standing, and it comes out that he saw the water boiling
+    up under the dam three days before anyone and kept quiet about it, for the melons
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the last item, which he asks to have struck out
+  lasting_cost: his melons are dead, and it was his silence that nearly drowned the lower town
+  tone: comic, then not
+  genre_tags:
+  - humor
+  - letters
+  history:
+  - 'Rana Udai Singh raised the stone dam of Pichola about 1560, when the city was new: https://en.wikipedia.org/wiki/Lake_Pichola'
+  - 'A sand boil at the foot of a dam is ringed and weighted with gravel, never plugged, and if that fails the lake
+    is let down, so Kana can argue with some reason that the sluice should have been opened: https://www.gov.nl.ca/eccc/files/Technical-Memo-6-Boils.pdf
+    and https://www.fema.gov/sites/default/files/2020-08/fema_911_pocket_safety_guide_dams_impoundments_2016.pdf'
+- file: 10_i_have_told_you_nothing.json
+  id: rajput-the-siege-cistern-of-chittor
+  title: I Have Told You Nothing
+  subtitle: He had given his word, and the man he gave it to was dead
+  protagonist: Vira
+  supporting_names:
+  - Khem
+  - Moti
+  - Jaita
+  - Daya
+  setting: inside Chittor in the last winter of the second siege, early 1535
+  teller: third-present
+  voice: grave, bare, short of breath and short of food; no jokes but one
+  premise: The fort is on half a cup of gruel, Vira's uncle keeps the store, and he has begun to behave so strangely
+    that Vira follows him at night.
+  turn: there is hidden grain, and Khem swore to the dead man who hid it that he would never tell a living soul;
+    so he has been leaving the plaster wet and dropping his keys, and hoping that the boy is not a fool
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: one bowl carried twenty paces along a wall
+  lasting_cost: Khem loses his keys and his name for it, the grain is a few days’ food, and the fires are still
+    out there on the plain
+  tone: siege, honour
+  genre_tags:
+  - siege
+  - family
+  history:
+  - 'Second siege, November 1534 to 8 March 1535, under Rawat Bagh Singh; the story stops before the end and does
+    not describe it: https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1533%E2%80%931535)'
+  - 'Spring and reservoirs on the hill, and grain stores: https://jainqq.org/pagetext/Indian_Antiquary_Vol_60/032552/15'
+  - No real commander acts; the dead officer and the hidden grain are invented
+- file: 11_the_worst_daggers_in_mewar.json
+  id: rajput-water-on-the-katar-edge
+  title: The Worst Daggers in Mewar
+  subtitle: Two men meant to kill each other by the full moon, and both had come to the best smith
+  protagonist: Gopal
+  supporting_names:
+  - Natha
+  - Chhagan
+  - Suraj
+  - Dalpat
+  - Jasa the bard
+  setting: the armourer’s forge at Kumbhalgarh, winter 1548
+  teller: third-past
+  voice: a big loud comic ballad-voice, men with moustaches and no sense
+  premise: Two gentlemen are to fight to the death over whose grandfather ran away first, each has secretly ordered
+    a dagger from old Natha, and Suraj's small son has come in to ask whether his father's will be good enough.
+  turn: the best smith in the fort makes them both badly on purpose, and when both blades snap at the first touch
+    the two enemies find something that they can hate together
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: two enemies arm in arm, telling the whole street about a smith
+  lasting_cost: Natha’s name is gone, the forge door is shut, and he can never say why
+  tone: comedy of honour
+  genre_tags:
+  - humor
+  - honour
+  history:
+  - 'Personal combats and the feud, vair, among the Rajputs: https://journals.akademicka.pl/cis/article/download/5910/5489'
+  - 'Bards made heroic verse for patrons (the bard here is nobody’s fool): https://scholarlypublications.universiteitleiden.nl/access/item%3A2962967/download'
+- file: 12_mind_the_fifth_one.json
+  id: rajput-the-fifth-camel-at-desuri
+  title: Mind the Fifth One
+  subtitle: The bales went over the edge. Then one of them began to shout
+  protagonist: Dhanna
+  supporting_names:
+  - Soni
+  - Jiva
+  - Babu
+  - Nathmal
+  setting: the Desuri pass, the first storm of the rains, 1522
+  teller: third-past
+  voice: headlong, wet, everybody shouting over the thunder
+  premise: To save an overloaded camel Dhanna cuts the load off it into the gorge, and hears one of the bales swearing.
+  turn: there is a bridegroom of twenty-five in it, hiding from his aunts, and Soni, who is twenty-two and told
+    her father no to his face, turns out at the toll-post to be the bride; nobody is forcing either of them
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two voices still going, long after the road has turned the corner
+  lasting_cost: Dhanna loses his season’s wages for the cloth
+  tone: farce on a cliff
+  genre_tags:
+  - adventure
+  - humor
+  history:
+  - 'The Desuri pass joins Marwar and Mewar; the climb is on the Marwar side: https://archive.org/stream/in.ernet.dli.2015.38806/2015.38806.Rajputana-Gazetteer_djvu.txt'
+  - 'Camel caravans and tolls: https://rajasthanhistory.com/trade-in-mediaeval-rajasthan/'
+- file: 13_one_thing_wrong.json
+  id: rajput-pierced-stone-for-the-jali
+  title: One Thing Wrong
+  subtitle: It had to have a mistake in it, and it had to be a good one
+  protagonist: Gauri
+  supporting_names:
+  - Parbat
+  - Vasu
+  - Hema
+  - Chotu
+  setting: a stone-carvers’ yard near Ranakpur, the rains, 1468
+  teller: first-child
+  voice: proud, precise and furious; she can’t bear a crooked line and says so
+  premise: Only heaven is perfect, so every temple has one mistake left in it on purpose, and Gauri, the best carver
+    in the yard, is given the honour of making it and can't stand to.
+  turn: she mends her mistake in the night and has to break it open again in front of everyone; and then Parbat
+    tells her about the crooked pillar that started it all, which nobody had meant
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: an old man telling her which pillar was his
+  lasting_cost: she is off the bench and sweeping, and her best screen has a hole in it that visitors ask to be
+    shown
+  tone: comic, proud
+  genre_tags:
+  - humor
+  - art
+  history:
+  - 'The leaning pillar at Ranakpur, said to have been set crooked on purpose because only God is perfect; it is
+    a tale told to visitors: https://venkatarangan.com/blog/2008/10/notes-on-my-udaipur-trip/'
+  - The temple in the story is an unnamed neighbour, and the pillar in it is invented
+- file: 14_eighty_goats_very_quietly.json
+  id: rajput-the-goat-bell-on-the-aravalli
+  title: Eighty Goats, Very Quietly
+  subtitle: How to steal a night’s grass without being heard
+  protagonist: Lala
+  supporting_names:
+  - Rama
+  - Nema
+  - Bija
+  setting: a bare ridge of the Aravallis beside a village’s holy wood, a drought spring, 1581
+  teller: third-past
+  voice: a whisper; a robbery told in low voices, listening for one bell
+  premise: The only grass left in the hills is inside a holy wood, and Lala and his father have to get eighty starving
+    goats in, fed and out again before anyone wakes.
+  turn: when the village stirs Lala runs out and owns up to breaking two branches, so that nobody will look behind
+    him, and his father, who thinks that the boy is in trouble, comes striding out and owns up to everything
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: his father’s back, a long way ahead, with the shoulders shaking
+  lasting_cost: the fine is taken in goats, and the buck with the bell is one of them
+  tone: heist
+  genre_tags:
+  - heist
+  - family
+  history:
+  - 'Orans: groves with a deity, no axe, no green wood, fines set by the elders: https://www.iccaconsortium.org/wp-content/uploads/2016/04/example-Rajastan-Commons-Oran-en.pdf'
+  - The village is right to guard it, and is let be right
+- file: 15_im_not_asleep.json
+  id: rajput-silver-wire-on-the-gota-frame
+  title: I’m Not Asleep
+  subtitle: You hear a lot from behind a screen
+  protagonist: Kishan
+  supporting_names:
+  - Sita
+  - Mina
+  - Chandu
+  - Fuli
+  setting: a ribbon-maker’s house in the bazaar at Udaipur, 1599
+  teller: first-child
+  voice: a sick boy with nothing to do but listen; knows people by their feet and their breathing
+  premise: Kishan has been ill since the rains, everyone believes that he is asleep behind his screen, and so he
+    hears exactly what is being done to pay for his medicine.
+  turn: his honest sister has agreed to weave false silver for his sake, and he crawls out at night and spoils the
+    ribbon with his own sour medicine so that she can’t
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a voice from behind a bamboo screen
+  lasting_cost: the order is lost, the brass pot is sold, and there may be no more medicine
+  tone: quiet, close
+  genre_tags:
+  - family
+  - drama
+  history:
+  - 'Gota: ribbon woven of flattened silver-gilt wire on silk; base metal under silver is known from later work:
+    https://collections.vam.ac.uk/item/O481316/tinsel-ribbon/'
+  - Gota as such in Udaipur in 1599 is not proved; "silver ribbon" is used in the telling
+- file: 16_alls_well.json
+  id: rajput-the-broken-nagara-skin
+  title: All’s Well
+  subtitle: For thirty years my father told the valley that it could go back to sleep
+  protagonist: Bhanwar
+  supporting_names:
+  - Sawai
+  setting: a watch-tower above a pass in Mewar, the rains, 1568
+  teller: first-adult
+  voice: a son, dry and fond, telling the worst night of his life with the thunder left in
+  premise: The big drum on the tower is beaten at every watch of the night to say that all is well, and if it stops
+    the whole valley must think that the enemy has come; and in the middle of a storm it splits.
+  turn: Bhanwar runs down the mountain on a broken ankle to stop three villages from fleeing into the flood, and
+    finds that nobody has noticed
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two men who can’t say whether the midnight drum was beaten
+  lasting_cost: his father never climbs to the tower again, and knows why
+  tone: race against time, then rueful
+  genre_tags:
+  - adventure
+  - humor
+  history:
+  - 'Watches of the night, four to a night, beaten on drum or gong by men in relays: https://srsarma.in/pdf/articles/1994_The_Bowl_that_sinks_and_tells_Time.pdf'
+  - Chittor fell in February 1568, so that autumn the valley has reason to be afraid
+- file: 17_its_in_the_ledger.json
+  id: rajput-the-burnt-khyat-ledger
+  title: It’s in the Ledger
+  subtitle: My father never wrote down a thing that wasn’t so
+  protagonist: Mohan
+  supporting_names:
+  - Shankar
+  - Brij
+  - Tara
+  - Gopi
+  setting: a village below the hill of Mandalgarh, a cold January, about 1605
+  teller: third-past
+  voice: plain and slow, like a man reading out an account and wishing that he could stop
+  premise: Mohan catches his father, the most honest record-keeper in the district, holding a page over the fire,
+    and jumps to save it.
+  turn: 'his father was not burning it but browning it: the page is new, he wrote it that afternoon, and it says
+    that the widow''s well is hers'
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: one question on a hill path, and what his father says to it
+  lasting_cost: Shankar can never keep a record again, since he knows now what one is worth
+  tone: moral trouble
+  genre_tags:
+  - mystery
+  - justice
+  history:
+  - 'Mandalgarh passed between Mewar and the Mughals and was probably in Mughal hands in 1605, so the story names
+    no ruler: https://en.wikipedia.org/wiki/Mandalgarh'
+  - Brij is only doing his job, and may be right
+- file: 18_we_had_torches.json
+  id: rajput-the-unfired-johad-bund
+  title: We Had Torches
+  subtitle: We’d like to say that it was dark
+  protagonist: Khemi
+  supporting_names:
+  - Nandu
+  - Badri
+  setting: a village with a new rain-dam in eastern Mewar, 1517
+  teller: plural
+  voice: a whole village speaking, correcting itself, putting off the bad part
+  premise: On the night when the new dam began to go, a girl went down into the water with an iron bar, and the
+    whole village stood on the bank and held up their torches and watched her.
+  turn: they have not been cold to her since because she let their water out; they are cold because she saw them
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: the one sentence they have been putting off
+  lasting_cost: half of the year’s water is gone, and nobody can look at her
+  tone: confession
+  genre_tags:
+  - drama
+  - community
+  history:
+  - 'Johad: earth bank across a slope with a stone outlet for the overflow, built by the villagers’ own hands: https://piahs.copernicus.org/articles/364/236/2014/piahs-364-236-2014.pdf'
+- file: 19_nothing_up_there.json
+  id: rajput-dry-fodder-at-gogunda
+  title: Nothing Up There
+  subtitle: The cave was the best-kept secret in the hills, until it began to smoke
+  protagonist: Mangal
+  supporting_names:
+  - Bhim
+  - Girdhar
+  - Saru
+  - Tulsi
+  - Ladu
+  setting: the crags above Gogunda in the hungry winter of 1577
+  teller: third-past
+  voice: lean and quick, a boy’s cold hands; hides what it knows until the cave smokes
+  premise: Somebody is taking grain from the hidden cave and stuffing the sacks with green chaff, and Mangal finds
+    out that it is his brother, just as the damp chaff starts to burn.
+  turn: the grain was for a starving grass-cutter's boy from the enemy camp, and he is now standing down there with
+    the patrol, looking straight up at the smoke
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a thin boy turning a horse round
+  lasting_cost: Bhim is barred from the trails, the hamlet’s fodder is burnt, and they never see the boy again
+  tone: adventure
+  genre_tags:
+  - adventure
+  - war
+  history:
+  - 'The army at Gogunda in 1576 was cut off and lived on mangoes and slaughtered animals; Banjaras were kept away:
+    https://archive.org/stream/mewad-mughals-g-n-sharma_202110/Mewad%20%26%20Mughals%20%28G%20N%20Sharma%29_djvu.txt'
+  - 'Damp fodder heats, smells of burnt sugar and can take fire in two to ten weeks, in a big stack and not in one
+    sack: https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0006/299778/hay-shed-fires.pdf'
+  - The boy comes from Amber, whose men served in that army, so neither side is a faith
+- file: 20_the_elephant_would_not_go_by.json
+  id: rajput-the-last-arch-of-kumbhalgarh
+  title: I Would Not Go By
+  subtitle: They say that I smelled the danger. I smelled something, certainly
+  protagonist: The elephant
+  supporting_names:
+  - Karan
+  - Jamna
+  - Harish
+  - Sukhdev
+  - Bhanu
+  setting: the great wall at Kumbhalgarh, almost finished, 1458
+  teller: object-or-animal
+  voice: a royal elephant, vain and greedy and truthful about both; long comfortable sentences
+  premise: The king's elephant is walked along the new wall to test it, stops dead at one stone and won't take another
+    step, and everybody waits to hear what terrible danger he has sensed.
+  turn: it is a pot of stolen jaggery that the lime-mill boy has hidden under the paving, and when he digs it out
+    to save his neck the whole wall underneath is found to be hollow
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a trunk going through a boy’s shirt on the stairs, every day, in case
+  lasting_cost: Karan’s mother loses the lime mill for the jaggery, and he carries stone up four hundred steps
+  tone: farce
+  genre_tags:
+  - humor
+  - animals
+  history:
+  - 'The walls, 1443 to 1458, of rubble and masonry laid in lime mortar: https://whc.unesco.org/document/153036'
+  - 'Elephants judge sugary food by smell alone: https://pmc.ncbi.nlm.nih.gov/articles/PMC7593167/'
+  - 'Jaggery goes into lime mortar in Rajasthan and the lime is ground in a stone mill: https://www.dronah.org/wp-content/uploads/2018/06/Context-19.pdf'
+  - A rubble core is normal; what is missing here is the lime. The elephant test is invented

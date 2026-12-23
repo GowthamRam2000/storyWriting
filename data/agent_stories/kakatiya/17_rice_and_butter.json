@@ -1,0 +1,84 @@
+{
+  "id": "kakatiya-what-horses-eat",
+  "empire_id": "kakatiya-dynasty",
+  "title": "Rice and Butter",
+  "subtitle": "We gave them the best of everything. They died of it every year",
+  "summary": "Chelimma cooks for the king's horses, and they get the best of everything: rice, butter, boiled meat. They die of something every year all the same. Then a rude foreign groom comes off a ship, takes one look in her pot, and kicks it over.",
+  "genre_tags": [
+    "animals",
+    "sea",
+    "conscience"
+  ],
+  "target_age": 13,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "a girl who cooks for the king's horses",
+    "main_setting": "the horse landing at Motupalli",
+    "central_object": "a pot of rice and butter",
+    "conflict_engine": "the man who knows what is killing the horses is paid not to say it",
+    "climax_mode": "a night of walking a sick horse in a ring",
+    "resolution_mode": "she is sent away for repeating the truth",
+    "ending_register": "a small word shouted across a beach",
+    "story_shape": "a lesson learned too late to be allowed"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "The correct way to feed a king's horse is this. You take two measures of the white rice, not the red. You boil it until it's soft. You put in butter as big as a coconut, and stir, and if the horse is thin you put in boiled meat as well, cut small. You let it cool so that he won't burn his lip. My mother did it that way, and her mother, and I'd been doing it by myself since I was ten. I was twelve that year, and proud of my pots.\n\nI'm telling you so that you'll know I wasn't careless. People have said that I was.\n\nThe horses came to us at Motupalli by ship, from a place forty days across the water. The king can't have enough of them. They don't breed here, or else the foals come out with crooked legs. So every season the ships come, and there's no harbor wall, only a beach, and each horse has to be let down over the side in a sling, onto a log raft.\n\nI was standing in the surf that morning with my halter ropes. The grey one came down out of the sky with its legs hanging. It was the thinnest horse I'd ever seen. You could have counted it. My uncle Vilanna was on the raft with his arms up, calling to it as you'd call to a baby, and there was a man in a turban and a long shirt, up to his knees in the sea, holding the rope to its head. He wasn't calling. He was looking at its feet, and he was swearing. I didn't need to know the language.\n\nIt touched the logs and its knees folded. \"Poor thing!\" I said. \"Poor thing! We'll soon have you fat.\"\n\nThe man in the turban looked round at me when I said that. It was a very unpleasant look.",
+      "word_count": 320
+    },
+    {
+      "number": 2,
+      "content": "He was the groom off the ship. He was to stay for a month, till the horses had their land legs. He told us his name, and I'll leave it out, for reasons that you'll see.\n\nI have never met a ruder person. When Vilanna showed him the stalls, he laughed. When the landing master gave him a garland he put it on a post. He could speak our language somewhat, the way they do in harbors, all numbers and insults. He slept in the straw with the grey horse, and he wouldn't let anyone else touch it.\n\nOn the first evening I brought him the pot. It was my best. I'd put in extra butter because of the ribs. The grey put out its nose, and its nostrils went wide and soft, and I held it up. I was so pleased.\n\nThe groom came round the end of the stall. He looked in the pot. He said, \"La!\" and he put his foot against it, and kicked it out of my hands.\n\nIt went everywhere. It was good white rice, with a coconut of butter in it, and it lay there in the sand. There were children in our lane who'd have eaten it off the sand.\n\n\"La,\" he said to me again, right in my face, and he pointed at the horse, and at the rice.\n\nI thought that it must be the horse's name. I'm not ashamed of it, how was I to know? I went home and cried, and told them that the foreigner was mad, but that the horse was called La. And for two days I went by the stall and called over the wall to it, very lovingly, \"La! La! Good La!\"\n\nOn the third day the groom put his head up over the wall. He seemed to be making sure of me.\n\n\"What do you think it is, that word?\" he asked me.\n\nI told him.\n\nIt was the only time I ever saw him laugh. He had to sit down in the straw. \"It is 'no,'\" he said, when he could. \"Girl, it's only 'no.' You have been two days shouting 'no' at my horse.\"",
+      "word_count": 364
+    },
+    {
+      "number": 3,
+      "content": "After that we had a sort of peace. He taught me the word for horse, *hisan*, and the word for water, which is only *ma*. I taught him how to say \"thank you,\" and he never used it.\n\nBut he wouldn't tell me why. I asked him every day. He was giving the grey dry grass, and a little soaked gram, in handfuls, and counting the handfuls. Nobody had ever seen such mean feeding. Down the line the other eleven were having their rice, out of my pots, and they shone like brass, and the grey stood there with its ribs, looking at them.\n\n\"You're starving him,\" I said.\n\n\"Yes, yes,\" said the groom.\n\n\"The others are getting fat!\"\n\n\"I see that they are.\"\n\n\"Then *why* won't you let him have any?\"\n\nHe had a hoof in his lap and was scraping it. He scraped for a while. Then he asked me something instead. \"These horses that came last year,\" he said. \"How many?\"\n\n\"Twenty.\"\n\n\"Where are they now?\"\n\nI had to think how to put it. I'd known all of them. \"They were ill,\" I said. \"It's the air. The sea air doesn't suit them. They get a pain and then they lie down.\"\n\n\"How many are left?\"\n\n\"Two,\" I said. \"But one's got bad feet.\"\n\nHe didn't look surprised. He looked as you do when someone tells you the price of a thing that you know the price of. \"So this year the king buys more,\" said the groom. \"And next year more.\" Then he saw the ship's master coming along the line, a man with rings on, who smiled a great deal, and he put down the hoof and turned his back on me. \"Go away,\" he said loudly. \"You smell of butter.\"\n\nI did go. I was furious. And I made up my mind about something, and I'll have to say it, although it's the worst thing I ever did. I decided that he was a cruel man who liked to see an animal hungry. I waited until he went down to the water to wash.",
+      "word_count": 350
+    },
+    {
+      "number": 4,
+      "content": "It ate the whole pot. It licked the sides. It pushed its poor bony face in my chest afterward, and blew, and there was butter all down my blouse. I told it not to tell.\n\nI went to bed so happy.\n\nIt was my uncle who woke me. He had a torch. \"Come and help,\" said Vilanna. \"The grey's down.\"\n\nYou could hear it from the lane. I'd heard that sound before; I had heard it eighteen times the year before. It was lying on its side in the straw with its neck stretched out, and all four of its legs were working. It would lift its head and look round at its own belly, as if there was somebody there who was hurting it. It was black with sweat. The groom was on his knees by it. He'd put his ear to its side. When he saw me there in the light he didn't ask me anything, he only reached out and took hold of the front of my blouse, and smelled it.\n\nI waited for him to hit me. I'd have been glad if he had.\n\n\"How much?\" he asked.\n\n\"All of it,\" I said. \"The big pot.\"\n\nHe knelt there for one breath. Then he got up. \"On his feet,\" said the groom. \"Get him on his feet! If he rolls he is dead. Push! You also! Push!\"\n\nIt took four of us. He got the halter up short, and pulled, and shouted in its ear, and Vilanna and another man had their shoulders under it. I had its tail. It came up in pieces, front end and then back end. It stood there with its legs apart and groaned like a person.\n\n\"Now walk,\" he said to me. \"You fed him. You walk him. All night, and he must not lie down. If he lies down I will hold you under the sea.\"",
+      "word_count": 317
+    },
+    {
+      "number": 5,
+      "content": "There's a flat place behind the horse lines, and we walked there, round and round, by one torch stuck in the sand.\n\nThe groom had its head. I was at its neck, on the inside, with my whole weight against it, since whenever it tried to go down it tried to go down on my side. Vilanna walked behind and sang out if the back legs began to bend. \"He's going!\" he would shout, and I'd get my shoulder in and shove. Its skin was hot and wet and it kept shivering in patches. I could hear its stomach. I should say that I couldn't. That's what was so bad, he'd made me put my ear there, and it was like listening to a wall.\n\n\"What did I do?\" I said. \"It was only rice.\"\n\nHe said nothing for one whole turn of the ring. He looked over his shoulder toward the ship. There was a lamp on it.\n\n\"He has a belly like a long, long bag,\" said the groom. \"It is made for grass. Dry grass, all day long, a little and a little. You put in rice, and it swells. You put in butter, and that stops up the door. So it swells, and swells, and there is nowhere for it to go.\" He was talking low, to the horse's nose. \"It is not the air. I have been coming to this coast for nine years. There's nothing wrong with the air.\"\n\nIt took me about half a turn of the ring to hear what he'd said.\n\n\"You *know*,\" I said. \"You've known the whole time? All those horses?\"\n\n\"I know. Every groom knows it. The master knows.\"\n\n\"Then why haven't you told us?\"\n\n\"Think,\" said the groom.\n\nI thought. I had a horse on top of me. I thought about twenty last year, and twelve this year; and how the king could never have enough of them; and how that man smiled, with the rings.\n\n\"He pays me to look after them while they are on the ship,\" he said. \"And when they come off the ship he pays me for not talking. Every one of us. A dead horse is a horse sold.\" He spat in the sand. \"I have three children. I thought, I will say nothing, but I'll keep this one. He's the best I ever brought. I will keep only this one, and be rude to everybody, and take him to his new master myself with the grass in my own hands. And you came with your *butter.*\"\n\n\"He's going!\" shouted Vilanna, and I pushed.",
+      "word_count": 433
+    },
+    {
+      "number": 6,
+      "content": "I don't know how many times we went round. There was a ditch by the end that you could have planted. The torch burned out and they lit another. I was walking with my eyes shut, and I'd been saying the same thing to it for so long that it wasn't words any more. \"Don't lie down. Don't lie down. La. La. La.\"\n\nA bit before sunrise it stopped. I thought that was the end of it. I felt it brace all its legs. And then it lifted up its tail, and there was a noise.\n\nI'll spare you. But I've never been so glad of anything. Vilanna threw his turban in the air. And the groom put his face down in the horse's mane, and stood like that. When he lifted it he looked like a much younger man.\n\n\"Now you know,\" he said to me in his bad grammar. \"Now it is your trouble.\"\n\nI didn't see what he meant until I'd done it. I ran straight to the landing master. I hadn't even washed. I told him everything, about the grass, and the belly like a bag. I didn't say who had told me. I had that much sense, at least. I said that I'd worked it out.\n\n\"You worked it out,\" said the landing master.\n\n\"Yes, ayya.\"\n\n\"Kings' horses have been fed rice and butter on this beach since before you were born. Are you telling me that my own father killed the king's horses?\"\n\nI hadn't thought of it in that way. But I said that I supposed he did.\n\nSo then I told the cooks, and they said I wanted to do them out of their butter. I told the men who sweep. I told the officer who came down from the fort for his four, and he said, \"Grass? For a *king's* horse?\" I told my own mother. She'd cooked for them for sixteen years. She sat down on the step with the spoon in her lap, and she didn't speak to me, and she got up afterward and lit the fire under the pots.\n\nThe next day there was another one down. It was the big brown. I hadn't fed him; I'd refused to. They said that I must have done something to him. They said that I'd put a word on him.",
+      "word_count": 391
+    },
+    {
+      "number": 7,
+      "content": "So I have fourteen goats now. They're the landing master's. It was that or be sent inland.\n\nThey're up on the dunes, where the grass is as sharp as knives, and they eat it. They eat anything. Yesterday they ate a basket. They eat my skirt while I'm wearing it. You couldn't kill a goat with butter if you tried for a year.\n\nOf that year's twelve there are five left. The grey went up to Orugallu, on foot, and the groom went with it, and so far as I know it's alive. He came back down to take ship for his home. That was his bargain. I heard he'd be on the next one that sailed. He didn't come up here to tell me that. He sent a boy to say that I was to stop smelling of butter.\n\nThere was a ship in this morning, a new one. I saw her come round the point. I went to the top of the dune with the goats all pulling at me, and from there you can see everything, small and very clear. They had the raft out. There was a horse on its way down in the sling, a chestnut, with its legs hanging. The groom was standing at the edge of the water with a rope, for they'll always use him while he's there. I knew the turban. The ship's master was next to him with his arms folded. And behind them, by the stalls, was smoke. I could see the row of pots. I could see a girl coming down the beach with one of them held in front of her in both her arms. She was walking so carefully. She must be about ten.\n\nShe was looking up at the horse, and I knew just what she was saying to it.\n\nI don't know a great many words of his. I told you, I only ever learned three. But I've a good loud voice, and the wind was behind me.\n\n\"*LA!*\" I shouted.\n\nThe goats all jumped. Down there everybody's head came round, looking for where it came from.\n\n\"LA! LA! LA!\"\n\nThe girl had stopped. The ship's master was shading his eyes and he wasn't smiling. And I saw the groom look up at me, that little white dot. He looked at the man beside him. I thought about his three children. I'd have understood it. I would.\n\nThen he dropped the rope in the water, and he walked up the beach straight to that pot, and he turned round, so as to have the whole landing in front of him, and put his hands to his mouth.",
+      "word_count": 443
+    }
+  ],
+  "art_pages": [
+    1,
+    5,
+    7
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "d13a4aea2c9b1a39"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 02: the Motupalli pillar (1244-45) does promise wrecked merchants their cargo beyond the fixed duty; the rate of one in thirty comes from secondary sources. 17: Marco Polo says foreign horse merchants were glad for the king horses to die, but he says it of the Tamil coast, not of Motupalli. 04: the light bricks of the Ramappa temple are real, but the one old analysis found suggests sawdust, so rice husk is a popular account and not established. The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 follows a tradition about the Perini dance; 06 the harm to spinners eyes is recorded for Dhaka, much later; 02 the rule on ownerless goods, and the working customs in 08, 09, 12 and 18, are inferred or made up.",
+      "text_sha": "d13a4aea2c9b1a39"
+    }
+  }
+}

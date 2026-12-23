@@ -1,656 +1,673 @@
-# Fable INDEX — Gupta batch (20 stories, text only, secular)
-# Writers (Claude Opus) MUST expand these entries; do not invent new premises.
 empire_id: gupta-empire
 target_age: 14
-pages_per_story: 6-10
-words_per_page: { min: 620, max: 820 }
-authored_by_pipeline: fable-index + opus-prose
-quality_bar: vijayanagara-grade
-fact_sheet: scripts/empire_fact_sheets/gupta-empire.yaml
-name_map_note: >-
-  Every name below is reserved and globally unique across the pack. Supporting names
-  must never equal any protagonist. Speech: pita, mata, bhrata, Arya, Devi, Namaskara —
-  never -ji / Sir / Mr / Mrs / Bhagavan. No real historical figures, ever.
-
+pack_law:
+- 'Period: 400-550 CE, northern India. No paper, chilli, potato, tea, matches, guns, stirrups or horseshoes.'
+- Ordinary people only. Real kings, poets and astronomers stay offstage; invented events are never given as recorded
+  ones.
+- Fathers are pita, mothers mata, only where a child would say it. No lectures on the golden age.
+- No god, faith or community is the joke. At most three plots about a cheat or a flaw (03, 14, 17).
+- Do not describe what the paintings get wrong for the period (frets, arches, domes, a horseshoe); say what the
+  thing is in the story and move on.
 stories:
-  - file: 01_moon_shadow.json
-    id: gupta-moon-shadow
-    title: Counting the Moon's Shadow
-    subtitle: An astronomer's daughter stakes the house's name on an eclipse
-    summary: >-
-      Revati helps her father compute a lunar eclipse for the harvest week. When a market
-      rumor calls the darkened moon a bad omen for the grain fleet, her count is all that
-      stands between the ghats and a panic.
-    protagonist: Revati
-    supporting_names: [Vipula, Sarika]
-    setting: royal astronomer's household in Pataliputra; gnomon courtyard, sand tables, water clock
-    stakes: if the predicted night is wrong, boat crews scatter and the house loses its calendar commission
-    conflict_engine: calculation versus rumor
-    opening_mode: problem on the page — a wrong tally found at dawn
-    story_shape: countdown across nine days to the predicted night
-    climax_mode: public dawn-to-dusk vigil at the ghats
-    resolution_mode: proven right, thanked coldly
-    ending_register: respect without warmth
-    character_arc: from reciting her father's method to defending her own correction of it
-    dialogue_friction: Vipula refuses to re-check the tables on a child's say-so; Sarika demands a certainty no one can sell
-    lasting_cost: >-
-      The fleet waits and the house is vindicated, but Vipula logs the correction under his own
-      hand; Revati's name stays off the tables she fixed, and she learns to keep her own copy.
-    ending_signature: >-
-      The eclipse ends on count; boats hold their moorings; Revati rules a fresh birch-bark sheet
-      by lamplight and writes the first line of a table that is only hers.
-    period_anchors:
-      - gnomon shadow-lengths, ghatika water clock, sand reckoning boards
-      - birch-bark and reed pen, lampblack ink
-      - Ganges grain boats at the ghats, harvest-week market
-    genre_tags: [historical-fiction, gupta, teen, astronomy]
-
-  - file: 02_hammer_daylight.json
-    id: gupta-hammer-daylight
-    title: Hammer Before Daylight
-    subtitle: A forge apprentice finishes his master's iron before the caravan leaves
-    summary: >-
-      When master smith Dhira crushes his hand mid-commission, apprentice Bhadra must forge-weld
-      the caravan's gate hinges alone in two nights, with the buyer's agent watching for any
-      excuse to cut the price.
-    protagonist: Bhadra
-    supporting_names: [Dhira, Udaya]
-    setting: iron-smith family forge near the great pillar workshops; charcoal beds, twin bellows
-    stakes: a failed weld loses the forge its caravan contract for the season and Dhira's standing
-    conflict_engine: injury forces a role swap before the skill is ready
-    opening_mode: action — mid-accident, the hammer already falling wrong
-    story_shape: two nights and the morning between them
-    climax_mode: night forging race against the caravan's departure
-    resolution_mode: partial success — one hinge sings, one carries a visible cold lap
-    ending_register: quiet debt
-    character_arc: from copying Dhira's strikes to hearing the iron's own readiness
-    dialogue_friction: Dhira, one-handed, refuses to talk Bhadra through the weld and makes him narrate it back instead; Udaya refuses full price for a flawed pair
-    lasting_cost: >-
-      The price is cut for the lapped hinge and Bhadra works off the difference; Dhira's hand
-      never again holds the big hammer, and both of them know whose work the forge now sells.
-    ending_signature: >-
-      The caravan rolls at daylight with both hinges hung; Dhira sets the big hammer in Bhadra's
-      corner without a word and picks up the light one.
-    period_anchors:
-      - forge-welding and slag, charcoal from sal wood, twin skin bellows
-      - rust-resistant iron of the pillar yards spoken of by traders
-      - caravan gate fittings, dinara price talk
-    genre_tags: [historical-fiction, gupta, teen, ironwork]
-
-  - file: 03_pattern_lied.json
-    id: gupta-pattern-lied
-    title: The Pattern That Lied
-    subtitle: A silk weaver's daughter finds the error woven weeks deep
-    summary: >-
-      Vasanti discovers the tie-dye count for a court patola order is off by one thread pair —
-      woven in for weeks. She can hide it in the border or unpick a month of work and miss the
-      delivery her family swore to.
-    protagonist: Vasanti
-    supporting_names: [Kamala, Sena]
-    setting: patola silk workshop household; resist-tied warp bundles, dye troughs, pit loom
-    stakes: the court order carries the family's mark; a lie in the cloth outlives everyone who wove it
-    conflict_engine: an irreversible error and the choice to hide it
-    opening_mode: close work — counting knots twice and getting two answers
-    story_shape: three days, each ending at the loom after the house sleeps
-    climax_mode: confession before the household, cloth spread in full light
-    resolution_mode: honest failure buys a second chance on harder terms
-    ending_register: bittersweet
-    character_arc: from protecting the family's name with silence to protecting it with the truth
-    dialogue_friction: Kamala refuses to look at the miscount and calls it lamp-shadow; rival-house Sena offers to take over the order at half fee, smiling
-    lasting_cost: >-
-      The delivery goes late and lighter; Sena's house takes the border commission for good;
-      Kamala re-ties the warp with Vasanti every dawn for a season, neither of them calling it punishment.
-    ending_signature: >-
-      The remade cloth passes under the steward's window-light without a flaw to find; the fee
-      is smaller than the one they lost, and Vasanti folds it herself.
-    period_anchors:
-      - double-ikat resist ties, indigo and lac dye troughs
-      - court steward inspection by window-light, cloth as family signature
-      - unstitched antariya and uttariya, kayabandh
-    genre_tags: [historical-fiction, gupta, teen, weaving]
-
-  - file: 04_held_the_rope.json
-    id: gupta-held-the-rope
-    title: I Held the Rope
-    subtitle: A ferry boy tells the night the river rose under him
-    summary: >-
-      Told in Aruni's own voice: the Ganges floods at night with a loaded grain boat dragging
-      anchor off the ghat, and the only ferry small enough to reach it is his, and the only
-      hands are his and an old man's.
-    protagonist: Aruni
-    supporting_names: [Ghosha, Vakula]
-    setting: Pataliputra ghats in first monsoon spate; mooring posts, oil-lamp signals, current lines
-    stakes: the grain boat carries a village's tax rice; a wrong line in the dark drowns boat and boy both
-    conflict_engine: weather race in the dark
-    opening_mode: first-person, mid-action — the rope already burning through his grip
-    story_shape: single night, told after the fact by the one who was there
-    climax_mode: night rescue by feel and voice, sight useless
-    resolution_mode: communal fix — every hand on the ghat hauls the last length
-    ending_register: changed routine
-    character_arc: from boy who ferries because his father did to boatman the ghat calls by name
-    dialogue_friction: Ghosha refuses to let Aruni cast off until he names every mooring in the dark; boat-mistress Vakula refuses to jettison a single sack
-    lasting_cost: >-
-      The ferry's hull opens on a sunk post and sits a month in repair; Aruni owes the plank-yard
-      dawn labor, and his palms scar in lines he keeps to himself.
-    ending_signature: >-
-      The rice lands wet but whole; the ferry heels on the mud for mending; Aruni tells the story
-      plainly and stops before the part about being afraid, and Ghosha finishes it for him.
-    period_anchors:
-      - monsoon spate on the Ganges, mooring posts and coir line
-      - grain boats of the river trade, tax rice in sacks
-      - oil-lamp signals between ghat and water
-    genre_tags: [historical-fiction, gupta, teen, river]
-
-  - file: 05_one_wrong_stroke.json
-    id: gupta-one-wrong-stroke
-    title: One Wrong Stroke
-    subtitle: A scribe girl chases her own error across two farms
-    summary: >-
-      Chitra copies boundary leaves for a scholar's house. When two farm families arrive shouting
-      over a field line, the error they are waving is in her own hand, and only she knows which
-      stroke went wrong.
-    protagonist: Chitra
-    supporting_names: [Hala, Rohita]
-    setting: scholar's household copying room; palm-leaf bundles, iron stylus, exemplar chests
-    stakes: a wrong boundary leaf can set two families against each other for a generation
-    conflict_engine: a copying error with consequences outside the room
-    opening_mode: problem arriving — shouting in the courtyard reaching the copying room
-    story_shape: aftermath-first, then the tracing of the error backward
-    climax_mode: public comparison of exemplar and copy, leaf by leaf
-    resolution_mode: owning the mistake before anyone can be blamed for it
-    ending_register: earned duty
-    character_arc: from hiding inside careful handwriting to standing behind every leaf she makes
-    dialogue_friction: Hala refuses to believe his copyist erred and defends her against herself; farmer Rohita refuses any leaf he cannot watch being read
-    lasting_cost: >-
-      The corrected leaf is cut fresh, but Hala now has every deed read aloud twice before sealing,
-      slowing the house's work; Chitra reads her own error aloud each time, in front of whoever waits.
-    ending_signature: >-
-      The two families leave by the same gate, not together but not apart; Chitra recuts the leaf
-      and Hala seals it, and the reading-aloud rule begins with her.
-    period_anchors:
-      - palm-leaf deeds, iron stylus and lampblack, exemplar chests
-      - field boundaries marked by bund and tamarind tree
-      - household seal in clay
-    genre_tags: [historical-fiction, gupta, teen, scribes]
-
-  - file: 06_coin_struck_twice.json
-    id: gupta-coin-struck-twice
-    title: A Coin Struck Twice
-    subtitle: A mint apprentice traces false gold back to his own bench
-    summary: >-
-      False dinaras surface in the market bearing the mint's own die-mark. Yashas, who files and
-      retires the cracked dies, realizes one he was told to deface left the yard whole — and the
-      ledger says he defaced it.
-    protagonist: Yashas
-    supporting_names: [Danti, Chapala]
-    setting: dinara mint yard; die-cutting benches, crucibles, weighing room, retirement ledger
-    stakes: a false-coin scandal falls on the lowest bench first; the yard's trust is his family's bread
-    conflict_engine: fraud discovered through one's own negligence
-    opening_mode: dialogue — the weigher's flat voice saying the gold is wrong
-    story_shape: investigation over four days, each clue narrowing toward home
-    climax_mode: laying the cracked-die ledger open before the master unasked
-    resolution_mode: trade-off accepted — truth now, standing later
-    ending_register: quiet debt
-    character_arc: from keeping his head down at the last bench to being the one who watches the ledger
-    dialogue_friction: die-master Danti refuses to reopen a closed ledger line; weigher Chapala refuses to pass one more coin until someone names the leak
-    lasting_cost: >-
-      Yashas is set to filing blanks for a season and every retired die now breaks under two
-      witnesses — a rule the yard calls by his name, which stings both ways.
-    ending_signature: >-
-      The copied die is found in a river-ward workshop and broken in the yard; Yashas swings the
-      mallet himself, second witness watching, and writes the line in the ledger after.
-    period_anchors:
-      - gold dinaras with unnamed ruler portraits, bronze dies, crucible melt
-      - weighing room balances, touchstone streaks
-      - retirement ledger on palm leaf
-    genre_tags: [historical-fiction, gupta, teen, mint]
-
-  - file: 07_bitter_leaves.json
-    id: gupta-bitter-leaves
-    title: Bitter Leaves
-    subtitle: A physician's girl remakes the fever medicine the flood took
-    summary: >-
-      Fever season arrives with the flood that drowned the herb garden. Ila must stretch the last
-      dried stores with substitutes her grandmother never trusted, while the sick line at the
-      door gets longer each dawn.
-    protagonist: Ila
-    supporting_names: [Nayana, Karnika]
-    setting: physician's household on the Gangetic plain; drying racks, mortar room, flooded garden rows
-    stakes: too weak a mixture fails the sick; too bold a substitute could do worse than nothing
-    conflict_engine: intergenerational dispute over method during scarcity
-    opening_mode: sensory but not smell — the sound of water where garden rows should be
-    story_shape: braided — the sick line by day, the mortar room by night
-    climax_mode: a night of nursing where both recipes are used side by side
-    resolution_mode: both partly right; the useful truth is smaller than either pride
-    ending_register: earned duty
-    character_arc: from measuring exactly what she is told to knowing why the measures are what they are
-    dialogue_friction: Nayana refuses to let untested leaves near her patients; boat-trader Karnika refuses to wait her turn quietly with a sick child on her hip
-    lasting_cost: >-
-      One patient recovers slowly under the old recipe and faster under the new only sometimes;
-      the garden must be replanted from begged cuttings, and Ila's own row is the one dug where the flood hit worst.
-    ending_signature: >-
-      The line at the door shortens as the waters fall; Nayana chalks both mixtures on the rack
-      beam, hers first, and hands Ila the smaller mortar for keeps.
-    period_anchors:
-      - dried herb stores, stone mortar, decoctions strained through cloth
-      - flood season on the plain, sick line at the physician's door
-      - begged cuttings and replanted rows
-    genre_tags: [historical-fiction, gupta, teen, medicine]
-
-  - file: 08_before_the_rains.json
-    id: gupta-before-the-rains
-    title: Two Weeks Before the Rains
-    subtitle: A caravan boy trades away his first cargo to save the season
-    summary: >-
-      On the great north road with a lamed ox and the monsoon closing the fords, Sagara must
-      choose between pushing his father's indigo to the far market or selling short at the serai
-      to a buyer who knows exactly how stuck they are.
-    protagonist: Sagara
-    supporting_names: [Bandhula, Lata]
-    setting: Uttarapatha caravan road; serai courtyards, ford-keepers' talk, ox teams
-    stakes: pushing on risks the whole cargo in the fords; selling short may not cover the season's debt
-    conflict_engine: a bargaining problem with no clean answer
-    opening_mode: motion — the ox's gait going wrong under the load's creak
-    story_shape: journey in three stages, each ford narrower than the last
-    climax_mode: negotiation across a serai fire, price against rain-smell
-    resolution_mode: loss absorbed on purpose, and the reason understood
-    ending_register: open road
-    character_arc: from carrying his father's prices to making one of his own and answering for it
-    dialogue_friction: caravan-chief Bandhula refuses to slow the line for one family's ox; serai-keeper Lata refuses to lend stabling past two nights, business being business
-    lasting_cost: >-
-      The indigo sells below the far-market price and the gap comes out of next season's seed
-      money; the lamed ox is traded down, and Sagara keeps its worn yoke-pin in his sash.
-    ending_signature: >-
-      The rains hit the fords two days after the deal; Bandhula's line is caught and Sagara's
-      family is not; his father counts the short dinaras twice and then puts them away.
-    period_anchors:
-      - the northern trunk road, serais and ford-keepers
-      - indigo cakes as trade cargo, ox-team economics
-      - first monsoon signs read by road people
-    genre_tags: [historical-fiction, gupta, teen, caravan]
-
-  - file: 09_vat_that_slept.json
-    id: gupta-vat-that-slept
-    title: The Vat That Slept
-    subtitle: Two rival dye-yards keep one indigo vat alive through a night
-    summary: >-
-      The great indigo vat goes dead a week before the cloth order that keeps Malati's yard alive.
-      The only person who has seen a vat wakened is Jaya — from the rival yard across the lane,
-      with reasons of her own to help or not.
-    protagonist: Malati
-    supporting_names: [Jaya, Kunjara]
-    setting: indigo dye-yard; fermentation vats, lime and jaggery feeds, dip-and-air cloth lines
-    stakes: a dead vat means the order lapses to the rival yard — unless the rival is standing in it with you
-    conflict_engine: rivalry forced into cooperation
-    opening_mode: close observation — the vat's surface wrong, no flower, no flag
-    story_shape: single long night with dawn as the judge
-    climax_mode: joint night-work on the vat, feeding and stirring by turns
-    resolution_mode: rival becomes colleague, not friend
-    ending_register: respect without warmth
-    character_arc: from guarding the yard's secrets to knowing which ones were never secrets
-    dialogue_friction: Jaya refuses to help for free and names her price in front of both fathers; Kunjara refuses to have the rival's child touch his vat until the alternative is counted aloud
-    lasting_cost: >-
-      The order is filled and the fee is split by the bargain struck at midnight; the two yards
-      now share a feeding schedule neither will admit to liking, written on a board hung between them.
-    ending_signature: >-
-      At dawn the vat flowers; the first dipped cloth airs from green to blue on the shared line;
-      Jaya leaves without goodbye and sends the schedule board over by her little brother.
-    period_anchors:
-      - indigo fermentation vats, lime and jaggery feeding, the green-to-blue airing turn
-      - cloth orders from river merchants
-      - dye-lane rivalries and shared water
-    genre_tags: [historical-fiction, gupta, teen, dyeing]
-
-  - file: 10_where_water_hides.json
-    id: gupta-where-water-hides
-    title: Where the Water Hides
-    subtitle: A well-digger's son argues with sand twenty hands down
-    summary: >-
-      The new village well hits running sand and the shaft begins to slump. Puru's father digs by
-      inherited signs; the surveyor Salila measures and says dig elsewhere. Puru is the one small
-      enough to go down and see.
-    protagonist: Puru
-    supporting_names: [Prithu, Salila]
-    setting: village well-works on the dry edge of the plain; brick shaft rings, rope windlass, spoil heaps
-    stakes: a collapsed shaft can take a digger with it; a dry well takes the village's summer
-    conflict_engine: measurement against inherited lore, with lives on the line
-    opening_mode: smell allowed — wet earth where no water should be, twenty hands down
-    story_shape: three descents, each deeper and worse
-    climax_mode: a shoring test under the village's eyes, Puru below
-    resolution_mode: quiet competence — both methods bent to what the sand actually does
-    ending_register: small ownership
-    character_arc: from go-between for two stubborn adults to the one whose report both must trust
-    dialogue_friction: Prithu refuses to abandon a shaft with his brickwork in it; Salila refuses to certify a well she cannot measure, whoever's son is down it
-    lasting_cost: >-
-      The family's garden plot is given up to the wider well-apron the shoring demands; Puru's
-      knees learn the shaft rope for good, and the next well's first descent is already his by custom.
-    ending_signature: >-
-      The ring bricks hold past the sand vein and the bucket comes up cloudy, then clear; Prithu
-      and Salila mark the depth together on one stick, from opposite ends.
-    period_anchors:
-      - brick-ringed wells, rope windlass, spoil baskets
-      - water-finding lore against pace-and-shadow measuring
-      - the dry months before monsoon on the plain
-    genre_tags: [historical-fiction, gupta, teen, wells]
-
-  - file: 11_green_glass_grey_ash.json
-    id: gupta-green-glass-grey-ash
-    title: Green Glass, Grey Ash
-    subtitle: A bead-maker's daughter feeds a furnace that already failed once
-    summary: >-
-      A ruined firing leaves Ratna's family three days to remake a trade-boat order of glass
-      beads. The furnace that spoiled the first batch is the only one they have, and Ratna thinks
-      she knows which of its moods did it.
-    protagonist: Ratna
-    supporting_names: [Suvarna, Angara]
-    setting: glass bead workshop; furnace of clay and brick, blowpipes and mandrels, ash pits
-    stakes: the trade boat sails on the third dawn with or without the family's beads aboard
-    conflict_engine: supply failure against a fixed deadline
-    opening_mode: aftermath — opening the furnace onto a batch gone wrong
-    story_shape: three days, three firings, each a wager
-    climax_mode: demonstration firing with the buyer's man watching the vents
-    resolution_mode: partial delivery, honestly short, better than promised in kind
-    ending_register: small ownership
-    character_arc: from tending the furnace's needs to reading its moods before it has them
-    dialogue_friction: Angara refuses to change a furnace his father built on a girl's guess about wind; buyer's agent Suvarna refuses part-delivery until shown why the rest is worth waiting for
-    lasting_cost: >-
-      The short count is docked from the fee and the next order is smaller on purpose; the family
-      fires only at night in the windy months now, which costs sleep all around and is not argued about.
-    ending_signature: >-
-      The third firing comes out true green; the boat takes the short chest plus one strand of
-      Ratna's night-fired beads as sample, and her mark goes on that strand's tag.
-    period_anchors:
-      - glass bead furnaces, mandrel-wound beads, ash and sand batch
-      - river trade boats carrying bead chests
-      - wind, fuel, and firing moods of a clay furnace
-    genre_tags: [historical-fiction, gupta, teen, glasswork]
-
-  - file: 12_messengers_hundred_words.json
-    id: gupta-messengers-hundred-words
-    title: The Messenger's Hundred Words
-    subtitle: A troupe boy carries a speech he cannot yet read
-    summary: >-
-      When the troupe's second actor loses his voice on the road, Shashi inherits the messenger's
-      hundred-word Sanskrit speech with two days to the town performance — and he speaks Prakrit,
-      not the polished court tongue of the lines.
-    protagonist: Shashi
-    supporting_names: [Simha, Kokila]
-    setting: traveling theater troupe on the road between towns; cart stage, mask baskets, drum and flute
-    stakes: a stumbled speech in the town square loses the troupe its season invitation
-    conflict_engine: performance deadline against a language barrier
-    opening_mode: sound — a voice cracking mid-rehearsal on the road
-    story_shape: countdown of two days and the performance itself
-    climax_mode: public test — the square full, the speech begun and nearly lost
-    resolution_mode: improvisation inside the rules saves the scene
-    ending_register: changed routine
-    character_arc: from mimicking sounds he cannot parse to owning the meaning under the words
-    dialogue_friction: troupe-master Simha refuses to cut the speech to fit the boy; drummer Kokila refuses to slow her cue-beats for anyone, learner or not
-    lasting_cost: >-
-      One line is lost in the square and covered by a drum flourish the whole troupe hears for
-      what it is; Shashi keeps the messenger role and the dawn grammar lessons that come chained to it.
-    ending_signature: >-
-      The invitation for the season is renewed; Simha hands Shashi the speech's palm-leaf to keep,
-      and Kokila teaches him the cue-beats' names, once, at her own speed.
-    period_anchors:
-      - cart-stage troupes, Sanskrit for court speech and Prakrit for the lane
-      - drum and flute cues, mask baskets
-      - town-square performances and season patronage
-    genre_tags: [historical-fiction, gupta, teen, theater]
-
-  - file: 13_grass_under_frost.json
-    id: gupta-grass-under-frost
-    title: Grass Under Frost
-    subtitle: A herder girl trades one night of sleep for two lives
-    summary: >-
-      On the frontier grasslands in the first winter fog, Tara's herd drops two calves in one
-      night — one strong, one weak — while dhole calls move closer along the stream bed and the
-      fires burn low.
-    protagonist: Tara
-    supporting_names: [Vatsala, Balaka]
-    setting: cattle camp on the frontier grasslands; thorn folds, dung fires, frost fog
-    stakes: calves and the cows that stand over them; a herd's year is written in one bad night
-    conflict_engine: animals and weather, with no one to blame
-    opening_mode: action — up from sleep at the wrong sound, boots of frost on the grass
-    story_shape: single night, hour by hour, dawn as the ledger
-    climax_mode: night vigil split between fold and fire, alone at the worst hour
-    resolution_mode: loss absorbed — one calf saved, one not, both fairly fought for
-    ending_register: unsentimental dawn
-    character_arc: from counting the herd as her aunt's to carrying one night of it as entirely hers
-    dialogue_friction: Vatsala refuses to leave the far fold to help, because the far fold is also hers to hold; little Balaka refuses to stay by the fire where he is safe and useless
-    lasting_cost: >-
-      The weak calf dies before first light and Tara skins the loss into the camp's plain talk of
-      it; the strong one takes a name from her night, and she takes the far fold the next winter — the harder post, offered like a fact.
-    ending_signature: >-
-      Fog lifts off the thorn folds; Vatsala reads the night from Tara's face and the fold's count,
-      nods once, and puts the morning milk pail in her hands without instructions.
-    period_anchors:
-      - thorn-fold cattle camps, dung fires, frost fog on frontier grass
-      - dhole packs along the stream beds
-      - the herd as a family's whole ledger
-    genre_tags: [historical-fiction, gupta, teen, herding]
-
-  - file: 14_short_by_forty.json
-    id: gupta-short-by-forty
-    title: Short by Forty Measures
-    subtitle: A granary boy accuses the wrong man and must unsay it
-    summary: >-
-      Vira's tally sticks say the pit granary is short by forty measures of wheat. He names the
-      night-watchman in front of the steward — and then finds the real thief is water, coming up
-      through the floor no one checks.
-    protagonist: Vira
-    supporting_names: [Dhanya, Musala]
-    setting: brick pit-granary by the river road; tally sticks, measuring baskets, sealed pit mouths
-    stakes: a theft accusation ruins a man; an unfound loss ruins the granary's word
-    conflict_engine: false accusation and its repair
-    opening_mode: dialogue — the steward asking Vira to say the number again, slower
-    story_shape: accusation first, then the walk backward to the truth
-    climax_mode: public unsaying, then the floor opened before witnesses
-    resolution_mode: repair of a wronged man's name, at full price to his own
-    ending_register: quiet debt
-    character_arc: from trusting his counts absolutely to trusting them as far as counts go
-    dialogue_friction: laborer Musala refuses to speak in his own defense out of contempt for the charge; clerk Dhanya refuses to let Vira soften the retraction into fewer words than the accusation took
-    lasting_cost: >-
-      Vira repeats his retraction at the door of every house that heard the charge, escorted by
-      Dhanya's silence; he carries the damp-floor testing rod for a year, a duty invented for him and named after no one.
-    ending_signature: >-
-      The wet corner is dug, lined, and re-sealed; the recount balances to within two measures;
-      Musala takes his watch that night without a word to Vira, which is its own exact measure.
-    period_anchors:
-      - brick-lined pit granaries with sealed mouths, tally sticks and measuring baskets
-      - river damp rising through floors in flood months
-      - a steward's hearing in the granary yard
-    genre_tags: [historical-fiction, gupta, teen, granary]
-
-  - file: 15_press_must_not_stop.json
-    id: gupta-press-must-not-stop
-    title: The Press Must Not Stop
-    subtitle: A jaggery daughter re-schedules a village's whole harvest
-    summary: >-
-      The sugarcane press ox goes lame at the height of cutting season, when cut cane sours in a
-      day and every family's turn at the press is sworn a week ahead. Ketaki has a plan that
-      gives everyone less — and everyone enough.
-    protagonist: Ketaki
-    supporting_names: [Madhura, Vrisha]
-    setting: sugarcane press and boiling shed at harvest; press beam, ox circle, jaggery pans
-    stakes: cut cane sours in a day; every hour of stopped press is some family's season boiled away
-    conflict_engine: a commons scheduling fight under spoilage pressure
-    opening_mode: smell allowed — cut cane beginning to turn in the heat
-    story_shape: one crisis day and the re-made week after it
-    climax_mode: negotiation at the press beam with every family shouting its own arithmetic
-    resolution_mode: communal fix built from her plan, adopted without credit
-    ending_register: earned duty
-    character_arc: from stirring pans at the edge of the shouting to holding the schedule everyone shouts at
-    dialogue_friction: neighbor Madhura refuses to give up her sworn turn for any plan on principle; ox-driver Vrisha refuses to work the borrowed ox past its wind, whatever sours
-    lasting_cost: >-
-      Every family, hers included, takes a shorter pressing and a thinner jaggery year; the
-      borrowed ox must be repaid in next season's first pressings, and the schedule board hangs
-      where Ketaki has to answer for it daily.
-    ending_signature: >-
-      The last sworn family presses at lamplight on the seventh day, cane still sweet; the board
-      of turns stays nailed up after the crisis passes, and no one takes it down or thanks her.
-    period_anchors:
-      - ox-driven cane press, boiling pans, jaggery (guda) molding
-      - harvest turn-taking sworn between families
-      - cut cane's one-day life in the heat
-    genre_tags: [historical-fiction, gupta, teen, harvest]
-
-  - file: 16_bricks_rang_wrong.json
-    id: gupta-bricks-rang-wrong
-    title: Bricks That Rang Wrong
-    subtitle: A brickmaker's son proves the clay pit, not the boy, spoiled the firing
-    summary: >-
-      A whole kiln-load for the new granary cracks in the cooling, and kiln-elder Sudhira says the
-      boy who mixed the clay rushed it. Kunda knows the mixing was true — which means the fault
-      lies in the new pit everyone praised.
-    protagonist: Kunda
-    supporting_names: [Sudhira, Vela]
-    setting: brickfield and kiln by the river; clay pits, molding tables, cooling stacks
-    stakes: the granary contract, and whether the field's youngest mixer keeps any name at all
-    conflict_engine: clearing one's name by method, not by argument
-    opening_mode: sound — cooling bricks ticking and splitting in the stack
-    story_shape: accusation, then a controlled test built in the open
-    climax_mode: public test firing — old pit against new pit, side by side, marked blind
-    resolution_mode: vindication without apology
-    ending_register: respect without warmth
-    character_arc: from wanting to be believed to making belief unnecessary
-    dialogue_friction: Sudhira refuses to waste kiln fuel proving a boy's excuse; sister Vela refuses to let Kunda mix the test alone, since no one doubted her hands
-    lasting_cost: >-
-      The spoiled load is the family's loss all the same, worked off in extra moldings; the new
-      pit is abandoned with a season's digging sunk in it, and Sudhira never says the word wrong — he only fires Kunda's mix first from then on.
-    ending_signature: >-
-      The blind-marked bricks come out of the test kiln; every cracked one is new-pit clay; Sudhira
-      reads the marks twice, sets the tally stick down, and orders tomorrow's mixing from the old pit.
-    period_anchors:
-      - river-clay pits, wooden brick molds, wood-fired clamp kilns
-      - the ring test — striking bricks to hear soundness
-      - granary contracts measured in thousands of bricks
-    genre_tags: [historical-fiction, gupta, teen, brickwork]
-
-  - file: 17_sinking_bowl.json
-    id: gupta-sinking-bowl
-    title: The Sinking Bowl
-    subtitle: An orchard girl times a dry river fairly with a bowl full of holes
-    summary: >-
-      In a rainless month, the channel that feeds Amra's mango orchard and the wheat below it
-      cannot fill both. The elders' shouting solves nothing, so Amra brings the ghatika bowl from
-      the house and proposes to share the water by sinking time.
-    protagonist: Amra
-    supporting_names: [Sasya, Nidhi]
-    setting: orchard and wheat terrace on a failing channel; sluice stones, ghatika bowl, night water-turns
-    stakes: trees can die a year deep and wheat a season deep; either loss feeds a feud
-    conflict_engine: water rights measured against mistrust
-    opening_mode: motion — walking the channel at dawn to find where the water stops
-    story_shape: season-slice of the dry weeks, turn by turn
-    climax_mode: demonstration — the bowl sinking in front of both sides, twice, identically
-    resolution_mode: trade-off accepted and outlived — the rains make it moot
-    ending_register: bittersweet irony
-    character_arc: from daughter of one side to keeper of the count both sides watch
-    dialogue_friction: downstream farmer Sasya refuses any measure kept in the orchard house; cousin Nidhi refuses to sit up for night turns guarding water that is half a stranger's
-    lasting_cost: >-
-      The orchard drops its weakest trees anyway and the wheat comes in thin; the bowl chips on a
-      sluice stone and is retired from the kitchen for good — kept now with the channel tools, as if it had never been a kitchen thing.
-    ending_signature: >-
-      The monsoon arrives mid-turn and drowns the whole argument in one night; Amra fetches the
-      bowl from the sluice before the channel floods, and Sasya, of all people, calls out to her to mind her footing.
-    period_anchors:
-      - ghatika sinking-bowl timekeeping
-      - channel irrigation with sluice stones, night water-turns
-      - mango orchard and wheat terrace on the plain
-    genre_tags: [historical-fiction, gupta, teen, water]
-
-  - file: 18_what_mirror_kept.json
-    id: gupta-what-mirror-kept
-    title: What the Mirror Kept
-    subtitle: A bronze-caster's nephew polishes out a flaw and polishes one in
-    summary: >-
-      A court steward returns a bronze mirror for a wavering flaw. Chandaka's uncle Tamra, the
-      finest caster on the lane, says polish will cure it — but Chandaka has watched his uncle's
-      eyes fail for a year, and the flaw is in the casting.
-    protagonist: Chandaka
-    supporting_names: [Tamra, Amala]
-    setting: bronze-casting workshop; crucible hearth, clay molds, polishing wheels, tin stores
-    stakes: a returned mirror twice is a workshop ended; a secret spoken wrong is an uncle lost
-    conflict_engine: a protected secret with a price
-    opening_mode: close observation — the flaw appearing and vanishing as the mirror tilts
-    story_shape: two attempts — the polish that fails, the recast that must not
-    climax_mode: private truth-telling, then the recast done as one pair of hands and one pair of eyes
-    resolution_mode: mentor steps back by his own word
-    ending_register: quiet debt
-    character_arc: from covering for his uncle to carrying what his uncle can no longer see
-    dialogue_friction: Tamra refuses to recast, calling the flaw a polish matter and the boy a worrier; steward's clerk Amala refuses a second delay, court patience being spent
-    lasting_cost: >-
-      The recast eats the last of the good tin and the month's profit; Tamra tells the lane he is
-      training his nephew's eye, which is true and is also the only way he can say it; the fine-flaw judging is Chandaka's now, always.
-    ending_signature: >-
-      The new mirror goes back true; Amala checks it at the door and says only that the steward
-      expects such work to continue; Tamra polishes on at the wheel, where his hands are still the best on the lane.
-    period_anchors:
-      - bronze mirror casting in clay molds, tin-bronze mixing
-      - polishing wheels and ash pastes
-      - court steward commissions through a clerk
-    genre_tags: [historical-fiction, gupta, teen, bronze]
-
-  - file: 19_hands_of_someone_else.json
-    id: gupta-hands-of-someone-else
-    title: Hands of Someone Else
-    subtitle: A burned bangle-maker teaches her craft faster than her scars close
-    summary: >-
-      A ladle of hot lac takes the skin of Ujjvala's working hand at the start of wedding season,
-      with the largest order of the year half-done. Her hands know everything; her cousin
-      Kishori's hands know nothing; between them they must be one bangle-maker.
-    protagonist: Ujjvala
-    supporting_names: [Laksha, Kishori]
-    setting: lac bangle workshop; lac melting hearth, shaping cones, color sticks, bracelet mandrels
-    stakes: the wedding order feeds the family's year; lac work unlearned is lac work ruined hot
-    conflict_engine: teaching under pressure after injury
-    opening_mode: action — the ladle slipping, the world narrowing to her hand
-    story_shape: season arc — burn, order, healing that lags the deadline
-    climax_mode: improvisation — voice-guided work on the hardest bangles, her words, Kishori's hands
-    resolution_mode: quiet competence — imperfect goods honestly sorted and priced
-    ending_register: changed body, changed role
-    character_arc: from her craft living in her hands to her craft living in her, wherever it is needed
-    dialogue_friction: aunt Laksha refuses to send for a hired bangle-man whose seconds would carry their family stamp; Kishori refuses to be praised for bangles she knows ran crooked
-    lasting_cost: >-
-      The scarred hand keeps its skill but tires early, always; two dozen seconds are sold plainly
-      as seconds at half price; Kishori's dawn hours belong to the hearth now, which she says she chose, mostly truthfully.
-    ending_signature: >-
-      The wedding chest goes out on time, firsts and honest seconds in separate cloth; Ujjvala
-      stamps the firsts left-handed, slowly, and Kishori melts the next day's lac unasked.
-    period_anchors:
-      - lac melting and shaping over the hearth, bracelet mandrels, color sticks
-      - wedding-season bangle orders by the chest
-      - family stamps on finished goods
-    genre_tags: [historical-fiction, gupta, teen, lacwork]
-
-  - file: 20_note_gone_dull.json
-    id: gupta-note-gone-dull
-    title: A Note Gone Dull
-    subtitle: A veena maker's son hears the one thing wrong with a famous instrument
-    summary: >-
-      A touring master's veena comes to the workshop dull in one string's voice, two days before
-      she plays for the town. Magha's father blames the strings; the buyer's agent blames the
-      damp; Magha, who cannot yet build a veena, can hear that both are wrong.
-    protagonist: Magha
-    supporting_names: [Tantri, Svara]
-    setting: veena maker's workshop in the wet month; seasoning racks, gourd resonators, bridge stock, gut and wire strings
-    stakes: a famous instrument returned unfixed marks the workshop for every player on the road
-    conflict_engine: diagnosis by ear against diagnosis by rank
-    opening_mode: sound — one note landing dead in a run of live ones
-    story_shape: two days of tests, wrong answer by wrong answer
-    climax_mode: quiet test at dawn — the reshaped bridge tried before anyone official is awake
-    resolution_mode: small ownership — the fix his, the credit the workshop's
-    ending_register: understated pride without an object pressed in his hands
-    character_arc: from the boy who sweeps shavings to the ear the workshop turns toward
-    dialogue_friction: Tantri refuses to open a master's instrument on a boy's hunch about the bridge; agent Svara refuses to leave the veena overnight without someone answerable named to her
-    lasting_cost: >-
-      The old bridge, a famous maker's work, is retired into the pattern drawer — a small
-      sacrilege Tantri performs himself and does not discuss; Magha's ear is now on call for
-      every hard case, sweeping or no sweeping.
-    ending_signature: >-
-      The master plays one run in the workshop before leaving, the dull note gone; she looks at
-      the new bridge, then at the boy with the broom, and tunes on without a word, which is the review.
-    period_anchors:
-      - gourd-resonator veena, bridge shaping, gut and wire strings
-      - the wet month's damp in wood, seasoning racks
-      - touring musicians and their agents
-    genre_tags: [historical-fiction, gupta, teen, music]
+- file: 01_moon_shadow.json
+  id: gupta-moon-shadow
+  title: Is It Over?
+  subtitle: Her father never makes mistakes. This month he has made four.
+  protagonist: Revati
+  supporting_names:
+  - Vipula
+  - Sarika
+  setting: Pataliputra, about 500; the star-reckoner's courtyard and the fifth ghat
+  teller: third-past
+  voice: close on a fourteen-year-old who trusts numbers and is bad at people; exact, a little cross, short on adjectives
+  premise: Revati's father, the most careful star-reckoner in the city, keeps getting the same eclipse wrong, and
+    every mistake means another walk down to the boats to put it right.
+  turn: 'the mistakes are on purpose: each one gives him a reason to see Sarika, whose grain boats will not leave
+    until the moon is whole again, and Revati is the one holding the clock'
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a woman with a rope in her hand under a perfectly round moon, asking 'Isn't it?'
+  lasting_cost: the boats go in the morning whatever he says, and Revati has lost the father who was always right
+  tone: love story seen from the side
+  genre_tags:
+  - romance
+  - astronomy
+  - river
+  art_moments:
+  - before dawn she runs her finger along the sand figures and finds the first wrong one (cover and first painting)
+  - at the ghat she counts the sinking bowl, her father leans over her, Sarika looks to her boats
+  history:
+  - 'Eclipses worked out as the earth''s shadow, against the older belief in Rahu: https://mathshistory.st-andrews.ac.uk/SH/aryabhata_sh.pdf'
+  - 'Sinking-bowl clock, one bowl about 24 minutes: https://cahc.jainuniversity.ac.in/assets/ijhs/Vol55_3_2020__Art01.pdf'
+- file: 02_hammer_daylight.json
+  id: gupta-hammer-daylight
+  title: Somebody's Ankle
+  subtitle: She wants it by daylight, and she won't say what it is.
+  protagonist: Bhadra
+  supporting_names:
+  - Dhira
+  - Udaya
+  setting: a roadside forge and wagon yard in Malwa, about 480; one night
+  teller: third-past
+  voice: tense and plain, almost all action and talk; nobody explains himself
+  premise: A rich wagon-owner orders an iron ring in two halves before daylight, and halfway through the night Bhadra
+    sees that he is making it the size of somebody's ankle.
+  turn: 'he spoils the join on purpose so that it will break, and in the morning, testing it in front of the guards,
+    she finds the bad weld and pays him in full: it is what she had wanted and had not dared to ask for'
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a broken half-ring on the anvil, and a boy saying 'That's mine. It was bad work.'
+  lasting_cost: the prisoner is away over the ford, and Bhadra is known on that road for a bad smith; Dhira loses
+    the guards' custom, and is not told why
+  tone: night thriller
+  genre_tags:
+  - suspense
+  - ironwork
+  - escape
+  art_moments:
+  - Bhadra stops with the hammer in the air; Dhira has his arms folded, Udaya is watching (cover and first painting)
+  - 'muddy sunrise: he holds out the curved iron with the rivet holes in it, and she has one hand on the wagon'
+  history:
+  - 'A fettered prisoner escapes hidden in a bullock cart, with the iron still on one foot, in The Little Clay Cart,
+    Acts VI-VII: https://gutenberg.org/cache/epub/21020/pg21020-images.html'
+- file: 03_pattern_lied.json
+  id: gupta-pattern-lied
+  title: Thirty-Nine Geese
+  subtitle: The cloth is perfectly plain. The whole family has sworn to it.
+  protagonist: Vasanti
+  supporting_names:
+  - Kamala
+  setting: the silk-weavers' street in Dashapura, about 473
+  teller: third-past
+  voice: quick, domestic, comic, with people talking over each other round one man who does not talk at all
+  premise: Plain cloth pays a small toll and figured cloth a big one, so the family swears that Father's new piece
+    is plain, though he hasn't spoken for a year and nobody has asked him.
+  turn: held up with nine lamps behind it, it is full of geese, white on white; the clerk can't see them, the family
+    is nearly safe, and the silent man cannot bear to hear it called plain
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: thirty-nine geese and a gap
+  lasting_cost: they pay the whole toll and the fine; the gap in the flock is for the son who left the looms for
+    the army and has not come back
+  tone: farce that turns over
+  genre_tags:
+  - humor
+  - family
+  - weaving
+  art_moments:
+  - Vasanti counts the repeat on a printed cloth with her knotted cord, gets thirty-nine for forty, while her mother
+    lifts red skeins and laughs (cover and first painting)
+  - nine lamps, the white sheet held up, the clerk with his nose nearly on it, Father at the loom behind
+  history:
+  - 'Guild moved from Lata to Dashapura; some members left weaving to be archers, storytellers, astrologers; temple
+    of 436-7 repaired 473: https://openthemagazine.com/columns/return-to-dashapura and https://thedharmadispatch.substack.com/p/how-a-silk-weavers-guild-from-mandsaur'
+  - 'Cloth woven with geese, in Kalidasa and at Ajanta: https://www.metmuseum.org/art/collection/search/77913'
+  - 'Shulka, a toll on goods entering a town: https://egyankosh.ac.in/bitstream/123456789/20161/1/Unit-33.pdf. A
+    higher toll on figured cloth is INVENTED; keep it to ''at our gate''.'
+- file: 04_held_the_rope.json
+  id: gupta-held-the-rope
+  title: I Held the Rope
+  subtitle: Everyone on the ghat tells this story. They've got it wrong.
+  protagonist: Aruni
+  supporting_names:
+  - Ghosha
+  - Vakula
+  setting: the north stair at Pataliputra in the first flood, about 450
+  teller: first-child
+  voice: breathless and exact; a ferry boy who corrects himself, names every post, and keeps stopping short of one
+    thing
+  premise: Aruni is the hero of the north stair because he held a runaway grain boat by its rope all night; he has
+    been told so for four days, and he can't stand it.
+  turn: 'when the boat-mender goes over the holes one by one, they are in the wrong order: she was dragged up across
+    the posts, not washed down on to them, and that can only be because somebody would not let go when he was told
+    to'
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a finger going from hole to hole
+  lasting_cost: the boat is finished, eleven sacks of a village's rice are gone, and a small boy who was only ever
+    'the ferry' has given back the one name he was ever given
+  tone: adventure, then confession
+  genre_tags:
+  - adventure
+  - river
+  - guilt
+  art_moments:
+  - he catches the running rope on the wet steps with Ghosha and Vakula behind him (cover and first painting)
+  - 'first light: he points along the holed planks while the mender crouches, a lamp in its niche, Ghosha and Vakula
+    looking on'
+  history:
+  - Ganges flood season and grain by boat to Pataliputra are general background; the night is INVENTED.
+- file: 05_one_wrong_stroke.json
+  id: gupta-one-wrong-stroke
+  title: Read It Again, Hala
+  subtitle: Two families, two copies, one mistake, and only one man who can read.
+  protagonist: Chitra
+  supporting_names:
+  - Hala
+  - Rohita
+  setting: a scribe's courtyard on the coast below the Ganges mouths, about 460, where leaves are cut with a stylus
+  teller: third-past
+  voice: dry and watchful; comedy of manners, long pauses, everyone very polite and furious
+  premise: Chitra's stylus slips and puts a mistake into one copy of a marriage agreement, and now both families
+    have come to have the two copies read out loud, side by side.
+  turn: old Hala reads them out and they are exactly the same, and it is only then that she sees that he's holding
+    one of them upside down; he has been blind for a year, and what he has read out is in neither leaf
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a leaf put into her hands in front of a crowd, and her mouth opening
+  lasting_cost: the marriage runs on words that nobody wrote; and now she's the reader, and will have to decide
+    each time whether to read what's there
+  tone: comedy with teeth
+  genre_tags:
+  - humor
+  - law
+  - writing
+  art_moments:
+  - the shout over the wall, the stylus in the air; Rohita with his cane, Hala with a leaf in his hands and his
+    eyes on nothing (cover and first painting)
+  - Hala holds the two leaves apart before both households and reads, looking over the top of them
+  history:
+  - 'Along the eastern coast leaves were cut with a stylus and blacked, while the north wrote in ink: https://artsandculture.google.com/story/IAUBsKvHCIfh_g'
+  - 'Hala can feel the cuts with his thumb: plausible, no source found, so it stays a thing he claims.'
+- file: 06_coin_struck_twice.json
+  id: gupta-coin-struck-twice
+  title: Nine Days on the Money
+  subtitle: The old king was dead, and nobody could tell us who the new one was.
+  protagonist: Yashas
+  supporting_names:
+  - Danti
+  setting: a royal mint, the winter after a king's death, about 455
+  teller: first-adult
+  voice: an old man telling it as the best thing that ever happened to him; easy, boastful, likes a good pause
+  premise: When the king dies two princes each want their coins within six days, and the die-cutter, who has never
+    seen either of them, uses the boy who carries the baskets as his model.
+  turn: the prince with Yashas's face loses, and an officer comes to see every trace of him smashed, and starts
+    looking from the coin to the boy
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: the die-master, who has one coin too few on the tray and cannot, just then, open his mouth
+  lasting_cost: Danti's best piece of work is broken by his own hand, and nobody would ever believe Yashas about
+    it
+  tone: comic danger, tall but true
+  genre_tags:
+  - humor
+  - kings
+  - coins
+  art_moments:
+  - Danti holds the first new coin to his eye and points at the die store; Yashas by the baskets, the clerk writing
+    (cover and first painting)
+  - the dies cracked one by one on the block in the open yard, coins laid out in a row, the clerk listing
+  history:
+  - 'Who followed Kumaragupta is disputed; Purugupta, Ghatotkachagupta and Skandagupta all have claims: https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/succession-after-kumaragupta-i/E4A52A0CF23E1DA55C8A1B1504320633'
+  - 'Gupta gold types (archer and others): https://coinweek.com/ancient-coins/coinweek-ancient-coin-series-coinage-of-the-guptas/'
+  - Neither prince is named. The rival coinage of nine days is INVENTED; the narrator says that nobody will believe
+    it.
+- file: 07_bitter_leaves.json
+  id: gupta-bitter-leaves
+  title: The Ninth Packet
+  subtitle: Nine people took medicine home today. One packet will kill.
+  protagonist: Ila
+  supporting_names:
+  - Nayana
+  - Karnika
+  setting: a healer's house under the city wall, in flood, about 410
+  teller: third-past
+  voice: urgent, short scenes, every page a different door in the water; no jokes until there is a reason
+  premise: Thorn-apple has got in among the fever leaves, nine packets have gone out, and Ila and a boat-woman must
+    row through the flood in the dark to get them all back; and her grandmother, who gave them out, can only remember
+    eight names.
+  turn: 'the eight are clean; Nayana isn''t forgetful from age: her dry mouth, her huge black eyes and her plucking
+    at the air are the poison, and the ninth packet is her own'
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: an old woman asking who the ninth was, and being told
+  lasting_cost: Nayana lives, but loses two days that never come back, and nobody will take a packet from her hand
+    again
+  tone: medical mystery against the clock
+  genre_tags:
+  - mystery
+  - medicine
+  - flood
+  art_moments:
+  - 'morning: they measure the rising water against the bund, among the bitter-leaf plants (cover and first painting)'
+  - 'midnight: nine mats, a little heap on each, Ila pointing with the measuring stick, Nayana with her hand to
+    her mouth, Karnika''s boat outside'
+  history:
+  - 'Signs and course of thorn-apple poisoning: dry mouth first, wide pupils, confusion and lost memory, delirium
+    about a day: https://pmc.ncbi.nlm.nih.gov/articles/PMC5555431 and https://pubmed.ncbi.nlm.nih.gov/14631706/'
+  - 'Dhattura in India before this date, argued by Geeta and Gharaibeh 2007 and disputed by others: https://link.springer.com/doi/10.1007/s12038-007-0132-y'
+  - 'Free medicine for the poor in Pataliputra, Faxian: https://depts.washington.edu/silkroad/texts/faxian.html'
+- file: 08_before_the_rains.json
+  id: gupta-before-the-rains
+  title: Just One More Thing
+  subtitle: Sagara can't say no, and the rains are two weeks off.
+  protagonist: Sagara
+  supporting_names:
+  - Lata
+  setting: a rest-house on the great north road, about 405
+  teller: first-adult
+  voice: rueful and rambling, a carter who still can't refuse anybody and keeps being interrupted; the last page
+    is very plain
+  premise: Everybody on the road asks Sagara to carry just one more small thing, and by the time his axle gives
+    way outside Lata's rest-house he has forty other people's parcels and not one that he has been paid for.
+  turn: stuck there, he finds that the whole road has to come past him, and thirty-nine parcels deliver themselves
+    without his moving; the one at the very bottom, the first he was given, is for Lata, from her mother, asking
+    her to come before the rains, and it has begun to rain
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: rain on the road, and a small dry bundle
+  lasting_cost: he had been sitting on it for eleven days in her own yard; the ford is shut until autumn, and his
+    father's indigo has missed the market
+  tone: farce that breaks your heart
+  genre_tags:
+  - humor
+  - journey
+  - rain
+  art_moments:
+  - 'noon: he kneels at the axle under the mountain of baskets while a man in purple stands by Lata with a strongbox,
+    about to ask (cover and first painting)'
+  - 'evening: the man in the yellow turban, whose box it is, pays him seven dinaras for having brought it nowhere
+    at all; Lata looks on from the gate'
+  history:
+  - 'A pilgrim monk from China carrying books on this road about 405, unnamed; Faxian''s account for the period:
+    https://depts.washington.edu/silkroad/texts/faxian.html'
+  - Road, rest-house and parcels INVENTED. The two paintings show two different men with the box, so there are two
+    men.
+- file: 09_vat_that_slept.json
+  id: gupta-vat-that-slept
+  title: How Is Your Vat?
+  subtitle: Both yards say that business has never been better.
+  protagonist: Malati
+  supporting_names:
+  - Jaya
+  - Kunjara
+  setting: two dye-yards on one lane in Kashi, about 440
+  teller: third-past
+  voice: brisk caper, told very straight; short chapters of one night with the noises left in
+  premise: Malati's blue vat has died, so she climbs over the rival's wall at midnight to steal one jar of living
+    dye, and meets the rival coming the other way with an empty jar.
+  turn: both vats are dead and both yards have been lying about it for a week; together they've the makings of one,
+    and nobody must ever know
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a joyful quarrel shouted over a gate while the girl indoors does what she is told by it
+  lasting_cost: Jaya's vat never wakes; she works at night in another family's yard and in the daytime pretends
+    to have her own
+  tone: heist
+  genre_tags:
+  - heist
+  - humor
+  - rivals
+  art_moments:
+  - 'last light: Malati bends over the flat blue vat; across the yard Jaya is bawling at Kunjara about how well
+    hers is doing (cover and first painting)'
+  - 'before dawn: the flower comes on the vat, and Jaya''s hand comes down over hers to stop her touching it'
+  history:
+  - 'Indigo vats carry a coppery scum called the flower and can be restarted with warmth and a starter from a good
+    vat; modern dyers'' sources, not Gupta ones: https://botanicalcolors.com/faq/indigo-faq'
+  - INVENTED lane; Kashi cloth is general background.
+- file: 10_where_water_hides.json
+  id: gupta-where-water-hides
+  title: Twenty Hands Down
+  subtitle: They've forgotten that a well carries sound both ways.
+  protagonist: Puru
+  supporting_names:
+  - Prithu
+  - Salila
+  setting: a dry village on the plain, about 500; the inside of a well
+  teller: third-present
+  voice: close, dark, slow; what a boy hears, smells and touches; the grown-ups are only voices from above
+  premise: Puru is hanging in a half-dug well when his father and the water-surveyor begin to quarrel overhead,
+    and down where he is he can hear every word.
+  turn: 'he learns why his father will no longer go down himself: there was an elder brother, who didn''t go for
+    a soldier as Puru has always been told, but went down a well'
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a name said once into a new well, and the well saying it back
+  lasting_cost: Prithu has to go on lowering the only son he has left, because it's the only living they've got
+  tone: grave, claustrophobic
+  genre_tags:
+  - family
+  - danger
+  - secrets
+  art_moments:
+  - he goes down in the rope loop with the lamp-bowl, his father and Salila leaning over the edge (cover and first
+    painting)
+  - the water runs, the two of them measure it without speaking, and he walks away with the rod, towards the next
+    village
+  history:
+  - 'Brick-lined wells in ancient India: https://archaeology.org/news/2019/07/31/190731-india-ring-well and https://www.vedantu.com/question-answer/what-were-ring-wells-class-10-social-science-cbse-5fd994d59f633c04d6adcf68
+    (weak). A lit lamp let down first to test the air, Vitruvius 8.6.13: https://www.lexundria.com/vitr/8.6.13/mg
+    ; no Indian source found.'
+- file: 11_green_glass_grey_ash.json
+  id: gupta-green-glass-grey-ash
+  title: Your Move, Ratna
+  subtitle: Her father has lost the furnace at a game with elephants.
+  protagonist: Ratna
+  supporting_names:
+  - Suvarna
+  setting: a glass-maker's yard on the lower Ganges, about 540
+  teller: third-past
+  voice: a contest told blow by blow by someone who, like Ratna, does not quite know the rules
+  premise: A buyer teaches Ratna's father a new game while they wait for the glass, and in two nights her father
+    has gambled away the batch, the tools and the furnace; there is one night left, and Ratna can hardly play.
+  turn: 'she doesn''t have to win: she only has to be so slow that his boat, whose mistress waits for nobody, sails
+    without him'
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: 'a man with his head in his hands, who isn''t sorry at all: he''s working out what he should
+    have done with the elephant'
+  lasting_cost: the furnace is theirs again, and her father has started to look down the river for the next man
+    with a board
+  tone: contest
+  genre_tags:
+  - contest
+  - family
+  - games
+  art_moments:
+  - 'the first dawn: the batch opened too early because he was playing, father and daughter staring at a nest of
+    glass hair, the boat-mistress with her arms folded (cover and first painting)'
+  - 'the third dawn: between two moves Ratna draws the good green glass, Suvarna fidgets, and behind them her father
+    sits holding his head'
+  history:
+  - 'Earliest references to chaturanga about the sixth century, eight-by-eight board, elephants, chariots, horse,
+    foot: https://en.wikipedia.org/wiki/Chaturanga. ''New from up the river''; no claim about who invented it.'
+  - 'Drawn glass in India: https://par.nsf.gov/servlets/purl/10388129'
+  - 'The first painting shows a woman buyer and the second a man: she is the boat''s mistress and he is Suvarna.
+    The father looks older in the second.'
+- file: 12_messengers_hundred_words.json
+  id: gupta-messengers-hundred-words
+  title: The Messenger Was Very Good
+  subtitle: He has a hundred words to learn, and people keep believing them.
+  protagonist: Shashi
+  supporting_names:
+  - Simha
+  - Kokila
+  setting: the road and the market square of a town in the west, about 456, with fighting somewhere to the north
+  teller: third-present
+  voice: quick and light, running, until the last page, which hardly moves
+  premise: Shashi, practising the messenger's speech all along the road in costume and covered with dust, is taken
+    for a real one, and by the time the players reach the town its gates are shut against an army that is only in
+    the play.
+  turn: they get him up in front of the whole town to prove that it was only acting, and he is so good that when
+    a real rider comes into the square with the same news, everybody claps
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: two hundred people clapping a man who can hardly stand
+  lasting_cost: the town laughs away the one hour it had; and Shashi is the only one who can see that the man isn't
+    acting, and he is an actor
+  tone: comedy that goes cold
+  genre_tags:
+  - theatre
+  - war
+  - mistake
+  art_moments:
+  - the second actor has lost his voice; Simha points at the boy with the leaf in his hand (cover and first painting)
+  - 'the square: he gives the speech in front of the painted cloth, Kokila at the drum, Simha with his arms folded'
+  history:
+  - 'Battle, death and siege are reported by a speaker and not shown, and lesser characters speak Prakrit, Natyashastra:
+    https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc210092.html'
+  - 'Fighting with the Hunas in Skandagupta''s time is background: https://en.wikipedia.org/wiki/Skandagupta; town,
+    play and rider INVENTED.'
+- file: 13_grass_under_frost.json
+  id: gupta-grass-under-frost
+  title: What I Promised the Dogs
+  subtitle: A cow should be careful what she says at night.
+  protagonist: Rohini
+  supporting_names:
+  - Tara
+  setting: river pasture in the north-west, in the first frost, about 430
+  teller: object-or-animal
+  voice: an old cow, slow, vain and truthful; talks of people as rather clumsy calves; a fable that she knows is
+    one
+  premise: With wild dogs all round the fold and her time come, Rohini buys the night's peace by promising them
+    her second calf, because a cow never has a second.
+  turn: she does, and Tara, who knows nothing about any promise, breathes it alive
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a line burnt in the frost, and a cow lying along it
+  lasting_cost: the debt was never paid and never let off; she lies with her back to that line every night for the
+    rest of her life, and the dogs come and sit on the other side
+  tone: animal fable, eerie
+  genre_tags:
+  - fable
+  - animals
+  - fear
+  art_moments:
+  - before dawn Tara stands up with the thorn stake and four cakes on the fire, and looks into Rohini's face (cover
+    and first painting)
+  - 'sunrise: she walks the edge of the frost with a burning brand and marks where the dogs must stop'
+  history:
+  - 'Older Indian stories of a cow who gives her word to a beast of prey, Skanda Purana ch. 50 and others: https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc493360.html.
+    This one is new.'
+  - Rohini is protagonist and teller; Tara is the girl in both paintings.
+- file: 14_short_by_forty.json
+  id: gupta-short-by-forty
+  title: A Dot Is Nothing
+  subtitle: It takes up no room, it costs no ink, and it's ten times as much.
+  protagonist: Vira
+  supporting_names:
+  - Dhanya
+  setting: a village with a row of royal grain pits, about 520
+  teller: plural
+  voice: the village speaking as 'we', shameless, reasonable, always in the right; blames nobody in particular
+  premise: The new clerk brings a new way of writing numbers, in which a dot means nothing at all, and the village
+    finds out that if you add a nothing to the end of your grain receipt you've got ten times the grain.
+  turn: everybody has done it, each thinking that he was the only one, and the king's own steward has to open the
+    pits and honour what is written
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an officer with nine carts and a sealed leaf, come to collect ninety
+  lasting_cost: the pits are empty with the winter still to come; Dhanya is sent away and her numbers with her,
+    and the village now owes the king ninety measures that it has eaten
+  tone: satire, mistake that grows
+  genre_tags:
+  - humor
+  - numbers
+  - greed
+  art_moments:
+  - Vira with rod and leaf says that the third pit is short, and the steward swings round and points (cover and
+    first painting)
+  - the third pit is broken open in front of everybody, and Dhanya holds the lamp to look in
+  history:
+  - 'Place value and a dot or empty sign for zero, fifth to seventh centuries, dates argued over: https://en.wikipedia.org/wiki/Lokavibhaga
+    and https://en.wikipedia.org/wiki/History_of_the_Hindu%E2%80%93Arabic_numeral_system'
+  - Records went on using the older signs long after; the village affair is INVENTED.
+- file: 15_press_must_not_stop.json
+  id: gupta-press-must-not-stop
+  title: What Happened to the Jackal?
+  subtitle: The ox will only walk while somebody is telling him a story.
+  protagonist: Ketaki
+  supporting_names:
+  - Vrisha
+  - Madhura
+  setting: a sugar village on the Gangetic plain in the cutting season, about 530
+  teller: third-past
+  voice: a tall tale told by a good teller, with stories opening inside stories; it slows down as the ox does
+  premise: The old press ox walks only as long as he is being told a story, Vrisha has lost his voice at the height
+    of the cutting, and Ketaki doesn't know many.
+  turn: she finds that he stops dead at the word 'end', so she never reaches one, and the whole village is wild
+    to know how eleven stories come out; on the last night they make her finish them all, and she understands too
+    late why Vrisha never did
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: one jackal, still up a tree
+  lasting_cost: the ox lies down at the last ending and does not get up again; the harvest is in
+  tone: tall tale, then sad
+  genre_tags:
+  - animals
+  - storytelling
+  - harvest
+  art_moments:
+  - at the boiling pans she hears the press stop, and looks out at the ox, Madhura and Vrisha (cover and first painting)
+  - 'dusk: Madhura''s last cart; Ketaki runs her pen down the board where she keeps the place in each story; Vrisha
+    has his hand on the ox''s neck'
+  history:
+  - 'Stories inside stories, animals and jackals, in the age of the Panchatantra (dates from about 300 to 500s argued):
+    https://en.wikipedia.org/wiki/Panchatantra. No tale of it is retold; ours are made up.'
+  - 'Sugar and jaggery in Gupta times: https://en.wikipedia.org/wiki/History_of_sugar. A jackal cannot climb a tree:
+    that is why people want to know.'
+- file: 16_bricks_rang_wrong.json
+  id: gupta-bricks-rang-wrong
+  title: Never Knock Back
+  subtitle: A stack of bricks always talks in the night. You mustn't answer it.
+  protagonist: Kunda
+  supporting_names:
+  - Sudhira
+  - Vela
+  setting: a brick-field that supplies a new monastery, about 450
+  teller: third-past
+  voice: a ghost story told quietly by a fire, with every sound set down exactly
+  premise: Cooling bricks tick all night and there's one rule about it, and Kunda, bored on watch, knocks three
+    times on the stack and gets four back.
+  turn: 'it''s half of a children''s knocking game, and old Sudhira, who made the rule, knows the other half: he
+    used to play it through a wall with the little brother who went into the clay pit fifty years ago'
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: two knocks in a monastery wall, one quick and one slow
+  lasting_cost: Sudhira goes each evening to the wall where the brick was built in, until he doesn't come; and Kunda,
+    listening, finds that there are two of them
+  tone: ghost story
+  genre_tags:
+  - ghost
+  - brothers
+  - night
+  art_moments:
+  - Kunda crouches at the hot stack with his stick and his eyes wide, Vela and Sudhira by the kiln (cover and first
+    painting)
+  - 'morning: he taps along a row of bricks to find which one it is, with the two men listening'
+  history:
+  - 'Great use of brick for temples and monasteries in this age: https://www.worldhistory.org/Gupta_Architecture/
+    and https://en.wikipedia.org/wiki/Bhitargaon'
+  - 'Bricks cool with a ticking noise: general knowledge. Ghost and field INVENTED.'
+- file: 17_sinking_bowl.json
+  id: gupta-sinking-bowl
+  title: Five People Know
+  subtitle: Two bowls extra, and I'll never say a word.
+  protagonist: Amra
+  supporting_names:
+  - Sasya
+  setting: a dry valley of wheat below a mango orchard, about 500
+  teller: third-past
+  voice: light and deadpan, built like a sum that keeps getting longer
+  premise: Only a son can keep the water-bowl, so when her brother runs off Amra ties up her hair and becomes him;
+    then five farmers come to her one at a time, each to whisper that he knows, and that a little extra water would
+    help him to forget.
+  turn: she makes the bowl sink faster and gives every one of them his extra, so that they're all blackmailing her
+    for exactly their fair share
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: five men in the rain, each finding out that he wasn't the only one
+  lasting_cost: 'all was well as long as nobody said it: once it''s said out loud the assembly must give the post
+    to a cousin, who can''t count'
+  tone: farce of whispers
+  genre_tags:
+  - humor
+  - disguise
+  - water
+  art_moments:
+  - 'grey dawn: ''he'' walks the bank with the staff, and Sasya looks up out of the dry channel, where he has no
+    business to be (cover and first painting)'
+  - 'night and rain: hood up, sleeves wet, she lifts the nibbled bowl out of the water, and Sasya sees her face'
+  history:
+  - 'Bowl clock: https://cahc.jainuniversity.ac.in/assets/ijhs/Vol55_3_2020__Art01.pdf'
+  - 'A bowl clock used to share water is INVENTED here (bowl-timed water shares are known elsewhere). The two paintings
+    look like a boy and a girl: this is why.'
+- file: 18_what_mirror_kept.json
+  id: gupta-what-mirror-kept
+  title: My Lady Is Not Satisfied
+  subtitle: A correspondence about a mirror.
+  protagonist: Chandaka
+  supporting_names:
+  - Tamra
+  setting: a bronze-caster's yard and a great house in Ujjain, about 420; all in letters
+  teller: letter-or-document
+  voice: 'letters: the steward''s grow longer and more wounded, the uncle''s shorter and ruder, and the nephew who
+    writes them down adds a line of his own at the bottom'
+  premise: 'A great lady''s steward keeps sending back a bronze mirror because of what is wrong with it: it has
+    shown her a double chin, then a tired eye, and then, he regrets to say, a moustache.'
+  turn: my lady writes herself, to ask why she has been charged for four mirrors when she hasn't seen one
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a disc left dull on purpose, and a very short letter of thanks
+  lasting_cost: the workshop is never paid for the four, and has put its mark on the worst mirror that it ever made
+  tone: comedy in letters
+  genre_tags:
+  - humor
+  - letters
+  - vanity
+  art_moments:
+  - Chandaka tilts the returned mirror and the light bends across it; his uncle is at the wheel, the mould-boy at
+    work (cover and first painting)
+  - 'the new disc comes dull out of the mould, and they look at each other: ''What if we left it?'''
+  history:
+  - 'Bronze mirrors in ancient India: https://cahc.jainuniversity.ac.in/assets/ijhs/Vol51_2016_1_Art05.pdf and https://en.wikipedia.org/wiki/Bronze_mirror'
+  - Letters on birch bark and leaf by private people are plausible; this one is INVENTED.
+- file: 19_hands_of_someone_else.json
+  id: gupta-hands-of-someone-else
+  title: It Comes Back in a Fish
+  subtitle: Kishori has seen the play. She knows what happens to lost rings.
+  protagonist: Kishori
+  supporting_names:
+  - Ujjvala
+  - Laksha
+  setting: a lac-bangle yard on the river at Kashi, about 430
+  teller: first-child
+  voice: a nosy small cousin who has seen one play and explains everything by it; sure of herself until the last
+    page
+  premise: On the day that Ujjvala burns her hand, the gold ring from her betrothal goes missing, and Kishori, who
+    has seen a play about a lost ring, looks inside every fish that comes into the house.
+  turn: it's in one of the two hundred bangles, she finds which one by its weight, and works out that nobody drops
+    a ring into hot lac and burns her own hand by mistake
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a chest going down the river with one heavy bangle in it
+  lasting_cost: Ujjvala will never shut that hand, there'll be no wedding, and Laksha has to work a year to pay
+    for the ring
+  tone: detective story by the wrong detective
+  genre_tags:
+  - mystery
+  - sisters
+  - marriage
+  art_moments:
+  - Ujjvala sits with her bandaged hand and the split ladle over the plate, and doesn't look at anyone; Laksha is
+    smiling, Kishori is watching (cover and first painting)
+  - they sit side by side and watch two men carry the chest to the boat
+  history:
+  - 'The ring lost, and found inside a fish, in Kalidasa''s Shakuntala: https://en.wikipedia.org/wiki/Shakuntala_(play)'
+  - 'Lac for bangles in this age: only general craft sources, no dig report: https://www.aiacaonline.org/craftkatha-pop-up/lac-bangles'
+  - Ujjvala is about seventeen; the betrothal is her elders' affair and stays in the background.
+- file: 20_note_gone_dull.json
+  id: gupta-note-gone-dull
+  title: The Fifth Note
+  subtitle: There's a hole in the music, and only Magha can hear it.
+  protagonist: Magha
+  supporting_names:
+  - Tantri
+  - Svara
+  setting: a veena-maker's workshop in Ayodhya, about 470
+  teller: third-past
+  voice: gentle, sensory, patient; the reader is let in slightly before the boy is
+  premise: The boy who sweeps the workshop says that one note on a great man's veena is dead, and everybody is so
+    impressed by his ear that they take the instrument to pieces, twice.
+  turn: 'there''s nothing wrong with the veena: the note has gone from him, and it''s only the first'
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: the note above the lost one, which has begun to be quiet
+  lasting_cost: he will be deaf before he is a man, and has perhaps two winters to learn all the notes with his
+    fingers
+  tone: quiet, sad
+  genre_tags:
+  - music
+  - loss
+  - friendship
+  art_moments:
+  - he stops with the broom, his hand to his ear; Tantri at the peg, Svara waiting; the loose string has gone down
+    a hole in the floor (cover and first painting)
+  - 'foggy dawn: he puts his finger to the new bridge and smiles, and Tantri watches his face and not the string'
+  history:
+  - 'The veena on Gupta gold, and the bowed-harp form usual at the time: https://en.wikipedia.org/wiki/Ancient_veena.
+    The paintings show a later, long-necked, fretted one, so the prose names strings, pegs, bridge and gourd and
+    no frets.'
+  - 'Fingertips feel notes, low ones best, as well in the deaf as the hearing: https://www.liverpool.ac.uk/arts/sota-research/research-impact/musical-vibrations/
+    . Losing one note before the others: no source found, so keep it a low note and never explain it as medicine.'

@@ -1,0 +1,84 @@
+{
+  "id": "rajput-dry-fodder-at-gogunda",
+  "empire_id": "rajput-mewar",
+  "title": "Nothing Up There",
+  "subtitle": "The cave was the best-kept secret in the hills, until it began to smoke",
+  "summary": "If a stranger points at the crags, there's only one answer, and every child in the hills knows it. There's nothing up there. Then the grain in the secret cave begins to go missing, and the rock begins to smoke.",
+  "genre_tags": [
+    "adventure",
+    "war"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a boy who carries grain to a hidden cave",
+    "main_setting": "the crags above Gogunda in a hungry winter",
+    "central_object": "a pinch of green chaff",
+    "conflict_engine": "somebody he loves is taking the grain",
+    "climax_mode": "a patrol looks up at the smoke",
+    "resolution_mode": "a stranger decides what to say",
+    "ending_register": "lean and cold",
+    "story_shape": "an adventure that hangs on one answer"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "You climbed in the dark and you didn't talk. If you kicked a stone you stood still until it had finished falling.\n\nMangal went first, because he had the best feet. After him, five donkeys with rags tied round their hoofs. After the donkeys, his brother Bhim. No moon. The mist froze on the rope.\n\nAn army lay in the valley. It had marched up from Amber and the plains the summer before last. It held the town, the king of Mewar held the hills, and neither could get at the other, so each was starving the other out. The king's people had burnt their own fields to keep the grain from the army. The army ate its bullocks. The hills ate what they had hidden, and nobody spoke of the hiding places, not to a cousin, not to a priest.\n\nIf a stranger pointed at the crags and asked, there was an answer. Every child in the hamlet knew it. \"There's nothing up there.\"\n\nThe cave lay behind a split rock with a smear of chalk on it. Girdhar kept it, an old soldier with one ear, who slept across the entrance with his feet in a sack. He held up his lamp and felt every knot.\n\n\"Seven,\" said Girdhar. \"Forty seers each. Put them at the back. Boy, cover it.\"\n\nMangal twisted dry stalks into bundles and stacked them over the grain until the whole of the back of the cave was one great heap of fodder, right up to the roof. If a patrol should ever look in, they'd see hay. He was fourteen and good at this, and would have liked somebody to say so.\n\n\"That's us till the spring,\" said Bhim. He put his arm round his brother's neck and rubbed his head with his knuckles, hard. He was the strongest man in the hamlet, and the kindest. He couldn't pass a dog.",
+      "word_count": 318
+    },
+    {
+      "number": 2,
+      "content": "Five weeks later Mangal found the chaff.\n\nHe had been told to mend Bhim's saddle-bag. He put a finger into the split seam and brought out a pinch of something damp and green: husks, off barley cut before it was ripe. Nobody up here would have cut green barley. Nobody up here had a field.\n\nIt smelled sour. He stood behind the donkey-shed wall with it in his hand, and he thought it out.\n\nBhim went up to the cave alone now, one night in four. He had offered to. He took up water for Girdhar, and came down late. He was thinner. He gave half his bread to their sister Tulsi and said that he wasn't hungry. He had stopped singing.\n\nA man in another valley had done this, and all the hills had heard of it. He took the grain out of the sacks and filled them up with chaff, so that they stood there looking fat. His village found out when the children went to them with a bowl.\n\nDusk came. Smoke went up from his mother's hut in the gully. He heard the donkey, and then Bhim led her round the end of the wall.\n\nMangal held out his hand, flat.\n\n\"What's this?\" he said.\n\nBhim looked at it. Everything he thought went across his big face like cattle across a field, and Mangal watched it go.\n\n\"How many?\" said Mangal.\n\n\"Mangal—\"\n\n\"How many *sacks*?\"\n\n\"Three,\" said Bhim. \"It'll be all right. I'm going to put it back.\"\n\n\"With *what*?\"\n\n\"Keep your voice down,\" said Bhim. \"Mother's in there.\"\n\n\"There are nineteen people in this place, and Tulsi's six, and you sold our—\"\n\n\"I never sold it!\" said his brother. He took hold of Mangal's fingers and shut them over the chaff. \"Give me until the new moon,\" he said. \"Then I'll tell you. I'll tell everyone. *Please*.\"\n\nAnd Mangal, who had never been asked for anything by Bhim before, said yes.",
+      "word_count": 326
+    },
+    {
+      "number": 3,
+      "content": "Four days after that he went up alone, before dawn, to count. He hadn't slept. The mist was so thick on the ridge that he climbed with one hand on the rock, and he kept thinking of sweets. Burnt sugar. He had smelled it once, at a sweet-seller's door in Udaipur, when he was five.\n\nThen he put his palm down on the split rock, and it was warm.\n\nMist was coming out of the cave. Then he breathed it in, and it wasn't mist.\n\n\"Girdhar!\" said Mangal. \"Girdhar! *Get up!*\"\n\nThey pulled out the hay with their hands. The outside was cold and had frost on it. An arm's length in, it steamed. Deeper than that it had gone brown, and then black, and they couldn't hold it. No flame showed. The fire was down at the bottom, out of sight, eating its way along the sacks. Girdhar slashed the nearest from end to end, and it wasn't grain that fell out.\n\n\"That's chaff,\" said Girdhar.\n\nMangal went down on his knees and picked up a handful. It was wet, and hung together with grey threads of mould, and it was so hot that he had to toss it from one hand to the other. You couldn't put green stuff in a stack. Any farmer's baby knew that. You put it away damp, with a heap of hay on top of it, and shut it up for a month, and it cooked.\n\n\"Who's been in here?\" said Girdhar. He lifted his lamp up to Mangal's face. \"There's you, and me. And there's—\"\n\n\"It was me,\" said somebody.\n\nBhim was standing outside in the fog. He must have smelled it from the hamlet, and run. He came forward into the light, and he held out his arms, with both his big hands open. There wasn't anything in them.\n\n\"I'll tell you,\" he said. \"But we've got to put it out.\"",
+      "word_count": 320
+    },
+    {
+      "number": 4,
+      "content": "They told him to talk while he dug.\n\nThere was a boy, he said, one of the grass-cutters out of the camp. Bhim had found him down at the stream on his knees, pulling up grass by the roots. It wasn't for a horse. He was eating it. They sent out twenty boys every morning, Bhim said, to find something for the horses, and they didn't always get twenty back. His name was Ladu. He came from some village in Amber. He'd been told that he would see a war, and there'd be pay.\n\n\"He's about like Mangal,\" said Bhim. \"He's got feet like Mangal. I had my bread with me. That's all it was. I gave him my bread.\"\n\n\"And then?\" said Girdhar.\n\n\"There were two others with him, smaller. They were in a sort of hole. There's no food in that camp at all, Girdhar. They've had no carts since the autumn. They've eaten the mules.\"\n\n\"I know that,\" said Girdhar. \"We did that. We burnt the carts.\" He said it without any expression. He had been a soldier for thirty years. \"That's what the war's *for*, you big fool. They're to go home.\"\n\n\"He can't go home. He's twelve days from home. He couldn't get as far as the road.\" Bhim went on digging. He was crying, and it ran down through the soot. \"He gave me the chaff,\" he said. \"It was all he had. He sweeps it up in the horse lines. He said, 'Fill them up again, or they'll know, and you'll catch it.' He was *worried* about me.\"\n\nMangal had stopped with his arms full of hay.\n\n\"Does he know where this is?\" he said.\n\nIt was quiet. The heap hissed.\n\n\"Bhim,\" said Girdhar slowly. \"Did you tell him where?\"\n\n\"He never asked me,\" said Bhim. \"He only asked if it was far to carry.\" He wiped his nose on his arm. \"He's not stupid,\" he said. \"I always came down the same way.\"",
+      "word_count": 331
+    },
+    {
+      "number": 5,
+      "content": "They fought it for eight days. A fire like that can't be put out. You pull it apart, a piece at a time, and wet it, and stamp on it, and wait for it to start somewhere else. They saved eleven sacks. The fodder was gone, and by spring that would mean the donkeys.\n\nGirdhar didn't tell the king's officers. He told the hamlet. They sat round the fire in the hut that belonged to Saru, Mangal's mother, all nineteen, and no one shouted. Bhim stood by the door. He was not to go on the trails again, by day or night. He was not to know which cave, or which path, or when. He could scrape gum off the trees on the lower slopes, where they could see him. Saru asked if she could say something, and then she didn't say it.\n\n\"Would you do it again?\" Girdhar asked him.\n\n\"I don't know,\" said Bhim. \"He'd be hungry again.\"\n\nSo it was Mangal who carried the water. He carried it up from the stream in two leather skins, slung across his shoulders, three times a day. The wind on the switchback went through you like a comb. The path was all open there, and he could look right down over the valley, with the mist lying in it like milk in a dish. Tulsi stood outside the hut. She put up her hand to him, and he had none free. Far below her Bhim was scraping at a tree.\n\nMangal had the trail to himself now. Girdhar called him by his name. He had wanted that for two years, and he went up it with his teeth shut.\n\nAbove him the rock still smoked. It was only a thread. On a dull day you would never have seen it, but this was the eighth day, and the sky was clean and blue from end to end.",
+      "word_count": 317
+    },
+    {
+      "number": 6,
+      "content": "He heard a horse blow through its nose.\n\nHe dropped. He lay on his face on the gravel with the skins on top of him, and the water inside them slopped to and fro, and wouldn't be quiet. He lifted his head by the width of a finger.\n\nNine of them had come up out of the mist on the lower path, a long stone's throw off. Eight were soldiers, as grey as the road, with straw stuffed into their coats. One had no boots. The leader's horse was all bones, and a boy was leading it, barefoot, with a grass knife in his belt.\n\nThe boy had a blue scarf tied round his ears. Mangal knew that scarf. Tulsi had made it for Bhim, and Bhim had said that he lost it in the stream.\n\n\"What's that?\" said the leader. He sounded hoarse and tired. He pointed with his chin. \"Up there. Is that smoke?\"\n\nThey all looked up. Mangal didn't need to. He knew what there was to see: a split rock with a smear of chalk on it, and a thin blue line going straight up into a clean sky.\n\nDown the hill Bhim had stopped scraping. He stood quite still, a long way off, with his face lifted. He couldn't shout, and he couldn't run.\n\n\"You cut grass up this way, don't you?\" said the leader to the boy. \"What is that? What've they got up there?\"",
+      "word_count": 241
+    },
+    {
+      "number": 7,
+      "content": "The boy put back his head and took his time.\n\nMangal could see his throat, and the bones of his face. He *was* about like Mangal. He looked at the smoke. He looked along the crags. Then he brought his eyes down the switchback, bend by bend, as you would follow it if you had something to carry, and he came to a place where two fat water-skins lay in the path with a pair of feet sticking out from under them.\n\nHe stopped there.\n\nEleven sacks. Enough for eight men, and three boys in a hole, and a horse, until the carts came. There would be a reward. They might very well send him home. He had only to lift his arm.\n\nYou could see him think of it. He was too hungry not to think of it. He looked at that thread of smoke the way that Mangal had seen Tulsi look at bread.\n\n\"That's a spring,\" said the boy.\n\n\"It's *smoking*.\"\n\n\"It's a warm one,\" said Ladu. \"They do that on a cold day. I've been up there. It stinks.\" He had a flat, dusty, lowland sort of voice. You wouldn't have remembered it. \"There's no grass,\" he said. \"There's nothing up there.\"\n\nIt went through Mangal from his neck to his heels. He bit the strap.\n\nThe leader coughed. He looked up at all that hill, and at his man with no boots. \"Thank God for that,\" he said.\n\nThe boy took a better hold of the bridle. He had to turn that old horse on a narrow path with a drop beside it, and he did it kindly, a hand on her nose, talking to her, one foot and then the next, until she was facing the way that they had come. As he went round he looked straight down the valley to where there was a big man standing under a tree. He pulled the blue scarf up closer round his ears. Then he led them down into the mist, and it shut behind him, and for a while you could still hear the hoofs.\n\nThey looked for him all the rest of that winter. Bhim went to the edge of the trees every fourth night, as far as he was allowed. In the spring the camp was gone, and the grass had started to come up by the stream, and nobody was cutting it.",
+      "word_count": 401
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "88ee4599cc5d84fc"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented. Less certain: the walled-in girl in 02 comes from stepwell legends told in Gujarat; the rule about who holds the rope in 06 is recorded in the Nilgiris; the hidden grain at Chittor in 10 is invented; Mandalgarh in 17 was probably under Mughal rule by 1605.",
+      "text_sha": "88ee4599cc5d84fc"
+    }
+  }
+}

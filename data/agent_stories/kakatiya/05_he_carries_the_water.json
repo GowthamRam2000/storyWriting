@@ -1,0 +1,84 @@
+{
+  "id": "kakatiya-the-second-drum",
+  "empire_id": "kakatiya-dynasty",
+  "title": "He Carries the Water",
+  "subtitle": "I was the best drummer they'd ever had, and I was eleven",
+  "summary": "Nimmanna is eleven, he carries water for a troupe of dancers, and he is a better drummer than their drummer. He knows it and everybody else knows it. It takes him most of his life to understand what the other boy knew.",
+  "genre_tags": [
+    "music",
+    "friendship",
+    "war"
+  ],
+  "target_age": 13,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "a lead drummer of fourteen who has been outplayed",
+    "main_setting": "a temple courtyard near Orugallu before a festival",
+    "central_object": "the lead drum",
+    "conflict_engine": "a gifted small boy wants the drum and takes it for granted that he is envied",
+    "climax_mode": "an officer asks which of them is the drummer",
+    "resolution_mode": "the wrong boy steps forward",
+    "ending_register": "plain and terrible",
+    "story_shape": "an old man setting down in order what he did not see at the time"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "I have played the lead drum at this temple for fifty-one years. Before that I carried the water.\n\nThere were eight dancers in our troupe. The dance was the one that soldiers are said to have danced before they set out, and it is all in the feet and the drum. If the drum is late by the width of a hair, eight men come down wrong together, and you can hear it from the road. When I was eleven the drummer was Mogilayya. He was fourteen. He had long hands and a serious face, and he stood beside our master, Sirroju, on the left, and never took his eyes from the dancers' ankles.\n\nHe was good. I wish to be exact about this. He was as good as a careful person can become.\n\nI sat by the water pots under the tree with a yellow dog. In the pattern we call the Turn, there are four beats, then seven, then four, and in the crossing from the four to the seven there is a place where the beat seems to fall through a hole. Mogilayya crossed it correctly every time. He counted. You could see his lips.\n\nI did not count. I did not know that it was difficult. One morning, waiting to fill the cups, I tapped it out on the side of a pot with my fingers, just as I heard it in my head, a little sooner than he did.\n\nThe tallest dancer was in the air. He came down on my beat.\n\nIt was only one step. He frowned, and found the drum again, and they went on to the end. Then he turned his head and looked past Mogilayya, and past Sirroju, at me, with my hands on the pot. The other seven looked to see what he was looking at.\n\nMogilayya looked too. I remember that he was rubbing his wrist. I looked straight back at him, and I smiled.",
+      "word_count": 328
+    },
+    {
+      "number": 2,
+      "content": "From that day I tapped every morning. Sirroju told me twice to stop, and then he no longer told me.\n\nYou must understand what sort of child I was. My father was dead and my mother swept the outer court. Nobody had ever turned round to look at me before. Now there were eight grown men, with bells on their ankles, whose feet went where my fingers told them. It took them about four days to stop pretending that it was an accident. I began to put my pots nearer.\n\nMogilayya's playing became worse. I noticed that with great interest. He would come to the crossing and hear me coming up behind him, and he would hurry, and stumble, and once he stopped altogether and stood with his hands lifted off the skin while the bells ran on without him and jangled to a halt.\n\n\"Again,\" said Sirroju.\n\n\"Send the boy away,\" said one of the dancers, the kindest one. \"It's not right, master. It's like having somebody walk on your heels.\"\n\n\"Is he wrong?\" Sirroju said.\n\nNobody answered him.\n\n\"I asked you if he is wrong.\"\n\n\"No,\" said Mogilayya. \"He's early. It ought to be early. I've been late since I started.\" He said it to the drum. Then he said, \"It's hot. May we have some water?\" and I had to get up and carry it round to them. I thought that he had asked for it on purpose, to remind everybody what I was.\n\nAt night I could hear him practicing. He went out beyond the bathing tank, where he thought that he would not be heard, and played the Turn over and over until very late. In the mornings there was blood on the edge of the drum. I told my mother that he was trying to catch up with me.\n\n\"And can he?\" she said.\n\n\"No,\" I said.\n\nShe was picking stones out of the lentils. \"Poor boy,\" she said, and I supposed that she meant me.",
+      "word_count": 332
+    },
+    {
+      "number": 3,
+      "content": "Ten days before the festival, Mogilayya came to the tree at noon, when the others were asleep. He had the lead drum on his shoulder. His hands were wrapped in strips of cloth from the knuckles to the wrist. He sat down across from me, and set the drum between us, and turned the high side toward me.\n\n\"Show me,\" he said.\n\nI had never touched it. I had touched a clay pot, and my mother's rice tray, and the dog. I put down my hands, and it answered. I cannot tell you about that. I was eleven, and I have been playing for fifty-one years since then, and it has not answered me so again.\n\nI played him the four and the seven. I played it six or seven times. He listened with his eyes shut.\n\n\"You can't do the end,\" he said.\n\n\"What end?\"\n\n\"You go into the seven beautifully and you've no idea how to come out. You just stop and start again. On a pot it doesn't matter.\" He opened his eyes. \"If you did that under the dancers, the tall one would break his leg.\"\n\nI said that I had never been taught the end.\n\n\"I know that,\" said Mogilayya. \"I can do the end.\"\n\nAnd that was how it began. He came every noon. I believed that Sirroju had ordered him to do it. It was the only reason I could think of for a person to teach another person how to take his place. I even felt a little sorry for him, since it must be galling, and I showed him that I was sorry by being gracious. I told him that his ending was really very good.\n\n\"Thank you,\" said Mogilayya.\n\nHe had a way of being silent for a moment before he spoke. I used to think that he was slow.",
+      "word_count": 311
+    },
+    {
+      "number": 4,
+      "content": "I could not get it. Seven days went by and I could not get it. I would come out of the seven like a man coming downstairs in the dark who thinks that there is one more step.\n\n\"You're looking for it,\" he said. \"It isn't in front of you. You've passed it. It's the last beat of the four. You steal it.\"\n\n\"Steal it from what?\"\n\n\"From yourself. You play it at the end of the four, but you don't let it finish. You keep it in your hand, and it's the first beat of the seven. Then, when you want to come out, you give it back. You owed one. Now you've paid it, so you're level.\"\n\n\"That's not how you do it. I've heard you. You count.\"\n\n\"I count because I can't do it,\" said Mogilayya. \"I know what it is. I've always known what it is. My hands can't. They're honest, they won't steal.\" He almost laughed. \"Give me your wrist.\"\n\nHe leaned over the drum and took hold of my right wrist, with his fingers in their cloths. It was late in the afternoon by then and the stones of the temple were yellow. He moved my hand for me. He did it slowly, and I felt him hold it back, one instant, against the pull of the beat. Then he let it go.\n\nIt went over the hole like a goat over a ditch. I heard it. I snatched away my hand and played it by myself, the four, the seven, the four, and out, and again, and again. The dog got up. I was shouting. I looked at Mogilayya to see how he was taking it.\n\nHe was looking at the palms of his bandages, where they had come through red.\n\n\"There,\" he said. \"That's it, then. That's all of it that I've got.\"\n\nI said, \"I'll play better than you now.\"\n\nHe considered it.\n\n\"Yes,\" he said. \"You will. Will you please not do it with your mouth open?\"",
+      "word_count": 337
+    },
+    {
+      "number": 5,
+      "content": "On the evening of the festival there were more than three hundred people in the court. All along the roofs there were lamps. My mother had washed my yellow shirt and put oil in my hair, though nobody had said why I should need it; I was to stand by the wall with the water, as I always did.\n\nThe troupe was waiting at the side with their bells on. I had begun to fill the cups when Sirroju came with the lead drum in his arms. He did not give it to Mogilayya. He bent and put the strap over my head.\n\n\"It was his idea,\" he told me. \"I said that you were too young. He told me that he'd break it over his knee if I didn't.\" He jerked the strap up short, for it had been made for somebody taller. \"Seven years I've taught that boy,\" he said, and he did not say anything else. He was a hard old man, and I thought that he was angry because Mogilayya had been rude.\n\nMogilayya had the spare drum on his shoulder, the old one with the patch. There must always be a second drum in case a skin splits. The second drummer stands by the back wall under the lamp niche, and does not play.\n\n\"Watch the tall one's left foot,\" he said. \"He cheats with it. And at the end of the second part they'll cheer, and you'll want to go faster. Don't.\"\n\n\"I know,\" I said.\n\n\"I know you know,\" said Mogilayya.\n\nIt was then that I saw the strangers. There were four of them, standing at the back near the wall, and they had not taken off their sandals until they were told to. Three had spears. The fourth was a heavy man with a tired, pleasant face and a rolled palm leaf in his belt. I thought that he must be somebody important who had come to see the dancing, and I was glad, because he would see me.",
+      "word_count": 337
+    },
+    {
+      "number": 6,
+      "content": "I shall not describe how I played. People described it to me for years. I will only say that when I came to the crossing I did not think about it, and I stole the beat, and eight men went up into the air together like one man, and it was as if I had thrown them there. They came down, and there was one sound. I heard three hundred people breathe in. And at the end of the second part they cheered, and I did not go faster.\n\nI had time to look about me. That surprises people, but the hands know their work, and the head sits up above them with nothing to do. So I looked for Mogilayya.\n\nHe was at the back wall beneath the lamps with the patched drum on his shoulder. Everyone near him was swaying, and clapping, and lifting children up to see. He was standing perfectly still. The heavy man was a few steps in front of him, with his back turned, and had bent his head to say something to one of the spearmen; he was as near to Mogilayya as I am to that pillar, and he never once looked round. And his face had no more expression on it than the wall behind him.\n\nI thought: now he knows. Now he has heard what it is supposed to sound like, and it has turned him to stone.\n\nI was glad. I must put that down with the rest. I was as happy as I have ever been in my life, and that was a part of it.\n\nI looked at him once more, near the end. He had not moved, but he was no longer looking at the dancers' feet. He was looking at me. It was the look that you give to a load when you are deciding if you can lift it.",
+      "word_count": 315
+    },
+    {
+      "number": 7,
+      "content": "There is something that I ought to say here, because there will be nowhere to put it afterward.\n\nThe war that year was in the south, beyond the river. Our chief held his villages from the king in return for a hundred men, whenever they were called for, and it seems that he was to send a drum with them. I did not know it. I do not think that anyone in the troupe knew it, before that night. I have asked, since, everywhere that I could think of. I asked men who had been there. One of them remembered a drummer who was a good long way from being the best he had ever heard, but whom you could always march to. He did not know the name. He did not know what had become of him. That is all that I have ever found out, and I was past thirty when I stopped asking.\n\nThis is what I saw.\n\nThe people were going home. There were lamps burning out along the roofs. We were all in the middle of the court, the dancers sitting on the ground pulling off their bells, and everybody was talking, and I still had the drum on, because I would not let them take it from me. The heavy man came through the crowd with his three spears behind him. He was smiling. He unrolled his leaf.\n\n\"That was finely done,\" he said. \"I've a hundred men to walk to the river in the morning, and they walk like cattle. My lord owes the king a drum. I'll take the lead drummer.\" He looked round at us good-humoredly. He had been at the back, and it had been dark, and there had been a great many heads in the way. \"Which one is he?\"\n\nI drew in my breath. I have thought about that a good deal. I was going to say it. I had not understood one word about the river, I had only heard him say *lead drummer*, and ask which.\n\nMogilayya stepped in front of me. He had put down the patched drum. His hands were hanging at his sides, with the cloths on them, and anyone could see the blood.\n\n\"I am,\" he said.\n\nThe officer looked at the hands, and nodded.\n\n\"No!\" I shouted. \"It's me! He's not, he's only the second drum! I'm the drummer! It was me!\" I beat on it with both fists, to show him. I pushed and I could not get by, for Mogilayya had put back one arm and was holding me behind him, quite gently, by the front of my shirt. \"It was me! Ask anybody! Ask *them!*\"\n\nThe officer looked over at Sirroju. All the bells had stopped. There were eight dancers there, and my mother with her broom, and none of them was looking at anyone else.\n\n\"Who's the little one?\" the officer said.\n\nSirroju wiped his face with his hand.\n\n\"He carries the water,\" he said.",
+      "word_count": 499
+    }
+  ],
+  "art_pages": [
+    1,
+    4,
+    6
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "04effd8a8789728f"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 02: the Motupalli pillar (1244-45) does promise wrecked merchants their cargo beyond the fixed duty; the rate of one in thirty comes from secondary sources. 17: Marco Polo says foreign horse merchants were glad for the king horses to die, but he says it of the Tamil coast, not of Motupalli. 04: the light bricks of the Ramappa temple are real, but the one old analysis found suggests sawdust, so rice husk is a popular account and not established. The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 follows a tradition about the Perini dance; 06 the harm to spinners eyes is recorded for Dhaka, much later; 02 the rule on ownerless goods, and the working customs in 08, 09, 12 and 18, are inferred or made up.",
+      "text_sha": "04effd8a8789728f"
+    }
+  }
+}

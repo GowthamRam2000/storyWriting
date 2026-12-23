@@ -1,0 +1,84 @@
+{
+  "id": "rajput-the-burnt-khyat-ledger",
+  "empire_id": "rajput-mewar",
+  "title": "It’s in the Ledger",
+  "subtitle": "My father never wrote down a thing that wasn’t so",
+  "summary": "Mohan's father has kept the land records for twenty-six years, and never put down a thing that wasn't so. Then Mohan comes home and finds him kneeling at the fire with a page of the ledger, and an ember in the tongs.",
+  "genre_tags": [
+    "mystery",
+    "justice"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a record-keeper's son who is learning the hand",
+    "main_setting": "a village below Mandalgarh in a cold January",
+    "central_object": "two brown leaves of paper",
+    "conflict_engine": "a widow's well and no proof whose it is",
+    "climax_mode": "he saves the page and reads it to the elders",
+    "resolution_mode": "his father gives up the book",
+    "ending_register": "cold and unsettled",
+    "story_shape": "a rescue that was a mistake"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "Shankar kept the land records for nineteen villages below the hill of Mandalgarh. He had kept them for twenty-six years. He wrote down who held each field, and what was owed on it, and where it stopped. When two brothers quarrelled about a ditch they walked to his porch, and he turned to the page, and they walked home. In all that time nobody had asked to look at the page for himself.\n\nHis son Mohan was fourteen. He ground the ink, and he was learning the hand. His father had given him one rule to learn it by. It was that you write down what is so, and if you do not know a thing then you leave a space.\n\nIn the second week of January, on a clear cold morning, Brij the bailiff rode up to the wall. He sat on a tall white mare and wore a green quilted coat. He did not get down. He leaned over from the saddle until his face was nearly level with theirs.\n\n\"It's the widow's well,\" he said. \"Tara's. The one with the mango trees. The elders will sit on it on Friday.\"\n\n\"What is there to sit on?\" said Shankar. He was trimming a pen.\n\n\"The estate says that it was dug on estate land. It lent her husband the use of it. Now he's dead, and we want it back.\" Brij was not a cruel man. He had fields of his own that were dry, and orders, and a cold. \"If it's hers, then you'll have it written down,\" he said. \"You write down everything. Bring the book.\"\n\n\"I'll bring the book,\" said Shankar.\n\nThe mare went off down the lane. Mohan had stopped grinding. \"It is hers, isn't it?\" he said. \"Everybody says that it is. You'll have it.\"\n\nHis father did not answer. He had cut the pen too short, and he took another reed.",
+      "word_count": 320
+    },
+    {
+      "number": 2,
+      "content": "Tara came that afternoon. She was a small woman with a grey shawl, and she had brought her neighbour's boy, Gopi, because her eyes were bad. She would not come up on to the porch.\n\n\"He dug it himself,\" she said. \"It took him two winters. There wasn't one tree there then. I carried the earth. He came and told you about it, the same day that he struck water, he was so pleased. He'd mud all over him. You'll remember that.\"\n\n\"Yes,\" said Shankar.\n\n\"He said that you would put it in the book.\"\n\n\"Go home, Tara,\" said Shankar. \"It's cold for you.\"\n\nWhen she had gone he took down the red ledger. It was as thick as a loaf. The leaves were folded, and sewn at the spine with red thread. He turned back twenty-two years. He read one page, and then the page after it, and then the page before, with his finger under the line. Mohan was sweeping, and could see that he read them all a second time.\n\n\"Have you found it?\" said Mohan.\n\n\"Go in and help your mother.\"\n\nAt supper Shankar ate nothing. He said that he would sit up for a while, there was some copying to do. The lamp was still burning on the porch when Mohan woke in the night. It was burning the next night too. He heard the scratch of the pen, and it did not sound as it generally did. His father was a quick writer. This was slow, with long gaps in it, as though he had to stop and listen.\n\nIn the morning Mohan went to grind the ink. The mortar had been used and washed.\n\nHe thought how hard his father worked.",
+      "word_count": 289
+    },
+    {
+      "number": 3,
+      "content": "On Wednesday Mohan was late coming home. It was dusk, and the sky over the wall was purple. The kitchen yard was dark except for the fire. His mother had gone to the shrine.\n\nHis father was kneeling on the bricks. He had an ember in the iron tongs, and he was holding it over two loose leaves of paper. They were leaves out of the ledger. Mohan could see the red ruled line. They were brown, and there were rings on them where rain had got in at some time, and one corner had already caught. There was a black bite in it, shaped like a fingernail. His father was bringing down the ember towards it again.\n\n\"Father! *No!*\"\n\nHe went straight across the hearth. He kicked over the water jar. He got hold of the leaves and pulled, and the tongs fell and the ember went hissing over the wet bricks, and Mohan stood on the other side of the fire with the paper held against his chest. His hand was burnt. He had not felt it yet.\n\n\"You mustn't,\" he said. \"You can't burn it! What is it?\" He turned it to the light. He knew the hand as well as he knew the face. \"*Dug this month by Ramu, husband of Tara, at his own cost, on his own ground*,\" he read, \"*forty paces north from the red boulder, one well.* Father, it's hers! It's here! It says it's hers!\"\n\nHis father had not got up. His mouth was open.\n\n\"Was it Brij?\" said Mohan. \"Did he tell you to? Did he pay you?\" His voice had gone high. \"You *can't*. You said that you write down what's so!\"\n\nThere was somebody at the gate. It was Gopi, who had come to borrow a coal. He was nine. He had a clay dish in his hand, and he had heard all of it.\n\n\"It says it's hers!\" shouted Mohan. \"Go and tell her! It's in the ledger!\"\n\nAnd Gopi dropped the dish and ran.\n\nThey listened to his feet going down the lane. Shankar put out his hand, as if there were something in front of him that he could catch hold of. Then he let it fall.\n\n\"Give me those,\" he said. \"I wasn't going to burn them.\"\n\n\"What were you doing, then?\"\n\nHis father looked at him for a long time across the fire.\n\n\"They'd come loose,\" he said. \"I was drying them.\"",
+      "word_count": 409
+    },
+    {
+      "number": 4,
+      "content": "On Friday there was frost on the barley. The five elders sat on a mat under the mango trees, wrapped to the ears. There were twelve trees. The well was a good one, stone to the lip, with a worn place where the rope went over. Tara stood beside it with her hand on the stone. Brij was there with two men, and a bundle of stakes to mark out the ground, and the whole village stood behind.\n\nShankar opened the ledger at the place. He did it without speaking. He was as grey as the paper, and people thought that he was ill.\n\n\"There were two leaves came loose,\" he said. \"My son has them.\"\n\nSo it was Mohan who did it. He knelt down on the mat. He laid the two leaves against the open spine and slid them in. The holes met the holes. The edges lay flush. There was even a stain on the page before, and on the page behind it, and it went across from one to the other. The elders bent over it until their heads touched. The eldest of them read it out, with his finger under the line.\n\n\"Forty paces north from the red boulder,\" he said. \"Well, that's easily seen.\"\n\nThey sent Gopi, because he had no reason to be careful. He put his back against the red boulder. He walked with great steps, counting out loud, and the whole village counted with him under its breath. At thirty-eight he had begun to smile. At forty he put out his hand and touched the well.\n\nThere was a shout. Someone threw up his turban. Tara had sat down on the ground.\n\n\"I've been in and out of that estate office for ten years,\" said Brij. He had pushed in to look, and he was red in the face. \"I never saw any such thing. It was lent. My father was there when it was lent! That leaf—\" He stared at Shankar. It was the first time that Mohan had seen anybody look at his father in that way. \"You'd swear to it?\" said Brij. \"That it's so?\"\n\nIt was very still. A little ice fell off one of the trees.\n\n\"It's in the ledger,\" said Shankar.\n\nAnd the elders nodded, for that was good enough. It had been good enough for twenty-six years.",
+      "word_count": 395
+    },
+    {
+      "number": 5,
+      "content": "They were all very kind to Mohan. They had heard about the coal. Tara held his burnt hand in both of hers and could not speak, and someone gave him a sugar-cane, and it was dark when he got home.\n\nHe was too happy to sleep. He took the lamp out on the porch and got down the ledger, in order to look at it again. *One well*. He had saved it. If he had been later by the time it takes to shut a gate, then it would have been ash.\n\nHe held it close. It was beautiful writing, but it was not quite like his father's. It was like his father's writing on a day when he was being careful.\n\nThere was something else. It was the ink. Lamp-black shines when it is new. It is glossy, like a crow; and it goes dull with the years, and you can see that on any page. He turned back one leaf. It was dull. He turned forward one leaf. It was dull. He tilted the lamp, and the light ran along the line that said *at his own cost, on his own ground*, and every letter winked at him.\n\nHe had ground that ink himself. He had done it on Monday, with a pebble, and he had been told that he was getting it finer.\n\nHe sat there. After a time he put his thumb on the brown rings, and he smelled it. It was not rain. It was bark, boiled up, the same as his mother used for dyeing. He saw the ember coming down, very carefully, towards the corner of the page. He saw it coming down and stopping. It had never been going to touch.\n\nHis father was standing in the door in his shawl.\n\n\"When did you see it?\" said Shankar.\n\n\"Now,\" said Mohan. \"Is there a real one? Did you copy it? Was the real one spoiled?\"\n\n\"There's a space,\" said his father.\n\n\"What do you mean?\"\n\n\"I looked. On that page. There are the taxes for Kheri, and there's a sale of two oxen. And between them there's a space, about as wide as my hand.\" He came and sat down. He looked at the frost. \"He came on the porch with mud on him,\" said Shankar. \"I do remember the mud. I remember that he was laughing. I've thought about it for five nights, and I can't remember what he said.\"",
+      "word_count": 411
+    },
+    {
+      "number": 6,
+      "content": "Neither of them told anyone. There was not anything that they could tell which would not take away the well.\n\nBut on Monday two brothers walked in from Kheri about a ditch. They stood at the bottom of the steps, and Shankar took down the ledger, and turned to the page, and put his finger under the line. Then he stopped. He looked at the line. He looked at it for so long that the brothers glanced at each other.\n\n\"I can't say,\" said Shankar.\n\n\"Isn't it written?\"\n\n\"It's written,\" said Shankar. He closed the book.\n\nHe gave it up that week. He told the estate that his eyes were going. They were sorry, and they sent another man, with a clean shawl, who asked for the key. It was a house that went with the work, so there was that as well. They took a room behind the oil press. There is not much that a record-keeper can do, when he is fifty and he does not keep records. You can cut thorn and sell it for kindling. It is steady, in winter.\n\nIt is heavy, too, and it gets through any cloth. They used to go up on the ridge before it was light, and come down when the sun was on the road, bent over, with the ropes across their foreheads and the bundles sticking out on both sides. Shankar walked in front. He was slow at it. He was always four steps ahead of Mohan and never let him come level.\n\nThe path ran above the old house. You could look right down on the porch. The new man was sitting there in the sun, with a boy beside him, and the boy was grinding ink. It was their brass mortar. You could hear the pebble going round.\n\nThey both of them looked, and neither of them stopped.",
+      "word_count": 313
+    },
+    {
+      "number": 7,
+      "content": "Farther on you could see the well.\n\nSomebody was drawing water. It was a long way down, but they knew the grey shawl. The barley was up to her knees and very green, and Gopi was sitting on the wall with his legs swinging. Beyond her hedge was the estate's land, and that was brown. Two men were standing in it, and one of them had on a green coat. He was looking at his field. He had lost seven fields of wheat that winter for want of water, and had been fined for it.\n\nMohan had thought about it at night, in the room behind the oil press. He had thought of it one way, and it was perfectly plain. There was an old woman, and she had carried the earth. Then he would think of Brij with his face red. *My father was there when it was lent*. He had not looked like a man who was lying. He had looked like a man who had been hit.\n\nYou ought to be able to go and look it up. That was what it was for.\n\nThe thorns had gone through his shirt, and he moved the rope. In front of him he could see his father's heels, going down and coming up, cracked, with the dust in the cracks. There was ink on the side of his father's finger still. It had been there for as long as Mohan had been alive, and it did not come off.\n\n\"Father,\" he said.\n\nHis father went on walking. But he had heard; he had turned his head a little to the side.\n\n\"*Was* it her well?\"\n\nThey went as far as the bend, and round it. There was a cold wind there. Down in the valley the bucket came up over the edge and flashed, and she tipped it out, and the water ran away along the furrow into the green.\n\n\"It's in the ledger,\" said Shankar.",
+      "word_count": 327
+    }
+  ],
+  "art_pages": [
+    1,
+    3,
+    4,
+    6
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "3475b51fd86042fd"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented. Less certain: the walled-in girl in 02 comes from stepwell legends told in Gujarat; the rule about who holds the rope in 06 is recorded in the Nilgiris; the hidden grain at Chittor in 10 is invented; Mandalgarh in 17 was probably under Mughal rule by 1605.",
+      "text_sha": "3475b51fd86042fd"
+    }
+  }
+}

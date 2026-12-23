@@ -1,0 +1,85 @@
+{
+  "id": "49f1d593-a303-531d-a260-4ac97b1ab04c",
+  "empire_id": "vijayanagara-empire",
+  "title": "Claim for Expenses",
+  "subtitle": "Item: eleven coins, being a bribe. See below",
+  "summary": "Lingi is only writing out her father's expenses. There's lamp-black, there's a cart, there's one frog, and there are eleven coins to a soldier that will need some explaining. By the last item it isn't about the money.",
+  "genre_tags": [
+    "historical fiction",
+    "letters",
+    "journey",
+    "late empire"
+  ],
+  "target_age": 12,
+  "memory": {
+    "protagonist_role": "copyist's daughter",
+    "main_setting": "the empty record office at Chandragiri, about 1606",
+    "central_object": "an expenses claim",
+    "relationship_core": "Lingi and her father Appayya",
+    "conflict_engine": "an honest copy is worthless because of the name on it",
+    "climax_mode": "her father is asked what colour a coat is",
+    "resolution_mode": "she signs",
+    "ending_register": "comic document with a sore heart",
+    "story_shape": "an official form that turns into a confession"
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "*To the Keeper of the King's Accounts, at the fort of Chandragiri, by the hand of whoever is at the gate:*\n\n*Appayya, copyist, claims back what he spent on the king's business at the village of Kalkere, in copying the copper plates there, as he was ordered to. It's written out by his daughter Lingi, who's fourteen, as he's resting his eyes.*\n\n**ITEM. Lamp-black, and oil to grind it in: one coin.**\n\nI ground it. It takes a whole morning. You burn a lamp under a pot, and you scrape off the soot, and you rub it round on a stone with a bit of oil until your arm falls off. Then you rub that into the letters when they've been scratched, and they show up black. Father sat by the window with a leaf on his knee, and practised, and I sat on the floor and ground. You can see the fort from there. He asked me if the flag was up. I said that he could see it as well as I could, and he said, \"Yes, of course.\"\n\n**ITEM. Palm leaves, forty, cut and boiled: two coins.**\n\nWe used eleven. We've still got the others if you want them back. There was one that my brother sat on.\n\n**ITEM. A cart to Kalkere, two days: three coins.**\n\nYou wrote that it was one day. It isn't. I think that whoever wrote it must have been a bird.\n\nYou'll want to know why there were three of us, as you only sent for one. It's because our mother's dead and I can't leave Konda. He's six, and he walks in his sleep. He's walked into a well. It was quite a dry one. And Father can't go by himself, because\n\n(I've crossed that out. He says it isn't an expense.)\n\n**ITEM. Rice for three, eleven days: six coins.**\n\nIt ought to have been eleven days for one, I know. Konda only eats the middles.",
+      "word_count": 327
+    },
+    {
+      "number": 2,
+      "content": "**ITEM. A lock, for the shed: one coin.**\n\nI'd better explain about the shed.\n\nThere are two villages at that tank. There's Upper Kalkere, and there's Lower Kalkere. They hate one another. It's about whose turn it is to have the water. Upper says that the old king gave it to them, all of it, and that Lower can have what's left. Lower says that it's just the other way about. They've been hitting each other for thirty years. A man had lost an ear.\n\nAnd all the time there was a set of copper plates with the king's own order on it. It was in a box, in a shed, by the water. Everybody knew that it was there. Everyone would tell you what it said. But nobody had read it, since it was in the old letters, and the plates were all stuck together on their ring, and gone green. So they'd written to you, and you'd sent Father, to make a true copy that could be read out. Then they would all do whatever it said. They'd sworn that they would. They'd sworn it with their hands on their swords.\n\nYou had also sent a trooper, to guard it. His name's Yerra. He had a spear with a cracked shaft and a horse that was lying down. When we got there he was sitting in front of the shed and boiling a root.\n\n\"Have you brought my pay?\" said Yerra.\n\nFather said that we'd only come to do the writing.\n\n\"It's been two years,\" said Yerra. \"I'm supposed to get four coins in the month. I've written to them. I can't write, but I got a man to do it. I've eaten my saddle.\" He wasn't being funny. He showed us the buckles.\n\nThere was no lock on the door, so I bought one. I'm glad that I did, though it didn't help.",
+      "word_count": 316
+    },
+    {
+      "number": 3,
+      "content": "**ITEM. One frog: nothing.**\n\nHe's only here so as to be complete. He's a witness.\n\nIt was the second night. We were sleeping in the shed, all three of us, with Father on his mat right up beside the plates. There was a big moon. I woke up, and Konda wasn't there.\n\nYou mustn't shout at them, and you mustn't wake them. You have to go along with them and see that they don't fall in anything. I found him down on the steps of the tank. He was sitting there in his little shirt with his feet in the water, and he was fast asleep, with his eyes open, and he was talking to a frog. I sat down next to him and held on to the back of his shirt. The frog looked at us. It was really very nice. I thought, I'll remember this.\n\nThen I heard some money.\n\nYou can't mistake it. It was going *chink*, and stopping, and going *chink*. I looked round. You can see straight into the shed from those steps when the door's open. There was Father on his mat, on his side, snoring. There was Yerra. And there was a man called Sayana, who's the headman's brother in Upper Kalkere, and wears a ring on his thumb. He was leaning right over my father as if he wasn't there, and he was counting coins into Yerra's hand.\n\n\"That's ten,\" said Sayana. \"All you've got to do is to go for a walk. You can have a look at the moon. When you come back they'll have gone in the tank, and it was thieves.\"\n\n\"What'll you do to the old man?\" said Yerra.\n\n\"He's asleep,\" said Sayana. \"He'll stay asleep.\"\n\nYerra stood and looked at his hand. I don't think he'd seen ten coins all together since he had a saddle. I could see his throat going up and down.\n\nI had hold of Konda's shirt. I couldn't let go of him. He'd have been in the water. I couldn't shout, for you mustn't wake them.\n\n**ITEM. One shirt, child's, torn down the back: two coins.**\n\nI did let go. But I'd tied him to the step first.",
+      "word_count": 367
+    },
+    {
+      "number": 4,
+      "content": "**ITEM. To Yerra, trooper: eleven coins.**\n\nI know how it looks. Please read all of this before you cross it out.\n\nI ran in there. I had the purse out of Father's bundle. It was what you had given us for coming home with, and the rice, and there was a coin of my own in it that had been for some ribbon. I didn't have time to think. I said:\n\n\"I'll give you eleven.\"\n\nThey both looked at me. Sayana laughed. \"Go to bed, little girl,\" he said.\n\n\"Eleven's more than ten,\" I said to Yerra. \"You could have eleven, and you wouldn't have to do anything. You could just stay where you are.\"\n\nI want to put down exactly what he did next, as I think that you ought to know what sort of a person you've got there. He looked at the ten in the one hand. He looked at my eleven in the other. He could have kept both of them. There was nobody to stop him, I only come up to his belt. He gave Sayana back his ten. He counted it out for him. Then he picked up his spear, the one with the crack, and he asked him to leave.\n\n\"I'd have taken it,\" said Yerra to me, when he'd gone. He'd sat down on the box. He was shaking so much that it rattled. \"I'd made up my mind to it. I want you to know that. I'd have gone for that walk.\"\n\nI said that he hadn't, though.\n\n\"It was the eleven,\" he said. \"I never thought that anybody'd offer me *more*.\"\n\nHe doesn't want it as a present. He's most particular about it. He asks for it to be set against his wages. It's two years, at four coins in the month, so that's ninety-six, and you've now paid him eleven. So you owe him eighty-five.\n\n**ITEM. Coming home: nothing.** We walked. It was four days. It's quite interesting if you aren't carrying Konda.",
+      "word_count": 336
+    },
+    {
+      "number": 5,
+      "content": "**ITEM. Oil, sweet, a spoonful, for the ring: one coin.**\n\nThis was on the next night. We did it at night so that nobody should be looking in.\n\nThey're fine things, your plates. There are five, as long as my forearm and very heavy. There's a hole in the end of each, and there's one big ring that goes through all of them. It was stuck fast. It was green. You couldn't turn a single plate over to see what was behind it. So Father held up the lamp for me, and I got some oil on the end of my finger, and I worked it into the hole, round and round, a drop at a time. It took until midnight. I had a little bundle of clean leaves lying ready, with a string to it. All three of us were hardly breathing. Yerra had come in to look. There'd been people hitting each other for thirty years, and we were going to be the first ones to know.\n\nIt gave a sort of a squeak. And it moved.\n\n\"Read it,\" I said to Father.\n\nHe had the lamp right up against it. He bent down with his nose nearly on the copper. He ran his thumb along the first line, and then he ran it along again.\n\n\"The light's bad,\" he said. \"You read it out, Lingi, and I'll tell you if you've got it right.\"\n\n(He's asked me to take this next part out. I've told him that I will.)\n\nI read it. I can do the old letters. He'd taught me them when I was small, with a stick, in the sand. There were four and a half plates that were just about the king: who his father was, and how many kings he had trodden on. It said that the giver of the land goes to heaven, and that whoever takes it away again will be a worm for sixty thousand years. Yerra liked that part very much. We came round to the back of the fifth plate. It was the last line of all. It was quite short. This is what it says.\n\n*Let the upper village and the lower village have the water turn and turn about, as the water serves.*\n\n\"Is that it?\" said Yerra.\n\nThat's it. That's all that there was. Anybody could have thought of that. A *baby* could have thought of it. There was a man who lost his ear.",
+      "word_count": 410
+    },
+    {
+      "number": 6,
+      "content": "**ITEM. One bench, broken: not claimed.** That was them. That was at the reading.\n\nThey'd all come. Upper sat on one side and Lower on the other. I had made the copy, I mean that the copy had been made; it was on eleven leaves, and Father had it on his knee, and he got up to read it to them. He knew it by heart. We'd been over it all night. He did it beautifully. He's got a lovely voice. He held up each of the leaves and he looked at it, and turned it over, and he only got one upside down.\n\nWhen he came to the end there wasn't a sound. They'd both lost, you see. You could see them all going back over the thirty years. I believe that it really would have been all right. There was an old woman from Lower who'd started to laugh.\n\nAnd then Sayana got up. He'd been sitting there with his chin on his hand, and watching.\n\n\"What colour's my coat?\" said Sayana.\n\nFather didn't say anything.\n\n\"You've got eyes, haven't you?\" he said. \"You're the king's copyist. It says so. A copy's no good unless the man who signs it has read the plates with his own eyes. I know the rule. So what colour is it?\"\n\nIt was yellow. I was right across the room. I tried to say it with my mouth. I forgot. I forgot that it wouldn't be any use.\n\n\"It's a good coat,\" said my father.\n\n\"That's what I thought,\" said Sayana. \"It's a blind man's copy. It's worth nothing. We'll go on as we were.\" And somebody threw the bench.\n\nSo that's how it was when we came away. They're hitting each other now, I expect. And it's all written down, it's as clear as day, and it's *true*, and it's no good to anybody because of whose name's at the bottom.",
+      "word_count": 320
+    },
+    {
+      "number": 7,
+      "content": "**The whole claim: twenty-seven coins.**\n\nI've added that up twice, on both hands.\n\nFather told me to end it there. He said to put his name, and to leave out the parts that I'd promised to, and to bring it up here and wait. He said that you'd be bound to pay some of it. He says he's going to be better after the hot weather. He's been your copyist for twenty-six years, and if you stop him then I don't know what we'll live on, and he knows that I know.\n\nI've been waiting since the morning. I'm writing this on the last of the spare leaves, on your step.\n\nThere isn't anybody here. I went in. The door was open. They told me at the gate that the king's gone to Vellore, and the treasury has gone, and the clerks went after it on Tuesday with all the ledgers in a cart. There's a man here sweeping. He says that some of the people who are owed money used to come and shout, but they've mostly stopped. There's a whole wall of claims, on hooks. There's dust on them. I looked for Yerra's. I found five.\n\nSo nobody's going to read this. That's what I've been sitting here and thinking about. I could put anything. I could say it was thirty-seven. I could hang it up as it is with Father's name on it, and nobody would ever know the difference, not in a thousand years.\n\nBut they'd have to come here, wouldn't they? If somebody at Kalkere ever got tired of it. If that old woman did. They'd come to the office and they'd ask, was it a good copy or wasn't it? Who read it? And there'd only be what's on the hook.\n\nI've got my own knife, and there's still some black.\n\n**LAST ITEM. One copy of the king's order at Kalkere, on eleven leaves.** Appayya didn't read the plates. He can't see. He hasn't been able to since the rains before last. He held the lamp. They were read out, and scratched, and blacked, and checked over twice against the copper, by me, with my own eyes. It's correct. There's no charge for it.\n\n*Lingi, Appayya's daughter, copyist.*\n\n*(It was yellow.)*",
+      "word_count": 380
+    }
+  ],
+  "art_pages": [
+    1,
+    3,
+    5
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 9.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.95,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 9.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "316488fda0a72386"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23; wrong or doubtful ones were corrected.",
+      "text_sha": "316488fda0a72386"
+    }
+  }
+}
