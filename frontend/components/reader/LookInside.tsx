@@ -2,11 +2,11 @@
 
 import { useEffect, useRef, useState, type MouseEvent, type PointerEvent } from "react";
 import { getImageProps } from "next/image";
-import { X, ZoomIn, ZoomOut } from "lucide-react";
+import { Smartphone, X, ZoomIn, ZoomOut } from "lucide-react";
 import { SceneCanvas, type Look } from "@/components/fx/SceneCanvas";
 import { LookGlyph } from "@/components/icons/Glyphs";
 import { canOptimiseImage, sceneFile } from "@/lib/stories";
-import { askForTilt, watchTilt } from "@/lib/tilt";
+import { askForTilt, tiltState, watchTilt } from "@/lib/tilt";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { usePhone } from "@/hooks/usePhone";
 import { cn } from "@/lib/utils";
@@ -98,6 +98,7 @@ export function LookInside({ src, alt, from, title, still, onClose }: Looking & 
   const [zoom, setZoom] = useState(WIDE);
   const [aspect, setAspect] = useState(3 / 4);
   const [tilts, setTilts] = useState(false);
+  const [tilt, setTilt] = useState(tiltState);
   const [moved, setMoved] = useState(false);
   const touch = useMediaQuery("(pointer: coarse)");
 
@@ -124,23 +125,13 @@ export function LookInside({ src, alt, from, title, still, onClose }: Looking & 
   }, []);
 
   useEffect(() => {
-    if (still || !touch) return;
-    let stop = () => {};
-    let gone = false;
-    // The tap that opened this is what lets an iPhone ask.
-    void askForTilt().then((yes) => {
-      if (!yes || gone) return;
-      stop = watchTilt((l) => {
-        lean.current = { x: l.x, y: -l.y };
-        setTilts(true);
-        settle();
-      });
+    if (still || !touch || tilt !== "free") return;
+    return watchTilt((l) => {
+      lean.current = { x: l.x, y: -l.y };
+      setTilts(true);
+      settle();
     });
-    return () => {
-      gone = true;
-      stop();
-    };
-  }, [still, touch]);
+  }, [still, touch, tilt]);
 
   const close = () => {
     if (still) return onClose();
@@ -239,9 +230,18 @@ export function LookInside({ src, alt, from, title, still, onClose }: Looking & 
           <p className={cn("mt-1 font-sans text-[0.95rem] text-[#C3C4DE] transition-opacity duration-500", (!hint || moved) && "opacity-0")}>{hint ?? "\u00a0"}</p>
         </div>
         {live ? (
-          <button type="button" onClick={() => zoomTo(zoom > 1.4 ? WIDE : NEAR)} aria-label={zoom > 1.4 ? "Step back" : "Step closer"} className={cn(button, "pointer-events-auto shrink-0 sm:absolute sm:bottom-6 sm:right-6")}>
-            {zoom > 1.4 ? <ZoomOut className="size-6" aria-hidden /> : <ZoomIn className="size-6" aria-hidden />}
-          </button>
+          <div className="pointer-events-auto flex shrink-0 gap-2 sm:absolute sm:bottom-6 sm:right-6">
+            {/* An iPhone puts its own question over the picture, so it waits to be wanted. */}
+            {touch && tilt === "ask" ? (
+              <button type="button" onClick={() => void askForTilt().then(() => setTilt(tiltState()))} className={cn(button, "flex w-auto items-center gap-2 px-4 font-sans text-[1rem] font-semibold")}>
+                <Smartphone className="size-5 -rotate-12" aria-hidden />
+                Tilt
+              </button>
+            ) : null}
+            <button type="button" onClick={() => zoomTo(zoom > 1.4 ? WIDE : NEAR)} aria-label={zoom > 1.4 ? "Step back" : "Step closer"} className={button}>
+              {zoom > 1.4 ? <ZoomOut className="size-6" aria-hidden /> : <ZoomIn className="size-6" aria-hidden />}
+            </button>
+          </div>
         ) : null}
       </div>
     </dialog>

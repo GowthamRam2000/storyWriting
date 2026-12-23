@@ -43,26 +43,33 @@ export function warmUp(THREE: Three, renderer: WebGLRenderer, camera: Perspectiv
   return city;
 }
 
-/** One soft heap of cloud, drawn once and shared by every puff. */
+/**
+ * One soft heap of cloud, worked out once and shared by every puff. Not drawn
+ * on a canvas: Safari adds noise to what it reads back from one, and in the
+ * faint edges of a cloud that shows as coloured speckle.
+ */
 function cloudTexture(THREE: Three): Texture {
-  const canvas = document.createElement("canvas");
-  canvas.width = canvas.height = 256;
-  const ctx = canvas.getContext("2d");
-  if (ctx) {
-    let s = 11;
-    const random = () => (s = (s * 16807) % 2147483647) / 2147483647;
-    for (let i = 0; i < 46; i++) {
-      const a = random() * Math.PI * 2;
-      const r = Math.sqrt(random()) * 74;
-      const [x, y, size] = [128 + Math.cos(a) * r, 136 + Math.sin(a) * r * 0.55, 20 + random() * 34];
-      const g = ctx.createRadialGradient(x, y - size * 0.2, 0, x, y, size);
-      g.addColorStop(0, "rgba(255,255,255,0.34)");
-      g.addColorStop(1, "rgba(255,255,255,0)");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, 256, 256);
+  const n = 128;
+  const thick = new Float32Array(n * n);
+  let s = 11;
+  const random = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 46; i++) {
+    const a = random() * Math.PI * 2;
+    const r = Math.sqrt(random()) * 37;
+    const [cx, cy, size] = [64 + Math.cos(a) * r, 60 + Math.sin(a) * r * 0.55, 10 + random() * 17];
+    for (let y = Math.max(0, Math.floor(cy - size)); y < Math.min(n, cy + size); y++) {
+      for (let x = Math.max(0, Math.floor(cx - size)); x < Math.min(n, cx + size); x++) {
+        const puff = 0.34 * Math.max(0, 1 - Math.hypot(x - cx, y - cy) / size);
+        thick[y * n + x] += (1 - thick[y * n + x]) * puff;
+      }
     }
   }
-  return new THREE.CanvasTexture(canvas);
+  const pixels = new Uint8Array(n * n * 4).fill(255);
+  thick.forEach((v, i) => (pixels[i * 4 + 3] = Math.round(v * 255)));
+  const texture = new THREE.DataTexture(pixels, n, n);
+  texture.magFilter = texture.minFilter = THREE.LinearFilter;
+  texture.needsUpdate = true;
+  return texture;
 }
 
 /**

@@ -4,15 +4,18 @@ export type Lean = { x: number; y: number };
 const FULL_DEG = 16;
 type AsksFirst = typeof DeviceOrientationEvent & { requestPermission?: () => Promise<"granted" | "denied"> };
 
-/** iPhones ask the reader before sharing tilt, and only from a tap. Everyone else says yes at once. */
-export async function askForTilt(): Promise<boolean> {
-  if (typeof DeviceOrientationEvent === "undefined") return false;
-  const ask = (DeviceOrientationEvent as AsksFirst).requestPermission;
-  if (!ask) return true;
-  return ask.call(DeviceOrientationEvent).then(
-    (answer) => answer === "granted",
-    () => false,
-  );
+/** What an iPhone's reader answered; it holds until the page is loaded again. */
+let answer: "granted" | "denied" | null = null;
+
+/** iPhones share tilt only after asking the reader, and only from a tap. Everyone else shares it at once. */
+export function tiltState(): "free" | "ask" | "none" {
+  if (typeof DeviceOrientationEvent === "undefined" || answer === "denied") return "none";
+  return (DeviceOrientationEvent as AsksFirst).requestPermission && answer !== "granted" ? "ask" : "free";
+}
+
+/** Call from the tap itself. */
+export async function askForTilt(): Promise<void> {
+  answer = await (DeviceOrientationEvent as AsksFirst).requestPermission!().catch(() => "denied" as const);
 }
 
 /** Reports lean measured from however the reader is holding the phone, which is allowed to drift. */

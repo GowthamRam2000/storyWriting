@@ -17,8 +17,6 @@ import { cn, shortName } from "@/lib/utils";
 import { FIRST_YEAR, LAST_YEAR, trackOf, useVoyageStore } from "@/stores/voyageStore";
 
 const HEADER_PX = 64;
-/** The smallest phones: 640px tall with the tab bar taken off. The classes below say the same with max-height. */
-const SHORT_PX = 578;
 
 const smooth = (a: number, b: number, x: number) => {
   const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
@@ -127,22 +125,27 @@ export function TimeTravel() {
     };
   }, [years, flying, setYear, setOpened]);
 
-  // On a phone one swipe is one empire. Proximity, so nobody is held in place.
+  // On a phone a swipe always settles on an empire. The footer is a stop too, or it could not be reached.
+  // Safari's looser "proximity" lets go halfway between two; it is kept for a mouse wheel in a narrow window.
   useEffect(() => {
     if (wide || reduceMotion) return;
     const root = document.documentElement;
-    root.style.scrollSnapType = "y proximity";
+    const footer = document.querySelector<HTMLElement>("body footer");
+    root.style.scrollSnapType = window.matchMedia("(pointer: coarse)").matches ? "y mandatory" : "y proximity";
+    if (footer) footer.style.scrollSnapAlign = "end";
     return () => {
       root.style.scrollSnapType = "";
+      if (footer) footer.style.scrollSnapAlign = "";
     };
   }, [wide, reduceMotion]);
 
   const stage = useRef<HTMLDivElement>(null);
+  const clock = useRef<HTMLDivElement>(null);
   const [band, setBand] = useState<{ top: number; bottom: number } | null>(null);
   useEffect(() => {
     const el = stage.current;
     if (!el) return;
-    const ro = new ResizeObserver(() => setBand({ top: HEADER_PX + (wide ? 84 : 0), bottom: Math.round(el.clientHeight * (wide ? 0.97 : el.clientHeight < SHORT_PX ? 0.39 : 0.43)) }));
+    const ro = new ResizeObserver(() => setBand(wide ? { top: HEADER_PX + 84, bottom: Math.round(el.clientHeight * 0.97) } : { top: HEADER_PX, bottom: clock.current?.offsetTop ?? el.clientHeight * 0.43 }));
     ro.observe(el);
     return () => ro.disconnect();
   }, [wide]);
@@ -154,7 +157,7 @@ export function TimeTravel() {
 
   return (
     <main className="on-dark relative -mt-16 flex-1 bg-indigo-night text-on-dark phone:mt-0">
-      <div ref={stage} className="sticky top-0 h-svh overflow-hidden phone:h-[calc(100svh-var(--dock))]">
+      <div ref={stage} className="sticky top-0 h-svh overflow-hidden phone:h-[calc(100lvh-var(--dock))]">
         {stops.length ? (
           <World3D
             fires={stops.map((s) => {
@@ -214,7 +217,7 @@ export function TimeTravel() {
         </div>
 
         {/* The sky's clock: it follows the scroll, and says nothing the list does not. */}
-        <div className={cn("page-shell absolute inset-x-0 top-[43%] max-lg:[@media(max-height:640px)]:top-[37%] px-4 transition-opacity duration-300 sm:px-6 lg:top-[calc(4rem+4svh)] max-lg:pt-5", flying && "opacity-0")} aria-hidden>
+        <div ref={clock} className={cn("page-shell absolute inset-x-0 top-[calc((100svh-var(--dock))*0.43)] max-lg:[@media(max-height:640px)]:top-[calc((100svh-var(--dock))*0.37)] px-4 transition-opacity duration-300 sm:px-6 lg:top-[calc(4rem+4svh)] max-lg:pt-5", flying && "opacity-0")} aria-hidden>
           <p className="font-title flex items-baseline gap-[0.12em] text-[clamp(3.75rem,18vw,5rem)] max-lg:[@media(max-height:640px)]:text-[3rem] leading-[0.9] tabular-nums tracking-[-0.02em] lg:text-[min(10vw,24svh)]">
             {Math.abs(year)}
             <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}</span>
@@ -223,7 +226,7 @@ export function TimeTravel() {
         <p
           key={newest?.note}
           className={cn(
-            "absolute right-4 bottom-3 max-lg:[@media(max-height:640px)]:hidden flex max-w-[calc(100%-2rem)] items-center gap-2 rounded-full bg-indigo-night/70 px-3.5 py-1.5 text-[1rem] font-medium light:bg-paper max-lg:left-4 max-lg:w-fit sm:right-6 lg:bottom-6 motion-safe:animate-[title-rise_700ms_var(--ease-page)_both]",
+            "absolute right-4 max-lg:top-[calc(100svh-var(--dock)-0.5rem)] max-lg:-translate-y-full max-lg:[@media(max-height:640px)]:hidden flex max-w-[calc(100%-2rem)] items-center gap-2 rounded-full bg-indigo-night/70 px-3.5 py-1.5 text-[1rem] font-medium light:bg-paper max-lg:left-4 max-lg:w-fit sm:right-6 lg:bottom-6 motion-safe:animate-[scrim-in_700ms_ease-out_both]",
             (!newest || flying) && "hidden",
           )}
         >
@@ -232,7 +235,7 @@ export function TimeTravel() {
         </p>
       </div>
 
-      <nav aria-label="Ages" className={cn("pointer-events-none sticky top-16 z-20 -mt-[100svh] h-0 phone:top-2 phone:-mt-[calc(100svh-var(--dock))]", flying && "invisible")}>
+      <nav aria-label="Ages" className={cn("pointer-events-none sticky top-16 z-20 -mt-[100svh] h-0 phone:top-2 phone:-mt-[calc(100lvh-var(--dock))]", flying && "invisible")}>
         <ul className="page-shell pointer-events-auto flex justify-center gap-1 px-2 pt-2 lg:justify-end lg:px-6 lg:pt-4">
           {ERA_BANDS.map(({ id, label }) => (
             <li key={id}>
@@ -319,7 +322,7 @@ const Chapters = memo(function Chapters({
         </li>
       ))}
       {/* Ends exactly where the map behind it does. */}
-      <li className={cn(section, "h-[calc(100svh-var(--dock))] pb-[4.25rem] lg:h-svh")}>
+      <li className={cn(section, "h-[calc(100lvh-var(--dock))] pb-[4.25rem] lg:h-svh")}>
         <div className={words}>
           <h2 className="font-display text-[clamp(1.6rem,1.2rem+1.4vw,2.4rem)] font-bold leading-tight">You have come all the way</h2>
           <p className="mt-2 text-[1.0625rem] leading-relaxed lg:text-[1.1875rem]">

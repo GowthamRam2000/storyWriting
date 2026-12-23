@@ -71,17 +71,18 @@ export function useCapitalFlight() {
 /** Where the flight is going, over the whole map; pressing it anywhere skips the rest. */
 export function FlightTitle({ place, onSkip }: { place: string; onSkip: () => void }) {
   const mouse = useMediaQuery("(pointer: fine)");
+  // The padding is for the shadows: while a line is moving, Safari cuts them off at its box.
   return (
     <button
       type="button"
       autoFocus
       onClick={onSkip}
-      className="absolute inset-0 z-30 flex cursor-default touch-none flex-col items-center justify-end gap-1 bg-[linear-gradient(0deg,rgb(7_10_31/0.78),rgb(7_10_31/0.45)_20%,transparent_44%)] pb-[max(2.5rem,8svh)] text-center outline-none motion-safe:animate-[scrim-in_700ms_ease-out_300ms_both]"
+      className="absolute inset-0 z-30 flex cursor-default touch-none flex-col items-center justify-end gap-1 bg-[linear-gradient(0deg,rgb(7_10_31/0.78),rgb(7_10_31/0.45)_20%,transparent_44%)] pb-[max(2.5rem,8svh)] phone:pb-[calc(var(--dock)+1.25rem)] text-center outline-none motion-safe:animate-[scrim-in_700ms_ease-out_300ms_both]"
     >
-      <span className="font-title text-[clamp(3rem,2rem+5vw,7rem)] leading-none text-[#FFF6E5] [text-shadow:0_2px_4px_rgb(7_10_31/0.6),0_0_40px_rgb(7_10_31/0.75)] motion-safe:animate-[title-rise_900ms_var(--ease-page)_500ms_both]">
+      <span className="-m-14 p-14 font-title text-[clamp(3rem,2rem+5vw,7rem)] leading-none text-[#FFF6E5] [text-shadow:0_2px_4px_rgb(7_10_31/0.6),0_0_40px_rgb(7_10_31/0.75)] motion-safe:animate-[title-rise_900ms_var(--ease-page)_500ms_both]">
         {place}
       </span>
-      <span className="text-[1rem] font-medium text-[#FFF6E5] [text-shadow:0_1px_3px_rgb(7_10_31/0.9),0_0_12px_rgb(7_10_31/0.8)] motion-safe:animate-[title-rise_900ms_var(--ease-page)_800ms_both]">
+      <span className="-m-5 p-5 text-[1rem] font-medium text-[#FFF6E5] [text-shadow:0_1px_3px_rgb(7_10_31/0.9),0_0_12px_rgb(7_10_31/0.8)] motion-safe:animate-[title-rise_900ms_var(--ease-page)_800ms_both]">
         {mouse ? "Move the mouse to look around. Click to skip" : "Tap to skip"}
       </span>
     </button>
