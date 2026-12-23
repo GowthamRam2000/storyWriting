@@ -19,7 +19,8 @@ export const LANES: { from: number; to: number; ships: number; note: string; way
 export const lanesIn = (year: number) => LANES.filter((l) => year >= l.from && year <= l.to);
 
 export interface Ships {
-  step: (dt: number, year: number, day: number, size: number) => void;
+  /** `away` hides them: they are drawn far larger than life, and a flight comes down among them. */
+  step: (dt: number, year: number, day: number, size: number, away: boolean) => void;
   dispose: () => void;
 }
 
@@ -101,13 +102,13 @@ export function launchShips(THREE: Three, scene: Scene): Ships {
   const at = new THREE.Vector3();
   const ahead = new THREE.Vector3();
   return {
-    step(dt, year, day, size) {
+    step(dt, year, day, size, away) {
       uTime.value += dt;
       uDay.value = day;
       for (const { lane, curve, uShown, group, fleet } of lanes) {
         const goal = year >= lane.from && year <= lane.to ? 1 : 0;
         uShown.value += (goal - uShown.value) * (dt ? 1 - Math.exp(-dt * 1.8) : 1);
-        group.visible = uShown.value > 0.01;
+        group.visible = uShown.value > 0.01 && !away;
         if (!group.visible) continue;
         for (const { ship, phase } of fleet) {
           // Out and home again, slowing into each port.

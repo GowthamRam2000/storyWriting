@@ -24,10 +24,14 @@ const NOISE = /* glsl */ `
 export const HEIGHT_POWER = 0.72;
 export const HEIGHT_SCALE = 2.7;
 
+/** What the far country fades into by day, and the foot of the sky above it. */
+const HAZE = "vec3(0.86, 0.90, 0.89)";
+
 export const LAND_VERT = /* glsl */ `
   uniform sampler2D uRelief;
   /** A level place for a town: where, how high, and how far it has been levelled. */
   uniform vec4 uSite;
+  uniform float uDown;
   varying vec2 vUv;
   varying vec3 vPos;
   varying float vDist;
@@ -36,6 +40,8 @@ export const LAND_VERT = /* glsl */ `
     vec4 r = texture2D(uRelief, uv);
     vec3 p = position;
     p.y = pow(r.r, ${HEIGHT_POWER}) * ${HEIGHT_SCALE} * smoothstep(0.485, 0.53, r.g);
+    // Heights are stretched to be read from above; seen from the ground they would be walls.
+    p.y = mix(p.y, uSite.z + (p.y - uSite.z) * 0.42, uDown);
     p.y = mix(p.y, uSite.z, uSite.w * smoothstep(2.3, 0.95, distance(p.xz, uSite.xy)));
     vPos = p;
     vec4 mv = modelViewMatrix * vec4(p, 1.0);
@@ -57,6 +63,8 @@ export const LAND_FRAG = /* glsl */ `
   /** How far each empire was felt: middle, radius, strength. Only read while uSpread is above 0. */
   uniform vec4 uReach[${MAX_FIRES}];
   uniform float uSpread;
+  /** 0 over the map, 1 down in the country round a capital. */
+  uniform float uDown;
   varying vec2 vUv;
   varying vec3 vPos;
   varying float vDist;
@@ -80,6 +88,12 @@ export const LAND_FRAG = /* glsl */ `
     float west = 66.0 + max(lat - 25.0, 0.0) * 0.38;
     float east = 92.6 + max(lat - 21.0, 0.0) * 0.62;
     float told = smoothstep(1.4, -0.4, lat - north) * smoothstep(-0.6, 1.2, lon - west) * smoothstep(1.0, -0.6, lon - east);
+    // Jammu, Kashmir and Ladakh, printed whole: up to Gilgit, the Siachen and Aksai Chin.
+    float crown = length(max(abs(vec2(lon - 76.5, lat - 34.4)) - vec2(3.8, 2.7), 0.0));
+    told = max(told, smoothstep(2.6, 0.2, crown));
+    // And Arunachal Pradesh in the north-east.
+    float dawn = length(max(abs(vec2(lon - 94.4, lat - 28.0)) - vec2(2.9, 1.4), 0.0));
+    told = max(told, smoothstep(2.0, 0.2, dawn));
 
     float hgt = r.r;
     vec3 soil = mix(vec3(0.565, 0.815, 0.560), vec3(0.985, 0.835, 0.500), smoothstep(0.03, 0.16, hgt + grain * 0.03));
@@ -97,6 +111,44 @@ export const LAND_FRAG = /* glsl */ `
     col = mix(col, vec3(0.27, 0.66, 0.80), (1.0 - smoothstep(0.0, 1.1, ring)) * smoothstep(0.17, 0.02, sd) * step(0.012, sd) * 0.55);
     float coast = 1.0 - smoothstep(0.6, 1.7, abs(r.g - 0.5) / px);
     return mix(col, ink, coast * mix(0.3, 0.9, max(told, step(lat, 21.0) * step(lon, 90.0))));
+  }
+
+  // The same land from just above it: fields and woods instead of a printed sheet, going pale with distance.
+  vec3 country(vec4 r, vec3 n) {
+    vec2 at = vPos.xz;
+    float broad = fbm(at * 1.3), fine = fbm(at * 19.0), leaf = fbm(at * 64.0);
+    vec2 q = at * 5.6 + (broad - 0.5) * 3.0 + (fine - 0.5) * 0.35;
+    q.x += floor(q.y) * 0.41;
+    vec2 cell = floor(q), f = fract(q);
+    float px = max(max(fwidth(q.x), fwidth(q.y)), 0.0001);
+    float crop = hash(cell);
+    float bank = smoothstep(0.0, 0.05 + px, min(min(f.x, 1.0 - f.x), min(f.y, 1.0 - f.y)));
+    vec3 field = mix(vec3(0.33, 0.47, 0.20), vec3(0.70, 0.62, 0.31), smoothstep(0.35, 0.9, crop));
+    field = mix(field, vec3(0.52, 0.38, 0.24), step(0.86, crop));
+    field *= 0.88 + 0.24 * fine + 0.05 * sin((crop > 0.5 ? q.x : q.y) * 95.0) * smoothstep(0.03, 0.005, px);
+    field = mix(vec3(0.34, 0.36, 0.19), field, bank);
+    vec3 wood = mix(vec3(0.10, 0.21, 0.10), vec3(0.27, 0.41, 0.17), smoothstep(0.32, 0.66, leaf));
+    vec3 soil = mix(field, wood, smoothstep(0.47, 0.56, broad * 0.75 + fine * 0.25));
+    float steep = 1.0 - n.y;
+    vec3 rock = mix(vec3(0.34, 0.31, 0.24), vec3(0.50, 0.45, 0.34), fine);
+    soil = mix(soil, wood, smoothstep(0.10, 0.24, steep + (fine - 0.5) * 0.2) * smoothstep(0.42, 0.20, r.r));
+    soil = mix(soil, rock, smoothstep(0.40, 0.72, steep + (broad - 0.5) * 0.5) * 0.7);
+    soil = mix(soil, vec3(0.90, 0.93, 0.97), smoothstep(0.40, 0.52, r.r + (fine - 0.5) * 0.12));
+    vec3 river = mix(vec3(0.20, 0.40, 0.44), vec3(0.42, 0.62, 0.66), fine);
+    soil = mix(soil, river, smoothstep(0.45, 0.62, r.b));
+    float lam = max(dot(normalize(n + vec3((leaf - 0.5) * 0.5, 0.0, (fine - 0.5) * 0.5)), normalize(vec3(-0.55, 0.62, 0.56))), 0.0);
+    float cloud = smoothstep(0.35, 0.62, fbm(at * 0.42 + uTime * 0.02));
+    vec3 day = soil * (0.42 + 0.82 * lam) * mix(0.80, 1.06, cloud);
+    vec3 dark = soil * vec3(0.10, 0.15, 0.30) * (0.55 + 1.1 * lam);
+    float land = smoothstep(0.496, 0.504, r.g);
+    float wave = noise(at * 34.0 + uTime * 0.5) * 0.5 + noise(at * 71.0 - uTime * 0.7) * 0.5;
+    float sd = clamp((0.5 - r.g) * 2.4, 0.0, 1.0);
+    vec3 sea = mix(vec3(0.36, 0.68, 0.66), vec3(0.10, 0.36, 0.50), smoothstep(0.0, 0.5, sd)) + 0.16 * smoothstep(0.62, 0.85, wave);
+    vec3 beach = vec3(0.86, 0.77, 0.58);
+    day = mix(sea, mix(beach, day, smoothstep(0.504, 0.525, r.g)), land);
+    dark = mix(vec3(0.03, 0.08, 0.17) + 0.10 * smoothstep(0.7, 0.9, wave), dark, land);
+    float haze = 1.0 - exp(-max(vDist - 1.7, 0.0) * mix(0.16, 0.20, uDay));
+    return mix(mix(dark, vec3(0.055, 0.075, 0.19) + uMood * 0.05, haze), mix(day, ${HAZE}, haze), uDay);
   }
 
   void main() {
@@ -193,6 +245,10 @@ export const LAND_FRAG = /* glsl */ `
         col = mix(lit, dyed, uDay);
       }
     }
+    if (uDown > 0.0) {
+      vec3 slope = normalize(vec3(-hx * 3.4, 1.0, hz * 3.4));
+      col = mix(col, country(r, slope), uDown);
+    }
     gl_FragColor = vec4(col, edge.x * edge.y);
   }
 `;
@@ -213,6 +269,7 @@ export const SKY_FRAG = /* glsl */ `
   uniform float uHorizon;
   uniform vec3 uMood;
   uniform float uDay;
+  uniform float uDown;
   ${NOISE}
   float stars(vec2 p, float density) {
     vec2 i = floor(p), f = fract(p) - 0.5;
@@ -240,7 +297,17 @@ export const SKY_FRAG = /* glsl */ `
     float milky = fbm(vec2(ang * 1.4 + uSpin * 1.4, rad * 2.4)) * smoothstep(0.05, 0.6, up);
     col += mix(vec3(0.16, 0.16, 0.42), uMood, 0.3) * pow(milky, 2.0) * 0.5;
     // By day the sheet simply continues: same colour as the atlas sea.
-    col = mix(col, vec3(0.780, 0.914, 0.953), uDay);
+    vec3 sheet = vec3(0.780, 0.914, 0.953);
+    if (uDown > 0.0 && uDay > 0.0) {
+      // Down in the country there is a real sky, with high cloud drawn out by the wind.
+      float high = max(vUv.y - uHorizon, 0.0);
+      vec3 air = mix(${HAZE}, vec3(0.33, 0.60, 0.86), 1.0 - exp(-high * 3.4));
+      vec2 far = vec2((vUv.x - 0.5) * uRes.x / uRes.y, 1.0) / (high + 0.12);
+      float veil = smoothstep(0.46, 0.80, fbm(far * vec2(0.7, 1.5) + uTime * 0.015));
+      air = mix(air, vec3(0.99, 0.98, 0.95), veil * 0.75 * smoothstep(0.0, 0.14, high));
+      sheet = mix(sheet, air, uDown);
+    }
+    col = mix(col, sheet, uDay);
     gl_FragColor = vec4(col, 1.0);
   }
 `;

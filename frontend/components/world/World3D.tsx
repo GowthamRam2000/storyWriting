@@ -14,20 +14,24 @@ import {
   SKY_VERT,
 } from "@/components/world/worldShaders";
 import type { Ships } from "@/components/world/ships";
-import type { Flight, startFlight } from "@/components/world/flight";
+import type { Flight, Towns, startFlight } from "@/components/world/flight";
 import { useThemeStore } from "@/stores/themeStore";
 import { cn } from "@/lib/utils";
 
-// The map shows the land from the snows to the tip of Sri Lanka (5.8°N), with this many
-// pixels of sea to spare. A wide screen lets the highest snows go, to keep the land large.
-const FIT_NORTH = toWorld(0, 36)[1];
-const FIT_NORTH_WIDE = toWorld(0, 34)[1];
+// The map shows the land from the snows of Ladakh and the Karakoram (37.1°N), as high as they
+// stand, to the tip of Sri Lanka (5.8°N), with this many pixels of sea to spare.
+const FIT_NORTH = toWorld(0, 37.1)[1];
+const FIT_PEAKS = HEIGHT_SCALE * 0.6;
 const FIT_SOUTH = toWorld(0, 5.8)[1];
+/** The far side of Arunachal Pradesh, which an upright tablet would cut off. */
+const FIT_EAST = toWorld(97.4, 27.5);
 const FIT_AIR = 16;
 const EMBERS_PER_FIRE = 26;
 // Coasts and contour lines are drawn in the shader, where MSAA cannot help, so
 // they need the screen's real pixels. Phones are 3x; past 2x the gain is invisible.
 const MAX_DPR = 2;
+/** How long a capital is looked at before its town is fetched. */
+const READY_MS = { mouse: 500, touch: 1100 };
 
 export interface WorldFire {
   id: string;
@@ -183,6 +187,7 @@ export function World3D({
         const moodVec = new THREE.Vector3(moodNow.r, moodNow.g, moodNow.b);
         const moodGoal = moodVec.clone();
         const uTime = { value: 0 };
+        const uDown = { value: 0 };
         const uMood = { value: moodVec };
         const uDay = { value: live.current.day };
         const uFirePos = { value: firePos };
@@ -207,6 +212,7 @@ export function World3D({
             uTexel: { value: new THREE.Vector2(1 / image.width, 1 / image.height) },
             uTime,
             uFar: { value: 40 },
+            uDown,
             uMood,
             uDay,
             uFirePos,
@@ -229,6 +235,7 @@ export function World3D({
             uSpin: { value: 0 },
             uWarp: { value: 0 },
             uHorizon: { value: 0.8 },
+            uDown,
             uMood,
             uDay,
           },
@@ -309,14 +316,25 @@ export function World3D({
         let left = false;
         let grounded = false;
         let torn = false;
-        let warm: { dispose: () => void } | null = null;
+        let towns: Towns | null = null;
+        let asked = "";
+        let askedAt = 0;
         let fly: typeof startFlight | null = null;
+        const saving = Boolean((navigator as { connection?: { saveData?: boolean } }).connection?.saveData);
         let raf = 0;
         let last = performance.now();
         let spinNow = live.current.spin;
         let announced = false;
         let sampled = 0;
         let slow = 0;
+        let flown = 0;
+        let late = 0;
+        const fewerPixels = () => {
+          dpr = Math.max(1, dpr - 0.5);
+          renderer.setPixelRatio(dpr);
+          emberMat.uniforms.uPixel.value = dpr;
+          resize();
+        };
         const projected = new THREE.Vector3();
         const look = new THREE.Vector3();
 
@@ -340,10 +358,7 @@ export function World3D({
             sampled++;
             if (dt > 0.045) slow++;
             if (sampled === 90 && slow > 30 && dpr > 1) {
-              dpr = Math.max(1, dpr - 0.5);
-              renderer.setPixelRatio(dpr);
-              emberMat.uniforms.uPixel.value = dpr;
-              resize();
+              fewerPixels();
               sampled = 0;
               slow = 0;
             }
@@ -365,7 +380,7 @@ export function World3D({
           // At once: the switch already sweeps the new light across the screen.
           uDay.value = p.day;
 
-          ships?.step(still ? 0 : dt, p.seaYear ?? NaN, p.day, camera.aspect < 0.75 ? 1.5 : 0.95);
+          ships?.step(still ? 0 : dt, p.seaYear ?? NaN, p.day, camera.aspect < 0.75 ? 1.5 : 0.95, uDown.value > 0.4);
 
           const before = spinNow;
           spinNow += (p.spin - spinNow) * ease(6);
@@ -377,9 +392,9 @@ export function World3D({
             p.onLanded?.(false);
           }
           const seat = p.dive && !left ? seats.get(p.dive.id) : null;
-          if (p.dive && seat && fly) {
+          if (p.dive && seat && fly && towns) {
             flight ??= fly(THREE, {
-              id: p.dive.id,
+              town: towns.take(p.dive.id),
               seat,
               image: p.dive.image,
               focus: PAINTING_FOCUS[p.dive.id] ?? 0.5,
@@ -387,11 +402,14 @@ export function World3D({
               scene,
               from: { dist: rig.dist, pitch: rig.pitch, yaw: rig.yaw, x: rig.x, y: 0.4, z: rig.z },
               seconds: p.dive.seconds,
-              pixel: () => renderer.getPixelRatio(),
             });
+            // Judged while still in the clouds, where the change does not show.
+            if (++flown <= 24 && dt > 0.021) late++;
+            if (flown === 24 && late > 12 && dpr > 1) fewerPixels();
             const landed = flight.step(dt, pointer, p.day, canvas.getBoundingClientRect());
             const down = 1 - Math.min(1, flight.at() * 3);
             landMat.uniforms.uSite.value.set(seat.x, seat.z, seat.y, 1 - down);
+            uDown.value = THREE.MathUtils.smoothstep(flight.at(), 0.1, 0.34);
             // The town has its own lamps; the bonfire that marked it goes out.
             p.fires.forEach((fire, i) => {
               if (fire.id === p.dive?.id && i < MAX_FIRES) firePos[i].z = Math.min(firePos[i].z, down);
@@ -410,6 +428,12 @@ export function World3D({
           }
           // The picture is on its way over the last frame; hold it.
           if (left) return;
+          // Whoever stays on a capital may go in next, so its town is built meanwhile. The tour never stays.
+          if (p.focusId !== asked) [asked, askedAt] = [p.focusId ?? "", now];
+          else if (asked && towns && !p.close && !saving && !still && now - askedAt > (coarse ? READY_MS.touch : READY_MS.mouse)) {
+            askedAt = Infinity;
+            void towns.prepare(asked);
+          }
           const focus = p.focusId ? seats.get(p.focusId) : null;
           const near = p.close && Boolean(focus) && camera.aspect >= 0.75;
           const strip = p.band && !near ? Math.max(120, p.band.bottom - p.band.top) : 0;
@@ -421,10 +445,11 @@ export function World3D({
           if (strip) {
             camera.clearViewOffset();
             camera.updateMatrixWorld();
-            const north = ((1 - projected.set(rig.x, 0, upright ? FIT_NORTH : FIT_NORTH_WIDE).project(camera).y) / 2) * h;
+            const north = ((1 - projected.set(rig.x, FIT_PEAKS, FIT_NORTH).project(camera).y) / 2) * h;
             const south = ((1 - projected.set(rig.x, 0, FIT_SOUTH).project(camera).y) / 2) * h;
             mid = (north + south) / 2 / h - 0.5;
-            home = Math.max(homeDist * 0.93, (rig.dist * (south - north)) / (strip - FIT_AIR));
+            const east = (projected.set(FIT_EAST[0], 0, FIT_EAST[1]).project(camera).x / 2) * w;
+            home = Math.max(homeDist * 0.93, (rig.dist * (south - north)) / (strip - FIT_AIR), (rig.dist * east) / (w * (0.5 - p.shift.x) - FIT_AIR));
           }
           const pull = camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
           const above = still ? 0 : 1 - p.approach;
@@ -479,7 +504,7 @@ export function World3D({
               (m) => {
                 if (torn) return;
                 fly = m.startFlight;
-                warm = m.warmUp(THREE, renderer, camera, p.fires[0].id, () => renderer.getPixelRatio());
+                towns = m.openTowns(THREE, renderer, camera, coarse);
               },
               () => (grounded = true),
             );
@@ -496,7 +521,7 @@ export function World3D({
           io.disconnect();
           flight?.dispose();
           ships?.dispose();
-          warm?.dispose();
+          towns?.dispose();
           window.removeEventListener("pointermove", onPointer);
           canvas.removeEventListener("webglcontextlost", onLost);
           [landGeo, emberGeo, sky.geometry].forEach((g) => g.dispose());

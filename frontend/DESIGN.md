@@ -26,7 +26,9 @@ It is its own design, not the laptop made small. **Up and down moves through tim
 
 - **Nothing is said twice.** A fact, a control or a list has one home. Before adding a section, find the screen whose job it is. No teaser rows of another screen's content.
 - **The flight to a capital** (`components/world/flight.ts`, `useCapitalFlight.tsx`; started by `World3D`'s `dive`) takes 4.2 s the first time in a visit, 2.8 s after that and 2.6 s on a phone. The mouse, or a finger, looks around; a click, tap or key skips it. The picture in the gate is drawn exactly where `TravelVeil` will draw it, so keep the two crops the same (`cover`, 50% 25%). Reduced motion goes straight to the page.
-- **The towns** (`components/world/city.ts`) show the kind of building an age and region is known for, not a survey of the real place. A new empire needs a line in `PLANS`, or it gets the Gupta temple.
+- **The towns** show the kind of building an age and region is known for, not a survey of the real place. Blender models and lights them ahead of time (`blender -b --python scripts/cities/build.py -- <id>`, about a minute each) into `public/models/cities/<id>.city`, about 2 MB; `components/world/city.ts` reads them and `cityShaders.ts` adds colour, stone grain and the sun. A new empire needs a line in `components/world/cities.json`, a place in `raise_town` (`scripts/cities/places.py`) and a build, or it gets the Gupta temple. The gate's size is written in both `city.ts` and `stones.py`; `write` in `build.py` and `loadCity` must agree on the format.
+- **A town is fetched before it is chosen**: once a capital has been looked at for a moment, but never during the tour, with data saver or with reduced motion. If it is late, the flight waits in the clouds, and then the picture opens over them.
+- **Down in the country the map stops being a map**: `uDown` swaps the printed relief for fields, haze and a sky. Nothing else about the map may change with it.
 - **Every move is one picture.** A link that opens on art calls `depart` (`stores/travelStore.ts`) with that art; the destination calls `arrive`. `TravelVeil` resizes the picture between the two and settles it on `[data-travel-plate]`. Modified clicks and reduced motion navigate normally.
 - **A lamp shows how far a story has got**: unlit, low (started), lit (finished). Use `LampGlyph`, never a tick or percentage. A button that opens a story carries the open book (`BookGlyph`): nobody reads a lamp as "story" on sight.
 
@@ -69,7 +71,7 @@ The table gives the dark values; the light ones sit beside them in the file.
 - **Daylight is a colour.** The ground is pale lagoon (`limewash` #E3F2F6) and white is only for things lying on it. An empire's page stands on a pale wash of its own dye (`--floor`), with its painting hung as a panorama and nothing laid over it.
 - **Darken a painting with `glaze`** (it multiplies), then add only the navy scrim the words need. Navy alone turns sunsets olive.
 - **Never wash a painting with a pale scrim.** By day either put the words on solid ground beside the picture (`Stage`, `EmpireHero`), or wrap picture and words in `.over-art`, which keeps the night palette in both themes (`AuthCard`, `ProsePage`, `StatusBand`).
-- The map mixes its two looks in `worldShaders.ts` with `uDay`. Lands outside the stories are left as bare paper; the fade is wide on purpose so it never reads as a border.
+- The map mixes its two looks in `worldShaders.ts` with `uDay`. Lands outside the stories are left as bare paper; the fade is wide on purpose so it never reads as a border. All of Jammu, Kashmir, Ladakh (with the Siachen and Aksai Chin) and Arunachal Pradesh is printed at full strength, and `FIT_NORTH`, `FIT_PEAKS` and `FIT_EAST` in `World3D` keep it clear of the header and the screen's edge.
 
 ## Type
 

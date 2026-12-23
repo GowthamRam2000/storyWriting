@@ -51,6 +51,16 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // The capitals the map flies down to. A rebuilt one keeps its name too.
+        source: "/models/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800, stale-while-revalidate=2592000",
+          },
+        ],
+      },
+      {
         // A repainted cover keeps its name, so browsers must ask again in time.
         source: "/images/covers/:path*",
         headers: [

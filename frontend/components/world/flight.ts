@@ -1,5 +1,5 @@
 import type { PerspectiveCamera, Scene, Sprite, Texture, Vector3, WebGLRenderer } from "three";
-import { GATE, buildCity } from "@/components/world/city";
+import { GATE, buildCity, loadCity, type City } from "@/components/world/city";
 
 type Three = typeof import("three");
 
@@ -28,19 +28,67 @@ const SCALE = 0.17;
 const LIFT = 0.015;
 const PUFFS = 15;
 const MIST = 16;
+/** How far down the thickest cloud is. */
+const CLOUDS = 0.3;
+/** Seconds a flight can wait there; less than useCapitalFlight's patience. */
+const LATE = 1.4;
 
 const smooth = (a: number, b: number, x: number) => {
   const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
   return t * t * (3 - 2 * t);
 };
 
-/** Builds one town ahead of time, so the first flight does not wait for its shaders. Keep it until the map goes. */
-export function warmUp(THREE: Three, renderer: WebGLRenderer, camera: PerspectiveCamera, id: string, pixel: () => number): { dispose: () => void } {
-  const city = buildCity(THREE, id, pixel);
-  const scene = new THREE.Scene();
-  scene.add(city.group);
-  void renderer.compileAsync(scene, camera).catch(() => undefined);
-  return city;
+export interface Towns {
+  /** Gets one capital ready, in place of the last one asked for. */
+  prepare: (id: string) => Promise<City | null>;
+  /** Hands over the capital, which then belongs to the caller. Waits if it is still on its way. */
+  take: (id: string) => Promise<City | null>;
+  dispose: () => void;
+}
+
+/**
+ * Keeps the capital the reader is looking at built and ready, so that choosing
+ * it does not start with a wait. Only one: each fills some megabytes.
+ */
+export function openTowns(THREE: Three, renderer: WebGLRenderer, camera: PerspectiveCamera, coarse: boolean): Towns {
+  let now: { id: string; city: Promise<City | null>; dropped: boolean } | null = null;
+  const drop = () => {
+    if (!now) return;
+    now.dropped = true;
+    void now.city.then((city) => city?.dispose());
+    now = null;
+  };
+  const prepare = (id: string) => {
+    if (now?.id === id) return now.city;
+    drop();
+    const mine = { id, dropped: false, city: Promise.resolve<City | null>(null) };
+    mine.city = loadCity(id)
+      .then(async (file) => {
+        if (mine.dropped) return null;
+        const city = buildCity(THREE, id, file, renderer, coarse);
+        const scene = new THREE.Scene();
+        scene.add(city.group);
+        await renderer.compileAsync(scene, camera).catch(() => undefined);
+        scene.remove(city.group);
+        return city;
+      })
+      .catch((error) => {
+        console.warn("This capital's model did not load; the picture opens over the map instead", error);
+        if (now === mine) now = null;
+        return null;
+      });
+    now = mine;
+    return mine.city;
+  };
+  return {
+    prepare,
+    take(id) {
+      const city = prepare(id);
+      now = null;
+      return city;
+    },
+    dispose: drop,
+  };
 }
 
 /**
@@ -80,8 +128,8 @@ function cloudTexture(THREE: Three): Texture {
  */
 export function startFlight(
   THREE: Three,
-  { id, seat, image, focus, camera, scene, from, seconds, pixel }: {
-    id: string;
+  { town, seat, image, focus, camera, scene, from, seconds }: {
+    town: Promise<City | null>;
     seat: Vector3;
     image: string;
     focus: number;
@@ -89,23 +137,29 @@ export function startFlight(
     scene: Scene;
     from: View;
     seconds: number;
-    /** The canvas's device pixels per CSS pixel. */
-    pixel: () => number;
   },
 ): Flight {
-  const city = buildCity(THREE, id, pixel);
-  city.group.scale.setScalar(SCALE);
-  city.group.position.set(seat.x, seat.y + LIFT, seat.z);
-  city.raise(0);
-  scene.add(city.group);
+  let city: City | null = null;
+  let time = 0;
   let gone = false;
   let painting: Texture | null = null;
+  void town.then((built) => {
+    if (gone || !built) return built?.dispose();
+    // Too late to fly in properly: the picture is about to open over the clouds.
+    if (time > seconds * CLOUDS + LATE) return built.dispose();
+    city = built;
+    city.group.scale.setScalar(SCALE);
+    city.group.position.set(seat.x, seat.y + LIFT, seat.z);
+    city.raise(0);
+    if (painting) city.paint(painting, focus);
+    scene.add(city.group);
+  });
   new THREE.TextureLoader()
     .loadAsync(image)
     .then((texture) => {
       if (gone) return texture.dispose();
       painting = texture;
-      city.paint(texture, focus);
+      city?.paint(texture, focus);
     })
     // The gate keeps its plain light, and TravelVeil shows the picture itself.
     .catch(() => undefined);
@@ -182,14 +236,15 @@ export function startFlight(
 
   let t = 0;
   let far = from.dist;
-  let time = 0;
+  let risen = 0;
   const hand = { x: 0, y: 0 };
   return {
     at: () => t,
     far: () => far,
     step(dt, steer, day, box) {
       time += dt;
-      t = Math.min(1, t + dt / seconds);
+      // A town still on its way over the network is waited for in the clouds. If it does not come, useCapitalFlight's patience ends this.
+      t = Math.min(city ? 1 : CLOUDS, t + dt / seconds);
       const rate = 1 - Math.exp(-dt * 4);
       hand.x += (steer.x - hand.x) * rate;
       hand.y += (steer.y - hand.y) * rate;
@@ -202,9 +257,12 @@ export function startFlight(
       camera.near = Math.max(0.004, v.dist * 0.05);
       camera.lookAt(look.set(v.x, v.y, v.z));
 
-      city.raise(smooth(0.2, 0.52, t));
-      city.light(day, time);
-      city.lock(smooth(0.72, 0.92, t), box);
+      if (city) {
+        risen = Math.min(smooth(0.2, 0.52, t), risen + dt * 1.6);
+        city.raise(risen);
+        city.light(day, time);
+        city.lock(smooth(0.72, 0.92, t), box);
+      }
       for (const { sprite, size, low } of puffs) {
         const away = sprite.position.distanceTo(camera.position);
         const near = smooth(low ? 0.2 : 0.08, low ? 0.75 : 0.7, away / size);
@@ -216,8 +274,8 @@ export function startFlight(
     },
     dispose() {
       gone = true;
-      scene.remove(city.group);
-      city.dispose();
+      if (city) scene.remove(city.group);
+      city?.dispose();
       painting?.dispose();
       for (const { sprite } of puffs) {
         scene.remove(sprite);
