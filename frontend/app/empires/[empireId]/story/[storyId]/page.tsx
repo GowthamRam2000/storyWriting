@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { StoryScreen } from "@/components/reader/StoryScreen";
 import { empires } from "@/lib/empires";
 import { pageMeta } from "@/lib/site";
@@ -19,6 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-export default function StoryPage() {
+export default async function StoryPage({ params }: Props) {
+  const { empireId } = await params;
+  if (!empires.some((e) => e.id === empireId)) notFound();
   return <StoryScreen />;
 }

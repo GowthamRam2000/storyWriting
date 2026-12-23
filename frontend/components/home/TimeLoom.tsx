@@ -4,12 +4,12 @@ import { useMemo, useRef } from "react";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { formatYear, parseEra } from "@/lib/empires";
 import { emblemInk } from "@/lib/geo";
-import { FIRST_YEAR, FOLD_YEAR, LAST_YEAR, trackOf, yearAt } from "@/stores/voyageStore";
+import { FIRST_YEAR, LAST_YEAR, trackOf, yearAt } from "@/stores/voyageStore";
 import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
 
 const at = (year: number) => trackOf(year) * 100;
-const TICKS = [-2500, -500, 0, 500, 1000, 1500];
+const TICKS = [-500, 0, 500, 1000, 1500];
 
 /**
  * Time as a loom: every empire is a thread as long as its rule, packed into as
@@ -121,9 +121,6 @@ export function TimeLoom({
           })}
         </div>
 
-        {/* The fold: years before this are drawn closer together. */}
-        <span className="pointer-events-none absolute inset-y-0 border-l-2 border-dotted border-tint/30" style={{ left: `${at(FOLD_YEAR)}%` }} aria-hidden />
-
         {/* The shuttle */}
         <span className="pointer-events-none absolute inset-y-0 w-0" style={{ left: `${at(year)}%` }}>
           <span className="absolute inset-y-0 -left-px w-0.5 bg-turmeric light:bg-ink shadow-[0_0_16px_2px_rgba(255,182,39,0.7)] light:shadow-none" />
@@ -135,7 +132,7 @@ export function TimeLoom({
 
       <div className="relative mt-1 h-6 text-sm font-medium text-on-dark sm:text-[1rem]" aria-hidden>
         {TICKS.map((t) => (
-          <span key={t} className={cn("absolute tabular-nums", t < FOLD_YEAR ? "max-sm:hidden" : "-translate-x-1/2")} style={{ left: `${at(t)}%` }}>
+          <span key={t} className={cn("absolute tabular-nums", "sm:-translate-x-1/2", at(t) > 6 && "max-sm:-translate-x-1/2")} style={{ left: `${at(t)}%` }}>
             {t === 0 ? "1 CE" : formatYear(t)}
           </span>
         ))}

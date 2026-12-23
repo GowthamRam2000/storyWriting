@@ -23,21 +23,17 @@ import { cn } from "@/lib/utils";
 /** The bar across the top of every page. */
 const HEADER_PX = 64;
 const OPENING_MS = 10000;
-/** The Indus cities stand alone for a moment before time starts to move. */
+/** The first kingdom stands alone for a moment before time starts to move. */
 const FIRST_LOOK_MS = 1300;
 /** The shortest time an empire stands in front during the opening. */
 const STEP_FORWARD_MS = 950;
 const SLOW_MAP_MS = 3500;
-/** The tour also rests here, between the Indus cities and the kingdoms after them. */
-const QUIET_YEAR = -1200;
 /** How long the tour rests at a stop: time to look, then to read the words at an easy pace. */
-const restFor = (words: string) => Math.max(4500, 1800 + words.split(/\s+/).length * 260);
+const restFor = (words: string) => Math.max(3000, 1000 + words.split(/\s+/).length * 180);
 /** How long it takes to reach the next stop, `far` along the timeline. */
-const glideFor = (far: number) => (far > 0 ? Math.min(3400, Math.max(1500, far * 16000)) : 500);
+const glideFor = (far: number) => (far > 0 ? Math.min(2200, Math.max(900, far * 10000)) : 400);
 /** How long the camera falls before the picture opens over it. */
 const DIVE_LEAD_MS = 620;
-const QUIET_WORDS =
-  "The Indus cities have emptied and the next kingdoms are not yet named. No empire in this library ruled in this year.";
 
 /** Sky and shoreline light by the age of the year you are in. */
 const MOOD: Record<EraBand, string> = {
@@ -97,7 +93,7 @@ export function Voyage({
     (playing ? null : [...ruling].sort((a, b) => b.liveStoryCount - a.liveStoryCount)[0]) ??
     null;
 
-  // The opening: on a first visit time runs from the Indus cities to START_YEAR
+  // The opening: on a first visit time runs from the first kingdom to START_YEAR
   // while the camera comes down, and each new empire steps forward as it begins.
   const [mapReady, setMapReady] = useState(false);
   const onMapReady = useCallback(() => setMapReady(true), []);
@@ -162,17 +158,16 @@ export function Voyage({
   }, [opened, mapReady]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // The tour: glide to where each empire begins, rest there long enough to read
-  // about it, and go on to the next, from the Indus cities to the last kingdom.
+  // about it, and go on to the next, from the first kingdom to the last.
   const [restMs, setRestMs] = useState(0);
   const reached = useRef(-1);
   /** It ran to the end, so the next one begins again. */
   const toured = useRef(false);
   useEffect(() => {
     if (!playing) return;
-    const stops = [
-      ...spans.flatMap(({ empire, era }) => (era ? [{ id: empire.id, year: era.start, words: empire.description }] : [])),
-      { id: null, year: QUIET_YEAR, words: QUIET_WORDS },
-    ].sort((a, b) => a.year - b.year);
+    const stops = spans
+      .flatMap(({ empire, era }) => (era ? [{ id: empire.id, year: era.start, words: empire.description }] : []))
+      .sort((a, b) => a.year - b.year);
     const { year: now } = useVoyageStore.getState();
     // Paused at a stop, it takes that one up again; moved elsewhere, it goes on from there.
     let at = stops[reached.current]?.year === now ? reached.current : stops.findIndex((s) => s.year >= now);
@@ -200,7 +195,7 @@ export function Voyage({
           visit();
         }, ms);
       };
-      if (stop.id) select(stop.id);
+      select(stop.id);
       const glide = glideFor(Math.abs(far));
       let begun = 0;
       const step = (time: number) => {
@@ -520,12 +515,6 @@ export function Voyage({
                 );
               })}
             </ul>
-
-            {ruling.length || !opened ? null : (
-              <p className="mt-4 max-w-[46ch] text-[1rem] leading-relaxed text-on-dark sm:text-[1.1875rem] lg:mt-6">
-                {QUIET_WORDS}
-              </p>
-            )}
 
             {told ? (
               <p

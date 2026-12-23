@@ -17,11 +17,11 @@ import { formatYear, parseEra } from "@/lib/empires";
 import { PAINTING_FOCUS, SEATS, emblemInk } from "@/lib/geo";
 import { prefetchEmpireDetail } from "@/lib/api";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
-import { hasSeenOpening, rememberOpening, useVoyageStore } from "@/stores/voyageStore";
+import { FIRST_YEAR, hasSeenOpening, rememberOpening, useVoyageStore } from "@/stores/voyageStore";
 import { cn } from "@/lib/utils";
 
 /** Long enough to look at a painting and read its two lines. */
-const REST_MS = 6500;
+const REST_MS = 4200;
 /** The first visit falls back through time to the oldest city. */
 const FALL_MS = 3200;
 
@@ -163,7 +163,7 @@ export function TimeStream({
     rememberOpening();
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || (scroller.current?.scrollTop ?? 0) > 0) return;
     const now = new Date().getFullYear();
-    const first = stops[0]?.era.start ?? -2600;
+    const first = stops[0]?.era.start ?? FIRST_YEAR;
     let raf = 0;
     let begun = 0;
     const end = () => {

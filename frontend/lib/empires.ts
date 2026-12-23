@@ -211,17 +211,6 @@ export const empires: Empire[] = [
     imageUrl: "/images/empires/kushan-empire.jpg",
   },
   {
-    id: "indus-valley",
-    name: "Indus Valley",
-    region: "Indus basin, Punjab, Gujarat",
-    timePeriod: "c. 2600 – 1900 BCE",
-    description:
-      "Brick cities with straight streets, covered drains and a script that nobody alive can read.",
-    color: "#B4532A",
-    icon: "indus-valley",
-    imageUrl: "/images/empires/indus-valley.jpg",
-  },
-  {
     id: "mahajanapadas",
     name: "Mahajanapadas",
     region: "Ganga plain to Gandhara",
@@ -298,7 +287,8 @@ export function byEra<T extends { timePeriod?: string }>(list: T[]): T[] {
     const ea = parseEra(a.timePeriod);
     const eb = parseEra(b.timePeriod);
     if (!ea || !eb) return ea ? -1 : eb ? 1 : 0;
-    return ea.start - eb.start || ea.end - eb.end;
+    // Of two that began together, the one that lasted longest goes first: Pandya opens the story.
+    return ea.start - eb.start || eb.end - ea.end;
   });
 }
 

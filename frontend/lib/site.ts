@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE_NAME = "Indian Empires Story Book";
 export const SITE_LINE =
-  "Illustrated historical fiction from more than four thousand years of India's past, for readers of all ages.";
+  "Illustrated historical fiction from two and a half thousand years of India's past, for readers of all ages.";
 const SITE_ART = "/images/empires/vijayanagara-empire.jpg";
 
 /** The address readers use. Unset in development, where no page claims a permanent one. */

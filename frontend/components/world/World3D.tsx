@@ -341,7 +341,7 @@ export function World3D({
             dist: dive ? 2.4 : home * ((near ? 0.8 : focus ? 0.93 : 1) + (strip ? 0.08 : 0.55) * above),
             pitch: dive ? 0.42 : 0.72 + 0.3 * above,
           };
-          const rate = dive ? 3.4 : p.close ? 1.1 : 1.7;
+          const rate = dive ? 3.4 : p.close ? 1.6 : 1.7;
           rig.x += (goal.x - rig.x) * ease(rate * 1.6);
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);

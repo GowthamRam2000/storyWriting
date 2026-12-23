@@ -142,7 +142,13 @@ export function ProfileScreen() {
     );
   }
 
-  const continueItems: ContinueItem[] = inProgressIds.map((id) => {
+  // A story whose empire has left the library has no page to open.
+  const onShelf = (id: string) => {
+    const empireId = empireOf(id, storyEmpires, stories[id]);
+    return !empireId || empires.some((e) => e.id === empireId);
+  };
+
+  const continueItems: ContinueItem[] = inProgressIds.filter(onShelf).map((id) => {
     const story = stories[id] ?? null;
     const p = progress[id];
     return {
@@ -157,7 +163,7 @@ export function ProfileScreen() {
 
   // The reader stores bookmarks as 0-based page indexes; show 1-based page
   // numbers and open the story straight at the first bookmarked page.
-  const bookmarkItems: BookmarkItem[] = bookmarkedIds.map((id) => {
+  const bookmarkItems: BookmarkItem[] = bookmarkedIds.filter(onShelf).map((id) => {
     const pages = [...bookmarks[id]].sort((a, b) => a - b).map((p) => p + 1);
     return {
       id,

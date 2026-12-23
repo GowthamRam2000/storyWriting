@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import Link from "next/link";
 import { LampGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
+import { empires } from "@/lib/empires";
 import { useReaderStore } from "@/stores/readerStore";
 import { cn } from "@/lib/utils";
 
@@ -17,7 +18,7 @@ export function ResumeLink() {
   const last = useReaderStore((s) => s.lastRead);
   const progress = useReaderStore((s) => (s.lastRead ? s.progress[s.lastRead.storyId] : undefined));
   const finished = useReaderStore((s) => (s.lastRead ? s.finishedStories.includes(s.lastRead.storyId) : false));
-  if (!hydrated || !last || finished) return null;
+  if (!hydrated || !last || finished || !empires.some((e) => e.id === last.empireId)) return null;
   const page = Math.max(1, progress?.page ?? 1);
   return (
     <Link
