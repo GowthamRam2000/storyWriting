@@ -185,7 +185,7 @@ export function TimeTravel() {
           aria-hidden
         />
         {/* By day the words stand on paper, or on a wide screen in a clearing in the sea. */}
-        <div className={cn("pointer-events-none absolute inset-0 hidden bg-[linear-gradient(0deg,var(--color-limewash)_54%,transparent_63%)] transition-opacity duration-500 light:block lg:bg-[radial-gradient(ellipse_44%_46%_at_14%_74%,rgb(199_233_243/0.94)_45%,transparent)]", flying && "opacity-0")} aria-hidden />
+        <div className={cn("pointer-events-none absolute inset-0 hidden bg-[linear-gradient(0deg,var(--color-limewash)_54%,transparent_63%)] transition-opacity duration-500 light:block lg:bg-[linear-gradient(90deg,rgb(199_233_243/0.94)_0%,rgb(199_233_243/0.86)_24%,transparent_48%)]", flying && "opacity-0")} aria-hidden />
         <div className={cn("pointer-events-none absolute inset-0 transition-opacity duration-300", flying && "opacity-0")} aria-hidden>
           {stops.map(({ empire, start, end }) => {
             const seat = SEATS[empire.id];

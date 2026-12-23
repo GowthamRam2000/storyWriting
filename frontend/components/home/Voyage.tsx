@@ -362,6 +362,9 @@ export function Voyage({
           aria-hidden
         />
 
+        {/* By day the words stand in a clearing, or Arabia would run through them. */}
+        <div className={cn("pointer-events-none absolute inset-0 hidden transition-opacity duration-500 light:lg:block light:[@media(max-height:520px)]:block bg-[linear-gradient(90deg,rgb(199_233_243/0.94)_0%,rgb(199_233_243/0.86)_24%,transparent_48%)]", dive && "opacity-0")} aria-hidden />
+
         {/* Capitals on the map */}
         <div className={cn("absolute inset-0 transition-opacity duration-300", dive && "opacity-0")}>
           {empires.map((empire) => {

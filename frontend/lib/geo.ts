@@ -111,9 +111,11 @@ export const moodOf = (year: number) => MOOD[eraBand(year < 0 ? `${-year} BCE` :
  *  india.webp, over the same ground, is the distance to India's boundary (scripts/make-outline.py). */
 export const RELIEF = { src: "/images/world/relief.webp", india: "/images/world/india.webp", lon0: 62, lon1: 100, lat0: 4, lat1: 38 };
 /** One world unit is a degree of latitude; longitude is squeezed for the middle of the map. */
-const LON_SCALE = 0.93;
+export const LON_SCALE = 0.93;
 export const WORLD_W = (RELIEF.lon1 - RELIEF.lon0) * LON_SCALE;
 export const WORLD_H = RELIEF.lat1 - RELIEF.lat0;
+/** The lands round it, coded the same but coarser (scripts/make-around.py), so the map runs off the screen. */
+export const AROUND = { src: "/images/world/around.webp", lon0: 38, lon1: 122, lat0: -10, lat1: 55 };
 
 /** Longitude/latitude to world x/z (north is -z), with the map centred on the origin. */
 export function toWorld(lon: number, lat: number): [number, number] {

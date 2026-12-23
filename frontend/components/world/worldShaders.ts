@@ -1,3 +1,5 @@
+import { LON_SCALE } from "@/lib/geo";
+
 /** GLSL for the relief, by night (uDay 0) and by day (uDay 1). MAX_FIRES must cover every empire in lib/empires.ts. */
 export const MAX_FIRES = 24;
 
@@ -18,6 +20,27 @@ const NOISE = /* glsl */ `
     return v;
   }
 `;
+
+/** One square of fbm() that repeats every 16 units, drawn once: working it out for every pixel was most of the map's cost. */
+export const TILE_SIZE = 256;
+export function noiseTile(): Uint8Array<ArrayBuffer> {
+  const out = new Float32Array(TILE_SIZE * TILE_SIZE);
+  for (let octave = 0, across = 16, weight = 0.5; octave < 4; octave++, across *= 2, weight /= 2) {
+    const dots = Float32Array.from({ length: across * across }, () => Math.random());
+    const cell = TILE_SIZE / across;
+    for (let y = 0; y < TILE_SIZE; y++) {
+      const j = Math.floor(y / cell), v = y / cell - j, sv = v * v * (3 - 2 * v);
+      const row = j * across, next = ((j + 1) % across) * across;
+      for (let x = 0; x < TILE_SIZE; x++) {
+        const i = Math.floor(x / cell), u = x / cell - i, su = u * u * (3 - 2 * u), k = (i + 1) % across;
+        const top = dots[row + i] + (dots[row + k] - dots[row + i]) * su;
+        const low = dots[next + i] + (dots[next + k] - dots[next + i]) * su;
+        out[y * TILE_SIZE + x] += (top + (low - top) * sv) * weight;
+      }
+    }
+  }
+  return Uint8Array.from(out, (value) => value * 255);
+}
 
 // The Himalaya stands about 13x higher than the Deccan in the data; the power
 // curve lifts the plateau and the Ghats enough to read from above.
@@ -68,14 +91,22 @@ export const LAND_FRAG = /* glsl */ `
   varying vec2 vUv;
   varying vec3 vPos;
   varying float vDist;
+  uniform sampler2D uNoise;
   ${NOISE}
+  float tile(vec2 p) { return texture2D(uNoise, p / 16.0).r; }
 
   /** Distance from India's boundary: 0.5 on it, more inside. */
   uniform sampler2D uIndia;
 
+  /** 1 for the wide sheet round the subcontinent, 0 for the subcontinent itself. */
+  uniform float uOuter;
+  /** 0 until the wide sheet has loaded, then up to 1. */
+  uniform float uAround;
+
   // x: 1 inside India, 0 outside. y: the line. z: a wider, softer band round it.
   // The coast has its own ink, so the line is only drawn on land.
   vec3 homeland(vec2 uv, float shore) {
+    if (uOuter > 0.5) return vec3(0.0);
     float s = texture2D(uIndia, uv).r - 0.5;
     float px = max(fwidth(s), 0.0008);
     float wide = max(px * 0.6, 0.011);
@@ -100,19 +131,10 @@ export const LAND_FRAG = /* glsl */ `
     float px = max(fwidth(r.g), 0.0012);
     float land = smoothstep(0.5 - px, 0.5 + px, r.g);
 
-    float lon = mix(62.0, 100.0, vUv.x), lat = mix(4.0, 38.0, vUv.y);
-    float north = 28.8 + pow(max(90.0 - lon, 0.0) / 16.0, 1.6) * 7.5;
-    float west = 66.0 + max(lat - 25.0, 0.0) * 0.38;
-    float east = 92.6 + max(lat - 21.0, 0.0) * 0.62;
-    float told = smoothstep(1.4, -0.4, lat - north) * smoothstep(-0.6, 1.2, lon - west) * smoothstep(1.0, -0.6, lon - east);
-    // Jammu, Kashmir and Ladakh, printed whole: up to Gilgit, the Siachen and Aksai Chin.
-    float crown = length(max(abs(vec2(lon - 76.5, lat - 34.4)) - vec2(3.8, 2.7), 0.0) * vec2(1.0, lat > 34.4 ? 4.5 : 1.0));
-    told = max(told, smoothstep(2.6, 0.2, crown));
-    // And Arunachal Pradesh in the north-east.
-    float dawn = length(max(abs(vec2(lon - 94.4, lat - 28.0)) - vec2(2.9, 1.4), 0.0));
-    told = max(told, smoothstep(2.0, 0.2, dawn));
+    float lon = vPos.x / ${LON_SCALE.toFixed(4)} + 81.0, lat = 21.0 - vPos.z;
+    // The lands beyond India are printed fainter, but all the way.
     vec3 home = homeland(vUv, r.g);
-    told *= mix(0.5, 1.0, home.x);
+    float told = mix(0.44, 1.0, home.x);
 
     float hgt = r.r;
     vec3 soil = mix(vec3(0.565, 0.815, 0.560), vec3(0.985, 0.835, 0.500), smoothstep(0.03, 0.16, hgt + grain * 0.03));
@@ -135,7 +157,7 @@ export const LAND_FRAG = /* glsl */ `
     float ring = abs(fract(sd * 22.0) - 0.5) / max(fwidth(sd * 22.0), 0.0001);
     col = mix(col, vec3(0.27, 0.66, 0.80), (1.0 - smoothstep(0.0, 1.1, ring)) * smoothstep(0.17, 0.02, sd) * step(0.012, sd) * 0.55);
     float coast = 1.0 - smoothstep(0.6, 1.7, abs(r.g - 0.5) / px);
-    return mix(col, ink, coast * mix(0.3, 0.9, max(told, step(lat, 21.0) * step(lon, 90.0))));
+    return mix(col, ink, coast * mix(0.3, 0.9, told * told));
   }
 
   // The same land from just above it: fields and woods instead of a printed sheet, going pale with distance.
@@ -176,21 +198,8 @@ export const LAND_FRAG = /* glsl */ `
     return mix(mix(dark, vec3(0.055, 0.075, 0.19) + uMood * 0.05, haze), mix(day, ${HAZE}, haze), uDay);
   }
 
-  void main() {
-    vec4 r = texture2D(uRelief, vUv);
-    float shorePx = max(fwidth(r.g), 0.004);
-    float land = smoothstep(0.5 - shorePx, 0.5 + shorePx, r.g);
-
-    // Normals from the texture, so ridges stay crisp beyond the mesh density.
-    float e = 1.4;
-    float hx = heightAt(vUv + vec2(uTexel.x * e, 0.0)) - heightAt(vUv - vec2(uTexel.x * e, 0.0));
-    float hz = heightAt(vUv + vec2(0.0, uTexel.y * e)) - heightAt(vUv - vec2(0.0, uTexel.y * e));
-    float grain = fbm(vPos.xz * 5.0) - 0.5;
-    vec3 n = normalize(vec3(-hx * 7.0 + grain * 0.35, 1.0, hz * 7.0 + grain * 0.35));
-
-    // Moonlight from the north-west: teal lowlands, violet plateau, rose snow.
-    vec3 moon = normalize(vec3(-0.62, 0.62, -0.48));
-    float lam = max(dot(n, moon), 0.0);
+  // Night: teal lowlands, violet plateau, rose snow, and the light of the capitals.
+  vec3 moonlit(vec4 r, vec3 n, float grain, float land, float lam) {
     float hgt = r.r;
     vec3 ground = mix(vec3(0.040, 0.215, 0.400), vec3(0.300, 0.140, 0.470), smoothstep(0.02, 0.2, hgt));
     ground = mix(ground, vec3(0.98, 0.70, 0.72), smoothstep(0.42, 0.85, hgt + grain * 0.12));
@@ -209,7 +218,7 @@ export const LAND_FRAG = /* glsl */ `
 
     // Sea: swell, moon sparkle, and ripples running along the shore.
     float sd = (0.5 - r.g) * 2.0;
-    float swell = fbm(vPos.xz * 1.6 + vec2(uTime * 0.05, -uTime * 0.03));
+    float swell = land < 1.0 ? tile(vPos.xz * 1.6 + vec2(uTime * 0.05, -uTime * 0.03)) : 0.0;
     vec3 sea = mix(vec3(0.030, 0.060, 0.22), vec3(0.045, 0.16, 0.36), swell * 0.8);
     sea = mix(sea, vec3(0.05, 0.27, 0.42), smoothstep(0.5, 0.0, sd) * 0.7);
     float sparkle = pow(noise(vPos.xz * 26.0 + uTime * 0.9), 14.0);
@@ -241,22 +250,47 @@ export const LAND_FRAG = /* glsl */ `
     col += vec3(1.0, 0.80, 0.50) * (home.y * 0.55 + home.z * 0.12);
 
     // Slow cloud shadow, so the land is never still.
-    float cloud = fbm(vPos.xz * 0.16 + vec2(uTime * 0.012, uTime * 0.004));
+    float cloud = tile(vPos.xz * 0.16 + vec2(uTime * 0.012, uTime * 0.004));
     col *= 0.82 + 0.3 * smoothstep(0.3, 0.65, cloud);
-
-    // Fade into the night at the horizon and at the edge of the data.
-    // The sheet ends just past the Karakoram, so its top edge fades late or Ladakh goes with it.
-    vec2 edge = smoothstep(vec2(0.0), vec2(0.09), vUv) * smoothstep(vec2(0.0), vec2(0.09, 0.026), 1.0 - vUv);
     float fog = smoothstep(uFar * 0.72, uFar * 1.28, vDist);
     vec3 night = mix(vec3(0.030, 0.043, 0.135), uMood * 0.30, 0.35);
     col = mix(col, night, fog * 0.75);
-    col = mix(col, atlas(r, n, grain), uDay);
+    return col;
+  }
+
+  void main() {
+    vec4 r = texture2D(uRelief, vUv);
+    float shorePx = max(fwidth(r.g), 0.004);
+    float land = smoothstep(0.5 - shorePx, 0.5 + shorePx, r.g);
+
+    // Normals from the texture, so ridges stay crisp beyond the mesh density.
+    float e = 1.4;
+    float hx = heightAt(vUv + vec2(uTexel.x * e, 0.0)) - heightAt(vUv - vec2(uTexel.x * e, 0.0));
+    float hz = heightAt(vUv + vec2(0.0, uTexel.y * e)) - heightAt(vUv - vec2(0.0, uTexel.y * e));
+    float grain = tile(vPos.xz * 5.0) - 0.5;
+    vec3 n = normalize(vec3(-hx * 7.0 + grain * 0.35, 1.0, hz * 7.0 + grain * 0.35));
+
+    // Moonlight from the north-west.
+    vec3 moon = normalize(vec3(-0.62, 0.62, -0.48));
+    float lam = max(dot(n, moon), 0.0);
+    // Each light is worked out only when it is the one showing; half the cost of the map is here.
+    vec3 col = vec3(0.0);
+    if (uDown < 1.0) {
+      if (uDay < 1.0) col = moonlit(r, n, grain, land, lam);
+      if (uDay > 0.0) col = mix(col, atlas(r, n, grain), uDay);
+    }
+
+    // Fade into the night at the horizon and at the edge of the data.
+    // The sheet ends just past the Karakoram, so its top edge fades late or Ladakh goes with it.
+    // Over the wide sheet a narrow seam is enough, as the two agree.
+    vec2 edge = smoothstep(vec2(0.0), vec2(mix(0.09, 0.03, uAround)), vUv) * smoothstep(vec2(0.0), mix(vec2(0.09, 0.026), vec2(0.03, 0.026), uAround), 1.0 - vUv);
+    if (uOuter > 0.5) edge = smoothstep(vec2(0.0), vec2(0.12), vUv) * smoothstep(vec2(0.0), vec2(0.12, 0.2), 1.0 - vUv) * vec2(uAround, 1.0);
 
     // Reach is a glow with no edge: the lands of these empires were never one clear line.
     if (uSpread > 0.0) {
       vec3 tint = vec3(0.0);
       float sum = 0.0, bare = 1.0;
-      float drift = fbm(vPos.xz * 0.55 + uTime * 0.02) - 0.5;
+      float drift = tile(vPos.xz * 0.55 + uTime * 0.02) - 0.5;
       for (int i = 0; i < ${MAX_FIRES}; i++) {
         vec4 at = uReach[i];
         if (at.w < 0.004) continue;
@@ -317,14 +351,14 @@ export const SKY_FRAG = /* glsl */ `
     float rad = length(p);
     float ang = atan(p.y, p.x);
     float s = 0.0;
-    // Smear along the arc while time is moving.
-    for (int k = 0; k < 5; k++) {
+    // Smear along the arc while time is moving. Most of the sky is behind the land, or is day.
+    for (int k = 0; k < 5 && up > 0.0 && uDay < 1.0; k++) {
       float a = ang + uSpin + float(k) * uWarp * 0.012;
       vec2 q = vec2(cos(a), sin(a)) * rad;
       s += stars(q * 26.0, 0.86) + stars(q * 52.0 + 9.0, 0.9) * 0.6;
     }
     col += vec3(0.92, 0.94, 1.0) * s * 0.2 * smoothstep(0.0, 0.18, up) * (1.0 + uWarp);
-    float milky = fbm(vec2(ang * 1.4 + uSpin * 1.4, rad * 2.4)) * smoothstep(0.05, 0.6, up);
+    float milky = up > 0.05 && uDay < 1.0 ? fbm(vec2(ang * 1.4 + uSpin * 1.4, rad * 2.4)) * smoothstep(0.05, 0.6, up) : 0.0;
     col += mix(vec3(0.16, 0.16, 0.42), uMood, 0.3) * pow(milky, 2.0) * 0.5;
     // By day the sheet simply continues: same colour as the atlas sea.
     vec3 sheet = vec3(0.780, 0.914, 0.953);

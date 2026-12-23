@@ -8,6 +8,7 @@ export const ABOUT_SECTIONS: TocSection[] = [
   { id: "who-its-for", title: "Who it's for" },
   { id: "how-stories-are-made", title: "How stories are made" },
   { id: "who-built-this", title: "Who built this" },
+  { id: "the-map", title: "The map" },
   { id: "important-information", title: "Important information" },
 ];
 
@@ -152,6 +153,16 @@ export default function AboutContent() {
       <p>
         Questions, feedback, or concerns? Email{" "}
         <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a>. Messages go straight to me.
+      </p>
+
+      <h2 id="the-map">The map</h2>
+      <p>
+        Heights beyond India come from{" "}
+        <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a> on
+        Amazon&apos;s open data, which draws on ETOPO1, GMTED2010 and SRTM (courtesy of the U.S. Geological
+        Survey and NOAA). Coasts and India&apos;s outline come from{" "}
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>. The outline is India today, for finding
+        your way; these empires had other borders.
       </p>
 
       <h2 id="important-information">Important information</h2>

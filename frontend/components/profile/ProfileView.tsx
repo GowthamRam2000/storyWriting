@@ -118,6 +118,7 @@ export function ProfileView({
         />
         <div className="light:hidden absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.85)_0%,rgb(var(--shade)/0.35)_40%,transparent_62%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.6)_0%,transparent_30%,transparent_55%,var(--color-limewash)_100%)]" aria-hidden />
         <div className="light:hidden absolute inset-x-0 bottom-0 h-40 bg-[linear-gradient(180deg,transparent,var(--color-limewash))]" aria-hidden />
+        <div className="pointer-events-none absolute inset-0 hidden light:md:block bg-[linear-gradient(90deg,rgb(199_233_243/0.94)_0%,rgb(199_233_243/0.86)_24%,transparent_48%)]" aria-hidden />
         <ul className="absolute inset-0 overflow-hidden" aria-label="Empires where you have finished a story">
           {lit.map((e) => (
             <li

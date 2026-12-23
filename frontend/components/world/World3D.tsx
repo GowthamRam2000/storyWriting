@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { PAINTING_FOCUS, REACH, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
+import { AROUND, PAINTING_FOCUS, REACH, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
 import {
   EMBER_FRAG,
   EMBER_VERT,
@@ -12,6 +12,8 @@ import {
   MAX_FIRES,
   SKY_FRAG,
   SKY_VERT,
+  TILE_SIZE,
+  noiseTile,
 } from "@/components/world/worldShaders";
 import type { Ships } from "@/components/world/ships";
 import type { Flight, Towns, startFlight } from "@/components/world/flight";
@@ -211,6 +213,12 @@ export function World3D({
 
         const landGeo = new THREE.PlaneGeometry(WORLD_W, WORLD_H, coarse ? 200 : 320, coarse ? 190 : 306);
         landGeo.rotateX(-Math.PI / 2);
+        const grains = new THREE.DataTexture(noiseTile(), TILE_SIZE, TILE_SIZE, THREE.RedFormat);
+        grains.wrapS = grains.wrapT = THREE.RepeatWrapping;
+        grains.magFilter = THREE.LinearFilter;
+        grains.minFilter = THREE.LinearMipmapLinearFilter;
+        grains.generateMipmaps = true;
+        grains.needsUpdate = true;
         const landMat = new THREE.ShaderMaterial({
           vertexShader: LAND_VERT,
           fragmentShader: LAND_FRAG,
@@ -220,6 +228,9 @@ export function World3D({
             uIndia: { value: india },
             uSite: { value: new THREE.Vector4(0, 0, 0, 0) },
             uTexel: { value: new THREE.Vector2(1 / image.width, 1 / image.height) },
+            uOuter: { value: 0 },
+            uNoise: { value: grains },
+            uAround: { value: 0 },
             uTime,
             uFar: { value: 40 },
             uDown,
@@ -233,6 +244,42 @@ export function World3D({
         });
         const land = new THREE.Mesh(landGeo, landMat);
         scene.add(land);
+
+        // The lands beyond come once the map is up, so they never hold it back.
+        let around: import("three").Mesh | null = null;
+        const openAround = async () => {
+          const wide = await loader.loadAsync(AROUND.src);
+          const sheet = wide.image as HTMLImageElement;
+          wide.dispose();
+          if (torn) return;
+          const [west, north] = toWorld(AROUND.lon0, AROUND.lat1);
+          const [east, south] = toWorld(AROUND.lon1, AROUND.lat0);
+          const geo = new THREE.PlaneGeometry(east - west, south - north, coarse ? 180 : 260, coarse ? 140 : 200);
+          geo.rotateX(-Math.PI / 2);
+          geo.translate((east + west) / 2, 0, (south + north) / 2);
+          // Nothing is drawn where the finer sheet lies on top.
+          const at = geo.attributes.position;
+          const hidden = (i: number) => Math.abs(at.getX(i)) < WORLD_W * 0.46 && Math.abs(at.getZ(i)) < WORLD_H * 0.46;
+          const faces = Array.from(geo.index!.array);
+          geo.setIndex(faces.filter((_, k) => ![0, 1, 2].every((n) => hidden(faces[k - (k % 3) + n]))));
+          const ground = new THREE.CanvasTexture(enlarge(sheet));
+          ground.anisotropy = terrain.anisotropy;
+          const mat = landMat.clone();
+          // Everything but the picture is shared, so both sheets move and light up as one.
+          mat.uniforms = {
+            ...landMat.uniforms,
+            uRelief: { value: ground },
+            uOuter: { value: 1 },
+            // The same step over the ground as the finer sheet, or slopes would look steeper here.
+            uTexel: { value: new THREE.Vector2(WORLD_W / image.width / (east - west), WORLD_H / image.height / (south - north)) },
+          };
+          // Laid down first and left out of the depths: the finer sheet always covers it.
+          mat.depthWrite = false;
+          around = new THREE.Mesh(geo, mat);
+          around.renderOrder = -0.5;
+          around.frustumCulled = false;
+          scene.add(around);
+        };
 
         const skyMat = new THREE.ShaderMaterial({
           vertexShader: SKY_VERT,
@@ -336,11 +383,13 @@ export function World3D({
         let spinNow = live.current.spin;
         let announced = false;
         let sampled = 0;
-        let slow = 0;
+        let spent = 0;
+        let sharpest: { dpr: number; mean: number } | null = null;
+        let settled = false;
         let flown = 0;
         let late = 0;
-        const fewerPixels = () => {
-          dpr = Math.max(1, dpr - 0.5);
+        const pixels = (ratio: number) => {
+          dpr = Math.max(1, ratio);
           renderer.setPixelRatio(dpr);
           emberMat.uniforms.uPixel.value = dpr;
           resize();
@@ -363,19 +412,27 @@ export function World3D({
           const still = reduce.matches;
           const p = live.current;
 
-          // A slow GPU gets fewer pixels rather than a stutter.
-          if (sampled < 90 && announced) {
-            sampled++;
-            if (dt > 0.045) slow++;
-            if (sampled === 90 && slow > 30 && dpr > 1) {
-              fewerPixels();
-              sampled = 0;
-              slow = 0;
+          // Never under fifty frames a second for want of a little sharpness. The first frames after
+          // a change are left out, as they pay for it.
+          if (announced && !settled && !p.dive && dt < 0.08 && ++sampled > 15) {
+            spent += dt;
+            if (sampled === 60) {
+              const mean = spent / 45;
+              sampled = spent = 0;
+              sharpest ||= { dpr, mean };
+              if (mean > 0.019 && dpr > 1) {
+                if (sharpest.dpr - dpr >= 0.5 && mean > sharpest.mean * 0.92) {
+                  // Far fewer pixels and no faster: the screen itself is slow, as when a phone saves power.
+                  pixels(sharpest.dpr);
+                  settled = true;
+                } else pixels(dpr - 0.25);
+              } else if (dpr === sharpest.dpr) sharpest = null;
             }
           }
 
           const ease = (rate: number) => (still ? 1 : 1 - Math.exp(-dt * rate));
           uTime.value += still ? 0 : dt;
+          if (around) landMat.uniforms.uAround.value += (1 - landMat.uniforms.uAround.value) * ease(2);
           p.fires.slice(0, MAX_FIRES).forEach((fire, i) => {
             const boost = fire.id === p.focusId ? 1.3 : 1;
             firePos[i].z += (fire.power * boost - firePos[i].z) * ease(4.5);
@@ -392,10 +449,10 @@ export function World3D({
 
           ships?.step(still ? 0 : dt, p.seaYear ?? NaN, p.day, camera.aspect < 0.75 ? 1.5 : 0.95, uDown.value > 0.4);
 
-          const before = spinNow;
+          const wasSpin = spinNow;
           spinNow += (p.spin - spinNow) * ease(6);
           skyMat.uniforms.uSpin.value = spinNow + uTime.value * 0.002;
-          skyMat.uniforms.uWarp.value += (Math.min(Math.abs(spinNow - before) / Math.max(dt, 0.001), 4) - skyMat.uniforms.uWarp.value) * ease(8);
+          skyMat.uniforms.uWarp.value += (Math.min(Math.abs(spinNow - wasSpin) / Math.max(dt, 0.001), 4) - skyMat.uniforms.uWarp.value) * ease(8);
 
           if (p.dive && grounded && !left) {
             left = true;
@@ -415,7 +472,7 @@ export function World3D({
             });
             // Judged while still in the clouds, where the change does not show.
             if (++flown <= 24 && dt > 0.021) late++;
-            if (flown === 24 && late > 12 && dpr > 1) fewerPixels();
+            if (flown === 24 && late > 12 && dpr > 1) pixels(dpr - 0.5);
             const landed = flight.step(dt, pointer, p.day, canvas.getBoundingClientRect());
             const down = 1 - Math.min(1, flight.at() * 3);
             landMat.uniforms.uSite.value.set(seat.x, seat.z, seat.y, 1 - down);
@@ -427,7 +484,7 @@ export function World3D({
             camera.setViewOffset(w, h, -shiftNow.x * w * down, -shiftNow.y * h * down, w, h);
             camera.updateMatrixWorld();
             landMat.uniforms.uFar.value = flight.far() + 3;
-            projected.set(camera.position.x, 0, -WORLD_H / 2 + 1).project(camera);
+            projected.set(camera.position.x, 0, around ? toWorld(0, AROUND.lat1 - 6)[1] : -WORLD_H / 2 + 1).project(camera);
             skyMat.uniforms.uHorizon.value = Math.min(1.2, projected.y * 0.5 + 0.5);
             renderer.render(scene, camera);
             if (landed) {
@@ -492,7 +549,7 @@ export function World3D({
           camera.updateMatrixWorld();
           landMat.uniforms.uFar.value = rig.dist;
           // Where the map's far edge meets the sky.
-          projected.set(rig.x, 0, -WORLD_H / 2 + 1).project(camera);
+          projected.set(rig.x, 0, around ? toWorld(0, AROUND.lat1 - 6)[1] : -WORLD_H / 2 + 1).project(camera);
           skyMat.uniforms.uHorizon.value = Math.min(1.2, projected.y * 0.5 + 0.5);
 
           renderer.render(scene, camera);
@@ -509,6 +566,7 @@ export function World3D({
           if (!announced) {
             announced = true;
             setState("live");
+            openAround().catch((error) => console.warn("The lands round the map did not load", error));
             // Ready before anyone chooses a capital; without it the picture simply opens over the map.
             import("@/components/world/flight").then(
               (m) => {
@@ -537,7 +595,14 @@ export function World3D({
           [landGeo, emberGeo, sky.geometry].forEach((g) => g.dispose());
           [landMat, emberMat, skyMat].forEach((mat) => mat.dispose());
           relief.dispose();
+          grains.dispose();
           india.dispose();
+          if (around) {
+            around.geometry.dispose();
+            const mat = around.material as import("three").ShaderMaterial;
+            (mat.uniforms.uRelief.value as import("three").Texture).dispose();
+            mat.dispose();
+          }
           terrain.dispose();
           renderer.dispose();
           renderer.forceContextLoss();
