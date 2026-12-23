@@ -2,8 +2,8 @@
 
 import { create } from "zustand";
 
-/** Where the opening starts: a point on the map, or the box of the picture that was chosen. */
-export type TravelOrigin = { kind: "point"; x: number; y: number } | { kind: "rect"; rect: DOMRect };
+/** Where the opening starts: a point on the map, the box of the picture that was chosen, or a picture that fills the window already. */
+export type TravelOrigin = { kind: "window" } | { kind: "point"; x: number; y: number } | { kind: "rect"; rect: DOMRect };
 
 export interface Trip {
   href: string;

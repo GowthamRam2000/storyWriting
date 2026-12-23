@@ -14,9 +14,12 @@ interface VoyageState {
   selectedId: string | null;
   /** The opening sweep through time plays on a reader's first visit. */
   opened: boolean;
+  /** A flight down to a capital has been watched, so the next ones are shorter. */
+  hasFlown: boolean;
   setYear: (year: number) => void;
   select: (id: string | null) => void;
   setOpened: () => void;
+  setFlown: () => void;
 }
 
 /** The Pandyas and the Mahajanapadas open the timeline; from here on some empire always rules. */
@@ -40,9 +43,11 @@ export const useVoyageStore = create<VoyageState>((set) => ({
   year: START_YEAR,
   selectedId: null,
   opened: false,
+  hasFlown: false,
   setYear: (year) => set((s) => ({ year: realYear(year, s.year) })),
   select: (selectedId) => set({ selectedId }),
   setOpened: () => set({ opened: true }),
+  setFlown: () => set({ hasFlown: true }),
 }));
 
 const OPENING_KEY = "indian-empires-opening";

@@ -6,6 +6,8 @@ import { useTravelStore } from "@/stores/travelStore";
 
 const OPEN_MS = 720;
 const LIFT_MS = 520;
+/** The same picture is under it already: long enough to hide a pixel's difference. */
+const SWAP_MS = 160;
 /** If a destination never reports in, get out of the way rather than trap the reader. */
 const PATIENCE_MS = 7000;
 const EASE = "cubic-bezier(0.7, 0, 0.2, 1)";
@@ -37,7 +39,12 @@ export default function TravelVeil() {
     const { origin } = trip;
     const radius = Math.hypot(window.innerWidth, window.innerHeight);
     const frames: Keyframe[] =
-      origin.kind === "point"
+      origin.kind === "window"
+        ? [
+            { clipPath: "none", opacity: 0 },
+            { clipPath: "none", opacity: 1 },
+          ]
+        : origin.kind === "point"
         ? [
             { clipPath: `circle(0px at ${origin.x}px ${origin.y}px)` },
             { clipPath: `circle(${radius}px at ${origin.x}px ${origin.y}px)` },
@@ -46,7 +53,7 @@ export default function TravelVeil() {
             { ...frameOf(origin.rect, 20), clipPath: "none" },
             { ...fullFrame(), clipPath: "none" },
           ];
-    const opening = el.animate(frames, { duration: OPEN_MS, easing: EASE, fill: "forwards" });
+    const opening = el.animate(frames, { duration: origin.kind === "window" ? SWAP_MS : OPEN_MS, easing: EASE, fill: "forwards" });
     opened.current = opening.finished.catch(() => undefined);
     void opened.current.then(() => {
       if (!cancelled) router.push(trip.href);

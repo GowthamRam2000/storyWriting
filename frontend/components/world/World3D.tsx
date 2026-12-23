@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
+import { PAINTING_FOCUS, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
 import {
   EMBER_FRAG,
   EMBER_VERT,
@@ -13,6 +13,7 @@ import {
   SKY_FRAG,
   SKY_VERT,
 } from "@/components/world/worldShaders";
+import type { Flight, startFlight } from "@/components/world/flight";
 import { useThemeStore } from "@/stores/themeStore";
 import { cn } from "@/lib/utils";
 
@@ -42,8 +43,10 @@ interface World3DProps {
   /** Turns the stars. Any number that grows with time. */
   spin?: number;
   focusId?: string | null;
-  /** Set to plunge the camera into an empire just before leaving the page. */
-  diveId?: string | null;
+  /** Set to fly down to a capital and in at its gate, just before leaving the page. */
+  dive?: { id: string; image: string; seconds: number } | null;
+  /** The flight is over. `inside`: the painting already fills the window, as TravelVeil draws it. */
+  onLanded?: (inside: boolean) => void;
   /** DOM markers by empire id, moved every frame to sit on their fire. */
   markers: RefObject<Map<string, HTMLElement>>;
   /** Moves the map off centre, as a fraction of the viewport, to clear text. */
@@ -71,7 +74,8 @@ export function World3D({
   mood,
   spin = 0,
   focusId = null,
-  diveId = null,
+  dive = null,
+  onLanded,
   markers,
   shift = { x: 0, y: 0 },
   close = false,
@@ -84,9 +88,9 @@ export function World3D({
   const hostRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<"loading" | "live" | "flat">("loading");
   // The render loop reads the latest props from here, so nothing re-creates GL.
-  const live = useRef({ fires, mood, spin, focusId, diveId, shift, day, close, band, approach, onReady });
+  const live = useRef({ fires, mood, spin, focusId, dive, shift, day, close, band, approach, onReady, onLanded });
   useEffect(() => {
-    live.current = { fires, mood, spin, focusId, diveId, shift, day, close, band, approach, onReady };
+    live.current = { fires, mood, spin, focusId, dive, shift, day, close, band, approach, onReady, onLanded };
   });
 
   useEffect(() => {
@@ -186,6 +190,7 @@ export function World3D({
           transparent: true,
           uniforms: {
             uRelief: { value: terrain },
+            uSite: { value: new THREE.Vector4(0, 0, 0, 0) },
             uTexel: { value: new THREE.Vector2(1 / image.width, 1 / image.height) },
             uTime,
             uFar: { value: 40 },
@@ -266,7 +271,8 @@ export function World3D({
         rig.dist = homeDist * (reduce.matches ? 1 : camera.aspect < 0.75 ? 1.1 : 1.35 + 0.5 * (1 - live.current.approach));
 
         const onPointer = (e: PointerEvent) => {
-          if (e.pointerType !== "mouse") return;
+          // A finger steers only while flying.
+          if (e.pointerType !== "mouse" && !flight) return;
           pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
           pointer.y = (e.clientY / window.innerHeight) * 2 - 1;
         };
@@ -278,6 +284,12 @@ export function World3D({
         });
         io.observe(host);
 
+        let flight: Flight | null = null;
+        let left = false;
+        let grounded = false;
+        let torn = false;
+        let warm: { dispose: () => void } | null = null;
+        let fly: typeof startFlight | null = null;
         let raf = 0;
         let last = performance.now();
         let spinNow = live.current.spin;
@@ -333,16 +345,53 @@ export function World3D({
           skyMat.uniforms.uSpin.value = spinNow + uTime.value * 0.002;
           skyMat.uniforms.uWarp.value += (Math.min(Math.abs(spinNow - before) / Math.max(dt, 0.001), 4) - skyMat.uniforms.uWarp.value) * ease(8);
 
-          const dive = p.diveId ? seats.get(p.diveId) : null;
-          const focus = dive ?? (p.focusId ? seats.get(p.focusId) : null);
-          const near = p.close && focus !== null && camera.aspect >= 0.75;
+          if (p.dive && grounded && !left) {
+            left = true;
+            p.onLanded?.(false);
+          }
+          const seat = p.dive && !left ? seats.get(p.dive.id) : null;
+          if (p.dive && seat && fly) {
+            flight ??= fly(THREE, {
+              id: p.dive.id,
+              seat,
+              image: p.dive.image,
+              focus: PAINTING_FOCUS[p.dive.id] ?? 0.5,
+              camera,
+              scene,
+              from: { dist: rig.dist, pitch: rig.pitch, yaw: rig.yaw, x: rig.x, y: 0.4, z: rig.z },
+              seconds: p.dive.seconds,
+              pixel: () => renderer.getPixelRatio(),
+            });
+            const landed = flight.step(dt, pointer, p.day, canvas.getBoundingClientRect());
+            const down = 1 - Math.min(1, flight.at() * 3);
+            landMat.uniforms.uSite.value.set(seat.x, seat.z, seat.y, 1 - down);
+            // The town has its own lamps; the bonfire that marked it goes out.
+            p.fires.forEach((fire, i) => {
+              if (fire.id === p.dive?.id && i < MAX_FIRES) firePos[i].z = Math.min(firePos[i].z, down);
+            });
+            camera.setViewOffset(w, h, -shiftNow.x * w * down, -shiftNow.y * h * down, w, h);
+            camera.updateMatrixWorld();
+            landMat.uniforms.uFar.value = flight.far() + 3;
+            projected.set(camera.position.x, 0, -WORLD_H / 2 + 1).project(camera);
+            skyMat.uniforms.uHorizon.value = Math.min(1.2, projected.y * 0.5 + 0.5);
+            renderer.render(scene, camera);
+            if (landed) {
+              left = true;
+              p.onLanded?.(true);
+            }
+            return;
+          }
+          // The picture is on its way over the last frame; hold it.
+          if (left) return;
+          const focus = p.focusId ? seats.get(p.focusId) : null;
+          const near = p.close && Boolean(focus) && camera.aspect >= 0.75;
           const strip = p.band && !near ? Math.max(120, p.band.bottom - p.band.top) : 0;
           const upright = strip > 0 && camera.aspect < 1;
           // Near land looks bigger than far land, so the fit is measured on screen:
           // where the snows and the tip of Lanka fall now, and how far back fits both.
           let home = homeDist;
           let mid = 0;
-          if (strip && !dive) {
+          if (strip) {
             camera.clearViewOffset();
             camera.updateMatrixWorld();
             const north = ((1 - projected.set(rig.x, 0, upright ? FIT_NORTH : FIT_NORTH_WIDE).project(camera).y) / 2) * h;
@@ -350,28 +399,27 @@ export function World3D({
             mid = (north + south) / 2 / h - 0.5;
             home = Math.max(homeDist * 0.93, (rig.dist * (south - north)) / (strip - FIT_AIR));
           }
-          const pull = dive ? 1 : camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
+          const pull = camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
           const above = still ? 0 : 1 - p.approach;
           const goal = {
             x: focus ? focus.x * pull : 0,
-            z: focus ? focus.z * pull + (dive ? 0 : 0.6) : 0.6,
-            dist: dive ? 2.4 : strip ? home * (1 + (upright ? 0.08 : 0.55) * above) : home * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
-            pitch: dive ? 0.42 : 0.72 + 0.3 * above,
+            z: focus ? focus.z * pull + 0.6 : 0.6,
+            dist: strip ? home * (1 + (upright ? 0.08 : 0.55) * above) : home * ((near ? 0.8 : focus ? 0.93 : 1) + 0.55 * above),
+            pitch: 0.72 + 0.3 * above,
           };
-          const rate = dive ? 3.4 : p.close ? 2.6 : 1.7;
+          const rate = p.close ? 2.6 : 1.7;
           rig.x += (goal.x - rig.x) * ease(rate * 1.6);
           rig.z += (goal.z - rig.z) * ease(rate * 1.6);
           rig.dist += (goal.dist - rig.dist) * ease(rate);
           rig.pitch += (goal.pitch - rig.pitch) * ease(rate);
           rig.yaw += ((still ? 0 : pointer.x * 0.07 - (upright ? 0.12 : 0.5) * above) - rig.yaw) * ease(2.5);
-          const sx = dive ? 0 : p.shift.x;
-          const sy = dive ? 0 : p.band && strip ? (p.band.top + p.band.bottom) / 2 / h - 0.5 - mid : p.shift.y;
+          const sx = p.shift.x;
+          const sy = p.band && strip ? (p.band.top + p.band.bottom) / 2 / h - 0.5 - mid : p.shift.y;
           shiftNow.x += (sx - shiftNow.x) * ease(rate);
           shiftNow.y += (sy - shiftNow.y) * ease(rate);
 
           const pitch = rig.pitch - (still ? 0 : pointer.y * 0.025);
-          const groundY = dive ? dive.y * 0.7 : 0.4;
-          look.set(rig.x, groundY, rig.z);
+          look.set(rig.x, 0.4, rig.z);
           camera.position.set(
             look.x + Math.sin(rig.yaw) * Math.cos(pitch) * rig.dist,
             look.y + Math.sin(pitch) * rig.dist,
@@ -399,18 +447,28 @@ export function World3D({
           if (!announced) {
             announced = true;
             setState("live");
+            // Ready before anyone chooses a capital; without it the picture simply opens over the map.
+            import("@/components/world/flight").then(
+              (m) => {
+                if (torn) return;
+                fly = m.startFlight;
+                warm = m.warmUp(THREE, renderer, camera, p.fires[0].id, () => renderer.getPixelRatio());
+              },
+              () => (grounded = true),
+            );
             p.onReady?.();
           }
         };
         raf = requestAnimationFrame(frame);
 
-        let torn = false;
         const teardown = () => {
           if (torn) return;
           torn = true;
           cancelAnimationFrame(raf);
           ro.disconnect();
           io.disconnect();
+          flight?.dispose();
+          warm?.dispose();
           window.removeEventListener("pointermove", onPointer);
           canvas.removeEventListener("webglcontextlost", onLost);
           [landGeo, emberGeo, sky.geometry].forEach((g) => g.dispose());
@@ -433,6 +491,13 @@ export function World3D({
       cleanup();
     };
   }, [markers]);
+
+  // A flat map has nowhere to fly.
+  useEffect(() => {
+    if (state !== "flat" || !dive) return;
+    const go = setTimeout(() => live.current.onLanded?.(false), 200);
+    return () => clearTimeout(go);
+  }, [state, dive]);
 
   return (
     <div ref={hostRef} aria-hidden className={cn("absolute inset-0 overflow-hidden bg-indigo-night light:bg-[#C7E9F3]", className)}>

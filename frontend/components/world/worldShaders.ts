@@ -26,6 +26,8 @@ export const HEIGHT_SCALE = 2.7;
 
 export const LAND_VERT = /* glsl */ `
   uniform sampler2D uRelief;
+  /** A level place for a town: where, how high, and how far it has been levelled. */
+  uniform vec4 uSite;
   varying vec2 vUv;
   varying vec3 vPos;
   varying float vDist;
@@ -34,6 +36,7 @@ export const LAND_VERT = /* glsl */ `
     vec4 r = texture2D(uRelief, uv);
     vec3 p = position;
     p.y = pow(r.r, ${HEIGHT_POWER}) * ${HEIGHT_SCALE} * smoothstep(0.485, 0.53, r.g);
+    p.y = mix(p.y, uSite.z, uSite.w * smoothstep(2.3, 0.95, distance(p.xz, uSite.xy)));
     vPos = p;
     vec4 mv = modelViewMatrix * vec4(p, 1.0);
     vDist = -mv.z;
