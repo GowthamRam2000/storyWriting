@@ -14,6 +14,7 @@ export function StoryArt({
   alt,
   sizes,
   priority = false,
+  decoding = "async",
   className,
   onError,
   onSize,
@@ -22,6 +23,8 @@ export function StoryArt({
   alt: string;
   sizes: string;
   priority?: boolean;
+  /** "sync" where the picture must be there in the first frame, not a moment later. */
+  decoding?: "sync" | "async";
   className?: string;
   onError?: () => void;
   /** Natural size, once the picture has loaded. */
@@ -31,7 +34,7 @@ export function StoryArt({
     ? (e: SyntheticEvent<HTMLImageElement>) => onSize(e.currentTarget.naturalWidth, e.currentTarget.naturalHeight)
     : undefined;
   if (src.startsWith("/")) {
-    return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={className} onError={onError} onLoad={onLoad} />;
+    return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} decoding={decoding} className={className} onError={onError} onLoad={onLoad} />;
   }
   return (
     // eslint-disable-next-line @next/next/no-img-element -- story art is served by the backend image proxy, not a static asset
@@ -39,7 +42,7 @@ export function StoryArt({
       src={src}
       alt={alt}
       className={cn("absolute inset-0 size-full", className)}
-      decoding="async"
+      decoding={decoding}
       fetchPriority={priority ? "high" : undefined}
       onError={onError}
       onLoad={onLoad}

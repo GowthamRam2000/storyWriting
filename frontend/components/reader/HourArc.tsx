@@ -44,9 +44,9 @@ export function HourArc({
             key={i}
             type="button"
             onClick={() => onPage(i)}
-            aria-label={`Go to page ${i + 1}`}
+            aria-label={`Go to part ${i + 1}`}
             aria-current={i === page ? "page" : undefined}
-            title={`Page ${i + 1}`}
+            title={`Part ${i + 1}`}
             className="group absolute grid h-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full"
             style={{ left: p.x, top: p.y, width: Math.min(44, (W - 28) / total) }}
           >

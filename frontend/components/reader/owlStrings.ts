@@ -73,7 +73,7 @@ const en: OwlStrings = {
   panelAriaLabel: "Ask about this story: questions answered by Lolita, the story guide",
   launcherOpen: "Ask about this story",
   launcherClose: "Close",
-  pageStatus: (page) => `Lolita, on page ${page}`,
+  pageStatus: (page) => `Lolita, on part ${page}`,
   questionsLeft: (remaining) =>
     remaining === 1 ? "1 question left today" : `${remaining} questions left today`,
   comeBackTomorrow: "No questions left today. More tomorrow.",
@@ -112,8 +112,8 @@ const en: OwlStrings = {
   voiceUnsupported: "Voice input doesn't work in this browser. Try Chrome, or type your question.",
   groundedInStory: (pages) =>
     pages.length === 1
-      ? `Based on page ${pages[0]} of the story`
-      : `Based on pages ${pages.join(", ")} of the story`,
+      ? `Based on part ${pages[0]} of the story`
+      : `Based on parts ${pages.join(", ")} of the story`,
   uncertainNote: "Historians aren't fully sure about this.",
   inputLabel: "Your question",
   inputPlaceholder: "Why was the temple built?",

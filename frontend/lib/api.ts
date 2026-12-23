@@ -128,6 +128,31 @@ function writeSessionCache(key: string, data: unknown, ttlMs = PUBLIC_CACHE_TTL_
 }
 
 /**
+ * How long each try may take. A phone's connection can stall without failing: the request
+ * simply never arrives, and without a limit the page waits on it for minutes.
+ */
+const PUBLIC_TRIES_MS = [5_000, 8_000, 20_000];
+
+async function getWithRetry(url: string): Promise<{ res: Response; body: unknown }> {
+  for (let i = 0; ; i++) {
+    const last = i === PUBLIC_TRIES_MS.length - 1;
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), PUBLIC_TRIES_MS[i]);
+    try {
+      // The body is read inside the limit too: it can stall as well as the headers.
+      const res = await fetch(url, { signal: stop.signal });
+      const body: unknown = res.ok ? await res.json() : await res.json().catch(() => ({}));
+      if (last || ![502, 503, 504].includes(res.status)) return { res, body };
+    } catch (error) {
+      if (last) throw error;
+    } finally {
+      clearTimeout(timer);
+    }
+    await new Promise((resolve) => setTimeout(resolve, 300));
+  }
+}
+
+/**
  * Simple CORS GET without Content-Type or Authorization headers, eliminating
  * preflight OPTIONS round-trips and deduplicating concurrent in-flight calls.
  */
@@ -140,12 +165,9 @@ async function publicGet<T>(path: string, { cache = true, persistKey }: { cache?
   if (existing) return existing as Promise<T>;
 
   const req = (async () => {
-    const res = await fetch(apiUrl(path));
-    if (!res.ok) {
-      const body = await res.json().catch(() => ({}));
-      throw new Error(body.detail || `API error: ${res.status}`);
-    }
-    const data = (await res.json()) as T;
+    const { res, body } = await getWithRetry(apiUrl(path));
+    if (!res.ok) throw new Error((body as { detail?: string }).detail || `API error: ${res.status}`);
+    const data = body as T;
     if (cache) writeMemoryCache(path, data);
     if (persistKey) writeSessionCache(persistKey, data);
     return data;

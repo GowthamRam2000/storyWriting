@@ -41,7 +41,7 @@ export function classifyParagraph(text: string): ParagraphKind {
 export function applySmartTypography(value: string): string {
   return value
     .replace(/\.\.\./g, "…")
-    .replace(/(^|[\s([{—-])"/gm, "$1“")
+    .replace(/(^|[\s([{—-])"(?=\S)/gm, "$1“")
     .replace(/"/g, "”")
     .replace(/(\p{L})'(\p{L})/gu, "$1’$2")
     .replace(/(^|[\s([{—])'/gm, "$1‘")

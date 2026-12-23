@@ -118,7 +118,7 @@ export function StoryCard({
         <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-4 text-sm text-ink-soft">
           {reading ? (
             <span className="font-semibold text-gold-ink">
-              Page {current} of {pages}
+              Part {current} of {pages}
             </span>
           ) : null}
           {story.estimatedReadTimeMin ? (

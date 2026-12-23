@@ -134,7 +134,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
     const href = status === "unread" ? storyHref(story) : `${storyHref(story)}?page=${page}`;
     return {
       href,
-      label: status === "reading" ? `Continue from page ${page}` : status === "finished" ? "Read it again" : "Read this story",
+      label: status === "reading" ? `Continue from part ${page}` : status === "finished" ? "Read it again" : "Read this story",
     };
   };
   const openStory = (event: React.MouseEvent, story: Story, cover: HTMLImageElement | null) => {

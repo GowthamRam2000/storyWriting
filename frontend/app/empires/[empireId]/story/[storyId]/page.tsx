@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { preload } from "react-dom";
 import { StoryScreen } from "@/components/reader/StoryScreen";
+import { apiUrl } from "@/lib/backend-url";
 import { empires } from "@/lib/empires";
 import { pageMeta } from "@/lib/site";
 import { fetchStoryIndex } from "@/lib/story-index";
@@ -21,7 +23,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function StoryPage({ params }: Props) {
-  const { empireId } = await params;
+  const { empireId, storyId } = await params;
   if (!empires.some((e) => e.id === empireId)) notFound();
+  // Asked for with the page itself, not after its scripts have run.
+  preload(apiUrl(`/stories/${encodeURIComponent(storyId)}`), { as: "fetch", crossOrigin: "anonymous" });
   return <StoryScreen />;
 }

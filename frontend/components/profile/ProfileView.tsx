@@ -193,7 +193,7 @@ export function ProfileView({
                         {b.title}
                       </span>
                       <span className="mt-0.5 block text-[0.9375rem] text-ink-soft">
-                        {b.pages.length === 1 ? `Page ${b.pages[0]}` : `Pages ${b.pages.join(", ")}`}
+                        {b.pages.length === 1 ? `Part ${b.pages[0]}` : `Parts ${b.pages.join(", ")}`}
                       </span>
                     </span>
                   </Link>
@@ -357,12 +357,12 @@ function ContinueShelf({ items }: { items: ContinueItem[] }) {
                 <p className="font-display text-[1.2rem] font-semibold leading-tight text-ink">{item.title}</p>
                 {item.total > 0 ? (
                   <p className="mt-0.5 text-[0.9375rem] text-ink-soft">
-                    Page {item.page} of {item.total}
+                    Part {item.page} of {item.total}
                   </p>
                 ) : null}
               </div>
               <Link href={item.href} className={buttonVariants({ variant: "outline" })}>
-                Continue from page {item.page}
+                Continue from part {item.page}
               </Link>
             </li>
           ))}

@@ -105,6 +105,8 @@ export function PageLeaf({
       const onBook = (p: Point): Point => [p[0] + w, p[1]];
       const over = lifted.map(([x, y]): Point => onBook([r11 * x + r12 * y + k * n[0], r12 * x + r22 * y + k * n[1]]));
       const height01 = Math.sin(a);
+      // A sheet lying flat casts nothing, so the shadows arrive and leave with the lift.
+      const dark = deep * Math.min(1, height01 * 2.5);
       const reach = 30 + w * 0.22 * height01;
       const crease = onBook(m);
       if (roll.current) {
@@ -115,7 +117,7 @@ export function PageLeaf({
           away,
           w * 2,
           h,
-          [[0, deep * 0.55], [reach * 0.18, 0.02], [reach, 0], [reach * 2.2, deep * 0.2 * height01]],
+          [[0, dark * 0.55], [reach * 0.18, 0.02 * height01], [reach, 0], [reach * 2.2, deep * 0.2 * height01]],
           "8 8 28",
         );
         const gleam = shadeFrom(crease, away, w * 2, h, [[reach * 0.12, 0], [reach * 0.42, shine * height01], [reach * 0.95, 0]], "255 255 255");
@@ -126,7 +128,7 @@ export function PageLeaf({
         const free: Point = onBook([r11 * w + r12 * (h / 2) + k * n[0], r12 * w + r22 * (h / 2) + k * n[1]]);
         const outward: Point = [r11, r12];
         cast.current.style.background = [
-          shadeFrom(crease, n, w * 2, h, [[-1, 0], [0, deep], [reach * 0.5, deep * 0.35], [reach * 1.5, 0]], "4 5 20"),
+          shadeFrom(crease, n, w * 2, h, [[-1, 0], [0, dark], [reach * 0.5, dark * 0.35], [reach * 1.5, 0]], "4 5 20"),
           shadeFrom(free, outward, w * 2, h, [[-2, 0], [0, deep * 0.8 * height01], [18 + reach * 0.35, 0]], "4 5 20"),
         ].join(", ");
       }

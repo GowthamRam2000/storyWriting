@@ -218,7 +218,7 @@ export function TitleView({
                 className={buttonVariants({ variant: "primary", size: "lg" })}
               >
                 <Play className="size-5 fill-current" aria-hidden />
-                Continue from page {resumePage}
+                Continue from part {resumePage}
               </button>
               <button type="button" onClick={onStart} className={glassOutline()}>
                 Start from the beginning
@@ -246,7 +246,7 @@ export function TitleView({
                 <li key={page}>
                   <button type="button" onClick={() => onResume(page)} className={glassOutline("md")}>
                     <Bookmark aria-hidden />
-                    Page {page}
+                    Part {page}
                   </button>
                 </li>
               ))}
@@ -347,7 +347,7 @@ export function PageView({
         "sm:max-w-[calc(68ch+6rem)] xl:max-w-none",
         hasArt && "[@media(orientation:landscape)_and_(max-height:520px)]:max-w-none [@media(orientation:landscape)_and_(max-height:520px)]:flex-row @min-[70rem]:flex-row",
       )}
-      aria-label={`Page ${pageNumber} of ${totalPages}`}
+      aria-label={`Part ${pageNumber} of ${totalPages}`}
     >
       {hasArt && (
         // xl: a banner across the top of the page (at most 40% of its height);
@@ -544,9 +544,10 @@ export function FinishView({
     >
       <StageBackdrop src={src && !art.failed ? src : null} alt="" color={empireColor} push={false} onError={art.onError} />
       {/* By day the painting has nothing over it, but on a phone the words stand where it is. */}
-      <div className="absolute inset-0 hidden bg-[linear-gradient(180deg,transparent_8%,color-mix(in_srgb,var(--color-indigo-night)_88%,transparent)_38%,var(--color-indigo-night)_55%)] light:phone:block" aria-hidden />
+      <div className="absolute inset-0 hidden bg-[linear-gradient(180deg,transparent_8%,color-mix(in_srgb,var(--color-indigo-night)_88%,transparent)_38%,var(--color-indigo-night)_55%)] light:max-md:block" aria-hidden />
 
-      <div className="relative z-10 flex h-full flex-col overflow-y-auto scrollbar-thin">
+      {/* On wider screens by day the painting keeps the right side (StageBackdrop), so the words keep to the left. */}
+      <div className="relative z-10 flex h-full flex-col overflow-y-auto scrollbar-thin light:md:w-[52%]">
         <div className="m-auto flex w-full max-w-[52rem] flex-col items-center px-5 py-20 text-center [@media(max-height:520px)]:py-14">
           <span className="relative grid size-40 place-items-center text-[#E08A3C] sm:size-52 [@media(max-height:520px)]:size-24" aria-hidden>
             <span className="absolute inset-[-60%] rounded-full bg-[radial-gradient(closest-side,rgba(255,182,39,0.5),rgba(255,120,40,0.14)_55%,transparent)] motion-safe:animate-[flame-catch_1400ms_var(--ease-page)_300ms_both]" />
@@ -562,7 +563,7 @@ export function FinishView({
             </svg>
           </span>
 
-          <h1 id="reader-finished" className="text-title mt-4 text-balance text-[clamp(2.5rem,1.6rem+4vw,6rem)]!">
+          <h1 id="reader-finished" className="text-title mt-4 text-balance text-[clamp(2.5rem,1.6rem+4vw,6rem)]! light:md:text-[clamp(2.25rem,0.9rem+3vw,5rem)]!">
             This lamp is yours
           </h1>
           <p className="mt-4 max-w-[46ch] font-display text-[1.25rem] leading-snug text-pretty sm:text-[1.5rem]">

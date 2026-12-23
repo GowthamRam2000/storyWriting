@@ -89,6 +89,8 @@ The table gives the dark values; the light ones sit beside them in the file.
 - Width: `page-shell` with `px-4 sm:px-6` inside it. Breakpoints: Tailwind defaults plus `3xl` (1800px) and `4xl` (2400px).
 - The navbar is sticky, 4rem tall and translucent. A stage that should run under it starts with `-mt-16` and pads its own content down.
 - **Wide screens and laptops read a book.** From 70rem × 36rem the reader is `BookSpread`: facing pages set with CSS columns, never a scrollbar, art filling the left page, a leaf that turns. Type grows with the book so the measure holds. Smaller screens, and readers who choose "Scrolling page", get `PageView`.
+- **No spread is left nearly bare.** `fit()` in `BookSpread` measures each part out of sight and, in this order, sets the text slightly closer, shortens a tall picture, or shares a short ending across the last pages. Large or loose text settings are never overridden.
+- **Pages are the book's, parts are the story's.** The foot of the book counts real pages ("8 of 18") and changes with screen and text size. A saved place, a bookmark and the arc point to one of the story's parts, so they say "Part 4".
 
 ## Shape and surface
 
@@ -156,7 +158,7 @@ Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it s
 
 ## Voice
 
-Plain, specific, sentence case, written for a 13-year-old without talking down. Buttons say what happens ("Fly to Madurai", "Continue from page 4", "Sign in to read"). Empty and error states say what happened and what to do next. No "Oops!", no exclamation marks, no mascot chatter. The owl (`StoryOwl`) lives only inside the reader's Q&A.
+Plain, specific, sentence case, written for a 13-year-old without talking down. Buttons say what happens ("Fly to Madurai", "Continue from part 4", "Sign in to read"). Empty and error states say what happened and what to do next. No "Oops!", no exclamation marks, no mascot chatter. The owl (`StoryOwl`) lives only inside the reader's Q&A.
 
 ## Verifying UI work
 

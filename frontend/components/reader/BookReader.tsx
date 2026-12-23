@@ -508,7 +508,7 @@ export default function BookReader({
       ? `${totalPages} pages`
       : view === "finished"
         ? "Finished"
-        : `Page ${currentPage + 1} of ${totalPages}`;
+        : `Part ${currentPage + 1} of ${totalPages}`;
   const fraction =
     view === "finished" ? 1 : view === "title" || !totalPages ? 0 : (currentPage + (asBook ? withinPage : 0.5)) / totalPages;
   const pad = (n: number) => String(n).padStart(2, "0");
@@ -655,7 +655,7 @@ export default function BookReader({
               onClick={() => toggleBookmark(storyId, currentPage)}
               disabled={view !== "reading"}
               className={iconButton}
-              aria-label={isBookmarked ? `Remove bookmark from page ${currentPage + 1}` : `Bookmark page ${currentPage + 1}`}
+              aria-label={isBookmarked ? `Remove bookmark from part ${currentPage + 1}` : `Bookmark part ${currentPage + 1}`}
               aria-pressed={isBookmarked}
             >
               <RibbonGlyph filled={isBookmarked} className={cn(isBookmarked && "text-gold-ink")} />
@@ -740,7 +740,7 @@ export default function BookReader({
                   />
                 ) : asBook ? (
                   <div className="flex h-full flex-col">
-                    <article className="min-h-0 flex-1" aria-label={`Page ${currentPage + 1} of ${totalPages}`}>
+                    <article className="min-h-0 flex-1" aria-label={`Part ${currentPage + 1} of ${totalPages}`}>
                       <BookSpread
                         ref={bookRef}
                         story={story}
