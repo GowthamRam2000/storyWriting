@@ -13,7 +13,7 @@
 // Each empire painting also gets <picture>-cut.webp: that outline as real
 // transparency, for the phone home's CSS mask, since Safari ignores grey ones.
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -59,12 +59,14 @@ async function scenes() {
     Array.from({ length: 4 }, async () => {
       for (let job = queue.shift(); job; job = queue.shift()) {
         try {
-          const picture = Buffer.from(await (await get(job.url)).arrayBuffer());
+          // A picture that ships with the site has a path, not an address.
+          const own = job.url.startsWith("/") ? join(IMAGES, "..", job.url) : null;
+          const picture = own ? readFileSync(own) : Buffer.from(await (await get(job.url)).arrayBuffer());
           await sharp(picture).resize({ width: 720 }).jpeg({ quality: 88 }).toFile(job.from);
           mkdirSync(dirname(job.to), { recursive: true });
           got.push(job);
           // Leaves the readers most of what the service allows each minute.
-          await new Promise((r) => setTimeout(r, 400));
+          if (!own) await new Promise((r) => setTimeout(r, 400));
         } catch (e) {
           console.warn(`left flat: ${e.message}`);
         }
