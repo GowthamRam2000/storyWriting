@@ -66,6 +66,7 @@ stateDiagram-v2
     Touring --> Painting: any touch, pause, last empire
     Painting --> Map: map button
     Map --> Painting: Paintings
+    Map --> Map: play, pause, drag the timeline
     Painting --> Diving: Enter
     Map --> Diving: Fly to the capital
     Painting --> Story: Back to an unfinished story

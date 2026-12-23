@@ -319,6 +319,19 @@ export function Voyage({
     </button>
   );
 
+  // Beside the year it sets running, where a thumb and an eye both find it.
+  const phonePlay = reduceMotion ? null : (
+    <button
+      type="button"
+      onClick={() => setPlaying((v) => !v)}
+      aria-label={playing ? "Pause the tour" : "Play the tour"}
+      className={cn("absolute bottom-0 right-0 flex h-14 items-center gap-2 overflow-hidden rounded-full border border-tint/25 bg-indigo-night/60 pl-4 pr-5 font-sans text-[1rem] font-semibold tracking-normal text-on-dark transition active:scale-95 light:bg-paper", curtain)}
+    >
+      {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
+      {playing ? "Pause" : "Play"}
+    </button>
+  );
+
   const otherTimes = (
     <div className="page-shell mt-4 px-4 pb-10 sm:px-6 lg:mt-4 lg:pb-0 lg:flex lg:items-center lg:gap-4 light:mt-0 light:pt-4">
       <h2 id="elsewhen" className="shrink-0 font-sans text-[1rem] font-semibold text-on-dark lg:pb-1">
@@ -471,6 +484,7 @@ export function Voyage({
           )}
         >
           <div ref={words} className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:portrait:-mx-4 light:max-lg:portrait:max-w-none light:max-lg:portrait:rounded-t-[1.5rem] light:max-lg:portrait:border-t light:max-lg:portrait:border-line light:max-lg:portrait:bg-limewash light:max-lg:portrait:px-4 light:max-lg:portrait:pt-5 light:sm:max-lg:portrait:-mx-6 light:sm:max-lg:portrait:px-6">
+            <div className="relative">
             <h1 id="voyage-title" className="font-display">
               <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">Who ruled in</span>
               <span className="font-title mt-1 flex items-baseline gap-[0.12em] text-[min(clamp(4.5rem,2rem+9vw,13rem),21svh)] lg:short:text-[16svh] leading-[0.86] tabular-nums tracking-[-0.02em]">
@@ -478,6 +492,8 @@ export function Voyage({
                 <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}?</span>
               </span>
             </h1>
+            {onTimeline ? phonePlay : null}
+            </div>
             {/* From the paintings the reader knows what this is, and the map needs the room. */}
             {onTimeline ? null : (
               <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain)}>
@@ -542,9 +558,10 @@ export function Voyage({
                 </Link>
               ) : null}
               {onTimeline ? (
-                <button type="button" onClick={onTimeline} className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "px-5 bg-indigo-night/60")}>
+                <button type="button" onClick={onTimeline} className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "px-5 bg-indigo-night/60 max-[24rem]:px-4")}>
                   <GalleryVertical className="size-5" aria-hidden />
-                  Paintings
+                  {/* Beside a long capital's name the narrowest phones have room for the icon only. */}
+                  <span className="max-[24rem]:sr-only">Paintings</span>
                 </button>
               ) : (
                 playButton
