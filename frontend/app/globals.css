@@ -384,6 +384,8 @@ body.kids-mode .text-xs {
 @media (max-width: 47.99rem) and (orientation: portrait) {
   :root:has(.phone-dock) { --dock: calc(3.875rem + env(safe-area-inset-bottom)); }
   body { padding-bottom: var(--dock); }
+  /* A page that fills the screen has nothing past its edges to pull into view. */
+  :root:has(.stream, .deck, .reader-shell) { overscroll-behavior: none; }
 }
 /* While the years fall away on a first visit, only they are on stage. */
 .stream[data-falling] :is(.stream-words, .stream-rail, ol a, ol button, .stream-hint) { opacity: 0; }

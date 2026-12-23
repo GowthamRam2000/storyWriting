@@ -95,7 +95,7 @@ export default function ClientProviders({
       <div
         className={
           isReaderRoute
-            ? "h-dvh min-h-0 flex-none overflow-hidden"
+            ? "reader-shell h-dvh min-h-0 flex-none overflow-hidden"
             : "flex-1"
         }
       >

@@ -567,7 +567,8 @@ export function FinishView({
           <h1 id="reader-finished" className="text-title mt-4 text-balance text-[clamp(2.5rem,1.6rem+4vw,6rem)]! light:md:text-[clamp(2.25rem,0.9rem+3vw,5rem)]!">
             This lamp is yours
           </h1>
-          <p className="mt-4 max-w-[46ch] font-display text-[1.25rem] leading-snug text-pretty sm:text-[1.5rem]">
+          {/* The lamps below show it; this says it to a screen reader. */}
+          <p className="sr-only">
             You finished {story.title}
             {shelf.length ? `. ${lit} of ${shelf.length} lamps are lit for the ${empireName}.` : "."}
           </p>

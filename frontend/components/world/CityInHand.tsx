@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import type { Color, Points, ShaderMaterial } from "three";
+import type { Color } from "three";
 import { buzz } from "@/lib/buzz";
 import { tiltState, watchTilt } from "@/lib/tilt";
 import { lightOf } from "@/lib/geo";
@@ -11,8 +11,8 @@ const MAX_DPR = 2;
 /** How long the town takes to be built, and how long it goes on moving once nobody touches it. */
 const BUILD_S = 2.9;
 const AWAKE_S = 5;
-/** Sky lamps hang round the town, no further out than this. */
-const RING = 3.1;
+/** The full moon the town stands under, beside the usual 1. */
+const MOON = 6;
 const REST = { yaw: 0.5, pitch: 0.3 };
 
 /** Night over the plain, in the empire's own colour where the sun went down. */
@@ -35,15 +35,12 @@ const SKY = /* glsl */ `
 
 /**
  * An empire's capital, held in the hand. It is laid course by course as the
- * page opens, turns under a thumb and leans with the phone. Every story
- * finished sends up a sky lamp (akash-deep) over it and lights more of its
- * windows.
+ * page opens, turns under a thumb and leans with the phone.
  * It is drawn only while something moves.
  */
 export function CityInHand({
   id,
   color,
-  lamps,
   still,
   shown,
   onReady,
@@ -52,8 +49,6 @@ export function CityInHand({
 }: {
   id: string;
   color?: string;
-  /** One for each story: true once it is finished. */
-  lamps: boolean[];
   still: boolean;
   /** False while another screen has its place: nothing is drawn. */
   shown: boolean;
@@ -62,10 +57,10 @@ export function CityInHand({
   className?: string;
 }) {
   const host = useRef<HTMLDivElement>(null);
-  const live = useRef({ lamps, shown, onReady, onFail });
+  const live = useRef({ shown, onReady, onFail });
   const wake = useRef<() => void>(() => {});
   useEffect(() => {
-    live.current = { lamps, shown, onReady, onFail };
+    live.current = { shown, onReady, onFail };
     wake.current();
   });
 
@@ -107,72 +102,9 @@ export function CityInHand({
         back.renderOrder = -1;
         scene.add(back);
 
-        // A sky lamp for each finished story; a cold spark where one is still to rise.
-        const flame = { uTime: sky.uTime, uPixel: { value: dpr }, uIn: { value: 0 } };
-        const ringMat: ShaderMaterial = new THREE.ShaderMaterial({
-          transparent: true,
-          depthWrite: false,
-          blending: THREE.CustomBlending,
-          blendSrc: THREE.OneFactor,
-          blendDst: THREE.OneMinusSrcAlphaFactor,
-          uniforms: flame,
-          vertexShader: /* glsl */ `
-            attribute float aLit; attribute float aNth; uniform float uTime; uniform float uPixel; uniform float uIn; varying float vLit; varying float vFlick;
-            void main() {
-              float come = smoothstep(aNth, aNth + 0.3, uIn);
-              vec3 at = position;
-              at.y += sin(uTime * 0.7 + aNth * 40.0) * 0.06 - (1.0 - come) * 1.6;
-              vec4 mv = modelViewMatrix * vec4(at, 1.0);
-              gl_Position = projectionMatrix * mv;
-              gl_PointSize = uPixel * (aLit > 0.5 ? 760.0 : 60.0) / -mv.z;
-              vLit = aLit * come + (1.0 - aLit) * -come; vFlick = 0.9 + 0.1 * sin(uTime * 7.0 + aNth * 60.0);
-            }`,
-          fragmentShader: /* glsl */ `
-            varying float vLit; varying float vFlick;
-            void main() {
-              vec2 p = gl_PointCoord - 0.5; p.y = -p.y;
-              if (vLit < 0.0) { gl_FragColor = vec4(vec3(0.62, 0.66, 0.95) * smoothstep(0.5, 0.1, length(p)) * -vLit * 0.55, 0.0); return; }
-              float halo = pow(smoothstep(0.5, 0.0, length(p)), 2.4) * vFlick;
-              // A paper lamp: wider at the shoulder, open at the foot, two dark ribs.
-              float wide = mix(0.075, 0.105, smoothstep(-0.12, 0.05, p.y)) * smoothstep(0.155, 0.10, p.y);
-              float body = smoothstep(wide, wide - 0.014, abs(p.x)) * smoothstep(-0.135, -0.12, p.y);
-              float ribs = 1.0 - 0.35 * smoothstep(0.010, 0.004, abs(abs(p.x) - wide * 0.45));
-              vec3 paper = mix(vec3(1.0, 0.86, 0.46), vec3(0.95, 0.36, 0.10), smoothstep(-0.12, 0.14, p.y)) * ribs * vFlick;
-              gl_FragColor = vec4(vec3(1.0, 0.52, 0.14) * halo * 0.62 * (1.0 - body) + paper * body, body) * vLit;
-            }`,
-        });
-        let ring: Points | null = null;
-        let kindled = "";
-        const setLamps = () => {
-          const list = live.current.lamps;
-          const key = list.map(Number).join("");
-          if (key === kindled) return;
-          kindled = key;
-          if (ring) {
-            scene.remove(ring);
-            ring.geometry.dispose();
-          }
-          const n = list.length;
-          const at = new Float32Array(n * 3);
-          list.forEach((_, i) => {
-            // A turn of the golden angle apart, so no two hang in line from any side.
-            const a = i * 2.39996 + 0.9;
-            const r = RING * (0.45 + 0.55 * Math.sqrt(((i * 7) % n) / n));
-            at.set([Math.sin(a) * r, city.top * 0.72 + ((i * 11) % n) / n * 1.9, Math.cos(a) * r], i * 3);
-          });
-          const geo = new THREE.BufferGeometry();
-          geo.setAttribute("position", new THREE.BufferAttribute(at, 3));
-          geo.setAttribute("aLit", new THREE.BufferAttribute(Float32Array.from(list, Number), 1));
-          geo.setAttribute("aNth", new THREE.BufferAttribute(Float32Array.from(list, (_, i) => (i / Math.max(1, n)) * 0.88), 1));
-          ring = new THREE.Points(geo, ringMat);
-          ring.frustumCulled = false;
-          ring.renderOrder = 5;
-          scene.add(ring);
-          const share = n ? list.filter(Boolean).length / n : 0;
-          city.kindle(0.24 + 0.76 * share, 2.3);
-        };
+        // Moonlight only: a capital here may be a real monument, and is never shown lit up.
+        city.moonlit(MOON);
         city.light(0, 0);
-        setLamps();
 
         let far = 20;
         const resize = () => {
@@ -181,7 +113,7 @@ export function CityInHand({
           renderer.setSize(w, h, false);
           camera.aspect = w / h;
           sky.uShape.value = h / w;
-          // Wide enough for the walls and the lamps in front, and no taller than the sky has room for.
+          // Wide enough for the walls, and no taller than the sky has room for.
           const half = Math.tan((camera.fov * Math.PI) / 360);
           far = Math.max(3.35 / (half * camera.aspect), (city.top * 0.5 + 0.8) / (half * 0.42));
           // The town stands in the upper part, clear of the words at the foot.
@@ -219,7 +151,6 @@ export function CityInHand({
             if (sampled === 70 && slow > 30 && dpr > 1) {
               dpr = Math.max(1, dpr - 0.5);
               renderer.setPixelRatio(dpr);
-              flame.uPixel.value = dpr;
               sampled = slow = 0;
               resize();
             }
@@ -232,7 +163,6 @@ export function CityInHand({
           }
           const ease = 1 - Math.pow(1 - built, 1.6);
           city.build(ease);
-          flame.uIn.value = still ? 2 : Math.max(0, built * 2.4 - 1.2);
           city.light(0, sky.uTime.value);
           if (!grab) {
             turn.yaw += turn.speed * dt;
@@ -317,7 +247,6 @@ export function CityInHand({
         };
         document.addEventListener("visibilitychange", onSeen);
         wake.current = () => {
-          setLamps();
           awake = Math.max(awake, 1.5);
           start();
         };
@@ -334,8 +263,6 @@ export function CityInHand({
           el.removeEventListener("pointerup", up);
           el.removeEventListener("pointercancel", up);
           city.dispose();
-          ring?.geometry.dispose();
-          ringMat.dispose();
           back.geometry.dispose();
           back.material.dispose();
           renderer.dispose();

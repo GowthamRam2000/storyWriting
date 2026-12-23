@@ -651,9 +651,7 @@ export default function BookReader({
                   </>
                 ) : view === "finished" ? (
                   "The end"
-                ) : (
-                  `${totalPages} parts`
-                )}
+                ) : null}
               </p>
               <p className="sr-only" aria-live="polite">
                 {statusLabel}

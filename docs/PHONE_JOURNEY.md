@@ -109,7 +109,7 @@ stateDiagram-v2
 | Step | Checked |
 |---|---|
 | Capital builds, turns under the thumb, and leads to the stories | iPhone |
-| One lamp over the capital after one finished story | Chromium |
+| The capital has no lamps on it and counts finished stories in words | Chromium |
 | No WebGL, or data saver: the empire's painting instead of the city | Code |
 | Swipe turns exactly one story | iPhone |
 | List and about sheets open and close | Chromium |
@@ -145,7 +145,7 @@ stateDiagram-v2
     DarkPainting --> Finished: carry the flame to the lamp, or Light it for me
     Finished --> NextStory: read the next one
     Finished --> Reading: last page, read it again
-    Finished --> Stories: see the capital lit up
+    Finished --> Stories: back to the capital
 ```
 
 | Step | Checked |

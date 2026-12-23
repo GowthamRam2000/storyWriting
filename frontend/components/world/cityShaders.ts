@@ -119,7 +119,7 @@ export const SHADE_FRAG = /* glsl */ `
   void main() {
     int kind = int(vKind.x + 0.5);
     if (beyondLeaf()) discard;
-    // The course being laid is ragged, and still hot from the work.
+    // The course being laid is ragged, and pale with dust.
     bool lies = kind == 16 || kind == 17;
     float laid = lies ? 1.0 : uCourse - vP.y + (hash(floor(vP.xz * 7.0) + floor(vP.y * 9.0)) - 0.5) * 0.34;
     if (laid < 0.0) discard;
@@ -256,13 +256,13 @@ export const SHADE_FRAG = /* glsl */ `
     day += gloss * (kind == 4 ? ink : vec3(1.0)) * (pow(max(dot(n, half_), 0.0), rough) * sun * 7.0 + shine * (kind == 4 ? 0.7 : 0.35 * fres) * min(vec3(1.0), vSky));
 
     float flick = 0.93 + 0.07 * sin(uTime * 6.0 + vP.x * 5.0 + vP.z * 4.0);
-    vec3 night = base * (vLamp * mix(0.16, 2.0, uLit) * flick * pit + vec3(0.052, 0.072, 0.165) * uMoon * (0.35 + 0.65 * max(dot(n, normalize(vec3(0.5, 0.7, 0.2))), 0.0)) * min(vec3(1.0), vSky));
-    if (kind == 4) night += ink * vLamp * 0.8;
+    vec3 night = base * (vLamp * 2.0 * uLit * flick * pit + vec3(0.052, 0.072, 0.165) * uMoon * (0.35 + 0.65 * max(dot(n, normalize(vec3(0.5, 0.7, 0.2))), 0.0)) * min(vec3(1.0), vSky));
+    if (kind == 4) night += ink * vLamp * 0.8 * uLit;
     if (kind == 13) {
       // Lit rooms behind the windows.
       vec2 bars = abs(fract(uv * vec2(38.0, 30.0)) - 0.5);
       float open_ = smoothstep(0.42, 0.36, max(bars.x, bars.y));
-      night += step(hash(floor(vP.xz * 5.0) + floor(vP.y * 4.0)), uLit) * vec3(1.9, 0.86, 0.26) * (0.45 + 0.55 * hash(floor(vP.xz * 3.0) + tone)) * mix(0.35, 1.0, open_) * flick;
+      night += (hash(floor(vP.xz * 5.0) + floor(vP.y * 4.0)) < uLit ? 1.0 : 0.0) * vec3(1.9, 0.86, 0.26) * (0.45 + 0.55 * hash(floor(vP.xz * 3.0) + tone)) * mix(0.35, 1.0, open_) * flick;
       day = mix(day, day * 0.4, open_);
     }
     vec3 col = mix(night, day, uDay);
@@ -271,7 +271,7 @@ export const SHADE_FRAG = /* glsl */ `
       vec2 ripple = vec2(texture2D(uGrain, r1).b - texture2D(uGrain, r1 + vec2(0.004, 0.0)).b, texture2D(uGrain, r2).b - texture2D(uGrain, r2 + vec2(0.004, 0.0)).b) * 2.4;
       vec3 wn = normalize(vec3(ripple.x, 1.0, ripple.y));
       float f = 0.05 + 0.95 * pow(1.0 - max(dot(wn, look), 0.0), 4.0);
-      vec3 body = mix(vec3(0.01, 0.03, 0.05) + vLamp * vec3(0.10, 0.08, 0.05), vec3(0.03, 0.17, 0.19) * (0.4 + sunlit(vec3(0.0, 1.0, 0.0)) * 0.9), uDay);
+      vec3 body = mix(vec3(0.01, 0.03, 0.05) + vLamp * uLit * vec3(0.10, 0.08, 0.05), vec3(0.03, 0.17, 0.19) * (0.4 + sunlit(vec3(0.0, 1.0, 0.0)) * 0.9), uDay);
       col = mix(body, skyAt(reflect(-look, wn)), f);
     }
 
@@ -280,7 +280,7 @@ export const SHADE_FRAG = /* glsl */ `
     col = mix(col, mix(vec3(0.03, 0.04, 0.12), vec3(0.60, 0.68, 0.70), uDay), haze);
     // Film-like: bright stone rolls off instead of going flat white.
     col *= mix(1.25, 0.70, uDay);
-    col += vec3(0.95, 0.30, 0.04) * pow(1.0 - smoothstep(0.0, 0.26, laid), 1.6) * (lies ? 0.0 : 1.0);
+    col += vec3(0.20, 0.19, 0.18) * pow(1.0 - smoothstep(0.0, 0.26, laid), 1.6) * (lies ? 0.0 : 1.0);
     col = mix(vec3(dot(col, vec3(0.30, 0.59, 0.11))), col, 0.86);
     col = clamp((col * (2.51 * col + 0.03)) / (col * (2.43 * col + 0.59) + 0.14), 0.0, 1.0);
     gl_FragColor = vec4(pow(col, vec3(0.4545)), alpha);

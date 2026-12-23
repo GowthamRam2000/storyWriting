@@ -348,7 +348,7 @@ function Leaf({
         tabIndex={0}
         role="group"
         aria-label="Story text"
-        className="relative h-full touch-pan-y overflow-y-auto overscroll-y-contain outline-none scrollbar-none"
+        className="relative h-full touch-pan-y overflow-y-auto overscroll-y-none outline-none scrollbar-none"
       >
         {src ? (
           <div ref={art} className="sticky top-0 aspect-[3/4] max-h-[68svh] w-full overflow-hidden bg-indigo-night">

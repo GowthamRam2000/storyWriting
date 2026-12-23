@@ -472,10 +472,10 @@ export function Voyage({
             </h1>
             {onTimeline ? phonePlay : null}
             </div>
-            {/* From the paintings the reader knows what this is, and the map needs the room. */}
+            {/* From the paintings the reader knows what this is, and the map needs the room. While it plays the line only keeps its place. */}
             {onTimeline ? null : (
-              <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain)}>
-                {playing ? "Twenty-five centuries, one kingdom at a time." : "Choose a year and a kingdom, then step into its stories."}
+              <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain, playing && "invisible")}>
+                Choose a year and a kingdom, then step into its stories.
               </p>
             )}
 

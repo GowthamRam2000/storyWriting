@@ -136,8 +136,7 @@ export function StoryDeck({
 
   const here: Story | undefined = stories[index];
   const upNext: Story | undefined = stories[next];
-  const lamps = useMemo(() => stories.map((s) => statusOf(s) === "finished"), [stories, statusOf]);
-  const lit = lamps.filter(Boolean).length;
+  const done = useMemo(() => stories.filter((s) => statusOf(s) === "finished").length, [stories, statusOf]);
   const place = SEATS[empire.id]?.place ?? empire.name;
   const open = (event: React.MouseEvent, story: Story, cover: HTMLImageElement | null) => {
     leftFrom.set(empire.id, story.id);
@@ -150,7 +149,7 @@ export function StoryDeck({
   return (
     <section
       aria-labelledby="deck-title"
-      className="on-dark relative h-[calc(100svh-var(--dock))] min-h-[32rem] overflow-hidden bg-indigo-night text-on-dark light:bg-[var(--floor)]"
+      className="deck on-dark relative h-[calc(100svh-var(--dock))] min-h-[32rem] overflow-hidden bg-indigo-night text-on-dark light:bg-[var(--floor)]"
     >
       {(
         <ol
@@ -173,7 +172,6 @@ export function StoryDeck({
                 <CityInHand
                   id={empire.id}
                   color={empire.color}
-                  lamps={lamps}
                   still={still || keepStill}
                   shown={face === 0 && sheet === null}
                   onReady={() => setCity("live")}
@@ -195,11 +193,11 @@ export function StoryDeck({
               {stories.length ? (
                 <>
                   <p className="mt-2 text-[1.0625rem] font-semibold leading-snug">
-                    {lit === 0
-                      ? "Finish a story to send up its first lamp."
-                      : lit === stories.length
-                        ? "Every lamp is lit. The city is yours."
-                        : `${lit} of ${stories.length} lamps lit.`}
+                    {done === 0
+                      ? `${stories.length} ${stories.length === 1 ? "story" : "stories"} to read here.`
+                      : done === stories.length
+                        ? "You have finished every story here."
+                        : `${done} of ${stories.length} stories finished.`}
                   </p>
                   {upNext && statusOf(upNext) === "reading" ? (
                     <Link
@@ -219,7 +217,7 @@ export function StoryDeck({
                       className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-4 w-full")}
                     >
                       <BookGlyph className="size-6" />
-                      {lit === 0 || lit === stories.length ? "Choose a story" : "Choose the next story"}
+                      {done === 0 || done === stories.length ? "Choose a story" : "Choose the next story"}
                     </button>
                   )}
                 </>
@@ -295,7 +293,7 @@ export function StoryDeck({
             <span className="w-11" aria-hidden />
           )}
         </div>
-        {/* One mark for each story: gold once read, long for the one in front. The capital counts them in lamps instead. */}
+        {/* One mark for each story: gold once read, long for the one in front. The capital counts them in words instead. */}
         {stories.length ? (
           <div className={cn("mx-1 mt-3 flex gap-[3px] transition-opacity duration-300", face === 0 && "opacity-0")} aria-hidden>
             {stories.map((story, i) => (

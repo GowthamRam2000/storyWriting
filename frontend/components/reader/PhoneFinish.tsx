@@ -111,15 +111,15 @@ export function PhoneFinish({ story, empireName, empireHref, empireArt, still, f
             <p className="mt-3 max-w-[32ch] font-display text-[1.1875rem] leading-snug text-pretty">
               {shelf.length
                 ? count === shelf.length
-                  ? `Every lamp in ${place} is lit now.`
+                  ? `You have finished every story from ${place}.`
                   : count === 1
-                    ? `It hangs over ${place} now, the first of ${shelf.length}.`
-                    : `It hangs over ${place} now, with ${count - 1} more.`
+                    ? `Your first of ${shelf.length} stories from ${place}.`
+                    : `You have finished ${count} of ${shelf.length} stories from ${place}.`
                 : `You finished ${story.title}.`}
             </p>
             <div className="mt-6 grid w-full gap-3">
               <Link href={empireHref} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "w-full")}>
-                See {place} lit up
+                Back to {place}
               </Link>
               {next ? (
                 <Link

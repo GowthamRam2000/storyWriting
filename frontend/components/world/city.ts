@@ -189,8 +189,8 @@ export interface City {
   raise: (k: number) => void;
   /** Lays the town course by course: 0 is bare ground, 1 the finished town. */
   build: (k: number) => void;
-  /** How many of its lamps and windows are alight at night, 0 to 1, and how bright the moon is beside the usual 1. */
-  kindle: (share: number, moon?: number) => void;
+  /** Puts out every lamp, window and the glow in the gate, leaving the moon, so many times its usual brightness. */
+  moonlit: (moon: number) => void;
   /** 0 night, 1 day. */
   light: (day: number, time: number) => void;
   /** The picture in the gate, and which part across it matters most. */
@@ -280,10 +280,10 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
     doorGeo,
     new THREE.ShaderMaterial({
       transparent: true,
-      uniforms: { uTex, uHas, uLock, uCrop, uCanvas, uWindow },
+      uniforms: { uTex, uHas, uLock, uCrop, uCanvas, uWindow, uLit },
       vertexShader: /* glsl */ `varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
       fragmentShader: /* glsl */ `
-        uniform sampler2D uTex; uniform float uHas; uniform float uLock; uniform vec3 uCrop; uniform vec3 uCanvas; uniform vec2 uWindow; varying vec2 vUv;
+        uniform sampler2D uTex; uniform float uLit; uniform float uHas; uniform float uLock; uniform vec3 uCrop; uniform vec3 uCanvas; uniform vec2 uWindow; varying vec2 vUv;
         void main() {
           vec2 own = vec2(uCrop.x + vUv.x * uCrop.y, vUv.y);
           // object-fit: cover at 50% 25%, worked out in the window.
@@ -291,7 +291,7 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
           float shape = uWindow.x / uWindow.y;
           vec2 part = vec2(min(1.0, shape / uCrop.z), min(1.0, uCrop.z / shape));
           vec2 full = vec2(0.5 * (1.0 - part.x), 0.75 * (1.0 - part.y)) + at * part;
-          vec3 light = mix(vec3(1.0, 0.72, 0.34), texture2D(uTex, clamp(mix(own, full, uLock), 0.001, 0.999)).rgb, uHas);
+          vec3 light = mix(mix(vec3(0.045, 0.05, 0.095), vec3(1.0, 0.72, 0.34), uLit), texture2D(uTex, clamp(mix(own, full, uLock), 0.001, 0.999)).rgb, uHas);
           gl_FragColor = vec4(light, 1.0);
         }`,
     }),
@@ -315,7 +315,7 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
         // Sized by the town, which is drawn small on the map.
         gl_PointSize = clamp(uPixel * 95.0 * length(modelMatrix[0].xyz) / -mv.z, 3.0 * uPixel, 40.0 * uPixel);
         vA = (1.0 - uDay) * (0.8 + 0.2 * sin(uTime * 6.0 + position.x * 31.0 + position.z * 17.0));
-        vA *= step(position.y, uCourse) * step(fract(sin(dot(position.xz, vec2(12.9898, 78.233))) * 43758.5453), uLit);
+        vA *= step(position.y, uCourse) * uLit;
       }`,
     fragmentShader: /* glsl */ `
       varying float vA;
@@ -337,8 +337,8 @@ export function buildCity(THREE: Three, id: string, file: CityFile, renderer: We
       uCourse.value = k >= 1 ? 1e3 : k * (top + 0.5) - 0.1;
       door.visible = k > 0.35;
     },
-    kindle(share, moon = 1) {
-      uLit.value = share;
+    moonlit(moon) {
+      uLit.value = 0;
       uMoon.value = moon;
     },
     raise(k) {
