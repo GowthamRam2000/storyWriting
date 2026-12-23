@@ -138,9 +138,9 @@ export function TitleView({
   const primaryRef = useRef<HTMLButtonElement>(null);
 
   // Focus the way in, so Enter or Space begins through the button itself
-  // rather than a second global shortcut.
+  // rather than a second global shortcut. A touch screen would only show a stray ring.
   useEffect(() => {
-    primaryRef.current?.focus({ preventScroll: true });
+    if (window.matchMedia("(hover: hover)").matches) primaryRef.current?.focus({ preventScroll: true });
   }, []);
 
   const meta = [
