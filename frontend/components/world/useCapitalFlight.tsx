@@ -68,6 +68,13 @@ export function useCapitalFlight() {
   return { dive, enter, land };
 }
 
+/** Fetches a capital's town as the pointer reaches it, so that it is there when the clouds part. */
+export function warmCapital(id: string) {
+  const { connection } = navigator as Navigator & { connection?: { saveData?: boolean } };
+  if (connection?.saveData || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  import("@/components/world/city").then((m) => m.loadCity(id)).catch(() => undefined);
+}
+
 /** Where the flight is going, over the whole map; pressing it anywhere skips the rest. */
 export function FlightTitle({ place, onSkip }: { place: string; onSkip: () => void }) {
   const mouse = useMediaQuery("(pointer: fine)");

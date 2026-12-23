@@ -7,7 +7,7 @@ import type { LiveEmpire } from "@/hooks/useLiveEmpires";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
 import { World3D } from "@/components/world/World3D";
-import { FlightTitle, useCapitalFlight } from "@/components/world/useCapitalFlight";
+import { FlightTitle, useCapitalFlight, warmCapital } from "@/components/world/useCapitalFlight";
 import { TimeLoom } from "@/components/home/TimeLoom";
 import { ResumeLink } from "@/components/home/ResumeLink";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
@@ -370,9 +370,10 @@ export function Voyage({
             const lit = ruling.includes(empire);
             const chosen = empire.id === selected?.id;
             return (
-              <button
+              <Link
                 key={empire.id}
-                type="button"
+                href={`/empires/${empire.id}/`}
+                prefetch={false}
                 ref={(el) => {
                   if (el) markers.current.set(empire.id, el);
                   else markers.current.delete(empire.id);
@@ -380,10 +381,10 @@ export function Voyage({
                 // The list beside the map offers the same choices in reading order.
                 tabIndex={-1}
                 aria-hidden
+                onPointerEnter={() => warmCapital(empire.id)}
                 onClick={(e) => {
-                  setPlaying(false);
-                  if (chosen) enter(empire, e);
-                  else select(empire.id);
+                  select(empire.id);
+                  enter(empire, e);
                 }}
                 className={cn(
                   "group invisible absolute left-0 top-0 size-0 transition-opacity duration-500",
@@ -443,7 +444,7 @@ export function Voyage({
                     </span>
                   </span>
                 ) : null}
-              </button>
+              </Link>
             );
           })}
         </div>
@@ -460,10 +461,10 @@ export function Voyage({
           <div ref={words} className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:portrait:-mx-4 light:max-lg:portrait:max-w-none light:max-lg:portrait:rounded-t-[1.5rem] light:max-lg:portrait:border-t light:max-lg:portrait:border-line light:max-lg:portrait:bg-limewash light:max-lg:portrait:px-4 light:max-lg:portrait:pt-5 light:sm:max-lg:portrait:-mx-6 light:sm:max-lg:portrait:px-6">
             <div className="relative">
             <h1 id="voyage-title" className="font-display">
-              <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">Who ruled in</span>
+              <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">India in</span>
               <span className="font-title mt-1 flex items-baseline gap-[0.12em] text-[min(clamp(4.5rem,2rem+9vw,13rem),21svh)] lg:short:text-[16svh] leading-[0.86] tabular-nums tracking-[-0.02em]">
                 {Math.abs(year)}
-                <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}?</span>
+                <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}</span>
               </span>
             </h1>
             {onTimeline ? phonePlay : null}
@@ -471,11 +472,11 @@ export function Voyage({
             {/* From the paintings the reader knows what this is, and the map needs the room. */}
             {onTimeline ? null : (
               <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain)}>
-                Stories from India&apos;s past. Pick a year to begin.
+                {playing ? "Twenty-five centuries, one kingdom at a time." : "Choose a year and a kingdom, then step into its stories."}
               </p>
             )}
 
-            <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden", playing && "lg:flex-nowrap lg:overflow-x-auto")} aria-label="Empires ruling in this year">
+            <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden", playing && "lg:min-h-24 lg:content-start")} aria-label="Empires ruling in this year">
               {ruling.map((empire) => {
                 const chosen = empire.id === selected?.id;
                 return (
@@ -518,7 +519,7 @@ export function Voyage({
                   playing && "motion-safe:animate-[title-rise_600ms_var(--ease-page)_both]",
                 )}
               >
-                {told.description}
+                <strong className="font-semibold">{told.name}.</strong> {told.description}
               </p>
             ) : null}
             <div className={cn("mt-4 flex flex-wrap items-center gap-3 lg:mt-6 lg:short:mt-3", curtain)}>

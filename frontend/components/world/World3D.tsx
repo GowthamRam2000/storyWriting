@@ -145,9 +145,16 @@ export function World3D({
           goFlat();
           return;
         }
-        const relief = await new THREE.TextureLoader().loadAsync(RELIEF.src);
+        const loader = new THREE.TextureLoader();
+        const [relief, india] = await Promise.all([
+          loader.loadAsync(RELIEF.src),
+          // Without it the map still works, just with no outline.
+          loader.loadAsync(RELIEF.india).catch(() => new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1)),
+        ]);
+        india.needsUpdate = true;
         if (disposed) {
           relief.dispose();
+          india.dispose();
           renderer.dispose();
           return;
         }
@@ -210,6 +217,7 @@ export function World3D({
           transparent: true,
           uniforms: {
             uRelief: { value: terrain },
+            uIndia: { value: india },
             uSite: { value: new THREE.Vector4(0, 0, 0, 0) },
             uTexel: { value: new THREE.Vector2(1 / image.width, 1 / image.height) },
             uTime,
@@ -438,7 +446,7 @@ export function World3D({
           }
           const focus = p.focusId ? seats.get(p.focusId) : null;
           const near = p.close && Boolean(focus) && camera.aspect >= 0.75;
-          const strip = p.band && !near ? Math.max(120, p.band.bottom - p.band.top) : 0;
+          const strip = p.band ? Math.max(120, p.band.bottom - p.band.top) : 0;
           const upright = strip > 0 && camera.aspect < 1;
           // Near land looks bigger than far land, so the fit is measured on screen:
           // where the snows and the tip of Lanka fall now, and how far back fits both.
@@ -453,7 +461,7 @@ export function World3D({
             const east = (projected.set(FIT_EAST[0], 0, FIT_EAST[1]).project(camera).x / 2) * w;
             home = Math.max(homeDist * 0.93, (rig.dist * (south - north)) / (strip - FIT_AIR), (rig.dist * east) / (w * (0.5 - p.shift.x) - FIT_AIR));
           }
-          const pull = camera.aspect < 0.75 ? 0.06 : near ? 0.42 : 0.24;
+          const pull = camera.aspect < 0.75 ? 0.06 : 0.24;
           const above = still ? 0 : 1 - p.approach;
           const goal = {
             x: focus ? focus.x * pull : 0,
@@ -529,6 +537,7 @@ export function World3D({
           [landGeo, emberGeo, sky.geometry].forEach((g) => g.dispose());
           [landMat, emberMat, skyMat].forEach((mat) => mat.dispose());
           relief.dispose();
+          india.dispose();
           terrain.dispose();
           renderer.dispose();
           renderer.forceContextLoss();
@@ -572,7 +581,7 @@ export function World3D({
       ) : null}
       <div
         className={cn(
-          "absolute inset-0 z-10 bg-indigo-night light:bg-[#C7E9F3] transition-opacity duration-1000",
+          "pointer-events-none absolute inset-0 z-10 bg-indigo-night light:bg-[#C7E9F3] transition-opacity duration-1000",
           state === "loading" ? "opacity-100" : "opacity-0",
         )}
       />

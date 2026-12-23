@@ -70,6 +70,23 @@ export const LAND_FRAG = /* glsl */ `
   varying float vDist;
   ${NOISE}
 
+  /** Distance from India's boundary: 0.5 on it, more inside. */
+  uniform sampler2D uIndia;
+
+  // x: 1 inside India, 0 outside. y: the line. z: a wider, softer band round it.
+  // The coast has its own ink, so the line is only drawn on land.
+  vec3 homeland(vec2 uv, float shore) {
+    float s = texture2D(uIndia, uv).r - 0.5;
+    float px = max(fwidth(s), 0.0008);
+    float wide = max(px * 0.6, 0.011);
+    float dry = smoothstep(0.51, 0.55, shore);
+    return vec3(
+      smoothstep(-px, px, s),
+      (1.0 - smoothstep(wide, wide + px * 1.2, abs(s))) * dry,
+      (1.0 - smoothstep(wide, wide * 3.2 + px, abs(s))) * dry
+    );
+  }
+
   float heightAt(vec2 uv) {
     return pow(texture2D(uRelief, uv).r, ${HEIGHT_POWER}) * ${HEIGHT_SCALE};
   }
@@ -94,6 +111,8 @@ export const LAND_FRAG = /* glsl */ `
     // And Arunachal Pradesh in the north-east.
     float dawn = length(max(abs(vec2(lon - 94.4, lat - 28.0)) - vec2(2.9, 1.4), 0.0));
     told = max(told, smoothstep(2.0, 0.2, dawn));
+    vec3 home = homeland(vUv, r.g);
+    told *= mix(0.5, 1.0, home.x);
 
     float hgt = r.r;
     vec3 soil = mix(vec3(0.565, 0.815, 0.560), vec3(0.985, 0.835, 0.500), smoothstep(0.03, 0.16, hgt + grain * 0.03));
@@ -107,6 +126,9 @@ export const LAND_FRAG = /* glsl */ `
     relief = mix(relief, vec3(0.10, 0.50, 0.78), smoothstep(0.25, 0.7, r.b) * 0.85);
     vec3 paper = vec3(0.965, 0.965, 0.945);
     vec3 col = mix(seaInk, mix(paper, min(relief, 1.0), told), land);
+
+    col = mix(col, paper, home.z * 0.55);
+    col = mix(col, ink, home.y * 0.8);
 
     // Waterlines: the engraver's way to say sea, thinning as they leave the shore.
     float sd = (0.5 - r.g) * 2.0;
@@ -177,6 +199,9 @@ export const LAND_FRAG = /* glsl */ `
     float lines = abs(fract(vPos.y * 7.0) - 0.5) / max(fwidth(vPos.y * 7.0), 0.0001);
     landCol += uMood * 0.10 * (1.0 - smoothstep(0.0, 1.4, lines)) * smoothstep(0.05, 0.2, vPos.y);
 
+    vec3 home = homeland(vUv, r.g);
+    landCol *= mix(0.55, 1.0, home.x);
+
     // Rivers carry a moving glint downstream.
     float river = r.b;
     float glint = 0.55 + 0.45 * sin((vPos.x * 1.7 + vPos.z * 1.3) * 3.0 - uTime * 1.6);
@@ -213,6 +238,7 @@ export const LAND_FRAG = /* glsl */ `
     float strongest = max(fire.r, max(fire.g, fire.b));
     vec3 glow = fire * (1.0 - exp(-strongest * 1.1)) / max(strongest, 0.001);
     col += glow * 0.85;
+    col += vec3(1.0, 0.80, 0.50) * (home.y * 0.55 + home.z * 0.12);
 
     // Slow cloud shadow, so the land is never still.
     float cloud = fbm(vPos.xz * 0.16 + vec2(uTime * 0.012, uTime * 0.004));

@@ -10,7 +10,7 @@ import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { buttonVariants } from "@/components/ui/button";
 import { World3D } from "@/components/world/World3D";
 import { lanesIn } from "@/components/world/ships";
-import { FlightTitle, useCapitalFlight } from "@/components/world/useCapitalFlight";
+import { FlightTitle, useCapitalFlight, warmCapital } from "@/components/world/useCapitalFlight";
 import { ERA_BANDS, byEra, eraBand, parseEra, type EraBand } from "@/lib/empires";
 import { REACH, SEATS, emblemInk, moodOf } from "@/lib/geo";
 import { cn, shortName } from "@/lib/utils";
@@ -192,16 +192,23 @@ export function TimeTravel() {
             const here = empire.id === current?.empire.id;
             const lit = year >= start && year <= end;
             return seat ? (
-              <span
+              // The words beside the map hold the same link, in reading order.
+              <Link
                 key={empire.id}
+                href={`/empires/${empire.id}/`}
+                prefetch={false}
+                tabIndex={-1}
+                onPointerEnter={() => warmCapital(empire.id)}
+                onClick={(e) => leave(empire, e)}
                 ref={(el) => {
                   if (el) markers.current.set(empire.id, el);
                   else markers.current.delete(empire.id);
                 }}
-                className={cn("invisible absolute left-0 top-0 size-0 transition-opacity duration-700", lit ? "opacity-100" : "opacity-0", here && "z-10")}
+                className={cn("group invisible absolute left-0 top-0 size-0 transition-opacity duration-700", lit && !flying ? "pointer-events-auto opacity-100" : "opacity-0", here && "z-10")}
               >
+                <span className="absolute size-11 -translate-x-1/2 -translate-y-1/2" />
                 <span
-                  className={cn("absolute grid -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-current bg-indigo-night/85 transition-[width,height] duration-500 ease-page light:bg-paper", here ? "size-12 lg:size-14" : "size-7")}
+                  className={cn("absolute grid -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-current bg-indigo-night/85 transition-[width,height,scale] duration-500 ease-page group-hover:scale-115 light:bg-paper", here ? "size-12 lg:size-14" : "size-7")}
                   style={{ color: emblemInk(empire.color) }}
                 >
                   <EmpireEmblem id={empire.id} className={here ? "size-8 lg:size-9" : "size-4"} />
@@ -211,7 +218,7 @@ export function TimeTravel() {
                     {seat.place}
                   </span>
                 ) : null}
-              </span>
+              </Link>
             ) : null;
           })}
         </div>
@@ -294,8 +301,8 @@ const Chapters = memo(function Chapters({
       <li className={section}>
         <div className={words}>
           <h1 className="font-display text-[clamp(1.6rem,1.2rem+1.6vw,2.6rem)] font-bold leading-tight">Travel through twenty-five centuries</h1>
-          <p className="mt-3 text-[1.0625rem] leading-relaxed lg:text-[1.1875rem]">
-            {wide ? "Scroll" : "Swipe up"} and watch the empires rise, spread and fade. Each glow shows roughly how far an empire was felt. It is not a border.
+          <p className="mt-3 text-[1.0625rem] leading-relaxed md:max-lg:portrait:max-w-[25rem] lg:text-[1.1875rem]">
+            {wide ? "Scroll" : "Swipe up"} and watch the empires rise, spread and fade. Each glow shows roughly how far an empire was felt. It is not a border; the line is India today.
           </p>
           <ChevronDown className="mt-4 size-9 text-gold-ink motion-safe:animate-bounce motion-safe:[animation-iteration-count:4]" aria-hidden />
         </div>
