@@ -1,645 +1,562 @@
-# Grok-high INDEX — Pallava batch (20 stories, text only)
-# Writers (Composer 2.5) MUST expand these beats; do not invent new premises.
 empire_id: pallava-empire
 target_age: 12
-pages_per_story: 6
-words_per_page: { min: 620, max: 820 }
-authored_by_pipeline: grok-index + composer-prose
-quality_bar: vijayanagara-peer  # elevate via agent-story-elevate
-fact_sheet: scripts/empire_fact_sheets/pallava-empire.yaml
-name_map_note: >-
-  Protagonists: Selvan, Meera, Devi, Kavi, Nila, Ilango, Kani, Varun, Murugan, Vanathi,
-  Arul, Sendhil, Thenmozhi, Balan, Revathi, Kumaran, Anjali, Pazhani, Karthik, Malar.
-  Supporting names must never equal any protagonist.
-
+pack_law:
+- 'Period: about 550-880, a date for each story. Kings are glimpsed, never heroes.'
+- Where a story leans on a legend or an inscription, the people round the edge of it are invented and the known part
+  is left as the source tells it.
+- No chilli, potato, tomato, maize, groundnut, marigold, paper, clocks, minutes, miles or feet. No tall gateway towers.
+  No wax tablets, chairs or shirts. Distances in hands, spans, steps and days.
+- Ships go east with the south-west wind and come home with the north-east wind.
+- Bystanders laugh, quarrel and are busy. No corrupt officer shown up in public, no master who teaches a proud apprentice,
+  no fine or lost job as the price of a lesson.
 stories:
-  - file: 01_granite_echo.json
-    id: pallava-granite-echo
-    title: The Granite That Would Not Listen
-    subtitle: A Mahabalipuram apprentice learns what stone remembers
-    summary: >-
-      Selvan wants his chisel to outshine every hand at the ratha yard, but a cracking
-      wall forces him to hear the granite—and an elder cutter—before pride ruins the work.
-    protagonist: Selvan
-    setting: Mahabalipuram sculptors' yard; granite rathas; chisel and mallet
-    stakes: If he keeps forcing the cut, the panel splits and he shames his teacher
-    character_arc: from showy impatience to listening craft
-    emotional_throughline: pride → crack → humility
-    supporting_names: [Nambi]
-    lasting_cost: >-
-      Panel scar stays; inspector chalks Selvan's name on the slow-station slate; Nambi refuses to vouch
-      him for any show panel until the next moon.
-    ending_signature: >-
-      Patient cut holds; scar noted publicly; Selvan at the dull wall; Nambi still will not speak for him.
-    period_anchors:
-      - rock-cut rathas at Mahabalipuram; granite dust and sea spray
-      - iron chisels and mallets; wooden listening rod; wax grain map
-      - cotton veshti; rice after work
-    forbidden_reminders: [no chili, no gopuram, no paper, no Sir, no Excellence-waits aphorisms, no Hot shame labels]
-    genre_tags: [historical-fiction, pallava, young-readers, stone-craft]
-    pages:
-      - { number: 1, beat: Nambi refuses Selvan the prized doorway panel—grain runs wrong for his haste; Selvan argues; hairline crack already waiting, emotional_tone: contested pride, must_include: [wooden listening rod, chisel ring], dialogue_friction: Nambi refuses the panel assignment, hook_out: Selvan cuts anyway }
-      - { number: 2, beat: Forced deeper cuts; crack widens; apprentices watch; Nambi takes mallet for an hour, emotional_tone: stubborn heat, must_include: [granite grain direction], dialogue_friction: Nambi refuses to return the mallet early, hook_out: hour of watching listening cutters }
-      - { number: 3, beat: Selvan asks for the grain lesson once; Nambi shows one shallow pass then stops mid-lesson to take another job, emotional_tone: unfinished teaching, must_include: [wax grain map], dialogue_friction: Nambi refuses a full afternoon lesson, hook_out: Selvan must map alone }
-      - { number: 4, beat: Shallow passes along grain; show-off strike threatens second crack; Selvan freezes mid-blow, emotional_tone: taut choice, must_include: [palm on cool granite], dialogue_friction: Master refuses to reassign the panel away from Selvan, hook_out: night repair by lamp }
-      - { number: 5, beat: Night brace and replan; Selvan admits fault without proverb; inspector due at dawn, emotional_tone: fear into honesty, must_include: [lamp oil, scar plan], dialogue_friction: Nambi refuses soft words of comfort, hook_out: morning inspection }
-      - { number: 6, beat: Scar holds; chalk on slow slate; Nambi walks past without vouching; Selvan starts the dull wall alone, emotional_tone: unfinished debt, must_include: [scar in stone, slow-station slate], dialogue_friction: Nambi refuses vouch for show work, hook_out: closed }
-
-  - file: 02_cargo_for_java.json
-    id: pallava-cargo-for-java
-    title: Cargo for Java
-    subtitle: A harbor child, a cracked jar, and a ship that will not wait forever
-    summary: >-
-      When monsoon winds delay her family's outrigger for Java, Meera must decide whether
-      to hide a cracked pepper jar or tell the truth before the hull takes the sea.
-    protagonist: Meera
-    setting: Mahabalipuram harbor; outrigger; warehouse of cotton and pepper
-    stakes: Swapping jars cheats a Java buyer and stains the family guild name
-    character_arc: from restless cleverness to honest courage
-    emotional_throughline: hurry → temptation → truth
-    supporting_names: [Rajan, Vellan, Kaveri]
-    lasting_cost: >-
-      Honest shortage stays in the ledger; Meera owes make-up tallies and loses a season of easy trust.
-    ending_signature: >-
-      Ship sails short one jar; guild seal records the loss; Meera must recount every load for a month.
-    period_anchors:
-      - Coromandel outriggers; coir rope; black pepper (not chili)
-      - trade toward Java / Southeast Asia
-      - drying fish, coconut oil on timbers
-    forbidden_reminders: [no chili, no compass as modern instrument, no paper invoices—use palm leaf tallies]
-    genre_tags: [historical-fiction, pallava, young-readers, harbor-trade]
-    pages:
-      - { number: 1, beat: Loading day; Meera tallies cargo; cracked jar discovered in rush, emotional_tone: busy pride, must_include: [pepper smell, coir], hook_out: storm delay announced }
-      - { number: 2, beat: Waiting; rain; temptation to swap with a sealed jar from a rival stack, emotional_tone: itchy conscience, must_include: [northeast monsoon], hook_out: someone offers a "quiet" swap }
-      - { number: 3, beat: Meera almost agrees; remembers father's seal words; watches sailors mend sail, emotional_tone: conflict, must_include: [palm-leaf tally], hook_out: she hides the cracked jar instead of confessing }
-      - { number: 4, beat: Night fear; jar almost loaded; Meera retrieves it; confronts the swapper without violence, emotional_tone: sharp bravery, must_include: [guild reputation], hook_out: father must be told }
-      - { number: 5, beat: Confession; father angry then proud; cargo reweighed; honest shortage recorded, emotional_tone: relief edged with scolding, must_include: [buttermilk or jaggery calm], hook_out: wind shifts fair }
-      - { number: 6, beat: Ship sails short; ledger records shortage; Meera starts month of recount duty without praise, emotional_tone: clear-eyed duty, must_include: [palm-leaf shortage line], hook_out: closed }
-
-  - file: 03_threads_for_kailasanatha.json
-    id: pallava-threads-kailasanatha
-    title: Threads for Kailasanatha
-    subtitle: Humidity spoils a dye—and a weaver's daughter invents a careful fix
-    summary: >-
-      Devi must finish a festival cloth for Kailasanatha before the bells. Monsoon humidity
-      ruins the dye; with grandmother Kannamma she finds a slow, honest repair.
-    protagonist: Devi
-    setting: Kanchipuram weaver courtyard; loom; natural dyes; temple commission
-    stakes: Ruined cloth shames the family before the temple steward
-    character_arc: from brittle pressure to patient craft
-    emotional_throughline: deadline → ruin → mend
-    supporting_names: [Kannamma]
-    lasting_cost: >-
-      Repair remains visible to fingers; commission fee reduced; Devi delayed for next temple job.
-    ending_signature: >-
-      Steward accepts cloth for distance only; fee cut; Devi re-dyes scraps for practice instead of festival rest.
-    period_anchors:
-      - Kanchipuram weaving; cotton/silk; natural dyes
-      - Kailasanatha temple commission (Pallava capital)
-      - no tall gopurams yet—speak of shrine walls and courtyard stone
-    forbidden_reminders: [no gopuram, no chemical dye jargon, no chili]
-    genre_tags: [historical-fiction, pallava, young-readers, weaving]
-    pages:
-      - { number: 1, beat: Loom before dawn; festival deadline; dye bath prepared, emotional_tone: focused pressure, must_include: [shuttle sound], hook_out: humidity thickens overnight }
-      - { number: 2, beat: Color blooms wrong; blotches; Devi panics; considers hiding the fault, emotional_tone: dread, must_include: [monsoon air], hook_out: Kannamma sees the cloth }
-      - { number: 3, beat: Elder refuses shortcuts; teaches rinse, dry shade, test strip, emotional_tone: stern care, must_include: [madder or indigo plant name in plain words], hook_out: steward may visit early }
-      - { number: 4, beat: Careful re-dye; Devi wants to rush; almost spoils again; stops, emotional_tone: discipline, must_include: [banana leaf / buttermilk break], hook_out: partial success }
-      - { number: 5, beat: Final weave of border; tiny mend invisible from temple distance; honesty about the repair, emotional_tone: quiet resolve, must_include: [bronze bells far off], hook_out: delivery morning }
-      - { number: 6, beat: Steward accepts for distance; fee cut recorded; Devi re-dyes scraps for practice instead of rest, emotional_tone: earned quiet, must_include: [fee cut mark, scrap dye], hook_out: closed }
-
-  - file: 04_copper_plate_promise.json
-    id: pallava-copper-plate-promise
-    title: The Copper-Plate Promise
-    subtitle: One wrong letter could steal a widow's field
-    summary: >-
-      Kavi engraves a land grant on copper and scrapes one wrong sign. Facing the officer
-      who will read it aloud, he chooses honesty over hiding a widow's truth.
-    protagonist: Kavi
-    setting: Kanchipuram scribe hall; palm leaf; iron stylus; copper plates
-    stakes: A wrong grant steals a widow's field forever
-    character_arc: from fear of blame to protective honesty
-    emotional_throughline: error → cover-up urge → confession
-    supporting_names: [Venkat]
-    lasting_cost: >-
-      Error stroke remains on the practice plate; Kavi barred from solo engraving for a fortnight.
-    ending_signature: >-
-      True grant read aloud; widow keeps field; Kavi's scratched scrap hung as apprentice warning.
-    period_anchors:
-      - copper-plate land grants; palm-leaf drafts; iron stylus
-      - Kanchipuram as capital
-      - no paper
-    forbidden_reminders: [no paper, no printing, no Sir]
-    genre_tags: [historical-fiction, pallava, young-readers, scribes]
-    pages:
-      - { number: 1, beat: Hall smells of lamp oil and copper; Kavi copies grant; haste scrapes wrong sign, emotional_tone: anxious focus, must_include: [stylus bite], hook_out: he notices the error alone }
-      - { number: 2, beat: Considers silent fix that would still misstate acres; reads widow's name on palm leaf, emotional_tone: cold fear, must_include: [palm leaf rustle], hook_out: officer due tomorrow }
-      - { number: 3, beat: Practices confession words; senior scribe Venkat almost catches him; Kavi hides plate, emotional_tone: shame spiral, must_include: [clay lamps], hook_out: night decision }
-      - { number: 4, beat: Morning confession; re-engraving under watch; verifies against palm leaf thrice, emotional_tone: anxious resolve, must_include: [widow's field boundary words], hook_out: public reading approaches }
-      - { number: 5, beat: Officer reads true grant; widow's rights hold; Kavi's error mark kept as apprentice lesson, emotional_tone: drained relief, must_include: [ayya address], hook_out: hall returns to work }
-      - { number: 6, beat: Kavi sleeps with sluice-words of truth; plate stored; craft slower, truer, emotional_tone: quiet integrity, must_include: [copper green smell], hook_out: closed }
-
-  - file: 05_pearls_of_mannar.json
-    id: pallava-pearls-mannar
-    title: Pearls of Mannar
-    subtitle: Shore eyes against a tilted scale
-    summary: >-
-      Nila watches guild scales while her brother dives the Gulf of Mannar. When a merchant's
-      trick would cheat the divers, she speaks with wit—not force—and the guild listens.
-    protagonist: Nila
-    setting: Gulf of Mannar landing beach; diving boats; merchant guild scales
-    stakes: Silent acceptance lets divers be cheated all season
-    character_arc: from watching to witnessing with courage
-    emotional_throughline: watch → doubt → speak
-    supporting_names: [Arjun, Selvi, Varman]
-    lasting_cost: >-
-      Guild meetings grow colder toward Nila; she gains witness duty that costs sleep every weighing day.
-    ending_signature: >-
-      Reweigh proves cheat; clay seal to Kanchipuram; Nila named permanent shore witness, not free to daydream.
-    period_anchors:
-      - Gulf of Mannar pearl diving; Coromandel coast
-      - merchant guild weighing customs
-      - shore temple conch distant (atmosphere only)
-    forbidden_reminders: [no Meera name—use Nila; no chili; no violence]
-    genre_tags: [historical-fiction, pallava, young-readers, pearls]
-    pages:
-      - { number: 1, beat: Divers go out; Nila tends shore tasks; learns scale marks, emotional_tone: alert waiting, must_include: [salt, wet sand], hook_out: odd weight called on first haul }
-      - { number: 2, beat: Pattern of short weights; merchant smiles; brother Arjun tired, emotional_tone: growing anger, must_include: [guild rules overheard], hook_out: Nila steals a look at the counterweight }
-      - { number: 3, beat: Discovers thumb/stone trick; gathers elder woman Selvi as witness plan, emotional_tone: sharp planning, must_include: [no fight—strategy], hook_out: next weighing at dusk }
-      - { number: 4, beat: Public challenge with calm words; demand reweigh; crowd of divers' families, emotional_tone: public strain, must_include: [ayya/amma], hook_out: merchant blusters }
-      - { number: 5, beat: Reweigh proves cheat; guild seal clay mark; apology forced by custom not fists, emotional_tone: drained vindication, must_include: [master-leaf or clay seal], hook_out: rain starts }
-      - { number: 6, beat: Fair count; Nila's witness mark; brother sleeps; sea teaches patience, emotional_tone: weary duty, must_include: [pearls under fair weight], hook_out: closed }
-
-  - file: 06_conch_before_dawn.json
-    id: pallava-conch-before-dawn
-    title: Conch Before Dawn
-    subtitle: Rhythm from waves, breath, and a blind teacher
-    summary: >-
-      Ilango cannot steady the temple conch before dawn rites. Blind sweeper Mani teaches him
-      to borrow rhythm from the Bay until the shell finally answers.
-    protagonist: Ilango
-    setting: Shore shrine above Mahabalipuram; conch; bronze bells; bay
-    stakes: Failed dawn call shames the shrine apprentices
-    character_arc: from forced blasting to listening breath
-    emotional_throughline: strain → listen → pulse
-    supporting_names: [Mani]
-    lasting_cost: >-
-      Soft-call privilege only; Marudhan assigns net-haul mornings; Kutti keeps the porch seat Ilango wanted.
-    ending_signature: >-
-      Dawn rite holds once; Ilango's palms split from nets; Kutti sits the porch while Ilango hauls.
-    period_anchors:
-      - conch and bronze bells; parai at festivals (distant)
-      - Bay of Bengal long swells
-      - Pallava shrine on granite shelf
-    forbidden_reminders: [no "remember that"; no paper music scores; no Work continued; no Tomorrow would be the same loop]
-    genre_tags: [historical-fiction, pallava, young-readers, temple-music]
-    pages:
-      - { number: 1, beat: Mani refuses another blast—sit and listen or leave the shell; Ilango argues cheeks burning; priests' sandals approach, emotional_tone: contested pride, must_include: [conch lip salt, Mani's broom], dialogue_friction: Mani refuses more blasting, hook_out: wave count forced }
-      - { number: 2, beat: Wave hush/hiss lesson; Ilango almost quits; Marudhan listens from porch once then leaves without soft words, emotional_tone: unfinished teaching, must_include: [blind teacher's cane], dialogue_friction: Marudhan refuses praise for almost-tone, hook_out: buttermilk rest without comfort }
-      - { number: 3, beat: First soft true tone; pride rushes; tone breaks; Mani stops the lesson mid-breath, emotional_tone: scraped ego, must_include: [buttermilk bowl], dialogue_friction: Mani refuses full dawn practice rights yet, hook_out: harbor work assigned }
-      - { number: 4, beat: Net-haul and grain pound for work-rhythm; palms blister; no shell until dusk count, emotional_tone: grind, must_include: [net rope burn], dialogue_friction: Marudhan refuses early shell return, hook_out: dawn rite tomorrow }
-      - { number: 5, beat: Pre-dawn soft call holds for rite; bronze bell answers; priests take the shell; net duty named before any further call, emotional_tone: thin relief, must_include: [bronze bell answer], dialogue_friction: priest refuses free blast privilege, hook_out: porch seat gone }
-      - { number: 6, beat: Net-haul morning; split palms; Kutti on porch with shell practice; Mani's broom still; no tomorrow-same sermon, emotional_tone: sticky duty, must_include: [split palms, Kutti on porch], dialogue_friction: Marudhan refuses to swap Kutti off porch, hook_out: closed }
-
-  - file: 07_when_the_tank_sang.json
-    id: pallava-when-tank-sang
-    title: When the Tank Sang
-    subtitle: Shared sluices, shared grain, shared survival
-    summary: >-
-      Northeast monsoon rains push the village tank toward flood. Kani helps clear sluices and
-      persuade neighbors to share stored grain before the water decides for them.
-    protagonist: Kani
-    setting: Palar delta paddy; tank bund; sluice gates
-    stakes: Flooded fields and hoarded grain mean hunger after the waters fall
-    character_arc: from private fear to community courage
-    emotional_throughline: fear → clog → solidarity
-    supporting_names: [Poongodi, Thiruven, Basava]
-    lasting_cost: >-
-      House ration marked short on the pillar; common store lighter; Basava opens his sluice but will not
-      share greetings or festival rice with Kani's house for a fortnight.
-    ending_signature: >-
-      Sluices hold; grain shared under thatch; short mark on pillar; Basava passes without looking.
-    period_anchors:
-      - tank irrigation; northeast monsoon on Coromandel
-      - measured notch on outlet pillar; coconut-fibre brooms; palm thatch
-      - bund paths; turmeric plot at risk
-    forbidden_reminders: [no paper notices; no weather-first opening; no tidy full heal of neighbor quarrel]
-    genre_tags: [historical-fiction, pallava, young-readers, monsoon]
-    pages:
-      - { number: 1, beat: On the bund at dawn Basava refuses to open his sluice share—"My grain is in my loft"; notch already climbing; debris jams main gate, emotional_tone: contested fear, must_include: [sluice peg, notch mark], dialogue_friction: Basava refuses Kani and Thiruven, hook_out: overnight water climbs }
-      - { number: 2, beat: Kani and Poongodi clear debris; Basava's gate stays shut; elders argue sticks vs patience, emotional_tone: frustration, must_include: [bund mud], dialogue_friction: Basava refuses again at noon, hook_out: notch past quarrel mark }
-      - { number: 3, beat: Kani proposes shared grain if all sluices open; Basava still refuses; Thiruven almost posts watchers, emotional_tone: urgent, must_include: [community tank rules], dialogue_friction: Basava refuses the grain bargain, hook_out: Basava's turmeric roots wet }
-      - { number: 4, beat: Proof on pillar; Basava's field threatened; he opens under pressure but curses the bargain; gates open together, emotional_tone: bitter persuasion, must_include: [measured notch on pillar], dialogue_friction: Basava opens gate but refuses thanks, hook_out: water sings through sluices }
-      - { number: 5, beat: Storm peak; common store opened; Poongodi marks Kani house short by choice; Basava takes grain without meeting eyes, emotional_tone: solidarity with residue, must_include: [rice under thatch], dialogue_friction: Basava refuses to sit with the family, hook_out: morning calm }
-      - { number: 6, beat: Fields wet but saved; short mark on pillar; Basava passes on the bund without greeting; Kani does not chase apology, emotional_tone: unfinished neighbor debt, must_include: [short ration mark, cold pass], dialogue_friction: Basava still withholds greeting, hook_out: closed }
-
-  - file: 08_planks_and_coir.json
-    id: pallava-planks-and-coir
-    title: Planks and Coir
-    subtitle: A rushed seam remembers the sea
-    summary: >-
-      Varun hurries coir stitching on a trial launch. Seawater finds the gap. Pride yields as
-      he reworks the hull properly before monsoon traders sail.
-    protagonist: Varun
-    setting: Mahabalipuram shipyard; teak; coir; plank-sewn hull
-    stakes: A weak seam sinks trust—and maybe the boat
-    character_arc: from showy speed to true stitching
-    emotional_throughline: rush → leak → remake
-    supporting_names: [Sekar, Anbu]
-    lasting_cost: >-
-      Varun's first seam cut out and burned as pitch scrap; he owes unpaid hours.
-    ending_signature: >-
-      Second launch stays dry; Varun's ruined coils burned; he works night shift without praise.
-    period_anchors:
-      - plank-sewn vessels; coir rope; teak
-      - Bay of Bengal; Java trade hulls on stocks
-      - no iron-nail obsession—period coir sewing emphasis
-    forbidden_reminders: [no modern tools; no chili]
-    genre_tags: [historical-fiction, pallava, young-readers, shipyard]
-    pages:
-      - { number: 1, beat: Yard smells; Varun races a seam to impress Sekar ayya, emotional_tone: eager pride, must_include: [wet timber, tar/salt], hook_out: trial launch set }
-      - { number: 2, beat: Launch; trickle becomes leak; humiliation in front of crew, emotional_tone: hot shame, must_include: [water between planks], hook_out: boat hauled back }
-      - { number: 3, beat: Sekar names the skipped wetting of coir; Varun argues then fails, emotional_tone: defensive, must_include: [coir twist shade vs sun], hook_out: he must unpick his own work }
-      - { number: 4, beat: Slow remake; fingers bleed lightly (non-graphic); rhythm of pull-true-name-drop, emotional_tone: grind, must_include: [patience craft mantra], hook_out: second trial }
-      - { number: 5, beat: Hull holds; quiet nod; Varun refuses a new rush job the same day, emotional_tone: earned restraint, must_include: [Java-bound stocks], hook_out: evening bay }
-      - { number: 6, beat: Reflection on room between perfect and well; stitches as memory, emotional_tone: settled work, must_include: [planks and coir], hook_out: closed }
-
-  - file: 09_palm_leaf_relay.json
-    id: pallava-palm-leaf-relay
-    title: The Palm-Leaf Relay
-    subtitle: Stamped judgment outruns false shortcuts
-    summary: >-
-      Murugan carries a sealed harbor dispatch from Kanchipuram to Mamallapuram. Flooded roads
-      and smiling guide Kasi test whether he chooses speed or relay stamps—and living delivery.
-    protagonist: Murugan
-    setting: Relay yards; roads capital to coast; palm-leaf dispatch
-    stakes: Unstamped shortcut loses the leaf—or delivers a lie
-    character_arc: from speed-pride to procedural courage
-    emotional_throughline: hurry → shortcut → stamps
-    supporting_names: [Ezhumalai, Kasi, Thiran, Poovathi]
-    lasting_cost: >-
-      Speed badge unpicked; map-copy desk until monsoon ends; Ezhumalai refuses any coast sprint request;
-      Thiran sends no praise leaf north—only the stamp chain.
-    ending_signature: >-
-      Leaf delivered stamped; Kasi reported; badge gone; Murugan copies bowl-rim corrections at dawn while glory boys leave.
-    period_anchors:
-      - palm-leaf sealed dispatches; relay stamps; route strip
-      - Kanchipuram to Mamallapuram/Mahabalipuram
-      - monsoon mud roads; kiln and ford marks
-    forbidden_reminders: [no paper; no Sir; no marked-reliable sermon; no Judgment-is-the-drummer aphorisms]
-    genre_tags: [historical-fiction, pallava, young-readers, courier]
-    pages:
-      - { number: 1, beat: Murugan asks to skip Valudavur stamp for flood speed; Ezhumalai refuses and seals the leaf anyway; road already flooding, emotional_tone: contested hurry, must_include: [wax seal, route strip], dialogue_friction: Ezhumalai refuses skip-stamp, hook_out: Murugan runs into flood detour }
-      - { number: 2, beat: Kasi offers dry shortcut without relay; Murugan follows partway, emotional_tone: tempted, must_include: [mud, heat], dialogue_friction: Kasi refuses to go to stamped kiln, hook_out: wrong path / missing mark }
-      - { number: 3, beat: Doubt; turns back to proper relay; night stamp from Poovathi, emotional_tone: fear, must_include: [false guide smile], dialogue_friction: Poovathi refuses to stamp a story without seeing the leaf, hook_out: Kasi reappears }
-      - { number: 4, beat: Kasi urgency lies; Murugan refuses shortcut; keeps stamp chain, emotional_tone: firm, must_include: [ayya titles], dialogue_friction: Murugan refuses Kasi, hook_out: fort in sight }
-      - { number: 5, beat: Thiran verifies seals; reports Kasi; gives no praise—only next duty hint, emotional_tone: drained, must_include: [harbor smell], dialogue_friction: Thiran refuses to call it heroism, hook_out: return north }
-      - { number: 6, beat: Badge unpicked; map-copy at dawn; glory runners leave without him; Ezhumalai still refuses sprint asks, emotional_tone: unfinished rank debt, must_include: [empty badge hook, copy desk], dialogue_friction: Ezhumalai refuses coast sprint, hook_out: closed }
-
-  - file: 10_elephant_shade.json
-    id: pallava-elephant-shade
-    title: Shade for the Forest Giant
-    subtitle: A water-carrier sees thirst where adults see stubborn pride
-    summary: >-
-      Vanathi notices forest elephant Malai refusing water in full sun at a royal camp. She
-      speaks up; shade and a wallow change how the team treats the animal—no graphic harm.
-    protagonist: Vanathi
-    setting: Forest elephant camp north of Kanchipuram; water pots; teak shade
-    stakes: Silence leaves Malai harmed by heat and pride of handlers
-    character_arc: from quiet carrier to voice for care
-    emotional_throughline: notice → speak → care
-    supporting_names: [Iyah, Senthan, Devaki, Malai]
-    lasting_cost: >-
-      Vanathi keeps wallow/water timing duty that means heavier jar loads on hot days; Senthan stays cool with her.
-    ending_signature: >-
-      Malai drinks and leaves with the column; Vanathi is already at the next pen under a heavier yoke—shown once, not sermonized.
-    period_anchors:
-      - royal elephant capture/training camps (gentle framing)
-      - parai drums; coir; tanks/wallows
-      - palm-leaf camp records if any
-    forbidden_reminders: [no graphic capture violence; no chili; no cruelty spectacle; no "responsible, not celebrated"; no "no triumph speech"; no "ending's shape"; no "a boy handler" placeholder]
-    genre_tags: [historical-fiction, pallava, young-readers, elephants]
-    pages:
-      - { number: 1, beat: Senthan calls Malai stubborn; Vanathi sees thirst tells; Devaki nearby, emotional_tone: watchful conflict, must_include: [teak frond, trunk tip], dialogue_friction: Senthan refuses shade move, hook_out: heat climbs }
-      - { number: 2, beat: Quiet frond push-aside; Vanathi speaks to Iyah; trial shade then first wallow foot, emotional_tone: forced speech, must_include: [shade cloth, wallow mud], dialogue_friction: Iyah skeptical then trials, hook_out: mud accepts one foot }
-      - { number: 3, beat: Wallow works; Senthan softens only partly—pride vs care quarrel unfinished; Vanathi learns timing by watching ears not by praise, emotional_tone: fragile hope, must_include: [wallow mud cool, Senthan cool silence], dialogue_friction: Senthan refuses apology/friendship, hook_out: rotation proposed }
-      - { number: 4, beat: Hot day two—Vanathi mis-times a pour; Malai balks; she corrects without lecture; Iyah scratches one extra jar weight once, emotional_tone: grind, must_include: [extra jar, ledger scratch once], dialogue_friction: Iyah refuses to lighten yoke, hook_out: next pen rumor }
-      - { number: 5, beat: Younger elephant arrives / next-pen demand; wallow crew named in passing; Vanathi already carrying for two; no crew applause scene, emotional_tone: stretch, must_include: [second trough, coir guide], dialogue_friction: Devaki refuses soft comfort speech, hook_out: departure eve }
-      - { number: 6, beat: Column leaves with Malai calm; Vanathi at next pen with heavier yoke as single closing image—no cost recap stack, emotional_tone: ongoing care, must_include: [heavier water yoke, next pen], dialogue_friction: Senthan passes without soft words, hook_out: closed }
-
-  - file: 11_chisel_forge_truth.json
-    id: pallava-chisel-forge-truth
-    title: The Chisel That Lied
-    subtitle: A forge child learns iron must confess its temper
-    summary: >-
-      Arul rushes a temple chisel through quench to win his forge master's praise. When the
-      blade chips on granite, he must admit the shortcut before a sculptor's panel splits further.
-    protagonist: Arul
-    setting: Kanchipuram iron forge; temple chisel orders; quench trough and charcoal pit
-    stakes: A brittle chisel ruins a sculptor's wall and stains the forge guild mark
-    character_arc: from speed pride to honest tempering
-    emotional_throughline: haste → chip → temper
-    supporting_names: [Ganapathi, Uthaman, Lakshmi]
-    lasting_cost: >-
-      Chipped blade nailed above the door; Arul barred from solo quench for a month; Uthaman refuses the next
-      three temple orders from this forge until weekly temper witnesses are logged.
-    ending_signature: >-
-      Honest re-forge saves the panel; fast-track struck; nail stays; Uthaman's next order goes to another forge.
-    period_anchors:
-      - iron smithing for temple sculptors; chisel and tong work
-      - Kanchipuram capital workshops; charcoal heat and quench water
-      - cotton veshti; rice and buttermilk after shift
-    forbidden_reminders: [no chili, no gopuram, no paper, no Sir, no Hot shame labels, no Dialogue hung similes]
-    genre_tags: [historical-fiction, pallava, young-readers, iron-forge]
-    pages:
-      - { number: 1, beat: Ganapathi refuses to stamp Arul's early-quench chisel; Arul argues temper color; Uthaman waits for pickup, emotional_tone: contested haste, must_include: [charcoal glow, tong ring, temper color], dialogue_friction: Ganapathi refuses stamp, hook_out: Arul quenches early anyway }
-      - { number: 2, beat: Uthaman tests on scrap granite; edge chips; refuses replacements until forge explains, emotional_tone: public fault, must_include: [granite chip sound], dialogue_friction: Uthaman refuses replacements, hook_out: Ganapathi demands who quenched early }
-      - { number: 3, beat: Arul almost blames ore; Lakshmi refuses to cover; Arul stays silent too long, emotional_tone: restless guilt, must_include: [quench hiss], dialogue_friction: Lakshmi refuses cover, hook_out: confession approaching }
-      - { number: 4, beat: Confession; full re-forge under watch; Ganapathi refuses solo quench, emotional_tone: strained honesty, must_include: [iron color at true temper], dialogue_friction: Ganapathi refuses solo quench, hook_out: dusk delivery }
-      - { number: 5, beat: Honest chisel works; inspector strikes fast-track; nail warning; Uthaman takes clean cut but names lost trust, emotional_tone: drained quiet, must_include: [clean granite curl], dialogue_friction: inspector refuses fast-track, hook_out: next order questioned }
-      - { number: 6, beat: Nail stays; bellows only; Uthaman's next three orders go elsewhere until weekly temper witnesses exist; Arul hears the refusal in the yard, emotional_tone: unfinished forge debt, must_include: [warning nail, empty order hook], dialogue_friction: Uthaman refuses next forge orders, hook_out: closed }
-
-  - file: 12_garnet_road_cambodia.json
-    id: pallava-garnet-road-cambodia
-    title: Garnets for Cambodia
-    subtitle: A guild child, a swapped stone, and a ship that trusts only the count
-    summary: >-
-      Sendhil packs garnets and cardamom for a Cambodia-bound hull. When a rival child swaps a
-      flawed stone into his bundle, he must speak before the guild seal travels a lie overseas.
-    protagonist: Sendhil
-    setting: Kanchipuram merchant yard; garnet sorting; cardamom sacks; Cambodia-bound outrigger
-    stakes: A false gem cheats overseas buyers and blackens the guild's Southeast Asia name
-    character_arc: from corner-cutting silence to counted honesty
-    emotional_throughline: swap → doubt → count
-    supporting_names: [Harini, Duraisamy, Chinna]
-    lasting_cost: >-
-      Sendhil loses solo garnet-sort privilege; must hand-count beside Harini for two moons; Chinna cold at the next table.
-    ending_signature: >-
-      Flawed garnet struck once; crate sails one short; Sendhil counts aloud under hook slate—duty scene, not punishment sermon.
-    period_anchors:
-      - spice and gemstone trade toward Cambodia; merchant guild seals
-      - palm-leaf tallies; no paper invoices
-      - cardamom pods and garnet dust on cotton wrapping
-    forbidden_reminders: [no chili, no paper invoices, no compass as modern instrument, no Sir, no second confession, no recount loop, no soft-AI]
-    genre_tags: [historical-fiction, pallava, young-readers, gem-trade]
-    pages:
-      - { number: 1, beat: Sort dawn; Chinna offers luckier swap; Harini refuses seal before second count; Sendhil refuses swap aloud, emotional_tone: contested pride, must_include: [garnet click], dialogue_friction: Harini refuses early seal / Sendhil refuses swap, hook_out: Chinna watches }
-      - { number: 2, beat: Midday almost-accept; notices flaw in Chinna's stone; does NOT public-prove—temptation and itch only; Chinna refuses open take-back, emotional_tone: itchy doubt, must_include: [cardamom oil, cloud vein hint], dialogue_friction: Chinna refuses to take flawed stone back openly, hook_out: hide temptation }
-      - { number: 3, beat: Hides flawed stone briefly; Duraisamy nearly seals; lamp finds cloud vein; pressure to speak before tide, emotional_tone: cramped fear, must_include: [palm-leaf tally, near-seal clay], dialogue_friction: Duraisamy refuses reopen without cause, hook_out: must speak }
-      - { number: 4, beat: Speaks once; crate reopened once; honest count; flawed stone struck; Chinna denies; Harini witnesses, emotional_tone: public strain, must_include: [guild seal clay cracked once], dialogue_friction: Chinna refuses admit swap, hook_out: hull waits }
-      - { number: 5, beat: Crate sails one short; Duraisamy withholds solo seal—one social beat; no confession replay, emotional_tone: thin quiet, must_include: [Cambodia wake], dialogue_friction: Duraisamy refuses solo seal rights, hook_out: slate hung }
-      - { number: 6, beat: Living count-beside-Harini duty; Chinna cold pass; hook slate—trust reader, no punishment sermon, emotional_tone: sober duty, must_include: [tally slate on hook], dialogue_friction: Harini refuses solo count until two moons, hook_out: closed }
-
-  - file: 13_salt_pan_measure.json
-    id: pallava-salt-pan-measure
-    title: The Salt That Would Not Dry
-    subtitle: Brine, fish, and a measure line that cannot lie
-    summary: >-
-      Thenmozhi tends drying racks and brine pans when northeast damp spoils a fish batch. She
-      must choose between hiding short cure and telling her mother before the merchant weighs in.
-    protagonist: Thenmozhi
-    setting: Coromandel salt pans; drying racks; brine troughs; fish merchant landing
-    stakes: Short-cured fish cheats the buyer and loses the family's season contract
-    character_arc: from hide-the-fault to measured truth
-    emotional_throughline: damp → spoil → measure
-    supporting_names: [Rukmani, Periyasamy, Kuyil]
-    lasting_cost: >-
-      Spoiled rack fish fed to crabs; fee cut; Thenmozhi barred from dawn rack for a fortnight—brine trough only;
-      Periyasamy refuses advance until two clean dusks.
-    ending_signature: >-
-      Honest short count taken; salt scratch stays on the post; Thenmozhi paddles brine while Rukmani and Kuyil take dawn racks.
-    period_anchors:
-      - salt pans and drying fish on Coromandel shore
-      - brine measure notches; northeast monsoon damp
-      - drying fish smell; coconut-fibre brushes
-    forbidden_reminders: [no chili, no paper contracts—palm leaf or spoken tally, no Sir, no Work continued]
-    genre_tags: [historical-fiction, pallava, young-readers, salt-pans]
-    pages:
-      - { number: 1, beat: Soft fish on front rack; Rukmani refuses to call it fit; Periyasamy's cart due; Thenmozhi argues for one more sun hour, emotional_tone: contested hurry, must_include: [brine notch on post, soft belly give], dialogue_friction: Rukmani refuses soft rack as fit for weigh, hook_out: Thenmozhi tempted to hide }
-      - { number: 2, beat: Soft color wrong; Kuyil refuses hide-in-back-row; damp thickens, emotional_tone: mounting dread, must_include: [drying rack slats], dialogue_friction: Kuyil refuses to help hide the soft batch, hook_out: swap temptation }
-      - { number: 3, beat: Almost moves good fish over bad; Rukmani catches the swap; refuses any cover story, emotional_tone: torn, must_include: [salt crust on fingers], dialogue_friction: Rukmani refuses any swap when she sees the rack, hook_out: merchant cart on the path }
-      - { number: 4, beat: Thenmozhi confesses short cure; honest count; spoiled fish struck; crabs take spoil, emotional_tone: blunt honesty, must_include: [honest weight on beam], dialogue_friction: Periyasamy refuses full price but keeps partial contract, hook_out: fee cut named }
-      - { number: 5, beat: Fee cut; thinner rice; salt scratch on tally post; Rukmani bars dawn rack until brine fortnight ends, emotional_tone: grind, must_include: [salt scratch on tally post], dialogue_friction: Rukmani refuses dawn rack duty for Thenmozhi, hook_out: trough assignment }
-      - { number: 6, beat: Brine trough alone; dawn racks to others; scratch visible; Periyasamy refuses advance; no work-continued sermon, emotional_tone: sticky duty, must_include: [brine trough, salt scratch mark], dialogue_friction: Periyasamy refuses advance payment on the next load, hook_out: closed }
-
-  - file: 14_bronze_bell_crack.json
-    id: pallava-bronze-bell-crack
-    title: The Bell Mold's Secret
-    subtitle: One hidden crack before dawn rites
-    summary: >-
-      Balan assists a bronze bell pour at a riverside shrine. He spots a mold flaw and must
-      speak before the cast sets wrong—while the lamp master wants the pour to stay on schedule.
-    protagonist: Balan
-    setting: Shrine bronze shed; bell mold; lamp casts; charcoal furnace
-    stakes: A cracked bell fails dawn rites and shames the casting line for the season
-    character_arc: from silence-for-schedule to mold truth
-    emotional_throughline: flaw → hush → pour
-    supporting_names: [Sundaram, Oviya, Maran]
-    lasting_cost: >-
-      Mold broken and recast; Balan loses furnace-tend and pour-lip until second bell cures; furnace keys stay on Sundaram's cord.
-    ending_signature: >-
-      Second pour holds; slag pit holds first mold shards; Balan tends outer charcoal only; empty pour-lip rope circle at his feet.
-    period_anchors:
-      - bronze bells and lamps at Pallava shrines; clay mold and furnace
-      - dawn rites depend on bell sound; no tall gopurams—low shrine stone
-      - charcoal heat; rice and jaggery after night pour
-    forbidden_reminders: [no gopuram, no chili, no paper patterns—clay and eye measure, no spoken lasting cost, no Work continued]
-    genre_tags: [historical-fiction, pallava, young-readers, bronze-cast]
-    pages:
-      - { number: 1, beat: Sundaram refuses delay for a second mold check; Balan sees hairline and almost speaks; pour hour named, emotional_tone: contested urgency, must_include: [furnace roar, hairline in clay], dialogue_friction: Sundaram refuses to delay the pour for a second mold check, hook_out: Balan stays quiet }
-      - { number: 2, beat: Quiet holds; pour begins; crack opens; metal seeps; Maran bars Balan from pour lip, emotional_tone: sick regret, must_include: [molten bronze gleam], dialogue_friction: Maran refuses to let Balan touch the pour lip unsupervised, hook_out: bell warps }
-      - { number: 3, beat: Dull thud; Oviya refuses fit-for-rites pretence; Sundaram demands who saw early, emotional_tone: raw, must_include: [dull bell thud], dialogue_friction: Oviya refuses to pretend the bell is fit for rites, hook_out: confession forced }
-      - { number: 4, beat: Balan confesses; mold broken to slag; Sundaram refuses furnace-tend on first recast; Maran leads wax, emotional_tone: strained repair, must_include: [mold shards in slag pit], dialogue_friction: Sundaram refuses furnace-tend duty for Balan on the first recast, hook_out: second pour }
-      - { number: 5, beat: Second bell rings; rites hold; Maran refuses pour-lip until cure; Balan scrapes vents only, emotional_tone: thin relief, must_include: [clean bronze ring], dialogue_friction: Maran refuses pour-lip access until the bell fully cures, hook_out: slag pit swept }
-      - { number: 6, beat: Outer charcoal only; furnace keys on Sundaram's cord; empty rope circle at pour lip; slag flecks on Balan's palms; no Cost-remained label, emotional_tone: sticky duty, must_include: [slag pit, charcoal tend, empty rope circle], dialogue_friction: Sundaram refuses early furnace keys until second bell cures, hook_out: closed }
-
-  - file: 15_notch_keeper_stand.json
-    id: pallava-notch-keeper-stand
-    title: The Notch That Named the Water
-    subtitle: A measure child against a tilted share
-    summary: >-
-      Revathi guards the tank-bund measure notch in a Palar-side village far from the coastal bunds. When a
-      bund walker tilts the share pillar, she must speak before downstream fields drain unfairly.
-    protagonist: Revathi
-    setting: Inland tank bund; measure notch pillar; sluice channels; millet and paddy edges
-    stakes: A tilted notch steals water from downstream families for the rest of the season
-    character_arc: from private worry to public measure
-    emotional_throughline: tilt → fear → mark
-    supporting_names: [Kamala, Sambandhan, Valli]
-    lasting_cost: >-
-      Family flagged by elder kin; doubled dawn-and-dusk watch on bund ledger; Sambandhan refuses greeting all season.
-    ending_signature: >-
-      Pillar re-leveled; millet fine paid without looking at her; doubled roster lines stay; cold pass on the bund.
-    period_anchors:
-      - tank irrigation measure notches; bund paths
-      - northeast monsoon refill; palm-thatch granaries
-      - heron at sluice; coconut-fibre brooms
-    forbidden_reminders: [no paper notices—bund ledger or palm leaf, no Kani village overlap, no Sir, no Victory without warmth, no Sore victory]
-    genre_tags: [historical-fiction, pallava, young-readers, irrigation]
-    pages:
-      - { number: 1, beat: Sambandhan refuses dawn walk with Revathi and accuses the notch of favoring downstream; Revathi argues the mark; Kamala within earshot, emotional_tone: contested pride, must_include: [notch mark on pillar], dialogue_friction: Sambandhan refuses to let Revathi follow him / accuses notch, hook_out: midday line looks wrong }
-      - { number: 2, beat: Notch stone tilted; downstream channel runs fast; Valli's edge dry; Sambandhan denies moving anything, emotional_tone: rising anger, must_include: [sluice channel rush], dialogue_friction: Sambandhan refuses that he moved anything, hook_out: Revathi measures twice }
-      - { number: 3, beat: Kamala refuses witness unless Revathi speaks plain; elders gather; silence temptation, emotional_tone: tight fear, must_include: [measured rope on stone], dialogue_friction: Kamala refuses to sign witness unless Revathi speaks plain, hook_out: village meeting at the pillar }
-      - { number: 4, beat: Public measure proves tilt; pillar re-leveled; Sambandhan refuses fine until headman repeats measure, emotional_tone: hard relief, must_include: [re-leveled notch], dialogue_friction: Sambandhan refuses to accept the fine until the headman repeats the measure, hook_out: bund ledger opened }
-      - { number: 5, beat: Doubled watch named; elder-kin cold shoulder; headman refuses to ease roster; water fair, emotional_tone: grind, must_include: [bund ledger line], dialogue_friction: headman refuses to remove her doubled watch this season, hook_out: cold pass begins }
-      - { number: 6, beat: Dawn/dusk ticks; fine paid cup-for-cup without greeting; doubled lines on ledger; Sambandhan walks past blank; no victory labels, emotional_tone: sticky duty, must_include: [doubled watch mark on ledger], dialogue_friction: Sambandhan refuses greeting on the bund path, hook_out: closed }
-
-  - file: 16_coir_rope_contract.json
-    id: pallava-coir-rope-contract
-    title: Rope Walk at Low Tide
-    subtitle: Wet fiber, dry trust, and a harbor that counts coils
-    summary: >-
-      Kumaran walks coir into harbor rope at a Mahabalipuram rope walk—not Varun's shipyard.
-      When damp fiber threatens a mooring contract, he must reject a shortcut cure before the
-      outrigger masters weigh the coils.
-    protagonist: Kumaran
-    setting: Harbor rope walk; coir drying frames; coil measure; mooring contract yard
-    stakes: Wet rope snaps at mooring and loses the walk's harbor contract for the season
-    character_arc: from rush-dry to honest coil
-    emotional_throughline: damp → snap → twist
-    supporting_names: [Pandian, Jothi, Nellai]
-    lasting_cost: >-
-      Wet length burned and ledger-noted; unpaid drying turns a fortnight; coil stamp withheld (partial return only);
-      no mooring-lead seat this season.
-    ending_signature: >-
-      Five honest coils at gate; burn line on board; stamp still on Nellai's peg; Kumaran flips frames at dusk.
-    period_anchors:
-      - coir rope walk; harbor mooring lines; not ship carpentry
-      - sun-dry frames; salt air on fiber
-      - outrigger masters weigh coils by custom
-    forbidden_reminders: [no Varun shipyard overlap, no chili, no modern synthetic rope, no Hot shame, no Work continued]
-    genre_tags: [historical-fiction, pallava, young-readers, rope-walk]
-    pages:
-      - { number: 1, beat: Pandian refuses wet east coils for mooring day; Kumaran argues tide hour; Nellai waits with stamp, emotional_tone: contested rush, must_include: [coir twist on thigh, damp east frames], dialogue_friction: Pandian refuses to wait for full sun-dry / refuses wet coils as ready, hook_out: rain already on frames }
-      - { number: 2, beat: Kumaran dresses dry over damp; Nellai unwinds; squeak wrong; refuses stamp; sample snaps, emotional_tone: caught, must_include: [coil measure post], dialogue_friction: Nellai refuses to stamp the batch without a full unwind, hook_out: burn pit named }
-      - { number: 3, beat: Jothi refuses to hide damp; master cart near; burn ordered over shortcut salt-roll, emotional_tone: cramped guilt, must_include: [burn pit], dialogue_friction: Jothi refuses to help hide damp coils in the back stack, hook_out: confession }
-      - { number: 4, beat: Confess; cut; burn; honest re-twist; Pandian refuses coil-stamp rights today, emotional_tone: grinding honesty, must_include: [burn pit smoke], dialogue_friction: Pandian refuses coil-stamp rights for Kumaran today, hook_out: shortened count }
-      - { number: 5, beat: Master takes five not six; burn line on ledger; Nellai refuses stamp until unpaid turns done, emotional_tone: thin relief, must_include: [ledger burn line], dialogue_friction: Nellai refuses stamp until Kumaran finishes extra drying turns, hook_out: stamp on peg }
-      - { number: 6, beat: Frames at dusk; stamp still on peg; burn line readable; Pandian refuses mooring-lead; no Work-continued closer, emotional_tone: sticky duty, must_include: [withheld stamp on peg, burn ledger line], dialogue_friction: Pandian refuses early release from drying turns, hook_out: closed }
-
-  - file: 17_sandstone_quarry_edge.json
-    id: pallava-sandstone-quarry-edge
-    title: The Sandstone That Shifted
-    subtitle: A quarry runner reads the grain before the rains
-    summary: >-
-      Anjali carries tally marks at an inland sandstone quarry—not Mahabalipuram granite. When
-      a foreman orders a risky wedge line before monsoon rain, she must speak before the block
-      shifts on the cutting ledge.
-    protagonist: Anjali
-    setting: Inland sandstone quarry; wedge and mallet line; ox-cart haul road
-    stakes: A wrong wedge line drops a block and injures workers below the ledge
-    character_arc: from obey-in-haste to grain truth
-    emotional_throughline: wedge → shift → hold
-    supporting_names: [Bhoopathy, Meenakshi, Kadal]
-    lasting_cost: >-
-      Safer cut taken late; Anjali on road-tally probation (no lip swing); rope memory on tally wax; Bhoopathy cold at board.
-    ending_signature: >-
-      Block holds on shrine road; rush note on tally; Anjali counts wheel ruts with rope coiled while juniors swing the lip.
-    period_anchors:
-      - inland sandstone blocks for shrine facing; iron wedges
-      - monsoon rain threat on quarry face; ox-cart haul
-      - cotton cloth dust masks; rice at quarry camp
-    forbidden_reminders: [no Mahabalipuram granite overlap, no graphic injury, no chili, no Sir, no Work continued, no Marked caution holding]
-    genre_tags: [historical-fiction, pallava, young-readers, quarry]
-    pages:
-      - { number: 1, beat: Meenakshi refuses cold-face cut; Bhoopathy orders wedge anyway before clouds; Anjali hears both; seam wrong, emotional_tone: contested hurry, must_include: [sandstone grain, cross hairline], dialogue_friction: Meenakshi refuses cold-face cut / Bhoopathy refuses to wait for grain read, hook_out: wedge driven }
-      - { number: 2, beat: Quiet then doubt; Kadal refuses to stand under ledge; lip creaks, emotional_tone: sick dread, must_include: [iron wedge ring], dialogue_friction: Kadal refuses to stand under the ledge when Anjali whispers doubt, hook_out: Anjali must speak }
-      - { number: 3, beat: Anjali speaks; Bhoopathy refuses stop until Meenakshi confirms; risk named plain, emotional_tone: sharp fear, must_include: [crosswise grain seam], dialogue_friction: Bhoopathy refuses to stop until Meenakshi confirms the seam, hook_out: safer line }
-      - { number: 4, beat: Safer chalk; slow cut; block holds; Bhoopathy bars ledge runner until rains end, emotional_tone: strained repair, must_include: [safer wedge chalk line], dialogue_friction: Bhoopathy refuses ledge runner duty for Anjali until rains end, hook_out: rush note }
-      - { number: 5, beat: Block hauled; rush on tally; rope hung then memory on wax; Meenakshi refuses early ledge restore, emotional_tone: grind, must_include: [quarry tally rush note], dialogue_friction: Meenakshi refuses to sign Anjali back to ledge before dry season, hook_out: road tally }
-      - { number: 6, beat: Road tally; rope coiled in arms; juniors swing lip; Bhoopathy silent at board; one living probation beat—no staccato slogan close, emotional_tone: sticky duty, must_include: [coiled rope, road wheel ruts], dialogue_friction: Bhoopathy refuses greeting at the tally board, hook_out: closed }
-
-  - file: 18_parai_split_hide.json
-    id: pallava-parai-split-hide
-    title: The Drum That Split
-    subtitle: Festival heat, wet hide, and a beat that must hold
-    summary: >-
-      Pazhani apprentices on the parai for a village festival—not Ilango's conch shrine. When
-      the lead drummer orders hard strikes on damp hide, Pazhani must refuse before the skin
-      splits and silences the procession.
-    protagonist: Pazhani
-    setting: Village festival ground; parai drum; hide stretch frame; procession lane
-    stakes: A split drum stops the festival rites and shames the drum line before the deity cart
-    character_arc: from obey-harder to rhythm restraint
-    emotional_throughline: damp → split → beat
-    supporting_names: [Ayyanar, Pachai, Sudha]
-    lasting_cost: >-
-      Hide restretched from spare; Pazhani tends damp cloth wraps every festival eve—not lead seat this year.
-    ending_signature: >-
-      Procession beat holds on restretched hide; lead seat given to Pachai; Pazhani named wrap-tender on roster.
-    period_anchors:
-      - parai drums at Pallava festivals; conch distant elsewhere only
-      - hide stretch and heat; coconut oil on frame
-      - procession cart lane; rice and jaggery at feast edge
-    forbidden_reminders: [no Ilango conch overlap, no paper scores, no chili, no soft-AI virtue compounds]
-    genre_tags: [historical-fiction, pallava, young-readers, festival-drums]
-    pages:
-      - { number: 1, beat: Festival eve; Pazhani stretches hide; Ayyanar demands hard proof beats, emotional_tone: keyed nerves, must_include: [parai hide creak], dialogue_friction: Ayyanar refuses to let the hide dry another hour, hook_out: damp patch under the rim }
-      - { number: 2, beat: Hard strikes ordered; Pazhani obeys once; crack starts; Pachai winces, emotional_tone: hot regret, must_include: [rim crack sound], dialogue_friction: Pachai refuses to play lead on a splitting hide, hook_out: procession hour nears }
-      - { number: 3, beat: Pazhani proposes restretch and oil; Ayyanar scoffs; Sudha backs measure not force, emotional_tone: tight resolve, must_include: [coconut oil on frame], dialogue_friction: Ayyanar refuses to delay procession for a wrap-tend, hook_out: spare hide brought }
-      - { number: 4, beat: Restretch under watch; soft proof beats; rhythm holds; no triumph speech, emotional_tone: strained focus, must_include: [soft proof beat on rim], dialogue_friction: Ayyanar refuses lead seat for Pazhani this festival, hook_out: cart lane opens }
-      - { number: 5, beat: Procession rolls; beat steady; Pazhani named wrap-tender on roster; Pachai leads, emotional_tone: thin relief, must_include: [procession parai beat], dialogue_friction: Sudha refuses to move Pazhani back to lead before next festival audit, hook_out: roster posted }
-      - { number: 6, beat: Feast edge; Pazhani tends wrap cloth; lead seat elsewhere; drum sound carries fair, emotional_tone: worn duty, must_include: [wrap cloth on frame], dialogue_friction: Ayyanar refuses lead tryout until wrap audit passes, hook_out: closed }
-
-  - file: 19_betel_bundle_count.json
-    id: pallava-betel-bundle-count
-    title: Bundles on the Capital Road
-    subtitle: Areca leaves, a miscounted stack, and a cart that will not turn back
-    summary: >-
-      Karthik packs areca and betel bundles on the Kanchipuram road. When a merchant's false
-      stack count would cheat upland growers, he must speak before the cart rolls past the
-      last reweigh stone.
-    protagonist: Karthik
-    setting: Inland capital road; areca leaf packs; betel twine; reweigh stone marker
-    stakes: False count blacklists growers and stains the packers' guild mark
-    character_arc: from go-along speed to counted stop
-    emotional_throughline: stack → cheat → reweigh
-    supporting_names: [Natarajan, Amudha, Veeramani]
-    lasting_cost: >-
-      Cart delayed half a day; Karthik loses lead-packer stripe; tends tail bundles for a month.
-    ending_signature: >-
-      Honest count recorded at reweigh stone; merchant pays shortfall; Karthik's stripe sewn over on the vest.
-    period_anchors:
-      - areca and betel leaf trade on capital roads; palm-leaf grower tallies
-      - ox-cart bundles; reweigh stones at mile markers
-      - jaggery and buttermilk at road rest—no chili heat
-    forbidden_reminders: [no chili, no paper invoices, no Sir, no modern plastic wrap]
-    genre_tags: [historical-fiction, pallava, young-readers, road-trade]
-    pages:
-      - { number: 1, beat: Dawn load; Karthik stacks areca bundles; merchant Veeramani calls count fast, emotional_tone: busy hurry, must_include: [betel twine bite], dialogue_friction: Amudha refuses to seal the tail stack before Karthik recounts, hook_out: grower tally short on the slate }
-      - { number: 2, beat: Merchant adds ghost bundles; Karthik sees; cart starts; he almost stays quiet, emotional_tone: itchy guilt, must_include: [areca leaf fan fold], dialogue_friction: Veeramani refuses to halt for a roadside count, hook_out: reweigh stone ahead }
-      - { number: 3, beat: Karthik asks stop at stone; Natarajan backs; merchant blusters; growers wait, emotional_tone: sharp insistence, must_include: [reweigh stone marker], dialogue_friction: Veeramani refuses payment of stop-time unless count proves wrong, hook_out: bundles unloaded }
-      - { number: 4, beat: Honest count; ghost bundles struck; merchant pays shortfall; cart delayed, emotional_tone: hard relief, must_include: [palm-leaf grower tally], dialogue_friction: Natarajan refuses lead-packer stripe for Karthik this month, hook_out: stripe sewn over }
-      - { number: 5, beat: Cart rolls late; tail bundles for Karthik; guild mark holds; no cheer speech, emotional_tone: sore duty, must_include: [sewn-over stripe on vest], dialogue_friction: Amudha refuses front-stack duty for Karthik until month ends, hook_out: road dust settles }
-      - { number: 6, beat: Tail bundles only; stripe sewn over; count true at next stone; growers paid fair, emotional_tone: marked labor, must_include: [sewn-over stripe, tail bundles], dialogue_friction: Veeramani refuses to hire Karthik's cart first next market day, hook_out: closed }
-
-  - file: 20_rice_measure_camp.json
-    id: pallava-rice-measure-camp
-    title: The Camp Measure Bowl
-    subtitle: Royal travel kitchens, short rations, and a steward who counts twice
-    summary: >-
-      Malar tends the rice measure at a royal travel camp kitchen. When a steward orders extra
-      scoops above the travel measure, she must speak before the column marches and the shortage
-      lands on village stores.
-    protagonist: Malar
-    setting: Royal travel camp kitchen; rice measure bowl; ox-cart stores; march column edge
-    stakes: Over-issue steals from the next village levy and marks Malar's measure line false
-    character_arc: from obey-extra to double measure
-    emotional_throughline: scoop → short → line
-    supporting_names: [Govindan, Leelavathi, Chidambaram]
-    lasting_cost: >-
-      Malar named permanent double-count on march ledger; extra kitchen watches every issue—no rest stops.
-    ending_signature: >-
-      True measure restored; steward noted on camp palm leaf; Malar's bowl chained to the ledger post.
-    period_anchors:
-      - royal travel camp kitchens; rice measure customs
-      - palm-leaf camp records; Perumal retinue on march
-      - brass measure bowl; buttermilk and rice at camp edge
-    forbidden_reminders: [no chili, no paper ledgers, no Sir, no graphic camp violence]
-    genre_tags: [historical-fiction, pallava, young-readers, camp-kitchen]
-    pages:
-      - { number: 1, beat: Camp wakes; Malar levels rice bowl; Govindan orders extra scoops for officers, emotional_tone: uneasy duty, must_include: [brass measure bowl ring], dialogue_friction: Govindan refuses to use the marked travel line on the bowl, hook_out: village levy cart due tonight }
-      - { number: 2, beat: Malar obeys once; bowl line crossed; Leelavathi sees shortfall math; column horns near, emotional_tone: mounting dread, must_include: [measure line on bowl rim], dialogue_friction: Leelavathi refuses to sign the issue slate at false count, hook_out: Chidambaram demands speed }
-      - { number: 3, beat: Malar proposes double count; Govindan angry; officers wait; she almost yields, emotional_tone: tight fear, must_include: [palm-leaf camp ledger], dialogue_friction: Chidambaram refuses to delay march for kitchen count, hook_out: head cook called }
-      - { number: 4, beat: Public double measure; extra scoops struck; true line restored; steward note on palm leaf, emotional_tone: blunt relief, must_include: [double count on ledger], dialogue_friction: Govindan refuses to hold the bowl unchained, hook_out: chain brought }
-      - { number: 5, beat: Bowl chained to ledger post; Malar named permanent double-count; march rolls on time, emotional_tone: sore victory, must_include: [chained bowl on post], dialogue_friction: Chidambaram refuses to remove double-count duty this march, hook_out: column dust }
-      - { number: 6, beat: Kitchen watches every issue; bowl chained; levy cart honest; Malar counts twice at dusk, emotional_tone: weary duty, must_include: [chained bowl, double-count mark], dialogue_friction: Govindan refuses solo issue rights for Malar ever on march, hook_out: closed }
+- file: 01_granite_echo.json
+  id: pallava-granite-echo
+  title: The Granite That Would Not Listen
+  protagonist: Kurumbi
+  supporting_names:
+  - Pechi
+  - Kandan
+  setting: the slope at Mamallapuram where the great round boulder sits, about 650
+  teller: first-child
+  voice: a goat girl who reports her grandmother's lies with admiration; brisk, exact about goats, never says that
+    she is sorry
+  premise: A rock as big as a house sits on a slope as if it were about to roll. Because everyone is afraid of it,
+    a goat girl and her grandmother have the best shade in the town to themselves. An officer comes with elephants
+    to shift it.
+  turn: the elephants cannot stir it, so now everybody knows that it is safe
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an old woman shouting "It moved!" at a crowd who are eating their dinner
+  lasting_cost: the shade is everybody's, and the goats are out in the sun
+  tone: comedy
+  genre_tags:
+  - humor
+  - rock
+  history:
+  - the boulder at Mamallapuram stands on a small base on a smooth slope
+  - that a Pallava king tried to move it with elephants is a local tale, not a record
+- file: 02_cargo_for_java.json
+  id: pallava-cargo-for-java
+  title: Cargo for Java
+  protagonist: Tumbi
+  supporting_names:
+  - Echchi
+  - Marudan
+  - Sevvandi
+  setting: a lane of ropemakers and netmakers behind the harbour at Mamallapuram, about 730
+  teller: third-past
+  voice: a teller who stands back and lets a whole lane talk at once; lists, interruptions, nobody finishing
+  premise: A captain bound for Java will carry one jar, free, to the men of the lane who sailed there last season
+    and are still waiting for a wind and a cargo home. There are fourteen families and one jar, and four days to agree
+    what goes in it.
+  turn: a year later the answer comes, and it is all about how good the jar is
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: fourteen families looking for a jar exactly like the last one
+  lasting_cost: nobody will ever know which of their things arrived, and one mother had put in the only thing she
+    had
+  tone: comedy with a sore place in it
+  genre_tags:
+  - sea
+  - neighbours
+  history:
+  - ships from this coast crossed to Java and had to wait there for the wind to change; the Canggal stone of 732 is
+    in letters descended from the Pallava ones
+  - the lane, the men and the jar are invented; the story does not claim a Tamil settlement in Java
+- file: 03_threads_for_kailasanatha.json
+  id: pallava-threads-kailasanatha
+  title: Threads for Kailasanatha
+  protagonist: Tamarai
+  supporting_names:
+  - Pusalar
+  - Nakkan
+  setting: the weavers' lane at Ninravur, two days' walk from Kanchi, about 710
+  teller: first-adult
+  voice: an old weaver who still talks prices; says the hard part quickly, in the middle of a sentence about thread
+  premise: A poor man with no money is building a temple in his head, and he goes round the village ordering the parts.
+    She is ten, and she takes his order for a flag, and tells him it will be late, because all the red thread has
+    gone to the king's temple in Kanchi.
+  turn: the king comes to be shown the temple that was finished before his, and Pusalar walks him round it in an empty
+    field, and stops at the pole, and apologises to him because the flag is late
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: two men in a field looking up at nothing, and a girl who knows why
+  lasting_cost: it would have cost her nothing to say that the flag was ready
+  tone: wonder
+  genre_tags:
+  - legend
+  - weaving
+  history:
+  - Periya Puranam, the story of Pusalar of Ninravur, who could raise no money and built a temple in his mind; the
+    king is told in a dream to change his day, and finds no temple there; the poem does not name the king
+  - Rajasimha's own inscription at the Kailasanatha speaks of a voice from the sky
+  - in the poem everything is in his mind and he asks nobody; the ordering, the flag and the weaver are invented;
+    so is the king's red umbrella
+- file: 04_copper_plate_promise.json
+  id: pallava-copper-plate-promise
+  title: The Copper-Plate Promise
+  protagonist: the people of Kuram
+  supporting_names:
+  - Manvizhi
+  - Vadugan
+  setting: the hall at Kuram, a village near Kanchi, about 690
+  teller: plural
+  voice: a whole village, stubborn, with opinions about people in an old story as if they lived two doors away
+  premise: The king's plates set aside a share of another village's rice so that the Bharatam is read aloud in the
+    hall for ever. The reader is nearly at the night when the boy Abhimanyu goes into the ring of soldiers, and the
+    village has worked out what is coming.
+  turn: they will not let him read it, and it turns out that he does not want to either
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a reader turning the whole bundle over and starting again at the first leaf
+  lasting_cost: they never hear the end, and the reader's own son has still not come home from the king's war
+  tone: grave and warm
+  genre_tags:
+  - storytelling
+  - war
+  history:
+  - the Kuram copper plates of Paramesvaravarman I divide a village into 25 shares, one of them for reciting the Bharata
+    in the hall at Kuram
+  - his wars with the Chalukyas
+  - that Abhimanyu heard the secret in the womb and his mother slept is a well-loved later telling; in the old text
+    his father taught him only the way in; the story says so
+- file: 05_pearls_of_mannar.json
+  id: pallava-pearls-mannar
+  title: Pearls of Mannar
+  protagonist: Poovi
+  supporting_names:
+  - Sangha
+  - Panaiyan
+  setting: a borrowed house near the palace at Kanchi where a prince of Lanka lives in exile, in the later 600s
+  teller: first-adult
+  voice: a bead-stringer, grown up, who values everything she mentions, people too, and does not notice that she does
+    it
+  premise: An exiled lady of Lanka gives a pearl off her long string to every captain who brings her news of home,
+    and the bead-stringer's daughter comes each time to close up the gap. The captains have found out that good news
+    and bad news pay the same, and that no news pays nothing. When her husband sails to win his throne she gives him
+    pearls too, to buy news with.
+  turn: he takes the city, and then his army turns round and goes home, because of a piece of news, and it is one
+    that he paid for; many years afterwards, under another king of Kanchi, he goes again
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a lady who is told that she is a queen, and asks the man what he wants for it
+  lasting_cost: the news is true, and she cannot believe it, then or afterwards
+  tone: quiet
+  genre_tags:
+  - exile
+  - pearls
+  history:
+  - the Culavamsa says that Manavamma of Lanka lived at the court of Narasimha with his wife Sangha; his first army
+    took the city and then went home on hearing that its own lord, the king of Kanchi, was very ill; the second won
+    for good, after four other kings of Lanka
+  - that the illness was a false report, and who sold it, are invented, and so are the pearls; the chronicle has the
+    same king give both armies, and the story, following the usual dates, has a new one
+  - pearls from the banks off Mannar
+- file: 06_conch_before_dawn.json
+  id: pallava-conch-before-dawn
+  title: Conch Before Dawn
+  protagonist: Vengan
+  supporting_names:
+  - Nambi
+  - Ponni
+  - Kaduvan
+  setting: a small town with a Siva temple at one end of the street and a Vishnu temple at the other, about 780
+  teller: third-past
+  voice: a straight-faced teller doing sums; the more foolish it gets, the more exact it is
+  premise: A rich Siva temple at one end of the street has a water clock and a watchman, and a small Vishnu temple
+    at the other end has a cock. A boy blows the conch at each to wake the god, and each wants to be first. So each
+    of them blows a little earlier than the other.
+  turn: they race backwards through the night and out at the other side, until both are blowing for tomorrow
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two sisters on a step on two different days, and food that was very good yesterday
+  lasting_cost: a whole street's sleep, and a day that neither side will give back
+  tone: farce
+  genre_tags:
+  - humor
+  - time
+  history:
+  - conch and drum at the dawn waking of a temple god
+  - time kept by a bowl with a hole in it that sinks; sixty to a day and night; such clocks needed watchmen and belonged
+    to rich temples and kings
+- file: 07_when_the_tank_sang.json
+  id: pallava-when-tank-sang
+  title: When the Tank Sang
+  protagonist: Sattan Kuttan
+  supporting_names:
+  - Nila
+  - Maman
+  setting: a Tamil settlement across the sea, on the near shore of the Malay lands, about 850
+  teller: letter-or-document
+  voice: a letter dictated to a scribe who is told to leave bits out and does not; homesick and pretending to talk
+    about digging
+  premise: A man of Nangur pays for a tank across the sea, for the guild and the camp and the farmers, and the digger
+    makes it exactly like the tank at home, so that it will feel like home. It fills, and on the first wet night they
+    all go down to hear the frogs.
+  turn: the frogs say something else; and his little girl, who was born there, says that of course that is what frogs
+    say
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a question about frogs, sent on a ship that takes a year to answer
+  lasting_cost: he cannot remember how the ones at home went, and there is nobody there to ask
+  tone: homesick
+  genre_tags:
+  - far-from-home
+  - water
+  history:
+  - the broken Tamil inscription found near Takua Pa, 9th century, records a tank called Avani-naranam dug by a man
+    of Nangur, for the Manigramam guild, the camp and the farmers; the king's name is lost
+- file: 08_planks_and_coir.json
+  id: pallava-planks-and-coir
+  title: Planks and Coir
+  protagonist: Meli
+  supporting_names:
+  - Kalan
+  - Ponnan
+  - Veerayi
+  setting: a fishing beach north of Mamallapuram, about 620
+  teller: third-past
+  voice: close to a girl who likes things settled and keeps being given sums that will not settle
+  premise: Their father leaves two brothers one boat. A sewn boat can be unpicked, so they unpick it and take half
+    the planks each.
+  turn: each of them builds his half up into a whole boat, and each says that his is their father's
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: an old woman sitting in the hollow in the sand where the one boat used to be
+  lasting_cost: there are two boats on the beach and their father's is gone
+  tone: puzzle
+  genre_tags:
+  - puzzle
+  - brothers
+  history:
+  - Procopius, about 550, says that boats in India and on the Red Sea were bound with cords and not nailed with iron;
+    a sewn boat on this coast at this date is a fair inference and not a record
+  - later records of this coast describe planks sewn with coir and unpicked again; the small boat and the brothers
+    are invented
+- file: 09_palm_leaf_relay.json
+  id: pallava-palm-leaf-relay
+  title: The Palm-Leaf Relay
+  protagonist: Porkko
+  supporting_names:
+  - Sirukannan
+  - Kozhi Amma
+  setting: a barracks outside Kanchi and the road up from the coast, 720 and 721
+  teller: first-adult
+  voice: an old soldier who swears that he is not complaining; long run-up, flat ending
+  premise: The king has sent to the emperor of China for a name for his army. The runners are bringing it up from
+    the ships, and the whole barracks has money on Tigers.
+  turn: the name means the Army that Holds Virtue Dear, and every hen-wife on the road has heard it before they have
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a hungry army walking past a hen
+  lasting_cost: nobody can ever steal a hen again, and nobody ever sees the war that the name was for
+  tone: comedy
+  genre_tags:
+  - humor
+  - soldiers
+  history:
+  - Tang records for 720 say that the king of south India offered elephants and men against the Arabs and Tibetans
+    and asked for a name for his army, and was given one that means cherishing virtue
+- file: 10_elephant_shade.json
+  id: pallava-elephant-shade
+  title: Shade for the Forest Giant
+  protagonist: the elephant
+  supporting_names:
+  - Tattan
+  - Valiyan
+  setting: the great carved cliff at Mamallapuram, and the road north, about 640
+  teller: object-or-animal
+  voice: an elephant, courteous and slow, who knows people by their feet and does not see the point of stone
+  premise: He is made to stand all day in front of a cliff while a man cuts another elephant out of it. The other
+    one does not eat. He worries about it.
+  turn: he is taken away to the war before it is done, and when he comes back it has calves lying under it, as the
+    carver's children used to lie under him
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: an old elephant standing in the shade of a stone one
+  lasting_cost: the stone one has two good tusks and he does not, and nobody sees who it is
+  tone: tender
+  genre_tags:
+  - animals
+  - carving
+  history:
+  - two life-sized elephants on the great relief, with calves under the larger
+  - Narasimhavarman I took Vatapi in or about 642; who had the relief cut, and so when, is argued about; that this
+    elephant went to the war is invented
+- file: 11_chisel_forge_truth.json
+  id: pallava-chisel-forge-truth
+  title: The Chisel That Lied
+  protagonist: Kumili
+  supporting_names:
+  - Nallan
+  - Lalitalaya
+  - Dandin
+  setting: the shrine on the shore at Mamallapuram, about 700
+  teller: third-past
+  voice: close to a hungry daughter who keeps the accounts; cross, quick, proud against her will
+  premise: The master Lalitalaya is mending the broken wrist of the sleeping god on the shore, and the hands that
+    do it are her father's. It is done so well that the keeper of the money says it was never broken.
+  turn: told to show where the break was, he cannot find it; Kumili wets the stone and for a moment the line shows,
+    dark, and her father wipes it dry with his own cloth
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a man humming on his way home unpaid, and a master who is surprised to be asked whose name to
+    put
+  lasting_cost: the best work he ever does is the one he is not paid for, and the poet who comes to see it writes
+    down the master's name
+  tone: comedy with teeth
+  genre_tags:
+  - carving
+  - proof
+  history:
+  - in Dandin's Avantisundari the master Lalitalaya has mended the right hand, broken at the wrist, of the reclining
+    Vishnu at Mamallapuram, and Dandin goes with friends and cannot find the join
+  - the image is cut from the living rock; how the hand was joined is not recorded; the father and daughter are invented
+- file: 12_garnet_road_cambodia.json
+  id: pallava-garnet-road-cambodia
+  title: Garnets for Cambodia
+  protagonist: Vennila
+  supporting_names:
+  - Kuppamma
+  - Sirringan
+  - Kesan
+  setting: the harbour at Mamallapuram on the day the ships go east, about 690
+  teller: third-present
+  voice: one morning told as it happens, by the list in a sensible girl's head; the list keeps being interrupted
+  premise: Every year her grandmother packs a bag of garnet beads for the son who went to Kambuja, goes aboard the
+    ship to go to him, cries, and gets off again. The whole harbour knows how it goes.
+  turn: this year the wind comes early and the ship leaves with her, and what she shouts back across the water is
+    everything the girl never knew was being done; the garnets are still on the shore
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: rice for two and a bit more, in a pot that has to be taken off the fire
+  lasting_cost: her grandmother is gone for a year at the very least, and most likely two, with nothing in her hands
+  tone: funny and then not
+  genre_tags:
+  - family
+  - sea
+  history:
+  - ships from this coast to Kambuja
+  - the sand of this shore has garnet in it, but only as grains; beads came from inland, and south Indian ones reached
+    Kambuja long before this
+- file: 13_salt_pan_measure.json
+  id: pallava-salt-pan-measure
+  title: The Salt That Would Not Dry
+  protagonist: Uppaatti
+  supporting_names:
+  - Tenmoli
+  - Karuppan
+  - Vayalan
+  setting: the salt pans at Marakkanam and a rice village a day inland, about 800
+  teller: third-past
+  voice: close to a younger sister who has been told all her life what to think about clouds
+  premise: Her sister marries out of a salt village, where rain is ruin, into a rice village, where it is everything.
+    The two families cannot agree even about what sort of weather to ask for at the wedding.
+  turn: rain comes in the week the salt should be lifted, and she walks inland to be sorry with her sister, and finds
+    her standing in it, laughing
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a sister pulling her face straight a moment too late
+  lasting_cost: the salt is gone, and there is one thing now that the two of them cannot talk about
+  tone: tender
+  genre_tags:
+  - sisters
+  - weather
+  history:
+  - salt was made in shallow pans on this shore in the dry months; one shower dissolves it
+- file: 14_bronze_bell_crack.json
+  id: pallava-bronze-bell-crack
+  title: The Bell Mold's Secret
+  protagonist: Kunjan
+  supporting_names:
+  - Vairavan
+  - Dhanapalan
+  setting: a bronze-caster's yard at Kanchi, about 760
+  teller: third-past
+  voice: close to a boy who does exactly what he is told and is puzzled by the results; innocent, literal
+  premise: Nobody in the yard has ever put a name on a bell. A rich oil merchant is giving one and wants to be the
+    first, in letters as big as a hand. The casters cannot read, so he sends his seal for them to copy, and the boy
+    copies it perfectly.
+  turn: a seal is cut backwards, and so now is the bell
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a whole lane laughing at a joke, and a boy who laughs too, a moment late
+  lasting_cost: nobody in Kanchi will believe that the boy did it by mistake, and he can never tell which way round
+    a letter goes
+  tone: comedy
+  genre_tags:
+  - humor
+  - bronze
+  history:
+  - no Pallava bell with a giver's name was found, which does not prove that there were none; that it is new to this
+    yard is the story's invention
+  - bells cast from a wax model in a clay mould that has to be broken
+  - seals cut in reverse
+- file: 15_notch_keeper_stand.json
+  id: pallava-notch-keeper-stand
+  title: The Notch That Named the Water
+  protagonist: Arasi
+  supporting_names:
+  - Kuppan Tatha
+  - Nallaiyan
+  setting: a big tank south-east of Kanchi in a year without rain, about 820
+  teller: first-child
+  voice: a girl who cannot leave a thing unread; she runs ahead of herself and has to come back for what she dropped
+  premise: A stone post stands in the tank with writing cut all the way down it. As the drought goes on and the water
+    sinks, a new line comes up into the air, and another, and each is worse advice than the last.
+  turn: the rain comes when there is one line left
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a girl under brown water with one letter to feel for, rain or hills
+  lasting_cost: the crop is lost, and everyone is happy but her, and to be ashamed of that is worse
+  tone: mystery
+  genre_tags:
+  - mystery
+  - drought
+  history:
+  - village tanks and their committees in Pallava inscriptions
+  - the written post is invented
+  - the words for rain and for hill differ in Tamil only in the last letter
+- file: 16_coir_rope_contract.json
+  id: pallava-coir-rope-contract
+  title: Rope Walk at Low Tide
+  protagonist: Sittu
+  supporting_names:
+  - Kothan
+  - Semmi
+  setting: the rocks in the surf at Mamallapuram, one evening, about 670
+  teller: third-present
+  voice: breath by breath along a rope; what the feet know, what the ears hear, nothing about being brave
+  premise: A rope-dancer's daughter walks a rope from the beach to a rock, with her father below pretending, for the
+    crowd, that he will have to catch her. The show is at low tide, but tonight they waited for a rich man's party,
+    and the water has turned.
+  turn: a wave goes over his head and he has not moved, and he cannot swim, and she sees that he was never pretending
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a man being sick with fright behind a rock, and the crowd clapping for the funny man
+  lasting_cost: he will never be able to clown under her rope again, and the clowning was half the show
+  tone: thriller
+  genre_tags:
+  - acrobats
+  - courage
+  history:
+  - rope-dancers with a drum are in the old Tamil poems (Kurunthogai 7)
+  - low tide comes nearly an hour later every day, so the show does too; the tide here is only about a metre, and
+    it is the waves on top of it that go over him
+- file: 17_sandstone_quarry_edge.json
+  id: pallava-sandstone-quarry-edge
+  title: The King Who Ran Out of Names
+  protagonist: Ilaiyan
+  supporting_names:
+  - Siruthai
+  - Aiyan Porri
+  setting: the new temple of Rajasimha at Kanchi, about 715
+  teller: first-adult
+  voice: a retired writer of royal titles, dry, vain about his curly letters; lists them and tires of them
+  premise: The king wants a different title of his own on every one of the little shrines round the wall. There are
+    more than fifty shrines with room for four or five each, and by the second month they have used up everything
+    he is.
+  turn: a sweeping woman gives him one that is true, He Who Is Up at Night, and he has it cut so curly that hardly
+    anyone will be able to read it, and forgets that the king had that writing invented
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a king standing a long time in front of one small shrine
+  lasting_cost: the king has been seen, and has read it, and the names he says at night are the names of dead men
+  tone: wry
+  genre_tags:
+  - writing
+  - kings
+  history:
+  - over two hundred and fifty titles of Rajasimha run round the small shrines of the Kailasanatha, and the same ones
+    are repeated on other tiers in fancier scripts
+  - the title in the story, and the king's nights, are invented; the other titles follow real ones, and all of them
+    are in Sanskrit
+- file: 18_parai_split_hide.json
+  id: pallava-parai-split-hide
+  title: The Drum That Split
+  protagonist: the herders' village
+  supporting_names:
+  - Karundevakatti
+  - Kovivan
+  - Pavai
+  setting: a buffalo village by the Pennai, many days south-west of Kanchi, about 624
+  teller: plural
+  voice: a village owning up; dry, and it keeps correcting itself to be fair
+  premise: The alarm drum had split and everybody meant to mend it. So when thieves came for the buffaloes nobody
+    woke but one young man and his dog. The young man is dead and the dog is not, and there is to be a stone for them
+    both.
+  turn: a stone has to have a name on it, and nobody knows what the dog was called
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a dog who greets every face in the village and then runs round to look behind them
+  lasting_cost: he looks round for who has called him, and it is only them
+  tone: grave
+  genre_tags:
+  - dog
+  - hero-stone
+  history:
+  - the hero-stone of Edutthanur, from the thirty-fourth year of Mahendravarman, for Karundevakatti and for his dog
+    Kovivan, who bit two thieves and stood his ground
+  - the man was the ilamakan (younger son, or young warrior) of Porrokkai, a nephew of the Bana king; he died; the
+    text does not say that the dog did; the split drum and the lost name are invented
+  - the first letters of the dog's name are damaged (also read Koravan or Kopalan); DHARMA INSPallava00284 and 00527
+  - the stone shows him with a bow and a raised dagger, and the dog seated behind him
+  - editors disagree whether the dog's label is in the same script as the man's, so the story says only that it is
+    in another hand; that it was added later, by a boy, is invented
+- file: 19_betel_bundle_count.json
+  id: pallava-betel-bundle-count
+  title: Bundles on the Capital Road
+  protagonist: Arangan
+  supporting_names:
+  - Thumbai
+  - Malliyan
+  setting: the last day of a long road into Kanchi, about 731
+  teller: third-past
+  voice: close to a tired old court gentleman with sore feet, who can see exactly what is going wrong and is too well-bred
+    to shout
+  premise: Arangan has walked for weeks to fetch a boy of twelve to be king. On the last day the boy climbs out of
+    the palanquin and asks a betel-seller's daughter whether he can carry one of her bundles. He is very bad at it.
+    She tells him what is wrong with him, and with the roads, and with kings.
+  turn: the drums at the gate are for him
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a boy on an elephant with his arms still held in the shape of a bundle
+  lasting_cost: nobody will ever let him carry anything again
+  tone: adventure
+  genre_tags:
+  - road
+  - kings
+  history:
+  - when Paramesvaravarman II died without an heir, men from Kanchi went a long way to a branch of the family; three
+    brothers said no and the fourth, Pallavamalla, who was twelve, said that he would go (Vaikuntha Perumal temple)
+  - the panels give him a palanquin and an elephant; where he came from is argued about, so the story does not say;
+    the girl and the bundle are invented
+- file: 20_rice_measure_camp.json
+  id: pallava-rice-measure-camp
+  title: The Camp Measure Bowl
+  protagonist: Malar
+  supporting_names:
+  - Govindan
+  - Mookayi
+  - Nondi
+  setting: the king's travelling camp on the Palar, about 615
+  teller: first-child
+  voice: an indignant kitchen girl giving evidence; everything is somebody else's fault and she can prove it
+  premise: The king has written a funny play about a holy man who has lost his bowl to a dog. The players have lost
+    their pretend bowl and borrow the camp's rice measure, and until it comes back four hundred people cannot be fed.
+  turn: a real dog takes it, in the middle of the play, and nobody will believe that it is not part of it
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a kitchen girl explaining that the dog outside is not hers
+  lasting_cost: the measure has a bite in the rim, and every quarrel about short rice for ever after goes back to
+    it
+  tone: farce
+  genre_tags:
+  - humor
+  - theatre
+  history:
+  - Mahendravarman I wrote Mattavilasa, a farce in which a dog makes off with a holy man's skull bowl; it is in Sanskrit
+    and Prakrit, so the camp cannot follow much of it until the real dog comes
+  - in the play the dog is only talked about and never comes on; the string, the borrowed measure and the real dog
+    are invented

@@ -1,64 +1,177 @@
-# Pallava agent-authored story briefs (text only, no images)
-# empire_id: pallava-empire | target_age: 12 | pages: 6 | words/page: 620–820
+# Pallava stories in short, taken from INDEX.yaml, which is the plan. Text only, no images.
+# empire_id: pallava-empire | target_age: 12 | pages: 6 | at least 200 words a page
 
 stories:
-  - file: 01_granite_echo.json
-    id: pallava-granite-echo
-    title: The Granite That Would Not Listen
-    premise: A stubborn sculptor-apprentice at Mahabalipuram learns patience when a ratha wall keeps cracking until they listen to the stone's grain — and to an elder stonecutter.
-    setting: rock-cut sculptor's yard, granite rathas, chisel and mallet
-    emotional_tone: determined wonder turning to humility
-  - file: 02_cargo_for_java.json
-    id: pallava-cargo-for-java
-    title: Cargo for Java
-    premise: A harbor child's family packs spices and cotton for an outrigger bound for Java; a storm delay forces the child to choose honesty when a cracked jar of pepper is almost swapped.
-    setting: Mahabalipuram port, outrigger ships, Southeast Asia trade
-    emotional_tone: restless courage, coastal pride
-  - file: 03_threads_for_kailasanatha.json
-    id: pallava-threads-kailasanatha
-    title: Threads for Kailasanatha
-    premise: A Kanchipuram weaver's daughter must finish a temple cloth before a festival; dye runs wrong after monsoon humidity, and she invents a careful fix with elder guidance.
-    setting: weaver's courtyard, cotton/silk, natural dyes, temple commission
-    emotional_tone: quiet pressure, creative resolve
-  - file: 04_copper_plate_promise.json
-    id: pallava-copper-plate-promise
-    title: The Copper-Plate Promise
-    premise: An inscription apprentice nearly ruins a land-grant copper plate with one wrong letter; recovering the truth of the grant becomes a lesson in careful words and justice.
-    setting: scribe hall, palm leaf, iron stylus, copper plates
-    emotional_tone: anxious integrity
-  - file: 05_pearls_of_mannar.json
-    id: pallava-pearls-mannar
-    title: Pearls of Mannar
-    premise: A pearl-diver's younger sibling waits on shore, learns guild rules, and helps spot a dishonest weighing — without violence, through wit and community.
-    setting: Coromandel coast, Gulf of Mannar, merchant guilds
-    emotional_tone: sharp-eyed loyalty
-  - file: 06_conch_before_dawn.json
-    id: pallava-conch-before-dawn
-    title: Conch Before Dawn
-    premise: A temple music apprentice cannot keep rhythm on the conch; a blind elder teaches listening to waves and breath until the dawn ritual finds its pulse.
-    setting: Pallava shrine, ritual music, conch and bronze bells
-    emotional_tone: gentle perseverance
-  - file: 07_when_the_tank_sang.json
-    id: pallava-when-tank-sang
-    title: When the Tank Sang
-    premise: After northeast monsoon rains, a Palar-delta farm family fears flood; the child helps open sluices and share grain with neighbors, learning tanks are community work.
-    setting: paddy fields, tank irrigation, seasonal flood
-    emotional_tone: fear into solidarity
-  - file: 08_planks_and_coir.json
-    id: pallava-planks-and-coir
-    title: Planks and Coir
-    premise: A ship-carpenter's apprentice rushes a seam; seawater finds the gap on a trial launch. Pride yields to craft as they rework coir stitching properly.
-    setting: coastal yard, plank-sewn vessels, coir rope, timber
-    emotional_tone: bruised pride, earned skill
-  - file: 09_palm_leaf_relay.json
-    id: pallava-palm-leaf-relay
-    title: The Palm-Leaf Relay
-    premise: A junior courier carries a sealed palm-leaf dispatch from Kanchipuram toward the coast; a washed-out path and a false guide test judgment more than speed.
-    setting: relay stations, roads between capital and coastal forts
-    emotional_tone: tense responsibility
-  - file: 10_elephant_shade.json
-    id: pallava-elephant-shade
-    title: Shade for the Forest Giant
-    premise: At an elephant-capture camp, a water-carrier child notices a stressed elephant needs rest and shade; speaking up changes how the team treats the animal — no graphic harm.
-    setting: forest camp, royal elephant capture, gentle stewardship
-    emotional_tone: compassion with courage
+- file: 01_granite_echo.json
+  id: pallava-granite-echo
+  title: The Granite That Would Not Listen
+  premise: A rock as big as a house sits on a slope as if it were about to roll. Because everyone is afraid of it,
+    a goat girl and her grandmother have the best shade in the town to themselves. An officer comes with elephants
+    to shift it.
+  setting: the slope at Mamallapuram where the great round boulder sits, about 650
+  teller: first-child
+  emotional_tone: comedy
+- file: 02_cargo_for_java.json
+  id: pallava-cargo-for-java
+  title: Cargo for Java
+  premise: A captain bound for Java will carry one jar, free, to the men of the lane who sailed there last season
+    and are still waiting for a wind and a cargo home. There are fourteen families and one jar, and four days to agree
+    what goes in it.
+  setting: a lane of ropemakers and netmakers behind the harbour at Mamallapuram, about 730
+  teller: third-past
+  emotional_tone: comedy with a sore place in it
+- file: 03_threads_for_kailasanatha.json
+  id: pallava-threads-kailasanatha
+  title: Threads for Kailasanatha
+  premise: A poor man with no money is building a temple in his head, and he goes round the village ordering the parts.
+    She is ten, and she takes his order for a flag, and tells him it will be late, because all the red thread has
+    gone to the king's temple in Kanchi.
+  setting: the weavers' lane at Ninravur, two days' walk from Kanchi, about 710
+  teller: first-adult
+  emotional_tone: wonder
+- file: 04_copper_plate_promise.json
+  id: pallava-copper-plate-promise
+  title: The Copper-Plate Promise
+  premise: The king's plates set aside a share of another village's rice so that the Bharatam is read aloud in the
+    hall for ever. The reader is nearly at the night when the boy Abhimanyu goes into the ring of soldiers, and the
+    village has worked out what is coming.
+  setting: the hall at Kuram, a village near Kanchi, about 690
+  teller: plural
+  emotional_tone: grave and warm
+- file: 05_pearls_of_mannar.json
+  id: pallava-pearls-mannar
+  title: Pearls of Mannar
+  premise: An exiled lady of Lanka gives a pearl off her long string to every captain who brings her news of home,
+    and the bead-stringer's daughter comes each time to close up the gap. The captains have found out that good news
+    and bad news pay the same, and that no news pays nothing. When her husband sails to win his throne she gives him
+    pearls too, to buy news with.
+  setting: a borrowed house near the palace at Kanchi where a prince of Lanka lives in exile, in the later 600s
+  teller: first-adult
+  emotional_tone: quiet
+- file: 06_conch_before_dawn.json
+  id: pallava-conch-before-dawn
+  title: Conch Before Dawn
+  premise: A rich Siva temple at one end of the street has a water clock and a watchman, and a small Vishnu temple
+    at the other end has a cock. A boy blows the conch at each to wake the god, and each wants to be first. So each
+    of them blows a little earlier than the other.
+  setting: a small town with a Siva temple at one end of the street and a Vishnu temple at the other, about 780
+  teller: third-past
+  emotional_tone: farce
+- file: 07_when_the_tank_sang.json
+  id: pallava-when-tank-sang
+  title: When the Tank Sang
+  premise: A man of Nangur pays for a tank across the sea, for the guild and the camp and the farmers, and the digger
+    makes it exactly like the tank at home, so that it will feel like home. It fills, and on the first wet night they
+    all go down to hear the frogs.
+  setting: a Tamil settlement across the sea, on the near shore of the Malay lands, about 850
+  teller: letter-or-document
+  emotional_tone: homesick
+- file: 08_planks_and_coir.json
+  id: pallava-planks-and-coir
+  title: Planks and Coir
+  premise: Their father leaves two brothers one boat. A sewn boat can be unpicked, so they unpick it and take half
+    the planks each.
+  setting: a fishing beach north of Mamallapuram, about 620
+  teller: third-past
+  emotional_tone: puzzle
+- file: 09_palm_leaf_relay.json
+  id: pallava-palm-leaf-relay
+  title: The Palm-Leaf Relay
+  premise: The king has sent to the emperor of China for a name for his army. The runners are bringing it up from
+    the ships, and the whole barracks has money on Tigers.
+  setting: a barracks outside Kanchi and the road up from the coast, 720 and 721
+  teller: first-adult
+  emotional_tone: comedy
+- file: 10_elephant_shade.json
+  id: pallava-elephant-shade
+  title: Shade for the Forest Giant
+  premise: He is made to stand all day in front of a cliff while a man cuts another elephant out of it. The other
+    one does not eat. He worries about it.
+  setting: the great carved cliff at Mamallapuram, and the road north, about 640
+  teller: object-or-animal
+  emotional_tone: tender
+- file: 11_chisel_forge_truth.json
+  id: pallava-chisel-forge-truth
+  title: The Chisel That Lied
+  premise: The master Lalitalaya is mending the broken wrist of the sleeping god on the shore, and the hands that
+    do it are her father's. It is done so well that the keeper of the money says it was never broken.
+  setting: the shrine on the shore at Mamallapuram, about 700
+  teller: third-past
+  emotional_tone: comedy with teeth
+- file: 12_garnet_road_cambodia.json
+  id: pallava-garnet-road-cambodia
+  title: Garnets for Cambodia
+  premise: Every year her grandmother packs a bag of garnet beads for the son who went to Kambuja, goes aboard the
+    ship to go to him, cries, and gets off again. The whole harbour knows how it goes.
+  setting: the harbour at Mamallapuram on the day the ships go east, about 690
+  teller: third-present
+  emotional_tone: funny and then not
+- file: 13_salt_pan_measure.json
+  id: pallava-salt-pan-measure
+  title: The Salt That Would Not Dry
+  premise: Her sister marries out of a salt village, where rain is ruin, into a rice village, where it is everything.
+    The two families cannot agree even about what sort of weather to ask for at the wedding.
+  setting: the salt pans at Marakkanam and a rice village a day inland, about 800
+  teller: third-past
+  emotional_tone: tender
+- file: 14_bronze_bell_crack.json
+  id: pallava-bronze-bell-crack
+  title: The Bell Mold's Secret
+  premise: Nobody in the yard has ever put a name on a bell. A rich oil merchant is giving one and wants to be the
+    first, in letters as big as a hand. The casters cannot read, so he sends his seal for them to copy, and the boy
+    copies it perfectly.
+  setting: a bronze-caster's yard at Kanchi, about 760
+  teller: third-past
+  emotional_tone: comedy
+- file: 15_notch_keeper_stand.json
+  id: pallava-notch-keeper-stand
+  title: The Notch That Named the Water
+  premise: A stone post stands in the tank with writing cut all the way down it. As the drought goes on and the water
+    sinks, a new line comes up into the air, and another, and each is worse advice than the last.
+  setting: a big tank south-east of Kanchi in a year without rain, about 820
+  teller: first-child
+  emotional_tone: mystery
+- file: 16_coir_rope_contract.json
+  id: pallava-coir-rope-contract
+  title: Rope Walk at Low Tide
+  premise: A rope-dancer's daughter walks a rope from the beach to a rock, with her father below pretending, for the
+    crowd, that he will have to catch her. The show is at low tide, but tonight they waited for a rich man's party,
+    and the water has turned.
+  setting: the rocks in the surf at Mamallapuram, one evening, about 670
+  teller: third-present
+  emotional_tone: thriller
+- file: 17_sandstone_quarry_edge.json
+  id: pallava-sandstone-quarry-edge
+  title: The King Who Ran Out of Names
+  premise: The king wants a different title of his own on every one of the little shrines round the wall. There are
+    more than fifty shrines with room for four or five each, and by the second month they have used up everything
+    he is.
+  setting: the new temple of Rajasimha at Kanchi, about 715
+  teller: first-adult
+  emotional_tone: wry
+- file: 18_parai_split_hide.json
+  id: pallava-parai-split-hide
+  title: The Drum That Split
+  premise: The alarm drum had split and everybody meant to mend it. So when thieves came for the buffaloes nobody
+    woke but one young man and his dog. The young man is dead and the dog is not, and there is to be a stone for them
+    both.
+  setting: a buffalo village by the Pennai, many days south-west of Kanchi, about 624
+  teller: plural
+  emotional_tone: grave
+- file: 19_betel_bundle_count.json
+  id: pallava-betel-bundle-count
+  title: Bundles on the Capital Road
+  premise: Arangan has walked for weeks to fetch a boy of twelve to be king. On the last day the boy climbs out of
+    the palanquin and asks a betel-seller's daughter whether he can carry one of her bundles. He is very bad at it.
+    She tells him what is wrong with him, and with the roads, and with kings.
+  setting: the last day of a long road into Kanchi, about 731
+  teller: third-past
+  emotional_tone: adventure
+- file: 20_rice_measure_camp.json
+  id: pallava-rice-measure-camp
+  title: The Camp Measure Bowl
+  premise: The king has written a funny play about a holy man who has lost his bowl to a dog. The players have lost
+    their pretend bowl and borrow the camp's rice measure, and until it comes back four hundred people cannot be fed.
+  setting: the king's travelling camp on the Palar, about 615
+  teller: first-child
+  emotional_tone: farce
