@@ -42,9 +42,9 @@ class ProgressPatchRequest(BaseModel):
         default=None,
         validation_alias=AliasChoices("is_completed", "isCompleted", "completed"),
     )
-    bookmarks: (
-        list[Annotated[int, Field(ge=0, le=MAX_STORY_PAGES)]] | None
-    ) = Field(default=None, max_length=MAX_STORY_PAGES + 1)
+    bookmarks: list[Annotated[int, Field(ge=0, le=MAX_STORY_PAGES)]] | None = Field(
+        default=None, max_length=MAX_STORY_PAGES + 1
+    )
 
 
 @router.get("/me/progress/{story_id}", response_model=ProgressGetResponse)

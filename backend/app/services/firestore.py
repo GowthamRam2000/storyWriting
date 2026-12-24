@@ -79,7 +79,9 @@ class FirestoreService:
         return await asyncio.shield(task)
 
     @classmethod
-    def invalidate_cache(cls, *, empire_id: str | None = None, story_id: str | None = None) -> None:
+    def invalidate_cache(
+        cls, *, empire_id: str | None = None, story_id: str | None = None
+    ) -> None:
         if empire_id is None and story_id is None:
             cls._read_cache.clear()
             return
@@ -88,7 +90,13 @@ class FirestoreService:
             for key in cls._read_cache
             if key.startswith("empires:list:")
             or key == STORY_INDEX_CACHE_KEY
-            or (empire_id and (key == f"empire:{empire_id}" or key.startswith(f"stories:{empire_id}:")))
+            or (
+                empire_id
+                and (
+                    key == f"empire:{empire_id}"
+                    or key.startswith(f"stories:{empire_id}:")
+                )
+            )
             or (story_id and key == f"story:{story_id}")
         ]
         for key in to_delete:
@@ -387,9 +395,7 @@ class FirestoreService:
             self.invalidate_cache()
 
     async def delete_story(self, story_id: str) -> None:
-        await asyncio.to_thread(
-            self.db.collection("stories").document(story_id).delete
-        )
+        await asyncio.to_thread(self.db.collection("stories").document(story_id).delete)
         self.invalidate_cache()
 
     async def increment_published_story_count(self, empire_id: str) -> None:
@@ -616,9 +622,7 @@ class FirestoreService:
     # ------------------------------------------------------------------
     async def get_user_profile(self, user_id: str) -> dict[str, Any] | None:
         """Return the age and consent record the reader saved for themselves."""
-        doc = await asyncio.to_thread(
-            self.db.collection("users").document(user_id).get
-        )
+        doc = await asyncio.to_thread(self.db.collection("users").document(user_id).get)
         return (doc.to_dict() or {}) if doc.exists else None
 
     async def delete_user_data(self, user_id: str) -> int:

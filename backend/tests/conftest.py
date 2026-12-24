@@ -223,7 +223,6 @@ class FakeFirestoreService:
         self.reader_qa_threads[key] = thread
         return thread
 
-
     async def get_reader_qa_page_starters(self, doc_id: str) -> dict[str, Any] | None:
         self.page_starter_reads += 1
         return self.reader_qa_page_starters.get(doc_id)

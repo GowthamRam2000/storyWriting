@@ -104,9 +104,7 @@ async def verify_admin_key(
     if not (
         admin_key
         and settings.admin_api_key
-        and secrets.compare_digest(
-            admin_key.encode(), settings.admin_api_key.encode()
-        )
+        and secrets.compare_digest(admin_key.encode(), settings.admin_api_key.encode())
     ):
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,

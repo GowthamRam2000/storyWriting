@@ -237,8 +237,13 @@ def test_banned_phrases_empty_for_clean_text() -> None:
 def test_anachronisms_depend_on_the_empire() -> None:
     def terms(name: str, period: str) -> set[str]:
         empire = Empire(
-            id=name.lower(), name=name, name_native=name, time_period=period,
-            region="India", capital=[], overview="",
+            id=name.lower(),
+            name=name,
+            name_native=name,
+            time_period=period,
+            region="India",
+            capital=[],
+            overview="",
         )
         return {pattern for pattern, _ in anachronism_replacements(empire)}
 

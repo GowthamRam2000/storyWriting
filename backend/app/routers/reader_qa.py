@@ -634,7 +634,7 @@ def _parse_meta(raw_tail: str, *, story_id: str) -> ReaderQaMeta:
         return ReaderQaMeta()
     try:
         payload = json.loads(text[start : end + 1])
-    except (json.JSONDecodeError, ValueError):
+    except json.JSONDecodeError, ValueError:
         logger.warning("reader_qa.meta_unparsable", story_id=story_id)
         return ReaderQaMeta()
     if not isinstance(payload, dict):
@@ -655,7 +655,7 @@ def _parse_meta(raw_tail: str, *, story_id: str) -> ReaderQaMeta:
     for item in payload.get("story_pages") or []:
         try:
             page = int(item)
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             continue
         if page > 0 and page not in story_pages:
             story_pages.append(page)
@@ -1119,7 +1119,7 @@ def _parse_starters(raw: str) -> list[str] | None:
         return None
     try:
         payload = json.loads(text[start : end + 1])
-    except (json.JSONDecodeError, ValueError):
+    except json.JSONDecodeError, ValueError:
         return None
     if not isinstance(payload, dict):
         return None

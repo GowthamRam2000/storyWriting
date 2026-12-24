@@ -34,9 +34,17 @@ def _plan(count: int, **shared: str) -> list[dict]:
 def test_plan_flags_overused_endings_and_missing_fields() -> None:
     stories = _plan(5, teller="third-present")
     assert any("third-present" in p for p in VARIETY.plan_problems(stories))
-    assert any("keeps-silent" in p for p in VARIETY.plan_problems(_plan(5, ending_move="keeps-silent")))
-    assert any("unknown ending_move" in p for p in VARIETY.plan_problems(_plan(1, ending_move="a wax nose")))
-    assert VARIETY.plan_problems([{"file": "01_a.json"}])[0].endswith("teller, voice, ending_move, turn")
+    assert any(
+        "keeps-silent" in p
+        for p in VARIETY.plan_problems(_plan(5, ending_move="keeps-silent"))
+    )
+    assert any(
+        "unknown ending_move" in p
+        for p in VARIETY.plan_problems(_plan(1, ending_move="a wax nose"))
+    )
+    assert VARIETY.plan_problems([{"file": "01_a.json"}])[0].endswith(
+        "teller, voice, ending_move, turn"
+    )
 
 
 def test_plan_passes_a_varied_pack() -> None:
