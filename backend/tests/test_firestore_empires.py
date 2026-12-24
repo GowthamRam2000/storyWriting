@@ -77,9 +77,9 @@ class _FakeDbWithStories:
 async def test_count_stories_by_empire_uses_server_side_aggregate(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    service = FirestoreService(get_settings())
     query = _FakeStoriesQuery(agg_value=7)
     monkeypatch.setattr(FirestoreService, "_db", _FakeDbWithStories(query))
+    service = FirestoreService(get_settings())
 
     assert service._count_stories_by_empire("chola-empire") == 7
     # The aggregate answered, so no document projection was streamed.
@@ -97,8 +97,8 @@ async def test_count_stories_by_empire_falls_back_to_projection(
         _FakeDoc("s4", {}),
     ]
     query = _FakeStoriesQuery(agg_error=RuntimeError("no aggregate"), docs=docs)
-    service = FirestoreService(get_settings())
     monkeypatch.setattr(FirestoreService, "_db", _FakeDbWithStories(query))
+    service = FirestoreService(get_settings())
 
     assert service._count_stories_by_empire("chola-empire") == 2
     # The fallback must project away page content.
@@ -144,8 +144,8 @@ async def test_list_empires_hydrates_live_counts_per_empire(
             return _FakeEmpiresQuery(empire_docs)
 
     counts = {"chola-empire": 20, "pandya-dynasty": 0}
-    service = FirestoreService(get_settings())
     monkeypatch.setattr(FirestoreService, "_db", _FakeDbWithEmpires())
+    service = FirestoreService(get_settings())
     monkeypatch.setattr(
         FirestoreService, "_count_collection", lambda self, name: len(empire_docs)
     )
