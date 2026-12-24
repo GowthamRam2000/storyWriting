@@ -165,7 +165,7 @@ export function StoryDeck({
                   src={tallArt(empire.imageUrl)}
                   alt=""
                   fill
-                  sizes="100vw"
+                  unoptimized
                   className={cn("object-cover object-[50%_25%] transition-[filter,opacity] duration-1000", city === "building" && "opacity-35 blur-[14px]")}
                 />
               ) : null}

@@ -38,7 +38,8 @@ function Painting({ empire, eager }: { empire: LiveEmpire; eager: boolean }) {
       src={tallArt(empire.imageUrl!)}
       alt=""
       fill
-      sizes="190vw"
+      // Ready-made at the right size: resizing on request takes the server seconds, and a tour asks for them all.
+      unoptimized
       loading={eager ? "eager" : "lazy"}
       onError={() => setLost(true)}
       className="object-cover"

@@ -1,5 +1,5 @@
 """
-Paints every empire's picture from its own capital: public/images/capitals/<id>.jpg, and <id>-tall.jpg for phones.
+Paints every empire's picture from its own capital: public/images/capitals/<id>.jpg, and <id>-tall.webp for phones.
 
     blender -b --python scripts/cities/portrait.py -- [empire-id ...] [--tall] [--fast] [--out <folder>]
 
@@ -323,8 +323,8 @@ def shoot(path: Path, size: tuple[int, int], eye, top: float, half: float, at: t
     data.shift_y = zoom * roof - (0.5 - at[0]) * high / wide
     sc.render.resolution_x, sc.render.resolution_y = size
     sc.cycles.samples = samples
-    sc.render.image_settings.file_format = "JPEG"
-    sc.render.image_settings.quality = 90
+    sc.render.image_settings.file_format = "WEBP" if path.suffix == ".webp" else "JPEG"
+    sc.render.image_settings.quality = 82 if path.suffix == ".webp" else 90
     sc.render.filepath = str(path)
     bpy.ops.render.render(write_still=True)
 
@@ -371,7 +371,7 @@ def main() -> None:
         k = 0.5 if fast else 1.0
         samples = 32 if fast else 56
         # TALL in lib/empires.ts holds the same two heights: the phone home fits what is between them under the year.
-        shoot(out / f"{name}-tall.jpg", (int(1600 * k), int(2000 * k)), (1.9, -14.0, 3.2), top, 4.3, (0.34, 0.56), samples)
+        shoot(out / f"{name}-tall.webp", (int(1600 * k), int(2000 * k)), (1.9, -14.0, 3.2), top, 4.3, (0.34, 0.56), samples)
         if not tall_only:
             shoot(out / f"{name}.jpg", (int(1920 * k), int(1080 * k)), (4.2, -13.0, 2.9), top, 3.9, (0.19, 0.82), samples)
         print(f"PICTURE {name}: top {top:.2f}, {time.time() - t:.0f}s", flush=True)

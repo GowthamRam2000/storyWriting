@@ -472,7 +472,7 @@ export function TimeFlight({
         // Its address only: the element on the page reports the size it is laid out at, not its own.
         const src = stage.querySelector<HTMLImageElement>(`[data-stop="${i}"] img`)?.currentSrc;
         const img = src ? fetched(src) : null;
-        const mask = fetched(stop.image.replace(/\.jpg$/, "-front.webp"));
+        const mask = fetched(stop.image.replace(/\.\w+$/, "-front.webp"));
         if (!src || !img?.naturalWidth || !mask) return null;
         files.delete(src);
         const picture = { art: plain(img), front: mask.naturalWidth ? plain(mask) : null, aspect: img.naturalWidth / img.naturalHeight };

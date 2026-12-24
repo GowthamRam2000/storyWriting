@@ -319,4 +319,4 @@ export const ERA_CLASSES: Record<EraBand, { fill: string; soft: string; text: st
 /** A tall picture's shape, and where the capital's roof and the foot of its gate are, from the top. */
 export const TALL = { aspect: 0.8, roof: 0.34, foot: 0.56 };
 /** The same capital painted for a tall screen (scripts/cities/portrait.py makes both). */
-export const tallArt = (imageUrl: string) => imageUrl.replace(/(\/capitals\/[\w-]+)\.jpg$/, "$1-tall.jpg");
+export const tallArt = (imageUrl: string) => imageUrl.replace(/(\/capitals\/[\w-]+)\.jpg$/, "$1-tall.webp");

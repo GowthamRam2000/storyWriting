@@ -79,8 +79,8 @@ const pictures = [
     .filter((f) => f.endsWith("-960.webp"))
     .map((f) => ({ from: join(IMAGES, "covers", f), to: join(IMAGES, "covers", f.replace(/-960\.webp$/, "-front.webp")) })),
   ...readdirSync(join(IMAGES, "capitals"))
-    .filter((f) => f.endsWith(".jpg"))
-    .map((f) => ({ from: join(IMAGES, "capitals", f), to: join(IMAGES, "capitals", f.replace(/\.jpg$/, "-front.webp")) })),
+    .filter((f) => f.endsWith(".jpg") || f.endsWith("-tall.webp"))
+    .map((f) => ({ from: join(IMAGES, "capitals", f), to: join(IMAGES, "capitals", f.replace(/\.\w+$/, "-front.webp")) })),
 ].filter((p) => force || !existsSync(p.to));
 pictures.push(...(await scenes()));
 if (!pictures.length) {
