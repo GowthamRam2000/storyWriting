@@ -82,22 +82,6 @@ export const REACH: Record<string, { lon: number; lat: number; r: number; height
   "sikh-empire": { lon: 73.6, lat: 32.2, r: 3.3, height: [1820, 1845] },
 };
 
-/** Where the subject stands across each landscape painting, 0 left to 1 right, for an upright crop. Unlisted: the middle. */
-export const PAINTING_FOCUS: Record<string, number> = {
-  "ahom-kingdom": 0.42,
-  "chola-empire": 0.3,
-  "delhi-sultanate": 0.36,
-  "gupta-empire": 0.28,
-  "kakatiya-dynasty": 0.6,
-  "kushan-empire": 0.45,
-  "maratha-empire": 0.22,
-  "maurya-empire": 0.25,
-  "pallava-empire": 0.72,
-  "pandya-dynasty": 0.42,
-  "rajput-mewar": 0.3,
-  "satavahana-empire": 0.44,
-};
-
 /** Sky and shoreline light by the age of the year you are in. */
 const MOOD: Record<EraBand, string> = {
   ancient: "#E8612E",

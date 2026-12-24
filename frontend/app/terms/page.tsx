@@ -10,7 +10,7 @@ export default function TermsPage() {
       description="The rules for using Tales of Indian Empires, in plain words, for readers and their parents."
       updated={TERMS_UPDATED}
       current="/terms/"
-      image="/images/empires/mysore-kingdom.jpg"
+      image="/images/capitals/mysore-kingdom.jpg"
       kicker="The fine print"
       sections={TERMS_SECTIONS}
     >

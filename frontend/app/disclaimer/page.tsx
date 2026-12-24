@@ -10,7 +10,7 @@ export default function DisclaimerPage() {
       description="Every story here is historical fiction made with AI. This page explains what that means."
       updated={DISCLAIMER_UPDATED}
       current="/disclaimer/"
-      image="/images/empires/rashtrakuta-empire.jpg"
+      image="/images/capitals/rashtrakuta-empire.jpg"
       kicker="Read this first"
       sections={DISCLAIMER_SECTIONS}
     >

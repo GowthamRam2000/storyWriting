@@ -15,7 +15,7 @@ const PATIENCE_MS = 1400;
 function sourcesFor(src: string): { art: string; front: string | null; readable: boolean } {
   const cover = coverFile(src);
   if (cover) return { art: `${cover}-960.webp`, front: `${cover}-front.webp`, readable: true };
-  const empire = src.match(/^(\/images\/empires\/[\w-]+)\.jpg$/);
+  const empire = src.match(/^(\/images\/capitals\/[\w-]+)\.jpg$/);
   if (empire) return { art: src, front: `${empire[1]}-front.webp`, readable: true };
   return { art: src, front: null, readable: canOptimiseImage(src) };
 }
@@ -55,7 +55,7 @@ export function TitleStage({
   const shown = copyFailed ? src : art;
   const moves = !still && readable && !copyFailed;
   const [state, setState] = useState<"waiting" | "live" | "plain">(moves ? "waiting" : "plain");
-  const [wide, setWide] = useState(src.startsWith("/images/empires/"));
+  const [wide, setWide] = useState(src.startsWith("/images/capitals/"));
 
   useEffect(() => {
     if (state !== "waiting") return;

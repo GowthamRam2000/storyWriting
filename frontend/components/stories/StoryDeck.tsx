@@ -15,6 +15,7 @@ import { CityInHand } from "@/components/world/CityInHand";
 import { LivePainting } from "@/components/fx/LivePainting";
 import type { ArcAction } from "@/components/stories/StoryArc";
 import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
+import { tallArt } from "@/lib/empires";
 import { emblemInk, SEATS } from "@/lib/geo";
 import { useReaderStore } from "@/stores/readerStore";
 import { storyCover, type StoryStatus } from "@/lib/stories";
@@ -161,7 +162,7 @@ export function StoryDeck({
             <div className="over-art absolute inset-0 overflow-hidden bg-indigo-night" onPointerMove={() => setTurned(true)}>
               {active && empire.imageUrl && city !== "live" ? (
                 <Image
-                  src={empire.imageUrl}
+                  src={tallArt(empire.imageUrl)}
                   alt=""
                   fill
                   sizes="100vw"

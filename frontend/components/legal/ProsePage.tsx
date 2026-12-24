@@ -25,7 +25,7 @@ export function ProsePage({
   current,
   sections,
   art,
-  image = "/images/empires/hoysala-empire.jpg",
+  image = "/images/capitals/hoysala-empire.jpg",
   kicker = "The fine print",
   intro,
   after,

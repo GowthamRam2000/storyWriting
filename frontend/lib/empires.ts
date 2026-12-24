@@ -10,7 +10,7 @@ export const empires: Empire[] = [
       "Masters of the sea who built temples of bronze and stone across the Indian Ocean.",
     color: "#E8542F",
     icon: "chola-empire",
-    imageUrl: "/images/empires/chola-empire.jpg",
+    imageUrl: "/images/capitals/chola-empire.jpg",
   },
   {
     id: "maurya-empire",
@@ -21,7 +21,7 @@ export const empires: Empire[] = [
       "The first pan-Indian empire, where Ashoka turned from conqueror to philosopher-king.",
     color: "#C9322B",
     icon: "maurya-empire",
-    imageUrl: "/images/empires/maurya-empire.jpg",
+    imageUrl: "/images/capitals/maurya-empire.jpg",
   },
   {
     id: "gupta-empire",
@@ -32,7 +32,7 @@ export const empires: Empire[] = [
       "India's Golden Age of mathematics, astronomy, and the classical arts.",
     color: "#E0A800",
     icon: "gupta-empire",
-    imageUrl: "/images/empires/gupta-empire.jpg",
+    imageUrl: "/images/capitals/gupta-empire.jpg",
   },
   {
     id: "mughal-empire",
@@ -43,7 +43,7 @@ export const empires: Empire[] = [
       "Architects of marble monuments and gardens that redefined beauty.",
     color: "#6D3BD1",
     icon: "mughal-empire",
-    imageUrl: "/images/empires/mughal-empire.jpg",
+    imageUrl: "/images/capitals/mughal-empire.jpg",
   },
   {
     id: "vijayanagara-empire",
@@ -54,7 +54,7 @@ export const empires: Empire[] = [
       "The City of Victory, where stone chariots still stand against time.",
     color: "#0E9F6E",
     icon: "vijayanagara-empire",
-    imageUrl: "/images/empires/vijayanagara-empire.jpg",
+    imageUrl: "/images/capitals/vijayanagara-empire.jpg",
   },
   {
     id: "maratha-empire",
@@ -65,7 +65,7 @@ export const empires: Empire[] = [
       "Warriors who forged an empire from the Sahyadri mountains to the Ganges.",
     color: "#F77F00",
     icon: "maratha-empire",
-    imageUrl: "/images/empires/maratha-empire.jpg",
+    imageUrl: "/images/capitals/maratha-empire.jpg",
   },
   {
     id: "sikh-empire",
@@ -76,7 +76,7 @@ export const empires: Empire[] = [
       "A kingdom built on discipline, equality, and the spirit of the Khalsa.",
     color: "#2F6BEB",
     icon: "sikh-empire",
-    imageUrl: "/images/empires/sikh-empire.jpg",
+    imageUrl: "/images/capitals/sikh-empire.jpg",
   },
   {
     id: "pallava-empire",
@@ -87,7 +87,7 @@ export const empires: Empire[] = [
       "Sculptors of rock-cut temples that gaze eternally at the Bay of Bengal.",
     color: "#0891B2",
     icon: "pallava-empire",
-    imageUrl: "/images/empires/pallava-empire.jpg",
+    imageUrl: "/images/capitals/pallava-empire.jpg",
   },
   {
     id: "ahom-kingdom",
@@ -98,7 +98,7 @@ export const empires: Empire[] = [
       "A dynasty that ruled Assam for six centuries, famed for its naval strength and Rang Ghar amphitheatre.",
     color: "#22A447",
     icon: "ahom-kingdom",
-    imageUrl: "/images/empires/ahom-kingdom.jpg",
+    imageUrl: "/images/capitals/ahom-kingdom.jpg",
   },
   {
     id: "chera-dynasty",
@@ -109,7 +109,7 @@ export const empires: Empire[] = [
       "Ancient Tamil rulers of the southwestern coast, masters of spice trade and seafaring.",
     color: "#65A30D",
     icon: "chera-dynasty",
-    imageUrl: "/images/empires/chera-dynasty.jpg",
+    imageUrl: "/images/capitals/chera-dynasty.jpg",
   },
   {
     id: "delhi-sultanate",
@@ -120,7 +120,7 @@ export const empires: Empire[] = [
       "A succession of dynasties that built the Qutub Minar and shaped medieval North India.",
     color: "#0D9488",
     icon: "delhi-sultanate",
-    imageUrl: "/images/empires/delhi-sultanate.jpg",
+    imageUrl: "/images/capitals/delhi-sultanate.jpg",
   },
   {
     id: "hoysala-empire",
@@ -131,7 +131,7 @@ export const empires: Empire[] = [
       "Builders of star-shaped temples covered in the most intricate stone sculptures ever carved in India.",
     color: "#E08A00",
     icon: "hoysala-empire",
-    imageUrl: "/images/empires/hoysala-empire.jpg",
+    imageUrl: "/images/capitals/hoysala-empire.jpg",
   },
   {
     id: "kakatiya-dynasty",
@@ -142,7 +142,7 @@ export const empires: Empire[] = [
       "Builders of the Thousand Pillar Temple and the mighty Warangal Fort with its ornate gateways.",
     color: "#E11D74",
     icon: "kakatiya-dynasty",
-    imageUrl: "/images/empires/kakatiya-dynasty.jpg",
+    imageUrl: "/images/capitals/kakatiya-dynasty.jpg",
   },
   {
     id: "mysore-kingdom",
@@ -153,7 +153,7 @@ export const empires: Empire[] = [
       "A realm of legendary kings, Tipu Sultan's rocketry, and the dazzling Mysore Palace.",
     color: "#A21CAF",
     icon: "mysore-kingdom",
-    imageUrl: "/images/empires/mysore-kingdom.jpg",
+    imageUrl: "/images/capitals/mysore-kingdom.jpg",
   },
   {
     id: "pandya-dynasty",
@@ -161,10 +161,10 @@ export const empires: Empire[] = [
     region: "Tamil Nadu",
     timePeriod: "c. 600 BCE – 1345 CE",
     description:
-      "One of the three ancient Tamil dynasties, famed for pearl fisheries and the Meenakshi Temple.",
+      "Ancient Tamil rulers, famed for pearl fisheries and the Meenakshi Temple.",
     color: "#1D8FE1",
     icon: "pandya-dynasty",
-    imageUrl: "/images/empires/pandya-dynasty.jpg",
+    imageUrl: "/images/capitals/pandya-dynasty.jpg",
   },
   {
     id: "rajput-mewar",
@@ -175,7 +175,7 @@ export const empires: Empire[] = [
       "A land of Rajput chivalry, towering forts, and the unbreakable spirit of Mewar.",
     color: "#DC2640",
     icon: "rajput-mewar",
-    imageUrl: "/images/empires/rajput-mewar.jpg",
+    imageUrl: "/images/capitals/rajput-mewar.jpg",
   },
   {
     id: "rashtrakuta-empire",
@@ -186,7 +186,7 @@ export const empires: Empire[] = [
       "Patrons of the magnificent Kailasa temple at Ellora, carved from a single rock.",
     color: "#9D4EDD",
     icon: "rashtrakuta-empire",
-    imageUrl: "/images/empires/rashtrakuta-empire.jpg",
+    imageUrl: "/images/capitals/rashtrakuta-empire.jpg",
   },
   {
     id: "satavahana-empire",
@@ -197,7 +197,7 @@ export const empires: Empire[] = [
       "The first great empire of the Deccan, patrons of Buddhist art at Ajanta and Amaravati.",
     color: "#C98A04",
     icon: "satavahana-empire",
-    imageUrl: "/images/empires/satavahana-empire.jpg",
+    imageUrl: "/images/capitals/satavahana-empire.jpg",
   },
   {
     id: "kushan-empire",
@@ -208,7 +208,7 @@ export const empires: Empire[] = [
       "Grassland riders who ruled both sides of the snow mountains, where silk, gods and stories changed hands.",
     color: "#3B46D9",
     icon: "kushan-empire",
-    imageUrl: "/images/empires/kushan-empire.jpg",
+    imageUrl: "/images/capitals/kushan-empire.jpg",
   },
   {
     id: "mahajanapadas",
@@ -219,7 +219,7 @@ export const empires: Empire[] = [
       "Sixteen rival states of the Buddha's age, where coins, new towns and hard questions all began to travel.",
     color: "#7A9A1E",
     icon: "mahajanapadas",
-    imageUrl: "/images/empires/mahajanapadas.jpg",
+    imageUrl: "/images/capitals/mahajanapadas.jpg",
   },
   {
     id: "chalukya-empire",
@@ -230,7 +230,7 @@ export const empires: Empire[] = [
       "Cliff-dwelling kings of Badami who carved gods from red rock and taught stone to stand like timber.",
     color: "#D4483B",
     icon: "chalukya-empire",
-    imageUrl: "/images/empires/chalukya-empire.jpg",
+    imageUrl: "/images/capitals/chalukya-empire.jpg",
   },
   {
     id: "pala-empire",
@@ -241,7 +241,7 @@ export const empires: Empire[] = [
       "River kings of Bengal whose monasteries drew scholars from Tibet to Sumatra.",
     color: "#1E9E6A",
     icon: "pala-empire",
-    imageUrl: "/images/empires/pala-empire.jpg",
+    imageUrl: "/images/capitals/pala-empire.jpg",
   },
   {
     id: "amber-jaipur",
@@ -252,7 +252,7 @@ export const empires: Empire[] = [
       "Hill-fort rulers who came down to the plain and laid out a city by the ruler and the stars.",
     color: "#E0508A",
     icon: "amber-jaipur",
-    imageUrl: "/images/empires/amber-jaipur.jpg",
+    imageUrl: "/images/capitals/amber-jaipur.jpg",
   },
 ];
 
@@ -315,3 +315,8 @@ export const ERA_CLASSES: Record<EraBand, { fill: string; soft: string; text: st
   medieval: { fill: "bg-era-medieval text-white", soft: "bg-era-medieval-soft text-era-medieval-ink", text: "text-era-medieval-ink", dot: "bg-era-medieval" },
   modern: { fill: "bg-era-modern text-white", soft: "bg-era-modern-soft text-era-modern-ink", text: "text-era-modern-ink", dot: "bg-era-modern" },
 };
+
+/** A tall picture's shape, and where the capital's roof and the foot of its gate are, from the top. */
+export const TALL = { aspect: 0.8, roof: 0.34, foot: 0.56 };
+/** The same capital painted for a tall screen (scripts/cities/portrait.py makes both). */
+export const tallArt = (imageUrl: string) => imageUrl.replace(/(\/capitals\/[\w-]+)\.jpg$/, "$1-tall.jpg");

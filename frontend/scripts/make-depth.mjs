@@ -10,8 +10,6 @@
 //
 // Each <picture>-front.webp is two greys side by side: the crisp outline of
 // what is in front, then the same shape spread and softened, used as depth.
-// Each empire painting also gets <picture>-cut.webp: that outline as real
-// transparency, for the phone home's CSS mask, since Safari ignores grey ones.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -76,33 +74,16 @@ async function scenes() {
   return got;
 }
 
-const EMPIRES = join(IMAGES, "empires");
-
-async function makeCuts() {
-  for (const f of readdirSync(EMPIRES).filter((f) => f.endsWith("-front.webp"))) {
-    const to = join(EMPIRES, f.replace(/-front\.webp$/, "-cut.webp"));
-    if (existsSync(to) && !force) continue;
-    const { width, height } = await sharp(join(EMPIRES, f)).metadata();
-    const size = { width: width / 2, height };
-    const outline = await sharp(join(EMPIRES, f)).extract({ left: 0, top: 0, ...size }).greyscale().raw().toBuffer();
-    await sharp({ create: { ...size, channels: 3, background: "#000" } })
-      .joinChannel(outline, { raw: { ...size, channels: 1 } })
-      .webp({ quality: 70, alphaQuality: 80, effort: 6 })
-      .toFile(to);
-  }
-}
-
 const pictures = [
   ...readdirSync(join(IMAGES, "covers"), { recursive: true })
     .filter((f) => f.endsWith("-960.webp"))
     .map((f) => ({ from: join(IMAGES, "covers", f), to: join(IMAGES, "covers", f.replace(/-960\.webp$/, "-front.webp")) })),
-  ...readdirSync(join(IMAGES, "empires"))
+  ...readdirSync(join(IMAGES, "capitals"))
     .filter((f) => f.endsWith(".jpg"))
-    .map((f) => ({ from: join(IMAGES, "empires", f), to: join(IMAGES, "empires", f.replace(/\.jpg$/, "-front.webp")) })),
+    .map((f) => ({ from: join(IMAGES, "capitals", f), to: join(IMAGES, "capitals", f.replace(/\.jpg$/, "-front.webp")) })),
 ].filter((p) => force || !existsSync(p.to));
 pictures.push(...(await scenes()));
 if (!pictures.length) {
-  await makeCuts();
   console.log("Every picture has its depth already.");
   process.exit(0);
 }
@@ -133,5 +114,3 @@ for (const { from, to, mask, width: wide = WIDTH } of jobs) {
     .toFile(to);
 }
 console.log(`${pictures.length} written; something stands in front in ${found} of them`);
-
-await makeCuts();

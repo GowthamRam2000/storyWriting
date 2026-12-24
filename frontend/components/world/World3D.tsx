@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { AROUND, PAINTING_FOCUS, REACH, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
+import { AROUND, REACH, RELIEF, SEATS, WORLD_H, WORLD_W, lightOf, toWorld } from "@/lib/geo";
 import {
   EMBER_FRAG,
   EMBER_VERT,
@@ -457,7 +457,7 @@ export function World3D({
               town: towns.take(p.dive.id),
               seat,
               image: p.dive.image,
-              focus: PAINTING_FOCUS[p.dive.id] ?? 0.5,
+              focus: 0.45,
               camera,
               scene,
               from: { dist: rig.dist, pitch: rig.pitch, yaw: rig.yaw, x: rig.x, y: 0.4, z: rig.z },

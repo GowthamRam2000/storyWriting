@@ -7,7 +7,6 @@ import type { EraBand } from "@/lib/empires";
 export interface FlightStop {
   id: string;
   image: string;
-  focus: number;
   color: string;
   year: number;
   band: EraBand;
@@ -28,8 +27,7 @@ const VERT = /* glsl */ `
 `;
 
 /**
- * One empire's painting with its year standing in the sky, behind the
- * buildings. The same picture fills the screen or the opening of a gate: it is
+ * One empire's painting with its year standing in the sky, over the roofs. The same picture fills the screen or the opening of a gate: it is
  * placed by where the pixel is, not by the surface it is drawn on.
  */
 const WORLD = /* glsl */ `
@@ -43,8 +41,8 @@ const WORLD = /* glsl */ `
   uniform vec2 uBias;
   uniform vec2 uLean;
   uniform vec3 uShade;
-  /** Year: its box from the top of the screen, and where buildings may cover it. */
-  uniform vec3 uYear;
+  /** The foot of the year's own strip, from the top of the screen. */
+  uniform float uYear;
   /** How far into this painting the camera has pushed, 0 at rest. */
   uniform float uPush;
   /** Above 1 the painting is still a long way off, seen through the gate. */
@@ -88,17 +86,14 @@ const WORLD = /* glsl */ `
 
     // The sky darkens under the year, as the plain page has it.
     float down = 1.0 - uv.y;
-    float dusk = down < 0.3 ? mix(0.62, 0.2, down / 0.3) : mix(0.2, 0.0, clamp((down - 0.3) / 0.16, 0.0, 1.0));
-    float cover = front * smoothstep(uYear.y, uYear.z, down);
-    vec2 ink = vec2(uv.x, 1.0 - down / uYear.x);
+    float dusk = down < 0.3 ? mix(0.5, 0.24, down / 0.3) : mix(0.24, 0.0, clamp((down - 0.3) / 0.08, 0.0, 1.0));
+    vec2 ink = vec2(uv.x, 1.0 - down / uYear);
     vec4 year = ink.y > 0.0 ? texture2D(uSky, ink) : vec4(0.0);
-    vec3 sky = mix(col, uShade, dusk);
-    sky = sky * (1.0 - year.a) + year.rgb;
-    col = mix(sky, mix(col, uShade, dusk * 0.55), cover);
+    col = mix(col, uShade, dusk) * (1.0 - year.a) + year.rgb;
 
     // While the years fall away on a first visit, only they are lit.
     vec3 dim = col * vec3(0.2, 0.22, 0.36);
-    col = mix(col, mix(dim, col, year.a * (1.0 - cover)), uNight);
+    col = mix(col, mix(dim, col, year.a), uNight);
     col += (uTint * 0.35 + vec3(0.55, 0.36, 0.14)) * uGlow * exp(-dot(uv - eye, uv - eye) * 5.0);
     col += (hash(uv * uRes + 0.5) - 0.5) * 0.022;
     gl_FragColor = vec4(col, 1.0);
@@ -379,7 +374,7 @@ export function TimeFlight({
         uRes: { value: new THREE.Vector2(1, 1) },
         uLean: { value: new THREE.Vector2() },
         uShade: { value: new THREE.Vector3() },
-        uYear: { value: new THREE.Vector3(0.3, 0.2, 0.25) },
+        uYear: { value: 0.3 },
         uTime: { value: 0 },
         uNight: { value: 0 },
       };
@@ -499,19 +494,16 @@ export function TimeFlight({
       /** The same crop as .stream-art, so changing over does not move the picture. */
       const dress = (side: ReturnType<typeof world>, i: number, picture: Picture) => {
         const stop = live.current.stops[i];
-        const boxH = h * 1.18;
-        const boxW = (boxH * 16) / 9;
-        const left = Math.min(0, Math.max(w - boxW, w / 2 - boxW * stop.focus));
-        const sx = w / boxW / 1.02;
-        const sy = h / boxH / 1.02;
-        const bx = (-left / boxW - 0.5) / 1.02 + 0.5;
-        const topAt = (0.09 / 1.18 - 0.5) / 1.02 + 0.5;
-        const by = 1 - topAt - sy;
-        // The picture covers its box.
-        const over = picture.aspect / (16 / 9);
-        const [cx, cy] = over > 1 ? [1 / over, 1] : [1, over];
-        side.uniforms.uScale.value.set(sx * cx, sy * cy);
-        side.uniforms.uBias.value.set((bx - 0.5) * cx + 0.5, (by - 0.5) * cy + 0.5);
+        const box = stage.querySelector<HTMLElement>(`[data-stop="${i}"]`)?.style;
+        const boxH = parseFloat(box?.getPropertyValue("--art-h") ?? "") || h * 1.36;
+        const boxTop = parseFloat(box?.getPropertyValue("--art-top") ?? "") || h * -0.14;
+        const boxW = boxH * picture.aspect;
+        // .stream-art is drawn a fiftieth larger, about its middle.
+        const inside = (at: number) => (at - 0.5) / 1.02 + 0.5;
+        const left = inside(0.5 - w / boxW / 2);
+        const foot = inside((h - boxTop) / boxH);
+        side.uniforms.uScale.value.set(w / boxW / 1.02, h / boxH / 1.02);
+        side.uniforms.uBias.value.set(left, 1 - foot);
         side.uniforms.uTex.value = picture.art;
         side.uniforms.uFront.value = picture.front ?? blank;
         side.uniforms.uHasFront.value = picture.front ? 1 : 0;
@@ -575,8 +567,7 @@ export function TimeFlight({
         sky.premultiplyAlpha = true;
         both.uSky.value = sky;
         written = "";
-        const yearFoot = type.top + type.size * 0.82;
-        both.uYear.value.set(foot / h, (yearFoot - type.size * 0.3) / h, (yearFoot - type.size * 0.12) / h);
+        both.uYear.value = foot / h;
         const tall = 2 * Math.tan((FOV * Math.PI) / 360) * 50;
         back.scale.set(tall * camera.aspect * 1.02, tall * 1.02, 1);
         wake.current();

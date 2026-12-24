@@ -11,7 +11,7 @@ export function StatusBand({
   children,
   actions,
   kicker,
-  image = "/images/empires/hoysala-empire.jpg",
+  image = "/images/capitals/hoysala-empire.jpg",
   className,
 }: {
   title: string;

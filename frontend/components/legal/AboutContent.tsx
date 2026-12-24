@@ -31,9 +31,9 @@ const STEPS = [
 ];
 
 const PAINTINGS = [
-  { src: "/images/empires/maurya-empire.jpg", tilt: "-rotate-[4deg] translate-y-6" },
-  { src: "/images/empires/chola-empire.jpg", tilt: "z-10 -translate-y-2" },
-  { src: "/images/empires/vijayanagara-empire.jpg", tilt: "rotate-[4deg] translate-y-6" },
+  { src: "/images/capitals/maurya-empire.jpg", tilt: "-rotate-[4deg] translate-y-6" },
+  { src: "/images/capitals/chola-empire.jpg", tilt: "z-10 -translate-y-2" },
+  { src: "/images/capitals/vijayanagara-empire.jpg", tilt: "rotate-[4deg] translate-y-6" },
 ];
 
 /** Three empire paintings fanned like chapter cards on the right of the title band (lg and up). */

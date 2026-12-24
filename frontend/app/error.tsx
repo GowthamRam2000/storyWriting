@@ -21,7 +21,7 @@ export default function ErrorPage({
   return (
     <StatusBand
       kicker="Page error"
-      image="/images/empires/pallava-empire.jpg"
+      image="/images/capitals/pallava-empire.jpg"
       title="Something went wrong loading this page."
       actions={
         <>

@@ -7,7 +7,7 @@ import { empires } from "@/lib/empires";
 interface AuthCardProps {
   title: string;
   subtitle: string;
-  /** Empire whose painting is the key art (`/images/empires/<id>.jpg`). */
+  /** Empire whose painting is the key art (`/images/capitals/<id>.jpg`). */
   empireId: string;
   /** One line set beneath the title lockup. */
   line: string;
@@ -30,7 +30,7 @@ function lockupName(name: string): string {
  */
 export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50% 40%", children, footer }: AuthCardProps) {
   const empire = empires.find((e) => e.id === empireId);
-  const src = `/images/empires/${empireId}.jpg`;
+  const src = `/images/capitals/${empireId}.jpg`;
   const name = empire?.name ?? "";
   const glow = empire?.color || "#FFB627";
 

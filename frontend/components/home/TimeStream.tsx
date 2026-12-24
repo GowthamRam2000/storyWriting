@@ -13,8 +13,8 @@ import { TimeFlight } from "@/components/home/TimeFlight";
 import { EmpireEmblem } from "@/components/icons/EmpireEmblem";
 import { CompassGlyph } from "@/components/icons/Glyphs";
 import { buttonVariants } from "@/components/ui/button";
-import { eraBand, formatYear, parseEra } from "@/lib/empires";
-import { PAINTING_FOCUS, SEATS, emblemInk } from "@/lib/geo";
+import { eraBand, formatYear, parseEra, TALL, tallArt } from "@/lib/empires";
+import { SEATS, emblemInk } from "@/lib/geo";
 import { prefetchEmpireDetail } from "@/lib/api";
 import { useThemeStore } from "@/stores/themeStore";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
@@ -29,15 +29,18 @@ const DIVE_LEAD_MS = 420;
 /** The first visit falls back through time to the oldest city. */
 const FALL_MS = 3200;
 
-/** A painting set to fill a tall screen with its subject in the middle. See .stream-art. */
+/** A capital painted tall, its roofs just under the year. If it cannot come, the empire's own colour stands in. */
 function Painting({ empire, eager }: { empire: LiveEmpire; eager: boolean }) {
+  const [lost, setLost] = useState(false);
+  if (lost) return null;
   return (
     <Image
-      src={empire.imageUrl!}
+      src={tallArt(empire.imageUrl!)}
       alt=""
       fill
-      sizes="200vh"
+      sizes="190vw"
       loading={eager ? "eager" : "lazy"}
+      onError={() => setLost(true)}
       className="object-cover"
       draggable={false}
     />
@@ -46,7 +49,7 @@ function Painting({ empire, eager }: { empire: LiveEmpire; eager: boolean }) {
 
 /**
  * Home on a phone. Each empire fills the screen; a swipe up is a step forward
- * in time. The year stands in the sky, behind the buildings, and rolls as the
+ * in time. The year stands in the open sky over the roofs, and rolls as the
  * thumb moves. The paintings sit still behind an ordinary scrolling list, which
  * drives them: so flicks, screen readers and keyboards all work as they do
  * anywhere else.
@@ -90,8 +93,7 @@ export function TimeStream({
   const flights = useMemo(
     () => stops.map(({ empire, era }) => ({
       id: empire.id,
-      image: empire.imageUrl!,
-      focus: PAINTING_FOCUS[empire.id] ?? 0.5,
+      image: tallArt(empire.imageUrl!),
       color: empire.color ?? "#FFB627",
       year: era.start,
       band: eraBand(empire.timePeriod) ?? ("medieval" as const),
@@ -214,15 +216,47 @@ export function TimeStream({
     // Once per visit, whatever arrives from the server meanwhile.
   }, [active]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  /** Each capital is drawn as large as fits, whole, between the foot of the year and its own words. */
+  const fit = useCallback(() => {
+    const el = scroller.current;
+    const year = stage.current?.querySelector<HTMLElement>(".stream-year");
+    if (!el || !stage.current || !year || !el.clientHeight) return;
+    const [w, h] = [el.clientWidth, el.clientHeight];
+    const size = parseFloat(getComputedStyle(year).fontSize);
+    const roof = year.offsetTop + size * 0.82 + h * 0.025;
+    const stands = el.querySelectorAll<HTMLElement>(":scope > ol > li");
+    stage.current.querySelectorAll<HTMLElement>("[data-stop]").forEach((layer) => {
+      const stop = stands[Number(layer.dataset.stop)];
+      const words = stop?.querySelector(".stream-words");
+      if (!words) return;
+      const foot = words.getBoundingClientRect().top - stop.getBoundingClientRect().top - h * 0.02;
+      // Never so small that the picture would stop short of the screen's edges.
+      const tall = Math.max((foot - roof) / (TALL.foot - TALL.roof), (w * 1.02) / TALL.aspect, (roof * 1.04) / TALL.roof, ((h - roof) * 1.02) / (1 - TALL.roof));
+      layer.style.setProperty("--art-h", `${tall}px`);
+      layer.style.setProperty("--art-top", `${roof - tall * TALL.roof}px`);
+    });
+  }, []);
+
+  // The words change height as fonts and the way back to a story arrive.
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el || !active) return;
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    el.querySelectorAll(".stream-words, .stream-extra").forEach((part) => ro.observe(part));
+    return () => ro.disconnect();
+  }, [active, fit, stops]);
+
   // A long jump mounts paintings after its only scroll event, so place them here
   // too. The ground rises to meet however many lines this empire's words take.
   useLayoutEffect(() => {
     if (!active) return;
     paint();
+    fit();
     const words = scroller.current?.querySelectorAll<HTMLElement>(".stream-words")[index];
     const stop = words?.closest("li");
     if (words && stop) stage.current?.style.setProperty("--words", `${Math.round(stop.getBoundingClientRect().bottom - words.getBoundingClientRect().top)}px`);
-  }, [active, index, paint]);
+  }, [active, index, paint, fit]);
 
   const here = stops[index];
   useEffect(() => {
@@ -277,7 +311,7 @@ export function TimeStream({
     if (!shouldTravel(event) || !empire.imageUrl) return;
     event.preventDefault();
     if (diving) return;
-    const image = empire.imageUrl;
+    const image = tallArt(empire.imageUrl);
     const box = event.currentTarget.getBoundingClientRect();
     const href = `/empires/${empire.id}/`;
     router.prefetch(href);
@@ -325,7 +359,7 @@ export function TimeStream({
       <div ref={stage} className="stream-stage film-grain" aria-hidden>
         {stops.map(({ empire }, i) =>
           Math.abs(i - index) > 2 ? null : (
-            <div key={empire.id} data-stop={i} className="stream-stop" style={{ "--focus": PAINTING_FOCUS[empire.id] ?? 0.5, "--away": i, "--wash": i ? 0 : 1, zIndex: i * 2, visibility: i ? "hidden" : undefined } as React.CSSProperties}>
+            <div key={empire.id} data-stop={i} className="stream-stop" style={{ "--tint": empire.color, "--away": i, "--wash": i ? 0 : 1, zIndex: i * 2, visibility: i ? "hidden" : undefined } as React.CSSProperties}>
               <div className="stream-art">
                 <Painting empire={empire} eager={i < index + 2} />
               </div>
@@ -337,15 +371,6 @@ export function TimeStream({
           <span ref={digits} className="tabular-nums">{Math.abs(stops[0].era.start)}</span>
           <span ref={age} className="stream-age">{stops[0].era.start < 0 ? "BCE" : "CE"}</span>
         </p>
-        {stops.map(({ empire }, i) =>
-          Math.abs(i - index) > 1 ? null : (
-            <div key={empire.id} data-stop={i} className="stream-stop" style={{ "--focus": PAINTING_FOCUS[empire.id] ?? 0.5, "--away": i, "--wash": i ? 0 : 1, zIndex: 100 + i, visibility: i ? "hidden" : undefined } as React.CSSProperties}>
-              <div className="stream-art stream-front" style={{ "--front": `url(${empire.imageUrl!.replace(/\.jpg$/, "-cut.webp")})` } as React.CSSProperties}>
-                <Painting empire={empire} eager={i < index + 2} />
-              </div>
-            </div>
-          ),
-        )}
         {active && !reduceMotion ? (
           <TimeFlight stops={flights} place={place} fallingYear={yearNow} falling={falling} diving={diving} light={light} onLive={setFlying} />
         ) : null}
@@ -369,9 +394,9 @@ export function TimeStream({
                   From {formatYear(era.start)} till {formatYear(era.end)}{era.end > 0 ? " CE" : ""}
                 </p>
                 <h2 className={cn("font-title mt-2 text-balance", shortName(empire.name).length > 11 ? "text-[clamp(2rem,10vw,3rem)]" : "text-[clamp(2.4rem,12vw,3.6rem)]", "leading-[1.02]")}>{shortName(empire.name)}</h2>
-                <p className="mt-3 max-w-[34ch] text-[1.0625rem] leading-relaxed">{empire.description}</p>
+                <p className="stream-blurb mt-2 max-w-[36ch] text-pretty text-[1.0625rem] leading-normal">{empire.description}</p>
               </div>
-              <div className="mt-5 flex items-center gap-3">
+              <div className="mt-4 flex items-center gap-3">
                 <Link
                   href={`/empires/${empire.id}/`}
                   onClick={(e) => enter(empire, e)}
@@ -391,7 +416,7 @@ export function TimeStream({
                 </button>
               </div>
               {i === 0 ? (
-                <div className="mt-3 flex min-h-11 flex-col items-start gap-3">
+                <div className="stream-extra mt-3 flex min-h-11 flex-col items-start gap-3">
                   <ResumeLink />
                   <span className="stream-hint inline-flex items-center gap-2 text-[1rem] font-semibold">
                     <ChevronUp className="size-5" aria-hidden />

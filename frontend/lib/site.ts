@@ -5,7 +5,7 @@ export const SITE_NAME = "Tales of Indian Empires";
 export const HOME_TITLE = "Tales of Indian Empires: illustrated historical fiction";
 export const SITE_LINE =
   "Illustrated historical fiction from two and a half thousand years of India's past, for readers of all ages.";
-const SITE_ART = "/images/empires/vijayanagara-empire.jpg";
+const SITE_ART = "/images/capitals/vijayanagara-empire.jpg";
 
 /** The address readers use. Unset in development, where no page claims a permanent one. */
 export const SITE_URL: URL | null = (() => {

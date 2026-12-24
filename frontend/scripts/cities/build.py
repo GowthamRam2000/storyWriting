@@ -309,4 +309,5 @@ def main() -> None:
         print(f"CITY {name}: {write(name, ob, town, day, night)}; built {a - t:.0f}s, lit {time.time() - a:.0f}s", flush=True)
 
 
-main()
+if __name__ == "__main__":
+    main()

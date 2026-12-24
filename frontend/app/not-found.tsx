@@ -10,7 +10,7 @@ export default function NotFound() {
   return (
     <StatusBand
       kicker="Error 404 · Page not found"
-      image="/images/empires/hoysala-empire.jpg"
+      image="/images/capitals/hoysala-empire.jpg"
       title="This page isn't in the library."
       actions={
         <>
