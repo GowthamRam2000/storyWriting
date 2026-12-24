@@ -4,7 +4,7 @@ subagent_cap: 1
 unique_subagents_created: 1
 roster:
   writer: "main agent (Claude Opus 5.6): INDEX, all prose, repairs, gate, publish"
-  historian_reader: "sonnet-scout (Sonnet 5.6): history audit and cold reads only"
+  historian_reader: "sonnet-scout (Sonnet 5.5): history audit and cold reads only"
 stories_drafted: 20
 stories_mechanical_pass: 20
 # 2026-12-22: cold read of all 20 (mean 8.5/10), blocking items fixed, gate 20/20, similarity PASS,
