@@ -12,11 +12,25 @@ export interface Story {
   summary?: string;
   empireId: string;
   pages: Page[];
+  pageCount?: number;
+  estimatedReadTimeMin?: number;
   imageUrls?: string[];
+  coverImageUrl?: string | null;
   qaScore?: number;
   qaPassed?: boolean;
   generationStatus?: string;
   createdAt?: string;
+  /** Model-authored opening questions for the reader Q&A owl. */
+  readerQaStarters?: string[];
+}
+
+/** One line of the story index: enough to find a story by name. */
+export interface StoryIndexEntry {
+  id: string;
+  empireId: string;
+  title: string;
+  subtitle?: string | null;
+  genreTags?: string[];
 }
 
 export interface Empire {

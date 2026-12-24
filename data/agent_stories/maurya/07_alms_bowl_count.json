@@ -1,0 +1,82 @@
+{
+  "id": "maurya-alms-bowl-count",
+  "empire_id": "maurya-empire",
+  "title": "The Biggest Bowl in the Monastery",
+  "subtitle": "The richest king in the world was sending something",
+  "summary": "Two hungry novices are always trying to bring home the better bowlful. Then word comes that the king himself is sending the monastery his last great gift.",
+  "genre_tags": [
+    "legend",
+    "contest"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "novice monk",
+    "main_setting": "the Cock Monastery at Pataliputra",
+    "central_object": "the biggest bowl in the monastery",
+    "conflict_engine": "greed for the great gift",
+    "climax_mode": "the gift arrives",
+    "resolution_mode": "an answer to carry back",
+    "ending_register": "respectful, gently funny",
+    "story_shape": "legend from below"
+  },
+  "art_pages": [
+    2,
+    7
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "Bodhi thought about food from the moment that he woke up, and he was very much ashamed of it, and it didn't make any difference.\n\nHe was twelve, and he'd been a novice at the Rooster Monastery for seven months. There were a thousand monks there, outside the walls of Pataliputra, and forty boys. You got up in the dark. You learned things by heart. Then you took your bowl, and walked through the lanes in a line without speaking, and stood in front of people's doors; and what they put in it was what you had to eat, and you ate it before noon, and there was no more until the next day. You weren't to ask. You weren't to hope, even. Bhante Soma had been quite clear about that.\n\n\"The bowl isn't a mouth,\" he used to say. \"You're not to go about with it open.\"\n\nBut there was Tissa.\n\nTissa was twelve as well. He was quick, and thin, and he had a way of standing on a doorstep that made people's hearts melt. He never asked. He just looked as if he might blow away. He came home with mango pickle. He came home with a whole fried fish. Every day, when they sat down in the long hall, he'd tip his bowl very slightly, so that Bodhi could see in.\n\n\"Only lentils?\" he'd say. \"Never mind. I expect that they were nice lentils.\"\n\nSo it had turned into a contest. Neither of them had ever said so. Bodhi knew which lanes had weddings in them. He knew the smell of every kitchen between the monastery and the river, and he'd lie on his mat at night, and go down the lanes in his head, one after another, breathing in.",
+      "word_count": 294
+    },
+    {
+      "number": 2,
+      "content": "There was a house at the end of Basket Lane that he'd been saving.\n\nIt wasn't much to look at. The thatch had slipped. But he'd smelled rice there, new rice, and on a cold morning you could see the steam coming round the door. He worked it so that he'd be the one who stood there. The woman was crouching just inside, with a big pot. She was thin and she had nice eyes. She looked up, and she saw a round-faced boy with a round brown bowl, and she smiled, and put in a spoonful. Then she put in another.\n\nIt was so white. The steam went up his nose.\n\nShe was reaching for a third. And Bodhi, who was supposed to be looking at the ground, was looking at the pot. She'd nearly got to the bottom. There was a small bowl on the step beside her, with some in it already, and there wasn't a lot in that. And there was somebody behind her in the dark, sitting against the wall. There were two of them. They were about as big as his sisters. They were watching the spoon.\n\nA hand came over his shoulder. It was held up flat, quite gently, between the spoon and the bowl.\n\n\"That's enough, sister,\" said Bhante Soma. \"Thank you. It's enough.\"\n\nTissa had gone on ahead. He was looking back at them along the lane, with his bowl swinging on its strap, and grinning.\n\nBodhi could've cried. He walked behind that ochre robe the whole way home, with his two spoonfuls. He knew that Soma was right. He'd seen them, hadn't he? He'd seen them before Soma did. If the hand hadn't come, he'd have let her do it. And that was bad; but what was worse was that he could still smell the rice.\n\n\"You saw the children,\" said Soma, without turning round.\n\n\"Yes, Bhante.\"\n\n\"I thought you had,\" said Soma, and that was all he said about it.",
+      "word_count": 331
+    },
+    {
+      "number": 3,
+      "content": "Bodhi was on the washing. He was on it more than anyone, for talking, and for falling asleep, and once for licking a lid. So he was the first to notice about the plates.\n\nThe old king sent the monastery his dinner plates.\n\nEverybody knew about the king. He'd given more than any man who had ever lived. He'd given gold by the cartload. He had built stupas all over the world; there was one going up in their own yard, half finished, with ladders on it. He had vowed to give a hundred crores of gold to the monks, and he'd got as far as ninety-six. He was old now, and ill. He couldn't come any more. But every day when he'd eaten, he had the plate sent down to them, and it was solid gold, and Bodhi got to clean it.\n\nThen one day it was silver.\n\n\"It's a nice change,\" said Tissa.\n\nIt was silver for nine days. And then a plate came that was only copper. Bodhi turned it over to see if there was something on the back. It had been mended.\n\n\"Perhaps he's got tired of gold,\" said Bodhi.\n\n\"Perhaps he's saving up,\" said Tissa. \"I bet you that's what it is! He's got four crores to go. He's saving it up, to give us the whole lot at once.\" His eyes were shining. \"It'll be the biggest present that there's ever been. It'll come on elephants.\"\n\nIt went all round the boys. They could talk about nothing else. Next day there was a plate that was made of clay, the sort that you would get at a stall; and that proved it, they said. He was putting away every single thing he had.\n\nBodhi washed it. It took no time. He couldn't help seeing that there was hardly anything to wash off.",
+      "word_count": 309
+    },
+    {
+      "number": 4,
+      "content": "The word came on a grey morning in the cold season. A man had run down from the palace to say that the king was sending his gift to the monks today. It was his last one, and it was everything.\n\nNobody could sit still. Even the old ones kept on going to the door. Somebody had to be at the gate to receive it, said the elder, and it had better be the novices, as they would only be under people's feet. \"And take something to put it in,\" he said.\n\n\"How big?\" said Tissa.\n\n\"As big as you like,\" said the elder. He was a very old man. He had a bad cold, and he wasn't really listening.\n\nThey took the porridge bowl. It was the biggest one in the monastery. It was as wide as a cartwheel, and it was used on feast days, and it needed two to lift it. Bodhi had scrubbed it until you could see your teeth. They got it down to the gate between them, going sideways and quarrelling; they set it in the middle of the road, and stood one on each side. All the other boys climbed up on the wall.\n\n\"You'll hear the elephants first,\" said Tissa.\n\nThey listened. There was a man with a load of wood. A dog came, and looked in the bowl, and was driven off. It got colder. An old servant in a palace turban was walking up the road, quite slowly, all alone. He had one hand closed in front of his chest and the other one round it, as if he might have caught a bird.\n\nThey looked past him to see what was coming.\n\nThere wasn't anything coming. He walked right up to them and he stopped. He looked at the bowl. His mouth went crooked.\n\n\"Is it for the king's gift?\" he said.\n\n\"Yes,\" said Tissa. \"Where is it?\"\n\nThe man opened his hand.",
+      "word_count": 324
+    },
+    {
+      "number": 5,
+      "content": "It was half a fruit.\n\nIt was an amla. You could pick them up off the ground, that time of year. They're hard and green and so sour that your ears move. It had been cut across, and one half of it wasn't there. The other had begun to go brown at the edge.\n\nUp on the wall somebody giggled. And then Bodhi laughed.\n\nHe never knew why. He was cold. He had been waiting since dawn, and he had his arms round a bowl that you could have bathed a baby in, and it was so *small*. It just burst out of him, it was a great big happy snort. He looked round for the joke. He looked to see if there was a cart.\n\nThe servant hadn't laughed. He stood there with his hand held out, and it had started to shake.\n\n\"They've stopped him,\" he said. \"His grandson, and the ministers. They said that he was giving away the kingdom. They shut the treasury. So then he gave the gold plates, and they stopped that; and he gave you the silver ones, and they stopped that.\" He wasn't angry. He was explaining it, he wanted them to see. \"They brought him this, for his cough. He'd eaten half. And he looked at it, and he asked them all who was the lord of the earth, and they said, you are, your majesty. And he said no. He said, 'I'm lord of this.' And he told me to bring it to you. It's for all of you, he said, every one.\" He swallowed. \"He said to tell you that it's all he's got left. I've got to say it right. It's not that it's *small*. It's all of it.\"\n\nBodhi's face had gone hot, and then cold. The laugh was still there in the air. He could hear it. He'd have given anything to get it back.\n\nIt was Tissa who knelt down. He'd never done anything so quietly. He held out his two hands together, and the man put it into them, and all the boys got down off the wall, one at a time.",
+      "word_count": 358
+    },
+    {
+      "number": 6,
+      "content": "The elder didn't have a cold any more. At any rate, he'd stopped sniffing. He had the half fruit on a cloth in front of him, and all the monks had come in, all the thousand of them, and sat down on the floor. The servant had said it all again.\n\n\"We tell you to be calm,\" said the elder. \"We're always telling you. Well, you needn't be, today.\" And his own face was wet.\n\nBodhi was at the back. He kept hearing it.\n\n\"He said that it was for everyone,\" said the elder. \"So everyone must have some. How's it to be done?\"\n\nNobody could think. You couldn't cut it in a thousand. It was not as big as a walnut.\n\n\"Soup,\" said Bodhi.\n\nHe'd said it out loud. They all turned round. He wanted to go through the floor, but it was the only thing that he knew about. \"If you mashed it,\" he said. \"If you mashed it up really small, and put it in soup. You'd have to have a lot of soup. You would have to stir it a good deal. Then it'd be in all of it.\"\n\nBhante Soma was looking at him over all those heads.\n\n\"We've got the bowl,\" said Bodhi, in a whisper.\n\nSo that's what they did. It was thin lentil soup. The elder mashed the fruit himself, with the back of a spoon, and scraped it in, down to the last thread, and four of the monks stirred it with a paddle, and then it went up and down the rows, a dipper to each. Nobody talked. You could hear a thousand people drinking.\n\nTissa was next to him. He'd put back his head to get the last drop.\n\n\"Can you taste it?\" he whispered.\n\nBodhi held it in his mouth. There were lentils. There was salt. He shut his eyes, and he, who could tell what they were having for dinner three lanes off, went looking for it. There was something. It was right at the back, and it was sour, and after it had gone, his mouth felt clean, and the water that he drank tasted sweet. It might've been that. It might only have been that he wanted it to be there.\n\n\"Yes,\" he said.\n\nNeither of them had looked in the other's bowl.",
+      "word_count": 388
+    },
+    {
+      "number": 7,
+      "content": "He hadn't been told to do the washing. He went and did it.\n\nIt was long after dark. He had one lamp. He sat on a mat, with the bowls in heaps all round him, and he did them with sand, round and round, and tipped it out, and took another. Through the door he could see the new stupa, black, with its ladders, and some stars. There was nobody working on it now. He wondered if it would be finished.\n\nHe'd kept the big bowl for the end. He didn't like to put sand in it. He was sitting looking at it when he saw that there was someone in the doorway.\n\nIt was the servant. He had no lamp. He had started for home hours ago.\n\n\"I got as far as the bridge,\" said the man. \"And I sat down.\" He didn't come in. \"He'll be awake. He doesn't sleep. As soon as I go in, he'll say, 'Well? Did they take it?' And he'll want to know what you said. All of you. He'll want to know what they *did*.\" He was turning the end of his turban round his fingers. \"I can't tell him that they laughed.\"\n\nBodhi stood up. The sand ran down off his knees.\n\n\"It was me,\" he said. \"I'm sorry. It was me that did it.\"\n\n\"I know it was,\" said the servant.\n\nThere was a wind getting up, outside, and a rope was tapping on one of the ladders. It was a long way back to the palace.\n\n\"What am I to say to him?\" said the man.\n\nBodhi thought. He thought of all the great things that he'd learned by heart, and there wasn't one of them that was any use. He thought of white rice, and a spoon, and a hand coming over his shoulder. He looked at the biggest bowl in the monastery.\n\n\"Tell him everyone had some,\" said Bodhi. \"Tell him there was enough.\"",
+      "word_count": 327
+    }
+  ],
+  "qa_score": 0.8,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.8,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "57a21ee4f5228495"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "57a21ee4f5228495"
+    }
+  }
+}

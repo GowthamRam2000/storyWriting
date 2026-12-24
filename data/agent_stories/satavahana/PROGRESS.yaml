@@ -1,0 +1,13 @@
+empire_id: satavahana-empire
+phase: published
+status: INDEX for 20 written; main agent writes every story; unattended run approved by the reader ("select another empire and write stories ... make sure these stories are live")
+subagent_cap: 1
+roster:
+  root_L4_and_writer: "main agent (Claude Fable 5.2) — INDEX, all prose, repairs, gate, publish"
+  historian_reader: "sonnet-scout (Sonnet 5.5) — fact-sheet audit and cold reads only; same agent as the Kakatiya pack"
+unique_subagents_created: 1
+stories_drafted: 20
+stories_mechanical_pass: 20
+
+# 2026-12-21 late: 01-18 built and SELF-CHECK PASS; 19 and 20 not written. Cold read 1 (01-06) fixes applied; cold read 2 (07-14) requested, report at scratchpad sat_coldread_2.md. Not gated at 20, not published.
+# 2026-12-22: all 20 written by the main agent, three cold reads (01-06, 07-14, 15-20) by one sonnet-scout, blocking items fixed, gate 20/20, similarity mean 0.120 max 0.227, PUBLISHED and verified live (20 listed, 7 pages each on spot checks).

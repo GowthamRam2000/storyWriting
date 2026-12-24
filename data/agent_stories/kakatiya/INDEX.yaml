@@ -1,0 +1,571 @@
+empire_id: kakatiya-dynasty
+target_age: 13
+pack_law:
+- 'Period: 1163-1323, mostly the 1200s. No paper, chilli, tomato, potato, tea, guns, matches or glass panes. Palm leaf and iron stylus; iron, copper, bronze, brass; pepper and tamarind for heat.'
+- 'Rulers stay offstage. "The king" and "the queen who rules" may be spoken of. No battle scenes.'
+- 'The great gateways of Orugallu are called that; "Kala Thoranam" and "Ramappa" are never said.'
+- 'The set is about people who do not know the whole of what they are looking at. Nobody is only a wrongdoer, and at most two stories turn on a fault in the work.'
+- 'People in the paintings keep their names, sex, age and clothes. `art` says where each painting falls.'
+
+stories:
+- file: 01_i_heard_you_stop.json
+  id: kakatiya-the-third-plank
+  title: I Heard You Stop
+  subtitle: The water has to go somewhere, and her best friend is standing in it
+  protagonist: Jajimma
+  supporting_names: [Davikka, Muddappa, Seesamma, Korroju]
+  setting: a village tank a day's walk from Orugallu, late rain, two days before the rice is cut
+  teller: third-present
+  voice: breathless and close; short present-tense sentences that run on when the water does; nobody stops to explain
+  premise: >-
+    The tank above the village is about to burst and Jajimma must open the sluice, but a woman with a
+    sickle has sat down in the channel underneath it so that nobody can.
+  turn: >-
+    Davikka goes down to drag her own mother out and shouts "Now!" to Jajimma, and Jajimma can hear
+    perfectly well that the voice is coming from inside the channel
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a lump of jaggery held out on a leaf, and a grass stem split down to nothing
+  lasting_cost: >-
+    The whole village thinks that she could not have known. Seesamma's rice is gone. The two girls are
+    a body's width apart on the bank and are going to stay so.
+  tone: danger, then very quiet
+  genre_tags: [adventure, friendship, water]
+  art: {1: 'dusk on the bank, the two of them laughing over the rope while Muddappa feels the top plank', 5: 'Jajimma hauling, the water out, Davikka with her arms round Seesamma, Korroju with the lamp', 7: 'dusk twelve days on, the raw red patch, the jaggery held out'}
+  history:
+  - 'Tank, bank, plank-stopped sluice, overflow and a village water-man are period practice; the nirukattu who shared out tank water is among the village officers: https://kakatiya.info/at-a-glance'
+
+- file: 02_what_a_nice_pot.json
+  id: kakatiya-what-the-sea-brought
+  title: What a Nice Pot
+  subtitle: We fished him out of the sea. We had his things in our houses by then
+  protagonist: Tippana
+  supporting_names: [Obbanna, Vasantamma, Peramoju, Panasakka, Gottippa, Kesava]
+  setting: the fishing huts at Motupalli, a stormy month, a few years after the king's pillar went up
+  teller: plural
+  voice: the whole beach talking at once, defending itself before anyone has accused it; "we'd like that understood"
+  premise: >-
+    A ship breaks up off Motupalli, everybody helps themselves, and then the one man left alive is
+    given supper in every hut in turn, and in every hut he sees something that came off his ship.
+  turn: >-
+    he has never complained because he is not the merchant; he is the pilot, he put her on the bar, and
+    he has been waiting all this time for them to find out
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: the brass pot at last put to use, bailing out somebody else's rain
+  lasting_cost: >-
+    Tippana carried the one good bale back for an owner who had drowned, and it went to the king's
+    store. His roof still leaks. Peramoju has a boat, and everyone knows what the rope on it is.
+  tone: comic and guilty
+  genre_tags: [sea, humor, conscience]
+  art: {1: 'father and son dragging in the sealed bale by torchlight, delighted', 6: 'Tippana walking the bale to the toll house past the brothers with the pot, the old woman and Peramoju with his rope', 7: 'the leaking hut, Vasantamma, Peramoju and Obbanna oiling the new boat outside'}
+  history:
+  - 'Motupalli pillar edict of 1244-45: earlier kings seized the cargo of wrecked ships; this one takes only the fixed duty, one in thirty (Hultzsch, Epigraphia Indica XII, 188-197): https://teluguhistory.org/en/inscriptions/motupalli-1244/'
+  - 'The edict binds kings and officers. That the beach also helped itself, and that ownerless goods go to the store, are invented and are told as this village only.'
+
+- file: 03_have_you_found_it_yet.json
+  id: kakatiya-the-stone-that-was-there
+  title: Have You Found It Yet?
+  subtitle: I saw him take it. I thought that I would let him tell me
+  protagonist: Guvanna
+  supporting_names: [Bangarakka, Tanoju, Kuntoju]
+  setting: a gravel-washing floor on the Krishna, dry season
+  teller: first-adult
+  voice: old Tanoju, pleased with his own patience, who addresses you like a man settling into a mat; he uses long comfortable sentences until they are taken away from him
+  premise: >-
+    Tanoju sees a boy hide one of his diamonds in the drying floor, moves it to a crack in the bank, and asks
+    the boy kindly every evening whether he has found what he is looking for.
+  turn: >-
+    when Tanoju goes to his own hiding place the stone is not there, so now two people are searching
+    the floor by night and neither will tell the other what for
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an old man on the edge of the Krishna, asking the same kind question again
+  lasting_cost: >-
+    A stone that was his daughter's dowry and a new roof is at the bottom of the Krishna, and Tanoju,
+    who was going to teach somebody a lesson, can never say so.
+  tone: farce with a slow fuse
+  genre_tags: [humor, mystery, river]
+  art: {1: 'the washing tank, the flash in the basket, Bangarakka smiling, little Kuntoju on his back watching a kite', 3: 'sunrise, gravel printed on his cheek, holding up his aunt''s lost toe-ring', 6: 'evening, the water yoke, Tanoju asking his question, Kuntoju showing off his pebbles'}
+  history:
+  - 'Polo places diamonds in the kingdom of Mutfili (Motupalli): https://www.gutenberg.org/files/12410/old/12410-h/12410-h.htm (book 3, ch. 19)'
+  - 'Washing, drying and sorting gravel by eye is described by Tavernier in 1665; assumed to be older and kept small here.'
+
+- file: 04_what_do_you_put_in_them.json
+  id: kakatiya-bricks-that-float
+  title: What Do You Put in Them?
+  subtitle: The old woman has told everybody the secret. That's the trouble
+  protagonist: Ratnamma
+  supporting_names: [Chalikka, Vaddoju, Mandaramma]
+  setting: the brickyard beside the new temple at Palampet, hot season
+  teller: third-past
+  voice: a brisk, bustling teller with a crowd to manage; everyone in the yard has a theory and gets a line
+  premise: >-
+    The bricks for the temple tower are so light that they float, every brickmaker in the country wants
+    to know why, and when old Mandaramma tells them they wink at her.
+  turn: >-
+    Ratnamma, sure that her grandmother is hiding the real thing, puts back the lime stones that
+    the old woman picks out of the clay by night, and two thousand bricks burst; there was never any
+    secret at all but rice husk
+  ending_move: passes-on
+  returns_to_start: true
+  ending_signature: a master brickmaker laying a finger along his nose
+  lasting_cost: >-
+    A whole firing and its wood are lost, and her grandmother has stopped telling people anything.
+    The one man who needed it most lets the husk run through his fingers and winks.
+  tone: comic, crowded
+  genre_tags: [humor, craft, mystery]
+  art: {1: 'Vaddoju drops two bricks in the bullocks'' trough and both float, Ratnamma''s with three dots and Chalikka''s with one groove', 5: 'sunrise, the kiln open on a heap of rubble, Mandaramma holding up a three-dot brick, Ratnamma owning up', 6: 'night on the wall, Vaddoju reading two counts, Chalikka passing the water pot, Mandaramma treading clay'}
+  notes: 'Chalikka is painted as a cropped-haired child in a blue vest. She had a fever and her head was shaved, and strangers take her for a boy.'
+  history:
+  - 'Lime nodules left in brick clay slake after firing, swell and burst the brick (lime bursting): https://doi.org/10.1080/0371750x.1973.10840565'
+  - 'Bricks from the tower at Palampet are light enough to float; analysis found rice husk and hemp fibre in the clay, fired in an uneven kiln: https://doi.org/10.1016/j.cscm.2026.e06794'
+  - 'About 14 by 6 by 4 inches, nearly 3 kg (Archaeological Survey): https://archive.org/stream/kakatiya-rudreshwara-temple/Kakatiya%20Rudreshwara%20Temple_djvu.txt'
+
+- file: 05_he_carries_the_water.json
+  id: kakatiya-the-second-drum
+  title: He Carries the Water
+  subtitle: I was the best drummer they'd ever had, and I was eleven
+  protagonist: Mogilayya
+  supporting_names: [Nimmanna, Sirroju]
+  setting: a troupe of Perini dancers at a temple near Orugallu, ten days before a festival
+  teller: first-adult
+  voice: Nimmanna, now old, still able to hear how conceited he was; plain, exact about rhythm, never says that he is sorry
+  premise: >-
+    The water boy is a better drummer than the drummer, everybody can hear it, and Mogilayya has ten
+    days to teach him the one turn he can't do and give him the festival.
+  turn: >-
+    the officer watching the dance has come to collect a lead drum for the army, and when he asks which
+    of them it is, Mogilayya steps forward
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a small boy shouting the truth in a full courtyard and nobody agreeing with him
+  lasting_cost: >-
+    Mogilayya marches in the morning in his place. Nimmanna spent years believing that he had been
+    robbed, and has the lead drum still.
+  tone: warm, then like a door shutting
+  genre_tags: [music, friendship, war]
+  art: {1: 'practice yard, eight dancers, Mogilayya on the drum by Sirroju, the water boy tapping a pot beside the yellow dog', 4: 'under the tamarind, bandaged hands guiding a small wrist', 6: 'festival night, Nimmanna out in front, Mogilayya at the back with the spare drum on his shoulder'}
+  history:
+  - 'Perini is held by tradition to have been danced to drums by soldiers before setting out: https://en.wikipedia.org/wiki/Perini_Sivatandavam ; described in the Nritta Ratnavali of 1253-54: https://www.narthaki.com/info/snippets/snipaug9.html'
+  - 'Chiefs held villages in return for a fixed number of troops: https://kakatiya.info/at-a-glance . That one also had to send a drummer is invented.'
+
+- file: 06_twelve.json
+  id: kakatiya-thread-too-fine
+  title: Twelve
+  subtitle: My mother cut up the best thing I ever made, and she had me hold the lamp
+  protagonist: Latamma
+  supporting_names: [Pindanna, Gummimma, Bhogamma]
+  setting: a weaver's house in a cotton village, the damp mornings after the rains
+  teller: first-child
+  voice: furious and accurate; she reports what was said and what was done and will not soften any of it, including her own part
+  premise: >-
+    Latamma can spin a thread that you can hardly see, a merchant will take her to the queen's own
+    workshop for it, and the night before he comes back her mother cuts it out of the loom.
+  turn: >-
+    her cross-eyed grandmother, so proud of her, was taken to that same workshop at thirteen, and she
+    has not been looking at them all this time: she cannot see them
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a hank of thick thread, counted aloud, and a hand held out for the next
+  lasting_cost: >-
+    The merchant takes another girl from the next house. Latamma keeps her eyes, and has not forgiven
+    anyone for it, and her mother does not ask her to.
+  tone: a quarrel between two people who are both right
+  genre_tags: [family, craft, quarrel]
+  art: {1: 'thread through grandmother''s nose-ring, Gummimma clapping, Dhanamma at the loom inside', 4: 'the lamp held up, half the fine warp cut out and thick yarn knotted in', 7: 'twilight on the step, thick thread, Dhanamma counting twelve turns'}
+  history:
+  - 'Polo on the cloth of Mutfili, like tissue of spider''s web: https://www.gutenberg.org/files/12410/old/12410-h/12410-h.htm'
+  - 'In nineteenth-century Dhaka the finest thread was spun at dawn in damp air by women under thirty, after which their sight failed: https://archive.org/stream/1851cottonmanufactureofDacca/EX.1851.212_djvu.txt and https://www.asiainch.org/craft/textiles-of-bangladesh/ . Carried back to this setting by inference; the queen''s workshop is invented.'
+
+- file: 07_somebody_in_the_forge.json
+  id: kakatiya-the-bar-from-far-away
+  title: Somebody in the Forge
+  subtitle: Every morning there is something new on the anvil, and nobody made it
+  protagonist: Regappa
+  supporting_names: [Duggappa, Erukanna, Tolamma]
+  setting: a village forge on the cart road north of Orugallu, cool season
+  teller: third-past
+  voice: a ghost story told low, in no hurry, with ordinary household noises left in
+  premise: >-
+    Since the old smith died somebody has been hammering in the forge at night, though the gate is tied, and doing good
+    work, and his widow Tolamma is so happy that she leaves him out his supper.
+  turn: >-
+    Regappa wakes up standing at the anvil, with the hammer in his own hand and a traveller's priceless
+    bar of steel in crumbs in front of him
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: two blows and a ring, not quite right, and a widow making excuses for them
+  lasting_cost: >-
+    He owes two years at another man's forge for the bar, and Tolamma is about to lose her husband for
+    the second time unless somebody else learns how he hit.
+  tone: eerie, then funny, then neither
+  genre_tags: [ghost, family, craft]
+  art: {2: 'Tolamma biting the grey bar, Duggappa''s hands in the air, Erukanna laughing by the mended wheel, Regappa at the bellows', 4: 'the boy alone, wide-eyed, sparks, the bar going to pieces', 6: 'the eve of leaving, his bundle on the floor, Duggappa weighing the old hammer'}
+  history:
+  - 'High-carbon steel had to be forged at a dull red; at the bright heat used for village iron it crumbled under the hammer: https://darkswords.eu/forging/crucible-steel/ . The reason given in older papers is disputed, the failure is not: https://royalsocietypublishing.org/doi/pdf/10.1098/rstl.1805.0010 (Mushet''s trials)'
+  - 'Crucible steel is only firmly dated here from later centuries, so the bar comes from far away and is never named or explained.'
+
+- file: 08_nobody_this_time.json
+  id: kakatiya-one-more-crossing
+  title: Nobody, This Time
+  subtitle: My mother says that the river is shut. I had been offered double
+  protagonist: Thenakka
+  supporting_names: [Rottamma, Gurranna, Ulavoju]
+  setting: a raft crossing on the Godavari, first week of the rains
+  teller: first-adult
+  voice: Uncle Gurranna, big, lazy, good-humoured, who yawns and puts things off, and takes a very long time to come to the part that he does not like
+  premise: >-
+    At the third notch on the post Rottamma shuts the river and will never say why; a merchant who has
+    to get home offers double; and Gurranna takes his niece and six bullocks out on it.
+  turn: >-
+    the notches are not for measuring: his mother has cut one each time the river has drowned somebody
+    of theirs, at the height where the water stood that day, and the third is his brother
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: an axe, and a woman asking how you mark a day when they all came back
+  lasting_cost: >-
+    The raft is matchwood and the crossing is dead till new logs are paid for with the gold out of her
+    ears. Thenakka, who asked and asked how her father died, has been told.
+  tone: easy talk with fear underneath
+  genre_tags: [adventure, river, family]
+  art: {1: 'Rottamma up to her knees with foam in her palm, the notched post, Thenakka with her pole, Gurranna yawning', 4: 'mid-river, the uprooted tree across the stern, Thenakka cutting the bullocks free, Ulavoju holding on to his bales', 6: 'the verandah in the rain, the ear-studs, Gurranna, Thenakka standing'}
+  notes: 'Near neighbour: Vijayanagara "Let the Bullocks Go" (bullocks save them after a refusal). Here nobody refuses, the bullocks simply leave, and the story is about the post.'
+  history:
+  - 'Cargo rafts on the Godavari in this period are inferred from later practice and from river tolls (revu-sunkam) in inscriptions; see scripts/empire_fact_sheets/kakatiya-dynasty.yaml'
+
+- file: 09_everybody_owes_dubbanna.json
+  id: kakatiya-fathers-nine-days
+  title: Everybody Owes Dubbanna
+  subtitle: The tally of the ninth gang, as kept by Yedoju, who would like it known that he can count
+  protagonist: Dubbanna
+  supporting_names: [Mantayya, Gasikka, Yedoju, Nerellappa, Muttadu]
+  setting: the great earth wall round Orugallu, dry season, every village owing its days
+  teller: letter-or-document
+  voice: Yedoju's day-by-day leaves; stiff and official, with remarks creeping in at the ends of the lines until the remarks take over
+  premise: >-
+    Dubbanna has nine days of basket-carrying to do for his father and a wedding feast to get home for,
+    so he begins to swap days with people, and within a week the whole gang is trading in days.
+  turn: >-
+    by the sticks the ninth gang has finished its stretch of wall and is owed eleven days; by the wall,
+    nobody has carried a basket since the third day
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a dozen hungry men shouting for the next dish, all in step
+  lasting_cost: >-
+    Nine days have become thirteen, his sister is being married without him, and he knows exactly what
+    they are eating.
+  tone: farce, in the form of accounts
+  genre_tags: [humor, work, wall]
+  art: {1: 'Yedoju under his shade giving out the nine-notch stick, Gasikka on her basket, Mantayya laughing', 6: 'the pebbles by the fire', 7: 'sunset, the basket on his head, calling out the dishes, the parrot, the cook, Mantayya on the crest'}
+  history:
+  - 'Orugallu had a great outer earth wall and an inner stone one, with a moat: https://kakatiya.info/at-a-glance'
+  - 'Labour service (vetti/vishti) is attested in the wider period; the nine-day turn, the gang and the split sticks are invented.'
+
+- file: 10_one_a_night.json
+  id: kakatiya-the-swans-beak
+  title: One a Night
+  subtitle: He broke the first one. He didn't touch the second
+  protagonist: Kondayya
+  supporting_names: [Ravulayya, Pasulappa, Suvarnakka, Penchadu]
+  setting: the carvers' shed below the great gateways at Orugallu
+  teller: third-past
+  voice: a whodunit; counts things, notes who was where, trusts nobody, keeps its face straight
+  premise: >-
+    Kondayya knocks the beak off a stone swan and says nothing, and next morning a second swan has lost
+    its beak, and the morning after that a third.
+  turn: >-
+    he sits up in the dark to catch whoever is trying to ruin his master, and it is his master
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a chip of stone dropped into the bed of lime a breath before the lintel comes down on it
+  lasting_cost: >-
+    The long necks that Ravulayya was famous for are gone, by his own hand. He has forgiven the boy and
+    he will never again give him the fine chisel, and he does both without a word.
+  tone: mystery, uneasy
+  genre_tags: [mystery, craft, stone]
+  art: {1: 'the beak flying off the eleventh swan, Pasulappa at the whetstone, Suvarnakka coming with the rice', 5: 'before dawn, Kondayya made to hold the lamp while Ravulayya shortens the rest', 7: 'noon, forty men hauling the lintel up the ramp, the new boy with the fine chisel, Kondayya with the heavy tools'}
+  history:
+  - 'Four free-standing gateways stood round the central temple, with rows of geese or swans on the lintels: see https://whc.unesco.org/document/177994 and https://architexturez.net/pst/az-cf-171910-1440747348'
+  - 'The slip, the men and the ramp are invented.'
+
+- file: 11_everybody_move_over.json
+  id: kakatiya-forty-steps-east
+  title: Everybody Move Over
+  subtitle: Ten-and-four. Four tens. It could happen to anyone
+  protagonist: Chittayya
+  supporting_names: [Kanchippa, Giddappa, Nalinakka, Usirimma, Oddadu, Gutikka]
+  setting: a dry-land village after the worst rains in memory, its field stones all washed out
+  teller: third-past
+  voice: tall and mock-solemn, like the village clearing its throat; loves a list
+  premise: >-
+    The fields are measured each from the last, starting at the tamarind tree, so when Chittayya copies
+    fourteen steps as forty the whole village has to move over, and the first thing to change hands is
+    a well.
+  turn: >-
+    the old leaf that he means to burn, held up against the coals, shows an older number scraped out
+    under the fourteen: old Kanchippa made a slip as well, when he was a boy, and never said
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: an old man with a fresh leaf on his knee and the stylus not moving
+  lasting_cost: >-
+    The stake goes back to fourteen because everybody is tired, and because it has to go somewhere.
+    His uncle, who dug all season, walks off and does not come to the house again. Nobody will ever
+    know where the village really is.
+  tone: comic at the size of a village, then small
+  genre_tags: [humor, family, land]
+  art: {1: 'Kanchippa singing the boundaries on the verandah, Chittayya writing, Nalinakka shelling gram', 5: 'the kitchen fire, the leaf over the coals, his sister''s wet face', 7: 'the stake, the two leaves, the well, Giddappa going away down the track, Kanchippa sitting with a new leaf'}
+  history:
+  - 'In 1214 a boundary quarrel between three villages at Duggirala was settled by having a chosen man walk the line behind the boundary-watchman and setting up stones: https://archive.org/stream/in.ernet.dli.2015.175182/2015.175182.The-Kakatiyas-of-Warangal_djvu.txt'
+  - 'Old Telugu fourteen is ten-four (padu-nalugu) and forty is four-ten (nal-padi, naluvadi): https://archive.org/stream/in.ernet.dli.2015.169957/2015.169957.Historical-Grammar-Of-Telugu-With-Special-Reference-To-Old-Telugu_djvu.txt'
+
+- file: 12_i_do_not_like_the_song.json
+  id: kakatiya-the-salt-road
+  title: I Do Not Like the Song
+  subtitle: Twenty bullocks, one girl, and the only one who knows what he's doing
+  protagonist: Munakka
+  supporting_names: [Tamarayya, Bidikka, Mekoju, Tata]
+  setting: the salt road from the coast pans up to Orugallu, with a storm coming in from the wrong side
+  teller: object-or-animal
+  voice: Tata, lead bullock, elderly, deaf to praise, precise about feet and grass; he calls people by what they carry
+  premise: >-
+    Everyone says that the old lead bullock only walks because he loves the girl's singing. He walks to
+    get away from it.
+  turn: >-
+    halfway up the bank with the flood round the last six, her voice goes, and in the quiet he finds
+    that he has stopped, and turned round, and gone back down for her; and he treads on her foot to start it again
+  ending_move: joke-turn
+  returns_to_start: true
+  ending_signature: a hoof set down with care on a small bare foot
+  lasting_cost: >-
+    Half the salt has gone down the river and half the string will be sold at the gate in the morning
+    to pay for it. A man has been along to look at teeth.
+  tone: grumpy, dangerous, tender by accident
+  genre_tags: [animals, adventure, road]
+  art: {1: 'the salt pans, Munakka singing with her eyes shut, Bidikka with jaggery, Tamarayya looking at the sky', 6: 'the flood, Mekoju waist-deep with the last six, Bidikka on the ropes, Munakka at the top with Tata', 7: 'dusk at the city gate, the shrunken sack on the scales, Munakka against his neck'}
+  history:
+  - 'Pack-bullock trains and salt duties are attested for the medieval Deccan; the route and the train are invented. See fact sheet.'
+
+- file: 13_is_it_whole.json
+  id: kakatiya-the-watchmans-daughter
+  title: Is It Whole?
+  subtitle: She saw who was at the seed jar. She saw it quite clearly
+  protagonist: Benakka
+  supporting_names: [Kodiyya, Marriyya, Jeevakka]
+  setting: a dry-land village in the hungry weeks before the rains
+  teller: third-past
+  voice: grave and bare, no jokes, few adjectives; it tells you what the lamp showed and stops
+  premise: >-
+    The seal on the village seed jar keeps being broken, the watchman will lose his post for it, and
+    his daughter finds her friend's brother standing at the open jar in the dark with a bag in his hand.
+  turn: >-
+    he says that he was putting it in, and nobody believes him, and she doesn't; and on sowing day the
+    jar is counted out and it is three measures over
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: three measures by themselves on a cloth, and no house to give them to
+  lasting_cost: >-
+    A family that was ashamed at having been let off its share has been hunted out of the village for
+    paying it. Benakka's word did that, and it was a true word.
+  tone: grave
+  genre_tags: [conscience, hunger, village]
+  art: {1: 'the lamp held up to the wheel seal, the nervous yellow dog', 3: 'Kodiyya asleep, Marriyya on the block with the lid and the bag, Benakka with her pot', 6: 'the shut house at the end of the lane, the stick on the doorpost, the dog on the step'}
+  notes: 'Ahom "Lock Up the Seed" has seed that turns out to be gone. This one turns out to be over.'
+  history:
+  - 'The talari or village watchman is among the village officers: https://kakatiya.info/at-a-glance . The common seed jar with a share from every house is invented for this village.'
+
+- file: 14_he_is_over_the_rope.json
+  id: kakatiya-fish-day
+  title: He's Over the Rope!
+  subtitle: Whatever crosses to their side is theirs. We made that rule ourselves
+  protagonist: Pullappa
+  supporting_names: [Chetanna, Kunchamma, Boggadu]
+  setting: the bed of a drained tank between two hamlets, the one day in six years
+  teller: first-child
+  voice: Pullappa, shouting, boasting, out of breath, correcting himself upwards about the size of the fish
+  premise: >-
+    By the oldest rule of Fish Day whatever crosses the rope belongs to the other side, and Pullappa,
+    hanging on to the biggest fish in the tank, has just crossed it himself.
+  turn: >-
+    while two hamlets argue over who has to keep him, his grandmother, who has not looked across that
+    rope in fifty-four years, picks up her pan and walks over it, because that is the side she was caught from
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: going home by himself in the dark on the east side, smelling of a fish he hasn't tasted
+  lasting_cost: >-
+    He is let go and she isn't coming. She says that it is only for tonight, and she has taken her pan.
+  tone: riot, with one still place in it
+  genre_tags: [humor, family, festival]
+  art: {1: 'the rope, the two shores, Pullappa and Chetanna face to face, Boggadu''s stick up, Kunchamma at her pots', 3: 'on his back in the mud with the murrel, over the rope, Chetanna leaping about', 6: 'the feast on the west bank, Kunchamma frying, Chetanna letting him smell it'}
+  history:
+  - 'Villagers fishing out a drying tank by hand, murrel in the mud: https://www.arvindguptatoys.com/arvindgupta/anantharam-gita.pdf and https://www.deccanchronicle.com/nation/current-affairs/100516/fishing-activity-gathers-pace.html (modern accounts, same method). The rope and its rule are invented.'
+
+- file: 15_what_do_you_want_him_for.json
+  id: kakatiya-the-blind-bullock
+  title: What Do You Want Him For?
+  subtitle: Nobody buys a blind bullock. This man paid at once
+  protagonist: Vennamma
+  supporting_names: [Chandanakka, Edladu, Peddodu, Chinnodu]
+  setting: an oil-presser's yard, and then a stone-carter's road
+  teller: third-past
+  voice: plain and close, suspicious on Vennamma's behalf; notices hands and what people do instead of answering
+  premise: >-
+    A stranger pays good money, without haggling, for a blind old bullock who can only walk in a
+    circle, and he won't look at Vennamma when she asks him why.
+  turn: >-
+    he is ashamed of the reason: his other bullock has lost its yoke-mate and has stopped eating, and
+    he has spent the price of a sound animal on company for it
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: an ear that turns towards her, and feet that don't stop
+  lasting_cost: >-
+    She walks half a day to bring him home and he is not unhappy. He is walking in a straight line.
+    He doesn't need the jaggery, or her, and she has the ring to walk herself with a red fool on a rope.
+  tone: dread that turns into something harder to be cross with
+  genre_tags: [animals, family, road]
+  art: {1: 'the morning lump of jaggery, one hoof up, Chandanakka sorting sesame, the red one jealous', 3: 'over the lip of his groove for the first time, Edladu at the gate with the grey', 5: 'Vennamma going round in the groove in front of Chinnodu, the pale new beam'}
+  notes: 'Sikh "When the Lamps Went Out" uses a blind pony that can see in the dark. Nothing here is saved by blindness.'
+  history:
+  - 'A blind bullock working to a voice beside sighted ones, and one that stopped eating when its partner died: https://agrowon.esakal.com/yashogatha/despite-being-blind-the-sonya-bull-is-doing-agricultural-service and https://www.esakal.com/paschim-maharashtra/death-bull-tears-partner-bull-human-interest-story-201200 (modern farmers'' reports)'
+
+- file: 16_too_much_lime.json
+  id: kakatiya-one-blue-vat
+  title: Too Much Lime
+  subtitle: They had been quarrelling over the vat for forty years, and we put a stop to it
+  protagonist: Gattayya
+  supporting_names: [Mamidikka, Sabbadu]
+  setting: a dyers' lane by a stream, two facing houses and one old indigo vat between them
+  teller: third-past
+  voice: light, neighbourly, overheard across a lane; half of it is two old men talking past each other
+  premise: >-
+    Two grandfathers have quarrelled every day of their lives about what the blue vat needs, so
+    Gattayya and his cousin Mamidikka work out a perfectly fair timetable, and peace breaks out, and
+    the vat begins to die.
+  turn: >-
+    it was the quarrel that fed it: one always crept out to put in lime and the other always crept out
+    after him to put in jaggery, and between the two of them it was right
+  ending_move: repairs
+  returns_to_start: true
+  ending_signature: an old voice across a new fence saying that it's never enough
+  lasting_cost: >-
+    The old vat had been alive since before they were born and it can't be got back. There are two
+    pots now, and a stake down the middle of the stream bank, and both sides are the colour of milk.
+  tone: gentle comedy with a real death in it
+  genre_tags: [humor, craft, neighbours]
+  art: {1: 'the two cousins lifting cloth that turns from green to blue, the old men arguing over a bowl of lime', 5: 'before dawn round the brown vat, Sabbadu''s streaked cloth, the fathers with folded arms, the grandfathers not arguing', 7: 'the stake, two lines of pale cloth, a cousin on each side'}
+  history:
+  - 'Southern indigo vats are fed over years with lime a little at a time and with cooked seed or jaggery, and die if left alone: https://www.academia.edu/128468982/The_Art_and_Science_of_Natural_Indigo_in_South_India ; lime when it foams white, sugar when it is too limy: https://www.clothhouse.com/pages/indigo-instructions'
+
+- file: 17_rice_and_butter.json
+  id: kakatiya-what-horses-eat
+  title: Rice and Butter
+  subtitle: We gave them the best of everything. They died of it every year
+  protagonist: Chelimma
+  supporting_names: [Vilanna]
+  setting: the horse landing at Motupalli
+  teller: first-child
+  voice: Chelimma, earnest and quick to take offence; learns three words of another language and uses them wrongly first
+  premise: >-
+    The king's horses come off the ships thin, Chelimma cooks them rice and butter and boiled meat as
+    it has always been done, and the rude foreign groom kicks her pot over into the sand.
+  turn: >-
+    he has known for years what kills them, and has been paid to say nothing, because a dead horse is
+    another horse sold
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: two voices, one from the beach and one from the dune, shouting the same small word
+  lasting_cost: >-
+    Nobody at the landing wants to hear it from a girl. She has been put to mind goats, he is about to lose his place on
+    the ships, and the pots are on the fire.
+  tone: indignant, frightening in the middle, brave at the end
+  genre_tags: [animals, sea, conscience]
+  art: {1: 'the grey horse hanging in the sky, Vilanna on the raft, the groom in the surf, Chelimma with her ropes', 5: 'the ring in the sand by torchlight, walking the sick horse', 7: 'the dune, the goats, the next ship and the groom below'}
+  history:
+  - 'Polo: the horses are fed boiled rice and boiled meat, nearly all die within the year, and the dealers bring no farriers and let none go, so as not to spoil the sale: https://www.gutenberg.org/files/12410/old/12410-h/12410-h.htm (book 3, ch. 17). He says it of Maabar, further south.'
+  - 'Wassaf: grain dressed with butter and boiled milk: https://dsr.nii.ac.jp/toyobunko/III-2-F-c-30/V-2/page/0407.html.en . Horses among the cargoes of the Motupalli edict: https://teluguhistory.org/en/inscriptions/motupalli-1244/'
+
+- file: 18_my_fathers_moustache.json
+  id: kakatiya-honey-for-salt
+  title: My Father's Moustache
+  subtitle: It was the best joke of the day, and he took it for a price
+  protagonist: Kokilamma
+  supporting_names: [Jonnanna, Tummakka]
+  setting: a bare rock at the edge of the forest where salt is changed for honey once a year, without a word in common
+  teller: third-past
+  voice: bright and quick while the girls are playing, all hands and faces and hardly any speech; slower on the last pages
+  premise: >-
+    Two girls without a word in common spend a day making each other laugh by pulling faces, and the
+    funniest one, thumb and little finger for her father's moustache, is held up at exactly the wrong
+    moment.
+  turn: >-
+    Jonnanna reads the moustache as a number, helps himself to two gourds for one, and the forest
+    people think that they have been robbed; and the only two who know better can't say so
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a hand held up to a dark hillside until it shakes, and a noise that might be a bird
+  lasting_cost: >-
+    The honey people don't come back to the rock, and there is a basket of salt that nobody has come
+    for. She has told her father what the sign was. He hasn't laughed, and he can't leave his lip alone.
+  tone: silly, then sick at heart
+  genre_tags: [friendship, forest, humor]
+  art: {1: 'the mats of salt, the forest people coming out of the trees, the girl in the crooked wreath crossing her eyes', 4: 'the thumb and little finger, Jonnanna''s two fingers and his hand on the gourds, the elder gone still', 7: 'a year later at dusk, the full salt basket, her arm in the air'}
+  notes: 'Painting 2 shows a fine black moustache; painting 3 has him grey, stubbled and sitting with his head down, moustache still there. He must not have shaved.'
+  history:
+  - 'Barter of salt and iron for forest honey is long attested for the hills above the Godavari; this fair and its signs are invented. The forest people are given no tribe''s name and are never the joke.'
+
+- file: 19_one_short.json
+  id: kakatiya-seven-wedges
+  title: One Short
+  subtitle: There were nine of us before the stone went. We counted eight
+  protagonist: Bandoju
+  supporting_names: [Kaluvadu, Mudiyya, Pogaroju, Pesaranna, Bommappa, Gorintappa]
+  setting: a granite quarry north of Orugallu, on the lip of a long drop
+  teller: plural
+  voice: the gang, slow, solid, shaken, taking turns; they say "we" until each has to say what he said over the grave
+  premise: >-
+    A slab as big as a house shears off the wrong way and takes the ledge below with it, and when the
+    dust clears nine quarrymen count heads and get eight.
+  turn: >-
+    they dig till dark for a man whom nobody can put a name to, each confessing to him as they go,
+    and all that time the water boy has been trying to tell them that every one of them has left out
+    himself
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: an old man counting eight out loud every morning, on purpose, and all of them waiting
+  lasting_cost: >-
+    Half a month's pay is lying in pieces at the bottom, and they have heard what they said. Mudiyya
+    knows now who owes him, and who can't stand his singing, and who would have missed him.
+  tone: terror, then the blackest sort of comedy
+  genre_tags: [humor, danger, work]
+  art: {1: 'Bandoju pouring water to wake the grain, the gang leaning in, Kaluvadu with the red cord, Mudiyya laughing', 2: 'the seventh blow, the slab going, the empty ledge, water over the boy''s feet', 7: 'morning, some days on, Kaluvadu with his hand out for the pot, Mudiyya holding the cord'}
+  history:
+  - 'The old Indian joke of the ten who cross a river and each count nine, used as a teaching example in the Panchadasi: https://en.wikipedia.org/wiki/Guru_Paramartha . Borrowed openly and moved to a quarry.'
+  - 'Granite split along a line of wedges driven or swollen in holes is period practice; see fact sheet.'
+
+- file: 20_whats_that_pebble_for.json
+  id: kakatiya-the-sinking-bowl
+  title: What's That Pebble For?
+  subtitle: He struck the gong one bowl early, and somebody was waiting for it
+  protagonist: Rachaya
+  supporting_names: [Ginnappa, Sampengikka, Uyyalappa]
+  setting: the time-keeper's platform above the east gate of Orugallu, the night before a wedding
+  teller: third-past
+  voice: quick, cheerful, counting under its breath; goes down into the street and comes back up again
+  premise: >-
+    Rachaya, who has never been wrong, strikes the dawn gong a whole bowl too soon, and the gate opens
+    in the dark on goats, spilled milk and a wedding procession outside the wrong end of the night.
+  turn: >-
+    the bride has gone out through the gate while it stood open, on her own two feet, with the
+    lamp-seller's son; and the nine-year-old who made Rachaya lose count was paid for it in sesame balls
+  ending_move: joke-turn
+  returns_to_start: true
+  ending_signature: a small hand telling him to go back down, the gong, and a shutter left open
+  lasting_cost: >-
+    Rachaya has lost the post that he was proud of to a brother who will not own up and who is better
+    at it. Nobody has seen the bride again, and her mother still leaves the upstairs shutter open.
+  tone: farce, with a love story going by underneath
+  genre_tags: [humor, love, city]
+  art: {1: 'the bowl, the two heaps, Ginnappa in his blanket pointing at a pebble', 3: 'the street in uproar, the father half dressed at the door, the mother at the window, Rachaya with his face in his hands, Ginnappa delighted', 7: 'Ginnappa with the mallet, Rachaya''s head over the edge of the platform'}
+  history:
+  - 'The sinking bowl, one ghati of 24 minutes, sixty to a day and night, counted and struck at palace and town gates, and used to fix the moment of a wedding: https://srsarma.in/pdf/articles/1994_The_Bowl_that_sinks_and_tells_Time.pdf'
+  - 'A gong rather than a drum or bell is attested in the north from the 12th or 13th century; assumed here. The paintings show one.'

@@ -1,0 +1,78 @@
+{
+  "id": "maurya-ganges-toll-rope",
+  "empire_id": "maurya-empire",
+  "title": "I Cut the Rope",
+  "subtitle": "Four people know who did it, and each of them says something else",
+  "summary": "Jalini tells you at once that she's the one who cut the king's rope. The trouble is that by next morning three other people are telling the clerk something different.",
+  "genre_tags": [
+    "river",
+    "mystery",
+    "family"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "barge girl",
+    "main_setting": "the water gate at Pataliputra",
+    "central_object": "the king's toll rope",
+    "conflict_engine": "who will pay for a cut rope",
+    "climax_mode": "a runaway barge",
+    "resolution_mode": "owning up",
+    "ending_register": "breathless, funny, honest",
+    "story_shape": "confession"
+  },
+  "art_pages": [
+    2,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "I cut the rope.\n\nThere. That's out of the way. I'm telling you first because it took me a day and a night to tell anybody else, and by then there were three people saying that it was something different, and a clerk writing it all down.\n\nIt was the king's rope. That's what you have to understand. You can cut your own rope if you like, you can chop it into bits and eat it. But the water gate at Pataliputra belongs to the king, and so does the toll beam that goes across it, and the rope that lifts the beam. It was thick, and black, and about as old as Ugra.\n\nUgra was the toll man. He had a blue jacket, and a white turban, and he'd hated us for years. It wasn't only us. He hated boats. He used to shout \"*Next!*\" as if he were spitting out a pip. If you were first, you'd been pushing in, and if you were last, then what time did we call this? My mother had to go up on the landing and sit at his little table, and move his pegs about in his counting board to show how many sacks we had, and he'd stand over her, breathing. She'd got a voice for him, my mother. It was very sweet. She was called Nadi, that's River, and she never used that voice for anybody whom she liked.\n\nI was twelve. I worked the barge with her, since my father's back went. My job at the gate was to pull.\n\nYou see, the beam was a tree trunk. It lay right across the opening, so that no one could go in without paying, and when you'd paid it had to be lifted. Ugra wasn't going to lift it. He said that he was there to take the toll, and if we wanted to go in then we could lift it ourselves. So whoever was next in the line had to stand up in the bow and haul on the wet rope, and up it went, over a post, with Ugra guiding the slack round and round the end of the beam with his hands. Then he'd make it fast, and you'd go under.\n\nIt was a stupid way to do it. Everybody said so. It was going to have somebody's fingers off, they said.",
+      "word_count": 396
+    },
+    {
+      "number": 2,
+      "content": "There was mist on the water that day, and it was high. It had been raining up in the hills.\n\nI'd got the rope over my shoulder and both hands on it. It bit. It was like holding on to a big wet animal that wanted to be somewhere else. I had my feet against the sacks. There were sixty of them, all barley, and they came right up to where I was standing, so that there wasn't much of the boat you could put your feet on. I looked round to see how Mother was getting on. She'd nearly finished with her pegs.\n\n\"*Pull!*\" said Ugra. \"Are you a girl or a gourd?\"\n\nI pulled. The beam came up, creaking. He was going round it with the rope, one turn, and two turns, leaning over with his arm out. And then I felt the river get hold of us.\n\nIt got us from behind. A barge with sixty sacks in it doesn't do anything fast. It just starts to go, very gently, and there's nothing in the world that's going to stop it. We'd got a line to the landing, and I heard that go. It went *tick*. So then there was only one thing holding us, and it was me; and I couldn't have held a duck. It went out through my hands. I'd made it fast to the bow post behind me, you're not supposed to, but everyone does. It came up out of the water, and it shook itself. It went straight.\n\nIt went tight round the beam as well. And Ugra's hand was in it.\n\nHe didn't yell. It was so queer. He said \"Oh,\" quite quietly, as you might if you'd dropped a spoon. He looked down at his hand, and then he looked along the rope, and he looked at me.\n\nI could see it. There were two turns of rope and they were closing, and the whole of our barge was pulling on them, with the whole of the river pulling on the barge. I could hear it creak. My mother had got up and knocked over the table.\n\nI've got a knife for the sacks. I don't remember getting it out.\n\nIt's harder than you would think. It was like sawing through a green branch. It went strand by strand, and each one that went made the rest of them sing a bit higher, and then there was a bang, and I was on my back, looking at the sky. The beam had jammed on its post, half up, and we went under it. It missed my nose by about a hand. I saw a snail on it.",
+      "word_count": 447
+    },
+    {
+      "number": 3,
+      "content": "I'd like to tell you about what our barge did after that. It wasn't my fault, but I was the only one on it.\n\nIt went in through the gate sideways. I believe that we're the only people who've ever gone into Pataliputra without paying, and we did it backwards, too, by the end. There's a fine wide moat behind it, and it was full of people having a nice morning. We went through some washing. I got a sheet over my head, and by the time that I'd come out of it we'd hit the flower boat. It was jasmine and lotuses, for the palace. I said that I was sorry. I kept on saying it. You're so slow, that's the awful part, you've got time to look at everybody's faces. \"I'm sorry!\" I shouted. \"I can't stop! I'm sorry! Mind your *feet*!\"\n\nThere's an officer of the king's who has his own bathing steps, with a cushion. He'd got soap-nut in his hair. We went up four of the steps, and stopped.\n\nNobody was hurt. I want to say that. There was a duck, but it was somebody's dinner anyhow.\n\nWhen I'd climbed off they were all there, and all shouting, and my mother was running along the bank with her hair down. She got hold of me and felt me all over as if I'd been a sack with a hole in it. Then she held me by the ears.\n\n\"What happened?\" said the officer. He had a cloth round him. He was dripping. \"How did this *happen*?\"\n\nMy mother looked at me. She'd been on the landing. She'd seen it, she had seen all of it, she'd seen the knife.\n\n\"The rope broke,\" said my mother.",
+      "word_count": 290
+    },
+    {
+      "number": 4,
+      "content": "They kept the barge where it was, with a soldier on it, and they told us to be at the toll shed in the morning.\n\nWe slept under a cart. I say slept.\n\n\"You're not to speak,\" said my mother. \"I'll do it. If you open your mouth I'll put you in a sack. Do you know what they do, for the king's rope? They take the barge. Not for a week. They'd have it for the season, and there's a fine on top.\" She had her arm round me, very tight. \"If it broke, then it broke. Ropes do. It's nobody's fault.\"\n\n\"It's somebody's job to look after it, though,\" I said.\n\nShe didn't answer that.\n\nI thought about it for the rest of the night. I knew whose job it was. He'd say that it was a perfectly good rope, wouldn't he? He'd say it with pleasure. He'd got eleven fishermen and a priest who could've seen me do it. He only had to say, \"She'd got a knife,\" and look down his nose; and we'd be walking home.\n\nI looked for him in the morning, when we went in. The shed's a dark little place with an open side, and you can see the river through it. There was a clerk sitting at a bench. He was bent right over. He had a bit of plank, and he'd laid the end of the rope on it, about as long as my arm. He was tying it down with string. He'd got a bowl of red clay beside him, and he took a lump and pressed it over the string, and put his seal in it, so that no one could say afterwards that it was some other piece of rope. He was quite young, and he was very neat.\n\nUgra was sitting in the corner. He had a shawl on, though it wasn't cold. He'd got it pulled right down over his right arm.\n\n\"Well?\" said the clerk to him.\n\n\"It was rotten,\" said Ugra.\n\nI thought that I'd heard wrong.\n\n\"I'd been meaning to change it since the winter,\" said Ugra. He was talking to the floor. \"It was as rotten as a pear. It's a wonder that it lasted. You can put that down.\"",
+      "word_count": 379
+    },
+    {
+      "number": 5,
+      "content": "The clerk put it down. He had a palm leaf and a reed, and a pot of black.\n\n\"You understand what you're saying?\" he said. \"If it was rotten, and you'd known it was, then that's you. You've been here for twenty-six years. You'd be out by noon.\"\n\n\"I know what I'm saying,\" said Ugra.\n\n\"Rats,\" said a voice from outside. It was the man from the flower boat. I'd never seen him before the day before, and I'd ruined all his lotuses. He put his head round the post. \"I've seen them on that rope. *Big* ones. I'd say it was rats.\"\n\n\"It was me,\" said my mother. She'd put on the sweet voice, but it had a wobble in it. \"I dropped the boathook on it. It's got a sharp end. I'm always doing it.\"\n\nThe clerk laid down his reed. He turned the plank a bit, towards the light, and looked at the end of the rope that he'd just tied down so nicely. There was mud on it, and he wiped that off with his thumb. We all looked. It wasn't frayed. It wasn't chewed. There were about a hundred little strands in it, and every one of them had been cut across as clean as a radish.\n\n\"I see,\" he said. \"It was rotten, and it was rats, and it was a boathook.\" He had a tired sort of voice. \"I can't do anything with that. If I haven't got a name by the time that the sun's on that post, then it goes to whoever held the end of it. That's the rule. It's the boat.\" He nodded over his shoulder at the wall. \"You're the owner, are you? Then you'd better make your mark.\"\n\nIt was where they marked them up. If your boat was held they drew a ring on the boards, and there it stayed until the season was over, and everyone going through the gate could see it.\n\nMy mother took the chalk. She can't write, but she can do that. She stood with her back to me, very straight, and she reached up and began on the ring. She did it slowly. It squeaked.\n\nI'd got my hands folded in front of me. I could see out, past the bench, to where our barge was sitting with all the barley on it. I thought, she knew that it would be this. She'd known it all along, and she'd sooner have it be a ring on a wall than have it be me.\n\nAnd then I looked at Ugra, and he was shaking his head. It was tiny. He was doing it at me, from under the turban. *No*, it said. *Keep your mouth shut, you silly little gourd.*\n\nThe chalk had gone nearly all the way round.",
+      "word_count": 468
+    },
+    {
+      "number": 6,
+      "content": "\"I cut the rope,\" I said.\n\nIt was so loud! It went out over the water. A man on the other side stopped rowing.\n\n\"Jalini!\" said my mother.\n\n\"I did, though. I'd got my sack knife. I sawed it. It took ages.\" I couldn't stop now. It was like the barge. \"It was a good rope! It was a horrible good rope, there wasn't a thing the matter with it, and he knows there wasn't, he's only saying that. And it wasn't rats, thank you very much. And she never dropped a boathook in her life.\"\n\nThe clerk had picked up his reed again. He didn't look as pleased as you'd expect.\n\n\"Why?\" he said.\n\n\"Don't,\" said Ugra. He'd stood up.\n\n\"It makes a difference,\" said the clerk. \"If it was for nothing, then it's the boat, and a fine on top. If there was a reason, I'm allowed to write that down instead. Why did you cut it?\"\n\nI'd thought that I was going to get off without saying that part. It wasn't mine. I looked at Ugra; and he'd got such a face on him, I'd never seen it before. He looked about six. He'd stood on that landing for twenty-six years and shouted at everybody to mind the rope. Everybody told him it would have someone's fingers off. If he wasn't fit to work the king's beam then they would get someone who was, and there he'd be. He hadn't got a wife. He hadn't got anything, he'd got a stool.\n\nHe could have said that I did it. He'd had all night.\n\n\"Because his hand was in it,\" I said.\n\nNobody said a word. I could hear the river going by.\n\n\"Is that so?\" said the clerk. \"Let me see your hand, Ugra.\"\n\nHe didn't do it straight away. He looked at my mother, and she'd turned round, with the chalk still in her fingers and the ring behind her not quite shut. He looked at me.\n\n\"Gourd,\" said Ugra.\n\nThen he pushed back the shawl.",
+      "word_count": 340
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "A claude-sonnet-5-6 cold reader gave 7/10 and asked for fixes. The fixes were made, and the editing agent (claude-opus-5-6, not the first-draft writer) read the whole story and gave 8.5/10.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.85,
+      "notes": "A claude-sonnet-5-6 cold reader gave 7/10 and asked for fixes. The fixes were made, and the editing agent (claude-opus-5-6, not the first-draft writer) read the whole story and gave 8.5/10.",
+      "text_sha": "62b7078e17c69eef"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "62b7078e17c69eef"
+    }
+  }
+}

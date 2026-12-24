@@ -1,0 +1,82 @@
+{
+  "id": "rashtrakuta-two-calls-one-boat",
+  "empire_id": "rashtrakuta-empire",
+  "title": "Free to Everybody",
+  "subtitle": "It does not say who",
+  "summary": "The new order says that the ferry is free to everyone who comes to the landing. Malale rows whoever calls. Some of them make no difference to how the boat sits in the water.",
+  "genre_tags": [
+    "ghosts",
+    "river"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "ferrywoman",
+    "main_setting": "a river landing on the western coast",
+    "central_object": "a ferry boat and a red pot",
+    "conflict_engine": "an order that means more than its writers knew",
+    "climax_mode": "a ferryman carrying his own debt across",
+    "resolution_mode": "the toll comes back, and somebody must tell the passengers",
+    "ending_register": "quiet and unearthly",
+    "story_shape": "a report to an officer before dawn"
+  },
+  "art_pages": [
+    2,
+    4
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "You have asked me, my lord, why the toll-box has nothing in it, and you have come a long way at a bad hour to ask it, so I shall tell you. I would ask you to sit there, by the lamp, and to let me go on to the end. It will be getting light soon. I should like to have finished by then.\n\nI was fifteen when the governor made the ferry free. That was old Madhumati, the Arab, whom the king had put over all this coast; you will have heard of him. People will tell you that he was proud, and it may be so. But he built the house up there where any traveller can sit down to rice and curry and be given ghee on it, and never be asked for a copper. And he gave the boats on these two rivers to the people, for nothing, for as long as there should be a sun and a moon.\n\nThey sent a crier to read it. My mother was ill in bed, and I stood here on the step in her place.\n\n\"To everyone who comes to the landing,\" he read.\n\nOur headman was a careful person. He wanted to know if that meant strangers.\n\n\"It says everyone.\"\n\n\"Beggars?\" said the headman. \"Lunatics? Sailors?\"\n\nThe crier turned the leaf over and looked on the back of it. \"It says everyone who comes to the landing,\" he said. \"It does not say who.\"\n\nThey took away the box, and the board with the fares on it. My mother's fare had been one copper, and so was her father-in-law's before her. I burned the board that evening, under the rice. I remember that I was very happy. I hated asking for the money.",
+      "word_count": 300
+    },
+    {
+      "number": 2,
+      "content": "It was four mornings later, in the mist, that I heard the two calls.\n\nYou know what it is to have the river to yourself. I was standing in the boat with the rope in my hand; there were some sacks of grain in her that were to go over early. One person called from the far bank, and one from this side, lower down, where the rocks are. \"Boat!\" they called. They were both waving. I could take only one at a time, and I looked from the one to the other, and I took the one who was nearer.\n\nHe was a boy of about my own age. He climbed in and thanked me, and sat down on the sacks. He was wet through. I thought that he must have slipped on the rocks.\n\nI pushed off. A boat tells you things through your feet, my lord. When a person steps into her she gives a little, and then she sits lower, and she is slower to answer. I have carried people since I was nine, and I could tell you the weight of any man in this village. I leaned on the pole, and she went away from the landing like a leaf.\n\nI looked at the marks on her side. She was no deeper than she had been with the sacks.\n\nHe was looking about him with great pleasure. He looked at everything. \"I have been meaning to come over,\" he said to me, \"ever since the big rains.\"\n\nThere had been no big rains that year. There were none the year before.\n\nOn the other bank he got out, and said again that he was much obliged. I watched him go up the steps. They were dry when he had gone up them, all but the bottom one, and that was where I had splashed it.\n\nThe person who had been calling from that side was the potter's man, wanting to be taken over with his jars. \"Who were you talking to?\" he said.",
+      "word_count": 339
+    },
+    {
+      "number": 3,
+      "content": "They came on most mornings after that. I do not know how word of it had gone round.\n\nI shall not make it out to be more than it was. There was nothing dreadful in it. They came down between the rocks before it was light, one or two together, and called; and I took them over, and they thanked me. There was a woman with a basket of fish. There were two brothers who quarrelled about which of them had pushed the other. There was a soldier, a big man with a grey beard, who stood on the bank for some time turning out his belt, and then came and told me in a low voice that he was very sorry, but he had been robbed, and he could not pay.\n\n\"It is free,\" I said.\n\n\"Is it?\" said the soldier. \"For me?\"\n\n\"It is for everyone who comes to the landing.\"\n\nHe sat with his hand over his face the whole way across.\n\nAfter the first week I told my mother. She had been very ill. She lay looking at the roof, and I sat by her and told her what I had seen and what they had on. When I came to the fish-basket she turned her head.\n\n\"Was it a blue cloth? Had she a scar here?\" said my mother.\n\nI said that she had.\n\n\"That is Kunti,\" said my mother. \"I was a girl. She'd had a bad day, and she hadn't a copper. She said that she would walk down to the bend and wade.\" She was quiet for a time. Then she went through all of them, one after the other. She knew the brothers. She had heard of the soldier. There was not one of them that she could not put a year to. In those days a good many people used to go down to the bend.\n\n\"Take them over, Malale,\" my mother said to me. \"Take them, whoever they are. Don't stare.\"",
+      "word_count": 333
+    },
+    {
+      "number": 4,
+      "content": "But there was one who did not call.\n\nI used to see him when I was coming back, as you might see him from where the boat is now. He would be standing there by the lamp, at the top of the wet stones, with some baggage beside him, two baskets and a red pot. He was quite well dressed. He never waved. He used to watch how I brought her in, and when I did it badly he would look away.\n\nOne morning when I had made the rope fast I went up to him.\n\n\"Do you want to go over?\" I said. \"I can take you now.\"\n\n\"I am not waiting for the boat,\" he said.\n\n\"It is free, you know. There's no fare any longer.\"\n\n\"I heard it read,\" said the man. \"It was a good order. I thought that it was very well put.\" And then he said, \"You are dropping your left shoulder. She'll always go round on you if you do that.\"\n\nThen I knew who it was. I had never seen him; he had died before I was born. But I had been told that about my shoulder every day of my life, and my mother had it from my father, and he had it from *him*. He was my grandfather, Bommana. He had kept this ferry for forty years.\n\nI said, \"Then it is free to you as well, Grandfather.\"\n\n\"No,\" he said. \"It says everyone. I listened to it carefully. But they can't have thought of me.\"\n\nI asked him what he meant, and he pointed with his chin to where the rocks were. There was no one there just then.\n\n\"I know them all,\" he said. \"I had every one of them standing on that step.\"",
+      "word_count": 296
+    },
+    {
+      "number": 5,
+      "content": "I had it out of him in the end. It took a good many mornings. I would bring the boat in empty, and he would be there, and we would talk a little until the light came. After that there would be only the stones.\n\nHe was not a hard man, he told me. He wished me to understand that. It was a copper. It was a very small sum. But if you let one of them off then there would be ten the next day; and he had a family, and a boat needs tar. He had been fair. He had made no exceptions for anybody. He was known for it.\n\n\"There was a man one evening,\" said my grandfather. \"It was about this time of the year. He had these with him.\" He looked down at the baskets, and the pot. \"He'd spent it all on presents. He was pleased with himself, he'd been away. He hadn't kept back a copper for the boat. He laughed about it. He said that his wife was over there, and she'd come down with the money directly he shouted for her. I told him that everybody's wife was over there. I said that he could leave his things, if he liked, against the fare, and go and get it how he pleased.\"\n\n\"And he went to the bend,\" I said.\n\n\"He asked me to mind the pot. It was for her. It was to be a surprise.\" My grandfather bent down, and moved it a little, so that it should not be so near the edge. \"I've minded it,\" he said.\n\nI asked him if the man had never come back for it.\n\n\"I look for him every morning,\" he said. \"He's not been. I would know him anywhere. He was laughing.\"\n\nI thought about the first one, my lord, the boy; I mean, he had seemed a boy to me, and he had looked at everything with such pleasure. I thought of how the far bank had been the place that he wanted to get to. I did not say anything. It might have been anybody. But the next time that I went over I stood up in the boat when I got to the other side, and I said it aloud. There was no one on the steps. I felt a great fool.\n\n\"He has still got your pot,\" I said.",
+      "word_count": 402
+    },
+    {
+      "number": 6,
+      "content": "On the morning after that there were two calls.\n\nOne was from the rocks, and it was an old woman, I could see her quite plainly. The other came from the far bank. It was a young man's voice, and it was very cheerful.\n\n\"Boat!\" he shouted. \"Is he there? Is he still *there*? Ask him if he's got my things!\"\n\nI looked at my grandfather. I have never seen a face like it, on the living or otherwise.\n\n\"You'll have to take them to him,\" I said. \"I can't leave the boat.\"\n\nHe did not say again that it was not meant for him. I think that he had forgotten it. He had picked up the red pot in both of his arms, and he came down over the wet stones feeling for each of them with his foot, so as not to fall with it. The old woman moved up to make room. He put the pot into her lap and told her to hold it by the neck. Then he stood there in the well of the boat, and looked at me.\n\n\"Give me that,\" he said.\n\nI gave him the pole.\n\nI had thought that I knew how to take a boat across. She did not go like a leaf when he had her, she went like a bird. He scarcely touched the water. He did not drop either of his shoulders. Half-way over the mist came down and I could not see the bows, and I sat on the boards with my arms round my knees, and I heard someone laughing, over there, and the sound of the pot being set down upon a stone.\n\nWhen it lifted I was by myself at the far bank. The pole had been put back in its place. I stood up, and I brought her home with my left shoulder as high as I could hold it.",
+      "word_count": 320
+    },
+    {
+      "number": 7,
+      "content": "That is what I wished to tell you. I have kept the ferry for sixteen years since then, and my mother lived for eleven of them. I do not see them so often now. There cannot be many left. But there is generally somebody, when the mist is down.\n\nNow you have brought me the box again. I understand it perfectly. The old governor is dead, and the king has a war, and somebody has to pay for it. I am not complaining of the order. I heard you read it out to them yesterday evening, and I thought that it was quite clear. A copper from everyone. No one to be carried without it, and no exceptions made.\n\nYou see that I have put your box up on the post, where it can be seen. I have taken it from the living, my lord. Your clerk may count it; you will find that it is right, for yesterday. You asked me about the mornings.\n\nThere. I thought that it would be about now.\n\nNo, that one is the potter's grandson, over on the far side; he has a cough, and he will have his copper ready in his hand. It is the other one that I mean. Down there, by the rocks. You will see better if you stand up. She has a child with her. They have been there since you began to read last night; they came down for the boat, and they heard you, and they went back and sat down.\n\nI cannot take them. You have told me that I am not to. I have thought about how I should say it to her, and I find that I don't know the words.\n\nSo here is the pole. It is quite dry at that end. You need only go down as far as the third stone, and she'll come to you.\n\nYou tell her.",
+      "word_count": 319
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "16d5b3a8b52fa023"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "16d5b3a8b52fa023"
+    }
+  }
+}

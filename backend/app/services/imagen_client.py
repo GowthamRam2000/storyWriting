@@ -81,7 +81,12 @@ class ImagenClient:
             "Illustrated children's storybook plate in the style of classical Indian miniature painting meets Raja Ravi Varma oil painting",
             "Grounded Indian historical book illustration",
         )
-        core = re.sub(r"\bNOT\s+(?:a\s+)?(?:photograph|photorealistic|cinematic|glossy digital art)\b", "", core, flags=re.I)
+        core = re.sub(
+            r"\bNOT\s+(?:a\s+)?(?:photograph|photorealistic|cinematic|glossy digital art)\b",
+            "",
+            core,
+            flags=re.I,
+        )
         core = re.sub(r"\bno\s+(?:blood|gore|killing|violence)\b", "", core, flags=re.I)
         core = re.sub(r"\b\d{1,2}-year-old\b", "young apprentice", core, flags=re.I)
         core = re.sub(
@@ -89,7 +94,12 @@ class ImagenClient:
             "large wooden ship",
             core,
         )
-        core = re.sub(r"\b(?:ship|boat|vessel)\s+(?:named|called)\s+[^.,;]+", "large wooden ship", core, flags=re.I)
+        core = re.sub(
+            r"\b(?:ship|boat|vessel)\s+(?:named|called)\s+[^.,;]+",
+            "large wooden ship",
+            core,
+            flags=re.I,
+        )
         core = re.sub(
             r"\bhull of (?:the\s+)?[\"'“”]?[A-Z][A-Za-z-]*(?:-[A-Z][A-Za-z-]*)*[\"'“”]?",
             "hull of a large wooden ship",
@@ -131,7 +141,11 @@ class ImagenClient:
         for word in ("battle", "war", "sword", "blood", "death", "killing", "fight"):
             core = re.sub(rf"\b{word}\b", "tense scene", core, flags=re.I)
         core = re.sub(r"\s+", " ", core).strip()
-        if re.search(r"\b(person|people|apprentice|helper|master|commander|worker|rower)\b", core, re.I):
+        if re.search(
+            r"\b(person|people|apprentice|helper|master|commander|worker|rower)\b",
+            core,
+            re.I,
+        ):
             core += (
                 " All visible people wear unstitched draped or wrapped period cotton; "
                 "no modern shirts, collars, buttons, pockets, wristwatches, caps, uniforms, "
@@ -174,7 +188,10 @@ class ImagenClient:
         ``VERTEX_AI_IMAGEN_MODELS`` is the preferred comma-separated setting.
         ``VERTEX_AI_IMAGEN_MODEL`` remains supported for existing deployments.
         """
-        raw = self.settings.vertex_ai_imagen_models or self.settings.vertex_ai_imagen_model
+        raw = (
+            self.settings.vertex_ai_imagen_models
+            or self.settings.vertex_ai_imagen_model
+        )
         models = [part.strip() for part in raw.split(",") if part.strip()]
         if self.settings.vertex_ai_imagen_model:
             models.append(self.settings.vertex_ai_imagen_model.strip())
@@ -273,7 +290,8 @@ class ImagenClient:
                         images = [
                             generated_image.image.image_bytes
                             for generated_image in response.generated_images or []
-                            if generated_image.image and generated_image.image.image_bytes
+                            if generated_image.image
+                            and generated_image.image.image_bytes
                         ]
                     logger.info(
                         "imagen.generate.done",
@@ -290,9 +308,11 @@ class ImagenClient:
                         attempt=attempt + 1,
                         prompt_preview=current_prompt[:120],
                     )
-                    current_prompt = self._simplify_prompt(current_prompt, attempt=attempt + 1)
+                    current_prompt = self._simplify_prompt(
+                        current_prompt, attempt=attempt + 1
+                    )
                     if attempt < max_retries - 1:
-                        await asyncio.sleep(2 ** attempt)
+                        await asyncio.sleep(2**attempt)
                     continue
                 except Exception as e:
                     last_error = e
@@ -332,11 +352,17 @@ class ImagenClient:
                     )
                     if is_model_unavailable:
                         break
-                    if not is_transient and attempt == 0 and len(self._model_candidates()) == 1:
-                        logger.error("imagen.generate.error_fatal", model=model, error=str(e))
+                    if (
+                        not is_transient
+                        and attempt == 0
+                        and len(self._model_candidates()) == 1
+                    ):
+                        logger.error(
+                            "imagen.generate.error_fatal", model=model, error=str(e)
+                        )
                         raise
                     if attempt < max_retries - 1:
-                        backoff = 3 ** attempt  # 1, 3, 9, 27 seconds
+                        backoff = 3**attempt  # 1, 3, 9, 27 seconds
                         await asyncio.sleep(backoff)
 
         # All retries exhausted

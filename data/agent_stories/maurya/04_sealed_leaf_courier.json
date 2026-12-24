@@ -1,0 +1,82 @@
+{
+  "id": "maurya-sealed-leaf-courier",
+  "empire_id": "maurya-empire",
+  "title": "Three Days",
+  "subtitle": "He was carrying somebody's life, or thought that he was",
+  "summary": "Viraj is a royal runner with a sealed letter to deliver by morning. A man at the forest fork is smiling at him, and begging him to hurry.",
+  "genre_tags": [
+    "danger",
+    "journey"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "royal runner",
+    "main_setting": "a forest road in the rains",
+    "central_object": "a sealed palm leaf",
+    "conflict_engine": "a letter that may be a pardon",
+    "climax_mode": "a message that nobody sent",
+    "resolution_mode": "a job lost and three days given",
+    "ending_register": "breathless then grave",
+    "story_shape": "race and aftermath"
+  },
+  "art_pages": [
+    2,
+    7
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "Viraj is running.\n\nHe's fourteen, and it's his first season, and it has rained for eleven days. He runs with his mouth open. The leaf is against his chest, rolled up tight, with a lump of red clay on the string and the king's mark in the clay. He has one arm round it. He took it at noon from the runner before him, who put it in his hands, and said, \"Fort, by morning,\" and fell down.\n\nThat's how it goes. You run your piece, and you give it to the next man. You don't stop, and you don't open it, and you don't guess. Chanak taught them that. Chanak trained every runner on this road, and he used to walk up and down in front of them with his arms folded. *You are legs,* he said. *A leg doesn't know what's in the bag.*\n\nThere's a badge pinned to Viraj's tunic, a little bronze wheel. He's had it for five weeks. He still puts his hand up to it at night to see if it's there.\n\nHe comes over a rise and the road goes down in front of him into a ford, and the ford has got bigger. It's all brown water. On the other side the track goes up to the fort on its hill, a long, long way round, shining like the track of a snail. He can see the watchtower. He goes in up to the ankles, and the mud gets hold of his feet.\n\n\"Not that way!\" says somebody.\n\nThere's a man under the trees. He has a basket on his back and a stick in his hand, and a yellow turban that the rain is running out of, and he's smiling. He's smiling with all of his teeth.\n\n\"The bridge has gone,\" says the man. \"Further up. You'd get as far as the bridge and you'd have to come back again. You want to come through here with me.\" He puts out his arm. There's a sort of hole in the trees behind him, and a path going into it, black and steep, with roots across. \"I know it,\" he says. \"I was born here. I'll have you there by the middle of the night.\"",
+      "word_count": 373
+    },
+    {
+      "number": 2,
+      "content": "Chanak told them about this, too. He told them about men who are nice to you at a crossroads.\n\n\"Get back,\" says Viraj. He has his hand up, flat, and his other arm tight across the leaf. He wants to sound like a king's runner. It comes out rather high.\n\n\"I'm not a thief,\" says the man. \"My name's Senaka. I cut cane. Anybody'll tell you.\" The smile hasn't moved. \"Is that for the fort? It's for the fort, isn't it? Has it got a red seal?\"\n\n\"That's the king's business.\"\n\n\"You're the first in two days,\" says Senaka. \"I've been standing here for two days.\" He comes one step out into the rain. \"Is it about my brother?\"\n\nViraj is backing down into the ford.\n\n\"They're going to kill him when it gets light. Tomorrow. They say he killed a man at the salt store. He was asleep, he was at home, he was next to me, but they've been and judged him. We sent to the king. Everyone gave something, and the headman's son went, on a horse. And they said that if it was no, then we shouldn't hear anything. But if it was *yes*, there'd be a leaf.\" He's talking faster and faster, and he's still smiling, and now that he's nearer Viraj can see that it isn't a smile at all. It's just what his face is doing. The corners have gone up and they've got stuck. \"It's the right day,\" says Senaka. \"It's the very last day that it could be. It has a red seal on it. I'm not asking you to open it. I only want you to *hurry*.\"\n\n\"I don't know what's in it,\" says Viraj.\n\nIt's true. He turns round and runs.\n\nHe takes the king's road. He goes up it through the rain with his heart banging, and he doesn't look behind him. There's nobody following. After an hour he comes round the side of the hill, and there's the river, white all over and roaring, and two posts on this bank and two posts on that one, and nothing in between.",
+      "word_count": 353
+    },
+    {
+      "number": 3,
+      "content": "Senaka's just where he left him. He hasn't even sat down.\n\nNeither of them says anything. He takes hold of Viraj by the wrist, and they go in under the trees.\n\nIt isn't a path. It's a place where water has come down. They climb it on their hands. It gets dark almost at once, and after that there's only the wrist, and the breathing, and the voice in front that says *root* and *step* and *mind your eyes*. There are leeches. Viraj falls, and he falls on his back, to keep the leaf up. He falls again. He's lost one of his sandals and then he throws away the other.\n\n\"How old is he?\" he says once. He's not supposed to ask.\n\n\"Nineteen,\" says the voice. \"He's afraid of the dark. He'd kill me for telling you.\"\n\n*Root*, it says. *Step.*\n\nThey cross something on a log. Viraj can hear that it's a long way down. He can't feel his feet, and he can't feel the hand with the leaf in it. He keeps thinking about the clay. If it gets wet, if the mark goes, then it's nobody's leaf, it's only a leaf, and they'll throw it back at him. He puts it inside his tunic, against his skin. He's not a leg. He's trying to be, but he has the whole of it in there with him, he has the brother, and the dark, and the headman's son upon a horse. There's a man alive up there, and there's a word in here that will keep him alive. It's as if he were carrying it in his mouth.\n\nHe's never run so well. There's nothing left of him, and he's running.\n\nThen the trees stop. There's a wall. There's a grey line down at the bottom of the sky, and it's getting wider.",
+      "word_count": 306
+    },
+    {
+      "number": 4,
+      "content": "In the yard they've swept the puddles away from one place.\n\nThe commander of the fort is up, and dressed, and hasn't slept. He's an old man with a cough. There are eight soldiers. There's one with a sword who stands apart from the others and looks at nobody. There's a boy, too. He's sitting on the ground with his hands tied behind him. He has a broad, soft sort of face, and he's looking at the sky over the wall, where it's going pink.\n\n\"King's runner!\" shouts Viraj. It isn't a shout. It's a croak. But everyone turns round.\n\nHe gets it out. He holds it up in both his hands, the right way, and the commander takes it. He looks at the clay. The mark's still there. He breaks it with his thumb, and unrolls the leaf, and holds it out at the end of his arm because his eyes are bad.\n\nSenaka has come in behind. A soldier has got a spear across his chest. He's not pushing. He's leaning on it.\n\nThe boy on the ground has seen him.\n\nThe commander reads it. Then he reads it again. He looks up at the messenger, with his feet all blood and one eye closed up, and back at the leaf. He gives a kind of sigh.\n\n\"'To the commander of the fort,'\" he reads out loud. \"'The king's steward thanks you for the mangoes. They were the small sort. He doesn't care for the small sort, and would be glad if next year you could send the other.'\"\n\nThe rain drips off the gate.\n\n\"That's all,\" says the commander. He turns it over to see if there's anything on the back.\n\nSomeone laughs. One of the soldiers does, it just gets out of him. And Viraj looks at Senaka. He doesn't want to, but he does; and it's still there. The smile's still there. He hasn't understood. He's looking from one face to another, waiting for somebody to tell him what it means.\n\nThe man with the sword moves his feet a little further apart.\n\n\"There's a message by mouth as well,\" says Viraj.",
+      "word_count": 357
+    },
+    {
+      "number": 5,
+      "content": "He doesn't know that he's going to say it. He hears it, the same as they do.\n\n\"By mouth,\" says the commander.\n\n\"Yes.\"\n\n\"Who from?\"\n\n\"From the king,\" says Viraj.\n\nIt's allowed. It happens. There are things that they don't like to write down, and then the runner gets it by heart, and he gives it word for word. But there's always a token with it, a ring or a broken stick, so that you know. Viraj hasn't got a token. He's got nothing but his tunic, and his badge, and a mouth that won't stop.\n\n\"He says to wait,\" he says. \"He says, three days.\"\n\n\"*Three days.*\" The commander coughs. \"What for?\"\n\nWhat for? Viraj doesn't know what for. He said three because it's a number, because he couldn't say never. If he'd said that the boy was to go free they would have laughed at him. \"So that his people can come,\" he says. \"And speak for him, if there's anything to say. Or if there isn't, so that he can get ready. Nobody ought to go without being ready.\" He's shaking so much that he has to hold his own arm. \"That's all of it. That's the message.\"\n\nThe commander looks at him. He goes on looking for longer than Viraj would have thought that anyone could. He's got wet old eyes, with red round the edges. He looks at the feet. He looks at the badge, and at Senaka hanging on the spear.\n\n\"I've had this fort for twenty-two years,\" he says, \"and I never yet had a word by mouth from the king.\" He rolls up the leaf about the mangoes. \"If you've made this up, boy, do you know what they do to you?\"\n\n\"Yes,\" says Viraj.\n\n\"What's your name?\"\n\nHe tells him. The commander says it over to the clerk, and the clerk writes it down.\n\n\"Untie that lad's hands,\" says the commander. \"And let his brother through. Three days. Heaven knows, it's a wet morning for it.\" He's already walking away. \"And someone see to that child's feet.\"",
+      "word_count": 346
+    },
+    {
+      "number": 6,
+      "content": "Viraj isn't there for the three days. He hears about it afterwards.\n\nTheir mother walked it. She got there on the first evening, with a cousin. She'd brought him his own blanket. They were let sit in the guardroom, all of them, and the commander sent in a lamp, and it was never put out. The headman came, and talked till he was hoarse. The man who'd seen it done was sent for, and asked again; and he said what he had said before.\n\nThere wasn't a leaf. They looked for one all the time. Senaka stood on the wall and watched the road, with his hand over his eyes.\n\nOn the last night the boy ate a good dinner. He said to thank the runner. He wanted to know how old he was.\n\nIt was done on the fourth morning, when it got light.\n\nSenaka told him all this himself. He'd walked for two days to do it. He stood in the road outside the relay house with his basket on, and his face was quite still. It was an ordinary face, long and rather plain. Viraj wouldn't have known him.\n\n\"If it wasn't for you, we'd have been out there with him,\" he said. \"In the yard. We would've had just that minute, with everybody looking.\" He was turning his stick round in his hands. \"She sang to him,\" said Senaka. \"She sang him all the ones from when he was little. He got cross about it. He said, 'Not with the soldiers there.'\"\n\nHe had a honeycomb for Viraj, in a leaf. He put it down on the step, because Viraj had his hands over his face.",
+      "word_count": 280
+    },
+    {
+      "number": 7,
+      "content": "The commander had made his report. He'd left out nothing. It took a month to come round to Chanak.\n\nViraj could've lost his hand for it, or worse. Chanak told them that the rain had got into the boy's wits. He told them so for two days, in front of three different officers, a man who'd never been known to make an excuse for anyone. Then he came back, and held out his palm, and Viraj unpinned the little wheel and put it there. It left two holes.\n\n\"You can't run any more,\" said Chanak. \"Not on this road or any other. Nobody could ever trust what you carried. You see that?\"\n\nViraj saw it.\n\n\"Can you write a clear hand?\"\n\nSo now he's at the low table by the door. It's hardly light. It's raining a bit, and the ground outside is all water, with the sky in it. The others have just gone. He's had his back to them, but he heard them stamping their feet to get warm, and someone laughing, and then all of them going away at once, splash, splash, splash, and getting smaller. He doesn't look. He's got forty of these to do by the new moon. It's a new order, from the king himself, and it's to go to every fort and town and be cut upon pillars, and it's long. Chanak brought it in. He hasn't gone away again. He's standing behind Viraj with his arms folded.\n\nYou don't read, when you copy. You do one mark and then the next. He does a line about judges. He does a line about being fair. He dips his reed in the lampblack, and he goes back to see that he's got it right.\n\n*To those who are in prison,* it says, *who have been judged, and are to die, I grant three days.*\n\nHe stops.\n\n*So that their people may speak for them,* it says. *Or if there is nobody to speak, so that they may make ready.*\n\nIt's very quiet in the room.\n\n\"Did you put that in?\" says Chanak.\n\n\"No,\" says Viraj. \"It's there. Look. It's in the king's one.\"\n\nChanak bends down, and puts his finger on the place. He's not a quick reader. He goes along under it as far as the end, and then he goes back to the beginning, and Viraj can hear him breathing. Outside somebody's sandal has come off. There's shouting, a long way down the road.\n\n\"How many have you done?\" says Chanak at last.\n\n\"This is the first,\" says Viraj.",
+      "word_count": 427
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "1ce2d2942550d2d2"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "1ce2d2942550d2d2"
+    }
+  }
+}

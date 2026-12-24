@@ -1,25 +1,38 @@
 id: rashtrakuta-empire
 name: Rashtrakuta Empire
-name_tamil: ராஷ்டிரகூடர்
+# The Rashtrakuta court was Kannada-speaking (Amoghavarsha I's Kavirajamarga is
+# the earliest surviving Kannada literary work), not Tamil.
+name_native: ರಾಷ್ಟ್ರಕೂಟ
 time_period: 753–982 CE
 region: Deccan Plateau
 capital: Manyakheta
 overview: >
-  The Rashtrakutas carved entire temples into the volcanic rock of Ellora.
-  Kailasa Temple was hewn from a single cliff face. Their patronage of art,
-  Sanskrit literature, and Jain traditions made the Deccan a beacon of culture.
+  The Rashtrakutas carved entire temples out of the volcanic rock of Ellora —
+  Kailasa was not built up from blocks but cut down from a single cliff, top
+  first, until a hill became a hall. From Manyakheta on the black-soil plateau
+  they ruled cotton country, iron country, and the cart roads that carried both
+  to the western ports, and their court made the Deccan a centre of Kannada and
+  Sanskrit learning.
 period_context: >
   Deccan empire with peak under Amoghavarsha I (814–878 CE). Ellora cave complex
   including Kailasa Temple (Cave 16) — largest monolithic rock-cut temple.
   Patronage of Jainism, Hinduism, Buddhism. Arab traveller Sulaiman described them
   as one of the four great empires of the world. Rock-cut architecture, not built
-  temples. No gopurams, no medieval temple cities yet.
+  temples. No gopurams, no medieval temple cities yet. Kannada is the language of
+  the court and countryside; Sanskrit is the language of scholarship and record.
+  Long-running rivalry with the Pratiharas and Palas over the north, and with the
+  Eastern Chalukyas over the east coast — background weather for stories, never
+  the plot.
 material_culture: >
   Cotton garments in unstitched lengths. Men in dhoti with angavastram. Women
   in lower garment with upper cloth. Simple jewellery: beads, bangles, earrings.
   Rock-cut architecture — carving down from top (not building up). Iron tools
   for stone carving. Palm-leaf manuscripts with stylus. No paper, no guns.
-  No vaulted ceilings — corbelled roofs in Deccan style.
+  No vaulted ceilings, no true arches, no domes — corbelled roofs in Deccan
+  style, and weight carried on pillars and brackets. Bullock carts with solid
+  or spoked wheels; no horseshoes; horses are imported and expensive. Lamps of
+  clay and sesame oil; no candles. Cooking on jowar, ragi, rice, toor dal,
+  sesame and coconut oil, jaggery, black pepper, ginger, tamarind, curd, ghee.
 tags:
   - ellora
   - rock-cut
@@ -27,18 +40,20 @@ tags:
   - deccan
 story_count: 20
 settings_menu:
-  - rock-cut temple workshop at Ellora — apprentice stone-carver, chisel dust, bamboo scaffolding
-  - cotton-growing village on the black-soil Deccan plains — ginning, cart-loads bound for weavers
-  - Jain monastic school (basadi) — novice copying manuscripts, almsgiving rounds
-  - Godavari riverboat family — ferrying grain and pilgrims, casting fish nets
-  - iron-smelting village in the Deccan hills — charcoal furnaces, ore carriers
-  - weaving and dyeing settlement supplying temple cloth — cotton spinning, natural dye vats
-  - cattle-herding family on the plateau grasslands — dry-season grazing treks, milk and ghee trade
-  - caravan halt linking Manyakheta to Arab horse-trading ports — bullock carts, toll collectors
-  - Sanskrit scholars' court at Manyakheta — young copyist attending royal debates
-  - sugarcane and jaggery-pressing village — bullock-driven cane crushers
-  - Buddhist vihara on a trade route — travelling merchants' lodging, monks' almsbowls
-  - salt and grain market town at a river crossing — traders, weighers, toll booths
+  - rock-cut excavation site at Ellora — apprentice carver, chisel dust, bamboo scaffolding, rubble baskets
+  - cotton-growing village on the black-soil plains — ginning, cart-loads bound for the weavers
+  - manuscript copying school on a hill road — novices ruling palm leaf, stylus, lampblack rubbed into the cuts
+  - Godavari ferry family — grain, passengers, fish nets, a boat that must not be lost
+  - iron-smelting village in the Deccan hills — charcoal furnaces, bellows boys, ore carriers
+  - weaving and dyeing settlement — cotton spinning, indigo and madder vats, stained hands
+  - cattle-herding family on the plateau grasslands — dry-season grazing treks, milk, ghee, a failing well
+  - caravan halt on the Manyakheta–coast road — bullock carts, toll collectors, horse traders from the ports
+  - court copyists' hall at Manyakheta — a young scribe keeping records through a royal debate
+  - sugarcane and jaggery-pressing village — bullock-driven crushers, boiling pans, a season's whole income
+  - travellers' lodging on a trade route — merchants, muleteers, a keeper's family, quarrels over accounts
+  - salt and grain market town at a river crossing — weighers, toll booths, a disputed measure
+  - quarry and stone-hauling camp below the escarpment — sledges, rollers, ropes, cracked blocks
+  - tank and canal works on the plateau — sluice gates, silt clearing, water shared by argument
 sensory_texture: >
   Stone dust hangs in the air at Ellora, where iron chisels ring against
   basalt from dawn to dusk and bullock carts creak hauling rubble from the
@@ -46,21 +61,104 @@ sensory_texture: >
   oil, and simmering toor dal; ripe mangoes and jackfruit mark the hot
   season, and cattle bells clink across the black-soil plains at dusk. No
   chili, potato, tomato, or tea — this is centuries before those crops and
-  habits reach India. Temple bells, conch horns, and murmured Sanskrit verse
-  drift from monastery courtyards; Jain monks sweep the path before them
-  with soft brooms to avoid harming insects. Traders' caravans smell of
-  dust, ox sweat, and leather grain sacks; toll collectors call out counts
-  at river crossings. The Deccan's dry heat cracks red earth for months,
-  then monsoon swells the Godavari and Krishna rivers and fills the
-  irrigation tanks. Cotton lint drifts through weaving lanes; dye vats of
-  indigo and madder root stain workers' hands.
+  habits reach India. Traders' caravans smell of dust, ox sweat, and leather
+  grain sacks; toll collectors call out counts at river crossings. The
+  Deccan's dry heat cracks red earth for months, then monsoon swells the
+  Godavari and Krishna rivers and fills the irrigation tanks. Cotton lint
+  drifts through weaving lanes; dye vats of indigo and madder root stain
+  workers' hands. Basalt is dark, close-grained, and unforgiving — it rings
+  true under the hammer and gives no warning before it splits wrong.
 speech_texture: >
   An elder man is addressed as "Appa" or "Ayya," an elder woman as "Avva" or
   "Amma"; a lord or master is "Odeya" in the Kannada-speaking court, while
-  Sanskrit-trained scholars use "Swami" or "Acharya" for teachers. Jain
-  monks and nuns are greeted with "Namo" (I bow) rather than a casual hello.
-  Kings and officials are addressed by title plus honorific, such as "Nrupa"
-  (king) or "Amatya" (minister), never by given name in formal settings.
-  Village elders settling disputes are called "Gowda." Not a universal
-  modern "namaste" — greetings were occasion- and rank-specific in this
-  period.
+  Sanskrit-trained scholars use "Swami" or "Acharya" for teachers. Kings and
+  officials are addressed by title plus honorific, such as "Nrupa" (king) or
+  "Amatya" (minister), never by given name in formal settings. Village elders
+  settling disputes are called "Gowda." A work-gang overseer is "Mestri," a
+  master craftsman "Acari." Not a universal modern "namaste" — greetings were
+  occasion- and rank-specific in this period. Never "-ji," never "Sir."
+
+# ---------------------------------------------------------------------------
+# Writer-only sections below. The Empire pydantic model ignores unknown keys,
+# so these are carried for story authors and are not seeded into Firestore.
+# ---------------------------------------------------------------------------
+
+secular_framing: >
+  Ellora is the empire's signature and it stays in the pack — but it appears as
+  a WORKSITE, not a place of worship. Write the labour: measuring down from the
+  top of the cliff, the order of cuts, scaffolding, rubble removal, water for the
+  gangs, chisel tempering, a flaw in the rock, a wage dispute, an injury, a
+  mistake that cannot be undone because stone is subtractive. Never write prayer,
+  ritual, chanting, deities, priests, monks, alms, pilgrimage, or devotion, and
+  never name what a carved figure depicts. The copying school is a SCHOOL —
+  novices learn letters, ruling, and ink; what they copy is grammar, poetry,
+  arithmetic, or land records, never scripture. The trade-route lodging is an
+  INN. No festivals framed religiously; a harvest meal or a market day is fine.
+  No real historical figures, ever — Amoghavarsha and every named ruler stay off
+  the page. "The court," "the king's road," "the royal order" is the correct
+  level of reference.
+
+work_practice: >
+  Rock-cutting is subtractive and irreversible: you begin at the top of the cliff
+  and cut downward, so a hall's ceiling is finished before its floor exists, and
+  scaffolding hangs rather than rises. Trenches are opened on three sides to free
+  a mass of rock before it is shaped. Iron chisels — points for roughing, flats
+  for dressing — are re-tempered daily at a charcoal fire; a badly quenched
+  chisel loses its edge in an hour and a carver blames the smith. Basalt splits
+  along hidden flaws; a wrong stroke costs a season, and there is no filling a
+  cut back in. Work gangs are paid in grain measures and reckoned by task, with
+  a Mestri keeping tally on palm leaf. Water carried up to the site is a daily
+  logistical problem in the dry months. Rubble is hauled out in cane baskets by
+  the hundred and dumped down the slope.
+
+trade_and_money: >
+  Coins: gold gadyana, silver drammas, copper small change; most village dealing
+  is barter in grain measures (khandi, kolaga) and cloth. Weights and measures
+  vary by town, which is a reliable source of honest disputes. Goods moving west
+  to the ports: cotton cloth, indigo, iron, jaggery, pepper. Goods moving inland:
+  horses from Arab traders (costly, badly acclimatised, and often sick), dates,
+  glassware. Tolls are collected at river crossings and market gates by a
+  royal officer; toll receipts are cut into palm leaf. Credit is a village matter
+  of witnessed word and a notched stick, not a written bank.
+
+calendar_and_seasons: >
+  Three working seasons drive plot: the hot dry months (Feb–May) when tanks fall,
+  wells fail, and quarry work is possible but brutal; the monsoon (Jun–Sep) when
+  the Godavari and Krishna run high, carts bog, ferries are dangerous, and
+  rock-cutting halts because water floods the trenches; and the cool harvest
+  season (Oct–Jan) when cotton and jowar come in, caravans move, and contracts
+  fall due. Deadlines in this pack should hang off these, not off invented dates.
+
+name_pool: >
+  WARNING — do NOT source names from the historical record. Period-authentic
+  Deccan names are overwhelmingly the names of real kings, poets, grammarians,
+  and folk deities, and picking one breaks the no-real-figures rule. The names
+  below were audited against Deccan dynastic genealogies, Kannada and Telugu
+  literary history, and Karnataka folk-deity traditions.
+  Girls/women: Chandrike, Revakka, Padmale, Kanti, Bommavve, Jakkave, Sankave,
+  Malale, Bellavve, Malligavve, Honnavve, Rekhale, Chikkave, Kamale, Lakkave,
+  Nakkave, Kalavve, Honnale, Ravale.
+  Boys/men: Sobhana, Vinaya, Kallaya, Guliga, Kadiganna, Kadeyiga, Holliga,
+  Nireyanna, Talleyanna, Hemmiga, Karidiga, Kembeyanna, Toraniga, Sannuganna,
+  Kaduganna, Muttana, Bommana, Goggi, Gunda, Balliya, Somale, Belara.
+  REJECTED — real people or deities, never use: Attimabbe (10th c. Kannada
+  patron), Ponna (10th c. Rashtrakuta court poet), Kirtivarma (Badami Chalukya
+  kings), Chavunda (Chamundaraya, d. 989), Bittiga (Hoysala Vishnuvardhana),
+  Bankeya (Rashtrakuta feudatory in the Kavirajamarga), Ereganga (Western Ganga
+  king), Nagavarma (Kannada grammarian), Naravarma (Paramara king), Tikkana
+  (Telugu poet), Muddana (Kannada poet), Ghatotkacha (Rashtrakuta ancestor),
+  Sridevi (Lakshmi epithet), Chennaya and Mailara (Karnataka folk deities).
+  Every name in a pack INDEX is reserved: a supporting name in one story must
+  never be reused in another, and never as a protagonist. Work titles (Mestri,
+  Acari, Gowda, Acharya) attach to a name but are not names themselves — do not
+  treat a title-plus-name example as a reusable name. If a background character
+  needs a name, invent one that is NOT in any INDEX entry and NOT the name of a
+  real ruler, grammarian, or religious figure.
+
+forbidden_here: >
+  Anachronisms: paper, quill, chili, potato, tomato, tea, coffee, crystal sugar
+  (use jaggery/bella), gunpowder, musket, cannon, printing press, photograph,
+  railway, clock/minute/second, stirrup, horseshoe, spectacles, chess, gopuram,
+  Nataraja by name, dome, vault, true arch, cement, glass windows, matchstick.
+  Address: Sir, Mr, Mrs, "-ji," universal "namaste." Framing: caste or varna
+  language, war politics, communal contrast, any named historical person.

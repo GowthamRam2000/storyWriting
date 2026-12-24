@@ -1,0 +1,388 @@
+{
+  "empire_id": "vijayanagara-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_out_of_the_same_pan.json",
+      "id": "b3ceddf0-9e6f-4f11-bac0-ab218cece45c",
+      "title": "Out of the Same Pan",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        474,
+        395,
+        435,
+        474,
+        248,
+        628
+      ],
+      "total_words": 2654,
+      "issues": []
+    },
+    {
+      "file": "02_one_splash.json",
+      "id": "d12eeb7e-395e-41c1-970b-fc22b6819b71",
+      "title": "One Splash",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        443,
+        418,
+        425,
+        442,
+        437,
+        359
+      ],
+      "total_words": 2524,
+      "issues": []
+    },
+    {
+      "file": "03_i_did_not_step_on_anybody.json",
+      "id": "7120a904-0559-4c3d-8338-4e452ef08e99",
+      "title": "I Did Not Step on Anybody",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        480,
+        494,
+        487,
+        353,
+        554,
+        379
+      ],
+      "total_words": 2747,
+      "issues": []
+    },
+    {
+      "file": "04_pepper_more_or_less.json",
+      "id": "5a3bd8de-8863-4951-9b1e-5b83fa693d94",
+      "title": "Pepper, More or Less",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        433,
+        324,
+        442,
+        378,
+        441,
+        452
+      ],
+      "total_words": 2470,
+      "issues": []
+    },
+    {
+      "file": "05_the_girl_with_the_ear.json",
+      "id": "7c072633-2496-48c9-bb0f-6d53595965fe",
+      "title": "The Girl with the Ear",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        401,
+        451,
+        348,
+        471,
+        537,
+        533
+      ],
+      "total_words": 2741,
+      "issues": []
+    },
+    {
+      "file": "06_the_colour_of_bad_weather.json",
+      "id": "012b5c00-ba4f-473a-85f3-e0a61264b391",
+      "title": "The Colour of Bad Weather",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        401,
+        403,
+        403,
+        317,
+        419,
+        452
+      ],
+      "total_words": 2395,
+      "issues": []
+    },
+    {
+      "file": "07_one_heap.json",
+      "id": "446c9dd8-9311-40cf-a63e-f29b687fba95",
+      "title": "One Heap",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        310,
+        327,
+        472,
+        311,
+        429,
+        407,
+        297
+      ],
+      "total_words": 2553,
+      "issues": []
+    },
+    {
+      "file": "08_how_the_tune_ends.json",
+      "id": "4d479856-130f-4a72-ae23-c94448e2653b",
+      "title": "How the Tune Ends",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        363,
+        408,
+        225,
+        487,
+        308,
+        473
+      ],
+      "total_words": 2264,
+      "issues": []
+    },
+    {
+      "file": "09_the_dead_mare.json",
+      "id": "52a3be0f-5c53-44d3-8a2d-50ca6a7acadd",
+      "title": "The Dead Mare",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        426,
+        468,
+        486,
+        406,
+        400,
+        425
+      ],
+      "total_words": 2611,
+      "issues": []
+    },
+    {
+      "file": "10_did_i_shut_it.json",
+      "id": "74dedb6c-fa46-4fdd-bdea-b09ec4421236",
+      "title": "Did I Shut It?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        465,
+        339,
+        423,
+        319,
+        515,
+        397
+      ],
+      "total_words": 2458,
+      "issues": []
+    },
+    {
+      "file": "11_grandfather_as_a_deposit.json",
+      "id": "90c6b0b1-bea5-4384-af56-3f30e0e00918",
+      "title": "Grandfather as a Deposit",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        438,
+        437,
+        537,
+        412,
+        470,
+        454
+      ],
+      "total_words": 2748,
+      "issues": []
+    },
+    {
+      "file": "12_i_wanted_to_smell_nice.json",
+      "id": "6c40be59-5dc0-4f7f-ad97-5bd560e92fe0",
+      "title": "I Wanted to Smell Nice",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        350,
+        421,
+        420,
+        482,
+        499,
+        515
+      ],
+      "total_words": 2687,
+      "issues": []
+    },
+    {
+      "file": "13_let_the_bullocks_go.json",
+      "id": "fff1c4c6-daee-44be-a278-a735759edf56",
+      "title": "Let the Bullocks Go",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        332,
+        370,
+        321,
+        328,
+        336,
+        365,
+        426
+      ],
+      "total_words": 2478,
+      "issues": []
+    },
+    {
+      "file": "14_the_whisker_on_the_boar.json",
+      "id": "cccba8c9-fdd6-476f-89c1-76514b8f7cce",
+      "title": "The Whisker on the Boar",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        468,
+        424,
+        388,
+        456,
+        439,
+        429
+      ],
+      "total_words": 2604,
+      "issues": []
+    },
+    {
+      "file": "15_nothing_wrong_with_his_shoulder.json",
+      "id": "d1069503-804c-5fb3-9c63-6677a6d41992",
+      "title": "There's Nothing Wrong with His Shoulder",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        338,
+        337,
+        320,
+        498,
+        364,
+        621
+      ],
+      "total_words": 2478,
+      "issues": []
+    },
+    {
+      "file": "16_two_missed_mornings.json",
+      "id": "9f4e155b-0590-40c8-8b00-201e4e45ddcb",
+      "title": "Two Missed Mornings",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        344,
+        457,
+        297,
+        370,
+        418,
+        376,
+        376
+      ],
+      "total_words": 2638,
+      "issues": []
+    },
+    {
+      "file": "17_how_do_you_put_it_out.json",
+      "id": "4d0eccd6-f97e-4db2-8469-4a005a1f5e3a",
+      "title": "How Do You Put It Out?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        390,
+        291,
+        407,
+        367,
+        426,
+        446,
+        370
+      ],
+      "total_words": 2697,
+      "issues": []
+    },
+    {
+      "file": "18_nineteen_tiles.json",
+      "id": "cd206d06-0482-54fb-b9d7-5c4cc81b6b9c",
+      "title": "Nineteen Tiles",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        410,
+        371,
+        401,
+        519,
+        307,
+        551
+      ],
+      "total_words": 2559,
+      "issues": []
+    },
+    {
+      "file": "19_somebody_by_the_sluice.json",
+      "id": "a9c2b6a0-f3c3-59ec-a2b0-601b877abcda",
+      "title": "Somebody by the Sluice",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        357,
+        413,
+        384,
+        373,
+        398,
+        440,
+        364
+      ],
+      "total_words": 2729,
+      "issues": []
+    },
+    {
+      "file": "20_claim_for_expenses.json",
+      "id": "49f1d593-a303-531d-a260-4ac97b1ab04c",
+      "title": "Claim for Expenses",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        327,
+        316,
+        367,
+        336,
+        410,
+        320,
+        380
+      ],
+      "total_words": 2456,
+      "issues": []
+    }
+  ],
+  "failed": [
+    {
+      "file": "RECOVERED_REVIEWS.json",
+      "id": null,
+      "title": null,
+      "ok": false,
+      "pages": 0,
+      "page_words": [],
+      "total_words": 0,
+      "issues": [
+        "empire_id must be vijayanagara-empire",
+        "generation_status must be published or completed",
+        "missing title",
+        "summary too short (<80 chars)",
+        "target_age should be 12",
+        "page count 0 outside 6-10"
+      ]
+    },
+    {
+      "file": "REPAIR_REPORT.json",
+      "id": null,
+      "title": null,
+      "ok": false,
+      "pages": 0,
+      "page_words": [],
+      "total_words": 0,
+      "issues": [
+        "empire_id must be vijayanagara-empire",
+        "generation_status must be published or completed",
+        "missing title",
+        "summary too short (<80 chars)",
+        "target_age should be 12",
+        "page count 0 outside 6-10"
+      ]
+    }
+  ]
+}

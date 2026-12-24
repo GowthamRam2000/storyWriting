@@ -1,0 +1,367 @@
+{
+  "empire_id": "rajput-mewar",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_which_basket.json",
+      "id": "rajput-the-cold-retort-at-zawar",
+      "title": "Which Basket?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        405,
+        368,
+        396,
+        303,
+        352,
+        378,
+        312
+      ],
+      "total_words": 2514,
+      "issues": []
+    },
+    {
+      "file": "02_the_girl_in_the_wall.json",
+      "id": "rajput-seven-steps-under-the-baori",
+      "title": "The Girl in the Wall",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        397,
+        360,
+        290,
+        382,
+        432,
+        286,
+        366
+      ],
+      "total_words": 2513,
+      "issues": []
+    },
+    {
+      "file": "03_a_piece_for_everybody.json",
+      "id": "rajput-white-stone-on-the-sledge",
+      "title": "A Piece for Everybody",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        356,
+        377,
+        384,
+        351,
+        368,
+        394,
+        357
+      ],
+      "total_words": 2587,
+      "issues": []
+    },
+    {
+      "file": "04_your_hand_over_your_mouth.json",
+      "id": "rajput-the-indigo-stamp-at-akola",
+      "title": "Your Hand over Your Mouth",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        353,
+        356,
+        350,
+        358,
+        386,
+        317,
+        336
+      ],
+      "total_words": 2456,
+      "issues": []
+    },
+    {
+      "file": "05_the_most_honest_boy_in_sambhar.json",
+      "id": "rajput-salt-crust-at-sambhar",
+      "title": "The Most Honest Boy in Sambhar",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        368,
+        385,
+        298,
+        377,
+        331,
+        342,
+        338
+      ],
+      "total_words": 2439,
+      "issues": []
+    },
+    {
+      "file": "06_thats_my_knife.json",
+      "id": "rajput-cliff-honey-on-the-kumbhal-ridge",
+      "title": "That\u2019s My Knife",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        338,
+        340,
+        347,
+        265,
+        352,
+        376,
+        399
+      ],
+      "total_words": 2417,
+      "issues": []
+    },
+    {
+      "file": "07_somebody_at_the_window.json",
+      "id": "rajput-red-lac-on-the-vasli-leaf",
+      "title": "Somebody at the Window",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        344,
+        323,
+        382,
+        347,
+        361,
+        367,
+        301
+      ],
+      "total_words": 2425,
+      "issues": []
+    },
+    {
+      "file": "08_three_shoes.json",
+      "id": "rajput-three-shoes-for-the-marwari-colt",
+      "title": "Three Shoes",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        338,
+        332,
+        331,
+        312,
+        337,
+        352,
+        346
+      ],
+      "total_words": 2348,
+      "issues": []
+    },
+    {
+      "file": "09_the_complaint_of_kana.json",
+      "id": "rajput-the-blind-sluice-at-pichola",
+      "title": "The Complaint of Kana, Who Grows Melons",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        301,
+        299,
+        326,
+        274,
+        332,
+        306,
+        312
+      ],
+      "total_words": 2150,
+      "issues": []
+    },
+    {
+      "file": "10_i_have_told_you_nothing.json",
+      "id": "rajput-the-siege-cistern-of-chittor",
+      "title": "I Have Told You Nothing",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        399,
+        354,
+        353,
+        353,
+        331,
+        412,
+        414
+      ],
+      "total_words": 2616,
+      "issues": []
+    },
+    {
+      "file": "11_the_worst_daggers_in_mewar.json",
+      "id": "rajput-water-on-the-katar-edge",
+      "title": "The Worst Daggers in Mewar",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        313,
+        321,
+        309,
+        390,
+        299,
+        357,
+        386
+      ],
+      "total_words": 2375,
+      "issues": []
+    },
+    {
+      "file": "12_mind_the_fifth_one.json",
+      "id": "rajput-the-fifth-camel-at-desuri",
+      "title": "Mind the Fifth One",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        318,
+        280,
+        301,
+        295,
+        331,
+        332,
+        391
+      ],
+      "total_words": 2248,
+      "issues": []
+    },
+    {
+      "file": "13_one_thing_wrong.json",
+      "id": "rajput-pierced-stone-for-the-jali",
+      "title": "One Thing Wrong",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        358,
+        342,
+        357,
+        328,
+        341,
+        328,
+        395
+      ],
+      "total_words": 2449,
+      "issues": []
+    },
+    {
+      "file": "14_eighty_goats_very_quietly.json",
+      "id": "rajput-the-goat-bell-on-the-aravalli",
+      "title": "Eighty Goats, Very Quietly",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        351,
+        321,
+        312,
+        308,
+        287,
+        360,
+        366
+      ],
+      "total_words": 2305,
+      "issues": []
+    },
+    {
+      "file": "15_im_not_asleep.json",
+      "id": "rajput-silver-wire-on-the-gota-frame",
+      "title": "I\u2019m Not Asleep",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        313,
+        339,
+        348,
+        294,
+        389,
+        304,
+        271
+      ],
+      "total_words": 2258,
+      "issues": []
+    },
+    {
+      "file": "16_alls_well.json",
+      "id": "rajput-the-broken-nagara-skin",
+      "title": "All\u2019s Well",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        363,
+        341,
+        318,
+        377,
+        292,
+        332,
+        375
+      ],
+      "total_words": 2398,
+      "issues": []
+    },
+    {
+      "file": "17_its_in_the_ledger.json",
+      "id": "rajput-the-burnt-khyat-ledger",
+      "title": "It\u2019s in the Ledger",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        320,
+        289,
+        409,
+        395,
+        411,
+        313,
+        327
+      ],
+      "total_words": 2464,
+      "issues": []
+    },
+    {
+      "file": "18_we_had_torches.json",
+      "id": "rajput-the-unfired-johad-bund",
+      "title": "We Had Torches",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        365,
+        326,
+        338,
+        317,
+        317,
+        252,
+        252
+      ],
+      "total_words": 2167,
+      "issues": []
+    },
+    {
+      "file": "19_nothing_up_there.json",
+      "id": "rajput-dry-fodder-at-gogunda",
+      "title": "Nothing Up There",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        318,
+        326,
+        320,
+        331,
+        317,
+        241,
+        401
+      ],
+      "total_words": 2254,
+      "issues": []
+    },
+    {
+      "file": "20_the_elephant_would_not_go_by.json",
+      "id": "rajput-the-last-arch-of-kumbhalgarh",
+      "title": "I Would Not Go By",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        338,
+        381,
+        354,
+        538,
+        270,
+        349,
+        395
+      ],
+      "total_words": 2625,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

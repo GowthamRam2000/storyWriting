@@ -1,0 +1,78 @@
+{
+  "id": "rashtrakuta-what-the-exemplar-got-wrong",
+  "empire_id": "rashtrakuta-empire",
+  "title": "Say, Friend, How Many?",
+  "subtitle": "Sums by a pupil who should be copying",
+  "summary": "Talleyanna is meant to be copying a book of sums, and she is writing her own instead: about mangoes, about Kamale, and about the old man in the chair, who always looks up when somebody reaches one particular page.",
+  "genre_tags": [
+    "puzzle",
+    "school"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "pupil copyist",
+    "main_setting": "a copying hall",
+    "central_object": "a leaf with a wrong answer",
+    "conflict_engine": "a mistake that nobody has noticed for thirty years",
+    "climax_mode": "a count of years in a chest of old books",
+    "resolution_mode": "she finds who made it, and why",
+    "ending_register": "amused and a little lonely",
+    "story_shape": "nine sums that add up to a story"
+  },
+  "art_pages": [
+    1,
+    4,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "**Sums made by Talleyanna, on spoiled leaves, in the copying hall. She is supposed to be copying.**\n\n*The First Sum.*\n\nIn a certain hall there are twelve pupils. The hall has one book, and it is a book of sums. It is the best book of sums in the world, for the great Mahavira wrote it, and it has mangoes in it, and bees, and elephants, and men who cannot share out money. The pupils copy it on to palm leaves. As soon as they have finished it they begin it again, because people send for it from everywhere.\n\nEach pupil does five leaves a day. Each leaf has two sides, and each side has eight lines. Say, friend: how many lines does the hall scratch in a day?\n\n*Answer.* Nine hundred and sixty.\n\n*The Second Sum.*\n\nOf these lines, a pupil called Talleyanna does her share. But when she lays her leaf across the old one that she is copying from, which is called the exemplar, she finds that her lines are sliding downhill. She points this out to the Acharya, who sits in the chair. She thinks that the exemplar is crooked. He looks at it for as long as it takes to boil an egg.\n\n\"The exemplar is straight,\" says the Acharya. \"It is you.\"\n\nHe makes her do a quarter of her day's lines again. How many lines is that? And how many times, while she is doing them, does Kamale, who sits behind her, laugh?\n\n*Answer.* Twenty. The second part cannot be worked from what is given, but it was a lot.",
+      "word_count": 267
+    },
+    {
+      "number": 2,
+      "content": "*The Third Sum.*\n\nThere is a man in a chair. For one sixth of his life he was small, and lived in a village, and could not read. For one third of his life he copied. For half of his life he has sat in the chair and watched other people copy, and that part is thirty years. O you who are clever at this: how old is he?\n\n*Answer.* He is sixty. He was ten years small, and twenty years a copyist.\n\nNobody has ever seen him do anything else. He says \"Again,\" and \"It is you,\" and \"Trim your stylus.\" He eats by himself. When a pupil reaches a certain leaf, in the fourth chapter, he looks up. Then he looks down again. I have noticed it, but I can't make a sum of it yet.\n\n*The Fourth Sum.*\n\nA farmer sends the Acharya a basket of mangoes. The boy who carries it eats one sixth of them on the road. The cook takes one fifth of what is left, for his trouble. Kamale, finding the basket in the passage, takes one third of what is left then. Talleyanna comes along after her, and takes half of what remains. (She did not know about the others.) Four mangoes arrive.\n\n\"It must have been a very small tree,\" says the Acharya.\n\nTell me, friend, how many mangoes were picked? Also, he then gave one mango to Kamale and one to Talleyanna, for having good handwriting that day, and watched them eat them. With how many did he finish? How did they feel?\n\n*Answer.* Eighteen were picked. The boy had three, the cook three, Kamale four and Talleyanna four. He finished with two. They felt sick.",
+      "word_count": 286
+    },
+    {
+      "number": 3,
+      "content": "*The Fifth Sum. This one is not mine. It is in the book, in the fourth chapter.*\n\nA husband and wife were quarrelling, and it was a love quarrel, and her necklace broke. One third of the pearls rolled to the maid. One sixth fell on the bed. Then half of what was left fell somewhere else; and half of what was left after that; and half of what was left after that; and so on, six times altogether. One thousand, one hundred and sixty-one pearls were still on the string. How many pearls were there in the necklace?\n\nYou do it backwards. You begin with the ones on the string. They are what was left after the last half fell off; so before that there were twice as many. Double it. Do that six times:\n\n2,322. 4,644. 9,288. 18,576. 37,152. 74,304.\n\nNow, a third and a sixth make a half. So 74,304 is the half that was left when the maid and the bed had had theirs. Double it once more.\n\n*Answer.* One hundred and forty-eight thousand, six hundred and eight.\n\nThe exemplar says one hundred and forty-eight thousand, *eight hundred and six*.\n\nI did it again. I did it on my fingers, and with tamarind seeds. I made Kamale do it, and she got a different number each time, but none of them was the exemplar's.\n\n*The Sixth Sum.*\n\nA pearl of the ordinary kind is as big as a peppercorn, and a hundred of them in a row are one cubit long. The lady's neck is one cubit round. If she wore the whole of this necklace, how many times did it go round her? How did she stand up? What was the quarrel about?\n\n*Answer.* One thousand, four hundred and eighty-six times, with eight pearls over. She didn't. It was about the necklace.",
+      "word_count": 318
+    },
+    {
+      "number": 4,
+      "content": "*The Seventh Sum.*\n\nA pupil goes to the chair with a leaf in her hand and tells the Acharya that the book is wrong.\n\n\"The book is not wrong,\" says the Acharya. \"Copy it.\"\n\n\"But I've *done* it,\" she says. She takes a fresh leaf, there on his table, with the old exemplar lying beside it, and she does it all over again in front of him, with every doubling. He leans over from the other side and watches her stylus. He doesn't say \"Trim it.\" He doesn't say anything. She can hear him breathing through his nose. She gets to the end. It is six hundred and eight.\n\n\"You are here to copy,\" says the Acharya. \"You are not here to think that you know better than the book. Put down what is there.\"\n\nSo the pupil goes away; but she does not put down what is there. She waits until he is having his supper by himself. Then she goes to the big chest, where the old exemplars are kept when they are too worn to use, and she gets in.\n\nThere are five. The newest was made three years ago. The next is four years older than that, and the next one is eight years older again, and the next one is fifteen years older than that one. All of these say eight hundred and six. The oldest is ten years older still, and mice have had a corner of it. It says six hundred and eight.\n\nNow, friend. In the year when it went wrong, who had just sat down in the chair?\n\n*Answer.* Three, and four, and eight, and fifteen, make thirty.\n\nI looked at the leaf for a while. I know that handwriting. It has never gone downhill in its life.",
+      "word_count": 297
+    },
+    {
+      "number": 5,
+      "content": "*The Eighth Sum.*\n\n\"How many pupils have I had?\" says the Acharya. \"Work it out. There are twelve at a time. They stay for five years. I've been here for thirty.\"\n\nHe has found her in the chest. He has a lamp in one hand and half a piece of bread in the other. She thought that he would shout, but he has sat down on the floor, which she didn't know he could do.\n\n*Answer.* Seventy-two.\n\n\"And every one of them has copied that leaf. Some of them have copied it twenty times. I changed two figures round. I did it the first week that I had the chair. I was thirty, and I thought that they'd all be on to it before the week was out. I thought, whoever finds it, *that* one I'll teach. I won't teach them copying. I'll teach them the rest of it: how it's done, and why it works, and what he left out. I had it all planned.\" He looks at his bread. \"They have beautiful handwriting,\" he says.\n\n\"You always look up,\" says Talleyanna.\n\n\"Yes.\"\n\n\"When someone gets to the necklace.\"\n\n\"I can tell by the sound,\" says the Acharya. \"It's a long number, and then there are the two eights together. Then there's a wait, and I think: now. And then they go on.\"\n\nSeventy-two pupils, less one. Say, friend, how many times did he look up and see somebody go on?\n\n*Answer.* It isn't seventy-one. It's all the times that they copied it. I started to work it out, and then I didn't want to.\n\nI asked him if he minded that the book was wrong. It's gone to Kanchi and Kashi with that in it. He said nobody was ever going to need to know how many pearls. He said that he did mind a bit, at night.",
+      "word_count": 313
+    },
+    {
+      "number": 6,
+      "content": "*The Ninth Sum.*\n\nA master is sixty. He has it from his doctor, and from his knees, that he may sit in the chair for ten years more. In thirty years he had seventy-two pupils, and out of all of them he got one. At that rate, in ten more years, how many can he expect?\n\n*Answer.* One third of a pupil.\n\nHe laughed at that. I'd never heard it before, and neither had anybody else. Kamale dropped her stylus.\n\nHe's teaching me what to do when you have to take something away from nothing. It is not in the first four chapters. It's very odd. We do it after supper, and he gives me half the bread.\n\n\"You'll want to put the necklace right,\" he said today. \"Now that you're making the new exemplar. It'll be yours, they'll all copy from yours. You can put what you like.\"\n\nI ruled it, and it was straight. I wrote out the maid, and the bed, and all the halves. When I came to the end of it I stopped, and I looked round. There was Kamale with her tongue between her teeth. There's a new boy by the window, who comes from somewhere with goats. He counts things. I've seen him counting the holes in the lattice, and his lips move.\n\nI finished the line. I took my leaf over to the rack, and set it on the top shelf to dry, with the old one lying underneath it. The Acharya had got up out of the chair to come and see. He read it all down with his finger. He got to the number.\n\nHe didn't say, \"It is you.\"\n\n*A Last Sum, for anybody.*\n\nIn the exemplar that is now used in this hall, there is a leaf in the fourth chapter with a mistake in it. I can hear when you come to it. If you should find that there's a wait there, and you can't go on, then don't shout out, please, because of the others.\n\nCome up to the chair.\n\n*No answer is given.*",
+      "word_count": 349
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "91ec48c1c624a82a"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "91ec48c1c624a82a"
+    }
+  }
+}

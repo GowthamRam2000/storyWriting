@@ -12,6 +12,8 @@ const firebaseConfig = {
   appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
 };
 
+const firestoreDatabaseId = process.env.NEXT_PUBLIC_FIRESTORE_DATABASE_ID || "story";
+
 function assertFirebaseConfig() {
   const missing = Object.entries(firebaseConfig)
     .filter(([, value]) => !value)
@@ -31,7 +33,7 @@ export function getFirebaseAuth(): Auth {
 }
 
 export function getFirebaseDb(): Firestore {
-  return getFirestore(getFirebaseApp());
+  return getFirestore(getFirebaseApp(), firestoreDatabaseId);
 }
 
 export function getFirebaseStorage(): FirebaseStorage {

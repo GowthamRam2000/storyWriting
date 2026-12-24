@@ -1,0 +1,82 @@
+{
+  "id": "rashtrakuta-which-ones-walk",
+  "empire_id": "rashtrakuta-empire",
+  "title": "Every Road Comes Round",
+  "subtitle": "By an ox who has walked further than you",
+  "summary": "Dhavala has walked in a circle round an oil press for ten years, and he knows for a fact that every road comes back to where it began. Now a caravan has bought him and put him in front.",
+  "genre_tags": [
+    "animals",
+    "journey"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "a retired press ox",
+    "main_setting": "caravan roads and an oil press",
+    "central_object": "a beam and a cloth for the eyes",
+    "conflict_engine": "a world view and a straight road",
+    "climax_mode": "he shows a girl the way round a pool",
+    "resolution_mode": "she finds him a press, and leaves",
+    "ending_register": "stately, sad underneath",
+    "story_shape": "a journey told by somebody who does not believe in journeys"
+  },
+  "art_pages": [
+    3,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "I do not wish to boast, but I have walked further than any ox you are likely to meet.\n\nI walked for ten years without a holiday, from dawn until the evening, in the employment of an oilman at Manyakheta. There was a post beside me on my left hand, and a beam that came from the post to my shoulder, and somewhere below there was a quantity of sesame, which groaned. A cloth was tied over my eyes. This is done for an ox who knows the way. The young ones, who do not, have to look where they are going, and it makes them anxious.\n\nI am called Dhavala. I am white.\n\nIn ten years a thoughtful animal learns something about roads. The world is made of one road, and it bends to the left. Every morning I set out along it from a certain place, where there was a dip under my off hind foot. I went on, and I did not hurry; and in a short time, there was the dip. It never failed. I have heard oxen say that they were tired of their road, or wondered where it led. I could have told them. It leads to where you were. All you need do is go on, and you will be brought home, and somebody will be there with chopped straw.\n\nI have found this a great comfort. I should like to share it with everyone, but people do not ask.\n\nThen the oilman died, and his sons sold the beam and the post. A man named Chikkanna came and looked at my teeth. He was the master of nine carts, and he was going down to the sea with cotton.\n\n\"He's a grand size,\" said Chikkanna. \"Is he steady?\"\n\n\"Steady?\" said the elder son. \"He's never put a foot wrong in his life.\"\n\nI was gratified, and I did not know that he had noticed.\n\n\"Then he can go in front,\" said Chikkanna.",
+      "word_count": 330
+    },
+    {
+      "number": 2,
+      "content": "We travelled at night, on account of the heat.\n\nThey had taken my cloth away. I thought it a pity, but I made no remark. There was a plain, very wide and flat, with a good deal of moon on it, and I was put to the first cart, alongside a brown ox who had a cough. Behind us came the other eight. The men walked for the first hour. After that they climbed up on the cotton, one after another, as men will when they have confidence in the person in front, and soon I could hear them snoring.\n\nSo I led them. I may say that I led them beautifully. I took it wide, because of the length of us, and I kept my shoulder just a little in, and brought them round so smoothly that not a man woke up. The brown ox seemed uneasy. He kept leaning on me from the right.\n\n\"It goes straight on here,\" he said.\n\n\"It may appear to,\" I said.\n\nA young ox believes his eyes. I pitied him. I let him talk, and held my line. The moon, which had been in front of us, went across to my right ear, and by and by it was behind me, and then it came up on the other side like a friend. All night long I listened to nine carts creaking along after me, and thought how well it was all arranged. I wondered who would be there, and if the straw would be the same.\n\nAnd in the grey of the morning, there was a smell of old smoke. There was a ring of stones with ashes in it, and a broken pot that I remembered. I stopped of my own accord. I had brought them all round, safe and sound, without the loss of a wheel, exactly to where we had set out from.\n\nI waited to be praised.",
+      "word_count": 320
+    },
+    {
+      "number": 3,
+      "content": "I am bound to say that there was a certain amount of shouting.\n\nChikkanna had woken and climbed down, and he stood with one foot in the ashes. He picked up the broken pot. He turned round on the spot, once, with his mouth open; and I was pleased to see it, because it showed that he had begun to understand how things go.\n\n\"That's *our* fire,\" said Chikkanna. \"That's last night's fire! We've been going for nine hours!\"\n\nThey ran up and down. They looked at one another. Some of them wished to say that it was a spirit. There was a girl with them called Kanti, a carter's orphan who went with the animals, and slept against them, and had straw in her hair. She did not run. She had gone out a little way along the road we had come by, and was walking beside our tracks with her head bent.\n\nShe came to me and tapped my leg, and I gave her the foot. We all had boots on, of leather, because of the stony ground. She held my boot in her lap and turned it to the light, and then she looked at the ground again, where it had been. Chikkanna stood over us with his fists on his hips.\n\n\"They bend,\" said Kanti.\n\n\"What do?\"\n\n\"His prints. Every one of them's turned in, look, just by a hair. They all bend to the left. They bend the whole way.\" She put her hand up on my shoulder. She felt along it until she came to the bare place, where the beam used to be. She went round to my face, and looked at that; there is a line there where the hair never grew again after the cloth. She was so close that I could smell what she had eaten.\n\n\"What did he do before?\" said Kanti. \"The people you had him from?\"\n\n\"Oil,\" said Chikkanna. \"They were oil people.\"\n\nNobody said anything for a moment.\n\n\"Oh, you poor old man,\" said Kanti, into my ear.\n\nIt was kindly said, though I could not think what she was sorry about. It was I who had walked all night. But I felt that she had seen my gifts.",
+      "word_count": 373
+    },
+    {
+      "number": 4,
+      "content": "From then on she walked at my head.\n\nIt was an honour, and I tried to deserve it. She had hold of the rope, close up under my chin, and she used to talk to me; I had not been talked to since the oilman was young. She told me where we were going. There was a great deal of water there, she said, and it was salt, and it had no other side. There were ships. She had never seen it either. She had lived in carts since she was born, and all of the carts had turned back before they came to it; but Chikkanna had promised that this time they would go to the very end of the road.\n\nI thought it best not to tell her about the end of the road. She was very young.\n\nHowever, there was a difficulty. She had a fault, and it was that she pulled to the right. She did it the entire time. I would settle into my walk and begin to bring us round, and there would come a small tug, quite firm, and another. \"No, Dhavala,\" she would say. \"This way. Straight. Look, there's a tree. We're going to the tree.\"\n\nAnd we would go to the tree. And when we had come to it there was another tree. This went on for eleven days.\n\nI am patient, but I ask you to consider what it was like. We passed a well, and I noted it carefully, and it did not come back. There was a red hill with a goat on it, and I never saw that goat again. We went over a bridge, and through a village with good straw; and each morning I looked for them, and in front of us was only some place that I had not been to. I began to sleep badly. It seemed to me that if she would go on like this, always away and away, then nobody would ever be anywhere twice. All the things that one had grown fond of would be left lying out behind us, one after another, in the dark.\n\nI leaned to the left as often as I could. I did it for her sake.",
+      "word_count": 373
+    },
+    {
+      "number": 5,
+      "content": "On the twelfth day I am afraid that I lay down.\n\nIt was the middle of the morning, and they were late; they had travelled on by day to make up some time. My near foreleg had swollen inside the boot. If you are pulled one way for eleven days, and you know in your bones that it is the other, then it goes to the knee. The brown ox told me to get up. I said that I should be glad to, once we had come round.\n\nChikkanna walked about. There was a ship that would not wait for him, and he had nine carts of cotton and a hole in the front of them the size of an ox. I heard him talking to her behind the wheel, not very quietly.\n\n\"I've lost two days already. I can't have him in front, and he won't walk behind; when he's behind, he takes the end cart off by itself. He's done for, Kanti. There's a hide dealer in that town.\"\n\n\"He isn't done for,\" said Kanti. \"He could walk for years! He just can't go anywhere.\"\n\n\"Then what use is he?\"\n\nShe did not reply to that. She came round, and wrapped my leg up in a wet cloth. She undid the yoke, and lifted it off me by herself, though it was longer than she was; and she coaxed me on to my feet, with her shoulder under my chin. Behind us was the cart, loaded and roped, with everyone standing by it with nothing to do. \"Come on, old man,\" she said. \"Come and have a drink.\"\n\nThere were some trees and a pool. She walked on my right, and for once she did not have hold of the rope. She let me choose.\n\nSo I took her round it. I showed her. We went all the way round that pool, in the shade, at my own pace, with the water on our left; and there was a white stone, and some reeds, and a place where a frog went in. I waited for her to see. And then there was the white stone.\n\nKanti stood still. She looked at the stone, and then she looked at me. I believe that was the first time that anyone has ever properly understood it. She put her face down against my neck, and it was wet, but we had both been drinking.\n\n\"All right,\" she said. \"I know what you want. I'll find it.\"",
+      "word_count": 415
+    },
+    {
+      "number": 6,
+      "content": "She was gone for the whole of the afternoon. She came back at a run.\n\nI do not know what she said to Chikkanna. She had some money of her own, sewn into her belt, that I had often smelt there. It was to have been for something when she got to the sea. She did not have it afterwards. I saw a brown bullock, quite an ordinary one, walk by me on his way to the carts, looking anxious.\n\nThen she took me into the town. We went through some streets, away from the carts, and it seemed to me that she was walking very slowly for a person in a hurry. She was talking all the way. She told me what the straw was like. She said that she had looked at the man's hands, and at his other ox, and there was not a mark on it.\n\nAnd I smelt sesame.\n\nI should like to be able to tell you what that was. It was a low shed with a hole in the roof. There was a post. There was a beam that came down from the post, dark with oil, and polished on the under side, by some shoulder of about my height. It had been standing idle since the winter. And round it on the floor, beaten hard, and as true as the moon, there was the road.\n\nI went to it by myself. I put my shoulder there. She was laughing, or something like it. An old man came out from behind the jars with a clean cloth in his hand, and she took it from him and said that she would do it.\n\nShe tied it on. She did it well, not tight. She smoothed the hair flat underneath it first.\n\n\"It's only sixteen days to the sea,\" said Kanti. \"I'd have liked you to see it.\" She was quiet a moment. \"I don't suppose we'll be back this way,\" she said. \"They're going to go home by the hills.\"\n\nI did not contradict her. People say these things.",
+      "word_count": 346
+    },
+    {
+      "number": 7,
+      "content": "I felt her hand go from my neck. I heard her feet cross the floor, and go out over the sill, and away along the street. She has a quick, light step, and I know it very well. It went straight on. She did not bend to the left at all; I listened for it. She was running, by the end. I could hear a cart, after that, and somebody shouting to her to hurry up; and then I could not hear her any longer.\n\nThe old man clicked his tongue, and I leaned, and it all began to move.\n\nI must say that it is an excellent road. It has a small dip in it, on the off side; I found that directly. The sesame groans just as it should. In the evening there is chopped straw, and the old man's hand, and I could not ask for better. If I have any anxiety, it is only upon her account. I ought to have explained it to her while I had the opportunity. She is out there now, poor child, going along with her head up, and thinking that she has left us all behind.\n\nBut it will be all right. I have considered it. She set off from here, by this very sill; and she is a strong walker, and has only to keep on. They will come to the water, and it will have another side, or they will go round it. There will be the red hill and the goat. There will be the village, and the well. And after that there is nowhere else for her to come to.\n\nI cannot say exactly when it will be. It is clearly a longer way round than I am used to. Some days, when I pass the door, I think that I hear her, and it is somebody else.\n\nSo I have been stepping out a little. The old man has remarked upon it. \"What's your hurry?\" he says to me.\n\nI should not like her to get here first, and have to wait.",
+      "word_count": 347
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "be07a85960c30711"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "be07a85960c30711"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gupta-sinking-bowl",
+  "empire_id": "gupta-empire",
+  "title": "Five People Know",
+  "subtitle": "Two bowls extra, and I'll never say a word.",
+  "summary": "Amra has put on her brother's clothes to keep the village water, and it's going perfectly well until a farmer finds out, and wants a little something extra. He says he's the only one who knows.",
+  "genre_tags": [
+    "humor",
+    "disguise",
+    "water"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "orchard girl disguised as her brother",
+    "main_setting": "a dry valley of wheat below a mango orchard, about 500",
+    "central_object": "a copper bowl with two bites in it",
+    "conflict_engine": "Only a son can keep the water-bowl, so when her brother runs off Amra ties up her hair and becomes him; then five farmers come to her one at a time, each to whisper that he knows, and that a little extra water would help him to forget.",
+    "climax_mode": "she makes the bowl sink faster and gives every one of them his extra, so that they're all blackmailing her for exactly their fair share",
+    "resolution_mode": "crowd-acts",
+    "ending_register": "deadpan farce",
+    "story_shape": "a secret that multiplies",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    2,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "The water in the valley was shared out with a bowl.\n\nThe bowl was copper, with a very small hole in the bottom. You set it floating in a tub, the water came in through the hole, and after a time it sank. Then the water-keeper struck his drum once, lifted the bowl out, emptied it and set it floating again. From one sunrise to the next the bowl sank sixty times. There were five farms, and so each farm had the channel to itself for twelve bowls, day and night, turn and turn about, until the wheat was ripe.\n\nThe post of water-keeper belonged to the family with the mango orchard, and it went from father to son. The father had broken his hip. The son, whose name was Manu, had looked at the bowl for three days, and on the fourth night he had put his other shirt in a bag and gone to see the sea.\n\nThere remained a daughter. Her name was Amra, and she could count, and she was fourteen, and she was the same height as Manu.\n\n\"It has to be a son,\" said her father from his bed. \"It's the rule. If they find out, the post goes to your cousin Somila.\"\n\nThey both thought about Somila. He was a very nice man. He had once been asked to count the people at a wedding, and had come back with a number smaller than his own family.\n\n\"And anyone who knows and doesn't report it,\" her father said, \"loses his water for a year. That's the rule as well. So nobody would keep it quiet, Amra, however much they liked you.\"\n\nAmra tied her hair up on the top of her head. She put on her brother's cloth and took her brother's stick. She walked down to the channel in the grey light before dawn with her feet turned out, as he did, and scowled at the wheat. She was Manu for eight days, and it went perfectly well.\n\nOn the ninth morning she found Sasya in the ditch.",
+      "word_count": 348
+    },
+    {
+      "number": 2,
+      "content": "He was down on the dry bed of the channel with a basket. The channel ought to have been full. The water was supposed to be going past him to Gaja's farm. Somebody had put a few turfs across it higher up, so that it was going, instead, very quietly, into Sasya's beans.\n\nHe looked up at her. He had a yellowish turban and a drooping moustache, and he appeared to be thinking hard.\n\n\"I dropped something,\" said Sasya.\n\n\"*That's Gaja's water!*\" cried Amra. \"You great thief, you put that back!\"\n\nShe had been Manu for eight days, but she had not yet had to be angry as Manu. It came out as herself. It was high and clear, and it went on for some way over the wheat.\n\nNeither of them spoke. A lark went up. She saw Sasya look at her hands, and at her ankles, and at the front of her neck, where her brother had an Adam's apple and she had nothing at all.\n\n\"Well, now,\" said Sasya. He climbed out of the ditch, and he took his time about it, and dusted his knees. \"I'm not a man who talks,\" he said. \"You ask anyone. I'd be sorry to see that bowl go to Somila. I expect that it would quite go out of my mind, if I had a little more to do in my beans.\" He looked at the sky. \"Two bowls more, say. Fourteen, for me. No one need know but us.\"\n\nThere were sixty bowls, and they went twelve and twelve and twelve. Amra did the sum, though she knew how it was going to come out. If Sasya had fourteen then somebody else must have ten.\n\n\"And I'll put back the turfs,\" Sasya said, as if he were giving her a present.",
+      "word_count": 302
+    },
+    {
+      "number": 3,
+      "content": "Two nights later came Gaja. He was a large, gentle man who was afraid of his wife, and he walked along the bank with a lantern to ask how long it was until his turn. Amra had taken her hair down to scratch.\n\n\"Oh dear,\" said Gaja.\n\nHe was not a man who talked either. He didn't like to ask it, he said, with his toe going round in the dust. It was his wife who'd ask it, if she knew. But if there should happen to be another bowl to spare, or two, then he was sure he would be able to keep it from her.\n\nThat made fourteen for Gaja.\n\nAmra sat by the tub. There were sixty bowls in a day, and now she had promised sixty-four. The bowl sank, and she beat the drum, and tipped it out. She couldn't put any more hours in the day. She had tried to think of a way, and there wasn't one. She had only got the bowl.\n\nShe turned it over in her hands. It filled through the hole. When the water inside it had come nearly up to the rim, the rim went under, and down it sank. She looked at that rim for a good while. If it were lower in one place, she thought, then it wouldn't have to wait to be so full. It would go down sooner.\n\nHer father kept a pair of shears for trimming the copper bands on the well-buckets. She took a very small bite out of the edge, set the bowl in the tub, and watched. It sank a little early. She took a bit more, and then a bit more. It was the time of the year when day and night are the same length, so that the bowl had always sunk thirty times between sunrise and sunset. Next day she counted it from end to end, and it sank thirty-two.\n\nThirty-two by day and thirty-two by night came to sixty-four. She gave fourteen to Sasya and fourteen to Gaja, and twelve each to the rest.\n\nIt worked beautifully. There was only one thing the matter. The bowls were all shorter now. Fourteen of them was rather more water than a man ought to have; and twelve of them, which was what the other three were getting, was rather less.\n\nShe felt bad about the other three. She needn't have.",
+      "word_count": 408
+    },
+    {
+      "number": 4,
+      "content": "Dhruva's wife had sold her that stick. That is, she had sold it to Manu, back in the winter, and she'd noticed then that he was left-handed. This Manu beat his drum with the right. Dhruva mentioned it, looking at the drum. He wasn't one to talk.\n\nOld Mahi was blind, and he had known her from the first morning. \"Your brother walks like a cow on a bridge,\" said Mahi. \"You walk like your mother.\" He had kept it to himself until now. He'd been waiting to see if it was worth anything.\n\nThat was four of them, and each one had made her swear on her father's hip that she would never tell a soul that he knew.\n\nThe fifth was Kubera. He grew his wheat right down at the bottom of the valley, and he seldom had much to say. He came up the bank on a very black night. He stood over her, breathing through his mouth, and there was something about the look of him that made her heart sink before he spoke.\n\n\"I know,\" Kubera began.\n\n\"Two bowls!\" said Amra. \"All right! Fourteen, and you never saw me.\"\n\nKubera looked at her for some time. He opened his mouth and he shut it again.\n\n\"That's very good of you,\" said Kubera, and he went away.\n\nSo now there were five who had to have fourteen, and five fourteens are seventy. Amra got out the shears. It took her most of the next morning. She made a second bite in the rim, on the other side from the first, and she tried it and trimmed it, and when she had finished the bowl was sinking thirty-five times between sunrise and sunset. That was seventy in a day and a night, exactly.\n\nShe beat the drum seventy times. She gave them fourteen each. Nobody had counted the whole day through; each man had counted only his own turn, and there it was, fourteen, and he had walked home smiling in the dark.\n\nAnd it was not until she was lying on her back in the orchard on the following afternoon, with nothing to do, that she began to laugh.",
+      "word_count": 365
+    },
+    {
+      "number": 5,
+      "content": "\"What is it?\" said her father. \"What's the matter with you?\"\n\n\"How long is a bowl?\" said Amra.\n\n\"It's a bowl long,\" said her father.\n\n\"But if I cut it down, so that it sinks sooner? There used to be sixty in a day, and now there's seventy. It's the same day! It's the same channel, and there's just as much water going down it as there always was. I've only chopped it up smaller.\" She sat up. There was grass in her brother's hair-knot. \"It was five of them with twelve big bowls. Now it's five of them with fourteen little ones, and fourteen of the little ones last exactly as long as twelve of the big ones did. What's a fifth of the water?\"\n\n\"It's a fifth,\" said her father.\n\n\"They've each got a fifth!\" said Amra. \"They've got exactly what they had before!\"\n\nHer father lay and worked it out on the ceiling. She could see him going along the beams.\n\n\"So they're all of them blackmailing you,\" he said slowly, \"for what's theirs.\"\n\n\"Every single one. It was only ever unfair when some of them *weren't*.\"\n\nHe laughed so much that it hurt his hip, and he had to be given water. Then he stopped. \"They mustn't find out, though,\" he said. \"They mustn't any of them ever find out about each other.\"\n\n\"How could they?\" said Amra. \"They've all sworn not to tell.\"\n\nIt was a wonderful month. There had never been so little quarrelling in the valley. Sasya no longer put turfs in the ditch, for he had no need of them. He'd meet Gaja on the path, and each of them would think of what he knew, and what the other didn't, and be sorry for him, and ask after his family. Dhruva lent Mahi a rake. All five of them stood up straighter. They'd raise a hand to Manu as they went by, and they each had a special way of doing it, with one eye not quite shut.\n\nThe wheat stood as high as her chest, and turned yellow. There were four days left to go.",
+      "word_count": 356
+    },
+    {
+      "number": 6,
+      "content": "The rain came at night. It hardly ever rained at that season. There was a smell, and then a few drops as big as beans, and then she couldn't see the other bank.\n\nAmra pulled her shawl over her head. If it was going to rain on everyone then there wasn't any sense in sharing out water; the sluice ought to be shut, and the bowl brought in. She knelt down at the tub. She had a lamp, under the edge of the wall. Her sleeves were soaked up to the shoulder. She got both hands under the bowl and lifted it, streaming, with the two bites in its rim, and she was so pleased with the look of it that she smiled.\n\n\"I'll do the gate,\" someone shouted. \"I was just passing.\"\n\nIt was Sasya. He'd come up to see that he was not being cheated. He leaned on the sluice, looking down at her, and the rain was running off the ends of his moustache; and he had never been so fond of her. She was worth two bowls a day to him.\n\n\"You get indoors!\" Sasya bawled at her through the noise. \"You'll catch your death, my girl!\"\n\nThere was a lantern on the bank. There were two. They had all of them come to see to their ditches, and they'd run for the wall, where there was a bit of shelter; and they were standing there with sacks over their heads, all in a row, Gaja and Dhruva, and Mahi holding on to his sleeve, and Kubera at the end.\n\nThe rain stopped, as it does, between one word and the next.\n\n\"What did you call him?\" said Dhruva.\n\n\"Nothing,\" said Sasya.\n\n\"You called him *my girl*. Do you mean to say that you know?\"\n\n\"Do I know what?\" said Sasya. \"What do *you* know?\"\n\n\"I've known it for weeks!\" cried Gaja. He was so relieved that he had tears in his eyes. \"Oh, I'm glad that it isn't only me! It's been dreadful, hasn't it? And she's been so kind about it, she gave me two extra—\" And there he stopped.\n\nIt was very quiet. There was water dripping off the wheat.\n\n\"She gave *me* two extra,\" said Dhruva.",
+      "word_count": 374
+    },
+    {
+      "number": 7,
+      "content": "They were not quick men, but there were five of them.\n\n\"I had fourteen,\" said Sasya.\n\n\"I had fourteen.\"\n\n\"So had I,\" said old Mahi. \"Then who the devil had ten?\"\n\nThey turned round to Amra. She was standing with the bowl held in front of her, and there wasn't much point in anything now, so she told them. She did it with pebbles, on the top of the wall. She showed them sixty and she showed them seventy. She went through it twice for Gaja. \"So nobody had ten,\" she said. \"You've each had a fifth. It was the fairest month that there's ever been. It was a good deal fairer than when you were all being honest.\"\n\n\"Do you mean,\" said Dhruva, \"that I've been lying to my wife for nothing?\"\n\n\"You swindled us!\" shouted Sasya. \"You took hush money, and you never gave us any!\"\n\n\"I never took anything. You did.\"\n\n\"*She?*\" said Kubera.\n\nHe was looking from one to another of them with his mouth open. \"What do you mean, *she?*\"\n\n\"But you knew!\" said Amra. \"You came up here in the dark, and you said, 'I know'!\"\n\n\"I was going to say, 'I know it's late, but could I borrow your lantern?'\" said Kubera.\n\nIt would all have been laughed about in a year or two, very likely. Gaja had already begun to. But they had been shouting for some time, and voices carry after rain, and there was another light coming along the bank from the village. It was the headman. He was walking fast. He had a blanket round his shoulders and a face like a shut door.\n\nHe held up his lantern. He shone it on the bowl, with two bites gone from it. He shone it along the row, one after another, on five wet farmers.\n\n\"I heard somebody say 'she',\" said the headman. \"Who's a she?\"\n\nYou could see each man thinking about a year without water.\n\nThey had shared a channel all their lives, those five, and it was the only time that they were ever known to do a thing together. They all put out an arm at the same moment, and they pointed.\n\nSomila took over on the following morning. He came down to the tub in a clean cloth, and he was very nice about it. He turned the bowl over, and over again, and he held it up to his eye and looked at the headman through the hole.\n\n\"Which way up does it go?\" said Somila.",
+      "word_count": 422
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "8394f670e42b7556"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "8394f670e42b7556"
+    }
+  }
+}

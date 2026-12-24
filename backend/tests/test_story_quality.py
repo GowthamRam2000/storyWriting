@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+from app.models.empire import Empire
 from app.pipeline.story_quality import (
+    anachronism_replacements,
     find_ai_prose_issues,
     find_awkward_generated_diction,
+    find_banned_phrases,
     find_dialogue_tag_tics,
     find_echoed_image_motifs,
     find_explanation_density_issues,
@@ -149,9 +152,7 @@ def test_awkward_generated_diction_flags_distance_unit_as_rain() -> None:
 
 
 def test_awkward_generated_diction_flags_measure_time_weld() -> None:
-    issues = find_awkward_generated_diction(
-        "It was fifteen viral three seasons ago."
-    )
+    issues = find_awkward_generated_diction("It was fifteen viral three seasons ago.")
 
     assert any("measurement and a time phrase" in issue for issue in issues)
 
@@ -172,7 +173,9 @@ def test_awkward_generated_diction_flags_explained_stone_beat() -> None:
     assert any("Explained beat" in issue for issue in issues)
 
 
-def test_awkward_generated_diction_flags_repeated_material_failure_explanation() -> None:
+def test_awkward_generated_diction_flags_repeated_material_failure_explanation() -> (
+    None
+):
     issues = find_awkward_generated_diction(
         "The water will make mud of it. "
         "The stone will turn to soup. "
@@ -215,3 +218,34 @@ def test_teen_clarity_flags_abstract_or_school_like_phrasing() -> None:
     joined = "\n".join(issues)
     assert "the luxury of" in joined
     assert "structural integrity" in joined
+
+
+def test_banned_phrases_match_in_any_case() -> None:
+    hits = find_banned_phrases(
+        "The workshop was Bustling, and, Moreover, a rich tapestry of sound filled it."
+    )
+
+    assert {"bustling", "moreover", "tapestry"} <= set(hits)
+
+
+def test_banned_phrases_empty_for_clean_text() -> None:
+    text = "Arul steadied the wax model while Meena watched the fire."
+
+    assert find_banned_phrases(text) == []
+
+
+def test_anachronisms_depend_on_the_empire() -> None:
+    def terms(name: str, period: str) -> set[str]:
+        empire = Empire(
+            id=name.lower(),
+            name=name,
+            name_native=name,
+            time_period=period,
+            region="India",
+            capital=[],
+            overview="",
+        )
+        return {pattern for pattern, _ in anachronism_replacements(empire)}
+
+    assert r"\bgunpowder\b" in terms("Chola", "c. 850 CE - 1279 CE")
+    assert r"\bgunpowder\b" not in terms("Mughal", "1526 CE - 1857 CE")

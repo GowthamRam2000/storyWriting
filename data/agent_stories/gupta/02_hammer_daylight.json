@@ -1,0 +1,83 @@
+{
+  "id": "gupta-hammer-daylight",
+  "empire_id": "gupta-empire",
+  "title": "Somebody's Ankle",
+  "subtitle": "She wants it by daylight, and she won't say what it is.",
+  "summary": "A rich woman wants an iron ring by daylight and will pay double for it. She won't say what it's for. Then Bhadra looks into the fourth wagon.",
+  "genre_tags": [
+    "suspense",
+    "ironwork",
+    "escape"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "forge apprentice",
+    "main_setting": "a roadside forge and wagon yard in Malwa, about 480; one night",
+    "central_object": "half an iron ring",
+    "conflict_engine": "A rich wagon-owner orders an iron ring in two halves before daylight, and halfway through the night Bhadra sees that he is making it the size of somebody's ankle.",
+    "climax_mode": "he spoils the join on purpose so that it will break, and in the morning, testing it in front of the guards, she finds the bad weld and pays him in full: it is what she had wanted and had not dared to ask for",
+    "resolution_mode": "speaks-out",
+    "ending_register": "tense, plain",
+    "story_shape": "an order, a night's work, and what came back",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    3,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "\"What's it for?\" said Bhadra.\n\n\"It's for me,\" said the woman.\n\nShe came in off the road at sunset with four covered wagons and six guards. She walked straight past the guards and into the forge as if she owned it. Her name was Udaya. She had gold on her arms and mud to the knees, and she laid a strip of leather on the anvil with two cuts in it.\n\n\"An iron ring,\" she said. \"It's to be as big round as that strip is long, from the one cut to the other. As thick as my thumb. In two halves, with a pin through each end, so that it'll close and stay closed. I want it by daylight.\"\n\n\"That's two nights' work,\" said Dhira.\n\n\"I'll pay for four.\"\n\nDhira was the master, slow, quiet, grey in the beard. He owed money for charcoal. He looked at the strip and then at her. \"It'd help if we knew what it had to hold.\"\n\n\"It has to hold,\" said Udaya. \"That's all you need.\"\n\nOne of the guards had followed her as far as the doorway, a big fellow with a spear and a cold in his nose. She didn't look round. She stopped talking.\n\n\"The boy'll do it,\" said Dhira. \"I've hurt my shoulder. He's better than I am at small work, anyway. It doesn't do to tell him so.\"\n\nBhadra was fifteen, two years at the forge, with a rag round his wrist where he had burned it. All that week he had been slow and had waited to be shouted at. Now his ears went hot. He wound the strip round his fist to get the size of it.\n\n\"It's too big for a tethering ring,\" he said. \"And it's too small for a wheel.\"\n\n\"Is it?\" said Udaya. \"Then you had better get on.\"",
+      "word_count": 308
+    },
+    {
+      "number": 2,
+      "content": "They put the wagons in the yard. Bhadra worked with the doors open, because of the heat, and saw most of it.\n\nThe guards built a fire. They got down the food. Three of the wagons held cloth and brass. The fourth stood by itself at the back with its cover laced down all round. When everyone had eaten, the guard with the cold carried what was left in the pot across to it, unlaced one corner, and pushed the pot in.\n\n\"What have you got in there?\" said Bhadra, who had come out to the trough for water. \"Is it a dog?\"\n\n\"It's a teacher,\" said the guard, and he wiped his nose.\n\nHe was glad to talk. He had been three weeks on the road with the same five men. The teacher came from a village down on the Narmada, he said. Two bad harvests. Then the governor sent for his taxes the same as ever, and nobody could read the letter, so the teacher read it out to them. \"That's all right. That's what he's for,\" said the guard. \"Only then he told them what he thought of it. And then he wrote back.\"\n\n\"What did he say?\"\n\n\"I don't know, do I? But the governor didn't laugh.\" He sneezed. \"He's to go to the stone quarries at the hill fort. For life, they said. Well, they don't last. It's the dust. The lady's got the contract for carrying, so she's to carry him, and we're to see that she does it.\"\n\nFrom behind the laced cover someone said, in a hoarse, polite sort of voice, \"Was there any salt?\"\n\n\"He always asks that,\" said the guard.\n\n\"I only mention it,\" said the voice.\n\nBhadra stood there with his bucket. Through the gap in the lacing he could see a foot. It was thin and brown, with straw on it, and the big toe turned up at the end like his own father's. A rope went round the ankle. Under the rope the skin was raw.\n\n\"Rope's no good,\" said the guard. \"He's had two off already. He's a clever man, I'll give him that. That's why she's got to get him a proper one.\"\n\nThe bucket was running over, and had been for some time.\n\n\"A proper what?\" he said. But he had already got the size of it in his fist.",
+      "word_count": 396
+    },
+    {
+      "number": 3,
+      "content": "He went back in and heated the iron, because he didn't know what else to do.\n\nThe first half was cut to length already, and it had begun to curve. He laid it across the anvil and lifted the big hammer. His arm went up without him. The iron lay there, orange, with the sparks crawling on it, as neat a piece of work as he had ever done. He saw how close it would sit. He saw how it would shut, and the bone just there, on the inside, where it would rub.\n\nHe stood with the hammer over his head and didn't bring it down.\n\nDhira was leaning on the post with his arms folded. Udaya had come in. She stood across the anvil from him with her hands on her hips, and the gold on her neck went up and down with her breathing. She looked at the iron, and then at him.\n\n\"What's the matter with it?\" she said.\n\n\"It's an ankle,\" said Bhadra. \"It's *somebody's ankle*.\"\n\nNobody answered. The guard with the cold was in the doorway again. He was always wherever she was.\n\n\"It's a ring,\" said Udaya. \"I've ordered it and I'm paying for it. If I haven't got it by daylight then he'll stay on the rope, and by the quarries he won't have a foot.\" Her voice was hard and flat. \"You're letting your iron go cold.\"\n\n\"I won't do it.\"\n\n\"Bhadra,\" said Dhira.\n\n\"I won't! You do it. You make it!\"\n\n\"I can't lift my arm,\" said Dhira. \"We owe for nine loads of charcoal, and that man'll be here on the first of the month.\" He hadn't raised his voice at all. \"If it isn't us then it'll be the forge at the next halt, and he puts his on hot. I've seen it. You'll do it, and you'll take the edges off so they don't cut him. That's what you can do. There isn't anything else, so don't stand there looking for it.\"\n\nUdaya waited a moment longer, as if there was something that she might have added. She glanced at the doorway. Then she pulled her cloth round her and went out past the spear.\n\nBhadra brought down the hammer. It made a dreadful noise.",
+      "word_count": 378
+    },
+    {
+      "number": 4,
+      "content": "He did the first half, and he did it well. He took off the edges. He went round the inside with a file, and then with a stone, until you could have drawn a silk thread through it.\n\nThe moon rose. All the guards slept but one. In the fourth wagon the hoarse voice was talking quietly to itself, and Bhadra listened whenever the bellows rested. It was a poem, one that every child learns, about the clouds that come up in the first month of the rains. The man had reached the third verse, and he couldn't remember the third line. He went back, took a run at it, and stopped in the same place.\n\nBhadra knew it. He had been to school for four months, once. *And the cranes go up to meet them.* He said it under his breath.\n\nHe laid the second half in the fire. This was the one that mattered. The bar had run short, so there was a join to make in it. You put the two ends in together, and you get them so white that they drip, and you throw on a bit of sand to clean them. You take them out and lay the one over the other, and you've got about three breaths to hit it. If you do that right, they're one piece, and it'll never come apart there again; it'd break anywhere else first. And if you do it wrong, if you let it cool while you count four, or five, then it'll still stick. It will look like a join. You can file it, and black it with oil, and it'll look just as good as the other. But it's only two bits of iron holding hands.\n\nDhira had smacked his head for that in his first winter. *That's a cold weld. That's a lie, that is. Somebody'll put his weight on that one day.*\n\nHe drew them out. They were spitting white.\n\n*And the cranes*, said the voice, across the yard. *And the something.*\n\nOne, two, three, thought Bhadra. He held them there on the anvil. The white went yellow. Four. He looked up, and Dhira was watching him from his mat in the corner, with his eyes wide open.\n\nFive, thought Bhadra, and he hit it.\n\nDhira turned over on his good side and faced the wall.",
+      "word_count": 393
+    },
+    {
+      "number": 5,
+      "content": "It rained a little before dawn, and the light lay in the ruts of the yard. An ox stood ready in the shafts of the first wagon. Bhadra came out with the thing in his hands.\n\nHe held out one half to her and left the other in the bag with the pins. He held it open side up, a thick black half-moon of iron with the rivet holes along the ends, oiled until it shone. The join was on the left. It didn't show. He had looked for it himself at first light and not found it, and still it seemed to him that there was nothing else in the whole yard.\n\nUdaya had one hand on the side of the wagon. She had a purple cloth on, and she looked as if she hadn't slept either. She didn't take the iron from him. She looked at it. Dhira had come up behind with his arms folded, and there were four of the guards standing round, eating.\n\n\"Did you make this?\" she said.\n\n\"Yes,\" said Bhadra.\n\n\"By yourself?\"\n\n\"Yes.\"\n\nShe picked up the little hammer off the bench by the gate. Bhadra had seen people do that; they give it a tap to hear it ring, and they think that they've learned something. But she took hold of the iron with her other hand, and turned it over, and she went along it, *tink, tink, tink*, with her head bent. It rang like a bell the whole way round. She got to the left side. *Tink*, she went. *Tock.*\n\nIt was a dull little noise, like a knuckle on wood.\n\nShe did it again. *Tock.*\n\nShe had grown up in a wagon yard. He found that out afterwards. She had listened to iron since before she could walk.\n\nShe raised her head and looked straight into his face, and she knew. He saw her know. He thought about the charcoal man, and what they did to people at that fort. The guard with the cold had stopped chewing.\n\n\"Well?\" said the guard. \"Is it all right?\"",
+      "word_count": 348
+    },
+    {
+      "number": 6,
+      "content": "\"It's beautiful work,\" said Udaya.\n\nShe said it loudly. She held up the iron, so that they could all have a look. \"Do you see that? You won't get out of that in a hurry. He's even done the edges.\" She threw it to the guard, and he caught it against his chest and grunted at the weight. \"Put it on him. Put it on tight. And then you can stop sitting up all night with a rope in your hand, and get some sleep, the lot of you, because I'm sick of your faces.\"\n\nThey laughed. They went off with it, all four of them. There was some hammering from behind the last wagon, and somebody said, \"Mind,\" in a hoarse voice, and then, \"Thank you.\"\n\nShe counted money into Dhira's palm. She paid for four nights, as she had said she would, and then for two more.\n\n\"I told you what I wanted,\" she said to Bhadra, without looking at him. She was speaking so quietly that he had to bend to hear it. \"I said that it had to be in two halves, and I said how thick. I'd have told you the rest of it if I could. There's been a spear in my back since the Narmada.\" She shut Dhira's fingers over the coins. \"I lay awake all night and wondered how you ask for a thing like that. I couldn't think of any way to do it.\"\n\n\"Is he your—\" said Bhadra.\n\n\"I never saw him before in my life. He asks after the oxen.\" She tucked the purse into her belt. \"It's three days to the second ford. The river's up. There'll be a good deal of shouting, I should think, and wagons stuck. You wouldn't believe how muddled it can get.\" She put her foot on the wheel, and took it down again. \"It'll go, won't it?\" said Udaya. All at once she didn't sound like somebody who owned four wagons. \"If he gets a stone, and gives it a good knock, just there?\"\n\n\"It'll go,\" said Bhadra.\n\nThe wagons went out between the gateposts, one, two, three, and the last one with its cover laced down. He walked beside it as far as the road. He couldn't think of anything to say that the guards might hear.\n\n\"It's the cranes,\" he said at last, to the lacing. \"'And the cranes go up to meet them.'\"\n\nThere was a silence.\n\n\"So it is,\" said the voice. \"How stupid of me. Thank you.\"",
+      "word_count": 420
+    },
+    {
+      "number": 7,
+      "content": "It was twelve days before they heard. Two of the guards came back up the road on foot, and one was the man with the cold. He didn't lean in the doorway this time. He walked in, and he put something down on the anvil.\n\nIt was half of a half. It had come apart on the left, clean across. The broken end was flat, grey and quite smooth, where the one piece had never taken hold of the other.\n\n\"Second ford,\" said the guard. \"In the dark, with the water up to here. He was there, and then he wasn't. We looked for four days.\" He was thinner. He had lost his spear as well. \"She had the whole village out with torches, and she was screaming at us like a kite. She says she'll see to it that nobody on this road ever buys so much as a nail from you. Six of us had that iron in our hands. And I said to them that it was good. I *said* so.\" He put his finger on the grey place. \"I want to know who did that.\"\n\nIt was market day, and the yard was full. A farmer had come with a ploughshare. The two brothers who bought all their tyres from Dhira had walked over to the door to listen. These were men who knew what they were looking at. One of the brothers bent down to the anvil and drew in his breath through his teeth.\n\nDhira was sharpening a sickle. He laid it down. He wiped his hands and took a step forward. Thirty-one years he had been at that forge, and his father's hammer hung over the door.\n\nHe was going to say it. Bhadra could see it on its way.\n\n\"That's mine,\" said Bhadra.\n\nIt came out too high. He said it again, so that they'd all hear it, the brothers and the farmer, and the people out by the gate. He kept his eyes on the iron.\n\n\"Nobody else touched it,\" he said. \"I made that. It was bad work.\"",
+      "word_count": 349
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "cd6498ded35a130b"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "cd6498ded35a130b"
+    }
+  }
+}

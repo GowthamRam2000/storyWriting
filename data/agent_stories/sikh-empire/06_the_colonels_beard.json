@@ -1,0 +1,71 @@
+{
+  "id": "sikh-the-colonels-beard",
+  "empire_id": "sikh-empire",
+  "title": "The Colonel's Beard",
+  "subtitle": "It was in his contract. It was not on his chin",
+  "summary": "Every foreign officer has sworn not to shave, and Colonel Bonnet has only nine hairs. He writes to his sister about the goat, and not yet about the bridge.",
+  "genre_tags": [
+    "humor",
+    "army",
+    "animals"
+  ],
+  "target_age": 13,
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader: 9.0/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
+  "generation_status": "completed",
+  "revision_count": 2,
+  "memory": {
+    "protagonist_role": "a French colonel, writing home to his sister",
+    "main_setting": "a foreign officer's house in Lahore, about 1828",
+    "central_object": "a glued-on beard",
+    "conflict_engine": "a contract demands a beard the man cannot grow",
+    "climax_mode": "public unmasking",
+    "resolution_mode": "he can tell the truth about more than a beard",
+    "ending_register": "tender",
+    "story_shape": "farce, then a quiet loss"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "Lahore, the first of March\n\nMy dear Lucie,\n\nBurn this letter when you have read it. I mean that. I have been shot in three countries, I have crossed the snow with Bonaparte, and I've eaten my own boots, and I am writing to tell you that I am afraid of a clerk.\n\nYou will remember that I signed a contract. All the foreign officers sign it. It is a very long paper with a red seal, and the King here will not take you on without it. I am not to eat beef. I'm not to smoke. And I must never cut my beard, out of respect for the people that I live among, to whom a man's beard is no joke. I thought, that is nothing! I thought it was charming.\n\nI have kept my word. I have not touched it for fourteen months. Lucie, there are nine hairs. There are five on one side and four on the other. I know each of them personally.\n\nYou cannot imagine the others. There is an Italian with a beard like a waterfall. He strokes it when I come into a room. The first month I said it was early. The second month I said I'd been ill. Then I had the toothache, and tied up my face in a scarf, and I had the toothache for five months. On the first of every month I must go up to the Fort for my pay, and the clerk looks at my chin. \"Colonel,\" he said to me at last, \"there's a rumour that you are shaving. It would be a great pity.\"\n\nIt's five hundred rupees a month. There is Mother. There are the five of you.\n\nSo I have done something. I'll tell you what it is when I've got the courage. I will only say there is a boy in it, and a goat.\n\nYour brother,\nAuguste",
+      "word_count": 319
+    },
+    {
+      "number": 2,
+      "content": "Lahore, the twentieth of April\n\nMy dear Lucie,\n\nVery well. It is a false one.\n\nThe boy is my errand boy. His name is Miran, and he's twelve. I asked him, as if it were nothing, whether he knew where one could get some hair. He did not laugh. He thought about it, like a quartermaster. He has an aunt who is not his aunt, by the Mori Gate, and she's got a billy-goat called Nawab, which has a long silky beard of a reddish brown. It is very nearly my own colour. We pay her a rupee a month. She thinks it's for a paintbrush.\n\nEvery morning, before it is light, he comes in with the pot. I say, \"Is the door shut?\" He says, \"Yes, Colonel Sahib.\" I say, \"Is the window shut?\" Then I sit down on a camp stool with a towel round my neck, and he puts my beard on for me with fish glue, a pinch at a time. It takes as long as it takes to say your prayers slowly. I'm not allowed to move my jaw.\n\nI shout all day, Lucie. I have eight hundred men, and I shout at every one of them. I had not noticed that I never do anything else. But you can't shout through your teeth. So I talk. I didn't mean to. I told him about the snow, and the boots. I have told him about the bear in Poland that could dance. He's heard about all my sisters, and he likes you the best, because I said you could walk on your hands. He puts in a hair, and he says, \"Where had you got to, Colonel Sahib?\" and it turns out that I had got to somewhere.\n\nI have begun to tell him about the bridge.\n\nI know you've asked me. You have asked me in every letter for eighteen years, and I have written back that I'll tell you some day, and then I've gone on to the weather. I don't know why I should begin on it with a boy holding a glue-pot. I think it's that he is looking at my chin.\n\nA.",
+      "word_count": 362
+    },
+    {
+      "number": 3,
+      "content": "Lahore, the third of May\n\nMy dear Lucie,\n\nIt is a beautiful beard. The clerk has looked at it from the front and from the side. \"I congratulate you, Colonel,\" he said to me, and he wrote something down. The Italian does not stroke his any more. I have been asked to dinner.\n\nI ought to be happy. I will tell you what it is like. Do you remember when you were small, and you broke the blue jug, and stood it up on the shelf with the good side to the front? Every time that somebody walked by you stopped breathing. It's like that, and I have the jug on my face.\n\nThere is to be a grand review. The King is going to ride along the lines, with some people who have come from the English, and he'll have all of his foreign officers out in front, to show them. He's proud of our beards. He says there isn't another king in the world who has got Frenchmen with beards.\n\nIt will be from sunrise until noon. You don't know the sun here. I asked Miran how long the glue would last in it.\n\n\"It'll stay on till you die, Colonel Sahib,\" said Miran. He is going to put in some honey, to make it stickier. He's a good boy. He was thinking about his coat, I dare say. He has a coat with a button.\n\nWe go slowly with the bridge. I do a little of it each day, while he is doing the left side. We had got to the river this morning. I told him how they built it in the night, up to their necks in the ice, and that there was nothing on the other side but trees, and we wanted those trees more than anything that we'd ever wanted. I told him who was next to me. I said, \"That was Lucie's husband.\" He stopped, with a hair in his fingers.\n\n\"What was he like?\" said Miran.\n\nNobody has asked me that. I said he sang. He sang very badly, and he would not leave off.\n\nPray for the glue.\n\nA.",
+      "word_count": 359
+    },
+    {
+      "number": 4,
+      "content": "Lahore, the twelfth of May, at night\n\nLucie, it's all over. I'll put it down in order, as if it were a report.\n\nThe regiments were in line by sunrise. There were thirty thousand men. I was in front of mine, on the bay. By the middle of the morning the whole plain was shaking with the heat like water.\n\nThe trouble with honey is that things like it. It was one fly, to begin with. Then there were bees. I stood still for an hour under the guns at Wagram, and I stood still now. I said your names over, all five, from the eldest down.\n\nAt about eleven I heard laughing on the left, where the crowd was, and a woman's voice. \"*Nawab!*\" she was shouting. \"Come *back* here, you devil!\"\n\nShe had brought him to sell him. I don't blame her. He came out on to that great empty ground by himself, and he stood and looked along the army. His own chin was quite bare. It has been cut every month since the winter. There was a hot wind behind me, and it went straight over my face to him. It must have smelled of honey, and of fish, and of something else. I saw him lift up his nose.\n\nHe was so pleased, Lucie. I've never been recognised by anybody with such joy.\n\nThe King had just turned his horse at the end of the line. He had the English with him. They had all stopped to look. They saw a goat walk up to a Colonel, and stand up on its hind legs with its front feet on the saddle, very politely. They saw it shut its eyes, and take hold of his beard, and pull.\n\nIt came off in one piece. It made a long, sad, sticky noise.\n\nI'll finish this tomorrow. I am quite well.",
+      "word_count": 313
+    },
+    {
+      "number": 5,
+      "content": "The thirteenth\n\nI'll tell you what I thought of. I thought of the river. It was behind me, and I had a good horse. I could have been in it before anybody shut his mouth. There were thirty thousand people looking at my chin, and it was as pink as a baby's, and the goat was standing there with a bit of red beard hanging down on each side. He looked a great deal more like a colonel than I did.\n\nThen I saw Miran. He'd got through to the front, I don't know how. He had both hands over his mouth. He was looking at me as if he'd killed me.\n\nI couldn't have that. So I got down, and I straightened my coat, and I walked. You know that walk. It's a hundred and twenty paces to the minute. It was the longest piece of ground that I have ever crossed, except for one. I stopped in front of the King's horse, and I took off my hat.\n\nI said, \"Sire, I have nine. I swore not to cut them, and I have not cut them. I've counted them every day for sixteen months. They are all that God has given me. The rest I took from a goat.\" My chin was shaking. There was nothing in front of it now. I said, \"I was ashamed. I ought to have told you. It's the only lie that I have ever told in a uniform.\"\n\nYou could hear the bees.\n\nHe is a small man, in plain white, with some very large pearls. He had the smallpox when he was a child, and it left him with one eye. He leaned down out of the saddle, and he looked at my chin for a long time with the one that he has got. I think he knows all about being looked at.\n\n\"Nine,\" said the King. \"Well, that's nine more than you had when you came.\" Somebody had begun to laugh, and he put up his hand. \"I have plenty of officers with more hair than that,\" he said. \"Not one of them has ever walked up to me and told me the truth without being asked.\" He clicked his tongue to his horse. \"Give him the goat,\" he said over his shoulder.\n\nSo I have a goat.",
+      "word_count": 389
+    },
+    {
+      "number": 6,
+      "content": "Lahore, the sixth of July\n\nMy dear Lucie,\n\nThey've put up my pay. The others come to call. The Italian has told me his is dyed. I go about with my nine hairs combed, and when people look at me I look back. I sleep until it's light! It is eight weeks since I smelled fish glue.\n\nI've given Miran a new coat with six buttons. I thought that would please him.\n\nHe came with my boots this morning. He had polished them already, last night, I'd seen him do it. He stood there. \"What happened on the bridge?\" he said.\n\n\"What? Ah, yes,\" I said. \"I'll tell you that some day.\" And I went off down the steps shouting for my horse.\n\nI had got as far as the gate. And I heard it, Lucie. It was word for word. It's what I have written to you, every winter, for eighteen years.\n\nWe had stopped half-way over, you see, he and I. That was the day before the review. The left side was done, and I was glad it was. I'd been so happy to have no more need of the glue that I hadn't asked myself what else I was glad to be rid of.\n\nI went back. He was sitting on the camp stool with the pot in his lap. There was nothing in it. He got up very quickly. I told him to shut the door. I told him to shut the window. I sat down, and I put the towel round my neck, and I shut my eyes.\n\n\"There's nothing to stick on, Colonel Sahib,\" said Miran.\n\n\"Do the left,\" I said.\n\nHe did it with his thumb. I told him all of it. It took as long as it takes. He didn't say he was sorry, he only asked me things, and they were the right ones, and when I couldn't go on he waited, and said, \"Where had you got to?\" So now I know it can be said, for I have said it once, and we were both still there afterwards. The goat was eating the curtain.\n\nI'm not going to write about the weather. Shut the door, Lucie. Sit down.\n\nWe were half-way over, and it was on fire at both ends, and he had stopped singing.",
+      "word_count": 386
+    }
+  ],
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-5",
+      "score": 0.85,
+      "notes": "Independent cold reread (Sonnet 5.5) of the full revised story. One or two lines were corrected after that read. Written and revised by claude-opus-5-6."
+    },
+    "historical": {
+      "model": "claude-sonnet-5-5",
+      "score": 0.9,
+      "notes": "Claims checked against published sources (Sonnet 5.5) on 2026-12-22; doubtful ones were corrected or are plain invention."
+    }
+  }
+}

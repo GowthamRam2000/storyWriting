@@ -1,0 +1,83 @@
+{
+  "id": "gupta-note-gone-dull",
+  "empire_id": "gupta-empire",
+  "title": "The Fifth Note",
+  "subtitle": "There's a hole in the music, and only Magha can hear it.",
+  "summary": "One note is missing from a great man's veena, and only the boy who sweeps the floor can hear it. So they take the whole instrument to pieces to find out why.",
+  "genre_tags": [
+    "music",
+    "loss",
+    "friendship"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "workshop sweeper",
+    "main_setting": "a veena-maker's workshop in Ayodhya, about 470",
+    "central_object": "the lowest note of a veena",
+    "conflict_engine": "The boy who sweeps the workshop says that one note on a great man's veena is dead, and everybody is so impressed by his ear that they take the instrument to pieces, twice.",
+    "climax_mode": "there's nothing wrong with the veena: the note has gone from him, and it's only the first",
+    "resolution_mode": "changed-habit",
+    "ending_register": "gentle, sorrowful",
+    "story_shape": "a fault looked for in the wrong place",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    1,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "Magha swept the workshop twice a day, in the morning and again before dark, and he could have done it with his eyes shut, because every part of the floor had its own sound. By the door there was grit. Under the bench there were long curls of jackwood, which hissed when the broom took hold of them, and beside the lathe there was a fine red dust that made no sound at all.\n\nHe was ten years old. His father was a coppersmith in the next street and had been deaf since before Magha was born, from the hammering, as everybody said. In Magha's house they talked with their hands, and it was very quiet. So when he had first come to work for Tantri, who made veenas, he had thought that he had walked into some sort of palace. There were instruments hanging from every beam. If a cart went past in the lane they all hummed together. He used to stand under them with his mouth open.\n\nOn the day that it began, there was a great veena lying across the bench, and a customer was standing over it with his chin in his hand. His name was Svara, and he played before princes. The veena had been his teacher's. He had brought it all the way to Ayodhya to have it looked over before the winter festival, and Tantri was tuning it for him, going down the notes one after another from the high to the low, turning a peg and listening, and turning it a little more.\n\nMagha was sweeping behind them. He always swept in time, if there was anything to be in time to. *One*, went the broom, and *two*, and *three*, and *four*.\n\nThe broom stopped.\n\nThere was a hole in it. He had put his foot out for the next stair and the stair wasn't there; and then the music turned and came up again, *four*, *three*, *two*, as if nothing had happened. He put up a hand to his ear.\n\n\"What is it?\" said Tantri.\n\n\"One of them's gone,\" said Magha. \"It goes one, two, three, four, and then you pluck it and there's nothing, and then it's four again.\"\n\nThe two men looked at each other. They had heard nothing wrong at all.",
+      "word_count": 384
+    },
+    {
+      "number": 2,
+      "content": "Tantri played it again, and they bent their heads. It was the fifth note down and the lowest that the instrument had, deep and dark, and it seemed to them that it was as good as its neighbours.\n\n\"There,\" said Magha. \"It's not there.\"\n\n\"It *is* perhaps a little duller than the rest,\" said Svara slowly. He had begun to frown. He was a famous man, and it is not agreeable for a famous man to be told by a boy with a broom about something that he has missed. \"Play it again. Yes. Now that he has said it, I believe that I've been troubled by that note for some time.\"\n\n\"You've got an ear, child,\" said Tantri, and Magha went red with joy. No one had ever told him that he had anything.\n\nThey took the strings off. One of them slipped from the peg and ran away over the bench, and its end went down a hole in the floor where a knot had fallen out of the plank, and it lay there shivering. Tantri loosened the gourd, and looked inside it with a lamp, and tapped it all over with one knuckle. He found a hair's breadth of a gap in the glue. It might have been that. He warmed the glue-pot and closed it, and it was left for two days under a weight.\n\nIn those two days people came to look at Magha. Tantri had told the man who sold him wood, and the wood-seller had told the street. \"Is that the boy who heard it?\" they said. They clicked their fingers behind his head. They asked him to tell them whether their pots were cracked, and he told them, and he was right every time.\n\nHe went home and told his father about it, with his hands. *They say that I've got an ear.* His father watched him closely, as he had to, and laughed, and took hold of Magha's ear and pulled it. Then his face altered. He made a small sign, and Magha asked him to make it again, because he hadn't understood. *Be careful of it*, his father said.",
+      "word_count": 361
+    },
+    {
+      "number": 3,
+      "content": "When the glue was dry they put back the strings. Svara had come to hear it. He folded his arms.\n\n*One*, *two*, *three*, *four*.\n\n\"No,\" said Magha. He was very sorry about it. \"It's still gone.\"\n\nThey took it to pieces altogether after that. They had the neck off, and the pegs out, and laid everything on a sheet in rows. Tantri hardly spoke. He was the best maker in the city, and he could not find the fault, and he lay awake at night going over that instrument in his mind, joint by joint, as if he were going round his own house in the dark and trying all the doors. He had begun to think that it must be the bridge.\n\nThe bridge is a small thing, a bit of carved wood no longer than a finger. The strings pass over it, and everything they have to say goes down through its foot into the body of the veena. If there is a gap beneath the foot that you could not slide a hair into, something will be lost. So Tantri made a new one. He rubbed lampblack on its foot, and stood it in its place, and lifted it, and looked to see where the black had printed and where it had not; and he scraped, and rubbed, and tried it again. He spoiled three bridges in that way. It took him the better part of a week.\n\nMagha held the lamp for him. He was glad to be let in so close. He watched Tantri's hands, and handed him the scraper before he asked for it, and he talked, for he was always happy when there was work going on.\n\n\"It's nice here in the evenings now,\" he said, one night. \"Now that the frogs have stopped.\"\n\nTantri lifted up his head. The workshop was near the river, and there had been rain that afternoon. The bullfrogs were booming down there in the dark all along the bank, hundreds of them, so loudly that he had been wishing them dead.\n\n\"Have they?\" said Tantri.\n\n\"Days ago,\" said Magha. \"Didn't you notice?\"",
+      "word_count": 355
+    },
+    {
+      "number": 4,
+      "content": "After that Tantri began to notice things, although he would have given a good deal not to.\n\nThere was a big drum at the temple which was beaten at sunset. You did not so much hear it as get it in the stomach. The dogs in the lane used to wait for it and howl. One evening Tantri saw Magha stop sweeping, a few moments after it had begun, and stare out at the dogs. \"What's the matter with *them*?\" said Magha.\n\nHe could hear a pin fall. That was what was so strange about it. He could hear a mouse in the shavings, and the wood-seller's bad tooth whistling from the end of the street. He could tell you which of the small bells on a goat was cracked. It was only at the bottom, Tantri thought. It was as though someone had come in very quietly and begun to take away the stairs, starting from the ground.\n\nHe thought about the boy's father, bent over his anvil, who had been deaf since before the child was born. Everybody said that it was from the hammering. But there were a score of coppersmiths in that street, and Tantri went and stood there one morning, in all that din, and he saw them shouting to one another across it and shouting back. There was only the one who worked with his eyes on people's lips.\n\n\"Had he a brother?\" Tantri asked the woman at the well.\n\n\"There were two,\" she told him. \"One went for a boatman. He's as deaf as a stone as well, poor man. They say it was the water.\" She rested her pot on the wall. \"The old grandfather was the same. It's bad luck, isn't it, three of them? He had a lovely voice, too, when he was young.\"\n\n\"How old was he?\" said Tantri. \"When it went?\"\n\nShe thought about it. She said that he had been married already, or just about to be. He would have been eighteen, or it might have been less.\n\nTantri thanked her. He went back to the workshop and worked at the bridge for the whole of that night, scraping, and blacking it, and scraping. It fitted. There was not a gap in it anywhere. He knew perfectly well that there never had been.",
+      "word_count": 387
+    },
+    {
+      "number": 5,
+      "content": "In the morning there was a fog. It stood in the open door like a cloth. A man went by with his oxen, and he was grey, and they were grey, and then there was nobody there.\n\nMagha came in, rubbing his arms. He saw the veena on the bench with its strings on. \"You've finished it!\" he said.\n\n\"Come and hear,\" said Tantri.\n\nHe had the black block beside him still, and the spoiled bridges and the knife. He had not washed. He waited until the boy was standing beside him, and he set his hand to the strings, and he came down. *One. Two. Three. Four.* He played the fifth note as well as he had ever played anything.\n\nHe was not looking at the string. He saw Magha's face, lifted a little, and ready; and he saw it wait, and go on waiting. He saw it begin to be sorry for him.\n\n\"It's nearly there,\" said Magha kindly.\n\nTantri could not speak. His hand went on by itself. It played the note again; and Magha leaned over, wanting to help, and to see for himself what could be the matter with so good a bridge, and laid the tip of one finger on the top of it, beside the string.\n\nAnd he smiled.\n\nIt spread all over his face. \"There it is!\" he said. \"Oh, there it is! It's come back! It's lovely, it's like a cat. You did it, you did it, it was the bridge!\" He looked round. \"Play it again!\"\n\nTantri played it again.\n\n\"I told you that there was one missing,\" Magha said. \"Didn't I tell you? Can I go and fetch him? Can I be the one to tell him?\" And in his happiness he took his hand away, to clap.\n\nThe string was still sounding. The whole of the dark wood was alive with it.\n\n\"Oh,\" said Magha. \"You've stopped.\"\n\n\"No,\" said Tantri.",
+      "word_count": 322
+    },
+    {
+      "number": 6,
+      "content": "He had thought all night about how he would say it, and there turned out to be nothing to say. Magha was looking at his finger. He put it back upon the bridge; and he took it off. He put it on, and he took it off. He did it a great many times. Tantri went on playing the one note, slowly, over and over, because he could not think of any other thing that he could do for him.\n\n\"It's not the veena,\" said Magha.\n\n\"No.\"\n\n\"It was never the veena.\"\n\n\"No,\" said Tantri. \"It's a very good veena.\"\n\nThe boy stood there. Out in the fog someone was calling to somebody. After a time he lifted up his hands, and began to say something with them, quite quickly, as they did at home; and then he saw that it was Tantri, who couldn't understand it, and he let them drop.\n\n\"The frogs,\" he said.\n\n\"Yes,\" said Tantri. \"They're still there.\"\n\n\"And that drum?\"\n\n\"That too.\"\n\nMagha nodded. He was working it out; he was a clever child. He looked up, along the beams, at all those instruments hanging in rows. \"It's my father, isn't it?\" he said. \"It's what he's got. He never told me. He told me to be careful of it.\" His mouth had gone out of shape. \"How long does it take?\"\n\nTantri might have told him that he didn't know. He might have said that there was a physician at the south gate, or that boys of that age grew out of all sorts of things. He thought of the grandfather who used to sing.\n\n\"It was a few years, with him,\" he said. \"It might be less. I'm not certain. I think that you've got two winters that are good.\"\n\nA cart went past in the lane. All of the veenas began to hum, and Magha put back his head and listened with his eyes shut and his fists clenched, until the last of it had gone.",
+      "word_count": 334
+    },
+    {
+      "number": 7,
+      "content": "Svara had his veena back, and he paid well for it. He told everyone about the fifth note, and how it had been lost, and how he had been the first to be troubled by it. He played at the festival before four hundred people. It was said that the low notes in particular had never been so fine.\n\nThere was no more talk about the boy with the ear. Tantri had asked him if he wanted people to be told. Magha had shaken his head.\n\nHe still came every morning, and he swept. But when it was done, and before the customers came, Tantri would take down an instrument and lay it on the bench. Then Magha would wipe his hands on his cloth and set one finger on the bridge, and Tantri would play. They began at the bottom, with the one that he couldn't hear any longer. It was a slow, thick shudder that ran up as far as his wrist, and he called it the cat. He had names for all of them. The next was the ox-cart, and there was one that was like leaning on somebody while they laughed. They did each of them a hundred times. Tantri would mix them up, and Magha would look the other way and tell him which it was.\n\n\"Now the ones you've got,\" Tantri would say. \"Quickly. You have to learn them while you've still got both, so that you'll know who it is.\"\n\nSo they went up. *This is what it sounds like, and this is what it feels like.* The higher they went the smaller it was. In the high ones there was hardly anything, only a sort of brightness on the skin, and when you had come to the very top there was nothing there for a finger to find.\n\n\"What do I do about those?\" said Magha.\n\nTantri didn't answer him. He was tightening a peg.\n\nIt was cold that morning, and the lamp was lit. There was frost on the sill. Tantri went back to the bottom and played him the fifth note, and the boy felt it arrive, and he nodded. *Cat.* He played him the fourth. Magha's finger was lying on the bridge, but his head had turned a little to one side, and he had stopped smiling.\n\n\"Do that one again,\" he said.\n\nTantri played it again.\n\n\"Was that always such a quiet one?\" said Magha.",
+      "word_count": 408
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "74d46ab2902db958"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "74d46ab2902db958"
+    }
+  }
+}

@@ -59,3 +59,219 @@ speech_texture: >
   "Shivashiva!" was a common exclamation of surprise or dismay, reflecting
   the era's Shaiva devotion. Elders and officials were addressed with
   respectful honorific suffixes rather than by name alone.
+audit_notes: |
+  # Hoysala pack: historian's audit notes
+
+  Scope: the Hoysala kingdom, c. 1000 to c. 1345 CE (Sosevur, Belur/Velapura, Dorasamudra; Malnad hills, Kaveri/Hemavati plain). Ordinary people on stage, no rulers.
+
+  ## How these notes were made (read this first)
+
+  Sources actually READ (full text or large excerpts, not just search snippets):
+  - Epigraphia Carnatica Vol. V part 1 (Hassan district; B. L. Rice, 1902; English abstracts, OCR text) and Vol. VI (Kadur district, the Malnad edge). These are the backbone: stone and copper-plate records, quoted in translation.
+  - Wikipedia articles (used for MED-level corroboration only): Hoysala Kingdom, Hoysala architecture, Belur, Hoysaleswara, Shravanabelagola, Hero stone, Idli, Finger millet, Coffee in India, Chili pepper, Manasollasa.
+  - Not usable: Rice's appendix PDF (scanned image, no text layer); Smarthistory (blocked). Pages found only by search snippet are marked LOW.
+
+  DATE-GATING RULE (important). EC Vol. V spans the 9th to the 18th century. I kept only records dated c. 1050 to 1345 as Hoysala-era evidence. Items I found and EXCLUDED because they are later (do not use them as "Hoysala" in a story): the Banavara toll schedule (looms, potters, tailors, "varaha") is dated 1745; gardener and cook wages "ga" (1443); the teppa-kola float festival (Krishnadevaraya, 1524); a carpenter engraving a copper plate (1561); the Lingayat and Jain agreement at Halebidu (1638); "Prithivi-Setti" guild text (17th c.).
+
+  Confidence tags: [HIGH] = a dated Hoysala-era record or a standard scholarly statement; [MED] = scholarly secondary source or a close period/region inference; [LOW] = plausible, unsourced, or inferred from the general South Indian pattern. A cold reader should treat LOW as "do not state as fact in a story; use only as unremarkable background".
+
+  Dating note for readers: inscriptions date by Saka year (add 78 to get CE), a 60-year samvatsara name, a fortnight, a tithi, and a weekday. A "week" with named weekdays is therefore period-correct; clocks are not.
+
+  ---
+
+  ## 1. CORRECTIONS to the fact sheet (hoysala-empire.yaml)
+
+  1. "Halebidu" is a later name. Records of the period call the city Dorasamudra (also Dvarasamudra). "Halebidu" means "old city" and came after the capital was abandoned (after the 1311 and 1326 sackings). Belur in the records is Velapura. Use Dorasamudra and Velapura in narration. [HIGH]
+  2. "Granite for structure" is wrong. The great Hoysala temples (Belur, Halebidu, Somanathapura) are built of chloritic schist (popularly "soapstone"). It is soft when freshly quarried and hardens with exposure, which is why fine detail was possible. Granite pillars at Belur were a later (Vijayanagara-era, 1381) addition. [HIGH]
+  3. "Wooden superstructures (lost)" overgeneralises. Some towers had timber or brick parts (a Belur record of 1298 says the tower's woodwork had rotted and fallen), but the stone towers of Somanathapura survive. Better: "some towers had timber work that did not survive". "Wooden ranga-mantapa" at Arsikere (1286) is attested. [MED-HIGH]
+  4. "Every ceiling holds a constellation" is not supportable. The ceilings are lathe-turned, corbelled bays with carved lotus-like domes. "No vaulted ceilings" is fine in the sense of no true vault; say "domed bays of turned and carved stone". [MED]
+  5. "Deccan scrubland/plateau" mislocates the heartland. Core Hoysala country is the Malnad (hill and forest, heavy rain) and the green southern plains with tanks and rice fields, not dry scrub. [HIGH]
+  6. "Ragi mudde (steamed millet dumplings)": mudde is boiled and stirred into a dough, not steamed, and I found no Hoysala-era textual evidence for ragi. Finger millet is of African origin and entered India early, but the Hallur "1800 BCE" claim was a misidentification. Safe in stories: "millet porridge/dough" as background, never a named signature dish. [MED/LOW]
+  7. "Shivashiva!" as a common exclamation is unattested. The kingdom was religiously mixed (Jain, Vaishnava, Shaiva). Use neutral "Ayyo!" or no exclamation. [LOW]
+  8. "Vachana-poet household" is a risky setting. The vachana movement belongs to the Kalyana/Kalachuri country; Virashaiva/Jangama presence in Hoysala land is attested but a vachana household is not safe. [MED]
+  9. "Copper-plate record-keeper": copper plates exist, but most local records are on stone. The writer is typically the village accountant (senabova) and the cutter a sculptor/stonecutter. Prefer a stone-record setting. [HIGH]
+  10. "Hoysaleshwara 1121" is a dating shortcut. The 1121 record is a Ketamalla Shiva-temple record at Dorasamudra found some distance away. Construction and consecration of the surviving temple are given in scholarship as c. 1121 to 1160s. For stories: "started in the old king's day, still being finished" is safe. Belur's Channakeshava was consecrated in 1117 per tradition. [MED]
+  11. Somanathapura (Keshava): dated variously 1258 to 1279 (1268 and 1279 both appear). Give a range. [MED]
+  12. "Dandanayaka" is civil as well as military (ministers such as Parisayya's son built a Jain basadi at Karigunda in 1159). Never use it as "army general only". [HIGH]
+  13. "Coffee in the Mysore era": coffee in the Malnad is a 17th-century legend (Baba Budan) with plantations from the 1820s. Not in this world. [HIGH]
+  14. Settings in the fact sheet that are LOW or invented: "elephant camp" (elephants for war/state are attested, but no daily-life evidence), "girl apprenticed to image-maker" (no evidence of women sculptors; the sculptor's family household is fine). [LOW]
+  15. The "Sala and the tiger" legend (the founder strikes a tiger when a Jain muni cries "poy Sala" = "strike, Sala") is the dynastic emblem, shown on coins and seals; inscriptions of 1169 to 1173 repeat it. It is a legend, not history, and has a king in it: keep it as an emblem on a seal or stone, never as a scene. [HIGH]
+
+  ---
+
+  ## 2. VERIFIED DAILY-LIFE FACTS (44 items)
+
+  ### A. Stone, sculptors, building
+
+  1. Temples were funded as long projects; Belur's tradition says c. 103 years. Treat the number as a tradition. A child could see a temple half finished all his life. [MED]
+  2. Sculptors signed their work. Belur and Halebidu carry named sculptors' signatures on the images (EC introduction). Names must not be reused for story characters (see Section 5 Rejected). [HIGH]
+  3. Master sculptors carried the title "oja" or "-oja/-oja" (as in Devoja, Dasoja, Revoja), a craft-master suffix. A Hassan record of c. 1130 says a hand oil-mill was "set up by the sculptor Deveja for charity". Sculptors also donated and worked as general stone men. [HIGH]
+  4. Records were frequently "written by" a village or temple scribe and cut by a stone craftsman: "Written by Mudugere Nagarasi-pandita" (c. 1130); "Written by Aliya-Sevanna's son Krishnayya" (1286). [HIGH]
+  5. The village accountant/writer was the senabova (Heragu record: "Written by Adiyanna son of Satanna, senabova of Heragu", 1286). [HIGH]
+  6. Soapstone (chloritic schist) is soft when quarried and hardens in air; rough blocks are dressed near the quarry. The "cut it fresh, finish it as it hardens" detail comes from architecture scholarship. [MED]
+  7. Pillars were turned on a lathe-like device; Parshvanatha basadi at Dorasamudra (1133) has turned, polished pillars giving double reflections. Details of the lathe (hand-turned by bullock/man?) are unattested. [HIGH on the pillars, LOW on the machine]
+  8. Stone windows were pierced stone screens (jali), not glass or shutters. Belur's pierced screens date to Ballala II's time c. 1200 per Rice. [MED]
+  9. Jain guru memorial stones at Dorasamudra (Shantinatha basadi, 1192) show the teacher seated on a stool teaching a disciple. Another memorial (nishidhi) at the Bastihalli was set up by the town merchants' guild (Nakhara) of Dorasamudra for the teacher Abhayachandra. An earlier nishidhi pillar there was made by "Ballu son of Heleyamma-Oja, the basadi builder". [HIGH]
+  10. Wood and brick were used where stone was not: Arsikere (1286) physician Devapilleyanna repaired the Chennakesava temple, a brick enclosure, a wooden mandapa, plastered it, repaired a tank breach and fed the people. He bought land and a "stone house" for 30 gadyana. [HIGH]
+  11. Temple staffing records the full ecosystem: Belur grant (1117) supports Sri Vaishnava Brahmans, dancing girls, vestment-dressers, learned men, garland-makers, lamp-lighters and attendants; worship "at the three times". [HIGH]
+  12. Garland-makers: Hassan 135/136 (1156 to 1158) funds "five garland-makers" by the sister of the merchant Goleha-Nayaka; Tarikere record of 1284 pays garland makers in grain ("15 go"). [HIGH]
+  13. Dancers and singers: Kadur-region grant of 1130 funds "singing, drums and dancing" and temple repair. Dancing girls were temple-attached and paid from the endowment. [HIGH]
+
+  ### B. Land, tanks, water
+
+  14. Tanks (kere) were a major civic act: Chatti-Setti of Banavara (1188) enlarged two tanks, built a new tank, made a sluice for the small tank and built a temple. [HIGH]
+  15. Sluice (kodi): Arsikere inscription (c. 1209, Ballala II) grants for "the running of the sluice of the big tank"; a Tarikere record of 1253 is for a sluice to the big tank by Nonabayya. Sluice workers were paid in grain (1158 Tarikere: "To Diloja for the sluice 1 Kha"). [HIGH]
+  16. Hero stone beside a tank sluice: Neralige (1084): a headman (perggade) Alamayya died fighting on horseback at Nolambanakere and his hero stone stands near the tank's sluice. [HIGH]
+  17. Land measured by a pole: "Bachividi pole of 46 spans" (Hassan 66, c. 1170); "Ganga pole" (Tarikere 1210). Gardens measured by kamba (pole) and sold by the kamba: a plantain garden of 25 kamba sold at 3 gadyana per kamba (1226). [HIGH]
+  18. Areca gardens: planters at Amrutapura pay 3 pana per kamba (1210). A tax on areca-nut is attested (Hassan 1156 to 1158, and c. 1200). Areca is a long-lived garden crop. [HIGH]
+  19. Wet field (gadde), garden (totta), dry land (beddalu) are standard land words. [MED]
+  20. Village assemblies: the mahajanas of an agrahara (Heragu) acted as a body (built ten houses c. 1267). Headmen: gavunda (praja-gavunda vs prabhu-gavunda), heggade, perggade. [HIGH]
+
+  ### C. Trade, tolls, markets, money
+
+  21. Weekly market: sante; toll of the market: santeya sunka (Hassan 66, c. 1170 original). "Mangalavira sante" dues granted at Arkalgud (Hebbale, Hoysala era, by the cycle year Bahudhanya); Haradur "jatre sante" stone taxes fair and looms for a temple. [HIGH]
+  22. Fair dues in kind paid by travelling "Nanadesi" traders (Asandi-nad, c. 1180): lamp-oil/cotton, greens (2 areca-nuts), betel leaves (one leaf per pass), heaps of grain (2 mana of rice), nuts, baskets (a fruit), a show of jaggery, women's cloth (one haga a year each). Collectors: Kolukara customs men. [HIGH]
+  23. Another Tarikere record (1104): loads brought in pay "a handful of areca-nut and betel leaf". [HIGH]
+  24. Guilds: "Arasiyakere styled the southern Ayyavale" (1220) = the Ayyavole/"Five Hundred" merchant network; "Mari-Setti of the bangle-sellers of Ayyavale" (1177); "followers of Vira-Banaija dharma" (1167); Kerala-linked merchants (Maleyala) in the 1250s; the town guild "Nakhara" of Dorasamudra. [HIGH]
+  25. Horses by sea: Chatti-Setti (1188) imported horses, elephants and pearls by sea; his brother Dasi-Setti traded east-west and north-south. [HIGH]
+  26. Coins: gadyana/honnu (gold), pana/hana (1/10 of a honnu), haga (1/4 pana), visa (1/4 haga). Taxes of 1 gadyana 5 hana appear. Varaha also circulated. Exact rupee equivalents: no. [MED]
+  27. Measures: grain by kolaga, mana, balla, sollage, khanduga (kanduga); a "kalihu" appears as a measure paid by weavers' houses. Exact modern equivalents are LOW; do not give numbers. [MED on names, LOW on equivalents]
+  28. Weavers: a tax on looms (Hassan, 1156 to 1158; Arkalgud 1275 "maggadere"), and an "atila-habba (cotton festival)" with 1 kalihu from each weavers' house (c. 1170). [HIGH on text, MED on gloss]
+  29. Oil: each oil-press (gana) gave daily lamp oil to a temple (Arkalgud 1275); a hand oil-mill freed from customs for a temple lamp (Hassan, c. 1130). Oil-pressers are thus in the temple economy. [HIGH]
+  30. Potters: a potters' village (Kumbarahalli) was converted into a temple village (1275); potters (kumbararu) are listed with "five classes of artisans" (panchakarukaru). [HIGH]
+  31. Ferries: Karigunda (1159): villagers granted "dues on the ferry in that village", the kalavatta (share of grain at the threshing floor) and an oil-mill for the lamp, for a basadi built by Santiyana-dandanayaka. [HIGH]
+  32. Forced services: a c. 1200 record remits forage for elephants and horses, food-giving, "taking carts by force", poll tax, fines for the cattle pound. Subjects had real grievances. [HIGH]
+
+  ### D. Religion and records
+
+  33. Jain basadi beside Shaiva and Vaishnava temples in the same town (Dorasamudra: Parshvanatha 1133, Shantinatha 1192, plus the Hoysaleshwara). Donors "wash the feet" of the pandita when giving. [HIGH]
+  34. Temple priest in Vaishnava shrines: nambi; the donor-teacher honorific "Jiya". [MED-HIGH]
+  35. Hero stones (virgal): three-panel (fight, ascent, worship). Cattle-raid stones exist; Halebidu has a Garuda-pillar stone of 1220 for a bodyguard. [HIGH]
+  36. Palm-leaf for manuscripts and accounts is standard; stone and copper for permanent donations. Paper is not in this world. [MED-HIGH]
+
+  ### E. Forest, hills, crops
+
+  37. Betel (leaf) and areca-nut were crops and tolls at the Malnad edge (items 18, 22, 23). A 1178 record mentions dues on "50 loads of betel leaf". [HIGH]
+  38. Rice, ragi/millets, black pepper and sugar are in Wikipedia's list of Hoysala-era taxes (black pepper, betel leaves, ghee, paddy, spices, palm leaves, coconuts, sugar, sugarcane presses, perfumes, sandalwood, ropes, yarn). Individually, only betel and areca are attested in the EC texts I read. [MED]
+  39. Pepper and cardamom are native to the Western Ghats; use as forest/spice trade items only softly. I found no EC mention. [MED/LOW]
+  40. Forest life: tigers, elephants, honey-gathering as general Malnad background; the Sala-tiger legend (item 15) shows tigers were part of the imagery. Individual daily-life evidence (honey tolls, forest rights) was not found. [LOW]
+  41. Travel: bullock carts (carts taken by force, item 32), pack oxen (Nanadesi traders), horses for the elite, ferries (item 31). Ghat passes and coracles: not found. [MED for carts and ferries, LOW for passes and coracles]
+
+  ### F. People and names
+
+  42. Scribes and donors with Kannada personal names ending -ayya, -anna, -appa, -eya, -oja (craft master), and women's names ending -avve, -abbe, -akka, -ale, -amma. "-oja" is for craftsmen only. [HIGH]
+  43. Honorific "-avaru" for elders (e.g. Devarasayyanavaru in the c. 1200 grants). [MED]
+  44. Capital history: Sosevur (Angadi), then Velapura (Belur), then Dorasamudra (Halebidu). The kingdom declared itself independent in 1193 (Ballala II) and ended 1343 with Ballala III's death. [HIGH]
+
+  ---
+
+  ## 3. ANACHRONISM TRAPS and safe substitutes
+
+  1. Chilli (red/green chilli, "mirchi", chilli powder): New World, arrived with the Portuguese in the 16th century. Substitute: black pepper, long pepper, dried ginger, mustard seed, tamarind. [HIGH]
+  2. Potato, tomato, maize/corn, groundnut/peanut, cashew, guava, papaya, pineapple, custard apple, sweet potato (all 16th-century New World introductions). Substitutes: jackfruit, mango, banana/plantain, tamarind, jamun, coconut, wood apple, bitter gourd, brinjal, pumpkin, cowpea, horse gram, sesame. [HIGH]
+  3. Tea and coffee. Coffee reached India as a legend in the 17th century and as plantations in the 1820s; tea later. Substitute: buttermilk, jaggery water, coconut water, a ginger-and-pepper hot drink. [HIGH]
+  4. Paper (kagada), notebooks, pens, ink pots, books with pages. Substitutes: palm leaf and stylus (for writing), stone for records, copper plate for grants; ash/soot "black" is for a trade ledger. Avoid "book" for an object (a "bundle of leaves" works). [MED-HIGH]
+  5. Glass windows, glass bangles/bottles/mirrors in common use. Hoysala windows are pierced stone screens (jali); bangles of shell, lac, copper or brass (a bangle-sellers' guild is attested, 1177); mirrors would be polished metal. [MED-HIGH]
+  6. Clocks and time words: "hour", "minute", "second", "o'clock" are out. ("Week" is fine: inscriptions give weekday names, so a seven-day cycle is attested.) Use sun and shadow, "as long as it takes to cook rice", "the third watch", the temple's offering times (the three times of worship), cock-crow, evening lamp-lighting. Avoid "ten minutes" for any count. [HIGH]
+  7. Units: mile, yard, foot, inch, kilometre, litre, gram, kilogram, pound, ounce are out. Use "a day's walk", "a bow-shot", "a bullock-cart's day", spans, cubits (hasta/muhura), the land pole (kamba, "pole of 46 spans"), kolaga/mana for grain, "load" for betel or areca. [HIGH]
+  8. Wrong trees and crops: eucalyptus, rubber, cocoa, coffee shrubs, tea bushes, sunflower, silver oak, jacaranda, casuarina, mahogany; also "banana in rows" is fine. Use: teak, jack, mango, tamarind, banyan, peepal, neem, areca palm, coconut, bamboo, sandal, pepper vine, plantain. [HIGH]
+  9. Gunpowder, cannon, matchlocks, "firing". Fire arrows and war-elephants are fine; "gunpowder" arrives with the 14th to 16th century in India and is not safe. [MED-HIGH]
+  10. Modern place names: Halebidu, Hassan, Hassan district, Karnataka, Mysore as a state, India as a unified word, Hindustan. Use Dorasamudra, Velapura, Sosevur, "the Hoysala country", "the Kaveri". [HIGH]
+  11. Persian and Hindustani words: bazaar, sahib, rupee, namaste, saree, paisa, dhobi, chai, babu, lakh/crore (lakh and crore: not safe). Use sante (market), gadyana/hana (money), "lord"/ayya (respectful), "cloth" for garments (saree is MED), "washerman". Use "Namaskara" only softly. [HIGH on the first group]
+  12. Furniture words: chair, table, bench, cupboard. People sat on mats and floors; a "plank" or "stool" (thavana-kolu on the memorial stone) is fine. [MED]
+  13. Words "Hindu", "Hinduism", "temple" as "mandir" in conversation, "caste" as a modern concept in dialogue. Use "Shiva's temple", "Vishnu's temple", "basadi" (Jain), "the god". [MED-HIGH]
+  14. Later institutions: Lingayat as a defined community, Dasara festival pageantry (Vijayanagara), teppotsava float festival (1524), Mysore Dasara, agarbatti/incense sticks. Use a lamp festival, "the car festival" (rathotsava is plausible but LOW), and plain "habba". [MED]
+  15. Rice-dish anachronisms: idli (modern recipe after 1250; earlier "iddalige" was black-gram only), dosa as a crisp, sambar, upma, coffee-and-filter, chutney with chilli, "bisibele bath". Use: rice, millet porridge, buttermilk, jaggery, ghee, curd, boiled lentils, plantain, pumpkin. [HIGH on idli, MED on others]
+  16. Metal and tech: matches, soap, buckets of plastic, rubber, pencils, spectacles, steel, kerosene. Use clay pots, brass/copper, iron, rope and fibre, a gourd. [HIGH]
+  17. "Elephant camps" as a village setting: war and state elephants are attested (forage levies, c. 1200) but daily-life evidence is thin; keep elephants as a passing sight. [LOW]
+  18. Surnames. People had a father's/place name ("Adiyanna son of Satanna", "Nagoja of Gadugu"). No surnames like "Gowda" as a family name in dialogue. [MED]
+
+  ---
+
+  ## 4. SPEECH AND ADDRESS
+
+  Rule of thumb for stories in English: keep Kannada words few, never italicised lists, and glossed by context. [MED unless stated]
+
+  How the child addresses:
+  - Mother: amma / avve (avve is old and common in names). Father: appa / ayya. [MED]
+  - Grandparents: ajja (grandfather), ajji (grandmother). [MED]
+  - Older brother: anna; older sister: akka; younger sibling: tamma / tangi. [MED-HIGH]
+  - Elder in the village: "ayya" or the name plus "-avaru" (Devarasayyanavaru). Do not use "sir/madam/uncle". [MED]
+  - Craftsman master (sculptor/stonecutter): "Oja" as title, often "Deva-oja" style but avoid real names; apprentices say "ayya" (master). [MED]
+  - Temple priest: Shaiva shrines: "pandita" or "ayya"; Vaishnava: "nambi"; the Brahmin donor: "bhatta" (MED). Do not use "swami" or "guruji". [MED]
+  - Jain monk or teacher: refer by "the teacher" or a name with "-deva" (as in Abhayachandra Siddhanti-deva). Greet with a bow, hands joined; "Jai Jinendra" is modern, avoid. Jain monks do not touch money or eat after dark (general Jain practice). [MED / LOW]
+  - Merchant: "setti" (as in Chatti-Setti, Mari-Setti). The child says "ayya" or "setti-ayya". [HIGH on setti]
+  - Village headman: gavunda / gauda; "heggade" for a chief; the child says "ayya". [HIGH]
+  - Elder woman: "avve" or "amma"; unmarried older woman "akka". [MED]
+  - Gods: "Shiva", "Parshvanatha", "Vishnu", "Keshava" appear but the book rule is NOT to use deity names as personal names.
+
+  Safe Kannada words to use sparingly (all period-plausible): kere (tank), kodi (sluice), halli (village), betta (hill), pete (market town), sante (weekly market), habba (festival), jatre (fair), basadi (Jain temple), virgal (hero stone), hana/honnu/gadyana (money), kolaga (measure), bella (jaggery), ane (elephant), kallu (stone), kamba (pole), gadde (wet field), totta (garden), mane (house), ooru (town), kaavu (sacred grove, LOW). [MED-HIGH]
+
+  Words and forms to avoid: sahib, sir, madam, uncle, auntie, bazaar, namaste, rupee, paisa, saree, dhoti as a loanword (use "cloth"), "okay", "thanks" (use "I owe you" or "may it come to you"), "boss", "mister", "hello", "bye", "madam", "teacher" as a school institution (there are teachers, but no classrooms), "school", "exam", "marks", "class" (as in grade), "newspaper", "ticket", "clock". [HIGH]
+
+  Idiom hints: speech can be simple and warm; swearing is mild ("may the tank dry"). Do not use "Shivashiva!" (see Correction 7). Exclamation "Ayyo!" is safe. [MED]
+
+  ---
+
+  ## 5. NAMES
+
+  Rules used: the 105 names below are pairwise distinct in sound (edit distance at least 3 after dropping common endings, and different 4-letter stems), no more than four share a first two letters, ending types are spread, none are rulers, queens, generals, poets or famous sculptors, no bare god names, and none appear in `data/agent_stories/kakatiya/INDEX.yaml` or `data/agent_stories/satavahana/INDEX.yaml`. I also checked against all other packs I could read (Mughal INDEX would not parse and was skipped; re-run a collision check there).
+
+  Tags: names marked (a) appear in date-gated EC records c. 1050 to 1345 (spellings normalised from OCR; high enough). Names marked (c) are pattern-built from attested endings and are plausible but not attested. The cold reader should not claim any (c) name is "from an inscription".
+
+  ### Male commoner names (60)
+
+  Boka(a) Mide(a) Govana(a) Nigana(a) Gonda(a) Chonne(a) Siguri(a) Huliyera(a) Chenega(a) Punusega(a) Eraka(a) Dami(a) Macha(a) Kalle(a) Bikki(a) Mayileya(a) Bacheya(a) Galageya(a) Bireya(a) Tumbeya(a) Ghanteya(a) Habbeya(a) Holaleya(a) Nonabeya(a) Savanayya(a) Balvayya(a) Besadayya(a) Jaitayya(a) Namayya(a) Jegayya(a) Bhatayya(a) Dhatta(a) Kesiyanna(a) Mukkanna(a) Ayyanna(a) Enkanna(a) Guliyanna(a) Dimanna(a) Siddanna(a) Saikanna(a) Hemmadiyanna(a) Kollappa(a) Lakkaya(a) Gullaya(a) Ponnaiya(a) Muchchiya(a) Halajiya(a) Belliya(a) Vadaleya(a) Tondageya(a) Sidayya(c) Soviyanna(a) Tuppayya(c) Aralayya(c) Gubbi(c) Jagga(a) Kenchi(c) Torayya(c) Kolayya(c) Maddeya(a)
+
+  (Count checked by script: 60 distinct. (c) names Tuppayya, Aralayya, Gubbi, Kenchi, Torayya, Kolayya, Sidayya are pattern-built; Gubbi and Kenchi read as nickname words, use as pet names only.)
+
+  Ending spread (approx.): bare about 17, -ayya about 11, -anna about 11, -eya about 11, -aya/-iya about 6, -appa 1; no ending exceeds 12.
+
+  ### Female commoner names (45)
+
+  Pechale(a) Dugale(a) Nange(a) Kannale(a) Chungave(a) Siriyavve(a) Semayve(a) Arasavve(a) Baganabbe(a) Keleyabbe(a) Hallakabbe(a) Hittavve(a) Honnave(a) Kanakavve(a) Achavve(a) Chattave(a) Kuruvakka(a) Suggiyakka(a) Ballubiyi(a) Devalabbe(a) Jakkale(a) Kempabbe(c) Hirakka(c) Gundamma(c) Tammakka(c) Sovakka(c) Yellakka(c) Gaurakka(c) Dayamma(c) Yamunabbe(c) Lokkabbe(c) Sampige(c) Nelli(c) Hoovi(c) Sompu(c) Jenu(c) Hunase(c) Mudakka(c) Sannakka(c) Gejjavve(c) Tayavve(c) Hempamma(c) Pappakka(c) Odavve(c) Kariyakka(c)
+
+  (Nature-noun names (Sampige, Nelli, Hoovi, Sompu, Jenu, Hunase) are Kannada words used as nicknames; LOW as period personal names. Use sparingly for a child's pet name. Jakkale is only a small step from the royal name Jakkiyabbe: if the cold reader dislikes it, swap to Kariyakka.)
+
+  ### REJECTED (do not use)
+
+  - Rulers: Vishnuvardhana, Ballala (I/II/III), Narasimha (I/II/III), Ketamalla, Vinayaditya, Ereyanga, Nripa Kama, Someshvara, Ramanatha, Harihara, Bukka.
+  - Queens and royals: Shantala, Echala, Umadevi/Amma-Devi, Padmala, Bammala, Abhinava-Ketala, Bijjala-rani, Echaladevi.
+  - Generals, ministers, donors in records: Gangaraja, Hullapa, Boppa, Chavundaraya, Parisayya, Somanatha, Lakumayya, Bhaskaranna, Kuvara Lakshma, Chatti-Setti, Dasi-Setti, Goleha-Nayaka, Kunjanambi, Santiyana, Mari-Setti.
+  - Hoysala sculptors (all signed): Chavana, Dasoja, Chikka Hampa, Kaliyuga Visvakarma, Kesava Deva, Kesha Malliyanna, Malliyera, Nagoja, Padari Malloja, Kumara Mechari, Bita, Ballanna, Bechana, Chauga, Devoja/Deveja, Harisha, Kalidasi, Kedaroja, Ketana, Mabalaki, Manibalaki, Masa, Machanna, Revoja, Masana, Ruvari Mallitamma, Jakanachari, Baicoja, Caudaya, Nanjaya, Bama, Malloja, Nadoja, Siddoja, Masanithamma, Chameya, Rameya, Pallavachari, Cholavachari.
+  - Poets, saints, writers: Janna, Harihara, Raghavanka, Rudrabhatta, Basavanna, Akka Mahadevi, Allama, Ramanuja, Pampa, Jakkiyabbe, Attimabbe, Kanti, Sule Sankavve, Honnamma.
+  - Gods and bare divine names: Shiva, Vishnu, Keshava, Chenna/Channakeshava, Nanjunda, Mallanna (Shiva epithet; also kept out of the commoner list), Lakshmi, Gauri, Chamundi, Kali, Basava, Bahubali, Parshva.
+  - Names already in other packs (Kakatiya and Satavahana INDEX and others): Doddanna, Gunda, Honna, Sova, Belli, Revati, Kuri, Yedoju, Tolamma, Kuntoju, Duggappa, Tippana, Rachaya, Gummimma, Tola, Hakki, Tippavve, Rachavve, Lakkavve, Nagavve, Bettavve, Naige.
+
+  ---
+
+  ## 6. SETTING SEEDS (24)
+
+  Each seed: one trade or place, with a small human trouble. Avoid repeating Kakatiya premises (sluice, brick kiln, drummer, thread, ferry crossing, salt road, tank fish, oil-press ox, indigo vat, forest honey, wedge-splitting stone, gong) and Satavahana premises (basket, wine jar, cave echo, coin die, glass, perfume, iron, cart, toll, letter-cutter, cistern, monkey, weights). Overlaps with those are marked; reshape before use.
+
+  1. Ferry on the Kaveri: the ferryman's boy must decide whether to tell the temple that the ferry-dues it was granted are being short-counted by his uncle. (Ferry premise overlaps Kakatiya; make it about the temple's share, not the crossing.)
+  2. Quarry in the hills: a girl brings her father's noon meal to the soapstone quarry and notices a block that rings wrong, flawed inside, just before it is to be hauled to a master. [HIGH-flavour on soapstone]
+  3. Lathe pillar: an apprentice turns a pillar and the master finds a tiny flaw the night before the sculptor must sign; should the apprentice own it?
+  4. Polishing the double reflection: a child is told to rub a turned pillar until it throws back a second image and finds the trick cost her the pattern on her palm.
+  5. Weekly sante: a stray ox eats a vendor's whole heap of areca, and the toll-man must decide who pays. (Wholly comic; keep to one sante.)
+  6. Tank sluice-keeper's boy: he is the only one awake when the tank begins to rise in the rain, and the keeper is away. (Sluice overlaps Kakatiya; make it the boy's first night alone.)
+  7. Jain basadi: a young monk's pupil must carry a peacock-feather whisk across a rain-flooded yard without it touching the ground. [MED on whisk]
+  8. Dancers' hall: a temple dancer's daughter loses her ankle-bell strap on the morning of the offering and the drummer helps.
+  9. Drummer's split drum-skin: a boy must stretch a new skin before the festival; the old drummer is too proud to ask. (Drummer overlaps Kakatiya; choose the mridanga maker, not the player.)
+  10. Wholly comic: a goat wearing a garland meant for the god walks through the whole town; each person who tries to catch it makes it worse.
+  11. Malnad elephant raid: a family in a hill hamlet watches an elephant take only the plantains and not the areca, and argues over what it means.
+  12. Areca garden tax: the grandmother recounts the poles of the garden because the new tax-man's pole is "shorter than the old".
+  13. Nanadesi pack-ox caravan: the youngest drover's bell goes missing on the road and the ox will not move. [LOW on the bells]
+  14. Weaver and cotton festival: a girl must deliver the weavers' due of one measure to the festival and finds her cousin's loom has stopped.
+  15. Garland-makers in the rain: three women must keep marigolds and jasmine dry in the monsoon for a festival; a child suggests an idea.
+  16. Physician's apprentice: a boy learns that the healer's best medicine for a headache is simply to sit with the patient. [MED]
+  17. Boundary pole of 46 spans: two farmers argue over a field-edge and a child finds a hero stone that settles who is right.
+  18. Hero-stone family: a widow's family argue over whether to re-set the stone of a grandfather killed in a cattle raid; the child asks what he actually did.
+  19. The accountant's apprentice: the village senabova's boy misspells a donor's name on a record before it is cut in stone; who tells the donor?
+  20. Agrahara assembly: a young boy must read aloud a decision of the village assembly and discovers it concerns his own family's well.
+  21. Horse-trade crossing: a horse brought by sea is lame and a poor trader's daughter is the only one who sees it. [MED]
+  22. Ghat-road toll post: a child at a toll shed sees a traveller pay with a leaf instead of coin, the old way, and asks why. [MED on leaves per EC items 22/23]
+  23. Potters' village turned temple village: a potter's family must decide whether to stay or move when their village is granted to a temple. [HIGH on the event, EC 1275]
+  24. Jaggery pan on a cold morning: the boy who tends the boiling pan is told to keep quiet about a stranger sleeping in the shed. (Honest comedy-adjacent, small stakes.)
+
+  End of notes.

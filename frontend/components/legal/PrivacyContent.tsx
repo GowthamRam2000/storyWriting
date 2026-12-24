@@ -1,141 +1,261 @@
+import type { TocSection } from "@/components/legal/TableOfContents";
+
+export const PRIVACY_UPDATED = "24 December 2026";
+
+export const PRIVACY_SECTIONS: TocSection[] = [
+  { id: "short-version", title: "1. The short version" },
+  { id: "who", title: "2. Who is responsible" },
+  { id: "reading", title: "3. If you only read" },
+  { id: "account", title: "4. If you open an account" },
+  { id: "owl", title: "5. If you ask the owl a question" },
+  { id: "not-collected", title: "6. What I don't do" },
+  { id: "why", title: "7. Why I use it" },
+  { id: "sharing", title: "8. Who receives it" },
+  { id: "where", title: "9. Where it is kept" },
+  { id: "how-long", title: "10. How long it is kept" },
+  { id: "children", title: "11. Children" },
+  { id: "rights", title: "12. Your rights" },
+  { id: "security", title: "13. Keeping it safe" },
+  { id: "regions", title: "14. If you live outside India" },
+  { id: "changes", title: "15. Changes" },
+  { id: "contact", title: "16. Contact and complaints" },
+];
+
 export default function PrivacyContent() {
   return (
-    <article className="legal-prose">
-      <p className="font-sans text-sm text-gray-500 mb-6">Last updated: July 2026</p>
+    <>
 
-      <h2>1. Definitions</h2>
+      <h2 id="short-version">1. The short version</h2>
       <ul>
-        <li><strong>&ldquo;Data Fiduciary&rdquo;</strong> means the Developer (Gowtham Ram M), the sole proprietor operating this Platform.</li>
-        <li><strong>&ldquo;Data Principal&rdquo;</strong> means the User whose personal data is processed.</li>
-        <li><strong>&ldquo;Personal Data&rdquo;</strong> means any data about an individual who is identifiable by or in relation to such data.</li>
-        <li><strong>&ldquo;Processing&rdquo;</strong> means any operation performed on Personal Data.</li>
-        <li><strong>&ldquo;Third-Party Processor&rdquo;</strong> means Google Firebase and other service providers engaged by the Developer.</li>
+        <li>
+          <strong>Reading needs no account.</strong>{" "}Your page, bookmarks and settings stay on your own device.
+        </li>
+        <li>
+          There are no adverts, no tracking and no analytics, and I never sell data.
+        </li>
+        <li>
+          Accounts are for adults. They hold a name, an email address, your agreement to the terms, and your questions to the owl.
+        </li>
+        <li>
+          Questions are answered by Sarvam AI. Account data is stored by Google in the United States.
+        </li>
+        <li>
+          You can delete your account and everything in it from <a href="/profile/#account">your profile</a>.
+        </li>
       </ul>
 
-      <h2>2. Data Fiduciary & Legal Basis</h2>
+      <h2 id="who">2. Who is responsible</h2>
       <p>
-        The Developer acts as the <strong>Data Fiduciary</strong> under the <strong>Digital Personal Data Protection Act, 2023</strong> and the <strong>Digital Personal Data Protection Rules, 2025</strong>. All Personal Data is processed based on <strong>explicit consent</strong> obtained during registration, which the User affirms is given freely, with full knowledge, and for specific lawful purposes as required under Section 6 of the DPDP Act.
-      </p>
-      <p>
-        The User acknowledges that the Developer is a <strong>sole individual developer</strong> and not a large corporate entity. Data protection measures are proportionate to the scale of operations and reliance on industry-standard third-party infrastructure.
+        Gowtham Ram M, an independent developer in Chennai, Tamil Nadu, India, decides how personal data is used here. Indian law calls this the “Data Fiduciary”, and calls you the “Data Principal”. “I”, “me” and “we” mean Gowtham Ram M. For any question about your data, write to <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a>.
       </p>
 
-      <h2>3. Personal Data Collected</h2>
-      <p>We collect and process the following categories of Personal Data:</p>
-      <ul>
-        <li><strong>Identity Data:</strong> display name, email address.</li>
-        <li><strong>Authentication Data:</strong> password (hashed by Firebase), Firebase UID, authentication provider metadata.</li>
-        <li><strong>Age &amp; Consent Data:</strong> self-declared age band; for users under 18 — parent/guardian name, parent/guardian email, recorded parental affirmation, consent timestamp, and consent version identifier.</li>
-        <li><strong>Activity Data:</strong> reading progress, bookmarks, story completion status, session timestamps.</li>
-        <li><strong>Q&amp;A Data:</strong> questions submitted through the in-story reader Q&amp;A feature and associated responses.</li>
-        <li><strong>Technical Data:</strong> anonymized IP address, browser type, operating system, device category (via Firebase Analytics, where enabled).</li>
-      </ul>
+      <h2 id="reading">3. If you only read</h2>
       <p>
-        <strong>We do NOT collect:</strong> government IDs, payment information, precise geolocation, biometric data, or sensitive personal data as defined under the DPDP Act.
-      </p>
-
-      <h2>4. Purpose & Legality of Processing</h2>
-      <p>Personal Data is processed strictly for the following lawful purposes:</p>
-      <ul>
-        <li>To create and maintain user accounts and authenticate access.</li>
-        <li>To sync reading progress and bookmarks across devices.</li>
-        <li>To fulfil parental-consent obligations for users under 18 under the DPDP Rules, 2025.</li>
-        <li>To provide the in-story Q&amp;A feature and enforce daily usage limits.</li>
-        <li>To send service-related communications (no marketing without separate opt-in).</li>
-        <li>To generate anonymized aggregate analytics for Platform improvement.</li>
-        <li>To comply with legal obligations and respond to lawful government requests.</li>
-      </ul>
-      <p>
-        Data is <strong>not sold, rented, or traded</strong> to any third party for commercial purposes.
-      </p>
-
-      <h2>5. Parental Consent (Option 2 — DPDP Rules, 2025)</h2>
-      <p>
-        The Platform is designed for <strong>young readers</strong>. <strong>Accounts for users under 18 require a parent or guardian.</strong> During registration, users under 18 must:
+        I don&apos;t ask who you are. Your browser keeps these on your device, and they are not sent to me:
       </p>
       <ul>
-        <li>Declare their age band.</li>
-        <li>Provide a parent or guardian&apos;s name and email address.</li>
-        <li>Affirm that the parent or guardian has approved use of the Platform.</li>
+        <li>
+          the stories you have opened and the page you reached;
+        </li>
+        <li>
+          your bookmarks and badges;
+        </li>
+        <li>
+          your text size, colours, reading aids and other settings;
+        </li>
+        <li>
+          a note that you have seen the notice about fiction.
+        </li>
       </ul>
       <p>
-        This affirmation, along with a timestamp and consent version identifier, is recorded and stored as consent metadata. This constitutes <strong>pragmatic parental consent (Option 2)</strong> under the DPDP Rules, 2025.
+        If you answer the age question and are too young for an account, your browser remembers that until you close it. Your date of birth is not kept or sent anywhere.
       </p>
       <p>
-        <strong>DigiLocker or Rule 10 identity-token verification is not yet implemented.</strong> Verifiable digital parental consent via DigiLocker or equivalent government-issued identity tokens is planned as a future enhancement. Until then, the Platform relies on the declarative consent process described above.
+        Like every website, the servers record technical details of each request: your internet (IP) address, the page asked for, the time and your type of browser. I use these only to keep the site working and to stop abuse, such as limiting how fast one visitor can copy stories. The logs are deleted after 30 days.
       </p>
 
-      <h2>6. Data Principal Rights under DPDP Act, 2023</h2>
-      <p>Subject to verification of identity and applicable exceptions under Section 12, 13, and 14 of the DPDP Act, every Data Principal has the right to:</p>
+      <h2 id="account">4. If you open an account</h2>
+      <p>I keep:</p>
       <ul>
-        <li><strong>Access:</strong> Obtain confirmation of processing and a summary of Personal Data held.</li>
-        <li><strong>Correction & Erasure:</strong> Request rectification of inaccurate data or deletion of account data.</li>
-        <li><strong>Grievance Redressal:</strong> Register a complaint with the Grievance Officer (detailed below).</li>
-        <li><strong>Nomination:</strong> Nominate another individual to exercise rights in case of death or incapacity.</li>
+        <li>
+          the name you choose, if any, and your email address;
+        </li>
+        <li>
+          your sign-in details, handled by Google&apos;s Firebase service. I never see your password. If you sign in with Google, I receive your name, email address and profile picture link;
+        </li>
+        <li>
+          a record that you said you are 18 or older and agreed to the terms, with the date and version;
+        </li>
+        <li>
+          how many questions you have asked each day.
+        </li>
       </ul>
       <p>
-        <strong>Limitation:</strong> The Developer may refuse requests where identity cannot be verified, where the request is manifestly unfounded or excessive, or where compliance would require disproportionate effort given the Developer&apos;s status as an individual operator. The User agrees that the Developer&apos;s liability for any failure to fulfil a rights request is limited to the extent permitted under the Terms &amp; Conditions.
+        Firebase also records IP addresses and browser types when you sign in, to stop break-ins.
       </p>
 
-      <h2>7. Data Retention & Deletion</h2>
+      <h2 id="owl">5. If you ask the owl a question</h2>
+      <p>
+        Your question, the part of the story you are reading, and the recent conversation about that story are sent to <strong>Sarvam AI</strong>, an Indian company, which writes the answer. I send a scrambled code in place of your name and email. Please don&apos;t put personal details in a question. Sarvam AI handles what it receives under <a href="https://www.sarvam.ai/privacy-policy" target="_blank" rel="noopener">its own privacy policy</a>.
+      </p>
+      <p>
+        I keep up to the last 20 messages for each story, so the owl can follow the conversation. A copy is kept on your device too. The bin button in the owl&apos;s window deletes both.
+      </p>
+      <p>
+        If you use the microphone or “Listen”, your browser or device does the work, and may send sound or text to its maker, such as Google or Apple. I don&apos;t receive or store recordings.
+      </p>
+
+      <h2 id="not-collected">6. What I don&apos;t do</h2>
       <ul>
-        <li>Personal Data is retained only as long as the User&apos;s account is active.</li>
-        <li>Upon account deletion request, Personal Data is purged within <strong>30 days</strong>, except where retention is required by law or for the exercise/defence of legal claims.</li>
-        <li>Anonymized analytics data may be retained indefinitely as it is no longer Personal Data.</li>
-        <li>Backup systems may retain residual copies for up to 90 days after deletion.</li>
+        <li>
+          No advertising, and no profiling of anyone, child or adult.
+        </li>
+        <li>
+          No analytics or tracking cookies. The site uses only the storage it needs to work.
+        </li>
+        <li>
+          No selling or renting of personal data, and no sharing it for anyone else&apos;s marketing.
+        </li>
+        <li>
+          No using your questions to train AI models of my own.
+        </li>
+        <li>
+          No automated decisions that affect your legal rights.
+        </li>
       </ul>
 
-      <h2>8. Data Storage, Security & Third-Party Processors</h2>
+      <h2 id="why">7. Why I use it</h2>
       <p>
-        Personal Data is stored in <strong>Firebase Firestore</strong> and <strong>Google Cloud Storage</strong> (Google Cloud infrastructure). Firebase Authentication manages session cookies and identity tokens.
+        I use personal data only for these reasons. The law calls for a “legal basis” in some countries, so that is given too.
       </p>
+      <ul>
+        <li>
+          <strong>To run your account and answer your questions:</strong>{" "}your consent, and our agreement.
+        </li>
+        <li>
+          <strong>To keep the site safe and working,</strong>{" "}including limits and logs: my legitimate interest in protecting it, and duties under the law.
+        </li>
+        <li>
+          <strong>To answer you and handle complaints:</strong>{" "}your request, and duties under the law.
+        </li>
+      </ul>
       <p>
-        The Developer relies on Google&apos;s security certifications and does not operate independent data centres. Industry-standard measures are applied: <strong>TLS encryption in transit</strong>, encryption at rest, Firebase Security Rules, and admin-only write access to production data.
-      </p>
-      <p>
-        <strong>No warranty of absolute security is provided.</strong> The Developer shall not be liable for data breaches, leaks, or unauthorized access originating from third-party infrastructure failures, zero-day exploits, or force majeure events, to the maximum extent permitted by law.
-      </p>
-
-      <h2>9. Cross-Border Data Transfers</h2>
-      <p>
-        While primary storage is in India, Google&apos;s global infrastructure may process or replicate data in other jurisdictions with adequacy decisions or standard contractual clauses. By using the Platform, the User expressly consents to such transfers as necessary for service delivery.
-      </p>
-
-      <h2>10. Cookies & Tracking Technologies</h2>
-      <p>
-        We use essential cookies for Firebase Authentication session management. Firebase Analytics may deploy anonymized usage tracking cookies. Users may disable analytics tracking through browser or device settings. No third-party advertising cookies are used.
+        You can withdraw consent at any time, as easily as you gave it, by deleting your account. Reading stays open to you, but the owl will stop, because it can&apos;t work without this data. That does not undo what was done before.
       </p>
 
-      <h2>11. AI Data Processing Disclosure</h2>
+      <h2 id="sharing">8. Who receives it</h2>
+      <ul>
+        <li>
+          <strong>Google</strong>{" "}(Firebase and Google Cloud) stores account data, runs the sign-in and hosts the site.
+        </li>
+        <li>
+          <strong>Sarvam AI</strong>{" "}receives questions to the owl, as described above.
+        </li>
+        <li>
+          <strong>Courts, police or regulators,</strong>{" "}only where the law requires it.
+        </li>
+      </ul>
       <p>
-        Story content is generated by <strong>third-party artificial intelligence models</strong>. The Developer does <strong>not</strong> train AI models on User Personal Data. Reading history, bookmarks, and Q&amp;A interactions are used solely for internal sync, feature delivery, and usage limits — they are not fed into AI training datasets. AI models may produce inaccurate outputs (&ldquo;hallucinations&rdquo;); see our <a href="/disclaimer/">Disclaimer</a>.
+        Nobody else. If someone else ever takes over the site, I will tell account holders first and this policy will still protect the data they gave.
       </p>
 
-      <h2>12. Limitation of Liability</h2>
+      <h2 id="where">9. Where it is kept</h2>
       <p>
-        <strong>To THE MAXIMUM EXTENT PERMITTED BY LAW</strong>, the Developer&apos;s aggregate liability for any claim arising from data protection or privacy matters shall not exceed <strong>INR 5,000 (Five Thousand Rupees)</strong>, fixed and non-negotiable, regardless of whether the Platform is used free of charge or otherwise. No User has paid or will be required to pay any fee for access; therefore, the liability cap is expressly fixed at INR 5,000 and shall not be reduced to zero by operation of any &ldquo;amount paid&rdquo; clause. The Developer shall not be liable for indirect, consequential, or punitive damages.
+        The website runs on Google&apos;s servers in Mumbai, India. <strong>Accounts, agreement records and conversations with the owl are stored in the United States.</strong>{" "}Google protects them under its data processing terms. Indian law allows this unless the government restricts it, and I will follow any restriction it makes. Privacy law there may differ from the law where you live.
       </p>
 
-      <h2>13. Grievance Officer</h2>
+      <h2 id="how-long">10. How long it is kept</h2>
+      <ul>
+        <li>
+          <strong>Account, agreement record, question counts and conversations:</strong>{" "}until you delete them or your account.
+        </li>
+        <li>
+          <strong>Sign-in details after deletion:</strong>{" "}Google clears them from its systems and backups within 180 days.
+        </li>
+        <li>
+          <strong>Server logs:</strong>{" "}30 days.
+        </li>
+        <li>
+          <strong>Emails you send me:</strong>{" "}for as long as needed to deal with them.
+        </li>
+        <li>
+          <strong>What is on your device:</strong>{" "}until you clear this site&apos;s data in your browser.
+        </li>
+      </ul>
       <p>
-        <strong>Name:</strong> Gowtham Ram M<br />
-        <strong>Email:</strong> gowthamm161@gmail.com<br />
-        <strong>Address:</strong> Chennai, Tamil Nadu, India<br />
-        <strong>Response Time:</strong> Acknowledgment within 48 hours; substantive resolution within 30 days.
-      </p>
-      <p>
-        For complaints under the <strong>IT Rules, 2021</strong> (Intermediary Guidelines and Digital Media Ethics Code), contact the Grievance Officer at the email above. For content-related complaints, use the subject line: <code>[Content Complaint] &lt;story title or empire&gt;</code>. Unresolved grievances may be escalated to the Data Protection Board of India under the DPDP Act, 2023.
+        I may keep something longer only where the law requires it, or where I need it for a complaint, a security problem or a legal claim. New Indian rules, due to apply from May 2027, will require some records to be kept for at least a year. I will update this page before they do.
       </p>
 
-      <h2>14. Changes to this Policy</h2>
+      <h2 id="children">11. Children</h2>
       <p>
-        The Developer may modify this Privacy Policy at any time. Material changes shall be notified by email or in-app notice. <strong>Continued use after changes constitutes binding acceptance.</strong> If the User does not agree, they must immediately cease using the Platform and request account deletion.
+        The stories are for readers of all ages, and children read them too, so the site is built to work <strong>without collecting children&apos;s names, emails or questions</strong>. Under-18s can read everything but can&apos;t open an account or use the owl. Technical logs are the only data a child&apos;s visit leaves with me, and they are used only to run and protect the site.
+      </p>
+      <p>
+        The age question comes before any other. It relies on an honest answer, so parents, please don&apos;t help a child get past it. If a child has opened an account anyway, a parent or guardian can write to <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a>{" "}to see or delete its data. If I learn of one myself, I will delete it.
       </p>
 
-      <h2>15. Contact</h2>
+      <h2 id="rights">12. Your rights</h2>
       <p>
-        For questions, data access requests, or complaints, email <strong>gowthamm161@gmail.com</strong>.
+        Wherever you live, you can ask me to:
       </p>
-    </article>
+      <ul>
+        <li>
+          tell you what data I hold about you and give you a copy;
+        </li>
+        <li>
+          correct or complete it;
+        </li>
+        <li>
+          delete it;
+        </li>
+        <li>
+          stop using it, or withdraw your consent;
+        </li>
+        <li>
+          deal with a complaint;
+        </li>
+        <li>
+          accept a person you name to use these rights if you die or can no longer do so.
+        </li>
+      </ul>
+      <p>
+        You can delete your account yourself from <a href="/profile/#account">your profile</a>. For the rest, email <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a>{" "}from the address on your account. If you can&apos;t use that address, tell me the name and email on the account, and I may ask for enough to be sure it is you. I aim to acknowledge you within 24 hours and finish within 30 days, and never later than the law allows. It is free.
+      </p>
+
+      <h2 id="security">13. Keeping it safe</h2>
+      <p>
+        Data is encrypted while it travels and while it is stored, each account can reach only its own records, and the owl and site have limits to slow abuse. No system is perfectly safe, and I can&apos;t promise that this one is. Please use a password you use nowhere else. If a breach affects your personal data, I will tell you and the authorities as the law requires, and say what happened and what you can do.
+      </p>
+
+      <h2 id="regions">14. If you live outside India</h2>
+      <p>
+        The site is run from India and is not aimed at other countries, but I give everyone the rights in section 12. Wherever you live, your account data goes to India and the United States, as section 9 explains.
+      </p>
+      <p>
+        <strong>European Union, EEA, United Kingdom and Switzerland:</strong>{" "}you also have the right to object to or restrict use of your data, to receive it in a portable form, and to complain to your local data protection authority. Section 7 gives the legal basis for each use. You don&apos;t have to give me any data to read the stories.
+      </p>
+      <p>
+        <strong>United States:</strong>{" "}I don&apos;t sell or share personal information as California law uses those words, and I won&apos;t treat you differently for using your rights. The site does not knowingly collect personal information from children under 13, apart from the technical logs described in section 3. Those are used only to run the site, find faults and block abuse, and never to contact, recognise or profile a child.
+      </p>
+      <p>
+        <strong>Canada:</strong>{" "}opening an account is your consent to the uses described here, including storage outside Canada and outside Quebec, where courts and authorities may be able to ask for the data. You can also complain to the Privacy Commissioner of Canada or, in Quebec, to the Commission d&apos;accès à l&apos;information. I am the person in charge of personal information.
+      </p>
+      <p>
+        <strong>Middle East:</strong>{" "}if the law of your country, such as that of the United Arab Emirates, Saudi Arabia or Qatar, gives you more rights over your data, you can use them by writing to me, and you can complain to your data protection authority. Please don&apos;t open an account if your country doesn&apos;t allow your data to be stored in India or the United States.
+      </p>
+
+      <h2 id="changes">15. Changes</h2>
+      <p>
+        The date at the top shows when this policy last changed. If I want to use account data in a new way, I will ask account holders for consent first. If a change matters to account holders, I will ask them to agree again before they next use the owl.
+      </p>
+
+      <h2 id="contact">16. Contact and complaints</h2>
+      <p>
+        <strong>Grievance Officer and data contact:</strong>{" "}Gowtham Ram M, Chennai, Tamil Nadu, India. Email <a href="mailto:gowthamm161@gmail.com">gowthamm161@gmail.com</a>.
+      </p>
+      <p>
+        Please write to me first, so I can put things right. I aim to acknowledge complaints within 24 hours and settle them within 30 days. If you are in India and are not satisfied, you can complain to the <strong>Data Protection Board of India</strong>{" "}once that right comes into force, which is due in May 2027.
+      </p>
+    </>
   );
 }

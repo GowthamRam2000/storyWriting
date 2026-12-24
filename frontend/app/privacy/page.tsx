@@ -1,14 +1,20 @@
-import PrivacyContent from "@/components/legal/PrivacyContent";
+import { ProsePage } from "@/components/legal/ProsePage";
+import PrivacyContent, { PRIVACY_SECTIONS, PRIVACY_UPDATED } from "@/components/legal/PrivacyContent";
 
 export const metadata = { title: "Privacy Policy" };
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-parchment">
-      <div className="max-w-3xl mx-auto px-6 py-16">
-        <h1 className="font-serif text-4xl font-bold text-indiaNavy mb-8">Privacy Policy</h1>
-        <PrivacyContent />
-      </div>
-    </main>
+    <ProsePage
+      title="Privacy Policy"
+      description="You can read without giving us your name. This page covers what the site keeps, why, and how to delete it."
+      updated={PRIVACY_UPDATED}
+      current="/privacy/"
+      image="/images/capitals/pallava-empire.jpg"
+      kicker="Your data"
+      sections={PRIVACY_SECTIONS}
+    >
+      <PrivacyContent />
+    </ProsePage>
   );
 }

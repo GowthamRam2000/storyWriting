@@ -1,0 +1,347 @@
+{
+  "empire_id": "pallava-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_granite_echo.json",
+      "id": "pallava-granite-echo",
+      "title": "The Granite That Would Not Listen",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        324,
+        339,
+        301,
+        421,
+        312,
+        361
+      ],
+      "total_words": 2058,
+      "issues": []
+    },
+    {
+      "file": "02_cargo_for_java.json",
+      "id": "pallava-cargo-for-java",
+      "title": "Cargo for Java",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        370,
+        385,
+        352,
+        352,
+        341,
+        360
+      ],
+      "total_words": 2160,
+      "issues": []
+    },
+    {
+      "file": "03_threads_for_kailasanatha.json",
+      "id": "pallava-threads-kailasanatha",
+      "title": "Threads for Kailasanatha",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        264,
+        316,
+        285,
+        326,
+        259,
+        382
+      ],
+      "total_words": 1832,
+      "issues": []
+    },
+    {
+      "file": "04_copper_plate_promise.json",
+      "id": "pallava-copper-plate-promise",
+      "title": "The Copper-Plate Promise",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        356,
+        365,
+        300,
+        356,
+        354,
+        320
+      ],
+      "total_words": 2051,
+      "issues": []
+    },
+    {
+      "file": "05_pearls_of_mannar.json",
+      "id": "pallava-pearls-mannar",
+      "title": "Pearls of Mannar",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        349,
+        324,
+        275,
+        316,
+        353,
+        386
+      ],
+      "total_words": 2003,
+      "issues": []
+    },
+    {
+      "file": "06_conch_before_dawn.json",
+      "id": "pallava-conch-before-dawn",
+      "title": "Conch Before Dawn",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        366,
+        377,
+        283,
+        353,
+        318,
+        390
+      ],
+      "total_words": 2087,
+      "issues": []
+    },
+    {
+      "file": "07_when_the_tank_sang.json",
+      "id": "pallava-when-tank-sang",
+      "title": "When the Tank Sang",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        358,
+        370,
+        414,
+        395,
+        369,
+        396
+      ],
+      "total_words": 2302,
+      "issues": []
+    },
+    {
+      "file": "08_planks_and_coir.json",
+      "id": "pallava-planks-and-coir",
+      "title": "Planks and Coir",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        354,
+        354,
+        357,
+        342,
+        318,
+        317
+      ],
+      "total_words": 2042,
+      "issues": []
+    },
+    {
+      "file": "09_palm_leaf_relay.json",
+      "id": "pallava-palm-leaf-relay",
+      "title": "The Palm-Leaf Relay",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        319,
+        349,
+        308,
+        347,
+        366,
+        374
+      ],
+      "total_words": 2063,
+      "issues": []
+    },
+    {
+      "file": "10_elephant_shade.json",
+      "id": "pallava-elephant-shade",
+      "title": "Shade for the Forest Giant",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        301,
+        326,
+        298,
+        314,
+        318,
+        313
+      ],
+      "total_words": 1870,
+      "issues": []
+    },
+    {
+      "file": "11_chisel_forge_truth.json",
+      "id": "pallava-chisel-forge-truth",
+      "title": "The Chisel That Lied",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        324,
+        330,
+        305,
+        328,
+        281,
+        310
+      ],
+      "total_words": 1878,
+      "issues": []
+    },
+    {
+      "file": "12_garnet_road_cambodia.json",
+      "id": "pallava-garnet-road-cambodia",
+      "title": "Garnets for Cambodia",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        269,
+        327,
+        329,
+        294,
+        358,
+        342
+      ],
+      "total_words": 1919,
+      "issues": []
+    },
+    {
+      "file": "13_salt_pan_measure.json",
+      "id": "pallava-salt-pan-measure",
+      "title": "The Salt That Would Not Dry",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        335,
+        375,
+        339,
+        385,
+        351,
+        417
+      ],
+      "total_words": 2202,
+      "issues": []
+    },
+    {
+      "file": "14_bronze_bell_crack.json",
+      "id": "pallava-bronze-bell-crack",
+      "title": "The Bell Mold's Secret",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        390,
+        380,
+        327,
+        302,
+        327,
+        374
+      ],
+      "total_words": 2100,
+      "issues": []
+    },
+    {
+      "file": "15_notch_keeper_stand.json",
+      "id": "pallava-notch-keeper-stand",
+      "title": "The Notch That Named the Water",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        364,
+        357,
+        310,
+        362,
+        290,
+        478
+      ],
+      "total_words": 2161,
+      "issues": []
+    },
+    {
+      "file": "16_coir_rope_contract.json",
+      "id": "pallava-coir-rope-contract",
+      "title": "Rope Walk at Low Tide",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        340,
+        320,
+        335,
+        341,
+        331,
+        312
+      ],
+      "total_words": 1979,
+      "issues": []
+    },
+    {
+      "file": "17_sandstone_quarry_edge.json",
+      "id": "pallava-sandstone-quarry-edge",
+      "title": "The King Who Ran Out of Names",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        326,
+        342,
+        258,
+        284,
+        347,
+        381
+      ],
+      "total_words": 1938,
+      "issues": []
+    },
+    {
+      "file": "18_parai_split_hide.json",
+      "id": "pallava-parai-split-hide",
+      "title": "The Drum That Split",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        413,
+        338,
+        417,
+        478,
+        395,
+        544
+      ],
+      "total_words": 2585,
+      "issues": []
+    },
+    {
+      "file": "19_betel_bundle_count.json",
+      "id": "pallava-betel-bundle-count",
+      "title": "Bundles on the Capital Road",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        339,
+        299,
+        322,
+        316,
+        324,
+        346
+      ],
+      "total_words": 1946,
+      "issues": []
+    },
+    {
+      "file": "20_rice_measure_camp.json",
+      "id": "pallava-rice-measure-camp",
+      "title": "The Camp Measure Bowl",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        282,
+        280,
+        282,
+        314,
+        318,
+        372
+      ],
+      "total_words": 1848,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

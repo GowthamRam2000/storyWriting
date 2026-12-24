@@ -1,0 +1,443 @@
+empire_id: kushan-empire
+target_age: 13
+pack_law:
+- 'Period: about 100-230 CE. Kanishka and Huvishka stay off stage.'
+- No paper, tea, chilli, potato, tomato, maize, sugar crystals, spinning wheels, stirrups or glass windows.
+- Tales from later pilgrims (05, 11, 15) are told as what people say, never as fact. 10 takes its setting from such
+  a tale; its letters are invention.
+- The new letter has no name. No date is given for any reign.
+- Gods and teachers are never the joke; people arguing about them may be.
+stories:
+- file: 01_the_letter_nobody_had.json
+  id: kushan-the-letter-nobody-had
+  title: The Letter Nobody Had
+  subtitle: Her name could not be spelled. Neither could the king's
+  protagonist: Shama
+  supporting_names:
+  - Heliophilos
+  - Ashyala
+  - Kuzgashk
+  setting: the royal mint at Bactra, in Kanishka's first year
+  teller: third-past
+  voice: close to a floor-sweeper who learned to read from coin dies, so she reads backwards; quick, exact, unimpressed
+  premise: The new king's first coin is in Greek, and Greek has no letter for the sound in the middle of his name.
+  turn: a badly made r turns out to be the sound itself, and it works so well that Greek is not needed any more
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: an old man going home before the last letter
+  lasting_cost: his language is off the coins, and his best die has another god's name on it
+  tone: comedy
+  genre_tags:
+  - humor
+  - writing
+- file: 02_i_carried_the_salt.json
+  id: kushan-i-carried-the-salt
+  title: I Carried the Salt
+  subtitle: The guide was lost. The camel was not asked
+  protagonist: Bubu
+  supporting_names:
+  - Mihraman
+  - Vasuka
+  setting: a desert road on the far side of the snow mountains
+  teller: object-or-animal
+  voice: an elderly camel, haughty and precise about loads, who thinks the men are her luggage
+  premise: A caravan guide who is never wrong takes the wrong road, and his oldest camel has noticed.
+  turn: she stops, roars and buries her nose in the sand before the hot wind, and the men have to learn what she
+    is telling them
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a guide taking the credit with his mouth full of sand
+  lasting_cost: two loads of silk lost, and nobody will believe who found the well
+  tone: farce
+  genre_tags:
+  - humor
+  - animals
+- file: 03_what_the_bale_is.json
+  id: kushan-what-the-bale-is
+  title: What the Bale Is
+  subtitle: Seven traders wrote on it. Six of them were lying
+  protagonist: Okharika
+  supporting_names:
+  - Hermaios
+  - Budhila
+  - Damitra
+  setting: one bale of silk, from the eastern desert to a ship at the river mouth
+  teller: letter-or-document
+  voice: seven wooden labels in seven hands, each surer than the last about where silk comes from
+  premise: Each trader who sells the bale explains it to the next, and each has improved the story.
+  turn: the one honest label is the one that nobody passes on
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a label about trees that comb themselves
+  lasting_cost: the woman who told the truth got the worst price
+  tone: comedy
+  genre_tags:
+  - humor
+  - trade
+- file: 04_the_horse_on_wheels.json
+  id: kushan-the-horse-on-wheels
+  title: The Horse on Wheels
+  subtitle: Nobody could see why they opened the gate
+  protagonist: Lalia
+  supporting_names:
+  - Demetrios
+  - Shiraka
+  - Rukhuna
+  setting: a schist carver's yard in Gandhara
+  teller: third-past
+  voice: a family that talks over the story it is being told; short speeches, constant objections
+  premise: A carver is paid to carve a Greek tale that he has never heard, and his family pick holes in it.
+  turn: his silent mother asks if anybody told them not to, and it turns out that somebody did
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a woman in a gateway with both arms up
+  lasting_cost: the customer refuses to pay for the extra figure
+  tone: comedy
+  genre_tags:
+  - humor
+  - art
+- file: 05_it_was_there_first.json
+  id: kushan-it-was-there-first
+  title: It Was There First
+  subtitle: The tower was four hundred cubits high. The other one was three
+  protagonist: Makadaka
+  supporting_names:
+  - Ushamvea
+  - Sacaka
+  setting: the building of the great stupa at Purushapura
+  teller: plural
+  voice: the brick-carriers, who argue among themselves and correct each other in public
+  premise: As the brick-carriers tell it, a small mud stupa stands where the king's great one must go, and each
+    morning it is back.
+  turn: the carriers find out who rebuilds it, and it is all of them, one at a time
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a dent in the side of the tallest thing any of them ever built
+  lasting_cost: a man lost his place for it, and they let him go alone
+  tone: comedy
+  genre_tags:
+  - humor
+  - building
+- file: 06_do_not_touch_anything.json
+  id: kushan-do-not-touch-anything
+  title: Do Not Touch Anything
+  subtitle: He had been in the storeroom for as long as it takes to sneeze
+  protagonist: Satashaka
+  supporting_names:
+  - Ganavhryaka
+  - Yasha
+  setting: a storeroom of foreign glass at Kapisi
+  teller: third-past
+  voice: breathless inside one careful boy's head, counting everything that could fall
+  premise: A clumsy boy is sent to count glass fish, and there is one fewer than there was.
+  turn: behind the broken fish he finds a whole shelf of older breakages, neatly labelled as lost at sea
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a shelf of mended fish
+  lasting_cost: the storekeeper is dismissed for forty years of kindness to himself
+  tone: farce
+  genre_tags:
+  - humor
+  - mystery
+- file: 07_what_did_he_look_like.json
+  id: kushan-what-did-he-look-like
+  title: What Did He Look Like?
+  subtitle: There was no face to copy. No one agreed about the hair
+  protagonist: Madhurika
+  supporting_names:
+  - Bhadraghosha
+  - Senahasti
+  - Sanghadeva
+  setting: a red sandstone workshop at Mathura
+  teller: third-past
+  voice: plain and patient, lets old people finish their sentences
+  premise: A workshop must carve a great teacher who died centuries ago, and every other carving of him in the city
+    has a different face.
+  turn: everyone describes the kindest face that they remember, and none of them is the same man
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a stone face that each person greets as someone else
+  lasting_cost: the carver never learns whose face he made
+  tone: tender
+  genre_tags:
+  - art
+  - faith
+- file: 08_my_fathers_boots.json
+  id: kushan-my-fathers-boots
+  title: My Father's Boots
+  subtitle: It was the hottest day in Mathura. He had his coat on
+  protagonist: Pushyada
+  supporting_names:
+  - Horamurndaphara
+  - Dina
+  setting: soldiers' lines at Mathura in the hot months
+  teller: first-child
+  voice: a daughter who reports her father like bad weather and is embarrassed by everything
+  premise: A northern guardsman will not take off his felt boots, and the hot weather is winning.
+  turn: she finds that he can no longer remember the word for snow
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: one boot full of river water
+  lasting_cost: he will never go home, and now he knows it
+  tone: comedy
+  genre_tags:
+  - humor
+  - family
+- file: 09_the_day_the_gods_walked_out.json
+  id: kushan-the-day-the-gods-walked-out
+  title: The Day the Gods Walked Out
+  subtitle: You cannot keep a temple without a bucket
+  protagonist: Nadadiaka
+  supporting_names:
+  - Humashpala
+  - Shadia
+  setting: a hill temple in Bactria, under Huvishka
+  teller: third-present
+  voice: spare and dry, one thing at a time, as if water were being saved
+  premise: The temple was built on a dry hill, the gods have been carried off to somewhere with water, and one family
+    has stayed to sweep.
+  turn: a lord comes to dig, and the girl who has carried water for years knows where it is not
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a rope that comes up wet
+  lasting_cost: her grandfather swept for gods who were not there, and dies before the water
+  tone: quiet
+  genre_tags:
+  - water
+  - faith
+- file: 10_the_princes_peach_stones.json
+  id: kushan-the-princes-peach-stones
+  title: The Prince's Peach Stones
+  subtitle: He was a guest. He was not allowed to leave
+  protagonist: Larsu
+  supporting_names:
+  - Miyika
+  - Labu
+  setting: Kapisi in summer and the plains in winter, among the hostages
+  teller: letter-or-document
+  voice: a homesick boy's letters that the guards read first, so he complains only about fruit
+  premise: A hostage prince writes home in letters that everyone is allowed to read.
+  turn: the fruit in the letters was never about fruit, and his keeper has known it all along
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: nine stones in a row of nine holes
+  lasting_cost: the trees will fruit when he has gone
+  tone: tender
+  genre_tags:
+  - letters
+  - friendship
+- file: 11_the_horses_who_stopped_to_listen.json
+  id: kushan-the-horses-who-stopped-to-listen
+  title: The Horses Who Stopped to Listen
+  subtitle: They had not eaten for six days. That was what I told everyone
+  protagonist: Shishirena
+  supporting_names:
+  - Dharmasoma
+  - Vakamihira
+  setting: the royal stables at Purushapura
+  teller: first-adult
+  voice: an old groom confessing to a miracle, swears to every word and then takes it back
+  premise: They say that a king once starved seven horses to test a preacher. The groom who fed them says it was
+    not like that.
+  turn: the horses really do stop eating, and he is the one man who knows they were not hungry, and cannot explain
+    the tears
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: seven wet noses
+  lasting_cost: he is believed by nobody, himself included
+  tone: comedy
+  genre_tags:
+  - humor
+  - horses
+- file: 12_already_written.json
+  id: kushan-already-written
+  title: Already Written
+  subtitle: He was told to bury the books alive
+  protagonist: Subhutika
+  supporting_names:
+  - Samgharakshita
+  - Mahashrava
+  setting: a hill monastery in Gandhara
+  teller: third-past
+  voice: slow, inky, attentive to damage; the boy speaks to objects when alone
+  premise: A novice must put worn-out scrolls into a pot and bury them, and one has a story in it with no end.
+  turn: the note says that it has been written, nobody can tell him where, and the end he makes up to comfort a
+    friend is soon being told as the real one
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: someone reciting his own words back to him, wrongly
+  lasting_cost: the true ending is lost under his
+  tone: quiet
+  genre_tags:
+  - books
+  - monastery
+- file: 13_two_ends_of_a_rock.json
+  id: kushan-two-ends-of-a-rock
+  title: Two Ends of a Rock
+  subtitle: One of them wrote this way. The other one wrote that way
+  protagonist: Kumuka
+  supporting_names:
+  - Theodoros
+  - Shretha
+  setting: a road-side rock where a rich widow wants her gift recorded
+  teller: third-past
+  voice: even-handed as a referee, one paragraph for each side
+  premise: Two rival scribes are hired to cut one line, one from the left and one from the right.
+  turn: they meet in the middle with one narrow gap, and each still has the number to cut
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: one stroke that says one from the right and ten from the left
+  lasting_cost: the widow owes nine oxen, and neither scribe is ever paid
+  tone: farce
+  genre_tags:
+  - humor
+  - writing
+- file: 14_blue.json
+  id: kushan-blue
+  title: Blue
+  subtitle: They had dug it for three winters. She had never seen what it was for
+  protagonist: Yara
+  supporting_names:
+  - Valia
+  - Hashthunah
+  setting: a lapis mine in the winter mountains
+  teller: third-present
+  voice: few words, cold hands, colours before things
+  premise: A miner's daughter finds the best stone in years on the day her brother's debt falls due.
+  turn: the buyer calls it flawed, and she can see that he is lying because he is crying
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a blue thumb
+  lasting_cost: it goes down the mountain and she does not
+  tone: quiet
+  genre_tags:
+  - mountains
+  - family
+- file: 15_the_ogress_is_in_the_dining_hall.json
+  id: kushan-the-ogress-is-in-the-dining-hall
+  title: The Ogress Is in the Dining Hall
+  subtitle: She used to eat children. Now she had lentils
+  protagonist: Menaki
+  supporting_names:
+  - Cadrabhi
+  - Preaputra
+  setting: a monastery dining hall in Gandhara
+  teller: first-child
+  voice: a seven-year-old expert on ogresses, who numbers her facts
+  premise: A small girl is sure that the statue in the dining hall is still hungry.
+  turn: the food does go every night, and the one who takes it is more frightened than she is
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a fact that she will not tell
+  lasting_cost: her facts give him away, and he is sent off before she learns his name
+  tone: comedy
+  genre_tags:
+  - humor
+  - fear
+- file: 16_for_as_long_as_there_is_flour.json
+  id: kushan-for-as-long-as-there-is-flour
+  title: For As Long As There Is Flour
+  subtitle: For ever is a long time to be in charge of
+  protagonist: Grahashiri
+  supporting_names:
+  - Jivaka
+  - Jayavala
+  setting: the hall of merit at Mathura
+  teller: first-adult
+  voice: a flour-guild woman who does sums aloud and trusts nobody's rounding
+  premise: A lord has paid for the hungry to be fed at the door for ever, and the same well-fed man comes every
+    day.
+  turn: he comes to see who the others are, because he is looking for his son
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a portion kept back past sunset
+  lasting_cost: the son came on the one day the man was ill
+  tone: tender
+  genre_tags:
+  - food
+  - city
+- file: 17_everyone_was_here.json
+  id: kushan-everyone-was-here
+  title: Everyone Was Here
+  subtitle: Names, one copper. Ibex, two
+  protagonist: Batasara
+  supporting_names:
+  - Kamagulya
+  - Aruprava
+  setting: a rock face by the upper Indus
+  teller: first-adult
+  voice: a salesman's patter that keeps running out when he gets near one name
+  premise: A man who cannot read sells names on a rock to travellers who cannot read either.
+  turn: a scholar comes by and reads them, and every one of them is his brother's name
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: one ibex with nothing beside it
+  lasting_cost: he does not know which of them is his brother's
+  tone: comedy
+  genre_tags:
+  - humor
+  - travel
+- file: 18_whose_god_did_it.json
+  id: kushan-whose-god-did-it
+  title: Whose God Did It?
+  subtitle: The baby got better, and that was when the trouble started
+  protagonist: Heliodora
+  supporting_names:
+  - Burzmihr
+  - Lona
+  - Utara
+  setting: a house of many shrines in Takshashila
+  teller: third-past
+  voice: a crowded house where everyone is right; long tumbling paragraphs
+  premise: Three grandmothers promised three gods a gift if the baby lived, and it has lived.
+  turn: the gods can be paid only once, and the baby has a view
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a honey cake with one bite gone
+  lasting_cost: two grandmothers are not speaking
+  tone: farce
+  genre_tags:
+  - humor
+  - family
+- file: 19_the_bird_who_knew_greek.json
+  id: kushan-the-bird-who-knew-greek
+  title: The Bird Who Knew Greek
+  subtitle: It was to be sold for its manners
+  protagonist: Ramaka
+  supporting_names:
+  - Aprakhaka
+  - Shatruleka
+  setting: the river road to the sea at Barbarikon
+  teller: third-past
+  voice: brisk and worried, everything measured in days to the ship
+  premise: A boy has forty days to teach a parrot a polite speech for a buyer from the west.
+  turn: the bird has learned everything said round the fire, and that includes a plan to rob them
+  ending_move: speaks-out
+  returns_to_start: true
+  ending_signature: an empty perch
+  lasting_cost: he can sell the bird that saved them, or eat
+  tone: adventure
+  genre_tags:
+  - humor
+  - animals
+- file: 20_the_last_house_in_the_old_town.json
+  id: kushan-the-last-house-in-the-old-town
+  title: The Last House in the Old Town
+  subtitle: The city had moved. She had not been asked
+  protagonist: Naganada
+  supporting_names:
+  - Ariashrava
+  - Siasena
+  setting: the old town of Takshashila, after the king has moved the city
+  teller: third-past
+  voice: fond and exasperated, notices what is missing from each street
+  premise: Every neighbour has gone to the new city, and a grandmother will not pack.
+  turn: she is waiting for someone to ask her what each house was called
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a street said aloud from end to end
+  lasting_cost: the names have nobody in them
+  tone: tender
+  genre_tags:
+  - city
+  - family

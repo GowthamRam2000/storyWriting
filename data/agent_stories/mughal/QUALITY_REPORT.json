@@ -1,0 +1,365 @@
+{
+  "empire_id": "mughal-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_not_while_theres_water.json",
+      "id": "mughal-the-cistern-at-fatehpur",
+      "title": "Not While There's Water",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        482,
+        413,
+        441,
+        353,
+        394,
+        356,
+        385
+      ],
+      "total_words": 2824,
+      "issues": []
+    },
+    {
+      "file": "02_too_much_blue.json",
+      "id": "mughal-lapis-by-weight",
+      "title": "Too Much Blue",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        329,
+        379,
+        343,
+        372,
+        348,
+        306,
+        360
+      ],
+      "total_words": 2437,
+      "issues": []
+    },
+    {
+      "file": "03_something_in_the_ice.json",
+      "id": "mughal-ice-from-sirmur",
+      "title": "Something in the Ice",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        352,
+        347,
+        352,
+        303,
+        350,
+        318,
+        382
+      ],
+      "total_words": 2404,
+      "issues": []
+    },
+    {
+      "file": "04_the_same_note.json",
+      "id": "mughal-the-string-on-the-rabab",
+      "title": "The Same Note, All Day",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        349,
+        378,
+        221,
+        340,
+        320,
+        350,
+        374
+      ],
+      "total_words": 2332,
+      "issues": []
+    },
+    {
+      "file": "05_he_died_owing.json",
+      "id": "mughal-four-kos-to-sarai-nurmahal",
+      "title": "He Died Owing",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        404,
+        427,
+        340,
+        327,
+        367,
+        344,
+        275
+      ],
+      "total_words": 2484,
+      "issues": []
+    },
+    {
+      "file": "06_on_the_back.json",
+      "id": "mughal-cornelian-for-the-border",
+      "title": "On the Back of a Petal",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        321,
+        350,
+        379,
+        308,
+        404,
+        294,
+        364
+      ],
+      "total_words": 2420,
+      "issues": []
+    },
+    {
+      "file": "07_past_the_brick_kilns.json",
+      "id": "mughal-the-zero-mark-on-the-ring",
+      "title": "Past the Brick Kilns",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        361,
+        395,
+        354,
+        367,
+        321,
+        330,
+        354
+      ],
+      "total_words": 2482,
+      "issues": []
+    },
+    {
+      "file": "08_until_the_melons_were_ripe.json",
+      "id": "mughal-two-bighas-of-melon",
+      "title": "Until the Melons Were Ripe",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        318,
+        352,
+        338,
+        340,
+        345,
+        305,
+        305
+      ],
+      "total_words": 2303,
+      "issues": []
+    },
+    {
+      "file": "09_as_far_as_asirgarh.json",
+      "id": "mughal-lead-in-the-zari",
+      "title": "As Far as Asirgarh",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        378,
+        338,
+        363,
+        327,
+        309,
+        332,
+        343
+      ],
+      "total_words": 2390,
+      "issues": []
+    },
+    {
+      "file": "10_the_elephant_remembered.json",
+      "id": "mughal-what-the-mahout-forgot",
+      "title": "The Elephant Remembered",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        366,
+        360,
+        357,
+        265,
+        399,
+        372,
+        362
+      ],
+      "total_words": 2481,
+      "issues": []
+    },
+    {
+      "file": "11_how_should_i_know.json",
+      "id": "mughal-mango-grafts-at-darbhanga",
+      "title": "How Should I Know?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        317,
+        359,
+        355,
+        360,
+        357,
+        402
+      ],
+      "total_words": 2150,
+      "issues": []
+    },
+    {
+      "file": "12_it_was_the_river.json",
+      "id": "mughal-saltpetre-after-rain",
+      "title": "It Was the River",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        282,
+        283,
+        291,
+        296,
+        293,
+        283,
+        322
+      ],
+      "total_words": 2050,
+      "issues": []
+    },
+    {
+      "file": "13_between_two_old_men.json",
+      "id": "mughal-the-translated-sloka",
+      "title": "Between Two Old Men",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        333,
+        375,
+        331,
+        372,
+        380,
+        353,
+        364
+      ],
+      "total_words": 2508,
+      "issues": []
+    },
+    {
+      "file": "14_two_red_one_blue.json",
+      "id": "mughal-carpet-knots-by-call",
+      "title": "Two Red, One Blue",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        344,
+        348,
+        348,
+        335,
+        336,
+        286,
+        358
+      ],
+      "total_words": 2355,
+      "issues": []
+    },
+    {
+      "file": "15_there_are_two_of_her.json",
+      "id": "mughal-one-horse-at-attock",
+      "title": "There Are Two of Her",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        337,
+        344,
+        351,
+        327,
+        374,
+        337,
+        303
+      ],
+      "total_words": 2373,
+      "issues": []
+    },
+    {
+      "file": "16_enough_to_laugh.json",
+      "id": "mughal-saffron-at-pampur",
+      "title": "Enough to Laugh",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        372,
+        336,
+        359,
+        351,
+        324,
+        332,
+        288
+      ],
+      "total_words": 2362,
+      "issues": []
+    },
+    {
+      "file": "17_what_does_it_smell_of.json",
+      "id": "mughal-rosewater-in-the-alembic",
+      "title": "What Does It Smell Of?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        335,
+        336,
+        321,
+        379,
+        356,
+        361,
+        347
+      ],
+      "total_words": 2435,
+      "issues": []
+    },
+    {
+      "file": "18_four_days_with_the_door_shut.json",
+      "id": "mughal-glass-for-the-shish-mahal",
+      "title": "Four Days with the Door Shut",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        308,
+        248,
+        303,
+        273,
+        295,
+        320,
+        209
+      ],
+      "total_words": 1956,
+      "issues": []
+    },
+    {
+      "file": "19_one_block_cracked.json",
+      "id": "2b8f5260-d3f1-4ee4-88e0-516f8268e6e9",
+      "title": "One Block, Cracked",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        363,
+        308,
+        250,
+        356,
+        337,
+        390,
+        337
+      ],
+      "total_words": 2341,
+      "issues": []
+    },
+    {
+      "file": "20_shut_the_door.json",
+      "id": "443c5ef7-d409-4a3e-ac01-5be24aaf0f1f",
+      "title": "Shut the Door, It's Freezing",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        262,
+        281,
+        262,
+        290,
+        293,
+        346
+      ],
+      "total_words": 1734,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

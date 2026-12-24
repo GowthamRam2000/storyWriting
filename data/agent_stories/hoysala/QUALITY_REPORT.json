@@ -1,0 +1,347 @@
+{
+  "empire_id": "hoysala-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_the_elephant_with_five_feet.json",
+      "id": "hoysala-the-elephant-with-five-feet",
+      "title": "The Elephant with Five Feet",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        714,
+        671,
+        677,
+        707,
+        712,
+        486
+      ],
+      "total_words": 3967,
+      "issues": []
+    },
+    {
+      "file": "02_the_wall_that_owed_her.json",
+      "id": "hoysala-the-wall-that-owed-her",
+      "title": "The Wall That Owed Her",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        549,
+        682,
+        546,
+        661,
+        752,
+        701
+      ],
+      "total_words": 3891,
+      "issues": []
+    },
+    {
+      "file": "03_nobodys_ox.json",
+      "id": "hoysala-nobodys-ox",
+      "title": "Nobody's Ox",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        576,
+        590,
+        667,
+        725,
+        653,
+        641
+      ],
+      "total_words": 3852,
+      "issues": []
+    },
+    {
+      "file": "04_the_length_of_a_bend.json",
+      "id": "hoysala-the-length-of-a-bend",
+      "title": "The Length of a Bend",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        631,
+        664,
+        770,
+        632,
+        585,
+        628
+      ],
+      "total_words": 3910,
+      "issues": []
+    },
+    {
+      "file": "05_the_face_on_the_stone.json",
+      "id": "hoysala-the-face-on-the-stone",
+      "title": "The Face on the Stone",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        508,
+        745,
+        622,
+        633,
+        645,
+        753
+      ],
+      "total_words": 3906,
+      "issues": []
+    },
+    {
+      "file": "06_only_the_elbows.json",
+      "id": "hoysala-only-the-elbows",
+      "title": "Only the Elbows",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        634,
+        752,
+        619,
+        631,
+        614,
+        570
+      ],
+      "total_words": 3820,
+      "issues": []
+    },
+    {
+      "file": "07_the_wrong_wedding.json",
+      "id": "hoysala-the-wrong-wedding",
+      "title": "The Wrong Wedding",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        509,
+        719,
+        663,
+        707,
+        532,
+        685
+      ],
+      "total_words": 3815,
+      "issues": []
+    },
+    {
+      "file": "08_the_bow_he_never_had.json",
+      "id": "hoysala-the-bow-he-never-had",
+      "title": "The Bow He Never Had",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        509,
+        734,
+        556,
+        571,
+        738,
+        732
+      ],
+      "total_words": 3840,
+      "issues": []
+    },
+    {
+      "file": "09_the_village_that_was_given.json",
+      "id": "hoysala-the-village-that-was-given",
+      "title": "The Village That Was Given",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        509,
+        685,
+        730,
+        501,
+        639,
+        779
+      ],
+      "total_words": 3843,
+      "issues": []
+    },
+    {
+      "file": "10_unless_you_are_asked.json",
+      "id": "hoysala-unless-you-are-asked",
+      "title": "Unless You Are Asked",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        618,
+        651,
+        750,
+        507,
+        593,
+        640
+      ],
+      "total_words": 3759,
+      "issues": []
+    },
+    {
+      "file": "11_the_rope_man.json",
+      "id": "hoysala-the-rope-man",
+      "title": "The Rope Man",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        488,
+        578,
+        677,
+        702,
+        753,
+        701
+      ],
+      "total_words": 3899,
+      "issues": []
+    },
+    {
+      "file": "12_the_boar_who_said_ayyo.json",
+      "id": "hoysala-the-boar-who-said-ayyo",
+      "title": "The Boar Who Said Ayyo",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        736,
+        735,
+        534,
+        646,
+        552,
+        588
+      ],
+      "total_words": 3791,
+      "issues": []
+    },
+    {
+      "file": "13_one_more_rub.json",
+      "id": "hoysala-one-more-rub",
+      "title": "One More Rub",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        634,
+        609,
+        722,
+        537,
+        590,
+        665
+      ],
+      "total_words": 3757,
+      "issues": []
+    },
+    {
+      "file": "14_the_loom_that_was_a_bed.json",
+      "id": "hoysala-the-loom-that-was-a-bed",
+      "title": "The Loom That Was a Bed",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        538,
+        682,
+        732,
+        623,
+        484,
+        648
+      ],
+      "total_words": 3707,
+      "issues": []
+    },
+    {
+      "file": "15_the_green_bangle.json",
+      "id": "hoysala-the-green-bangle",
+      "title": "The Green Bangle",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        589,
+        472,
+        558,
+        596,
+        750,
+        788
+      ],
+      "total_words": 3753,
+      "issues": []
+    },
+    {
+      "file": "16_the_fifth_garland_maker.json",
+      "id": "hoysala-the-fifth-garland-maker",
+      "title": "The Fifth Garland-Maker",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        530,
+        694,
+        659,
+        639,
+        613,
+        687
+      ],
+      "total_words": 3822,
+      "issues": []
+    },
+    {
+      "file": "17_the_lamp_that_never_went_out.json",
+      "id": "hoysala-the-lamp-that-never-went-out",
+      "title": "The Lamp That Never Went Out",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        591,
+        624,
+        675,
+        620,
+        619,
+        630
+      ],
+      "total_words": 3759,
+      "issues": []
+    },
+    {
+      "file": "18_the_blank_patch.json",
+      "id": "hoysala-the-blank-patch",
+      "title": "The Blank Patch",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        542,
+        675,
+        734,
+        749,
+        572,
+        565
+      ],
+      "total_words": 3837,
+      "issues": []
+    },
+    {
+      "file": "19_seven_doors.json",
+      "id": "hoysala-seven-doors",
+      "title": "Seven Doors",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        552,
+        733,
+        695,
+        645,
+        647,
+        596
+      ],
+      "total_words": 3868,
+      "issues": []
+    },
+    {
+      "file": "20_one_poem_three_lords.json",
+      "id": "hoysala-one-poem-three-lords",
+      "title": "One Poem, Three Lords",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        600,
+        748,
+        662,
+        678,
+        482,
+        545
+      ],
+      "total_words": 3715,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

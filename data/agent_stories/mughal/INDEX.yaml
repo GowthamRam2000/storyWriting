@@ -1,0 +1,610 @@
+empire_id: mughal-empire
+target_age: 14
+pack_law:
+- Period 1556-1658. Akbar, Jahangir and Shah Jahan stay offstage and do only what is recorded.
+- No chilli, potato, tomato, tea, coffee or printing. Paper and glass are fine. No Aurangzeb.
+- Hindu and Muslim neighbours share these yards; nobody's faith or community is the joke.
+- Money is the copper dam, 40 to a silver rupee.
+- Every painted scene is kept; the paintings line says where, by old page number.
+- Only 05, 06 and 15 may turn on a cheat or a flaw.
+stories:
+- file: 01_not_while_theres_water.json
+  id: mughal-the-cistern-at-fatehpur
+  title: Not While There's Water
+  subtitle: The whole town was leaving. His aunt was doing the washing
+  protagonist: Tariq
+  supporting_names:
+  - Murad
+  - Govind
+  - Aunt Salima
+  - Roshan
+  setting: Fatehpur Sikri, summer 1585, the last days before the court marches
+  teller: third-past
+  voice: "slow, full sentences, very fair to both of two stubborn people"
+  premise: Everyone is packing to follow the court, but Tariq's aunt the dyer says she isn't going anywhere while
+    there's water in her tanks.
+  turn: he creeps under the hill at night and stops her water himself, so that she will have to come, and she stays
+    all the same
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a knotted rag of coppers pushed back over a doorstep with one toe
+  lasting_cost: "four bolts are ruined and she is left in an emptying town, and it was he who stopped her water"
+  tone: a quarrel, tender and hard
+  genre_tags:
+  - family
+  - quarrel
+  history:
+  - 'Akbar left Fatehpur in 1585 and the town lived on afterwards on textiles and indigo: https://doi.org/10.1093/acprof:oso/9780198084037.003.0010'
+  - 'Water was raised in stages by ox-driven Persian wheels, with vaulted chambers beside the wells: https://rezavisblastfromthepast.co.in/2018/04/18/chah-ba-chah-the-technique-of-water-lifting-at-fathpur-sikri/'
+  - The seep that feeds a dyer's tanks is invented.
+  paintings: 1 the wheel; 3 Salima reads out her order; 5 Roshan has mud on his leg because he has been down there
+    too and knows; 6 Tariq seals the seam; 8 the doorstep
+- file: 02_too_much_blue.json
+  id: mughal-lapis-by-weight
+  title: Too Much Blue
+  subtitle: Being the report of the storekeeper Farid upon a most suspicious honesty
+  protagonist: Farid
+  supporting_names:
+  - Zoya
+  - Ustad Bhagwati
+  - Tara
+  - Munshi Nizam
+  setting: the painting workshop at Agra, in the rains, reign of Jahangir
+  teller: letter-or-document
+  voice: "a pompous written report, no contractions, by a man who expects thieves and slowly loses his footing"
+  premise: The storekeeper of the painters' colours checks the blue that costs more than gold and finds that there
+    is more of it than there ought to be.
+  turn: the old colour-man has been saving it for years because he thinks real skies are pale, and everybody has
+    been praising the pale ones
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: an order for "the old blue, as before", addressed to a girl who does not know how he made it
+  lasting_cost: he is put out for it, and he took the recipe with him
+  tone: dry comedy that turns rueful
+  genre_tags:
+  - comedy
+  - mystery
+  history:
+  - 'Lapis came from Badakhshan and was costly; ultramarine is washed out in grades: https://www.vam.ac.uk/articles/how-to-make-paint-pigments-from-stones'
+  - 'Workshops employed people only to prepare colours and burnish paper: https://archive.org/stream/dli.ministry.25950/ignca-798-rb_djvu.txt'
+  - The wax-dough method is attested for Persia and Europe; for Agra it rests on the paintings.
+  paintings: 1 Zoya kneads, Bhagwati fills a shell with pale paste; 3 Farid comes at dawn with the ball of wax;
+    5 the spilt gum and the hand on the weight-box; 7 Bhagwati walks out
+- file: 03_something_in_the_ice.json
+  id: mughal-ice-from-sirmur
+  title: Something in the Ice
+  subtitle: The more it melted, the better you could see it
+  protagonist: Arman
+  supporting_names:
+  - Jalal
+  - Harpal
+  - Latif
+  setting: an ice boat coming down the Yamuna to Agra in May, reign of Shah Jahan
+  teller: first-adult
+  voice: "spare and practical, a boatman who tells you the work and lets the grief stand by itself"
+  premise: "Three men have a boatload of snow to get to Agra before it melts, and there is something dark inside one of the blocks."
+  turn: the clumsy new hand is no boatman; he cut that snow himself last winter, and he knows what his son pushed
+    into it
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a clerk shutting his book on a weight of nothing and blowing out the lamp
+  lasting_cost: they let the whole cargo and a season's pay run into the river for a toy with three legs
+  tone: a mystery that becomes sad
+  genre_tags:
+  - mystery
+  - river
+  history:
+  - 'Porters carried snow and ice from Sirmur to the Yamuna, then rafts, then boats to the capital: https://archive.org/stream/badshahnamaabdulhamidlahori/BADSHAHNAMA-ABDULHAMID%20LAHORI_djvu.txt'
+  - 'Ice came by land and water and sold at 2-3 sers a rupee: https://famineanddearth.exeter.ac.uk/displayhtml.html?id=fp_00128_en_ainiakbari_vol01'
+  - That account is of the 1650s and of Delhi; carrying it on to Agra is an extension.
+  paintings: 1 stuck behind the wheat boat; 3 the boat leans and Harpal is blamed; 5 they open the hold; 7 Harpal
+    walks off with a bundle, the blanket is wrung out
+- file: 04_the_same_note.json
+  id: mughal-the-string-on-the-rabab
+  title: The Same Note, All Day
+  subtitle: Nobody ever asked the girl who played it
+  protagonist: Rehana
+  supporting_names:
+  - Sohrab
+  - Qasim
+  - Uncle Damodar
+  - Aunt Bilqis
+  setting: a musicians' house at Agra, 1592
+  teller: first-child
+  voice: "deadpan; a girl who hears the pitch of everything, slammed pots included"
+  premise: Rehana plays one note behind two brilliant cousins, and when the family splits the courtyard down the
+    middle with a chalk line, both halves want her.
+  turn: when the string breaks in front of the great lord the only thing left going is her one note, and that is
+    what he praises
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a tanpura set down square on a chalk line
+  lasting_cost: the line stays, and her favourite cousin has not forgiven her for being heard
+  tone: a family farce with a bruise in it
+  genre_tags:
+  - music
+  - family
+  history:
+  - 'Gut-strung rabab, and tambur as a drone, at Akbar''s court: https://www.academia.edu/181183731/The_Tanpura_in_Transition_Evidence_from_Medieval_Texts_and_Intercultural_Painting_Traditions'
+  - Women's part in such a household ensemble is taken from the paintings.
+  paintings: 1 practice; 3 Bilqis has thrown down her pestle; 6 Damodar takes the broken rabab from Sohrab; 7 the
+    chalk line
+- file: 05_he_died_owing.json
+  id: mughal-four-kos-to-sarai-nurmahal
+  title: He Died Owing
+  subtitle: Twenty days of fodder, and such beautiful last words
+  protagonist: Malti
+  supporting_names:
+  - Kausar
+  - Baldev
+  - Janki
+  - Irfan
+  setting: an inn on the Lahore road near Nurmahal, October 1622
+  teller: third-past
+  voice: "long rolling sentences at first, like a story told at an inn, and then short ones"
+  premise: A charming Kabul trader dies at the inn owing twelve days' fodder, Malti weeps for him and sells his
+    mule, and then his brother comes for the goods.
+  turn: at a cold camp fire she finds out that he dies at every inn on the road, and that this time it has cost
+    him his best mule
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: 'a bundle of bread held out: "It''s for your brother. He''ll be hungry."'
+  lasting_cost: she held his hand all night while he died, and he let her
+  tone: comedy of a con, with real hurt
+  genre_tags:
+  - trickster
+  - road
+  history:
+  - 'Jahangir ordered that a dead man''s goods be left to his heirs and nobody interfere: https://www.gutenberg.org/files/53674/53674-h/53674-h.htm'
+  - 'Inns had a gate-keeper who shut the gate at sunset, and women who served travellers: https://sarmaya.in/reads/mughal-sarais-where-caravans-cultures-mingled/'
+  - The trick is invented.
+  paintings: 1 the two tallies are matched; 3 the mule is sold to Janki; 5 Irfan kneels with cap, bell and tally;
+    7 the cold ashes; 8 the gate at dawn
+- file: 06_on_the_back.json
+  id: mughal-cornelian-for-the-border
+  title: On the Back of a Petal
+  subtitle: He had signed the best ones. Nobody was ever going to know
+  protagonist: Danish
+  supporting_names:
+  - Ghulam
+  - Ustad Mohan
+  - Pratap
+  setting: a stone-inlay shed by the river at Agra, 1641, cutting flowers for the great tomb
+  teller: third-past
+  voice: "clipped and ironic, very close to a boy who thinks the world of himself"
+  premise: No cutter may sign the flowers on the great tomb, so Danish scratches his name on the backs, where only
+    the marble will ever see it.
+  turn: he cannot read, and the boy he sneered at has taught him to write the wrong name
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: the only word he can write, in the grit beside the mortar
+  lasting_cost: the best petals he will ever cut belong to somebody else for good, and so does his seat
+  tone: comic comeuppance
+  genre_tags:
+  - craft
+  - humor
+  history:
+  - 'The names of the inlay workers are not known, while the calligrapher Amanat Khan did sign: https://ranasafvi.com/for-the-queens-paradise-taj-mahals-exquisite-floral-inlay-work/
+    and https://tajmahal.gov.in/calligraphy.aspx'
+  - 'Dozens of pieces go to one flower: https://gia.edu/gems-gemology/fall-2019-era-of-the-taj-mahal-and-mughals'
+  - Names on the backs are invented.
+  paintings: 1 Danish at the brazier; 4 the split poppies; 6 a petal snaps along the letters; 7 Pratap at the wheel
+    and Danish at the mortar
+- file: 07_past_the_brick_kilns.json
+  id: mughal-the-zero-mark-on-the-ring
+  title: Past the Brick Kilns
+  subtitle: He knew where a hundred and twenty cities were. He had been to one
+  protagonist: Nabeel
+  supporting_names:
+  - Suraj
+  - Trilochan
+  - Uncle Yaqub
+  setting: an astrolabe maker's shop at Lahore, December 1645
+  teller: third-past
+  voice: "eager and running ahead of itself, all exclamations and questions, until it goes flat"
+  premise: Nabeel engraves the places of cities he will never see, until he thinks of a way to make somebody send
+    him to one.
+  turn: he keeps back the one small pin that holds the astrolabe together, so that he will be sent after it, and
+    they send a man who hates travelling
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a man who has never wanted to go anywhere tying up his tools, and saying whose work the boy
+    will be doing
+  lasting_cost: he has sent the wrong person six months down the road in winter, and has that man's work to do as
+    well as his own
+  tone: comic longing
+  genre_tags:
+  - journey
+  - mischief
+  history:
+  - 'Lahore astrolabes carry lists of cities; one of 1637-8 has 120, with Burhanpur at 20;30 and Lahore at 31;50:
+    https://srsarma.in/pdf/articles/2014_Abbasi_Sarma_An_Astrolabe_by_Muhammad_Muqim.pdf'
+  - 'A pin through the middle, held by a wedge called the horse, keeps the parts together: https://srsarma.in/catalogue/docs/A_Descriptive_Catalogue_of_Indian_Astronomical_%20Instruments_Abridged_Version.pdf'
+  paintings: 1 the letter says Burhanpur; 5 caught at dawn still cleaning the plate; 6 Nabeel loses his nerve and
+    tries to stop the bag; 7 the pin on the anvil, and Trilochan packing
+- file: 08_until_the_melons_were_ripe.json
+  id: mughal-two-bighas-of-melon
+  title: Until the Melons Were Ripe
+  subtitle: They only had to hate each other until June
+  protagonist: Champa
+  supporting_names:
+  - Kamla
+  - Gopal
+  - Rashida
+  - Patwari Usman
+  setting: a sandbank in the Yamuna below Delhi, spring 1601
+  teller: third-past
+  voice: "instructions for cheating the tax man, going quieter page by page"
+  premise: The village measurer will not write down land that is being fought over, so two best friends agree to
+    have a feud until the melons are ripe.
+  turn: one of the insults turns out to be true, and after that it is hard to say which of them are pretending
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: two girls fetching water ten steps apart, and nobody at all on the bank to see them
+  lasting_cost: the melons are saved and the friendship may not be
+  tone: a game that goes wrong
+  genre_tags:
+  - friendship
+  - river
+  history:
+  - 'Melons are sown in manured trenches in the river sand with reed screens and picked before the rains: https://epubs.icar.org.in/index.php/IndHort/article/view/135858'
+  - That this measurer leaves quarrelled land for later is his own laziness, and is not presented as a law.
+  paintings: 1 the first fight, badly acted; 5 Champa scoops a channel by night to give them something to fight
+    about; 6 Kamla stands in it before the measurer; 7 the two water pots
+- file: 09_as_far_as_asirgarh.json
+  id: mughal-lead-in-the-zari
+  title: As Far as Asirgarh
+  subtitle: One bar of silver, one thread, and my brother's mouth
+  protagonist: Firoz
+  supporting_names:
+  - Mansur
+  - Vasant
+  - Dhanji
+  setting: a gold-wire drawer's yard at Burhanpur, 1634
+  teller: first-adult
+  voice: "breathless run-on sentences; a man still astonished by his brother"
+  premise: His brother bets a moneylender that they can draw one bar of silver into a single thread long enough
+    to reach the fort on the hill, thirteen miles off.
+  turn: they are nearly there when Firoz cuts it, because his brother's hands are finished and his brother will
+    not stop
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: "the draw-bench going off down the hill with its wheel turning, and a voice from the yard offering Dhanji another bet"
+  lasting_cost: the bench he lost was his own, and his brother has never once asked him why
+  tone: tall tale and brotherly disaster
+  genre_tags:
+  - contest
+  - brothers
+  history:
+  - 'A bar of 40-60 tolas is gilded and drawn; one tola makes 600-1,200 yards: https://dsal.uchicago.edu/books/DSAL0001_1910/'
+  - 'The same work described at Burhanpur: https://www.e-rara.ch/zut/content/pagetext/6728268'
+  - 40 tolas at 600 yards is about 21.9 km; Asirgarh is about 20 km away.
+  paintings: 1 the gilded bar; 2 Vasant tests a ribbon; 5 the quarrel over two coils; 6 the cut thread and the chisel;
+    8 the bench goes
+- file: 10_the_elephant_remembered.json
+  id: mughal-what-the-mahout-forgot
+  title: The Elephant Remembered
+  subtitle: One of them knew all the words
+  protagonist: Birju
+  supporting_names:
+  - Sikandar
+  - Ratan
+  - Darogha Dilshad
+  setting: the elephant lines at Agra, December 1618
+  teller: third-present
+  voice: "hushed and plain, present tense, walking pace, watching hands and feet"
+  premise: The old driver has begun to forget the words of command, and the elephant has begun to cover up for him.
+  turn: when he shouts the wrong word on the crowded ramp the elephant disobeys and saves a boy, and is going to
+    be condemned for disobeying
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: an old man stitching a strap to fit an elephant whose name he has to ask
+  lasting_cost: he saved the elephant by telling the truth, and lost him by it
+  tone: tender and frightening
+  genre_tags:
+  - elephant
+  - old-age
+  history:
+  - 'Drivers, helpers, inspections and fines for elephants: https://persian.packhum.org/text/000702051/all'
+  - That a disobedient elephant would be sent away is this officer's decision in the story.
+  paintings: 1 Birju heaves Sikandar up in the fog; 4 the whistle, and the dogs; 5 the ramp; 7 the harness shed
+- file: 11_how_should_i_know.json
+  id: mughal-mango-grafts-at-darbhanga
+  title: How Should I Know?
+  subtitle: The best mango in Tirhut needed a name by morning
+  protagonist: Nargis
+  supporting_names:
+  - Kulsum
+  - Ustad Tulsi
+  - Imran
+  - Munshi Fazal
+  setting: a mango orchard in Tirhut, April 1597, when trees were wanted for the emperor's great orchard
+  teller: third-past
+  voice: "a mock chronicle, long and ironic, with everybody talking at once"
+  premise: The emperor's clerk wants the best mango in the district and has to write down its name, and the whole
+    village has a name to suggest.
+  turn: "Nargis wants it called after her dead father, and the night before the clerk comes her mother tells her how her father got it"
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: nineteen little trees going down the road, every one of them labelled "How Should I Know"
+  lasting_cost: she cannot say his name, because the man he took it from is standing there
+  tone: farce with a catch in the throat
+  genre_tags:
+  - humor
+  - village
+  history:
+  - 'Akbar is said to have had an orchard of a hundred thousand mango trees near Darbhanga; this is tradition: https://www.aramcoworld.com/articles/2022/mango-the-emperors-new-fruit'
+  - 'Mangoes have been named after odd accidents: https://www.tbsnews.net/node/105982'
+  - Seedlings in pots are bound to a branch until the two grow together.
+  paintings: 1 after the hail; 2 Nargis asks old Tulsi; 5 the knife and what it was used for; 7 the cart leaves
+    and Imran stakes his ditch
+- file: 12_it_was_the_river.json
+  id: mughal-saltpetre-after-rain
+  title: It Was the River
+  subtitle: I only said it once
+  protagonist: Madhav
+  supporting_names:
+  - Sugandha
+  - Bashir
+  - Uncle Harish
+  - Wajid
+  setting: a saltpetre yard beside the Ganga at Patna, October 1631
+  teller: first-child
+  voice: "a confession in fragments that keeps stopping to correct itself"
+  premise: In a storm Madhav digs a ditch that floods the weaver next door, and when he's asked who did it he blames
+    the river.
+  turn: the whole lane believes him, and packs up and moves out before the river can come again
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: "a queue of neighbours, and an old man starting to take down the wall as well as the roof"
+  lasting_cost: there is no roof on the shed, winter is coming, and he has to look at it
+  tone: a mistake that grows
+  genre_tags:
+  - humor
+  - neighbours
+  history:
+  - 'Saltpetre was made from earth after the rains and boiled down in pans: https://archive.org/stream/in.ernet.dli.2015.107881/2015.107881.Studies-In-Economic-Life-In-Mughal-India_djvu.txt'
+  - 'Good saltpetre flames when it is thrown on hot coals: same source.'
+  - Patna had saltpetre by 1632 but it was thought poor; imperial buying there is not claimed.
+  paintings: 1 the storm and the ditch; 3 the spoilt salt; 6 the good salt flames, and Harish is praying; 7 paying
+    Wajid by weight with the roof
+- file: 13_between_two_old_men.json
+  id: mughal-the-translated-sloka
+  title: Between Two Old Men
+  subtitle: Each of them trusted her with the pens
+  protagonist: Vasudha
+  supporting_names:
+  - Pandit Nilkanth
+  - Munshi Masood
+  - Revati
+  - Compiler Ghiyas
+  setting: a house over the river at Benares, October 1656, while the Upanishads are being put into Persian
+  teller: third-past
+  voice: "grave and exact, no contractions, quietly angry"
+  premise: One old man knows only Sanskrit and the other only Persian, and the girl who fills their ink-pots has
+    picked up both.
+  turn: she mends their page by night, and in the morning everybody admires it and nobody can say who wrote it
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a key going into a shawl, and a girl with clean ink-pots who already has the book by heart
+  lasting_cost: her page is torn in two, the chest is locked against her, and the floor is still sinking
+  tone: quiet and fierce
+  genre_tags:
+  - learning
+  - secret
+  history:
+  - 'Dara Shikoh had fifty Upanishads put into Persian with scholars from Benares, finished in 1657: https://brill.com/downloadpdf/view/journals/jrat/10/1/article-p56_3.pdf'
+  - 'Such work went through spoken explanation: http://www.columbia.edu/itc/mealac/pollock/sks/papers/Ganeri(migratingtexts).pdf'
+  - Work done in a Benares house, and this family, are invented. The text is treated with respect.
+  paintings: 1 the two men stuck on a word; 2 the hole under the house; 5 Vasudha writes by lamplight; 6 the page
+    is torn; 8 the key
+- file: 14_two_red_one_blue.json
+  id: mughal-carpet-knots-by-call
+  title: Two Red, One Blue
+  subtitle: We tie whatever we are told
+  protagonist: Shahnaz
+  supporting_names:
+  - Lajwanti
+  - Naseem
+  - Ustad Barkat
+  - Munshi Kundan
+  setting: a carpet shed at Lahore, winter 1625
+  teller: plural
+  voice: "the women on the bench speaking together, nosy, and disagreeing about what they noticed"
+  premise: Shahnaz sings out the pattern for the weavers, and Naseem gets her to sing a few extra words for the
+    young man on the other side of the wall.
+  turn: the measurer checks the carpet by singing it back off the knots, and from over the wall a young man answers
+    him
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: an apology tied into the border of a carpet, one red, one red, one blue
+  lasting_cost: Shahnaz took the blame, and has lost the middle seat and is laughed at for a sweetheart she never
+    had
+  tone: a love story seen from the side
+  genre_tags:
+  - love
+  - craft
+  history:
+  - 'Lahore made fine carpets, and patterns of this kind were surely woven from written knot-by-knot instructions:
+    https://archive.org/stream/FlowersUnderfootIndianCarpetsOfTheMughalEra_12/Flowers_Underfoot_Indian_Carpets_of_the_Mughal_Era_djvu.txt'
+  - 'Calling the knots aloud to a tune is well recorded, but later: https://ajammc.com/2020/11/30/rugs-soundscapes-rural-kashan/'
+  paintings: 1 they find the extra knots; 5 Kundan sings off the back; 6 Shahnaz speaks up alone; 7 Naseem calls
+    from the cushion
+- file: 15_there_are_two_of_her.json
+  id: mughal-one-horse-at-attock
+  title: There Are Two of Her
+  subtitle: A man with two horses is paid more than a man with one
+  protagonist: the mare
+  supporting_names:
+  - Zafar
+  - Teja
+  - Ruqayya
+  - Munshi Haider
+  setting: the horse muster at Attock fort, spring 1589
+  teller: object-or-animal
+  voice: "a dignified, footsore mare who uses no contractions and judges everybody by smell"
+  premise: An old trooper has one horse and draws pay for two, so on inspection day he brings the same mare round
+    twice, once muddy and once washed.
+  turn: 'the clerk sees through it at once and agrees with him: there are two of her, so she can carry two loads'
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: "one mare on the boat bridge with two horses' baggage, letting her master go in front on foot"
+  lasting_cost: she has two brands on her and the war in front of her
+  tone: farce told by the horse
+  genre_tags:
+  - animal
+  - humor
+  history:
+  - 'A two-horse trooper drew 800 dams a month and a one-horse trooper 600: https://archive.org/stream/in.ernet.dli.2015.77297/2015.77297.The-Mansabdari-System-And-The-Mughal-Army_djvu.txt'
+  - 'Horses were described and branded on the right thigh, at one time with numbers, and men did hire horses to
+    pass: https://archive.org/stream/in.ernet.dli.2015.529980/2015.529980.ain-i-akbari_djvu.txt'
+  - 'A bridge of boats at Attock, taken up in summer: https://en.wikisource.org/wiki/Encyclop%C3%A6dia_Britannica,_Ninth_Edition/Attock'
+  paintings: 1 the mare arrives in mud; 4 hot water and gossip; 6 washed, and Haider holds up two fingers; 7 over
+    the bridge
+- file: 16_enough_to_laugh.json
+  id: mughal-saffron-at-pampur
+  title: Enough to Laugh
+  subtitle: Uncle Nabi said it was the flowers
+  protagonist: Zooni
+  supporting_names:
+  - Posha
+  - Uncle Nabi
+  - Samad
+  setting: the saffron fields at Pampur in Kashmir, late in the reign of Jahangir
+  teller: third-past
+  voice: "grave and cold, in full plain sentences, with one person in it who laughs"
+  premise: A merchant wants a quarter of a seer of saffron, all at once, and does not mind when they spoil it with
+    smoke.
+  turn: it is to be fed to a condemned man, because a book says that so much saffron will make anyone laugh to death
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: "a small boy with saffron on his tongue, waiting for it to start"
+  lasting_cost: Uncle Nabi used to laugh all through the picking, and now he does not
+  tone: a chill that comes slowly
+  genre_tags:
+  - dark
+  - family
+  history:
+  - 'Jahangir''s memoirs, in the later continuation: a convicted man was given a quarter seer (40 misqals) and next
+    day double, and did not smile: https://dn790006.ca.archive.org/0/items/jahangirnamamemo00jaha/jahangirnamamemo00jaha_djvu.txt'
+  - 'Saffron grew only at Pampur, and sold at about Rs 10 a seer: https://www.gutenberg.org/cache/epub/53716/pg53716-images.html'
+  - Who picked and sold that saffron is invented.
+  paintings: 1 the merchant in the field; 5 the smoking branch; 6 the wet yellow palm; 7 Nabi brings down the sieves
+- file: 17_what_does_it_smell_of.json
+  id: mughal-rosewater-in-the-alembic
+  title: What Does It Smell Of?
+  subtitle: I was the only one in Kannauj who had to ask
+  protagonist: Sudha
+  supporting_names:
+  - Deendayal
+  - Aunt Kalawati
+  - Munshi Anwar
+  setting: a scent-maker's yard at Kannauj, April 1615
+  teller: first-child
+  voice: "blunt short statements; everything described by touch and by other people's faces"
+  premise: Sudha works in a perfume yard and has never been able to smell anything, and has never told anybody.
+  turn: the still leaks in the night and the whole street wakes up before she does; and what is left in the jar
+    smells of something nobody has ever sold
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: her aunt with a drop on her wrist, trying to say what rain smells of, and getting cross
+  lasting_cost: the roses and the big still are gone, and everybody knows now
+  tone: warm, funny, found out
+  genre_tags:
+  - secret
+  - family
+  history:
+  - 'Rose oil was a new discovery of Jahangir''s reign: https://www.gutenberg.org/files/53674/53674-h/53674-h.htm'
+  - 'The still-man judges by the feel of the receiver under water: http://www.sahapedia.org/technologies-of-perfumery-india-overview-and-the-case-of-kannauj'
+  - 'Baked clay is distilled at Kannauj for the smell of rain; its age is not known, so nobody here is said to have
+    invented it: https://thebetterindia.com/59606/scent-rain-mitti-attar-kannauj/'
+  paintings: 1 her hand on the receiver; 5 the leak, and Aunt with her face up; 6 the pale jar; 7 Deendayal chips
+    off the baked clay to put it in the pot
+- file: 18_four_days_with_the_door_shut.json
+  id: mughal-glass-for-the-shish-mahal
+  title: Four Days with the Door Shut
+  subtitle: Her brother thought she needed rescuing
+  protagonist: Rafi
+  supporting_names:
+  - Nasreen
+  - Ustad Girdhari
+  - Puran
+  setting: a mirror workshop at Agra, June, while the Shish Mahal is being made
+  teller: third-present
+  voice: "quick present-tense fragments, a small brother talking himself into it"
+  premise: His sister has volunteered to be locked in the silvering room for four days, and Rafi, who can hear her
+    singing in there, decides that something is very wrong.
+  turn: nothing was wrong; there are nine of them at home in one room, and it was the first time in her life that
+    she had been alone
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a boy in the rain keeping twenty steps behind
+  lasting_cost: the work is spoiled and gone to another shop, and she is back in the one room with the nine of them
+  tone: funny, then sorry
+  genre_tags:
+  - siblings
+  - humor
+  history:
+  - 'The Shish Mahal at Agra has mirror mosaic and was built in the 1630s: https://frontline.thehindu.com/arts-and-culture/heritage/mughal-bastion/article26099622.ece'
+  - 'Mirror pieces came from thin blown globes silvered inside: https://anjalisrinivasan.com/wp-content/uploads/2024/06/03_e.pdf'
+  - Tin and quicksilver on a table, as painted, is known from Venice and only possible for Agra, so the telling
+    stays vague about it.
+  paintings: 1 Nasreen steps forward; 5 Rafi hooks open the shutter; 6 the spoilt sheets and the whitewash on his
+    shoulder; 7 pay, and the rain
+- file: 19_one_block_cracked.json
+  id: 2b8f5260-d3f1-4ee4-88e0-516f8268e6e9
+  title: One Block, Cracked
+  subtitle: I could draw anything. That was the trouble
+  protagonist: Kavi
+  supporting_names:
+  - Hameed
+  setting: the marble quarries at Makrana, in the 1630s, when all the good stone went to Agra
+  teller: first-adult
+  voice: "an old draughtsman holding forth to guests, who lowers his voice when he gets to Hameed"
+  premise: A quarry boy who draws so well that men hit his scorpions with sticks is caught by the overseer everybody
+    fears.
+  turn: the overseer does not beat him; he asks him, very low, whether he can draw a crack
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: 'an inspector writing it down: one block, cracked; one boy'
+  lasting_cost: Hameed got his stone for the grave, and Kavi never lived at home again
+  tone: tall tale with a grave in it
+  genre_tags:
+  - art
+  - adventure
+  history:
+  - 'Shah Jahan''s orders of 1632 and 1637 called for Makrana marble, carts and stone-cutters: https://bgm.revistas.csic.es/index.php/bgm/article/download/773/750/4051'
+  - No order forbidding a private grave-stone is known; in the story it is the inspector who takes every sound block.
+  paintings: 1 Kavi sees two men put a block away; 4 the hand on the shoulder and the staff on the drawn scorpion;
+    7 the mallet, the crack, and soot on his hands
+- file: 20_shut_the_door.json
+  id: 443c5ef7-d409-4a3e-ac01-5be24aaf0f1f
+  title: Shut the Door, It's Freezing
+  subtitle: From the day-book of Karim, who only wanted to be paid
+  protagonist: Sadiq
+  supporting_names:
+  - Keshav
+  - Amina
+  - Karim
+  - Munshi Hamid
+  setting: a copy-shop at Lahore, winter 1653
+  teller: letter-or-document
+  voice: "a shopkeeper's day-book, telegraphic, with sums and temper"
+  premise: Keshav reads a holy man's talk aloud while Sadiq, half asleep, writes down every word he hears, including
+    the ones about the door.
+  turn: the gentleman who ordered it thinks that "shut the door, it's freezing" is the deepest thing in the book
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a stranger at the shop asking for a copy of the bit about the door
+  lasting_cost: the gold leaf is wasted and the fee is lost, and nobody will ever get the sentence out again
+  tone: farce
+  genre_tags:
+  - humor
+  - books
+  history:
+  - 'Baba Lal''s talks with Dara Shikoh at Lahore in 1653, held in Hindi and written up in Persian: https://www.iranicaonline.org/articles/dara-sokoh/'
+  - 'The surviving copies differ from one another a good deal: https://doi.org/10.82308/22408'
+  - The holy man in the story is left unnamed and the sentence is invented; the joke is on the copyists and the
+    customer.
+  paintings: 1 morning in the shop; 4 Hamid reads the page at Shalimar and Keshav explains; 8 the two boys share
+    a practice line on the back of it

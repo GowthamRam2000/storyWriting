@@ -1,0 +1,83 @@
+{
+  "id": "2b8f5260-d3f1-4ee4-88e0-516f8268e6e9",
+  "empire_id": "mughal-empire",
+  "title": "One Block, Cracked",
+  "subtitle": "I could draw anything. That was the trouble",
+  "summary": "Before he was a famous draughtsman, Kavi was a water-boy in the marble quarries at Makrana who drew scorpions on the stone to make grown men jump. Then the overseer that everybody feared caught him at it, and asked him, very quietly, for something else.",
+  "genre_tags": [
+    "art",
+    "adventure"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "an old draughtsman, boasting",
+    "main_setting": "the marble quarries at Makrana in the 1630s",
+    "central_object": "charcoal drawings that fool the eye",
+    "conflict_engine": "a feared overseer with a private grief",
+    "climax_mode": "the inspector raises his mallet",
+    "resolution_mode": "the boy is written down with the block",
+    "ending_register": "grand, then low",
+    "story_shape": "a trick done for somebody's wife"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "Gentlemen, you have asked me who taught me to draw, and you expect me to name some great master. I was taught by a scorpion.\n\nSit down. Move that lamp. You will have seen my flowers on the walls of three palaces, and you will have heard it said that a bee once flew at one of them and broke its nose. I was there; it was a wasp. But I am speaking of a time when I was nobody. I was eleven or twelve years old, I had no shoes, and I carried water in the quarries at Makrana, in a goatskin with a crack in it that ran down my leg all day long.\n\nYou have none of you seen Makrana. You have only seen what came out of it. Imagine that somebody has taken a white city and turned it upside down and pushed it into the ground. That is a quarry. It is so bright at noon that men go blind there. All the marble went to Agra. You know what for; you can see it from my roof. The emperor's wife had died, and he was building her that, and for as long as he was building it there was not a piece as big as a door in the whole of Makrana which was not spoken for.\n\nAnd over us there was Hameed.\n\nHe was the overseer of our cut. He had a beard like a spade, and a cream turban, and he had never been seen to smile. He carried an iron-shod staff. When he came along the path men stopped talking, and I, gentlemen, got into a hole. I mean that exactly. There was a cleft in the rock, and I put my back in it, and held my water-skin in front of me, and watched him go by, as near as you are, with an old grey cutter on the other end of a block, the two of them carrying it down towards the dark. He could have sent a boy to do that. He never did. He looked at me as he passed. I did not breathe until he had gone.",
+      "word_count": 363
+    },
+    {
+      "number": 2,
+      "content": "Now for the scorpion.\n\nWe burned thorn twigs to boil the lentils, and one day I took a burnt one out of the ashes, and there beside me was a fresh block, white as milk, with the evening sun lying along it. I drew a scorpion. I did it as you would scratch an itch. I gave him his eight legs and his claws, and I curled up his tail; and then I saw that he was only *on* the stone, like a word, and I was dissatisfied. So I licked my thumb. I put in a shadow underneath him. I put it on the side away from the sun.\n\nHe stood up.\n\nI have dined with governors, and I have never been so pleased with any company.\n\nIn a moment along came Big Daulat to sit down and take off his sandals. He looked down. He screamed like a peacock. He took his sandal, and he hit that scorpion eleven times, and each time he lifted the sandal up it was still there!\n\nThey did not beat me. They had not laughed since the spring. They fetched the other gang to look, and one of *them* jumped. After that I did one every day. I did lizards; I did a snake coming out from under a wedge, only the front of him, so that you supplied the rest of it for yourself. I did a dropped coin, and I have seen nine grown men try to pick it up. My name went from one end of the cut to the other. They would call out, \"Where is it today, Kavi?\" and they would walk about on the tips of their toes.\n\nI did not ever put one where Hameed would see it. I want you to know that I was an artist. I was not a lunatic.",
+      "word_count": 308
+    },
+    {
+      "number": 3,
+      "content": "And one evening I was on my knees in front of a small block at the far end, giving a very fine scorpion the last joint of his tail; and an iron point came down over my shoulder, and touched him on the back, and he did not run away.\n\nYou think that I am going to tell you I was brave.\n\nThere was a hand on my shoulder. It was very heavy. I watched the end of the staff. It went all round the scorpion, quite slowly. It went along the edge of the shadow. It came back, and it poked him again, as though he might have been waiting for a better moment. I had charcoal up to the elbows, and there was no use in saying that it was somebody else.\n\n\"This is you,\" said Hameed.\n\nI believe I squeaked.\n\n\"All of these. The snake. The one by the water-trough. My brother's son fell off a ladder.\" His voice was like a cart on gravel. He looked behind him. There was nobody. They had all gone down to eat. I thought, he has looked to see if there is anybody to see him kill me; and I shut my eyes.\n\nNothing happened. I could hear him breathing.\n\nAnd here I shall have to speak lower, gentlemen, if you will bring your heads in, because he did. That great voice went down until there was hardly anything of it left.\n\n\"Can you draw a crack?\" said Hameed.",
+      "word_count": 250
+    },
+    {
+      "number": 4,
+      "content": "I said, a crack in what?\n\nHe did not answer me for a while. He had sat himself down upon the block, on top of my scorpion. I had not known that he could sit.\n\n\"My wife died,\" he said. \"It was at the end of the cold weather. The child as well.\"\n\nI told him that I was sorry. I was twelve; one says it as one says good morning.\n\n\"She is up there behind the thorn trees. There is a heap of stones on her, so that the dogs don't. I've cut marble for thirty-one years. I have never asked for anything. I asked for one slab. I said that I would pay. It needn't be big, I said.\" He held his two hands apart, and looked at the space in between them. \"They told me that it is all for Agra. They were quite right. It *is* all for Agra. Every sound stone. I wrote the order on the board myself.\"\n\nYou could see the plain from there, going blue. He was running his thumb along the edge of the stone.\n\n\"But if it's cracked, they won't take it,\" he said. \"It's no good to them. They leave it lying. They'd break it up for the lime. The inspector comes tomorrow, and he chooses, and what he won't have he puts down in his book, and after that nobody counts it.\" And he turned round and pointed with the staff.\n\nIt was standing by itself, at the end of the cut, just as they had got it up. It was taller than he was. There was not a vein in it. In the last of the light it was a kind of rose colour, and it looked as though it were lit from the inside. I had carried water there for two years, and I had never seen as good a piece.\n\n\"*That* one?\" I said.\n\n\"She was from the hills,\" said Hameed. \"She used to say that it was ugly here. All this white.\" He got up. \"It is the only one I've ever seen that I'd want to show her.\"",
+      "word_count": 356
+    },
+    {
+      "number": 5,
+      "content": "I have painted for an emperor's daughter. I have done a ceiling, on my back, with a broken wrist. I tell you, that night was the best thing that ever I did, and there is not one of you can go and look at it.\n\nAny fool can draw a black line. A crack is not a line. It has been *running*, do you see, it is trying to get somewhere. It goes along by the easy way, and it meets with something hard, and it is thrown off; it splits in two, and one half of it dies. I had been looking at them all my life. I had one that ran down my leg. I sat in front of that stone with a lamp and a lap full of burnt twigs until I could see where it would break, if it were going to; and I went up on Hameed's shoulders, and I began at the top.\n\nHe never spoke. I could feel him holding himself still. I drew it with the point, and I rubbed it with my thumb. I put a hair of light along the one side with a bit of clean marble-dust, so that you would think there was an edge there, and it would cut you. I took it round the corner. That is what nobody else would have done. They would have left it on the front.\n\nWhen I got down my knees were black, and I was black to the armpits. The day was coming. Hameed walked up to it with his lamp. He put up his hand towards it, and then he stopped.\n\nHe could not touch it. He was thirty-one years in the trade, and he had stood there underneath me and watched me do it, and he could not make himself put his finger to that crack, because he was afraid that the stone would fall.\n\n\"God forgive me,\" he said. \"You've *broken* it.\"\n\nNo one has ever praised me like that again.",
+      "word_count": 337
+    },
+    {
+      "number": 6,
+      "content": "The inspector came when the sun was well up. He had an orange turban, and a clerk behind him in a pale one with the book, and he had a copper mallet. You will know what that is for, or perhaps you won't. The eye makes mistakes. So he strikes the stone. If it is sound, it rings, like a bell, and you can hear it on the other side of the valley. If there is a crack in it, it says *tock*.\n\nI had not known it! Nobody had told me! I was standing there among my own burnt twigs with the water-skin over my shoulder, feeling extremely pleased with myself, and I saw the mallet come out from his belt. I looked at Hameed. And I saw that he had known. He had always known; how could he not? I suppose that he had thought there might be some chance that the man would not trouble. He had wanted it so much that he had not let himself think as far as this. He had his staff in both hands. His face was the same colour as the stone.\n\nThe inspector looked at the crack. He whistled. \"What a pity,\" he said. \"Oh, what a *pity*. Look at that.\" He followed it down with his eyes. He went round the corner after it. He came back. He shook his head, and he raised up his arm with the mallet.\n\nHe held it there.\n\nHe was a tidy man, and he had looked down to see where he was putting his feet. There were some twigs. There was a toe next to them. It was a black toe. He went on looking, up by the knee, which was black, and by the hand, and as far as the elbow; and in the end he had come to my face, and I do not know what there was upon that.\n\nIt was perfectly quiet. There were sixty men in the cut, and every one of them knew my scorpions.\n\nHe looked at Hameed. He looked for a good long time. I suppose that he had heard; people do hear, about a man's wife. And his arm came down, very gently, by his side. He had not struck it.\n\n\"I needn't trouble,\" said the inspector. \"I can see from here.\"",
+      "word_count": 390
+    },
+    {
+      "number": 7,
+      "content": "So there it is, gentlemen. She has it. They took it up to the thorn trees upon rollers, that same week, after dark. He had told them to wash it first. It is the finest stone that ever came out of Makrana, and there is no name on it, and goats sit there.\n\nWhat, that isn't enough? What became of me?\n\nHe had put his mallet away. He turned round to the clerk, and he told him what to write, and the clerk wrote it. He was still looking at the crack. He had gone up quite close. He had his head on one side, and he was following it with the end of his finger, not touching, all the way from the top. I knew that look. I had it myself. I should have been frightened of it.\n\n\"Who has this boy?\" he said.\n\n\"He's from the village,\" said Hameed. \"He's got a mother.\"\n\n\"They want people who can draw, at Agra. They want them badly.\"\n\n\"He's twelve,\" Hameed said. \"He carries the water.\"\n\nI thought that it was a splendid idea! I want you to understand that. I had never been so proud. I looked round for somebody to tell. I believed that I should be back by the winter, with shoes.\n\nI used to send money. She could not read, so I drew her things, a parrot, and a boat. A carrier came by, one year, and he said that he had left the last of them with a neighbour. I did go back there once. I was forty. I could not find which house it was.\n\nBut that was not until later, and you wanted to know how I began. That was how. Hameed did not say a word. He had put his hand down on my shoulder again. It was very heavy. And the clerk was reading it back out of the book, as they have to do, so that there should be no mistake.\n\n\"One block, cracked,\" he read. \"One boy.\"",
+      "word_count": 337
+    }
+  ],
+  "art_pages": [
+    1,
+    3,
+    6
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "674dbf5a6c7b7103"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented, apart from the saffron trial in 16, which is told in Jahangir's memoirs. Less certain: ice boats running to Agra (03, better attested for Delhi), the seep in 01, and the inspector's rule in 19, which is invented.",
+      "text_sha": "674dbf5a6c7b7103"
+    }
+  }
+}

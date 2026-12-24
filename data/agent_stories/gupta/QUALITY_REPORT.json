@@ -1,0 +1,358 @@
+{
+  "empire_id": "gupta-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_moon_shadow.json",
+      "id": "gupta-moon-shadow",
+      "title": "Is It Over?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        361,
+        445,
+        388,
+        377,
+        434,
+        483
+      ],
+      "total_words": 2488,
+      "issues": []
+    },
+    {
+      "file": "02_hammer_daylight.json",
+      "id": "gupta-hammer-daylight",
+      "title": "Somebody's Ankle",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        308,
+        396,
+        378,
+        393,
+        348,
+        420,
+        349
+      ],
+      "total_words": 2592,
+      "issues": []
+    },
+    {
+      "file": "03_pattern_lied.json",
+      "id": "gupta-pattern-lied",
+      "title": "Thirty-Nine Geese",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        304,
+        346,
+        302,
+        369,
+        329,
+        576
+      ],
+      "total_words": 2226,
+      "issues": []
+    },
+    {
+      "file": "04_held_the_rope.json",
+      "id": "gupta-held-the-rope",
+      "title": "I Held the Rope",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        335,
+        319,
+        279,
+        310,
+        488,
+        421
+      ],
+      "total_words": 2152,
+      "issues": []
+    },
+    {
+      "file": "05_one_wrong_stroke.json",
+      "id": "gupta-one-wrong-stroke",
+      "title": "Read It Again, Hala",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        375,
+        316,
+        371,
+        365,
+        344,
+        255,
+        254
+      ],
+      "total_words": 2280,
+      "issues": []
+    },
+    {
+      "file": "06_coin_struck_twice.json",
+      "id": "gupta-coin-struck-twice",
+      "title": "Nine Days on the Money",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        369,
+        373,
+        347,
+        334,
+        364,
+        342,
+        327
+      ],
+      "total_words": 2456,
+      "issues": []
+    },
+    {
+      "file": "07_bitter_leaves.json",
+      "id": "gupta-bitter-leaves",
+      "title": "The Ninth Packet",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        378,
+        377,
+        339,
+        387,
+        370,
+        355,
+        411
+      ],
+      "total_words": 2617,
+      "issues": []
+    },
+    {
+      "file": "08_before_the_rains.json",
+      "id": "gupta-before-the-rains",
+      "title": "Just One More Thing",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        366,
+        365,
+        334,
+        392,
+        352,
+        307,
+        385
+      ],
+      "total_words": 2501,
+      "issues": []
+    },
+    {
+      "file": "09_vat_that_slept.json",
+      "id": "gupta-vat-that-slept",
+      "title": "How Is Your Vat?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        329,
+        336,
+        363,
+        384,
+        372,
+        514
+      ],
+      "total_words": 2298,
+      "issues": []
+    },
+    {
+      "file": "10_where_water_hides.json",
+      "id": "gupta-where-water-hides",
+      "title": "Twenty Hands Down",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        384,
+        364,
+        345,
+        395,
+        427,
+        302,
+        304
+      ],
+      "total_words": 2521,
+      "issues": []
+    },
+    {
+      "file": "11_green_glass_grey_ash.json",
+      "id": "gupta-green-glass-grey-ash",
+      "title": "Your Move, Ratna",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        360,
+        334,
+        337,
+        334,
+        333,
+        449,
+        407
+      ],
+      "total_words": 2554,
+      "issues": []
+    },
+    {
+      "file": "12_messengers_hundred_words.json",
+      "id": "gupta-messengers-hundred-words",
+      "title": "The Messenger Was Very Good",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        353,
+        403,
+        346,
+        414,
+        351,
+        217
+      ],
+      "total_words": 2084,
+      "issues": []
+    },
+    {
+      "file": "13_grass_under_frost.json",
+      "id": "gupta-grass-under-frost",
+      "title": "What I Promised the Dogs",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        315,
+        326,
+        324,
+        334,
+        349,
+        420,
+        287
+      ],
+      "total_words": 2355,
+      "issues": []
+    },
+    {
+      "file": "14_short_by_forty.json",
+      "id": "gupta-short-by-forty",
+      "title": "A Dot Is Nothing",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        344,
+        309,
+        334,
+        348,
+        353,
+        465
+      ],
+      "total_words": 2153,
+      "issues": []
+    },
+    {
+      "file": "15_press_must_not_stop.json",
+      "id": "gupta-press-must-not-stop",
+      "title": "What Happened to the Jackal?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        334,
+        397,
+        385,
+        395,
+        459,
+        431
+      ],
+      "total_words": 2401,
+      "issues": []
+    },
+    {
+      "file": "16_bricks_rang_wrong.json",
+      "id": "gupta-bricks-rang-wrong",
+      "title": "Never Knock Back",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        365,
+        376,
+        397,
+        402,
+        462,
+        291
+      ],
+      "total_words": 2293,
+      "issues": []
+    },
+    {
+      "file": "17_sinking_bowl.json",
+      "id": "gupta-sinking-bowl",
+      "title": "Five People Know",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        348,
+        302,
+        408,
+        365,
+        356,
+        374,
+        422
+      ],
+      "total_words": 2575,
+      "issues": []
+    },
+    {
+      "file": "18_what_mirror_kept.json",
+      "id": "gupta-what-mirror-kept",
+      "title": "My Lady Is Not Satisfied",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        379,
+        352,
+        347,
+        341,
+        382,
+        427
+      ],
+      "total_words": 2228,
+      "issues": []
+    },
+    {
+      "file": "19_hands_of_someone_else.json",
+      "id": "gupta-hands-of-someone-else",
+      "title": "It Comes Back in a Fish",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        323,
+        359,
+        405,
+        396,
+        375,
+        365,
+        274
+      ],
+      "total_words": 2497,
+      "issues": []
+    },
+    {
+      "file": "20_note_gone_dull.json",
+      "id": "gupta-note-gone-dull",
+      "title": "The Fifth Note",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        384,
+        361,
+        355,
+        387,
+        322,
+        334,
+        408
+      ],
+      "total_words": 2551,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

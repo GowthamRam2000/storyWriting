@@ -1,0 +1,347 @@
+{
+  "empire_id": "pala-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_king_until_midnight.json",
+      "id": "pala-king-until-midnight",
+      "title": "King Until Midnight",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        301,
+        316,
+        363,
+        369,
+        310,
+        356
+      ],
+      "total_words": 2015,
+      "issues": []
+    },
+    {
+      "file": "02_fifteen_thousand_shirts.json",
+      "id": "pala-fifteen-thousand-shirts",
+      "title": "Fifteen Thousand Shirts",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        299,
+        276,
+        409,
+        334,
+        310,
+        355
+      ],
+      "total_words": 1983,
+      "issues": []
+    },
+    {
+      "file": "03_what_have_you_come_for.json",
+      "id": "pala-what-have-you-come-for",
+      "title": "What Have You Come For?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        290,
+        298,
+        328,
+        344,
+        281,
+        304
+      ],
+      "total_words": 1845,
+      "issues": []
+    },
+    {
+      "file": "04_back_in_three_years.json",
+      "id": "pala-back-in-three-years",
+      "title": "Back in Three Years",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        294,
+        304,
+        295,
+        327,
+        318,
+        379
+      ],
+      "total_words": 1917,
+      "issues": []
+    },
+    {
+      "file": "05_guard_it_like_your_child.json",
+      "id": "pala-guard-it-like-your-child",
+      "title": "Guard It Like Your Own Child",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        290,
+        312,
+        310,
+        298,
+        304,
+        310
+      ],
+      "total_words": 1824,
+      "issues": []
+    },
+    {
+      "file": "06_no_bigger_than_a_thumb.json",
+      "id": "pala-no-bigger-than-a-thumb",
+      "title": "No Bigger Than a Thumb",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        308,
+        313,
+        354,
+        296,
+        294,
+        391
+      ],
+      "total_words": 1956,
+      "issues": []
+    },
+    {
+      "file": "07_i_was_the_wax.json",
+      "id": "pala-i-was-the-wax",
+      "title": "I Was the Wax",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        300,
+        309,
+        271,
+        338,
+        313,
+        278
+      ],
+      "total_words": 1809,
+      "issues": []
+    },
+    {
+      "file": "08_the_wall_ran_out_of_gods.json",
+      "id": "pala-the-wall-ran-out-of-gods",
+      "title": "The Wall Ran Out of Gods",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        298,
+        277,
+        297,
+        300,
+        324,
+        307
+      ],
+      "total_words": 1803,
+      "issues": []
+    },
+    {
+      "file": "09_a_note_on_verse_thirty_five.json",
+      "id": "pala-a-note-on-verse-thirty-five",
+      "title": "A Note on Verse Thirty-Five",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        301,
+        269,
+        288,
+        302,
+        296,
+        329
+      ],
+      "total_words": 1785,
+      "issues": []
+    },
+    {
+      "file": "10_third_cousin_to_the_king.json",
+      "id": "pala-third-cousin-to-the-king",
+      "title": "Third Cousin to the King",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        266,
+        323,
+        357,
+        303,
+        316,
+        331
+      ],
+      "total_words": 1896,
+      "issues": []
+    },
+    {
+      "file": "11_the_tortoise_is_milked.json",
+      "id": "pala-the-tortoise-is-milked",
+      "title": "The Tortoise Is Milked",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        285,
+        279,
+        272,
+        304,
+        280,
+        328
+      ],
+      "total_words": 1748,
+      "issues": []
+    },
+    {
+      "file": "12_a_hundred_beds.json",
+      "id": "pala-a-hundred-beds",
+      "title": "A Hundred Beds",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        258,
+        304,
+        274,
+        292,
+        290,
+        359
+      ],
+      "total_words": 1777,
+      "issues": []
+    },
+    {
+      "file": "13_the_first_mouthful.json",
+      "id": "pala-the-first-mouthful",
+      "title": "The First Mouthful",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        298,
+        307,
+        266,
+        308,
+        291,
+        358
+      ],
+      "total_words": 1828,
+      "issues": []
+    },
+    {
+      "file": "14_to_come_to_the_point.json",
+      "id": "pala-to-come-to-the-point",
+      "title": "To Come to the Point",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        294,
+        309,
+        302,
+        308,
+        300,
+        325
+      ],
+      "total_words": 1838,
+      "issues": []
+    },
+    {
+      "file": "15_the_island_that_belonged_to_us.json",
+      "id": "pala-the-island-that-belonged-to-us",
+      "title": "The Island That Belonged to Us",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        298,
+        282,
+        281,
+        375,
+        304,
+        338
+      ],
+      "total_words": 1878,
+      "issues": []
+    },
+    {
+      "file": "16_the_money_that_smelled.json",
+      "id": "pala-the-money-that-smelled",
+      "title": "The Money That Smelled",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        277,
+        284,
+        303,
+        295,
+        305,
+        366
+      ],
+      "total_words": 1830,
+      "issues": []
+    },
+    {
+      "file": "17_the_one_who_only_slept.json",
+      "id": "pala-the-one-who-only-slept",
+      "title": "The One Who Only Slept",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        284,
+        300,
+        303,
+        315,
+        286,
+        341
+      ],
+      "total_words": 1829,
+      "issues": []
+    },
+    {
+      "file": "18_we_always_plough_round_it.json",
+      "id": "pala-we-always-plough-round-it",
+      "title": "We Always Plough Round It",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        320,
+        342,
+        315,
+        330,
+        319,
+        304
+      ],
+      "total_words": 1930,
+      "issues": []
+    },
+    {
+      "file": "19_under_the_landing.json",
+      "id": "pala-under-the-landing",
+      "title": "Under the Landing",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        269,
+        294,
+        304,
+        306,
+        326,
+        345
+      ],
+      "total_words": 1844,
+      "issues": []
+    },
+    {
+      "file": "20_as_khona_says.json",
+      "id": "pala-as-khona-says",
+      "title": "As Khona Says",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        258,
+        275,
+        289,
+        302,
+        324,
+        376
+      ],
+      "total_words": 1824,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

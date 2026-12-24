@@ -1,0 +1,82 @@
+{
+  "id": "maurya-canal-notch-tax",
+  "empire_id": "maurya-empire",
+  "title": "Ask Khet",
+  "subtitle": "We shouted at him for three days before we found out why he didn't answer",
+  "summary": "The wheat needs one more drink, and Khet has shut the water gate in the night. He won't move, and he won't say why, and the whole village is shouting at him.",
+  "genre_tags": [
+    "flood",
+    "neighbours"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "village water-keeper",
+    "main_setting": "a canal village in Magadha",
+    "central_object": "a wooden water gate",
+    "conflict_engine": "a neighbour who won't explain",
+    "climax_mode": "one word shouted at dawn",
+    "resolution_mode": "a village tells an officer no",
+    "ending_register": "defensive and ashamed",
+    "story_shape": "collective confession"
+  },
+  "art_pages": [
+    2,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "We'd like it to be understood that we didn't know.\n\nIf we had known, we wouldn't have thrown things. Only two of us threw things. It was mud, mostly.\n\nIt was the wheat month, and there wasn't any rain, and nobody expected any. There never is, in the wheat month. The barley had gone gold and the wheat was just about to, and it wanted one more drink. One more, and we'd have had bread till the next year. That's what the canal's for. The king's men dug it, and it comes down from the river past Khet's land, and then it goes through the water gate, and then it's ours. The gate's only some boards in a slot. You lift them, and the water comes to us. There's a board with notches on it that shows how much each of us can have, and Dhara looked after that. She was thirteen. She was very fierce about it.\n\nAnd one morning we got up and the canal was dry.\n\nIt wasn't dry on *his* side. On his side it was up to the top. He'd shut the gate, Khet had, in the middle of the night, and he had packed the cracks with clay. He was sitting beside it, on the bank, with one hand on the top board, as if somebody might come along and steal it.\n\n\"What do you think you're doing?\" said Poori.\n\nHe didn't say anything.\n\nWe should explain about Khet. He'd come to us eleven years before, from the city. He had a good shawl, and a beard, and hands that had never held a plough, and he bought the top field and made a very poor job of it. And he'd never spoken to one of us. It wasn't that he was short with us. We mean that he'd never said one word. You'd say good morning, and he'd bow. You'd ask if he was well, and he'd look at the sky. When the headman's wife asked him straight out what was the matter with him, he put his hand over his mouth, like this, and went indoors.\n\nWe thought that he was proud.\n\nIt was a sort of saying, with the children. If you wanted to know something that no one could tell you, like where the moon went, or who had eaten the last cake, they'd say, \"Ask Khet.\"",
+      "word_count": 397
+    },
+    {
+      "number": 2,
+      "content": "By sunrise there were a good many of us there.\n\nIt was a sight. There was all that water, on the one side, shining and fat and right up to the brim, with the sun coming up in it. On the other there was the bed of the canal, going away down between our fields, all cracked like an old plate. You could have cried. Dhara had brought the notch board. She'd got it under one arm, and she was pointing.\n\n\"It's ours until noon!\" she said. \"It's three notches for Poori and three for us, and then it's the widow's. You can't just *shut* it! There's a rule!\"\n\n\"He knows there's a rule,\" said Poori. She was on the other bank, leaning over with her hand on her hip. Poori's got a voice that you can hear in the next village. \"He has the first field, so he thinks he has the river! He's going to stand there and watch us all dry up! Is that it? Is that what it is, you great dumb post?\"\n\nHe looked at Dhara. He looked at Poori. Then he looked up, past the pair of them, at the hills. You can only just see the hills from here. It was a bright, clear day, and there wasn't a cloud the size of your hand.\n\nHe shook his head. He put his shoulder against the boards.\n\nWell, somebody tried to move him. Two or three did. He was stronger than we'd thought, and he got his arms round the post, and he wouldn't let go. His shawl got torn. That was when there was some mud.\n\n\"What have we *done* to you?\" said Dhara.\n\nYou'll hear people say that a man looked as if he was about to speak. We'd never seen it before. His mouth came open. The cords stood out in his neck. He'd gone dark red, and his eyes were starting, and there was nothing, not a breath; it was like watching a man trying to lift a house. And then he shut it again, and leaned his head on the post.\n\nWe said that he was mad. We said it quite loudly.",
+      "word_count": 363
+    },
+    {
+      "number": 3,
+      "content": "It went on for three days, and we aren't proud of any of them.\n\nWe sent for the water officer. The king has a man who goes about looking at the sluices, to see that everyone gets his share, and he can fine you your house. He was at the other end of the district. He'd come when he could.\n\nWe shouted, in turns. We left dead crows on Khet's doorstep. Someone let his oxen out. He never left the gate. He ate there, if he ate, and at night we could see him, sitting up with a lamp, putting more clay in the cracks. He'd begun to build up the bank as well, on both sides, with a basket. He was carrying earth all day, like an ant. He'd made it a foot higher.\n\n\"He's keeping it *in*,\" we said. \"He's going to drown his own field, now, just so that we shan't have it!\"\n\nIt was so. His water had begun to come over at the back, on his own side, and lie among his wheat. You could see him looking at it. He went on carrying earth.\n\nThe wheat went grey. You could hear it. If there was a bit of wind it made a noise like somebody going through a box of old leaves. The widow sat down in the middle of hers.\n\n\"I asked Khet,\" said one of the children, \"and he won't say.\"\n\nHe had tried. We'll say this now, though nobody said it at the time. On the second day, he came to Dhara's house. He had a stick, and he got down on his knees in the yard and drew something in the dust. It was a long line, and then a lot of little ones coming down on it from above, and at the bottom there were some squares. He kept on doing it. He kept looking up into her face. Then he jabbed the stick in at the bottom, where the squares were.\n\n\"Is it a comb?\" said Dhara.\n\nHer grandmother came out with the broom and swept him into the road.",
+      "word_count": 352
+    },
+    {
+      "number": 4,
+      "content": "On the third evening, Dhara stopped arguing.\n\nShe had a plan. She told no one, except her two cousins, and they told no one except us. You couldn't get at the boards from the top, because of Khet. But you could from underneath. If you went down the dry canal in the dark, on our side, and dug out the clay at the bottom, the water would do the rest. It only wanted a hole as big as your fist.\n\nSo when it was starting to get light, there she was. She had her father's mattock. She'd gone along the bed of the canal, bent over, with the banks up above her head on both sides, right up to the foot of the gate. We were watching. There were a dozen of us, lying in the barley, and we thought that it was a very good plan. We could hear her. *Chock. Chock.* We could see Khet, up above. He'd fallen asleep at last. He had his cheek on the post.\n\nIt was so quiet. There were no birds. We did notice that, some of us.\n\nThe water behind the gate shivered. It was like the skin on a cow.\n\nKhet opened his eyes. He didn't look down. He looked at the hills, and we looked, too, for no reason except that he had. And they weren't there. There was the sky, and there was the ground, and in between them where the hills should have been there was something the colour of a bruise.\n\nAnd there was a noise. It was very low. You felt it in your stomach.\n\n*Chock*, went Dhara, down at the bottom.\n\nHe got up. He had one hand on the board. He leaned over, and he saw her, right down there under his feet, with her mattock up over her shoulder, and three days of water leaning on the other side of the planks, and the whole of the river coming down behind it.\n\n\"RUN!\" said Khet.",
+      "word_count": 333
+    },
+    {
+      "number": 5,
+      "content": "We've talked about that voice a good deal, among ourselves. It wasn't what we had expected. You'd think that it would be rusty. It was a great big beautiful voice. It was a voice that had been used to filling a courtyard. It went across the fields like a gong, and there are people in the next village who sat up in bed.\n\nShe ran. She didn't stop to think who'd said it. She dropped the mattock and went up the side of that bank like a cat, and Poori got hold of her by the plait.\n\nThen it came.\n\nYou'll have to imagine it. We only saw it for as long as it takes to say so. It came round the bend, brown, and as high as a man. It had trees in it. It'd rained in the hills, for three days, in the wheat month, when it never rains; and it'd all come down together. It hit the gate, and the gate shook, and it *held*. Every bit of clay that he'd put in there held. The bank held, the new part too. And the water reared up, and looked about for some other way to go, and it went over the back, where it was low. It went across Khet's top field, and it took the wheat, and the wall, and the byre, and his house. It turned his house round as if it was thinking of buying it. Then it went off by the old river bed, on the far side of the hill, and out to the marsh.\n\nIt was a little damp in our lane.\n\nWe stood there. The widow's wheat was standing in front of us, dry and grey, with its heads hanging down. It was still there. You could've wept. If that gate had been open, with the canal running free, it would have come down through the middle of us like a cart through a row of eggs.\n\nHe was sitting on the bank with mud all over him. We'd all come round, but nobody knew how to begin.\n\n\"You *can* talk,\" said Dhara.\n\nAnd he put both his hands over his mouth. You never saw anyone look so frightened.",
+      "word_count": 369
+    },
+    {
+      "number": 6,
+      "content": "It was a pedlar who told us. He'd been in Pataliputra in the old days.\n\nAt the beginning of every year, he said, all the wise men in the kingdom go and stand before the king at the gates. They say what's going to happen. They say if it'll rain, and when, and if there will be sickness in the cattle, and the king puts by grain, or doesn't. It's a great honour. They pay no taxes. But if you're wrong they remember it. And if you've been wrong three times, then that's the end of it. You're not to say anything else. It isn't only about the weather. You're to hold your tongue about everything until you die, and there's a law.\n\n\"There was one with a splendid voice,\" said the pedlar. \"He was the best they'd ever had. He was right for fourteen years. Then he had two bad ones, and then he said that it'd be a wet year. They sold the grain. And it didn't rain at all.\" He was looking for a bit of ribbon for Poori. \"There were a good many people died of that,\" said the pedlar. \"They say he used to go and look at them. What became of him, I don't know.\"\n\nNobody could look at anybody.\n\nWe built him a house. He has the best roof in the village. We gave him one basket in ten of the wheat, and he didn't want to take it, but he couldn't say so. We put in our rice when the real rains came, and he had the first of the water, and that autumn it was so green that it hurt your eyes. One evening Dhara was going along the path with the tax grain over her shoulder. The sun was low, and there was the sound of the water going through. He came by with his oxen. He didn't stop; he looked away over the fields, as he always does. She had a smile that went right up to her ears.\n\n\"Good evening, Khet,\" she said. \"Isn't it lovely? You needn't answer.\"\n\nHe hurried a bit. But we thought that his back looked pleased.",
+      "word_count": 363
+    },
+    {
+      "number": 7,
+      "content": "The water officer came in the end. He'd been told to look into a gate.\n\nHe sat on the threshing floor, and had some milk, and we said that it was all settled. There'd been a misunderstanding. He wrote that down. He was a careful man with a flat face. He had a second leaf underneath the first one.\n\n\"There's another thing,\" said the officer. \"They tell me in the next village that somebody shouted.\"\n\nWe said, did they?\n\n\"On the morning of the flood. A man's voice, they said, and a remarkable one. They could hear it a mile off.\" He looked up. \"I'm told that you've a neighbour here who was once at court. I know who he is, and I know what he's bound to. If he's opened his mouth, then I've got to report it; and I don't like to think what they'd do.\"\n\nKhet was sitting at the back, against the wall. He had his hands on his knees. He had begun to get up. He was that sort of man, he'd have done it. He'd have stood there, and nodded.\n\nPoori sat on his foot.\n\n\"That was me,\" said Poori. \"I shouted. I've got a cold.\"\n\n\"It was me,\" said the headman.\n\n\"I think you'll find that it was me,\" said the widow. She was seventy. She has a voice like a gnat.\n\nThe officer looked at us, all along the row. There were thirty-one of us. We looked back. We're not good at much, but we can all look stupid at the same time, it's something that you learn with officers.\n\n\"And this man?\" he said. \"Has he ever spoken? Any one of you may tell me. Has anyone here ever heard him say a word?\"\n\nIt was a hot day. There was some chaff blowing about.\n\n\"No,\" we said.\n\nIt was Dhara who said it first. She said that it was the hardest thing she'd ever had to do. For there he was, with his head up, listening. He was as near to us as you are, and we had wanted to thank him for the best part of a year; and we'd just sworn that there was nothing to thank him for.",
+      "word_count": 371
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "acb31e1fd12cdb5a"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "acb31e1fd12cdb5a"
+    }
+  }
+}

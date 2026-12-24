@@ -1,0 +1,83 @@
+{
+  "id": "rashtrakuta-forty-pots-before-noon",
+  "empire_id": "rashtrakuta-empire",
+  "title": "Not a Mouthful",
+  "subtitle": "As the water path tells it",
+  "summary": "The queen has sworn not to eat until she sees the top of a temple that nobody has started. Temples take thirty years. She has about seven days, and Holliga the water boy has forty pots to carry before noon.",
+  "genre_tags": [
+    "legend",
+    "humor"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "water boy",
+    "main_setting": "the red hill where a temple is to be cut from the top down",
+    "central_object": "two pots of water",
+    "conflict_engine": "a vow that cannot wait and a building that cannot hurry",
+    "climax_mode": "an impulsive act with the last of the water",
+    "resolution_mode": "the queen eats, and learns when it will be finished",
+    "ending_register": "comic, with a long shadow",
+    "story_shape": "a race told in one breath"
+  },
+  "art_pages": [
+    1,
+    4,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "This is how we tell it on the water path. The carvers tell it another way, with less water in it. But the one who saw it was a water boy, and his name was Holliga, and when it's your turn to tell it you have to be Holliga, and say \"I\", and you mustn't stop for breath, because he couldn't.\n\nSo I was going up with two pots on a pole, and you go up that path on the sides of your feet because it's all loose, it's like climbing a heap of plates, and if you stop you slide, and I never stopped, I was the fastest there was, I did forty pots before noon and there wasn't another boy who did thirty; and I came over the top, where there'd never been anything but a hill, and there were four hundred people all shouting at Master Kokasa.\n\nThey were shouting because of the queen.\n\nThe king had been ill, and while he was ill the queen had made a vow, that if he got better she'd build a temple to Shiva, the best that ever was, right there, and that she wouldn't eat till she'd seen the top of it, not a mouthful, and she'd said it out loud with people listening, so she couldn't take it back; and now he was better.\n\n\"How long does a temple take?\" said the king's man.\n\n\"A good one? With a tower? Thirty years,\" said somebody, and somebody else said forty.\n\n\"She's twenty-two,\" said the king's man, and he sat down on a rock. \"She had her last dinner yesterday.\"\n\nAnd nobody said anything, and I put my pots down, and Master Kokasa stood there with his hands behind him looking at the hill. He was a thin man with a big nose.\n\n\"What was it she said, exactly?\" said Master Kokasa.\n\n\"Until she sees the top.\"\n\n\"Not until it's finished?\"\n\n\"The *top*. What difference does it make?\"\n\n\"I was wondering,\" said Master Kokasa, \"if we could start with that.\"",
+      "word_count": 341
+    },
+    {
+      "number": 2,
+      "content": "You'll say you can't, and that's what they all said, you can't put a top on before there's a bottom, it'll fall down.\n\nBut he wasn't going to put it on. He was going to leave it there. He walked up to the very highest bit of the hill and stuck his stick in, and he said this was the top, it had been here all the time, and would they kindly take away everything that wasn't it; and after that they'd go on down and take away whatever wasn't the roof, and then whatever wasn't the walls, and one day they'd come to the floor, and it would be all one stone and nobody would ever have carried a brick.\n\nYou never heard so many people being quiet.\n\n\"How long for the top?\" said the king's man.\n\n\"How long can she go?\"\n\nAnd they asked a doctor, and he said seven days if she drank, and after that he wouldn't like to say.\n\nSo we began, and it was like bees. They had to dig a trench down all round it so that you'd be able to see it from below, and four hundred people won't go into a trench, so they worked till they dropped and somebody pulled them out by the legs and somebody else got in, all day and all night, with torches, and the stone up there is so hard that it eats iron, you get about an hour out of a chisel and then you might as well use a radish, and it goes to Sanga.\n\nSanga did the tempering, she had a fire in a hole and an iron trough and arms like a wrestler, and she'd get the chisel red and beat it and look at the colour, and then into the trough, *hsss*, and that's what makes it hard, it's the water, a chisel that hasn't been in the water is only a stick.\n\nAnd who brought the water?\n\n\"Forty before noon,\" Sanga said to me, \"or she dies, and it's your fault.\" She was very fair, she said it to everybody.",
+      "word_count": 351
+    },
+    {
+      "number": 3,
+      "content": "And I took the queen her water too, because I was quickest.\n\nThey'd put up a tent for her on the slope across from the hill, and the first day she was walking up and down in it with a gold thing on her head and nothing on her feet, and she drank the cup straight off and said thank you, and then she said, \"What did you have for breakfast?\"\n\nI said bread.\n\n\"What *sort* of bread?\"\n\nJowar, I said, and there was an onion.\n\n\"Go on,\" said the queen.\n\nAnd I didn't know what she meant, I said it was only an onion, and she said was it the sharp kind, and did I bite it or cut it? So I told her how you put it on a stone and hit it with your fist so it bursts, because it's sweeter like that, and then you put the salt on and fold it up in the hot bread till it goes a bit soft, and she shut her eyes, and all her ladies looked at me as if they'd like to push me down the hill.\n\n\"And you ate all of it?\" said the queen.\n\n\"Yes, my lady.\"\n\n\"Good,\" she said. \"Come back tomorrow. Have something different.\"\n\nSo I did, and everybody on the water path helped, we saved things up for her. Marulanna, who hauled rubble, was given a mango, and she let me hold it for as long as it took to learn it. And the third day the queen was sitting down, and the fourth day she was lying down, and I did curds, and she said, \"Slower.\"\n\nAnd the fifth day I did the mango, all the way down to the stone and sucking the stone, and when I finished she didn't say anything and I thought she was asleep, and then she put out her hand and felt about for my wrist, and it had no weight in it at all, that hand, it was like having a leaf land on you.\n\n\"Can you see it yet?\" she said. \"Is there a top?\"\n\n\"There's a sort of a lump, my lady,\" I said.",
+      "word_count": 361
+    },
+    {
+      "number": 4,
+      "content": "And on the sixth day the spring went.\n\nIt had been going down all week, we'd been at it so hard, first you had to hold the pot sideways and then you had to scoop with a leaf, and at the fortieth pot I put my hand in and what I got was mud; and I took it. I carried it up. I went up that hill with a pot of mud as carefully as if it was milk, and I tipped it out into the trough, and it went *glop*.\n\nSanga got down with her chin in her hand and watched it spread. There was one patch in the middle that was still nearly clear, about as big as a plate. She had nineteen chisels lying in the fire.\n\n\"That's the last?\" she said.\n\nI said it would fill a bit in the night, it always did if you left it.\n\n\"How much is a bit?\"\n\nI said two pots, perhaps.\n\nAnd she stood up on the edge of the trench with the tongs in her hand and she didn't make a speech, she only pointed. \"There's this,\" she said, \"and there's two pots in the morning. I can quench with it, or you can drink it. I can't do both.\"\n\nAnd it was noon, and it was as hot as the inside of a dog's mouth, and there were four hundred of them on the ropes with their tongues like leather, and you could hear them thinking about it. They had until sunrise, and the top wasn't even round yet.\n\nMarulanna had a basket of rubble on her head. She tried to spit and there wasn't anything there to spit.\n\n\"Oh, *quench*,\" said Marulanna.\n\nAnd they went back in, and not one of them had a drop after that, and that's in the carvers' story too, they do put that in; and what they leave out is that we didn't either.",
+      "word_count": 323
+    },
+    {
+      "number": 5,
+      "content": "And they finished it in the middle of the night, and nobody cheered. I heard the hammers stop, one here and one there, until there was only one left, tapping, and that was Master Kokasa doing the edge himself, and then that stopped; and they lay down wherever they were, all along the trench and all down the path, and nobody went to look for his bed.\n\nI didn't lie down. I went down to the spring and held a leaf in the crack and let it run in, drip and drip and drip, and I didn't lick the leaf, I want that put in, and it took until the stars had gone right over, and I got two pots, not quite full.\n\nAnd I went up slowly for once because I couldn't see my feet, and when I came to the fire it was nearly out, and there they all were beside it in a row with their mouths open, and I came by with my two pots and stopped, and I looked at Marulanna, and her lips were split.\n\nBecause I knew what that water was. It was for when they woke up. And I could think of nothing but how it would be to go along the row and tip a bit into every one of them and not say who it was. I stood there so long that the pole hurt.\n\nAnd then I thought I might as well see it first. I'd carried for it for seven days, and I'd never once had time to look.\n\nSo I went on up, over the edge.\n\nIt wasn't very big.",
+      "word_count": 273
+    },
+    {
+      "number": 6,
+      "content": "And at sunrise they carried her out.\n\nThe king's man walked in front and there were four women with the chair, and I was across from them, in the trench, next to the top, with my two pots, and Master Kokasa was next to me, and he was so tired that he was leaning on it.\n\nAnd they stood her up, with one of them under each arm, and I could see her face quite well, and she looked straight at it. She looked, and she looked.\n\n\"Where?\" said the queen.\n\n\"There, my lady,\" said the king's man. \"Right in front of you.\"\n\n\"I can't see anything. There's a red hill.\" Her voice was tiny. \"You did promise me. Is it there? You're not just saying it?\"\n\nAnd then I saw what it was. It was her eyes, they'd gone dim with the hunger, but it was us as well, because there had been four hundred people smashing up that hill for seven days, and there was dust on everything, red, as thick as fur, on the ground and the walls and Master Kokasa and the top, and it was red on red on red, and she was looking right at it and there wasn't any edge for her to catch hold of.\n\nShe could have said she saw it. I've thought about that. She could have just said it, and had her dinner.\n\n\"Then I'll wait until I can,\" said the queen, and her knees went.\n\nAnd I didn't ask anybody. I took the first pot in both arms and threw it.\n\nYou know what that stone is when it's wet. It's black, it's as black as a crow, and it *shines*, and all the red ran down off it, and it came up out of the dust with the sun on it as if somebody had only that minute thought of it. There was a bit still red round the back. I threw the other one.\n\nAnd somebody down in the row had woken up. \"Is that water?\" I heard him say. \"Boy! Is that *water*?\"",
+      "word_count": 348
+    },
+    {
+      "number": 7,
+      "content": "\"Oh,\" said the queen.\n\nShe had hold of the king's man by the arm, and she put her head on one side. It was about the size of a pot, it was round, with a rim to it and a kind of a bud on top, and it was perfect, and it was sticking up out of the ground like a mushroom.\n\n\"I can see it!\" she said. \"It's lovely.\" And she looked underneath it, and round it on both sides. \"Where's the rest?\" said the queen.\n\nMaster Kokasa took his elbow off it and bowed, and pointed with his nose, straight down, at the hill.\n\n\"It's in there, my lady.\"\n\n\"All of it?\"\n\n\"There's a tower, and a porch. There are some elephants, I believe. We've only got to let it out.\"\n\nAnd people came running with trays, there was silver, there was rice with steam on it, and she wasn't looking at them, she was looking at me, and I had half a bread in my belt from the day before that I'd forgotten, and I climbed over and gave it to her, and it was as hard as a tile, and she held it in both hands.\n\n\"When will it be finished?\" said the queen.\n\nAnd nobody answered, and they were getting up all along the trench, on their hands and knees, feeling about for the pots, and there I was with two empty ones, and I couldn't look at them. And Master Kokasa was counting under his breath, roofs and walls and floors. He was getting on for sixty, and I saw him get to his own number and go on past it, and get to hers, and then he looked at me, and I was eleven, and he stopped counting.\n\n\"Not for any of us, my lady,\" he said.\n\nAnd the queen looked at the little black top of it, and it was drying already, it was going dull round the edges.\n\n\"Then I'd better eat slowly,\" she said.",
+      "word_count": 334
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "1b6263047dc9a875"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "1b6263047dc9a875"
+    }
+  }
+}

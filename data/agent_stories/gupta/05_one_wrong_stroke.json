@@ -1,0 +1,83 @@
+{
+  "id": "gupta-one-wrong-stroke",
+  "empire_id": "gupta-empire",
+  "title": "Read It Again, Hala",
+  "subtitle": "Two families, two copies, one mistake, and only one man who can read.",
+  "summary": "One small stroke is missing from a marriage agreement, and two families are about to go to war over a mango tree. Only old Hala can say what the writing really says.",
+  "genre_tags": [
+    "humor",
+    "law",
+    "writing"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "scribe's apprentice",
+    "main_setting": "a scribe's courtyard on the coast below the Ganges mouths, about 460, where leaves are cut with a stylus",
+    "central_object": "two palm-leaf copies of one agreement",
+    "conflict_engine": "Chitra's stylus slips and puts a mistake into one copy of a marriage agreement, and now both families have come to have the two copies read out loud, side by side.",
+    "climax_mode": "old Hala reads them out and they are exactly the same, and it is only then that she sees that he's holding one of them upside down; he has been blind for a year, and what he has read out is in neither leaf",
+    "resolution_mode": "passes-on",
+    "ending_register": "dry, suspended",
+    "story_shape": "a slip, a quarrel, a secret and a turn to choose",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    1,
+    3
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "Chitra was in the middle of the word for \"cow\" when a man on the other side of the wall let out a bellow, and her stylus jumped. It went through the cow. It went through the line below, and it came to rest halfway across a field to which the bride's grandfather was giving up all claim.\n\n\"What was that?\" said old Hala.\n\n\"It's only the cart people. They've run into the potter again.\"\n\nShe had not supposed that he meant the noise. He was sitting by the wall, where he always sat, with a finished leaf across his knees and his white beard on his chest, and he had turned up his face towards her. Rohita, who had come to see how the work was getting on, had swung round upon his cane to glare at the row of heads beyond the wall. But Hala had heard the stylus.\n\nIn that part of the country they did not write with ink. They took a strip of palm leaf and cut the letters into it with a steel point, and then rubbed lampblack over the whole and wiped it, so that the black stayed in the cuts. It made a handsome page, and an unforgiving one. There was no way to take anything back.\n\n\"Is it a bad one?\" said Hala.\n\n\"It's just a scratch,\" said Chitra, who had gone cold. \"I can write round it.\"\n\nThe document was a marriage agreement, and two copies were needed, one for each house. She had finished the first, and this was the second. Rohita's son was to marry Madhavi, whose people had the farm across the stream, and as those two families had not agreed about anything for sixty years, it had taken them from the harvest to the new year to agree about this. There were eleven lines, and each had been fought for.\n\nThe scratch ran from the top corner down to the left, and straight through the line about the stream. Chitra bent over it and wrote round it, with great care. She gave the scratch so much of her attention that she left out one small stroke, no longer than an eyelash, and it was a month before she learned of it.",
+      "word_count": 375
+    },
+    {
+      "number": 2,
+      "content": "They could be heard coming all the way from the stream.\n\n\"It says *ours!*\" Rohita was shouting. He had his cane in one hand and a leaf in the other, and his face was purple. \"The old crossing, and the bank, and the two mango trees. It's in the writing! 'The bank shall belong to the groom's house!'\"\n\n\"It says *ours!*\" shouted Bhadu, the bride's father, who was directly behind him, and who was short and wide with a cloth tied round his head. \"I've had the headman's nephew read it to me! 'The bank shall belong to the bride's house!' And I went down there this morning, and this old thief was up my tree!\"\n\n\"*My* tree!\"\n\n\"I was picking *my* mango!\"\n\nEach of them had brought his entire family. There were aunts, and there was a small boy. At the back stood the two who had been married, some distance apart; Madhavi's eyes were red, and her husband was carrying a basket which had one mango in it.\n\nChitra had risen, and now she put her hand on the lid of the writing chest, for the ground seemed to have become soft. She knew precisely how one wrote \"groom's house\" in the short modern script, and how one wrote \"bride's house\". The difference between them was a single stroke.\n\n\"One of you's got a false leaf,\" said Rohita.\n\n\"And I know which!\" said Bhadu.\n\n\"Bring them both here,\" said Hala.\n\nHe had not raised his voice. He came out from beneath the porch with one hand on the pillar, descended the step, and stood in the sun. He was eighty years old, and for fifty of them he had read the law to that village. The shouting stopped.\n\n\"Fetch some stools,\" he said. \"I will read the two of them out, side by side, and we shall all of us hear what they say.\"",
+      "word_count": 316
+    },
+    {
+      "number": 3,
+      "content": "It took a considerable time to seat them, since nobody would sit beside anybody else. In the end they formed a ring. Rohita was on one side of it, leaning on his cane, and Bhadu was on the other with his back half turned, and between them were the women in their bright cloths, and the small boy, who had obtained the mango. Someone lit a lamp in the full light of day, to make the thing holy. Chitra was given a stool at his elbow, with her pen and her bag, as if there would be something for her to write.\n\nShe sat there and waited to be ruined.\n\nShe expected that it would be quick. He would read the first leaf, and he would read the second, and there the difference would be, and they would ask whose hand it was. She had been so proud that they let a girl do it. Her uncle had said that it would end in tears.\n\nNor was that the worst of it. There was only one bank; and whichever leaf was wrong, one of those two men would have to hear so before his whole family, and get up, and walk home without it. There would be sixty more years. Madhavi, on her stool, was looking at the ground.\n\nHala held out his hands, and Rohita laid a leaf in one of them, and Bhadu laid a leaf in the other. He did not hurry. He ran his thumbs along the edges. Then he raised the two leaves before him, well apart, with their clay seals dangling, and lifted his head.\n\n\"'In the month of Magha,'\" he read, \"'on the ninth day.'\"\n\nHe read beautifully; he always had. He read the names, and the names of the grandfathers. He read the cow. \"'And as to the bank of the stream,'\" read Hala, \"'with the old crossing, and the two mango trees.'\"\n\nChitra closed her eyes.\n\n\"'It shall belong to neither house. It shall belong to the bride, and after her to her children. And her father may not pick there unless he asks her, and her husband's father may not pick there unless he asks her. And she may say no.'\"",
+      "word_count": 371
+    },
+    {
+      "number": 4,
+      "content": "In the silence a dove could be heard, going on and on.\n\n\"That's this one,\" said Hala, and he moved his left hand. \"Now for the other.\" He lifted up the right, and read it through from the month of Magha to the end; and it was the same, to a word. \"'And she may say no,'\" said Hala, and he lowered both his hands to his knees.\n\nEverybody looked at everybody else.\n\n\"But my nephew—\" said Bhadu. \"The *headman's* nephew, he said—\"\n\n\"How old is the headman's nephew?\"\n\n\"He's eleven.\"\n\n\"Ah,\" said Hala.\n\n\"I had it read by the oil man,\" said Rohita, from whose face the purple was beginning to fade. \"He told me that he could read.\"\n\n\"I expect that he can, a little.\"\n\n\"I don't remember that we ever *said* that,\" said Bhadu. \"About her saying no.\"\n\n\"Don't you?\" said Hala. \"It was late, I dare say. You had been at it since the harvest. Do *you* remember it, Rohita?\"\n\nRohita opened his mouth, and looked across the ring at Bhadu, and it was plain what was passing through his mind. If he said that he did not remember, he would be agreeing with Bhadu. \"Of course I remember it,\" said Rohita. \"I thought it very fair.\"\n\n\"I never said that it wasn't *fair*,\" said Bhadu.\n\nAt that somebody laughed. It was Madhavi, and she had put both hands over her mouth, but it was escaping round the edges. She rose, and walked across the middle of the ring in front of them all, and took the mango away from her husband's little brother. She looked at her father. She looked at her husband's father. Then she bit it.\n\nThis ought to have been the happiest moment of Chitra's life; but Chitra had been looking at the leaves. She sat close enough to see over his arm, and she had made them. She knew where the binding holes came, and she knew the scratch, which began at the top corner and ran down to the left. In the leaf that Hala held in his right hand, it was running up.\n\nHe had read the whole of it to them upside down.",
+      "word_count": 365
+    },
+    {
+      "number": 5,
+      "content": "She waited until they had gone. They went off down the lane together, all talking, and at the ditch Rohita was seen to give Bhadu the end of his cane.\n\nHala was still sitting in the ring of empty stools.\n\n\"How long is it since you could see?\" said Chitra.\n\nHe did not start. He turned his head towards her, and stopped a little short of where she was. She had seen him do that a hundred times, and had taken it for a habit.\n\n\"It will be a year in the month of Chaitra,\" said Hala. \"I could see the lamp for some time after that.\"\n\n\"But you read things. You read every day! You read the potter's letter to him!\"\n\n\"He had told me what was in it. They mostly do. They come in and say, 'It's from my brother, he wants money,' and I hold it up.\" He smiled slightly, at the gatepost. \"Some of these I've had by heart for fifty years. And then there are my thumbs. I can feel a letter if it's cut deep. You cut very nicely.\"\n\n\"Then you felt that stroke,\" said Chitra. \"You felt that I had left it out.\"\n\n\"On the day you did it. You were breathing like a calf.\"\n\nShe sat down upon the ground, which seemed to be the only place low enough. \"Then why didn't you *say?* I'd have cut a new one! They would never have—\"\n\n\"I was going to,\" said the old man. \"But I should have had to say how I knew.\"\n\nThe dove had stopped. Chitra thought of him sitting by that wall for a month with the leaf upon his conscience, listening for the noise to come across the stream.\n\n\"Which of them was right?\" she said. \"What did they really agree? Was it the groom's house, or the bride's?\"\n\n\"I don't remember.\"\n\n\"You do.\"\n\n\"It was very late,\" said Hala. \"Fetch your stylus. You have two leaves to cut, and you had better do it before supper. I'll tell you what they say.\"",
+      "word_count": 344
+    },
+    {
+      "number": 6,
+      "content": "She cut them, and this time she put in every stroke. When Bhadu came by on the following day to have one more look, he brought the headman's nephew, who read the thing out word by word with his finger, and turned extremely red.\n\nSo it was never known. The bank was Madhavi's, and anyone who wanted a mango had to go and ask her, and it was found that she quite often said no. Some people in the village thought it a strange thing to have put into an agreement. One or two of them went home and began to look at their own.\n\nAfter that Chitra read for him. At first it was only in the mornings, when he would remark that his eyes were tired. She sat upon the step before him, held up the leaf, and read it to him in a whisper, and he then spoke it aloud; and in this way she learned how many things he changed. It was never a great deal. One man's brother had written, *You were always a fool*. \"'You were always too kind,'\" read Hala. Chitra stopped and looked at him, and he waited, with his face turned up, perfectly calm, for the next line.\n\n\"You can't do that,\" she told him afterwards. \"It isn't what it *says*.\"\n\n\"No,\" said Hala.\n\n\"Somebody will find out.\"\n\n\"Yes, I should think they will,\" said Hala.\n\nHe died in the second winter, in his place by the wall, and it was some time before anyone noticed.",
+      "word_count": 255
+    },
+    {
+      "number": 7,
+      "content": "In that same week three brothers came about their father's will.\n\nThey were big men in mourning white, and they did not look at one another. They had brought their wives, and half of the lower village had come behind to listen. The eldest was carrying a leaf wrapped in a cloth. He took it out, and looked round for Hala, and then remembered.\n\n\"You used to help him,\" he said to Chitra. \"You can read, can't you?\"\n\n\"Yes,\" said Chitra.\n\n\"Then you had better tell us what it says.\"\n\nIt was an old leaf, and the black had turned to brown. There were not many lines. She read it through once to herself, and it took no longer than a breath.\n\nThe youngest of the brothers was watching her. He was the one who had stayed; everybody knew that. For six years he had fed the old man, and washed him, and carried him out into the sun. He had a split thumb tied up in a piece of rag, and he was trying to look as though it made no difference to him what was written there.\n\nThere was nothing about him in it at all.\n\nThe stools had been set out in a ring, and one by one the people on them stopped talking. The stool by the wall had been left empty. Chitra stood in front of it. She raised the leaf before her in both hands, as it should be done, and lifted her head, and took a breath.",
+      "word_count": 254
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "7818829eca43f30b"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "7818829eca43f30b"
+    }
+  }
+}

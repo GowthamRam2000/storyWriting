@@ -1,6 +1,6 @@
 # benchmark/
 
-Real output from the Indian Empires generation pipeline, rendered for reading and review.
+Real output from the retired Indian Empires generation pipeline, rendered for reading and review.
 
 This directory is the "show, don't tell" half of the project's [main argument](../README.md):
 that long-form creative writing is a usable, *objective* benchmark for frontier models, because

@@ -1,0 +1,78 @@
+{
+  "id": "gupta-short-by-forty",
+  "empire_id": "gupta-empire",
+  "title": "A Dot Is Nothing",
+  "subtitle": "It takes up no room, it costs no ink, and it's ten times as much.",
+  "summary": "The new clerk has a marvellous way of writing numbers, and it needs only nine signs and a dot. The dot, she tells the whole village, means nothing at all.",
+  "genre_tags": [
+    "humor",
+    "numbers",
+    "greed"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "a whole village",
+    "main_setting": "a village with a row of royal grain pits, about 520",
+    "central_object": "a small dot",
+    "conflict_engine": "The new clerk brings a new way of writing numbers, in which a dot means nothing at all, and the village finds out that if you add a nothing to the end of your grain receipt you've got ten times the grain.",
+    "climax_mode": "everybody has done it, each thinking that he was the only one, and the king's own steward has to open the pits and honour what is written",
+    "resolution_mode": "joke-turn",
+    "ending_register": "comic, self-justifying",
+    "story_shape": "an excuse that gets longer",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "We want to say at the outset that nobody in this village has done anything wrong.\n\nWe've talked it over, all thirty households, and we are agreed on that. It was the dot. If they hadn't sent us the dot then none of it would have occurred.\n\nBefore the dot, it was like this. There are six pits in the yard, bricked and plastered, with a clay lid sealed down on each. Every pit holds a hundred measures of grain. Three of them are the king's, and three are ours; and after the harvest each house brings in what it can spare, for safety, on account of the rats, and the clerk gives you a leaf which says how much. If you want some of it out, you take back the leaf. It's a good system. We haven't a word to say against it.\n\nThe old clerk wrote the numbers in the old way. There's a sign for one and a sign for two. There's another for ten, that is like a fish, and a different one for twenty; and there's one for a hundred, and so forth. It's a lot to learn. Not many of us had troubled. Then his eyes went, and the office sent us a new clerk from the city, and it was a woman, Dhanya. She wore a blue cloth. She was very clean.\n\n\"There are only nine signs,\" said Dhanya. She called us all together in the yard to explain it. \"That's all you need. It's where you *put* them that matters. If I write a three by itself, it's three. If I put it one place along, then it's three tens. It's thirty.\"\n\n\"One place along from what?\" said Bhanu the oil-presser. It was a sensible question.\n\n\"From the end,\" said Dhanya. \"So if there's nothing at the end, I've got to show that there's nothing there. I put a dot.\"\n\n\"What does the dot mean?\" we asked.\n\n\"It means nothing,\" said Dhanya.\n\nWe'd like that to be remembered. She said it in front of everybody.",
+      "word_count": 344
+    },
+    {
+      "number": 2,
+      "content": "So she wrote out the new leaves, and there were thirty of them, a leaf for each house. The steward read out the king's order. He's a loud man with a white turban, and he comes on a mule. \"What's on the leaf will be paid,\" he read. \"The leaf's the word of the king.\" Then he went off to see about another village.\n\nWe took them home and had a look.\n\nThey were certainly neat. Old Sunga the widow had put in six measures. It's not much, but she's only got the one field. And on the leaf there was a six, and that was all. It looked rather bare. She showed it to her neighbour, whose name we needn't mention, and the neighbour had put in twenty. His was a two with a dot after it.\n\n\"What's the dot for?\" said Sunga.\n\n\"It's nothing,\" said her neighbour. \"She told us.\"\n\nSunga thought about it. She's a very straightforward old lady. She had some lampblack in the house, and a thorn. And it seemed to her that if it was nothing, then it couldn't make any difference; and if it didn't make any difference, she might as well have one too.\n\nNext market day she borrowed a cart. She gave in her leaf at the yard. There was only the boy there, Vira, who does the measuring. He's a good boy. He looked at the leaf, and he looked at Sunga, and he said, \"*Sixty?*\"\n\n\"Is that what it says?\" said Sunga.\n\nIt was the king's word. He opened up the third pit and he measured her out sixty measures, and it took the two of them until dark to load it. She went home on the top of it with her feet sticking out.\n\nShe told no one. We'd have thought better of her if she had.",
+      "word_count": 309
+    },
+    {
+      "number": 3,
+      "content": "It was Vira who found that something was the matter. He was putting his rod down the pits at the new moon, as he does, to see how they stood. The rod's got marks on it. In the third pit there ought to have been ninety-four measures left. That's a hundred, take away Sunga's six. It was down at forty.\n\nHe did it again, and then he waited for the steward.\n\nWe were most of us in the yard that day. We just happened to be. Vira was standing there with the rod in one hand and the leaf in the other, and he was quite pale. \"It's the third pit,\" he said. \"It's fifty-four short.\"\n\n\"Short?\" said the steward. He's got a neck like a bull, and it went round, and his arm shot out at the pits. \"*That* one? Who's been in it?\"\n\nAnd everybody looked at the ground, because by that time, you see, we all of us had a dot.\n\nIt was nobody's fault. It was only that Sunga had bought a cow. We'd asked ourselves how. We hadn't said anything to *each other*, naturally. Each of us had gone home, and got out his own leaf, and turned it over once or twice, and thought about it. And each one had sat up by himself with a thorn and a bit of lampblack, and the door shut. We all believed that we were the only one. We were quite ashamed. Bhanu told us afterwards that he'd hardly slept.\n\n\"Fifty-four,\" said Dhanya. She had come out of the office with her pen behind her ear. She was looking at nothing, with her lips moving. \"It goes by nines,\" she said slowly. \"Six nines are fifty-four. If you take away a six, and it ought to have been a six, and you paid out a six with a...\" And she stopped talking.\n\nShe'd gone as white as flour. We thought at the time that she was ill.",
+      "word_count": 334
+    },
+    {
+      "number": 4,
+      "content": "\"Open it,\" said the steward. \"Open it up in front of all of them. I'll see for myself.\"\n\nSo two men got to work with hoes, and they broke the clay cap off the third pit. It's hard stuff. It made a great noise. We all stood round. Dhanya got down on her knees at the edge and held a lamp inside, so that he could look, and there was the grain, a long way down, shining like gold, and a good deal of dark above it.\n\n\"There's nothing wrong with the pit,\" said the steward. \"It's dry. Then somebody's been *paid* it.\" He straightened up. \"I want to see the leaves,\" he said. \"All of them. I want everybody who's got a leaf to go home and fetch it, now, and hand it in.\"\n\nYou should have seen how quickly we went.\n\nWell, consider it from our side. There was the pit, standing wide open. There was the grain. He'd *asked* us for the leaves. We were back before the lamp had burned down by a finger, all twenty-nine of us, and we'd brought sacks; and every one of us was very much taken aback to see all the others with theirs.\n\n\"I'm first,\" said Bhanu.\n\nHe was, too. He gave up his leaf, and the steward gave it to Vira, and Vira read it out. He had to try twice.\n\n\"Two hundred,\" said Vira.\n\nBhanu had put in twenty. We all knew that. We'd watched him carry it.\n\n\"That's ridiculous,\" said the steward. \"There aren't two hundred in the pit.\"\n\n\"It's what's on the leaf,\" said Bhanu, and he folded his arms. \"What's on the leaf will be paid. The leaf's the word of the king.\" You have to admire it. \"Unless the king was joking,\" said Bhanu.\n\nThere was a guard there from the city. There was a clerk, and thirty witnesses. We saw the steward think about it. We saw a drop of sweat run down from under his turban, and along his nose, and hang there.\n\n\"Open the others,\" said the steward.",
+      "word_count": 348
+    },
+    {
+      "number": 5,
+      "content": "We'll give the figures, as we have nothing to hide.\n\nThere were six pits, and that's six hundred measures. Sunga had had her sixty, so it left five hundred and forty. Bhanu took two hundred. Next there was Dama, who'd put in fifteen, and he had a hundred and fifty. Then there was the potter, with twelve, and he got a hundred and twenty. That makes four hundred and seventy. And there were seventy left when it came to Kubja, who was fourth in the row; and his leaf was for eighty, and he took the seventy, and was extremely unpleasant about the ten.\n\nAnd that was the end of it. That was the king's three pits, and ours.\n\nThere were still twenty-five of us standing in the row.\n\nIt was then that somebody said a harsh word. We don't know who it was. It may have been Bhanu's wife's sister. She said that Bhanu had never had two hundred measures in his life, and that he'd put a dot on it. And Bhanu said, well, how did she know about the dots? And she said that *she'd* only done it because *he* had. Then everybody began to talk.\n\nWe found out a great deal about each other that afternoon. It turned out that there'd been one dot apiece, except for Kubja's cousin, who had put two. He'd wanted to be on the safe side.\n\n\"Nine hundred?\" said the steward. He was reading it upside down. He sat down on the edge of a pit.\n\nWe won't go into the rest. It went on after dark. We called on Bhanu, about twenty-five of us, and we called on Dama and the potter and Kubja, and we'd brought some sticks with us, and we reasoned with them. By morning it had all been shared out quite fairly. Everyone had got back what he had put in; and there was the king's grain as well, and since it was no use to anyone lying about in the road, we shared out that too.\n\nWe ate very well that autumn. There were four weddings.",
+      "word_count": 353
+    },
+    {
+      "number": 6,
+      "content": "Dhanya had to go. The steward said that somebody had to.\n\nShe didn't argue. She had stayed up in the office, those last few days, trying to make it come right. \"It isn't *wrong*,\" she kept on saying to Vira. \"It's the best thing that anyone's ever thought of. You could write down all the stars with it. You could write every grain of sand.\" He was holding her bag for her. \"I only told them that it was nothing,\" said Dhanya.\n\nWe were sorry for her. We gave her a pumpkin.\n\nThe numbers were to go with her. The steward had it cried round the village. From now on it would all be written the old way, and it'd be put into words as well, so that nobody could get at it. *Twenty, a score, two tens.* It takes up the whole of a leaf. You can't do it with a thorn, not in one night; we've looked into it.\n\nThere was one more thing for her to do before she went. She had to write up the account for the city, to say what there was left in the pits. She sat at her desk in the empty yard, and there were six holes in front of her, and she looked at them for some time. Then she dipped her pen, and right in the middle of the leaf she put one small dot.\n\n\"What's that?\" said the steward.\n\n\"It's how much there is,\" said Dhanya.\n\nHe looked at it with real hatred. He put his seal on it, and gave it to the boy to send. She went away down the road with her pumpkin. She walked very upright.\n\nNow, that leaf was lying on the desk all night, waiting for the carrier. The door of the office doesn't lock. And we've asked everybody, we've been from house to house, and there isn't one person in this village who knows anything about it. But we think we can see how it might have been. Somebody went by, and looked in, and saw it there. It would have looked so bare. He'd only have wanted to be helpful. He'd have thought that it looked better for the village if there was something in front.\n\nHe'd put a nine.\n\nSo what we want to know is what we should do now. It's the middle of winter. There isn't a grain in the yard; there's not very much in the houses, if it comes to that, after the weddings. And there are nine of the king's carts standing in the road this morning, with a very civil young officer. He's got the leaf with him, he has shown it to us. It's got the seal on.\n\nHe says that he has come for the ninety.",
+      "word_count": 465
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "864c20ed905493ac"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "864c20ed905493ac"
+    }
+  }
+}

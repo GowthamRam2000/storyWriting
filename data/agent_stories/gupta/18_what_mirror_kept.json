@@ -1,0 +1,78 @@
+{
+  "id": "gupta-what-mirror-kept",
+  "empire_id": "gupta-empire",
+  "title": "My Lady Is Not Satisfied",
+  "subtitle": "A correspondence about a mirror.",
+  "summary": "The mirror is faulty, writes the steward of the great house. It shows a double chin. The bronze-caster sends another, and that one is worse.",
+  "genre_tags": [
+    "humor",
+    "letters",
+    "vanity"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "nephew who writes his uncle's letters",
+    "main_setting": "a bronze-caster's yard and a great house in Ujjain, about 420; all in letters",
+    "central_object": "a bronze mirror",
+    "conflict_engine": "A great lady's steward keeps sending back a bronze mirror because of what is wrong with it: it has shown her a double chin, then a tired eye, and then, he regrets to say, a moustache.",
+    "climax_mode": "my lady writes herself, to ask why she has been charged for four mirrors when she hasn't seen one",
+    "resolution_mode": "found-out",
+    "ending_register": "comic, then gentle",
+    "story_shape": "an exchange of letters",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    2,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "**To Tamra, bronze-caster, by the south gate of Ujjain. From the steward of the Lady Vasumati, at the great house.**\n\nMy lady's mirror was delivered yesterday. I regret to say that it cannot be kept.\n\nI looked into it myself, as I look into everything that comes into this house, and I saw at once what was the matter. It has a fault in the lower part. It shows a double chin. My lady hasn't got a double chin. I need hardly say that nobody in this house has.\n\nI return it by the bearer. You will put it right.\n\n**To the steward. From Tamra.**\n\nIt's good bronze, that. I poured it and polished it myself. But I've had it back on the wheel and I've taken a hair off the bottom, and you can shave in it. Here it is. That will be twelve silver pieces for the mirror, and two for the extra work.\n\n*Written down for my uncle Tamra by his nephew Chandaka, who does his letters. The mould-boy and I looked in it for the double chin and we couldn't find one. I hope my lady will be pleased.*\n\n**To Tamra. From the steward.**\n\nShe is not pleased. That is, I am not pleased for her. I have hung it in the good light, by the door of the store-room, and I have looked into it on three separate mornings, and the chin has scarcely altered. What is more, there is now a tired eye. It's the left. There is a sort of bag underneath it.\n\nI have been twenty-six years in this house. I have sent back carpets. I once sent back an elephant. I do not know what sort of faces you are used to at the south gate, but this mirror is not fit to be seen by a lady, and I shall not pay for it.\n\nI must tell you, too, that the boy whom you sent with it had dirty feet.\n\n**To the steward. From Tamra.**\n\nThere's no eye in it. It's a mirror. You get out what you put in.\n\nI'll cast you another one.\n\n*My uncle said some more, but it was to the wall. Those were my feet. I'm sorry about them. C.*",
+      "word_count": 379
+    },
+    {
+      "number": 2,
+      "content": "**To Tamra. From the steward.**\n\nI have received the second mirror. I will say for it that it's round.\n\nI want to be just. The eye is no worse. But I took it to the window this morning, a little after I had got up, when the light is at its clearest, and I am sorry to have to put this in a letter. It has given my lady a moustache.\n\nIt isn't a large one. It's at the corners, chiefly. It is quite grey.\n\nYou will understand that I was very much shaken. I put a cloth over the thing. When I had had some milk I uncovered it again, and it was still there. I wouldn't for the world have my lady see it. She is a widow, and has had a good deal to bear. I've told the maids that the mirrors are delayed on account of the roads.\n\nI am told that you were once a respected man. I cannot think what has happened to you. Is it your sight? I ask in all kindness. Mine is excellent.\n\n**To the steward. From Tamra.**\n\nIf there's a moustache in it, somebody was wearing one.\n\n*He made me write that. I asked him not to. He says that I'm to put down what he says and not what I wish he'd said. We have looked at the second mirror again. I tilted it about, and there's just one place, near to the edge, where the light goes over it in a wave, like something swimming. My uncle has been putting that right all morning on the wheel. He says that it couldn't possibly matter to anyone, but he can't leave it alone now that I've shown him. I don't think it's a moustache. C.*\n\n*P.S. If I might ask it, which of the maids looked in? The mould-boy thinks it would help us if we knew whose face it was.*\n\n**To Chandaka, nephew of Tamra. From the steward.**\n\nNo maid has looked into it. I should not dream of allowing it. Nobody has seen these mirrors but myself.",
+      "word_count": 352
+    },
+    {
+      "number": 3,
+      "content": "**To the steward. From Tamra.**\n\nHA.\n\n*My uncle has gone out into the yard, and is walking up and down. I'll finish this one for him. He isn't angry any more. He asked me to read your last letter out to him twice, and then he asked me to read it to the mould-boy, and then to a man who'd come about some hinges.*\n\n*I think that I ought to say something, but I don't know how to say it. Would it be possible for my lady to look into one herself? C.*\n\n**To Tamra. From the steward.**\n\nI do not understand your reply, if it was one. My lady is not to be troubled.\n\nThe third mirror has come. I had been hoping for great things from it. I will not hide from you that I've been sleeping badly, and this doubtless makes one more particular. It has the chin. It has the eye. It has the other matter. And there are now some lines across the forehead, five of them, like a page that has been ruled for writing; and on the whole there's something about it which I can only call *disappointed*. I looked into it for quite some time. It is like being looked at by somebody who had expected more.\n\nI don't know how you do it. I have never been spoken to like this by a plate.\n\nI am sending it back. I should be obliged if you'd send a fourth. I have marked them all in the book as \"delivered\", because the book must be kept in order; but I've written \"not satisfactory\" beside each one, and underlined it.\n\n**To the steward. From Tamra.**\n\nHere's your fourth. It's the best mirror I ever made or ever shall. I've cast mirrors for thirty years and I looked in this one and saw my father. You'll hate it.\n\nIt's four mirrors at twelve, and two for the extra work. That's fifty.\n\n*I'm sorry that it is so short, sir. He made me stop there. It truly is a lovely one. C.*",
+      "word_count": 347
+    },
+    {
+      "number": 4,
+      "content": "**To Tamra. From the steward.**\n\nI have received the fourth mirror.\n\nI have been obliged to sit down.\n\nI'll be plain with you, Tamra, as one man who has grown old in his work to another, although I don't know how old you are and I am, of course, not old. Yesterday evening I took this mirror into the store-room and shut the door. I lit two lamps. I thought that if I were to look into it very suddenly I might catch it out. I put my head round the edge. And there was an old man in there, with a moustache and a bag beneath one eye, and he was peering round the edge at me with such a sly, silly look on his face that I said to him, out loud, \"And what do *you* want?\"\n\nI tell you this so that you may know how serious the fault is.\n\nI shall not send for a fifth. I've done with mirrors. My lady can manage with the one that she has, which was her mother's, and which I have never had to complain of, as it hangs in her own room and I do not go in there.\n\nAs for the fifty pieces of silver, it's out of the question. My lady is not satisfied.\n\n**To Tamra the bronze-caster. From Vasumati.**\n\nI have been doing the accounts. My steward was in bed with a headache and so I had the book brought to me.\n\nIt says that I've had four mirrors from you. I ordered one, in the spring. I haven't seen it. I haven't seen any of them. Four times it says \"delivered\", and four times it says \"not satisfactory\", with a line under it. The last line has gone through the leaf.\n\nI asked the maids. They looked at the floor. One of them said that the roads had been bad.\n\nWould you be good enough to tell me what has been the matter with my mirrors, and who it was that said so?",
+      "word_count": 341
+    },
+    {
+      "number": 5,
+      "content": "**To the Lady Vasumati. From Tamra.**\n\nNothing was the matter with them. Your steward looked in them.\n\n*My lady, I am the nephew, Chandaka. My uncle says that that's the whole of it and there is no more to be said. But I think perhaps that if you only read that you might be angry with the steward, so I've asked if I can go on, and he has gone to see to the fire and hasn't said no.*\n\n*I have put in all of the steward's letters for you. I hope that isn't wrong. You'll see that he thought it was you in the mirror every time. He never once thought that it was him. He was very upset on your account. He says that you haven't got a double chin, and he sent back three mirrors sooner than let you think so. He told the maids a lie about the roads, so that you shouldn't be hurt.*\n\n*We laughed about it a good deal, in the yard. I read them out. I did his voice. Then the last one came, the one about the store-room, and I'd begun doing the voice, and I found that I didn't want to. My uncle took it out of my hand. He can't read, but he looked at it.*\n\n*He said, \"Has nobody ever told him?\"*\n\n*I don't think that there can be a mirror in the servants' rooms. C.*\n\n**To Tamra. From Vasumati.**\n\nI've read them all, and I laughed until my maid came in. Then I read them all again, and this time I didn't laugh so much.\n\nHe came here when I was a bride. I was sixteen, and I'd been crying, and he told me that it was a trick of the light. He is still saying so, it seems. I looked at him this morning, when he brought me the keys. I don't believe that I had done so for ten years. He is quite right about the moustache.\n\nThere are no mirrors in the servants' rooms. It had never crossed my mind. I have now put one up in the passage, for the maids. The steward goes by it with his head turned away.\n\nI can't tell him, and nor will you. What are we to do?",
+      "word_count": 382
+    },
+    {
+      "number": 6,
+      "content": "**To the Lady Vasumati. From Chandaka, for his uncle.**\n\n*My lady, we've got an idea. It wasn't meant to be one.*\n\n*We were casting a fifth. It wasn't for anybody. My uncle says that he'll be hanged if he'll stop on a man's say-so. The mould came apart this morning in three clean pieces, it does that when it's gone well, and I picked up the new disc in a cloth, and my uncle and I were both bending over it to look. It's always dull when it first comes out. It's as brown as a biscuit. You wouldn't think it was a mirror at all. All the rest is polishing, that's nine or ten days, and it's in the polishing that you begin to see your face.*\n\n*There was a sort of glow on it, and if you put your head down you could see that there was somebody there. You couldn't have said who. It was like seeing someone you're fond of coming towards you, in the evening, when they're still a good way off.*\n\n*I looked at my uncle and my uncle looked at me. I said, \"What if we left it?\"*\n\n*He has never let a thing like that go out of the yard. He walked round it for an hour. He said that it wasn't a mirror, it was a lid. Then he gave it nine strokes with the soft leather, I counted them, and he told me to put it in the cart before he changed his mind. It's got our mark on the back, the same as all the others. He couldn't look while I stamped it.*\n\n*It's for the steward. There's nothing to pay. He's also not going to charge you for the four, though I had hoped he might, as we've eaten nothing but lentils since the new moon. He says you can't bill a lady for what she's never seen. C.*\n\n**To Tamra. From Vasumati.**\n\nI sent for him, and told him that it had just come, and that I should be glad of his opinion.\n\nHe took it over to the window. He was there for some time, with his back to me. I saw him put up one hand and smooth down his moustache at the corners, the left, and then the right.\n\nHe tells me that he will write to you himself.\n\n**To Tamra, bronze-caster, by the south gate. From the steward of the Lady Vasumati, at the great house.**\n\nAt last.\n\nI knew that you could do it if you tried.",
+      "word_count": 427
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "508fdd560d477099"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "508fdd560d477099"
+    }
+  }
+}

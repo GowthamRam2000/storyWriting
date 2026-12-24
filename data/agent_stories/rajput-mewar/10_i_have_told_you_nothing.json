@@ -1,0 +1,85 @@
+{
+  "id": "rajput-the-siege-cistern-of-chittor",
+  "empire_id": "rajput-mewar",
+  "title": "I Have Told You Nothing",
+  "subtitle": "He had given his word, and the man he gave it to was dead",
+  "summary": "The fort is living on half a cup of millet a day, and Vira's uncle keeps the only keys. He is the one man whom everybody trusts. So why has he begun to drop them, and wander, and drag sacks about in the middle of the night?",
+  "genre_tags": [
+    "siege",
+    "family"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a storekeeper's nephew in a siege",
+    "main_setting": "inside Chittor in the winter of 1535",
+    "central_object": "a patch of wet plaster",
+    "conflict_engine": "the honest man has begun to behave like a thief",
+    "climax_mode": "he drives an iron bar through the wall",
+    "resolution_mode": "he keeps his uncle's secret and sits beside him",
+    "ending_register": "hungry and grave",
+    "story_shape": "a riddle set by a man who can't speak"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "There is as much water as anybody could want. If you are looking for a joke in Chittor this winter, that is the only one. It comes out of a stone cow's mouth halfway down the cliff, cold and clear, and in all the weeks of the siege it has never once run short.\n\nVira stands on the steps and counts pitchers, because that is the work he has been given. A hundred and twelve. A hundred and thirteen. The women hold them under the spout, and lift them, and climb away slowly with one hand on the wall. A month ago they used to talk. Moti the guard leans on his spear beside the pool with his eyes shut. Beyond the parapet the smoke goes up in long straight lines, more of them than Vira has ever been able to count, because the army camped on the plain is cooking its breakfast. When the wind is in the north you can smell it. It is meat.\n\n\"What are they having?\" says Moti.\n\n\"Don't,\" says Vira.\n\nEveryone in the fort is living on half a cup a day. It is millet, boiled in so much water that you can see the bottom of the bowl through it. Vira is fourteen, and until this winter he ran everywhere. He has learned to climb steps as the old men do, one foot and then the other foot beside it. He dreams about bread. It is never a feast, only the edge of the bread, where it burns.\n\nHis uncle Khem keeps the store. He is the one man in Chittor who carries its keys, and people turn their heads at the sound of them. He has never taken a grain above his own half cup, and everybody knows it. If it is in Khem's hands, they say, then it is there. They have not much else left to be sure of.\n\nYesterday he dropped the keys.\n\nVira was with him, outside the cellar, and nobody else was near. His uncle looked him full in the face, and opened his hand, and let them fall on the stones. \"I've dropped the keys,\" he said, slowly, as if Vira were deaf. Then he stood and waited. Vira picked them up and gave them back. He watched the light go out of his uncle's face, and he could not think what he had done.",
+      "word_count": 399
+    },
+    {
+      "number": 2,
+      "content": "The cellar is dark, and it smells of grain, so strongly that the smell alone makes his stomach hurt. There are sixty sacks left in it, in rows of ten. Three days ago there were seventy-six. Every third day Vira walks along the rows with a lamp and lays his hand on each of them and calls out the number, and his uncle makes a mark. Both of them know how many sacks there are and how many people, and both of them can divide.\n\n\"Fifty-eight,\" says Vira. \"Fifty-nine. Sixty.\"\n\n\"Look round,\" says his uncle from the door. \"Be sure.\"\n\n\"I am sure.\"\n\n\"Go to the end. Look properly.\"\n\nHe goes to the end. In the back wall there is a shallow arch, filled in and plastered over, which he has seen so many times that he no longer sees it. He lifts the lamp because he has been told to, and he is already turning away when he notices that the arch is shining.\n\nIt is wet. The rest of the wall is as grey and dry as a bone, but in the arch there is a dark patch the size of a door, and a drop of water is running slowly down it. When he touches the place the mud comes away on his finger.\n\n\"Uncle, somebody's been plastering.\"\n\nNobody answers. His uncle is standing in the doorway with the daylight behind him, holding the keys against his chest with both hands. If it were any other man, Vira would think that he was praying.\n\n\"Have they?\" says Uncle Khem.\n\n\"It's fresh. It's still wet.\"\n\n\"What would you say that meant?\"\n\nVira tries to think. It is hard to think now; you set out, and it is like walking in sand. He looks at the sixty sacks and the wet mud and his uncle's hands, and he feels a thought coming towards him which he does not like at all. He would rather not see its face.\n\n\"I don't know,\" he says.\n\nHis uncle shuts his eyes for a moment.\n\n\"No,\" he says. \"Come away, then. Mind the step.\"",
+      "word_count": 354
+    },
+    {
+      "number": 3,
+      "content": "He cannot sleep. Hardly anyone can. His mother Daya lies with her back to him, and through the blanket he can feel each of the small bones in it. She gave him some of her half cup tonight and said that she had a pain.\n\nThe thought has come in after him and is sitting on his chest. Sixty sacks are what he shows you, it says. And he is the only man with the keys.\n\nLong after midnight he hears them. The sound comes along the passage and stops outside the door, as though the man who carries them needed to get his breath. Then it moves on, and behind it there is another sound, long and rough, of something heavy dragged over stone. It is very loud. Vira thinks that a thief would take more trouble.\n\nHe gets up and follows it, feeling his way along the wall, down to the gallery above the pool. The moon is on the water, and the cow's mouth is running into it, as it always runs. Beyond the arches the ground drops away, and there are the fires. He has never looked at them from here at night. They go back and back across the plain until it seems that the sky has come down and is lying there.\n\nAt the end of the gallery a man is bent double, pulling a sack. He pulls it to the head of the cellar stairs, and it goes down behind him a step at a time. After a while he comes up without it and stands there wiping his face, and the moon shows who he is. He looks along the gallery to the black shadow behind the pillar, where Vira is.\n\nHe cannot possibly see anyone there. But he looks for a good while. Then he goes and fetches another sack.\n\nVira has bitten through his lip. There are children on the hill who have stopped crying because crying is too much work. He goes back and lies down behind his mother and watches the back of her neck until it begins to get light.",
+      "word_count": 353
+    },
+    {
+      "number": 4,
+      "content": "\"I've got to tell you something,\" he says to Moti in the morning. And then he finds that he can't.\n\nMoti waits. He has a long face that has grown longer, and three children. \"Is it about the count?\" he says.\n\n\"No. It's nothing.\"\n\n\"Is it Khem?\" Moti looks at the pool. \"He came and stood by me last night, up on the wall. He said, 'That nephew of mine. Would you say he was clever?' I told him that I would. 'I used to think so,' he said.\" Moti rubs his neck. \"What have you done to him?\"\n\nVira does not know. He goes on counting pitchers, and he has reached a hundred and forty before he notices that he has stopped.\n\nSuppose that a man is robbing the store. He does it at night, and he drags the sacks. He carries his keys past a door behind which there is a boy who cannot sleep, and there he stops. Suppose that he has hidden something behind a wall. He sends that same boy up to the wall with a lamp and tells him to look properly.\n\nAnd then there is the plaster, and it is the plaster that Vira cannot get past. He has done plastering. Mud that is put on a wall in this wind is as hard as a plate by evening. But it was wet when they counted last, and it had been wet three days before that; he had seen it, and had thought that it was only the damp. Nobody plasters the same wall twice. There would have to be somebody who went down every night with a bowl and a cloth, and wetted it.\n\n*I've dropped the keys*, said his uncle, slowly, as if to a deaf man.\n\nIt is very cold on the steps, and all the hair is standing up along his arms.\n\n\"When does the steward come?\" he says.\n\n\"Jaita? At noon,\" says Moti. \"To see it counted. Why? What is it? Vira?\"\n\nBut he is on his way up, and he is not taking the steps one foot at a time.",
+      "word_count": 353
+    },
+    {
+      "number": 5,
+      "content": "Six of them are standing in the cellar with lamps. Jaita is steward of the whole fort, a neat, tired, grey man who has never been heard to raise his voice, and he has brought two clerks and the guard. He has walked past the sacks and has written down fifty-five.\n\n\"Ten days,\" says Jaita, and he closes the book. \"Thank you, Khem. I don't know what we'd do without you.\"\n\nUncle Khem does not reply. As they turn towards the stairs he looks once at Vira, and then he looks at the floor.\n\nBeside the door stands the iron bar that is used for shifting the water-stones. It is as long as Vira is tall. A month ago he could have swung it easily. He gets it on to his shoulder and he runs at the arch, or does what he can now instead of running, and somebody shouts, and the bar goes into the wet mud up to his wrists.\n\nNothing happens. He has time to think that he was wrong, and that it is only a wall.\n\nThen the wall begins to hiss. A thin stream comes out beside the bar, and the stream thickens, and a piece of plaster as big as a tray leans outward and falls, and after it comes the wheat. It pours over his feet and out across the stones. It is clean and gold, the only thing down there that has any colour, and it goes on coming, with a noise like heavy rain, until it has buried his legs to the knee. One of the clerks has gone down on his hands and knees in it. The sound that he is making is not a word.\n\nWhen it has stopped nobody is looking at the wheat any longer. They are looking at Khem, and at the keys on his belt.\n\n\"How long has that been there?\" says Jaita, in his quiet voice.\n\n\"I can't tell you,\" says Uncle Khem.",
+      "word_count": 331
+    },
+    {
+      "number": 6,
+      "content": "They question him for two days. He is perfectly polite, and he says that he can't tell them.\n\nThey count it as well. There are forty sacks, which is a week, if they are careful. Jaita has the number read out from the steps so that nobody will believe that it is more. The children are given a full cup that night, and up in the lanes somebody begins to sing, and stops.\n\nThey do not put Khem in irons, because there is no one to spare to guard him. They take away his keys. The belt was made to carry them, and has two big rings on it, and he goes about with the rings empty. When he comes along the wall people get up and move. One woman stayed where she was. She told him that her boy had died on the ninth, and she asked him how much it would have taken. He said that he was very sorry about her boy.\n\nVira finds him alone at last behind the empty stables.\n\n\"It was the old storemaster,\" he says. \"He walled it up himself, before he was killed, so that nobody would eat it too soon. And he made you swear.\" His uncle is looking at the hills. \"Not to a living soul. And then he died, so he could never let you off it. So you wetted the wall! You dropped the keys. You dragged sacks past my door in the middle of the night. What was in them?\"\n\n\"Straw,\" says Uncle Khem, after a long time.\n\n\"Why didn't you just *tell* somebody?\"\n\n\"I'd sworn.\" It seems to puzzle him that anyone should ask. He turns round, and Vira sees how old he has become. \"You took such a time,\" he says. \"Every night I went down there with my bowl, and I thought, he'll see it tomorrow. I thought about that woman's boy. I had my mouth open. I want you to know that. I stood in front of Jaita with my mouth open, and it wouldn't come.\" He puts a hand to his throat. \"What does that make me?\"\n\nVira doesn't know. \"I'll tell them,\" he says. \"I'll tell them all now, I'll make them give you back the—\"\n\n\"You'll tell them what? That I broke my word?\" His uncle has taken hold of his arm. There is no strength in it. \"I have told you nothing,\" he says. \"You found it by yourself. *Say* it.\"",
+      "word_count": 412
+    },
+    {
+      "number": 7,
+      "content": "It is almost dark, and the bowls have been given out.\n\nPeople sit along the western ledge at this hour, because the stone keeps a little of the day's heat. There must be two hundred of them, and there is hardly a sound. Vira sits down beside his mother. She has her bowl in her lap, and what is in it is thicker than it was, and has wheat in it. She does not say whom they have to thank for that. She is Khem's sister, and it is three days since she spoke his name.\n\nHe is there too, twenty paces off, where the wall turns. A space has been left all round him. He sits against the parapet with his hands on his knees, and the two empty rings on his belt have caught the last of the light. Nobody has taken him a bowl. Later on a guard will do it, and will push it the last part of the way with his foot.\n\nA horn sounds far below, and another answers it from the south. One or two fires have come out on the plain, and then many, and then too many.\n\nVira looks at his half cup. He would like to stand up and shout the truth along the whole length of that wall. He has never lied to you, he would say, he can't, that is what is the matter with him. The words are ready; he can feel them in his throat, pushing; and it comes to him that this is what his uncle has had there since the winter began.\n\nHe gets to his feet. \"Where are you going?\" says his mother.\n\nTwenty paces is farther than you would think. He holds the bowl in both hands so as not to spill any, and the talk stops as he comes to it and does not begin again behind him. *That's the boy who found it*, somebody says. They think that he is going to throw it.\n\nHe crouches in front of his uncle and sets the bowl down on the stone between them.\n\n\"Take that back,\" says Uncle Khem, hardly moving his lips. \"They'll wonder why.\"\n\n\"Yes,\" says Vira.\n\nHe sits down. He does not take it back, and neither of them touches it. For a little while there is steam coming off it. All along the ledge the faces are turned towards them, and beyond the ledge it is dark now, and full of fires.",
+      "word_count": 414
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "e9966c29c9277a74"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented. Less certain: the walled-in girl in 02 comes from stepwell legends told in Gujarat; the rule about who holds the rope in 06 is recorded in the Nilgiris; the hidden grain at Chittor in 10 is invented; Mandalgarh in 17 was probably under Mughal rule by 1605.",
+      "text_sha": "e9966c29c9277a74"
+    }
+  }
+}

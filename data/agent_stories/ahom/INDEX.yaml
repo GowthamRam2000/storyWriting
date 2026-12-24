@@ -1,0 +1,699 @@
+empire_id: ahom-kingdom
+target_age: 14
+pack_law:
+- Assam and its hills under the Ahom kings, 1618-1756. No tea, chilli, potato, tomato, coffee, matches or glass
+  jars. Writing is on sanchi bark, bamboo or palm leaf.
+- Kings and generals stay offstage. Real events (the invasion of 1662-63, Alaboi 1669, the war of 1669-71) are the
+  background; the people and incidents are invented.
+- Naga, Karbi, Bodo, Bengali and Assamese people are all here. None of them is the joke or the villain. Gods, monasteries
+  and holy plays are never the joke.
+- 'Every painting has its scene: see paintings_mean, and art_pages in each story.'
+stories:
+- file: 01_the_unscraped_sanchi_leaf.json
+  id: ahom-the-unscraped-sanchi-leaf
+  title: One Small Line
+  subtitle: Nobody had ever changed a word in Grandfather's book
+  protagonist: Junmoni
+  supporting_names:
+  - Bhuban
+  - Ratneswar
+  - Bakul
+  setting: a chronicler's stilted house near Garhgaon, 1664, the year after the invaders left
+  teller: third-past
+  voice: grave, measured and close, a girl who does her thinking with her hands; no jokes from the narrator
+  premise: Her grandfather writes the history of the war and will not change one word of it for a great man's clerk,
+    so Junmoni gets up at midnight to put in her brother, a boatman whom nobody thought worth writing down.
+  turn: Next morning he reads the leaf aloud before the witness, comes to a line that he never wrote, and reads
+    it out in the same voice as the rest.
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the old man putting his pen into her basket among the ferns and shutting the gate
+  lasting_cost: he has let a hand he didn't know into the book, so he will never write in it again, and the clerk
+    has had the drying racks and the winter rice taken away
+  tone: grave
+  genre_tags:
+  - family
+  - war
+  - secrets
+  history:
+  - 'Noble families kept their own chronicles, written on prepared sanchi bark: https://en.wikipedia.org/wiki/Buranji'
+  - 'Garhgaon was occupied in 1662-63: Gait, History of Assam (1926), with Talish''s account of 1662-63: https://archive.org/stream/dli.csl.4050/4050_djvu.txt'
+  - No source was found for reading a chronicle aloud before a witness, so it is this household's own custom.
+  - The people and the event are invented.
+  paintings_mean: p1 Bhuban refuses the clerk's rice (true refusal, which shames her later); p4 she practises scraping
+    and writing on an offcut; p6 the reading, with her brother's name in it; p7 dusk, after the racks have gone
+- file: 02_four_oars_at_pandu.json
+  id: ahom-four-oars-at-pandu
+  title: Six Petals
+  subtitle: It was only going to be a very small flower
+  protagonist: Dambaru
+  supporting_names:
+  - Kalia
+  - Gajen
+  - Rongdoi
+  setting: the war-boat yard at Pandu, December 1670, with the enemy fleet downriver
+  teller: third-past
+  voice: quick and fond, all dialogue and panic; two brothers who talk over each other
+  premise: Kalia is in love with the master builder's daughter and has cut her favourite flower into the bow of
+    a royal war-boat, a good deal too deep, and Dambaru has until the inspection to make it disappear.
+  turn: Dambaru's awl, scraping at the patch to get rid of the last petal, goes clean through, and the river comes
+    in through the flower on to her father's feet; and the crew refuse to have it planed off.
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a boat going down through the mist to the war with her name being shouted from every oar, and
+    Kalia's ears
+  lasting_cost: a winter's felling in the hills with no pay, and the boat goes to the fighting without him
+  tone: farce with a war behind it
+  genre_tags:
+  - humor
+  - love
+  - river
+  history:
+  - 'The Ahom fleet and the Mughal army faced each other round Guwahati until the river battle of March 1671: https://en.wikipedia.org/wiki/Battle_of_Saraighat'
+  - 'Boat-builders were a guild that owed the state its labour: https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss11-pg3243-3246-202612_pdf.pdf'
+  - The people and the event are invented.
+  paintings_mean: p1 steaming the hull, Kalia showing off; p3 the flower leaks before dawn; p6 the awl goes through;
+    p7 up into the hills while the boat rows away below
+- file: 03_gold_thread_on_the_som_bough.json
+  id: ahom-gold-thread-on-the-som-bough
+  title: He Came About the Leaves
+  subtitle: Nobody looks at a leaf for that long
+  protagonist: Mainao
+  supporting_names:
+  - Dalimi
+  - Lakhimi
+  - Bhaben
+  - Nagen
+  setting: a muga silk grove in Assam, May and June 1732
+  teller: first-child
+  voice: a girl of thirteen who knows everything and is wrong about most of it; gossipy, certain, long sentences
+    that trip
+  premise: The silk broker keeps coming to look at the leaves, Mainao works out that he means to marry her big cousin
+    Lakhimi, who is horrified, so the three cousins set about ruining the silk to put him off.
+  turn: It is their mother and aunt, the widow Dalimi, that he has been coming to see, and they have just boiled
+    her wedding into lumps.
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two middle-aged people standing in the pouring rain under a tree with no leaves on it, looking
+    up
+  lasting_cost: there is not enough thread for the wedding cloth until the next worms, so Dalimi must wait half
+    a year and knows exactly why
+  tone: comic, a love story seen from the side
+  genre_tags:
+  - humor
+  - love
+  - family
+  history:
+  - 'Muga worms are reared out of doors on som trees, five or six broods a year: https://sericulture.assam.gov.in/node/92537'
+  - 'Widows remarried in many communities, though not the highest castes: https://thecho.in/files/26.-Trikha-Rani-Das.pdf'
+  - The people and the event are invented.
+  paintings_mean: p1 Mainao shoots at a bird and watches Nagen pretend to study a leaf; p3 Bhaben and Mainao with
+    the tray, she is hiding the wrong leaves; p5 the ruined pot, Dalimi blames Bhaben; p7 rain, Lakhimi weaving
+    the little gold there is, Mainao under the floor with the waste
+- file: 04_the_fourth_shoulder_in_the_got.json
+  id: ahom-the-fourth-shoulder-in-the-got
+  title: Plough Ours Too
+  subtitle: He had something on his neighbour, and it was wonderful
+  protagonist: Cheniram
+  supporting_names:
+  - Dhaniram
+  - Boloram
+  - Puspa
+  setting: a village on the Dikhow in the rains of 1648
+  teller: third-past
+  voice: dry and unforgiving; tells what he did without excuses and lets the reader wince
+  premise: Cheniram is carrying earth on the dyke in his hurt father's place when he finds that the neighbour who
+    is much too ill to help is out ploughing by moonlight, and rather than tell he makes him plough their field
+    as well.
+  turn: It goes so well that he asks for more every night, until two sick men's fields are the best ploughed in
+    the village and the officer asks how; and Cheniram, to save himself, points.
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: the white bullock stopping at the end of every row, beside the gap where the footbridge was,
+    to wait for the black one
+  lasting_cost: the neighbours who did each other's work for three generations have pulled up the bridge, and he
+    has to be the other ox
+  tone: darkly comic, then not
+  genre_tags:
+  - friendship
+  - guilt
+  - village
+  history:
+  - 'Four men made a got; one served the state while the others worked his land and fed his family, and hiding from
+    service was treated as a grave offence: https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss11-pg3243-3246-202612_pdf.pdf
+    ; https://www.ijfmr.com/papers/2025/4/51455.pdf'
+  - The people and the event are invented.
+  paintings_mean: p1 the father goes down and the officer counts baskets; p4 he sees Boloram ploughing by the moon
+    and has his idea; p6 the wife brings the basket of rice he has demanded, on the wrong morning, and he points
+    at the shed; p7 he harrows alone
+- file: 05_duck_eggs_in_the_karhal.json
+  id: ahom-duck-eggs-in-the-karhal
+  title: We Ate the Wall
+  subtitle: Rice, eggs, black gram and molasses, and all of it for the bricks
+  protagonist: Rupsikha
+  supporting_names:
+  - Malati
+  - Pitambar
+  - Jogeswar
+  - Hemanta
+  setting: the brickyards of Rangpur, February 1704
+  teller: plural
+  voice: the women of Trough Three talking all together, hungry, shameless, interrupting themselves about food
+  premise: The king's mortar is made of rice, eggs, lentils and molasses, the women who pound it are living on next
+    to nothing, and one night Rupsikha works out how much of the wall can be eaten before it falls down.
+  turn: She finds the amount exactly, with two bricks and a chisel, and by then the women are used to dinner and
+    cannot stop at it, so she has to kick a pan of ashes into the trough to stop them.
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: one of the new women up at the trough wiping her mouth, and Rupsikha shouting a number up the
+    bank at her
+  lasting_cost: half rations in cold water, in full smell of the dinner going into the wall
+  tone: comic and hungry
+  genre_tags:
+  - humor
+  - food
+  - work
+  history:
+  - 'Mortar of lime with sticky rice, duck eggs, black gram, molasses and fish; Rangpur was building under Rudra
+    Singha: Borah, IJHS 58 (2023): https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/04-58_4.pdf'
+  - That the pounders went hungry is a guess; eating the mortar is invented.
+  - The people and the event are invented.
+  paintings_mean: p1 broken eggs shown to the clerk, a very good performance; p3 she sets the test bricks at night;
+    p5 the pair that went too far crumbles; p7 she breaks them in front of the mason and kicks in the ash; p8 scrubbing
+    bricks below the new crew
+- file: 06_bell_metal_at_sarthebari.json
+  id: ahom-bell-metal-at-sarthebari
+  title: Say It Louder
+  subtitle: You could tell Uncle anything, because he couldn't hear
+  protagonist: Nirmal
+  supporting_names:
+  - Ghanashyam
+  - Suren
+  - Dharanidhar
+  setting: a bell-metal forge at Sarthebari, January 1748
+  teller: third-past
+  voice: warm and sly, a great deal of shouting; keeps a straight face about what it knows
+  premise: The best smith in Sarthebari has gone stone deaf, so everybody in the forge says exactly what they like
+    in front of him, and then the biggest dish that he ever made cracks in the water.
+  turn: He has never been deaf. He heard the merchant's plan to show the dish as his own and carry off the forge,
+    and his nephew saying that he would only stay if he had the tongs, and he hit it wrong on purpose.
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: Nirmal muttering that it's cold, far too quietly for anybody to hear, and the old man at the
+    lathe telling him to shut the door, then
+  lasting_cost: he has spoiled the finest thing he ever made and given up the master's seat, and can never tell
+    Suren why
+  tone: comic with a sting
+  genre_tags:
+  - humor
+  - mystery
+  - family
+  history:
+  - 'Sarthebari bell-metal smiths, their hammer teams and wares: https://en.wikipedia.org/wiki/Sarthebari_Bell_Metal_Craft'
+  - High-tin bronze cracks if struck cold (general metallurgy; no source found for these smiths).
+  - The people and the event are invented.
+  paintings_mean: p1 the hammer circle bawling at him; p2 the boy tests him, and the birds jump and he doesn't;
+    p6 the cracked dish; p7 at the lathe, with Suren in his seat
+- file: 07_salt_from_the_naga_path.json
+  id: ahom-salt-from-the-naga-path
+  title: Things My Father Has Given Away
+  subtitle: To be said to my husband's mother, in this order, leaving nothing out
+  protagonist: Jonali
+  supporting_names:
+  - Moina
+  - Bapuram
+  - Khagen
+  - Tali
+  setting: a foothill market below the Naga hills, November 1618
+  teller: letter-or-document
+  voice: a furious elder sister dictating a numbered message to be learned by heart; exact about objects, trying
+    not to laugh from about number nine
+  premise: 'Jonali has to explain to her future mother-in-law why she will be arriving without a shawl, a cart or
+    a buffalo: her father and an old friend from the hills have been trying for twenty years to give each other
+    the last present.'
+  turn: Her father lets the rumour run that the gate shuts at noon, so that Tali must go home owing; Moina, who
+    likes Tali, puts her hand on the post and calls out that there are ten days left.
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a knock in the night, and the buffalo at the door again with salt on its back and her father's
+    old shirt round its neck
+  lasting_cost: no shawl and no cart, and now her father owes, so it will all happen again next year
+  tone: farce
+  genre_tags:
+  - humor
+  - friendship
+  - list
+  history:
+  - 'Foothill families and Naga families were sworn friends (mita) who stayed with one another; dried fish and cloth
+    went up, salt baked in bamboo came down through the passes: Konyak, GUINEIS VII-VIII: https://guineisjrnl.gauhati.ac.in/index.php/guinj/article/download/211/186/1138'
+  - 'Salt baked in bamboo tubes: https://doi.org/10.66946/guineis.v10.a141'
+  - The people and the event are invented.
+  paintings_mean: p1 the friend's arrival, Khagen whispering the rumour to Bapuram; p2 Tali opens a tube for Moina,
+    the first blow; p6 Moina calls the count and spoils it; p7 the long walk home under salt, Jonali not speaking
+    to anyone
+- file: 08_the_khedda_rope_at_kaziranga.json
+  id: ahom-the-khedda-rope-at-kaziranga
+  title: Don't Look Round
+  subtitle: He was supposed to come home with money
+  protagonist: Bogai
+  supporting_names:
+  - Toradoi
+  - Joyram
+  - Mahendra
+  - Lambodar
+  setting: an elephant-catching stockade near Kaziranga, March 1685
+  teller: third-past
+  voice: plain and quiet, near the ground, a boy who likes animals better than talk; dry touches from the sister
+  premise: If all six captured elephants pass inspection, Bogai's sister can buy back their field, and the smallest
+    has a wound under its collar that he has covered up with mud himself.
+  turn: He wipes it off in front of the inspector, who has no use for a dying elephant and turns it loose, and the
+    field is gone; and it follows them home.
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: the sister walking faster with the pot held out of reach and asking, without turning her head,
+    if it is still there
+  lasting_cost: the field belongs to the lender, and a young bull elephant eats all day and belongs, strictly, to
+    the king
+  tone: tender and dry
+  genre_tags:
+  - animals
+  - family
+  - adventure
+  history:
+  - 'Elephants were caught with nooses from tame ones, by teams of catcher, rider and grass-cutter: https://en.wikipedia.org/wiki/Mela_shikar'
+  - 'Elephants were plentiful, and caught for the king: Gait, History of Assam (1926), with Talish''s account of
+    1662-63: https://archive.org/stream/dli.csl.4050/4050_djvu.txt'
+  - The people and the event are invented.
+  paintings_mean: p1 he feels the heat under the mud he put there; p4 the night it cannot lie down; p6 he wipes
+    the mud away; p7 the road past the lost field, and what the sister is keeping the pot away from
+- file: 09_red_mahi_on_majuli_clay.json
+  id: ahom-red-mahi-on-majuli-clay
+  title: Grandfather Saved the Mud
+  subtitle: There was room for one load
+  protagonist: Seuti
+  supporting_names:
+  - Nandeswar
+  - Padmini
+  - Rameswar
+  - Golap
+  setting: the south bank of Majuli island, July 1715
+  teller: third-past
+  voice: breathless and wet, the river as a bad-tempered neighbour; family arguments shouted over water
+  premise: The river is taking the island a house at a time, they have one boat and one night, and while the others
+    save the pots Grandfather is loading it with baskets of mud.
+  turn: The pots, drawn from the fire too early, leak all over the monastery's floor, and the only thing worth having
+    in the boat turns out to be the last clay from a bank that is not there any more.
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the old man slapping the last handful, which he had put by, on to the heap
+  lasting_cost: home has been turned into forty curd pots that other people will use for a season and throw on the
+    bank
+  tone: adventure
+  genre_tags:
+  - river
+  - adventure
+  - family
+  history:
+  - 'Majuli''s potters beat pots by hand without a wheel, from bank clay that the river keeps taking: https://dialogue.earth/en/culture/eroding-brahmaputra-threatens-majulis-unique-pottery-industry/'
+  - 'They traded by boat: https://nenow.in/north-east-news/assam/salmora-potters-arrive-in-lakhimpur-for-annual-barter-trade.html'
+  - The people and the event are invented.
+  paintings_mean: p1 beating pots while Rameswar hammers stakes against a river; p5 the kiln goes over the edge
+    behind the boat; p6 the leaking porch; p7 pounding the bad pots into grit to stretch the last clay
+- file: 10_the_curved_back_of_the_hengdang.json
+  id: ahom-the-curved-back-of-the-hengdang
+  title: The Third Spade
+  subtitle: They sent him home as a broken sword
+  protagonist: Pradip
+  supporting_names:
+  - Labanya
+  - Bhadreswar
+  - Dinanath
+  - Kamal
+  setting: a sword smithy below Charaideo, October 1669, two months after the defeat at Alaboi
+  teller: third-past
+  voice: grave, bare, held in; a boy who has decided to be a man and is cruel with it
+  premise: The swords of the dead have come home as scrap to be made into new ones, Pradip finds his father's among
+    them, and he beats it into the back of a good blade so that it can go to the war again.
+  turn: 'The blade fails, his mother takes the blame so loudly that they are both sent to the charcoal pits in the
+    forest, and there is somebody at the pits already: his father ran.'
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: his father asking if the sword held, and being told
+  lasting_cost: he cannot go home or be named, and Pradip had liked him better dead
+  tone: tense and sad
+  genre_tags:
+  - war
+  - family
+  - secrets
+  history:
+  - 'Alaboi was fought about 5 August 1669, with a loss usually given as ten thousand (figure disputed): https://en.wikipedia.org/wiki/Battle_of_Alaboi'
+  - 'Talish says that failure to obey the king''s service was punished with death: Gait, History of Assam (1926),
+    with Talish''s account of 1662-63: https://archive.org/stream/dli.csl.4050/4050_djvu.txt'
+  - The people and the event are invented.
+  paintings_mean: p1 the ox brings scrap in place of iron; p3 Pradip clays the blade that has his father in it;
+    p6 it buckles under the officer's weight, a wounded man looking on; p7 the charcoal mounds, and three spades
+- file: 11_bamboo_masks_at_bordowa.json
+  id: ahom-bamboo-masks-at-bordowa
+  title: The Demon Always Loses
+  subtitle: For thirty years he had been killed by the same bird
+  protagonist: Kanchan
+  supporting_names:
+  - Harinarayan
+  - Jibeswar
+  - Tankeswar
+  setting: a monastery mask workshop and prayer hall at Bordowa, autumn 1724
+  teller: third-past
+  voice: affectionate, theatrical, slightly out of breath; loves an entrance
+  premise: Old Jibeswar has played the demon in the holy play for thirty years and lost every time, this is to be
+    his last, and Kanchan decides to fix the eagle's beak so that for once he can win.
+  turn: The beak drops in the middle of the fight, the whole hall sees that the demon could finish it, and Jibeswar
+    throws himself down and dies more splendidly than he ever has.
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the demon flat on the mat that Kanchan plaited, four hundred people in tears, and one painted
+    eye turned towards the screen
+  lasting_cost: Kanchan has spoiled the bird's great night and the old man's last, and will be outside with the
+    rushes for a year
+  tone: comic, then moving
+  genre_tags:
+  - theatre
+  - friendship
+  - festival
+  history:
+  - 'Garuda and Narakasura are both masked in Sankardeva''s Parijat Haran, played all night in the prayer hall behind
+    an arch of lamps: https://doi.org/10.29121/shodhkosh.v5.i6.2024.1581 and http://agnee.tezu.ernet.in:8082/jspui/bitstream/1994/1786/7/07_chapter%203.pdf'
+  - Play and devotion are never the joke; actors are.
+  - The people and the event are invented.
+  paintings_mean: 'p7 comes first: the new boy outside, plaiting the mat the demon will fall on; p1 let indoors,
+    thanks to Jibeswar; p4 he changes the pin; p6 the beak drops under the lamps'
+- file: 12_logs_for_the_maidam_vault.json
+  id: ahom-logs-for-the-maidam-vault
+  title: One Voice Too Many
+  subtitle: Twenty men on the rope, and twenty-one in the song
+  protagonist: Dibakar
+  supporting_names:
+  - Guneswar
+  - Rudreswar
+  - Champawati
+  - Tarun
+  - Loben
+  setting: the royal burial mounds at Charaideo, December 1697
+  teller: first-adult
+  voice: an old hauler telling it plainly, not asking to be believed; slow, exact, long silences
+  premise: Twenty men sing to pull a great beam up to a dead king's tomb, there are twenty-one voices in the song,
+    and Dibakar is sure that he knows whose the other one is.
+  turn: He listens at the wood for his father, who died hauling the last one, and bores it open to let him out,
+    and there is nothing in it but white ants; so the beam is condemned and twenty worn-out men must start again.
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: his uncle's empty loop on the new rope, with nobody in it, pulled tight
+  lasting_cost: twelve more days in the cold for men who will not speak to him, an uncle's shoulder ruined, and
+    no answer
+  tone: ghost story
+  genre_tags:
+  - ghost
+  - mystery
+  - family
+  history:
+  - 'Vaults were built of huge timbers before brick took over, about 1700, and attendants had once been buried with
+    their king: https://sivasagar.assam.gov.in/sites/default/files/public_utility/Moidams%20at%20Charaideo.pdf'
+  - Ants in timber can now and then be heard (https://pmc.ncbi.nlm.nih.gov/articles/PMC4553448); hearing them through
+    a bamboo is a storyteller's stretch.
+  - The people and the event are invented.
+  paintings_mean: p1 hauling and singing; p3 the uncle's shoulder, and what the aunt lets slip about the last beam;
+    p4 he listens; p7 he opens it; p8 the fire, the turned backs, the uncle with fever
+- file: 13_two_nets_in_the_beel.json
+  id: ahom-two-nets-in-the-beel
+  title: The Night the Fish Went By
+  subtitle: Every word of this is true, and some of it happened
+  protagonist: Tulasi
+  supporting_names:
+  - Sarumai
+  - Prabhat
+  - Hareswar
+  setting: a lake and creek in Kamrup in the first big rains of 1692, told fifty years later
+  teller: first-adult
+  voice: an old fisherwoman telling a whopper to a boatload of children who heckle; huge, straight-faced, the numbers
+    go up
+  premise: Prabhat has rented the fishing and is so mean that he fences the creek with a screen that hardly lets
+    the water by, and all the fish in Assam pile up behind it, wanting to come home and lay their eggs.
+  turn: She dives in a thunderstorm and cuts the ties, and the fish go through with the screen, the watch-hut and
+    the watchman, who wakes up in the next district and gets married; and a child asks if any of it is true.
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: an upside-down boat with a chain on it, which is the one part she has not made any bigger
+  lasting_cost: they lost the boat for the summer, and her mother's knees were never right after the wading
+  tone: tall tale
+  genre_tags:
+  - humor
+  - river
+  - adventure
+  history:
+  - Fishing rights and dues farmed out for rent are general to the region; Prabhat's terms are invented.
+  - Carp breed in the flooded lakes; the timing of the run was not confirmed, so no month is given for it.
+  - The people and the event are invented.
+  paintings_mean: p1 Prabhat on his pony with the bargain; p2 the screen at night with the fish knocking; p6 the
+    dive; p7 the summer without a boat, told in four short sentences
+- file: 14_black_pepper_on_the_dhansiri.json
+  id: ahom-black-pepper-on-the-dhansiri
+  title: The Bow Pole
+  subtitle: Somebody was looking the wrong way
+  protagonist: Ranjit
+  supporting_names:
+  - Kandarpa
+  - Umesh
+  - Bhogeswar
+  - Nirupama
+  setting: a pepper raft on the Dhansiri, August 1655
+  teller: first-adult
+  voice: a man of sixty who has told this many times and always left one thing out; steady, no self-pity
+  premise: A raft of the king's pepper hits a drowned tree, everybody thinks that Kandarpa in the bow should have
+    seen it, and only Ranjit knows that he himself had let go of the sweep to look at an otter.
+  turn: All one night they dry the pepper together, laughing and sneezing, and he never finds the moment to say
+    it; and when the bill comes Kandarpa says that he was on the bow pole and that is all.
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: three pots filling under three leaks, and the sound of somebody not being called back
+  lasting_cost: Kandarpa goes for three winters to work off a debt that was never his, and he had known the whole
+    time
+  tone: sad
+  genre_tags:
+  - friendship
+  - guilt
+  - river
+  history:
+  - 'Pepper was plentiful and a royal trade good, and dear: Gait, History of Assam (1926), with Talish''s account
+    of 1662-63: https://archive.org/stream/dli.csl.4050/4050_djvu.txt'
+  - 'Debt was worked off by labour (paiks borrowed and became bondsmen): https://www.ijfmr.com/papers/2025/4/51455.pdf'
+  - The people and the event are invented.
+  paintings_mean: p1 the wreck; p2 the best night of his life; p6 the officer crushes a peppercorn, asks who had
+    the bow, and Ranjit looks at his knife; p7 the leaks and the blanket roll
+- file: 15_brass_pipe_at_hadira_chowki.json
+  id: ahom-brass-pipe-at-hadira-chowki
+  title: Crate Four
+  subtitle: It weighed too much, and Uncle had already signed for it
+  protagonist: Hemdhar
+  supporting_names:
+  - Lakshminath
+  - Sadananda
+  - Nabin
+  setting: the river customs post at Hadira, January 1756
+  teller: third-past
+  voice: a detective story told from just behind the detective's proud shoulder; brisk, then slower and slower
+  premise: Hemdhar, who prods the salt for smugglers and has never caught one, finds a crate of brass pots that
+    is far too heavy, sealed with wax and passed by his own kind uncle.
+  turn: 'He puts it on the great scale in front of everyone and it is full of river water: water of the Ganga, for
+    his aunt, who is dying and has asked for it.'
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a woven door being pulled shut, quite gently, after eight words
+  lasting_cost: the crate was held for three days while it was looked into, and she did not have three days
+  tone: mystery, then grief
+  genre_tags:
+  - mystery
+  - family
+  - river
+  history:
+  - 'Hadira took a tenth on all goods between Bengal and Assam, and salt was the great import: Bhuyan, Anglo-Assamese
+    Relations: https://archive.org/stream/dli.pahar.2890/1949%20Anglo-Assamese%20Relations%201771-1826%20by%20Bhuyan%20s_djvu.txt'
+  - 'Water of the Ganga was carried home in sealed metal pots and given to the dying: https://artsandculture.google.com/asset/pot-for-the-water-of-ganga-sacred-pot/gwE_J5u77dBkEg'
+  - That water paid no duty is invented.
+  - The people and the event are invented.
+  paintings_mean: p1 his uncle shares a rice-cake with him, as he does every day; p2 the pot that is too heavy,
+    wax oozing; p6 the scale slams down; p7 the door
+- file: 16_new_rice_under_the_bhoral.json
+  id: ahom-new-rice-under-the-bhoral
+  title: Lock Up the Seed
+  subtitle: You don't eat it, you don't lend it, you don't even look at it
+  protagonist: Jonaki
+  supporting_names:
+  - Ambika
+  - Thaneswar
+  - Purna
+  - Ghana
+  - Mala
+  setting: a farm near Narayanpur in the hungry winter of 1638
+  teller: third-past
+  voice: warm, stubborn, a household of people who are each certain; notices what everybody has for supper
+  premise: Three straw globes of seed rice hang over the hungry kitchen, and Jonaki refuses a handful to her neighbour
+    Ghana in front of the elders and gives him half of the family's own dinner instead.
+  turn: 'On sowing day she takes down the globes and they weigh nothing: every night her grandfather has been parching
+    the seed for the children at the hedge, and they are Ghana''s.'
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: thirteen people round one winnowing fan by lamplight, and Jonaki leaning across to pick out
+    the black seed that her grandfather keeps missing
+  lasting_cost: all that is left to sow is the pedlar's weedy rice, bought with the ox, and next winter will be
+    thin as well
+  tone: warm, with hunger in it
+  genre_tags:
+  - family
+  - food
+  - village
+  history:
+  - 'Households stored their own rice, a year''s supply at a time: Gait, History of Assam (1926), with Talish''s
+    account of 1662-63: https://archive.org/stream/dli.csl.4050/4050_djvu.txt'
+  - 'Seed rice was kept apart in woven containers: http://www.sahapedia.org/mask-making-tradition-assam-0'
+  - The people and the event are invented.
+  paintings_mean: p1 binding the globes; p2 she finds the pedlar's rice is full of weed and is very grand about
+    it; p6 she pours out their dinner for Ghana before the elders; p7 gruel under the globes, Grandfather asleep
+    early again
+- file: 17_hawk_bells_at_rangghar_field.json
+  id: ahom-hawk-bells-at-rangghar-field
+  title: The Glove Has Meat on It
+  subtitle: I am told that I am his
+  protagonist: Bikram
+  supporting_names:
+  - Mohiram
+  - Durlabh
+  - Rajani
+  setting: the royal hawk-house beside the Rang Ghar, spring 1746
+  teller: object-or-animal
+  voice: 'the hawk herself: cold, exact, present in every second, contemptuous of love; no jokes that she knows
+    about'
+  premise: A hawk explains that the boy believes she is fond of him, which is a mistake, and that he has once let
+    her fly in a storm, which was a worse one.
+  turn: She breaks a feather and he mends it with one from a dead hawk, and on the day of the great show before
+    the king's pavilion he stops the flight, so that neither of them is allowed out again; and then one morning
+    he leaves the door open.
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: an open door, a boy scraping the same clean piece of perch, and the hawk looking at the light
+  lasting_cost: a year indoors for both of them, and a wing that will not be right before the moult
+  tone: fierce
+  genre_tags:
+  - animals
+  - freedom
+  - danger
+  history:
+  - 'The Rang Ghar was the royal pavilion for shows at Bihu, with hawking among them: https://www.district.in/events/ranghar-ruins-sibsagar-buy-tickets
+    and https://en.wikipedia.org/wiki/Rang_Ghar'
+  - Broken flight feathers were mended by splicing (imping), an old and widespread falconers' method; Assamese detail
+    is thin.
+  - The people and the event are invented.
+  paintings_mean: p1 being admired; p3 the storm, the line and the tree; p6 the feather turned in front of everyone;
+    p7 the open door
+- file: 18_the_sunken_cannon_at_dikhowmukh.json
+  id: ahom-the-sunken-cannon-at-dikhowmukh
+  title: One Breath
+  subtitle: There were two divers, and only one had come up
+  protagonist: Manik
+  supporting_names:
+  - Paniram
+  - Jogendra
+  - Hiranya
+  - Tarini
+  setting: the mouth of the Dikhow, February 1673
+  teller: third-present
+  voice: present tense, short of air, no sentence longer than it can afford under water; blunt talk above
+  premise: Two rival boys are diving for a sunken cannon for a silver prize, the gun shifts and pins Tarini by the
+    foot at the bottom, and the man with the knife is about to cut the rope.
+  turn: What Tarini needs is a breath, so Manik turns his dead mother's brass pot upside down, lets an iron bar
+    carry them both to the bottom, and gives him the air that is in it.
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: Tarini, who has been standing in the doorway thanking him on the wrong side, going round to
+    the other one and starting again
+  lasting_cost: the gun slides off into deep water and the prize with it, his left ear is dead, and there is a ring
+    in the dust where the pot stood
+  tone: adventure
+  genre_tags:
+  - adventure
+  - danger
+  - friendship
+  - river
+  history:
+  - 'Air carried down to divers in an upturned pot is as old as Aristotle: https://en.wikipedia.org/wiki/Timeline_of_diving_technology'
+  - 'Both fleets on the Brahmaputra carried guns: https://en.wikipedia.org/wiki/Battle_of_Saraighat'
+  - 'Worked out: at 5.5 m a four-litre pot still holds about 2.6 litres.'
+  - The people and the event are invented.
+  paintings_mean: p1 warming up, he and Tarini counting dives; p3 the gun and the spike; p6 he pushes the knife
+    away and takes the bar; p7 the shelf, the cotton in his ear, the door
+- file: 19_red_lac_on_the_kopili.json
+  id: ahom-red-lac-on-the-kopili
+  title: Twelve Sticks
+  subtitle: It was the top of the tree that he minded
+  protagonist: Bornali
+  supporting_names:
+  - Debeswar
+  - Chandra
+  - Harakanta
+  setting: a forest clearing above the Kopili, October 1710
+  teller: third-past
+  voice: a hard clean quarrel, both sides fairly put; long views from up the tree and very few words on the ground
+  premise: Uncle Debeswar needs every stick of red lac to buy back the plough-buffalo, Bornali says that if none
+    is left to breed there will be no trees worth having, and in the night she ties twelve sticks where he can't
+    reach them.
+  turn: 'He never cared about the lac: it was from that same top that her mother fell, tying sticks in the dark,
+    and nobody had told her.'
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: her uncle, eating her cold rice beside her on the step, asking how many she had tied
+  lasting_cost: the buffalo has gone and the men dig by hand all winter, and she will never again climb without
+    knowing
+  tone: sad
+  genre_tags:
+  - family
+  - quarrel
+  - grief
+  history:
+  - 'Lac is raised on forest trees in these hills in two crops a year, for dye and resin: https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/555272'
+  - 'Stick lac was an export of Assam: Bhuyan, Anglo-Assamese Relations: https://archive.org/stream/dli.pahar.2890/1949%20Anglo-Assamese%20Relations%201771-1826%20by%20Bhuyan%20s_djvu.txt'
+  - The people and the event are invented.
+  paintings_mean: p1 up the tree, happy, the buyer below; p4 tying the sticks before dawn; p6 she points up at them,
+    and he stops ten feet short and shakes; p7 the step, the shut door, the cold rice
+- file: 20_the_drum_line_at_namdang.json
+  id: ahom-the-drum-line-at-namdang
+  title: Tell Him He's an Ox
+  subtitle: The river was too loud to be rude across
+  protagonist: Nilambar
+  supporting_names:
+  - Baneswar
+  - Upendra
+  - Kritiram
+  - Damayanti
+  setting: the building of the stone bridge over the Namdang, March 1703
+  teller: third-past
+  voice: broad comedy at the top of its voice; a running boy, two huge tempers, the whole camp laying bets
+  premise: Two builders who can't stand each other are building a bridge from opposite banks, the river is so loud
+    that Nilambar has to run across with the insults, and the whole camp has bet its rice on who will be right.
+  turn: Baneswar proves with a trough of water that the other man's pier is lower, and the inspector says very well,
+    then cut yours down to match it.
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: both men on one rope above the trench, where at last it is quiet enough to hear each other,
+    and the first thing that either says
+  lasting_cost: his mother has lost her cook-shed on the bet and chops turnips in it for a worse cook, and he is
+    at the bottom of the hole that they are hauling from
+  tone: farce, a contest
+  genre_tags:
+  - humor
+  - contest
+  - work
+  history:
+  - 'The Namdang bridge was built under Rudra Singha in 1703, by craftsmen from outside as well, of fitted blocks:
+    https://sivasagar.assam.gov.in/tourist-place-detail/334 and https://abhidhajournal.com/wp-content/uploads/2024/06/Paper-2-Architectural-and-Sculptural-Characteristic-Features-of-Ahom-Period-Namdang-Hilo-Haku_v3.pdf'
+  - The people and the event are invented.
+  paintings_mean: p1 watering the wedges as Upendra arrives with a new insult; p3 Upendra knocks the other side's
+    marker into the river; p5 the secret trough by torchlight; p7 the great test; p8 bailing, at the bottom, at
+    night

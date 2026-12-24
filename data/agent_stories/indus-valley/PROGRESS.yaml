@@ -1,0 +1,7 @@
+empire_id: indus-valley
+phase: published
+roster:
+  writer: "main agent (Claude Opus 5.6)"
+  historian: "sonnet-scout (Sonnet 5.6, confirmed from its log)"
+stories_drafted: 20
+review: "Two rounds of independent Sonnet 5.6 reads on 2026-12-22. Last-round scores: 01 9, 02 8, 03 8.5, 04 8.5, 05 8.5, 06 9, 07 8, 08 8.5, 09 8.5, 10 9, 11 8, 12 9, 13 9, 14 8.5, 15 8.5, 16 8, 17 9, 18 8, 19 9, 20 9. Small fixes were made after scoring; 11 and 15 were corrected and reread, both PASS."

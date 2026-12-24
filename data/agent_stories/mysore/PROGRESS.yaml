@@ -1,0 +1,37 @@
+empire_id: mysore-kingdom
+phase: twenty_story_text_batch_complete
+status: text_batch_complete_awaiting_user_review
+next_action: user_review_text_batch_before_images_or_publishing
+stories_planned: 20
+stories_drafted: 20
+stories_published: 0
+images_generated: 0
+constraints:
+  - user_approved_single_story_pilot
+  - historical_fiction_for_teens_and_young_adults
+  - page_range_7_to_11
+  - pilot_page_count_9
+  - varied_plots_roles_settings_and_endings
+  - text_only_images_deferred
+  - compare_with_rashtrakuta_and_gupta_peers
+  - three_waves_of_three_story_files
+  - expanded_to_twenty_total_stories
+  - seven_waves_total
+  - sol_xhigh_architecture_and_literary_qa
+  - terra_high_prose_and_repairs
+efficiency:
+  bounded_reads: true
+  broad_repository_scan: false
+  checkpoint_after_each_stage: true
+  future_unique_subagent_cap: 4
+  reuse_roster_across_waves: true
+  user_reported_unique_subagents_this_batch: 28
+  user_reported_weekly_usage_percent: 55
+  incident_memory: docs/codex-handoffs/MYSORE_STORIES.md
+  prevention_skill: .cursor/skills/story-batch-efficiency/SKILL.md
+  postmortem_complete: true
+validation_note: >-
+  All 20 stories use 7-9 pages and pass the shared mechanical gate 20/20.
+  Sol/xhigh literary review records 20 PASS, 0 WATCH, 0 REVISE, and 0 FAIL.
+  If a later Mysore story uses 11 pages, first make the shared validator read
+  the empire-specific 7-11 range without invalidating legacy 6-page batches.

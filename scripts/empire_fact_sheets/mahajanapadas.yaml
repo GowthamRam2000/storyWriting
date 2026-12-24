@@ -1,0 +1,287 @@
+id: mahajanapadas
+name: Mahajanapadas
+name_tamil: மகாஜனபதங்கள்
+time_period: c. 600–345 BCE
+region: Northern India, from Gandhara to Anga
+capital: Rajagaha, Savatthi, Vesali, Kosambi, Ujjeni and Takkasila
+overview: >
+  Before there was any empire there were sixteen great lands. Some had kings and some were run by
+  crowds of family heads who voted. Towns grew, silver pieces with little marks began to pass from
+  hand to hand, and teachers walked from place to place asking difficult questions.
+period_context: >
+  Magadha under Bimbisara and Ajatasattu slowly grew stronger than Kosala, the Vajjis of Vesali and
+  Avanti. The Buddha and Mahavira taught in these lands. Dates for both are debated. Most of the
+  tales come from books made centuries later, so they are told here as what people say.
+material_culture: >
+  Mud and timber houses, black polished bowls, iron axes and needles, bullock carts, chariots,
+  marked silver pieces, cotton and Kasi cloth, dry-stone walls, ferries and rafts.
+settings_menu:
+  - "Vesali, where thousands are called king"
+  - "Takkasila and its teachers"
+  - "Savatthi and Prince Jeta's grove"
+  - "the hills and walls of Rajagaha"
+  - "a waterless desert crossed by carts"
+  - "a ferry village on the Ganges"
+sensory_texture: >
+  Cart dust, mangoes, rice and ghee, wet river clay, iron and charcoal, sesame lamps, rose-apple
+  juice. No chilli, potato, tomato, maize, paper, writing or tea.
+speech_texture: >
+  Plain modern English. Names follow the everyday language of the time, as in Savatthi and Vesali.
+tags:
+  - mahajanapadas
+  - magadha
+  - vaishali
+  - buddhism
+story_count: 20
+
+# --- Research of 2026-12-22 (Sonnet 5.6 historian). Confidence and sources are marked. ---
+verified_facts: |
+  # Mahajanapadas pack: history check (c. 600 to 345 BCE)
+
+  Marks: HIGH = a fetched page says it (read through a fetch tool that summarises, so re-open before quoting wording). MED = search excerpt, weak page, or my inference. NOT FOUND = not confirmed. [S#] = source key at the end. "Fix" is the smallest change.
+
+  General rule: almost all the story material here comes from texts written down or compiled centuries later (Pali commentaries about 5th century CE; Jain canon in present form about 5th century CE, MED [S45]). Tell it as "they say".
+
+  ## 1. Vaishali's many rajas: SUPPORTED
+  - 7,707 kings (rajas) at Vesali, with as many viceroys, generals and treasurers. MED [S2, Jataka 149]
+  - Rajas were kshatriya office-holders, not every man; they met in an assembly hall (santhagara), mainly at a spring meeting, and voted with wooden slips (salaka). HIGH [S3]
+  - A tank supplied water for the sprinkling (anointing) of the ruling families. It was guarded inside and out, with an iron net over it so that not even a bird got in. HIGH [S1, Jataka 465]
+  - Lalitavistara: each thought "I am king". MED [S2]
+  - Young Licchavis dressed and turned out in blue, yellow, red and white. HIGH [S4]
+  - Legend: the number 7,707 is conventional. Tell as "seven thousand seven hundred and seven, people say".
+  - Fix: "thousands of family heads", not "every man". Do not let the boy or anyone casually bathe in the tank.
+  - Do not describe the visible fort at Raja Vishal ka Garh as theirs: the rampart phases reported are Sunga to Gupta. MED [S5]
+
+  ## 2. The plant with no use: SUPPORTED
+  - Jivaka studied seven years at Takkasila under a famous physician. HIGH [S6]
+  - Told to take a spade and search one yojana all round for a plant that was not medicine; he found none. The teacher said his learning was done and gave him a little travel money, which ran out at Saketa. HIGH [S6]
+  - His first patient there had a seven-year head illness, cured with drugged ghee through the nose. HIGH [S6]
+  - Born in Rajagaha to a courtesan, found abandoned, raised by Prince Abhaya. HIGH [S7]
+  - The teacher is unnamed in the Pali passage as read; Atreya is the name in other tellings. HIGH [S7]
+  - Invented: the classmate with armfuls. One summary says Pali and Chinese versions send fellow pupils too [S7]; the Pali translation read addresses Jivaka alone [S6]. Harmless either way.
+  - Legend: brain surgery and other wonder cures.
+  - Fix: none. Do not mention his abandonment as a joke.
+
+  ## 3. Angulimala stoned on alms round: SUPPORTED
+  - Wore a garland of fingers; King Pasenadi rode against him with about 500 horsemen. HIGH [S8]
+  - As a monk on alms in Savatthi he was hit by a clod, a stone and a potsherd; head bleeding, bowl broken, outer robe torn. The Buddha told him to bear it. HIGH [S8]
+  - He later eased a woman's difficult childbirth with a truth-statement. HIGH [S8]
+  - Commentary only: birth name Ahimsaka, studied at Takkasila, a teacher misled by jealous students asked for 1,000 right-hand fingers; haunted Jalini forest; nearly killed his mother. HIGH [S9]
+  - Sensitive: the Angulimala paritta is still recited for pregnant women [S9]; treat him as a revered monk. Keep the violence unshown (age 13).
+  - Fix: none.
+
+  ## 4. Old woman meets punch-marked silver: PARTLY (dating is disputed)
+  - Earliest Indian coin forms are bent silver bars with punches, from the northwest (Gandhara). HIGH [S10]; late 6th to 5th century BCE, about 11 g. MED [S11]
+  - Dating: about 6th century BCE (Bopearachchi), or mid 4th or slightly earlier (Cribb). MED/HIGH [S10, S12]
+  - Made by cutting silver and trimming the edge to weight; each symbol has its own punch. HIGH [S10, S13]
+  - Karshapana = 32 ratti, about 3.3 g silver (the weight figure is best attested for later coins). MED [S12, S10]
+  - Merchant guilds issued first, states later. HIGH [S13]
+  - Sun, humped bull, hills, trees, animals, wheels. HIGH [S10, S13]
+  - A Kosala silver coin with 4 punches and 4 countermarks on the back. MED [S14]
+  - Fix: set it after about 500 BCE, say "silver pieces with little marks"; do not claim "the first coins ever". Kasi single-symbol coins: NOT FOUND.
+
+  ## 5. One iron axe for a village: PARTLY
+  - Iron axes, sickles, hoes, ploughshares, knives, chisels belong to the Northern Black Polished Ware phase; farm iron increases from about the 7th to 6th century BCE. HIGH [S15]
+  - Iron was still scarce in many zones before that. HIGH [S15]
+  - A Jataka imagines a whole village of 1,000 smith households in Kasi making razors, axes, ploughshares, goads. HIGH [S16]
+  - No source found for a one-axe village.
+  - Fix: put it in a poor forest-edge or hill hamlet far from any smithy, with one good big felling axe (others have knives or sickles).
+
+  ## 6. Vassakara's whispers: SUPPORTED (as commentary legend)
+  - Canon: Ajatasattu sends Vassakara to ask the Buddha; hearing the Vajjian strengths (meeting often and in harmony, respecting elders and shrines), he concludes they must be divided. HIGH [S4]
+  - Commentary: a staged quarrel; his head shaved and he is expelled, with no other bodily punishment; crosses the Ganga; made judge and teacher of the princes. HIGH [S17]
+  - Private questions: do your boys plough with yoked oxen, what did you eat for breakfast, are you poor, did someone call you a coward. About three years; then the assembly drum beat and nobody came ("let the brave ones go"). HIGH [S17]
+  - Fix: none. Leave out the massacre that follows. Vassakara is a brahmin: make him clever, not a caste type.
+
+  ## 7. Pasenadi's meals: SUPPORTED
+  - Canon: he ate a bucket-measure (dona) of rice and sat panting; the young brahmin Sudassana learned the verse, was paid 100 kahapanas a day, and the king came down to a small pot (nalika) and grew slim. HIGH [S18]
+  - Commentary: Sudassana is the king's nephew; speaks the verse at the last lump, the king drops it, and at the next meal that many fewer grains are cooked; he ends at one pint-pot a day; gives 1,000 in alms each time. HIGH [S19]
+  - Sense of the verse: one who is mindful and takes food in measure has less pain and ages slowly. HIGH [S18]
+  - Fix: pick one version. "Paid boy" follows the canon. Avoid body-shaming.
+
+  ## 8. Udena and the wooden elephant: PARTLY
+  - Commentary: Pajjota had a mechanical wooden elephant made, wrapped in cloth and painted, and set by a lake; about sixty men inside walked it and shovelled out elephant dung. A woodman reported a fine white elephant. HIGH [S20]
+  - Udena played his lute and spells; it paid no heed; he chased it on a horse, outran his army and was taken by troops posted on both flanks. HIGH [S20]
+  - Later: he teaches Vasuladatta the charm from behind a curtain; each is told the other is deformed; they escape on a she-elephant, scattering coins. HIGH [S20]
+  - Legend: all of it.
+  - Fix: the men inside work the elephant; hidden troops outside seize him. They do not burst out, Troy style. Drop the "hunchback/leper" insults.
+
+  ## 9. Ambapali's dinner: SUPPORTED
+  - She invites the Buddha; Licchavi youths in coloured turnouts meet her on the road; she drives axle to axle with them. HIGH [S4]
+  - They offer 100,000 for the meal; she refuses even for Vesali and its revenues; they snap their fingers. She later gives her mango grove to the Sangha. HIGH [S4]
+  - Sensitive: she is a courtesan and a revered nun. For age 13, "famous and wealthy lady of the city"; do not mock her.
+  - Fix: none.
+
+  ## 10. Jeta's grove covered: SUPPORTED, one anachronism to avoid
+  - Jeta refuses to sell; ministers of justice rule the price he named stands; gold pieces are brought by cart and spread; a small space near the porch is left; Jeta gives that space and builds a porch. HIGH [S21]; carts and gateway also [S22] MED.
+  - Then dwellings, halls, fire halls, privies, walkways, wells, bathrooms, lotus ponds. HIGH [S21]
+  - The Bharhut railing carving (about 2nd century BCE) shows the cart and square pieces being laid down. MED [S23]
+  - Sums (18 crores, 54 crores) vary; legend. MED [S22]
+  - Fix: say "pieces" or "money", not minted gold coins: no gold coins of the period have been found. HIGH [S24]
+
+  ## 11. The rose-apple branch: PARTLY
+  - Kundalakesa set a jambu branch in a heap of sand at each town gate and told children that whoever could answer her should trample it. After seven days untouched she moved on. HIGH [S25]
+  - At Savatthi Sariputta saw it and asked the children to trample it; they crushed it. HIGH [S25] So it is deliberate, not an accident.
+  - She had been a Jain (Nigantha) nun, hair pulled out with a palm-nut shell; it grew back curly, hence her name. HIGH [S25]
+  - He asked her "What is the one?" and she could not answer. MED [S26]
+  - Fix: the boy tramples it because a quiet monk asks him to (or he treads on it first and the monk says leave it so). Plant is rose-apple (jambu).
+  - Sensitive: a Buddhist text where a Jain-trained woman loses; show no mockery of Jains or the plucked hair. Omit how her husband died.
+
+  ## 12. Pataligama: SUPPORTED
+  - Ministers Sunidha and Vassakara were building a fortified town at the ferry village against the Vajjians. HIGH [S4]
+  - The Buddha foretold it would become the chief city, Pataliputta, facing three dangers: fire, water and broken alliances. The gate and ford he used were named after Gotama. HIGH [S4]
+  - The Ganges was in flood; people sought boats and bound rafts. HIGH [S4]
+  - Fix: the prophecy is heard second-hand. No Mauryan palaces or great wooden city yet (my inference, MED).
+
+  ## 13. Wet men with lotuses: SUPPORTED
+  - Jataka 1: two caravans of 500 carts each, with great water pots. HIGH [S27]
+  - The yakkha rides in a fine carriage with two white oxen, hair and clothes wet, lotuses and water-lilies, wheels muddy; he says it is raining beyond the dark trees: break the pots. HIGH [S27]
+  - The wise leader asks: who felt a rain wind, saw cloud or lightning, heard thunder? He also notes no shadow and red eyes. HIGH [S27]
+  - Desert of sixty yojanas; caravans can travel with a "land pilot" by the stars (another tale). MED/HIGH [S28, S24]
+  - Fix: they "break the pots". The wise leader is the future Buddha; keep him a nameless caravan chief. Do not show the eating.
+
+  ## 14. The bath-money village: SUPPORTED
+  - Mahakosala gave his daughter, married to Bimbisara, a Kasi village as bath and perfume money. HIGH [S29]; yearly worth 100,000. MED [S30]
+  - After Bimbisara's death Pasenadi took it back; war; Ajatasattu won first (also HIGH [S31]), was later captured, then released and married to Vajira, who brought the village back. HIGH [S29]
+  - The village has no name in what I read.
+  - Fix: none; it passes Kosala, Magadha, Kosala, Magadha.
+
+  ## 15. Mustard seed: SUPPORTED
+  - Child died just as he could walk; she carried him on her hip from house to house in Savatthi; asked for a pinch of white mustard seed from a house where none had died; the dead were more than the living. HIGH [S32]
+  - She left the body in a wood, became a nun; a lamp flame later prompted her insight. HIGH [S32]
+  - Invented: the child who runs ahead.
+  - Fix: none. Sensitive: a child's death and a mother's grief; no comic running-ahead, and Kisa Gotami is a revered elder.
+
+  ## 16. Bimbisara in prison: PARTLY
+  - Commentary: confined in a hot-house to be starved; only Ajatasattu's mother could visit; food hidden in a golden vessel in her clothes, then head-dress, then footwear, then sweets smeared on her body. HIGH [S33]
+  - He lived by walking up and down in meditation; Ajatasattu's son was born the day he died and he repented. HIGH [S33]
+  - The mother differs: Kosaladevi (commentary), "Videha queen's son" (canon epithet, HIGH [S31]), Chellana in Jain tradition (MED [S30]). Jain accounts have the imprisonment but not the same killing. MED [S34]
+  - Jain food-smuggling details: NOT FOUND.
+  - Fix: no jailer's child is attested (invented, fine). Use head-dress or sandal; drop the body-smearing and the cut feet. Do not name the queen; say "the queen". Do not show the death.
+
+  ## 17. Sixteen borders: PARTLY
+  - The sixteen (Anga, Magadha, Kasi, Kosala, Vajji, Malla, Ceti, Vamsa, Kuru, Panchala, Maccha, Surasena, Assaka, Avanti, Gandhara, Kamboja) are a Buddhist list. HIGH [S35]. The Jain list differs. HIGH [S36]
+  - In the Buddha's day Anga was already under Magadha and Kasi inside Kosala. HIGH [S37]
+  - Capitals [S36, S37]: Champa; Rajagaha; Baranasi; Savatthi; Vesali; Kusinara/Pava; Sotthivati; Kosambi; Indapatta; Ahichchhatra/Kampilla; Viratanagara; Mathura; Potana; Ujjeni/Mahissati; Takkasila; Rajapura (Kamboja's site disputed). HIGH except Kamboja MED.
+  - Goods: Kasi fine cloth, horses from the north and Sindh [S38] HIGH; horses of Kamboja [S39] MED; red woollen blankets of Gandhara [S40] MED; Kosambi the great trading stop [S37] HIGH; Sivi cloth as a royal gift (Vinaya) MED, search excerpt, exact page not identified. Salt, and goods for Ceti, Maccha, Surasena, Assaka: NOT FOUND.
+  - Tolls and octroi on entering a country; no made roads or bridges; two-wheeled bullock carts about 2 miles an hour; hired guards. HIGH [S24]. Customs places were a known setting for dodging duty. MED [S41]
+  - Fix: "sixteen lands", not sixteen borders all at once; he meets posts at fords, gates and passes. Invent the toll amounts and say nothing of fixed rates.
+
+  ## 18. A needle among needle-makers: SUPPORTED
+  - Jataka 387: Kasi, a village of 1,000 smith houses; the hero cries needles at the head smith's door and the daughter says to go elsewhere. HIGH [S16]
+  - The needle is inside nested iron sheaths he peels off with a fingernail; it pierces an anvil and lies on the water of a bowl without moving. He marries the daughter and later heads the village. HIGH [S16]
+  - Legend: piercing the anvil. The hero is the future Buddha.
+  - Fix: none; keep the wonder as told.
+
+  ## 19. The great wall of old Rajagaha: PARTLY
+  - Dry-laid massive undressed stones, core of smaller stones, chips and earth. MED [S42]
+  - About 40 km round; 11 to 12 ft high where best kept, 14 to 17 ft thick. HIGH as a page citing Chakrabarti [S43]
+  - 16 bastions or towers. MED [S42]. Commentary's 32 great and 64 small gates: legend. MED [S42]
+  - It runs, with large gaps, along the hill crests; an inner earthen rampart rings the town. MED [S44]
+  - Date: a 6th century BCE phase and a later one have been proposed; not settled. MED [S43]
+  - How it was built (ramps, levers, gangs): NOT FOUND.
+  - Fix: the house sits in a valley gap (the southern Banganga pass) where the wall comes down; or she watches it climb the ridge above her. Keep building method vague.
+
+  ## 20. The new war machines: PARTLY
+  - Jain Bhagavati Sutra: Kunika (Ajatasattu) against a league including the Licchavis and Mallas uses Mahasilakantaka ("great stones", read as a stone-thrower) and Rathamusala (a chariot fitted with a mace). HIGH [S45]
+  - The mace chariot has no horse, driver or soldier; a commentary says both engines were made by a god. MED [S46]
+  - The king rides a royal elephant (Bhutananda in one battle). HIGH [S47]
+  - Deaths given as millions (9,600,000): legend, never use. HIGH [S47]
+  - "Swinging maces" is a modern picture; no wheelwright or design is recorded.
+  - Fix: the wheelwright only fits a heavy club to an axle and dislikes it; present the self-running chariot as what people later said. No casualties on page.
+  - Sensitive: Jain sacred text; Jains remember this king differently from the parricide story. Do not join idea 16's cruelty to him in a Jain-voiced way.
+
+  ## The Buddha and Mahavira
+  - Recommendation (my judgment): yes, at a distance or by report only. No invented speech, thoughts, face or body; where a canonical saying is essential (3, 12), one short paraphrase, reported. Never comic, never wrong.
+  - Early Buddhist art largely showed the Buddha by footprints, empty seat or wheel; scholars debate how far this was a rule. MED [S48]
+  - Living communities: Buddhists (including Ambedkarite Buddhists), Jains; many Hindus also count the Buddha an avatar of Vishnu (HIGH [S49]). Do not rank the faiths or make brahmins, Jains or ascetics the fools.
+
+  ## A. Daily life
+  - Food: boiled rice with sauce and curry [S19] HIGH; wheat, barley, millets, lentil, black, green and horse gram [S15] HIGH (some zones outside the Ganga plain); sesame, mustard, cotton [S50] MED; ghee, butter, oil, honey, molasses [S51] MED; mango, rose-apple [S4, S25] HIGH; meat and fish sold [S24, S28] HIGH.
+  - Cloth: linen, cotton, silk, wool, hemp [S52] HIGH; Kasi muslin as luxury [S38] HIGH. Dyed blue, yellow, red, white [S4].
+  - Houses: wattle and daub (Narhan) MED [S53]; burnt brick at Ahichchhatra, ring wells and paved baths at Hastinapura HIGH [S15]; soak-wells in Taxila courtyards, stone and kanjur walls MED [S54]; wooden upper floors, lime plaster for the rich HIGH [S24].
+  - Water: rope, lever-pole (well sweep), bullocks or wheel; pots of metal, wood, skin. MED [S55]
+  - Light: oil lamps [S32] HIGH; which oil: NOT FOUND (sesame likely).
+  - Money: silver punch-marked pieces (archaeology) [S13]. Texts speak of kahapana, masaka, pada, kakanika [S38]. Older scholarship (Rhys Davids) calls the kahapana copper [S24]; do not follow it. Jataka-based prices: ass 8, pair of oxen 24, fish 7 masakas [S38] HIGH, literary.
+  - Measures: dona (bucket), nalika (small pot) [S18]; yojana (roughly 11 to 15 km, MED).
+  - Transport: bullock carts, fords, ferries, river boats [S24]; chariots and elephants for the great.
+  - Work: 18 guilds (seni) under a headman; smiths' and carpenters' villages. HIGH [S38]
+  - Writing: avoid letters. The earliest widely accepted Indian writing is Ashoka's, about 250 BCE; earlier Brahmi claims (Anuradhapura sherds, about 450 to 350 BCE) are disputed. MED [S56]. Learning is by heart.
+  - Not yet: chilli, potato, tomato, maize, tobacco (Americas, after 1500) MED [S57]; marigold Tagetes (Mexican) MED [S58]; paper: arrival date NOT FOUND, absent from this period (my inference); guns (15th century) MED [S59]; mechanical clocks, tea: NOT FOUND in my searches, leave out; refined white sugar: NOT FOUND, use molasses; window glass: leave out (glass bangles did exist, HIGH [S15]); gold coins [S24]; Buddha statues [S48].
+
+  ## B. Names
+  From the elders' verse collections, so attested for the region and tradition; using them for lay characters of any class is my inference (MED). Lists: women [S60, S61], men [S62].
+  - Women (20): Punna, Mutta, Dhamma, Uttama, Dantika, Ubbiri, Sukka, Siha, Nanduttara, Mittakali, Sakula, Sona, Canda, Sujata, Gutta, Cala, Rohini, Capa, Sama, Vijaya.
+  - Men (20): Dabba, Bhalliya, Nigrodha, Cittaka, Nandiya, Harita, Sirivaddha, Sumangala, Vappa, Susarada, Sunaga, Nagita, Ajjuna, Eraka, Usabha, Kimbila, Isidatta, Valliya, Nandaka, Yasoja.
+  - Punna also turns up as a servant's name (my recollection, not checked).
+
+  ## Period
+  - Dates c. 600 to 345 BCE HIGH [S36]. Buddha-era dates are debated; give "about 2,500 years ago" (my advice).
+  - Region: from Gandhara in the northwest to Anga in the east, south to Assaka on the Godavari side. MED [S36]
+  - Capitals: see idea 17. No single capital; Magadha (Rajagaha, later Pataliputta) wins.
+  - Tamil: மகாஜனபதங்கள் (Tamil Wikipedia spells the title மகாஜனபாதங்கள், page address மகாஜனபதம்). MED [S63]
+
+  ## Sources
+  S1 https://ancient-buddhist-texts.net/English-Texts/Jataka/465.htm
+  S2 https://sacred-texts.com/bud/j1/j1152.htm
+  S3 https://en.wikipedia.org/wiki/Licchavis_of_Vaishali
+  S4 https://www.dhammatalks.org/suttas/DN/DN16.html
+  S5 https://jainqq.org/explore/012088/502
+  S6 https://obo.genaud.net/dhamma-vinaya/sbe/vp/02.mv/vp.02.mv.08.rdho.sbe.htm
+  S7 https://en.wikipedia.org/wiki/J%C4%ABvaka
+  S8 https://www.accesstoinsight.org/tipitaka/mn/mn.086.than.html
+  S9 https://aimwell.org/DPPN/angulimala.html
+  S10 https://en.wikipedia.org/wiki/Punch-marked_coins
+  S11 https://data.fitzmuseum.cam.ac.uk/id/object/267243 ; https://orientalnumismaticsociety.org/archive/IS_001.pdf
+  S12 https://en.wikipedia.org/wiki/Karshapana
+  S13 https://www.rbi.org.in/commonman/english/Currency/Scripts/Ancient.aspx
+  S14 https://www.britishmuseum.org/collection/object/C_1988-0810-78
+  S15 https://ebooks.inflibnet.ac.in/icp02/chapter/iron-age-society-and-economy/
+  S16 https://ancient-buddhist-texts.net/English-Texts/Jataka/387.htm
+  S17 https://www.wisdomlib.org/buddhism/book/the-great-chronicle-of-buddhas/d/doc364657.html
+  S18 https://www.dhammatalks.org/suttas/SN/SN3_13.html
+  S19 https://ancient-buddhist-texts.net/English-Texts/Buddhist-Legends/15-06.htm
+  S20 https://ancient-buddhist-texts.net/English-Texts/Dhamma-Verses-Comm/02-01.htm
+  S21 https://www.dhammatalks.net/suttacentral/sc2016/sc/en/pi-tv-kd16.html
+  S22 https://accesstoinsight.org/lib/authors/hecker/wheel334.html
+  S23 https://iconographic.warburg.sas.ac.uk/object-wpc-wid-gffy
+  S24 https://ibiblio.org/britishraj/RhysDavids/chapter06.html
+  S25 https://ancient-buddhist-texts.net/Texts-and-Translations/Aggatherivatthu/09-Kundalakesa.htm
+  S26 https://www.wikipedia.org/wiki/Bhadda_Kundalakesa
+  S27 https://www.ancient-buddhist-texts.net/Texts-and-Translations/Jatakas/001-Apannaka.htm
+  S28 https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-ENG/car.htm (same page as S38)
+  S29 https://aimwell.org/DPPN/pasenadi.html
+  S30 https://en.wikipedia.org/wiki/Kosala_Devi
+  S31 https://www.accesstoinsight.org/tipitaka/sn/sn03/sn03.014.than.html
+  S32 https://ancient-buddhist-texts.net/English-Texts/Dhamma-Verses-Comm/08-13.htm
+  S33 https://aimwell.org/DPPN/bimbisara.html
+  S34 https://jainqq.org/booktext/Agam_19_Upang_08_Niryavalika_Sutra_English_Translation/006837
+  S35 https://www.accesstoinsight.org/tipitaka/an/an03/an03.070.than.html
+  S36 https://en.wikipedia.org/wiki/Mahajanapadas
+  S37 https://ibiblio.org/britishraj/RhysDavids/chapter02.html
+  S38 https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-ENG/car.htm
+  S39 https://en.wikipedia.com/wiki/Uttarapatha
+  S40 https://jainqq.org/explore/520779/63
+  S41 https://www.wisdomlib.org/buddhism/book/vinaya-pitaka-1-bhikkhu-vibhanga/d/doc227267.html
+  S42 https://www.slideshare.net/slideshow/rajgriha-townpptx/265334397 (weak)
+  S43 https://en.wikipedia.org/wiki/Cyclopean_Wall_of_Rajgir
+  S44 https://en.wikipedia.org/wiki/Rajgir
+  S45 https://jainqq.org/pagetext/Studies_in_the_Bhagavati_Sutra/001615/403
+  S46 https://jainqq.org/pagetext/Studies_in_the_Bhagavati_Sutra/001615/404
+  S47 https://www.wisdomlib.org/jainism/book/bhagavati-sutra/d/doc375945.html
+  S48 https://en.wikipedia.org/wiki/Aniconism_in_Buddhism
+  S49 https://en.wikipedia.org/wiki/Gautama_Buddha_in_world_religions
+  S50 https://discovery-pp.ucl.ac.uk/id/eprint/10083622/1/Fuller_Rahman2020_Article_AgriculturalSystemsInBanglades.pdf (Bangladesh, 5th to 1st century BCE)
+  S51 https://www.wisdomlib.org/buddhism/book/vinaya-2-the-mahavagga/d/doc369897.html
+  S52 https://www.wisdomlib.org/buddhism/book/vinaya-pitaka-3-khandhaka/d/doc227999.html
+  S53 https://www.lkouniv.ac.in/site/writereaddata/siteContent/202004150925271082anil_kumar_Early_Iron_Age.pdf
+  S54 https://taxilamuseum.punjab.gov.pk/index.php/node/77
+  S55 https://www.wisdomlib.org/buddhism/book/vinaya-3-the-cullavagga/d/doc370251.html
+  S56 https://en.wikipedia.org/wiki/Early_Indian_epigraphy
+  S57 https://corpora.tika.apache.org/base/docs/govdocs1/158/158945.html ; https://www.alimentarium.org/en/story/globetrotting-chilli-peppers
+  S58 https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252092-1
+  S59 https://indianmedicine.eldoc.ub.rug.nl/26555/
+  S60 https://www.dhammatalks.org/suttas/KN/Thig/
+  S61 https://suttafriends.org/?p=281
+  S62 https://www.accesstoinsight.org/tipitaka/kn/thag/index.html
+  S63 https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%95%E0%AE%BE%E0%AE%9C%E0%AE%A9%E0%AE%AA%E0%AE%A4%E0%AE%AE%E0%AF%8D

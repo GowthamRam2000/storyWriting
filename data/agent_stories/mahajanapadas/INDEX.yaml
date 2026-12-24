@@ -1,0 +1,443 @@
+empire_id: mahajanapadas
+target_age: 13
+pack_law:
+- Period c. 600-345 BCE. Nobody reads or writes; messages and learning go by heart.
+- The Buddha and Mahavira appear only at a distance or by report, with no invented speech.
+- Angulimala, Kisa Gotami, Ambapali and Kundalakesa are revered; never mock them, nor Jains or brahmins.
+- 'Tell it as "they say": the sources were set down centuries later.'
+- Money is small silver pieces with marks, or barter. No gold coins.
+stories:
+- file: 01_mangoes_for_the_king.json
+  id: mahajanapadas-mangoes-for-the-king
+  title: Mangoes for the King
+  subtitle: They forgot to say which one
+  protagonist: Nigrodha
+  supporting_names:
+  - Aunt Mutta
+  - Sumangala
+  setting: the city of Vesali, where thousands of family heads are each called king
+  teller: third-past
+  voice: light, quick door-to-door comedy with a very polite boy
+  premise: A boy is sent to Vesali with a basket of mangoes for the king, and finds that there are seven thousand
+    seven hundred and seven of them.
+  turn: the kings meet to vote on who should have the last mango
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a mango going soft in the middle of a debate
+  lasting_cost: the best mango of the year is eaten by nobody
+  tone: comedy
+  genre_tags:
+  - humor
+  - politics
+- file: 02_a_plant_of_no_use.json
+  id: mahajanapadas-a-plant-of-no-use
+  title: A Plant of No Use
+  subtitle: Jivaka came back with empty hands. I had a cartload
+  protagonist: Dabba
+  supporting_names:
+  - Jivaka
+  - The teacher
+  setting: the hills round Takkasila
+  teller: first-adult
+  voice: a good loser who has not quite lost yet
+  premise: A great physician tells his students to find a plant that is no use for anything, and Dabba is sure that
+    he has won.
+  turn: the winner is the one who found nothing, and Dabba goes on looking for forty years
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: one small weed in a pot
+  lasting_cost: he has given his life to proving that one thing is useless
+  tone: comedy
+  genre_tags:
+  - medicine
+  - humor
+- file: 03_a_good_arm.json
+  id: mahajanapadas-a-good-arm
+  title: A Good Arm
+  subtitle: I hit him. Everybody cheered
+  protagonist: Vappa
+  supporting_names:
+  - Mother
+  - The monk
+  setting: the potters' street in Savatthi
+  teller: first-child
+  voice: a proud, scared boy who tells it straight
+  premise: A potter's boy throws a piece of broken pot at a monk who used to be a murderer, and hits him.
+  turn: when his mother is in danger it is the same monk who comes to the door
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a new bowl with a leak in it
+  lasting_cost: he cannot take back the scar he made
+  tone: serious and warm
+  genre_tags:
+  - courage
+  - kindness
+- file: 04_the_little_silver_thing.json
+  id: mahajanapadas-the-little-silver-thing
+  title: The Little Silver Thing
+  subtitle: She bit it. She planted it. She gave it to a hen
+  protagonist: Ubbiri
+  supporting_names:
+  - Cittaka
+  - The trader
+  setting: a village on the road to Kosambi
+  teller: third-past
+  voice: village comedy with a puzzle inside it
+  premise: An old woman is given a small piece of silver for her ghee, and cannot find out what it does, until she
+    lends it.
+  turn: it goes round the village, pays everybody's debts and comes back to her
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an old woman with nobody left who owes her a visit
+  lasting_cost: now that nobody owes anybody anything, nobody calls
+  tone: comedy
+  genre_tags:
+  - humor
+  - trade
+- file: 05_everybodys_axe.json
+  id: mahajanapadas-everybodys-axe
+  title: Everybody's Axe
+  subtitle: I was the only one, so I knew them all
+  protagonist: the axe
+  supporting_names:
+  - Sukka
+  - Old Nandaka
+  setting: a poor hamlet at the edge of the forest
+  teller: object-or-animal
+  voice: plain, warm, a bit blunt
+  premise: There is one good axe in the hamlet and everyone borrows it, and the axe tells you who they are.
+  turn: a smith comes by with an axe for each of them, and they have no more need to knock
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: an axe on a wall listening to other axes
+  lasting_cost: the hamlet gets all the axes it wants and loses the borrowing
+  tone: gentle
+  genre_tags:
+  - community
+  - craft
+- file: 06_what_did_he_ask_you.json
+  id: mahajanapadas-what-did-he-ask-you
+  title: What Did He Ask You?
+  subtitle: He asked me what I had for breakfast
+  protagonist: Nandiya
+  supporting_names:
+  - Sunaga
+  - Vassakara
+  setting: the training yard of the young nobles at Vesali
+  teller: third-past
+  voice: a friendship watched closely while it goes bad
+  premise: A clever stranger ruins a city by taking young men aside, one at a time, and asking them what they had
+    for breakfast.
+  turn: the drum calls everybody to defend the city, and each waits for the others
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: two men on two roofs, looking at each other
+  lasting_cost: a friendship is lost over some rice, and then a city
+  tone: dread
+  genre_tags:
+  - friendship
+  - politics
+- file: 07_somebody_ought_to_tell_him.json
+  id: mahajanapadas-somebody-ought-to-tell-him
+  title: Somebody Ought to Tell Him
+  subtitle: I carry the king. I know what he had for dinner
+  protagonist: the king's elephant
+  supporting_names:
+  - Sudassana
+  - King Pasenadi
+  setting: the royal stables and kitchen at Savatthi
+  teller: object-or-animal
+  voice: a tactful, observant old elephant with sore feet
+  premise: The king of Kosala loves his dinner, and only his elephant knows how much, until a boy is hired to say
+    a verse to him at every meal.
+  turn: it works so well that they send the boy to say it to the elephant
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an elephant with half a banana
+  lasting_cost: the elephant gets back her king and loses her bananas
+  tone: comedy
+  genre_tags:
+  - animals
+  - humor
+- file: 08_i_was_the_left_back_leg.json
+  id: mahajanapadas-i-was-the-left-back-leg
+  title: I Was the Left Back Leg
+  subtitle: There were sixty of us in that elephant
+  protagonist: Eraka
+  supporting_names:
+  - King Udena
+  - Captain Nagita
+  setting: a lake in the forest near Kosambi, inside a wooden elephant
+  teller: first-adult
+  voice: a carpenter who is ashamed and cannot help finding it funny
+  premise: Sixty men inside a painted wooden elephant lure a king who can charm any elephant with his lute.
+  turn: he plays to them, and it works
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a man who hums and stops himself
+  lasting_cost: he heard the finest music in the world from inside a trap, and helped to spring it
+  tone: comedy with shame
+  genre_tags:
+  - war
+  - music
+- file: 09_axle_to_axle.json
+  id: mahajanapadas-axle-to-axle
+  title: Axle to Axle
+  subtitle: She had asked first, and she was not going to give way
+  protagonist: Rohini
+  supporting_names:
+  - Ambapali
+  - Sakula
+  setting: the road out of Vesali
+  teller: third-present
+  voice: fast, dusty, all wheels
+  premise: The girl who drives for the great lady Ambapali will not pull over for the richest young men in the city.
+  turn: her mistress wins the race and then gives away the chariot
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a driver walking
+  lasting_cost: she is the best driver in Vesali, and there is nothing left to drive
+  tone: adventure
+  genre_tags:
+  - adventure
+  - courage
+- file: 10_it_was_only_a_way_of_speaking.json
+  id: mahajanapadas-it-was-only-a-way-of-speaking
+  title: It Was Only a Way of Speaking
+  subtitle: Nobody was supposed to take it seriously
+  protagonist: Jeta
+  supporting_names:
+  - Sudatta the merchant
+  - Old Harita the gardener
+  setting: Prince Jeta's grove at Savatthi
+  teller: third-past
+  voice: a careless, charming man slowly stopping being either
+  premise: A prince who does not want to sell his grove says that it would cost enough to cover the ground, and
+    the buyer arrives with carts.
+  turn: there is one bare patch left and he sees what he has
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a prince asking to be let in at a gate
+  lasting_cost: the only place that he loved, sold by a joke
+  tone: wry
+  genre_tags:
+  - humor
+  - gardens
+- file: 11_whoever_treads_on_it.json
+  id: mahajanapadas-whoever-treads-on-it
+  title: Whoever Treads on It
+  subtitle: She told us to watch the branch, so I did
+  protagonist: Kimbila
+  supporting_names:
+  - Kundalakesa
+  - Sakha
+  setting: the town gate at Savatthi
+  teller: first-child
+  voice: a serious small boy on guard
+  premise: A famous debater leaves a branch in a heap of sand at the gate; anybody who treads on it must argue with
+    her, and a boy is guarding it.
+  turn: a quiet monk asks the boy himself to tread on it
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a boy still thinking about a question of five words
+  lasting_cost: he breaks the thing he was trusted with, and she goes
+  tone: thoughtful
+  genre_tags:
+  - learning
+  - childhood
+- file: 12_we_are_going_to_be_a_great_city.json
+  id: mahajanapadas-we-are-going-to-be-a-great-city
+  title: We Are Going to Be a Great City
+  subtitle: Somebody said so. We have been getting ready
+  protagonist: the ferry village
+  supporting_names:
+  - Punna
+  - Yasoja the ferryman
+  setting: the ferry village of Pataligama
+  teller: plural
+  voice: a very small place with a very high opinion of its future
+  premise: Word reaches a muddy ferry village that it will one day be the greatest city in the land, and it begins
+    to behave like one.
+  turn: it is told of three dangers as well, and it starts on the third one at once
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a village arguing over the width of a street that is not there
+  lasting_cost: they spoil the village waiting for the city
+  tone: comedy
+  genre_tags:
+  - humor
+  - community
+- file: 13_it_is_raining_just_ahead.json
+  id: mahajanapadas-it-is-raining-just-ahead
+  title: It Is Raining Just Ahead
+  subtitle: They were wet through. They told us to break the jars
+  protagonist: Susarada
+  supporting_names:
+  - The chief
+  - Vijaya
+  setting: a waterless desert
+  teller: third-past
+  voice: tight, dry and frightening
+  premise: Half-way over a desert, a caravan meets a cheerful wet man hung with lotuses, who says that there is
+    no need to carry all that water.
+  turn: the boy who hates the water jars most is the one who notices what is wrong
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a boy walking beside a jar with his hand on it
+  lasting_cost: he learns what became of the caravan in front, and he had friends in it
+  tone: suspense
+  genre_tags:
+  - adventure
+  - mystery
+- file: 14_the_bath_money.json
+  id: mahajanapadas-the-bath-money
+  title: The Bath Money
+  subtitle: We belonged to a queen's bath
+  protagonist: Gutta
+  supporting_names:
+  - Ajjuna
+  - The two collectors
+  setting: a village in Kasi
+  teller: third-past
+  voice: straight-faced comedy about taxes
+  premise: A village whose taxes pay for a queen's baths is taken and taken back by two kings, and has to keep changing
+    its mind.
+  turn: the new queen comes to see it, and wants to know if she can have a wash
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a queen in a duck pond
+  lasting_cost: nine years of being fought over by people who had never seen them
+  tone: comedy
+  genre_tags:
+  - humor
+  - politics
+- file: 15_a_house_where_nobody_has_died.json
+  id: mahajanapadas-a-house-where-nobody-has-died
+  title: A House Where Nobody Has Died
+  subtitle: We had plenty of mustard seed. Everyone did
+  protagonist: Cala
+  supporting_names:
+  - Mother
+  - The woman
+  setting: the lanes of Savatthi
+  teller: third-present
+  voice: hushed, one lane, one afternoon
+  premise: A girl of nine helps a stranger to look for a pinch of mustard seed from a house where nobody has died,
+    and takes her to her own.
+  turn: her mother cannot give it to them
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: two people at a table laid for one more than there are
+  lasting_cost: she learns that there was somebody before her
+  tone: grave and gentle
+  genre_tags:
+  - family
+  - grief
+- file: 16_the_man_who_walked.json
+  id: mahajanapadas-the-man-who-walked
+  title: The Man Who Walked
+  subtitle: He went up and down. That was how I knew
+  protagonist: Capa
+  supporting_names:
+  - Father
+  - The queen
+  setting: a guarded house at Rajagaha
+  teller: first-child
+  voice: a jailer's daughter who listens through a wall
+  premise: A jailer's daughter hears an old king walking up and down on the other side of the wall, and notices
+    what the queen has in her sandals.
+  turn: the walking stops
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a girl walking up and down in the dark
+  lasting_cost: she kept count of his steps, and could not do anything else
+  tone: quiet and sad
+  genre_tags:
+  - family
+  - courage
+- file: 17_nothing_to_declare.json
+  id: mahajanapadas-nothing-to-declare
+  title: Nothing to Declare
+  subtitle: I had a full pack when I set out
+  protagonist: Bhalliya
+  supporting_names:
+  - The toll-keeper
+  setting: a toll post on the last of many roads
+  teller: letter-or-document
+  voice: a pedlar's spoken statement, land by land, for a man who is not listening
+  premise: A pedlar at a toll post is asked what he has got, and tells the keeper what was taken from him in each
+    of sixteen lands.
+  turn: the last thing he has is what he was bringing home
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a pedlar holding out two empty hands to a child
+  lasting_cost: he has walked round the whole world for a present, and it has gone in tolls
+  tone: comedy, then not
+  genre_tags:
+  - travel
+  - humor
+- file: 18_who_wants_a_needle.json
+  id: mahajanapadas-who-wants-a-needle
+  title: Who Wants a Needle?
+  subtitle: He was shouting it in a village of a thousand smiths
+  protagonist: Sama
+  supporting_names:
+  - The young smith
+  - Kakudha
+  setting: a smiths' village in Kasi
+  teller: third-past
+  voice: an old tale with sparks in it
+  premise: A young man walks through a village where everybody makes needles, shouting that he has a needle to sell.
+  turn: he made it only to get in at the door, and he never makes another
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a needle lying on a bowl of water
+  lasting_cost: the best smith in the world stops being one, for the sake of supper
+  tone: comedy, romance
+  genre_tags:
+  - craft
+  - love
+- file: 19_inside_or_out.json
+  id: mahajanapadas-inside-or-out
+  title: Inside or Out?
+  subtitle: The wall was to go through her kitchen
+  protagonist: Dantika
+  supporting_names:
+  - Usabha
+  - Prince's officer
+  setting: a pass in the hills round Rajagaha
+  teller: third-present
+  voice: an unhurried old woman and some very tired men
+  premise: A wall is being built round Rajagaha, across the hills, and in the last gap there is a house with an
+    old woman in it who will not say which side she wants to be on.
+  turn: they build it with a hole for her, and the hole is the only thing that anybody uses
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: an old woman sitting in a gap in the greatest wall in the world
+  lasting_cost: she has half her family on the one side and half on the other
+  tone: comedy
+  genre_tags:
+  - humor
+  - building
+- file: 20_it_did_not_need_a_driver.json
+  id: mahajanapadas-it-did-not-need-a-driver
+  title: It Did Not Need a Driver
+  subtitle: I only made the wheels
+  protagonist: Isidatta
+  supporting_names:
+  - Mittakali
+  - The king's man
+  setting: a wheelwright's yard at Rajagaha
+  teller: first-adult
+  voice: a craftsman who was very pleased with himself and is not now
+  premise: A wheelwright is asked for a chariot with a club on it that will run without anybody in it, and he solves
+    every problem but one.
+  turn: it works, and he had not thought about what it was for
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a man making a toy cart with no axle
+  lasting_cost: the cleverest thing that he ever made
+  tone: dread
+  genre_tags:
+  - craft
+  - war

@@ -1,0 +1,78 @@
+{
+  "id": "gupta-press-must-not-stop",
+  "empire_id": "gupta-empire",
+  "title": "What Happened to the Jackal?",
+  "subtitle": "The ox will only walk while somebody is telling him a story.",
+  "summary": "Pillar the ox won't take a step unless somebody is telling him a story. With the harvest half in, his storyteller loses his voice, and Ketaki knows only one, about a jackal.",
+  "genre_tags": [
+    "animals",
+    "storytelling",
+    "harvest"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "girl who skims the sugar pans",
+    "main_setting": "a sugar village on the Gangetic plain in the cutting season, about 530",
+    "central_object": "an unfinished story",
+    "conflict_engine": "The old press ox walks only as long as he is being told a story, Vrisha has lost his voice at the height of the cutting, and Ketaki doesn't know many.",
+    "climax_mode": "she finds that he stops dead at the word 'end', so she never reaches one, and the whole village is wild to know how eleven stories come out; on the last night they make her finish them all, and she understands too late why Vrisha never did",
+    "resolution_mode": "left-open",
+    "ending_register": "tall tale, then sorrow",
+    "story_shape": "stories inside a story",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    1,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "There was once an ox who would not walk unless you told him a story, and his name was Pillar, and this is true, for my grandmother boiled sugar in that village and she had the scars to prove it.\n\nHe turned the cane press. There was a post as thick as a man in the middle of the yard, and a beam across the top of it, and Pillar was harnessed to the end of the beam and went round, and round, and round; and the cane went in and the juice ran out. He'd done it for twenty-two seasons. He was white, and enormous, and slow, and there was a path worn round that post as deep as your shin. And beside his head there walked a man called Vrisha, talking.\n\n\"Now, the crow had a friend,\" Vrisha would be saying, \"and the friend was a mouse.\" *Creak*, went the beam. \"And one day the mouse said to him, 'Crow, what's that shining at the bottom of the well?'\" *Creak*.\n\nIf Vrisha stopped, Pillar stopped. You could shout at him. You could push. He'd turn his great head and look at you with one brown eye, and wait.\n\nStrangers used to laugh about it. But it's no joke to stop a press in the cutting season. Cut cane is alive for a day, and after that it's vinegar. When the cutting starts, they cut on every farm at once, and the carts come in nose to tail; and the press must go from before dawn until after dark, for forty days, or people don't eat. So they let Vrisha talk.\n\nThere was a girl of fifteen who worked at the pans, by the name of Ketaki. She stood in the steam with a skimmer and took the scum off the boiling juice. On the ninth day of the cutting she had her skimmer up, dripping, and she smelled something sour. And then she noticed what was missing.\n\nThere wasn't any creak.",
+      "word_count": 334
+    },
+    {
+      "number": 2,
+      "content": "She looked out. There was the ox, standing. There was a farmer called Madhura, with an armful of cane, and her mouth open; she had a dozen cartloads waiting and she'd borrowed money on every one. And there stood Vrisha with his hands on his hips. He was moving his lips, and nothing was coming out.\n\nHe'd lost his voice. He had talked for twenty-two seasons, and it had worn through, like a sandal.\n\nThey gave him honey. They gave him pepper in hot milk. He opened his mouth and he made a sound like two leaves rubbing together. Madhura had a try. \"Once there was a king,\" she said to the ox, \"and he, well, he died.\" Pillar looked at her. The headman read him the tax list. A poet who was passing through recited to him, and Pillar lay down.\n\n\"Somebody's got to know a story!\" said Madhura. \"That cane'll be vinegar by tonight!\"\n\n\"I know one,\" said Ketaki.\n\nShe'd come out with the skimmer still in her hand. She only knew the one, and it was about a jackal. She'd made it up to get her little brother to go to sleep. She took hold of the harness, and walked up close to that big white ear.\n\n\"There was a jackal who was too clever for his own good,\" said Ketaki, \"and he'd made an enemy of the lion.\"\n\nThe ear came round.\n\n*Creak*.\n\nShe told it for all that she was worth. She told how the jackal had sold the lion his own shadow. She told how the lion had found out; and how he chased him across the plain and through the river, until the jackal came to one tree standing by itself, with the lion's breath on his tail. \"And a jackal can't climb a tree,\" said Ketaki. \"Everybody knows it. But he looked behind him. And he went *up*.\"\n\n\"Go on!\" said Madhura, with her arms full of cane.\n\n\"Well, in the end,\" said Ketaki, who was out of breath, \"in the end he—\"\n\nThere was a hand on her arm. It was Vrisha. He was shaking his head at her as hard as he could. He had laid a finger across his lips.\n\n\"What?\" said Ketaki. \"I've nearly finished.\"\n\nPillar had begun to slow down. He'd put one foot in front of him, and he was leaning back.",
+      "word_count": 397
+    },
+    {
+      "number": 3,
+      "content": "She understood him then, or she thought so. If the story ended, the ox would stop. So it mustn't end.\n\n\"And *so*,\" said Ketaki quickly, \"there he was, up the tree, holding on with all his claws, and the lion sat down underneath. And while he was up there, he looked along the branch, and there was an owl. And the owl said, 'You're no worse off than the weaver's wife.' 'Why, what happened to the weaver's wife?' said the jackal.\"\n\n*Creak*, went the beam.\n\nThat was how it was done. It's an old trick, and people have made whole books by it. You go in at the door of one story, and before you're out again you open another inside it. The weaver's wife had a pot that told fortunes. She was just about to look in it when a beggar came to the door, and he sat down on her step and told her about the merchant who had married a snake. The merchant was in the middle of the sea in a sinking ship. He met with a talking fish there; and the fish had a brother.\n\nKetaki didn't know where they came from. She'd open her mouth and there'd be another. She walked round and round with her hand on the harness, from the dark to the dark, and slept like a stone, and got up and went on. When she couldn't think of any more she would look at whatever there was. She looked at a broom, and there was a story about a broom.\n\nBut she had to keep her place. By the twentieth day there were eleven of them, one inside another like bowls, and not one was finished. So she got a board and a bit of charcoal, and wrote it down. *Jackal, up tree. Weaver's wife, hand on lid. Merchant, water up to chin.* At night she would stand in the lamplight and go down the board with her finger, moving her lips.\n\nVrisha brought her water. He walked on the other side of the ox's neck, with his hand lying on it. He never took it away. Now and then he'd look across at her as if there was something he wanted to tell her, and he'd put his hand to his throat, and shrug.",
+      "word_count": 385
+    },
+    {
+      "number": 4,
+      "content": "Now, it wasn't only the ox who was listening.\n\nThey used to bring their cane and go home again. That year they brought their cane, and they put down the shafts, and stayed. They'd walk round behind her. There'd be thirty or forty of them going round that post, in a string, with babies. If you'd had to go and feed the hens you were lost, and you had to run about and ask people. \"Is he off the ship yet?\" \"No, but the fish has got a brother!\" There was a fight at the well over whether the beggar was the merchant's son. Two people became engaged. Men who'd not spoken since a quarrel about a ditch were seen holding each other's sleeves.\n\nAnd it was driving them mad.\n\n\"What was in the *pot?*\" said the headman. \"Just tell me that, quietly, in my ear. I won't let on.\"\n\n\"I can't,\" said Ketaki.\n\n\"My mother's ninety,\" said another man. \"She's not at all well. She says that she can't go until she knows about the snake.\"\n\n\"What happened to the jackal?\" said a small boy. It was her own brother. He asked her it every single night. \"He's been up there for *twenty days*.\"\n\n\"He's still up there,\" said Ketaki. \"He's holding on.\"\n\nThey were proud of her, all the same. The press had never run so well. There wasn't a cane lost. The pans boiled day and night, and the sugar stood in rows in the shed in brown cones as high as your knee, and the whole village smelled of it, and people counted the rows and began to say that they might mend the roof.\n\nAs for Pillar, he walked. He was slower than he used to be. In the mornings now he had to have three or four pushes, and the first few steps were bad; one of his knees clicked. But when she put her mouth to his ear and said, \"Now, the fish's brother,\" up would come his head. There was one evening when she'd stopped for breath, and he put out his tongue, which was as rough as a brick, and licked her whole face with it. \"He wants to know as well,\" said Madhura.\n\nAnd Vrisha, on the other side, rubbed his hand up and down that great white neck, and looked away over the fields.",
+      "word_count": 395
+    },
+    {
+      "number": 5,
+      "content": "The last cart came in at dusk on the fortieth day.\n\nIt was one of Madhura's. She was standing up on top of the load with her red cloth flying, throwing down the cane herself, and everybody was cheering. They'd lit all the lamps. The whole village had come, and the villages on each side. They were sitting on the walls. Pillar was going round. *Creak*, he went, and stopped to think, and *creak*; and the last of the juice ran down as thin as a thread. Vrisha was holding him by the head. Ketaki stood by the big lamp and ran the charcoal down her board. She had eleven lines.\n\n\"That's the lot!\" yelled Madhura. \"That's the last stick! It's all in!\"\n\nYou never heard such a noise. They were dancing. Somebody had got a drum out. And when it had died down a bit there was a sort of hush, and she looked up, and they'd all turned round, and there were three hundred faces, and they were all looking at her.\n\n\"Now, then,\" said the headman. \"What was in the pot?\"\n\n\"It doesn't matter if he stops *now*, does it?\" said Madhura. \"It's all in!\"\n\n\"Finish it!\" they began to shout. \"Finish it! Finish it!\" They were stamping. The man had brought his mother, on his back.\n\nKetaki laughed. She was so tired that she was seeing double, and so happy; and after all, why not? They'd earned it. She'd have liked to know herself. She rubbed her hands on her skirt, and took hold of the harness again, and she put her lips to the old ox's ear, and started off, from the inside.\n\nShe found the fish's brother. She brought him home. She got the merchant out of the water; and his wife came down to the shore to meet him, and she put off her snakeskin, and burned it. *Creak*, went the beam. The beggar *was* his son. At each one of them there was a great sigh, all round the yard. She got the lid off the pot. I won't tell you what was in it, but the headman wept. She had never told it so well. They came out one after the other, like people coming out of a house in the evening, and she shut the doors behind them.\n\nShe'd forgotten about Vrisha. He was pulling at her sleeve. He'd let go of the ox's head for it. He had tears running down his face, and he was saying something, over and over, and there was no more voice in it than there is in a fire.\n\nShe bent down so that she could hear him. \"Don't,\" said Vrisha. \"Don't. I never. Not in twenty-two years.\"\n\nShe looked round.",
+      "word_count": 459
+    },
+    {
+      "number": 6,
+      "content": "He'd stopped. He was standing quite straight, with his feet together, on his own path.\n\nThere was only the one left. She'd just that moment said, \"So then the owl flew off, and that was the end of the owl.\" She'd done ten of them. He had his ear turned to her, and the lamp was shining in his eye, and he wasn't waiting. She'd known him wait. This was a different look. He looked like somebody who has had a good dinner.\n\nHe let down his front end first, very carefully. He was always careful, he'd never trodden on anyone. Then he let down the rest. The harness creaked. He laid his chin along the ground and blew out, and all the bits of cane in front of his nose flew up and came down again.\n\n\"He's tired,\" said somebody. \"Let him have a rest.\"\n\n\"Get up, Pillar,\" said Ketaki. \"Come on. Get up, old man.\"\n\nThey tried. They were kind about it. Twenty of them put their shoulders to him, and he let them, he didn't mind it. There was nothing wrong with him that you could have pointed to. Vrisha had got down on the ground and taken the big head on his knees. He'd been old for years, that was all. He had been too old three seasons back. Any ox with any sense would have lain down then and there; only, he'd always wanted to know what happened next.\n\nShe knelt down in the trodden cane. It had gone so quiet that she could hear the pans ticking as they cooled. She put her mouth right up against his ear, where the hair was soft.\n\n\"There's still the jackal,\" said Ketaki. \"I haven't done the jackal, have I? He's still up there. He can see the lion, and the lion's looking up. And he's holding on, and one of his feet has started to slip.\" Her voice had begun to go. \"And do you know what he did? Pillar? Shall I tell you what he did?\"\n\nThe ear didn't come round.\n\nMy grandmother was there. She'd be about six. She said that everybody waited for a very long time, that whole yard full, and nobody went home. And nobody asked her. They never did, not that night and not the next year either, when there was a new ox, who went for anyone. Ketaki had three children and she lived to be old. But I've asked everyone who might know. I have asked in that village. And I can't tell you what happened to the jackal.",
+      "word_count": 431
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "5afde43f5009f9ed"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "5afde43f5009f9ed"
+    }
+  }
+}

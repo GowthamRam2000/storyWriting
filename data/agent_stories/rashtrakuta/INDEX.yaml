@@ -1,0 +1,636 @@
+# Plan for the retelling of the Rashtrakuta set (December 2026). File names and ids are kept from the old set.
+empire_id: rashtrakuta-empire
+target_age: 14
+pack_law:
+- 'Period: 753-982. No paper, chilli, potato, tomato, glass windows, matches or guns; palm leaf and stylus.'
+- Real rulers stay offstage. Invented events are never told as recorded ones; story 02 is told as a legend.
+- No god, faith or community is ever the joke. The monk in 17 is treated with respect.
+- The hill temple at Ellora appears in 01 and 02 only.
+- Existing paintings stay. The people in them keep their names, and each painting_moments entry must happen in the
+  story.
+stories:
+- file: 01_nothing_goes_back_in.json
+  id: rashtrakuta-nothing-goes-back-in
+  title: One for Hello
+  subtitle: There was somebody else in the rock
+  protagonist: Chandrike
+  supporting_names:
+  - Kariya
+  - Toraniga
+  setting: a rock-cut hall at Ellora with a second gang cutting another floor above it, about 770
+  teller: third-present
+  voice: close, short of breath, all ears; sound comes before sight, and she counts
+  premise: Chandrike taps a ceiling at Ellora and the rock taps back, and she and somebody in the gang upstairs
+    whom she has never seen say hello through the stone every day.
+  turn: The ceiling between them is cracking, the only word they share is hello, and every time she knocks to warn
+    him he comes nearer to answer; so she walks him off the crack, one knock and one pace at a time.
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a deaf old man lifting an iron bar and letting it fall
+  lasting_cost: the roof comes down, two years of two gangs are lost, and nothing can be put back
+  tone: danger
+  genre_tags:
+  - friendship
+  - danger
+  history:
+  - 'Ellora was cut downwards from the top, with trenches and side halls in the same rock: https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora'
+  - 'Invented: the two gangs, the fall and every person'
+  painting_moments:
+  - 'p1: she strikes the ceiling, listens and blackens the place; Kariya is at his string'
+  - 'p5: at dawn she shows Kariya and the Mestri a sliver from the black crack, and they decide it is nothing'
+- file: 02_forty_pots_before_noon.json
+  id: rashtrakuta-forty-pots-before-noon
+  title: Not a Mouthful
+  subtitle: As the water path tells it
+  protagonist: Holliga
+  supporting_names:
+  - Sanga
+  - Marulanna
+  - Kokasa
+  setting: the first week of the great temple at Ellora, as the water boys tell it
+  teller: first-child
+  voice: headlong, thirsty, exact about feet and water; everything joined by and
+  premise: The queen has sworn not to eat until she sees the top of a temple that will take a lifetime to build,
+    so the master mason starts at the top, and Holliga has to carry the water for a gang that has seven days to
+    save her.
+  turn: They cut it in time, and she is led out and looks straight at it and cannot see it, because the fast has
+    dimmed her eyes and the stone is furred with red dust; so Holliga throws the last of the water over it.
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a black wet stone the size of a pot, shining, and she asks where the rest is
+  lasting_cost: the gang wakes to dry pots, and not one of them will live to see the floor
+  tone: breathless legend
+  genre_tags:
+  - legend
+  - humor
+  history:
+  - 'Legend only, first written down in the Katha-Kalpataru about 1500: the queen fasts until she sees the shikhara,
+    Kokasa builds from the top. Told as the water boys'' tale; king and queen unnamed: https://en.wikipedia.org/wiki/Kokasa'
+  - 'Ellora was cut downwards from the top, with trenches and side halls in the same rock: https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora'
+  painting_moments:
+  - 'p1: he climbs the scree with two pots'
+  - 'p5: the fortieth pot comes up mud, and Sanga looks into the trough'
+  - 'p8: the last night, the gang asleep in rows, Marulanna among them, and he comes by with the last two pots'
+- file: 03_cracked_before_it_moved.json
+  id: rashtrakuta-cracked-before-it-moved
+  title: Paid by the Day
+  subtitle: You don't want to rush a stone
+  protagonist: Revakka
+  supporting_names:
+  - Guttiya
+  - Balliya
+  - Nakkave
+  setting: a quarry road in the dry Deccan, the 900s
+  teller: plural
+  voice: a haulage gang speaking as one man, comfortable, always correcting one another, good at reasons
+  premise: The gang is paid by the day until the great stone arrives, so every day they haul it down the road, and
+    every night they haul it a little way back.
+  turn: 'An old woman comes up the road to see how the stone is getting on: it is the memorial for her husband,
+    and she has sold her fields to pay them; so for once they pull in earnest, and it breaks at the place their
+    own dragging up and down has cracked.'
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: half a hero standing by the water with his arm up, and a gang that goes round by the other road
+  lasting_cost: the part where he reaches heaven lies in the river, and she insists on paying them to the last day
+  tone: farce, then shame
+  genre_tags:
+  - humor
+  - confession
+  history:
+  - 'Hero stones were common in Rashtrakuta Karnataka: https://en.wikipedia.org/wiki/Hero_stone'
+  - 'Invented: the gang and the widow'
+  painting_moments:
+  - 'p1: Revakka lays her palm on the block and tells the inspector that it needs rest, while Guttiya checks ropes'
+  - 'p4: the block tips on the ramp and cracks, she points, Guttiya and Balliya hold the lines'
+- file: 04_short_weight_at_the_gin.json
+  id: rashtrakuta-short-weight-at-the-gin
+  title: Fattening the Overseer
+  subtitle: His own weight in cotton
+  protagonist: Nireyanna
+  supporting_names:
+  - Kembeyanna
+  - Muttana
+  - Chikkave
+  setting: a cotton village and its weighing yard, about 920
+  teller: third-past
+  voice: brisk and gossipy, fond of food, keeps a running total of what the overseer has eaten
+  premise: The overseer has sworn that if his sick daughter lives he will let the village off his own weight in
+    cotton, so the whole village sets out to fatten him.
+  turn: 'He gets thinner every week, and Nireyanna, sent to find out how he is cheating them, sees that he has not
+    touched one of the dishes: he sits by the bed, and it is the little girl who has been eating them.'
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a small girl in the pan calling her father to get in
+  lasting_cost: he is three stones of the five they were counting on, and one house had already sold the difference
+  tone: warm farce
+  genre_tags:
+  - humor
+  - village
+  history:
+  - 'Indra III had himself weighed against gold and gave gifts "without coming out from the pan" (Epigraphia Indica
+    IX): https://jainqq.org/pagetext/Epigraphia_Indica_Vol_09/032563/42'
+  - 'Land tax was taken partly in kind: https://en.wikipedia.org/wiki/Economy_of_the_Rashtrakuta_empire_of_Manyakheta'
+  painting_moments:
+  - 'p1: he points at the beam while Kembeyanna works out what an overseer comes to in cotton'
+  - 'p5: on the day the overseer bends to count the three stones that are all he weighs, and Kembeyanna writes it
+    down'
+- file: 05_before_the_cotton_came_in.json
+  id: rashtrakuta-before-the-cotton-came-in
+  title: The Line Round My Father
+  subtitle: It fitted exactly
+  protagonist: Padmale
+  supporting_names:
+  - Dandi
+  - Sannuganna
+  - Kadeyiga
+  setting: a cotton farm and a trader's veranda, the 860s
+  teller: third-past
+  voice: dry, patient, legal; people say outrageous things very politely
+  premise: If a man you owe can lay a line round you, you may not step over it until you have paid; Dandi was asleep
+    in his field, so the lender's man lays it round the entire farm.
+  turn: Padmale goes to bargain with Sannuganna, and all the time that he is talking she is laying her own cord
+    round his veranda, because he owes her mother for a cloth; and then his other creditors hear of it.
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a grown man lifting his foot high over nothing at all
+  lasting_cost: Dandi had not been out for three years before the line was laid, and he still cannot walk through
+    his own gate like other people
+  tone: a contest of stubbornness
+  genre_tags:
+  - law
+  - humor
+  history:
+  - 'A creditor''s circle: a gambler draws one round a debtor in Act II of the Mricchakatika, long before this date,
+    and travellers describe it from al-Idrisi (1154) and Marco Polo on: https://www.wisdomlib.org/hinduism/book/kathasaritsagara-the-ocean-of-story/d/doc363206.html
+    and https://historicalleys.blogspot.com/2015/01/debtors-circle.html?m=1'
+  - No source places it in Rashtrakuta country itself; the farm-wide line is invented
+  painting_moments:
+  - 'p1: before sunrise she looks up from the bolls and sees the lender''s man pacing the edge with cord and stick'
+  - 'p5: she sits opposite Sannuganna with his offer on the board and her cord beside her'
+  - 'p8: the loaded cart at the open gate, and Dandi with the oxen, not moving'
+- file: 06_what_the_exemplar_got_wrong.json
+  id: rashtrakuta-what-the-exemplar-got-wrong
+  title: Say, Friend, How Many?
+  subtitle: Sums by a pupil who should be copying
+  protagonist: Talleyanna
+  supporting_names:
+  - Kamale
+  setting: a copying hall near Manyakheta, about 880
+  teller: letter-or-document
+  voice: a set of arithmetic problems that keep forgetting to be problems; ends every one by asking you the answer
+  premise: Talleyanna is copying a famous book of sums, starts making up her own about the people in the copying
+    hall, and finds that the answer to the broken necklace is wrong in every copy there is.
+  turn: The old scribe put the mistake in himself, thirty years ago, to see whether any pupil would ever do the
+    sum instead of copying it, and until today he has had to sit there and be disappointed.
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a fresh leaf on the rack with a wrong number on it
+  lasting_cost: seventy-one pupils copied his wrong answer and went away, and it is out in the world in every copy
+  tone: playful, then lonely
+  genre_tags:
+  - puzzle
+  - school
+  history:
+  - 'Mahavira''s Ganita-sara-sangraha, written under Amoghavarsha about 850, has the necklace broken in a lovers''
+    quarrel; 1,161 pearls left, answer 148,608 (checked: 1161 x 128): https://www.proofwiki.org/wiki/Mahaviracharya/Ganita_Sara_Samgraha/Chapter_IV/17-22'
+  - 'Invented: the planted mistake and every other sum'
+  painting_moments:
+  - 'p1: she lays two leaves across each other and points, and the senior scribe stares'
+  - 'p4: she works on a fresh leaf while he watches from over the table'
+  - 'p8: she puts her leaf on the rack above the old one, with Kamale writing behind her'
+- file: 07_ruled_lines.json
+  id: rashtrakuta-ruled-lines
+  title: Until the Banner Is Ready
+  subtitle: A company cannot march without one
+  protagonist: Sankave
+  supporting_names:
+  - Honnale
+  - Vinaya
+  - Hulliga
+  setting: a weaving and dyeing yard in a garrison town, 915
+  teller: third-past
+  voice: plain and grave, very few adjectives; notices hands and does not explain them
+  premise: The company cannot march until its banner is finished, and the woman who is making it is the mother of
+    the boy who is to carry it.
+  turn: 'Sankave, who keeps finding the guide cord cut and the lines gone crooked, knows quite well who is doing
+    it, and says nothing until she hears which fort the company is meant to relieve: her own brother is inside it.'
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: two women taking up the two ends of the next white cloth
+  lasting_cost: Honnale has sent her son to the war after a month of keeping him from it, and neither woman can
+    say it was the other's doing
+  tone: grave
+  genre_tags:
+  - war
+  - family
+  history:
+  - 'Rashtrakuta armies fought in the north under Indra III about 915-916: https://en.wikipedia.org/wiki/Indra_III'
+  - 'Banners mattered; the dynasty''s own was the palidhvaja: https://jainqq.org/explore/032561/270'
+  - 'Invented: the company, its banner and the fort'
+  painting_moments:
+  - 'p1: the snapped cord lying across the first lines, and both their hands on it'
+  - 'p5: she pins the cord straight while Honnale holds the roll and looks at her'
+  - 'p8: at dusk she checks the hanging blue cloth with a weighted cord'
+- file: 08_high_water_at_the_ford.json
+  id: rashtrakuta-high-water-at-the-ford
+  title: What Did She Say?
+  subtitle: Shouted across a river
+  protagonist: Hemmiga
+  supporting_names:
+  - Kalavve
+  - Gunda
+  setting: a ford on the Godavari in the rains
+  teller: first-child
+  voice: literal and put-upon; reports what he heard, not what was said, and is hungry
+  premise: A cart-driver is stuck on the far bank for the whole of the rains, Hemmiga's aunt sends him food along
+    a rope, and the only way that they can talk is for Hemmiga to stand on the middle rock and pass on whatever
+    the river lets him hear.
+  turn: The water goes down, the two of them can hear each other perfectly, and neither can think of one word to
+    say; so the driver wades back to his own side and shouts.
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: his aunt on the stepping stones, laughing, with her hands round her mouth
+  lasting_cost: she brought him up, and he never finds out what the last thing was
+  tone: comic love story, seen from the side
+  genre_tags:
+  - love story
+  - humor
+  history:
+  - The Godavari ran through the empire's north, and carts stopped for the rains (fact sheet)
+  - 'Invented: everyone'
+  painting_moments:
+  - 'p1: he feels for the drowned stones with his staff'
+  - 'p4: he ties the food rope round the bank post in the rain, with the driver and his cart across the water'
+  - 'p8: at low water he sets up the marker stone and looks along the line'
+- file: 09_two_calls_one_boat.json
+  id: rashtrakuta-two-calls-one-boat
+  title: Free to Everybody
+  subtitle: It does not say who
+  protagonist: Malale
+  supporting_names:
+  - Bommana
+  setting: a river landing near Sanjan on the west coast, 926
+  teller: first-adult
+  voice: a ferrywoman reporting to an official; respectful, level, more tired than frightened
+  premise: The governor makes the ferry free to everyone, for ever, and a few mornings later the people who drowned
+    there without the fare begin to come down to the landing.
+  turn: The one who never calls and never gets in is the old ferryman, who once left a man on the bank for want
+    of a coin, and does not think that free can mean him.
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: she holds out the pole to the officer
+  lasting_cost: the toll has come back, and a woman and a child who heard it read are sitting down among the rocks
+  tone: ghost story
+  genre_tags:
+  - ghosts
+  - river
+  history:
+  - 'In the Chinchani plates of 926 the Arab governor Muhammad, called Madhumati Sugatipa, sets up a free ferry
+    on two streams and a free feeding house near Sanjan: https://jainqq.org/pagetext/Epigraphia_Indica_Vol_32/032586/76'
+  - 'Invented: the dead, the ferry people, and the toll coming back'
+  painting_moments:
+  - 'p1: two people call from two banks in the mist, and she stands in the boat with the rope'
+  - 'p6: she brings the empty boat in, and he is still there with his bundles by the lamp'
+- file: 10_blamed_for_the_edge.json
+  id: rashtrakuta-blamed-for-the-edge
+  title: Karidiga Tries to Get Thrown Out
+  subtitle: A war poet's early work
+  protagonist: Karidiga
+  supporting_names:
+  - Kallaya
+  - Masti
+  setting: a stone yard beside a new temple, about 940
+  teller: third-past
+  voice: bouncing, sides with nobody, quotes terrible verse with a straight face
+  premise: Karidiga wants to be a soldier and a poet, his father has promised him to the stone yard for seven years,
+    and the only way out is to be thrown out; but everything he spoils is admired.
+  turn: He breaks the corner off the best block in the yard, and old Masti is blamed for it, so now he has to prove
+    that he did it, to a foreman who knows exactly why he wants him to believe it.
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a boy on a mended doorstep, looking at dust over a crossroads
+  lasting_cost: he has let old Masti beg pardon for him, he has cost him nine weeks' pay, and he has missed the
+    war
+  tone: farce
+  genre_tags:
+  - humor
+  - adventure
+  history:
+  - 'The poet Pampa was said to be both soldier and poet in Arikesari''s service, about 941: https://jainqq.org/pagetext/Jain_Journal_2003_10/520252/17'
+  - 'Invented: everyone here; the poet is not named'
+  painting_moments:
+  - 'p1: he lays a straightedge along the bitten edge to show that it was done on purpose, with the foreman standing
+    over him'
+  - 'p7: he walks out of the yard at sunset, delighted, with a chisel under his arm, and looks back at the block'
+- file: 11_the_blue_that_ran.json
+  id: rashtrakuta-the-blue-that-ran
+  title: Blue Hands
+  subtitle: What the rain showed at the wedding
+  protagonist: Jakkave
+  supporting_names:
+  - Rekhale
+  - Lakkave
+  setting: a dye yard and a rich wedding, the 900s
+  teller: third-past
+  voice: quick and sly at first, naming everybody's relations; stops joking all at once
+  premise: All the guests at the wedding are wearing Jakkave's badly rinsed blue, it pours with rain, and in the
+    morning everybody can see from the handprints exactly who has been touching whom.
+  turn: The street is helpless with laughter at the aunts and the cooks, until Jakkave sees the print round the
+    bride's wrist, which is a man's whole hand, holding on.
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a woman holding out a gold bangle and rubbing the place where it was
+  lasting_cost: Lakkave cannot go home and will not have a door shut, and somebody else's niece says that she is
+    very happy
+  tone: farce that turns
+  genre_tags:
+  - wedding
+  - secrets
+  history:
+  - 'Indigo that has not been well rinsed comes off on wet hands: https://dharmatrading.com/home/indigo.html'
+  - Indigo and cotton cloth were Deccan trades (fact sheet)
+  - 'Invented: the wedding'
+  painting_moments:
+  - 'p1: she lifts a cloth that is pale at one end and running at the other, and Rekhale does not like it'
+  - 'p4: she draws a strip through clear water and sees the blue come away'
+  - 'p7: she ties a white tuft to the rim of one vat, with patchy cloths behind her and Rekhale smiling'
+- file: 12_the_faster_loom.json
+  id: rashtrakuta-the-faster-loom
+  title: It Takes Two to Make a Word
+  subtitle: For the king's book of how people talk
+  protagonist: Sobhana
+  supporting_names:
+  - Kaduganna
+  setting: a weaving shed on the Manyakheta road, about 850
+  teller: third-past
+  voice: an amused listener; the talk carries it, and there are long stretches with hardly any narration
+  premise: A man has come from the court to write down how ordinary people really talk, and from that moment nobody
+    in the weaving shed can say one ordinary word.
+  turn: 'The best words he collects all belong to the silent loom-master, whose dead wife made them up, and the
+    scholar cannot use them: a word that only one person says is not a word.'
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: one foolish word called across a shed, and after a time the answer
+  lasting_cost: the words are not in the king's book, and only two people alive know what they mean
+  tone: comic, then tender
+  genre_tags:
+  - words
+  - comedy
+  history:
+  - 'The Kavirajamarga, written at Amoghavarsha''s court about 850, says that Kannada is spoken in so many ways
+    that thousand-tongued Vasuki would tire of them: https://www.deccanherald.com/specials/the-search-for-a-standard-kannada-dialect-2762433'
+  - 'Invented: the collector and his visit'
+  painting_moments:
+  - 'p1: she stands with her hand on the still loom and listens, while Kaduganna''s fast one drowns every word'
+  - 'p4: the thread snaps, and she goes under the loom after the pin, saying what she really thinks'
+  - 'p8: she checks the edge of the purple cloth with a cord, and he works more slowly behind her'
+- file: 13_which_ones_walk.json
+  id: rashtrakuta-which-ones-walk
+  title: Every Road Comes Round
+  subtitle: By an ox who has walked further than you
+  protagonist: Dhavala
+  supporting_names:
+  - Kanti
+  - Chikkanna
+  setting: caravan roads between Manyakheta and the coast
+  teller: object-or-animal
+  voice: an ox of settled opinions; slow, courteous, sure of his geography, sorry for people who go straight
+  premise: Dhavala has walked in a circle round an oil press for ten years and knows that every road comes back
+    to where it began, so when a caravan buys him and puts him in front he takes nine carts all night long round
+    to their own cold fire.
+  turn: Kanti, who is the only one to understand what he is, has him sent back to a press as a kindness, and walks
+    away from him in a straight line.
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: the ox stepping out a little, so as not to keep her waiting
+  lasting_cost: he does not know that a road can go away and not come back
+  tone: comic journey, sad under it
+  genre_tags:
+  - animals
+  - journey
+  history:
+  - 'Oilmen and their guilds are common in Rashtrakuta records: https://en.wikipedia.org/wiki/Economy_of_the_Rashtrakuta_empire_of_Manyakheta'
+  - 'Invented: the ox'
+  painting_moments:
+  - 'p1: at dawn she lifts his foot in its leather boot and looks at the prints, which bend, while the cart master
+    watches'
+  - 'p5: she takes him out of the yoke and leads him away to the shade, with the loaded cart waiting'
+- file: 14_cart_space_for_nine.json
+  id: rashtrakuta-cart-space-for-nine
+  title: Nine This Way, Nine That Way
+  subtitle: Nobody has ever backed an ox
+  protagonist: Madhava
+  supporting_names:
+  - Kesiga
+  - Turuga
+  setting: a walled lane in a cotton market town, the 890s
+  teller: third-past
+  voice: a tall-tale teller in love with numbers, who swears to the most unlikely ones
+  premise: Nine cotton carts going west meet nine cotton carts going east in a lane one cart wide, an ox-cart will
+    not go backwards, and neither side is going to be the one to ask.
+  turn: 'On the sixth day, when the lane has a barber and a baby in it, Madhava asks what nobody has asked, where
+    they are all going: and each lot is taking its cotton to the town that the other lot has just left, because
+    prices are better there.'
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a man taking his hand away from his chin
+  lasting_cost: the days cannot be sold back, and the price has fallen in both towns
+  tone: farce
+  genre_tags:
+  - humor
+  - market
+  history:
+  - 'Cotton was a chief crop and trade of the Deccan and Berar: https://en.wikipedia.org/wiki/Economy_of_the_Rashtrakuta_empire_of_Manyakheta'
+  - 'Invented: the jam'
+  painting_moments:
+  - 'p1: he stretches a cord down the lane between the pegs with the carts nose to tail, and the yard keeper holds
+    his chin'
+  - 'p7: at dusk he waves the last cart into its gap between the ropes'
+- file: 15_the_line_they_wanted_gone.json
+  id: rashtrakuta-the-line-they-wanted-gone
+  title: No, It's Yours
+  subtitle: Everybody had always wanted that strip
+  protagonist: Goggi
+  supporting_names:
+  - Bommavve
+  - Duggi
+  setting: two farms and the strip between them, about 900
+  teller: first-child
+  voice: six years old, hears everything and understands about half; loyal to whoever fed him last
+  premise: Two families have fought for forty years over a strip of grass where the ploughs turn, and then the surveyor
+    says that whoever owns it must pay tax on it, and by dinner-time it belongs to nobody.
+  turn: A herder's widow puts up a hut on nobody's land, and when the surveyor comes back to clear her off, somebody
+    has to own it; so the grandmother gets up and confesses to forty years of moving the stone.
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: two old women on either side of a line, one of them with a comb
+  lasting_cost: an ox is sold for the tax, her son will not call her mother, and the neighbours never let it drop
+  tone: a quarrel
+  genre_tags:
+  - humor
+  - family
+  history:
+  - 'Government income included tax on stray plots and waste land: https://en.wikipedia.org/wiki/Economy_of_the_Rashtrakuta_empire_of_Manyakheta'
+  - 'Invented: the families'
+  painting_moments:
+  - 'p1: the surveyor pulls his cord tight, sister Bommavve sets a stone, and the family stands watching with Goggi
+    in front'
+  - 'p4: Bommavve digs up the old buried marker while the surveyor writes'
+  - 'p8: at sunset Bommavve and the grandmother set the last stone beside the unploughed grass'
+- file: 16_whose_cane_goes_first.json
+  id: rashtrakuta-whose-cane-goes-first
+  title: You're Eleventh
+  subtitle: My brother would not move the list
+  protagonist: Somale
+  supporting_names:
+  - Belara
+  setting: a sugar-cane village on the army road, 915 and after
+  teller: first-adult
+  voice: a big brother with a grievance; sarcastic, fair in spite of himself, will not say he was frightened
+  premise: The king's army and its elephants are three days off, elephants eat cane, the village has one press,
+    and Belara's little brother keeps the list and will not move his own family up it by a single place.
+  turn: The elephants eat Belara's pile, and the officer is so struck by the boy who makes him sign for it that
+    he takes him along to keep the army's lists; and Belara, who is angry, tells him to go.
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: the elder brother holding the leaf flat while the younger one writes
+  lasting_cost: Somale comes home without his right hand, and their mother has died waiting
+  tone: bitter comedy
+  genre_tags:
+  - war
+  - brothers
+  history:
+  - 'Indra III took Kanauj about 916: https://en.wikipedia.org/wiki/Indra_III'
+  - 'Villages paid special dues when the army camped: https://en.wikipedia.org/wiki/Economy_of_the_Rashtrakuta_empire_of_Manyakheta'
+  - 'An elephant eats about 150 kg a day: https://ielc.libguides.com/sdzg/factsheets/asianelephant/diet'
+  - 'Invented: the village and the debt'
+  painting_moments:
+  - 'p1: at night, among the stacks, he reads the list to the boiling-master'
+  - 'p5: he holds the leaf down with both hands while Belara begs, with the family''s cane lying in the lane'
+- file: 17_the_pans_nobody_wanted.json
+  id: rashtrakuta-the-pans-nobody-wanted
+  title: What Is He Waiting For?
+  subtitle: He walked past every door in the street
+  protagonist: Bellavve
+  supporting_names:
+  - Ugrale
+  - Vasave
+  setting: a sugar-boiling street in a town with a Jain monastery, about 870
+  teller: plural
+  voice: a whole street talking at once, competitive, house-proud, and ashamed of itself by degrees
+  premise: An old monk has made a private vow about the kind of door at which he will take his one meal, he may
+    not say what it is, and he is getting thinner; so the whole street tries to guess.
+  turn: 'He stops at last at the boiling shed, where nobody was expecting him: the pan has split, the season is
+    lost, and Bellavve is standing in the door with some cold rice that she had made for herself.'
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a ruined girl reading a row of broken pans, and then looking at the street
+  lasting_cost: they never learn what it was; Bellavve has lost her living, and they had all said what a shame it
+    was
+  tone: mystery, told with respect
+  genre_tags:
+  - mystery
+  - kindness
+  history:
+  - 'A Jain monk''s private vow about the giver, which nobody else is told (abhigraha), as in the story of Chandana:
+    https://jainqq.org/explore/001745/65'
+  - 'Restricting food by a vow (vritti-parisankhyana), one meal a day, standing, from the hands: https://en.wikipedia.org/wiki/Digambara_monk'
+  - Amoghavarsha's court favoured Jain teachers; the monk and town are invented
+  - 'That food made specially for a monk is a fault is the common view, given here only as one neighbour''s guess:
+    https://jainpedia.org/themes/practices/monks-and-nuns/giving-alms'
+  painting_moments:
+  - 'p1: before sunrise she studies the seam in the rim while Ugrale feeds the fire'
+  - 'p4: she tastes from the ladle and argues for one more hour, with Ugrale and Vasave on either side'
+  - 'p6: the pan splits, and the three of them get what they can into the moulds'
+- file: 18_what_the_muleteer_left.json
+  id: rashtrakuta-what-the-muleteer-left
+  title: Things Left With Us
+  subtitle: To be called for
+  protagonist: Guliga
+  supporting_names: []
+  setting: a lodging-house on the road out of Manyakheta, the summer of 972
+  teller: letter-or-document
+  voice: 'an account board: short entries by a careful boy who has been told to put down only what is there'
+  premise: The capital has been sacked, everyone on the road is carrying too much, and Guliga keeps the list of
+    what they leave on his father's shelves until they come back for it.
+  turn: His father has been giving the things away at night to people who have nothing; and then the muleteer, alone
+    of them all, comes back on the day he said for his bundle, and it was his dead child's clothes.
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the muleteer asking if they fitted
+  lasting_cost: nobody else ever comes, and the list is still on the wall
+  tone: sad
+  genre_tags:
+  - war
+  - list
+  history:
+  - 'Siyaka of Malwa sacked Manyakheta in 972, and the poet Dhanapala dates a book by it: https://en.wikipedia.org/wiki/Siyaka'
+  - 'Invented: the lodging and the travellers'
+  painting_moments:
+  - 'p1: he finds the gap on the shelf where the bundle was, and shuts the door'
+  - 'p5: at dusk he tells his father, and they stand at the board while he makes the mark'
+- file: 19_two_towns_one_measure.json
+  id: rashtrakuta-two-towns-one-measure
+  title: Full
+  subtitle: Bet you I can get some more in
+  protagonist: Malligavve
+  supporting_names:
+  - Chatte
+  - Ravale
+  setting: ferry markets on a river, about 930
+  teller: third-past
+  voice: a market showman's patter, all wagers and crowd, that runs out of breath when the joke turns on her
+  premise: Malligavve lives by a bet, that she can pour a gourd of water into a measure already full of grain and
+    not spill a drop, and one day the man who takes the bet is the king's collector.
+  turn: He loses, goes away very thoughtful, and from then on every farmer's full measure is shaken down and filled
+    again; and when she wins that back in a second bet, it is she who has shown him that small millet will go in
+    between the big grains.
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a small boy asking if it is full
+  lasting_cost: the farmers pay forty measures 'and the more' for good, her partner has gone, and nobody can laugh
+    at the trick
+  tone: a mistake that grows
+  genre_tags:
+  - humor
+  - market
+  history:
+  - 'Between a third and a half of a heap of sorghum is air: https://agris.fao.org/search/en/records/65e0158a0f3e94b9e5df164e'
+  - 'Tax was taken partly in kind: https://en.wikipedia.org/wiki/Economy_of_the_Rashtrakuta_empire_of_Manyakheta'
+  - Shaken or tapped grain settles and a measure then holds more; the one-in-ten here is a round figure for the
+    story
+  painting_moments:
+  - 'p1: she sets out two measures of jowar and the water-pot while Chatte, her partner, fusses with his scale'
+  - 'p5: the bet before the whole market, one measure full of grain and one of water, with Ravale and the collector
+    bending over them'
+- file: 20_silt.json
+  id: rashtrakuta-silt
+  title: The Goblins' Supper
+  subtitle: The tank was being mended at night
+  protagonist: Kadiganna
+  supporting_names:
+  - Nanne
+  setting: a village tank in the dry months, the 830s
+  teller: third-past
+  voice: whispered, night-eyed, practical; jokes only where a sound might carry
+  premise: Nanne is not allowed near the sluice, because her husband once left it and people drowned, so she and
+    Kadiganna mend it in secret at night, and let the village believe that it is goblins.
+  turn: On the last night the gate-post goes and they need every hand in the village, and they scream for help;
+    and the village hears the goblins screaming, and bars its doors.
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: Nanne sitting down in front of everybody and eating the goblins' rice
+  lasting_cost: two of Kadiganna's fingers never close again, and the thanks are already cut on the stone, to the
+    goblins
+  tone: night adventure, comic and then not
+  genre_tags:
+  - adventure
+  - night
+  history:
+  - 'Village tanks, their upkeep and their many inscriptions: https://admin.indiawaterportal.org/sites/default/files/iwp/tanks_of_karnataka_a_historical_perspective_vatsala_iyengar_2004.pdf'
+  - 'Works done by ghosts in one night are a widespread Indian legend, though the examples found are northern: https://www.hindu-blog.com/2024/01/kakanmath-temple-mystery-history-ghosts.html'
+  - 'Invented: the village'
+  painting_moments:
+  - 'p1: under a full moon he passes a basket of black silt up to her, waist-deep'
+  - 'p4: at nightfall he planes the sluice timber by her lamp'
+  - 'p6: under a thin late moon she holds the rope and he packs clay round the leaning post'

@@ -8,6 +8,8 @@ interface User {
   email: string | null;
   displayName: string | null;
   photoURL: string | null;
+  /** Missing on sessions saved by older versions of the site. */
+  emailVerified?: boolean;
 }
 
 interface AuthState {

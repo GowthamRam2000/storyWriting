@@ -1,56 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant light (&:is([data-theme="light"] *));
+/* Laptop screens, where the timeline must still clear the bottom edge. */
+@custom-variant short (@media (max-height: 54rem));
+/* A phone held upright has its own layouts. usePhone.ts holds the same rule. */
+@custom-variant phone (@media (max-width: 47.99rem) and (orientation: portrait));
 
 @theme inline {
-  --font-heading: "Google Sans Flex", var(--font-noto-sans);
-  --font-sans: "Google Sans Flex", var(--font-noto-sans), Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-serif: var(--font-noto-serif), Georgia, "Times New Roman", serif;
-  --font-display: var(--font-kalam), "Comic Sans MS", "Bradley Hand", cursive;
-  --font-baloo: "Google Sans Flex", var(--font-baloo), var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
-
-  --color-parchment: #FDF5E6;
-  --color-saffron: #FF9933;
-  --color-indiaGreen: #138808;
-  --color-indiaNavy: #000080;
-  --color-cholaBronze: #B7410E;
-  --color-cholaGreen: #1B4D3E;
-  --color-cholaGold: #D4AF37;
-  --color-mauryaRed: #8B0000;
-  --color-mauryaGrey: #2F4F4F;
-  --color-mauryaSand: #CD853F;
-  --color-mughalIndigo: #4B0082;
-  --color-mughalMarble: #C19A6B;
-  --color-mughalLeaf: #FFD700;
-
-  /* Kids palette — 3 stops each */
-  --color-candy: #FF5C8A;
-  --color-candy-soft: #FFB3CD;
-  --color-candy-ink: #C2185B;
-
-  --color-sunshine: #FFD54F;
-  --color-sunshine-soft: #FFE9A3;
-  --color-sunshine-ink: #E6A800;
-
-  --color-sky: #4FC3F7;
-  --color-sky-soft: #B3E0F8;
-  --color-sky-ink: #0277BD;
-
-  --color-mint: #4FD1A8;
-  --color-mint-soft: #B7E9D5;
-  --color-mint-ink: #00897B;
-
-  --color-grape: #9C6FE0;
-  --color-grape-soft: #CDB7EE;
-  --color-grape-ink: #6A1B9A;
-
-  /* Kids surfaces */
-  --color-cream: #FFF8E7;
-  --color-cream-warm: #FFF1D6;
-  --color-ink: #2C2416;
-  --color-ink-soft: #6B5D4A;
+  /* Named so they sort after 2xl; arbitrary min-[…] variants lose to xl:/2xl: in v4. */
+  --breakpoint-3xl: 112.5rem;
+  --breakpoint-4xl: 150rem;
+  /* Type — see DESIGN.md. Eczar = display + story prose, Mukta = interface. */
+  --font-sans: var(--font-mukta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-eczar), Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-eczar), Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-eczar), Georgia, serif;
+  /* Title face for the big lockups only (empire and story titles, heroes). */
+  --font-title: var(--font-rozha), var(--font-eczar), Georgia, serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -75,98 +42,235 @@
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
-  --radius-card: 1rem;
+  /* Radius hierarchy: arch (empire art) > card 20px > control 12px > chip full. */
+  --radius-card: 1.25rem;
   --radius-pop: 1.25rem;
+  --radius-control: 0.75rem;
 
-  /* Shadows */
-  --shadow-soft: 0 1px 2px rgba(15, 23, 42, 0.04), 0 2px 8px rgba(15, 23, 42, 0.06);
-  --shadow-pop: 0 4px 16px rgba(15, 23, 42, 0.10), 0 12px 32px rgba(15, 23, 42, 0.08);
-  --shadow-card-hover: 0 8px 24px rgba(255, 153, 51, 0.18), 0 2px 8px rgba(15, 23, 42, 0.08);
+  /* One raised shadow, used only for things lifted off the page (menus,
+     dialogs, a hovered card) — resting cards use a 1px line instead. */
+  /* The gold halo on whatever is currently selected (rail tile, focused card). */
+  --shadow-select: 0 0 0 2px #FFB627, 0 18px 50px -12px rgba(255,182,39, 0.45);
 
-  /* Sticker shadows — hard bottom edge + soft glow */
-  --shadow-sticker: 0 5px 0 rgba(44, 36, 22, 0.10), 0 10px 22px rgba(255, 153, 51, 0.14);
-  --shadow-sticker-lg: 0 8px 0 rgba(44, 36, 22, 0.12), 0 18px 36px rgba(255, 92, 138, 0.18);
-  --shadow-sticker-candy: 0 6px 0 rgba(44, 36, 22, 0.10), 0 14px 28px rgba(255, 92, 138, 0.20);
-  --shadow-sticker-sky: 0 6px 0 rgba(44, 36, 22, 0.10), 0 14px 28px rgba(79, 195, 247, 0.20);
-  --shadow-sticker-mint: 0 6px 0 rgba(44, 36, 22, 0.10), 0 14px 28px rgba(79, 209, 168, 0.20);
-  --shadow-sticker-sunshine: 0 6px 0 rgba(44, 36, 22, 0.10), 0 14px 28px rgba(255, 213, 79, 0.22);
-  --shadow-sticker-grape: 0 6px 0 rgba(44, 36, 22, 0.10), 0 14px 28px rgba(156, 111, 224, 0.20);
 
   --ease-page: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
   --ease-wobble: cubic-bezier(0.68, -0.55, 0.27, 1.55);
 }
 
-:root {
-  --background: #FFF8E7;
-  --foreground: #2C2416;
-  --card: #ffffff;
-  --card-foreground: #2C2416;
-  --popover: #ffffff;
-  --popover-foreground: #2C2416;
-  --primary: #FF9933;
-  --primary-foreground: #ffffff;
-  --secondary: #FFF1D6;
-  --secondary-foreground: #2C2416;
-  --muted: #FFF1D6;
-  --muted-foreground: #6B5D4A;
-  --accent: #FF5C8A;
-  --accent-foreground: #ffffff;
-  --destructive: #ef4444;
-  --border: #f0e6d2;
-  --input: #f0e6d2;
-  --ring: #FF9933;
-  --radius: 0.75rem;
+/* Not inline: every utility must read the variable, so a theme can change it. */
+@theme static {
+  /* ---- Title-screen palette (DESIGN.md has the contrast role rules).
+     Token names are kept from the palm-leaf system so every screen follows;
+     the names describe roles, not hues: limewash = page ground, paper = raised
+     surface, indigo = band, ink = text. ---- */
+  --color-indigo: #101537;
+  --color-indigo-night: #070A1F;
+  --color-indigo-raised: #262C61;
+  --color-limewash: #0B0F2B;
+  --color-limewash-deep: #121739;
+  --color-paper: #181D45;
+  --color-turmeric: #FFB627;
+  --color-turmeric-soft: #46301F;
+  --color-madder: #F0584A;
+  --color-madder-soft: #471A2C;
+  /* Error and destructive text: plain madder is only ~4.3:1 on its own tint. */
+  --color-madder-ink: #FF9C8E;
+  --color-palm: #5A62A8;
+  --color-palm-soft: #1C2152;
+  --color-ink: #FFF6E5;
+  --color-ink-soft: #C3C4DE;
+  --color-ink-faint: #9497BD;
+  --color-line: #2F366E;
+  --color-on-dark: #FFF6E5;
+  --color-on-dark-soft: #C3C4DE;
+  /* Text on a gold or madder fill. Ivory ink would vanish there. */
+  --color-on-gold: #1B1230;
+
+  /* Gold as text or a line icon. On the light ground the fill gold is only
+     1.7:1, so words use this darker one. */
+  --color-gold-ink: #FFB627;
+  /* Hairlines and washes at low opacity: white by night, indigo by day. */
+  --color-tint: #FFFFFF;
+
+  /* Era colours mark one span of the timeline wherever an era appears.
+     Fill = the vivid colour under white text. -soft = a dark tint for chips,
+     -ink = the bright shade used for era-coloured text on dark grounds. */
+  --color-era-ancient: #C4451F;
+  --color-era-ancient-soft: #43192A;
+  --color-era-classical: #087C72;
+  --color-era-classical-soft: #0A3547;
+  --color-era-medieval: #C2386F;
+  --color-era-medieval-soft: #431A48;
+  --color-era-modern: #3A62DB;
+  --color-era-modern-soft: #1A2C70;
+  --color-era-ancient-ink: #FFA680;
+  --color-era-classical-ink: #5FE3D0;
+  --color-era-medieval-ink: #FF9DC4;
+  --color-era-modern-ink: #A5BEFF;
 }
 
-.dark {
-  --background: #0a0a0a;
-  --foreground: #fafafa;
-  --card: #0a0a0a;
-  --card-foreground: #fafafa;
-  --popover: #0a0a0a;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #171717;
-  --secondary: #262626;
-  --secondary-foreground: #fafafa;
-  --muted: #262626;
-  --muted-foreground: #a3a3a3;
-  --accent: #262626;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --border: #262626;
-  --input: #262626;
-  --ring: #525252;
+/* Night and day. Names are roles, so a screen never asks which one is on.
+   Words go over a painting only inside .over-art, which is night in both themes:
+   pictures keep their full colour, and daylight never turns them to fog. */
+:root, [data-theme="dark"] {
+  color-scheme: dark;
+  --shade: 7 10 31;
+  --title-glow: rgb(0 0 0 / 0.55);
+  --emblem-hue: 100%;
+  --recede: 1;
+  --glow: 1;
+  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.4), 0 22px 44px -18px rgb(0 0 0 / 0.75);
+  --shadow-float: 0 2px 6px rgb(0 0 0 / 0.5), 0 32px 70px -20px rgb(0 0 0 / 0.85);
+  --shadow-book: 0 50px 110px -30px rgb(0 0 0 / 0.85);
+}
+[data-theme="light"] {
+  color-scheme: light;
+  /* Daylight is a colour, not an absence: pale lagoon ground, and true white
+     only for the things that lie on it. */
+  --color-indigo: #D6EAF0;
+  --color-indigo-night: #E3F2F6;
+  --color-indigo-raised: #C6E0E9;
+  --color-limewash: #E3F2F6;
+  --color-limewash-deep: #D2E7EE;
+  --color-paper: #FFFFFF;
+  --color-turmeric-soft: #FFEBC4;
+  --color-madder-soft: #FFE4DF;
+  --color-madder-ink: #A3261A;
+  --color-palm: #5A62A8;
+  --color-palm-soft: #D3E3F6;
+  --color-ink: #161C4A;
+  --color-ink-soft: #3B4470;
+  --color-ink-faint: #525A85;
+  --color-line: #A9CAD7;
+  --color-on-dark: #161C4A;
+  --color-on-dark-soft: #3B4470;
+  --color-gold-ink: #7D4A00;
+  --color-tint: #1A2150;
+  --color-era-ancient-soft: #FFE3D8;
+  --color-era-classical-soft: #D3F3EE;
+  --color-era-medieval-soft: #FFE0EC;
+  --color-era-modern-soft: #DFE8FF;
+  --color-era-ancient-ink: #9C3212;
+  --color-era-classical-ink: #07635B;
+  --color-era-medieval-ink: #9A2354;
+  --color-era-modern-ink: #2A4DB8;
+  --title-glow: transparent;
+  --emblem-hue: 0%;
+  --recede: 0.3;
+  --glow: 0;
+  --shadow-lift: 0 1px 2px rgb(26 33 80 / 0.12), 0 20px 40px -20px rgb(26 33 80 / 0.38);
+  --shadow-float: 0 2px 6px rgb(26 33 80 / 0.14), 0 30px 64px -22px rgb(26 33 80 / 0.45);
+  --shadow-book: 0 44px 90px -34px rgb(26 33 80 / 0.6);
+}
+
+.over-art {
+  color-scheme: dark;
+  color: var(--color-ink);
+  --color-indigo: #101537;
+  --color-indigo-night: #070A1F;
+  --color-indigo-raised: #262C61;
+  --color-limewash: #0B0F2B;
+  --color-limewash-deep: #121739;
+  --color-paper: #181D45;
+  --color-turmeric-soft: #46301F;
+  --color-madder-soft: #471A2C;
+  --color-madder-ink: #FF9C8E;
+  --color-palm: #5A62A8;
+  --color-palm-soft: #1C2152;
+  --color-ink: #FFF6E5;
+  --color-ink-soft: #C3C4DE;
+  --color-ink-faint: #9497BD;
+  --color-line: #2F366E;
+  --color-on-dark: #FFF6E5;
+  --color-on-dark-soft: #C3C4DE;
+  --color-gold-ink: #FFB627;
+  --color-tint: #FFFFFF;
+  --color-era-ancient-soft: #43192A;
+  --color-era-classical-soft: #0A3547;
+  --color-era-medieval-soft: #431A48;
+  --color-era-modern-soft: #1A2C70;
+  --color-era-ancient-ink: #FFA680;
+  --color-era-classical-ink: #5FE3D0;
+  --color-era-medieval-ink: #FF9DC4;
+  --color-era-modern-ink: #A5BEFF;
+  --title-glow: rgb(0 0 0 / 0.55);
+  --emblem-hue: 100%;
+}
+
+:root, [data-theme] {
+  --background: var(--color-limewash);
+  --foreground: var(--color-ink);
+  --card: var(--color-paper);
+  --card-foreground: var(--color-ink);
+  --popover: var(--color-paper);
+  --popover-foreground: var(--color-ink);
+  --primary: var(--color-turmeric);
+  --primary-foreground: var(--color-on-gold);
+  --secondary: var(--color-indigo-raised);
+  --secondary-foreground: var(--color-ink);
+  --muted: var(--color-limewash-deep);
+  --muted-foreground: var(--color-ink-soft);
+  --accent: var(--color-turmeric);
+  --accent-foreground: var(--color-on-gold);
+  --destructive: var(--color-madder);
+  --border: var(--color-line);
+  --input: var(--color-line);
+  --ring: var(--color-turmeric);
+  --radius: 0.75rem;
+  --ink: var(--color-ink);
 }
 
 html {
   scroll-behavior: smooth;
+  /* Pressed states are drawn; the browser's grey flash over them is not wanted. */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  font-family: "Google Sans Flex", var(--font-baloo), var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
-  font-weight: 450;
-  color: var(--ink);
-  background-color: var(--color-cream);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--color-ink);
+  background-color: var(--color-limewash);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-body .font-baloo {
-  font-family: "Google Sans Flex", var(--font-baloo), var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
+/* In @layer base so Tailwind utilities (font-sans on a heading, a custom
+   outline offset) can still override these defaults — unlayered rules would
+   beat every utility. */
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Visible keyboard focus everywhere. Indigo on light grounds; turmeric
+     inside .on-dark (indigo bands), where indigo would vanish. */
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-gold-ink);
+  }
 }
 
-body .font-serif {
-  font-family: var(--font-noto-serif), Georgia, serif;
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
-/* Kids mode — slightly larger, warmer reading feel */
+/* "Larger text" setting (profile) — uiStore.kidsMode toggles this class. */
 body.kids-mode {
-  font-size: 1.0625rem;
-  background-color: #FFF5E0;
-  --color-cream: #FFF5E0;
-  --background: #FFF5E0;
+  font-size: 1.125rem;
 }
 
 body.kids-mode .text-sm {
@@ -178,8 +282,8 @@ body.kids-mode .text-xs {
 }
 
 ::selection {
-  background-color: rgba(255, 153, 51, 0.3);
-  color: inherit;
+  background-color: var(--color-turmeric-soft);
+  color: var(--color-ink);
 }
 
 /* ---------- Keyframes ---------- */
@@ -187,151 +291,353 @@ body.kids-mode .text-xs {
   0% { background-position: -200% 0; }
   100% { background-position: 200% 0; }
 }
-@keyframes wiggle-soft {
-  0%, 100% { transform: rotate(0deg); }
-  25% { transform: rotate(-2deg); }
-  75% { transform: rotate(2deg); }
-}
-@keyframes float-gentle {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-4px); }
-}
-@keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgba(255, 153, 51, 0.5); }
-  70% { box-shadow: 0 0 0 12px rgba(255, 153, 51, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255, 153, 51, 0); }
-}
 @keyframes typing-dot {
   0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
   30% { transform: translateY(-4px); opacity: 1; }
 }
-@keyframes blink {
-  0%, 92%, 100% { transform: scaleY(1); }
-  96% { transform: scaleY(0.1); }
+
+/* Slow push-in on key art: the one continuous motion on a stage. */
+@keyframes ken-burns {
+  from { transform: scale(1.02) translate3d(0, 0, 0); }
+  to { transform: scale(1.12) translate3d(-1.2%, -1.2%, 0); }
 }
-@keyframes hop {
-  0%, 100% { transform: translateY(0); }
-  30% { transform: translateY(-8px) scaleY(0.96); }
-  60% { transform: translateY(0) scaleY(1.04); }
+@keyframes rail-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
 }
-@keyframes wave-wing {
-  0%, 100% { transform: rotate(0deg); }
-  25% { transform: rotate(-18deg); }
-  50% { transform: rotate(0deg); }
-  75% { transform: rotate(-12deg); }
+/* An empire's drawn plate standing up where it was called. */
+@keyframes plate-rise {
+  from { opacity: 0; transform: scale(0.3) rotate(-8deg); }
+  to { opacity: 1; transform: none; }
 }
-@keyframes pop-in {
-  0% { transform: scale(0.6); opacity: 0; }
-  60% { transform: scale(1.1); opacity: 1; }
-  100% { transform: scale(1); }
+@keyframes scrim-in {
+  from { opacity: 0; }
 }
-@keyframes sparkle-twinkle {
-  0%, 100% { opacity: 0.2; transform: scale(0.6) rotate(0deg); }
-  50% { opacity: 1; transform: scale(1.1) rotate(180deg); }
+
+@keyframes title-rise {
+  from { opacity: 0; transform: translate3d(0, 14px, 0); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
 }
-@keyframes page-curl {
-  0% { transform: rotateY(0deg); opacity: 1; }
-  100% { transform: rotateY(-110deg); opacity: 0; }
+
+@property --words { syntax: "<length>"; inherits: true; initial-value: 300px; }
+/* Home on a phone (TimeStream): paintings, then the year in the sky, then the
+   same buildings again in front of it, all driven by --away (stops from here)
+   and --wash (how much of a painting has risen). */
+:root { --dock: 0px; }
+.stream-stage { position: absolute; inset: 0; z-index: 0; isolation: isolate; overflow: hidden; container-type: size; transition: --words 500ms var(--ease-page); }
+.stream-stage > * { --year: min(38cqw, 18cqh); --year-top: calc(4.4rem + var(--year) * 0.2); }
+.stream-stop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to top, #000 calc(var(--wash) * 135% - 35%), transparent calc(var(--wash) * 135%));
 }
-@keyframes rainbow-sweep {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 200% 50%; }
+.stream-art {
+  /* Sized by TimeStream so that the whole capital stands between the year and the words. */
+  --h: var(--art-h, 136cqh);
+  position: absolute;
+  top: var(--art-top, -14cqh);
+  left: calc(50% - var(--h) * 0.4);
+  height: var(--h);
+  width: calc(var(--h) * 0.8);
+  background: linear-gradient(color-mix(in srgb, var(--tint, #ffb627) 45%, rgb(var(--shade))), color-mix(in srgb, var(--tint, #ffb627) 75%, white));
+  transform: translateY(calc(var(--away) * 7cqh)) scale(1.02);
 }
-@keyframes z-float {
-  0% { transform: translateY(0) scale(0.8); opacity: 0; }
-  20% { opacity: 0.8; }
-  100% { transform: translateY(-22px) scale(1.2); opacity: 0; }
+.stream-dusk { position: absolute; inset: 0; z-index: 90; background: linear-gradient(rgb(var(--shade) / 0.5), rgb(var(--shade) / 0.24) 30%, transparent 38%); }
+.stream-year {
+  position: absolute;
+  z-index: 95;
+  inset: var(--year-top) 0 auto;
+  text-align: center;
+  font-size: var(--year);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  text-shadow: 0 0.02em 0.14em rgb(var(--shade) / 0.45);
+}
+.stream-age { position: absolute; bottom: 100%; left: 0; right: 0; font-size: 0.16em; letter-spacing: 0.02em; line-height: 1.2; }
+.stream-ground {
+  position: absolute;
+  inset: 0;
+  z-index: 200;
+  background: linear-gradient(to top, var(--color-indigo-night) 2rem, color-mix(in srgb, var(--color-indigo-night) 90%, transparent) calc(var(--words) * 0.6), color-mix(in srgb, var(--color-indigo-night) 80%, transparent) calc(var(--words) + 0.5rem), transparent calc(var(--words) + 9cqh));
+}
+/* A story's painting on the phone deck, melting into the floor under its words. */
+.deck-art {
+  height: min(80%, 133vw);
+  backface-visibility: hidden;
+  mask-image: linear-gradient(#000 46%, transparent 94%);
+}
+/* The 3D stage (TimeFlight) covers the plain one, which keeps its pictures loaded underneath. */
+.stream-flight { position: absolute; inset: 0; z-index: 190; opacity: 0; transition: opacity 260ms; }
+.stream[data-flying] .stream-flight { opacity: 1; }
+.stream[data-flying] .stream-ground { opacity: calc(1 - var(--gone, 0) * 0.85); }
+.stream[data-diving] :is(.stream-words, .stream-rail, ol a, ol button, .stream-hint, .stream-ground) { opacity: 0; transition-duration: 300ms; }
+.stream-words, .stream-hint { transition: opacity 500ms var(--ease-page), translate 700ms var(--ease-page); }
+.stream-hint { animation: stream-nudge 2.2s var(--ease-page) 1s 2; }
+/* The capital needs the room more: whoever has a story open has swiped before, and a short screen keeps the name. */
+.stream-extra:has(a) .stream-hint { display: none; }
+@media (max-height: 41.99rem) { .stream-blurb { display: none; } }
+@keyframes stream-nudge { 50% { transform: translateY(-0.5rem); } }
+@media (max-width: 47.99rem) and (orientation: portrait) {
+  :root:has(.phone-dock) { --dock: calc(3.875rem + env(safe-area-inset-bottom)); }
+  body { padding-bottom: var(--dock); }
+  /* A page that fills the screen has nothing past its edges to pull into view. */
+  :root:has(.stream, .deck, .reader-shell) { overscroll-behavior: none; }
+}
+/* While the years fall away on a first visit, only they are on stage. */
+.stream[data-falling] :is(.stream-words, .stream-rail, ol a, ol button, .stream-hint) { opacity: 0; }
+.stream[data-falling] .stream-art { filter: brightness(0.35) saturate(0.6); }
+.stream .stream-art { transition: filter 1200ms var(--ease-page); }
+.stream .stream-rail, .stream ol a, .stream ol button { transition: opacity 600ms var(--ease-page), scale 200ms; }
+
+/* A story's opening (TitleView). Each part rises on its cue; a story seen before
+   runs through them faster, and a key or touch brings in whatever is left. */
+[data-cue] {
+  animation: title-rise 900ms var(--ease-page) both;
+  animation-delay: calc(var(--at) * var(--pace, 1));
+}
+[data-opening="quick"] { --pace: 0.25; }
+[data-opening="now"] { --pace: 0; }
+[data-opening="held"] [data-cue] { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  [data-cue] { animation: none; }
+}
+
+/* Where its painting stands: above the words on a phone, beside them anywhere wider. */
+.title-art {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 64%;
+  overflow: hidden;
+  mask-image: linear-gradient(#000 55%, transparent);
+}
+@media (min-width: 48rem), (orientation: landscape) and (max-height: 520px) {
+  .title-art {
+    inset: 0 0 0 42%;
+    height: auto;
+    mask-image: linear-gradient(90deg, transparent, #000 32%);
+  }
+  .title-art[data-wide] { left: 24%; mask-image: linear-gradient(90deg, transparent, #000 48%); }
+}
+[data-theme="light"] .title-art { top: 3.5rem; mask-image: none; }
+@media (min-width: 48rem), (orientation: landscape) and (max-height: 520px) {
+  [data-theme="light"] .title-art { left: 50%; }
+}
+
+/* Oil catching: the flame on the end card. */
+@keyframes flame-catch {
+  0% { transform: scale(0); opacity: 0; }
+  45% { transform: scale(1.35, 1.5); opacity: 1; }
+  70% { transform: scale(0.88, 0.92); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes flame-sway {
+  0%, 100% { transform: rotate(-2deg) scaleY(1); }
+  30% { transform: rotate(3deg) scaleY(1.07); }
+  65% { transform: rotate(-3deg) scaleY(0.95); }
+}
+
+@keyframes leaf-lift {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  40% { transform: translateX(10px) rotate(-3deg); }
+}
+
+/* Fluid page width: tracks the viewport (92vw) so wide screens aren't left with
+   empty gutters, floors at the old 64rem column and caps for ultra-wide displays. */
+@utility page-shell {
+  width: 100%;
+  margin-inline: auto;
+  max-width: clamp(64rem, 92vw, 160rem);
+}
+
+/* Film grain over key art: hides upscaling in the 1280px paintings and gives
+   stages a projected look. Sits on a positioned parent, above the art. */
+@utility film-grain {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.11;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Metadata line (years, page counters). Sentence case; never a sentence. */
+@utility hud-label {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+/* The cinematic title lockup: Rozha One, very large, with a soft drop so it
+   holds on any painting. */
+@utility text-title {
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 1.2rem + 6.4vw, 9rem);
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 30px var(--title-glow);
+}
+
+/* Display type. Rozha One for the two largest sizes, Eczar below. */
+@utility text-display-1 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 1.6rem + 4.6vw, 7.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+}
+@utility text-display-2 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: clamp(2rem, 1.3rem + 2.6vw, 4.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.005em;
+}
+@utility text-display-3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2.375rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+/* Temple-niche arch for empire art: the signature shape. Empire art only.
+   Radii are explicit because one oversized radius makes CSS scale every
+   corner down. arch = a semicircular head on a 4:5 frame (40% of height is
+   half the width); arch-tall is the same head on a 2:3 frame. */
+@utility arch {
+  border-radius: 50% 50% var(--radius-card) var(--radius-card) / 40% 40% var(--radius-card) var(--radius-card);
+}
+@utility arch-tall {
+  border-radius: 50% 50% var(--radius-card) var(--radius-card) / 33.333% 33.333% var(--radius-card) var(--radius-card);
+}
+
+/* Block-print strip (a stamped booti) marking the edge of an indigo band.
+   Structural, not decoration: it only ever sits where indigo meets the page. */
+@utility blockprint-edge {
+  background-color: var(--color-indigo-night);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='%23F0A81C' fill-opacity='.9'%3E%3Cellipse cx='14' cy='8.5' rx='2' ry='3.6'/%3E%3Cellipse cx='14' cy='19.5' rx='2' ry='3.6'/%3E%3Cellipse cx='8.5' cy='14' rx='3.6' ry='2'/%3E%3Cellipse cx='19.5' cy='14' rx='3.6' ry='2'/%3E%3C/g%3E%3Cg fill='%23D9C79A'%3E%3Ccircle cx='14' cy='14' r='1.7'/%3E%3Ccircle cx='0' cy='14' r='1.3'/%3E%3Ccircle cx='28' cy='14' r='1.3'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: 28px 28px;
+  height: 28px;
+}
+
+/* Darkens a painting the way a glaze does, by multiplying. A navy veil laid
+   over a sunset turns its yellows olive and its sun grey. */
+@utility glaze {
+  mix-blend-mode: multiply;
+  background-color: #B06A5C;
+}
+
+/* A lamp held over a picture: warm light that follows the pointer. Needs a
+   .group parent carrying --mx and --my (see useTilt). */
+@utility lamplight {
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: soft-light;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 30%), #FFF3D0 0%, rgb(255 214 130 / 0.7) 22%, transparent 62%);
+  transition: opacity 300ms var(--ease-page);
+  .group:hover &, .group:focus-visible & { opacity: 1; }
+}
+
+/* One pass of light across the main button when the pointer arrives. */
+@utility sheen {
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.55) 50%, transparent 65%);
+    translate: -110% 0;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    &:hover::after {
+      translate: 110% 0;
+      transition: translate 700ms var(--ease-page);
+    }
+  }
+}
+
+@utility shadow-lift {
+  box-shadow: var(--shadow-lift);
+}
+@utility shadow-float {
+  box-shadow: var(--shadow-float);
+}
+@utility shadow-select {
+  box-shadow: var(--shadow-select);
+}
+
+/* Hide scrollbars on horizontal rails while keeping them scrollable. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
 }
 
 @layer utilities {
   .text-balance { text-wrap: balance; }
   .writing-vertical { writing-mode: vertical-rl; text-orientation: mixed; }
 
-  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: rgba(0,0,0,0.2) transparent; }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: color-mix(in oklab, var(--color-tint) 28%, transparent) transparent; }
   .scrollbar-thin::-webkit-scrollbar { width: 4px; }
   .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
-  .scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: color-mix(in oklab, var(--color-tint) 28%, transparent); border-radius: 4px; }
 
   .shimmer {
     background: linear-gradient(
       100deg,
-      rgba(0, 0, 0, 0.04) 30%,
-      rgba(255, 255, 255, 0.65) 50%,
-      rgba(0, 0, 0, 0.04) 70%
+      color-mix(in oklab, var(--color-tint) 3%, transparent) 30%,
+      color-mix(in oklab, var(--color-tint) 12%, transparent) 50%,
+      color-mix(in oklab, var(--color-tint) 3%, transparent) 70%
     );
     background-size: 200% 100%;
     animation: shimmer-sweep 1.4s ease-in-out infinite;
   }
 
-  .shimmer-kids {
-    background: linear-gradient(
-      100deg,
-      rgba(255, 92, 138, 0.08) 0%,
-      rgba(255, 213, 79, 0.18) 25%,
-      rgba(79, 195, 247, 0.18) 50%,
-      rgba(79, 209, 168, 0.18) 75%,
-      rgba(255, 92, 138, 0.08) 100%
-    );
-    background-size: 200% 100%;
-    animation: shimmer-sweep 1.6s ease-in-out infinite;
-  }
 
-  .animate-wiggle { animation: wiggle-soft 4s ease-in-out infinite; }
-  .animate-float { animation: float-gentle 3s ease-in-out infinite; }
-  .animate-pulse-ring { animation: pulse-ring 2s ease-out infinite; }
-  .animate-blink { animation: blink 5s ease-in-out infinite; transform-origin: center; }
-  .animate-hop { animation: hop 0.5s var(--ease-bounce); }
-  .animate-wave-wing { animation: wave-wing 1.6s ease-in-out infinite; transform-origin: bottom center; }
-  .animate-pop-in { animation: pop-in 0.4s var(--ease-bounce); }
-  .animate-sparkle-twinkle { animation: sparkle-twinkle 2.4s ease-in-out infinite; }
-  .animate-z-float { animation: z-float 2.2s ease-out infinite; }
 
-  .font-baloo { font-family: var(--font-baloo), var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif; }
 
   .ease-page { transition-timing-function: var(--ease-page); }
   .ease-bounce { transition-timing-function: var(--ease-bounce); }
   .ease-wobble { transition-timing-function: var(--ease-wobble); }
 
-  .shadow-sticker { box-shadow: var(--shadow-sticker); }
-  .shadow-sticker-lg { box-shadow: var(--shadow-sticker-lg); }
-  .shadow-sticker-candy { box-shadow: var(--shadow-sticker-candy); }
-  .shadow-sticker-sky { box-shadow: var(--shadow-sticker-sky); }
-  .shadow-sticker-mint { box-shadow: var(--shadow-sticker-mint); }
-  .shadow-sticker-sunshine { box-shadow: var(--shadow-sticker-sunshine); }
-  .shadow-sticker-grape { box-shadow: var(--shadow-sticker-grape); }
 
-  .text-rainbow {
-    background: linear-gradient(90deg, #FF5C8A, #FFD54F, #4FD1A8, #4FC3F7, #9C6FE0, #FF5C8A);
-    background-size: 200% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    animation: rainbow-sweep 6s linear infinite;
-  }
 
   /* Legal page typography — readable prose without @tailwindcss/typography */
   .legal-prose {
-    font-family: var(--font-noto-serif), Georgia, "Times New Roman", serif;
-    font-size: 1rem;
-    line-height: 1.75;
-    color: #44403c;
-    max-width: none;
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--color-ink-soft);
+    max-width: 68ch;
   }
   .legal-prose > * + * { margin-top: 1.25em; }
   .legal-prose h2 {
-    font-family: var(--font-noto-serif), Georgia, serif;
-    font-size: 1.375rem;
+    font-family: var(--font-display);
+    font-size: 1.625rem;
     font-weight: 700;
-    color: #000080;
+    color: var(--color-ink);
+    letter-spacing: -0.015em;
     margin-top: 2.5em;
     margin-bottom: 0.75em;
     line-height: 1.3;
   }
   .legal-prose h2:first-child { margin-top: 0; }
   .legal-prose h3 {
-    font-size: 1.125rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
     font-weight: 600;
-    color: #292524;
+    color: var(--color-ink);
     margin-top: 2em;
     margin-bottom: 0.5em;
   }
@@ -348,54 +654,187 @@ body.kids-mode .text-xs {
     margin-top: 0.5em;
     margin-bottom: 0.5em;
   }
-  .legal-prose strong { font-weight: 700; color: #292524; }
+  .legal-prose strong { font-weight: 700; color: var(--color-ink); }
   .legal-prose a {
-    color: #FF9933;
+    color: var(--color-ink);
     font-weight: 600;
     text-decoration: underline;
-    text-underline-offset: 2px;
+    text-decoration-color: var(--color-turmeric);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
   }
-  .legal-prose a:hover { color: #E68A2E; }
+  .legal-prose a:hover { text-decoration-color: var(--color-ink); }
   .legal-prose code {
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     font-size: 0.875em;
-    background: #f5f5f4;
+    background: var(--color-limewash-deep);
     padding: 0.15em 0.4em;
     border-radius: 0.25rem;
-    color: #44403c;
+    color: var(--color-ink);
   }
+
+  /* Read-aloud. Marks are painted over the text, so nothing reflows; the text
+     colour is set with each fill because a highlight must stay readable in
+     every page theme. */
+  ::highlight(read-sentence) {
+    background-color: rgb(255 182 39 / 0.3);
+  }
+  ::highlight(read-word) {
+    background-color: #ffb627;
+    color: #1b1230;
+  }
+
+  /* Story and chat markdown typography without the optional typography plugin. */
+  .reader-story-prose {
+    /* Scales with the reader's font-size control; keeps lines near the 60-70
+       character range instead of spanning the full max-w-5xl page. */
+    max-width: 68ch;
+    margin-inline: auto;
+    text-wrap: pretty;
+    hanging-punctuation: first last;
+  }
+  /* Spacing runs top-down off adjacency, so first and last blocks need no reset. */
+  .reader-story-prose p {
+    margin: 0;
+  }
+  .reader-story-prose p + p {
+    margin-top: 1.15em;
+  }
+  /* A run of spoken turns is one exchange — space it tighter than prose so it
+     reads as conversation rather than scattered one-liners. */
+  .reader-story-prose p.rs-dialogue + p.rs-dialogue {
+    margin-top: 0.4em;
+  }
+  /* Short narration beats keep their punch without floating free of the scene. */
+  .reader-story-prose p + p.rs-beat {
+    margin-top: 0.8em;
+  }
+  /* Opening flourish for the story's first page only — a drop cap on every page
+     reads as an error, not a flourish. Gated to narration too, since a drop cap
+     on a quotation mark looks like a mistake. */
+  .reader-story-prose--opening > p.rs-para:first-child::first-letter {
+    float: left;
+    font-size: 3.1em;
+    line-height: 0.86;
+    padding-right: 0.09em;
+    padding-top: 0.04em;
+    font-weight: 600;
+  }
+  .reader-story-prose h1,
+  .reader-story-prose h2,
+  .reader-story-prose h3 {
+    margin: 1.4em 0 0.55em;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .reader-story-prose ul,
+  .reader-story-prose ol {
+    margin: 0.75em 0 1.15em;
+    padding-left: 1.5em;
+  }
+  .reader-story-prose ul { list-style: disc; }
+  .reader-story-prose ol { list-style: decimal; }
+  .reader-story-prose li + li { margin-top: 0.35em; }
+  .reader-story-prose blockquote {
+    margin: 1em 0;
+    border-left: 3px solid currentColor;
+    padding-left: 1em;
+    opacity: 0.82;
+  }
+
+  .reader-chat-prose p {
+    margin: 0;
+  }
+  .reader-chat-prose p + p {
+    margin-top: 0.75em;
+  }
+  .reader-chat-prose ul,
+  .reader-chat-prose ol {
+    margin: 0.65em 0 0;
+    padding-left: 1.25em;
+  }
+  .reader-chat-prose ul { list-style: disc; }
+  .reader-chat-prose ol { list-style: decimal; }
+  .reader-chat-prose li + li { margin-top: 0.3em; }
+  .reader-chat-prose strong { font-weight: 700; }
   .legal-prose blockquote {
-    border-left: 3px solid #FF9933;
+    border-left: 3px solid var(--color-turmeric);
     padding-left: 1em;
     margin-left: 0;
     font-style: italic;
-    color: #57534e;
+    color: var(--color-ink-soft);
   }
 }
 
-/* ---------- Reduced motion ---------- */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
-  }
-  .animate-wiggle,
-  .animate-float,
-  .animate-pulse-ring,
-  .animate-blink,
-  .animate-wave-wing,
-  .animate-sparkle-twinkle,
-  .animate-z-float,
-  .shimmer,
-  .shimmer-kids {
-    animation: none !important;
-  }
-  .text-rainbow {
-    animation: none !important;
-    background-position: 0% 50% !important;
-  }
+/* Changing the light: day spreads out from the switch, like a lamp uncovered. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* A story as a painted card (PaintedCard): plain edge until it is won, then gilt. */
+.painted-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
+  pointer-events: none;
+}
+.painted-card--won::after {
+  box-shadow: inset 0 0 0 2px #FFB627, inset 0 0 0 5px rgb(7 10 31 / 0.55), inset 0 0 0 6px rgb(255 224 138 / 0.75);
+}
+.won-card { perspective: 60rem; }
+.won-card__leaf {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 220ms ease-out;
+  animation: card-turn 1100ms var(--ease-page) backwards;
+}
+.won-card__face, .won-card__back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 0.9rem;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: 0 0 60px -6px rgb(255 182 39 / 0.5), 0 24px 50px -18px rgb(0 0 0 / 0.8);
+}
+.won-card__back { transform: rotateY(180deg); border: 2px solid #FFB627; }
+.won-card__sheen {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: soft-light;
+  background: linear-gradient(105deg, transparent 40%, rgb(255 236 170 / 0.9) 49%, rgb(255 255 255 / 0.95) 51%, transparent 60%) var(--sheen, 100%) 0 / 300% 100% no-repeat;
+  transition: background-position 220ms ease-out;
+}
+@keyframes card-turn {
+  from { transform: translateY(3rem) scale(0.72) rotateY(-540deg); opacity: 0; }
+  30% { opacity: 1; }
+}
+
+/* The end of a story on a phone (PhoneFinish): colour shows only near the finger's flame, then spreads from the wick. */
+.finger-light {
+  -webkit-mask-image: radial-gradient(circle 10.5rem at var(--fx) calc(var(--fy) - 1.5rem), #000 12%, rgb(0 0 0 / 0.55) 45%, transparent);
+  mask-image: radial-gradient(circle 10.5rem at var(--fx) calc(var(--fy) - 1.5rem), #000 12%, rgb(0 0 0 / 0.55) 45%, transparent);
+}
+.finger-flame {
+  position: absolute;
+  left: var(--fx);
+  top: var(--fy);
+  width: 1.75rem;
+  height: 2.9rem;
+  margin: -4.1rem 0 0 -0.875rem;
+  transform-origin: 50% 100%;
+  filter: drop-shadow(0 0 22px rgb(255 170 50 / 0.9));
+  pointer-events: none;
+}
+@keyframes lamp-spread {
+  from { clip-path: circle(0 at var(--wx) var(--wy)); filter: brightness(2.2) saturate(1.4); }
+  60% { filter: brightness(1.25) saturate(1.1); }
+  to { clip-path: circle(150% at var(--wx) var(--wy)); filter: none; }
 }

@@ -1,0 +1,564 @@
+empire_id: maurya-empire
+target_age: 12
+pack_law:
+- Period c. 321-232 BCE. No paper, chilli, potato, tomato, maize, tea, glass jars, temples or stirrups. Letters
+  are scratched on palm leaf and closed with clay.
+- Chandragupta, Ashoka and Kautilya stay offstage. What the edicts and the old legends say of them is kept; everything
+  else is invented and is not offered as fact.
+- The Buddha, the monks and the stupas are revered by living people and are never the joke.
+- 'Each story has two paintings (the cover repeats the first). The scene of each must be in the text: see art_pages.'
+stories:
+- file: 01_edict_chisel.json
+  id: maurya-edict-chisel
+  title: A Hundred Thousand
+  subtitle: He could cut every word of it, and he couldn't read one
+  protagonist: Sumana
+  supporting_names:
+  - Dhanu
+  setting: the rock at Kalsi, where the Yamuna leaves the hills, five years after the Kalinga war
+  teller: third-past
+  voice: grave and very plain, few adjectives, a boy who says little
+  premise: A boy carried off from Kalinga is cutting a long message from the king into a rock, and nobody will tell
+    him what it says.
+  turn: it is the king saying that he is sorry about Kalinga, and the number the boy has just finished cutting has
+    his father in it
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: one straight ruled line at the bottom of the rock with nothing on it
+  lasting_cost: his father has no name on the stone, because nobody there knows how to write it
+  tone: grave
+  genre_tags:
+  - war
+  - sad
+  history:
+  - 'Rock Edict XIII gives 100,000 killed, 150,000 carried off and many more dead, with the king''s remorse; it
+    was left out at the Kalinga sites: Edicts of Ashoka, tr. Dhammika, https://www.cs.colostate.edu/~malaiya/ashoka.html
+    and https://ignca.gov.in/asi_reports/organjam001.pdf'
+  - 'Set at Kalsi, a real site of Rock Edict XIII, which starts on the front there and runs on to the side; there
+    is an elephant on another face: https://en.wikipedia.org/wiki/Rock_edicts_of_Khalsi'
+  - The boy, his father and the ruled line are invented; no such line survives.
+- file: 02_punch_mark_scale.json
+  id: maurya-punch-mark-scale
+  title: A Bit of Old Tin
+  subtitle: He only left it for an hour, to show he'd be back
+  protagonist: Padma
+  supporting_names:
+  - Vasu
+  - Gopa
+  - Sarasi
+  setting: a cloth-and-grain stall in the market lane, Pataliputra
+  teller: first-child
+  voice: a sharp girl who admired her father until that afternoon; quick, exact, unforgiving
+  premise: A cheerful customer leaves an ugly little weight as a pledge, and a sweet old lady offers a fortune for
+    it while he is away.
+  turn: there are two of the ugly weights, the old lady is the head of the business, and the trick only works on
+    a man who is ready to cheat
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: Padma being asked to say, in front of everybody, exactly what her father told the man
+  lasting_cost: the silver can be got back only by saying aloud what he did to earn it, and she has heard him do
+    it
+  tone: comic, then sharp
+  genre_tags:
+  - con
+  - market
+  - family
+  history:
+  - 'Bent silver and punch-marked coins, state examiners of coins and official weights: Kautilya, Arthashastra,
+    tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt (2.12, 2.19)'
+  - The swindle itself is invented.
+- file: 03_elephant_capital.json
+  id: maurya-elephant-capital
+  title: The Ears Are Wrong
+  subtitle: Everyone who came to look had one small suggestion
+  protagonist: Megha
+  supporting_names:
+  - Loha
+  - Bhima
+  setting: a sandstone yard in the hills up the Ganges, where the king's pillars are cut
+  teller: third-past
+  voice: bustling farce, one visitor after another, straight-faced
+  premise: Every important visitor to the yard wants something taken off the stone elephant, and stone will not
+    go back on.
+  turn: the mason has always carved them too big because he knows that people will want a piece off, and the inspector
+    has always known that he does it
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a boy with two heavy jars who has promised each of two old men not to tell the other
+  lasting_cost: Megha gets the yoke from both of them, since the one person who knows everything can explain nothing
+  tone: farce
+  genre_tags:
+  - humor
+  - craft
+  history:
+  - 'Elephant capital of the third century BCE at Sankissa: https://en.wikipedia.org/wiki/Sankissa'
+  - 'Polished sandstone pillars carried far from the quarries: https://en.wikipedia.org/wiki/Pillars_of_Ashoka'
+- file: 04_sealed_leaf_courier.json
+  id: maurya-sealed-leaf-courier
+  title: Three Days
+  subtitle: He was carrying somebody's life, or thought that he was
+  protagonist: Viraj
+  supporting_names:
+  - Senaka
+  - Chanak
+  setting: a forest road in the rains, and a relay office
+  teller: third-present
+  voice: breathless, short clauses, out of breath, then suddenly slow
+  premise: A smiling stranger in the forest begs a royal runner to hurry, because his brother dies at dawn and the
+    sealed letter must be the pardon.
+  turn: the letter is about the governor's mangoes, and the runner opens his mouth and says that there is a message
+    by word of mouth as well
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a boy copying a new order from the king and coming to the words three days
+  lasting_cost: the brother is not saved, only given three days; Viraj loses his badge and never runs again
+  tone: breathless, then grave
+  genre_tags:
+  - danger
+  - journey
+  history:
+  - 'Pillar Edict IV grants three days'' stay to those condemned to death, so that relatives may plead or the prisoner
+    prepare: Edicts of Ashoka, tr. Dhammika, https://www.cs.colostate.edu/~malaiya/ashoka.html'
+  - The runner and his lie are invented and are not offered as the source of the order.
+- file: 05_ganges_toll_rope.json
+  id: maurya-ganges-toll-rope
+  title: I Cut the Rope
+  subtitle: Four people know who did it, and each of them says something else
+  protagonist: Jalini
+  supporting_names:
+  - Nadi
+  - Ugra
+  setting: a grain barge and the toll shed at the water gate, Pataliputra
+  teller: first-child
+  voice: a guilty conscience talking fast; confesses in the first line and then explains
+  premise: Jalini cuts the king's toll rope to save a man's hand, the barge runs wild through the gate, and next
+    morning somebody has to pay for it.
+  turn: the man she saved swears that the rope was rotten, which will cost him his post, and her mother is already
+    putting her mark to the fine
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a white ring on a black door, and a girl who can no longer keep her mouth shut
+  lasting_cost: the family barge is held for the season and Ugra is dismissed for lying about it, so the truth has
+    cost them both
+  tone: tense, with jokes under it
+  genre_tags:
+  - river
+  - mystery
+  - family
+  history:
+  - 'Tolls on boats, ferries kept by the state, boats held for breaking the rules: Kautilya, Arthashastra, tr. Shamasastry,
+    https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt (2.28)'
+  - The swinging toll beam is invented.
+- file: 06_stable_shade_water.json
+  id: maurya-stable-shade-water
+  title: Gaja Isn't Thirsty
+  subtitle: The strongest elephant in the army has stopped drinking
+  protagonist: Hastin
+  supporting_names:
+  - Gaja
+  - Kapi
+  - Devaki
+  - Danta
+  setting: the royal elephant stables in the hot season, the year after Kalinga
+  teller: object-or-animal
+  voice: 'the elephant himself: slow, exact about smells and feet, knows people by their hands, never pleads'
+  premise: After the war the army's best elephant refuses every pot of water that is brought to him, and nobody
+    can find out what is wrong with him.
+  turn: before every battle somebody brought him a pot to drink, and he has worked out that if he does not drink
+    there will not be one
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: an elephant drinking from a pool that nobody has offered him
+  lasting_cost: he remembers all of it; he will never be a war elephant again, and Kapi, who loved the wars, is
+    sent away from him
+  tone: grave, with some dry comedy
+  genre_tags:
+  - animals
+  - war
+  history:
+  - 'War elephants given a drink made from rice before fighting: Aelian 13.8, discussed (with doubts) at https://www.cambridge.org/core/product/39A749F62E21ED16C9CCA3B03E176561/core-reader'
+  - 'Afternoon drinking time, rations and training: Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (2.31-32)'
+- file: 07_alms_bowl_count.json
+  id: maurya-alms-bowl-count
+  title: The Biggest Bowl in the Monastery
+  subtitle: The richest king in the world was sending something
+  protagonist: Bodhi
+  supporting_names:
+  - Soma
+  - Tissa
+  setting: the Rooster Monastery at Pataliputra, in the last winter of the old king
+  teller: third-past
+  voice: told warmly, close to a hungry boy; greedy about food, honest about being greedy
+  premise: Two novices compete to bring home the best bowlful, and then word comes that the king himself is sending
+    his last great gift, and somebody must go to the gate for it.
+  turn: it is half a sour fruit, and it is everything that he has left
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a servant in a dark doorway asking what he should tell the king
+  lasting_cost: the king who gave away the world has nothing left to give, and Bodhi has laughed at his present
+  tone: comedy that goes quiet
+  genre_tags:
+  - legend
+  - contest
+  history:
+  - 'The half myrobalan sent to the Kukkutarama, mashed into a soup and shared by the whole community: Ashokavadana,
+    tr. Strong 1983, pp. 288-291, https://zenodo.org/record/5617219/files/Strong%201983.pdf'
+  - Legend, and told as legend. The king stays offstage.
+- file: 08_canal_notch_tax.json
+  id: maurya-canal-notch-tax
+  title: Ask Khet
+  subtitle: We shouted at him for three days before we found out why he didn't answer
+  protagonist: Dhara
+  supporting_names:
+  - Khet
+  - Poori
+  setting: a village on a canal in Magadha at the end of the dry season
+  teller: plural
+  voice: the whole village, interrupting itself, ashamed and defensive by turns
+  premise: Khet shuts the water gate on his neighbours' dying fields and will not say one word to explain it.
+  turn: he used to foretell the weather for the king, was wrong three times, and is bound to be silent for life;
+    and then the river comes down and Dhara is standing in the dry channel
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: an inspector asking a whole village who it was that shouted
+  lasting_cost: he has broken the law once to save her and can never say another word, not even to be thanked
+  tone: quarrelsome, then sudden
+  genre_tags:
+  - flood
+  - neighbours
+  history:
+  - 'Forecasters who are wrong three times must be silent for life; officers inspect the sluices so that all get
+    equal water: Megasthenes, Indica, tr. McCrindle, https://archive.org/stream/ancientindiaasd01mccrgoog/ancientindiaasd01mccrgoog_djvu.txt
+    (Diodorus 2.40; fragments XXXIII, XXXIV)'
+  - A Greek report, doubted by the translator, and used here as a tale.
+- file: 09_mint_assay_fire.json
+  id: maurya-mint-assay-fire
+  title: Ways to Steal the King's Silver
+  subtitle: A list, for the use of the honest
+  protagonist: Rupin
+  supporting_names:
+  - Hiranya
+  - Chandra
+  setting: the royal mint, Pataliputra, in the rains
+  teller: letter-or-document
+  voice: a numbered list on palm leaf, dictated by the master and spoiled by the boy who is writing it down
+  premise: The mint master dictates every known way of stealing silver so that the new boy can catch the thieves,
+    and one blank is still missing every night.
+  turn: the thief is using a way that is not on the list, and the master has begun to be proud of him
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: the last number on the list with nothing written after it
+  lasting_cost: Hiranya's oldest friend goes to the city officer for eleven blanks, and Rupin can never again look
+    at anybody's hands without counting
+  tone: sly and funny, with a cold patch
+  genre_tags:
+  - heist
+  - list
+  - humor
+  history:
+  - 'An officer suspects theft when a silversmith shows too much interest in his head, his thigh, flies, his own
+    body, the water-pot, the folds of his dress: Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (2.14)'
+- file: 10_highway_toll_salt.json
+  id: maurya-highway-toll-salt
+  title: Everything Pays
+  subtitle: The river had come over the road, and he was still taking tolls
+  protagonist: Sarath
+  supporting_names:
+  - Pana
+  - Yudha
+  setting: a toll post on the royal highway in a great flood
+  teller: first-adult
+  voice: an old carter's tall story, enjoying itself, swearing that it is all true
+  premise: Sarath is stuck for nine days with a load of salt beside a toll man who charges everything that the flood
+    carries past, including a cow, a roof and a bed with somebody in it.
+  turn: when the water goes down the road has gone too, and no one will ever need to pass his post again
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a boy turning his cart back to pay a toll at a post on a road that is not there
+  lasting_cost: Yudha stays, because nobody has sent word that he can go
+  tone: tall tale with a lump in its throat
+  genre_tags:
+  - flood
+  - journey
+  - humor
+  history:
+  - 'Road pillars showing distances and by-roads: Megasthenes, Indica, tr. McCrindle, https://archive.org/stream/ancientindiaasd01mccrgoog/ancientindiaasd01mccrgoog_djvu.txt
+    (fragment XXXIV)'
+  - 'Tolls, stamped passes and penalties for goods without a stamp: Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (2.21, 2.34)'
+- file: 11_palace_jar_crack.json
+  id: maurya-palace-jar-crack
+  title: What's in the Jar?
+  subtitle: The palace wanted ninety-nine empty ones
+  protagonist: Mridu
+  supporting_names:
+  - Potaka
+  - Jvala
+  setting: a potter's yard that serves the palace kitchens, late in the rains
+  teller: third-past
+  voice: a night-time farce, whispering, everything going wrong at close range
+  premise: Mridu has hidden one of the king's two dinner peacocks in a storage jar, and the kitchen steward has
+    come early with a cart.
+  turn: he saves the peacock, and in the morning learns that the kitchen simply took two others
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a boy asking for a great deal more clay
+  lasting_cost: two peacocks died that day, the same as every day
+  tone: farce with a sting
+  genre_tags:
+  - animals
+  - heist
+  - humor
+  history:
+  - 'Rock Edict I: the king''s kitchen now kills only two peacocks and a deer a day, and later not even these: Edicts
+    of Ashoka, tr. Dhammika, https://www.cs.colostate.edu/~malaiya/ashoka.html'
+  - 'Trains are shed at the end of the rains: https://en.wikipedia.org/wiki/Indian_peafowl'
+- file: 12_forest_timber_edict.json
+  id: maurya-forest-timber-edict
+  title: Is the Tiger on the List?
+  subtitle: Nobody may interrupt the king's officer while he is reading
+  protagonist: Vanaja
+  supporting_names:
+  - Aranya
+  - Vriksha
+  setting: a clearing in a timber village, the twenty-seventh year of the king
+  teller: third-past
+  voice: deadpan and polite, with something breathing in the bushes
+  premise: An officer is reading out the very long list of animals that may not be killed, and Vanaja has just seen
+    fresh tiger prints that go in behind the log pile at his back and do not come out.
+  turn: 'he wants the tigress speared, and the girl reads his own list back to him: nothing that is feeding its
+    young'
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a whole village looking behind the officer
+  lasting_cost: the tigress stays, so nobody in the village can cut wood alone again, and Vriksha loses a bullock
+  tone: comic danger
+  genre_tags:
+  - animals
+  - danger
+  - humor
+  history:
+  - 'Pillar Edict V, year twenty-six: the protected animals, from parrots to queen ants and boneless fish, and females
+    with young; no tiger is named: Edicts of Ashoka, tr. Dhammika, https://www.cs.colostate.edu/~malaiya/ashoka.html'
+- file: 13_crossroads_crier.json
+  id: maurya-crossroads-crier
+  title: And Be Kind to Little Brothers
+  subtitle: It wasn't in the king's order. It just seemed a pity
+  protagonist: Prakash
+  supporting_names:
+  - Lipi
+  - Ghosa
+  setting: the crossroads at Pataliputra
+  teller: third-past
+  voice: quick, cheerful, building, one thing leading to another
+  premise: A crier's boy adds one small law of his own to the end of the king's, everybody obeys it, and he can't
+    stop.
+  turn: people begin to pay him for laws against each other
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a shutter opening in a dark street and a small voice asking if that one is still the law
+  lasting_cost: nobody will believe the next true thing he cries, and the good laws have to go with the bad
+  tone: farce that turns tender
+  genre_tags:
+  - humor
+  - mistake
+  history:
+  - 'Edicts were to be read aloud to the people on fixed days, even to one listener: Edicts of Ashoka, tr. Dhammika,
+    https://www.cs.colostate.edu/~malaiya/ashoka.html (Kalinga Edicts)'
+- file: 14_iron_hoe_temper.json
+  id: maurya-iron-hoe-temper
+  title: Three Hundred Hoes
+  subtitle: He was very particular that they should bend
+  protagonist: Tamrak
+  supporting_names:
+  - Lohara
+  - Senap
+  setting: a village forge in Magadha in the last year of the Nanda kings
+  teller: first-adult
+  voice: an old smith remembering his boyhood, slow to say what he knows
+  premise: A farmer orders three hundred hoes, and sends back the good ones because they won't bend.
+  turn: soft hoes can be hammered into swords in a night, and the farmer is no farmer
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a row of tally sticks on a wall that nobody will take down
+  lasting_cost: one hundred and eighty-one of the hoes come home
+  tone: mystery, then sad
+  genre_tags:
+  - war
+  - mystery
+  history:
+  - 'Chandragupta brought up among peacock-keepers and raising an army against the Nandas: https://en.wikipedia.org/wiki/Chandragupta_Maurya'
+  - 'Weapons were made and stored by the king''s armoury: Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (2.18)'
+  - The hoes are invented.
+- file: 15_sandal_stupa_offer.json
+  id: maurya-sandal-stupa-offer
+  title: A Little Extra
+  subtitle: She caught him at it in front of everybody
+  protagonist: Nalika
+  supporting_names:
+  - Piyatissa
+  - The steward
+  setting: the courtyard of a stupa that is still being built
+  teller: third-past
+  voice: quiet and close, uncomfortable, lets silences stand
+  premise: Nalika shames a rich man's steward in public for trying to buy extra incense, and then finds out what
+    it was for.
+  turn: it was for his own daughter, and he had been too ashamed to say that he wanted it for himself
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a girl saying a dead child's name aloud before a great man who had never heard it
+  lasting_cost: she cannot take back what she shouted, and he has to hear the name said in the voice that shamed
+    him
+  tone: quiet, painful
+  genre_tags:
+  - mistake
+  - sad
+  history:
+  - 'Gifts at stupas recorded name by name, many from ordinary women and men (second century BCE on): https://www.sahapedia.org/donative-epigraphy-ancient-south-asia'
+  - 'Mauryan stupas built of brick: https://en.wikipedia.org/wiki/Sanchi'
+- file: 16_moat_gate_watch.json
+  id: maurya-moat-gate-watch
+  title: Five Knocks
+  subtitle: There was no one out there. There was never anyone out there
+  protagonist: Kush
+  supporting_names:
+  - Rekhan
+  - Dvara
+  setting: a river gate in the wooden wall of Pataliputra, in the cold weather
+  teller: third-past
+  voice: a ghost story told low, exact about times and sounds, no jokes from the teller
+  premise: Every night somebody knocks on the river gate, one knock more than the night before, and the man who
+    does the knocking for a joke is sitting next to Kush when it comes.
+  turn: on the fifth night there is an empty boat outside, and Rekhan goes out to it with a rope round his waist
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a wet rope coiled to its end, with the knot still tied
+  lasting_cost: Rekhan is not found
+  tone: ghost story
+  genre_tags:
+  - ghost
+  - river
+  - danger
+  history:
+  - 'Sixty-four gates, a moat and a wooden wall: Megasthenes, Indica, tr. McCrindle, https://archive.org/stream/ancientindiaasd01mccrgoog/ancientindiaasd01mccrgoog_djvu.txt
+    (fragments XXV, XXVI)'
+  - 'No one may move after the night trumpet, and a body may go out only by the proper gate: Kautilya, Arthashastra,
+    tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt (2.36)'
+- file: 17_barge_weigh_bowl.json
+  id: maurya-barge-weigh-bowl
+  title: One Jujube, Refused
+  subtitle: From the store records, unofficially
+  protagonist: Shyam
+  supporting_names:
+  - Tula
+  - Nauka
+  setting: the grain pier of the royal store on the Ganges
+  teller: letter-or-document
+  voice: a clerk's dry daily tally that tells far more than it means to, with a boy's additions
+  premise: A clerk may not accept so much as a berry from a boatman, so the boatman asks to have his berry weighed,
+    taxed and written down every single trip.
+  turn: the boat does not come, and the clerk goes on writing down that there is no jujube today
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: the last entry in a different hand
+  lasting_cost: the day she accepts it she is a clerk no longer, and it was the only post of its kind on the river
+  tone: dry, funny, romantic
+  genre_tags:
+  - romance
+  - river
+  - list
+  history:
+  - 'State storehouses and clerks'' daily accounts, and the suspicion that officials steal like fish drinking water:
+    Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (2.7-2.9, 2.15). The no-gifts rule is the pier''s own, invented'
+  - A woman clerk at the pier is invented.
+- file: 18_honey_weight_cheat.json
+  id: maurya-honey-weight-cheat
+  title: The Man Who Wrote It All Down
+  subtitle: He believed the ants. He didn't believe the sugar
+  protagonist: Mitra
+  supporting_names:
+  - Lobha
+  - Madhu
+  setting: a honey stall in Pataliputra when a Greek envoy is in the city
+  teller: third-past
+  voice: bright, fast, two liars trying to beat each other, then very simple
+  premise: A foreigner is writing a book about India and will buy a pot of honey for every wonder he is told, so
+    Mitra and the honey-seller start making them up.
+  turn: he believes every lie and none of the truth, and she has begun to want him to believe one true thing
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a foreigner asking if the ants were bigger than a fox, with an empty space left at the end of
+    his book
+  lasting_cost: her father went west with the elephants, and the one man who might have seen him wrote down only
+    the elephants
+  tone: comic, with an ache
+  genre_tags:
+  - humor
+  - tall-tale
+  history:
+  - 'Megasthenes'' gold-digging ants, men without mouths who live on smells, men who sleep in their ears: Megasthenes,
+    Indica, tr. McCrindle, https://archive.org/stream/ancientindiaasd01mccrgoog/ancientindiaasd01mccrgoog_djvu.txt
+    (fragments XXIX-XXXI, XXXIX)'
+  - 'Reeds that make honey without bees, and wool that grows on trees: Strabo 15.1.20, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/15A1*.html'
+  - 'Chandragupta gave Seleucus 500 elephants when they made peace, about 303 BCE: https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war'
+  - The envoy is unnamed; his visit to the stall and the mahout Sumati are invented.
+- file: 19_palace_beam_true.json
+  id: maurya-palace-beam-true
+  title: Four Hundred Pegs
+  subtitle: Three hundred and ninety-nine of them were perfectly safe
+  protagonist: Anika
+  supporting_names:
+  - Anta
+  - Sthapa
+  setting: the king's wooden palace, Pataliputra, while a new hall is going up
+  teller: first-adult
+  voice: an old carpenter giving confidential advice; blunt, warm, still frightened
+  premise: One peg in the king's new hall is made to come out and drop the floor, and Anika has mixed it up with
+    the other three hundred and ninety-nine.
+  turn: the floor will not fall when it is supposed to, and her master will not tell her if he ever built the trap
+    at all
+  ending_move: changed-habit
+  returns_to_start: true
+  ending_signature: an old woman walking round the edge of a room
+  lasting_cost: Sthapa dies without saying, and she has not crossed the middle of a floor since
+  tone: comic dread
+  genre_tags:
+  - humor
+  - danger
+  - secret
+  history:
+  - 'A palace building with a hidden stair, a passage in a hollow pillar, and a contrivance to make it fall when
+    necessary: Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (1.20)'
+- file: 20_sesame_press_share.json
+  id: maurya-sesame-press-share
+  title: The Only Light in the Lane
+  subtitle: He had said that he would know the house by its lamp
+  protagonist: Harita
+  supporting_names:
+  - Tila
+  - Raksha
+  setting: an oil-presser's lane on the night of the autumn full moon festival
+  teller: third-present
+  voice: hushed, slow, one evening almost minute by minute
+  premise: Harita's father can't see well and is let out of prison on the one night of the year when every house
+    in the city has a lamp in the door.
+  turn: she has to go from house to house and ask people to put out their festival
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a whole street going dark, and one small flame, and somebody feeling along a wall
+  lasting_cost: he has been gone for four years, and he does not see how tall she is
+  tone: tender
+  genre_tags:
+  - family
+  - festival
+  history:
+  - 'Prisoners let out on the king''s birth-star day and at full moon, and nights when people may go about freely:
+    Kautilya, Arthashastra, tr. Shamasastry, https://archive.org/stream/kautilyasarthash00sham/kautilyasarthash00sham_djvu.txt
+    (2.36)'
+  - 'Autumn moonlight festival at Pataliputra: https://www.wisdomlib.org/hinduism/essay/mudrarakshasa-literary-study/d/doc1196456.html'
+  - 'Twenty-five releases of prisoners in twenty-six years: Edicts of Ashoka, tr. Dhammika, https://www.cs.colostate.edu/~malaiya/ashoka.html'

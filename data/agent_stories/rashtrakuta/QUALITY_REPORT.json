@@ -1,0 +1,364 @@
+{
+  "empire_id": "rashtrakuta-empire",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_nothing_goes_back_in.json",
+      "id": "rashtrakuta-nothing-goes-back-in",
+      "title": "One for Hello",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        311,
+        308,
+        304,
+        326,
+        356,
+        249,
+        383
+      ],
+      "total_words": 2237,
+      "issues": []
+    },
+    {
+      "file": "02_forty_pots_before_noon.json",
+      "id": "rashtrakuta-forty-pots-before-noon",
+      "title": "Not a Mouthful",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        341,
+        351,
+        361,
+        323,
+        273,
+        348,
+        334
+      ],
+      "total_words": 2331,
+      "issues": []
+    },
+    {
+      "file": "03_cracked_before_it_moved.json",
+      "id": "rashtrakuta-cracked-before-it-moved",
+      "title": "Paid by the Day",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        316,
+        275,
+        289,
+        334,
+        393,
+        353,
+        318
+      ],
+      "total_words": 2278,
+      "issues": []
+    },
+    {
+      "file": "04_short_weight_at_the_gin.json",
+      "id": "rashtrakuta-short-weight-at-the-gin",
+      "title": "Fattening the Overseer",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        273,
+        306,
+        277,
+        412,
+        273,
+        391,
+        301
+      ],
+      "total_words": 2233,
+      "issues": []
+    },
+    {
+      "file": "05_before_the_cotton_came_in.json",
+      "id": "rashtrakuta-before-the-cotton-came-in",
+      "title": "The Line Round My Father",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        349,
+        347,
+        442,
+        368,
+        435,
+        335,
+        426
+      ],
+      "total_words": 2702,
+      "issues": []
+    },
+    {
+      "file": "06_what_the_exemplar_got_wrong.json",
+      "id": "rashtrakuta-what-the-exemplar-got-wrong",
+      "title": "Say, Friend, How Many?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        267,
+        286,
+        318,
+        297,
+        313,
+        349
+      ],
+      "total_words": 1830,
+      "issues": []
+    },
+    {
+      "file": "07_ruled_lines.json",
+      "id": "rashtrakuta-ruled-lines",
+      "title": "Until the Banner Is Ready",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        387,
+        419,
+        394,
+        421,
+        325,
+        427
+      ],
+      "total_words": 2373,
+      "issues": []
+    },
+    {
+      "file": "08_high_water_at_the_ford.json",
+      "id": "rashtrakuta-high-water-at-the-ford",
+      "title": "What Did She Say?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        319,
+        416,
+        334,
+        271,
+        555,
+        415
+      ],
+      "total_words": 2310,
+      "issues": []
+    },
+    {
+      "file": "09_two_calls_one_boat.json",
+      "id": "rashtrakuta-two-calls-one-boat",
+      "title": "Free to Everybody",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        300,
+        339,
+        333,
+        296,
+        402,
+        320,
+        319
+      ],
+      "total_words": 2309,
+      "issues": []
+    },
+    {
+      "file": "10_blamed_for_the_edge.json",
+      "id": "rashtrakuta-blamed-for-the-edge",
+      "title": "Karidiga Tries to Get Thrown Out",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        286,
+        280,
+        335,
+        265,
+        385,
+        321,
+        455
+      ],
+      "total_words": 2327,
+      "issues": []
+    },
+    {
+      "file": "11_the_blue_that_ran.json",
+      "id": "rashtrakuta-the-blue-that-ran",
+      "title": "Blue Hands",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        307,
+        277,
+        354,
+        387,
+        321,
+        388,
+        442
+      ],
+      "total_words": 2476,
+      "issues": []
+    },
+    {
+      "file": "12_the_faster_loom.json",
+      "id": "rashtrakuta-the-faster-loom",
+      "title": "It Takes Two to Make a Word",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        304,
+        304,
+        327,
+        275,
+        282,
+        328,
+        370
+      ],
+      "total_words": 2190,
+      "issues": []
+    },
+    {
+      "file": "13_which_ones_walk.json",
+      "id": "rashtrakuta-which-ones-walk",
+      "title": "Every Road Comes Round",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        330,
+        320,
+        373,
+        373,
+        415,
+        346,
+        347
+      ],
+      "total_words": 2504,
+      "issues": []
+    },
+    {
+      "file": "14_cart_space_for_nine.json",
+      "id": "rashtrakuta-cart-space-for-nine",
+      "title": "Nine This Way, Nine That Way",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        297,
+        346,
+        370,
+        281,
+        321,
+        303,
+        367
+      ],
+      "total_words": 2285,
+      "issues": []
+    },
+    {
+      "file": "15_the_line_they_wanted_gone.json",
+      "id": "rashtrakuta-the-line-they-wanted-gone",
+      "title": "No, It's Yours",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        315,
+        383,
+        344,
+        314,
+        330,
+        293,
+        361
+      ],
+      "total_words": 2340,
+      "issues": []
+    },
+    {
+      "file": "16_whose_cane_goes_first.json",
+      "id": "rashtrakuta-whose-cane-goes-first",
+      "title": "You're Eleventh",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        332,
+        263,
+        412,
+        303,
+        302,
+        328,
+        372
+      ],
+      "total_words": 2312,
+      "issues": []
+    },
+    {
+      "file": "17_the_pans_nobody_wanted.json",
+      "id": "rashtrakuta-the-pans-nobody-wanted",
+      "title": "What Is He Waiting For?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        374,
+        400,
+        334,
+        300,
+        368,
+        340,
+        424
+      ],
+      "total_words": 2540,
+      "issues": []
+    },
+    {
+      "file": "18_what_the_muleteer_left.json",
+      "id": "rashtrakuta-what-the-muleteer-left",
+      "title": "Things Left With Us",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        361,
+        389,
+        260,
+        282,
+        283,
+        316,
+        294
+      ],
+      "total_words": 2185,
+      "issues": []
+    },
+    {
+      "file": "19_two_towns_one_measure.json",
+      "id": "rashtrakuta-two-towns-one-measure",
+      "title": "Full",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        376,
+        408,
+        344,
+        330,
+        394,
+        300,
+        346
+      ],
+      "total_words": 2498,
+      "issues": []
+    },
+    {
+      "file": "20_silt.json",
+      "id": "rashtrakuta-silt",
+      "title": "The Goblins' Supper",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        336,
+        293,
+        324,
+        315,
+        363,
+        334,
+        525
+      ],
+      "total_words": 2490,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

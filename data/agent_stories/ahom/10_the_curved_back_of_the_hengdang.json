@@ -1,0 +1,83 @@
+{
+  "id": "ahom-the-curved-back-of-the-hengdang",
+  "empire_id": "ahom-kingdom",
+  "title": "The Third Spade",
+  "subtitle": "They sent him home as a broken sword",
+  "summary": "The swords from a lost battle come home in a basket to be made into new ones. Pradip finds his father's near the bottom. He decides to send it back to the war.",
+  "genre_tags": [
+    "war",
+    "family",
+    "secrets"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "Pradip",
+    "main_setting": "a sword smithy below Charaideo, October 1669, two months after the defeat at Alaboi",
+    "conflict_engine": "The swords of the dead have come home as scrap to be made into new ones, Pradip finds his father's among them, and he beats it into the back of a good blade so that it can go to the war again.",
+    "resolution_mode": "The blade fails, his mother takes the blame so loudly that they are both sent to the charcoal pits in the forest, and there is somebody at the pits already: his father ran.",
+    "ending_register": "tense and sad",
+    "story_shape": "grave, bare, held in; a boy who has decided to be a man and is cruel with it"
+  },
+  "art_pages": [
+    1,
+    3,
+    4,
+    7
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "The iron was late, and when it came it was not iron.\n\nOld Dinanath led the ox in at the gate and stopped. He did not say good morning. There were two baskets on the ox. He untied one and let it down on the ground, and it was full of swords.\n\nThey were broken, or bent, or burned. Some had no hilts. There was river mud on them.\n\n\"From Alaboi,\" said Dinanath. \"There's no ore coming down. They said to use these.\"\n\nPradip was up on the frame, working the bellows. There were two of them, giant bamboos stood on end, with a plunger in each, and he pushed one down while the other came up. He did not stop. If the bellows stopped, the heat dropped.\n\nThe battle at Alaboi had been two months ago, in the open, against horsemen. People said that ten thousand were dead. Nine men had gone from this village. None had come back.\n\nBhadreswar the smith looked into the basket. He was a heavy, silent man. He took out a piece as long as his arm and rubbed the mud off it with his thumb.\n\n\"How many blades do they want?\"\n\n\"Ten. By the new moon.\"\n\n\"Out of that?\"\n\n\"Out of that,\" said Dinanath.\n\nPradip's mother sat by the wall, plaiting cane for the hilts. She had put down her work. She was looking at the basket.\n\n\"Get on, Labanya,\" said the smith, not roughly.\n\nShe picked up the cane.",
+      "word_count": 247
+    },
+    {
+      "number": 2,
+      "content": "It was Pradip's work to sort them, the good steel from the bad. He did it behind the shed at dusk, alone.\n\nNear the bottom he found his father's sword.\n\nIt was in two pieces. He knew the hilt first. There was a groove down the grip. His father had lost the end of one finger to an axe, and he had cut the groove to lay it in. On the flat of the blade, close to the guard, there were three small dots. His father had punched them there on the day that Pradip was born. There are three of us in the house now, he had said.\n\nPradip sat back on his heels.\n\nA man had come with a list and stood outside the door and read it. That was how they had been told. There was no body. For two months Pradip had lain awake and gone over it. His father might be a prisoner. He might be in Bengal. He might have been hit on the head and forgotten his name.\n\nHe laid the two pieces end to end on the ground. They fitted.\n\nHe noticed that he was not crying. So I am the man now, he thought.\n\n\"What have you got there?\"\n\nHis mother had come round the end of the shed with the lamp. He put his arm across the pieces.\n\n\"Nothing,\" he said. \"It's scrap.\"\n\nShe lifted the lamp a little. She was looking at his face, not at the ground.\n\n\"Supper's ready,\" she said.\n\n\"I'm busy. Go in, Mother.\"\n\nHe had never spoken to her like that. She stood a moment longer. Then the light went away.",
+      "word_count": 276
+    },
+    {
+      "number": 3,
+      "content": "A hengdang is made of two metals. There is a hard one for the edge and a tough one for the back, and the back takes the weight. Bhadreswar had told him many times that no rubbish must go into the back.\n\nOne side of his father's sword had been in a fire. It was grey there, and it crumbled. It belonged on the bad heap.\n\nThe smith had begun the eighth blade. He had beaten out the edge, and laid the bars for the back ready by the hearth, and gone home to eat. Pradip took one bar away and put his father's sword in its place.\n\nIn the morning it went into the fire with the rest. Pradip pumped. The metal turned red, and yellow, and white. Bhadreswar drew it out and struck it, and the sparks flew, and there were no longer several pieces but one. He did not notice anything. He was tired, and he had two more to make.\n\nNow you can go back, thought Pradip.\n\nThey did the quenching with the shutters closed, to see the colour. The trough was a plantain trunk seven feet long, hollowed out and full of sap and water. The back of a sword was painted with wet clay before it was heated for the last time, so that it would cool slowly and stay tough. Pradip knelt by the trough with the eighth sword across his knees and drew the clay along it with the scraper. He took more care over it than he had taken over any of the others.\n\nHis mother had come in for the cane.\n\n\"You've been a long time over that,\" she said.\n\n\"It's got to be right.\"\n\n\"Is that the one?\"\n\nHe looked up. He could not see her face.\n\n\"Which one?\" said Pradip.\n\n\"You were talking to it,\" said Labanya.",
+      "word_count": 309
+    },
+    {
+      "number": 4,
+      "content": "The officer came on the last day of the month. His name was Kamal, and he was a Hazarika, which means that he had a thousand men, or had had them in the summer. A young soldier came with him whose arm was bandaged from the wrist to the elbow.\n\nThe proof-post stood in the yard. It was a square block of sal wood with a slot in it and an iron pin. A sword was put into the slot as far as the pin, and a man leaned on the hilt until it bent. If it sprang back, it was a sword.\n\n\"Where's the pin?\" said Kamal.\n\n\"At two fingers. As a rule.\"\n\n\"Put it at three. They have heavier horses than we have.\"\n\nThe first one sprang back, and the second, and the third. The young soldier took each as it came out of the slot and laid it on a cloth. He used his good hand. He was perhaps eighteen.\n\n\"Were you there?\" said Pradip.\n\n\"Where?\"\n\n\"Alaboi.\"\n\nThe soldier looked at him, and then at the sword that he was holding. \"Yes,\" he said.\n\n\"Did you know Haren, from this village? He had half a finger gone.\"\n\n\"No,\" said the soldier, rather quickly. \"There were a lot of us.\"\n\nThe seventh sprang back.\n\nPradip brought the eighth himself and held it out on both hands. The curve was good. His mother had done the hilt in red cane. Kamal ran his eye along it and grunted, and set it in the slot, and put one foot against the post, and leaned.\n\nIt went down as the others had gone down. Then it went farther. A grey flake jumped off the back of it, and then another.\n\nIt did not break. It bent slowly, like a wet reed, and stayed bent.",
+      "word_count": 304
+    },
+    {
+      "number": 5,
+      "content": "Kamal took his hand off the hilt. The sword stuck out of the post with its neck crooked, pointing at the ground.\n\n\"If a man had been holding that,\" he said.\n\n\"Yes,\" said Bhadreswar. His lips were white. He put his thumb along the back, and scale came away on it. \"I never put this in. This is burnt iron. Who was at the hearth that night?\"\n\nPradip was ready. He had said it to himself in bed many times, and each time he had said it standing up straight, and each time the officer had put a hand on his shoulder. *I did it. It was my father's. He has a right to go.* He opened his mouth.\n\n\"I did it!\" screamed his mother.\n\nShe had run out into the middle of the yard with her hair coming down. \"It was me!\" she shouted. \"I took your good iron and I sold it! I put in rubbish, and I made him keep quiet! What do I care? You took my man! I hope they bend! I hope they all bend!\"\n\n\"Mother,\" said Pradip.\n\nShe struck him across the mouth.\n\n\"You hold your tongue,\" said Labanya.\n\nThe young soldier was looking at the ground. Bhadreswar had drawn the sword out of the post and turned it over. High up near the guard, where the scale had come away, there was a dot in the metal, and half of another. He laid his palm over them.\n\n\"She's not well,\" said the smith. \"It's two months. She's not been right.\"\n\nKamal breathed out. He could have had them both flogged. He looked as if he had not slept since the summer.\n\n\"I can't have her near a sword,\" he said. \"Nor the boy. Where do you get your charcoal?\"\n\n\"In the sal woods,\" said Bhadreswar. \"Two miles in. There's nobody there.\"\n\n\"Send them. They can dig.\" Kamal picked up the ninth sword and wiped it. \"At three,\" he said.",
+      "word_count": 327
+    },
+    {
+      "number": 6,
+      "content": "They walked in single file, with a blanket each and a pot. The evening was grey, and the trees dripped.\n\n\"You've made us thieves,\" said Pradip, when they had gone a mile. His lip was swollen. \"I was going to tell them.\"\n\n\"I know you were.\"\n\n\"I was going to say it was his. They'd have understood. He was a *hero*. I wanted him to have—\" He had to stop. \"You don't care,\" he said. \"You haven't cried since the first day. You sit there plaiting. He's dead, and you said that you *sold* him.\"\n\nShe moved the pot to her other arm. They went on for some way.\n\n\"How many swords were in that basket?\" said Labanya.\n\n\"I don't know. Sixty.\"\n\n\"Did you find anybody else's?\"\n\n\"What do you mean?\"\n\n\"Nine went from here. I went through both baskets while you were on the bellows. I know their hilts. I made them.\" She held a branch out of his way. \"There was only the one, Pradip. They picked those up off the river bank, on this side. It's where you would come out, if you swam. The others had theirs with them.\"\n\nHe had stopped walking.\n\nThere was smoke ahead, thick and yellow, lying along the ground between the trunks. He saw two long mounds of earth with the smoke leaking out of them, and a low roof made of bark. There was a cooking fire, banked, with the ends pushed in. There was a mat. Three spades were leaning against the roof-pole, and the handle of one of them was wet.\n\n\"There's nobody here,\" said Pradip. \"He said there was nobody.\"\n\n\"That's what he said,\" said his mother.",
+      "word_count": 281
+    },
+    {
+      "number": 7,
+      "content": "Nobody came until it was nearly dark.\n\nThey had begun on the mounds. If air gets in, the wood burns to ash and is lost. One of them had split, and it was hissing. Pradip slapped wet turf over the place with the flat of a spade, and his mother cut more behind him. The wind brought the sound of hammers from the smithy, two miles off.\n\nShe stopped digging.\n\nA man was standing at the edge of the trees. He was as black as a pot, and very thin, with a bundle of sticks on his back. He looked as if he might run. One hand was holding the rope at his chest, and the end of one finger was gone.\n\n\"Labanya,\" he said.\n\nShe walked across to him. He had not put the bundle down, and she laid her forehead against the side of it, and stood there with her arms straight. Then she went past him, and took up the pot, and began to pour water into it for the rice.\n\nPradip still had the spade.\n\nThere had been no prison. There had been no blow on the head. He had gone into the water, and come out, and dropped it.\n\n\"You've grown,\" said his father.\n\nPradip did not answer.\n\n\"Bhadreswar told me. He comes on Fridays. He says you've a good hand with the clay.\" He tried to smile, and his teeth looked very white. \"I can't come home. You know that? They'd kill me. You mustn't say to anyone—\"\n\n\"I know what I mustn't say.\"\n\nHe turned back to the mound and hit it. He brought the spade down flat, and again, and the smoke came out round the edges. He went on until the hissing had stopped, and for some time after it had stopped. His father had come nearer. He had picked up the third spade, and he was looking at it, and the short finger was feeling along the wood.\n\n\"I had it in my hand,\" he said. \"I had it out in front of me. They came at us like a wall.\" He was quiet. Then he said, \"They'd have picked it up, I suppose. They'd have used it for something. Did it hold?\"\n\nThe hammers had stopped. There was rain in the leaves.\n\n\"It bent,\" said Pradip.",
+      "word_count": 387
+    }
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "de620a924ccdf58e"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23, looked up the burial customs of Charaideo, and corrected the date of 12 and the frost in 12 and 16. All people and incidents are invented. Not confirmed by any source: Ahom falconry in detail (17) and free passage of Ganga water (15).",
+      "text_sha": "de620a924ccdf58e"
+    }
+  }
+}

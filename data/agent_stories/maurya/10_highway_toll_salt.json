@@ -1,0 +1,78 @@
+{
+  "id": "maurya-highway-toll-salt",
+  "empire_id": "maurya-empire",
+  "title": "Everything Pays",
+  "subtitle": "The river had come over the road, and he was still taking tolls",
+  "summary": "Sarath drives a cart of salt into a flood and finds a toll man standing at his table with the river round his knees. Everything that goes along the road has to pay.",
+  "genre_tags": [
+    "flood",
+    "journey",
+    "humor"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "salt carter",
+    "main_setting": "a toll post in a flood",
+    "central_object": "a chalk mark",
+    "conflict_engine": "a man who won't leave his post",
+    "climax_mode": "the water goes down",
+    "resolution_mode": "a toll paid on a dead road",
+    "ending_register": "tall tale",
+    "story_shape": "told by an old man"
+  },
+  "art_pages": [
+    1,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "You won't believe this, and I don't blame you. I was there and I'm not sure that I do.\n\nI was fifteen, and I'd been let drive a cart by myself. It was salt. We had eleven carts of it, coming down the king's highway from the west, and mine was the last. Salt's a terrible thing to have charge of in the rains. You can't leave it for a minute. If it gets wet, it doesn't spoil, it just goes away. I'd got mine in sacks, with a hide over the top, and I used to get up in the night to feel it, like a baby.\n\nWell, we'd come to the river, and the river had come to us. The other ten carts had got on to a bit of a hill, and stopped there. I thought that I'd just go on down and have a look. I was fifteen.\n\nThe road went into the water, and it didn't come out. There were fields down there somewhere. There was a toll house. It was a good one, with a thatched porch and a red line round it, and a big wooden board on the wall to hang the stamp on. The water was halfway up to the windows. And there was the toll man, standing at his table.\n\nHe was *at* his table. The river was round his knees. He had a nice clean cloth on, tucked up a bit, and his hair done in a knot, and his elbow next to the stamp. The oxen walked in up to their bellies and stood there with the bell going *tonk*.\n\n\"One cart, two oxen, salt,\" said the toll man. His name was Yudha. \"That's a coin and a half. What name, and where are you bound for?\"\n\n\"Sarath,\" I said. \"The other side.\"\n\n\"There isn't one at present,\" said Yudha.",
+      "word_count": 312
+    },
+    {
+      "number": 2,
+      "content": "There was another fellow there, up behind my cart, on a dry bit. He'd got a yellow turban and a very friendly face. He was called Pana.\n\n\"Don't you listen to him,\" he said. \"You don't want to go through there. I know a way round. See that path? Up there, between the trees? Dry as a bone, all the way! One coin, and I'll point you along it myself.\"\n\nI looked at Yudha.\n\n\"It *is* dry,\" said Yudha. He was a very fair man.\n\nSo I gave Pana his coin, and I turned the oxen round, which took me the whole of the morning. I went up the path. It was a lovely path. It was dry, it was shady, and there were birds. It went up through the trees and round behind the hill, and it came down by a bit of a rock, and round a corner. And there was the water, and the porch, and the red line. There was Yudha at his table.\n\n\"One cart, two oxen, salt,\" said Yudha.\n\n\"You've *been* here!\" I said to Pana. \"You were here before! It just goes round in a ring!\"\n\n\"I said it was dry,\" said Pana. \"I never said that it went anywhere.\"\n\nHe'd done it to nine people that week. They were all living up on the hill together. They weren't even angry any more, they used to wait at the corner to see the next one's face.\n\nThen it began raining again in earnest, and the water came up behind us as well. So that was the end of anybody's going anywhere, for nine days. It was me, and Pana, and Yudha. We got the oxen up the bank. We slept in his thatch, with my salt stacked along the rafters. And every morning, when it got light, Yudha would let himself down into the river, and find his table with his feet, and stand behind it.\n\n\"But there's nobody coming,\" I said.\n\n\"There might be,\" said Yudha.",
+      "word_count": 334
+    },
+    {
+      "number": 3,
+      "content": "The first thing to come was a cow.\n\nShe was swimming. She'd come from up the river somewhere, and she looked put out about it. She came past the end of the table. \"Halt!\" said Yudha. He held up his hand, and I give you my word that cow got her feet down, and stopped.\n\n\"One cow,\" said Yudha. He looked in his leaves. \"Not pulling. Not for sale. That's a half.\" He looked at the cow. She looked at him. \"I'll put it down as owing,\" said Yudha, and he wrote it, and he got his chalk out of his ear and made his mark on her behind. It was a sort of a hoop. She went off with it down the river, and she was still chewing.\n\nAfter that it was one thing after another.\n\nThere was a haystack with a dog on it. \"Fodder,\" said Yudha. The dog went free. There was a great big tree with about a hundred snakes in it, and they'd all got their heads up, like people on a ferry. He was a long time with his leaves over that. There's nothing down about snakes. In the end he charged for the timber.\n\nThere was a door, all by itself, and there was a big bowl full of ducklings. There was a whole field's worth of onions, bobbing. Pana got in up to his neck and tried to get hold of them. \"Those have not been *stamped*,\" said Yudha, and Pana had to let go; and I've never seen a man so unhappy.\n\nOn the fourth day there was a roof. It was coming along quite upright, turning round slowly, with the smoke still going up through the hole. An old woman was sitting on top of it with three hens, shelling peas.\n\n\"Halt!\" said Yudha.\n\n\"I can't,\" said the old woman.\n\nHe walked along beside it. He was in up to his chest. \"One dwelling,\" he said. \"Thatched. Three hens. Is it for sale?\"\n\n\"It wasn't when I got up this morning,\" she said.\n\nHe told her what it came to. She said that she had never heard of such a thing. She said that she'd lived in that house for fifty years, and never gone anywhere, and she wasn't going to pay to travel in it now. They were still arguing when they went round the bend. He had to swim back. But he had an egg.",
+      "word_count": 407
+    },
+    {
+      "number": 4,
+      "content": "You'll be thinking that he was cracked. I thought so too.\n\nI had it out with him one night. We were all three lying up there in the thatch with the rain coming through, and I was cross, because I'd just been along to feel my salt. I said, \"What's it *for*? Who's going to know? You could sit up here in the dry and say that nobody came by.\"\n\n\"But they did come by,\" said Yudha.\n\n\"The king's not going to miss half a coin for a cow!\"\n\nHe took his time. He wasn't a talker. \"They put me here fourteen years ago,\" he said. \"There was a man came down with me from the city, and he showed me the board, and the book. And he said, 'You're to stay here till you're relieved. If it goes along the road, then it pays.' He never said anything about wet or dry.\" I could hear him scratching. \"I had a wife, for the first bit,\" said Yudha. \"She said it was too quiet. There used to be a runner came by, every new moon.\"\n\n\"Haven't they ever sent anybody? To see how you are?\"\n\n\"They're busy,\" said Yudha.\n\n\"He's off his head,\" said Pana, but he didn't say it nastily. He'd stopped trying to sell people that path. There wasn't anyone to sell it to.\n\nIt was in that same night that the bed came.\n\nIt was a big one, with carved legs. There was a moon, for once, and it came sailing right down the middle of the river, as steady as you like, with a man in it. He was a fat man. He'd got the blanket up to his chin, and he was fast asleep, and snoring.\n\nYudha was down off that roof before I could stop him. He went out with the lamp on his head. I saw him wading along beside the pillow. He coughed. He coughed again. Then he touched the man on the shoulder.\n\n\"I'm sorry to wake you,\" said Yudha. \"Is this yours?\"\n\nThe fat man opened one eye. He looked at Yudha, and he looked at the moon. He looked over the side.\n\n\"What do I owe you?\" he said.\n\nHe had his purse under the pillow. He paid for a bed and one person; he waited for his change; and he turned over and went back to sleep. I've often wondered where he woke up.",
+      "word_count": 406
+    },
+    {
+      "number": 5,
+      "content": "On the ninth day it was sunny, and when I looked down through the hole, there was Yudha at his table. He was standing on mud.\n\nIt had all gone. It goes down as fast as it comes. There were fish flapping about, and there was a smell. I climbed along and got the hide off my salt, and it was dry! It was a bit less than it had been. But it was dry. Up on the hill I could hear our people calling to the oxen, and all the others yelling, and Pana was dancing with a man whom he'd cheated.\n\nThen I went round to the front, to see about the road, and there wasn't one.\n\nYou've got to understand what a river's like down there. It doesn't stay where you put it. It had been down on our left. Now it was on our right, a good way off, and it had cut itself a brand new bed; and where it had been it had left a lake, and where the road used to be there was a long, deep ditch full of weed. One of the king's stone pillars was standing in the bottom, the kind that tells you how far you've come. There was a crab on it.\n\nThe headman of the carts had been out on a horse. He'd found some hard ground, he said, about half a kos up to the north. It went straight across to the fort. You wouldn't even need a ferry. They were laying brushwood on it already. \"That'll be the road, now,\" he told us. \"They'll never bring it back down here. There's no sense in it.\" He looked at the toll house, with its feet in the mud. \"Nobody'll come by here again,\" he said.\n\nHe'd said it quite loudly. He was a loud man.\n\nYudha was wiping his table. He wiped it from one end to the other, and then he went round the legs.\n\n\"You're coming with us?\" I said to him. \"Aren't you?\"\n\nHe looked up as if I'd asked him something in a foreign language.\n\n\"I haven't been relieved,\" said Yudha.",
+      "word_count": 359
+    },
+    {
+      "number": 6,
+      "content": "We got them hitched up by noon. The brushwood held. The ten carts went over in front of me, and I came last. It was hard going, and half my sacks had split, so I'd had to tip out the salt and carry it loose, all in a heap, shining, and I was walking so as to save the oxen. We'd got a clear road and a blue sky, and there was the gate of the fort, straight ahead. Everybody was singing.\n\nI'd gone about as far as you could throw a stone. And I looked at my cart, and I looked at the one in front. And I stopped.\n\n\"What's up with you?\" they said.\n\nI can't tell you what it was. I'd paid Pana for his path, hadn't I? I had paid a man a coin to go round in a circle. And I had slept in that toll house for nine nights, and eaten a third of an egg.\n\nI turned the oxen round. You should have heard what they called me.\n\nHe saw me coming. He'd been sitting down, I think, but by the time that I got there he was on his feet behind the table, with his cloth pulled straight. There was grass on the toll board. It was so quiet there, now that the water was gone. You could hear the mud drying.\n\n\"Halt!\" said Yudha.\n\nI halted.\n\n\"One cart,\" he said. \"Two oxen. Salt.\" His voice wasn't quite right, and he stopped and began it again. \"That's a coin and a half.\"\n\nI gave it to him. He looked at both sides of the coin. He took the chalk from behind his ear, and walked round to the side of my cart, and drew his mark on the boards. He did it slowly, to get it even. It was a hoop, or an arch perhaps. It might have been a gate.\n\n\"You can pass,\" said Yudha.\n\nI'd got a speech ready. I was going to say, come on, get up on the back, there's room, it's stupid. I looked at him, and I couldn't find the beginning of it. \"Well,\" I said. \"I hope that they send somebody.\"\n\n\"They're busy,\" said Yudha. \"Mind the ditch.\"\n\nIt took me until the evening to catch up with the others. I walked beside my cart all that way, in the dust, with that white mark going along beside me at about the height of my eyes. I didn't sing. It's as flat as a plate, there, and you can hear for miles. And when I'd got nearly to the fort I heard him, a long, long way behind me.\n\n\"*Halt!*\" said Yudha.\n\nI looked round. I shaded my eyes. I thought, there, now, somebody's come! And something big and grey got up off the mud, and flapped away over the river.\n\nIt was a heron.",
+      "word_count": 480
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "f74135ecc470cb94"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "f74135ecc470cb94"
+    }
+  }
+}

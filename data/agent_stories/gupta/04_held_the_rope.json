@@ -1,0 +1,78 @@
+{
+  "id": "gupta-held-the-rope",
+  "empire_id": "gupta-empire",
+  "title": "I Held the Rope",
+  "subtitle": "Everyone on the ghat tells this story. They've got it wrong.",
+  "summary": "Everyone on the ghat knows how Aruni stopped the runaway grain boat, all by himself, in the dark. He'll tell it once more, and this time he'll put in the middle.",
+  "genre_tags": [
+    "adventure",
+    "river",
+    "guilt"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "ferry boy",
+    "main_setting": "the north stair at Pataliputra in the first flood, about 450",
+    "central_object": "the rope",
+    "conflict_engine": "Aruni is the hero of the north stair because he held a runaway grain boat by its rope all night; he has been told so for four days, and he can't stand it.",
+    "climax_mode": "when the boat-mender goes over the holes one by one, they are in the wrong order: she was dragged up across the posts, not washed down on to them, and that can only be because somebody would not let go when he was told to",
+    "resolution_mode": "speaks-out",
+    "ending_register": "confession",
+    "story_shape": "a famous story told again with the missing part",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    1,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "All right. I'll tell it.\n\nBut I'm going to tell it once, and I'm going to tell it in the right order, and nobody is to say \"Well done\" until I've got to the end.\n\nMy name's Aruni. I'm fourteen, and I've got the ferry at the north stair. I had it, I mean. It's not much of a ferry, it takes six people, or four people and a calf. My father had it before me. On the ghat they call me the Ferry. \"Ferry!\" they shout, and I come. I don't believe that half of them knew I'd got a name until five days ago, and now they shout it out of the windows.\n\nIt was the fourth night of the flood. You know what the river does in the first flood, it doesn't come up all at once, it comes up a step at a time, as if it was thinking about it. It had got as far as the fifth step. The water was brown, and there were whole trees in it. Ghosha had put double lamps in the wall. Ghosha's the head man on our stair. He's been there for forty years and he has never been wrong about anything, and he'll tell you so.\n\nI was on the steps, bailing. Then I heard a sort of twang.\n\nThere was a boat coming down.\n\nShe was a grain boat, a big one, and she'd been tied up at the timber landing for the night. That was the twang. She had snapped her mooring. She was coming down on us broadside in the dark with nobody steering, and I could see sacks piled up on her as high as a house, and two men on top of them, waving their arms. And she was trailing a rope.\n\nIt came along the steps like a snake going home, as thick as my wrist, *slap*, *slap*, over the edge of every step, and I thought, that's going to go.\n\nSo I jumped on it.",
+      "word_count": 335
+    },
+    {
+      "number": 2,
+      "content": "That's the part that everyone likes, so I'll do it properly.\n\nI got it with both hands. I had one foot on the fifth step and the other foot on the sixth, and the sixth was under water. I leaned back. It ran, and it took the skin off my hands as if it was peeling a fruit, look, there, and there. Then I got my heel behind the edge of a step, and it stopped running.\n\nI couldn't believe it, I weigh about as much as a wet dog, but there's slack water by our stair, there's a sort of elbow and the current goes round and doesn't push so hard, so for a moment she just hung there on the end of my rope with all that rice on her, as good as gold, like a bull on a bit of thread when the bull hasn't noticed yet.\n\nGhosha came running down behind me, and Vakula, whose boat it was, who'd been up on the stair eating her supper when it went. She's big and she never says much. And they were shouting, everyone was shouting, and there were people running down with lamps.\n\nAnd I held on and I held on and I didn't let go, not till they'd put two more lines on her and forty people, and walked her in and made her fast. When it was over they had to open my fingers up one at a time. Ghosha did it. He was crying. He's never cried in his life. He said, \"I never saw anything like it,\" and somebody put me up on his shoulders.\n\nThat's the story. That is how they tell it. They've told it every night since then, and there's a man who sells fried things at the top of the stairs who's put it into a song.\n\nNow I'll tell you the bit that comes in the middle.",
+      "word_count": 319
+    },
+    {
+      "number": 3,
+      "content": "Posts. You need to know about the posts.\n\nThere are twelve old mooring posts just out from our stair. They were cut off a long time ago, and in the dry months they stick up like bad teeth, and in the flood you can't see them but they're under there. My father taught me them when I was six, and we'd say them, going to and fro, like a counting rhyme. First is the Old Man, that's a square one, and it's nearest to the bank. Then there's the Two Sisters, close together. Then the Thumb. The Broken Pot has got an iron ring on it. There's the Crow, there's the Widow. Then you've got the three Brothers in a row, and they go downstream, and then there's the Fool, who's all by himself.\n\nThat's eleven. I always leave one out. The last one's called Leaner, because it does.\n\nThey're in a line, you see, more or less, going down the river. And the Old Man's at the top and Leaner's at the bottom. And below Leaner there's nothing, just mud, lovely soft deep mud, as soft as butter, and if a boat goes into that then she just sits down and waits until the water drops, and all you have to do is wash her.\n\nSo this boat came down, and she went past them. She went by on the outside. She'd missed every single one! She was *below* them. She'd got as far as the mud, or very nearly, and that was when I jumped on the rope and stopped her.\n\nDo you see?\n\nI'll go on. I only wanted you to have it in your heads.",
+      "word_count": 279
+    },
+    {
+      "number": 4,
+      "content": "On the first day they gave me milk with honey in it. On the second day a lady sent me a cloth with a red border. People brought their babies, to touch my hands. I'm not joking. My palms were like raw meat, and somebody was always wanting to hold them.\n\nI told it whenever I was asked, and I told it well, and I got better at it. I'd say, \"I thought, that's going to go,\" and I'd stop there, and look round.\n\nVakula never came. She was down at the plank yard, where they'd dragged up the boat. She sent a boy with some rice for me, a little bag of it. He said, \"She says it's to say thank you for your trouble.\" I asked him what else she'd said. He said, \"Nothing. She said that you were only small.\"\n\nI couldn't eat the rice. I gave it to Ghosha. I told him that my hands hurt.\n\nAt night I'd lie there, and I'd have the rope again. It was always the same. I'd be leaning back with my heel on the step, and she'd be hanging there in the dark, so quiet. And there'd be a voice. It was a woman's voice, right behind my ear. It wasn't even very loud. She was close enough to put her hand on my back.\n\nAnd I'd wake up. I would say the posts over until I went to sleep, the Old Man, the Two Sisters, the Thumb.\n\nOn the fourth day Ghosha came for me when it was hardly light. The plank man was going to go over the boat, he said, and see if she could be mended. And they all wanted me to be there. It was only right. \"It's your boat as much as anybody's,\" said Ghosha.\n\nHe'd put on a clean turban for it.",
+      "word_count": 310
+    },
+    {
+      "number": 5,
+      "content": "She was up on the bank, on rollers. I'd only ever seen her in the dark.\n\nI didn't know that a boat could look like that. She was all holes. They went along the side of her in a line, black, with the planks sticking inwards, and some were as big as my head. The sacks were in a heap beside her and you could smell them from the road, that sour smell, because the rice was wet through and it had started growing, nobody was going to eat that. And somebody had lit the lamp in the niche where the boatmen say their prayers, and it was still burning, although it was day.\n\nVakula was standing there with her arms folded. She looked at me and she looked away.\n\nThe plank man had a band round his head, and he was squatting down with his fingers in one of the holes. \"What did this?\" he said.\n\n\"Posts,\" said Ghosha. \"The old posts, under the water. She came down on top of them in the dark. It'd have been a sight worse, if it hadn't been for the lad.\"\n\n\"Came down on them,\" said the plank man.\n\n\"That's right.\"\n\nHe put his hand flat inside the hole and felt around the edge. He frowned. He shuffled along to the next one, and he felt that. Then he went back. \"It's a funny thing,\" he said. \"What are they like, these posts? Are they all the same?\"\n\n\"Ask him,\" said Ghosha. He was as proud as if he'd made me himself. \"He knows them. He knows them all by name. Go on, Aruni!\"\n\nSo I went up to her. I had to stand on my toes. I pointed. You can tell them, if you know them, it's as easy as faces.\n\n\"That's Leaner,\" I said. \"It's sort of slanting, look. That was the first one.\" I moved along. \"That's the Fool. He's very thin. That's one of the Brothers, and that's one, and that's one.\" My voice had gone peculiar. \"That's the Widow. The Crow missed her. That's got the ring on it, so that's the Broken Pot. That's the Thumb.\"\n\nI'd got as far as the Two Sisters. There were two holes, side by side. I didn't say it. I just stood there with my arm up.\n\n\"Leaner's the bottom one, isn't it?\" said the plank man. \"He's furthest down.\"\n\n\"Yes,\" I said.\n\n\"And the Sisters are up at the top end.\"\n\n\"Yes.\"\n\n\"Then she never came down on them,\" said the plank man slowly. \"It's back to front. All the splinters go the wrong way.\" He looked up at the boat, along that whole row of holes, and he scratched under his headband. \"She'd got *past* them. And then she's gone up over the lot, one at a time, against the river. It can't have been the water that did that. Something must have been pulling her.\"",
+      "word_count": 488
+    },
+    {
+      "number": 6,
+      "content": "Nobody said anything. I could hear the lamp.\n\nI looked at Vakula. She shook her head at me. It was a tiny little shake, you'd hardly have seen it. She'd have let me go home. I want that put in. She'd had that boat for nineteen years, and it was her village's rice, sixty sacks spoiled and the rest wet, and she'd have to go back there and say so. And she'd known it all along, because she was *there*, and she sent me a bag of rice and said that I was only small.\n\n\"Well, now,\" said Ghosha. \"It was dark. You can't tell, not from a few splinters—\"\n\n\"She said let go,\" I said.\n\nI'll tell you what she said, and then I've done. I had my heel on the step, and the boat was hanging there, right on the edge of the mud. Another boat's length and she'd have been in it. And Vakula had come down the steps behind me, and she said, \"Let go of it, boy. Let her go down. She'll sit in the mud.\" She said it quite plainly. She put her hand on my back. She said it three times.\n\nAnd I heard her. I know I've said that everyone was shouting. I heard every word.\n\nOnly, they were all looking at me, you see. They'd got the lamps up. There were all those people on the steps, and somebody said, \"Who's that?\" and somebody said, \"It's Aruni, it's the ferryman's boy,\" and they'd never, they had none of them ever. They said, \"Hold on, Aruni!\" They were all saying it. And I thought, if I let go now, then I'll just be somebody who let go of a rope.\n\nSo I held it. I got it round the ring. Then the others came down and got hold of it too, because I was holding it, and they thought that was what you did. And we pulled. We pulled her back up the river, the whole lot of us, singing, and I felt every one of those posts go into her. It comes up the rope. It comes right up into your teeth. I knew which ones they were. I was saying them.\n\nI turned round, so that I could see all their faces, Ghosha and the plank man and the ones who'd come to watch. I still had my finger on the hole.\n\n\"This one's the Two Sisters,\" I said. \"And that's the Old Man, at the end. That's where she stopped.\"",
+      "word_count": 421
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "0404a5f126f76701"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "0404a5f126f76701"
+    }
+  }
+}

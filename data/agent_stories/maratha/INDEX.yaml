@@ -1,0 +1,619 @@
+empire_id: maratha-empire
+target_age: 12
+pack_law:
+- Period 1674-1818, each story fixed to the place and date its paintings need. Real rulers stay offstage.
+- The Marathas are the home side in most stories and the raiders in one (Bengal). Both are told straight.
+- 'Every story keeps its two or three old paintings: same people, clothes, objects and visible action, with a new
+  meaning.'
+- Leatherworkers, herders, forest people, Christians, Muslims and Hindus are people in the plot; their faith or
+  birth is never the joke.
+- No tea, matches, tin cans, telescopes at hand, modern measures or modern country names.
+- 'At most three stories turn on a cheat, a false measure or being proved right: 03, 06 and 16 come nearest.'
+stories:
+- file: 01_the_other_half.json
+  id: f4685de5-d219-4725-b564-66a08a690bc3
+  title: The Other Half
+  subtitle: She was going to find her brother and break both his legs
+  protagonist: Banu
+  supporting_names:
+  - Vithu
+  - Rafiq
+  - Savita
+  - Dhondu
+  setting: the washing lines on the river near Assaye, September 1803, and the three days after the battle
+  teller: first-child
+  voice: Vithu, twelve, plain and short of breath; he reports what people did and is usually a moment behind what
+    it meant
+  premise: Savita has walked four days to find the brother who ran off to the guns with half of the family cloth,
+    and she is so angry with him that nobody dares to tell her how many gunners are dead.
+  turn: 'Banu slips in the river, a wounded washer laughs, and the water runs the blood out of his bandage until
+    there is a blue border on it: the brother tied it there'
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: half a blue border, tied round the wrong ankle
+  lasting_cost: Dhondu is dead by the guns and they are walking to fetch him; the two halves will never be one cloth
+    again
+  tone: grave, with real laughter in it
+  genre_tags:
+  - war
+  - family
+  - sad
+  history:
+  - 'Battle of Assaye, 23 September 1803: https://en.wikipedia.org/wiki/Battle_of_Assaye'
+  - 'The Maratha gunners stayed with their guns and were praised for it by the other side: https://thewire.in/history/assaye-when-british-blades-triumphed-over-maratha-guns'
+  - The laundry and all the people are invented
+- file: 02_dead_by_thursday.json
+  id: 00198f1d-a7bc-490f-a015-3481d40eb122
+  title: Dead by Thursday
+  subtitle: Old Ines had been promised the bell at her funeral. The bell was leaving
+  protagonist: Mateo
+  supporting_names:
+  - Ines
+  - Rosa
+  - Diogo
+  - Parvati
+  - The old officer
+  setting: a churchyard at Bassein (Vasai), 1740, a year after the Marathas took it
+  teller: third-past
+  voice: dry and warm; lets people argue; never explains a joke or a grief
+  premise: The bell goes up-country on Thursday, a funeral is the only thing that may still be rung for, and Ines,
+    who has paid for hers in eggs for thirty years, is not dead.
+  turn: she gets into the coffin to have it rung, and it turns out that the toll was never meant for her but for
+    two sons who were buried without one; and the officer, who has seen the cloth breathe, has somebody of his own
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a boy with his hand on the rope, asking an enemy for a name
+  lasting_cost: the bell goes on Thursday all the same, to a temple four days off, and Ines will be buried without
+    it
+  tone: dark comedy that turns serious
+  genre_tags:
+  - humor
+  - war
+  - friendship
+  history:
+  - 'Fall of Bassein, May 1739, after a long and very bloody siege: https://en.wikipedia.org/wiki/Battle_of_Vasai'
+  - 'Church bells were carried off and hung in Hindu temples, where many still are: https://www.deccanherald.com/archives/journey-church-bells-temples-2099657'
+  - The one-toll permission, this parish and this officer are invented; I found no text of the 1739 terms, so the
+    story quotes none
+- file: 03_eight_leaves.json
+  id: 22a5185e-1f2e-4ca0-b4b7-e2b0f6d87cc6
+  title: Eight Leaves
+  subtitle: There were seven lanes, and that morning there were eight leaves
+  protagonist: Devji
+  supporting_names:
+  - Rami
+  - Tribhovan
+  - Old Jivi
+  - Devji's father
+  setting: a stepwell in Gaekwad Baroda, 1780s
+  teller: first-child
+  voice: a boy confessing, too fast, and pleased with himself in the wrong places
+  premise: Devji secretly makes an eighth brass leaf so that the woman who mends the bucket can have a turn at the
+    water, and within two days half the ward clearly remembers that there were always eight.
+  turn: the rope merchant swears that the leaf is his, taken for a debt in his grandfather's time, and so proves
+    in public that the leather lane once had it
+  ending_move: joke-turn
+  returns_to_start: true
+  ending_signature: nine brass leaves on the ledge
+  lasting_cost: two lanes will not draw after hers and have gone to another well, and Devji can never tell anybody
+    that he made it
+  tone: farce with an edge
+  genre_tags:
+  - humor
+  - mystery
+  - mistake
+  history:
+  - 'Baroda was the Gaekwad capital: https://en.wikipedia.org/wiki/Baroda_State'
+  - Leaf tokens and turn-calling are invented. Exclusion of leatherworkers from shared wells is shown as an injustice,
+    never as a joke
+- file: 04_a_village_that_comes.json
+  id: 5daf0047-4dcd-4a4d-a0ed-bb245e1f7f70
+  title: A Village That Comes When It Is Called
+  subtitle: He hit the board wrong because he was half asleep, and we came back with a thief
+  protagonist: Tukya
+  supporting_names:
+  - Satvaji the headman
+  - Rakhmi
+  - Kondiba
+  - The bangle man
+  setting: Koralwadi, a village in the Maval hills, in the rains, about 1730
+  teller: plural
+  voice: the whole village talking, sure of itself, correcting itself, and slowly less proud
+  premise: Tukya, half asleep, beats the pursuit signal instead of the morning one, and rather than say so he points;
+    and the village, which is very good at pursuit, comes back with a man.
+  turn: the man confesses to a theft that never took place, and is taken up to the fort for it; so when a cow really
+    goes, and everyone wants Tukya to point again, he calls them together and tells them
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a village standing about in the wet, asking the board if it is sure
+  lasting_cost: the bangle seller has lost his stock and the use of a hand, and next time there were real thieves
+    we stood and discussed it
+  tone: comedy going dark
+  genre_tags:
+  - humor
+  - justice
+  - mistake
+  history:
+  - 'Village watchmen tracked stolen cattle from village to village, and patils answered for it in writing: https://jainqq.org/explore/032547/122'
+  - 'Ordeal by lifting metal from boiling oil went on under the Marathas: https://esamskriti.com/e/History/Indian-History/Judicial-System-of-the-Marathas-1.aspx
+    (tying the hand up for three days is a general custom of the ordeal, not checked for this place)'
+  - The board, its signals and the village are invented; the herders at the edge of the story are treated with respect
+- file: 05_what_my_brother_did.json
+  id: 0f900488-b547-4d80-9cf2-5bf62db34e0e
+  title: What My Brother Did to My Kiln
+  subtitle: A list, by Gowri, who was ill for one month
+  protagonist: Gowri
+  supporting_names:
+  - Chikka
+  - Their mother
+  - Their father
+  setting: a lime yard outside Dharwad during the siege, early 1791
+  teller: first-child
+  voice: a numbered list of complaints by a fifteen-year-old, exact and furious, that stops being a list
+  premise: Gowri gets up from a month's fever to find that her brother has burned the fence, the cart and the hen-house
+    to keep her kiln alight, with nothing in it worth burning.
+  turn: their father, taken off to dig for the siege, had said that as long as he could see the smoke he would know
+    they were all right
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a muddy man handed a bowl
+  lasting_cost: he has run from the trenches and lost his winter pay, the lime is spoiled, and there is no fence,
+    cart or fuel
+  tone: a quarrel, funny and then not
+  genre_tags:
+  - family
+  - quarrel
+  - war
+  history:
+  - 'Siege of Dharwad, 18 September 1790 to 3 April 1791: https://en.wikipedia.org/wiki/Siege_of_Darwar'
+  - 'Kilns burn for days and then must cool, and water on quicklime makes heat and steam: https://en.wikipedia.org/wiki/Lime_kiln'
+  - Digging by hired or pressed local labour is likely and not sourced for this family; no real commander appears
+- file: 06_one_knot_short.json
+  id: 95beda0c-16e9-48bd-89b2-f32a1c407af9
+  title: One Knot Short
+  subtitle: Every length they sent him was wrong, and he never once complained
+  protagonist: Janki
+  supporting_names:
+  - Vatsala
+  - Narsu
+  - Raghoba
+  setting: Raviwar Peth, Pune, and a weaving room, 1791
+  teller: third-past
+  voice: light and quick, close behind Janki, who is clever and has got hold of the wrong end
+  premise: A customer in Nashik keeps ordering blue cloth, Janki finds that her aunt always sends it one knot short,
+    and the customer always writes back to say that it is perfect.
+  turn: he is the husband who walked out seven years ago over whose measure was right, and the red thread proves
+    that he was, and her aunt has known it since the day after he left
+  ending_move: repairs
+  returns_to_start: true
+  ending_signature: a woman who does not get up from her loom
+  lasting_cost: seven years, over the width of a finger
+  tone: a love story seen from the side
+  genre_tags:
+  - love
+  - humor
+  - family
+  history:
+  - Raviwar Peth was a trading ward of Peshwa Pune (not checked in a source; the usual page would not open)
+  - Private letters travelled by hired foot messengers; I found no Pune to Nashik times for the 1790s, so the story
+    gives none
+- file: 07_everybody_was_very_kind.json
+  id: 8a630e4a-ef20-41ff-86eb-5b34b8ad8c88
+  title: Everybody Was Very Kind
+  subtitle: By four in the afternoon the ring had been hidden six times
+  protagonist: Meenakshi
+  supporting_names:
+  - Alamelu
+  - Fatima
+  - Venkata Rao
+  - The old singer
+  setting: the service courtyard of the palace at Thanjavur, about 1805, in one day
+  teller: third-past
+  voice: brisk as clockwork, counting the hours; knows a little more than anyone in the room
+  premise: A pearl nose-ring is missing, there will be a search at sunset, and three women who love each other each
+    find it in another's basket and quietly move it somewhere safer.
+  turn: 'it was never stolen: it dropped out when the old singer leaned over to pinch a sweet; so each of the three
+    has only shown whom she took for a thief'
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: three women walking home with a space between them
+  lasting_cost: nobody is dismissed, and none of them can un-know what the others thought
+  tone: farce that ends cold
+  genre_tags:
+  - mystery
+  - humor
+  - friendship
+  history:
+  - 'Serfoji II ruled at Thanjavur 1798-1832: https://en.wikipedia.org/wiki/Serfoji_II'
+  - Household posts and the old singer are invented; the king is offstage
+- file: 08_a_bird_with_no_manners.json
+  id: fd8e020e-1e57-4980-aea9-afb7c3d5d29e
+  title: A Bird with No Manners
+  subtitle: It never repeated a thing unless somebody had meant it
+  protagonist: Ganga
+  supporting_names:
+  - Jamuna
+  - Leela
+  - Bhagirathi
+  - The oil-seller
+  - Two brothers
+  setting: a free rest house above the ghats at Maheshwar, in the time of Ahilyabai
+  teller: third-past
+  voice: tight and quiet, listening at doors; suspense told in small sounds
+  premise: Leela has run from her dead husband's family and is hidden in the rest house, his mother and brothers
+    have come to fetch her, and there is a parrot in the courtyard that repeats everything it hears.
+  turn: the mother-in-law's loud quarrel over one coin at the gate was made to turn every head while Leela walked
+    out behind it, and it is the bird that tells
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a parrot speaking in two voices, and two grown sons turning round
+  lasting_cost: Leela is over the river, and Bhagirathi has to go home with her sons, who have heard
+  tone: suspense
+  genre_tags:
+  - adventure
+  - family
+  - animals
+  history:
+  - 'Ahilyabai''s capital was Maheshwar; ghats, rest houses and free kitchens: https://en.wikipedia.org/wiki/Ahilyabai_Holkar'
+  - 'She is said to have protected widows in keeping property: same page, offstage here'
+  - The ferry is taken from the painting and not separately sourced
+- file: 09_the_fastest_horse.json
+  id: ed93c93e-6dbe-440e-ad58-10d4e50aa092
+  title: The Fastest Horse on the Satara Road
+  subtitle: As told by himself
+  protagonist: Mukta
+  supporting_names:
+  - Moti the grey gelding
+  - Tarangi the bay mare
+  - Sonabai
+  - Two riders
+  setting: a relay post near Umbraj on the Satara to Karad road, spring 1751
+  teller: object-or-animal
+  voice: a grey gelding, pompous, greedy, and wrong about nearly everything except the way home
+  premise: Two enemies want the one fresh horse on the road, and Mukta gives the wrong man Moti, who believes that
+    his brass disc is a medal for speed.
+  turn: it is there because he always turns round and goes home for his supper, which is exactly what he does, with
+    the rider asleep on top
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a horse keeping half of the trough for a mare
+  lasting_cost: Tarangi went to the war and has not come back, and he cannot think what is keeping her
+  tone: tall tale with an ache under it
+  genre_tags:
+  - animals
+  - humor
+  - war
+  history:
+  - 'Satara, 1751: Tarabai holds the young Chhatrapati against the Peshwa, and the armies are on the road that spring:
+    https://en.wikipedia.org/wiki/Tarabai'
+  - Relay post, disc and riders are invented; no battle is placed at Umbraj
+- file: 10_my_aunts_tiger.json
+  id: 6008a432-be53-4099-95ab-5aa34aff6435
+  title: My Aunt's Tiger
+  subtitle: She had invented him herself, and she kept careful accounts
+  protagonist: Koyali
+  supporting_names:
+  - Suki
+  - Koyali's father
+  - Jivandas
+  - Two boys
+  setting: palas forest near Wardha in the Bhonsle country, about 1770
+  teller: first-adult
+  voice: Koyali grown old, a deadpan storyteller by a fire who enjoys a pause
+  premise: To keep the lac collectors off the family's trees Aunt Suki has made up a man-eating tiger, with a tooth
+    cut in a comb for everyone it has eaten, and one morning there are two teeth that she did not cut.
+  turn: 'other people have been using the tiger: two men in debt have been ''eaten'' and have run for it, and now
+    the collector wants their sons to work off a dead man''s debt, so Koyali has to un-eat them'
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a cough on the hill in the dark
+  lasting_cost: the collectors are back among the trees and her father is ruined with Jivandas
+  tone: tall tale and mystery
+  genre_tags:
+  - humor
+  - mystery
+  - forest
+  - animals
+  history:
+  - 'Lac grows on palas and is cropped in April to June and October to November: https://nisa.icar.gov.in/library/lco/files/basic-html/page11.html'
+  - The painted red flowers put page one in February or March, and the harvest scene some weeks later
+  - No tribe is named; the comb is an invention
+- file: 11_men_are_asking_for_you.json
+  id: 0c21a849-98de-4c76-ba07-bdf0efab49f8
+  title: Men Are Asking for You
+  subtitle: She tipped it out on purpose
+  protagonist: Noor
+  supporting_names:
+  - Girdhari
+  - Farid
+  - The spice seller
+  - The officer of the road
+  setting: a cloth-painter's lane in Shahjahanabad (Delhi), first days of January 1772
+  teller: third-present
+  voice: present tense, close and fast, short sentences, a chase held in one street
+  premise: Soldiers are following a trail of blood up the lane, the man it belongs to is behind Noor's drying cloths,
+    and she has one costly bowl of red paint.
+  turn: they have been hunting him for three days to give him his wages
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: coins being counted into a hand that will not close
+  lasting_cost: he has walked on a broken leg for three days and will not walk straight again; the red was all the
+    money they had, and the cloth for the procession is ruined
+  tone: thriller with a bitter turn
+  genre_tags:
+  - adventure
+  - justice
+  - art
+  history:
+  - 'Shah Alam II entered Delhi on 6 January 1772 with Mahadji Sindhia: https://en.wikipedia.org/wiki/Shah_Alam_II'
+  - The unpaid porters and the officer are invented
+- file: 12_call_them_in.json
+  id: 65696747-5946-41d2-a039-9da5a765e72b
+  title: Call Them In
+  subtitle: She had the best eye on the coast, and a very good voice
+  protagonist: Savi
+  supporting_names:
+  - Amina
+  - Zahra
+  - Her father Dhau
+  setting: the shore below Kulaba Fort at Alibag, 1718
+  teller: third-present
+  voice: breathless and wet, all sea and shouting, and then very still
+  premise: In the worst squall of the year a merchant ship is feeling for the channel, and fifteen-year-old Savi
+    stands on the bank and calls her through the rocks.
+  turn: the ship has no pass from the Angre, so the safest water on the coast is also the trap, and her father knew
+    it when he told her to call
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a sail, a rising wind, and her mouth open
+  lasting_cost: Zahra has lost everything she owned to a girl who saved her life
+  tone: adventure, then a hard question
+  genre_tags:
+  - adventure
+  - sea
+  - danger
+  history:
+  - 'Kanhoji Angre issued dastaks and seized ships without them; Kolaba was a base: https://www.gatewayhouse.in/kanhoji-angre-indias-first-naval-commander/'
+  - 'Ships were taken and crews ransomed in 1718: https://en.wikipedia.org/wiki/Kanhoji_Angre'
+  - The fort is cut off at high water and can be walked to at low; the exact south channel is invented
+- file: 13_somebody_is_sorting.json
+  id: c6459d11-ab8b-4e72-8d9f-9e08e8f9fb75
+  title: Somebody Is Sorting
+  subtitle: In the morning the gravel had been done, and done better than we could do it
+  protagonist: Kesar
+  supporting_names:
+  - Phula
+  - Bhuri
+  - Lado
+  - Gopal
+  - The brokers
+  setting: a diamond-sorting floor at Panna, 1731
+  teller: first-adult
+  voice: Kesar grown up, low and exact, not asking to be believed; no jokes at all
+  premise: Every night, after the lamps are out at the diamond floor, somebody goes on sorting, and every morning
+    the best stones are laid in a line that points to a cracked tray.
+  turn: Kesar said that old Phula stole a stone, Phula was turned off and died of it, and the stone is in the crack
+    of that tray, where Kesar's own quick hand knocked it
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: the click of gravel, still going on
+  lasting_cost: Phula died believing that Kesar would come and say so; Kesar has been put off the floor, and it
+    has not stopped
+  tone: ghost story
+  genre_tags:
+  - ghost
+  - mystery
+  - justice
+  history:
+  - 'Panna''s mines passed in part to the Peshwa''s allies about 1731; gravel was washed and hand-sorted: https://en.wikipedia.org/wiki/Diamond_mining_in_India'
+  - The floor, its brokers and its people are invented
+- file: 14_first_to_the_boat.json
+  id: 9311b1ac-e65f-41ce-97c4-a3460a8b6af0
+  title: First to the Boat
+  subtitle: They had raced for everything, and he had never once let her win
+  protagonist: Madhabi
+  supporting_names:
+  - Nayan
+  - Madhabi's mother
+  - The ferryman
+  setting: a silk-winding hamlet in western Bengal, spring 1742
+  teller: third-past
+  voice: running prose, long sentences that hardly stop for breath, two voices always interrupting
+  premise: Madhabi and Nayan race at everything and both of them cheat, and when the raiders' smoke comes over the
+    fields there is a mile of road and one place left in the boat.
+  turn: she gets there first, looks back, and sees that he has slowed down
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: two people shouting over widening water about who won
+  lasting_cost: she will never know what became of him, or get him to admit it
+  tone: friendship under threat
+  genre_tags:
+  - friendship
+  - war
+  - contest
+  history:
+  - 'Maratha raids on Bengal began in 1742; silk winders and weavers were among those who suffered: https://en.wikipedia.org/wiki/Maratha_invasions_of_Bengal
+    and https://en.banglapedia.org/index.php/Maratha_Raids'
+  - The raiders here are the Maratha army of Nagpur, and the story does not soften it
+  - Flight over the river is well known from the Maharashta Purana, but I could not open the text to check the passage
+- file: 15_read_what_is_on_the_page.json
+  id: 7e6671b5-bb45-4901-bc9f-3d0539ffeef7
+  title: Read What Is on the Page
+  subtitle: A letter to be read aloud to Savitri, by somebody honest
+  protagonist: Ratan
+  supporting_names:
+  - Keso
+  - Savitri
+  - Bhola
+  - The little girl
+  setting: a sarai at Ujjain under the Shindes, 1790s
+  teller: letter-or-document
+  voice: one long letter from a young scribe, first showing off, then confessing, then only copying down
+  premise: Ratan writes letters home for men who cannot write, and improves them, and after a horseman called Keso
+    dies he has to tell the widow which of those beautiful sentences were her husband's.
+  turn: none were; and the things that Keso did say, which Ratan left out because they were dull, are the love letter
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a dead man's own words, set down with nothing done to them
+  lasting_cost: she had two years of letters from a man who did not exist, and Keso died thinking that she had heard
+    him
+  tone: a sad one, with comedy on the way
+  genre_tags:
+  - love
+  - sad
+  - letters
+  history:
+  - 'Ujjain was a Shinde city: https://en.wikipedia.org/wiki/Ujjain'
+  - Letter-writers for hire in a sarai are ordinary and here invented; compare Sikh set, story of misread letters,
+    where the turn runs the other way
+- file: 16_turncoat.json
+  id: a9b3b8f5-c657-4a7f-b426-b726d74ffda6
+  title: Turncoat
+  subtitle: In one week the same coat was on three sides
+  protagonist: Hira
+  supporting_names:
+  - Yusuf
+  - Mahadev
+  - Balkrishna
+  setting: an embroidery room in Nagpur, 22 to 28 November 1817
+  teller: third-past
+  voice: dry, dated day by day, straight-faced about cowards
+  premise: Hira burns a hole in a cautious gentleman's sleeve and hides it under a bigger flower, and by accident
+    she has promoted him to commander on the week of the battle.
+  turn: he loves it until his side loses, and then he wants every stitch out by morning, and velvet does not forget
+    where the needle has been
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: three badges showing at once on a plain coat, with the light behind it
+  lasting_cost: he walks off without paying, and the gold thread was on credit from the family of her best friend
+  tone: comedy of cowardice
+  genre_tags:
+  - humor
+  - war
+  - friendship
+  history:
+  - '24 and 25 November 1817 Appa Sahib takes the dress of honour and the title of commander-in-chief from the Peshwa;
+    fighting at Sitabuldi 26 and 27 November; about 18,000 on the Raja side with 4,000 Arabs, and a quarter of the
+    English force killed or wounded: https://ibiblio.org/britishraj/Marshman2/chapter28.html'
+  - The flower as a badge of rank, the workshop and Balkrishna are invented
+- file: 17_the_high_part.json
+  id: b0a21320-7c5e-4c8a-8c68-535188629ca2
+  title: The High Part
+  subtitle: The great man had lost his voice, and there was a girl behind the screen
+  protagonist: Husain
+  supporting_names:
+  - Karim
+  - Veni
+  - Goda
+  - Ustad Rahmat Baksh
+  - The patron
+  setting: a music household at Miraj under the Patwardhans, 1780s
+  teller: first-adult
+  voice: a sarangi player looking back, who hears everything and describes people by their sound
+  premise: The old singer's top notes have gone, and nobody has been paid for months, so a girl behind the reed
+    screen sings the high part while he opens his mouth.
+  turn: in the middle of the evening that will save them all, he shuts his mouth, and lets everybody hear that it
+    goes on without him
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: an old man listening, with his lips pressed together
+  lasting_cost: he is finished, the patron will not hire a girl, and the accounts stay in the sarangi case
+  tone: warm, tense, then very quiet
+  genre_tags:
+  - music
+  - friendship
+  - courage
+  history:
+  - 'Miraj was held by the Patwardhans: https://en.wikipedia.org/wiki/Miraj_State'
+  - I found no source for women singing from behind a screen at Miraj; it is taken from the painting and told as
+    one private evening
+- file: 18_nobody_try_the_door.json
+  id: 4112c77a-121c-4034-8c8c-33738c2a8a3e
+  title: Nobody Try the Door
+  subtitle: There was one key to the granary, and it had gone over the cliff
+  protagonist: Kashi
+  supporting_names:
+  - Rakhma
+  - The havaldar
+  - The storekeeper
+  - Old Bhiva the porter
+  setting: Raigad, in the rains of 1678
+  teller: third-past
+  voice: a disaster told step by step with a straight face, like an accident report
+  premise: Kashi loses the only key to the grain store on top of a mountain in the rains, and three hundred people
+    have to be fed out of the valley, in baskets, up the cliff.
+  turn: 'on the ninth day the wood dries and the door swings open by itself: she never locked it'
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a whole garrison looking hard at anything but the door
+  lasting_cost: leaving it open is a far worse crime than losing a key, so everyone has to say that it is locked,
+    and go on carrying
+  tone: farce
+  genre_tags:
+  - humor
+  - mistake
+  - journey
+  history:
+  - 'A fort had a havaldar, a sabnis and a karkhanis, and the last kept the grain: https://jainqq.org/explore/032542/280'
+  - 'Raigad was the capital; the king is offstage: https://en.wikipedia.org/wiki/Raigad_Fort'
+  - Garrison size, the punishment and the event are invented; say that they are afraid of it, not what the rule
+    was
+- file: 19_number_nineteen.json
+  id: c62022ab-02d4-45b5-9de2-6cea952eec1d
+  title: Number Nineteen
+  subtitle: The plan was hung round the necks of forty bullocks, and the guards were holding the lamp
+  protagonist: Anandi
+  supporting_names:
+  - Malli
+  - Lakshmi
+  - Her uncle Narayan
+  - The captain of the guard
+  setting: a transport yard below Gingee, 1690, as the Mughal army comes near
+  teller: third-past
+  voice: a heist told cool and practical, minute by minute, with the danger left to the reader
+  premise: The fort has seized forty bullocks, their owners mean to steal them back before dawn, and Anandi, who
+    writes the tags in two scripts, hides the orders in the one that the guards cannot read, and then reads them
+    out loud.
+  turn: 'the captain speaks Tamil: he has followed every word, and he tells her that she has left out number nineteen,
+    which is his mother''s'
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a girl reading out numbers to an empty yard
+  lasting_cost: she has to stay and keep the noise up, so she is the one who will be there when it gets light
+  tone: heist
+  genre_tags:
+  - heist
+  - adventure
+  - animals
+  history:
+  - 'Marathas held Gingee from 1677 and were besieged there from about October 1690 to 1698: https://en.wikipedia.org/wiki/Siege_of_Jinji'
+  - 'Army grain moved on bullocks: https://jainqq.org/pagetext/Indian_Antiquary_Vol_53/032545/81'
+  - I found no source on seizure of hired bullocks at Gingee; the event is invented
+- file: 20_she_never_spilled_a_drop.json
+  id: 1c50e91b-b822-4465-a3a8-0e9a0c8560e4
+  title: She Never Spilled a Drop
+  subtitle: The day she got it right, somebody went thirsty
+  protagonist: Zainab
+  supporting_names:
+  - Jassa
+  - Her brother Karam
+  - Three cooks
+  setting: a lane in Lahore, summer 1758, after the Marathas took the city
+  teller: third-past
+  voice: bright, noisy and child-high, with one cool dark place in the middle
+  premise: Zainab is the worst water-carrier in Lahore, spills in the same place every morning, and works all summer
+    to be cured of it.
+  turn: under the grating where she trips there is a clay cup, and somebody has been living on what she drops
+  ending_move: gives-up
+  returns_to_start: true
+  ending_signature: water going down through a grating, and the small sound of a cup filling
+  lasting_cost: she has thrown away the only thing that she was ever praised for, and will be laughed at in that
+    lane for good
+  tone: comedy with a secret under it
+  genre_tags:
+  - humor
+  - city
+  - friendship
+  history:
+  - 'The Marathas entered Lahore in April 1758 and the Afghan army left in haste; Adina Beg was made governor: https://en.wikipedia.org/wiki/Adina_Beg'
+  - 'Who is in the drain is never settled: a stray from one army or another'

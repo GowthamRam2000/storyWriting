@@ -1,0 +1,319 @@
+# Grok-high INDEX — Pallava batch (text only)
+# Writers (Composer 2.5) MUST expand these beats; do not invent new premises.
+empire_id: pallava-empire
+target_age: 12
+pages_per_story: 6
+words_per_page: { min: 620, max: 820 }
+authored_by_pipeline: grok-index + composer-prose
+fact_sheet: scripts/empire_fact_sheets/pallava-empire.yaml
+
+stories:
+  - file: 01_granite_echo.json
+    id: pallava-granite-echo
+    title: The Granite That Would Not Listen
+    subtitle: A Mahabalipuram apprentice learns what stone remembers
+    summary: >-
+      Selvan wants his chisel to outshine every hand at the ratha yard, but a cracking
+      wall forces him to hear the granite—and an elder cutter—before pride ruins the work.
+    protagonist: Selvan
+    setting: Mahabalipuram sculptors' yard; granite rathas; chisel and mallet
+    stakes: If he keeps forcing the cut, the panel splits and he shames his teacher
+    character_arc: from showy impatience to listening craft
+    emotional_throughline: pride → crack → humility
+    supporting_names: [Nambi]
+    lasting_cost: >-
+      The cracked panel stays scarred; Selvan loses the race for praise and keeps the slowest station.
+    ending_signature: >-
+      Panel holds after a patient cut; inspector notes the scar; Selvan assigned the dull wall nobody watches.
+    period_anchors:
+      - rock-cut rathas at Mahabalipuram; granite dust and sea spray
+      - iron chisels and mallets; no paper plans—marks on stone and palm leaf
+      - cotton veshti; rice and buttermilk after work
+    forbidden_reminders: [no chili, no gopuram, no paper, no Sir]
+    genre_tags: [historical-fiction, pallava, young-readers, stone-craft]
+    pages:
+      - { number: 1, beat: Dawn yard; Selvan races to a prized wall panel; elder Nambi warns about grain, Selvan shrugs, emotional_tone: cocky eagerness, must_include: [chisel ring, sea smell, veshti], hook_out: first hairline crack appears }
+      - { number: 2, beat: Selvan forces deeper cuts to "fix" it; crack widens; other apprentices notice, emotional_tone: stubborn heat, must_include: [granite grain direction], hook_out: Nambi takes his mallet away for an hour }
+      - { number: 3, beat: Forced pause; Selvan watches tide and listening cutters; recalls mother's warning about haste, emotional_tone: restless shame, must_include: [northeast monsoon haze or salt wind], hook_out: he asks Nambi to show the grain once }
+      - { number: 4, beat: Lesson on reading the stone; careful shallow passes; Selvan still wants speed, emotional_tone: tense learning, must_include: [hand on cool granite], hook_out: a second crack threatens during a show-off strike }
+      - { number: 5, beat: Near-ruin; Selvan stops mid-blow; admits fault; helps brace and replan the panel, emotional_tone: fear into honesty, must_include: [apology without excuses], hook_out: night work by lamp oil }
+      - { number: 6, beat: Morning cut holds the panel with a visible scar; inspector notes it; Selvan is moved to the dull unwatched wall as lasting cost—not cheers, emotional_tone: earned humility, must_include: [scar in stone, slow station], hook_out: closed }
+
+  - file: 02_cargo_for_java.json
+    id: pallava-cargo-for-java
+    title: Cargo for Java
+    subtitle: A harbor child, a cracked jar, and a ship that will not wait forever
+    summary: >-
+      When monsoon winds delay her family's outrigger for Java, Meera must decide whether
+      to hide a cracked pepper jar or tell the truth before the hull takes the sea.
+    protagonist: Meera
+    setting: Mahabalipuram harbor; outrigger; warehouse of cotton and pepper
+    stakes: Swapping jars cheats a Java buyer and stains the family guild name
+    character_arc: from restless cleverness to honest courage
+    emotional_throughline: hurry → temptation → truth
+    supporting_names: [Rajan, Vellan, Kaveri]
+    lasting_cost: >-
+      Honest shortage stays in the ledger; Meera owes make-up tallies and loses a season of easy trust.
+    ending_signature: >-
+      Ship sails short one jar; guild seal records the loss; Meera must recount every load for a month.
+    period_anchors:
+      - Coromandel outriggers; coir rope; black pepper (not chili)
+      - trade toward Java / Southeast Asia
+      - drying fish, coconut oil on timbers
+    forbidden_reminders: [no chili, no compass as modern instrument, no paper invoices—use palm leaf tallies]
+    genre_tags: [historical-fiction, pallava, young-readers, harbor-trade]
+    pages:
+      - { number: 1, beat: Loading day; Meera tallies cargo; cracked jar discovered in rush, emotional_tone: busy pride, must_include: [pepper smell, coir], hook_out: storm delay announced }
+      - { number: 2, beat: Waiting; rain; temptation to swap with a sealed jar from a rival stack, emotional_tone: itchy conscience, must_include: [northeast monsoon], hook_out: someone offers a "quiet" swap }
+      - { number: 3, beat: Meera almost agrees; remembers father's seal words; watches sailors mend sail, emotional_tone: conflict, must_include: [palm-leaf tally], hook_out: she hides the cracked jar instead of confessing }
+      - { number: 4, beat: Night fear; jar almost loaded; Meera retrieves it; confronts the swapper without violence, emotional_tone: sharp bravery, must_include: [guild reputation], hook_out: father must be told }
+      - { number: 5, beat: Confession; father angry then proud; cargo reweighed; honest shortage recorded, emotional_tone: relief edged with scolding, must_include: [buttermilk or jaggery calm], hook_out: wind shifts fair }
+      - { number: 6, beat: Ship sails short; ledger records shortage; Meera starts month of recount duty without praise, emotional_tone: clear-eyed duty, must_include: [palm-leaf shortage line], hook_out: closed }
+
+  - file: 03_threads_for_kailasanatha.json
+    id: pallava-threads-kailasanatha
+    title: Threads for Kailasanatha
+    subtitle: Humidity spoils a dye—and a weaver's daughter invents a careful fix
+    summary: >-
+      Devi must finish a festival cloth for Kailasanatha before the bells. Monsoon humidity
+      ruins the dye; with grandmother Kannamma she finds a slow, honest repair.
+    protagonist: Devi
+    setting: Kanchipuram weaver courtyard; loom; natural dyes; temple commission
+    stakes: Ruined cloth shames the family before the temple steward
+    character_arc: from brittle pressure to patient craft
+    emotional_throughline: deadline → ruin → mend
+    supporting_names: [Kannamma]
+    lasting_cost: >-
+      Repair remains visible to fingers; commission fee reduced; Devi delayed for next temple job.
+    ending_signature: >-
+      Steward accepts cloth for distance only; fee cut; Devi re-dyes scraps for practice instead of festival rest.
+    period_anchors:
+      - Kanchipuram weaving; cotton/silk; natural dyes
+      - Kailasanatha temple commission (Pallava capital)
+      - no tall gopurams yet—speak of shrine walls and courtyard stone
+    forbidden_reminders: [no gopuram, no chemical dye jargon, no chili]
+    genre_tags: [historical-fiction, pallava, young-readers, weaving]
+    pages:
+      - { number: 1, beat: Loom before dawn; festival deadline; dye bath prepared, emotional_tone: focused pressure, must_include: [shuttle sound], hook_out: humidity thickens overnight }
+      - { number: 2, beat: Color blooms wrong; blotches; Devi panics; considers hiding the fault, emotional_tone: dread, must_include: [monsoon air], hook_out: Kannamma sees the cloth }
+      - { number: 3, beat: Elder refuses shortcuts; teaches rinse, dry shade, test strip, emotional_tone: stern care, must_include: [madder or indigo plant name in plain words], hook_out: steward may visit early }
+      - { number: 4, beat: Careful re-dye; Devi wants to rush; almost spoils again; stops, emotional_tone: discipline, must_include: [banana leaf / buttermilk break], hook_out: partial success }
+      - { number: 5, beat: Final weave of border; tiny mend invisible from temple distance; honesty about the repair, emotional_tone: quiet resolve, must_include: [bronze bells far off], hook_out: delivery morning }
+      - { number: 6, beat: Steward accepts for distance; fee cut recorded; Devi re-dyes scraps for practice instead of rest, emotional_tone: earned quiet, must_include: [fee cut mark, scrap dye], hook_out: closed }
+
+  - file: 04_copper_plate_promise.json
+    id: pallava-copper-plate-promise
+    title: The Copper-Plate Promise
+    subtitle: One wrong letter could steal a widow's field
+    summary: >-
+      Kavi engraves a land grant on copper and scrapes one wrong sign. Facing the officer
+      who will read it aloud, he chooses honesty over hiding a widow's truth.
+    protagonist: Kavi
+    setting: Kanchipuram scribe hall; palm leaf; iron stylus; copper plates
+    stakes: A wrong grant steals a widow's field forever
+    character_arc: from fear of blame to protective honesty
+    emotional_throughline: error → cover-up urge → confession
+    supporting_names: [Venkat]
+    lasting_cost: >-
+      Error stroke remains on the practice plate; Kavi barred from solo engraving for a fortnight.
+    ending_signature: >-
+      True grant read aloud; widow keeps field; Kavi's scratched scrap hung as apprentice warning.
+    period_anchors:
+      - copper-plate land grants; palm-leaf drafts; iron stylus
+      - Kanchipuram as capital
+      - no paper
+    forbidden_reminders: [no paper, no printing, no Sir]
+    genre_tags: [historical-fiction, pallava, young-readers, scribes]
+    pages:
+      - { number: 1, beat: Hall smells of lamp oil and copper; Kavi copies grant; haste scrapes wrong sign, emotional_tone: anxious focus, must_include: [stylus bite], hook_out: he notices the error alone }
+      - { number: 2, beat: Considers silent fix that would still misstate acres; reads widow's name on palm leaf, emotional_tone: cold fear, must_include: [palm leaf rustle], hook_out: officer due tomorrow }
+      - { number: 3, beat: Practices confession words; senior scribe Venkat almost catches him; Kavi hides plate, emotional_tone: shame spiral, must_include: [clay lamps], hook_out: night decision }
+      - { number: 4, beat: Morning confession; re-engraving under watch; verifies against palm leaf thrice, emotional_tone: anxious resolve, must_include: [widow's field boundary words], hook_out: public reading approaches }
+      - { number: 5, beat: Officer reads true grant; widow's rights hold; Kavi's error mark kept as apprentice lesson, emotional_tone: drained relief, must_include: [ayya address], hook_out: hall returns to work }
+      - { number: 6, beat: Kavi sleeps with sluice-words of truth; plate stored; craft slower, truer, emotional_tone: quiet integrity, must_include: [copper green smell], hook_out: closed }
+
+  - file: 05_pearls_of_mannar.json
+    id: pallava-pearls-mannar
+    title: Pearls of Mannar
+    subtitle: Shore eyes against a tilted scale
+    summary: >-
+      Nila watches guild scales while her brother dives the Gulf of Mannar. When a merchant's
+      trick would cheat the divers, she speaks with wit—not force—and the guild listens.
+    protagonist: Nila
+    setting: Gulf of Mannar landing beach; diving boats; merchant guild scales
+    stakes: Silent acceptance lets divers be cheated all season
+    character_arc: from watching to witnessing with courage
+    emotional_throughline: watch → doubt → speak
+    supporting_names: [Arjun, Selvi, Varman]
+    lasting_cost: >-
+      Guild meetings grow colder toward Nila; she gains witness duty that costs sleep every weighing day.
+    ending_signature: >-
+      Reweigh proves cheat; clay seal to Kanchipuram; Nila named permanent shore witness, not free to daydream.
+    period_anchors:
+      - Gulf of Mannar pearl diving; Coromandel coast
+      - merchant guild weighing customs
+      - shore temple conch distant (atmosphere only)
+    forbidden_reminders: [no Meera name—use Nila; no chili; no violence]
+    genre_tags: [historical-fiction, pallava, young-readers, pearls]
+    pages:
+      - { number: 1, beat: Divers go out; Nila tends shore tasks; learns scale marks, emotional_tone: alert waiting, must_include: [salt, wet sand], hook_out: odd weight called on first haul }
+      - { number: 2, beat: Pattern of short weights; merchant smiles; brother Arjun tired, emotional_tone: growing anger, must_include: [guild rules overheard], hook_out: Nila steals a look at the counterweight }
+      - { number: 3, beat: Discovers thumb/stone trick; gathers elder woman Selvi as witness plan, emotional_tone: sharp planning, must_include: [no fight—strategy], hook_out: next weighing at dusk }
+      - { number: 4, beat: Public challenge with calm words; demand reweigh; crowd of divers' families, emotional_tone: public strain, must_include: [ayya/amma], hook_out: merchant blusters }
+      - { number: 5, beat: Reweigh proves cheat; guild seal clay mark; apology forced by custom not fists, emotional_tone: drained vindication, must_include: [master-leaf or clay seal], hook_out: rain starts }
+      - { number: 6, beat: Fair count; Nila's witness mark; brother sleeps; sea teaches patience, emotional_tone: weary duty, must_include: [pearls under fair weight], hook_out: closed }
+
+  - file: 06_conch_before_dawn.json
+    id: pallava-conch-before-dawn
+    title: Conch Before Dawn
+    subtitle: Rhythm from waves, breath, and a blind teacher
+    summary: >-
+      Ilango cannot steady the temple conch before dawn rites. Blind sweeper Mani teaches him
+      to borrow rhythm from the Bay until the shell finally answers.
+    protagonist: Ilango
+    setting: Shore shrine above Mahabalipuram; conch; bronze bells; bay
+    stakes: Failed dawn call shames the shrine apprentices
+    character_arc: from forced blasting to listening breath
+    emotional_throughline: strain → listen → pulse
+    supporting_names: [Mani]
+    lasting_cost: >-
+      Ilango still cannot blast freely; one soft call privilege only after labor days.
+    ending_signature: >-
+      Dawn rite holds once; priest assigns net-haul mornings before any further conch.
+    period_anchors:
+      - conch and bronze bells; parai at festivals (distant)
+      - Bay of Bengal long swells
+      - Pallava shrine on granite shelf
+    forbidden_reminders: [no "remember that"; no paper music scores]
+    genre_tags: [historical-fiction, pallava, young-readers, temple-music]
+    pages:
+      - { number: 1, beat: Failed conch practice; cheeks burn; priests' footsteps approach, emotional_tone: frustrated, must_include: [salt wind], hook_out: Mani hears and chuckles softly }
+      - { number: 2, beat: Mani forbids more blasting; sit and count wave hush/hiss, emotional_tone: skeptical, must_include: [blind teacher's cane or broom], hook_out: Ilango almost quits }
+      - { number: 3, beat: Breath tied to wave pattern; first soft true tone; pride returns too fast, emotional_tone: fragile hope, must_include: [buttermilk rest], hook_out: tone breaks again }
+      - { number: 4, beat: Humility lesson; work-rhythm borrowed from hauling nets and pounding grain, emotional_tone: grounded, must_include: [harbor work sounds], hook_out: dawn rite tomorrow }
+      - { number: 5, beat: Pre-dawn; nerves; Mani beside him; long call holds for the rite, emotional_tone: steady breath, must_include: [bronze bell answer], hook_out: priests nod }
+      - { number: 6, beat: Day work; Ilango practices without shell using mouth rhythm; grateful to Mani, emotional_tone: quiet gratitude, must_include: [bay under night wind], hook_out: closed }
+
+  - file: 07_when_the_tank_sang.json
+    id: pallava-when-tank-sang
+    title: When the Tank Sang
+    subtitle: Shared sluices, shared grain, shared survival
+    summary: >-
+      Northeast monsoon rains push the village tank toward flood. Kani helps clear sluices and
+      persuade neighbors to share stored grain before the water decides for them.
+    protagonist: Kani
+    setting: Palar delta paddy; tank bund; sluice gates
+    stakes: Flooded fields and hoarded grain mean hunger after the waters fall
+    character_arc: from private fear to community courage
+    emotional_throughline: fear → clog → solidarity
+    supporting_names: [Poongodi, Thiruven, Basava]
+    lasting_cost: >-
+      Shared grain bin is lighter; Kani's family eats thinner for a week by choice.
+    ending_signature: >-
+      Sluices hold; neighbors eat from common store; Kani's house ration marked short on the pillar.
+    period_anchors:
+      - tank irrigation; northeast monsoon on Coromandel
+      - paddy; coconut-fibre brooms; palm thatch
+      - heron, bund paths
+    forbidden_reminders: [no paper notices—use word-of-mouth / palm leaf if needed]
+    genre_tags: [historical-fiction, pallava, young-readers, monsoon]
+    pages:
+      - { number: 1, beat: Rain promise; family prepares; tank notch rising, emotional_tone: uneasy, must_include: [wet earth smell], hook_out: sluice jammed with debris }
+      - { number: 2, beat: Kani and mother work the gate; neighbor refuses to open his share, emotional_tone: frustration, must_include: [bund mud], hook_out: overnight water climbs }
+      - { number: 3, beat: Near overflow; Kani runs messages; elders argue; she proposes shared grain if sluices open, emotional_tone: urgent, must_include: [community tank rules], hook_out: stubborn neighbor still refuses }
+      - { number: 4, beat: Proof of rising mark; children help clear weeds; neighbor's field threatened too, emotional_tone: tense persuasion, must_include: [measured notch on pillar], hook_out: gates open together }
+      - { number: 5, beat: Water sings through sluices; grain shared under thatch; storm peaks, emotional_tone: solidarity, must_include: [rice, buttermilk], hook_out: morning calm }
+      - { number: 6, beat: Fields wet but saved; Kani touches dry notch; promises to listen earlier next year, emotional_tone: weary hope, must_include: [heron returns], hook_out: closed }
+
+  - file: 08_planks_and_coir.json
+    id: pallava-planks-and-coir
+    title: Planks and Coir
+    subtitle: A rushed seam remembers the sea
+    summary: >-
+      Varun hurries coir stitching on a trial launch. Seawater finds the gap. Pride yields as
+      he reworks the hull properly before monsoon traders sail.
+    protagonist: Varun
+    setting: Mahabalipuram shipyard; teak; coir; plank-sewn hull
+    stakes: A weak seam sinks trust—and maybe the boat
+    character_arc: from showy speed to true stitching
+    emotional_throughline: rush → leak → remake
+    supporting_names: [Sekar, Anbu]
+    lasting_cost: >-
+      Varun's first seam cut out and burned as pitch scrap; he owes unpaid hours.
+    ending_signature: >-
+      Second launch stays dry; Varun's ruined coils burned; he works night shift without praise.
+    period_anchors:
+      - plank-sewn vessels; coir rope; teak
+      - Bay of Bengal; Java trade hulls on stocks
+      - no iron-nail obsession—period coir sewing emphasis
+    forbidden_reminders: [no modern tools; no chili]
+    genre_tags: [historical-fiction, pallava, young-readers, shipyard]
+    pages:
+      - { number: 1, beat: Yard smells; Varun races a seam to impress Sekar ayya, emotional_tone: eager pride, must_include: [wet timber, tar/salt], hook_out: trial launch set }
+      - { number: 2, beat: Launch; trickle becomes leak; humiliation in front of crew, emotional_tone: hot shame, must_include: [water between planks], hook_out: boat hauled back }
+      - { number: 3, beat: Sekar names the skipped wetting of coir; Varun argues then fails, emotional_tone: defensive, must_include: [coir twist shade vs sun], hook_out: he must unpick his own work }
+      - { number: 4, beat: Slow remake; fingers bleed lightly (non-graphic); rhythm of pull-true-name-drop, emotional_tone: grind, must_include: [patience craft mantra], hook_out: second trial }
+      - { number: 5, beat: Hull holds; quiet nod; Varun refuses a new rush job the same day, emotional_tone: earned restraint, must_include: [Java-bound stocks], hook_out: evening bay }
+      - { number: 6, beat: Reflection on room between perfect and well; stitches as memory, emotional_tone: settled work, must_include: [planks and coir], hook_out: closed }
+
+  - file: 09_palm_leaf_relay.json
+    id: pallava-palm-leaf-relay
+    title: The Palm-Leaf Relay
+    subtitle: Stamped judgment outruns false shortcuts
+    summary: >-
+      Murugan carries a sealed harbor dispatch from Kanchipuram to Mamallapuram. Flooded roads
+      and smiling guide Kasi test whether he chooses speed or relay stamps—and living delivery.
+    protagonist: Murugan
+    setting: Relay yards; roads capital to coast; palm-leaf dispatch
+    stakes: Unstamped shortcut loses the leaf—or delivers a lie
+    character_arc: from speed-pride to procedural courage
+    emotional_throughline: hurry → shortcut → stamps
+    supporting_names: [Ezhumalai, Kasi, Thiran, Poovathi]
+    lasting_cost: >-
+      Murugan loses the speed badge; marked reliable but last pick for glory runs.
+    ending_signature: >-
+      Dispatch delivered stamped; Kasi reported; Murugan assigned map-copy duty instead of coast sprints.
+    period_anchors:
+      - palm-leaf sealed dispatches; relay stations
+      - Kanchipuram to Mamallapuram/Mahabalipuram
+      - monsoon mud roads
+    forbidden_reminders: [no paper; no Sir; keep pages ≤820 words]
+    genre_tags: [historical-fiction, pallava, young-readers, courier]
+    pages:
+      - { number: 1, beat: Dispatch sealed; Murugan chosen for speed; elders warn about stamps, emotional_tone: restless duty, must_include: [palm leaf bundle], hook_out: road floods ahead }
+      - { number: 2, beat: Detour; meets Kasi who offers dry shortcut without relay, emotional_tone: tempted, must_include: [mud, heat], hook_out: Murugan follows partway }
+      - { number: 3, beat: Wrong path / missing mark; doubt; turns back toward stamped station, emotional_tone: fear, must_include: [false guide smile], hook_out: night at proper relay }
+      - { number: 4, beat: Stamp obtained; Kasi reappears with urgency lies; Murugan refuses, emotional_tone: firm, must_include: [ayya titles], hook_out: coastal fort in sight }
+      - { number: 5, beat: Delivery with intact seals; officer verifies chain; praise for judgment not speed, emotional_tone: weary duty, must_include: [harbor smell], hook_out: return journey begins }
+      - { number: 6, beat: Rain on thatch; Murugan walks marked paths; relay promise palm to palm, emotional_tone: steady, must_include: [no race with monsoon], hook_out: closed }
+
+  - file: 10_elephant_shade.json
+    id: pallava-elephant-shade
+    title: Shade for the Forest Giant
+    subtitle: A water-carrier sees thirst where adults see stubborn pride
+    summary: >-
+      Vanathi notices forest elephant Malai refusing water in full sun at a royal camp. She
+      speaks up; shade and a wallow change how the team treats the animal—no graphic harm.
+    protagonist: Vanathi
+    setting: Forest elephant camp north of Kanchipuram; water pots; teak shade
+    stakes: Silence leaves Malai harmed by heat and pride of handlers
+    character_arc: from quiet carrier to voice for care
+    emotional_throughline: notice → speak → care
+    supporting_names: [Iyah, Senthan, Devaki, Malai]
+    lasting_cost: >-
+      Vanathi gains wallow duty that means heavier water loads every hot day.
+    ending_signature: >-
+      Malai drinks in shade; ledger names wallow crew; Vanathi's water yoke weight increases, not lessens.
+    period_anchors:
+      - royal elephant capture/training camps (gentle framing)
+      - parai drums; coir; tanks/wallows
+      - palm-leaf camp records if any
+    forbidden_reminders: [no graphic capture violence; no chili; no cruelty spectacle]
+    genre_tags: [historical-fiction, pallava, young-readers, elephants]
+    pages:
+      - { number: 1, beat: Camp wakes; Vanathi hauls water; sees Malai's stress signs, emotional_tone: watchful, must_include: [parai far off, mist], hook_out: handlers call elephant stubborn }
+      - { number: 2, beat: Tries quiet shade with fronds; pushed aside; heat climbs, emotional_tone: worried, must_include: [thirst behavior], hook_out: she must speak to an officer }
+      - { number: 3, beat: Finds courage; explains eyes/ears/trunk tells; proposes wallow rest, emotional_tone: forced speech, must_include: [amma support], hook_out: officer skeptical }
+      - { number: 4, beat: Trial shade + water timing; Malai drinks; handlers soften, emotional_tone: hope, must_include: [teak shade, wet hide non-graphic], hook_out: camp rule change proposed }
+      - { number: 5, beat: New rest rotation; Vanathi named watcher for water; no triumph speech, emotional_tone: responsible, must_include: [coir rope token], hook_out: evening drums }
+      - { number: 6, beat: Malai drinks in shade; wallow crew named; Vanathi takes heavier yoke without speech, emotional_tone: ongoing care, must_include: [heavier water yoke], hook_out: closed }

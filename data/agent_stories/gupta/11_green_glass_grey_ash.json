@@ -1,0 +1,83 @@
+{
+  "id": "gupta-green-glass-grey-ash",
+  "empire_id": "gupta-empire",
+  "title": "Your Move, Ratna",
+  "subtitle": "Her father has lost the furnace at a game with elephants.",
+  "summary": "Ratna's father has learned a wonderful new game, and in two nights he has lost everything but the furnace. She can't play. She sits down across from the winner all the same.",
+  "genre_tags": [
+    "contest",
+    "family",
+    "games"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "glass-maker's daughter",
+    "main_setting": "a glass-maker's yard on the lower Ganges, about 540",
+    "central_object": "a gaming cloth and a furnace",
+    "conflict_engine": "A buyer teaches Ratna's father a new game while they wait for the glass, and in two nights her father has gambled away the batch, the tools and the furnace; there is one night left, and Ratna can hardly play.",
+    "climax_mode": "she doesn't have to win: she only has to be so slow that his boat, whose mistress waits for nobody, sails without him",
+    "resolution_mode": "misses-it",
+    "ending_register": "suspense, then shame",
+    "story_shape": "three nights, three stakes",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    2,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "On the first night, Ratna's father lost six strings of cowries, a copper pot and the tray.\n\nHe did not seem to mind. \"It's only until I get the hang of it,\" he said. He was sitting on the ground outside the furnace with his legs crossed, and on the other side of a square of cloth sat Suvarna, who had come down the river to buy glass.\n\nThe cloth was marked out in little squares, eight one way and eight the other. There were two armies on it. Suvarna's was made of ivory and her father's was made of black wood, and in each there was a king, and a minister to stand beside him, and elephants, and horses, and chariots, and a row of foot soldiers along the front no bigger than beans. It was a new game, Suvarna said. They were all playing it up the river. He was a fine-looking man, with a purple shawl and very clean fingers, and he had explained it so quickly that nobody could follow him. The horse went crooked. The foot soldiers never went back. You had to catch the other man's king.\n\n\"It's just like a war,\" said Ratna's father.\n\n\"It's better,\" said Suvarna. \"You can lose it and still have your breakfast.\"\n\nThe furnace had been lit at noon. It had green glass in it, for beads, the best they had ever mixed: a whole boatload was wanted, and the boat was tied up at the landing below. It needed one person to watch it all night, and to give it air, and to know by the colour of the fire when it was ready. That was her father's work. There was nobody on the lower river who could do it as he could.\n\nLate in the evening he raised his head. \"I ought to look at the fire,\" he said, and he began to get up.\n\n\"Ah,\" said Suvarna. \"I should have told you. It's the one strict rule. The man who leaves the cloth before it's finished has lost.\"\n\nHer father looked at the furnace. He looked at his black elephant. He sat down again.",
+      "word_count": 360
+    },
+    {
+      "number": 2,
+      "content": "They opened it at dawn. The top had cracked right across. He got his hands under it and heaved, and Ratna put her head down beside his to see.\n\nIt should have been a smooth green pool. It was a nest of hair. The fire had blown up too high in the night and then it had died, and the glass had spat itself out in threads, thousands upon thousands of them, fine and white-green and glittering, all in a tangle over the grey ash. When she breathed on them they moved. It was the most beautiful thing that had ever been in that furnace, and it wasn't good for anything at all.\n\n\"It was the charcoal,\" said her father. He had soot down one side of his face. He didn't look at her.\n\nThere was a woman standing behind them, with her arms folded, beside the big empty chest. She was the mistress of the boat. Her name was not known to anyone in the yard, because she had never been asked for it. \"How long?\" she said.\n\n\"I can do you another,\" said Ratna's father. \"It'll be tomorrow. No, it's the day after, by the time it's cleaned out.\"\n\n\"I go on the third morning. I go when the light touches the mast. The river's dropping, and I don't wait for glass, and I don't wait for him either.\" She jerked her thumb over her shoulder at Suvarna, who was asleep on a mat with a cloth on his face. \"I've left better men than him on better landings than this.\"\n\nRatna picked the threads out of the ash, one by one, into a dish. She didn't know why she did it. By the time she had finished, her father had washed his face, and Suvarna was awake, and she could hear the small dry click of the pieces being set out in their rows.\n\n\"Just the one,\" her father was saying. \"I believe that I see what I did wrong.\"",
+      "word_count": 334
+    },
+    {
+      "number": 3,
+      "content": "On the second night he lost the tongs, and the blowing irons, and the bellows, and the shed.\n\nRatna saw to the fire. She was fourteen, and she had cleaned out the furnace with her own hands that day, and mixed the batch and carried the charcoal. She'd never taken a fire through the night by herself. She ran between the vent and the bellows with her hair full of ash, and each time she ran past she looked at the cloth.\n\nIt was the same every time. Her father would be bent over it, and Suvarna would be sitting back. Suvarna moved his men without seeming to look at them, *click*, as if he were picking lint off a sleeve. Her father thought for as long as you'd take to eat a mango. He would reach out, and draw back his hand, and reach out again. When he did move he looked up straight away into the other man's face, like a dog that has fetched something.\n\nShe had seen him like that once before. She had been seven. It was over dice, that time. Her mother had had gold in her ears until then.\n\nHe had sworn to them, afterwards. He'd wept, and put his hand on Ratna's head, and sworn it by her. And this wasn't dice, he had told her last night, she mustn't make a face like that. There was no luck in it. It was all skill.\n\n\"Your king's shut in,\" said Suvarna, some time after the middle of the night.\n\n\"So he is,\" said her father. He laughed. It was an unpleasant sound to hear. \"What have I got left?\"\n\n\"Well,\" said Suvarna. He looked round. He looked at the brick tower with the fire showing red in every crack of it, and the girl standing there in front of it with a shovel. He was not a cruel man; he looked rather sorry. \"There's that,\" he said.\n\n\"Father, no,\" said Ratna.\n\nBut he was already setting out the beans.",
+      "word_count": 337
+    },
+    {
+      "number": 4,
+      "content": "He lost it a little before morning. That was all they had. It had been his father's furnace and his grandfather's before that. He sat and looked at the place on the cloth where his king had been.\n\n\"I'll have a man come down in the spring to run it,\" said Suvarna. \"You could stay on and work for him, I should think. I'd put in a word.\" He yawned, and he put the ivory men back in their bag, one after another, and he began on the black.\n\n\"Play me,\" said Ratna.\n\nThey both looked round.\n\n\"There's one more night,\" she said. \"Your boat doesn't go until tomorrow's dawn, and the glass isn't ready. I'll play you for it. All of it, the furnace and the shed and the tongs.\"\n\n\"And what will you put up?\" asked Suvarna. He was smiling at her. \"I seem to have it all already.\"\n\nShe had thought about that. \"Me,\" said Ratna. \"I kept that fire in by myself last night. I know the mixture for the green. If you win then I'll come up the river and make it for you for five years, and you won't have to pay me anything.\"\n\nShe heard her father make a noise. She didn't turn her head.\n\n\"Can you play?\" said Suvarna.\n\n\"I've been watching.\"\n\n\"My dear girl,\" said Suvarna. But he was looking at the furnace, and she could see him adding it up. \"Tonight, then. The same rules.\"\n\n\"The same rules,\" Ratna said. \"The one who leaves the cloth has lost.\"\n\nWhen he had gone down to the boat to sleep, her father took hold of her arm. His hands were shaking, and his eyes were red round the rims. She had never been spoken to by him in such a voice. \"You don't know the first thing about it! You don't even know what the minister does! You can't possibly beat him.\"\n\n\"No,\" said Ratna. \"I know I can't. How long does it take to lose?\"",
+      "word_count": 334
+    },
+    {
+      "number": 5,
+      "content": "It took all night. She had never worked so hard at anything.\n\nHe brought out his first foot soldier before he was properly sitting down. She put her chin on her fists and considered it. She considered it from the left, and she got up on her knees and considered it from above. The moon came up. She moved a bean.\n\n*Click*, went Suvarna.\n\n\"Which one's that again?\" said Ratna.\n\n\"That's the horse. It goes crooked.\"\n\n\"Oh, yes,\" said Ratna. \"Would you show me?\"\n\nShe asked about the horse four times before midnight. She asked whether the elephant minded. She picked up a chariot, and held it over a square until her arm ached, and put it back where it came from and asked if that counted. Suvarna was very patient. He had good manners, and he'd slept all day, and he was winning. He took a bean. He took another. He leaned back on his elbow and hummed.\n\nThere was only one thing that she'd truly learned from two nights of watching. You didn't have to do anything clever. If you kept all your men huddled up together round the king, like cattle in the rain, then it took even a good player a long while to pick them off.\n\nAnd she could see the furnace from where she was sitting. That was why she had chosen that side. She'd told her father what to do. He was at the vent, giving it air, and he was doing it properly, with his whole mind, or she hoped that he was. \"Redder!\" she'd call out, with her eyes on the cloth. \"It's gone orange! Let it breathe!\" Then she'd turn back again. \"I'm so sorry. Is it me?\"\n\n\"It has been you,\" said Suvarna, \"since the moon was over that tree.\"\n\nHe'd stopped humming. He had two of her elephants. He had a chariot. He looked at the river, where it was still quite dark, and his fingers were tapping on his knee.",
+      "word_count": 333
+    },
+    {
+      "number": 6,
+      "content": "The sky went grey, and then it went yellow along the bottom.\n\nDown at the landing somebody blew a conch. There was a rattling of poles. A voice that Ratna knew was telling somebody to look alive.\n\n\"It's your move,\" said Suvarna.\n\n\"I know,\" said Ratna. \"I'm thinking about it. But I've got to draw the glass.\"\n\n\"You can't leave the cloth!\"\n\n\"I'm not leaving it. It's *there*.\" It was no more than an arm's length from her knee; she had made sure of that, she had shifted the cloth herself, at sunset, to get it out of the smoke. She kept one foot on the edge of it. She took the long tongs in both hands and she leaned over, and drew out the plug.\n\nIt came out like honey. It was green, it was as green as a parrot, with the light running all down it, and she pulled, and it followed her in long smooth ropes and laid itself down in the dish, coil upon coil. There wasn't a bubble in it. There was enough for the boat, and more. Behind her, against the wall, her father had slid down on to the ground. For a moment she forgot about all the rest. She had done that. She was fourteen, and that was as good as any glass on the river.\n\nWhen she looked up Suvarna was on his feet, beside the empty chest. He had both of his heels on the cloth and he was leaning towards the river like a plant.\n\n\"I need four more moves,\" he said. \"Three. Will you sit *down?*\"\n\nThe conch blew again. The light had touched the top of the mast.\n\n\"She's casting off,\" he said. \"She wouldn't. She's got my chest. Everything I own's on that boat, I've got thirty bales of silk!\" He looked down at the ivory and the black. He had won, really; anyone could see that. Her king was standing in a corner with one bean beside him. \"You know that I've won it. You'll give it to me. You're an honest girl, aren't you?\"\n\nRatna sat down. She put her chin on her fists.\n\n\"Which one's that again?\" she said.\n\nHe told her what she was, and then he ran. He went down the bank with his purple shawl flying out behind him. They heard him all the way along the shore, shouting to her to hold on; and she did hold on, in the end, for about as long as you'd need for a man to jump and get wet to the waist. They left the glass. The boat boy came back for it at noon in a skiff, with the money.",
+      "word_count": 449
+    },
+    {
+      "number": 7,
+      "content": "So it was theirs again: the furnace, and the shed, and the tongs, and the bellows.\n\nRatna's legs wouldn't hold her. She sat on the bricks, where it was warm, with the dish of green glass beside her, and she shook. She'd have been going round that bend by now. Five years. She had said it as if it were nothing.\n\nHer father was on the ground a little way behind her. He'd been there since the conch blew. He had his knees drawn up, and he was holding his head in both hands, with his fingers dug into his hair, and it seemed to her that it had gone grey since the boat came. He looked like an old man. He was rocking to and fro.\n\nShe had meant to be angry. She had been saving it up for three nights, and she had it all ready. But he had never sat like that before, not even over the dice. He must have been thinking of it too. He'd have seen her standing at the rail.\n\nShe got up. She went across to him, and she squatted down and put her hand on his back. She could feel the bones in it.\n\n\"It's all right,\" said Ratna. \"He's gone. I'm still here, Father.\"\n\nHe looked up. His eyes were quite dry, and they were very bright, and they went past her, to the cloth. It was lying where they had left it, with the men still standing.\n\n\"It's the elephant,\" said her father. \"On the second night. Do you see? I had it *there*. I ought to have brought it across before I touched the horse.\" He held her by the wrist. \"He'd never have got out of that. I had him, Ratna. I very nearly had him.\"\n\nShe didn't say anything. She went over to the cloth, and she knelt down. She took up the black king, and the minister, and the beans, and the ivory ones too, for he had gone off without them. She carried them to the furnace in her skirt, and dropped them in at the vent, one at a time. The wood ones flared up. The ivory took longer. It stank.\n\nBehind her he was still explaining it. He'd put some pebbles down in the dust, and he was drawing the squares with his finger.\n\n\"You take that side,\" he said. \"Just to show you. It won't be for anything.\"",
+      "word_count": 407
+    }
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "1b6b053d540fd425"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "1b6b053d540fd425"
+    }
+  }
+}

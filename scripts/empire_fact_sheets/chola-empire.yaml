@@ -34,16 +34,16 @@ story_count: 20
 settings_menu:
   - "Kaveri delta rice-farming family — irrigation tanks, sluice gates, grain-tax collectors"
   - "Nagapattinam port quarter — dockhands loading pepper and camphor onto seagoing ships"
-  - "bronze foundry apprentice — lost-wax casting workshop attached to a temple"
-  - "temple dance-and-music service family — devadasi household maintaining a Shiva shrine"
+  - "bronze foundry apprentice — lost-wax casting workshop, crucibles and alloy tallies"
+  - "village assembly clerk — kudavolai palm-leaf tickets drawn from a pot to seat the sabha"
   - "Ainnurruvar merchant guild family — overland caravan and coastal shipping ledgers"
-  - "palm-leaf scribe's household — copying land-grant inscriptions for the temple archive"
+  - "copper-plate engraver's workshop — charters incised into sheet copper, errors uncuttable"
   - "coastal salt-pan and fishing village — evaporation beds, net menders, toll collectors"
-  - "weaver's quarter in a temple town — cotton looms, dye vats, cloth for temple offerings"
+  - "weaver's quarter — cotton looms, indigo and madder vats, stained hands, cloth contracts"
   - "stone-carver's family on a new vimana tower — quarry gangs, sculptors' apprentices"
-  - "canal surveyor's household — tank builders and sluice engineers along the Kaveri"
-  - "elephant stable and war-camp family — mahouts, fodder gatherers, army provisioning"
-  - "girl in a potters' quarter — kiln-firing ritual vessels for temple use, riverbank clay"
+  - "land surveyor's household — measuring rods, kuli units, boundaries the river moved"
+  - "port customs shed at Nagapattinam — Chinese junks, manifests, weighers, disputed duty"
+  - "pearl fishery on the Gulf of Mannar — dive shares, boat owners, a season that fails"
 sensory_texture: >
   Temple conch shells (sangu) and bronze bells mark dawn and dusk puja; drums
   announce festival processions. Kaveri paddy fields flood green in the June
@@ -63,3 +63,69 @@ speech_texture: >
   exclamations: "Ayyo!" (oh no — distress or surprise) and invoking Shiva as
   "Sivane!" in alarm or prayer. Strangers were approached with folded hands
   (kai kuppi) and the respectful "Ayya" or "Amma" before stating one's business.
+  Never "-ji," never "Sir," no universal "namaste" — greetings are rank- and
+  occasion-specific.
+
+# ---------------------------------------------------------------------------
+# Writer-only sections below. The Empire pydantic model ignores unknown keys,
+# so these are carried for story authors and are not seeded into Firestore.
+# ---------------------------------------------------------------------------
+
+secular_framing: >
+  The Chola landscape is dense with temples and they cannot be pretended away —
+  but they appear as ECONOMY and WORKSITE, never as devotion. A temple is the
+  region's largest landholder, employer, creditor, and grain store; write it as
+  a payer of wages, a keeper of accounts, a buyer of cloth and bronze, a client
+  who inspects the work and disputes the bill. Never write prayer, ritual,
+  chanting, puja, deities by name or description, priests, offerings,
+  pilgrimage, or devotion, and never say what a carved or cast figure depicts.
+  A festival appears only as a market day or a delivery deadline, never as a
+  religious event. Do not use the words sacred, holy, blessed, shrine, sanctum,
+  or altar. No real historical figures, ever — Rajaraja, Rajendra and every
+  named ruler, saint and poet stay off the page. "The court," "the royal order,"
+  "the assembly's writ" is the correct level of reference.
+
+work_practice: >
+  Bronze is cast by lost wax and is one-shot: the wax model is destroyed to make
+  the piece, so a flawed pour cannot be re-run from the original. Alloy is
+  reckoned by weight before melting and cannot be corrected after. Copper-plate
+  charters are incised with a punch and hammer — metal cannot be un-cut, and a
+  wrong letter means a whole plate is scrap. Palm leaf is boiled, dried, ruled
+  and incised with an iron stylus (ekkol), lampblack rubbed into the cuts; there
+  is no paper and no nib. Ships are plank-built, edge-joined and caulked with
+  coir and pitch; a sprung seam is found by the water it lets in, not by looking.
+  Irrigation runs on tanks, anicuts and sluices whose gates are opened by a
+  written village order and closed by argument. Land is measured in rods and
+  kuli, and every survey is contested because the Kaveri moves its own banks.
+  Village assemblies (sabha) seat their committees by kudavolai — names written
+  on palm-leaf tickets, put in a pot, and drawn out by a child.
+
+trade_and_money: >
+  Coins: gold kasu and madai, silver and copper small change; village dealing is
+  in paddy measures (kalam, marakkal) and cloth. Merchant guilds (Ainnurruvar,
+  Manigramam) run the long routes and keep their own ledgers and their own
+  justice. Goods going out: cotton cloth, pepper, indigo, bronze, pearls, shell
+  bangles. Goods coming in through Nagapattinam: Chinese ceramics and silk,
+  camphor and benzoin from Srivijaya, horses from Arab traders (costly, badly
+  acclimatised, often sick), tin as rough blocks or ore. Customs duty is
+  assessed at the port shed against a written manifest, and manifests are the
+  most honest source of conflict in the empire. Credit is witnessed word,
+  a notched stick, or a guild's ledger line — never a bank.
+
+calendar_and_seasons: >
+  Three working seasons drive plot: the hot dry months (Feb–May) when tanks
+  fall, wells fail, and salt pans and pearl banks work hardest; the southwest
+  and then the northeast monsoon (Jun–Dec, the heavy rain on this coast falls
+  Oct–Dec) when the Kaveri runs high, carts bog, and the sea closes to sailing;
+  and the harvest and sailing season (Jan–Mar) when paddy comes in, contracts
+  fall due, and ships leave for Srivijaya on the winter wind. Deadlines should
+  hang off these, not off invented dates.
+
+forbidden_here: >
+  Anachronisms: paper, quill, chili, potato, tomato, tea, coffee, crystal sugar
+  (use jaggery/vellam), gunpowder, musket, cannon, printing press, photograph,
+  railway, clock/minute/second, stirrup, horseshoe, spectacles, cement, glass
+  windows, matchstick, gopuram, Nataraja by name, dome, vault, true arch.
+  Address: Sir, Mr, Mrs, "-ji," universal "namaste." Framing: caste or varna
+  language, war politics, communal contrast, devotional content, any named
+  historical person.

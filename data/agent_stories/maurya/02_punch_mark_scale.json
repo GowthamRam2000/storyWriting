@@ -1,0 +1,78 @@
+{
+  "id": "maurya-punch-mark-scale",
+  "empire_id": "maurya-empire",
+  "title": "A Bit of Old Tin",
+  "subtitle": "He only left it for an hour, to show he'd be back",
+  "summary": "A cheerful customer comes up two coins short and leaves an ugly little weight on the counter to show that he'll be back. Then a sweet old lady sees it, and has to sit down.",
+  "genre_tags": [
+    "con",
+    "market",
+    "family"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "weigher on her father's stall",
+    "main_setting": "a market lane in Pataliputra",
+    "central_object": "a small grey weight",
+    "conflict_engine": "a trick that needs a greedy man",
+    "climax_mode": "two weights in one pair of scales",
+    "resolution_mode": "a public question",
+    "ending_register": "sharp and ashamed",
+    "story_shape": "confidence trick"
+  },
+  "art_pages": [
+    1,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "My father had the best manners in the whole market. I'd like you to know that, before I start.\n\nHe'd get up for old women. He'd say, \"That blue suits you, but it won't last, take the brown.\" We sold cloth on the one side and grain on the other, in the lane behind the oil-sellers, and people came to us from right across Pataliputra because Vasu wouldn't cheat you. I did the weighing. I was twelve, and I'd have fought anybody who said a word against him.\n\nSo. It was the hot part of the morning, and there was a man called Gopa, and he was buying everything.\n\nHe was lovely. He had a white turban and a big smile, and he talked the whole time. His sister was getting married. He'd forgotten to buy the presents! She'd skin him! He had the blue off us, and the purple with the spots, and the yellow, and then he remembered that he had to feed people, and he had two sacks of lentils. My father was folding, and measuring, and going pink. It came to twenty silver.\n\nYou can't just count silver, because some of it's worn and some of it's been nibbled. You weigh it. I put our twenty-weight in one pan and he poured his coins in the other, out of a red bag, and I watched the beam.\n\n\"Is it all right?\" said Gopa. He had his hand on his heart. He was leaning over my shoulder and beaming at it.\n\nIt wasn't, though. The coins stayed up. I looked at it from the side, and I tapped it, and it still wouldn't come down. \"It's two short,\" I said.\n\n\"Never!\" He turned the bag inside out. He slapped himself all over. He was so ashamed that I was sorry I'd said it. \"It's in my other belt. I'm a fool. My sister always says so. Look, don't put it all away again, I'll run back for it. I shan't be an hour.\" He was already going, and then he came back. \"You don't know me from a crow,\" he said. \"I'll leave you something.\"\n\nHe dug about in his waistcloth and brought out a lump of metal. It was grey. It was the size of the top of my thumb, with a sort of waist to it, and it was quite the ugliest thing I'd ever seen.\n\n\"It was my grandfather's,\" said Gopa. \"It's not worth anything. But I'd never hear the last of it if I lost it, so you'll know I'm coming back.\"\n\nHe put it on our counter, between the oil and the scales, and off he went through the crowd with his empty bag.",
+      "word_count": 452
+    },
+    {
+      "number": 2,
+      "content": "We'd had two more customers when the old lady came.\n\nShe was from up in the hills. You could tell from the way she talked, all round and soft, like somebody rolling dough. She had grey hair and a green shawl, and she told my father that her name was Sarasi and her feet hurt. He got up. He gave her his own stool. She only wanted a handful of millet, for the sparrows at the rest house, she said, because they'd got to know her.\n\nI was tipping it into her cloth when she stopped talking.\n\nShe was looking at the counter. She put out one finger, and took it back.\n\n\"Where did you get that?\" she said.\n\n\"It isn't ours,\" said my father. \"A customer left it.\"\n\n\"May I?\" She picked it up, and turned it over, and I saw that her hand was shaking. She held it up close to her eyes. She breathed on it. Then she had to sit down again, though she'd only just got up.\n\n\"There were eight,\" said Sarasi. \"My husband told me about them the week that we were married. The old kings had them made, the Nandas, before this lot, out of a stone that fell from the sky. Eight weights, and there's nothing else in the world that they're made from. They were for weighing the king's own gold. They were lost when the palace was sacked. He hunted for them all his life, poor man, he'd have walked to the sea for one.\" She laughed, and wiped her eyes with the end of her shawl. \"He got seven,\" she said. \"I've got them at home, in a box, with a hole where that one ought to go.\"\n\nYou could hear the oil dripping next door.\n\n\"I'd give a hundred silver for it,\" said Sarasi. \"I'd give more. But of course it isn't yours.\" She put it down just where it had been. She patted it. \"I'm at the rest house by the east gate until noon tomorrow. You'll tell him, won't you, when he comes? Tell him that there's an old woman who'd like to talk to him. You've such an honest face.\"\n\nShe took her millet, and thanked me for it, and went away slowly on her bad feet.\n\nMy father didn't say anything. He was still holding a bit of string.\n\n\"A hundred!\" I said. \"Won't he be pleased!\"",
+      "word_count": 403
+    },
+    {
+      "number": 3,
+      "content": "I was looking out for him. I couldn't wait. I kept thinking about how his face would go.\n\nHe came pushing through at last, all hot, with his turban crooked, and he slapped two silver coins down next to the scales. \"There! I ran the whole way. Nobody can say I don't pay. Now, where's Grandfather?\"\n\nI'd opened my mouth. My father trod on my foot.\n\nI thought that it was an accident.\n\n\"This?\" said my father. He'd picked it up. He held it out on his palm, as if it might have been a dead beetle. \"Do you know, we've been wondering what it was. It's just a bit of old tin, isn't it?\"\n\n\"I expect so,\" said Gopa.\n\n\"It's a funny thing,\" said my father, \"but my little girl's taken a fancy to it.\"\n\nI looked at him. He didn't look at me.\n\n\"She wants it for her dolls,\" he said.\n\nI hadn't had a doll since I was seven. I stood there. My foot hurt. My father had put his hand on my head, and he was smiling, and it was his ordinary smile, that was the thing. It was the one that he used for *the brown will last longer*.\n\n\"Oh,\" said Gopa. He'd gone doubtful. He scratched his ear. \"Well, she's a nice child. I'd like to. Only it was my grandfather's. He used to let me hold it when I had a fever.\"\n\n\"I'll give you back your two silver.\"\n\n\"It isn't the money,\" said Gopa.\n\n\"Five, then,\" said my father.\n\nYou wouldn't believe how sad that man was. He took it, and he looked at it, and he told us about his grandfather's garden. He couldn't do it at five. He couldn't do it at ten. He was nearly crying at twenty. He said that his sister would never forgive him; and then he said, but it was her wedding, and he had wanted to buy her a cow.\n\nMy father went to the back of the stall, where the box was, and he counted out forty. It was everything in there, with Gopa's twenty on top. It was the money for the winter cloth.\n\n\"You're robbing yourself,\" said Gopa. \"For a doll!\" He wiped his nose. He put our forty in the red bag, and got the purple and the blue and the yellow up on his shoulder. The lentils could wait, he said, he'd send somebody. He pinched my cheek.\n\n\"You've got a good father there,\" he said.",
+      "word_count": 417
+    },
+    {
+      "number": 4,
+      "content": "My father left the stall to me, which he'd never done before, and he walked to the east gate. He walked. He wouldn't let himself run. He had the thing knotted into the corner of his cloth, with his fist round it.\n\nIt was past noon when he came back, and he sat down on the stool.\n\n\"She'd gone out,\" he said.\n\n\"Did they say when she'd be back?\"\n\n\"They said that they'd never heard of her.\"\n\nNeither of us said anything for a bit. A woman came for some barley and I served her. When she'd gone he took out the thing and stood it on the counter. He scratched it with a nail. Then he took his knife to it. It curled up under the blade, soft and bright, like the peel off a root.\n\nIt was lead, mostly. It might have had some tin in it.\n\n\"She must have got muddled about the rest house,\" said my father. \"She was old. There are two gates on that side.\" He was talking quite fast. \"She'll come back here. She knows where we are. She'll be along before dark.\"\n\nI thought about it. I'm slow, but I'm thorough, which is why I do the weighing. I put Gopa in one pan and I put Sarasi in the other. He'd come when we were busy. He'd been two short, which is the sort of thing that sends you home for an hour. It wasn't ten, or you'd have made him put the cloth back. It wasn't none. And she'd come inside the hour. And neither of them had ever asked for a thing. We'd *given* it to them. We'd begged them.\n\nThe beam came level.\n\n\"Father,\" I said, \"she isn't coming.\"\n\nHe had known it, I think, since the rest house. He got up and started to fold the cloth that was left, very small and neat.\n\n\"You're not to tell anyone,\" he said. \"Padma? They'd laugh at us. We've been robbed, but people laugh. We'll say that I put the money into flax.\"\n\nHe left the bit of lead lying there. When he turned round to hang up the brown, I put it in my sash.",
+      "word_count": 367
+    },
+    {
+      "number": 5,
+      "content": "I went through that market like a comb.\n\nI did the ropewalk and the perfume people. I did the whole of the coppersmiths. It rained for a while, and everybody got under each other's awnings and trod on me. I didn't know what I was looking for. I thought perhaps I'd see that purple.\n\nI found them by the river steps, when it was getting dark and the lamps were being lit. It was a grain stall, like ours, but bigger. There was a fat young man behind it who had the look of being about to become rich. He was holding his money box against his chest. Gopa was in front of him, with a different turban, and he was having a hard time over somebody called Grandfather.\n\nIt was standing in the pan of the scales. It was grey, and it had a waist.\n\nI looked round for her, and there she was. She was on a stool, by a pillar, feeding a sparrow. She was so nice about it. She was breaking up the seeds.\n\nThere's a guard for that end, with a brass helmet and a bad temper. I pulled his arm until he came. I didn't explain. I'm no good at explaining. I walked up to those scales, right under Gopa's elbow, and I got ours out of my sash and put it in the other pan.\n\nThey went up, and they went down, and they stopped. You've never seen anything so level.\n\n\"There's only one of those in the world,\" I said.\n\nNobody spoke. The fat young man's mouth was open. Gopa put his hand up and scratched the back of his head, and I'll say this for him, he didn't run. \"Well,\" he said, \"that's awkward.\"\n\nThe guard made them turn out the red bag, and we counted it on the board. He wouldn't let anybody touch it after that. He swept it into the young man's box and put the lid on, and he squashed a lump of clay over the string, and pressed his seal into it with his whole weight. The old lady had got up. She'd come and stood by me with her hand at her mouth, as if it was all a terrible shock to her, and nobody was watching her but me.\n\n\"How many of those have you got?\" I said.\n\n\"There's a man who casts them for us,\" said Sarasi. It was her other voice, I suppose, her real one. It was much quicker. \"Twelve at a time. Are you the little girl with the dolls?\"",
+      "word_count": 430
+    },
+    {
+      "number": 6,
+      "content": "\"Now, then,\" said the guard. \"Forty of this is yours, you say. I've got to have it right for the judge in the morning. I want what was said, and who said it.\" He looked at Gopa as if he were something on his sandal. \"You told her father that this was worth a hundred silver.\"\n\n\"I never,\" said Gopa. \"I said that it wasn't worth anything. Ask her.\"\n\nThe guard asked me. I said that it was true.\n\n\"Then *she* told him.\"\n\n\"I said that I would like to buy it from the man it belonged to,\" said Sarasi. \"And so I would. I'm fond of it. I asked her father if he'd be kind enough to pass that on.\" She had taken a pinch of the millet out of her cloth, and she was holding it on her palm for the sparrow, and it hopped up. \"He'd only got to say so, you know, dear,\" she said to me, quite low. \"They nearly never do. But if he'd said it, we would have had to go away with nothing. We've never yet had a copper out of a man who passed on the message.\"\n\nI hadn't thought of that. I thought of it now.\n\n\"I don't follow this,\" said the guard. He was a slow man too. He had his thumb on the clay still, and he was frowning, and I could see him putting it into the pans, first one thing and then the other. \"He'd got this fellow's property on his counter. He'd been told that it was worth a hundred. And the fellow comes back for it.\" He turned round to me. The whole of the steps had gone quiet, there were people three deep, with their baskets on their heads. Half of them bought their cloth from us.\n\nAt the back somebody was pushing to get through. He was out of breath. I heard him say, \"Excuse me, mother, I'm so sorry, is that your foot?\"\n\n\"Let's have it exactly,\" said the guard. \"What did your father say to him?\"\n\nI could see the top of my father's turban. It had stopped moving.\n\nA judge won't look at half a story. If I didn't say it, the forty would stay in the box. That was the winter. And if I said that I'd forgotten, they'd ask him. He would stand up there, in front of all of them, with his beautiful manners, and I didn't know what he'd say. I'd have known, that morning.\n\nI took our weight out of the pan, and the other one went down with a bump.\n\n\"He said that it was a bit of old tin,\" I said.",
+      "word_count": 449
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "806864d2775b39ae"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "806864d2775b39ae"
+    }
+  }
+}

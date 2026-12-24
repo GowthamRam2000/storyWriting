@@ -1,0 +1,13 @@
+empire_id: mysore-kingdom
+phase: published
+subagent_cap: 1
+unique_subagents_created: 1
+roster:
+  writer: "main agent (Claude Opus 5.6): INDEX, all prose, repairs, gate, publish"
+  historian_reader: "sonnet-scout (Sonnet 5.6 history audit, Sonnet 5.5 cold reads and rechecks)"
+stories_drafted: 20
+stories_mechanical_pass: 20
+# 2026-12-22: cold read of all 20 (mean 8.9/10), blocking items fixed, gate 20/20, similarity PASS,
+# PUBLISHED and verified live (20 listed, full text matches local files).
+# 2026-12-22 revision: 06 replaced, 05/15/16 retold, endings of 01, 07, 09, 10, 12, 20 rewritten; independent reread, snags fixed.
+# 2026-12-22 second revision: 17 retold by the grandmother, 01 separated from 07, small fixes to 04, 07, 09, 12, 15, 18, 19; history checked; final reread 8-9.

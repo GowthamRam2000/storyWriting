@@ -1,0 +1,159 @@
+{
+  "source": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/vijayanagara-recovered",
+  "source_session_id": "b0e31172-a729-4752-bfcd-265f528dc5f4",
+  "stories": [
+    {
+      "number": 11,
+      "title": "Where the Terns Were Feeding",
+      "source_sha256": "0453598d80033aa65f6293522d7ec49a311a3b52a42ef61808351ff717480b59",
+      "prepared_sha256": "d4bd7cbdb90ab2dd0bc531475440a4ac9b81f45a224859bdd4cccc9e8ccf2810",
+      "repairs": []
+    },
+    {
+      "number": 12,
+      "title": "Every Trunk Counted",
+      "source_sha256": "ef8e808d361949c88501b6fbb5168b77cd6040a7d289c353f11e8a955a3e4dc5",
+      "prepared_sha256": "1545f5a7457f3ecc52a9e6bb65c9c5a3b81f4f03d11fc3e12ab31c72dac8a8b3",
+      "repairs": []
+    },
+    {
+      "number": 13,
+      "title": "The Closed Crossing",
+      "source_sha256": "f0f6de3e1b473381e256030cf399e53342d2f137299678a7c0d8b8efba3f0816",
+      "prepared_sha256": "f6d212a0ed0120458d71e26627f0f87be453d87321fa81d3e69a26aa2f5ac27c",
+      "repairs": []
+    },
+    {
+      "number": 14,
+      "title": "The Whisker on the Boar",
+      "source_sha256": "6f9432e667066fb2315b42eaa2bbf80b041904cc703631c8f498b67cc2855a49",
+      "prepared_sha256": "4f372edfc4c623df712b444608ae5c2a6428b0949ec5e5f985d03c05570e597c",
+      "repairs": [
+        {
+          "page": 4,
+          "reason": "Remove the unverified acid assay while preserving touchstone proof.",
+          "before": "She streaked a whiskered coin across the black stone and it left a fat yellow line the biting water could not touch — true gold all the way down, whatever the boar wore on its face. Then she streaked a clean coin, and its line came up yellow too, and the water did nothing to it, and she made a small sound as if to say there, your uncle's copper is a story. But Nagoji had been watching her hand.\n\n\"Press harder,\" he said. \"You streaked the skin of it. Press to where a coin wears in a pocket.\"\n\nShe pressed. The clean coin dragged, and where she bore down the yellow line went dull, and then red — a red no gold ever gave — copper waking under a wash of gold no deeper than a breath. She touched the water-quill to the red and it hissed and greened and died. Neither of them said anything. Then she did it again with a fresh clean coin, because a tester who has been wrong once trusts nothing, not even the truth, until it says itself twice.",
+          "after": "She drew a line from one of her known testing-needles across the black stone, then streaked the whiskered coin beside it. The two yellows held together — true gold all the way down, whatever the boar wore on its face. Then she streaked a clean coin. Its first line came up yellow too, and she made a small sound as if to say there, your uncle's warning is a story. But Nagoji had been watching her hand.\n\n\"Press harder,\" he said. \"You streaked the skin of it. Press to where a coin wears in a pocket.\"\n\nShe pressed. The clean coin dragged. Where she bore down, the yellow gave way to red — the cheaper heart showing through a wash of gold no deeper than a breath. Neither of them said anything. Then she tried a fresh clean coin against the same testing-needle, because a tester who has been wrong once trusts nothing, not even the truth, until it says itself twice."
+        },
+        {
+          "page": 6,
+          "reason": "Use a documented comparative touchstone test at the treasury table.",
+          "before": "The overseer — who had streaked gold before he ever kept an olai — did it himself, because a man will believe his own hand before another's. The whiskered coin bore down to fat yellow gold. The clean coin bore down to red. He touched the biting water to the red and watched it green and die.",
+          "after": "The overseer — who had streaked gold before he ever kept an olai — did it himself, because a man will believe his own hand before another's. He drew a line from Ammani's true-gold testing-needle, then bore down with the whiskered coin beside it: yellow held beside yellow. The clean coin began yellow and gave way to red under pressure. He turned the cut face toward the lamp and saw the same copper heart there."
+        },
+        {
+          "page": 4,
+          "reason": "Avoid repeating the test object after the proof is already visible.",
+          "before": "The stone told the first half. The seeds told the second.",
+          "after": "The streak told the first half. The seeds told the second."
+        },
+        {
+          "page": 4,
+          "reason": "Keep the weight result and remove the classroom-style metal explanation.",
+          "before": "Every clean one came up short, two seeds, three — because copper is a lighter metal than gold, and a copper heart in a gold skin cannot help floating where solid gold would sit down.",
+          "after": "Every clean one came up short, two seeds, three — the hidden heart was lighter and could not sit where solid gold would."
+        },
+        {
+          "page": 4,
+          "reason": "Vary the repeated assay wording.",
+          "before": "the tester who could not read her own stone",
+          "after": "the tester who could not read her own test"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "The Weigh-In Morning",
+      "source_sha256": "4445adbeb975cb93cb2dedc6fed74deabc9c36572c4d9df217213f62499077d9",
+      "prepared_sha256": "55eaf94c2f27e0e99635c489b8789dc9020d92b9c2a85b762a964f6f7c3074b8",
+      "repairs": [
+        {
+          "page": 2,
+          "reason": "Replace a Persian/Mughal-associated unit with natural camp hyperbole.",
+          "before": "the Raya's own jettis were said to eat a seer of almonds a day",
+          "after": "the Raya's own jettis were said to eat a basketful of almonds a day"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Before the Dawn Bell",
+      "source_sha256": "c6ba988499f92a449b46bfc2260d6adc6724751a3968a7591615e82cebb659b6",
+      "prepared_sha256": "99da2f729b57452c91907d20a02a8bc79c43558f523131bb8c3703cc03bd13d7",
+      "repairs": []
+    },
+    {
+      "number": 17,
+      "title": "Dry Wood",
+      "source_sha256": "df9e1c60fd0fdc29ad6045368292324dfae1d9aeb5c0f7121cd9ecb143639ff3",
+      "prepared_sha256": "7ed20b29447052b822376570a55a23c97c8473b09b6c06a8717a027483e5d90d",
+      "repairs": [
+        {
+          "page": 5,
+          "reason": "Split a long materials sentence so the desperate choice lands clearly.",
+          "before": "The hut was small — one room of mud and stone with a low door, and a roof his grandfather had built and his father had patched, thatch of millet-straw laid thick and dry over rafters of tamarind wood and two honne-wood posts holding the ridge, wood seasoned hard by thirty years of cook-smoke, the driest timber for a morning's walk in any direction.",
+          "after": "The hut was small: one room of mud and stone with a low door. Its roof was his grandfather's work, patched by his father. Thick millet-straw lay dry over tamarind rafters, held at the ridge by two honne posts. Thirty years of cook-smoke had seasoned every piece. There was no drier fuel within a morning's walk."
+        },
+        {
+          "page": 7,
+          "reason": "Split an overloaded reconnaissance sentence for teen clarity.",
+          "before": "He rode the north track first with two spearmen and read the ground himself: the broad churned band of hoofprints spilled off the road across the thorn, the place where it had slowed and milled and turned back north, the droppings and the cut girth-strap and the two sets of bullock-tracks joining the riders' — two stray beasts from Chikka Gowda's own outermost field, lifted on the turn because raiders do not go home with empty hands even from a valley that has shut against them.",
+          "after": "He rode the north track first with two spearmen and read the ground himself. A broad churned band of hoofprints had spilled off the road across the thorn; farther on, the tracks slowed, milled, and turned north. He found droppings, a cut girth-strap, and two bullock trails joining the riders' path — the two stray beasts taken from Chikka Gowda's outermost field."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "The Back Slope of the Roof",
+      "source_sha256": "b5f393f8808ccc8b155530120af42bb37cae7db4cdf6c779f75f54b8fc752766",
+      "prepared_sha256": "e7dba0bfc19fd22f410b51bf11b11100068628bf384d70ce33608abaeb2aaa74",
+      "repairs": [
+        {
+          "page": 2,
+          "reason": "Compress repeated material explanation while preserving the rule and its stakes.",
+          "before": "Any potter could dig river mud. River mud made a coarse pot that would do for a lane's cooking, and it made a roof-tile that curled in the burning and let the monsoon straight through. Tile for a mandapam wanted tank-silt — the fine grey stuff that settled year on year at the bottom of the irrigation tank, so smooth between the fingers that it took an edge and held a flat face and rang when it was fired right. Kalloja's name in the market was built on tank-silt tiles. And tank-silt, by the assembly's rule, belonged to the tank.\n\nShe had carried water to the men who kept that rule for three seasons, so she knew it in their own words. When the tank ran low in the dry months, the repair crew went down into the emptied bed and dug the silt and carried it up the inner face to pack the bund — the long earth wall that held the water back. Silt was the bund's living core. Every basket a potter took from the bed was a basket the wall did not get, and a wall that went short of silt failed in a hard year, and a tank that failed took the whole bend's rice with it. So the rule was old and short: silt is dug for the bund, not for pots. Sovanna's crew held the beds, and Sovanna did not lend a handful.\n\n\"Then we buy silt-tile clay off someone who has it stacked,\" Kalloja said that evening — not because anyone had it stacked but because a man has to name the doors before he admits they are shut. Nobody in the lane kept a store of prepared silt. Silt was not stored; it was dug and used, dug and used, and this year the digging had all gone to the bund, because Sovanna's crew was behind on the repair and the assembly was leaning on him to have the wall raised before the next rains filled the tank against it.",
+          "after": "River mud made serviceable cooking pots, but roof tiles from it curled in the kiln and let the monsoon through. Kalloja's market name rested on fine grey earth from the tank bed. It fired flat and rang at a tap. The assembly guarded it for the bund; a thin wall could lose the whole bend's rice. The rule was old and short: bed-silt for the wall, never pots.\n\nMuddamma pulled a warped tile from the reject stack and set it beside a sound one. The bad piece rested on two corners and rocked under her finger. Putta pushed a copper kasu through the lifted gap without touching either edge.\n\n\"Rain needs less room than that,\" Muddamma said.\n\nKalloja took the coin from Putta and turned the tile over. He ran his thumb along the curve, then set it down carefully. \"The mandapam steward will stretch a cord across every row. One piece rocks, and he refuses the lot.\"\n\n\"Then we buy what we need from someone who has it stacked,\" he said that evening — not because anyone had it stacked but because a man has to name the doors before he admits they are shut. Sovanna's crew had dug this season's share for the overdue repair. Nothing remained for the potters. Kalloja did not look at the order tablet on the shelf. The delivery date was cut there already, three mornings away, and looking would not change it."
+        },
+        {
+          "page": 3,
+          "reason": "Trust the reader instead of restating the silt-versus-spoil distinction.",
+          "before": "Then the spoil heaps — not the silt beds, not the fine clay the rule guarded, but the coarse spoil already cut and heaped, that his crew would have to barrow up for the bund's inner packing whether she took some or not.",
+          "after": "Then the coarse spoil heaps — already cut and heaped, material his crew would have to barrow up for the bund's inner packing whether she took some or not."
+        },
+        {
+          "page": 3,
+          "reason": "Reduce repeated technical nouns without weakening Sovanna's motive.",
+          "before": "The spoil is mine to shift,\" he said at last. \"But the beds are the assembly's, and a heap that came out of the beds looks like the beds to a man who wants it to. If I hand you spoil on my own word, some dry year a potter with no shame points at your father's tiles and says Sovanna sold the tank's silt for pots, and my wall gets the blame for every thin field after.",
+          "after": "The spoil is mine to shift,\" he said at last. \"But it came out of the assembly's beds, and every grey heap looks alike to a man hunting for blame. If I hand it over on my own word, some dry year a potter with no shame points at your father's tiles and says Sovanna sold the wall's clay, and my work gets the blame for every thin field after."
+        },
+        {
+          "page": 3,
+          "reason": "Shorten the elder's ruling while keeping its legal distinction.",
+          "before": "The rule keeps silt in the bund,\" he said, \"because a tank is the only thing in this bend older than the assembly, and it must outlast us both. I will not bend that. But spoil is not silt, and a heap the crew must lift twice is the crew's to give once.",
+          "after": "The rule protects the bund,\" he said, \"because the tank must outlast us both. I will not bend that. But the coarse heap is not what the rule protects, and what the crew must lift twice is theirs to give once."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Leaf-Back",
+      "source_sha256": "3129ccd8b375af381497951c09eaa152705041d5d8449c9015e4efeac966efb9",
+      "prepared_sha256": "73cb431c9ae2fcd4bd104a6667eea676e45eb9154dc4386f514cfa236eda0d14",
+      "repairs": [
+        {
+          "page": 1,
+          "reason": "Make the story's irrigation premise explicit without moving the setting.",
+          "before": "Beyond the doorway the garden was black now, but he could hear it — the areca palms creaking as the night wind came up the canal, and under them the betel vines he had watered that morning, climbing the palm trunks on their strings.",
+          "after": "Beyond the doorway the garden was black now, but he could hear it — the areca palms creaking as the night wind came up the full canal, and under them the betel vines he had watered that morning, climbing the palm trunks on their strings. The garden survived the dry country because that water ran beneath every row."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Turn and Turn, As the Water Serves",
+      "source_sha256": "2988f1a511c52c8f7f7b7cb4e6233f268a80fc760076d5566da469a28fce5791",
+      "prepared_sha256": "4b750890cead7a064b8681e7b888043501512f09888febb45f9fe6c1ae30bbbe",
+      "repairs": []
+    }
+  ]
+}

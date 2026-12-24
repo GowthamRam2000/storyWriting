@@ -1,0 +1,562 @@
+empire_id: pallava-empire
+target_age: 12
+pack_law:
+- 'Period: about 550-880, a date for each story. Kings are glimpsed, never heroes.'
+- Where a story leans on a legend or an inscription, the people round the edge of it are invented and the known part
+  is left as the source tells it.
+- No chilli, potato, tomato, maize, groundnut, marigold, paper, clocks, minutes, miles or feet. No tall gateway towers.
+  No wax tablets, chairs or shirts. Distances in hands, spans, steps and days.
+- Ships go east with the south-west wind and come home with the north-east wind.
+- Bystanders laugh, quarrel and are busy. No corrupt officer shown up in public, no master who teaches a proud apprentice,
+  no fine or lost job as the price of a lesson.
+stories:
+- file: 01_granite_echo.json
+  id: pallava-granite-echo
+  title: The Granite That Would Not Listen
+  protagonist: Kurumbi
+  supporting_names:
+  - Pechi
+  - Kandan
+  setting: the slope at Mamallapuram where the great round boulder sits, about 650
+  teller: first-child
+  voice: a goat girl who reports her grandmother's lies with admiration; brisk, exact about goats, never says that
+    she is sorry
+  premise: A rock as big as a house sits on a slope as if it were about to roll. Because everyone is afraid of it,
+    a goat girl and her grandmother have the best shade in the town to themselves. An officer comes with elephants
+    to shift it.
+  turn: the elephants cannot stir it, so now everybody knows that it is safe
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: an old woman shouting "It moved!" at a crowd who are eating their dinner
+  lasting_cost: the shade is everybody's, and the goats are out in the sun
+  tone: comedy
+  genre_tags:
+  - humor
+  - rock
+  history:
+  - the boulder at Mamallapuram stands on a small base on a smooth slope
+  - that a Pallava king tried to move it with elephants is a local tale, not a record
+- file: 02_cargo_for_java.json
+  id: pallava-cargo-for-java
+  title: Cargo for Java
+  protagonist: Tumbi
+  supporting_names:
+  - Echchi
+  - Marudan
+  - Sevvandi
+  setting: a lane of ropemakers and netmakers behind the harbour at Mamallapuram, about 730
+  teller: third-past
+  voice: a teller who stands back and lets a whole lane talk at once; lists, interruptions, nobody finishing
+  premise: A captain bound for Java will carry one jar, free, to the men of the lane who sailed there last season
+    and are still waiting for a wind and a cargo home. There are fourteen families and one jar, and four days to agree
+    what goes in it.
+  turn: a year later the answer comes, and it is all about how good the jar is
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: fourteen families looking for a jar exactly like the last one
+  lasting_cost: nobody will ever know which of their things arrived, and one mother had put in the only thing she
+    had
+  tone: comedy with a sore place in it
+  genre_tags:
+  - sea
+  - neighbours
+  history:
+  - ships from this coast crossed to Java and had to wait there for the wind to change; the Canggal stone of 732 is
+    in letters descended from the Pallava ones
+  - the lane, the men and the jar are invented; the story does not claim a Tamil settlement in Java
+- file: 03_threads_for_kailasanatha.json
+  id: pallava-threads-kailasanatha
+  title: Threads for Kailasanatha
+  protagonist: Tamarai
+  supporting_names:
+  - Pusalar
+  - Nakkan
+  setting: the weavers' lane at Ninravur, two days' walk from Kanchi, about 710
+  teller: first-adult
+  voice: an old weaver who still talks prices; says the hard part quickly, in the middle of a sentence about thread
+  premise: A poor man with no money is building a temple in his head, and he goes round the village ordering the parts.
+    She is ten, and she takes his order for a flag, and tells him it will be late, because all the red thread has
+    gone to the king's temple in Kanchi.
+  turn: the king comes to be shown the temple that was finished before his, and Pusalar walks him round it in an empty
+    field, and stops at the pole, and apologises to him because the flag is late
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: two men in a field looking up at nothing, and a girl who knows why
+  lasting_cost: it would have cost her nothing to say that the flag was ready
+  tone: wonder
+  genre_tags:
+  - legend
+  - weaving
+  history:
+  - Periya Puranam, the story of Pusalar of Ninravur, who could raise no money and built a temple in his mind; the
+    king is told in a dream to change his day, and finds no temple there; the poem does not name the king
+  - Rajasimha's own inscription at the Kailasanatha speaks of a voice from the sky
+  - in the poem everything is in his mind and he asks nobody; the ordering, the flag and the weaver are invented;
+    so is the king's red umbrella
+- file: 04_copper_plate_promise.json
+  id: pallava-copper-plate-promise
+  title: The Copper-Plate Promise
+  protagonist: the people of Kuram
+  supporting_names:
+  - Manvizhi
+  - Vadugan
+  setting: the hall at Kuram, a village near Kanchi, about 690
+  teller: plural
+  voice: a whole village, stubborn, with opinions about people in an old story as if they lived two doors away
+  premise: The king's plates set aside a share of another village's rice so that the Bharatam is read aloud in the
+    hall for ever. The reader is nearly at the night when the boy Abhimanyu goes into the ring of soldiers, and the
+    village has worked out what is coming.
+  turn: they will not let him read it, and it turns out that he does not want to either
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a reader turning the whole bundle over and starting again at the first leaf
+  lasting_cost: they never hear the end, and the reader's own son has still not come home from the king's war
+  tone: grave and warm
+  genre_tags:
+  - storytelling
+  - war
+  history:
+  - the Kuram copper plates of Paramesvaravarman I divide a village into 25 shares, one of them for reciting the Bharata
+    in the hall at Kuram
+  - his wars with the Chalukyas
+  - that Abhimanyu heard the secret in the womb and his mother slept is a well-loved later telling; in the old text
+    his father taught him only the way in; the story says so
+- file: 05_pearls_of_mannar.json
+  id: pallava-pearls-mannar
+  title: Pearls of Mannar
+  protagonist: Poovi
+  supporting_names:
+  - Sangha
+  - Panaiyan
+  setting: a borrowed house near the palace at Kanchi where a prince of Lanka lives in exile, in the later 600s
+  teller: first-adult
+  voice: a bead-stringer, grown up, who values everything she mentions, people too, and does not notice that she does
+    it
+  premise: An exiled lady of Lanka gives a pearl off her long string to every captain who brings her news of home,
+    and the bead-stringer's daughter comes each time to close up the gap. The captains have found out that good news
+    and bad news pay the same, and that no news pays nothing. When her husband sails to win his throne she gives him
+    pearls too, to buy news with.
+  turn: he takes the city, and then his army turns round and goes home, because of a piece of news, and it is one
+    that he paid for; many years afterwards, under another king of Kanchi, he goes again
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a lady who is told that she is a queen, and asks the man what he wants for it
+  lasting_cost: the news is true, and she cannot believe it, then or afterwards
+  tone: quiet
+  genre_tags:
+  - exile
+  - pearls
+  history:
+  - the Culavamsa says that Manavamma of Lanka lived at the court of Narasimha with his wife Sangha; his first army
+    took the city and then went home on hearing that its own lord, the king of Kanchi, was very ill; the second won
+    for good, after four other kings of Lanka
+  - that the illness was a false report, and who sold it, are invented, and so are the pearls; the chronicle has the
+    same king give both armies, and the story, following the usual dates, has a new one
+  - pearls from the banks off Mannar
+- file: 06_conch_before_dawn.json
+  id: pallava-conch-before-dawn
+  title: Conch Before Dawn
+  protagonist: Vengan
+  supporting_names:
+  - Nambi
+  - Ponni
+  - Kaduvan
+  setting: a small town with a Siva temple at one end of the street and a Vishnu temple at the other, about 780
+  teller: third-past
+  voice: a straight-faced teller doing sums; the more foolish it gets, the more exact it is
+  premise: A rich Siva temple at one end of the street has a water clock and a watchman, and a small Vishnu temple
+    at the other end has a cock. A boy blows the conch at each to wake the god, and each wants to be first. So each
+    of them blows a little earlier than the other.
+  turn: they race backwards through the night and out at the other side, until both are blowing for tomorrow
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two sisters on a step on two different days, and food that was very good yesterday
+  lasting_cost: a whole street's sleep, and a day that neither side will give back
+  tone: farce
+  genre_tags:
+  - humor
+  - time
+  history:
+  - conch and drum at the dawn waking of a temple god
+  - time kept by a bowl with a hole in it that sinks; sixty to a day and night; such clocks needed watchmen and belonged
+    to rich temples and kings
+- file: 07_when_the_tank_sang.json
+  id: pallava-when-tank-sang
+  title: When the Tank Sang
+  protagonist: Sattan Kuttan
+  supporting_names:
+  - Nila
+  - Maman
+  setting: a Tamil settlement across the sea, on the near shore of the Malay lands, about 850
+  teller: letter-or-document
+  voice: a letter dictated to a scribe who is told to leave bits out and does not; homesick and pretending to talk
+    about digging
+  premise: A man of Nangur pays for a tank across the sea, for the guild and the camp and the farmers, and the digger
+    makes it exactly like the tank at home, so that it will feel like home. It fills, and on the first wet night they
+    all go down to hear the frogs.
+  turn: the frogs say something else; and his little girl, who was born there, says that of course that is what frogs
+    say
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a question about frogs, sent on a ship that takes a year to answer
+  lasting_cost: he cannot remember how the ones at home went, and there is nobody there to ask
+  tone: homesick
+  genre_tags:
+  - far-from-home
+  - water
+  history:
+  - the broken Tamil inscription found near Takua Pa, 9th century, records a tank called Avani-naranam dug by a man
+    of Nangur, for the Manigramam guild, the camp and the farmers; the king's name is lost
+- file: 08_planks_and_coir.json
+  id: pallava-planks-and-coir
+  title: Planks and Coir
+  protagonist: Meli
+  supporting_names:
+  - Kalan
+  - Ponnan
+  - Veerayi
+  setting: a fishing beach north of Mamallapuram, about 620
+  teller: third-past
+  voice: close to a girl who likes things settled and keeps being given sums that will not settle
+  premise: Their father leaves two brothers one boat. A sewn boat can be unpicked, so they unpick it and take half
+    the planks each.
+  turn: each of them builds his half up into a whole boat, and each says that his is their father's
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: an old woman sitting in the hollow in the sand where the one boat used to be
+  lasting_cost: there are two boats on the beach and their father's is gone
+  tone: puzzle
+  genre_tags:
+  - puzzle
+  - brothers
+  history:
+  - Procopius, about 550, says that boats in India and on the Red Sea were bound with cords and not nailed with iron;
+    a sewn boat on this coast at this date is a fair inference and not a record
+  - later records of this coast describe planks sewn with coir and unpicked again; the small boat and the brothers
+    are invented
+- file: 09_palm_leaf_relay.json
+  id: pallava-palm-leaf-relay
+  title: The Palm-Leaf Relay
+  protagonist: Porkko
+  supporting_names:
+  - Sirukannan
+  - Kozhi Amma
+  setting: a barracks outside Kanchi and the road up from the coast, 720 and 721
+  teller: first-adult
+  voice: an old soldier who swears that he is not complaining; long run-up, flat ending
+  premise: The king has sent to the emperor of China for a name for his army. The runners are bringing it up from
+    the ships, and the whole barracks has money on Tigers.
+  turn: the name means the Army that Holds Virtue Dear, and every hen-wife on the road has heard it before they have
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a hungry army walking past a hen
+  lasting_cost: nobody can ever steal a hen again, and nobody ever sees the war that the name was for
+  tone: comedy
+  genre_tags:
+  - humor
+  - soldiers
+  history:
+  - Tang records for 720 say that the king of south India offered elephants and men against the Arabs and Tibetans
+    and asked for a name for his army, and was given one that means cherishing virtue
+- file: 10_elephant_shade.json
+  id: pallava-elephant-shade
+  title: Shade for the Forest Giant
+  protagonist: the elephant
+  supporting_names:
+  - Tattan
+  - Valiyan
+  setting: the great carved cliff at Mamallapuram, and the road north, about 640
+  teller: object-or-animal
+  voice: an elephant, courteous and slow, who knows people by their feet and does not see the point of stone
+  premise: He is made to stand all day in front of a cliff while a man cuts another elephant out of it. The other
+    one does not eat. He worries about it.
+  turn: he is taken away to the war before it is done, and when he comes back it has calves lying under it, as the
+    carver's children used to lie under him
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: an old elephant standing in the shade of a stone one
+  lasting_cost: the stone one has two good tusks and he does not, and nobody sees who it is
+  tone: tender
+  genre_tags:
+  - animals
+  - carving
+  history:
+  - two life-sized elephants on the great relief, with calves under the larger
+  - Narasimhavarman I took Vatapi in or about 642; who had the relief cut, and so when, is argued about; that this
+    elephant went to the war is invented
+- file: 11_chisel_forge_truth.json
+  id: pallava-chisel-forge-truth
+  title: The Chisel That Lied
+  protagonist: Kumili
+  supporting_names:
+  - Nallan
+  - Lalitalaya
+  - Dandin
+  setting: the shrine on the shore at Mamallapuram, about 700
+  teller: third-past
+  voice: close to a hungry daughter who keeps the accounts; cross, quick, proud against her will
+  premise: The master Lalitalaya is mending the broken wrist of the sleeping god on the shore, and the hands that
+    do it are her father's. It is done so well that the keeper of the money says it was never broken.
+  turn: told to show where the break was, he cannot find it; Kumili wets the stone and for a moment the line shows,
+    dark, and her father wipes it dry with his own cloth
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a man humming on his way home unpaid, and a master who is surprised to be asked whose name to
+    put
+  lasting_cost: the best work he ever does is the one he is not paid for, and the poet who comes to see it writes
+    down the master's name
+  tone: comedy with teeth
+  genre_tags:
+  - carving
+  - proof
+  history:
+  - in Dandin's Avantisundari the master Lalitalaya has mended the right hand, broken at the wrist, of the reclining
+    Vishnu at Mamallapuram, and Dandin goes with friends and cannot find the join
+  - the image is cut from the living rock; how the hand was joined is not recorded; the father and daughter are invented
+- file: 12_garnet_road_cambodia.json
+  id: pallava-garnet-road-cambodia
+  title: Garnets for Cambodia
+  protagonist: Vennila
+  supporting_names:
+  - Kuppamma
+  - Sirringan
+  - Kesan
+  setting: the harbour at Mamallapuram on the day the ships go east, about 690
+  teller: third-present
+  voice: one morning told as it happens, by the list in a sensible girl's head; the list keeps being interrupted
+  premise: Every year her grandmother packs a bag of garnet beads for the son who went to Kambuja, goes aboard the
+    ship to go to him, cries, and gets off again. The whole harbour knows how it goes.
+  turn: this year the wind comes early and the ship leaves with her, and what she shouts back across the water is
+    everything the girl never knew was being done; the garnets are still on the shore
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: rice for two and a bit more, in a pot that has to be taken off the fire
+  lasting_cost: her grandmother is gone for a year at the very least, and most likely two, with nothing in her hands
+  tone: funny and then not
+  genre_tags:
+  - family
+  - sea
+  history:
+  - ships from this coast to Kambuja
+  - the sand of this shore has garnet in it, but only as grains; beads came from inland, and south Indian ones reached
+    Kambuja long before this
+- file: 13_salt_pan_measure.json
+  id: pallava-salt-pan-measure
+  title: The Salt That Would Not Dry
+  protagonist: Uppaatti
+  supporting_names:
+  - Tenmoli
+  - Karuppan
+  - Vayalan
+  setting: the salt pans at Marakkanam and a rice village a day inland, about 800
+  teller: third-past
+  voice: close to a younger sister who has been told all her life what to think about clouds
+  premise: Her sister marries out of a salt village, where rain is ruin, into a rice village, where it is everything.
+    The two families cannot agree even about what sort of weather to ask for at the wedding.
+  turn: rain comes in the week the salt should be lifted, and she walks inland to be sorry with her sister, and finds
+    her standing in it, laughing
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a sister pulling her face straight a moment too late
+  lasting_cost: the salt is gone, and there is one thing now that the two of them cannot talk about
+  tone: tender
+  genre_tags:
+  - sisters
+  - weather
+  history:
+  - salt was made in shallow pans on this shore in the dry months; one shower dissolves it
+- file: 14_bronze_bell_crack.json
+  id: pallava-bronze-bell-crack
+  title: The Bell Mold's Secret
+  protagonist: Kunjan
+  supporting_names:
+  - Vairavan
+  - Dhanapalan
+  setting: a bronze-caster's yard at Kanchi, about 760
+  teller: third-past
+  voice: close to a boy who does exactly what he is told and is puzzled by the results; innocent, literal
+  premise: Nobody in the yard has ever put a name on a bell. A rich oil merchant is giving one and wants to be the
+    first, in letters as big as a hand. The casters cannot read, so he sends his seal for them to copy, and the boy
+    copies it perfectly.
+  turn: a seal is cut backwards, and so now is the bell
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a whole lane laughing at a joke, and a boy who laughs too, a moment late
+  lasting_cost: nobody in Kanchi will believe that the boy did it by mistake, and he can never tell which way round
+    a letter goes
+  tone: comedy
+  genre_tags:
+  - humor
+  - bronze
+  history:
+  - no Pallava bell with a giver's name was found, which does not prove that there were none; that it is new to this
+    yard is the story's invention
+  - bells cast from a wax model in a clay mould that has to be broken
+  - seals cut in reverse
+- file: 15_notch_keeper_stand.json
+  id: pallava-notch-keeper-stand
+  title: The Notch That Named the Water
+  protagonist: Arasi
+  supporting_names:
+  - Kuppan Tatha
+  - Nallaiyan
+  setting: a big tank south-east of Kanchi in a year without rain, about 820
+  teller: first-child
+  voice: a girl who cannot leave a thing unread; she runs ahead of herself and has to come back for what she dropped
+  premise: A stone post stands in the tank with writing cut all the way down it. As the drought goes on and the water
+    sinks, a new line comes up into the air, and another, and each is worse advice than the last.
+  turn: the rain comes when there is one line left
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a girl under brown water with one letter to feel for, rain or hills
+  lasting_cost: the crop is lost, and everyone is happy but her, and to be ashamed of that is worse
+  tone: mystery
+  genre_tags:
+  - mystery
+  - drought
+  history:
+  - village tanks and their committees in Pallava inscriptions
+  - the written post is invented
+  - the words for rain and for hill differ in Tamil only in the last letter
+- file: 16_coir_rope_contract.json
+  id: pallava-coir-rope-contract
+  title: Rope Walk at Low Tide
+  protagonist: Sittu
+  supporting_names:
+  - Kothan
+  - Semmi
+  setting: the rocks in the surf at Mamallapuram, one evening, about 670
+  teller: third-present
+  voice: breath by breath along a rope; what the feet know, what the ears hear, nothing about being brave
+  premise: A rope-dancer's daughter walks a rope from the beach to a rock, with her father below pretending, for the
+    crowd, that he will have to catch her. The show is at low tide, but tonight they waited for a rich man's party,
+    and the water has turned.
+  turn: a wave goes over his head and he has not moved, and he cannot swim, and she sees that he was never pretending
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a man being sick with fright behind a rock, and the crowd clapping for the funny man
+  lasting_cost: he will never be able to clown under her rope again, and the clowning was half the show
+  tone: thriller
+  genre_tags:
+  - acrobats
+  - courage
+  history:
+  - rope-dancers with a drum are in the old Tamil poems (Kurunthogai 7)
+  - low tide comes nearly an hour later every day, so the show does too; the tide here is only about a metre, and
+    it is the waves on top of it that go over him
+- file: 17_sandstone_quarry_edge.json
+  id: pallava-sandstone-quarry-edge
+  title: The King Who Ran Out of Names
+  protagonist: Ilaiyan
+  supporting_names:
+  - Siruthai
+  - Aiyan Porri
+  setting: the new temple of Rajasimha at Kanchi, about 715
+  teller: first-adult
+  voice: a retired writer of royal titles, dry, vain about his curly letters; lists them and tires of them
+  premise: The king wants a different title of his own on every one of the little shrines round the wall. There are
+    more than fifty shrines with room for four or five each, and by the second month they have used up everything
+    he is.
+  turn: a sweeping woman gives him one that is true, He Who Is Up at Night, and he has it cut so curly that hardly
+    anyone will be able to read it, and forgets that the king had that writing invented
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a king standing a long time in front of one small shrine
+  lasting_cost: the king has been seen, and has read it, and the names he says at night are the names of dead men
+  tone: wry
+  genre_tags:
+  - writing
+  - kings
+  history:
+  - over two hundred and fifty titles of Rajasimha run round the small shrines of the Kailasanatha, and the same ones
+    are repeated on other tiers in fancier scripts
+  - the title in the story, and the king's nights, are invented; the other titles follow real ones, and all of them
+    are in Sanskrit
+- file: 18_parai_split_hide.json
+  id: pallava-parai-split-hide
+  title: The Drum That Split
+  protagonist: the herders' village
+  supporting_names:
+  - Karundevakatti
+  - Kovivan
+  - Pavai
+  setting: a buffalo village by the Pennai, many days south-west of Kanchi, about 624
+  teller: plural
+  voice: a village owning up; dry, and it keeps correcting itself to be fair
+  premise: The alarm drum had split and everybody meant to mend it. So when thieves came for the buffaloes nobody
+    woke but one young man and his dog. The young man is dead and the dog is not, and there is to be a stone for them
+    both.
+  turn: a stone has to have a name on it, and nobody knows what the dog was called
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a dog who greets every face in the village and then runs round to look behind them
+  lasting_cost: he looks round for who has called him, and it is only them
+  tone: grave
+  genre_tags:
+  - dog
+  - hero-stone
+  history:
+  - the hero-stone of Edutthanur, from the thirty-fourth year of Mahendravarman, for Karundevakatti and for his dog
+    Kovivan, who bit two thieves and stood his ground
+  - the man was the ilamakan (younger son, or young warrior) of Porrokkai, a nephew of the Bana king; he died; the
+    text does not say that the dog did; the split drum and the lost name are invented
+  - the first letters of the dog's name are damaged (also read Koravan or Kopalan); DHARMA INSPallava00284 and 00527
+  - the stone shows him with a bow and a raised dagger, and the dog seated behind him
+  - editors disagree whether the dog's label is in the same script as the man's, so the story says only that it is
+    in another hand; that it was added later, by a boy, is invented
+- file: 19_betel_bundle_count.json
+  id: pallava-betel-bundle-count
+  title: Bundles on the Capital Road
+  protagonist: Arangan
+  supporting_names:
+  - Thumbai
+  - Malliyan
+  setting: the last day of a long road into Kanchi, about 731
+  teller: third-past
+  voice: close to a tired old court gentleman with sore feet, who can see exactly what is going wrong and is too well-bred
+    to shout
+  premise: Arangan has walked for weeks to fetch a boy of twelve to be king. On the last day the boy climbs out of
+    the palanquin and asks a betel-seller's daughter whether he can carry one of her bundles. He is very bad at it.
+    She tells him what is wrong with him, and with the roads, and with kings.
+  turn: the drums at the gate are for him
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a boy on an elephant with his arms still held in the shape of a bundle
+  lasting_cost: nobody will ever let him carry anything again
+  tone: adventure
+  genre_tags:
+  - road
+  - kings
+  history:
+  - when Paramesvaravarman II died without an heir, men from Kanchi went a long way to a branch of the family; three
+    brothers said no and the fourth, Pallavamalla, who was twelve, said that he would go (Vaikuntha Perumal temple)
+  - the panels give him a palanquin and an elephant; where he came from is argued about, so the story does not say;
+    the girl and the bundle are invented
+- file: 20_rice_measure_camp.json
+  id: pallava-rice-measure-camp
+  title: The Camp Measure Bowl
+  protagonist: Malar
+  supporting_names:
+  - Govindan
+  - Mookayi
+  - Nondi
+  setting: the king's travelling camp on the Palar, about 615
+  teller: first-child
+  voice: an indignant kitchen girl giving evidence; everything is somebody else's fault and she can prove it
+  premise: The king has written a funny play about a holy man who has lost his bowl to a dog. The players have lost
+    their pretend bowl and borrow the camp's rice measure, and until it comes back four hundred people cannot be fed.
+  turn: a real dog takes it, in the middle of the play, and nobody will believe that it is not part of it
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a kitchen girl explaining that the dog outside is not hers
+  lasting_cost: the measure has a bite in the rim, and every quarrel about short rice for ever after goes back to
+    it
+  tone: farce
+  genre_tags:
+  - humor
+  - theatre
+  history:
+  - Mahendravarman I wrote Mattavilasa, a farce in which a dog makes off with a holy man's skull bowl; it is in Sanskrit
+    and Prakrit, so the camp cannot follow much of it until the real dog comes
+  - in the play the dog is only talked about and never comes on; the string, the borrowed measure and the real dog
+    are invented

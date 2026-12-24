@@ -1,0 +1,109 @@
+{
+  "empire_id": "vijayanagara-empire",
+  "recovery_source": "Claude Code local session history",
+  "source_session_id": "b0e31172-a729-4752-bfcd-265f528dc5f4",
+  "recovery_state": "complete prose; publication review metadata remains in source history",
+  "published": false,
+  "stories": [
+    {
+      "number": 11,
+      "title": "Where the Terns Were Feeding",
+      "file": "11_where_the_terns_were_feeding.json",
+      "pages": 7,
+      "source_timestamp": "2026-07-18T03:02:35.593Z",
+      "source_transcript": "agent-a9cb5b1400e7545df.jsonl",
+      "source_kind": "claude_transcript_full_file_read",
+      "sha256": "0453598d80033aa65f6293522d7ec49a311a3b52a42ef61808351ff717480b59"
+    },
+    {
+      "number": 12,
+      "title": "Every Trunk Counted",
+      "file": "12_every_trunk_counted.json",
+      "pages": 7,
+      "source_timestamp": "2026-07-18T03:02:36.365Z",
+      "source_transcript": "agent-a9cb5b1400e7545df.jsonl",
+      "source_kind": "claude_transcript_full_file_read",
+      "sha256": "ef8e808d361949c88501b6fbb5168b77cd6040a7d289c353f11e8a955a3e4dc5"
+    },
+    {
+      "number": 13,
+      "title": "The Closed Crossing",
+      "file": "13_the_closed_crossing.json",
+      "pages": 7,
+      "source_timestamp": "2026-07-18T03:02:37.124Z",
+      "source_transcript": "agent-a9cb5b1400e7545df.jsonl",
+      "source_kind": "claude_transcript_full_file_read",
+      "sha256": "f0f6de3e1b473381e256030cf399e53342d2f137299678a7c0d8b8efba3f0816"
+    },
+    {
+      "number": 14,
+      "title": "The Whisker on the Boar",
+      "file": "14_the_whisker_on_the_boar.json",
+      "pages": 7,
+      "source_timestamp": "2026-07-18T03:02:37.818Z",
+      "source_transcript": "agent-a9cb5b1400e7545df.jsonl",
+      "source_kind": "claude_transcript_full_file_read",
+      "sha256": "6f9432e667066fb2315b42eaa2bbf80b041904cc703631c8f498b67cc2855a49"
+    },
+    {
+      "number": 15,
+      "title": "The Weigh-In Morning",
+      "file": "15_the_weigh_in_morning.json",
+      "pages": 8,
+      "source_timestamp": "2026-07-18T09:22:04.389Z",
+      "source_transcript": "agent-abd48fc80aad0927c.jsonl",
+      "source_kind": "claude_durable_backup",
+      "sha256": "4445adbeb975cb93cb2dedc6fed74deabc9c36572c4d9df217213f62499077d9"
+    },
+    {
+      "number": 16,
+      "title": "Before the Dawn Bell",
+      "file": "16_before_the_dawn_bell.json",
+      "pages": 6,
+      "source_timestamp": "2026-07-18T03:02:38.199Z",
+      "source_transcript": "agent-a9cb5b1400e7545df.jsonl",
+      "source_kind": "claude_transcript_full_file_read",
+      "sha256": "c6ba988499f92a449b46bfc2260d6adc6724751a3968a7591615e82cebb659b6"
+    },
+    {
+      "number": 17,
+      "title": "Dry Wood",
+      "file": "17_dry_wood.json",
+      "pages": 7,
+      "source_timestamp": "2026-07-18T03:02:38.795Z",
+      "source_transcript": "agent-a9cb5b1400e7545df.jsonl",
+      "source_kind": "claude_transcript_full_file_read",
+      "sha256": "df9e1c60fd0fdc29ad6045368292324dfae1d9aeb5c0f7121cd9ecb143639ff3"
+    },
+    {
+      "number": 18,
+      "title": "The Back Slope of the Roof",
+      "file": "18_the_back_slope_of_the_roof.json",
+      "pages": 6,
+      "source_timestamp": "2026-07-18T09:22:04.811Z",
+      "source_transcript": "agent-abd48fc80aad0927c.jsonl",
+      "source_kind": "claude_durable_backup",
+      "sha256": "b5f393f8808ccc8b155530120af42bb37cae7db4cdf6c779f75f54b8fc752766"
+    },
+    {
+      "number": 19,
+      "title": "Leaf-Back",
+      "file": "19_leaf_back.json",
+      "pages": 7,
+      "source_timestamp": "2026-07-18T09:22:08.502Z",
+      "source_transcript": "agent-abd48fc80aad0927c.jsonl",
+      "source_kind": "claude_durable_backup",
+      "sha256": "3129ccd8b375af381497951c09eaa152705041d5d8449c9015e4efeac966efb9"
+    },
+    {
+      "number": 20,
+      "title": "Turn and Turn, As the Water Serves",
+      "file": "20_turn_and_turn_as_the_water_serves.json",
+      "pages": 8,
+      "source_timestamp": "2026-07-18T09:22:09.702Z",
+      "source_transcript": "agent-abd48fc80aad0927c.jsonl",
+      "source_kind": "claude_durable_backup",
+      "sha256": "2988f1a511c52c8f7f7b7cb4e6233f268a80fc760076d5566da469a28fce5791"
+    }
+  ]
+}

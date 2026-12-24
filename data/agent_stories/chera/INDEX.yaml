@@ -1,0 +1,560 @@
+empire_id: chera-dynasty
+target_age: 14
+pack_law:
+- 'Period: about 50-300, the age of the Sangam poems. The Chera emblem is the bow.'
+- No chilli, potato, tomato, maize, groundnut, cashew, marigold, paper, clocks, minutes or feet.
+- No temples with towers. Foreigners are "Yavanas". Poems are never quoted, only described or invented.
+- Nobody is a villain because he is from somewhere else.
+stories:
+- file: 01_the_draught_she_read_right.json
+  id: chera-the-draught-she-read-right
+  title: The Draught She Read Right
+  protagonist: Kayal
+  supporting_names:
+  - Kunjan
+  - Velayan
+  setting: the bar of a backwater near Muziris, about 100
+  teller: third-past
+  voice: close to a girl who was right and gets no good from it
+  premise: She read the depth correctly and the boat is on the bottom.
+  turn: there were two sacks more than she was told, and her father knew
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a father counting two pebbles on to a row
+  lasting_cost: the boat's back is broken and so is something about her father
+  tone: drama
+  genre_tags:
+  - boats
+  - family
+  history:
+  - pepper brought down the backwaters in small boats (Pliny, Natural History 6.105
+  - Purananuru 343)
+  art:
+  - three people at a loaded boat with an open seam
+  - old man, young man and girl look at the cracked hull
+  - evening beach, man and girl set out a row of small things by the planks
+- file: 02_what_the_old_man_kept.json
+  id: chera-what-the-old-man-kept
+  title: What the Old Man Kept
+  protagonist: Mazhai
+  supporting_names:
+  - Sevvan Tatta
+  - Nachi
+  setting: a cattle valley in the Kongu country, about 150
+  teller: third-past
+  voice: close to a boy of nine; simple words, a lot of things noticed and few explained
+  premise: Grandfather knows every water hole in the valley and doesn't know Mazhai.
+  turn: he can give the valley away only to a stranger, so the boy lets himself be one
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a bowl held out to somebody polite
+  lasting_cost: he is never called by his name again
+  tone: tender
+  genre_tags:
+  - family
+  - memory
+  history:
+  - herding country (mullai) of the old poems
+  - hero stones
+  art:
+  - boy hands a coil of rope to an old man, girl cooks
+  - girl and boy write on leaves by a cattle pen, old man behind
+  - boy kneels and offers a bowl to the old man
+- file: 03_the_vine_between_two_houses.json
+  id: chera-the-vine-between-two-houses
+  title: The Vine Between Two Houses
+  protagonist: Kili
+  supporting_names:
+  - Neithal
+  - Agent Kopan
+  setting: a pepper village in the hills, about 120
+  teller: third-past
+  voice: close to a girl who tells the truth at the wrong time
+  premise: One old pepper vine, rooted on one side of the wall and climbing a tree on the other.
+  turn: she admits that she hopes it goes to them, and it goes to the other house, which does not know how to keep
+    it
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a girl still looking up at a tree that isn't hers
+  lasting_cost: the friendship, and then the vine
+  tone: bittersweet
+  genre_tags:
+  - friendship
+  - plants
+  history:
+  - pepper vines trained on trees
+  art:
+  - child in a tree with a vine, girl with rope, boy, two houses
+  - a line drawn in red earth, two men, girl holding the cord
+  - evening, clerk reads, one girl walks away and one watches
+- file: 04_a_secret_hidden_in_the_ferns.json
+  id: 2cb1ecdf-1a81-40d1-8381-d88333bd0631
+  title: A Secret Hidden in the Ferns
+  protagonist: Devayani
+  supporting_names:
+  - Mallika
+  - Two strangers
+  setting: the high hills above the Periyar, about 150
+  teller: first-child
+  voice: a boastful hill girl who admits things one page too late
+  premise: She has promised her cousin from the port a hillside of blue flowers.
+  turn: the flowers come once in twelve years, and this is year seven, and she has known since breakfast
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: one wrong blue flower
+  lasting_cost: she is not the one who knows the way any more
+  tone: comedy
+  genre_tags:
+  - humor
+  - hills
+  history:
+  - kurinji flowers about every twelve years
+  - the kurinji hills of Sangam poems
+  art:
+  - two girls in the wet forest, one shows the other something small
+  - storm in a gorge, young man, boy and girl pointing, a man with a staff above
+  - two girls in ferns, one with a bandaged foot, one blue flower
+- file: 05_across_the_red_gravel.json
+  id: 697380be-b595-40fc-8d83-30fd923cdb5a
+  title: Across the Red Gravel
+  protagonist: Aravan
+  supporting_names:
+  - Tumbi
+  - Headman Nagan
+  setting: the dry road between the coast and the Kongu country, about 100
+  teller: third-past
+  voice: close to a boy who did it and can't stop hearing it
+  premise: The salt caravan has water for the bulls that can see. Old Kari can't.
+  turn: the boy is the one who unties him, and the boy goes back
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a season's pay lying down in the shade
+  lasting_cost: his whole share of the salt, for a bull that will never carry again
+  tone: drama
+  genre_tags:
+  - animals
+  - road
+  history:
+  - umanar salt merchants with carts in Sangam poems
+  - palai land
+  art:
+  - night fire, bull with pale eyes, girl, boy writing, headman
+  - gorge, boy, girl and the bull
+  - village, bull lying down, boy kneeling by him, girl standing
+- file: 06_no_songs_for_the_wasteland.json
+  id: 24754535-4d67-4955-a955-2f410faed289
+  title: No Songs for the Wasteland
+  protagonist: Velan
+  supporting_names:
+  - Kottravi
+  - Old Pasan
+  - Chitti
+  setting: the dry side of the hills, about 200
+  teller: third-past
+  voice: close to a boy whose voice shuts when he is looked at
+  premise: The road is in a song. The master who knows the song is raving.
+  turn: the song has a wrong turning in it, because the master liked the rhyme
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: an ugly true line sung to a chief's wife
+  lasting_cost: nobody asks him for that song twice
+  tone: adventure
+  genre_tags:
+  - music
+  - road
+  history:
+  - panar bards and the arruppatai poems that guide one bard to a patron
+  art:
+  - old man collapsed, woman with drum, boy and small girl
+  - dusk, woman drags the old man on a litter, boy bends to animal tracks
+  - two pairs of hands, a bowl offered over green leaves
+- file: 07_silt_on_her_anklets.json
+  id: cc4b0813-9704-412d-b9d1-783c833f0e72
+  title: Silt on Her Anklets
+  protagonist: the herons
+  supporting_names:
+  - Kuruvi
+  - Kaman
+  - Poovai
+  setting: paddy land near the lower Periyar, about 150
+  teller: object-or-animal
+  voice: a flock of herons, elegant, offended, speaking as we
+  premise: A boy with a sling is the best bird-scarer in the country, and the herons are hungry.
+  turn: with no herons the crabs come, and the crabs bore through the bank
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a boy paid in rice to sit still
+  lasting_cost: a third of the field and one heron's leg
+  tone: comedy
+  genre_tags:
+  - humor
+  - birds
+  history:
+  - paddy-field crabs hole bunds
+  - bird-scaring with slings in Sangam poems
+  art:
+  - girl at a sluice, boy swinging a sling, cross stout boy
+  - storm, two boys hold the gate
+  - ripe field, boy mends a sling, another boy, girl holds out a hand to them
+- file: 08_the_amber_seal_of_muziris.json
+  id: 5d90fe1f-2c82-4519-a177-0d66f45f073a
+  title: The Amber Seal of Muziris
+  protagonist: Theon
+  supporting_names:
+  - Chitrai
+  - Hermias
+  setting: Muziris, and the ship home, about 150
+  teller: letter-or-document
+  voice: a Greek ship's clerk writing to his brother, pleased with himself, then less so
+  premise: He has got four hundred jars sealed for half the price by not understanding the girl.
+  turn: he understood her perfectly well, and the jars he got elsewhere have leaked
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a sum of money wrapped in a letter that can't go back for a year
+  lasting_cost: he cheated her and the wind won't let him undo it before next summer
+  tone: comedy
+  genre_tags:
+  - trade
+  - honesty
+  history:
+  - the Muziris papyrus
+  - ships from Egypt on the monsoon
+  - pepper
+  art:
+  - girl sorting resin, woman at a kiln, tall foreigner with a tablet
+  - girl works at a table, foreign clerk and older man watch
+  - foreign clerk gives coins, the jar in the girl's arms drips
+- file: 09_the_blue_of_the_estuary.json
+  id: afef6a1d-15c0-43aa-95ac-753cfb91e466
+  title: The Blue of the Estuary
+  protagonist: Elilan
+  supporting_names:
+  - Neyyamma
+  - Captain Dorion
+  setting: the dye yard at Muziris, about 100
+  teller: third-past
+  voice: close to a grandson who is scared of his grandmother and proud of it
+  premise: A captain wants blue sails by tomorrow, and the cloth comes out of the vat green.
+  turn: she loads them green and wet and tells him to put them up and wait
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a whole quay watching a ship change colour
+  lasting_cost: she never tells anyone how, and neither can Elilan
+  tone: comedy
+  genre_tags:
+  - humor
+  - craft
+  history:
+  - indigo leaves the vat yellow-green and turns blue in air
+  art:
+  - girl stirs a vat, old woman with blue hands
+  - night, three people at a boiling pan of nuts
+  - rain, blue bales going up a gangway, old woman with a small box, captain reads
+- file: 10_the_carnelian_fire_of_kodumanal.json
+  id: 31fde23a-4106-4760-872c-bbcf22691f1c
+  title: The Carnelian Fire of Kodumanal
+  protagonist: Punnai
+  supporting_names:
+  - Tayamma
+  - Aunt Kurava
+  - the two chiefs
+  setting: the bead town of Kodumanal, about 100
+  teller: third-past
+  voice: close to a girl who knows stones better than people
+  premise: Two chiefs will make peace over a necklace if somebody can prove that the beads are sound.
+  turn: she won't be hurried, so two enemies have to sit at one fire from morning till night with nothing to do
+    but talk
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: two sisters stringing from opposite ends of one thread
+  lasting_cost: three of her beads crack, and nobody thanks a girl for being slow
+  tone: drama
+  genre_tags:
+  - craft
+  - peace
+  history:
+  - 'Kodumanal excavations: carnelian and beryl working'
+  - alkali-etched carnelian
+  - heating reddens it, sudden heat cracks it
+  art:
+  - two girls gather red stones in a river, man holds one up
+  - woman and old woman work at a small pot
+  - open shed, bright fire, four people waiting
+- file: 11_the_clay_is_not_for_forgiving.json
+  id: ca64beb2-efb8-4d2d-b4c9-2cac1ae67704
+  title: The Clay is Not For Forgiving
+  protagonist: Kannan
+  supporting_names:
+  - Unnan
+  - Tumpai
+  setting: a farm by the Periyar, about 150
+  teller: first-adult
+  voice: an old man who is still right
+  premise: He dug it straight. His cousin dug it bent. The river had an opinion.
+  turn: his own story keeps proving him wrong and he doesn't notice
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a straight ditch with a bend in it that he can explain
+  lasting_cost: fifty-six years of not saying thank you
+  tone: comedy
+  genre_tags:
+  - humor
+  - farming
+  history:
+  - irrigation channels
+  - monsoon floods on the Periyar
+  art:
+  - boy digs, girl with a measuring pole, laughing man on a stone bank
+  - mud flat after the flood, girl, two boys, log pipes
+  - three of them at a bamboo pipe that spouts
+- file: 12_the_conch_blowers_daughter.json
+  id: 64ce2375-b7c4-41ca-8e1b-bb252cf2e5e1
+  title: The Conch-Blower's Daughter
+  protagonist: Nochi
+  supporting_names:
+  - Nallan
+  - Watchman Sattan
+  setting: the river mouth at Muziris in fog, about 100
+  teller: third-past
+  voice: close to a girl who writes on wood and rubs it out
+  premise: Her father is out in the fog, and a conch can be heard but not found.
+  turn: what he needs is a light, and the only dry thing on the beach is her writing board
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: one line she can still remember
+  lasting_cost: every poem she had
+  tone: tense
+  genre_tags:
+  - sea
+  - poems
+  history:
+  - conch signals
+  - teak at Muziris
+  - women poets among the Sangam poets
+  art:
+  - girl writing on a board waves to a man in a boat
+  - girl blows a conch as a man reaches for it
+  - fog, leaning wreck, father wading, girl, a small fire burning
+- file: 13_the_granite_terrace.json
+  id: d530bea2-13ab-4f05-90d5-abad571c502d
+  title: The Granite Terrace
+  protagonist: Pori
+  supporting_names:
+  - Ponni
+  - Stone-carver Kallan
+  setting: a hill village in the first storms, about 200
+  teller: third-present
+  voice: complaint after complaint, told with a straight face
+  premise: The ginger will rot in a week, and the only dry floor belongs to a man who hates everybody.
+  turn: he hires out the terrace at one complaint a day, and people run out
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a boy inheriting a very large hammer and a temper
+  lasting_cost: the old man has company now and will never forgive them
+  tone: farce
+  genre_tags:
+  - humor
+  - hills
+  history:
+  - ginger dried on rock
+  - shell lime mortar with fibres
+  art:
+  - boy with a basket, woman washing ginger in red mud, storm
+  - rain, boy treads a trough of mortar, woman, old man with hammer
+  - old man with mallet beside a carved post, ginger drying, people arguing
+- file: 14_the_leaf_weavers_grounding.json
+  id: f9ff521c-965d-4679-9226-3bb2979d2742
+  title: The Leaf-Weaver's Grounding
+  protagonist: Kanimozhi
+  supporting_names:
+  - Sellam
+  - Clerk Pudan
+  setting: the river lands at Karur, about 200
+  teller: third-past
+  voice: close to a girl who is good at tests and stops wanting to be
+  premise: A clerk says that her family's water deed is not theirs. She knows how to prove a leaf is false.
+  turn: the false one is theirs
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: two leaves on a stone and one of them yellow
+  lasting_cost: half their water, and her grandmother's good name
+  tone: drama
+  genre_tags:
+  - honesty
+  - writing
+  history:
+  - palm-leaf writing with soot and turmeric
+  - Karur as a Chera capital
+  art:
+  - woman stirs a pot, boy with bundles of sticks
+  - girl rolls paste on a stone at dusk
+  - girl holds up a strip before a tall man with leaves, crowd
+- file: 15_the_salt_panners_song.json
+  id: 7409852d-6566-4fb1-81b1-d301f250b842
+  title: The Salt-Panner's Song
+  protagonist: Vallikkodi
+  supporting_names:
+  - Vanni
+  - Kannu
+  - Neighbour Muzhan
+  setting: salt pans near Muziris, about 120
+  teller: third-past
+  voice: close to a girl with cracked hands and no patience for neighbours
+  premise: The tide is coming over the bank and there is clay enough for one bank, hers or Muzhan's.
+  turn: he is stuck in the mud behind his own boat, and the only rope is the one holding her bank
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a man who can't bear to owe anybody, turning up every morning
+  lasting_cost: the whole harvest went into the sea
+  tone: drama
+  genre_tags:
+  - sea
+  - neighbours
+  history:
+  - salt pans on the coast
+  - tidal banks of clay and posts
+  art:
+  - girl with a basket of salt, boy with a hoe, sea at the bank
+  - grey pans, two girls pile mud, boy with a pot
+  - sunset, girl hauls on a rope, man in the mud by a grounded boat
+- file: 16_the_scent_of_the_scriptorium.json
+  id: 94070e0c-e727-4b2c-bf54-368bbe161ef5
+  title: The Scent of the Scriptorium
+  protagonist: the pupils
+  supporting_names:
+  - Mili
+  - the old teacher
+  - Oru
+  setting: a leaf-house at the forest edge, about 250
+  teller: plural
+  voice: a class of pupils, whispering, who disagree about the ending
+  premise: Dry wind has cracked the poems. Two leaves are past saving, and they are the last two.
+  turn: everybody remembers how it ended, and no two people remember the same
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a gap left on a new leaf
+  lasting_cost: nobody will ever know, and we were asleep that day
+  tone: warm
+  genre_tags:
+  - poems
+  - school
+  history:
+  - vetiver screens wetted to cool rooms
+  - palm-leaf copying
+  - Sangam poems with lost lines
+  art:
+  - girls gather roots by a store of leaves
+  - girl and old man at a table with seeds on a leaf
+  - old man presses a page, girl opposite
+- file: 17_the_smoke_house_on_the_ridge.json
+  id: 9e18967b-efe7-475a-8d89-3bfecdd8fe4a
+  title: The Smoke-House on the Ridge
+  protagonist: Chirutha
+  supporting_names:
+  - Vallinayaki
+  - Patti Kombi
+  - Collector Iyakkan
+  setting: a cardamom ridge in the hills, about 200
+  teller: first-child
+  voice: a girl reporting a quarrel word for word, including the parts that make her look bad
+  premise: The cardamom has to be green and clean. A storm has cracked the flue and it is brown and smoky.
+  turn: the chief loves it, and wants the same next year, and nobody knows how they did it
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: two families on a roof hoping for bad weather
+  lasting_cost: they have to be friends every year now
+  tone: comedy
+  genre_tags:
+  - humor
+  - hills
+  history:
+  - wild cardamom of the hills
+  - drying over low heat
+  - hill produce given to chiefs
+  art:
+  - girl picking pods on a misty ridge, old woman, hut with smoke
+  - cave under a rock, girl arrives, two women with baskets
+  - girl counts pods in a big bowl, stern man, girl, old woman
+- file: 18_through_the_sun_cracked_plains.json
+  id: e945ca39-b554-48b3-8c62-f7cff51f8a17
+  title: Through the Sun-Cracked Plains
+  protagonist: Raman
+  supporting_names:
+  - the hill chief
+  - Gatekeeper Mutan
+  setting: the salt flats and a hill fort, about 200
+  teller: first-adult
+  voice: a messenger, proud of never having read a message
+  premise: He has carried a treaty across the salt with no water, and he has written something on it.
+  turn: the hill chief reads it out, treaty and scribble together
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a treaty with a list of drinks in it
+  lasting_cost: he is known by it in two countries
+  tone: comedy
+  genre_tags:
+  - humor
+  - messenger
+  history:
+  - envoys (tutan) in Sangam poems
+  - palai land
+  - mirages and thirst
+  art:
+  - woman points across dry land, man kneels by a bundle
+  - man crawls on white salt, writing on a leaf
+  - man runs out through a stone gate with leaves, guard
+- file: 19_to_measure_the_sand.json
+  id: 69b8b407-e3be-4ec4-8923-bc4ba41535a6
+  title: To Measure the Sand
+  protagonist: Murukan
+  supporting_names:
+  - Master Kanakan
+  - Sevvi
+  setting: the beryl hills at Kangayam, about 100
+  teller: third-past
+  voice: close to a thief with excellent taste
+  premise: He has only borrowed the blue stone, to look at, and now the river has it.
+  turn: the stone was put there for him to take, as it was for every boy before him
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a shelf with a space on it
+  lasting_cost: he is the first who came back, and he is not trusted for a year
+  tone: drama
+  genre_tags:
+  - honesty
+  - craft
+  history:
+  - beryl from the Kangayam and Padiyur area prized by Rome
+  art:
+  - night stream, boy with stones, man with a lamp
+  - woman pans in the river, boy at the edge
+  - man grinds a blue stone at a wheel, boy watches
+- file: 20_where_the_lagoon_meets_the_sea.json
+  id: 20b3587e-cdf8-4425-aa7f-bd8ff4e44a4d
+  title: Where the Lagoon Meets the Sea
+  protagonist: Thamizhi
+  supporting_names:
+  - Annatha
+  - Her brother Nedun
+  setting: a sandspit near Muziris, about 150
+  teller: third-past
+  voice: close to a girl who watches the horizon and not her feet
+  premise: She is watching for her brother's red sail when the sea comes round behind her.
+  turn: the red sail does come, while she is lying across a hole in the bottom of the boat with her mother bailing,
+    and she can wave or she can plug
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: a girl sitting with her back to the sea
+  lasting_cost: she will never know whose sail it was
+  tone: drama
+  genre_tags:
+  - sea
+  - family
+  history:
+  - storm wind off the sea
+  - sand spits at the river mouths
+  - tondi boats
+  art:
+  - girl on a stormy beach with a basket
+  - girl flung on a sandbank by a wave, basket of shells spilling
+  - calm, girl and mother sit by a small boat

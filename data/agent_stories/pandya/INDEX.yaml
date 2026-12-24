@@ -1,0 +1,558 @@
+empire_id: pandya-dynasty
+target_age: 14
+pack_law:
+- 'Two periods: the Sangam age (about 100-250) and the later Pandyas (about 1216-1310). Each story says which by
+  what is in it.'
+- No chilli, potato, tomato, maize, groundnut, cashew, marigold, paper money, clocks, minutes or feet.
+- No musical pillars at Madurai, which are later. No Meenakshi legends as fact.
+- Bala, Kuyili and the others are invented; so is everything they say.
+stories:
+- file: 01_the_horse_that_would_not_land.json
+  id: pandya-the-horse-that-would-not-land
+  title: The Horse That Would Not Land
+  protagonist: Kanalan
+  supporting_names:
+  - Dealer Yusuf
+  - Marai
+  setting: a horse beach near Kayal, about 1280
+  teller: first-adult
+  voice: a man who has landed a thousand horses and talks about one
+  premise: Forty horses are swum ashore from a ship. One of them turns round.
+  turn: the rope is drowning her, so he cuts it, and she goes the wrong way
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a small head going out to sea
+  lasting_cost: he pays for her for six years
+  tone: adventure
+  genre_tags:
+  - sea
+  - animals
+  history:
+  - horses shipped from Arabia and the Gulf to Kayal in the 13th century
+  - many died
+  art:
+  - boy hauls a rope, a grey horse in the surf, ship
+  - boy and man in the water, horses swimming
+  - beach, wet horses, man with a leaf, boy, seated people
+- file: 02_her_brothers_oar.json
+  id: pandya-her-brothers-oar
+  title: Her Brother's Oar
+  protagonist: Kuyili
+  supporting_names:
+  - Nachiyar
+  - Pazhani Mama
+  setting: a fishing beach near Korkai, about 200
+  teller: third-past
+  voice: close to a girl doing two people's work; short sentences, no crying
+  premise: Her brother is drowned, his place on the log-boat is empty, and nobody says his name.
+  turn: she does it all just as he did, until she does one thing her own way and it works
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: a name shouted over surf
+  lasting_cost: he is still dead, and now they both have to say it
+  tone: elegy
+  genre_tags:
+  - sea
+  - family
+  history:
+  - kattumaram log rafts
+  - neithal coast
+  art:
+  - girl launches a log raft in surf, woman behind
+  - two women gut fish at the drying racks
+  - both push the raft out
+- file: 03_the_bullock_he_was_sure_of.json
+  id: pandya-the-bullock-he-was-sure-of
+  title: The Bullock He Was Sure Of
+  protagonist: Amudhan
+  supporting_names:
+  - Veeran
+  - Kundavi
+  setting: the Madurai road, about 1250
+  teller: first-adult
+  voice: a carter laughing at himself, until he isn't
+  premise: He told a whole camp that a man was starving his bullock.
+  turn: the bullock is old and the man has been chewing its food for it
+  ending_move: speaks-out
+  returns_to_start: false
+  ending_signature: an apology shouted at a camp that has gone
+  lasting_cost: the man lost his loads for a season because of him
+  tone: comedy
+  genre_tags:
+  - animals
+  - honesty
+  history:
+  - old cattle lose their teeth and waste
+  - halting places on the roads
+  art:
+  - boy hugs a thin bullock, tall man, girl
+  - boy walks beside a cart and two bullocks on a red road
+  - dusk camp, boy's face against the bullock
+- file: 04_the_loom_she_took.json
+  id: pandya-the-loom-she-took
+  title: The Loom She Took
+  protagonist: the weaving shed
+  supporting_names:
+  - Panimozhi
+  - Thaiyal
+  setting: a weaving shed at Madurai, about 1260
+  teller: plural
+  voice: the women of the shed, fair-minded, who saw it all and did nothing
+  premise: One loom has come free, and two girls need it.
+  turn: the one who needs it less asks first, and we let her
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a girl going past a lit doorway
+  lasting_cost: we never said a word, and still don't agree
+  tone: grave
+  genre_tags:
+  - work
+  - fairness
+  history:
+  - pit looms at Madurai
+  - weavers' quarters
+  art:
+  - girl looks into a loom pit, another girl sits on its edge
+  - women stand round a girl at a loom
+  - night, girl weaving by a lamp, another girl goes past the door
+- file: 05_the_sea_she_never_saw.json
+  id: pandya-the-sea-she-never-saw
+  title: The Sea She Never Saw
+  protagonist: Isaiyan
+  supporting_names:
+  - Pechi
+  - Cartman Oolan
+  setting: a farm four days inland, about 1240
+  teller: third-past
+  voice: close to a boy with one promise; unhurried, funny early on
+  premise: He promised to show his grandmother the sea.
+  turn: the rain floods the yard and he shows her that
+  ending_move: misses-it
+  returns_to_start: false
+  ending_signature: a boy who sits down with his back to a tree at the first sight of it
+  lasting_cost: she never saw it
+  tone: elegy
+  genre_tags:
+  - family
+  - promise
+  history:
+  - four days by bullock cart from the coast
+  - north-east monsoon floods
+  art:
+  - boy and old woman sort pods by a house
+  - rain, flooded yard, old woman on a cot, boy beside her
+  - boy from behind sees the sea, bullock cart going on
+- file: 06_honey_from_the_high_rocks.json
+  id: pandya-honey-from-the-high-rocks
+  title: Honey from the High Rocks
+  protagonist: Thenmugil
+  supporting_names:
+  - Karmugil
+  - Vaigai Akka
+  setting: a cliff in the hills west of Madurai, about 200
+  teller: third-present
+  voice: close as breath; one hold at a time
+  premise: Halfway up the ladder with the honey, her sister stops, and can't go up or down.
+  turn: the one who is good at climbing has to stop climbing
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: the end of a rope held by a different sister
+  lasting_cost: Karmugil never goes on the rock again
+  tone: thriller
+  genre_tags:
+  - sisters
+  - climbing
+  history:
+  - cliff honey of rock bees taken with vine ladders and smoke
+  art:
+  - two girls on a cliff ladder, smoke, honeycomb, pot
+  - one guides the other's hands on the rock
+  - three girls sit apart on top with ropes
+- file: 07_a_sieve_full_of_sand.json
+  id: e99801d9-0500-43c3-b5f2-21179e2e533c
+  title: A Sieve Full of Sand
+  protagonist: Ammalu
+  supporting_names:
+  - Selvakumar
+  - Contractor Maruthu
+  setting: the Vaigai's bed near Madurai, about 1230
+  teller: third-past
+  voice: a sister's list of injustices, kept up to date
+  premise: Brother and sister have pulled their grandmother's sieve in half.
+  turn: the bamboo to mend it grows down a gorge, and he can only fetch it if she holds the rope
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a sieve with a hump in the middle
+  lasting_cost: it will never sift fine again, and that was its whole value
+  tone: comedy
+  genre_tags:
+  - humor
+  - family
+  history:
+  - river sand for building
+  - split-bamboo sieves
+  art:
+  - girl and boy tug at a sieve on the riverbed, big man with folded arms
+  - gorge, boy on a rope over the river, girl holds it
+  - they sift gold sand together, man and bullock behind
+- file: 08_balas_lost_pearl.json
+  id: 93bc517e-4264-44ce-8f6e-97d9430654c6
+  title: Bala's Lost Pearl
+  protagonist: Bala
+  supporting_names:
+  - Sembaruthi
+  - Merchant Sathan
+  setting: the oyster beach at Korkai, about 150
+  teller: first-child
+  voice: a dreamy boy who tells you about the shells when you want to know about the pearl
+  premise: He has dropped a merchant's pink pearl somewhere on a hill of shells.
+  turn: his sister throws their mother's silver ring after it, to see where a small round thing goes
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a pale mark on a finger
+  lasting_cost: they find the pearl and never find the ring
+  tone: drama
+  genre_tags:
+  - pearls
+  - family
+  history:
+  - pearl fishing at Korkai (Periplus)
+  - mounds of opened shells
+  art:
+  - merchant with a hook, girl and small boy by hills of shells
+  - dusk, girl digs in shells, merchant with a leaf book
+  - tent, merchant writes, girl holds a lamp
+- file: 09_the_brine_sieving_of_korkai.json
+  id: 0121fb82-dda7-48a5-a8c5-a8aa1f2e210e
+  title: The Brine-Sieving of Korkai
+  protagonist: Alaikodi
+  supporting_names:
+  - Nallini
+  - Steward Pavanan
+  - Kokki
+  setting: salt pans at Korkai, about 180
+  teller: first-child
+  voice: a cross, funny girl who is made to demonstrate
+  premise: The salt is bitter, and her mother is going to wash it.
+  turn: you wash salt in salt water, and the steward has to eat his words with the salt
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a steward asking for the recipe for water
+  lasting_cost: they lost a fifth of it, and were robbed of the secret by lunch
+  tone: comedy
+  genre_tags:
+  - humor
+  - salt
+  history:
+  - washing salt with saturated brine takes off bitter magnesium salts
+  - steward tests by tasting
+  art:
+  - woman packs salt in baskets
+  - temple porch, two women quarrel over salt, two men watch
+  - old man pounds salt, girl in blue waits
+- file: 10_the_broken_net_mender.json
+  id: a4f8f903-f4ac-4170-a301-c42b3c2d1020
+  title: The Broken Net-Mender
+  protagonist: Minnal
+  supporting_names:
+  - Ravi Anna
+  - Sailmaker Nikon
+  setting: the harbour at Korkai, about 100
+  teller: third-past
+  voice: close to a girl who can't walk far and has thought about where ships go
+  premise: A foreign ship's sail is in ribbons, and she knows a knot.
+  turn: the sailmaker's stitch is stronger and her knot is quicker, and they have till the tide
+  ending_move: parting
+  returns_to_start: false
+  ending_signature: a patch going over the edge of the world
+  lasting_cost: she goes back up the beach on the same leg
+  tone: warm
+  genre_tags:
+  - craft
+  - sea
+  history:
+  - Roman-era ships at Pandya ports
+  - linen sails
+  - net knots
+  art:
+  - girl with stretched leg on the sand, boy in a boat, dark man with a shell
+  - girl shows cloth to a seated man
+  - girl and sailor stitch a great sail below deck
+- file: 11_the_elephants_footprint.json
+  id: 3265be61-bed2-47c7-b421-298bbc6551f8
+  title: The Elephant's Footprint
+  protagonist: Muthu
+  supporting_names:
+  - Periyasami
+  - Chellam
+  - Appa
+  setting: a fishing harbour, about 1220
+  teller: letter-or-document
+  voice: 'a boy''s practice leaf: bad spelling at first, then too good'
+  premise: A boy is learning to write numbers in secret, on whatever is in front of him. Then thirty-seven baskets
+    of fish go missing.
+  turn: 'the thirty-seven missing baskets never existed: he wrote the number himself, for practice, on the clerk''s
+    tally'
+  ending_move: passes-on
+  returns_to_start: false
+  ending_signature: a small girl drawing the figure one
+  lasting_cost: his father has already been fined, in front of everyone, for a number
+  tone: bittersweet
+  genre_tags:
+  - writing
+  - family
+  history:
+  - Tamil numerals
+  - palm leaf and sand for learning letters
+  - dried fish trade
+  art:
+  - old man measures an elephant's footprint, boy
+  - clerk writes by dried fish, boy behind, man with a box
+  - boy and small girl on a boat deck with a leaf and a net
+- file: 12_the_ink_of_the_bitter_neem.json
+  id: ce354f26-089f-47eb-83c4-c92bb48cca90
+  title: The Ink of the Bitter Neem
+  protagonist: Meenal
+  supporting_names:
+  - Ambalavan
+  - Landowner Kuttan
+  setting: the record-house at Madurai, about 1225
+  teller: third-past
+  voice: close to a girl who can copy any hand and knows what that is called
+  premise: A flood has washed the words off the village's only deed to its well.
+  turn: she could write it again and nobody would know
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: a blank leaf held up to the sun
+  lasting_cost: there is no proof now, only people
+  tone: drama
+  genre_tags:
+  - honesty
+  - writing
+  history:
+  - palm-leaf records rubbed with soot and oil
+  - wells held in common
+  art:
+  - flooded store, boxes in water, girl, two men
+  - girl and old man ink a leaf
+  - old man holds a leaf up to the sun, girl points, men held back
+- file: 13_the_pearl_drillers_breath.json
+  id: 381fe44a-cf0b-433d-aecf-fbb77016ab22
+  title: The Pearl-Driller's Breath
+  protagonist: Chittan
+  supporting_names:
+  - Velavan
+  - Inspector Kaliyan
+  setting: the bead stalls at Madurai, about 1270
+  teller: third-past
+  voice: close to a younger brother who counts heartbeats
+  premise: Pink pearls are cracking under the best hands in the street, which are his brother's.
+  turn: the hole has to be made between two heartbeats, and his brother's heart is too loud
+  ending_move: changed-habit
+  returns_to_start: false
+  ending_signature: the elder brother holding the pearl
+  lasting_cost: Velavan does not drill again
+  tone: drama
+  genre_tags:
+  - brothers
+  - craft
+  history:
+  - pearls drilled with a bow drill
+  - pearls of the Gulf of Mannar
+  art:
+  - two boys with bow drills on a stone floor
+  - two brothers at a bench, one holds a pearl
+  - four people round a drill in a box
+- file: 14_the_ring_of_the_temple_stone.json
+  id: a779d13f-61ef-40ac-b731-0060a628be58
+  title: The Ring of the Temple Stone
+  protagonist: Nangai
+  supporting_names:
+  - Aravalli
+  - Architect Vikraman
+  setting: a temple yard at Madurai, about 1220
+  teller: third-past
+  voice: close to a girl with an ear, whose mother has a temper
+  premise: She taps the stone, and her mother's best pillar says no.
+  turn: the architect says it can stand in a dark corner where nobody will tap it, and her mother, who is tired,
+    says yes
+  ending_move: gives-up
+  returns_to_start: false
+  ending_signature: a pillar shorter than its brothers
+  lasting_cost: a year of carving is cut off and used as a doorstep
+  tone: drama
+  genre_tags:
+  - craft
+  - family
+  history:
+  - tapping granite for cracks
+  - red ochre shows a crack
+  - Maravarman Sundara Pandya I
+  art:
+  - girl with a small hammer by a pillar
+  - woman with hammer and girl look at a red line in the stone
+  - pillar going up on ropes, girl on the scaffold, woman at the foot
+- file: 15_the_scent_of_the_sangam.json
+  id: 77788c14-c5e5-485b-aadb-d309effdc9b2
+  title: The Scent of the Sangam
+  protagonist: Chitralekha
+  supporting_names:
+  - Paati Kothai
+  - Poet Nallan
+  - Usher Anban
+  setting: a poets' gathering at Madurai, about 200
+  teller: third-present
+  voice: breathless, fragrant, everything going wrong in order
+  premise: The flowers for the great poet's garland are on the wrong side of a flooded river.
+  turn: she makes it out of what grows on a wall, and it makes him sneeze
+  ending_move: joke-turn
+  returns_to_start: false
+  ending_signature: a poem that everybody remembers for the wrong reason
+  lasting_cost: the wall is bare and the shrine wants its creeper back
+  tone: farce
+  genre_tags:
+  - humor
+  - poems
+  history:
+  - garlands and named flowers in Sangam poems
+  - the Madurai assembly of poets is tradition
+  art:
+  - girl and old woman under a gateway hung with creeper
+  - both threading white flowers
+  - tall poet with a garland holds his nose, usher with a staff, girl, coins on the ground
+- file: 16_the_sluice_stones_weight.json
+  id: 362fb8b0-6a53-4113-a1a4-2e8a3c0b5b0b
+  title: The Sluice-Stone's Weight
+  protagonist: Tamaraiselvi
+  supporting_names:
+  - Pongodi
+  - The other gate-girl
+  setting: a tank between two villages, about 1250
+  teller: third-past
+  voice: close to a girl on the winning side
+  premise: The upstream people have jammed the gate, a week before the planting.
+  turn: they jammed it because their own bank is going, and she has just opened it
+  ending_move: keeps-silent
+  returns_to_start: false
+  ending_signature: a girl shutting her own gate in the dark
+  lasting_cost: her father is thanked for water that she gave away
+  tone: tense
+  genre_tags:
+  - water
+  - secrets
+  history:
+  - tank chains where one tank feeds the next
+  - planting in Karthigai
+  art:
+  - girl strides along a tank bank
+  - girl works a lever at a stone sluice
+  - dark night, girl shuts a wooden gate, hoe on her shoulder
+- file: 17_the_smolder_of_the_golden_vetiver.json
+  id: 37caee90-f078-413c-a214-77f1339412db
+  title: The Smolder of the Golden Vetiver
+  protagonist: Senthamil
+  supporting_names:
+  - Vasuki Amma
+  - Rival Pugazh
+  - The prince
+  setting: an incense house at Madurai, about 1260
+  teller: first-child
+  voice: a nosy girl with a very good nose, who describes people by smell
+  premise: Incense with no smoke, for a room with no window.
+  turn: the good ones all have a hole, and the hole is where she poked them to see if they were done
+  ending_move: found-out
+  returns_to_start: false
+  ending_signature: a thumb held up to a prince
+  lasting_cost: her mother told everybody that it was an old family secret
+  tone: comedy
+  genre_tags:
+  - humor
+  - craft
+  history:
+  - vetiver, benzoin and sandal
+  - hollow cones burn better from the middle (check)
+  art:
+  - girl and woman grind roots, man in the doorway with a leaf
+  - girl sets out small cones on a warm plate, woman watches
+  - woman shows a basket of cones to a young prince
+- file: 18_the_thunderbolt_plaster.json
+  id: b1573aa4-da1f-4eaf-b095-24caf29bcc18
+  title: The Thunderbolt Plaster
+  protagonist: the stain
+  supporting_names:
+  - Vennila
+  - Tatta Ayyan
+  - Steward Pillai
+  setting: the foot of a temple pillar at Madurai, about 1300
+  teller: object-or-animal
+  voice: a black stain, patient, sociable and very old
+  premise: They have plastered over it eleven times.
+  turn: the girl asks where it comes from instead of what will cover it
+  ending_move: left-open
+  returns_to_start: false
+  ending_signature: a clean white line at the height of a girl
+  lasting_cost: it will be back, and it rather likes her
+  tone: comedy
+  genre_tags:
+  - humor
+  - building
+  history:
+  - vajralepa plasters in old texts
+  - lamp oil soaking into stone
+  art:
+  - girl stirs hot lime, old man, steward, black stain on the wall
+  - girl and old man at a bowl of plaster with a lamp
+  - rain, girl sits soaked at a pillar white to one height, steward gestures
+- file: 19_the_yazhs_true_chord.json
+  id: 63aac51a-49e2-4358-87ea-47fc8ce91fde
+  title: The Yazh's True Chord
+  protagonist: Isaichelvi
+  supporting_names:
+  - Uncle Nakkan
+  - Trader Sinnan
+  setting: a lane in Madurai, about 200
+  teller: third-past
+  voice: close to a girl who finds out what she cost
+  premise: Her blind uncle's harp is promised to a trader for a debt.
+  turn: 'the debt was for her: he chose between the harp and the girl'
+  ending_move: repairs
+  returns_to_start: false
+  ending_signature: a trader learning to tune, badly
+  lasting_cost: the harp goes, and she can hear it from across the lane
+  tone: warm
+  genre_tags:
+  - music
+  - family
+  history:
+  - the yazh, the arched harp of the Sangam poems
+  art:
+  - girl with a harp, man carrying a basket
+  - rain, girl warms a stringed instrument over coals
+  - lamps, old man plays, girl beside him, man with a basket smiles
+- file: 20_to_measure_the_wind.json
+  id: 998bc0bd-18db-4cc0-8d61-56f1067db93e
+  title: To Measure the Wind
+  protagonist: Mallinathan
+  supporting_names:
+  - Kuzhali
+  - Flag-master Arasu
+  setting: Korkai on the eve of the pearl fishing, about 180
+  teller: third-past
+  voice: close to a small boy with yellow hands and one job
+  premise: The danger flag has blown to rags, and forty boats of divers go out at dawn.
+  turn: the flag goes up and the master of the boats orders them out all the same
+  ending_move: crowd-acts
+  returns_to_start: false
+  ending_signature: forty stones dropped in the sand, one by one
+  lasting_cost: a day's pearls, and the season's pay with it
+  tone: tense
+  genre_tags:
+  - sea
+  - courage
+  history:
+  - pearl divers went down with stones
+  - flags for wind are an invention of the story
+  art:
+  - two girls or a girl and boy hold red rags, man with leaves, gale
+  - old hands and a child sew thick cloth by a lamp
+  - ship's deck, man and boy haul a rope, red flag flying

@@ -1,0 +1,78 @@
+{
+  "id": "maurya-barge-weigh-bowl",
+  "empire_id": "maurya-empire",
+  "title": "One Jujube, Refused",
+  "subtitle": "From the store records, unofficially",
+  "summary": "A clerk of the grain pier may take nothing from a boatman, so every jujube that Nauka offers is weighed, written down and refused. Her boy is adding notes in the edges.",
+  "genre_tags": [
+    "romance",
+    "river",
+    "list"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "pier boy",
+    "main_setting": "the royal grain pier",
+    "central_object": "one jujube",
+    "conflict_engine": "a rule against taking gifts",
+    "climax_mode": "a boat that doesn't come",
+    "resolution_mode": "a post given up",
+    "ending_register": "dry with a full heart",
+    "story_shape": "a ledger with notes"
+  },
+  "art_pages": [
+    1,
+    3
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "THE BOOK OF THE GRAIN PIER, LOWER GANGA GATE\n\n*Kept by Tula, clerk. One line to a boat. No blots.*\n\n**Winter. First day of the bright half.**\nBoat of Nauka, from upstream. Barley, forty sacks. Weighed by the boy, checked by me. Correct.\nOne jujube, offered to the clerk by the boatman. Weight, eleven seeds. A clerk of this pier takes nothing from a boat. Refused.\n\n*(I'm the boy. My name's Shyam. I'm allowed to write in the edges, for practice, if I keep it small. What happened was that I was pouring barley out of the basket into the big bowl, and she was holding the bowl and counting. And Nauka came up with his blue turban on, and stuck out his hand, and he had one jujube in it. Just one. He didn't explain it. She said, \"What's that?\" and he said, \"It's a jujube.\" She made me get out the small scales.)*\n\n**Third day.**\nBoat of Nauka. Barley, thirty-eight sacks. Correct.\nOne jujube. Ten seeds. Refused.\n\n*(The rule's up on the wall. The overseer put it there. If a clerk takes so much as a crumb from a boatman, she's out by sunset, and she never holds a pen on the king's river again, or sets foot on this pier. Because first it's a crumb, he says, and then it's a sack. Everything that's offered has to go down in the book as well. She's the only one who does that part.)*\n\n**Sixth day.**\nBoat of Nauka. Wheat, forty-one sacks. One sack damp. Spread to dry.\nOne jujube. Twelve seeds. The king's share on fruit is one part in six. Told the boatman that he owed the king two seeds' weight of jujube. The boatman bit off a piece and gave it to the boy to put in the king's basket.\nThe remainder offered to the clerk. Refused.",
+      "word_count": 311
+    },
+    {
+      "number": 2,
+      "content": "**Eighth day.**\nBoat of Nauka. Barley, forty sacks. Correct.\nOne jujube. Eleven seeds. Refused.\n\n*(I asked him why he does it. He was tying up. He said that they grow over his mother's roof. I said, \"But why do you give her one? Why don't you give her a bag?\" He said, \"She'd never take a bag.\")*\n\n*(She won't take one, either. I pointed that out.)*\n\n**Eleventh day.**\nBoat of Nauka. Lentils, thirty sacks. He is late. The mist was given as the reason.\nOne jujube, over-ripe. Thirteen seeds. Refused.\n\n*(You ought to know what she's like. Her father had the book before her, and when his hand went bad she used to come down and do the writing for him, and nobody was told. She was nine. When he died the overseer found out. He turned over all the leaves looking for where it had changed, and he couldn't find the place. So he let her have it. There isn't another girl who's got a pier. She's twenty now. There's not one blot in that book for eleven years. She showed me. She doesn't show off, as a rule. She has very straight eyebrows.)*\n\n**Fourteenth day.**\nBoat of Nauka. Barley, forty sacks. Correct.\nOne jujube. It was noted that this one had a leaf left on. Weighed with leaf, twelve seeds. Without leaf, eleven. Refused, with leaf.\nThe boatman asked if the clerk was well. This is not cargo. It is entered here because he asked it.\n\n*(She said, \"Quite well.\" I'm putting that in, as she's left it out.)*\n\n**Full moon.**\nPier closed.\n\n*(His boat came anyhow. He sat in it for a bit, and then he went home.)*",
+      "word_count": 281
+    },
+    {
+      "number": 3,
+      "content": "**Dark half. Fourth day.**\nBoat of Nauka. Wheat, thirty-nine sacks. High wind. The weighing was done in the boat.\nOne jujube. Ten seeds. Refused.\n\n*(I'm never doing that again. The scales were going up and down like a duck. I was on top of the sacks, being sick, with spray coming over, and I was shouting out numbers; and she stood there on the pier with her leaves clutched against her and her hair all blown out of its pins. She didn't write a single thing down. I said to her afterwards, \"I shouted nineteen and you never put it in!\" She was looking at the boat. She said, \"Did you?\"*\n\n*(It isn't like her.)*\n\n**Dark half. Seventh day.**\nBoat of Nauka. Barley, forty sacks. Forty-one by the boy's count, forty by mine. Counted again. Forty-one.\nOne jujube. Eleven seeds. Refused.\n\n*(She got it WRONG. I didn't say anything. I've drawn a little star.)*\n\n**Dark half. Tenth day.**\nBoat of Nauka. Barley, forty sacks.\nOne jujube. Eleven seeds. The boatman remarked that it was the best one on the whole tree. He'd had to climb. It was noted that he had a scratch on his nose.\nRefused.\nNine trips. Nine jujubes. Weight altogether, one hundred seeds.\n\n*(I didn't know that she'd been adding them up.)*",
+      "word_count": 215
+    },
+    {
+      "number": 4,
+      "content": "**Dark half. Thirteenth day.**\nThere was wind in the night.\nBoat of Nauka. Expected. Not come.\n\n**Fourteenth day.**\nNot come.\n\n**New moon.**\nBoats of Hari, Sona and the two brothers from the salt landing. Correct. Hari says that there was a squall at the bend two nights ago, where the rivers meet, and he saw some planks. He did not see whose.\nBoat of Nauka. Not come.\nNo jujube.\n\n*(I was going to say something about that line, and then I didn't.)*\n\n**Bright half. First day.**\nFour boats. Correct.\nNo jujube.\n\n**Second day.**\nTwo boats. Correct.\nNo jujube.\n\n*(She asks all of them. She does it in her ordinary voice, while she's checking the seals. \"Did you pass anybody at the bend?\" They say no. She says \"Forty sacks, correct.\" She's been here before I am, every day, and I get here when it's dark.)*\n\n**Third day.**\nSix boats. Correct.\nNo jujube.\n\n**Fourth day.**\nThree boats.\nNo jujube.\n\n*(The overseer's been. He goes through the book every month. He put his finger on it. He said, \"What's this?\" and she said, \"It's a line for each day, arya, for goods expected and not received.\" He said, \"It's a jujube.\" She said that it was usually about eleven seeds. He looked at her for quite a time. He told her that it was a very fine clear hand, and it would be a pity.)*\n\n*(He didn't say what would.)*\n\n**Fifth day.**\nNo jujube.\n\n**Sixth day.**\nBoats, two. Correct.\nNo jujube.\n\n**Seventh day.**\nNo boats. Rain.\nNo jujube.\n\n*(She'd got all the old leaves out. She was going back over them. I thought she was checking the barley. She wasn't, she was reading down the other line. She said, \"It says 'refused' nine times.\" I said, \"Well, you did.\" She said, \"It's a very short word, isn't it?\"*\n\n*(Then she trimmed her pen, and she'd trimmed it already.)*\n\n**Eighth day.**\nFive boats. Correct.\nNo jujube.\n\n**Ninth day.**\n\n*(She hasn't put anything. She ruled the line for it. I'd better do it. Four boats, and they were all right, I did them twice. A woman came down from the villages, an old one with a stick. She asked if this was where her son's boat came. She said that he'd told her about it. She said, was it true that there was a girl here who weighed fruit?*\n\n*(Tula gave her the stool. She sat there with her till it got dark. I couldn't hear what they said. I don't think it was very much.)*",
+      "word_count": 422
+    },
+    {
+      "number": 5,
+      "content": "**Tenth day.**\nOne man, on foot, by the river path. No boat. No cargo.\nThe boatman Nauka. He has a broken arm, tied up with fishing cord. He gives the following account. The boat struck at the bend in the night and was lost with all sacks. He held to a plank. He was carried down to the far bank, and lay eight days in a fisherman's hut with a fever. He then walked for four days. He is told that he will have to answer for forty sacks.\nOffered to the clerk, one jujube.\n\n*(She's stopped there. So I'll say it.*\n\n*(He'd come along the pier, very slow. He was the colour of ash. Everyone had stopped work. He'd lost his turban. He went straight up to her table and put his good hand down inside his cloth, and he felt about for ages, and he brought it out. It was all brown. It'd been in the river. It was as wrinkled as a toe.*\n\n*(\"I had it on me,\" said Nauka. \"I thought I'd bring it.\"*\n\n*(The overseer was there. He was standing by the wall, right underneath the rule. He'd come down about the forty sacks. He could see it all, and she could see him. She had her pen in her hand, and her other one was flat on the book, she'd put it over the page as if there was a wind.*\n\n*(She said to me, \"The small scales, Shyam.\"*\n\n*(I got them. My hands weren't very good. It had dried up to nearly nothing. She put in the seeds, one by one. You could hear every one of them go in.)*\n\nWeight, five seeds.\nKing's share, waived.\n\n*(She ate it. She ate it in front of everybody, with her eyebrows quite straight. She took out the stone, and she put that down on the table. And she picked up the pen again. She had a line to finish. She did it in the best writing you ever saw.)*\n\nAccepted.",
+      "word_count": 335
+    },
+    {
+      "number": 6,
+      "content": "**The book of the grain pier. Eleventh day.**\n*Kept by Shyam, clerk, until they can find somebody.*\n\nBoats, three. Barly, barley, a hundred and six sacks. Correct.\nOne blot. Sorry.\n\nShe was out by sunset. The overseer said that he took no pleasure in it. He said it was the best book on the river, and he asked for the pen, and she wiped it, and gave it to him.\n\n**Twelfth day.**\nBoats, four. Correct, I think.\n\n**Fifteenth day. Full moon.**\nPier closed. I came down and did some ruling.\n\n**Next month. Second day.**\nBoats, five. I had to count one three times.\n\n**Next month. Sixth day.**\nA boat, small, hired, very old, with a patch. Barley, fifteen sacks. Boatman, Nauka, with one arm still tied up. The other person was poling.\n\nI weighed it. She's not to set foot on the pier. It's in the rule. So she stood in the boat with the pole in her hands and it was about as far as from here to the wall. She had a blister on her thumb and she had tied a rag round it. She watched me do all fifteen. I could see that she was counting, her lips went.\n\nI wrote it down. She put her head on one side. She can read upside down, I never knew that.\n\n\"Your sevens lean over,\" said Tula.\n\nI said that I knew they did.\n\nShe looked at the table, and the book, and the scales, and the peg where the pens are. She looked for as long as it takes to weigh a sack. Then Nauka called out that the water was going down, and she put her weight on the pole.\n\nBarley, fifteen sacks. Correct.\nNo jujube offered. The season's over.",
+      "word_count": 293
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 9.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.95,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 9.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "41ae9a713859ed94"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "41ae9a713859ed94"
+    }
+  }
+}

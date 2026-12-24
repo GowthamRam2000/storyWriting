@@ -1,0 +1,456 @@
+id: kushan-empire
+name: Kushan Empire
+name_tamil: குஷாணப் பேரரசு
+time_period: c. 30–375 CE
+region: Bactria, Gandhara, Punjab, Mathura
+capital: Purushapura, Mathura
+overview: >
+  The Kushans came from the grasslands beyond the mountains and ended up ruling both sides
+  of them. Silk, glass, lapis and stories passed through their towns. Their coins carried
+  Greek, Iranian and Indian gods, and their sculptors carved some of the first images of
+  the Buddha.
+period_context: >
+  Stories are set about 100-230 CE, mostly under Kanishka and Huvishka. Kanishka's first
+  year is widely put at 127 CE but is disputed, so no story states a date. His coins changed
+  from Greek to Bactrian, the Kushans' own language, very early in his reign. Rulers stay off
+  stage. No paper, printing, glass windows, stirrups or guns.
+material_culture: >
+  Felt, wool and fur-trimmed coats, belts and boots in the north; cotton in the plains.
+  Grey schist and stucco in Gandhara, mottled red sandstone in Mathura. Rubble and mud-plaster
+  houses round a small courtyard with a flat roof. Birch bark, reed pens and black ink; clay
+  pots, copper vessels, gold dinars and heavy copper coins. Glass vessels come from the west.
+settings_menu:
+  - "royal mint at Bactra: gold blanks, iron dies, floor sweepings washed for dust"
+  - "schist carvers' yard in Gandhara: grey stone panels, chisels, paint and gold leaf"
+  - "builders' camp at the great stupa of Purushapura"
+  - "caravan yard at Kapisi below the snow: two-humped camels, felt tents"
+  - "monastery in the Swat hills: birch-bark scrolls, clay pots, a shared dining hall"
+  - "red sandstone workshop at Mathura"
+  - "soldiers' lines at Mathura, full of northerners in the heat"
+  - "hilltop temple in Bactria whose water has failed"
+  - "lapis mine in the winter mountains above the Kokcha river"
+  - "old and new towns of Takshashila"
+  - "hall of merit at Mathura, with food for the hungry at the door"
+  - "rock faces along the upper Indus, covered in travellers' names"
+sensory_texture: >
+  Snow light and woodsmoke in Kapisi, where wool is trimmed with fur and the wind does not
+  stop. Chisels on grey stone in Gandhara, and grit in the bread. Barley, wheat, rice, ghee,
+  grapes, walnuts, jujubes and pomegranates. Hammers on gold in Bactra. Hot dust, red sandstone
+  and cotton cloth in Mathura. Pipes, drums, lutes, harps and cymbals. No chilli, potato, tomato,
+  maize, tea, tobacco or sugar crystals.
+speech_texture: >
+  Many languages in one street: Bactrian, Gandhari, Greek and others. Plain modern English for
+  all of them, with jokes about who cannot say what. Inscriptions open with siddham (success)
+  and wish health to mother, father and all beings. No everyday oath is attested, so none is
+  claimed as real. Nobody says "Silk Road" or calls the new letter "sho"; both are modern.
+tags:
+  - gandhara
+  - mathura
+  - bactria
+  - coins
+  - caravans
+story_count: 20
+
+# --- Research of 2026-12-22 (Sonnet 5.6 historian). Confidence and sources are marked
+# in the text. Later tales (Faxian, Xuanzang, Yijing) are told as what people said. ---
+verified_facts: |
+  # Kushan Empire, c. 100-230 CE: fact sheet for story planning (readers aged 13)
+
+  Researched 2026-12-22. No story prose here.
+
+  ## How to read the marks
+
+  - HIGH: I opened the page and it states this, from a scholarly edition, article, museum record or primary text.
+  - MED: opened a weaker page, or a strong claim seen only as a search excerpt.
+  - LOW: weak source, or weak excerpt. Check before building a plot on it.
+  - "snippet" = I saw a search excerpt only and did not open the page.
+  - "HIGH (text)" for pilgrim or legend sources means the text really says it, not that it happened.
+
+  ## Sources cited by short name
+
+  - [UW] University of Washington dissertation with a corpus of Kushan-period inscriptions (transcriptions and translations): https://digital.lib.washington.edu/server/api/core/bitstreams/770b09a1-5715-4530-aa5c-7351e219bedc/content
+  - [BAUMS12] Baums, catalogue of early Gandhari inscriptions: https://stefanbaums.com/publications/baums_2012.pdf
+  - [BAUMS14] Baums on Gandharan scrolls: https://stefanbaums.com/publications/baums_2014_3.pdf
+  - [RABATAK] Sims-Williams, Silk Road 10 (2012): http://silkroadfoundation.org/newsletter/vol10/SilkRoad_10_2012_simswilliams.pdf
+  - [COIN] Bracey, Iranica, Kushan coinage: https://www.iranicaonline.org/articles/kushan-dynasty-04/
+  - [ART] Iranica, Kushan art: https://www.iranicaonline.org/articles/kushan-dynasty-09-art
+  - [FALK] Falk (ed.), "Kushan Histories": https://hasp.ub.uni-heidelberg.de/catalog/view/1163/2001/101714
+  - [PERIPLUS] https://depts.washington.edu/silkroad/texts/periplus/periplus.html
+  - [NIYA] Burrow's translation of the Niya documents: https://depts.washington.edu/silkroad/texts/niyadocts.html
+  - [FAXIAN] https://depts.washington.edu/silkroad/texts/faxian.html
+  - [XZ] https://depts.washington.edu/silkroad/texts/xuanzang.html
+  - [BEAL] Beal, Si-yu-ki vol. 1: https://archive.org/download/siyukibuddhistre01hsuoft/siyukibuddhistre01hsuoft_djvu.txt
+
+  Two cautions that apply everywhere:
+  - [NIYA] is from Kroraina in the Tarim basin, about 235-325 CE, OUTSIDE Kushan rule. Use it for texture and label it as such in notes.
+  - Faxian (c. 400), Xuanzang (630s), Yijing (late 600s) and the Beishi (600s) are centuries later than the period. They give legends and later practice.
+
+  ---
+
+  # PART 1. The premises
+
+  ## 1. Bactrian camels over the Hindu Kush; sandstorm sense
+
+  Verdict: sandstorm sense SUPPORTED, but for a Tarim desert, not the Hindu Kush. Most other details COULD NOT CHECK.
+
+  - HIGH (text). Beishi ch. 97, entry for Qiemo (Cherchen): https://zh.wikisource.org/wiki/%E5%8C%97%E5%8F%B2/%E5%8D%B7097
+    Northwest of Qiemo lie several hundred li of shifting sand with hot summer winds. Only old camels know the wind is coming. They cry out, stand bunched together and bury mouth and nose in the sand. People take this as the sign and wrap their own nose and mouth in felt. The wind passes quickly; those who do not protect themselves may die.
+  - MED (snippet). Same passage appears in Weishu ch. 102.
+  - MED [NIYA]. Camels owed as tax (to be neither old nor thin); camels hired; loads stolen from them; royal herds; fodder and water supplied town by town; a weak camel needing care; guides; camel ages recorded.
+  - LOW (snippet, https://factsanddetails.com). Load roughly 230-250 kg; nostrils can close against sand.
+  - Could not check: nose pegs, bells, moulting season, ancient loading method, the Stone Tower, camels specifically on Hindu Kush passes.
+
+  Smallest fix: set the warning-camel scene on a desert stretch on the Tarim side. Treat pegs, bells and moulting as unverified.
+
+  ## 2. The mint and the letter for "sh"
+
+  Verdict: switch from Greek to Bactrian SUPPORTED. "Where the letter first appears" NOT ESTABLISHED. Some details need a fix.
+
+  - HIGH [RABATAK]. Kanishka replaced Greek with Bactrian on his coins very soon after coming to the throne, perhaps in year 1. The Rabatak inscription says he issued an edict in Greek and then put it into the "Aryan" language. Falk's year 1 = 127/8 CE.
+  - HIGH [COIN]. Coins with Greek legends are types MK 25-28, Bactrian ones MK 31-55. One unused Greek reverse die was re-cut: the Greek label "Heracles" was replaced by the Bactrian "Wesho". This is an excellent, real workshop detail.
+  - MED. Kanishka in Bactrian: "shaonanoshao kaneshki koshano" (king of kings, Kanishka the Kushan), with the new letter in all three words. https://en.wikipedia.org/wiki/Sho_(letter) ; https://www.iranicaonline.org/articles/bactrian-language/ (second is snippet)
+  - MED https://en.wikipedia.org/wiki/Sho_(letter) . The letter's original name and place in the alphabet are unknown. The name "sho" was coined in 2002 for computer encoding, by likeness to rho. One theory: a survival or revival of the old Greek letter "san". The likeness to Carian and to thorn is probably coincidence.
+  - MED (snippet) https://www.unicode.org/wg2/docs/n2411.pdf : same point, Sims-Williams and Everson.
+  - HIGH [COIN]. Gold dinar about 8 g (7.93 g, 19 mm); quarter dinar 1.97 g, 13 mm. Copper tetradrachm about 16 g with smaller units of 2, 4, 8 g, falling to about 11 g early under Huvishka. Gold struck at Balkh, with engravers copying designs from the copper mint at Begram. Copper mainly at Begram. Minor mints in Gandhara and Kashmir still used Kharosthi.
+  - HIGH [UW], reporting Bracey's die study of Vima Kadphises' gold: the first issue used a single pair of dies (obverse and reverse), with more output and variety later.
+  - MED (snippet). Early Greek-period gods include Helios, Hephaistos, Selene, Anemos and Nanaia; later Miiro stands for the sun and Mao for the moon. Nana already appears under that name on year-one Greek-legend coins. I did not open a page that confirms any one-for-one renaming.
+  - MED. Royal dress on Kushan portraits: heavy caftan, felt boots, hooded cap, gold ornaments sewn on the tunic [ART].
+  - LOW (snippet, https://www.coinarchives.com). Catalogue wording: king sacrificing over an altar.
+  - Could not check: how dies were cut and coins struck (tools, heating blanks, team size); the exact dress and gesture on a specific Kanishka type; where the letter first appears.
+
+  Smallest fixes: (a) say "Helios's picture is now labelled Miiro", not "Nana replaced Nanaia" as a simple swap; (b) nobody in the story should call the letter "sho"; (c) if a character invents or first cuts the letter, present it as invention, not history.
+
+  ## 3. What Rome and India believed about silk; the route
+
+  Verdict: SUPPORTED for the Roman belief and the Bactria-Barygaza route. Indian beliefs, seals and dockets COULD NOT CHECK.
+
+  - HIGH. Pliny, NH 6.20 in Bostock's numbering (6.54 elsewhere): the Seres are famous for wool found in their forests; after steeping in water they comb a white down off the leaves; Roman women then unravel the cloth and weave the threads again. https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=6:chapter=20
+    Note: the old editor thinks this passage may really describe cotton, and says Pliny also knew of the silkworm (NH 11.22).
+  - HIGH [PERIPLUS] sec. 64. Raw silk, silk yarn and silk cloth from Thinae are carried overland through Bactria to Barygaza, and also by way of the Ganges. Few people come from that country.
+  - HIGH [PERIPLUS] sec. 39. Barbarikon imports thin clothing, figured linens, topaz, coral, storax, frankincense, glass vessels, silver and gold plate, a little wine; exports costus, bdellium, lycium, nard, turquoise, lapis lazuli, Chinese skins, cotton cloth, silk yarn, indigo. Ships leave Egypt about July with the monsoon winds. Sec. 49: Barygaza imports Italian wine among other goods.
+    The Periplus is older than the story period (first century; date not re-checked here).
+  - MED (snippet). Pliny NH 12.84 complains of 50-100 million sesterces a year drained east; figures vary by citation.
+  - MED [NIYA]. Rolls of silk used as a price or currency; merchants from China.
+  - Could not check: the Han-to-Kashgar leg, who handled a bale at each stage, seals and dockets on bales, Indian beliefs about silk.
+
+  Smallest fix: build the chain from relays of different traders; do not claim one known seal or docket practice.
+
+  ## 4. Gandharan Trojan Horse, British Museum
+
+  Verdict: SUPPORTED.
+
+  HIGH https://www.britishmuseum.org/collection/object/A_1990-1013-1
+  - Museum number 1990,1013.1. Grey schist (phyllite) panel, 16.2 cm high, 32.3 cm wide, depth recorded as 5.4 cm. 2nd-3rd century.
+  - Findspot given as Peshawar District (perhaps Mardan subdivision near Hund or Swabi, or Charsadda), so not certain.
+  - The horse stands on a rectangular platform with two wheels with many spokes on the outer side.
+  - A man in a belted knee-length tunic and cloak bends and holds a long, narrow-pointed spear against the horse with both hands. Another man pushes near the tail. The bust of a (probably bearded) man shows behind the haunches.
+  - On the left a woman stands in a doorway, both arms raised to the lintel: lower garment only, double anklets, necklace, hoop earrings, thick hair, probably once a crown shaped like a city wall. The men's ankle rolls are probably boot tops.
+  - Given about 1920 to F. Wylie by parents grateful that he saved their young son from a well.
+  - Probably adapted to a Buddhist theme.
+  - Listed as not on display.
+
+  Smallest fix: the woman is bare-breasted, so describe her tactfully; do not say a child can see it in a gallery today.
+
+  ## 5. Kanishka's great stupa and the boy's small one
+
+  Verdict: SUPPORTED as pilgrim legend. Excavated size and iron mast COULD NOT CHECK.
+
+  - HIGH (text) [FAXIAN]. The god Sakra appears as a small herd-boy building a stupa in the king's path. The king builds over it a stupa more than 400 cubits high, decked with layers of precious things, the finest in Jambudvipa. When it is finished the little stupa comes out of its south side, a bit over 3 cubits high. The Buddha's alms bowl is also in the country; over 700 monks.
+  - HIGH (text) [BEAL] pp. 99-101. South of a pipal tree. Kanishka follows a white hare to a shepherd boy building a stupa about 3 feet high. As the king's stone stupa rises, the small one is always 3 feet taller, until 400 feet. Base 1.5 li round; five stages totalling 150 feet; then 25 discs of gilded copper on a staff; a quantity (a peck) of relics. The small stupa sticks out of the south-east side halfway up; the king orders it pulled down, it moves back, and he gives up. Sick people burn incense and offer flowers there for cures. A tale of gold-bearing ants is nearby.
+  - Could not check: excavated base dimensions, iron mast, materials found by excavation.
+
+  Smallest fix: tell the boy tale as something people said later; do not quote a modern excavated size.
+
+  ## 6. The sealed storerooms at Begram
+
+  Verdict: two sealed rooms and their contents SUPPORTED. A sealing within 100-230 is DOUBTFUL.
+
+  HIGH (first 12 of 27 pages read): Morris, Studia Hercynia 27 (2023) https://studiahercynia.ff.cuni.cz/wp-content/uploads/sites/79/2023/12/Lauren_Morris_151-177.pdf
+  - French excavations 1937-40. Room 10 (6 x 8.4 m) and room 13 (6 x 9 m), doorways walled up; earthen benches.
+  - Many glass vessels, two bronze "aquariums", brass basins, bronze scent-jars, alabaster, worked ostrich eggs, ivory and bone furniture parts, plaster casts, Chinese lacquer. Related objects also in unsealed room T.
+  - Theories: royal treasure hidden before Sasanian attack (Hamelin); customs depot (Wheeler); merchants' stock or impounded goods (Mehendale 1997); Morris: perhaps a religious institution's property, put away as late as the early 4th century (coins give "not before about 260 CE").
+  - MED (snippet) https://en.wikipedia.org/wiki/Treasure_of_Begram : glass fish and painted (enamelled) glass.
+
+  Smallest fix: let the story handle objects that ended up there, or a storeroom in use; do not date the walling-up inside the period or state whose it was.
+
+  ## 7. First images of the Buddha
+
+  Verdict: PARTLY SUPPORTED.
+
+  - HIGH [ART]. Both Gandhara and Mathura made early images. A Kanishka coin showing the Buddha is firm evidence; some argue for earlier (Butkara I in the time of Azes II; an Isapur railing about 15 CE; large Mathura images from about 50-100 CE).
+  - HIGH [ART]. Mathura: mottled red sandstone, broad shoulders, round full-cheeked head, smiling, thin robe, the head bump (ushnisha). Gandhara: schist, stucco, clay.
+  - HIGH. Sculpture was painted. https://depts.washington.edu/silkroad/exhibit/kushans/kushan_10.html
+  - HIGH [UW]. Year 3 of Kanishka, winter month 2, day 8: the nun Buddhamitra, "versed in the Tripitaka", has a BODHISATTVA image set up on the Buddha's walking-promenade (Kosam/Kaushambi). She and the monk Bala paid for a series of standing figures sent to Kaushambi, Sarnath and Shravasti, perhaps all made at once in year 3. Her sister's daughter, the nun Dhanavati, was also a donor.
+  - MED (snippet). The Bimaran reliquary shows an early Buddha; its date is disputed.
+  - Could not check: the footprint and empty-seat "aniconic" debate, arguments over hair, robe style and moustache.
+
+  Smallest fix: Bala and Buddhamitra's inscriptions call their figures "bodhisattva", not "Buddha". Use their word.
+
+  ## 8. Dress
+
+  Verdict: coat, boots, caftan SUPPORTED; trousers and local Mathura dress weakly checked.
+
+  - HIGH [ART]. Kushan royal portraits: heavy caftans, felt boots, hooded cap, gold plaques sewn on tunics. Later (after Huvishka) scale armour. In Mathura sculpture bodies look nearly bare, hems only lightly cut.
+  - HIGH [UW]. The statue from Mat near Mathura is inscribed, in Brahmi: maharaja rajatiraja devaputro Kanishko (Great King, King of Kings, Devaputra Kanishka).
+  - LOW https://ranasafvi.com/kanishka-statue-in-mathura-museum/ : headless statue in Mathura Government Museum (no. 12.213), long coat, heavy boots, mace and sword. Reported heights disagree (163 cm, 132 cm), so do not give one.
+  - MED [NIYA]. Felt garments, woollen cloth, jackets, belts, Chinese robes, rugs.
+  - MED (text, 7th c.) [XZ]. In Kapisa people wear wool trimmed with fur.
+  - Could not check: trousers directly; ordinary Mathura dress from a written source.
+
+  Smallest fix: do not claim a child at Mathura dresses like the statue; the royal coat and boots are the newcomers' court dress.
+
+  ## 9. Surkh Kotal and the well
+
+  Verdict: SUPPORTED, with one fix on whose reign.
+
+  HIGH [FALK] (Sims-Williams' translation):
+  - A hill temple named for Kanishka "the victorious". It was first built with no water inside. When enemies (the word is uncertain) attacked, the gods were carried to the stronghold of Lraf and the temple was left.
+  - Nukunzuk, lord of the marches, came in year 31, month Nisan, dug the well, lined it with stone and fitted a winch and beam (both those words uncertain).
+  - Made by Burzmihr son of Kuzgashk of Astilgan; written by Mihraman son of Burzmihr.
+  - Year 31 = 158/9 CE, early HUVISHKA. There are three copies of the text; the same Nukunzuk is probably named at Rabatak.
+  - An earlier inscription there is signed in Greek by Palamedes.
+  - Could not check: the monumental staircase and temple plan.
+
+  Smallest fix: the well is dug under Huvishka, in a temple that carries Kanishka's name.
+
+  ## 10. Xuanzang's hostage princes, peaches and pears
+
+  Verdict: SUPPORTED as a 7th-century legend.
+
+  HIGH (text) [XZ], [BEAL]:
+  - Hostages sent by peoples west of the Yellow River, east of the Pamirs.
+  - Summer at Kapisa (a monastery 3-4 li east of the capital at the foot of a mountain, 300 monks, the hostages painted on its walls); winter in India at Chinabhukti (Chinapati); spring and autumn in Gandhara.
+  - Treasure buried under the foot of the Great Spirit King's statue, with an inscription; a parrot figure on the spirit's head flapped and screamed when a greedy king tried to take it.
+  - No peaches or pears in India until the hostages planted them; the Indian names given mean they are China's: peach "Chinani", pear "China-rajaputra" (the scan of Beal reads "Chindni" and "Chinardjaputra").
+
+  Smallest fix: tell it as a story monks tell. Do not present it as botanical fact. The legend's link to Kanishka is legend too.
+
+  ## 11. Ashvaghosha and the hungry horses
+
+  Verdict: SUPPORTED as a later legend only.
+
+  - MED (snippet) https://encyclopediaofbuddhism.org/wiki/Asvaghosha ; https://ebsco.com/research-starters/biography/asvaghosa : a king starved seven horses for six days, then had Ashvaghosha preach; the horses would not touch the food, or listened in tears.
+  - Ashvaghosha's tie to Kanishka is likely but not certain. Versions differ on when the food is offered. I did not open Kumarajiva's biography.
+
+  Smallest fix: frame it as "they say".
+
+  ## 12. Birch-bark scrolls in clay pots
+
+  Verdict: SUPPORTED, but "it has been written" is DOUBTFUL as a sign that a scroll was copied.
+
+  HIGH [BAUMS14]:
+  - Inner bark of the Himalayan birch (Betula utilis); each sheet is a single piece.
+  - Long scrolls up to about 250-500 cm long and 14-21 cm wide, made of overlapped sheets, glued and stitched with thread, with threads along the margins. Short ones 20-27 cm wide, 17-44 cm high.
+  - Pen: hollow, split-nib, reed or similar; two copper copies of such pens found at Taxila. Black ink, presumed carbon; exact recipe unknown. Rolled or folded from the bottom, no roller.
+  - Kept in clay pots. The British Library set: 28 scrolls by 21 scribes in a pot given to a Dharmaguptaka monastery. The Senior scrolls pot has an inscription dated year 12 (about 140 CE).
+  - Nine notes on five scrolls, in a different hand, on rough story outlines, say in effect "written" (likhidago / likhidage ... avadane). Their meaning is disputed: a fresh copy was made, a teacher checked it, or the full story is written elsewhere.
+  - Pots were also used for burials outside monastery walls.
+  - Oiling and polishing the bark is known from al-Biruni, 11th century: do not project it back.
+
+  Smallest fix: if a character writes "it has been written", let it mean something definite inside the story, and keep the author's note honest that nobody knows.
+
+  ## 13. Kharosthi, Brahmi, Greek; schooling
+
+  Verdict: PARTLY SUPPORTED. Three-script street signs NOT FOUND.
+
+  - MED (snippet) https://www.worldhistory.org/kharosthi/ . Kharosthi runs right to left; used in the northwest, Brahmi elsewhere.
+  - MED [BAUMS12]/[COIN]. Greek-and-Kharosthi bilingual coins belong to the earlier Indo-Greeks (for example Menander); the main Kushan coinage dropped two-language designs early under Kanishka. Minor mints kept Kharosthi.
+  - MED. The Dasht-e Nawur rock carries Bactrian, Kharosthi and an unread script (early 2nd century by the dating in [UW]; check before use).
+  - MED (snippet) https://collections.vam.ac.uk/item/O61435/prince-siddhartha-going-to-school-relief-unknown/ : Gandharan relief of young Siddhartha going to school in a ram-drawn cart with classmates carrying writing boards and ink pots.
+  - Could not check: schooling at Taxila, any "Taxila university", bilingual signs.
+
+  Smallest fix: put two languages on a coin die, a seal or a rock, not on a street sign; give schooling as boards and ink pots, not a university.
+
+  ## 14. Lapis from Badakhshan
+
+  Verdict: fire-setting SUPPORTED by 19th-century evidence; season and donkeys need a FIX.
+
+  MED (an 1838 eyewitness, John Wood, reprinted): https://zh.mindat.org/article.php/110/Mining+Lapis+in+1838
+  - Mine about 1500 feet above the Kokcha river up a steep path. Shaft about 10 feet square; gallery 80 paces, 12 feet high.
+  - A fire of dry furze under the rock, then flakes hammered off; grooves and crowbars.
+  - Three colours: neeli (indigo), asmani (light blue), suvzi (green). Searched only in WINTER. Roof falls.
+  - Nothing here is Kushan-period evidence. Donkeys are not attested.
+  - HIGH [PERIPLUS] sec. 39: lapis was exported through Barbarikon (first century).
+
+  Smallest fix: mine in winter; if donkeys appear, present them as ordinary invention, not fact.
+
+  ## 15. Hariti
+
+  Verdict: SUPPORTED; the daily dining-hall feeding is described much later.
+
+  - HIGH [UW]. An inscription of the kings of Odi (Senavarman, who [UW] places around the mid first century CE) pays honour to "Hariti with her retinue".
+  - MED https://en.wikipedia.org/wiki/Hariti . She devoured children; losing one of her own, she understood parents' grief, vowed to protect all children and to eat pomegranates instead; protector of children and women in childbirth. Gandharan statues from the 1st century BCE to 2nd century CE, including Hariti with her consort Panchika.
+  - MED (snippets) Yijing: her image in the porch or a corner of the monastery dining hall, holding a baby with three or five children round her, offered food every day; the Buddha had promised her food in every monastery. https://www.onmarkproductions.com/Daikokuten/index_files/vlb_images1/PDF/hariti-overview.pdf ; https://www.asafas.kyoto-u.ac.jp/dl/publications/no_1101/AA111_1_sree.pdf
+
+  Smallest fix: keep the daily feeding, but note it is recorded some 450 years later. The legend of the hidden child under the alms bowl is fine as a tale.
+
+  ## 16. The Mathura "hall of merit", year 28 of Huvishka
+
+  Verdict: SUPPORTED, with a FIX to what happens daily.
+
+  HIGH: Konow, Epigraphia Indica 21 https://jainqq.org/pagetext/Epigraphia_Indica_Vol_21/032575/77 (and /80) ; [FALK]
+  - Year 28, day 1 of the month Gurppiya (Greek Gorpiaios). Red sandstone pillar, Mathura Museum 1119.
+  - An "eastern hall of merit" given a permanent endowment by a foreign lord (titled lord of Kharasalera and of Vakana; son or descendant of Sarukamana; the reading of the name is debated).
+  - 550 puranas (silver) with one guild whose name ends "-raka" (the craft is unclear) and 550 with the flour-makers' guild (samitakara). The capital is never touched.
+  - From the MONTHLY interest: 100 Brahmins fed on the 14th of the bright fortnight.
+  - DAILY, at the door, for the hungry, thirsty and destitute: 3 adhakas of groats, 1 prastha of salt, 1 prastha of "saku" (meaning unknown), 3 ghatakas and 5 mallakas of bundled green vegetables. (1 adhaka = 4 prasthas.)
+  - Merit assigned to Huvishka, to those dear to him, and to the whole earth.
+
+  Smallest fix: the Brahmins are fed once a month; the poor get goods daily. Do not name "saku" as any food.
+
+  ## 17. Upper Indus rock carvings; hanging paths
+
+  Verdict: PARTLY SUPPORTED.
+
+  - MED (snippets). Tens of thousands of drawings and about 5,000 inscriptions along the Upper Indus, Gilgit and Hunza; early Kharosthi writing at Chilas shows ties to Kushan territory; travellers' names; ibex and stupas.
+  - LOW (snippet) https://en.wikipedia.org/wiki/Sacred_Rock_of_Hunza : names Kanishka and Huvishka; ibex carvings.
+  - MED https://depts.washington.edu/silkroad/exhibit/sakas/chilas_II.html : Kharosthi at Chilas II dated first century BCE to mid first century CE.
+  - HIGH (text, c. 400 CE) [FAXIAN]: along the Indus gorge, paths cut in rock with ladders, and a suspension bridge of ropes where the river is about eighty paces wide.
+
+  Smallest fix: a child may carve a name and an ibex; keep the rope bridge as Faxian's later description.
+
+  ## 18. Embassies to Rome; parrots and tigers
+
+  Verdict: Augustus SUPPORTED but before the Kushan period; Trajan WEAK; parrots and a Bactrian embassy NOT VERIFIED.
+
+  - MED https://en.wikipedia.org/wiki/Indo-Roman_relations : Cassius Dio 54.9, Indian envoys brought Augustus tigers, the first Romans had seen. Also serpents and pheasant-like birds in the accounts.
+  - MED (snippet). Strabo after Nicolaus: three surviving envoys met at Antioch, with a letter in Greek on parchment from a king "Porus".
+  - LOW (snippet). Trajan received Indian envoys and seated them with senators at shows.
+  - HIGH [FALK]. Chinese records: embassies "from India" reached the Han court by sea in 159 and 161 CE.
+  - Could not open penelope.uchicago.edu (Strabo, Dio): expired TLS certificate, not bypassed.
+
+  Smallest fix: an Augustan embassy is over a century before the period. For 100-230, use a Trajan-era envoy vaguely, with no listed gifts.
+
+  ## 19. Taxila: earthquake and the move from Sirkap to Sirsukh
+
+  Verdict: move SUPPORTED; "earthquake caused the move in this period" WRONG.
+
+  - HIGH (abstract only) Marshall, Guide to Taxila ch. 6 https://www.cambridge.org/core/books/guide-to-taxila/sirsukh/7151A1BAA0F3B4DF79E9575E5661D756 : the Kushans moved the city under Vima Kadphises (before Kanishka) to Sirsukh, about a mile north-north-east. Reasons are guesses: plague, the earthquake two or three decades earlier, defence. New city a rectangle about 1500 x 1100 yards. Some people stayed in Sirkap.
+  - MED https://livius.org/articles/place/taxila/taxila-photos/taxila-sirkap : Sirkap has a grid plan; rubble houses plastered with mud or lime, small courtyard, upper floor, flat roof; rebuilt stronger after the quake. Livius dates the quake about 30 BCE, which conflicts with Marshall's about 30 CE.
+  - Could not check: wells.
+
+  Smallest fix: the move is just before the period; a grandparent may remember being told of the quake, not live through it.
+
+  ## 20. Mixed households' gods, amulets, vows
+
+  Verdict: PARTLY SUPPORTED for the mix of gods; amulets and childhood vows NOT VERIFIED.
+
+  - HIGH [RABATAK]. Gods named: Nana, Umma, Ohrmazd, "the gracious one", Sroshard, Narasa, Mihr. Coins of Kanishka and Huvishka show many gods; Wesho is identified with Shiva.
+  - HIGH [UW]. Gifts for health: year 89 (era not identified here), the monk Dharmapriya gives an image for his father's health, his teacher's honour and his fellow pupils' health. Year 51, the Wardak bronze vase: Vagamarega son of Kamagulya installs Buddha relics for merit to Huvishka, to his mother and father, his brother, kinsmen and friends, and for the health of all beings.
+  - HIGH [BAUMS12]. At Taxila, Urasaka, a Bactrian living at Noacha, enshrines relics for health.
+  - HIGH (text, 7th c.) [BEAL]. The sick burn incense and offer flowers at the little stupa for cures.
+  - Could not check: amulets, votive figurines, vows for sick children, any single household known to honour all these gods at once.
+
+  Smallest fix: show a relic gift or lamp "for someone's health", which is attested; present a mixed household shrine as plausible invention.
+
+  ---
+
+  # PART 2. Facts a writer can enact
+
+  ## Food and drink
+  - HIGH-to-MED [NIYA] (Tarim, later): grain measured in milima and khi; barley, wheat, ghee, wine, salt; pomegranates paid as tax by the jar.
+  - HIGH [FALK]/EI 21 (Mathura): groats, salt, bundled green vegetables, flour (there is a flour-makers' guild).
+  - MED (snippet) https://link.springer.com/article/10.1007/s00334-020-00798-8 (Kanispur, Kashmir, c. 100-300): grapes, jujube, walnut, emblic; rice; two crops a year.
+  - MED (text, 7th c.) [XZ]: Kapisa grows cereals and many fruit trees.
+  - HIGH [PERIPLUS]: imported Italian wine at Barygaza (first century).
+
+  ## What did NOT exist
+  - MED (snippets) https://www.softschools.com/facts/us_history/columbian_exchange_facts/3154/ ; https://histclo.com/eco/ce/agr-ce.html : potato, tomato, maize, tobacco, cocoa are New World crops that reached the Old World after 1492. Chilli is the same class, but the excerpts I saw did not name it.
+  - MED (snippet) https://en.wikipedia.org/wiki/Spinning_wheel : clear evidence for a spinning wheel in India is medieval (12th-14th century; some claim 500-1000). Spin with a hand spindle.
+  - LOW (snippets, weak pages): crystallised sugar is usually credited to Gupta India, about 350 CE. Avoid sugar crystals.
+  - NOT VERIFIED by any source in this research: tea, paper, stirrups. Do not use them; if a plot turns on their absence, check first.
+
+  ## Houses, heating, lamps
+  - MED Sirkap houses: see premise 19.
+  - MED [BAUMS14]: a Buddhist tale lists birch bark, oil, ink, pen and cotton wick for girls reciting by lamplight.
+  - MED (text) [FAXIAN]: lamps and flowers offered at stupas.
+  - Could not check: hearths, heating, lamp shapes.
+
+  ## Clothing
+  - Court: see premise 8. Ordinary: felt, wool, fur trim in the cold hills (MED, later). Cotton cloth was an export (HIGH [PERIPLUS]).
+  - Women and children: the Trojan relief shows anklets, necklace, hoop earrings (HIGH, British Museum, but it is an artwork of a Greek story).
+
+  ## Money, prices, wages
+  - Gold dinar about 8 g; copper tetradrachm about 16 g, later about 11 g (HIGH [COIN]).
+  - Silver puranas at Mathura: 550 per guild deposit (HIGH, premise 16).
+  - Kapisa, 7th c.: gold, silver and small copper coins (MED [XZ]).
+  - [NIYA] (later, Tarim): cloth and silk rolls used to pay; camel hire paid in cloth (a piece measured in hastas); a cow in calf as part price of land.
+  - No Kushan wage found. Do not state one.
+
+  ## Weights, distances, time
+  - Coin words: stater, dinar, drachm, tetradrachm, purana.
+  - Measures: adhaka, prastha, ghataka, mallaka (Mathura); khi, milima (Niya); hasta, cubit; li (Chinese sources only).
+  - Dates, HIGH [UW]: "year 5, winter (or summer, rainy) month 2, day 8" in Mathura; in the northwest Macedonian month names (Gorpiaios, Artemisios, Audunaios, Daisios, Panemos, Apellaios); Nisan in Bactrian [FALK]; "bright fortnight".
+
+  ## Writing materials
+  - Birch bark (HIGH), stone, copper sheet and vessels, gold leaf, potsherds, pots (HIGH [UW], [BAUMS12]); palm leaf at Bamiyan (MED); leather documents and wooden tablets with clay seals [NIYA]; reed or copper pens; no paper claimed.
+
+  ## Toys, games, music
+  - MED (snippet) https://en.wikipedia.org/wiki/Airtam_Frieze : musicians on a carved frieze near Termez, 1st-2nd century: double pipe, drum, lute, harp, cymbals.
+  - MED (snippet): a ram-drawn cart in the school relief (premise 13).
+  - LOW: terracotta toy animals and carts; the pages found were mostly about the much older Indus cities.
+  - Could not check: dice, board games, ball games.
+
+  ## Animals
+  - Two-humped camels, horses (Kapisa breeds good ones, MED [XZ]), cattle, sheep, elephants, ibex (rock art), parrots, hares.
+
+  ## Weather by region
+  - Kapisa: cold and windy (MED [XZ]).
+  - Chinabhukti / Punjab: hot and damp (MED [XZ]).
+  - Tarim deserts: summer hot winds (HIGH text, Beishi).
+  - Sea trade to Sind: sail from Egypt about July with the monsoon (HIGH [PERIPLUS]).
+  - Badakhshan mines: hard frost in December (MED, Wood).
+
+  ## Real personal names
+
+  "k" = king or ruler; "f" = otherwise well-known person; "w" = woman; "n" = nun, "m" = monk. Names marked k or f are best avoided for invented characters. Spellings are from [UW], [BAUMS12], [FALK]; I machine-matched them against [UW] and [BAUMS12] by substring, which is weak for very short names. Sex was judged from the reading of the entries, so re-check before relying on it for a main character. Some inscriptions predate 100 CE by up to about two centuries.
+
+  Bactrian / Iranian (and foreign-ruler names in the northwest):
+  Kujula Kadphises (k), Vima Takto (k), Vima Kadphises (k), Kanishka (k), Huvishka (k), Vasudeva (k), Nukunzuk (f), Burzmihr, Kuzgashk, Mihraman, Shafar (f, official), Pyash (f, official), Horamurndaphara, Vakamihira (official), Ashyala, Urasaka, Vagamarega, Kamagulya, Hashthunah, Kharaosta (k), Nadadiaka (w, royal family), Yasi Kamuia (w, queen), Rajula (k), Patika (f), Ganavhryaka, Ashpavarma (k), Humashpala, Manigula (k/f), Zeionises (k/f).
+  (Vasishka, a later king, did not turn up in the two corpora checked.)
+
+  Gandhari / Prakrit (northwest):
+  Senavarma (k), Ajidasena (k), Vasusena (k), Utarasena (k), Imdravarma (f, general and prince), Vishpavarma (f), Samghamitra, Lalia, Shadia, Sacaka, Batasara, Preaputra, Valia, Makadaka, Ramaka, Mahashrava, Shatruleka, Subhutika, Shiraka, Samgharakshita, Shishirena, Utara (w), Shretha (w), Lona (w), Naganada (w), Ushamvea, Dhramila, Kumuka, Dasadija, Ariashrava (w), Siasena, Aruprava (w), Labu, Jivanadi, Shama, Sadashkana, Shvedavarma, Yasha, Shivarakshita, Mujavada, Yara (w), Shatrea, Teyamitra, Cadrabhi (w), Miyika, Menaki, Rukhuna (w), Mahasena.
+
+  Mathura and the Ganges side (Brahmi):
+  Buddhamitra (n, f), Bala (m, f), Dhanavati (n), Pushyavuddhi, Dharmapriya, Dharmadatta, Virana, Khuda (w), Buddhishreshtha, Devila, Buddharakshita, Buddhadasa, Bhadraghosha, Senahasti, Bhondaka, Pindapayya, Jivaka, Pushyadina, Gova (ironsmith), Siha (Gova's father), Hitaka, Sanghadeva, Pushyada (w), Okharika, Damitra, Vishakhamitra (w), Vasuka, Budhila, Grahapala (w), Ekadala, Sukhashiri, Grahamitra, Kumaramita (w), Bhattisena, Veniga (merchant), Dina (w), Nagadina, Jayavala, Haggadeva, Vadharada (iron merchant), Dronala (Brahmin), Madhurika (w), Grahashiri (w), Jitamitra (w), Ninandi, Shirika (caravan leader), Vijayashira (w), Bubu, Rajyavasu, Jayadeva, Shishurika, Jayadasa, Matisena, Mitrasiri, Dharmasoma, Tejamitra, Rudradasa, Nagarakshita, Buddhavarma, Samghila (w), Vidyamati (w), Jayabhatta, Indradeva.
+
+  Greek (few survive; do not pad this group):
+  Palamedes (f, Surkh Kotal), Theodoros (official), Demetrios, Helauta son of Demetrios, Hermaios, Satashaka son of Hermaios, Heliophilos, Aprakhaka son of Heliophilos, Menander (k, earlier).
+
+  ## Forms of address, formulas, oaths
+  - HIGH [UW]: inscriptions open "siddham" (success!); "may there be merit for..."; "for the welfare and happiness of all beings"; "for the blessing of health"; "mother and father are honoured".
+  - HIGH: royal titles devaputra ("son of god"), maharaja rajatiraja, shaonanoshao.
+  - MED [NIYA] letter openings (paraphrased): at the feet of the master, dear to gods and men; he pays respect and sends wishes for much, immeasurable good health. An oath "a great oath" is to be made in disputes.
+  - No everyday exclamation or swear-word is attested in what I found.
+
+  ## Towns, with period names
+  Purushapura (Peshawar), Kapisa/Kapisi (Begram), Takshashila (Taxila), Mathura, Bactra (Balkh), Lraf, Barygaza (Bharuch), Barbarikon (Indus mouth), Saketa, Kaushambi, Pataliputra, Shri-Campa, Kanishkapura, Nagarahara (near Hadda), Noacha, Astilgan, Khotan, Qiemo (Tarim), Kroraina and Cadota (Niya, Tarim).
+
+  ---
+
+  # PART 3. Traps
+
+  1. Kanishka's year 1: 127/8 CE (Falk) is widely used; older books say 78 CE or others. Do not print a date as certain.
+  2. The "Fourth Buddhist Council" in Kashmir under Kanishka rests on later tradition; I did not check its historicity. Treat as unverified.
+  3. The Peshawar "Kanishka casket": the old reading of a Greek superintendent "Agisalaos" is rejected. The current reading is "agishala-navakarmi", overseers of works for the monastery's fire hall or refectory; donors Mahasena and Samgharakshita (HIGH [UW]).
+  4. The Surkh Kotal well is year 31, Huvishka, not Kanishka.
+  5. The Mathura hall feeds Brahmins monthly, not daily; it is not a Buddhist foundation in what it describes.
+  6. Bala and Buddhamitra's images are "bodhisattvas" in their own words.
+  7. Sirkap to Sirsukh happens under Vima Kadphises; do not stage the earthquake in the story period.
+  8. Begram's sealing date may be 3rd or early 4th century; its owner is unknown.
+  9. "Sho" is a 2002 name.
+  10. Augustan embassies are pre-Kushan.
+  11. The Periplus describes the first century, before the period.
+  12. Pilgrim tales (Faxian, Xuanzang, Yijing) and the Beishi are later; Niya is later and outside the empire; Wood's lapis mine is 1838; al-Biruni's birch-bark method is 11th century.
+  13. "Silk Road" is a modern phrase (not checked here); no character should say it.
+  14. Do not let anyone use paper, tea, potato, tomato, maize, chilli or a spinning wheel (see the confidence notes above).
+
+  ---
+
+  # Could not check (summary)
+  Camel nose pegs, bells, moulting, loading; the Stone Tower; silk seals, dockets and Indian silk beliefs; die-cutting and striking; where the "sh" letter first appears; stupa excavated size and iron mast; aniconic signs and iconography disputes; trousers; Surkh Kotal staircase; wells at Sirkap/Sirsukh; amulets and child vows; wages; dice and ball games; hearths and heating; absence of tea, paper and stirrups; Buddhist council. penelope.uchicago.edu (expired certificate, not bypassed), archive.org Yijing text (503), UNESCO vol. 2 chapter PDFs (redirected or reset, not read), an imp-art.org page (403).
+  - Kanishka's first coins, in Greek, already carry the new letter once, in his name (basileus basileon kaneshkou); the Bactrian title has it four times. HIGH for the legends. https://en.wikipedia.org/wiki/Kanishka . The letter may be older than Kanishka, so story 01's account of its making is invention. Heraios coins (1st century, date disputed) seem to have it already in the word for Kushan: https://en.wikipedia.org/wiki/Heraios (reported by the Sonnet 5.6 reader).
+  # Added by the writer, same day
+  - The sh letter probably derives from a modified rho; the rival view is the old letter san. https://revistas.ucm.es/index.php/CFCG/article/download/48481/45303/82355 (search summary)
+  - Ancient dies: mirror image cut by hand; lower die fixed in an anvil or block, upper die on a punch struck with a hammer. General practice, not Kushan evidence. https://library.willamette.edu/hfma/omeka/exhibits/show/coinsofthegreekandromanworld/numismatichistory/mintingprocess (search summary)

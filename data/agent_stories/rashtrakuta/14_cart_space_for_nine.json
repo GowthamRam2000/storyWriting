@@ -1,0 +1,82 @@
+{
+  "id": "rashtrakuta-cart-space-for-nine",
+  "empire_id": "rashtrakuta-empire",
+  "title": "Nine This Way, Nine That Way",
+  "subtitle": "Nobody has ever backed an ox",
+  "summary": "Nine carts going west meet nine carts going east in a lane one cart wide. Nobody will go back first. By the fourth day the lane has a barber, a man selling chickpeas, and a new baby.",
+  "genre_tags": [
+    "humor",
+    "market"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "cart-yard boy",
+    "main_setting": "a walled lane in a cotton town",
+    "central_object": "two cubits of empty lane",
+    "conflict_engine": "pride, nose to nose",
+    "climax_mode": "a boy asks where they are all going",
+    "resolution_mode": "eighteen carts turn round and go home",
+    "ending_register": "farce",
+    "story_shape": "a traffic jam told by a lover of numbers"
+  },
+  "art_pages": [
+    2,
+    6
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "The lane was two hundred cubits long. Remember that; it matters.\n\nIt ran between two walls, from the east road to the west road, in a cotton town that was half-way to somewhere else, and it was exactly one cart wide. A cart with its oxen is eleven cubits from the nose to the tailboard. Remember that as well.\n\nOn a Tuesday in the picking season, nine cotton carts came in at the east end, going west. On the same Tuesday, at the same minute, nine cotton carts came in at the west end, going east. Nine elevens are ninety-nine, and twice that is a hundred and ninety-eight. So when they met in the middle, and the two front pairs of oxen stopped and looked each other in the eye, there were eighteen carts in that lane, and there were two cubits left over. The two cubits were between the noses.\n\n\"Back up,\" said Kesiga, who had the front cart going west.\n\n\"Back up yourself,\" said the other fellow. He was called Ereya, and had one eyebrow, but it went all the way across.\n\nNow nobody has ever backed an ox. It can't be done. An ox goes forward, or it stands still, or it sits down. It hasn't been told about the other way. And if by some miracle you did back one, there was another cart behind him, and another behind that, and at the back of the ninth cart was a man who wanted to know what the hold-up was.\n\n\"I'll wait, then,\" said Kesiga. He folded his arms. \"I'm in no hurry.\"\n\n\"Nor am I,\" said Ereya, and he folded his.\n\nThey had both been in such a hurry that they had come two days without stopping for dinner.",
+      "word_count": 297
+    },
+    {
+      "number": 2,
+      "content": "At the east end, right on the corner, there was a cart-yard, and it belonged to a man named Turuga.\n\nYou could always tell Turuga by the way he stood. He held his chin. He had a long chin, with a point to it, and he took it between his finger and thumb, and looked at you over the top, as if he was wondering whether to let you in on something. He charged two coppers a night for a cart and one for the oxen. He had a boy to do the work, whose name was Madhava, and who was thirteen, and the best measurer in that town. He couldn't look at a door without wanting to know how wide it was.\n\nBy noon the east-siders had sent round to say that somebody ought to do something, and Turuga came out to look. He stood there with his chin in his hand. Madhava fetched his cord and his pegs.\n\nHe pegged one end at the corner, and went off down the lane, stretching the cord out along the foot of the wall, past a cart, and a cart, and a cart. They were nose to tail, each ox with its chin on the cotton in front. He had to go in under the axles. He called out the numbers to Turuga as he went, and some of the carters called them back.\n\n\"A hundred and ninety-eight!\" he shouted.\n\n\"And how long's the lane?\" said Turuga.\n\n\"Two hundred!\"\n\n\"Well, there you are,\" said Turuga. \"They fit.\"\n\n\"They've got to come *out*, though,\" said Madhava. He came crawling back with cobwebs on his ears. \"It only wants one lot to say they'll go. We could unyoke, and...\"\n\n\"Which lot?\" said Turuga.\n\nMadhava looked down the lane. On the one side sat nine men with their arms folded. On the other side sat nine men with their arms folded.\n\n\"I'd let them cool down,\" said Turuga. \"And you'd better go round and ask if they want any straw. It'll be three coppers, over the wall.\"",
+      "word_count": 346
+    },
+    {
+      "number": 3,
+      "content": "Thirty-six oxen eat a good deal. By the second day it was four coppers.\n\nI had this from Madhava, who carried it. Turuga never came himself; he said that it was his back. The boy took eighteen loads of straw over that wall every morning, on a ladder, and thirty-six buckets, and he brought back other things in the empty buckets which I needn't go into. He got to know them all, by the tops of their heads.\n\nBy the end of the second day they had stopped insulting each other's mothers and had moved on to the oxen. On the third day it rained, and each side held that it was raining more on the other. A barber came by, along the wall, and called down to know if there was any trade; and they lowered him in on a rope. He began at the east end and shaved his way west. When he got to the middle, there was some feeling. It was seventeen men before he could get to the front of the other lot, and by then the first one wanted doing again. He told Madhava that it was the best pitch he had ever had. He never did come out. For all I know, he was the only man in the place who had got where he was going.\n\nThere was a man selling hot chickpeas by the third evening, sitting on the wall with his legs over.\n\nAnd on the fourth night, in the fifth cart from the west, somebody's wife had a baby. She'd been on her way to her mother's. It was a boy, and it weighed as much as a middling melon; I have that from the barber, who was holding the lamp. There was a howl, and everybody woke, all the way down, and there was a silence. Then the news was passed along from cart to cart. It got to Ereya, and he had no one left to pass it to. He looked at the oxen, and looked over their heads at Kesiga.\n\n\"It's a boy,\" he said, very stiffly.\n\n\"Tell her well done,\" said Kesiga.\n\nThey named it Sandu. It means the gap between two walls.",
+      "word_count": 370
+    },
+    {
+      "number": 4,
+      "content": "You'd think that would have done it. It very nearly did.\n\nOn the fifth morning Kesiga stood up on his cart, and cleared his throat. He said that he, for his part, had nothing against anybody. He was a reasonable man, and if the other side would care to go back, he'd think none the worse of them.\n\n\"That's handsome,\" said Ereya. \"I was about to say the same to you.\"\n\nSo they sat down again.\n\n\"But why *can't* you?\" said Madhava. He was on the wall, straddling it, with a bucket on each side. He had not slept much. He'd been doing sums. \"It's not even difficult! I've thought how you'd do it. You begin at the back. The last cart unyokes, and you unload it, and you turn the oxen, there's just room if they bend. Then you tip the cart up, on its tail, with the shaft in the air. It's only four cubits when it's standing up. You walk it round. You put it down again, facing out. It'd take an hour. Nine carts is nine hours! You could have been out of here on *Wednesday!*\"\n\nEighteen men looked up at him. It turned out they knew that. Every one of them had thought of it for himself by the first afternoon. They were carters.\n\n\"It isn't a matter of *how*, son,\" said Kesiga kindly.\n\n\"It's a matter of who,\" said Ereya.\n\nAnd they gave one another a nod, over the horns. It was the first thing that they had agreed about.\n\nIt was the baby that Madhava kept on thinking of. It was half a day old, and it had never been anywhere except a lane.",
+      "word_count": 281
+    },
+    {
+      "number": 5,
+      "content": "On the sixth day he came along the wall with no buckets at all. He sat down over the two cubits, with his feet hanging, and looked from one end to the other. There were a hundred bales down there going yellow. There was a line of washing. Two of the oxen in front had made friends, and were licking each other's faces.\n\n\"Can I ask you something?\" said Madhava. \"Where are you going?\"\n\n\"West,\" said Kesiga.\n\n\"Yes, but where *to?*\"\n\n\"The upper town. The price is up, there. They're paying eleven for a bale. We come from the lower town, and you can't get more than seven for it down there.\" He caught sight of Ereya's face. \"What?\"\n\n\"Who told you that?\" said Ereya.\n\n\"It's well known. Why?\"\n\n\"We're *from* the upper town,\" said Ereya. \"They're paying seven. We've come all this way because it's eleven in the lower.\"\n\nNobody spoke. You could hear the chickpeas.\n\n\"It's seven,\" said Kesiga. \"I was there a week ago. I sold my wife's bangles to get out of it.\"\n\n\"I live there,\" said Ereya. \"I live there, and it's seven.\"\n\nIt went back along the carts on both sides, one to the next, exactly as the baby had. You could follow it by the turbans. It got to the last cart at the west end, and to the last at the east; and there was a very long pause. Then from somewhere about the middle there began a sort of wheezing. It was a fat man, on the third cart, and he was holding on to his own bales with both arms. He was crying with laughter. It got hold of the next, and the next.\n\n\"I called you a goat's grandson!\" said Kesiga. He had to lean on the ox. \"I sat here six days! For *seven!*\"\n\n\"I'd have died in this lane,\" said Ereya, \"sooner than let you get there first.\"",
+      "word_count": 321
+    },
+    {
+      "number": 6,
+      "content": "They did it from the back, one cart at a time, as the boy had said. They unloaded, and unyoked, and stood the cart on its tail, and there was a dreadful moment each time when the shaft went over against the sky; and then everybody walked it round. The east-siders helped the west-siders and the other way about. They went over the top to do it, across the bales. It took an hour for each cart, and they did both ends together.\n\nSo it was nine hours. And when it was done, nine carts of cotton were facing east, and nine were facing west, and every one of them was pointing towards home.\n\nThe first nine went out by the west road as they were done, and drew up on the grass. The other nine came out at the corner, and they couldn't go anywhere that night. Madhava had the yard ready for them. He had marked it all out with posts and ropes, nine spaces, each the width of a cart and a hand over. By the time the last of them came round the corner it was dusk, and there was one gap left. It was Kesiga's, and it was the end one, and tight.\n\n\"Left!\" shouted Madhava. He walked backwards in front of the oxen, with both arms going. \"Left a bit. Come on, come on. There's a hand each side! *Straight!*\"\n\nIn it went. You couldn't have got a cat down there with it. The lane was empty. Madhava went and had a look. He'd never seen it without anything in it since he had learned to count them. It had a barber in it, sitting on a bucket, wondering where to go.\n\nHe measured it again while he was there. It was still two hundred.",
+      "word_count": 303
+    },
+    {
+      "number": 7,
+      "content": "They all had supper together in the yard, as they'd grown used to each other. The west lot walked back through the lane. It took them no time at all. They passed the baby round.\n\nIt wasn't as merry as you might think, though, when they had begun to count. There was six days' straw. The price of that had got up to nine. There were six days when nobody was picking. The rain had been in the bales; and somebody had come in on the road that afternoon, and he said that with eighteen loads kept off the market, both the towns had bought from the hill people instead, and it was four now in the upper one and three in the lower. Ereya did it on his fingers, and stopped. The mother of Sandu wouldn't see her own mother this year. No one was laughing by that time, not even the fat man.\n\n\"What I'd like to know,\" said Kesiga, \"is who it was that told us.\"\n\n\"With you, was it a man on the road?\" said Ereya.\n\n\"It was at a stopping place. I'd just pulled in for water. He came up quite friendly. He said, 'I wouldn't say this to everybody.'\"\n\n\"'But they're paying eleven,'\" said Ereya slowly. \"'If you go by the lane.'\"\n\n\"'You'll want somewhere to put up for the night,' he said to me.\"\n\n\"What did he look like?\" said the fat man.\n\n\"He was just ordinary,\" said Kesiga. \"He was a middling sort of man. But he had a way of standing.\" He put down his bread. He thought about it, and then took hold of his chin, with his finger and thumb, and looked at them over the top.\n\n\"That's him,\" said Ereya. He was doing it too.\n\nAll down the yard, one after another, they were all doing it; there were eighteen men sitting round that fire, each of them with his chin in his hand. Madhava had stopped with a bucket half-way to the trough. He looked at them. Then he looked behind him, at the gate.\n\nThey all turned round.\n\nTuruga took his hand away from his chin, and put it behind his back.",
+      "word_count": 367
+    }
+  ],
+  "qa_score": 0.9,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.9,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9/10 after its fixes. No second reader has scored it.",
+      "text_sha": "016d58517a74ed8e"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "016d58517a74ed8e"
+    }
+  }
+}

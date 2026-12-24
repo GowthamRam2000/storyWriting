@@ -1,0 +1,84 @@
+{
+  "id": "mughal-ice-from-sirmur",
+  "empire_id": "mughal-empire",
+  "title": "Something in the Ice",
+  "subtitle": "The more it melted, the better you could see it",
+  "summary": "Three men are taking a boatload of mountain snow down the Yamuna in the worst heat of May, and every hour of it costs them money. There is something dark inside one of the blocks, and the clumsy new hand keeps getting up at night.",
+  "genre_tags": [
+    "mystery",
+    "river"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "memory": {
+    "protagonist_role": "a deckhand of fifteen, telling it years later",
+    "main_setting": "an ice boat on the Yamuna in May",
+    "central_object": "a dark shape inside a block of snow",
+    "conflict_engine": "a cargo that melts as they argue",
+    "climax_mode": "the hatch is opened and left open",
+    "resolution_mode": "they let the load go",
+    "ending_register": "plain and sorrowful",
+    "story_shape": "a mystery that turns out to be a grief"
+  },
+  "creative_model": "claude-opus-5-6",
+  "pages": [
+    {
+      "number": 1,
+      "content": "The year I was fifteen we took a boat down to Agra and brought nothing.\n\nShe was an ice boat. Jalal steered her and owned a third of her, and I was the deckhand. Men cut the snow in the mountains behind Sirmur in winter and carried it down on their backs in spring. It went by raft to the edge of the plain. There it was rammed in a frame, three or four loads together, until it made one block as long as I was and a good deal heavier. We bedded the blocks in rice husk. We laid three thicknesses of felt over them, and wet clay over the felt, and then we ran for Agra as hard as we could go. It was May. The deck burned your feet. They paid by what was left on the scale at the end, so every idle hour came out of our pockets.\n\nYou did not stop to look at the stuff. You got it under the felt. But I was at the bottom of the plank that day with my arms round the last block but one, and the sun was behind it.\n\n\"There's something in this,\" I said.\n\nIt was the size of my hand and deep in. I could find no edge to it. The light came through the rest of the block, and in that one place it did not.\n\n\"It's a leaf,\" said Jalal.\n\n\"It's too thick.\"\n\n\"Then it's a dead bird. Get it *down*, Arman, for pity's sake.\"\n\nThere was a third man with us. Our regular hand had the fever, and this one had come along the bank that same morning and asked for the place at half pay. His name was Harpal. He was about fifty, with a red turban and a grey beard and a patch on his elbow. He had hold of the other end of the block. He was looking at me across the top of it, and I remember I thought him simple, because his mouth had come open.\n\n\"It's a leaf,\" he said to me. \"It's only a leaf.\"",
+      "word_count": 352
+    },
+    {
+      "number": 2,
+      "content": "He was no boatman. We were hardly round the first bend before I knew that.\n\nHe held his pole like a broom. He stood when he should have sat, and he was always on the wrong side of a rope. He told me that he could not swim. But he had legs like a bullock, and he worked, and he never spoke unless he was spoken to.\n\nAt night he got up. I slept in the bow, and I would wake and see him sitting by the hold with one hand flat on the clay. People sit up like that with a sick calf.\n\n\"I'm hot,\" he said, when he saw me looking.\n\nWe were all hot. That was the coolest place on the boat, and I thought no more about it.\n\nBelow Delhi there was hardly any river. It had split up among the sandbanks into five or six streams, and only one of them would float us. On the sixth day we came round a bend and there was a wheat boat across it, hard aground. She had one boy aboard. The rest had gone for oxen.\n\nJalal swung the stern in. I set my pole against the bank to hold her off, and he shouted to Harpal to get a line ashore. Harpal had the iron hook on its rope. He looked at it, and then he threw it as you would throw out dirty water, and it fell in the river. He threw it again and it caught in some roots. We came up short with a jerk that put me on my back.\n\n\"How long will they be with the oxen?\" said Jalal.\n\nThe boy thought tomorrow.\n\nJalal sat down on the steering bench with his head in his hands. The wind off the land was like the air from an oven door. Under the boards we could hear the load dripping. It is a pretty noise, and I have never liked it since.\n\nI looked round for Harpal. He was back at the hold, lying down, with his ear against it.",
+      "word_count": 347
+    },
+    {
+      "number": 3,
+      "content": "I had told the boy about the thing in the ice, for something to say, and he told the oxen men. By the next noon nine people were sitting on the bank guessing. One said it was a murdered man's hand. An old fellow held out for a jewel.\n\n\"It's getting clearer,\" I told them. I had lifted a corner of the felt that morning when I wetted down the clay, which I was not supposed to do. \"It's got a point to it at one end. Two points.\"\n\n\"You leave that shut,\" said Harpal.\n\nI had not heard him speak sharply before. He was carrying the tar bucket, and his hand shook so that the handle clicked against the rim.\n\nIt was then that I noticed the river was crooked.\n\nIt was the boat, of course. She was leaning. There was a cord with a lead on it that hung beside the middle post, and three notches cut in the wood to read it by, and I knelt down and looked. It should have hung at the first notch. It was out past the third. On that side there was a hand's breadth between the river and the deck.\n\n\"She's shifted,\" I called. \"It's the load. It's gone over.\"\n\n\"It can't have gone over,\" said Jalal. \"I packed it.\"\n\nHe came forward. He broke the edge of the clay and put in his arm to the shoulder, and felt about, and I saw his face change. When he drew the arm out he had a fistful of husk, and it was dry and warm.\n\n\"Somebody's been digging in there,\" he said. \"There's a hole you could get your head in.\" He was looking at Harpal. \"I wondered what you wanted at half pay. How much have you sold them? A block? Two?\" He jerked his chin at the bank. \"The wheat men, was it? At night, while the boy was asleep?\"\n\n\"I never sold any,\" said Harpal.\n\n\"Then what were you digging for?\"\n\nHarpal did not answer. He stood there holding his bucket. The boat creaked, and leaned a little more.",
+      "word_count": 352
+    },
+    {
+      "number": 4,
+      "content": "There was no time to have it out. Two of the blocks had gone down against the ribs on that side, and they had to come back to the middle, and to do that we had to take everything off and get in there with them.\n\nIt half killed Jalal to give the order. He broke the clay himself. We rolled back the felt, all three layers, and the cold came up into our faces, and where it met the wind it turned to steam, until I could not see my own hands. I jumped down into the husk. My legs were in midwinter and my head was in a furnace. I got the crowbar under the edge of the big block and Harpal took the rammer on the other side, and the river was slapping in over the edge by then.\n\n\"Now,\" I said.\n\nIt moved about an inch.\n\n\"*Now*,\" I said. \"Push! What's the matter with you?\"\n\nHe had stopped. The steam had blown off, and the sun was coming straight down into the ice, and it was as clear as a window. The thing was no more than four fingers in.\n\nIt had horns. It had a hump on its back, and a rope round its neck made from a bit of real string. It was a wooden bullock. It was a toy.\n\nHarpal let go of the rammer. He got down on his knees in the husk and laid his cheek against the block, and both his hands.\n\nI do not know how long that was. I was still leaning on the bar. I was afraid to let it down because of his fingers.\n\n\"Leave him a minute,\" said Jalal above me. I had worked for Jalal two years, and I had not heard him say that about anybody.",
+      "word_count": 303
+    },
+    {
+      "number": 5,
+      "content": "He was a snow-cutter. He told us, sitting on the edge of the hold with his feet hanging in it.\n\nHe had cut that snow himself, high up, above the last village. They pack it into pits in the hillside and tread it down, and it keeps there till the hot weather. He had his son with him that day. The boy was seven. He was no use, Harpal said, he only liked to come. He had the bullock with him because he took it everywhere, and he pushed it into the wall of the pit, as far as his arm would go, and smoothed over the hole.\n\n\"I said, 'You'll lose that.' And he said, 'No, I won't. It's so he'll keep. You can get him out for me when it's summer.'\"\n\nThe boy had a cough. It was no worse than other years. A month later he died.\n\n\"I meant to dig it out,\" said Harpal. \"I couldn't seem to go up there. Then the thaw came and they opened the pits, and it all went so fast. I cut that corner myself, to have it in my own load. I carried it down to the river, and I was going to get it out there. But there were the clerks, with their tally sticks. It's the emperor's snow. If I'd broken open a load they'd have had me for a thief, and I'd have had to say what it was for.\" He rubbed his knees. \"They took it off me and rammed it in with the others. So I followed the raft. I thought, somebody'll need a hand.\"\n\n\"You might have told us,\" I said.\n\n\"I'd have had to say it,\" said Harpal.\n\nI picked up the crowbar. I thought that was what he would want. But he put his hand between it and the ice. The wood was only pine, he said, and it had been in the wet since winter, and it would go like bread. He had watched the boy put it in. He would like it to come out the same way.",
+      "word_count": 350
+    },
+    {
+      "number": 6,
+      "content": "You have to understand what Jalal was. He counted the lentils. He once made me pay for a broken bowl over seven weeks.\n\nWe had her level by then. The oxen had come, and the wheat boat was sliding off the sand, and the good channel lay wide open in front of us. If we put the covers back that very minute there would be something left to weigh. The block would go down into the emperor's pit with the rest, and some evening a man would take a hammer to it for the sherbet.\n\nJalal stood looking at the felt. He had one corner of it in his hand, and I had the next, and I was waiting for him to give the word.\n\n\"She's still a bit heavy on that side,\" said Jalal.\n\nI looked at the lead. It hung straight.\n\n\"Better leave it off,\" he said. \"Let her trim herself.\" And he dropped his corner and went back to the steering oar, and for a long while after that he did not look round.\n\nSo we went down the Yamuna in the middle of May with the hold open to the sky. It did not drip now, it ran, and we baled it over the side in buckets. People came to the ends of their fields and shouted that our boat was smoking. At night, round that hatch, it was as cold as the hills. The three of us sat with our backs against the rolled felt and did not talk. The ice made a small ticking, over and over, all the way down.\n\nIt was the second morning, just as it turned grey. Harpal had not lain down at all. I heard something knock on the boards.\n\nHe picked it up and turned it over. It had three legs.\n\n\"That's all right,\" said Harpal. \"It was off before.\" He dried it on his beard.",
+      "word_count": 318
+    },
+    {
+      "number": 7,
+      "content": "We came in under the wall at Agra before it was light. They weigh it then, for the cool. There is a brick arch with steps going down inside, and a beam with two big pans. The clerk was called Latif. He had his lantern lit and his book under his arm, and a paper from the packers up the river with their count on it.\n\nThere were some lumps left in the corners. You could have carried them in your cap. We put them on the pan, since we had come all that way, and it did not move.\n\n\"Two hundred and ten maunds,\" said Latif, reading from his paper. He held up the lantern to look into the boat. He looked at the pan, and he looked at Jalal. \"Where is it?\"\n\n\"It melted,\" said Jalal.\n\n\"All of it?\"\n\n\"It was hot,\" said Jalal. He was holding out his slip for the clerk to write the weight on, and he went on holding it out. That was the season's money for the pair of us. He sold his third of the boat that summer, and I went to work for a brick-maker.\n\nI had the felt down on the steps to get the wet out of it. It weighed as much as a drowned man. I knelt on it and twisted, and the water came out brown and ran away down the steps towards the river, and that was all that anybody at Agra ever got of that load.\n\nHarpal had gone by then. He had not said goodbye. He had put his hand on my head as he went past me. He was up at the turn of the path, already quite small, with his bundle on his back, and he had a long way to walk.\n\nLatif lifted his lantern again. They are sharp, those clerks. They have to be.\n\n\"What's he got in the bundle?\" he said.\n\nI looked at Jalal, and Jalal was looking at his slip.\n\n\"It's a bullock,\" I said. \"It's a wooden one. It was his boy's. It was in the ice.\"\n\nI thought he would laugh. He stood there with the light on his face. Then he shut his book, and put it under his arm, and blew out the lantern.",
+      "word_count": 382
+    }
+  ],
+  "art_pages": [
+    2,
+    3,
+    4,
+    7
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "d2d81f5ecc676c51"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The writer worked from the sources listed in INDEX.yaml. The editing agent read every claim on 2026-12-23 without opening those sources again. All people and incidents are invented, apart from the saffron trial in 16, which is told in Jahangir's memoirs. Less certain: ice boats running to Agra (03, better attested for Delhi), the seep in 01, and the inspector's rule in 19, which is invented.",
+      "text_sha": "d2d81f5ecc676c51"
+    }
+  }
+}

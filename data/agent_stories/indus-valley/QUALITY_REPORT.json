@@ -1,0 +1,347 @@
+{
+  "empire_id": "indus-valley",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_what_does_it_say.json",
+      "id": "indus-what-does-it-say",
+      "title": "What Does It Say?",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        313,
+        378,
+        347,
+        459,
+        364,
+        392
+      ],
+      "total_words": 2253,
+      "issues": []
+    },
+    {
+      "file": "02_the_brick_with_feet_in_it.json",
+      "id": "indus-the-brick-with-feet-in-it",
+      "title": "The Brick with Feet in It",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        374,
+        390,
+        414,
+        353,
+        392,
+        401
+      ],
+      "total_words": 2324,
+      "issues": []
+    },
+    {
+      "file": "03_first_in.json",
+      "id": "indus-first-in",
+      "title": "First In",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        357,
+        373,
+        388,
+        384,
+        409,
+        482
+      ],
+      "total_words": 2393,
+      "issues": []
+    },
+    {
+      "file": "04_ten_shekels_for_a_tooth.json",
+      "id": "indus-ten-shekels-for-a-tooth",
+      "title": "Ten Shekels for a Tooth",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        270,
+        391,
+        373,
+        333,
+        392,
+        412
+      ],
+      "total_words": 2171,
+      "issues": []
+    },
+    {
+      "file": "05_i_had_a_hole_made_in_me.json",
+      "id": "indus-i-had-a-hole-made-in-me",
+      "title": "I Had a Hole Made in Me",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        341,
+        411,
+        367,
+        375,
+        367,
+        403
+      ],
+      "total_words": 2264,
+      "issues": []
+    },
+    {
+      "file": "06_the_smallest_stone.json",
+      "id": "indus-the-smallest-stone",
+      "title": "The Smallest Stone",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        409,
+        358,
+        375,
+        339,
+        370,
+        451
+      ],
+      "total_words": 2302,
+      "issues": []
+    },
+    {
+      "file": "07_what_comes_down.json",
+      "id": "indus-what-comes-down",
+      "title": "What Comes Down",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        397,
+        363,
+        393,
+        355,
+        366,
+        419
+      ],
+      "total_words": 2293,
+      "issues": []
+    },
+    {
+      "file": "08_the_house_under_the_house.json",
+      "id": "indus-the-house-under-the-house",
+      "title": "The House Under the House",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        349,
+        325,
+        324,
+        349,
+        340,
+        380
+      ],
+      "total_words": 2067,
+      "issues": []
+    },
+    {
+      "file": "09_stand_still.json",
+      "id": "indus-stand-still",
+      "title": "Stand Still",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        223,
+        265,
+        351,
+        337,
+        330,
+        448
+      ],
+      "total_words": 1954,
+      "issues": []
+    },
+    {
+      "file": "10_half_an_animal.json",
+      "id": "indus-half-an-animal",
+      "title": "Half an Animal",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        293,
+        319,
+        311,
+        345,
+        324,
+        353
+      ],
+      "total_words": 1945,
+      "issues": []
+    },
+    {
+      "file": "11_the_cotton_sheep.json",
+      "id": "indus-the-cotton-sheep",
+      "title": "The Cotton Sheep",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        366,
+        344,
+        325,
+        341,
+        336,
+        397
+      ],
+      "total_words": 2109,
+      "issues": []
+    },
+    {
+      "file": "12_exactly_like_home.json",
+      "id": "indus-exactly-like-home",
+      "title": "Exactly Like Home",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        346,
+        359,
+        339,
+        298,
+        375,
+        372
+      ],
+      "total_words": 2089,
+      "issues": []
+    },
+    {
+      "file": "13_two_nights_of_rain.json",
+      "id": "indus-two-nights-of-rain",
+      "title": "Two Nights of Rain",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        295,
+        340,
+        382,
+        301,
+        328,
+        394
+      ],
+      "total_words": 2040,
+      "issues": []
+    },
+    {
+      "file": "14_a_small_buffalo.json",
+      "id": "indus-a-small-buffalo",
+      "title": "A Small Buffalo",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        280,
+        332,
+        310,
+        312,
+        309,
+        370
+      ],
+      "total_words": 1913,
+      "issues": []
+    },
+    {
+      "file": "15_the_ship_in_the_field.json",
+      "id": "indus-the-ship-in-the-field",
+      "title": "The Ship in the Field",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        330,
+        342,
+        356,
+        323,
+        420,
+        391
+      ],
+      "total_words": 2162,
+      "issues": []
+    },
+    {
+      "file": "16_he_won_our_stairs.json",
+      "id": "indus-he-won-our-stairs",
+      "title": "He Won Our Stairs",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        306,
+        280,
+        309,
+        324,
+        351,
+        346
+      ],
+      "total_words": 1916,
+      "issues": []
+    },
+    {
+      "file": "17_the_left_arm.json",
+      "id": "indus-the-left-arm",
+      "title": "The Left Arm",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        320,
+        313,
+        412,
+        301,
+        331,
+        435
+      ],
+      "total_words": 2112,
+      "issues": []
+    },
+    {
+      "file": "18_both_ways.json",
+      "id": "indus-both-ways",
+      "title": "Both Ways",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        330,
+        340,
+        309,
+        334,
+        342,
+        399
+      ],
+      "total_words": 2054,
+      "issues": []
+    },
+    {
+      "file": "19_the_last_one_who_could.json",
+      "id": "indus-the-last-one-who-could",
+      "title": "The Last One Who Could",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        297,
+        334,
+        349,
+        334,
+        378,
+        350
+      ],
+      "total_words": 2042,
+      "issues": []
+    },
+    {
+      "file": "20_the_ferry.json",
+      "id": "indus-the-ferry",
+      "title": "The Ferry",
+      "ok": true,
+      "pages": 6,
+      "page_words": [
+        311,
+        327,
+        348,
+        337,
+        331,
+        380
+      ],
+      "total_words": 2034,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

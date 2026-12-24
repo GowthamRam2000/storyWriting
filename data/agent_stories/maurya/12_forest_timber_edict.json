@@ -1,0 +1,83 @@
+{
+  "id": "maurya-forest-timber-edict",
+  "empire_id": "maurya-empire",
+  "title": "Is the Tiger on the List?",
+  "subtitle": "Nobody may interrupt the king's officer while he is reading",
+  "summary": "Nobody may interrupt the king's officer while he reads out the list of animals. Vanaja has just seen paw prints that go in behind him and don't come out.",
+  "genre_tags": [
+    "animals",
+    "danger",
+    "humor"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "village tally-keeper",
+    "main_setting": "a forest clearing",
+    "central_object": "the king's list",
+    "conflict_engine": "nobody is allowed to warn him",
+    "climax_mode": "the tigress stands up",
+    "resolution_mode": "a list taken at its word",
+    "ending_register": "deadpan",
+    "story_shape": "one long silence"
+  },
+  "art_pages": [
+    2,
+    7
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "There were rules about the reading.\n\nThe first was that you stood up. The second was that you kept quiet. The words on the leaf were the king's own words, and when they were read out it was the same as if he'd been there in the clearing saying them; and nobody interrupts the king. Aranya had explained it before he began. He was the new forest officer. He was a tall young man with a very clean robe, and a blue sash, and a leaf as long as his arm, and he'd walked for two days to bring it.\n\n\"If anyone speaks before I've finished,\" said Aranya, \"it's a quarter of a coin.\"\n\nSo Vanaja didn't speak.\n\nShe was squatting by the big log with the tally stick. She was thirteen, and she kept the count for the village. They cut timber for the king, and so many logs went on the stack, and for every one she made a notch. She had been looking at the end of the log to see if it was sound. And then she looked at the ground beside it.\n\n\"'*When I had been anointed twenty-six years,*'\" read Aranya, \"'*I ordered that the following animals were not to be killed.*'\"\n\nIt had rained at dawn, and the clearing was as smooth as a new pot. There were a lot of people's feet. There were the marks of the oxen. And there was something else that came out from under the trees, and went along by the log as neat as stitches. They were round. They had four toes. Some of them were small, and might have been a dog's. Some of them weren't small. She put her hand down next to one, and spread out her fingers, and it was bigger than her hand.\n\nThey went past the log. They went between her uncle's feet and the officer's. They went in behind the timber stack.\n\nShe looked all along the other end of the stack. There was nothing but clean, wet mud. They hadn't come out.\n\n\"'*Parrots,*'\" read Aranya.",
+      "word_count": 346
+    },
+    {
+      "number": 2,
+      "content": "She pointed. It was all she could think of.\n\nHer uncle Vriksha was standing nearest, with his long pole on his shoulder. He frowned at her. *Stand up*, said the frown. She pointed harder. He looked down, to see what it was that she'd dropped.\n\nIt was interesting to watch. He looked at the mud. He looked at the stack. It was as high as his chin, and it was about four steps behind the officer's back. All the blood went out of Uncle Vriksha's face, from the top to the bottom, and it was as if somebody had pulled a plug out of him.\n\n\"'*Mynas,*'\" read Aranya. \"'*The red-headed duck. Wild geese.*'\"\n\nVriksha didn't have a quarter of a coin. He shut his mouth so hard that she heard it. Then he very slowly took the pole down off his shoulder.\n\n\"'*Bats,*'\" read Aranya. \"'*Queen ants. Terrapins. Boneless fish.*'\"\n\nHe read well, and he read slowly, and he'd left a little space after each of them so that people could think about it. \"What's a boneless fish?\" somebody would usually have said. No one said it. The word was going round. It was going round without any words. A person would get a nudge, and look down, and look at the stack; and then there'd be a gap where they'd been standing. The blacksmith's wife had picked up her baby. Two old men who couldn't walk without sticks were walking without sticks.\n\nAranya looked up. There was rather less of a crowd than there had been.\n\n\"You'll want to hear all this,\" he said coldly. \"It's for your own good.\"\n\nThey stopped. They all stood just where they were, with one foot out.\n\n\"'*The porcupine,*'\" said Aranya.\n\nFrom behind the logs there came a small, wet sound. It was like somebody taking off a tight boot. It was a yawn.",
+      "word_count": 311
+    },
+    {
+      "number": 3,
+      "content": "\"'*The squirrel,*'\" read Aranya. \"'*The twelve-horned deer. The bull that has been set free. The rhinoceros. The white dove. The village pigeon.*' Is something the matter with you?\"\n\nHe'd said it to Vriksha, who was making a face. It was the sort of face that you'd make if you were trying to lift up a man by the eyebrows.\n\nVriksha shook his head.\n\n\"Then I'd be glad if you'd put down that pole.\"\n\nHe put it down.\n\nSomething had come up over the top of the stack. It was round, and it was orange, and it had two round ears. It hooked its chin over the last log. It had very light blue eyes and it looked at the back of the officer's neck, and then it looked at his sash, which was long, and which had a tassel at the end that was moving in the breeze.\n\nIt had been born at about the new moon before last, Vanaja thought. It'd be all right as long as it stayed there. And there was only the one of them; and she'd just thought that when there was a second one. It climbed up on the head of the first.\n\nSo then there would be a mother.\n\n\"'*And all four-footed creatures,*'\" read Aranya, \"'*that are neither useful nor good to eat.*'\"\n\nHe turned the leaf over. There was as much again upon the back.\n\nEvery single person in that clearing was looking a bit above his left shoulder. He'd noticed it. He put up his hand and felt his hair.\n\nThe little one reached down with its paw, and patted the tassel.",
+      "word_count": 271
+    },
+    {
+      "number": 4,
+      "content": "\"'*She-goats, ewes and sows,*'\" read Aranya, a bit faster, \"'*that are with young, or are giving milk to their young, are not to be killed. Nor are the young ones, until they are six months old. Husks that have living things in them are not to be burnt. Forests*'—will you *stop* that?\"\n\nHe'd felt a tug. He twitched the sash away, without looking. He thought it was a child.\n\nIt was a great game. It came right over the top log after it, with its back legs going, and landed on its stomach in the mud, and got hold of the tassel with both front feet. It pulled. It growled. It sounded like a very small cart going over a very small bridge.\n\nAranya looked down.\n\nNobody would have blamed him for shouting. He didn't. He stood there with the king's words in his hands, and his lips went on moving. \"'*Forests are not to be burnt,*'\" he said, in a thin, high voice, \"'*without a reason.*'\" And then their mother stood up behind the stack.\n\nShe was so much *longer* than you'd think. It went on and on. She was wet all down one side where she'd been lying. She put her front feet on the logs and looked over, and her head was about as far away from Aranya's as yours is from this page. She wasn't angry. She looked tired. She looked like any woman who's lain down for one moment and had to get up again. She took them all in: the smith's wife, the two old men, Vriksha, and Vanaja, down there on her knees with the stick in her hand. Vanaja could see her own self in those eyes, quite tiny, holding a stick.\n\nIt got so quiet that you could hear the tassel being chewed.\n\nThe tigress came round the end of the logs. She walked in front of the king's officer, close enough to have wiped her whiskers on him. She took the cub by the scruff, and shook it till it let go, and went off across the clearing with it swinging. The other one fell off the stack and galloped after them. They went in under the trees. A branch moved, and then it was still.\n\nIt was some time before anyone breathed.\n\n\"That's a quarter of a coin,\" said Vanaja's grandfather, who was a little deaf, \"for whoever did that yawning.\"",
+      "word_count": 403
+    },
+    {
+      "number": 5,
+      "content": "They got Aranya down from the roof of the cook-hut with a ladder. No one had seen him go up there. He'd still got the leaf.\n\nHe drank some water. He sat upon a log and looked at his sash. When he was able to speak, he said that he'd have twenty spearmen there by the end of the week, and nets, and dogs. It was disgraceful. She was living in the middle of the king's timber. She'd have to be killed, and the young ones with her.\n\nPeople were nodding. They'd got children.\n\n\"You can't, though,\" said Vanaja.\n\nShe hadn't meant to say it. She'd been thinking about it, and it came out.\n\n\"I beg your pardon?\" said Aranya.\n\n\"It's on the list.\"\n\n\"It's nothing of the kind!\" He had two red spots on his cheeks. \"I've read that list in eleven villages. There's no *tiger* on the list.\"\n\n\"It isn't there by name,\" said Vanaja. She held on to her tally stick. She was used to keeping things in her head, for there were a good many logs, and you couldn't always find somewhere to put a notch. \"It said, all four-footed creatures. All of them, that are neither useful nor good to eat.\" She looked round. \"Does anybody eat them?\"\n\nNobody did.\n\n\"Is she *useful?*\" said Vanaja.\n\nThey thought about that quite honestly. \"I wouldn't say useful,\" said the smith.\n\n\"And she's got four feet,\" said Vanaja. \"We've just counted.\"\n\nAranya had the leaf open again. His finger was going along it. It went along, and it came back. They could hear him saying it under his breath, *neither useful nor good to eat*. It was very plain. It was in the king's own words. And he'd told them himself what it was if you went against those.\n\n\"It can't mean *that*,\" said Aranya.\n\n\"There's the milk part, as well,\" said Vanaja.\n\n\"That's *goats!*\"\n\n\"I know,\" she said. \"But if he'd be sorry about a goat.\"\n\nHe sat there for a long time. He was a young man, and he'd wanted to be a forest officer since he was seven. He used to have a wooden elephant. He looked at the row of marks that went in behind the logs, and at the place right next to them where there were two other marks, long and narrow, side by side. Those were from his own sandals. They'd been there all through the parrots.\n\n\"She could've had me at any time,\" said Aranya. \"Couldn't she?\"\n\n\"From before the parrots,\" said Vanaja.\n\nHe rolled up the leaf. He asked where they'd put his other sandal.",
+      "word_count": 436
+    },
+    {
+      "number": 6,
+      "content": "So nobody killed her. It would be nice to say that that was the end of it.\n\nNo one went into the forest alone, after that. You went in fours, with a drum. It took twice as long to cut a tree and they still wanted the same number of logs. The children couldn't go for berries. At night you'd hear her cough, down by the stream, and every dog in the village would get up and come indoors. And in the cold weather she took one of Uncle Vriksha's oxen. It was the brown one. He'd had it since it was a calf. He found what was left, and he covered it up with leaves, and came home, and sat on the step.\n\n\"I hope that they were nice for her,\" he said to Vanaja, \"all those words of yours.\"\n\nHe didn't speak to her again until the spring. When he had to have the count, he'd ask the smith to ask her.\n\nShe'd think about that when she was standing at the side of the haul road with her stick. She thought about it on the last day of the season, when it had been dry for a month, and there was dust all along the ruts like flour. She heard the wheels, and she got out of the way and began to feel for the notches. It was a smaller load than they'd used to send. Uncle Vriksha was walking at the oxen's heads. There was the white one, and there was a new one next to it that was brown as well, but it was the wrong brown.",
+      "word_count": 272
+    },
+    {
+      "number": 7,
+      "content": "He was looking straight in front of him. Then he looked down, and he said, \"Whoa.\"\n\nThere'd been deer over the road in the night. You could see where they'd crossed. And there were the others, on top of the deer. They were going the same way, very round and easy, like something out for a walk. There were three lots of them. Vanaja went down on her heels. She put her hand next to the one at the back, and spread her fingers out.\n\nIt was bigger than her hand.\n\n\"That's one of the little ones,\" said Vanaja.\n\nHer uncle stood there with the rope in his fist. He looked at it for a while. He looked down the road, where they'd gone, and it was empty, with the sun coming through in stripes.\n\n\"He's got big feet,\" said Vriksha. It was the first thing that he'd said to her since the winter. He took the oxen round by the edge, so as not to tread on them.\n\nThe officers had been told to go round again with the list, so when the rains came, Aranya came back.\n\nHe had a new sash. It was a short one. They could see that he had been practising. He stood out in the middle of the clearing, a good way from the timber, and he turned right round once before he unrolled the leaf. The whole village had come. They'd washed. The two old men were in front, with their sticks. Not a soul coughed. Aranya had read that list in thirty villages by now, and no one had ever listened to it like this. There wasn't a whisper. There wasn't a foot that moved.\n\nHe felt quite touched.\n\n\"'*Parrots,*'\" he read. \"'*Mynas.*'\"\n\nHe looked up. They were standing in rows, with their mouths a little bit open. There were sixty-three of them, and the babies. They weren't looking at the leaf, and they weren't looking at him.\n\n\"'*Bats,*'\" said Aranya, more slowly.\n\nThey were all of them looking just behind him.",
+      "word_count": 341
+    }
+  ],
+  "qa_score": 0.8,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.8,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "96ada21a18c05ef7"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "96ada21a18c05ef7"
+    }
+  }
+}

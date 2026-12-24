@@ -1,21 +1,58 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
 import { useAuthStore } from "@/stores/authStore";
 import { useUiStore } from "@/stores/uiStore";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { signOut } from "firebase/auth";
-import { LogOut, User, Menu, X, Crown } from "lucide-react";
+import { LogOut, User, Menu, X, Award } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { AchievementBadge } from "@/components/ui/Badge";
+import { BrandMark } from "@/components/brand/BrandMark";
+import { buttonVariants } from "@/components/ui/button";
+import { ThemeButton } from "@/components/layout/ThemeButton";
+import { cn } from "@/lib/utils";
+
+const NAV_LINKS = [
+  { href: "/empires/", label: "Library", match: (p: string) => p.startsWith("/empires") },
+  { href: "/profile/", label: "Your reading", match: (p: string) => p.startsWith("/profile") },
+  { href: "/about/", label: "About", match: (p: string) => p.startsWith("/about") },
+];
 
 export default function Navbar() {
   const { user, initialized, logout } = useAuthStore();
   const achievements = useUiStore((s) => s.achievements);
+  const pathname = usePathname() || "/";
   const [menuOpen, setMenuOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
   const [showAchievements, setShowAchievements] = useState(false);
+  const profileRef = useRef<HTMLDivElement>(null);
+  const [lastPath, setLastPath] = useState(pathname);
+
+  // Close menus on navigation (reset during render, not in an effect) and on
+  // outside click / Escape.
+  if (pathname !== lastPath) {
+    setLastPath(pathname);
+    setMenuOpen(false);
+    setProfileOpen(false);
+    setShowAchievements(false);
+  }
+
+  useEffect(() => {
+    if (!profileOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (profileRef.current && !profileRef.current.contains(e.target as Node)) setProfileOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setProfileOpen(false);
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [profileOpen]);
 
   const handleLogout = async () => {
     try {
@@ -29,129 +66,129 @@ export default function Navbar() {
     }
   };
 
-  const navLinks = [
-    { href: "/", label: "Home" },
-    { href: "/empires/", label: "Empires" },
-    { href: "/about/", label: "About" },
-  ];
-
   return (
-    <header className="sticky top-0 z-50 w-full border-b-2 border-saffron/15 bg-cream/90 backdrop-blur-xl">
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 py-3">
-        <Link href="/" className="flex items-center gap-2.5 group">
-          <motion.div
-            className="flex items-center justify-center w-10 h-10 rounded-2xl bg-gradient-to-br from-saffron to-[#E68A2E] text-white shadow-sticker"
-            whileHover={{ rotate: [0, -10, 10, 0], scale: 1.12, y: -2 }}
-            whileTap={{ scale: 0.9 }}
-            transition={{ duration: 0.4 }}
-          >
-            <Crown size={18} />
-          </motion.div>
-          <span className="font-baloo text-lg sm:text-xl font-extrabold text-indiaNavy tracking-tight">
-            Indian Empires
+    <header
+      className={cn(
+        "phone:hidden on-dark sticky top-0 z-50 w-full text-on-dark light:border-b light:border-line light:bg-paper light:bg-none light:backdrop-blur-none",
+        // Over the map the bar disappears; everywhere else it is glass.
+        pathname === "/" && !menuOpen ? "bg-gradient-to-b from-indigo-night/80 to-transparent" : "border-b border-tint/[0.06] bg-indigo-night/70 backdrop-blur-xl",
+      )}
+    >
+      <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label="Main">
+        <Link href="/" className="group flex items-center gap-2.5 rounded-lg sm:gap-3" aria-label="Tales of Indian Empires, home">
+          <BrandMark className="size-9 shrink-0 transition-transform duration-300 ease-bounce group-hover:-rotate-6 group-hover:scale-110" />
+          <span className="whitespace-nowrap font-display text-[1.15rem] font-bold leading-none sm:text-[1.35rem] tracking-[-0.01em]">
+            Tales of Indian Empires
           </span>
         </Link>
 
-        {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-6">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="relative text-sm font-bold text-ink-soft hover:text-saffron transition-colors group"
-            >
-              {link.label}
-              <span className="absolute -bottom-1 left-0 h-0.5 w-0 bg-saffron transition-all duration-300 group-hover:w-full" />
-            </Link>
-          ))}
+        <div className="hidden items-center gap-1 md:flex">
+          {NAV_LINKS.map((link) => {
+            const active = link.match(pathname);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "group relative rounded-lg px-3.5 py-2.5 text-[0.95rem] font-semibold transition-colors",
+                  active ? "text-on-dark" : "text-on-dark-soft hover:text-on-dark",
+                )}
+              >
+                {link.label}
+                <span
+                  className={cn(
+                    "absolute inset-x-3.5 -bottom-[11px] h-[3px] rounded-full bg-turmeric transition-transform duration-300 ease-page",
+                    !active && "scale-x-0 group-hover:scale-x-100",
+                  )}
+                />
+              </Link>
+            );
+          })}
 
-          {/* Achievements button */}
           {achievements.length > 0 && (
             <button
               onClick={() => setShowAchievements((v) => !v)}
-              className="flex items-center gap-1.5 rounded-full bg-sunshine-soft border-2 border-sunshine/40 px-2.5 py-1.5 text-xs font-bold text-sunshine-ink shadow-sticker-sunshine hover:bg-sunshine/30 transition"
+              className="ml-2 flex h-11 items-center gap-1.5 rounded-full border border-tint/20 px-3 text-sm font-semibold text-on-dark transition hover:bg-tint/10"
               aria-label={`Achievements: ${achievements.length} unlocked`}
-              title="Your achievements"
+              aria-expanded={showAchievements}
             >
-              <Crown size={13} />
+              <Award className="size-4 text-gold-ink" />
               {achievements.length}
             </button>
           )}
 
-          {initialized && user ? (
-            <div className="relative">
-              <button
-                onClick={() => setProfileOpen(!profileOpen)}
-                className="flex items-center gap-2 p-1 rounded-full hover:bg-saffron/10 transition"
-                aria-label="Open profile menu"
-                aria-expanded={profileOpen}
-              >
-                <ProfileAvatar
-                  displayName={user.displayName}
-                  email={user.email}
-                  photoURL={user.photoURL}
-                />
-              </button>
+          <ThemeButton />
 
-              <AnimatePresence>
-                {profileOpen && (
-                  <motion.div
-                    initial={{ opacity: 0, y: -8, scale: 0.95 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -8, scale: 0.95 }}
-                    transition={{ duration: 0.15 }}
-                    className="absolute right-0 top-full mt-2 w-48 rounded-2xl border-2 border-saffron/15 bg-white shadow-sticker-lg py-1 overflow-hidden"
-                  >
-                    <div className="px-4 py-2 border-b border-stone-100">
-                      <p className="text-sm font-bold text-ink truncate">
-                        {user.displayName || "Reader"}
-                      </p>
-                      <p className="text-xs text-ink-soft truncate">{user.email}</p>
-                    </div>
-                    <Link
-                      href="/profile/"
-                      onClick={() => setProfileOpen(false)}
-                      className="flex items-center gap-2 px-4 py-2.5 text-sm text-ink-soft hover:bg-saffron/10 transition"
+          <div className="ml-3 flex items-center">
+            {initialized && user ? (
+              <div className="relative" ref={profileRef}>
+                <button
+                  onClick={() => setProfileOpen((v) => !v)}
+                  className="flex items-center rounded-full p-0.5 transition hover:bg-tint/10"
+                  aria-label="Open profile menu"
+                  aria-expanded={profileOpen}
+                  aria-haspopup="menu"
+                >
+                  <ProfileAvatar displayName={user.displayName} email={user.email} photoURL={user.photoURL} />
+                </button>
+
+                <AnimatePresence>
+                  {profileOpen && (
+                    <motion.div
+                      role="menu"
+                      initial={{ opacity: 0, y: -6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -6 }}
+                      transition={{ duration: 0.14 }}
+                      className="absolute right-0 top-full mt-3 w-64 overflow-hidden rounded-[var(--radius-card)] border border-tint/15 bg-paper/95 py-1.5 text-ink shadow-float backdrop-blur-xl"
                     >
-                      <User size={15} />
-                      Profile
-                    </Link>
-                    <button
-                      onClick={() => {
-                        setProfileOpen(false);
-                        handleLogout();
-                      }}
-                      className="w-full flex items-center gap-2 px-4 py-2.5 text-sm text-candy-ink hover:bg-candy/10 transition"
-                    >
-                      <LogOut size={15} />
-                      Sign out
-                    </button>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-          ) : (
-            <Link
-              href="/auth/login/"
-              className="rounded-2xl bg-gradient-to-r from-saffron to-[#E68A2E] px-4 py-2 text-sm font-bold text-white shadow-sticker hover:shadow-sticker-lg transition-shadow"
-            >
-              Sign in
-            </Link>
-          )}
+                      <div className="border-b border-tint/10 px-4 pb-3 pt-2">
+                        <p className="truncate font-semibold">{user.displayName || "Reader"}</p>
+                        <p className="truncate text-[0.9375rem] text-ink-soft">{user.email}</p>
+                      </div>
+                      <Link
+                        role="menuitem"
+                        href="/profile/#account"
+                        className="flex min-h-11 items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-tint/[0.06] focus-visible:bg-tint/[0.06]"
+                      >
+                        <User className="size-4 text-ink-soft" />
+                        Your account
+                      </Link>
+                      <button
+                        role="menuitem"
+                        onClick={() => {
+                          setProfileOpen(false);
+                          handleLogout();
+                        }}
+                        className="flex min-h-11 w-full items-center gap-2.5 px-4 py-2.5 text-left text-[0.95rem] text-madder-ink hover:bg-madder-soft focus-visible:bg-madder-soft"
+                      >
+                        <LogOut className="size-4" />
+                        Sign out
+                      </button>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            ) : (
+              <Link href="/auth/login/" className={buttonVariants({ variant: "outline-dark", size: "sm" })}>
+                Sign in
+              </Link>
+            )}
+          </div>
         </div>
 
-        {/* Mobile hamburger */}
+        <ThemeButton className="ml-auto md:hidden" />
         <button
-          onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden p-2 rounded-xl hover:bg-saffron/10 transition"
-          aria-label="Toggle menu"
+          onClick={() => setMenuOpen((v) => !v)}
+          className="-mr-2 grid size-11 place-items-center rounded-lg transition hover:bg-tint/10 md:hidden"
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
         >
-          {menuOpen ? <X size={22} /> : <Menu size={22} />}
+          {menuOpen ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
       </nav>
 
-      {/* Mobile menu */}
       <AnimatePresence>
         {menuOpen && (
           <motion.div
@@ -159,35 +196,27 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden border-t-2 border-saffron/15 bg-cream/95 backdrop-blur-md overflow-hidden"
+            className="overflow-hidden border-t border-tint/10 bg-indigo-night md:hidden"
           >
-            <div className="px-4 py-3 space-y-1">
-              {navLinks.map((link) => (
+            <div className="space-y-1 px-4 pb-5 pt-3">
+              {NAV_LINKS.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  onClick={() => setMenuOpen(false)}
-                  className="block px-3 py-2.5 rounded-xl text-sm font-bold text-ink-soft hover:bg-saffron/10 transition"
+                  aria-current={link.match(pathname) ? "page" : undefined}
+                  className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-tint/10 aria-[current=page]:bg-tint/10"
                 >
                   {link.label}
                 </Link>
               ))}
-
               {initialized && user ? (
                 <>
-                  <Link
-                    href="/profile/"
-                    onClick={() => setMenuOpen(false)}
-                    className="block px-3 py-2.5 rounded-xl text-sm font-bold text-ink-soft hover:bg-saffron/10 transition"
-                  >
-                    Profile
-                  </Link>
                   <button
                     onClick={() => {
                       setMenuOpen(false);
                       handleLogout();
                     }}
-                    className="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-candy-ink hover:bg-candy/10 transition"
+                    className="block w-full rounded-xl px-3 py-3 text-left text-lg font-semibold text-madder-ink hover:bg-madder-soft"
                   >
                     Sign out
                   </button>
@@ -195,8 +224,7 @@ export default function Navbar() {
               ) : (
                 <Link
                   href="/auth/login/"
-                  onClick={() => setMenuOpen(false)}
-                  className="block px-3 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-saffron to-[#E68A2E] text-white text-center shadow-sticker"
+                  className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "mt-3 w-full")}
                 >
                   Sign in
                 </Link>
@@ -206,24 +234,23 @@ export default function Navbar() {
         )}
       </AnimatePresence>
 
-      {/* Achievements dropdown */}
       <AnimatePresence>
         {showAchievements && achievements.length > 0 && (
           <motion.div
-            initial={{ opacity: 0, y: -8 }}
+            initial={{ opacity: 0, y: -6 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            className="absolute right-4 top-full mt-1 w-72 rounded-card border-2 border-sunshine/40 bg-white p-4 shadow-sticker-lg md:right-20"
+            exit={{ opacity: 0, y: -6 }}
+            className="absolute right-4 top-full mt-2 w-[min(24rem,calc(100vw-2rem))] rounded-[var(--radius-card)] border border-tint/15 bg-paper/95 p-5 text-ink shadow-float backdrop-blur-xl md:right-24"
           >
-            <h3 className="font-baloo text-sm font-bold text-indiaNavy mb-3">Your achievements</h3>
-            <div className="grid grid-cols-3 gap-4 pb-6">
+            <h3 className="mb-4 font-display text-[1.2rem] font-semibold leading-tight">Your achievements</h3>
+            <div className="grid grid-cols-3 gap-x-3 gap-y-5 pb-5">
               {achievements.map((a) => (
                 <AchievementBadge key={a.id} achievement={a.id} size="sm" />
               ))}
             </div>
             <button
               onClick={() => setShowAchievements(false)}
-              className="w-full rounded-xl bg-stone-100 py-2 text-xs font-bold text-ink-soft hover:bg-stone-200 transition"
+              className={cn(buttonVariants({ variant: "outline", size: "sm" }), "w-full")}
             >
               Close
             </button>
@@ -248,18 +275,19 @@ function ProfileAvatar({
 
   if (photoURL && !imageFailed) {
     return (
+      // eslint-disable-next-line @next/next/no-img-element -- remote avatar URL; no optimisation needed at 36px
       <img
         src={photoURL}
-        alt={displayName || email || "Profile"}
+        alt=""
         referrerPolicy="no-referrer"
         onError={() => setImageFailed(true)}
-        className="h-9 w-9 rounded-full object-cover border-2 border-saffron/40 shadow-sticker-sunshine bg-stone-50"
+        className="size-9 rounded-full border-2 border-turmeric/70 bg-indigo-raised object-cover"
       />
     );
   }
 
   return (
-    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-saffron to-[#E68A2E] text-white font-bold text-xs shadow-sticker border-2 border-sunshine/40">
+    <span className="flex size-9 items-center justify-center rounded-full bg-turmeric text-sm font-bold text-on-gold">
       {fallbackInitial}
     </span>
   );

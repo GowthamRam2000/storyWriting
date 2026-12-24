@@ -1,0 +1,369 @@
+{
+  "empire_id": "kakatiya-dynasty",
+  "batch_issues": [],
+  "passed": [
+    {
+      "file": "01_i_heard_you_stop.json",
+      "id": "kakatiya-the-third-plank",
+      "title": "I Heard You Stop",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        399,
+        379,
+        324,
+        337,
+        466,
+        393,
+        374
+      ],
+      "total_words": 2672,
+      "issues": []
+    },
+    {
+      "file": "02_what_a_nice_pot.json",
+      "id": "kakatiya-what-the-sea-brought",
+      "title": "What a Nice Pot",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        383,
+        383,
+        441,
+        395,
+        398,
+        402,
+        429
+      ],
+      "total_words": 2831,
+      "issues": []
+    },
+    {
+      "file": "03_have_you_found_it_yet.json",
+      "id": "kakatiya-the-stone-that-was-there",
+      "title": "Have You Found It Yet?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        428,
+        420,
+        449,
+        445,
+        362,
+        344,
+        395
+      ],
+      "total_words": 2843,
+      "issues": []
+    },
+    {
+      "file": "04_what_do_you_put_in_them.json",
+      "id": "kakatiya-bricks-that-float",
+      "title": "What Do You Put in Them?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        379,
+        352,
+        372,
+        343,
+        438,
+        349,
+        470
+      ],
+      "total_words": 2703,
+      "issues": []
+    },
+    {
+      "file": "05_he_carries_the_water.json",
+      "id": "kakatiya-the-second-drum",
+      "title": "He Carries the Water",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        328,
+        332,
+        311,
+        337,
+        337,
+        315,
+        499
+      ],
+      "total_words": 2459,
+      "issues": []
+    },
+    {
+      "file": "06_twelve.json",
+      "id": "kakatiya-thread-too-fine",
+      "title": "Twelve",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        340,
+        364,
+        364,
+        359,
+        439,
+        346,
+        329
+      ],
+      "total_words": 2541,
+      "issues": []
+    },
+    {
+      "file": "07_somebody_in_the_forge.json",
+      "id": "kakatiya-the-bar-from-far-away",
+      "title": "Somebody in the Forge",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        347,
+        446,
+        346,
+        362,
+        403,
+        379,
+        437
+      ],
+      "total_words": 2720,
+      "issues": []
+    },
+    {
+      "file": "08_nobody_this_time.json",
+      "id": "kakatiya-one-more-crossing",
+      "title": "Nobody, This Time",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        352,
+        343,
+        333,
+        387,
+        365,
+        365,
+        386,
+        399
+      ],
+      "total_words": 2930,
+      "issues": []
+    },
+    {
+      "file": "09_everybody_owes_dubbanna.json",
+      "id": "kakatiya-fathers-nine-days",
+      "title": "Everybody Owes Dubbanna",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        310,
+        278,
+        313,
+        351,
+        361,
+        391,
+        460
+      ],
+      "total_words": 2464,
+      "issues": []
+    },
+    {
+      "file": "10_one_a_night.json",
+      "id": "kakatiya-the-swans-beak",
+      "title": "One a Night",
+      "ok": true,
+      "pages": 8,
+      "page_words": [
+        371,
+        330,
+        298,
+        333,
+        323,
+        343,
+        321,
+        330
+      ],
+      "total_words": 2649,
+      "issues": []
+    },
+    {
+      "file": "11_everybody_move_over.json",
+      "id": "kakatiya-forty-steps-east",
+      "title": "Everybody Move Over",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        368,
+        395,
+        354,
+        337,
+        336,
+        289,
+        457
+      ],
+      "total_words": 2536,
+      "issues": []
+    },
+    {
+      "file": "12_i_do_not_like_the_song.json",
+      "id": "kakatiya-the-salt-road",
+      "title": "I Do Not Like the Song",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        383,
+        330,
+        283,
+        376,
+        374,
+        354,
+        475
+      ],
+      "total_words": 2575,
+      "issues": []
+    },
+    {
+      "file": "13_is_it_whole.json",
+      "id": "kakatiya-the-watchmans-daughter",
+      "title": "Is It Whole?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        335,
+        356,
+        402,
+        353,
+        368,
+        356,
+        463
+      ],
+      "total_words": 2633,
+      "issues": []
+    },
+    {
+      "file": "14_he_is_over_the_rope.json",
+      "id": "kakatiya-fish-day",
+      "title": "He's Over the Rope!",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        354,
+        317,
+        315,
+        346,
+        331,
+        426,
+        364
+      ],
+      "total_words": 2453,
+      "issues": []
+    },
+    {
+      "file": "15_what_do_you_want_him_for.json",
+      "id": "kakatiya-the-blind-bullock",
+      "title": "What Do You Want Him For?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        307,
+        396,
+        416,
+        368,
+        306,
+        452,
+        396
+      ],
+      "total_words": 2641,
+      "issues": []
+    },
+    {
+      "file": "16_too_much_lime.json",
+      "id": "kakatiya-one-blue-vat",
+      "title": "Too Much Lime",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        390,
+        320,
+        335,
+        300,
+        316,
+        332,
+        457
+      ],
+      "total_words": 2450,
+      "issues": []
+    },
+    {
+      "file": "17_rice_and_butter.json",
+      "id": "kakatiya-what-horses-eat",
+      "title": "Rice and Butter",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        320,
+        364,
+        350,
+        317,
+        433,
+        391,
+        443
+      ],
+      "total_words": 2618,
+      "issues": []
+    },
+    {
+      "file": "18_my_fathers_moustache.json",
+      "id": "kakatiya-honey-for-salt",
+      "title": "My Father's Moustache",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        287,
+        288,
+        325,
+        329,
+        337,
+        313,
+        411
+      ],
+      "total_words": 2290,
+      "issues": []
+    },
+    {
+      "file": "19_one_short.json",
+      "id": "kakatiya-seven-wedges",
+      "title": "One Short",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        323,
+        301,
+        310,
+        358,
+        371,
+        292,
+        430
+      ],
+      "total_words": 2385,
+      "issues": []
+    },
+    {
+      "file": "20_whats_that_pebble_for.json",
+      "id": "kakatiya-the-sinking-bowl",
+      "title": "What's That Pebble For?",
+      "ok": true,
+      "pages": 7,
+      "page_words": [
+        348,
+        302,
+        418,
+        337,
+        361,
+        351,
+        404
+      ],
+      "total_words": 2521,
+      "issues": []
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "maurya-sesame-press-share",
+  "empire_id": "maurya-empire",
+  "title": "The Only Light in the Lane",
+  "subtitle": "He had said that he would know the house by its lamp",
+  "summary": "Harita's father sees nothing but lights, and he said that he'd know the house by its lamp. They're letting him out on the one night when every house has one.",
+  "genre_tags": [
+    "family",
+    "festival"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "oil-presser's girl",
+    "main_setting": "a lane on the night of the autumn moon",
+    "central_object": "a small clay lamp",
+    "conflict_engine": "too many lights",
+    "climax_mode": "a whole lane goes dark",
+    "resolution_mode": "a father comes home",
+    "ending_register": "hushed",
+    "story_shape": "one night against the clock"
+  },
+  "art_pages": [
+    1,
+    3
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "There's a beam over the oil press, and there are notches in it.\n\nHarita cuts one at every full moon. She has to kneel up on the big beam to do it, with her knife, and she blows away the bits. She's twelve. Below her is the stone bowl, as deep as a well, where the sesame goes, and the baskets, and the row of jars. It all smells sweet and brown. It's the oldest smell that she knows.\n\n\"You'll have that through, one of these days,\" says her uncle. \"You'll have it down on our heads.\"\n\n\"It's only small,\" says Harita.\n\n\"Forty-seven small ones,\" says Tila. He's waving his arms about. He does it when he's worried. There's a man with him in the doorway, turning a lump of wet clay over in his fingers. He's from the city, and he comes in every evening to see how much they've pressed, and then he seals up the beam so that nobody can press any more in the night and not pay for it. He's called Raksha. He has a spear, and a blue band round his hair. When he isn't sealing up presses he's a guard, at the prison by the north wall.\n\nHe has never once said anything about that. But he knows whose girl she is, and he looks at the notches. He looks at them for a long time tonight. He doesn't put on the seal.\n\n\"When did he go in?\" says Raksha.\n\nThey don't talk about it, in this house. Tila's arms have come down.\n\n\"Four years at the next full moon,\" says Harita.\n\nIt was a tax. It was for two jars of oil. There'd been a bad harvest, and he had signed something for a neighbour, and the neighbour had gone away. He can hardly see, her father. He could never see much. He put his mark where they told him to.\n\n\"They let some of them go at the autumn moon,\" says Raksha. He's still looking at the beam. \"It's the old ones, and the sick ones. It's a kindness, for the feast. There's a list.\" He squeezes the clay. \"They read it to us today,\" he says.",
+      "word_count": 366
+    },
+    {
+      "number": 2,
+      "content": "She doesn't sleep. She goes over it in the dark.\n\nShe was eight. They'd come for him at night, and he had stopped in the lane, with a man on each side of him, and turned round. He had his face up. He was looking for the door. He couldn't see the door, and he couldn't see her, she knew that he couldn't; he was looking about a hand too far to the left.\n\nBut he had always been able to see a light. A lamp was a sort of yellow flower, he said, with the edges coming off. It was why he liked the work. In all of that lane it was only the oil-presser's that burned a lamp at night, the others were too poor for it; and when he'd been out late he would come down between the walls with his hand stretched out in front of him, straight to the yellow flower.\n\n\"You keep that lit,\" he'd said to her. He'd said it in quite an ordinary voice. \"I'll know the house. All right? You keep that lit and I'll find you.\"\n\nShe's lit it every night. It's in a niche by the door. It's four years, nearly, and she's never missed. There was a time that they had no oil to eat with. She'd lit it. Tila had said something, and then had gone out and stood in the yard.\n\nIt's got to be the evening of the feast. Raksha says so. They'll let them out by the north gate, at dusk, all of them at once, and after that it's up to them. No one will bring him. There's nobody to spare. And he's not to be waited for at the gate. It's a rule. There were people crushed, one year.\n\n\"He knows the way,\" says Tila. He's said it a good many times. \"He's lived here all his life. He'll only have to look for the lamp.\"",
+      "word_count": 324
+    },
+    {
+      "number": 3,
+      "content": "It's the night of the autumn moon, and everybody's out.\n\nIt's one of the nights when you can walk about as late as you like and there's no trumpet. They've swept the lane. They've hung up leaves. Harita has washed her hair, and she's got on her white dress, and it's too short for her. She has cooked. There's a clean mat. The sky's still a bit green at the edge and the moon hasn't come up over the wall yet. She takes a twig from the fire, and goes to the niche, and bends down, and holds it to the wick.\n\nIt catches. She puts her hand round it till it stands up straight.\n\nRaksha is there. He's come off duty, and he's still got his spear. He's brought the stick. It's what they give you, for each prisoner, so that you can show you've had him back; there's a notch for every month. He's holding it out to Tila, and Tila, in his blue cloak, takes it from him, and doesn't seem to know what to do with it. He keeps on running his thumb along.\n\n\"He's out,\" says Raksha. \"I saw him go through. He's thin.\" He clears his throat. \"They took off the irons, and he fell over. It's only that he wasn't used to it. He's a bit slow. I told him to turn left at the well.\"\n\n\"Did he say anything?\" says Harita.\n\n\"He asked was it dark yet,\" says Raksha.\n\nShe has turned round to look up the lane. She's smiling. She has the twig still burning in her fingers. She looks up as far as the bend, where he'll be coming from.\n\nThere's a lamp at the basket-maker's. There are two at the dyer's. There's a row of them, all along the top of the washerwoman's wall, little clay ones, seven or eight, and more on the other side, and more behind, and somebody's put one on the step of the shut-up house. They're on the roofs. They've hung them in the trees. As far as she can see, right up to the bend and round it, on both sides, there are lamps.\n\nIt's the feast. Everyone has saved up for it. It's the one night when they can afford the oil.\n\nIt looks like a whole field of yellow flowers.",
+      "word_count": 389
+    },
+    {
+      "number": 4,
+      "content": "\"I sold it to them,\" says Harita. \"I sold them all that oil.\"\n\nShe's been selling it for a week. She'd been so pleased.\n\nTila has started to run up towards the bend. He'll go to the well, he says, he'll find him. But there are six ways from the north gate to the well; and it's packed, there are thousands of people. There's dancing. Raksha has gone the other way. She can hear him shouting out her father's name, and she can hear that there's a drum as well, and that there are a good many people laughing and shouting out names.\n\nShe's by herself. She looks at her lamp. It's a very small one.\n\nShe could make a bigger light. She could set fire to something. But he won't be looking for a big one. She sees him, quite clearly, in a street full of flowers, turning round and round with his hand held out.\n\nThere's only one other thing to do, and it's a dreadful thing to ask.\n\nShe goes to the basket-maker's. They're all sitting out in front, with the children. There's a new baby. They've made a pattern of lamps on the ground in the shape of a lotus, and they're so proud of it that they call out to her to come and look.\n\n\"Please,\" says Harita, \"would you put it out?\"\n\nThey stop smiling. They think that she's being rude.\n\nShe tells them. She isn't any good at it. She gets it in the wrong order. \"He can only see lights,\" she says. \"He'll think that all of them are ours.\"\n\nThe basket-maker's wife looks at her lotus. It's taken her the whole afternoon. She looks at the baby, and at the girl who's standing there in a dress that's too short. She's known her since she was born. She'd forgotten, really, that there was a father.\n\nThen she licks her finger and thumb, and kneels down, and begins from the middle.",
+      "word_count": 329
+    },
+    {
+      "number": 5,
+      "content": "The dyer does his without saying a word. The washerwoman says, \"What, *all* of them?\" and then she says, \"Oh, my dear,\" and goes along the wall with a wet cloth. The boys from the corner want to know if they can do it by spitting.\n\nIt goes faster, after that. It's got ahead of her. She knocks at a door, and before she's opened her mouth they say, \"It's for the oil man, isn't it?\" and it goes dark. They're calling it across the roofs. She sees a whole tree go out, one branch after another, as if someone was picking them.\n\nThere are some who don't want to. A man comes out who's a stranger; he has rented the big house for the feast, and there are guests. \"It's *unlucky*,\" he says. \"You can't sit in the dark on the night of the moon! What will people think?\" He has twenty lamps, real bronze. The basket-maker has come up with his baby on his arm. The dyer's come. They don't say anything to him. They just stand there in the dark, and he can see how many they are, and that all of them are looking at his lamps. He says that it's absolutely ridiculous. He goes in, and they see the lights in the windows going out, from the left to the right, and hear him bump into something.\n\nThere's one left. It's right up by the bend, on the ground, in front of a low door. It's a very little lamp, no more than a saucer. An old woman is sitting on the step behind it.\n\nHarita has seen her at the well. She's never talked to her. \"Please,\" she says. \"My father's coming home. He was let out tonight. Could you—\"\n\n\"I heard,\" says the old woman. \"They were calling it over the wall.\" She doesn't move. \"I had one in there,\" she says. \"He went in the year of the flood. My boy. They read out the list to me, at the gate, and he wasn't on it. But I thought that they might have made a mistake.\"\n\nIt's a small flame, and it's leaning over a bit. They both look at it.\n\n\"I'll wait until yours has come,\" says Harita. \"I'll put ours out, afterwards. And then you can light yours, and it'll be the only one.\"\n\nShe doesn't know what else to say. She's twelve.\n\nThe old woman bends down. It takes her two breaths.",
+      "word_count": 413
+    },
+    {
+      "number": 6,
+      "content": "It's so dark.\n\nShe hadn't known what it would be like. The moon's behind the big wall still, and the lane's as black as the inside of a jar. She runs back with her hands out. There are people all along it, on both sides. She can't see them, but she can hear them breathing. Nobody has gone in. Someone has hold of a dog's mouth. Further off, over the roofs, there's the noise of the feast, and all that part of the sky is orange. And here there's a hole cut out of it, one lane long.\n\nAt the bottom of it there's a light.\n\nIt's as small as a seed. She walks towards it, and it's odd, she's never seen it from here before. She's never been the one who was coming. You can't see the house. You can't see the wall, or the niche. It's only hanging there. It's yellow, and if you half shut your eyes the edges come off it.\n\nShe stands next to it. Tila's there, he hasn't found him. She can tell that it's her uncle by the sesame. He's got hold of her sleeve.\n\nThey wait. The baby makes a noise, and it's hushed.\n\n\"He might've gone by,\" says Tila, very low. \"He might have gone by before. When they were all lit.\"\n\n\"Ssh,\" says somebody in the dark, quite sharply.\n\nThere's a sound.\n\nIt's a long way up, round by the bend. It's a dry sort of sound, a brushing. It stops. It starts again. It's someone's hand. It's feeling its way along a wall.",
+      "word_count": 264
+    },
+    {
+      "number": 7,
+      "content": "It comes so slowly. It comes past the old woman's step. It comes past the big house, and you can hear where the plaster stops and the bricks begin. No one says a word. There must be sixty people, and they stand there with their backs to the walls and pull in their feet for him, and he goes by, right in front of them, an arm's length off, and he hasn't any idea that they're there. There's a foot that drags. He's talking to himself a bit. He's saying, \"There it is. There it is. There it is.\"\n\nShe wants to run. Her uncle has got her by the sleeve, and she's glad of it. Her father's looking at the lamp. If she runs up there then he'll lose it.\n\nHe walks out of the dark and there's a little light on him. It gets his feet first. Then it gets his hands. He's got so small! He's all bones and beard, there's grey in it, and his eyes are wide open and there's a yellow spot in each of them. He's stopped a bit too far to the left. He's smiling at the wall.\n\n\"It's a quiet night for the feast,\" he says. \"Isn't anyone out?\"\n\nShe can't speak. She hears Tila trying to, and he can't either.\n\n\"I thought that there'd be lamps,\" says her father. \"I was afraid of it, all the way. I thought, what if it's the feast, and they've all got lamps?\" He puts up his hand and he finds the edge of the niche, and he feels along it, and holds his palm over the flame, close, to be sure that it's hot. \"You kept it lit,\" he says. \"Harita? Are you there?\"\n\n\"I'm here,\" says Harita.\n\nHe turns to the voice. He bends down. He puts his hand out in front of him, low, with the fingers spread, just where the top of her head was. He's done it every night for four years, very likely; he knows exactly how high it is. And there's nothing there. He moves it about a little in the air. He's still smiling, but he's begun to look puzzled, and a bit afraid.\n\n\"Where are you?\" he says.\n\nAll down the lane there isn't a sound.\n\n\"Up,\" says Harita. \"I'm further up.\"",
+      "word_count": 387
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "a3302eed6b15d5ed"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "a3302eed6b15d5ed"
+    }
+  }
+}

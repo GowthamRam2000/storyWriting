@@ -1,0 +1,71 @@
+{
+  "id": "mysore-they-are-eating",
+  "empire_id": "mysore-kingdom",
+  "title": "They Are Eating",
+  "subtitle": "They ate all night. You could hear it, like rain",
+  "summary": "The village must raise silkworms in perfect quiet, with no onions and no garlic. Nobody reads the last rule until the cocoons are spun.",
+  "genre_tags": [
+    "family",
+    "craft",
+    "animals"
+  ],
+  "target_age": 13,
+  "qa_score": 0.8,
+  "qa_feedback": "Independent cold reader: 8.0/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
+  "generation_status": "completed",
+  "revision_count": 2,
+  "memory": {
+    "protagonist_role": "silk-rearer's girl",
+    "main_setting": "a village given silkworm eggs by order",
+    "central_object": "a tray of cocoons",
+    "conflict_engine": "forty thousand silkworms must have perfect quiet",
+    "climax_mode": "one tray hidden from the pot",
+    "resolution_mode": "the whole season's silk, and the chance of another",
+    "ending_register": "tender",
+    "story_shape": "months of care, then a choice"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "The silkworms came in a tray, wrapped up in a wet cloth. You could have put the whole lot in a spoon.\n\nThey were no bigger than commas. There were forty thousand to a tray. A man on a horse had brought them, by order, with a paper of instructions, and he read it out under the tree to the entire village, all but the last page. The sultan wished to have silk. They had it in Bengal, and they had it in Muscat, and he saw no reason why it shouldn't be made here. He'd had mulberry bushes planted along both sides of the tank a year ago. Now here were the worms. Each house would take a tray.\n\n\"What do they do?\" said Gauri's father, Siddappa. He was looking into it with one eye.\n\n\"They eat,\" said the man.\n\nHe was quite right. By the end of a week they were as long as an eyelash. By the end of two you could see their faces. Gauri was twelve, and she had to cut leaves for them, and carry in leaves, and lay leaves on them like a blanket, and by the time she'd got to the end of the tray they'd be sitting there on the bare stalks at the beginning with their heads up, looking for her. They ate in the morning, and at noon, and they ate at midnight. They wanted fresh leaves, and dry ones. They could not have them wet. When all forty thousand of them were eating together you could hear it from the road. It was like steady rain on a roof.\n\n\"I dreamed that they'd finished the leaves,\" said Gauri's mother, \"and started on the door.\"",
+      "word_count": 286
+    },
+    {
+      "number": 2,
+      "content": "And then there were the rules. The man had left them all but the last page.\n\nThere was to be no noise, because they were nervous. There was to be no smoke. There mustn't be anyone in the room with a cold. They couldn't bear a smell of any kind, so there were to be no onions in the house, and no garlic, no fried fish, and no hair-oil. No one was to quarrel in front of them. If they got too hot they died. If they were too cold they died, and if there was thunder they were liable to die of the shock.\n\n\"I've had six children,\" said Gauri's grandmother. \"And I never took so much trouble over the lot of you together.\"\n\nShe was called Sakamma. She had a small, brown, cross face, and she'd said from the beginning that it would come to no good. It was she who gave up the most. She'd had garlic with her dinner every day for sixty-eight years. Now it was one clove, on a Friday, and she had to go and eat it on the far side of the tank, by herself, in the dark, with her back to the wind. Then she would rinse out her mouth, and come home on tiptoe, and sit down by the tray.\n\n\"You needn't sit with them, Ajji,\" said Gauri.\n\n\"Somebody ought to see they don't get up to anything,\" said her grandmother.\n\nThey lived in a hush. Siddappa learned to sneeze inwards. The baby was sent to an aunt. If the neighbours wanted to have an argument they'd do it in the road, in whispers, with their hands. It was a funny thing, but you did get to feel something for them. They were as white as milk by then, and as fat as a finger, and cool, and they had a way of rearing up and swaying a bit as if they were trying to remember a song. Gauri knew it was silly. But she'd come in with her arms full, and all the heads came up. No one else had ever been so pleased to see her.\n\n\"Good evening, my ladies,\" she heard her grandmother saying, one night, when she thought there was nobody awake.\n\nIn the week before the new moon, they stopped eating.",
+      "word_count": 386
+    },
+    {
+      "number": 3,
+      "content": "The silence woke up the whole house. Everyone came running with lamps. They thought they'd died. But the worms had climbed up on the twigs that had been put ready for them, and they were all moving their heads, very slowly, from side to side, in the shape of an eight. If you put your eye right up to one you could see that there was something coming out of its mouth. It was like a line of light.\n\nThey did it for three days without once stopping. They shut themselves up in it. You could see them in there, for a while, going round and round, like somebody behind a curtain. Then you couldn't see them. And there on the twigs were forty thousand small gold cocoons.\n\nWell, the village went off its head. There was garlic fried in every house that night. They'd done it! They were going to be rich! They would each of them have a roof with tiles on, and Gauri was to have an ear-ring for each ear. The man on the horse came back, and he picked up one of the cocoons, and squeezed it, and he gave a whistle. He told them it was as good as China. There was a quarter of a kos of thread on every one.\n\n\"All off the one worm?\" said Siddappa.\n\n\"All in one piece. You find the end, and you reel it off. You've just got to do it before the week's out.\" He was looking for his other glove. \"I'll read you the last page,\" said the man. \"You want a big pot. You get the water good and hot, not quite boiling, and you tip them in.\"\n\n\"With the worms inside?\" said Sakamma.\n\nNobody had noticed her, she was so small. She was standing behind the tray.\n\n\"Well, yes,\" said the man.\n\n\"But it would kill them.\"\n\n\"It's got to,\" said the man. He was kind about it. He had plainly said it in other villages. \"If you leave them they'll turn into moths. They make a hole, to get out. And then your thread's no good, do you see? It's all in bits. You can't have both.\" He folded up the paper. \"It doesn't hurt them, mother,\" he told her. \"They're asleep.\"",
+      "word_count": 380
+    },
+    {
+      "number": 4,
+      "content": "No one thought about it very much. They were poor, and it was only worms. People boil things every day of the week. Gauri's father borrowed the wedding cauldron.\n\nBut Gauri had started to think about it, and she wished that she could stop. She lay there that night listening. There wasn't any rain on the roof. She was thinking of all those heads coming up when she opened the door. *It's a pair of ear-rings*, she told herself. *It's tiles.* Then she heard the string of the cot creak, on the other side of the room.\n\nThe door opened, and it shut again.\n\nShe found her grandmother in the worm-room, sitting on the floor. She had no lamp. The moon was coming in, and all the twigs glimmered. She had one cocoon in the palm of her hand, held up close to her good ear.\n\n\"There's somebody in there,\" said Sakamma. \"He's knocking.\"\n\n\"Father's lit the fire,\" said Gauri. \"It's for the morning.\"\n\n\"I know that.\"\n\n\"We need the money, Ajji. There's the roof.\"\n\n\"I know,\" said her grandmother again. \"I'm not a fool. I'm not going to do anything.\" She put the cocoon back on its twig. She had to have two tries at it. \"I only thought I'd come and sit,\" she said. \"I've sat with them all this time. I never told them what it was for.\" She was silent. Then she said, in her usual cross voice, \"I gave up *garlic* for them.\"\n\nGauri sat down as well. The floor was cold. They leaned against each other. It would soon be light, and she could smell the smoke.\n\nGauri thought about it often, afterwards. She was a sensible girl. She knew what it would cost, she had been told it to the last coin. She looked along the wall. There were twelve trays there by now, for they'd had to be spread out as they grew. The one at the end was the smallest, and it had the runts in it, that had come late.\n\n\"They'd never miss the one tray,\" said Gauri.",
+      "word_count": 348
+    },
+    {
+      "number": 5,
+      "content": "They hid it in the rice-store, under a mat. The rest went into the pot. She helped. She thought she ought to. It smelled horrible, and the gold thread came up out of it on to the wheel, on and on, wet and shining, and it was the loveliest thing that she had ever seen in her life. She didn't look down into the water.\n\nIt was ten days before anything happened. She'd gone to fetch the rice. She lifted up the mat, and something moved.\n\nThey were coming out. They were white. They had small, furry, crumpled faces, and feathers for eyebrows. They crawled up on to the edge of the tray, and stood there, all wet, and shook, and opened up their wings. She shouted for her grandmother. By the time that Sakamma had got there they were on the wall, and on the sacks, three thousand of them, all trembling together. It made a wind. It was so light that you only felt it on your eyelids.\n\n\"Go on, then,\" said the old woman. She had thrown the door wide open. There was the whole of the evening out there, with the sky gone green, and the mulberry bushes down by the water. \"Go on! Shoo!\"\n\nThey didn't. They walked about. They fluttered and fell over. A silk-moth can't fly. No one had told them that either. It has been kept in trays for so many thousands of years, and it's been given its dinner, and it has forgotten how. It's got no mouth to eat with. They have three days or so, and they find each other, and that's all they want.",
+      "word_count": 276
+    },
+    {
+      "number": 6,
+      "content": "Sakamma stood in the doorway with her hands hanging down. She had her chin stuck out. Gauri could not look at her.\n\n\"Well,\" said her grandmother in the end. \"They're out, anyhow.\" She lowered herself on to a sack. After some time a moth came walking along her shoulder. It went up by way of her ear, and it got to the top of her head, and there it stopped, on the thin grey hair, and shivered its wings. She sat quite still for it. \"What a face you've got,\" she said. \"You look like my husband.\"\n\nIt got about, of course. You can't hide three thousand moths. The man with the paper was very angry. He said you had to have them all or none, that was how you kept off disease, and there'd been eggs laid in all the wrong places. He took back the trays. The next village got them, and it has tiled roofs now. Siddappa's leaked as it always had. \"Was it worth it?\" he asked his mother, the first night of the rains. He had to shout, because of the drips.\n\n\"Ask me when it's dry,\" said Sakamma, and she moved the bowl over with her foot.\n\nBut that was afterwards. For three nights, while they lasted, Gauri slept in the rice-store, with her grandmother snoring beside her, reeking of garlic. She kept waking up. It was quite dark, and there wasn't a sound. She could just feel the wind of them on her face, coming and going.",
+      "word_count": 254
+    }
+  ],
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-5",
+      "score": 0.8,
+      "notes": "Independent cold reread (Sonnet 5.5) of the full revised story. One or two lines were corrected after that read. Written and revised by claude-opus-5-6."
+    },
+    "historical": {
+      "model": "claude-sonnet-5-5",
+      "score": 0.8,
+      "notes": "Claims checked against published sources (Sonnet 5.5) on 2026-12-22; doubtful ones were corrected or are plain invention."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "gupta-pattern-lied",
+  "empire_id": "gupta-empire",
+  "title": "Thirty-Nine Geese",
+  "subtitle": "The cloth is perfectly plain. The whole family has sworn to it.",
+  "summary": "Father hasn't spoken for a year. Tomorrow his cloth goes through the town gate, and whatever anybody asks, the whole family has agreed on what to say.",
+  "genre_tags": [
+    "humor",
+    "family",
+    "weaving"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "weaver's daughter who counts",
+    "main_setting": "the silk-weavers' street in Dashapura, about 473",
+    "central_object": "a length of white cloth",
+    "conflict_engine": "Plain cloth pays a small toll and figured cloth a big one, so the family swears that Father's new piece is plain, though he hasn't spoken for a year and nobody has asked him.",
+    "climax_mode": "held up with nine lamps behind it, it is full of geese, white on white; the clerk can't see them, the family is nearly safe, and the silent man cannot bear to hear it called plain",
+    "resolution_mode": "speaks-out",
+    "ending_register": "comic, then grave",
+    "story_shape": "one evening's inspection",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    2,
+    4
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "\"It's plain,\" said Mother. \"If anybody asks you, it's plain. Say it.\"\n\n\"It's plain,\" said Vasanti.\n\n\"Again. And don't look at the ceiling.\"\n\nThis was on account of the gate. If you wove a length of cloth in Dashapura and somebody wanted to take it out of the town, he had to stop at the gate and pay. It was one copper for a plain piece. But if there was anything *on* the cloth, a stripe, or a flower, or so much as a spot, then it was figured, and for figured cloth they took one coin in every ten. It was the difference between a mosquito and a crocodile. So the merchants always wanted to know, before they bought a thing, whether it was plain.\n\nThe merchant from Ujjain had asked it that very morning. Mother had been taking red wool out of the vat, up to her elbows. \"Plain?\" she'd said. \"It's as plain as my mother-in-law.\" He had paid her half the money, and he'd be back for the cloth tomorrow. He was going to take it straight to the gate.\n\n\"But it *is* plain,\" said Vasanti. \"Isn't it?\"\n\nThey both looked at Father.\n\nHe was in the back room, at the loom, with his back to them. You mostly saw him from that side. He'd been at that same piece since the end of the rains. It was cotton, bleached white, twelve arms long, and he'd hardly let anyone near it. The shuttle went across, *clack*, and it came back. He didn't turn round.\n\n\"He'd have said if it wasn't,\" said Vasanti.\n\nAs soon as it was out she wished that she could put it back in. Mother wrung the wool as if it had been somebody's neck.\n\nFather hadn't said a word to anybody for a year.",
+      "word_count": 304
+    },
+    {
+      "number": 2,
+      "content": "There was nothing wrong with his throat. The physician had looked down it. There was nothing wrong with his ears either, for if you told him that dinner was ready he came. He simply did not say anything. It had begun as a sulk, and the whole house had tiptoed round it waiting for it to finish, and that was last winter.\n\nYou got used to it. Mother had got so used to it that she did both halves. \"Is there enough salt in that?\" she'd say. \"There is? Good. You think it wants a bit more? Well, you know where it's kept.\" The whole house was like that. Vasanti's aunt talked, and both grandmothers talked, and the neighbours put their heads in and talked, and in the middle of it was this one quiet place with a man in it.\n\nVasanti did the counting. She was thirteen, and she couldn't weave a straight edge yet, but nobody in the street could count like her. She had a cord for it, with a knot for every tenth thread. That afternoon she was going over a printed piece for the shop next door. It had a pattern of little red squares in rows, and it was supposed to have forty to the row. She held up her cord with both hands, and went along it.\n\n\"Thirty-nine,\" she said.\n\n\"What?\" said Mother. She was out in the yard, holding up a hank of red to drip. She was cheerful again. She'd been spending the merchant's money in her head.\n\n\"There ought to be forty. They've left one out.\"\n\n\"Then count it again, and get forty!\"\n\n*Clack*, went the loom, and stopped.\n\nIt didn't usually stop. Vasanti looked round. Her father had turned about on his bench. He was looking at her, at the cord and at the red squares, and he had his mouth a little open. For a moment she was sure that he was going to say something. She held her breath.\n\nThen he turned back again. *Clack*.\n\n\"He says count it again,\" said Mother.",
+      "word_count": 346
+    },
+    {
+      "number": 3,
+      "content": "The toll clerk came after dark.\n\nNobody was expecting him. It was his day off. But he had been having a drink with the merchant from Ujjain, and the merchant had told him what a bargain he'd got: twelve arms of cotton from the silent man in the silk-weavers' street, and all of it as plain as milk. And the clerk had put down his cup.\n\n\"I said to myself,\" said the clerk, \"why would he be so *pleased*?\"\n\nHis name was Nandaka. He was tall, and he was short-sighted, and he held his head forward like a heron over a pond. He wasn't a bad man. He had a list of eighty-one kinds of cloth, which he had made himself, and he was very much afraid of missing one.\n\n\"It's plain,\" said Mother.\n\n\"It's plain,\" said the aunt.\n\n\"It's plain,\" said both of the grandmothers, not quite together.\n\n\"It's plain,\" said Vasanti, and she looked at the ceiling.\n\n\"I'm delighted to hear it,\" said Nandaka. \"Then nobody will mind if I have a look.\"\n\nWell, there it was. It was on the loom, and it was white. He bent down until his nose was nearly in it. He went along it from one end to the other, sniffing. He felt it between his finger and thumb. \"It's thick here,\" he said, \"and it's thin there. Why's that?\"\n\n\"He had a cold,\" said Mother.\n\n\"And this?\"\n\n\"That's where he got over it.\"\n\nNandaka stood up straight, as far as he ever did. He looked at the loom. He looked at Father, who was sitting beside it with his hands on his knees and gazing at the wall. \"I believe that I should like to see it with a light behind it,\" said the clerk. \"Have you got a lamp?\"",
+      "word_count": 302
+    },
+    {
+      "number": 4,
+      "content": "They had nine. They'd got them out for a wedding in the spring. Mother set them on the floor herself, four down one side and four down the other, and the biggest one at the end, and she banged down every one.\n\nIt had to be cut off the loom. Father did that. He did it slowly, thread by thread. Then Mother took hold of one corner of the cloth and the clerk took hold of another, and they stretched it out between them in the air with the lamps shining up through it from below. Vasanti stood beside her mother. The aunt and the grandmothers were crammed into the doorway, and the woman from next door had come in to borrow some oil, and stayed.\n\nIt hung there. It was like a sheet of light.\n\nAnd then Vasanti saw a goose.\n\nIt was hardly there. It was white on white. Where the weave was close the cloth was a very little darker, and where it was loose the lamp came through, and if you stopped looking *at* it, and let your eyes go lazy, there it was, with its neck stretched out and its wings up. And there was one behind it. There was one behind that. They were coming up out of the bottom corner in a long crooked line, one after another, right across the cloth, and no two of them were the same. One had its feet down. One was looking back over its shoulder. You could nearly hear them.\n\nVasanti took hold of her mother's skirt. She felt it when her mother saw them too. Mother went as stiff as a post.\n\n\"*Oh*,\" said the woman from next door.\n\n\"What?\" said Nandaka. \"What is it?\"\n\n\"I've left something on the fire,\" said the woman from next door.\n\n\"Can you see something?\"\n\n\"I can't see anything at all,\" said Mother loudly. \"I never saw such a plain piece of cloth. It's a disgrace. Can you see anything, Vasanti?\"\n\n\"No,\" said Vasanti. Her voice came out as a squeak. They were so *beautiful*. \"It's just white.\"\n\n\"Mother?\"\n\n\"It's white,\" said the first grandmother, and she wiped her eyes.\n\n\"White as a bone,\" said the second one.",
+      "word_count": 369
+    },
+    {
+      "number": 5,
+      "content": "He was closer to them than anyone, and that was the trouble. His nose was right up against the cloth, and he was going along it a thread at a time, with his eyes screwed up, and all he saw was threads. He had his nose on a wing. He went all the way down the neck.\n\n\"It's uneven,\" said Nandaka. \"I'll say that. It's most uneven.\" He sighed. He was a fair man, and he looked quite put out. \"I'd made certain that I should find something. Well, I beg your pardon. It's plain. In fact it's rather badly done.\"\n\nNobody breathed. He let go of his corner. Out came his leaf and his pen, and he wrote it down, and said it aloud as he wrote, as clerks do. \"One piece, cotton, twelve arms. Plain. Poor work.\" Mother was already folding up her end. Vasanti could feel her shaking all over, and it took her a moment to understand that she was trying not to laugh.\n\n\"Quite plain,\" said Nandaka, writing. \"Nothing in it.\"\n\n\"There are geese in it,\" said somebody.\n\nIt was a rusty sort of voice. It sounded as though it had been left out in the rain. Vasanti looked round to see who had come in.\n\nFather had stood up.\n\n\"Don't,\" said Mother. \"Oh, don't. Not *now*. You've had a whole *year!*\"\n\n\"There are geese in it,\" said Father again. He was trembling. He took the cloth out of her hands, and he shook it out, and held it up against the lamps with his own two arms. \"Stand over there. No, further than that. Go right back to the door. Now look at it. Don't look for anything. Just look at it.\"\n\nNandaka went and stood at the door, among the grandmothers. He put his head forward. Then, bit by bit, he put it back.\n\nIt was quite a while before he spoke.\n\n\"I haven't got that one on my list,\" said Nandaka.",
+      "word_count": 329
+    },
+    {
+      "number": 6,
+      "content": "It cost them everything. There was the toll, one in ten; and it would be the merchant's toll by rights, only he'd paid for plain, and he wasn't going to be told that it was geese. There was a fine on top of that for saying what they had all said. The clerk worked it out at the table with the first grandmother watching his fingers. It came to rather more than the merchant had given them. Nandaka was sorry about it. He said so, and he took the money.\n\n\"I don't understand you!\" said Mother. She had reached the crying part. \"I said that it was plain, and you heard me. You sat there. You let me tell them it was plain, and all the time you'd gone and put a, a *flock* in it! What did you do it for? Who was ever going to see it?\"\n\nFather had laid the cloth over the bench. He was smoothing it out. He looked like a man who had been set down in a strange town. \"I didn't mean to say anything,\" he said. \"Only, he said there was nothing in it.\"\n\n\"How many are there?\" said Nandaka.\n\nHe was in the doorway with his bag on his shoulder. They'd thought that he'd gone.\n\n\"It's for the form,\" he said, and he went rather red. \"If I'm to make a new line for it, I ought to put how many.\"\n\n\"Vasanti'll count them,\" said Father.\n\nHe'd said her name. She got down on the floor by the big lamp, and he held it up for her, and she didn't need the cord. She touched them one at a time, very lightly. The line went up from the corner and over the middle, and there were some in front who flew close together, and there was a straggly bit, with gaps. She got to the end. She went back, and did it over again.\n\n\"Thirty-nine,\" said Vasanti.\n\nIt just came out. She'd said it that afternoon, and nobody had thought anything of it. Mother had said, *count it again and get forty*. She was still saying something now, about the merchant; and then she wasn't saying anything.\n\n\"That's an awkward number,\" said Nandaka. \"Is it meant to be forty?\"\n\nThere was a place in the line. It was about two-thirds of the way along. The one behind hadn't closed up. The one in front was the one that was looking over its shoulder. You wouldn't have noticed it, unless you were counting; and then you couldn't see anything else, just that bit of white cloth with nothing in it, exactly the size of a goose.\n\nThere'd been a lot of them who went, last year. The king's men had come through with a drum. Half the young men in the street had put down their shuttles, because nobody was buying silk, and there was a war on somewhere in the north, and they gave you a bow. Vasanti's brother had been the best weaver of the lot of them. He was called Sthira. Father had told him that if he went out of that door he needn't trouble to come back in by it. Those were the last words that he had said; and Sthira had gone.\n\n\"No,\" said Father. \"It's meant to be thirty-nine.\"\n\nHe put out his hand, and laid it flat on the empty place.\n\n\"I've left him room,\" he said.",
+      "word_count": 576
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "8afdbf16ffa1dec5"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "8afdbf16ffa1dec5"
+    }
+  }
+}

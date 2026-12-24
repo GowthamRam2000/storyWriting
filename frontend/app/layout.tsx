@@ -1,68 +1,76 @@
-import type { Metadata } from "next";
-import { Noto_Serif, Noto_Sans, Kalam, Baloo_2 } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Atkinson_Hyperlegible, Eczar, Lexend, Mukta, Rozha_One } from "next/font/google";
 import "./globals.css";
+import { HOME_TITLE, SITE_LINE, SITE_URL } from "@/lib/site";
 import ClientProviders from "@/components/providers/ClientProviders";
 
-const notoSerif = Noto_Serif({
+// Both faces come from Indian foundries (Rosetta / Ek Type) and were drawn
+// alongside Indic scripts — the subject's own type tradition, not a default.
+const eczar = Eczar({
   subsets: ["latin"],
-  variable: "--font-noto-serif",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const notoSans = Noto_Sans({
-  subsets: ["latin"],
-  variable: "--font-noto-sans",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const kalam = Kalam({
-  subsets: ["latin"],
-  variable: "--font-kalam",
-  display: "swap",
-  weight: ["400", "700"],
-});
-
-const baloo2 = Baloo_2({
-  subsets: ["latin"],
-  variable: "--font-baloo",
+  variable: "--font-eczar",
   display: "swap",
   weight: ["400", "500", "600", "700", "800"],
 });
 
+const mukta = Mukta({
+  subsets: ["latin"],
+  variable: "--font-mukta",
+  display: "swap",
+  weight: ["400", "500", "600", "700", "800"],
+});
+
+// Title face for the big lockups. Indian Type Foundry, drawn with Devanagari.
+const rozha = Rozha_One({
+  subsets: ["latin"],
+  variable: "--font-rozha",
+  display: "swap",
+  weight: "400",
+});
+
+// Reading aids chosen in the reader's settings: fetched only when picked.
+const atkinson = Atkinson_Hyperlegible({
+  subsets: ["latin"],
+  variable: "--font-atkinson",
+  display: "swap",
+  weight: ["400", "700"],
+  preload: false,
+});
+
+const lexend = Lexend({
+  subsets: ["latin"],
+  variable: "--font-lexend",
+  display: "swap",
+  preload: false,
+});
+
 export const metadata: Metadata = {
-  title: { default: "Indian Empires Story Book", template: "%s | Indian Empires" },
-  description:
-    "AI-powered historical fiction stories celebrating India's greatest empires for young readers of all ages.",
+  metadataBase: SITE_URL ?? undefined,
+  title: { default: HOME_TITLE, template: "%s | Tales of Indian Empires" },
+  description: SITE_LINE,
   keywords: [
     "Indian history",
     "historical fiction",
     "Chola empire",
     "Maurya empire",
     "Mughal empire",
-    "stories for children",
-    "stories for young readers",
+    "stories for all ages",
+    "illustrated stories",
   ],
-  openGraph: {
-    title: "Indian Empires Story Book",
-    description:
-      "Immerse yourself in the grandeur of India's greatest empires through beautifully crafted stories.",
-    url: "https://indianempiresbook.com",
-    siteName: "Indian Empires Story Book",
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Indian Empires Story Book",
-    description: "Discover India's greatest empires through stories.",
-  },
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
+    apple: "/apple-icon.png",
   },
-  alternates: { canonical: "https://indianempiresbook.com" },
+};
+
+// Runs before the first paint, so a light page never flashes dark. Written out
+// here because it must not wait for the bundle; stores/themeStore.ts takes over.
+const SET_THEME = `(function(){var d=document.documentElement,t;try{t=localStorage.getItem("indian-empires-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";d.dataset.theme=t})()`;
+
+export const viewport: Viewport = {
+  themeColor: "#0B0F2B",
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -71,9 +79,12 @@ export default function RootLayout({
   return (
     <html
       lang="en-IN"
-      className={`${notoSerif.variable} ${notoSans.variable} ${kalam.variable} ${baloo2.variable} font-sans`}
-    >
-      <body className="min-h-screen antialiased flex flex-col bg-parchment">
+      suppressHydrationWarning
+      className={`${eczar.variable} ${mukta.variable} ${rozha.variable} ${atkinson.variable} ${lexend.variable}`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: SET_THEME }} />
+      </head>
+      <body className="min-h-screen phone:min-h-svh antialiased flex flex-col bg-limewash text-ink font-sans">
         <ClientProviders>{children}</ClientProviders>
       </body>
     </html>

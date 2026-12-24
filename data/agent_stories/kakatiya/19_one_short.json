@@ -1,0 +1,84 @@
+{
+  "id": "kakatiya-seven-wedges",
+  "empire_id": "kakatiya-dynasty",
+  "title": "One Short",
+  "subtitle": "There were nine of us before the stone went. We counted eight",
+  "summary": "The slab went the wrong way and took the ledge with it. When the dust cleared, nine quarrymen counted heads and there were eight. They dig till dark for the ninth man, and since he's past hearing, they tell him the truth.",
+  "genre_tags": [
+    "humor",
+    "danger",
+    "work"
+  ],
+  "target_age": 13,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "a water boy whom nobody will listen to",
+    "main_setting": "a granite quarry north of Orugallu",
+    "central_object": "a heap of broken stone",
+    "conflict_engine": "nine men count eight and dig for the missing one",
+    "climax_mode": "nine leaves of rice are all eaten",
+    "resolution_mode": "they have heard what they said to one another",
+    "ending_register": "heavy and dark and funny",
+    "story_shape": "a funeral with nobody in it"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "There were nine of us in the gang, and a boy.\n\nWe cut stone. We have cut it at that quarry since our fathers did, and it is north of Orugallu, and most of the city came out of it. You would think that a man who works with stone gets to know it. We know that it is heavy. The rest is luck.\n\nThe boy carries the water. He is called Bandoju, and he was fourteen then, with big eyes and a red cloth round his middle. Water is for drinking, but it is for the stone too. Dry, it's grey all over like an elephant. Pour a pot on it and it wakes up. You see lines in it. You see which way it wants to go. So he poured, that morning, and we all bent down and looked: Kaluvadu, who is the oldest, with his red marking cord; and Mudiyya, with the hammer, laughing at something; and the rest of us round about, leaning on whatever there was.\n\nIt was a big one. It was as big as a house and it was on the edge of the top shelf. Below that there's a ledge, and below the ledge it goes straight down, as deep as four palm trees.\n\n\"It runs crooked,\" said the boy. \"There, look. It goes off to the side.\"\n\n\"Who asked you?\" we said.\n\nKaluvadu got down with his cheek on the stone and stayed there a long while. He said the line was straight enough. But he said that he did not like it. He said nobody was to stand on the ledge while Mudiyya was hitting.\n\nWe grumbled. Four of us ought to have been down there with the bars. It takes twice as long without bars. But we would not go against Kaluvadu, so nobody went down there. We want that to be clear in your mind, since it wasn't clear in ours.",
+      "word_count": 323
+    },
+    {
+      "number": 2,
+      "content": "You cut a row of holes along the red line, and set a wedge in each one, and then you go along and hit them, one after another, and back again. You don't hit hard. You listen. The note goes up and up. When it's nearly ready the stone rings like a bell and all your teeth itch.\n\nThere were seven wedges. Mudiyya went down the row. He was singing. He always sings, and he can't sing. We were standing where we were standing: some up at the back, some over on the right, Kaluvadu at the front, with a hand on the boy's shoulder.\n\n*Tung. Tung. Tung.*\n\nHe hit the seventh.\n\nIt didn't go along the line. We saw the crack run, quick as a lizard; it ran by five of the wedges as good as gold, and at the sixth it turned its head and went off to the side, just where the boy had pointed. There was no noise for a moment. Then the whole face of the shelf leaned out. It was as if it had thought of something. It went down, and took the ledge with it, all of it, clean off, and the ground jumped up and hit us in the feet.\n\nThe pot was still pouring. The water was running out of it over the boy's toes. He hadn't noticed.\n\nThen the dust came up.\n\nIt was yellow. It came up over the edge like milk boiling over, and we couldn't see our own hands. We lay down in it. We could hear stones still going, a long way below, each one saying what it had to say to the others. There was coughing. After a time there was only dust coming down on us, very soft, like flour.\n\n\"Is everybody here?\" said Kaluvadu.",
+      "word_count": 301
+    },
+    {
+      "number": 3,
+      "content": "He stood up and he counted. You could just make out shapes by then. We were yellow from top to bottom, hair and eyes and all. We looked like nine loaves. There was no telling one from another.\n\nHe pointed at each of us and he moved his lips. Then he did it again.\n\n\"Eight,\" he said.\n\n\"Do it properly,\" said Pesaranna, and he got up on a rock and did it himself. We watched his finger go round. We watched it stop.\n\n\"Eight,\" he said.\n\nGorintappa counted, and Pogaroju, who can count in tens. Mudiyya counted with the hammer. Each of them got eight. We had been nine in the morning. We'd been nine for eleven years.\n\nWe all turned round and looked at the edge.\n\n\"There was no one on the ledge,\" said Bommappa.\n\n\"I said that nobody was to go down there,\" said Kaluvadu.\n\n\"Somebody might have. For a bar. There was a bar left down there.\"\n\nNobody asked who. You have to know something about us here. We do not say the name of a man who is under a stone. Not until he's been found. You might be telling death which one it was, and he might not have made up his mind yet. It's what our fathers did. So nobody would say, \"Where's So-and-so?\" and nobody would say, \"I'm here.\" We just looked at each other, all yellow, and each of us looked for the face he was most afraid of not seeing, and he could not be sure that he saw it.\n\n\"Ayya,\" said the boy. \"I think that you—\"\n\n\"Get the shovels,\" said Kaluvadu.\n\n\"But I can see nine. I can see nine of you.\"\n\n\"He's upset,\" said Pogaroju. \"He's counting himself.\"\n\n\"I'm *not* counting myself! It's you, you're all—\"\n\n\"Bandoju,\" said Kaluvadu, \"there's a man dead. Hold your tongue.\"",
+      "word_count": 310
+    },
+    {
+      "number": 4,
+      "content": "We went down by the cart track and we dug.\n\nThere was a heap down there as big as a temple. We started at the end where he might be. We did not talk at first. We moved what one man could move, and then what two could, and we put the bars under what was left. The dust was still hanging. It was past noon, and the sun was a brown thing like a plate.\n\nIt was Bommappa who began it. He stopped, with a rock against his stomach, and he spoke to the heap.\n\n\"I never paid you back,\" he said. \"You know what for. I told you that I'd lost it. I hadn't lost it, I had it the whole time.\" He put down the rock. \"I've still got it. I'd see you looking at my new roof, and I'd think, he knows.\"\n\nHe went on digging, crying as he went. The rest of us kept our eyes on our hands. But when one man has done a thing like that it makes a sort of hole, and the others start to slide in.\n\n\"I told them that it was you who broke the cart,\" said Gorintappa. \"It was me.\"\n\n\"I never could stand your singing,\" Pesaranna said, very hoarse. \"I'd lie there at night and pray for you to get a cold. Eleven years! And it's so horribly *quiet* now.\" And he hit the heap with his fist.\n\nMudiyya was right next to him. He'd opened his mouth. We saw him shut it again. He looked hard at Pesaranna, and he looked at the heap, and you could tell that he was thinking: there must be somebody else who sings.\n\n\"I spoke against you, for the hammer,\" said another one of us. \"I said that you drank.\"\n\n\"Your wife's a better man than you are, and I told her so.\"\n\n\"I took your place in the shade. Each day. I got there early to do it.\"\n\n\"Ayya,\" said the boy, who was carrying the water along the line, \"please will you listen? If each of you just—\"\n\n\"Not now, son,\" we said. \"Not *now.*\"",
+      "word_count": 358
+    },
+    {
+      "number": 5,
+      "content": "It got darker and we lit torches. We'd moved about a tenth part of it. We were getting down to the worst ones by then, the ones you'd have to be very tired to say.\n\nPogaroju said that his wife had asked him once, if the whole gang was in the river and he could only leave one of us there, which one would it be? He said that he'd had the answer before she'd finished asking. \"It was you,\" he told the heap. \"I didn't even have to think.\" A bar fell down somewhere. Nobody turned to look whose hand it had been in.\n\nThen it was Kaluvadu.\n\nHe had not said anything all day. He was sitting on a block, because his legs had gone. He's seventy. He taught every one of us. He had the red cord in his hands and was winding it up.\n\n\"I saw it,\" said Kaluvadu to the heap. \"I had my face right against it. I saw that it ran off crooked. I can't see like I used to, it was like a hair, it came and went, and I thought, *If I say so, they'll ask me to show them where.* And I couldn't have shown them where. And there was the boy telling you all, as plain as day, and I said it was straight enough.\" He'd wound the cord so tight that the ends of his fingers were white. \"I kept you off the ledge. I thought that'd do instead. I thought no one need know.\" He bent down, and laid his hand flat on a stone. \"You were a good boy,\" he said. \"You were all of you good boys. I'd sooner it had been me.\"\n\nWe stood there with the torches hissing. We're not men who touch each other. But somebody had put his arm across somebody's shoulders, and it had gone along.\n\n\"He never had a proper chance to answer back, did he?\" said Mudiyya. \"Whoever he was.\" He wiped his nose. \"I'd have liked to know what he thought of me.\"\n\nAnd Bandoju put down his pot. He went away up the track in the dark. We thought that it had been too much for him.",
+      "word_count": 371
+    },
+    {
+      "number": 6,
+      "content": "He came back with the rice.\n\nIt'd been standing there since midday, up at the fires, and none of us had thought of it. He'd brought it down in the big basket with the leaves. He didn't say a word to us. He went along that flat place at the foot of the heap, and he put down the leaves in a row, as he did every day of his life, and put rice on each, and a spoon of lentils, and he stood back.\n\n\"We can't eat,\" we said.\n\n\"It's here,\" said Bandoju.\n\nSo we sat down. You would have, too. We were shaking. Each one of us sat down in front of a leaf, and we ate, with our heads low, and it was cold, and we ate all of it. We're ashamed to say that we wiped the leaves.\n\n\"Is there any over?\" said Bommappa in a small voice.\n\n\"No,\" said the boy. \"I put out nine.\"\n\nWe nodded. It was right that he should have put out nine. It was a decent thing to do, to put out a leaf for him.\n\nThen Pesaranna said slowly, \"Who's eaten his?\"\n\nNo one moved. We looked down the row. There were nine leaves. They were all empty, and every leaf had a pair of knees behind it.\n\nWe heard Kaluvadu begin. \"One,\" he said, pointing at the far end. \"Two. Three.\" He went right along the line of us, not hurrying. \"Eight.\" There were no more knees. He stopped, and he looked down at the last leaf, with his own finger hanging there in the air above it.\n\n\"And you,\" said Bandoju.\n\nThere wasn't a sound. It went on for a good while.\n\n\"Then who's got my money?\" said Mudiyya.",
+      "word_count": 292
+    },
+    {
+      "number": 7,
+      "content": "We'd like to say that we laughed. Somebody did laugh, and then he was sick.\n\nYou go home from a thing like that, you sleep, and you come back in the morning. The stone was all in bits down there, half a month's pay. We had to begin on a new face. It was fine weather. And there were nine of us. We had never been so sure of anything.\n\nWe were very polite. \"After you,\" we said. \"Is that your shovel?\" The shade was left empty. Bommappa had brought a cloth with coins in it, and laid it down by Mudiyya's hammer, and Mudiyya put it in his shirt without looking up. He isn't singing now. Pesaranna told him that he'd got used to it, that he really wouldn't mind. \"No, no,\" said Mudiyya. Pogaroju eats by himself. One after another we've all gone over to him, very easy, picking our teeth, and asked him who it was that he'd leave in the river. He says that he can't remember. He says it to each of us with the same face.\n\nIt's nobody's fault. He was a good listener, that dead man, and we wish we had him back.\n\nBut there's this one thing. On the first morning we were all standing about on the shelf. Nobody wanted to be the one to pick up a tool. Kaluvadu had got down on his knees with the red cord, and Mudiyya was holding the other end of it. The old man lay with his cheek on the stone for a long time. Then he put his hand out behind him without looking round. \"Water,\" he said. He said, \"Come here, Bandoju, and tell me where it goes.\" And the boy went over with the pot.\n\nAnd when they'd found the line, and marked it, Kaluvadu sat up on his heels. He looked round at us. He pointed at the nearest and his lips began to move. We hadn't expected it. We stood still. It went right round, all of us, one after another, and it came to the end.\n\n\"Eight,\" he said, loudly.\n\nHe knows. He's not a fool. He says it every morning now and then he waits, with his finger up. It might take some time. There's a wind up there, and you can hear the kites. There are eight men looking at their feet, and each of us knows what has to be said, there's nothing to it, it's two words, and each is waiting for somebody else to be the one who says it to him.",
+      "word_count": 430
+    }
+  ],
+  "art_pages": [
+    1,
+    2,
+    7
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "94b0872c770a148c"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 02: the Motupalli pillar (1244-45) does promise wrecked merchants their cargo beyond the fixed duty; the rate of one in thirty comes from secondary sources. 17: Marco Polo says foreign horse merchants were glad for the king horses to die, but he says it of the Tamil coast, not of Motupalli. 04: the light bricks of the Ramappa temple are real, but the one old analysis found suggests sawdust, so rice husk is a popular account and not established. The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 follows a tradition about the Perini dance; 06 the harm to spinners eyes is recorded for Dhaka, much later; 02 the rule on ownerless goods, and the working customs in 08, 09, 12 and 18, are inferred or made up.",
+      "text_sha": "94b0872c770a148c"
+    }
+  }
+}

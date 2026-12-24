@@ -26,9 +26,25 @@ backend/.env*
 backend/.venv
 backend/.pytest_cache
 
-scripts/output
+.review/
+.codegraph/
+.playwright-mcp/
+.playwright-cli/
+.agents/
+.claude/
+.cursor/
+.codex/
+.hermes/
+.idea/
+scripts/
 backend/scripts/output
+data/
+assets/
+benchmark/
+docs/
 graphify-out
+/*.png
+/gemini_image_test.jpg
 
 *.log
 .DS_Store

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import re
 from collections import Counter
 from typing import Any
@@ -186,9 +187,18 @@ _ABSTRACT_CLOSER_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"\bin that moment\b", "in that moment"),
     (r"\bfor the first time\b", "for the first time"),
     (r"\bsomething inside (?:him|her|them) changed\b", "something inside changed"),
-    (r"\bthe (?:silence|air|room|courtyard|river|sea) changed\b", "the silence/air changed"),
-    (r"\bthe weight of (?:the )?(?:record|truth|choice|promise|secret)\b", "the weight of the abstract noun"),
-    (r"\b(?:he|she|they) (?:would|could) never (?:forget|be the same)\b", "would never forget/be the same"),
+    (
+        r"\bthe (?:silence|air|room|courtyard|river|sea) changed\b",
+        "the silence/air changed",
+    ),
+    (
+        r"\bthe weight of (?:the )?(?:record|truth|choice|promise|secret)\b",
+        "the weight of the abstract noun",
+    ),
+    (
+        r"\b(?:he|she|they) (?:would|could) never (?:forget|be the same)\b",
+        "would never forget/be the same",
+    ),
 )
 
 _ECHOED_IMAGE_PATTERNS: tuple[tuple[str, str], ...] = (
@@ -198,6 +208,12 @@ _ECHOED_IMAGE_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"\bwhite milk\b", "white milk"),
     (r"\bold teeth\b", "old teeth"),
 )
+
+
+def story_text_sha(pages: list[dict[str, Any]]) -> str:
+    """Identify the exact prose a review covered; page breaks do not count."""
+    words = " ".join(str(page.get("content") or "") for page in pages).split()
+    return hashlib.sha256(" ".join(words).encode()).hexdigest()[:16]
 
 
 def _tokenize(text: str) -> list[str]:
@@ -255,11 +271,7 @@ def find_repeated_phrases(text: str, *, min_count: int = 3) -> dict[str, int]:
             if gram[0] in _STOPWORDS or gram[-1] in _STOPWORDS:
                 continue
             counts[" ".join(gram)] += 1
-    repeated = {
-        phrase: count
-        for phrase, count in counts.items()
-        if count >= min_count
-    }
+    repeated = {phrase: count for phrase, count in counts.items() if count >= min_count}
     return dict(
         sorted(
             repeated.items(),
@@ -504,7 +516,9 @@ def find_explanation_density_issues(
         ]
         if terms:
             term_counts.update(terms)
-        has_connector = any(connector in sentence for connector in _EXPLANATION_CONNECTORS)
+        has_connector = any(
+            connector in sentence for connector in _EXPLANATION_CONNECTORS
+        )
         if terms and has_connector and len(sentence.split()) >= 9:
             explanatory_sentences.append(sentence)
 
@@ -613,9 +627,7 @@ def find_ai_prose_issues(
     for pattern, label in _STOCK_IDIOM_PATTERNS:
         count = len(re.findall(pattern, lower, flags=re.IGNORECASE))
         if count >= 2:
-            add_hard(
-                f"Repeated stock body reaction: '{label}' appears {count} times"
-            )
+            add_hard(f"Repeated stock body reaction: '{label}' appears {count} times")
         elif count == 1:
             add_advisory(f"Stock body reaction: '{label}'")
 
@@ -635,20 +647,9 @@ def find_ai_prose_issues(
         text,
         min_count=repeated_phrase_min,
     ).items():
-        add_hard(
-            f"Repeated anchor phrase appears {count} times: '{phrase}'"
-        )
+        add_hard(f"Repeated anchor phrase appears {count} times: '{phrase}'")
 
     return {"hard": hard[:16], "advisory": advisory[:12]}
-
-
-def fingerprint_for(role: str, conflict_engine: str, resolution_mode: str) -> str:
-    """Build a normalized dedup key from a story's role/conflict/resolution axes."""
-
-    def _norm(v: str) -> str:
-        return re.sub(r"\s+", " ", (v or "").strip().lower())
-
-    return f"{_norm(role)}|{_norm(conflict_engine)}|{_norm(resolution_mode)}"
 
 
 def story_engine_from_memory(memory: dict[str, Any]) -> dict[str, str]:
@@ -658,11 +659,21 @@ def story_engine_from_memory(memory: dict[str, Any]) -> dict[str, str]:
     engine = memory.get("story_engine")
     source = engine if isinstance(engine, dict) else memory
     return {
-        "social_world": _compact(source.get("social_world") or source.get("main_setting")),
-        "conflict_engine": _compact(source.get("conflict_engine") or source.get("conflict_type")),
-        "resolution_mode": _compact(source.get("resolution_mode") or source.get("climax_mechanism")),
-        "authority_mode": _compact(source.get("authority_mode") or source.get("antagonist_type")),
-        "similarity_risk": _compact(source.get("similarity_risk") or source.get("plot_summary")),
+        "social_world": _compact(
+            source.get("social_world") or source.get("main_setting")
+        ),
+        "conflict_engine": _compact(
+            source.get("conflict_engine") or source.get("conflict_type")
+        ),
+        "resolution_mode": _compact(
+            source.get("resolution_mode") or source.get("climax_mechanism")
+        ),
+        "authority_mode": _compact(
+            source.get("authority_mode") or source.get("antagonist_type")
+        ),
+        "similarity_risk": _compact(
+            source.get("similarity_risk") or source.get("plot_summary")
+        ),
     }
 
 
@@ -676,7 +687,9 @@ def find_repeated_story_engine(
         return []
 
     current_text = " ".join(current.values())
-    current_public_proof = any(marker in current_text for marker in _PUBLIC_PROOF_MARKERS)
+    current_public_proof = any(
+        marker in current_text for marker in _PUBLIC_PROOF_MARKERS
+    )
     issues: list[str] = []
 
     for index, memory in enumerate(previous_memories, start=1):
@@ -685,7 +698,12 @@ def find_repeated_story_engine(
             continue
         shared_axes = [
             axis
-            for axis in ("social_world", "conflict_engine", "resolution_mode", "authority_mode")
+            for axis in (
+                "social_world",
+                "conflict_engine",
+                "resolution_mode",
+                "authority_mode",
+            )
             if current.get(axis)
             and previous.get(axis)
             and (
@@ -695,7 +713,9 @@ def find_repeated_story_engine(
             )
         ]
         previous_text = " ".join(previous.values())
-        previous_public_proof = any(marker in previous_text for marker in _PUBLIC_PROOF_MARKERS)
+        previous_public_proof = any(
+            marker in previous_text for marker in _PUBLIC_PROOF_MARKERS
+        )
 
         if current_public_proof and previous_public_proof:
             issues.append(
@@ -710,3 +730,255 @@ def find_repeated_story_engine(
             )
 
     return issues[:3]
+
+
+_BANNED_AI_PHRASES = (
+    # Classic AI cliches
+    "tapestry",
+    "rich tapestry",
+    "woven tapestry",
+    "delve into",
+    "diving into",
+    "embark on a journey",
+    "journey unfolds",
+    "in the heart of",
+    "at the heart of",
+    "nestled among",
+    "nestled in",
+    "bustling",
+    "vibrant",
+    "testament to",
+    "a testament",
+    "beacons of",
+    "beacon of hope",
+    "resilience",
+    "resilient spirit",
+    "luminous",
+    "luminescent",
+    "realm",
+    "mystical realm",
+    "poignant",
+    "poignantly",
+    "symphony of",
+    "cascade of",
+    "moreover",
+    "furthermore",
+    "additionally",
+    "in conclusion",
+    "in summary",
+    "it's important to note",
+    "it's worth noting",
+    "as we journey",
+    "as we navigate",
+    "as we explore",
+    "undoubtedly",
+    "undeniably",
+    "whimsical",
+    "metropolis",
+    "ever-changing landscape",
+    "remember that",
+    "keep in mind",
+    "let's explore",
+    "let's dive",
+    # Abstract poetic metaphors (AI loves these)
+    "smelled of patience",
+    "smelt of patience",
+    "cracked with a sigh",
+    "cracked, not with a crash",
+    "hardened into something usable",
+    "hardened into something",
+    "the weight of the record",
+    "weight of the record",
+    "the X changed",
+    "the silence changed",
+    "the air changed",
+    "the truth would be hard",
+    "the truth would be cold",
+    "the honor was not in",
+    "the title was merely",
+    "etched in metal",
+    "etched in copper",
+    "etched in stone",
+    "the water would take",
+    "the river did not care",
+    "a quiet sigh",
+    "a quiet breath",
+    "merely a handle",
+    "merely a title",
+    # Overused thematic closers
+    "the record that kept",
+    "the record that gave",
+    "he walked beside them",
+    "she walked beside them",
+    "not just copying words",
+    "not just copying",
+    "not just a copier",
+    "not just an apprentice",
+)
+
+
+def find_banned_phrases(text: str) -> list[str]:
+    """Return every banned AI phrase whose lowercase form appears in *text*."""
+    lower = text.lower()
+    return [phrase for phrase in _BANNED_AI_PHRASES if phrase.lower() in lower]
+
+
+WEAK_OPENING_PHRASES = (
+    "once upon a time",
+    "long ago",
+    "this is a story",
+    "our story begins",
+    "in the ancient",
+    "in a land",
+)
+
+
+def anachronism_replacements(empire: Any) -> list[tuple[str, str]]:
+    """Return era-specific regex replacements based on empire time period.
+
+    Parses rough date ranges from the time_period string and returns
+    anachronistic terms that must not appear in prose for that era.
+    """
+    time_period = ""
+    descriptor_parts: list[str] = []
+    if hasattr(empire, "time_period"):
+        time_period = str(empire.time_period).lower()
+        descriptor_parts.extend(
+            [
+                str(getattr(empire, "id", "")),
+                str(getattr(empire, "name", "")),
+                str(getattr(empire, "region", "")),
+                " ".join(str(t) for t in getattr(empire, "tags", []) or []),
+            ]
+        )
+    elif isinstance(empire, dict):
+        time_period = str(empire.get("time_period", "")).lower()
+        descriptor_parts.extend(
+            [
+                str(empire.get("id", "")),
+                str(empire.get("name", "")),
+                str(empire.get("region", "")),
+                " ".join(str(t) for t in empire.get("tags", []) or []),
+            ]
+        )
+    descriptor = " ".join([time_period, *descriptor_parts]).lower()
+
+    # Base replacements for ALL premodern Indian empires
+    base = [
+        (r"\bacid (?:bit|etch|burn|cut)\b", "stylus cut"),
+        (r"\bchemical (?:reaction|process|mix)\b", "mixing"),
+        (r"\bdegrees? celsius\b", "caster's heat"),
+        (r"\bdegrees? fahrenheit\b", "caster's heat"),
+        (r"\bover a thousand degrees\b", "white-hot"),
+        (r"\b[0-9,]+ degrees\b", "white-hot"),
+        (r"\bgas pockets?\b", "trapped air"),
+        (r"\bethan(?:ol|e)\b", "spirit"),
+        (r"\betching\b", "cutting"),
+        (r"\bmagnifying glass\b", "sharp eyes"),
+        (r"\btelescope\b", "far-seeing eye"),
+        (r"\bclockwork\b", "gearwork"),
+        (r"\bmicroscope\b", "fine lens"),
+        (r"\bphotograph\b", "painting"),
+        (r"\bprinting press\b", "scribe's hand"),
+    ]
+
+    # Pre-Islamic / ancient India (before ~1200 CE)
+    if any(
+        k in descriptor
+        for k in (
+            "bce",
+            "bc",
+            "ancient",
+            "maurya",
+            "gupta",
+            "satavahana",
+            "chola",
+            "pandya",
+            "chera",
+            "pallava",
+            "rashtrakuta",
+            "hoysala",
+            "kakatiya",
+        )
+    ):
+        base.extend(
+            [
+                (r"\bgunpowder\b", "fire"),
+                (r"\bstirrup\b", "foot loop"),
+                (r"\bgrantha script\b", "Tamil script"),
+                (r"\bgrantha characters\b", "Tamil letters"),
+                (r"\bgrantha\b", "regional script"),
+                (r"\bsultan\b", "king"),
+                (r"\bshaikh\b", "elder"),
+                (r"\bmasjid\b", "shrine"),
+                (r"\bpaper\b", "palm leaf"),
+                (r"\bmosque\b", "temple"),
+            ]
+        )
+
+    # South Indian/Tamil stories often get a modern pan-Indian "-ji" honorific
+    # from the model. Strip it unless a northern/early modern context supports it.
+    if any(
+        k in descriptor
+        for k in (
+            "south india",
+            "tamil",
+            "chola",
+            "pandya",
+            "chera",
+            "pallava",
+            "hoysala",
+            "kakatiya",
+            "vijayanagara",
+        )
+    ):
+        base.append((r"\b([A-Z][A-Za-z]+)-ji\b", r"\1"))
+
+    # Pre-Mughal medieval (before ~1526)
+    if any(
+        k in time_period
+        for k in (
+            "bce",
+            "bc",
+            "ancient",
+            "medieval",
+            "delhi sultanate",
+            "vijayanagara",
+            "bahmani",
+            "rajput",
+        )
+    ):
+        base.extend(
+            [
+                (r"\barquebus\b", "fire lance"),
+                (r"\bmusket\b", "matchlock"),
+                (r"\bcanon\b", "great gun"),
+                (r"\bcompass\b", "lodestone"),
+                (r"\bwindmill\b", "water wheel"),
+            ]
+        )
+
+    # Pre-colonial (before ~1757)
+    if any(
+        k in time_period
+        for k in (
+            "bce",
+            "bc",
+            "ancient",
+            "medieval",
+            "mughal",
+            "maratha",
+            "sikh",
+            "mysore",
+        )
+    ):
+        base.extend(
+            [
+                (r"\bsteam engine\b", "furnace"),
+                (r"\btelegraph\b", "messenger"),
+                (r"\bphotography\b", "portrait"),
+                (r"\brailway\b", "cart road"),
+            ]
+        )
+
+    return base

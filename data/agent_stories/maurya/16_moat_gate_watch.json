@@ -1,0 +1,83 @@
+{
+  "id": "maurya-moat-gate-watch",
+  "empire_id": "maurya-empire",
+  "title": "Five Knocks",
+  "subtitle": "There was no one out there. There was never anyone out there",
+  "summary": "Kush keeps the lamp at the small river gate, with a man who likes to knock on it for a joke. Then something knocks while the man is sitting beside him.",
+  "genre_tags": [
+    "ghost",
+    "river",
+    "danger"
+  ],
+  "target_age": 12,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "lamp boy on the watch",
+    "main_setting": "a river gate in the wooden wall",
+    "central_object": "a long rope",
+    "conflict_engine": "one knock more every night",
+    "climax_mode": "the empty barge",
+    "resolution_mode": "left open",
+    "ending_register": "ghostly",
+    "story_shape": "counting up"
+  },
+  "art_pages": [
+    4,
+    7
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "After the night trumpet, nobody goes in or out of Pataliputra.\n\nThere are sixty-four gates, and they're all shut. There's a wall made of whole trees, with slits in it for the archers, and round the outside there's the moat, which is wide enough to have weather of its own. If you're found walking about you're taken to the officer. In the lower part of the town there's a small gate that opens on the water, for barges. It has two leaves of old black timber, and an iron bolt as long as a man's arm. In the year that Kush was thirteen, he was put there to keep the lamp.\n\nHe hadn't asked for it. His uncle had been the lamp man, and his uncle's eyes had gone. There were three of them on the gate at night. Dvara was the officer. He was a square, quiet man who had been a soldier, and he slept in the room above with his belt on. And there was Rekhan.\n\nRekhan wore a red band round his hair and a green sash, and he couldn't leave anything alone. He could do Dvara's walk. He could do the trumpet, through his fist. On Kush's first night on the gate, a little after midnight, there was a knock on it, from the water side, very soft; and Kush went cold down to his heels; and it was Rekhan, hanging over the edge of the walkway by his knees, tapping with a stick.\n\n\"You should have seen your *face*,\" said Rekhan. He laughed until he had to sit down.\n\nHe did it most nights, after that. He had different knocks. After a while Kush got so that he could laugh, too. The nights were long, and it was nearly winter, with a mist on the moat that came up to the sill, and he was glad that there was someone who made a noise.",
+      "word_count": 320
+    },
+    {
+      "number": 2,
+      "content": "The first one came on the night of the new moon.\n\nIt was one knock. It was low down on the gate, near the water, and not loud. It was the kind of knock that you would give if your hand was cold.\n\n\"Very good,\" said Kush. \"You've got better.\"\n\nNobody answered him. He turned round. Rekhan was next to him on the bench. He had a bowl of rice in his lap and his fingers were in it. He was looking at the gate.\n\n\"That wasn't me,\" said Rekhan.\n\nThey listened. There was a dripping somewhere. After a time Rekhan said that it was a log. He was a big log, he said, in his deep voice, come up from the sea to see the king. And they both laughed.\n\nOn the second night there were two.\n\nThey'd been waiting, without saying so. It was at the same hour. There was one, and then a space in which you might have breathed in and out, and then the other. Kush had the lamp in his hand, and he found that he was holding it against his chest. \"It'll be the boys from the fish steps,\" said Rekhan. He put his mouth to the crack between the leaves. \"I know who you are!\" he called through it. \"I'll tell your mother!\" They could hear his voice going away over the water. It didn't seem to come to the other side.\n\nThere were three on the third.\n\n\"Tell Dvara,\" said Kush.\n\n\"Tell him what?\" said Rekhan. \"That somebody's knocking at a gate?\" But he was the one who went up the ladder. They heard Dvara's feet come down on the floor.\n\nDvara stood in front of the gate for some time with his thumbs in his belt. He took a bit of chalk from the ledge, where he kept it for counting the barges, and he made three short strokes on the timber, side by side.\n\n\"If it comes tomorrow,\" said Dvara, \"I want to be woken before, not after.\"",
+      "word_count": 339
+    },
+    {
+      "number": 3,
+      "content": "On the fourth night all three of them were there.\n\nThere was hardly any wind. The mist was in the lane as well by then, and the lamp had a ring round it. Dvara had his sword across his knees. Rekhan hadn't made a joke since it got dark. He'd started one, about a fish, and had stopped in the middle, and none of them had asked him how it ended.\n\nIt knocked four times. It was slow and it was even. It seemed to be the same hand.\n\n\"Who is it?\" said Dvara. He had a voice that had been heard over a battle. \"Name yourself. This is the king's gate.\"\n\nThe dripping went on.\n\n\"Nobody goes out in a boat after the trumpet,\" said Dvara. \"There isn't a boat on the moat. I went along the wall at sunset and I counted them myself. They're chained.\" He was talking to himself. He got up and put four strokes under the three. Then he rubbed it all out with his sleeve and made just the four.\n\n\"What does it want?\" said Kush.\n\n\"To be let in,\" said Rekhan. \"What else do you knock for?\"\n\nHe'd said it quite lightly. But he had gone up to the timber, and he laid his hand on it, flat, low down, just about where the sound had been. He kept it there. Kush had seen people do that to a horse. After a bit he took it away and looked at the palm. He wiped it down his sash.\n\n\"It's cold,\" said Rekhan.\n\n\"It's water on the other side,\" said Dvara. \"Of course it's cold.\"\n\n\"My brother used to knock like that,\" said Rekhan.\n\nNeither of them had known that there was a brother.\n\n\"He was on the ferry that went over, at the Son crossing,\" said Rekhan. \"It's six years ago. They found all of them but him.\" Then he laughed, and he did it nearly right. \"He never could wait,\" he said. \"He'd stand there knocking with his mouth full. You'd be coming, you'd have your hand on the door.\"",
+      "word_count": 349
+    },
+    {
+      "number": 4,
+      "content": "Dvara put the pin through the bolt himself, on the fifth night. He'd sent to ask for more men. The message had come back that there were no men to spare for a noise.\n\nHe'd given them each a pole. He had said that whatever it was, it was coming at them one at a time, and tonight it would be five, and a hand has five fingers, and it might well be that it would be finished then. Kush hadn't thought about it like that. He wished that no one had said it.\n\nIt didn't knock.\n\nThe hour came, and went by. They stood there. The mist was so thick that the top of the gate had gone. And then the whole of it moved. It wasn't a knock, it was a great soft blow, low down, from something very big; and both leaves jumped, and the bolt shot back half out of its socket and stuck there, with the iron pin hanging. Water came spurting in along the sill. There was a gap as wide as a face. In the gap there was wood.\n\n\"It's a hull!\" cried Kush. He'd run forward. He had his face to the gap, and he was pointing. \"It's a barge! It's only a barge, it's broken loose! Look!\"\n\nRekhan had swung round on him with the pole in both hands. In the light of the lamp his eyes were white all the way round. For a moment Kush thought that he was going to hit him. Dvara stood behind them and held up the light, and didn't move.\n\nIt hit the gate again. That was one. They all counted. It drew off, and came in, and drew off. It wasn't in any hurry. When it had done it five times, it stopped, and lay there with its side against the opening, rocking a little.\n\nIt was an old black barge without a rail. There was no lamp on it. There were no chains, and no rope trailing. Nobody was on board.\n\n\"Whose is it?\" said Kush.\n\n\"It's not on my list,\" said Dvara.",
+      "word_count": 351
+    },
+    {
+      "number": 5,
+      "content": "You couldn't leave it there. It would have had the gate down by morning.\n\nOne of them must go across and make it fast, and then they could haul it along to the ring and tie it. Dvara said that he'd do it. But he was heavy, and the sill was all slime. Kush was the lightest, and he said, because he had to, \"I'll go.\"\n\n\"You won't,\" said Rekhan. \"You can't swim. You've told me so.\"\n\nHe was already taking off his sash. He laid it on the bench, folded in half, and he laid his knife on it. He took down the long rope off its peg, and passed the end of it round himself, and tied it in front. He tied it as the bargemen do, a loop and a turn and the end tucked under, so that it can't slip and can't come undone; and he made Kush pull on it, twice. He seemed to be easy again. He was nearly cheerful.\n\n\"If I pull once,\" said Rekhan, \"it's to give me more. If I pull twice, you're to haul me in, and don't stop to do your hair.\" Dvara knocked out the pin, and drew what was left of the bolt, and swung one leaf back. Rekhan put his foot up on the sill. The barge had come in very close, as if it was holding still for him. He looked back over his shoulder. \"You should see your face,\" he said to Kush.\n\nThen he stepped over.\n\nThey heard his feet on the planks. They heard him walk along to the other end, and stop. The mist had closed up behind him.\n\n\"What's there?\" shouted Dvara.\n\n\"Nothing!\" called Rekhan. He sounded surprised. \"It's quite dry. There's a—\"\n\nThey waited for the rest of it.\n\n\"There's a what?\" called Kush.\n\nHe thought that he heard him talking. It was low, and it went on for some while, and there were gaps in it, as there are when you can only hear one of two people. He couldn't make out any words. Once he heard him laugh. It wasn't the laugh that he had when he'd done something to you. It was a different one, and it was quite young.\n\nThe rope pulled, once.",
+      "word_count": 378
+    },
+    {
+      "number": 6,
+      "content": "Kush gave him more.\n\nHe paid it out over the sill, arm after arm. It ran quite gently. Dvara had come up beside him, and held the light as far out as he could, and it lit up the mist, and there was no side of a barge there any longer. There was only the rope, going down over the black edge and out along the water. \"Rekhan!\" shouted Dvara. All down the wall they could hear the other posts waking up and calling. The rope went on running. It got to the last coil, and that lifted off the floor, and it came up tight against the ring in the wall; and it stayed like that, straight out, and trembling.\n\n\"He pulled once,\" said Kush. \"He'd pull twice, if he wanted us to. He said so.\"\n\n\"Haul it in,\" said Dvara.\n\n\"But he only pulled *once*.\"\n\nThey took hold of it together. They set their feet against the sill, and they hauled. And it was heavy. Kush said so to everybody who asked him afterwards. There was a weight on it, all the way, a good weight, about what a man would be; and it came slowly, and it didn't jerk. He was talking to it. He was saying, \"Come on, come on, we've got you, it's all right.\"\n\nThe end of it came up over the sill, out of the dark, and slid along the floor to his feet.\n\nThe loop was still in it. The knot was still tied. He'd never seen a better one. It had been drawn up tight around a man's waist, and that was how big it was, and it was as wet as if it had been in the river for a year.",
+      "word_count": 291
+    },
+    {
+      "number": 7,
+      "content": "They dragged the moat. It was daylight by then, and there were twenty men, with hooks, and boats from the fish steps. They found a cooking pot and an old wheel. All the barges in the town had been counted, and there wasn't one missing, and there wasn't one too many.\n\nDvara had made out his report. He wrote down that the gate had been damaged by a drifting log, and that one man had been lost. He was told that he'd better go home and sleep. He had stopped at the door for a moment before he went. He'd made five strokes, that night, at some time or other, though neither of them could remember it. He looked at those, and he looked at the chalk in his hand, and then he went away.\n\nSo Kush was by himself. It was his place to leave things tidy for the day men. The mist was thinning. You could see the planks of the landing now, all wet, and the big chain of the bridge going up. The bench where Rekhan had sat was standing by the wall with nobody on it. The sash was at one end, folded in half.\n\nHe got down on one knee and began to coil the rope. You do it from the free end. It was stiff with cold, and the water ran out of it over his hands. He laid it round, one ring on another, until there was only the loop left. He'd have to untie that. You can't hang up a rope that has a knot in it.\n\nHe worked his thumb in under the end. It would come, with a bit of patience. Somewhere behind the city the sky was getting yellow, and a cart had begun to move; and in a moment now they'd sound the trumpet for the morning, and all the gates would be let open, all the sixty-four.\n\nThere was a knock at the gate.\n\nIt was twice, quite quick, one on top of the other. You'd have said that it was somebody who couldn't wait.\n\nKush knelt there with the knot in his hands.",
+      "word_count": 358
+    }
+  ],
+  "qa_score": 0.85,
+  "qa_feedback": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.85,
+      "notes": "Independent cold reader (claude-sonnet-5-6): 8.5/10 before small fixes. The editing agent (claude-opus-5-6) then read the whole story and corrected it; the fixed text was not scored again.",
+      "text_sha": "33b5473a0afb107a"
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Claims checked against published sources by claude-sonnet-5-6 on 2026-12-23. Wrong or doubtful ones were corrected or kept as plain invention: the ruled line under the words in 01 and the punishment hinted at in 08 are invented.",
+      "text_sha": "33b5473a0afb107a"
+    }
+  }
+}

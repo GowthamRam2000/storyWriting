@@ -1,0 +1,83 @@
+{
+  "id": "gupta-coin-struck-twice",
+  "empire_id": "gupta-empire",
+  "title": "Nine Days on the Money",
+  "subtitle": "The old king was dead, and nobody could tell us who the new one was.",
+  "summary": "The old king is dead, two princes want their faces on the money, and nobody at the mint has seen either of them. Then the master looks at the boy who carries the baskets.",
+  "genre_tags": [
+    "humor",
+    "kings",
+    "coins"
+  ],
+  "target_age": 14,
+  "memory": {
+    "protagonist_role": "basket boy at the mint, telling it when old",
+    "main_setting": "a royal mint, the winter after a king's death, about 455",
+    "central_object": "a gold coin",
+    "conflict_engine": "When the king dies two princes each want their coins within six days, and the die-cutter, who has never seen either of them, uses the boy who carries the baskets as his model.",
+    "climax_mode": "the prince with Yashas's face loses, and an officer comes to see every trace of him smashed, and starts looking from the coin to the boy",
+    "resolution_mode": "joke-turn",
+    "ending_register": "comic, boastful",
+    "story_shape": "rise and fall in nine days",
+    "revision_count": 0
+  },
+  "generation_status": "completed",
+  "creative_model": "claude-opus-5-6",
+  "art_pages": [
+    3,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "Sit down, my friend, sit down, move the cat, and I will tell you the best thing that ever happened to any man in this city, and it happened to me. You won't believe a word. Nobody has yet, and I've been telling it for fifty-one years.\n\nI was a king. For nine days, when I was fourteen, I was king of the whole country from the mountains to the sea, on one side of a coin.\n\nI see you smile. Very well. I carried baskets in the royal mint, that's all I was, I carried in the little blank discs of gold to the men with the hammers and I carried them out again with a king on them. It was the old king in those days, standing with his bow in his hand, and he'd reigned so long that people had forgotten there was any other way to do it. The master who cut the dies for him was called Danti. What a man! He had a moustache like two scorpions. He could carve an eyelash on the end of a piece of iron, hollow, and back to front, and his temper was such that the dogs crossed the yard to keep out of his way.\n\nAnd then in the middle of the winter the old king died, and they put out our fires and shut the gates, and we stood about in the cold with our hands in our armpits.\n\n\"Who is it now?\" asked the clerk, who liked to have things written down.\n\nAnd nobody knew! There were two princes, with two different mothers, at two different ends of the country, and each had an army. The woman who brought the milk told us that much.\n\n\"They'll settle it between them,\" Danti said. \"It's no concern of ours.\"\n\nNext morning a man on a wet horse was hammering at the gate with a letter. The new king had come to his throne, by the grace of heaven, and he required his coins. He had soldiers to pay. He'd give us six days.\n\n\"Certainly,\" said Danti.\n\nAt noon there came another man, on another wet horse, with exactly the same letter from the other king.",
+      "word_count": 369
+    },
+    {
+      "number": 2,
+      "content": "\"Certainly,\" said Danti to him too, as sweet as milk, and gave him a drink and saw him off, and then walked back into the yard and kicked a basket clean over the furnace. My basket, naturally.\n\n\"But which one do we make them for?\" wailed the clerk.\n\n\"Both, you turnip. One of them will win, and he'll ride in here and ask where his coins are, and I shall say, here they are, my lord, whatever kept you? The rest go in a cupboard, and there never was any rest.\"\n\n\"And supposing they both come?\"\n\n\"Then you can talk to them,\" said Danti.\n\nNow a die is the work of months, as you'd know if you had led a more interesting life. But he had one very nearly finished, meant for the old king, and it was the loveliest thing he ever made: the archer with his bow drawn, the bead belt, the fingers, everything, and only a smooth patch waiting for a face. He also had a tired old die from years back that could be given a new nose. The tired one would do for the first prince. For the second he meant to use his beauty, and he wasn't going to put any old nose on *that*.\n\n\"What does the fellow look like?\" he asked us. None of us had ever set eyes on him. \"He's a young man, I believe,\" the clerk said.\n\nI had my back to them, picking up my discs, and I give you my word I felt that look land between my shoulders like a wet cloth. I turned. Danti had his head on one side.\n\n\"You,\" he said. \"Shut your mouth and stand on that.\"\n\nSo for four days I stood on a block with a stick for a bow. \"Pull it back! You're a king, you're shooting a lion! Don't look *sorry* for it!\" He cut by daylight, and when there was no daylight he cut by lamplight, with his nose so near the iron that he had to keep wiping his breath off it. On the fourth night he sat back, and wiped both his eyes, and said very low, and not to me at all, \"There you are, my lad.\"",
+      "word_count": 373
+    },
+    {
+      "number": 3,
+      "content": "They struck the first of them at dawn. The clerk had his leaves spread out, I was waiting with my baskets, and Danti drew the coin from under the hammer still warm and held it up to his eye beside the lamp.\n\nHe held it there until the clerk laid down his pen. \"What's wrong with it?\"\n\n\"He's left-handed,\" said Danti.\n\nMy friend, I have seen a man bitten by a snake, and he had a better colour. \"He's drawing the bow with his *left hand!* Thirty years I've done this work, thirty years—\" And then he looked over the top of the coin and saw me standing by the door with a basket on my hip. The left hip. I do everything on that side, I always have. He'd had to think of it hollow, you understand, and he'd had to think of it backwards, and with all that thinking he had simply cut what was in front of him.\n\n\"I supposed you'd noticed,\" I said.\n\nI'll spare you his reply. There was no time to make another, for two more wet horses had come in the night. He flung out his arm towards the store where the dies stood on their shelves, and roared at them to put it with the others and strike, strike the lot, and if any man alive had a remark to make, then the king was left-handed, he'd been born so, and it was *lucky!*\n\nThree hundred by nightfall! And I carried them out, and in the passage, where it was dark, I took the top one off the heap and had a good look.\n\nThe curls weren't mine. Kings have curls, it's expected. But that was my nose, and that was my chin with the dent in it. I stood up as straight as a spear. There was a sort of glory round my head. All my life people had been saying to me, \"Mind out of the way, there,\" and here was somebody with my ears who had never minded out of the way for anyone.",
+      "word_count": 347
+    },
+    {
+      "number": 4,
+      "content": "And he won! My one! Before the week was out it was all over the city. The other prince had fallen back, or run off, or caught a cold, according to whom you asked, and mine was marching up the river and paying for everything he ate in gold. Out went our three hundred, and we struck three hundred more, and the other king was shut in the cupboard with a sack over him.\n\nI should like to be able to tell you that I kept my head.\n\nMy mother sold greens. A soldier bought up her whole basket for his company one evening, and having no change he paid her with one of me. She had never held gold before. She carried it home in her mouth, and set it down on the mat, and lit a lamp, and my five sisters got round it on their hands and knees.\n\n\"Now *there's* a lovely face,\" said my mother.\n\n\"Do you think so?\" I said.\n\n\"You can see that he's good to his mother.\"\n\n\"He's got Yashas's ears,\" said the littlest one, and was smacked for it.\n\nNine days, my friend! I walked down the middle of the road. I went by the houses of the rich and thought to myself, there's a man in there at this moment who is counting me. I bought a melon and asked the melon-seller his opinion of the new king, and he told me that the king could be a buffalo for all he cared so long as it was gold, and I thought it a very fair answer and was gracious to him about it.\n\nDo you know what never entered my head? That there was a real one. Somewhere up that river there was a cold young man with mud on his boots and a great deal to worry him. Twenty, I've heard he was. I never gave him a thought, not one, until the tenth morning, when they told us he'd been killed.",
+      "word_count": 334
+    },
+    {
+      "number": 5,
+      "content": "The officer rode in at sunrise with forty horsemen behind him, and he belonged to the other one.\n\nHe was a polite man. He had a scar through the lip that made him look as if he was always about to smile. The King had come to his throne, he said, by the grace of heaven, and would be glad of his coins.\n\n\"Certainly!\" cried Danti. That cupboard had been standing open since midnight.\n\nThe officer let a handful run through his fingers. \"You've been busy,\" he said. \"Now the others, please.\"\n\n\"Which others would those be?\"\n\nAnd the officer took a coin out of his belt, and held it up between finger and thumb, and it was me.\n\nHe had eight, off eight dead men. He laid them out along the ground beside the block in a beautiful straight row. His orders, he told us, were that there had never been any such person. There was no such king, and so there could be no such coins. All that were out would be called in and melted, and the irons that had made them would be broken this very morning in the open yard, with everybody looking on. \"And your clerk may write each of them down as it goes,\" he said. \"I like a list.\"\n\nSo out they came, every die in the place with an archer on it, worn ones and all. Danti wouldn't let the hammer-men touch them. He took the chisel and did it himself, and each one went with a noise like a pot cracking in the fire, and he set the halves down in rows, and went on to the next. I stood by the block. Nobody had told me to go, and I couldn't have gone if they had.\n\nWhen there was one left he held it to the light a little longer than he needed to, and drew his thumb across the place where the hand comes back.\n\n\"That's fine work,\" said the officer.\n\n\"I've seen worse,\" said Danti.\n\n\"It must be an excellent likeness. He sat for you, I suppose?\"\n\n\"I never laid eyes on him.\"\n\n\"How curious,\" the officer said. \"It's somebody.\"",
+      "word_count": 364
+    },
+    {
+      "number": 6,
+      "content": "He picked up one of his eight, and he strolled. He looked at the coin and he looked at the clerk; he looked at the coin and at the hammer-men, one after another all down the line. I did what I could to have a different chin.\n\n\"You, boy. How old are you?\"\n\n\"Fourteen.\"\n\n\"Turn to the light.\"\n\nYou could hear the horses breathing. And I remembered that there was never to have been any such person, and it came to me that he hadn't said how many.\n\n\"That one's got a very common face,\" said Danti roughly. \"I've six more like him in my street.\"\n\n\"He *has* a common face,\" the officer agreed, looking from me to me. \"Can you draw a bow, boy?\"\n\n\"No.\"\n\n\"Not a bit?\" says he, as pleasant as you please; and he puts down his hand to where my stick was leaning on the wall, the same stick, and he flings it at my head.\n\nI'd like you to try that. You don't think, my friend. A thing comes flying at your face, and up goes a hand, and there it is, you've caught it.\n\nI looked to see which.\n\nIt was the right! I can't scratch my own nose with that hand! I have never caught anything with it since, nor before, and there's a finger on it that hasn't been straight from that day to this. Look at it. Go on, take hold of it, that's how I know I didn't dream it.\n\nAnd in that same moment Danti struck. He hit that die as I'd never seen him hit anything. It didn't crack, it burst! A piece went past the officer's ear, the horses stood up on end, two baskets went over, and there was gold running all over the yard like spilt lentils, with twenty men on their knees after it. When it was sorted out the officer was brushing down his cloak, and I had found a horse to stand behind.\n\n\"I beg your pardon,\" said Danti. \"It's my shoulder.\"",
+      "word_count": 342
+    },
+    {
+      "number": 7,
+      "content": "They lit the furnace then to melt whatever there was of me. The officer counted us into the pot himself, the ones out of the store first. Last of all he turned to the row on the ground, the eight that he'd brought with him, and he dropped them in, and he counted aloud. One, two, three. He counted up to seven.\n\nHe looked beneath the block. He looked beneath his own feet. He had every man undo his belt and shake out his cloth, and he looked into their ears, and he had me jump up and down.\n\n\"There were eight,\" he said. \"You saw that there were eight.\" He came round to Danti. \"You were standing the nearest to them. There were eight, weren't there?\"\n\nDanti nodded.\n\n\"Did you see where it went?\"\n\nDanti shook his head. He had his arms folded and his chin on his chest, and that moustache was sticking out like a hedge, and he was glaring at the ground as if it had insulted his mother.\n\nNow, I had worked two years for that man, and I'd never known anybody ask him a question and not get sworn at.\n\n\"Have you nothing to say?\" asked the officer.\n\nWe all looked at Danti. The clerk began to go pink. There was a lump in the master's left cheek, a neat round one, about the size of a dinara.\n\n\"It's his tooth,\" I said. \"He's a martyr to it.\"\n\nI don't know what became of that coin. I asked him, years afterwards, when he was dying and couldn't throw anything, and he only told me to shut my mouth and stand up straight. So I've no proof. But you're a travelling man, and gold gets about. If ever you should be handed an old piece with an archer on it, and he has the bow in the wrong hand, do me a kindness, before you spend him, and look at his ears.",
+      "word_count": 327
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "ebaba1e1fd31d7d4"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and searched for three of them. 07: Sanskrit medical books know thorn-apple early, but botanists still argue about when the plant reached India. 11: the first clear mentions of the game with four army corps fall between the sixth and early seventh century. 14: the dot for an empty place is in the Bakhshali manuscript, whose date is disputed (somewhere from the fourth to the tenth century). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 05 reading cut letters with the thumb; 06 the nine-day coinage is made up; 09 restarting a dead vat with another vat sediment.",
+      "text_sha": "ebaba1e1fd31d7d4"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "rashtrakuta-silt",
+  "empire_id": "rashtrakuta-empire",
+  "title": "The Goblins' Supper",
+  "subtitle": "The tank was being mended at night",
+  "summary": "The sluice is rotten, the rain is three weeks off, and nobody will listen to Nanne. So she and Kadiganna mend it in the dark, and when somebody sees them, the village decides that it has goblins.",
+  "genre_tags": [
+    "adventure",
+    "night"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "village boy",
+    "main_setting": "a village tank in the dry months",
+    "central_object": "a sluice post",
+    "conflict_engine": "a repair that must not be seen",
+    "climax_mode": "two people calling for help as goblins",
+    "resolution_mode": "the gate holds, and she sits down to eat",
+    "ending_register": "whispered, then plain",
+    "story_shape": "a night job with the wrong people taking the credit"
+  },
+  "art_pages": [
+    1,
+    4,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "Keep your voice down when you tell this. They kept theirs down, and sound goes a long way over water.\n\nIt was the hottest month, and the village was digging out its tank. You can't do that by day; the mud would cook your feet. So they had waited until the moon was full and gone down all together, forty of them, with lamps they hardly needed, and there was a man with a spear up on the bank in case a leopard came to drink. What was left of the lake had shrunk back against the wall, black, and still deep there. The rest of it was silt. Everybody dug, and filled a basket, and passed it to the next.\n\nKadiganna was up to his waist in it. He was fourteen, and had long arms, and they had put him at the far end, by the sluice, where nobody liked to go. He heaved a basket up over his head, and two hands came down out of the dark and took it. They belonged to Nanne.\n\nShe was allowed to carry mud. She was not allowed any nearer than that. It was eleven years since her husband had been the sluice-keeper, and on the night of the great rain he had seen the water coming over, and had run away, and left the gate shut. The bank went. Nine people had drowned in their beds. He never came back, so they had been angry with her instead. They'd got used to it.\n\nShe bent low to take the next basket. She spoke without moving her lips. She'd had a lot of practice.\n\n\"Put your hand on the post,\" she said. \"Down where it goes into the clay. Don't look at me. What do you feel?\"\n\nHe felt. It ought to have been as hard as a bone. His thumb went into it up to the nail.\n\n\"It's butter,\" said Kadiganna.\n\n\"I told them that last year,\" said Nanne. \"I told them the year before.\"",
+      "word_count": 336
+    },
+    {
+      "number": 2,
+      "content": "He told them himself. He told the headman in the morning. The headman was tired, and there was mud in his ears.\n\n\"Who said it was rotten?\"\n\n\"I felt it.\"\n\n\"Was it that woman?\" said the headman.\n\nHe said that the sluice was looked at every spring. It had been blessed. It would be done after the harvest, by a proper carpenter, from the town. And if she went within ten paces of it she'd be put out of the village; and Kadiganna could tell her so, as he seemed to be such a friend of hers.\n\nIt would rain in three weeks.\n\nSo they did it themselves. There wasn't very much to talk over. She knew what had to be done. In eleven years she'd thought of nothing else. She'd lain on her mat and mended that gate every night in her head, one peg after another, and could have told you the length of each. He had the arms. They would go when the moon was late, and the village asleep, and be home before the first cock.\n\nThey couldn't carry a light along the bank. They couldn't knock a peg in; you'd have heard it in the next valley. She had thought of that as well. They would wrap the mallet up in a goatskin. If he had to hammer he must do it when the frogs were going.\n\n\"And if somebody does see us?\" said Kadiganna.\n\nShe looked down at herself. She was grey from head to foot with dried mud. Her hair stood out in points. He was the same. She laughed, without any noise at all, with her hand pressed flat against her ribs. He'd never seen her do that before.\n\n\"Then God help them,\" said Nanne.",
+      "word_count": 293
+    },
+    {
+      "number": 3,
+      "content": "It was the man who minded the melons who saw them.\n\nHe'd got up on the fourth night to see to a goat. He looked over the bank, and there were two grey things squatting in the bottom of the tank with no faces. One was long. One was round. The long one was holding a plank in its teeth. The round one turned about and looked at him, and he'd gone before she could shut her eyes.\n\nBy breakfast it was seven goblins, and one had a tail.\n\nThey were frightened to death at first. (So were Nanne and Kadiganna. They stayed at home for one whole night.) But then somebody went down in the daylight to look, in a party, with a drum. There was a new cross-beam in the sluice, as neat as you like. There were four new pegs. It wasn't rotten there any more.\n\n\"They're *mending* it,\" said the headman.\n\nYou had never heard such a thing, and nor had they. They stood and scratched their heads. They'd done something to deserve it, they thought. They must be a better sort of village than they'd supposed. And that night, there was a leaf set out on the bank with a stone on it to keep it down, and under the stone there was rice, hot, with butter, and a pickled lime.\n\nKadiganna saw it first. He lay there on his stomach with the smell going up his nose.\n\n\"It's for the goblins,\" he breathed.\n\nNanne crept up to have a look. No one had put a dish of food in front of her for eleven years. She sat back on her heels.\n\n\"We mustn't,\" she said. \"They'd know. Goblins would leave it.\"\n\n\"Would they? Why?\"\n\nShe thought about it. \"I don't know,\" said Nanne. \"I've never been one.\"\n\nThey left it. It was the hardest thing that they did in the whole business, and he's always said so.",
+      "word_count": 324
+    },
+    {
+      "number": 4,
+      "content": "After that they had it nearly easy.\n\nPeople kept indoors. They bolted up at sunset, and they told the children why. So now she could have a light, if she kept it down in the hollow with a pot over it; and he could knock a bit. At nightfall he would be at it already, in the pit behind the bank, with the new gate-timber laid across two stones, planing it down. She held the lamp close and ran her hand along behind the blade. She'd say, \"There,\" with one finger on it, and he would find a lump there that you couldn't have seen by day.\n\nShe told him things. He learned that you should always put the thick end down, and that clay wants treading for an hour, until it squeaks. She had taught her husband all of that. She'd had it from her own father. The sluice had been in her family, not his.\n\n\"Then you knew how to open it,\" said Kadiganna. \"That night.\"\n\nThe plane had stopped. There were a great many frogs.\n\n\"I had my sister's baby on my arm, and her other one by the hand,\" said Nanne. \"I was on the hill. I thought that he was down there. He was the keeper. I sat and thought, he'll have it up by now. I listened for it.\" She moved the lamp. \"I could have got to it,\" she said. \"If I'd known he'd gone. I've counted it, it's two hundred steps. That's what they ought to put me out for. They've never even thought of it.\"\n\nHe didn't know what to say. He was fourteen. He blew the shavings off.\n\n\"Would it have held?\" he said.\n\n\"If someone had opened it? Oh, yes,\" said Nanne.\n\nUp on the bank there was something pale. They'd put out a new leaf. There was a sweet on it tonight.",
+      "word_count": 315
+    },
+    {
+      "number": 5,
+      "content": "On the eleventh night there was one thing left to do, and that was the post.\n\nYou have to picture it. There was the bank, as high as a house, and at the foot of it on the inside the sluice, a frame of timber as tall as a man; and behind that lay all the water that there was. It wasn't a great deal, in that month. It was enough. The old post had to come out and the new one go in, and in between those two there would be nothing there. She said that it would take as long as you could hold your breath four times.\n\nThe moon was only just up. It was as thin as a nail-paring, and it gave about as much light. It was a bad time to choose, but it would be new moon after that, and pitch dark, and then it would be the rain. You could smell it. They had the clay trodden. She had one rope round the top of the new post, and she had taken a turn with it about the tamarind root, up on the bank, and leaned back on it. He had his arms round the bottom end.\n\nHe pulled out the old one. It came like a tooth. He walked the new one in, and felt it drop, and began to ram in the clay.\n\n\"It's down,\" he said. \"Hold it. Hold it there.\"\n\n\"I've got it.\"\n\nAnd it leaned.\n\nIt leaned out over him, slowly, like a very tall person who's been asked a question. There'd been rot underneath, further down than either of them had reached. The clay was going. He could feel it go past his ankles, quite cold, with the water coming after it. It made a small sound like someone sipping. He put his back against the post and pushed. He looked up. She was lying flat out on the rope with her heels in the bank, and the bank was coming away from under her heels.\n\n\"We want ten people,\" said Nanne. She said it aloud, in her ordinary voice. It was dreadful to hear. \"Kadiganna. We want everybody.\"",
+      "word_count": 363
+    },
+    {
+      "number": 6,
+      "content": "So they shouted.\n\nAfter eleven nights of whispering they stood in the bottom of that tank and screamed. They screamed, \"Help!\" and \"Come to the sluice!\" and \"It's going!\" Her voice cracked and went up like an owl's. The bank is bare there, and it curves, and it threw it all back at them, so that there seemed to be a dozen of them. He shouted for his father. He howled for him.\n\nAnd all the way up the hill they heard it. They heard the lamps being blown out. They heard the shutters close, one after another, *tock, tock, tock*, the whole length of the street, and the bars being dropped across the doors.\n\n\"It's *us!*\" screamed Kadiganna. \"It's *me!*\"\n\nA dog barked, and somebody stopped it.\n\n\"They're not coming,\" he said.\n\n\"No,\" said Nanne. She took another turn of the rope around her own body. \"Get the wedge.\"\n\nHe had it, it was floating by his knee. It had to go right down under the foot of the post, on the inside, and he'd have to put it there, and she would have to lift. She was over fifty. She had her feet against the tamarind root. She said that she'd count three. He took a breath and he went under.\n\nIt was black, and it roared. He found the foot of the post. He had the wedge in both hands, and he waited for it, and he felt the whole weight of the thing stir, and rise by a finger's breadth, and hang there. He shoved. It went home. And then she couldn't hold it any longer, and it came down; and his right hand was still there.\n\nHe had a mouthful of water, so nobody heard that one at all.\n\nShe'd come down to him. She had hold of him under the arms. They leaned on that post, the two of them, with their backs, and trod the clay down with their feet, in the dark, until there were birds.",
+      "word_count": 334
+    },
+    {
+      "number": 7,
+      "content": "It rained nine days later. It rained as it had that other time, and the water came up to the mark, and over the mark; and somebody walked down in a cloak and lifted the new gate with one hand. It ran up like a thing on wheels. They all slept in their beds.\n\nThey made a feast of it. The headman had a stone put up, right by the sluice, and it was already carved. *This was mended by the goblins, in eleven nights. The village thanks them.* There were drums. Everybody was there, in clean clothes, and there was a new banana leaf laid out at the foot of the stone with the first of the rice on it. No one was to touch that.\n\nKadiganna stood at the edge. He had his hand in his belt. It was wrapped up; he'd shut it in a door, he'd said. The two last fingers had set as they were, a bit bent, and they'd never go any further, open or shut.\n\n\"You should have heard them on the last night!\" the headman was saying. He'd told it a good many times. \"Shrieking! You'd have thought that they were being killed. It would have made your hair stand up. And cunning! They do voices, you know. They did the boy's. They did hers, even!\" He laughed, and he looked about for somebody to laugh with him. \"It called out, 'It's us!' It was calling us all by our names.\"\n\nIt was funny how the noise went down.\n\nThey were looking at their feet, a good few of them. Somebody's wife had put her hand to her mouth. She lived in the end house, the nearest. Kadiganna looked for his father. His father was looking at the bandage. He'd been looking at it for nine days. It came to Kadiganna that his father had never asked him which door.\n\nNanne had been at the back, where she always stood. She came through. They moved to let her by. She had washed. You could see quite plainly that there was nobody there but a stout old woman with rope-burns, red and raw, on the insides of both her arms; and she didn't cover them up.\n\nShe went ten paces. She went right on past the ten paces, up to the sluice, and put her palm on the post, low down. She waited for a moment, as if it might tell her something. Then she turned herself round, and sat down in front of the stone, with her legs crossed, and pulled the leaf towards her.\n\nNo one said a word. She made up the first ball of rice, with butter, and she ate it. She looked at every one of them while she chewed.\n\n\"Kadiganna,\" said Nanne. \"Come and have your dinner.\"\n\nHe sat down by her, in front of them all, and unwrapped his hand and put it into the rice. He tried to make a ball of it. It was hot, and very good, you could smell the lime; and it went on falling out through the side, where the two fingers wouldn't close.",
+      "word_count": 525
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "1bbc3f8a7696f4dc"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "1bbc3f8a7696f4dc"
+    }
+  }
+}

@@ -50,6 +50,18 @@ class QaReport(BaseModel):
         return cls.model_validate(payload)
 
 
+class StoryIndexItem(BaseModel):
+    """Just enough of a story to find it by name."""
+
+    model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
+
+    id: str
+    empire_id: str
+    title: str
+    subtitle: str | None = None
+    genre_tags: list[str] = Field(default_factory=list)
+
+
 class Story(BaseModel):
     model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True)
 
@@ -67,6 +79,7 @@ class Story(BaseModel):
     estimated_read_time_min: int = 15
     pages: list[Page] = Field(default_factory=list)
     cover_image_url: str | None = None
+    reader_qa_starters: list[str] = Field(default_factory=list)
     qa_score: float = 0.0
     qa_reports: list[QaReport] = Field(default_factory=list)
     generation_status: GenerationStatus = "pending"
@@ -78,8 +91,9 @@ class Story(BaseModel):
 
     @model_validator(mode="after")
     def derive_counts(self) -> Story:
-        self.page_count = len(self.pages)
-        if self.pages and self.estimated_read_time_min <= 0:
+        if self.pages:
+            self.page_count = len(self.pages)
+            # Never trust the stored value: older documents all say 15.
             words = sum(
                 page.word_count or len(page.content.split()) for page in self.pages
             )

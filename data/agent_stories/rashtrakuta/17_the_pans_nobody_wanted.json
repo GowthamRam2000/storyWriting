@@ -1,0 +1,83 @@
+{
+  "id": "rashtrakuta-the-pans-nobody-wanted",
+  "empire_id": "rashtrakuta-empire",
+  "title": "What Is He Waiting For?",
+  "subtitle": "He walked past every door in the street",
+  "summary": "An old monk has made a vow about the door where he will take his one meal, and he may not say what it is. He is getting thinner every day. The whole of Sugar Street sets out to guess.",
+  "genre_tags": [
+    "mystery",
+    "kindness"
+  ],
+  "target_age": 14,
+  "generation_status": "completed",
+  "revision_count": 0,
+  "creative_model": "claude-opus-5-6",
+  "memory": {
+    "protagonist_role": "sugar boiler",
+    "main_setting": "a street with a boiling shed at the end of it",
+    "central_object": "a cracked pan and a leaf of cold rice",
+    "conflict_engine": "a street competing to be kind",
+    "climax_mode": "he stops where nobody was looking",
+    "resolution_mode": "he eats, and never says why",
+    "ending_register": "comic, then ashamed",
+    "story_shape": "a mystery argued over by a whole street"
+  },
+  "art_pages": [
+    3,
+    4,
+    5
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "content": "He went past my house first.\n\nHe went past everybody's first. You're the end house.\n\nAll we're saying is, he slowed down.\n\nHe did not slow down. He was an old man in the heat, that's how he walks. He had his gourd and his peacock-feather broom and nothing else in the world, not a thread, and he came along Sugar Street with his eyes on the ground so as not to tread on an ant. And there we all were at our doors with our hands together and hot rice ready. They eat once a day, those monks, standing up, out of their own two hands, and if they don't get it by the right hour then they go without until tomorrow. So naturally one wants to be the house.\n\nIt isn't a competition.\n\nIt *is* a competition. You'd put out a silver dish.\n\nAnd he went by. He passed the potter's, and the grain-seller's, and the house with the blue door. He passed all twenty-two of us. He wasn't rude about it. He'd come level with you, and lift up his eyes, for about as long as it takes to read a name; and it would go right through you, that look. Then he'd put them down again. He went out by the well, with nothing in his hands, and back up the hill to the monastery.\n\n\"Perhaps he's fasting,\" said the grain-seller.\n\nBut he came the next day. And the day after that he came again.\n\nIt was the potter's grandmother who knew what it was. She'd had an uncle who was a monk. \"He's made a vow,\" she said. \"They do that. He'll have said to himself, 'I'll only take my food today if I see such-and-such.' It might be anything at all. It might be a woman with a red pot. It might be two cows. And if he doesn't see it he doesn't eat.\"\n\n\"Well, what *is* it?\" we said.\n\n\"He can't tell you,\" said the grandmother. \"He mustn't tell anyone. It wouldn't count.\"\n\nWe looked up the hill. He was quite a small thing by that time, on the path, in all that light. You could see him stop to rest.",
+      "word_count": 374
+    },
+    {
+      "number": 2,
+      "content": "Nobody is saying that we were showing off.\n\nWe were worried about him! He'd had no food for three days. Somebody was going to have to work it out, that's all, and we didn't see why it should be the next street.\n\nSo on the fourth day we had red pots. Everybody did. There was not a red pot to be had in the town. He came along with his slow step, between two rows of women with red pots, and he lifted up his eyes at each one of us, and put them down.\n\nOn the fifth day it was cows.\n\nYou can't get forty-four cows into Sugar Street.\n\nWe did get them in. We couldn't get them *out*. He had to go sideways. He waited for a calf to finish what it was doing, and bowed to it, and went on.\n\nSomebody had heard of a monk who would only eat if he saw a person laughing. Did you ever try to laugh on purpose, twenty-two houses of you, with your eye on an old man's ribs? Somebody had heard of one who'd wanted a person with wet hair. That was the day that the potter fell down the well. He was only leaning over to get his head in. There was a day of children, all washed, and a day of brides; we had out every wedding cloth in the street, there were women of seventy in there, sewn up at the back. We tried one shoe. We tried standing on the left side of the door, and holding a flower, and a parrot.\n\nWhose idea was the parrot?\n\nIt doesn't matter whose idea it was.\n\nNow, you mustn't think that he laughed at us, or that he was angry. He never once passed the end of the street as though he had decided against us beforehand. He looked at every single door, every single day. There was a boy who'd got himself up as a tree. He looked at that boy with just the same attention as he gave to the grain-seller in his pearls. And then the eyes went down, and he shifted his broom to the other arm. His hands were empty, and you could see all the bones in them.\n\nIt was the ninth day. We'd stopped saying good morning to the next house, in case they'd thought of something.",
+      "word_count": 400
+    },
+    {
+      "number": 3,
+      "content": "There's a boiling shed at the bottom of the street. Did we mention it?\n\nNo. We didn't.\n\nWe ought to have mentioned it. It's not really what you would call a house. It's after the well, round the bend, where the smoke is. A girl called Bellavve has it, she had it from her father. She's got one pan. It's as wide as a cartwheel and it's the only thing that she owns. And there's Vasave, who was her father's partner, and old Ugrale to do the fire. All day long and all night, in the cane season, they boil the juice down. They come out for water with soot all over their faces. You nod to them. One doesn't send round to them about a parrot.\n\n\"What are you all *doing* up there?\" she asked the potter's boy.\n\nHe told her about it. She had been up for two nights. She stood there holding on to the door-post.\n\n\"And he's had nothing for nine days?\" said Bellavve. \"Couldn't you just ask him?\"\n\n\"You can't *ask*,\" the boy said. \"You've got to guess.\"\n\n\"I haven't got time to guess,\" said Bellavve, and she went in.\n\nIt was true, she hadn't. We heard about it afterwards from Ugrale. There was a seam in that pan, up by the rim. It had been riveted in her father's time and it had been riveted in hers. It was before sunrise, that last day; Ugrale was putting on the cane-trash and stirring, and she had a lamp, and she was going round the edge with her nose almost on the metal. And there was a bead of juice standing on the *outside* of it. She wiped it off. She waited. It came back.\n\n\"How long would that hold?\" she said to him.\n\n\"If you let the fire out now?\" said Ugrale. \"Years.\"\n\nBut the pan was full. It was the last of the cane, and it was the whole season's money, and it wasn't sugar yet.",
+      "word_count": 334
+    },
+    {
+      "number": 4,
+      "content": "She had the ladle, and she'd blown on it, and tasted it. She was standing between the two of them in all that steam.\n\n\"One more hour,\" she said.\n\n\"Take it off,\" said Ugrale. \"Take it off now, and you'll have syrup. You can sell syrup.\"\n\n\"I'd get a third for it! It's nearly there. It's nearly *there*, you can feel it on your tongue. I've got the rent, and I've got you to pay, and the cane man.\"\n\n\"I can wait,\" said Ugrale.\n\n\"You can't, though,\" said Bellavve. \"I've seen your roof.\"\n\n\"I say she's right, let it go on,\" said Vasave. \"She'll hold. Her father had that pan red hot.\" He'd put his own savings in it. He was sweating like a horse. \"What do you want to do, girl? It's your pan.\"\n\nShe tasted it once more. She shut her eyes. It was so close. Anybody would have done the same. We would have.\n\n\"One hour,\" she said.\n\nAnd where were we? We were up at the top of the street, with the sun just getting on to the roofs. It was the tenth day and we'd all quarrelled. The potter's wife had told the grain-seller's wife that it was her pearls that put him off; and somebody said, well, somebody has been letting him see her *temper*. It had got quite loud. We'd every one of us thought of something different, for once, and there was one with a goat, and one with a drum, and there was one family lying down.\n\nWe didn't notice that he'd come. He had to wait for us to stop.\n\nHe looked terrible. He had one hand on the wall of the end house.\n\nYou needn't tell them that. It was my wall. I know where his hand was.",
+      "word_count": 300
+    },
+    {
+      "number": 5,
+      "content": "We heard it go. It was like a big bell with a cloth round it. *Dunk.*\n\nIt must have been about then that he got to the well. We'd all had our turn. He'd lifted up his eyes to the goat, and the drum, and the family; he'd lifted them up twenty-two times, and it was getting to be an effort, you could see him go and fetch it from somewhere. Then he'd passed us. We were standing in the road and looking at his back. Nobody was talking. And there was this noise, and a great lot of steam came rolling out round the bend, and it smelled like the end of the world, it was all burned sugar.\n\nShe'd split. She had gone from the rivets right down to the base. They'd known it before they heard it, because the fire screamed. Ugrale dragged the logs out with his hands. It was pouring through in a sheet. And the three of them had got hold of anything that there was, ladles, and a bucket, and they were bailing it into the moulds as fast as they could dip, and it was *boiling*. It wasn't sugar. It was never going to be sugar now. Vasave was weeping out loud like a child. They filled eleven moulds. She'd had sixty set out.\n\nThen there wasn't any more, and it was quiet. It ran about on the floor and got into the cracks.\n\nUgrale went out at the back and sat down. Vasave went after him.\n\nShe'd made some food, you know, before it was light. It was a bit of rice and lentils in a leaf, and a pot of boiled water. She had forgotten it. It was on the ledge. She saw it there; and she saw that she was hungry, and it struck her as rather funny. She was soot up to the elbows, and one of her sleeves was burned off. She'd been crying, and it had made two white lines. She came to the door with this leaf in her hand to get some air. She had one foot out, over the sill. She wasn't thinking about anything.\n\nAnd he was standing there.",
+      "word_count": 368
+    },
+    {
+      "number": 6,
+      "content": "We were all round the bend by that time, behind the well. We saw it. You can ask anyone.\n\nHe lifted his eyes up.\n\nHe looked at her for as long as he'd looked at us. It wasn't any longer. And she looked at him, and she hadn't got a pot or a flower, she hadn't put her hands together, she'd only got the one free. We don't believe that she knew who it was, just for a moment. She saw an old man who hadn't eaten.\n\n\"Oh,\" said Bellavve. She looked down at the leaf. \"Would you like this? It's gone cold.\"\n\nIt was so quiet. Someone's cow coughed, and somebody hit it.\n\nHe put down his broom against the wall. He put his feet together. And he held out both his hands, one in the other, like a bowl.\n\nShe put it into them a bit at a time, with her sooty fingers. He was standing up, quite straight. He ate it very slowly. He looked at every mouthful before he took it, in case there was anything living in it. She poured the water for him, and he drank that out of his hands too. It took about as long as it does to mend a strap. Neither of them said anything at all. Some of us were crying. We'd like to say that it was all for joy.\n\nThen he rinsed his fingers, and lifted his hand to her, and took up the broom.\n\n\"But what *was* it?\" said the potter's wife.\n\nShe hadn't meant to say it. It just burst out of her, in front of everybody, right across the road.\n\nHe'd turned round. He had a very sweet face, when you saw it from the front. He looked at us all: there was the goat, and there were the wedding cloths; there was the boy with the leaves coming off. We could see that he'd have liked to. He really would. He bowed to us, rather low, and he went away up the hill.",
+      "word_count": 340
+    },
+    {
+      "number": 7,
+      "content": "We've been over it, and over it.\n\nIt was because of the soot.\n\nIt was because she'd been crying.\n\nIt was one foot in and one foot out! There was a lady once who had one foot in and one foot out, it's in a story. My uncle told me.\n\nIt was because it was cold. No, it was because she'd made it for herself. They aren't supposed to take a thing if you've made it specially for them. That's why he never could have had ours. The grandmother told us that on the eleventh day, and we could have strangled her.\n\nIt was the smell of burning.\n\nIt was the pan.\n\nWe don't know who thought of it first, about the pan. We'd only point out that he comes down every day, and he may have made a new vow, and he may very well have made the same one. Nobody is saying that it was sensible. But the potter's wife dropped hers on the Monday. She said that it slipped. On the Tuesday there were three. The grain-seller did his with a hammer, behind the house, at night, and we all heard him, and in the morning he told us that it was the frost.\n\nIt was the hot season.\n\nBy the end of the week there were eleven broken pans in this street, set out by the front doors, with the cracks turned to the road. And he came along in the morning with his slow step, and he lifted up his eyes to every one of them.\n\nWe don't like to think about that much. He'd got to the well. We were all looking after him, with our hands together. And Bellavve was coming up the other way, with her bundle on her head. She was going to her cousin's, to ask for work. You can't boil sugar in a pan with a split in it. She'd asked the smith, and he wanted more to mend it than she'd had for the eleven moulds. We knew about that. We'd all said to each other what a shame it was.\n\nShe stopped by the first door. She looked at the pan. She went along a bit, and there was another one, and another one after that; there was a good copper one of the grain-seller's that he'd only had since the spring. She looked at them all the way up the street, one side and then the other. She read them, you might say.\n\nThen she looked at us.",
+      "word_count": 424
+    }
+  ],
+  "qa_score": 0.95,
+  "qa_feedback": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+  "reviews": {
+    "literary": {
+      "model": "claude-opus-5-6",
+      "score": 0.95,
+      "notes": "Read whole by the editing agent (claude-opus-5-6), which did not write the first draft: 9.5/10 after its fixes. No second reader has scored it.",
+      "text_sha": "b798e7f8e15b9907"
+    },
+    "historical": {
+      "model": "claude-opus-5-6",
+      "score": 0.88,
+      "notes": "The editing agent read every claim on 2026-12-23 and checked two against sources: the necklace sum in 06 (Ganita Sara Sangraha, chapter IV, 148,608 pearls) and the circle a creditor draws in 05 (described by Marco Polo for south India, which is later than this period). The rest relies on the sources listed in INDEX.yaml, which were not opened again. All people and incidents are invented. Less certain: 02 follows a legend first written down about 1500; the ghost-built tank stories behind 20 are northern; the one-in-ten figure in 19 is a round guess.",
+      "text_sha": "b798e7f8e15b9907"
+    }
+  }
+}

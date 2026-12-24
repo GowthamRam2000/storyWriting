@@ -1,0 +1,211 @@
+id: indus-valley
+name: Indus Valley Civilisation
+name_tamil: சிந்துவெளி நாகரிகம்
+time_period: c. 2600–1900 BCE
+region: Sindh, Punjab, Gujarat, Haryana, Rajasthan
+capital: ""
+overview: >
+  More than four thousand years ago people along the Indus built brick cities with straight
+  streets, covered drains and private wells. They traded beads, cloth and timber across the
+  sea to Sumer. They left thousands of short inscriptions, and nobody today can read them.
+period_context: >
+  Stories are set in the city age, about 2600-1900 BCE; one looks back to an older field and
+  two to the years when the cities were shrinking. No king, palace, temple or army has been
+  identified, so none is asserted. The cities' own names and every personal name are lost, so
+  cities are described rather than named and all Indus names are invented.
+material_culture: >
+  Baked and mud brick in the proportion 1:2:4, bathing floors, drains and wells of wedge-shaped
+  bricks. Steatite seals, cubical stone weights, long carnelian beads, shell bangles, copper and
+  bronze, painted red pots, clay carts and whistles, cubical dice. Cotton and wool. Ox carts and
+  river boats. No iron, coins, paper, horses or camels.
+settings_menu:
+  - "stone city on a salt island, with great water tanks and a sign over the north gate"
+  - "river city of brick lanes, wells, drains and a great bath"
+  - "brickyard, bead workshop, shell-cutter's house, seal-cutters' lane, bronze-caster's yard"
+  - "port at the end of a tidal creek"
+  - "northern outpost near the lapis mountains"
+  - "villages of settlers in Sumer, and islands on the way there"
+sensory_texture: >
+  Wet clay, brick dust, hot flat roofs, river mud, bitumen, onions and barley bread. Wheat,
+  barley, lentils, peas, sesame, dates, fish, ghee. Grinding of stone and shell. Bangles that
+  click. No chilli, potato, tomato, maize, tea or sugar crystals.
+speech_texture: >
+  Plain modern English; the language is unknown. No real inscription is ever translated. Nobody
+  uses the modern names of the cities.
+tags:
+  - indus
+  - cities
+  - beads
+  - sea-trade
+  - writing
+story_count: 20
+
+# --- Research of 2026-12-22 (Sonnet 5.6 historian). Confidence and sources are marked. ---
+verified_facts: |
+  # Indus city period (c. 2600-1900 BCE): history check
+
+  Confidence: HIGH = I opened the page (or the PDF text) and it says so. MED = search excerpt only, or a weak page. harappa.com refused direct fetches (403), so every harappa.com fact is MED.
+
+  Two sources used often:
+  - K08 = Kenoyer, "Indus Civilization", Encyclopedia of Archaeology 2008: https://southasiaoutreach.wisc.edu/wp-content/uploads/sites/757/2017/08/Kenoyer2008-Indus-Valley-Article.pdf
+  - K17 = Kenoyer, stone bead and drilling chapter, 2017: https://www.societyforasianart.org/wp-content/uploads/2026/04/3-Kenoyer2017-History-of-Stone-Beads-and-Drilling-Chapter-06.pdf
+
+  ## 1. Dholavira signboard: PARTLY
+  - Ten large signs made of shaped pieces of white gypsum, found lying in the western chamber of the north gate. Bisht: probably on a wooden board above the lintel of the central passage. The wood has decayed. HIGH. https://ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Dholavira-Bisht2015.pdf (a third-party compilation; I used only its quoted excavator text)
+  - Passage 3.5 m wide; inscription plus frame impression about the same length (same source, HIGH). Other accounts say the board was about 3 m. https://en.wikipedia.org/wiki/Dholavira
+  - Each sign about 37 cm high; one sign appears four times; the board "had fallen flat". HIGH (same Wikipedia page).
+  - The repeated sign is called the "wheel" sign. MED. https://www.nature.com/articles/s41599-023-02320-7.pdf
+  - Meaning unknown (excavator, HIGH).
+  - Not confirmed: "face down" (only a Scribd page), number of spokes, sign width.
+  - Fix: "fallen flat", not "face down"; "a round sign like a wheel, four times", with no spoke count. Letters "taller than a forearm is long" is reasonable at 37 cm.
+
+  ## 2. Chanhu-daro brick with cat and dog: PARTLY
+  - Penn Museum brick L-141-162 from Chanhu-daro carries "a paw print" (one; animal not named). The record also gives Boston MFA number 36.3379 and no dimensions. HIGH. https://collections.penn.museum/collections/object/237915
+  - A History Today article (A. N. Marlow) tells of a cat and dog running over drying bricks, the dog's prints slightly overlapping the cat's. MED; page returned 403; excerpt names no site or museum. https://www.historytoday.com/marlow/cities-indus-part-i
+  - Not confirmed: that the cat-and-dog brick is from Chanhu-daro, Mackay attribution, its museum number.
+  - Fix: the story can show a cat and a dog printing a wet brick as fiction. In any factual note, do not give a museum or number; say "bricks with animal paw prints have been found".
+
+  ## 3. Great Bath: SUPPORTED
+  - About 12 m by 7 m, 2.4 m deep, stairs at north and south. HIGH. https://en.wikipedia.org/wiki/Great_Bath
+  - Bricks on edge in gypsum plaster; thick bitumen layer on the sides and presumably under the floor. HIGH (same).
+  - Small outlet at the south-west corner into a corbelled-arch drain (same).
+  - Rooms along the east side; one has a well that "may" have supplied water. Rainwater possible; no inlet drain found (same).
+  - Sockets at the step edges suggest wooden treads; east rooms "could" have been changing rooms. HIGH that the authors say so. https://bharatiya-jnana-sarita.info/pdfs/FinalSamvadsangrahah_Chapter_8.pdf
+  - Fix: filling by jars from the well is a fair invention, not a fact. Do not state a ritual purpose as known.
+
+  ## 4. Shu-ilishu's seal: PARTLY (scene NOT FOUND)
+  - Inscription reads Shu-ilishu, interpreter of the Meluhhan language (reading rechecked by Steve Tinney). Late Akkadian, possibly Ur III; the Penn author gives c. 2020 BCE (low chronology). HIGH. https://www.penn.museum/sites/expedition/shu-ilishus-cylinder-seal/
+  - Louvre AO 22310; find spot unknown (bought from dealers); seal was re-cut. HIGH (same) and https://en.wikipedia.org/wiki/Meluhha
+  - The carved figures are not described on any page I opened. (The Louvre link cl010146019 that search offers is a different object, AO 21305.)
+  - Fix: do not describe the figures. Shu-ilishu has a Mesopotamian name and lived there; do not call him an Indus man.
+
+  ## 5. Lu-sunzida and the tooth: SUPPORTED (second-hand)
+  - An Old Akkadian legal text: Lu-sunzida, "a man of Meluhha", paid or was ordered to pay 10 shekels of silver to Urur, son of Amar-luKU, for a broken tooth. Vidale cites Sollberger 1972. MED. https://www.harappa.com/sites/default/files/201402/Vidale-Indus-Mesopotamia.pdf and https://www.varnam.org/2009/11/23/the-indus-colony-in-mesopotamia-part-1/ (blog, opened; dates it to the Sargonic period, c. 2300-2150)
+  - Some accounts call Urur a servant. The name Lu-sunzida is Sumerian, "man of the just buffalo cow"; Parpola suggests it translates an Indian name (a hypothesis).
+  - Not seen: the tablet, its number, or a primary edition. "Broken in a clash" is one paraphrase; how it broke is not secure.
+  - Meluhha village: BM 17751 (reign of Shulgi) mentions "the granary of the village of Meluhha". HIGH. https://en.wikipedia.org/wiki/Meluhha
+  - Link to Guabba near Girsu (text MVN 7 420 = ITT 4 8024) is Vermaak's proposal; location debated. MED. https://www.academia.edu/1228519/Guabba_the_Meluhhan_village_in_Mesopotamia
+  - Fix: Lu-sunzida is the one who PAYS. Date him "about 4,200-4,300 years ago".
+
+  ## 6. Long carnelian beads: SUPPORTED, but no timing per bead
+  - "Constricted cylindrical" drills of a stone Kenoyer named Ernestite, only in the Harappa phase; water or oil flushes the powder. A bow drill is needed for long beads. HIGH. K17
+  - Usually drilled from both ends to meet in the middle (Kenoyer 1997, HIGH): https://os.pennds.org/archaeobib_filestore/pdf_articles/WA/1997_29_2_Kenoyer.pdf
+  - Kenoyer's experiment: 0.83 mm per hour, including cooling and regrinding, but with a GREEN JASPER drill, not Ernestite. HIGH. K17. No Ernestite rate or "days per bead" found.
+  - Heating turns the iron in agate red (K17, HIGH).
+  - Long slender beads were worn in belts with six rows; the belts are not found outside the Indus (K17, HIGH).
+  - Ur royal burials: drill holes show many long beads were made the Indus way, most likely in the Indus valley (Kenoyer 1997, HIGH). Etched carnelian at Ur dated 2600-2450 BCE: https://en.wikipedia.org/wiki/Etched_carnelian_beads (MED).
+  - Fix: say "many days for one bead" at most; never an exact figure or "two generations for a belt".
+
+  ## 7. Weights and bricks: SUPPORTED
+  - Cubical weights, mostly banded grey chert (MED): https://www.harappa.com/blog/cubical-weights
+  - Binary 1:2:4:8:16:32:64, then 160, 200, 320, 640. Smallest 0.871 g; largest at Mohenjo-daro 10,865 g. Found mainly at city gateways; perhaps used for taxes. HIGH. K08
+  - Commonest about 13.6-13.7 g (MED, harappa.com). Wikipedia's IVC page gives a different scheme (unit about 28 g).
+  - Bricks 1:2:4 (thickness:width:length). House bricks about 7 x 14 x 28 cm; wall and platform mud bricks about 10 x 20 x 40 cm; stable for 700 years. HIGH. K08
+  - Fix: no claim of perfect accuracy; no tolerance figure found.
+
+  ## 8. Drains and toilets: SUPPORTED
+  - Brick-lined drains along streets, some large covered ones down the middle. Bathing floors of closely fitted bricks on edge. Latrine beside it: an old storage jar, holed at the base, sunk in the floor, emptied regularly. Overflow to a sump pot or street drain. HIGH. K08
+  - Larger drains generally did not carry human waste. At Harappa some neighbourhoods let drains fill with refuse and even animal carcasses, later building new drains above. HIGH. K08
+  - Inspection and cleaning holes at intervals; soak pits emptied. HIGH. https://en.wikipedia.org/wiki/Sanitation_of_the_Indus_Valley_Civilisation
+  - Covers of brick or stone that could be lifted. MED, no source named. https://www.harappa.com/blog/ancient-indus-city-drains
+  - Fix: do not say every house or every street.
+
+  ## 9. Rebuilding and tall wells: SUPPORTED
+  - Residents repeatedly raised the city's level against floods (MED): https://penn.museum/sites/expedition/?p=1010
+  - Wells were built up as floors and streets rose; excavators left them standing like towers (MED). https://en.wikipedia.org/wiki/Mohenjo-daro and https://www.harappa.com/indus6/housewell80.html
+  - Wedge-shaped bricks; Jansen estimated over 700 wells (MED): https://www.harappa.com/blog/mohenjo-daro-city-wells
+  - Remodelled houses got a new latrine jar on top of the old and a raised floor (HIGH, K08).
+  - Not checked: flood silt layers. Fix: the wells look tall today because excavators removed what was around them; nobody in antiquity saw towers.
+
+  ## 10. Dancing Girl: SUPPORTED
+  - 10.5 cm; lost-wax; found 1926, HR area, Mohenjo-daro. 24-25 bangles on the left arm, 4 on the right; one hand on hip, left hand on thigh. HIGH. https://en.wikipedia.org/wiki/Dancing_Girl_(prehistoric_sculpture)
+  - Date given as c. 2300-1750 BCE (also c. 2500 elsewhere). "Dancing" is a modern name; do not state she was a dancer.
+
+  ## 11. Unicorn seals and writing: SUPPORTED (meaning unknown)
+  - One horn, shown in profile; scholars argue whether it is a one-horned beast or two horns overlapping. MED. https://imp-art.org/perspectives/dispatches/the-unicorn-seals-an-indus-valley-mystery/
+  - In front of it a stand, called a "standard" or "incense burner (?)". MED. https://www.metmuseum.org/art/collection/search/324062 (burnt steatite, 3.8 x 3.8 x 1 cm)
+  - Squares about 2-4 cm with a pierced boss at the back for a cord. MED. https://www.clevelandart.org/art/1973.161
+  - Carved in reverse, stamped into clay sealings on goods bundles or store rooms; K08 lists the unicorn as "mythical". HIGH. K08
+  - Firing gives a white surface; alkali coating. MED, weak: https://clarityupsc.com/art-and-culture-upsc-notes/arts-indus-valley-civilization-bronze-casting-terracotta-seals-upsc
+  - Inscribed tablets or tokens from c. 2450; most widespread writing is scratched on pottery. HIGH. K08
+  - Who could write: unknown. Some scholars even dispute that the signs are a full script (Farmer, Sproat and Witzel 2004; https://en.wikipedia.org/wiki/Indus_Valley_Civilisation).
+  - Fix: never translate a sign or a seal.
+
+  ## 12. Shortugai: PARTLY
+  - On the Oxus in north Afghanistan near lapis sources; Harappan-size bricks; carnelian and lapis beads; a seal with a short inscription; canal from the Kokcha about 25 km; ploughed field with flax. HIGH as a Wikipedia summary. https://en.wikipedia.org/wiki/Shortugai
+  - That page says founded c. 2000 BCE; I could not check Francfort's reports, and the date should be treated as uncertain.
+  - Not found: distance from the Indus cities.
+  - Fix: give no founding year; call it "a far northern Harappan settlement".
+
+  ## 13. Dholavira water: SUPPORTED
+  - About sixteen or more reservoirs, about 10 ha in all; largest 73.4 x 29.3 m, up to 10.6 m deep; 13 m fall across the walled area used to cascade water. HIGH (Bisht excerpts, link in 1).
+  - Check dams across the two seasonal streams, Manhar and Mansar. HIGH. https://en.wikipedia.org/wiki/Dholavira
+  - Rain today about 260-300 mm a year (popular sources, MED): https://www.indiawaterportal.org/technology/dholaviras-water-wisdom-what-a-4500-year-old-city-teaches-modern-india-about-managing-scarcity
+  - UNESCO listed 27 July 2021. Fix: do not give ancient rainfall figures.
+
+  ## 14. Cotton and wool: PARTLY
+  - Cotton cloth fragment stuck to a silver vase at Mohenjo-daro (MED): https://www.harappa.com/blog/empire-cotton . Mehrgarh cotton threads in copper beads, about 6th millennium (MED).
+  - Indus people used cotton AND wool; wild silk threads c. 2450; dyes probably madder red and indigo blue (one dyed sample). HIGH. K08
+  - Third-millennium Sumer's textiles were generally wool (MED): https://archiv.ub.uni-heidelberg.de/propylaeumdok/6189/1/Sallaberger_The_Value_of_Wool_2014.pdf
+  - Cotton in Mesopotamia 2300-2000: NOT FOUND. Textiles there are attested from the 1st millennium; Sennacherib's "trees bearing wool" is c. 700 BCE. https://www.historytoday.com/archive/sennacherib%E2%80%99s-experiment-cotton-reaches-west (MED)
+  - Fix: do not say Sumerians bought Indus cotton, or that they had never seen it. Do not attribute "tree wool" to this period.
+
+  ## 15. Animals, ships, boats: PARTLY
+  - Sargon: the boats of Meluhha, Magan and Dilmun he tied up at the quay of Agade. HIGH. https://cdli.earth/artifacts/461937
+  - Water buffalo on Akkadian seals (c. 2250-2190); Indus origin or influence is an interpretation. HIGH. https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations
+  - Ibbi-Sin received a red or speckled Meluhha "dog" as tribute FROM MARHASHI, not from Meluhha; species unknown (perhaps a dhole). HIGH. https://en.wikipedia.org/wiki/Meluhha
+  - Enki and the World Order, Meluhha passage: may your birds be peacocks; "francolins of the mountains" with carnelian beards. A blessing, not a shipment. HIGH. https://etcsl.orinst.ox.ac.uk/section1/tr113.htm
+  - "Haia/dar bird": NOT FOUND. Live monkeys: NOT FOUND (only a carnelian monkey figure at Susa, possibly imported).
+  - Boats: flat-bottomed boats on seals and a tablet, terracotta model from Lothal; no Indus boat survives. Bitumen slabs with reed (and possibly plank) impressions at Ra's al-Jinz, Oman, with Indus-signed sherds (MED): https://en.wikipedia.org/wiki/Ras_al-Jinz . Birds shown on boats, possibly for finding land (MED).
+  - Fix: no "crow compass" or dish compass as fact; sewn-plank detail not checked.
+
+  ## 16. Lothal basin: SUPPORTED (use disputed)
+  - About 215 x 35 m, burnt brick. Rao: dock; Leshnik (1968), Yule (1982): tank. A circular seal of Gulf (Bahrain) type; bead factory with a four-flue kiln. HIGH. https://en.wikipedia.org/wiki/Lothal
+  - A 2024 IIT Gandhinagar study supports the dock reading via an old Sabarmati course (MED): https://pib.gov.in/PressReleasePage.aspx?PRID=2047689
+  - Fix: let characters use it either way, but a note should say scholars disagree.
+
+  ## 17. Dice and toys: SUPPORTED
+  - Cubical dice with 1-6 (HIGH): https://en.wikipedia.org/wiki/Indus_Valley_Civilisation . Usual opposite pairs 1-2, 3-4, 5-6 (Marshall), with at least one sum-to-seven exception (MED): https://www.harappa.com/blog/ancient-indus-dice
+  - Gaming pieces at Lothal (HIGH, IVC page). Specific board designs: not confirmed.
+  - Terracotta carts, hollow bird whistles, bulls with movable heads (MED): https://www.harappa.com/content/toys-indus-valley . Ram-headed bird on wheels (HIGH, IVC page). Tops, rattles, marbles (MED, marbles weak): https://selfstudyhistory.com/2020/06/30/indus-valley-civilization-characteristics-and-significance-art-and-architecture-part-i/
+
+  ## 18. Burials: SUPPORTED
+  - Harappa and elsewhere: north-south pits, head usually north, wooden coffin or shroud, pottery, ornaments; many women with shell bangles; little great wealth; small cemeteries, probably a privileged group. HIGH. K08
+  - Shell bangles worn on the LEFT arm by adult women; one man with a single bangle (MED): https://os.pennds.org/archaeobib_filestore/pdf_articles/WA/1997_29_2_Kenoyer.pdf
+  - Coffins about 0.5 m wide (MED): https://www.harappa.com/sites/default/files/pdf/Kenoyer1989_Excavation%20at%20Harappa-1988.pdf
+  - Rakhigarhi: a woman with one shell bracelet on the left arm; brick-lined graves; some graves with no goods, some "symbolic" with no body (MED): https://pmc.ncbi.nlm.nih.gov/articles/PMC5821334
+  - Fix: say "no treasure", not a list of things never buried (weapons, seals, gold exclusions not verified). Fractional burial and cremation also occurred, so not everyone had a grave like this.
+
+  ## 19. Decline: PARTLY (gradual, causes debated)
+  - 1900-1300 BCE cities lost power; rivers shifted and the Ghaggar-Hakra dried; people shifted to other valleys, Gujarat, Ganga-Yamuna; script and seals stopped, cubical weights disappeared; many traditions continued. HIGH. K08
+  - Weaker monsoon (Giosan 2012, MED): https://pmc.ncbi.nlm.nih.gov/articles/PMC3387054
+  - Clift 2012: Himalayan water had left the Ghaggar-Hakra long BEFORE the cities, so "a great river moved away" is disputed (HIGH as a reference summary, IVC page).
+  - Not checked: houses divided. Blocked drains are also seen during the city phase, so they do not prove decline.
+  - Fix: no single flood, invasion or sudden abandonment; no one living then would see "the end".
+
+  ## 20. Kalibangan field: PARTLY (too early for the city period)
+  - Criss-cross furrows, about 30 cm apart east-west and 190 cm north-south, south-east of the settlement, dated c. 2800 BCE (B. B. Lal), i.e. Early Harappan. Mustard and gram is what farmers there sow TODAY in that pattern. HIGH. https://en.wikipedia.org/wiki/Kalibangan
+  - "Fire altars": ritual reading is interpretation; the resemblance may be coincidental (same).
+  - Fix: in a city-period story, say the pattern is like an older field there; do not call altars a fire religion.
+
+  ## A. Daily life
+  - Food: wheat, barley, pulses, peas, sesame, vegetables; millets; rice (K08, HIGH). Rice dated 2430-2140 BCE at Masudpur, so it is NOT an anachronism, though not the city staple (MED): https://www.cam.ac.uk/research/news/rice-farming-in-india-much-older-than-thought-used-as-summer-crop-by-indus-civilisation . Dates (IVC page, early Harappan). Farmana: ginger, turmeric, eggplant, garlic traces (MED): https://antiquity.ac.uk/projgall/kashyap326/ . Cattle, buffalo, goat, sheep, chicken, some pig.
+  - Exclude: chilli, tomato, maize (American, after 1492; MED https://EN.wikipedia.com/wiki/New_World_foods); potato likewise. Coins (India's first are c. 7th-6th century BCE; https://www.rbi.org.in/commonman/english/Currency/Scripts/Ancient.aspx). Iron: none listed among Indus metals (copper, bronze, gold), absence not separately verified. Horse: disputed claims; keep out. Camel: bones reported but not a shown transport animal; keep out (MED https://asc.iitgn.ac.in/assets/publications/book_chapters/The_Horse_and_the_Aryan_Debate_M_Danino_2014.pdf).
+  - Houses: rooms round a central space; upper floor and roof of wood beams, reeds, plaster; doors often from side lanes; windows mainly upstairs, some latticed. HIGH. K08. Brick stairs and flat usable roofs (MED): https://urbanstudies.institute/urbanisation-in-india/mohenjodaro-residential-architecture-house-designs/
+  - Transport: ox carts (main streets 4.5-9 m). HIGH. K08
+  - Grooming: combs, copper mirrors, kohl (MED, weak): https://thebetterindia.com/257780/harappa-indus-valley-civilisation-discovery-grooming-kit-vanity-case-history/
+  - Lamps: not established. Use hearth light, or keep a lamp unremarked.
+
+  ## B. Names
+  No Indus personal name can be read. Mesopotamian records give Lu-sunzida (a Sumerian name) and a damaged "(..)ibra, man of Melukha" in a Naram-Sin rebel list (HIGH, Meluhha page). All Indus character names must be invented.
+
+  ## C. Self-name
+  Unknown. "Harappa" and "Mohenjo-daro" are modern (MED https://www.worldhistory.org/indus_valley_civilization/). "Meluhha" is the Mesopotamian name, usually identified with the Indus lands, not proven. Fix: characters should not call their city by these names.
+
+  ## D. Tamil
+  சிந்துவெளி நாகரிகம் (article title; also அரப்பா நாகரிகம்). அரப்பா, மொகெஞ்சதாரோ, தோலாவிரா. HIGH. https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B5%E0%AF%86%E0%AE%B3%E0%AE%BF_%E0%AE%A8%E0%AE%BE%E0%AE%95%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AE%AE%E0%AF%8D
+
+  ## E. Kings, war, temples, slavery
+  - No central temples, palaces or elaborate elite burials; social ranking is visible; rule perhaps by competing groups (landowners, merchants, ritual specialists). No evidence of major conflict at any major centre, though walls could defend. HIGH. K08
+  - Slavery: no evidence found either way (thin search).
+  - Fix: no king, army or temple; do not claim everyone was equal or that nobody fought.

@@ -1,0 +1,71 @@
+{
+  "id": "mysore-the-gap-in-the-fence",
+  "empire_id": "mysore-kingdom",
+  "title": "The Gap in the Fence",
+  "subtitle": "It was a very tidy thief",
+  "summary": "Somebody is stealing sugar-cane, one neat row at a time, and stacking the fence. Bommi says that it's an elephant. Two villages go out in the dark to catch each other instead.",
+  "genre_tags": [
+    "humor",
+    "animals",
+    "village"
+  ],
+  "target_age": 13,
+  "qa_score": 0.9,
+  "qa_feedback": "Independent cold reader: 9.0/10 before fixes. The author then fixed its blocking items and most minor notes; the fixed text was not re-scored. Mechanical gate and pack similarity pass.",
+  "generation_status": "completed",
+  "revision_count": 2,
+  "memory": {
+    "protagonist_role": "betel-seller telling a customer about her niece",
+    "main_setting": "two cane villages at the forest edge, near a river timber yard",
+    "central_object": "a stack of poles",
+    "conflict_engine": "a tidy thief sets two villages against each other",
+    "climax_mode": "nineteen men are stacked like logs",
+    "resolution_mode": "the quarrel moves from a ladder to the elephant",
+    "ending_register": "farce",
+    "story_shape": "tall story told over a counter"
+  },
+  "pages": [
+    {
+      "number": 1,
+      "content": "Sit down, my dear, you're blocking the light. Betel, is it? Twenty leaves? I'll count them out while I talk. I can do both. My husband used to say I could do anything so long as I was talking.\n\nSo you've heard that they stack their menfolk up our way. People will say anything! It was only the once. It was nineteen of them, I saw it with my own eyes, and I've been made to swear that I'll never tell a soul. Come a bit closer.\n\nOne, two, three.\n\nThere are two villages, you see. There's ours, that's Mavinahalli, and a very nice class of person lives there. And there's Hunsehalli, over the stream, where they're all thieves. It goes back twenty years, to a ladder. I won't go into the ladder.\n\nWe grow cane, they grow cane. There's forest behind, so we've all got fences, good stout poles, tied. And one morning last cold season there was a gap in ours.\n\nNow a pig makes a hole. A wild elephant makes a mess, she'll walk through your fence as if it was a cobweb. This was a *gap*. It was as neat as a door. Eleven poles had been taken out, and somebody had stacked them on the grass, with the thick ones at the bottom and the thin ones on the top, and all the ends level. And one row of cane was gone. One row, mind you! From one end of the field to the other, and the rows on both sides not touched.\n\n\"That's not an animal,\" said our headman. \"That's a person. That's a person with a *nasty tidy mind*.\"\n\nAnd we all looked across the stream.",
+      "word_count": 283
+    },
+    {
+      "number": 2,
+      "content": "Four, five. That one's got a spot on it, I'll give you another.\n\nNext night there was a gap in theirs. They blamed us! Us! They stood on their bank and shouted, and we stood on ours. Our headman's called Veerabhadra, and he's as long and thin as a drying-pole. Theirs is Gurappa, and he's more the shape of a pumpkin. They'd not said a civil word to each other since the ladder, and they had twenty years of the other sort saved up.\n\nIt was my sister's girl who sat up to watch. Bommi, her name is. She's eleven. We've got a platform in the field, on four legs, with a bit of thatch to it, and the child sits up there with a lamp and a tin to bang. She came down in the morning with her eyes like lamps themselves.\n\n\"It's an elephant,\" says Bommi.\n\nWell, how we laughed!\n\n\"She's old,\" says Bommi. \"She's by herself. She unties the poles with her trunk, and she puts them in a heap, and she stands back and has a look. One was crooked. She went back and did it again.\"\n\n\"Elephants don't stack, sweetheart,\" said Veerabhadra.\n\n\"This one does. She does it like they do it at the timber yard, down on the river. I've been there with Father's cart. The elephants pull the logs out of the water, and they pile them up, and nobody even tells them how. They don't stop, either. They'll go on until the man says.\"\n\n\"Go and have your breakfast,\" said Veerabhadra.\n\n\"And if she comes when you're there,\" says Bommi, very red, \"you ought to lie down flat and not move. Granny says so. You've got to be like a log. Then she won't hurt you.\"\n\nNow, you hold on to that. *Be like a log.* I've often thought that if she'd only picked some other word, I'd have had no story, and you'd have had your betel by now. Six.",
+      "word_count": 329
+    },
+    {
+      "number": 3,
+      "content": "What do men do, when a child has told them the plain truth? They get up a party.\n\nVeerabhadra took nine of ours. They were to hide in the cane after dark with sticks, and catch the Hunsehalli men at it. That's ten, with him. They blacked their faces. My brother-in-law wore a bush.\n\nAnd what d'you suppose was going on across the stream? Gurappa was picking nine of his. He'd have had ten as well, only one of them had eaten something. They were going to creep over and lie in our cane, and catch *us* going out to do *theirs*.\n\nI went up on the platform with Bommi. It was for the child's sake. It's also got a lovely view.\n\nThere was a good moon. I never saw anything so silly in my life. There were ten of them creeping in from this side, on their stomachs, and nine of them creeping in from that side, on theirs, and the cane was waving about all over like a pan of milk coming to the boil. They met in the middle. My brother-in-law put his hand on somebody's face.\n\n\"Got you!\" says Veerabhadra, jumping up.\n\n\"Got *you!*\" says Gurappa, jumping up as well, though with him it didn't make so much difference.\n\n\"Thief!\"\n\n\"*Ladder*-thief!\"\n\nThey'd all got their sticks up. It would have been broken heads, and I'd have been sorry, for some of them owe me money. And then, over by the fence, there was a small, polite noise. *Tock.* It was like somebody putting down a pole.\n\n*Tock*, it went. *Tock.*\n\nEvery man there turned round.\n\nShe was as big as a house, and she was grey all over in that moon, with pink edges to her ears, and one tusk no longer than my finger. She laid the last one on the pile. She nudged it level with her foot. Then she came in through her gap, and she saw them.\n\nI will say this for our menfolk. They'd listened after all. All nineteen of them went over flat on their backs, as stiff as boards, with their arms by their sides and their eyes screwed shut.\n\n\"Oh, no,\" said Bommi.",
+      "word_count": 365
+    },
+    {
+      "number": 4,
+      "content": "Seven, eight. Are you comfortable?\n\nYou've got to look at it from *her* side. She was a tidy person. She had worked in a timber yard the whole of her life. And here was some careless fellow gone home to his supper and left nineteen logs lying about, all anyhow, in the middle of a field.\n\nShe breathed out through her nose. It was just the noise my mother used to make when she came into my room.\n\nShe did Veerabhadra first, for he was the longest. She got her trunk underneath him, in the middle, and up he went, as gently as a tray of eggs, and she carried him over to the gap and put him down alongside the poles. She went back. She stood and looked them over. She picked out the next longest. She laid him close up against the first, and gave him a push with her foot so that his heels were level. There was one of theirs who'd been lying the other way about from the rest. She clicked her tongue, and she turned him round.\n\nThey never moved. How could they? They were being logs! I could see their lips going. They were all praying, and I should think it was the first time some of them had meant it.\n\nWhen she had got seven side by side she began on the second layer. She put them on crossways, and my brother-in-law's in that one. She took the bush off first. She stripped it off him, all down one side and all down the other, the way you'd clean a branch.\n\nBut Gurappa! Oh, my dear. You can't stack a pumpkin. She put him up on the top, and he rolled off. She put him up again. He rolled off the other side. She stood there and *thought* about it, you could see her. She walked all round him. And then she went off into the dark, and she came back with a stone, and she put Gurappa up for the third time, and she wedged him.\n\nThen she backed off, and put her head on one side, and had a look at it. It was a beautiful piece of work. I couldn't breathe. I'd got the end of my sari stuffed in my mouth, and Bommi was hitting me on the back.",
+      "word_count": 391
+    },
+    {
+      "number": 5,
+      "content": "Nine, ten, eleven, twelve. I'm nearly there.\n\nYou'd think she'd go away, after that. She didn't. She had her supper. She started on her row, very slowly, and enjoyed it, and she kept an eye on them. Whenever somebody put out a foot she came back and tucked it in.\n\nSo there they were. It was cold, and there was a dew. And Gurappa was lying on top with his face hanging down over the edge, and just underneath him, sticking out at the bottom, looking up, was Veerabhadra. They were about as far apart as you and me.\n\nYou can't go on glaring at a man for a whole night, not at that distance. You run out.\n\n\"Is that your knee?\" I heard Veerabhadra say, after an hour or so.\n\n\"It's my stone,\" said Gurappa.\n\nThere was a bit of a silence.\n\n\"I thought it was you taking our cane,\" said Veerabhadra.\n\n\"I thought it was *you*.\"\n\n\"I'd never touch your cane. It's rubbish.\"\n\n\"It's better than yours!\"\n\n\"Well,\" said Veerabhadra, \"*she* doesn't seem to think there's much in it.\"\n\nAnd I heard somebody laugh. It went all down the pile, you could see it shaking, and she came hurrying back and patted them until they stopped. It was wonderful what came out in that heap, in the small hours. There were two brothers-in-law who made it up over a plough. Somebody asked for somebody's daughter. And from right in the middle, a very small voice said that as we might all be going to die, he'd like to mention that it was he who had borrowed the ladder. He'd broken it. He had hidden the bits.\n\nHe was one of ours. I'm not going to tell you who. He'd had a bush on.\n\nIt was Bommi who got them down. It was coming light, and nobody could feel his legs. She'd been sitting there with her chin in her hands. \"Nobody's told her she's finished,\" said Bommi. \"That's all it is. At the yard there's a man who comes out in the evening, and he bangs on a tin.\" And that child went down the ladder. I made a grab at her, and I missed. She walked right up to that great creature in the wet grass, with her tin in one hand and her stick in the other, and she was about as high as its elbow. She banged. \"*Saaku!*\" she shouted. \"*Enough!*\"\n\nThe old lady stopped chewing. She let out such a sigh. It blew Bommi's hair back. She put her trunk up to her forehead, as they do, and turned round, and walked off to the stream to have her bath.",
+      "word_count": 446
+    },
+    {
+      "number": 6,
+      "content": "Thirteen, fourteen. We'd had to say sorry to Bommi, of course. She made them do it one at a time. She stood on the platform.\n\nA man came up from the timber yard about ten days after. He was looking for a cow elephant, very old, with a stump of a tusk. She'd piled logs for them for thirty years. The driver had died in the rains, he said, and nobody else knew quite how to talk to her, and one evening they'd forgotten to bang the tin. She'd worked all night. She had stacked the whole yard, and the gates, and the cook's bed, and then I suppose she'd gone off to see if there was any more. \"Have you seen her?\" he asked us.\n\nNow, I was proud of what happened then. There were Veerabhadra and Gurappa, standing side by side like brothers. They'd had their arms round each other's necks for ten days. It had been sickening. They both opened their mouths, and they both spoke at once.\n\n\"She's *ours*,\" they said.\n\nThen they turned and looked at each other.\n\nSo that was that. The man went home. He'd as soon be rid of her, she eats like a wedding. But you never heard anything like the row, and it's been going on ever since. She sleeps on their side, so she's theirs. She has her breakfast on our side, so she's ours. We've put in a special row for her, the soft red sort, and they've gone and put in *two*. Last week they were seen washing her. It was our week! Nobody ever mentions the ladder now. They've got something a great deal better.\n\nBommi? Oh, she's not on anybody's side. She just goes over in the evenings, to whichever bank it is, and tells her that she's finished.\n\nDo you hear that shouting? That'll be them now. I expect it's about the bridge. You'll have to go home by the ford, I'm afraid, my dear. We did have a very good bridge, there were forty planks in it. She's put it in order of size.\n\nThere, now. Eighteen, nineteen.\n\nWell, isn't that funny? You did say twenty. I always seem to stick at nineteen.",
+      "word_count": 370
+    }
+  ],
+  "reviews": {
+    "literary": {
+      "model": "claude-sonnet-5-5",
+      "score": 0.9,
+      "notes": "Independent cold reread (Sonnet 5.5) of the revised story; score given before the last small corrections. Written and revised by claude-opus-5-6."
+    },
+    "historical": {
+      "model": "claude-sonnet-5-6",
+      "score": 0.9,
+      "notes": "Period audit covered the first version; the reread of this revision did not check history against sources."
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import asyncio
+
 import firebase_admin
 from firebase_admin import auth
 
@@ -28,10 +30,18 @@ class AuthService:
 
     async def verify_token(self, token: str) -> dict[str, object]:
         """Verify a Firebase ID token and return the decoded claims."""
-        decoded = auth.verify_id_token(token)
+        # Fetches Google's signing certificates when its copy runs out.
+        decoded = await asyncio.to_thread(auth.verify_id_token, token)
         return {
             "uid": decoded["uid"],
             "email": decoded.get("email", ""),
             "verified": decoded.get("email_verified", False),
             "claims": decoded,
         }
+
+    async def delete_user(self, uid: str) -> None:
+        """Delete the sign-in account. One that is already gone counts as done."""
+        try:
+            await asyncio.to_thread(auth.delete_user, uid)
+        except auth.UserNotFoundError:
+            return
