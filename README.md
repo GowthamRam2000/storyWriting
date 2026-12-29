@@ -1,100 +1,101 @@
-<div align="center">
-
 # Tales of Indian Empires
 
-**460 illustrated stories from 23 Indian empires, to read or listen to in Tamil and English.**
+A web app for reading and listening to illustrated historical fiction, in Tamil and English. Readers explore a 3D map of India through time, open a story as a book, or have it read aloud.
 
-Entry for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), December 2026
+This README is about the project and its code: how it started, what changed along the way, how it works now, and how to run it.
 
-<img src="docs/assets/map.jpg" alt="A 3D map of India in 1263 CE, with the capitals of that year and a timeline of every empire" width="820">
+## How it was developed
 
-</div>
+**July 2026: a writing pipeline.** The first version was an experiment. Could a chain of language models write a story worth reading? A FastAPI backend passed each draft through outlining, writing, editing and scoring, and a simple Next.js site showed the result. The models wrote clean sentences, but the stories shared the same shapes, voices and endings. We began writing code to catch those faults, which became [`story_quality.py`](backend/app/pipeline/story_quality.py).
 
-## Why it exists
+**November 2026: a better reader.** Work moved from generating text to the experience of reading it. The interface was redesigned, and the question-and-answer helper learned which page a reader was on and which language they were using.
 
-Many of us grew up on Tenali Rama and the Panchatantra, and always wanted one more story. Then school turned the same kingdoms into dates to memorise.
+**December 2026: a rebuild.** Three decisions shaped the code that is here now:
 
-This is the book for that child. The stories are about ordinary people inside real empires: a stubborn camel, two neighbours at war over a goat, a king who can't decide what colour to paint his city. They are free to read and free to hear, in the language you grew up with.
+- **The automatic pipeline was removed.** One AI agent now writes, a second one that did not write the text checks it, and nothing is published without a person's approval. The code's job changed from writing to checking.
+- **The site became a place to explore.** A 3D map with a timeline replaced the list of titles, with a flight from the map down into each capital.
+- **Phones got their own design.** Squeezing the desktop layout onto a small screen didn't work, so phones have separate components for exploring, reading and finishing.
 
-## What you can do
+**Late December 2026: two languages and a voice.** The newest work added Tamil throughout, narration in both languages, and a listening screen that keeps the words in step with the voice. These parts were built during the Sarvam Year-End Hackathon.
 
-| | |
-|---|---|
-| **Travel** | Drag through 2,500 years on a 3D map, then fly down through the clouds into a capital. |
-| **Read** | Turn the pages of an illustrated book by hand, or look inside a painting. |
-| **Listen** | The painting fills the screen and slowly moves, and the words light up as they are spoken. |
-| **Switch** | Change between Tamil and English for the stories, the narration and the site itself. |
-| **Ask** | Lolita the owl answers questions about the story and its history, in the language you ask in. |
+## How it works
 
-<p align="center">
-  <img src="docs/assets/listen-tamil.jpg" alt="The listening screen in Tamil, with the spoken line highlighted beside the painting" width="49%">
-  <img src="docs/assets/book.jpg" alt="A story open as a book, with a painting on the left page" width="49%">
-</p>
+```
+                 ┌───────────── Cloud Run ─────────────┐
+Browser ───────► │ Next.js site ─────► FastAPI backend │
+   ▲             └───────────────────────┬─────────────┘
+   │                                     ├─► Firestore       text, accounts, progress
+   │                                     ├─► Cloud Storage   pictures, Tamil text, timings
+   │                                     └─► Sarvam-105B     answers to questions
+   └── recordings, straight from Cloud Storage
+```
 
-## Built with Sarvam
+Narration and Tamil text are made ahead of time by a script, so no reader ever waits for a model to translate or speak.
 
-| Sarvam product | What it does here | Code |
+### Frontend
+
+- **Map:** Three.js with custom shaders. Capitals are modelled by Blender scripts and loaded as small binary files.
+- **Reader:** pages turn by hand on both desktop and phone, with separate components for each.
+- **Listening:** paragraph timings light up the words, and pressing a paragraph jumps the recording to it.
+- **State:** small Zustand stores for the reader, travel between pages, language and theme.
+- **Accessibility:** reduced motion, text size, letter shape and spacing are all supported.
+
+The rules behind the interface are in [`frontend/DESIGN.md`](frontend/DESIGN.md).
+
+### Backend
+
+- **API:** FastAPI routers for stories, empires, pictures, accounts, progress and questions.
+- **Limits:** [`middleware.py`](backend/app/middleware.py) limits each visitor and counts a story and all its parts once, so opening the audio doesn't cost extra.
+- **Questions:** [`reader_qa.py`](backend/app/routers/reader_qa.py) streams each answer. It works out the script a reader typed in, treats story and reader text as untrusted, and keeps the fixed part of the prompt first so it can be cached.
+
+### Sarvam
+
+| Used for | Model | Code |
 |---|---|---|
-| **Bulbul v4 Pro** (`bulbul:v4-pro`) | Narrates all 460 stories in both languages, about 229 hours of audio. | [`scripts/narrate_stories.py`](scripts/narrate_stories.py) |
-| **Sarvam-105B** (`sarvam-105b`) | Answers readers' questions live, streamed as it writes. | [`reader_qa.py`](backend/app/routers/reader_qa.py), [`sarvam_client.py`](backend/app/services/sarvam_client.py) |
-| **Token Factory** (`deepseekv4.1-flash-1214`) | Writes the Tamil stories, proofreads them, and marks how each line should be acted. | [`scripts/narrate_stories.py`](scripts/narrate_stories.py) |
+| Narration in Tamil and English | Bulbul v4 Pro | [`narrate_stories.py`](scripts/narrate_stories.py) |
+| Answering readers' questions | Sarvam-105B | [`sarvam_client.py`](backend/app/services/sarvam_client.py) |
+| Tamil translation, proofreading and emotion tags | DeepSeek V4.1 Flash on Sarvam's API | [`narrate_stories.py`](scripts/narrate_stories.py) |
 
-### How a story gets its voice
+`narrate_stories.py` runs in steps: fetch, prepare, translate, proof, tag, voice, upload. Each one keeps its finished work, so a stopped run carries on where it left off.
 
-```
-English story ─► Tamil text ─► proofread ─► emotion tags ─► Bulbul v4 Pro ─► audio + line timings
-                 └──────── Token Factory ────────┘
-```
+### Quality checks
 
-- **Voices are cast per story.** Roopa tells the English ones. Gokul tells most of the Tamil ones, with Vijay for grave stories and Aravind for eerie ones.
-- **Lines are acted.** Sentences are marked happy, sad, angry, afraid, confused, whispered or shouted, with a laugh, sigh or cry where one belongs.
-- **Names stay the same.** Each empire has one agreed Tamil spelling for every name, so a character is never spelt or said two ways.
-- **Words follow the voice.** Every recording is saved with its line timings, which light up the words and let you tap a line to jump to it.
+These run without calling a model:
 
-### How the owl stays honest
+| Script | What it looks for |
+|---|---|
+| [`gate_agent_stories.py`](scripts/gate_agent_stories.py) | Length, anachronisms, repeated sentences, reused names |
+| [`check_pack_similarity.py`](scripts/check_pack_similarity.py) | Texts whose vocabulary is too close |
+| [`check_pack_variety.py`](scripts/check_pack_variety.py) | Narrators, voices and endings used too often, caught at the planning stage |
 
-- She answers from the story, the page you are on and notes about the empire, and says when historians aren't sure.
-- She replies in the script you typed, whether that is Tamil, Hindi, Telugu, Bengali or another Indian language.
-- The fixed part of every prompt comes first, so Sarvam's prompt cache can reuse it.
-- She is for signed-in adults, with a daily limit. Reading and listening need no account.
+## What we learned
 
-### Added during the hackathon
-
-We have been building Tales of Indian Empires for a while. The library, the map and the owl were already here. These parts were added for the hackathon:
-
-- Tamil text for every story and for the site
-- Narration of every story in Tamil and English
-- The listening screen, with moving paintings and words that follow the voice
-- Depth for the rest of the paintings, which is what lets them move
+- **Fluent is not the same as good.** Language models rarely write a bad sentence, but they repeat themselves across a whole collection. That only shows up when you compare many texts at once.
+- **Checks should point, not decide.** Editing a text just to satisfy a script makes it worse. Factual errors block publishing; style findings are only places to reread.
+- **Separate the writer from the reviewer.** An agent checking its own work misses what a fresh reader sees.
+- **Translation needs fixed names.** Without one agreed spelling for each name, a character changes from page to page and the voice says it differently each time.
+- **Do slow work early.** Making the speech, translation, picture depth and 3D models in advance keeps the site quick and its running costs low.
 
 ## Tech stack
 
 | Layer | Built with |
 |---|---|
-| **Frontend** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, Zustand |
-| **Backend** | Python 3.14, FastAPI, Pydantic, httpx, structlog |
-| **AI, voice and language** | Sarvam Bulbul v4 Pro, Sarvam-105B, DeepSeek V4.1 Flash on Sarvam Token Factory |
-| **AI, stories and art** | Claude for the stories, Gemini image models for the paintings |
-| **Data** | Firestore, Cloud Storage, Firebase Authentication |
-| **Hosting** | Cloud Run |
+| Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, Zustand |
+| Backend | Python 3.14, FastAPI, Pydantic, httpx, structlog |
+| AI | Sarvam Bulbul v4 Pro, Sarvam-105B, DeepSeek V4.1 Flash, Claude, Gemini |
+| Data and accounts | Firestore, Cloud Storage, Firebase Authentication |
+| Hosting | Google Cloud Run |
+| Tooling | uv, Ruff, pytest, ESLint, GitHub Actions |
 
-<p align="center">
-  <img src="docs/assets/hampi.jpg" alt="Flying into a 3D model of Hampi at night" width="820">
-</p>
+## Run it locally
 
-## Run it yourself
+You need Python 3.14 with [`uv`](https://docs.astral.sh/uv/), Node.js 22 or later, a Firebase project with Authentication and Firestore, a Cloud Storage bucket, and a [Sarvam API key](https://docs.sarvam.ai). [Firebase setup](docs/FIREBASE_SETUP.md) covers the Google side. A new setup starts with an empty database.
 
-You need Python 3.14 with [`uv`](https://docs.astral.sh/uv/), Node.js 22 or later, a Firebase project with Authentication and Firestore, a Cloud Storage bucket, and a [Sarvam API key](https://docs.sarvam.ai).
-
-A new setup starts with an empty library. The live site's stories sit in its own database, and the recordings are too large for this repository.
-
-**1. Settings.** Copy the example and fill in your own values.
+**1. Settings.** Copy the example and fill in your own values. The website reads its own file, so copy the public lines across.
 
 ```bash
 cp .env.example .env
 ```
-
-The website reads its own file. Copy the `NEXT_PUBLIC_*` lines into it:
 
 ```bash
 grep '^NEXT_PUBLIC_' .env > frontend/.env.local
@@ -116,9 +117,11 @@ npm install
 npm run dev
 ```
 
-**4. Narration** (optional). This needs `ffmpeg`, runs from the repository root, and uses paid Sarvam credits. The steps and their commands are at the top of [`scripts/narrate_stories.py`](scripts/narrate_stories.py).
+**4. Narration** (optional). This needs `ffmpeg` and paid Sarvam credits. The commands are at the top of [`narrate_stories.py`](scripts/narrate_stories.py).
 
 ### Checks
+
+GitHub Actions runs these on every pull request.
 
 ```bash
 cd backend && uv run ruff check app tests && uv run pytest
@@ -128,23 +131,23 @@ cd backend && uv run ruff check app tests && uv run pytest
 cd frontend && npm run typecheck && npm run lint && npm run build
 ```
 
-## Where things are
+## Code layout
 
 ```
-backend/app/        the API: stories, pictures, recordings, accounts and the owl
-frontend/           the website: map, library, book and listening screen
-scripts/            story checks, publishing and narration
-data/agent_stories/ the stories, with a plan for each empire
-data/narration/     Tamil text, voice casting, name spellings and emotion tags
-docs/               setup, design and writing guides
+backend/app/routers/      API endpoints
+backend/app/services/     Firestore, storage, Sarvam and Gemini clients
+backend/app/pipeline/     text quality checks
+backend/tests/            backend tests
+frontend/app/             pages
+frontend/components/      map, reader, listening screen and phone layouts
+frontend/stores/          shared state
+frontend/scripts/         3D capitals, covers and picture depth
+scripts/                  checks, publishing and narration
+docs/                     setup, API and design notes
 ```
 
-More detail: [Firebase setup](docs/FIREBASE_SETUP.md) · [Design](frontend/DESIGN.md) · [Writing voice](docs/WRITING_VOICE_GUIDE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
-
-## Fact and fiction
-
-The empires, places and trades are real. The people in the stories are imagined, and every story is labelled as AI fiction. The stories, paintings, Tamil text and voices are all made with AI.
+See also [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md).
 
 ## Licence
 
-The code is under the [MIT License](LICENSE). The stories, paintings, Tamil text and recordings are not: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
+The code is under the [MIT License](LICENSE). The creative content is not: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
