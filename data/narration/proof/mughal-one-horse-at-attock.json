@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'he smells of leather and onions' is about Teja, not 'from him'",
+  "find": "அவனிடமிருந்து தோல் வாடையும் வெங்காய வாடையும் அடிக்கும்.",
+  "replace": "அவனிடம் தோல் வாடையும் வெங்காய வாடையும் அடிக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'the marks' are the mud marks, not an identity mark",
+  "find": "அவர் அடையாளத்தைப் பார்க்கக் கூடாது.",
+  "replace": "அவர் அந்தத் தழும்புகளைப் பார்க்கக் கூடாது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'a fool, but a willing one' means she was foolish but willing to work, not obedient",
+  "find": "அது முட்டாள், ஆனால் சொன்னதைக் கேட்கும்.",
+  "replace": "அது முட்டாள், ஆனால் வேலைக்கு முன்வரும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'sent home the extra two hundred by a cousin' — the cousin carried it, not 'through' a relative",
+  "find": "கூடுதலாகக் கிடைக்கும் இருநூறு காசுகளை ஒரு உறவினன் மூலம் வீட்டுக்கு அனுப்பி வைத்தான்.",
+  "replace": "கூடுதலாகக் கிடைக்கும் இருநூறு காசுகளை ஒரு உறவினன் கையில் வீட்டுக்கு அனுப்பி வைத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "added words: 'நிற்க வேண்டும்' is not in the English; he intends to be a man with a muddy brown horse",
+  "find": "ஆகவே காலையில் அவன் ஒரு பழுப்பு நிறக் குதிரையுடன், சேறு பூசிய குதிரையுடன், நிற்க வேண்டும் என்று நினைத்தான்.",
+  "replace": "ஆகவே காலையில் அவன் சேறு பூசிய ஒரு பழுப்பு நிறக் குதிரையுடன் இருப்பான் என்று நினைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'it sets like brick' means the ring has set hard like brick, not that it has become a brick",
+  "find": "செங்கல்லைப் போல கெட்டியாகிவிட்டது.",
+  "replace": "செங்கல் போலக் கெட்டியாகி விட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "waved us on means sent us onward, not 'go inside'",
+  "find": "பிறகு எங்களை உள்ளே போகச் சைகை செய்தார்.",
+  "replace": "பிறகு எங்களை மேலே போகச் சைகை செய்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "ladled out means poured out with a ladle, not 'gave'",
+  "find": "சிறுவனின் இரண்டு வாளிகளிலும் அவள் சுடு தண்ணீர் வழங்கினாள்.",
+  "replace": "சிறுவனின் இரண்டு வாளிகளிலும் அவள் கரண்டியால் சுடு தண்ணீர் ஊற்றினாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "over the top of it means over the steam, not 'from above it'",
+  "find": "அதன் மேலிருந்து அவள் என்னைப் பார்த்தாள்.",
+  "replace": "நீராவிக்கு மேலாக அவள் என்னைப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'between my feet' is wrong; the English says 'out of my feet' — the blue mud was picked out of the feet",
+  "find": "என் கால்களுக்கு இடையே இருந்ததை ஒரு சிறு குச்சியால் கிளறி எடுத்தான்.",
+  "replace": "என் கால்களில் இருந்ததை ஒரு சிறு குச்சியால் கிளறி எடுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'he had once kept count' is a past fact, not a habitual 'எண்ணிக்கொண்டிருந்தானாம்'",
+  "find": "ஒரு காலத்தில் எண்ணிக்கொண்டிருந்தானாம்.",
+  "replace": "ஒரு காலத்தில் எண்ணிப் பார்த்தானாம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'as white as milk' — 'பாலைப் போல வெண்மை' is not natural; 'பால் போல வெண்மையாக' reads properly",
+  "find": "பாலைப் போல வெண்மை.",
+  "replace": "பால் போல வெண்மையாக இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'I do not think that he had done it for some time' means he had not lifted his head for a long time; the Tamil says the opposite",
+  "find": "அவர் அதைச் செய்து ரொம்ப நாள் ஆகியிருக்கும் என்று நினைக்கிறேன்.",
+  "replace": "அவர் அதைச் செய்து ரொம்ப நாள் ஆகியிருக்கும் என்று நினைக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'There are two of her' means two horses of the same description, not two persons",
+  "find": "இவளில் இரண்டு பேர் இருக்கிறார்கள்",
+  "replace": "இவள் போன்ற இரண்டு குதிரைகள் இருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'Each of them is to be branded' refers to the eight bags, not the two horses",
+  "find": "இரண்டுக்கும் சூடு போட வேண்டும்.",
+  "replace": "ஒவ்வொன்றுக்கும் சூடு போட வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'smell him' is the horse smelling Teja, not Teja's smell",
+  "find": "தேஜா நான் அவன் வாடையை நுகரக்கூடிய இடத்தில் நின்றான்.",
+  "replace": "தேஜா நான் அவனை முகரக்கூடிய இடத்தில் நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'went up and down' means the boats moved along the river, not bobbed",
+  "find": "படகுகள் மேலும் கீழும் ஆடின.",
+  "replace": "படகுகள் மேலேயும் கீழேயும் போய்க்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'uphill' is a rising slope, not a raised path",
+  "find": "பெரும்பாலும் மேட்டுப்பாதைதான் என்று எனக்குச் சொல்லியிருக்கிறார்கள்.",
+  "replace": "பெரும்பாலும் மேடு ஏற்றம்தான் என்று எனக்குச் சொல்லியிருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'He did not say' is a statement, not a question",
+  "find": "இன்னும் ஒரு தடவைதான் என்று சொல்லவில்லை.",
+  "replace": "இன்னும் ஒரு தடவைதான் என்று அவன் சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'I should have liked to have that boy' means she wished the boy were hers",
+  "find": "அந்தச் சிறுவன் எனக்குக் கிடைத்திருக்கலாம்.",
+  "replace": "அந்தச் சிறுவன் எனக்கே சொந்தமாக இருந்திருக்கக் கூடாதா என்று தோன்றியது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "wrong meaning: 'It held' means the leg held firm, not that he managed",
+  "find": "சமாளித்தான்.",
+  "replace": "கால் தாங்கியது.",
+  "kept": true
+ }
+]

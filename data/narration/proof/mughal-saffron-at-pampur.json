@@ -1,0 +1,114 @@
+[
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'shutters' is not 'கதவுகள்' (doors); should be 'கதவுச் சட்டங்கள்' or 'ஜன்னல் கதவுகள்'",
+  "find": "கதவுகளைத் திறந்தாள்",
+  "replace": "ஜன்னல் கதவுகளைத் திறந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'gown' is not 'சேலை' (sari); should be 'உடையாலேயே' or 'ஆடையாலேயே'",
+  "find": "தன் சேலையாலேயே சல்லடைகளை விசிறினாள்",
+  "replace": "தன் ஆடையாலேயே சல்லடைகளை விசிறினாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'Nobody'd put that in his mouth' means nobody would give it to him to eat; Tamil 'வாயில் போட்டுக்க மாட்டார்' is wrong person/meaning",
+  "find": "அதை யாரும் வாயில் போட்டுக்க மாட்டார்",
+  "replace": "அதை யாரும் அவர் வாயில் போட மாட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'the five clean sieves of it' means the amount from five clean sieves, not 'the size of five clean sieves'",
+  "find": "ஐந்து சுத்தமான சல்லடைகளின் அளவு",
+  "replace": "ஐந்து சுத்தமான சல்லடைகளில் வந்த அளவு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'எந்த வழியிலிருந்தும் அது அவர் வரும் பாதை அல்ல' is garbled; the English says it was not on the road from anywhere",
+  "find": "ஆனால் எந்த வழியிலிருந்தும் அது அவர் வரும் பாதை அல்ல.",
+  "replace": "ஆனால் எந்த ஊரிலிருந்தும் வரும் வழியில் அது இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'with people watching his face' means people watching him eat, not him watching people's faces",
+  "find": "மக்கள் முகத்தைப் பார்த்துக்கொண்டே சாப்பிட வேண்டிய ஒருவர்",
+  "replace": "மக்கள் தன் முகத்தைப் பார்த்துக்கொண்டே சாப்பிட வேண்டிய ஒருவர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'see to the sieves' is not 'look at'; and 'it took him a long while' is 'அவருக்கு நேரம் ஆயிற்று' which is fine, but 'பார்க்க எதுவும் இல்லையென்றாலும்' is a fragment; also 'his boots came down' should be plural agreement",
+  "find": "பிறகு அவருடைய பூட்ஸ் திறப்பு வழியாகக் கீழே வந்தது; மற்ற உடலும், ஒவ்வொரு படியையும் தடவிக்கொண்டே, ஒரு கையின் கீழ் ஒன்பது சல்லடைகளுடன்.",
+  "replace": "பிறகு அவருடைய பூட்ஸ் திறப்பு வழியாகக் கீழே வந்தன; மற்ற உடலும், ஒவ்வொரு படியையும் தடவிக்கொண்டே, ஒரு கையின் கீழ் ஒன்பது சல்லடைகளுடன் வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'His face was quite grey' means his face had gone pale/grey, not 'covered in ash'",
+  "find": "அவர் முகம் முழுக்கச் சாம்பலாக இருந்தது.",
+  "replace": "அவர் முகம் முழுக்கச் சாம்பல் நிறமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'each to its own strip' is each family to its own row of flowers, not 'each to its share'",
+  "find": "ஒவ்வொன்றும் தன் பங்குக்குச் சென்று, வரிசைகளில் பரவி நின்றன",
+  "replace": "ஒவ்வொன்றும் தன் வரிசைக்குச் சென்று, வரிசைகளில் பரவி நின்றன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'glanced across to their field' is looking across at their own field, not turning back to look at it",
+  "find": "தங்கள் வயலை நோக்கித் திரும்பிப் பார்த்தார்கள்",
+  "replace": "தங்கள் வயலை நோக்கிக் குறுக்கே பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'rested their hands on their backs' means hands on their own backs, not leaning on the back",
+  "find": "கைகளை முதுகில் வைத்து ஊன்றி",
+  "replace": "கைகளை முதுகில் வைத்து",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'at the far end' is the far end of the row, not the other end of the row",
+  "find": "வரிசையின் மறு முனையில் இருந்தார்",
+  "replace": "வரிசையின் கடை முனையில் இருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'from the next strip' is the neighbouring row of flowers, not the next row",
+  "find": "பக்கத்து வரிசையில் ஒரு சிறுவன் இருந்தான்",
+  "replace": "பக்கத்து வரிசையைச் சேர்ந்த ஒரு சிறுவன் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "added word: the English says 'the old man with the basket', not 'standing with the basket'",
+  "find": "கூடையுடன் நிற்கும் கிழவரை",
+  "replace": "கூடையுடன் இருக்கும் கிழவரை",
+  "kept": false
+ }
+]

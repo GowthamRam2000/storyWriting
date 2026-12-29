@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "willow leaves left out; 'இலைகள்' alone is vague",
+  "find": "பஞ்சு மற்றும் இலைகளுக்கு நடுவே",
+  "replace": "பஞ்சு மற்றும் வில்லோ இலைகளுக்கு நடுவே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'கல்லு' means stone; the name Kallu should be 'கல்லு' only if that is the name, but here it is a person's name and should match the name used elsewhere; also 'அவர்களுக்கு முந்தைய குடிசையிலிருந்து வருகிறான்' is awkward and 'மெல்ல மென்றுகொண்டிருந்தான்' means 'chewed slowly' rather than 'was chewing'",
+  "find": "அது கல்லு. அவர்களுக்கு முந்தைய குடிசையிலிருந்து வருகிறான்.",
+  "replace": "அது கல்லு. அவர்களுக்கு முந்தைய குடிசையிலிருந்து வந்தவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'மெல்ல மென்றுகொண்டிருந்தான்' = was chewing slowly; English is simply 'He was chewing'",
+  "find": "மெல்ல மென்றுகொண்டிருந்தான்.",
+  "replace": "மென்றுகொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'தட்டிவிடவில்லை' means did not pat/drop; English 'slap the thing into his hands' means thrust it into his hands",
+  "find": "எப்போதும் செய்வது போல அவன் அதைக் கையில் தட்டிவிடவில்லை.",
+  "replace": "எப்போதும் செய்வது போல அவன் அதைக் கையில் திணிக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'மூன்று அடி எடுத்து வைத்தான்' = took three steps; English 'three strides' is three long paces, and 'stopped dead' is 'அப்படியே நின்றுவிட்டான்' which is fine, but the name 'லாகூரி' is used for Lahuri while the English says 'she had known him' — the subject is Lahuri, so 'லாகூரி அவனை அறிந்த வருடங்களில்' is correct; however 'இதை அவன் செய்வதை அவள் ஒருபோதும் பார்த்ததில்லை' adds 'அவள்' unnecessarily but is acceptable. The real error is 'மூன்று அடி' for strides",
+  "find": "சாலையில் மூன்று அடி எடுத்து வைத்தான்.",
+  "replace": "சாலையில் மூன்று பெரிய அடிகள் எடுத்து வைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong word: 'புன்னல்' is not the wicker; 'பின்னல்' or 'புன்னல்'? The wicker is 'பின்னல்' (plaited cane). 'புன்னல்' is a plant/reed, not the woven wicker",
+  "find": "ஆனா பின்னால இங்க ஒரு புன்னல் கொஞ்சம் தளர்ந்திருக்கு.",
+  "replace": "ஆனா பின்னால இங்க ஒரு பின்னல் கொஞ்சம் தளர்ந்திருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "awkward/literal: 'அது ஒரு சிறிய கொத்து. அல்லது அதுவாக இருந்தது.' is a word-for-word rendering of 'It was a tiny bunch, or it had been.' Natural Tamil: 'அது ஒரு சிறிய கொத்து. அல்லது அப்படி இருந்தது.'",
+  "find": "அது ஒரு சிறிய கொத்து. அல்லது அதுவாக இருந்தது.",
+  "replace": "அது ஒரு சிறிய கொத்து. அல்லது அப்படி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the man before me' is the one ahead of him, not earlier in time",
+  "find": "எனக்கு முந்தையவன் ஒண்ணு எடுத்தான்",
+  "replace": "எனக்கு முன்னால இருந்தவன் ஒண்ணு எடுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the fellow before him' is the one ahead of him",
+  "find": "அவனுக்கு அதை அவனுக்கு முந்தையவன் சொன்னானாம்",
+  "replace": "அவனுக்கு அதை அவனுக்கு முன்னால இருந்தவன் சொன்னானாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: runners are ஓட்டப்பந்தயக்காரர்கள், not ஓட்டக்காரங்க",
+  "find": "அது மூவாயிரம் ஓட்டக்காரங்க",
+  "replace": "அது மூவாயிரம் ஓட்டப்பந்தயக்காரங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'you never could tell' means unpredictable, not 'nothing can be said'",
+  "find": "அவனைப் பற்றி ஒன்றும் சொல்ல முடியாது",
+  "replace": "அவனைப் பற்றி முன்கூட்டியே சொல்லவே முடியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'liked his cough' is liking the sound of it, not catching a cough",
+  "find": "ஒருவனுக்கு அவன் இருமல் பிடித்திருந்தது என்று பிடித்துப்போய்",
+  "replace": "ஒருவனின் இருமல் அவனுக்குப் பிடித்துப்போய்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'the last man but one' means the one before the last, not 'the man before the last man'",
+  "find": "கடைசி ஆளுக்கு முந்தைய ஆள். அதுக்கு முந்தைய ஆள்.",
+  "replace": "கடைசி ஆளுக்கு முந்தையவன். அதுக்கு முந்தையவன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'her brother' is wrong; the speaker is one of the brothers",
+  "find": "என்றான் அவள் அண்ணன்",
+  "replace": "என்றான் அவன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'warm' is not 'burning hot'",
+  "find": "அது சூடாகிக்கொண்டிருந்தது",
+  "replace": "அது வெதுவெதுப்பாகிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'he would never miss just one' is Kallu's thought, not a statement",
+  "find": "ஒரே ஒன்றை அவன் கவனிக்கவே மாட்டான்.",
+  "replace": "ஒரே ஒன்றை அவன் கவனிக்கவே மாட்டான் என்று நினைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'fig-buds' is not 'அத்திப்பழ மொட்டுகள்' (fig fruit buds); it means the buds of the fig tree, and 'அத்தி' is the tree",
+  "find": "அத்திப்பழ மொட்டுகள் சில இருந்தன.",
+  "replace": "அத்தி மரத்தின் மொட்டுகள் சில இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'a bloom on it' means a powdery coating, not a layer; 'படலம்' is wrong here",
+  "find": "அதில் ஒரு படலம் இருக்கும்.",
+  "replace": "அதில் ஒரு வெள்ளைப் பூச்சு இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'படலத்துக்காக' repeats the wrong word for the bloom",
+  "find": "படலத்துக்காகக் கொஞ்சம் மாவைத் தடவினார்கள்.",
+  "replace": "அந்த வெள்ளைப் பூச்சுக்காகக் கொஞ்சம் மாவைத் தடவினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'light' here means weight, not brightness; 'எடை கம்மியா' is wrong",
+  "find": "\"எடை கம்மியா இருந்தது,\" என்றான் தன்னு, மெல்லிய குரலில். \"பிறகு அவ்வளவு கம்மியா இல்லை.\"",
+  "replace": "\"இலகுவா இருந்தது,\" என்றான் தன்னு, மெல்லிய குரலில். \"பிறகு அவ்வளவு இலகுவா இல்லை.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'moan' is a low sound, not a scream",
+  "find": "கல்லு அலறுவது அவளுக்குக் கேட்டது.",
+  "replace": "கல்லு முணுமுணுப்பது அவளுக்குக் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'his grandfathers' means the fruit of his forefathers, not his grandfather's time",
+  "find": "இது தன் தாத்தாவின் காலத்துப் பழம் என்று அவர்களிடம் சொன்னார்.",
+  "replace": "இது தன் முன்னோர்களின் பழம் என்று அவர்களிடம் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'looked at them for a good while' is a duration, not 'looked at them at a good time'",
+  "find": "உலகத்தின் இறைவன் அவங்களை நல்ல நேரம் பார்த்தார்.",
+  "replace": "உலகத்தின் இறைவன் அவங்களை நல்ல நேரம் பார்த்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'angry with anybody' is திட்டவில்லை; 'for two days' is duration, so 'இரண்டு நாளா' is fine but 'திட்டவே இல்லை' weakens 'has not been angry'",
+  "find": "இரண்டு நாளா அவர் யாரையும் திட்டவே இல்லை.",
+  "replace": "இரண்டு நாளா அவர் யார்மேலும் கோபப்படவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'ஓட்டக்காரங்க' should match the earlier fix 'ஓட்டப்பந்தயக்காரங்க'",
+  "find": "ஓட்டக்காரங்களுக்கு ஒரு பணப்பை இருக்கு",
+  "replace": "ஓட்டப்பந்தயக்காரங்களுக்கு ஒரு பணப்பை இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'பஞ்சுக்குக் கீழே' — the English says 'underneath the wool'; earlier pages fixed 'பஞ்சு' to 'பஞ்சு' (wool) — keep consistent, but 'பஞ்சு' is cotton; the story's wool is 'கம்பளி'",
+  "find": "கூடையில், பஞ்சுக்குக் கீழே வைத்திருக்கச் சொன்னான்",
+  "replace": "கூடையில், கம்பளிக்குக் கீழே வைத்திருக்கச் சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'அவள் அண்ணன்' — the English says 'her brother'; earlier fix changed 'அவள் அண்ணன்' to 'அவன்' for consistency",
+  "find": "அவள் அண்ணன் கூடையைத் தூக்கிக்கொண்டு ஓடுவான்",
+  "replace": "அவன் கூடையைத் தூக்கிக்கொண்டு ஓடுவான்",
+  "kept": false
+ }
+]

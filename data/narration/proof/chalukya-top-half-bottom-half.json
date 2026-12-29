@@ -1,0 +1,98 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "Boar is Vishnu's boar incarnation, not a wild pig; 'காட்டுப் பன்றை' means wild boar",
+  "find": "வெற்றி பெற்றது அந்தக் காட்டுப் பன்றை.",
+  "replace": "வெற்றி பெற்றது அந்தப் பன்றி.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'கற்கற்கல்' is a typo, should be 'கற்கல்' (stone)",
+  "find": "நாங்கள் சிவப்புக் கற்கற்கல், எட்டுப் பக்கங்கள்",
+  "replace": "நாங்கள் சிவப்புக் கற்கல், எட்டுப் பக்கங்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong person: the English says 'he', not 'he' as a different person; also 'price' is விலை, fine, but the pronoun should match the rest of the story (அவர்)",
+  "find": "அவன் எனக்கு எள் விலையைக் கற்பித்தான்.",
+  "replace": "அவர் எனக்கு எள் விலையைக் கற்பித்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'காட்டுப் பன்றை' adds 'wild'; the English is just 'that boar' and the earlier fix settled on 'பன்றி'",
+  "find": "அந்தக் காட்டுப் பன்றையைப் பற்றியும் சொல்வார். அந்தப் பன்றை எனக்குப் பிடித்திருந்தது.",
+  "replace": "அந்தப் பன்றியைப் பற்றியும் சொல்வார். அந்தப் பன்றி எனக்குப் பிடித்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'கெட்டவனின் மகன்' means 'the bad man's son'; Ketta is a name, so it should be 'கெட்டாவின் மகன்'",
+  "find": "அது கெட்டவனின் மகன்.",
+  "replace": "அது கெட்டாவின் மகன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong person: the English says 'He knows', so it should be அவர், not அவன்",
+  "find": "அவன் மனிதர்களைக் கட்டைவிரலால் அடையாளம் காண்கிறான்!",
+  "replace": "அவர் மனிதர்களைக் கட்டைவிரலால் அடையாளம் காண்கிறார்!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "the English idiom 'I'm about people's feet with jewels on them' is translated word for word and means nothing in Tamil; the millstone is saying it is meant for people's feet with jewels on them",
+  "find": "நான் இருக்கிறேன் மக்களின் கால்களில் உள்ள நகைகளைப் பற்றி.",
+  "replace": "நான் மக்களின் நகை அணிந்த கால்களுக்காகத்தான் இருக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'That isn't the point' means 'that is not what matters', not 'it is not important'",
+  "find": "அது முக்கியமில்லை!",
+  "replace": "அதுவல்ல பிரச்சினை!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'Bless him' is a blessing on him, not 'let good be done to him'",
+  "find": "அவருக்கு நல்லது செய்யட்டும்.",
+  "replace": "அவருக்கு இறைவன் அருள் செய்வார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'sleeve' is கை சட்டை/மேலாடை, not கையுறை (glove)",
+  "find": "தன் கையுறையால் தேய்த்தான்",
+  "replace": "தன் சட்டையால் தேய்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'Ketta's' is the name Ketta (as fixed earlier), not 'கெட்டவனின்'",
+  "find": "இவள் கெட்டவனின் வழி, கடைசியில் இருக்கிறாள்",
+  "replace": "இவள் கெட்டாவின் வழி, கடைசியில் இருக்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'Boar' is பன்றி, not காட்டுப் பன்றை; also the earlier fix already corrected this",
+  "find": "வெற்றி பெற்றது அந்தக் காட்டுப் பன்றை, அது தூக்கி எடுத்த",
+  "replace": "வெற்றி பெற்றது அந்தப் பன்றி, அது தூக்கி எடுத்த",
+  "kept": true
+ }
+]

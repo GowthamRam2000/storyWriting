@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "ox-horn is a cow/bull's horn, not a buffalo's",
+  "find": "ஒரு முழு எருமைக் கொம்பு அளவு பசையை",
+  "replace": "ஒரு முழு மாட்டுக் கொம்பு அளவு பசையை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "weights mistranslated as shops (கடை)",
+  "find": "கடைகளை வைத்தேன். இன்னும் சில கடைகளை வைத்தேன்.",
+  "replace": "எடைகளை வைத்தேன். இன்னும் சில எடைகளை வைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'sleeve' is கை (sleeve), not கையுறை (glove)",
+  "find": "என் கையுறையில் இருந்தது",
+  "replace": "என் கையில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'warm water' mistranslated as 'boiling hot water'",
+  "find": "சுடு தண்ணியில செய்தா",
+  "replace": "வெதுவெதுப்பான தண்ணியில செய்தா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'dozens and dozens' is many dozens, not 'in dozens'",
+  "find": "காகிதங்கள், டஜன் கணக்கில், சிறியதாக",
+  "replace": "காகிதங்கள், டஜன் டஜனாக, சிறியதாக",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'had not got round to putting back' means he had not yet got to it, not that he had not taken time",
+  "find": "அவற்றைத் திரும்ப வைக்க அவர் இன்னும் நேரம் எடுத்துக்கொள்ளவில்லை.",
+  "replace": "அவற்றைத் திரும்ப வைக்க அவர் இன்னும் வந்து சேரவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'the dark' is the dark blue, not 'கரும் நீலம்' only; but the English says 'the dark' and 'the pale' — the Tamil adds 'நீலம்' which is not in the English. Also 'உங்ககிட்ட' is fine spoken. The real issue: 'கரும் நீலத்தை' adds 'நீலம்' (blue) not in English.",
+  "find": "அவர்கள் உங்ககிட்ட கரும் நீலத்தைக் கேக்குறாங்க",
+  "replace": "அவர்கள் உங்ககிட்ட கருத்ததைக் கேக்குறாங்க",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "same addition of 'நீலம்'",
+  "find": "ஒன்பது வருஷமா கரும் நீலத்தைக் கேட்டுக்கிட்டே இருக்காங்க",
+  "replace": "ஒன்பது வருஷமா கருத்ததைக் கேட்டுக்கிட்டே இருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'sleeve' is கை சட்டை/கையுறை? 'கையுறை' means glove. Sleeve is 'சட்டைக் கை'.",
+  "find": "என் கையுறையைப் பிடித்துக்கொண்டார்",
+  "replace": "என் சட்டைக் கையைப் பிடித்துக்கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'One sees that it is there' mistranslated as 'ஒருவர் பார்த்துக்கொள்கிறார்' (one looks after it). Means one just sees it is there.",
+  "find": "அது அங்கே இருக்கிறது என்று ஒருவர் பார்த்துக்கொள்கிறார்",
+  "replace": "அது அங்கே இருக்கிறது என்று தெரிகிறது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'sleeve' again as கையுறை (glove)",
+  "find": "என் கையுறையை விட்டுவிட்டு",
+  "replace": "என் சட்டைக் கையை விட்டுவிட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'a gentleman from Persia' — 'பெரிய மனுஷர்' means a big/great man, not a gentleman. Use 'ஒரு பெரியவர்' or 'ஒரு மனிதர்'.",
+  "find": "பெர்சியாவிலிருந்து ஒரு பெரிய மனுஷர் வந்திருந்தார்",
+  "replace": "பெர்சியாவிலிருந்து ஒரு மனிதர் வந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'the first blue' is the first-grade blue, not 'first-class blue'",
+  "find": "முதல் தர நீலத்துக்கு ஆணை கொடுக்கப்பட்டிருந்தது",
+  "replace": "முதல் நீலத்துக்கு ஆணை கொடுக்கப்பட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'Lead' is the colour lead (grey), not the metal lead",
+  "find": "\"ஈயம்\" என்று சொல்வதைக் கேட்டேன்",
+  "replace": "\"ஈய நிறம்\" என்று சொல்வதைக் கேட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'the first blue' is the first-grade blue, not 'first-rate'",
+  "find": "முதல் தர நீலம்",
+  "replace": "முதல் நீலம்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'out of his sleeve' is his sleeve, not a glove",
+  "find": "தன் கையுறையிலிருந்து",
+  "replace": "தன் சட்டைக் கையிலிருந்து",
+  "kept": true
+ }
+]

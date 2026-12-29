@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'rice-water' is the water drained from cooked rice, not kanji (rice gruel)",
+  "find": "குளிர வைத்திருந்த ஒரு பானைக் கஞ்சியைக் குடித்தது",
+  "replace": "குளிர வைத்திருந்த ஒரு பானை அரிசிச் சோற்றுத் தண்ணீரைக் குடித்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'ஒரு நூல் நீல நூல்' repeats 'thread' twice; English says 'a bit of blue thread'",
+  "find": "இடது கொம்பில் ஒரு நூல் நீல நூல் இருக்கிறது",
+  "replace": "இடது கொம்பில் கொஞ்சம் நீல நூல் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'had the damage reckoned up' means he got the damage counted, not 'told them to count'",
+  "find": "உட்கார்ந்து சேதத்தைக் கணக்கிடச் சொன்னார்",
+  "replace": "உட்கார்ந்து சேதத்தைக் கணக்கிட்டார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'beans' mistranslated as 'பயிர்க் காய்கள்' (crop pods); he was using beans as counters",
+  "find": "அவர் பயன்படுத்தியது பயிர்க் காய்கள்",
+  "replace": "அவர் பயன்படுத்தியது அவரைக் கொட்டைகள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'there being nothing left to mind' means nothing left to be upset about, not 'nothing left to notice'",
+  "find": "கவனிக்க வேறு எதுவும் மிச்சம் இல்லாததால் ஓவி விட்டுவிடப்பட்டிருந்தாள்",
+  "replace": "கவலைப்பட வேறு எதுவும் மிச்சம் இல்லாததால் ஓவி விட்டுவிடப்பட்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'pack oxen' means oxen used for carrying loads, not oxen for sale",
+  "find": "அவர் சுமை எருதுகள் விற்பனை செய்பவர்.",
+  "replace": "அவர் சுமை எருதுகளை வாங்கி விற்பவர்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'I have eleven beasts to find' means he still has to find them, not that he must search and buy",
+  "find": "மழைக்கு முன்னாடி பதினொரு மிருகங்களைத் தேடி வாங்கணும்.",
+  "replace": "மழைக்கு முன்னாடி பதினொரு மிருகங்களைத் தேடிக் கண்டுபிடிக்கணும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'stopped looking at their thumbs' means they stopped being idle and looked up",
+  "find": "தங்கள் கட்டைவிரலைப் பார்ப்பதை நிறுத்தினார்கள்",
+  "replace": "தங்கள் கட்டைவிரலை ஆட்டுவதை நிறுத்தினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'So there you are' is an exclamation of finding, not 'now'",
+  "find": "\"அடடா, இப்போதான்,\" என்றது ஒரு குரல்.",
+  "replace": "\"அடடா, இதோ நீ,\" என்றது ஒரு குரல்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'among ten thousand' means she could pick them out from ten thousand, not 'one in ten thousand'",
+  "find": "அந்தக் கண் இமைகளைப் பத்தாயிரத்தில் ஒன்றாக இருந்தாலும் அடையாளம் கண்டிருப்பேன்",
+  "replace": "அந்தக் கண் இமைகளைப் பத்தாயிரத்துக்கு நடுவேயிருந்தாலும் அடையாளம் கண்டிருப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "'objected' is a verb, not an adverb",
+  "find": "என்றான் ஒல்லியான ஆள் ஆட்சேபனையாக.",
+  "replace": "என்றான் ஒல்லியான ஆள் ஆட்சேபித்து.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'எருதுக்கு' (to the ox) is added; the English says 'hers' (her parasol) had a white foot",
+  "find": "தன்னுடைய எருதுக்கு வெள்ளைக் கால் இருந்ததாக",
+  "replace": "தன்னுடைய குடைக்கு வெள்ளைக் கால் இருந்ததாக",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'wife's cousin' is not 'wife's younger brother'",
+  "find": "தன் மனைவியின் தம்பியிடம்",
+  "replace": "தன் மனைவியின் ஒன்றுவிட்ட சகோதரனிடம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'How shall we know?' — the added 'who is the real owner' is not in the English",
+  "find": "யார் உண்மையான உரிமைக்காரர் என்று எப்படித் தெரிந்துகொள்வது?",
+  "replace": "எப்படித் தெரிந்துகொள்வது?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'You wicked thing' is said to the ox, not a boy; 'பயலே' is for a male person",
+  "find": "கெட்ட பயலே!",
+  "replace": "கெட்ட மிருகமே!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'What do they want?' is a question about what the crowd wants, not them asking her",
+  "find": "இவங்க என்ன வேணும்னு கேக்குறாங்க?",
+  "replace": "இவங்களுக்கு என்ன வேணும்?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'He doesn't limp now' — the ox is male, 'நொண்டியில்லை' loses the subject",
+  "find": "இப்போ நொண்டியில்லை.",
+  "replace": "இப்போ அவன் நொண்டியில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'sent away with another one' means another fright, not another fear object; Tamil reads as if sent with another frightened man",
+  "find": "பயந்துபோன ஆளுக்கு இன்னொரு பயத்தோடு அனுப்பப்பட்டான்",
+  "replace": "பயந்துபோன ஆளுக்கு இன்னொரு பயத்தைக் கொடுத்து அனுப்பினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'They go to the village for a rope' — the money goes, not the man; Tamil says 'this will go' and then an imperative",
+  "find": "\"இது ஊருக்குப் போகும்,\" என்றார். \"ஒரு நல்ல உறுதியான கயிறு வாங்க.\"",
+  "replace": "\"இது ஊருக்குப் போகும்,\" என்றார். \"ஒரு நல்ல உறுதியான கயிறு வாங்குவதற்கு.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'asked her if she would like to come and work for him' — the 'என் கிட்ட' is missing the asking frame",
+  "find": "என் கிட்ட வந்து வேலைக்குச் சேர்றியா என்று கேட்டார்.",
+  "replace": "என் கிட்ட வந்து வேலைக்குச் சேர்றியான்னு கேட்டார்.",
+  "kept": false
+ }
+]

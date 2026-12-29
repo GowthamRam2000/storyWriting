@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'நல்ல வருஷம் ஒரே ஒரு வருஷம்' repeats the word; the English says the tree had only ever had one good year",
+  "find": "அந்த மரத்துக்கு நல்ல வருஷம் ஒரே ஒரு வருஷம் தான் வந்திருந்தது. அதுவே அது.",
+  "replace": "அந்த மரத்துக்கு நல்ல வருஷம் ஒரே ஒரு வருஷம் தான் வந்திருந்தது. அதுவே இது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'Speaking' means 'I am the one speaking' — 'நான்தான் பேசுகிறேன்' sounds like 'I am the one talking now'",
+  "find": "\"நான்தான் பேசுகிறேன்,\" என்றான் அந்த ஆள்.",
+  "replace": "\"நான்தான் பேசிக்கொண்டிருப்பவன்,\" என்றான் அந்த ஆள்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'How extraordinarily nice of her' is about her kindness, not about how nice she looks",
+  "find": "\"எவ்வளவு அருமையாக இருக்கிறாள். அவள் யார்?\"",
+  "replace": "\"அவள் எவ்வளவு அருமையானவள். அவள் யார்?\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "the English says 'with his mouth full', not 'with a mouth full of mangoes' — mangoes are added",
+  "find": "வாய் நிறைய மாம்பழத்துடன் பதின்மூன்று முறை சொன்னான்",
+  "replace": "வாய் நிறைய வைத்துக்கொண்டே பதின்மூன்று முறை சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong word order: 'a loud voice' is 'உரக்கமான குரல்', not 'குரல் உரக்க இருக்கும்'",
+  "find": "அவளுக்கு குரல் உரக்க இருக்கும், ஒரு மச்சம் இருக்கும்.",
+  "replace": "அவளுக்கு உரக்கமான குரல் இருக்கும், ஒரு மச்சம் இருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "the English says 'he nearly dropped the lot' — 'the lot' is the whole basket of mangoes, not the basket itself",
+  "find": "கூடையையே கீழே போட்டுவிடுவான் போல இருந்தது",
+  "replace": "கூடையிலிருந்த எல்லாவற்றையும் கீழே போட்டுவிடுவான் போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'gentleman' means a refined, courteous man, not a big man",
+  "find": "அவன் ஒரு பெரிய மனிதன்.",
+  "replace": "அவன் ஒரு நல்ல மனிதன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong gender: Nigrodha is a boy, so 'நின்றான்' not 'நின்றது'",
+  "find": "நிக்ரோத அதன் பக்கத்தில் நிற்க வேண்டியிருந்தது.",
+  "replace": "நிக்ரோத அதன் பக்கத்தில் நிற்க வேண்டியிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'cousin' is not 'சகோதரன்' (brother); use a word for cousin",
+  "find": "மறுபக்கத்தில் அவனுக்கு ஒரு சகோதரன் இருந்தான்.",
+  "replace": "மறுபக்கத்தில் அவனுக்கு ஒரு உறவினன் இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'drummed on the floor' means they thumped the floor in approval, not played a drum; 'மேளம் அடித்தார்கள்' is wrong",
+  "find": "எல்லோரும் தரையில் மேளம் அடித்தார்கள். நிக்ரோதவும் அடித்தான்.",
+  "replace": "எல்லோரும் தரையில் கை தட்டி ஆரவாரம் செய்தார்கள். நிக்ரோதவும் அப்படியே செய்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'He was very fine on strangers' means he spoke well about strangers; the Tamil says he spoke well to strangers",
+  "find": "வெளியூர்க்காரர்களைப் பற்றி அவன் மிக அருமையாகப் பேசினான்.",
+  "replace": "வெளியூர்க்காரர்களைப் பற்றி அவன் மிக அழகாகப் பேசினான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'sunset' is the setting sun, not the colour of the setting sun",
+  "find": "அது சூரியன் மறையும் நிறமாக இருந்தது. இப்போது அதற்குப் பிறகு வரும் நிறமாக இருந்தது.",
+  "replace": "அது சூரியன் மறையும் காட்சி போல இருந்தது. இப்போது அதற்குப் பிறகு வரும் காட்சி போல இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'brought him a stool' — the Tamil says they brought and put a stool, but 'கொண்டு வந்து போட்டார்கள்' is awkward; natural is கொண்டு வந்து கொடுத்தார்கள்",
+  "find": "யாரோ அவனுக்கு ஒரு முக்காலி கொண்டு வந்து போட்டார்கள்.",
+  "replace": "யாரோ அவனுக்கு ஒரு முக்காலி கொண்டு வந்து கொடுத்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'walked across the brown bit' — 'குறுக்கே' means across, but 'பழுப்பு இடத்தின் குறுக்கே' is not natural; 'பழுப்பு இடத்தின் மேல்' is right",
+  "find": "ஒரு ஈ மாம்பழத்தின் மேல் இறங்கி, பழுப்பு இடத்தின் குறுக்கே நடந்தது.",
+  "replace": "ஒரு ஈ மாம்பழத்தின் மேல் இறங்கி, பழுப்பு இடத்தின் மேல் நடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'wh-whatever it was' — 'என்னவா இருந்தாலும்' is not natural Tamil; 'எதுவா இருந்தாலும்' is",
+  "find": "அ-அது என்னவா இருந்தாலும் சரி.",
+  "replace": "அ-அது எதுவா இருந்தாலும் சரி.",
+  "kept": true
+ }
+]

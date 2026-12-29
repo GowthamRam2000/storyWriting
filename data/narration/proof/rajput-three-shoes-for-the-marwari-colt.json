@@ -1,0 +1,338 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "'shoe' for a horse is குளம்பு (hoof) in the text, but the title should be the shoe itself, not the hoof; also 'three shoes' is plural",
+  "find": "மூன்று குளம்பு",
+  "replace": "மூன்று லாடங்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 1,
+  "why": "'loses shoes' is not 'வீழ்த்துவதில்லை' (throws down); a horse casts/sheds its shoe",
+  "find": "அத்தனை குளம்பு வீழ்த்துவதில்லை",
+  "replace": "அத்தனை லாடங்களைக் கழற்றுவதில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'three shoes' should be the shoe, not the hoof",
+  "find": "எப்போதும் மூன்று குளம்புதான் இருக்கும்",
+  "replace": "எப்போதும் மூன்று லாடம்தான் இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'cast another one' means the shoe came off; 'கழற்றிட்டான்' is fine but 'குளம்பை' should be the shoe",
+  "find": "இன்னொரு குளம்பைக் கழற்றிட்டான்",
+  "replace": "இன்னொரு லாடத்தைக் கழற்றிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'lost more than two' refers to shoes, not hooves",
+  "find": "இரண்டுக்கு மேல் குளம்பு வீழ்த்தவில்லை",
+  "replace": "இரண்டுக்கு மேல் லாடம் கழற்றவில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'I don't let myself think about that' means I avoid thinking of it; the Tamil says the opposite",
+  "find": "அதைப் பற்றி நான் நினைக்கவே விடுவதில்லை",
+  "replace": "அதைப் பற்றி நினைக்காமல் இருக்க முயற்சிக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'what she said about him' turned into 'what I said'",
+  "find": "அவளைப் பற்றி நான் என்ன சொன்னாள் என்று கேட்டான்",
+  "replace": "அவளைப் பற்றி அவள் என்ன சொன்னாள் என்று கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong direction: 'near fore foot' is the front foot on the near side, not the left one",
+  "find": "காப்பரின் முன் இடது காலைத் தூக்கினான்",
+  "replace": "காப்பரின் அருகில் உள்ள முன்காலைத் தூக்கினான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'shoe' must be the same word as the earlier pages' லாடம்",
+  "find": "குளம்பைக் கழற்றினான்",
+  "replace": "லாடத்தைக் கழற்றினான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'shoe' must be the same word as the earlier pages' லாடம்",
+  "find": "அந்தக் குளம்பைச் செய்தவன் நான்தான்",
+  "replace": "அந்த லாடத்தைச் செய்தவன் நான்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "chilblains are frostbite sores, not fever",
+  "find": "எனக்குக் குளிர்காய்ச்சல் வந்துவிட்டது",
+  "replace": "எனக்குக் குளிரால் விரல்களில் கொப்புளம் வந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'shod' means fitted with a shoe; குளம்பு அடிப்பது is not the idiom",
+  "find": "குளம்பு அடிக்கும் வரை அது வேலைக்கு உதவாது",
+  "replace": "லாடம் அடிக்கும் வரை அது வேலைக்கு உதவாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'halter' is a rope headstall, not just 'a rope'; 'he didn't trot or anything' misread as 'it didn't walk'",
+  "find": "ஒரு கயிறு மட்டும்தான் இருந்தது",
+  "replace": "ஒரு மூக்குக் கயிறு மட்டும்தான் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'didn't trot' means it did not go at a trot, not 'did not walk'",
+  "find": "அது நடக்கவில்லை, ஓடவில்லை, வெறுமனே போனது",
+  "replace": "அது தத்திக்கொண்டு போகவில்லை, எதுவும் செய்யவில்லை, வெறுமனே போனது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'forge' is a smithy, not 'கம்மாலை'",
+  "find": "கம்மாலை இல்லை, படை இல்லை",
+  "replace": "கொல்லன் பட்டறை இல்லை, படை இல்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'bare foot' is the unshod foot, not 'a foot without a hoof'",
+  "find": "குளம்பு இல்லாத காலில் அது இறங்கியது",
+  "replace": "லாடம் இல்லாத காலில் அது இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'hop' means it went hopping, not 'jumped and went'",
+  "find": "மீண்டும் எழுந்தபோது அது குதித்துக்கொண்டு போனது",
+  "replace": "மீண்டும் எழுந்தபோது அது தத்திக்கொண்டு போனது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'shoe' here is the horseshoe, which the story calls லாடம்",
+  "find": "நான்தான் குளம்பைக் கழற்றினேன்",
+  "replace": "நான்தான் லாடத்தைக் கழற்றினேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong word: 'காலின்' (of the leg) should be 'குளம்பின்' (of the hoof); also 'தேவதாரு' is deodar, not pine",
+  "find": "உதா அந்தக் காலின் விளிம்பு வரை கருப்பு தேவதாரு தாரை அடைத்திருந்தான்",
+  "replace": "உதா அந்தக் குளம்பின் விளிம்பு வரை கருப்பு பைன் தாரை அடைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'குளம்புகளை' should be 'லாடங்களை' to match the word used all through the story",
+  "find": "பெட்டிக்குப் பின்னால் இருந்த ஒன்பது குளம்புகளைப் பற்றி",
+  "replace": "பெட்டிக்குப் பின்னால் இருந்த ஒன்பது லாடங்களைப் பற்றி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'குளம்பைக் கழற்றியிருக்கானா' should be 'லாடத்தைக் கழற்றியிருக்கானா'",
+  "find": "அவன் ஒன்பது குளம்பைக் கழற்றியிருக்கானா?",
+  "replace": "அவன் ஒன்பது லாடத்தைக் கழற்றியிருக்கானா?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'brushed until you could see your face in them' — the Tamil says 'brushed so that you could see your face', missing 'in them' (in their coats); also 'உங்கள்' should be 'உன்'",
+  "find": "உங்கள் முகம் பார்க்கும்படி துடைத்து வைத்திருந்தார்கள்",
+  "replace": "அவற்றின் மேல் உன் முகம் தெரியும்படி துடைத்து வைத்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'clink, clink' is the sound of a coin, so the horse's hooves should be 'கலீர்' — but 'சுற்றி நடந்தது' loses the subject; keep the horse as subject",
+  "find": "சுற்றி நடந்தது, கலீர், கலீர், கலீர், கலீர்",
+  "replace": "அது சுற்றி நடந்தது, கலீர், கலீர், கலீர், கலீர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'grunted' is a grunt, not 'a sound through the nose' — 'மூக்கின் மூலம் ஒரு சத்தம் போட்டார்' is not natural Tamil",
+  "find": "போமியா மூக்கின் மூலம் ஒரு சத்தம் போட்டார்",
+  "replace": "போமியா மூக்கில் ஒரு சத்தம் போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'looked as though he had made that horse himself' — 'பெருமையாக இருந்தார்' adds pride that is not in the English",
+  "find": "சக்தா அந்தக் குதிரையைத் தானே உருவாக்கியது போல் பெருமையாக இருந்தார்",
+  "replace": "சக்தா அந்தக் குதிரையைத் தானே உருவாக்கியது போல் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'His face was like cheese' — 'வெளிறியிருந்தான்' adds 'pale', which is not in the English",
+  "find": "அவன் முகம் பாலாடை போல் வெளிறியிருந்தது",
+  "replace": "அவன் முகம் பாலாடை போல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'with a man on top' — 'ஒருவன் மேல் அமர்ந்திருக்க' is awkward; 'ஒருவன் மேல் அமர்ந்திருக்க' means 'a man sitting on top' but the word order makes it read as 'sitting on a man'",
+  "find": "கடினமான தரையில், ஒருவன் மேல் அமர்ந்திருக்க, குதிரை ஓட்டினால்",
+  "replace": "கடினமான தரையில், ஒருவன் மேல் அமர்ந்திருக்க, அதை ஓட்டினால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'Uda pulled so hard that he nearly came off over the top' — 'குதித்துவிழப் போனான்' means 'nearly jumped down', not 'nearly came off over the top'",
+  "find": "உதா அத்தனை வேகமாக இழுத்தான், கிட்டத்தட்ட மேலேயிருந்து குதித்துவிழப் போனான்",
+  "replace": "உதா அத்தனை வேகமாக இழுத்தான், கிட்டத்தட்ட மேலிருந்து கீழே விழப் போனான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'it was as big as an egg' — 'முட்டை அளவு பெரிதாக' is not natural; 'முட்டை அளவுக்குப் பெரிதாக'",
+  "find": "முட்டை அளவு பெரிதாக, நிறம் ஊதா",
+  "replace": "முட்டை அளவுக்குப் பெரிதாக, நிறம் ஊதா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'shoes' here are horseshoes; the story uses லாடம் throughout, not குளம்பு",
+  "find": "ஒன்பது குளம்புகள்",
+  "replace": "ஒன்பது லாடங்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'forge' is கொல்லன் பட்டறை, as fixed on earlier pages; கம்மாலை is not the word used",
+  "find": "அவன் வந்துகொண்டிருந்தது கம்மாலைக்காக அல்ல",
+  "replace": "அவன் வந்துகொண்டிருந்தது கொல்லன் பட்டறைக்காக அல்ல",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I felt such a fool' means I felt foolish, not 'how foolish it was'",
+  "find": "எனக்கு எத்தனை அசட்டுத்தனமாக இருந்தது",
+  "replace": "நான் எத்தனை முட்டாளாக உணர்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I looked from one of them to the other' — the Tamil omits 'from one to the other'",
+  "find": "ஒருவரை ஒருவர் பார்த்தேன்",
+  "replace": "ஒருவரிடமிருந்து மற்றவரைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'He'd got a shoe off' — the horse had lost a shoe; 'அதுக்கு' is wrong and குளம்பு should be லாடம்",
+  "find": "அதுக்கு ஒரு குளம்பு கழண்டிருந்தது",
+  "replace": "அதற்கு ஒரு லாடம் கழண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'the ridge' is முகடு, not முகடு's top; 'முகட்டின் மேல்' is unnatural",
+  "find": "முகட்டின் மேல் அதை ஓட்டிக்கொண்டு போனேன்",
+  "replace": "முகட்டுக்கு அதை ஓட்டிக்கொண்டு போனேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'forge' should be கொல்லன் பட்டறை, matching the earlier fix",
+  "find": "ஆனால் அவனைக் கம்மாலையில் வைத்துக்கொள்ள முடியாது",
+  "replace": "ஆனால் அவனைக் கொல்லன் பட்டறையில் வைத்துக்கொள்ள முடியாது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'had gone like stone' means he turned to stone / froze; 'சமைந்துபோயிருந்தார்' is wrong",
+  "find": "சக்தா கல்லாகச் சமைந்துபோயிருந்தார்",
+  "replace": "சக்தா கல்லாக உறைந்துபோயிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong word: 'mool' is a thorn, not a fork; and 'chilblains' was rendered as fever",
+  "find": "ஒரு முள்வாய்க்கரண்டியும் ஒரு கூடையும் எடுத்துக்கொண்டு",
+  "replace": "ஒரு முள்கரண்டியும் ஒரு கூடையும் எடுத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "chilblains translated as fever; earlier pages fixed this as கொப்புளம்",
+  "find": "என் குளிர்காய்ச்சலுக்கு மேல் இன்னொரு குளிர்காய்ச்சல்",
+  "replace": "என் கொப்புளத்துக்கு மேல் இன்னொரு கொப்புளம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'bellows' mistranslated as 'room' (நான்கூடம்)",
+  "find": "நான்கூடம் ஊதுகிற வேலையை இப்போது வேறு ஒருவன் செய்கிறான்",
+  "replace": "துருத்தியை ஊதுகிற வேலையை இப்போது வேறு ஒருவன் செய்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'all four on' means all four shoes on, not 'all four struck'",
+  "find": "நான்கும் அடித்திருந்தது",
+  "replace": "நான்கு லாடமும் அடித்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'bay' is a horse colour, not a fruit colour",
+  "find": "அது ஒரு செம்பழுப்பு நிறக் குதிரை. செம்பழுப்பு நிறம் பிடித்தால் பரவாயில்லைதான்",
+  "replace": "அது ஒரு செம்பழுப்புக் குதிரை. செம்பழுப்புக் குதிரை பிடித்தால் பரவாயில்லைதான்",
+  "kept": true
+ }
+]

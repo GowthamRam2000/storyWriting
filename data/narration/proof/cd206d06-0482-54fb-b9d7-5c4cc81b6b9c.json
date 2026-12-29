@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'at about midnight' is not 'after midnight'",
+  "find": "நள்ளிரவுக்கு மேல், ஒரே தடவையாகக் கொட்டத் தொடங்கியது",
+  "replace": "நள்ளிரவு சுமாராக, ஒரே தடவையாகக் கொட்டத் தொடங்கியது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'hot tiles' became 'baked tiles'",
+  "find": "சுட்ட ஓடுகள் மேல் குளிர்ந்த தண்ணீரை ஊற்றினால்",
+  "replace": "சூடான ஓடுகள் மேல் குளிர்ந்த தண்ணீரை ஊற்றினால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English has two fires (one to harden, one to make the green shine); the Tamil adds a third firing for the green colour",
+  "find": "பிறகு கெட்டியாக ஒரு சுடுதல், பச்சை நிறம் பூச இன்னொரு சுடுதல், அது மின்ன இன்னொரு சுடுதல்.",
+  "replace": "பிறகு கெட்டியாக ஒரு சுடுதல், பச்சை நிறம் பூசி அது மின்ன இன்னொரு சுடுதல்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "அடுப்பு is a cooking stove; a kiln is சூளை",
+  "find": "பெரிய அடுப்போடு சேர்த்து இரண்டு சிறிய அடுப்புகளும் பின்பக்கம் புகை விட்டுக்கொண்டிருந்தன.",
+  "replace": "பெரிய சூளையோடு சேர்த்து இரண்டு சிறிய சூளைகளும் பின்பக்கம் புகை விட்டுக்கொண்டிருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "அடுப்பு is a cooking stove; a kiln is சூளை",
+  "find": "கடைசி அடுப்பைத் திறந்தார்கள்",
+  "replace": "கடைசி சூளையைத் திறந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'kiln' should be the same word as earlier pages (சூளை), not அடுப்பு",
+  "find": "அடுப்பு ஏற்கனவே சூடா இருந்தா?",
+  "replace": "சூளை ஏற்கனவே சூடா இருந்தா?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'by about midnight' — 'மேல' means after midnight; should be 'சுமாராக'",
+  "find": "நள்ளிரவுக்கு மேல ஆயிடும்",
+  "replace": "நள்ளிரவு சுமாராக ஆயிடும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'He'd never know that they'd been gone' — the Tamil says 'he won't know that I took them', missing 'never know they were gone'",
+  "find": "நான் எடுத்ததே அவருக்குத் தெரியாது",
+  "replace": "அவை காணாமல் போனதே அவருக்குத் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 16,
+  "why": "'still ticking' means still hot/warm, not 'சூடு போகாமல்' (before the heat leaves); 'ticking' is the cooling sound",
+  "find": "இன்னும் சூடு போகாமல் வைக்கோலில் கட்டினார்கள்",
+  "replace": "இன்னும் சூடு குறையாமல் வைக்கோலில் கட்டினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'woke up and lay there' — she did not get up; 'எழுந்து' is added",
+  "find": "அவள் விழித்து எழுந்து, படுத்துக்கொண்டே அதைக் கேட்டாள்.",
+  "replace": "அவள் விழித்து, படுத்தபடியே அதைக் கேட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'passing by her window' — the feet pass by the window, not through it",
+  "find": "அவள் ஜன்னல் வழியாகக் கடந்து போயின",
+  "replace": "அவள் ஜன்னலைக் கடந்து போயின",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'bed creaked' — கர்ஜித்தது means roared; a bed creaks",
+  "find": "கட்டில் கர்ஜித்தது",
+  "replace": "கட்டில் கிரீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'They were getting quicker at it' — the fathers were getting quicker, not the tiles",
+  "find": "அவர்களுக்கு அது வேகமாக வந்தது.",
+  "replace": "அவர்கள் அதில் வேகமாகிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English 'That was a bit of rain' has no 'yesterday'; 'நேத்து' is added",
+  "find": "நேத்து கொஞ்சம் மழை பெய்துச்சு.",
+  "replace": "கொஞ்சம் மழை பெய்துச்சு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'மூணு நூறும்' is not natural Tamil for 'all three hundred'",
+  "find": "மூணு நூறும்?",
+  "replace": "முந்நூறும்?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'Bone dry' is an idiom; 'எலும்பு வரைக்கும் உலர்ந்தது' means nothing in Tamil",
+  "find": "எலும்பு வரைக்கும் உலர்ந்தது",
+  "replace": "முழுக்க உலர்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong word: 'ஓடுகள்' means tiles, but the English says 'all six thousand of them' (the men) blazing in the sun",
+  "find": "அதோ அது, ஆறாயிரம் ஓடுகளும், சூரியனில் ஒரு கிளியைப் போல மின்னிக்கொண்டிருந்தன.",
+  "replace": "அதோ அது, ஆறாயிரம் பேரும், சூரியனில் ஒரு கிளியைப் போல மின்னிக்கொண்டிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong fruit: 'வெள்ளரிப் பழம்' is cucumber; the English says melon",
+  "find": "ஒரு வெள்ளரிப் பழம் வாங்கினார்.",
+  "replace": "ஒரு முலாம்பழம் வாங்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "same fruit must be one word all through",
+  "find": "கல்லோஜா வெள்ளரிப் பழத்தைக் கையில் வைத்துக்கொண்டு சாலையில் நின்றார்.",
+  "replace": "கல்லோஜா முலாம்பழத்தைக் கையில் வைத்துக்கொண்டு சாலையில் நின்றார்.",
+  "kept": true
+ }
+]

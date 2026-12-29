@@ -1,0 +1,186 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the whole door' is misread; it means the whole line of people at the door, not 'the door's seven and a half days'",
+  "find": "அது முழு வாசலின் ஏழரை நாள்.",
+  "replace": "அது வாசலில் நிற்கும் முழு வரிசையின் ஏழரை நாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'He came late because of his legs' — the Tamil says he comes late 'by his legs', which is not natural and loses the reason",
+  "find": "கால்களால் தாமதமாக வருவார்.",
+  "replace": "கால்கள் காரணமாகத் தாமதமாக வருவார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'had words with him' is a quarrel, not a debate",
+  "find": "அவனோட வாக்குவாதம் ஆச்சு",
+  "replace": "அவனோட சண்டை போட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'he'd starve first' means he would rather starve than come",
+  "find": "செத்தாலும் வரமாட்டான்",
+  "replace": "பசியால் சாகவும் தயங்கமாட்டான், ஆனா என் வாசலுக்கு வரமாட்டான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'the twentieth' is the twentieth person in line, not 'twentieth person' as a rank; also 'scoop of nothing' should read naturally",
+  "find": "அவர் வரிசையில் இருபதாவது ஆளாக நிற்பார். என்னிடம் வந்ததும், நான் ஒன்றுமில்லாத ஒரு அள்ளை அள்ளி கிண்ணத்தில் கொட்டுவேன்.",
+  "replace": "அவர் வரிசையில் இருபதாவது இடத்தில் நிற்பார். என்னிடம் வந்ததும், நான் ஒன்றுமில்லாத காலி அள்ளை அள்ளி கிண்ணத்தில் கொட்டுவேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'the bowl that was left' means the leftover bowl, not 'the bowl that remained' after the old porter; 'it came out even' means the count came out even",
+  "find": "வயசான கூலிக்காரருக்கு மீதி இருந்த கிண்ணம் கிடைத்தது. கணக்கு சரியாக வந்தது.",
+  "replace": "வயசான கூலிக்காரருக்கு மீதியாக இருந்த கிண்ணம் கிடைத்தது. கணக்கு சரியாகப் பொருந்திவந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'from closer than he could' means closer than he could see, not 'closer than he could see' as written; the Tamil says 'from a closeness he could not see'",
+  "find": "ஒவ்வொருவரையும் அவரால் பார்க்க முடியாத அளவுக்கு நெருக்கத்தில் இருந்து பார்ப்பேன் என்றேன்.",
+  "replace": "ஒவ்வொருவரையும் அவரால் பார்க்க முடியாத அளவுக்கு நெருக்கமாக இருந்து பார்ப்பேன் என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'he'd have a squint' means he would be cross-eyed, not 'one eye would be narrowed'",
+  "find": "அவனுக்கு ஒரு கண் சுருக்கமாக இருக்கும், இல்லை பெரிய மூக்காக இருக்கும், இல்லை தெற்கே இருந்து வந்தவனாக இருப்பான்.",
+  "replace": "அவனுக்கு ஒரு கண் ஓரமாக இருக்கும், இல்லை பெரிய மூக்காக இருக்கும், இல்லை தெற்கே இருந்து வந்தவனாக இருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'I found that I'd stopped' means I realised I had stopped counting, not 'it became known that I had stopped'",
+  "find": "அதையும் முதலில் எண்ணிக்கொண்டிருந்தேன். பிறகு எண்ணுவதை நிறுத்திவிட்டேன் என்று தெரிந்தது.",
+  "replace": "அதையும் முதலில் எண்ணிக்கொண்டிருந்தேன். பிறகு எண்ணுவதையே நிறுத்திவிட்டேன் என்று உணர்ந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'It had started to get hot' means the weather was getting hot, not 'the sun started beating'",
+  "find": "வெயில் அடிக்கத் தொடங்கியிருந்தது.",
+  "replace": "வெயில் கொஞ்சம் கொஞ்சமாக அதிகமாகத் தொடங்கியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'I got to the twentieth in the line' means I reached the twentieth person in the line, not 'I approached the twentieth person'",
+  "find": "நூற்று ஐம்பத்து நான்காவது நாள் வரிசையில் இருபதாவது ஆளை நெருங்கினேன்.",
+  "replace": "நூற்று ஐம்பத்து நான்காவது நாள் வரிசையில் இருபதாவது இடத்துக்கு வந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "the message said he would be there tomorrow, not that he would come; 'வந்துவிடுவார்' adds coming",
+  "find": "யார் என்ன சொன்னாலும் நாளைக்கு வந்துவிடுவார் என்றும்",
+  "replace": "யார் என்ன சொன்னாலும் நாளைக்கு அங்கேதான் இருப்பார் என்றும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "the book was out by two bowls, i.e. the reckoning was short by two bowls, not that two bowls were wrong",
+  "find": "இரண்டு கிண்ணம் கணக்கு தவறியிருந்தது.",
+  "replace": "கணக்கு இரண்டு கிண்ணம் குறைந்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'holding people up' means delaying the queue, not making people stand",
+  "find": "நீங்க மத்தவங்களை நிற்க வைக்கிறீங்க.",
+  "replace": "நீங்க மத்தவங்களைத் தாமதப்படுத்துறீங்க.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'one just going round the bend' means one boat turning the bend of the river, not going round the bank",
+  "find": "ஒன்று கரையைச் சுற்றி வளைந்து போய்க்கொண்டிருந்தது",
+  "replace": "ஒன்று ஆற்றின் வளைவைச் சுற்றிப் போய்க்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'waved' is singular (a child), Tamil has plural",
+  "find": "அருகில் இருந்த படகில் யாரோ கை ஆட்டினார்கள்",
+  "replace": "அருகில் இருந்த படகில் யாரோ கை ஆட்டினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'sitting up in bed' is sitting upright, not leaning back",
+  "find": "அவர் படுக்கையில் சாய்ந்து உட்கார்ந்திருந்தார்",
+  "replace": "அவர் படுக்கையில் நிமிர்ந்து உட்கார்ந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'His whole face opened' — the face lit up; 'திறந்தது' is not said of a face",
+  "find": "அவர் முகம் முழுவதும் திறந்தது",
+  "replace": "அவர் முகம் முழுவதும் மலர்ந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He'd come off a boat' means he had got down from a boat; 'இறங்கி வந்தவன்' reads as he came down and came",
+  "find": "படகிலிருந்து இறங்கி வந்தவன்",
+  "replace": "படகிலிருந்து இறங்கியவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'as though I'd been the one who was ill' — the Tamil word order makes it sound like the illness came to me",
+  "find": "நோய் வந்தது எனக்குத்தான் போல",
+  "replace": "நோய் வந்திருந்தது எனக்குத்தான் போல",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'it's a matter of time' is 'it is only a matter of time', not 'time is the problem'",
+  "find": "இது காலம் பிரச்சினைதான் என்று",
+  "replace": "இது வெறும் காலப் பிரச்சினைதான் என்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'He'd come as far as the door' refers to the man in the story (he), not 'அவன்'",
+  "find": "*அவன் வாசல் வரைக்கும் வந்துவிட்டான்*",
+  "replace": "*அவர் வாசல் வரைக்கும் வந்துவிட்டார்*",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'I'm two or three out at the end of most days' means my count is off by two or three bowls; 'கிண்ணம் கணக்கு தவறிவிடுகிறது' is unclear and the subject is wrong",
+  "find": "பெரும்பாலான நாட்களில் கடைசியில் இரண்டு மூன்று கிண்ணம் கணக்கு தவறிவிடுகிறது",
+  "replace": "பெரும்பாலான நாட்களில் கடைசியில் என் கணக்கு இரண்டு மூன்று கிண்ணம் தவறிவிடுகிறது",
+  "kept": true
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English says the woman was crouching with a big pot; the Tamil adds 'in front of her' which is not in the English",
+  "find": "பெரிய பாத்திரம் ஒன்று அவள் முன்னால் இருந்தது.",
+  "replace": "பெரிய பாத்திரம் ஒன்று அவளிடம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "the English says the bowl was swinging on its strap; 'வார்ப் பட்டை' is not a Tamil word for a strap",
+  "find": "பாத்திரம் வார்ப் பட்டையில் ஆடிக்கொண்டிருந்தது.",
+  "replace": "பாத்திரம் அதன் வாரில் ஆடிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'on the washing' means doing the washing-up, not 'in the washing work'; and 'he was on it more than anyone' means he was put on it more often, not that he got the work more",
+  "find": "போதி பாத்திரம் கழுவும் வேலையில் இருந்தான். பேசியதற்காகவும், தூங்கிப்போனதற்காகவும், ஒரு முறை மூடியை நக்கியதற்காகவும் மற்றவர்களை விட அதிகமாக அவனுக்கே அந்த வேலை கிடைத்தது.",
+  "replace": "போதி பாத்திரம் கழுவும் வேலையில் இருந்தான். பேசுவதற்காகவும், தூங்கிப்போவதற்காகவும், ஒரு முறை மூடியை நக்கியதற்காகவும் மற்றவர்களை விட அதிகமாக அவனுக்கே அந்த வேலை வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'solid gold' is தங்கமயமானது (made of gold), not 'golden'",
+  "find": "அது தங்கமயமானது.",
+  "replace": "அது முழுக்கத் தங்கத்தால் ஆனது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'It had been mended' is 'it had been repaired', not 'it had been pasted/joined'",
+  "find": "அது ஒட்டு வைக்கப்பட்டிருந்தது.",
+  "replace": "அது ஒட்டப்பட்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'putting away' here means saving up, not hiding",
+  "find": "தன்னிடம் இருந்த ஒவ்வொன்றையும் அவர் மறைத்து வைத்துக்கொண்டிருக்கிறார்.",
+  "replace": "தன்னிடம் இருந்த ஒவ்வொன்றையும் அவர் சேமித்து வைத்துக்கொண்டிருக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'under people's feet' means getting in the way, not being stepped on; the Tamil says they would avoid being stepped on",
+  "find": "அவர்கள் மற்றவர்களுக்குக் காலில் அடிபடாமல் இருக்கும் என்றார்",
+  "replace": "அவர்கள் மற்றவர்களுக்குக் குறுக்கே நின்று தொல்லை கொடுக்காமல் இருக்கும் என்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'you could see your teeth' is a fixed comparison; 'உன் பற்கள்' addresses the reader instead of describing the bowl",
+  "find": "உன் பற்கள் தெரியும் அளவுக்கு மின்னியது",
+  "replace": "பார்த்தால் உன் பற்கள் தெரியும் அளவுக்கு மின்னியது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'that time of year' mistranslated as 'at that time'; 'you could pick them up off the ground' turned into 'you can even pick them up from the ground'",
+  "find": "அந்தக் காலத்தில் அவற்றைத் தரையிலிருந்து கூட எடுக்கலாம்.",
+  "replace": "ஆண்டின் அந்தக் காலத்தில் அவற்றைத் தரையிலிருந்து எடுக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'so sour that your ears move' split into two sentences, losing the meaning",
+  "find": "கடினமானது, பச்சை நிறமானது, அவ்வளவு புளிப்பானது. புளிப்பில் காது அசையும்.",
+  "replace": "கடினமானது, பச்சை நிறமானது, காது அசையும் அளவுக்குப் புளிப்பானது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a bowl that you could have bathed a baby in' — the bowl is big, not the fruit; 'so small' refers to the fruit, but the Tamil says 'that fruit' without the contrast being clear",
+  "find": "ஒரு குழந்தையைக் குளிப்பாட்டக்கூடிய அளவு பெரிய பாத்திரத்தைக் கட்டிக்கொண்டு நின்றான். அந்தப் பழமோ அவ்வளவு சிறியது.",
+  "replace": "ஒரு குழந்தையைக் குளிப்பாட்டக்கூடிய அளவு பெரிய பாத்திரத்தைக் கட்டிக்கொண்டு நின்றான். அந்தப் பழமோ அவ்வளவு சிறியதாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He said to tell you that it's all he's got left' — the Tamil adds 'இப்போது' and 'மீதி' redundantly and reads awkwardly",
+  "find": "அவரிடம் இப்போது மீதி இருக்கிறது இதுதான்னு உங்களுக்குச் சொல்லச் சொன்னார்.",
+  "replace": "அவரிடம் இப்போது இது மட்டும்தான் மிச்சமிருக்கிறதுன்னு உங்களுக்குச் சொல்லச் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'He'd have given anything to get it back' — the Tamil says 'would have given anything', which is fine, but 'முதலில்' (first) is added and not in the English",
+  "find": "போதியின் முகம் முதலில் சூடானது. பிறகு குளிர்ந்தது.",
+  "replace": "போதியின் முகம் சூடானது. பிறகு குளிர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'வைத்து ... வைத்திருந்தார்' repeats 'put'; English says he had it on a cloth in front of him",
+  "find": "பாதிப் பழத்தை ஒரு துணியில் வைத்து அவர் முன்னால் வைத்திருந்தார்.",
+  "replace": "பாதிப் பழத்தை ஒரு துணியில் அவர் முன்னால் வைத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'it' is the elder's words, not laughter; 'சிரிப்பு' is added",
+  "find": "அந்தச் சிரிப்பு அவனுக்குக் காதில் தொடர்ந்து கேட்டுக்கொண்டிருந்தது.",
+  "replace": "அந்த வார்த்தைகள் அவனுக்குக் காதில் தொடர்ந்து கேட்டுக்கொண்டிருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'as big as a walnut' means it was smaller than a walnut; 'அளவுக்குக் கூட இல்லை' says it was not even that size",
+  "find": "அது ஒரு வால்நட் அளவுக்குக் கூட இல்லை.",
+  "replace": "அது ஒரு வால்நட்டை விடச் சிறியது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'go through the floor' is an idiom; 'புதைந்து போய்விடலாம்' is not what a Tamil speaker says",
+  "find": "தரையில் புதைந்து போய்விடலாம் போல இருந்தது.",
+  "replace": "தரையில் புதைந்து போய்விடலாம் போல் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'a dipper to each' means each person got a ladleful; 'ஒரு கரண்டி' alone is unclear",
+  "find": "ஒவ்வொருவருக்கும் ஒரு கரண்டி.",
+  "replace": "ஒவ்வொருவருக்கும் ஒரு கரண்டி வீதம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'three lanes off' is three streets away, not three streets' distance in a straight line",
+  "find": "மூன்று தெரு தூரத்தில்",
+  "replace": "மூன்று தெருக்கள் தள்ளி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "word order: 'black, with its ladders' should modify the stupa in one phrase",
+  "find": "வாசல் வழியே புதிய தூபி தெரிந்தது. கருப்பாக, ஏணிகளோடு. சில நட்சத்திரங்களும் தெரிந்தன.",
+  "replace": "வாசல் வழியே புதிய தூபி தெரிந்தது. ஏணிகளோடு கருப்பாக நின்றது. சில நட்சத்திரங்களும் தெரிந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "missing verb: 'He had started for home hours ago'",
+  "find": "மணிக்கணக்காக முன்பே வீட்டுக்குப் புறப்பட்டவன்.",
+  "replace": "மணிக்கணக்காக முன்பே வீட்டுக்குப் புறப்பட்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong word: 'எடுத்துக்கிட்டாங்களா' means 'did they take it for themselves'; here 'take it' = accept it",
+  "find": "அவங்க எடுத்துக்கிட்டாங்களா?",
+  "replace": "அவங்க அதை ஏத்துக்கிட்டாங்களா?",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong word: 'சுற்றிச் சுற்றிப் பார்த்துக்கொண்டிருந்தான்' means looking around; he was twirling the turban end",
+  "find": "அவன் தன் தலைப்பாகையின் நுனியை விரல்களால் சுற்றிச் சுற்றிப் பார்த்துக்கொண்டிருந்தான்.",
+  "replace": "அவன் தன் தலைப்பாகையின் நுனியை விரல்களால் சுற்றிச் சுற்றிக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong word: 'ஏணியில்' means on the ladder; the rope was tapping against one of the ladders",
+  "find": "ஒரு கயிறு ஏணியில் தட்டிக்கொண்டிருந்தது.",
+  "replace": "ஒரு கயிறு ஏணிகளில் ஒன்றில் தட்டிக்கொண்டிருந்தது.",
+  "kept": true
+ }
+]

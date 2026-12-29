@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'mend her' means repair the boat, not row it",
+  "find": "அப்போ படகை யார் ஒட்டுறது?",
+  "replace": "அப்போ படகை யார் ஒட்டுறது? இல்லை, யார் சரிசெய்வாங்க?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'stiff black worms' is plural, and the cord came out in worm-like pieces, not 'like black worms'",
+  "find": "கயிறு கறுப்புப் புழுக்கள் போல விறைப்பாக வெளியே வந்தது",
+  "replace": "கயிறு விறைப்பான கறுப்புப் புழுக்களாக வெளியே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'one from this side and one from that' means one plank from each side, not 'one on this side, one on that side'",
+  "find": "இந்தப் பக்கம் ஒன்று, அந்தப் பக்கம் ஒன்று.",
+  "replace": "இந்தப் பக்கத்திலிருந்து ஒன்று, அந்தப் பக்கத்திலிருந்து ஒன்று.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "missing 'their dinner' — 'எல்லாரும் சாப்பிடுவார்கள்' drops 'dinner'",
+  "find": "அப்புறம் எல்லாரும் சாப்பிடுவார்கள்.",
+  "replace": "அப்புறம் எல்லாரும் இரவு உணவு சாப்பிடுவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'Toss for it' is tossing a coin, not drawing lots ('சீட்டுப் போட்டு')",
+  "find": "சீட்டுப் போட்டு தீர்மானிக்கலாம்",
+  "replace": "காசைச் சுண்டிப் போட்டு தீர்மானிக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "added words: 'வெட்டியிருந்தான்' (had cut) is not in the English; he only measured with a string",
+  "find": "கயிற்றால் அளந்து வெட்டியிருந்தான்",
+  "replace": "கயிற்றால் அளந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'on blocks' means on supports, not 'on the logs'; 'கட்டைகளின் மேல்' misreads it",
+  "find": "பனை மரங்களின் வடபக்கம் உள்ள கட்டைகளின் மேல் நிறுத்தினார்",
+  "replace": "பனை மரங்களின் வடபக்கத்தில் உள்ள தாங்கு கட்டைகளின் மேல் நிறுத்தினார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'chopping' is the sound of cutting wood, not 'வெட்டும் சத்தம்' heard at two places; also 'louder' should be 'louder than the other'",
+  "find": "ஆனி மாதம் முழுவதும் இரண்டு இடங்களில் வெட்டும் சத்தம் கேட்டது. ஒருவன் தண்ணீர் குடிக்க நிற்கும்போது மற்றவன் இன்னும் சத்தமாக வெட்டுவான்.",
+  "replace": "ஆனி மாதம் முழுவதும் இரண்டு பக்கமும் வெட்டும் சத்தம் கேட்டுக்கொண்டே இருந்தது. ஒருவன் தண்ணீர் குடிக்க நிற்கும்போது மற்றவன் இன்னும் சத்தமாக வெட்டுவான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'came down in the evenings' means came down in the evening, not 'மாலைகளில்' (garlands)",
+  "find": "வயதான வீராயி மாலைகளில் கீழே வந்து",
+  "replace": "வயதான வீராயி மாலை நேரங்களில் கீழே வந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'She was their mother' — Veerayi is the mother of the two men, i.e. Meli's grandmother; 'அவர்களின் அம்மா' is right but the sentence order makes it read as Meli's mother; keep meaning clear",
+  "find": "அவள் அவர்களின் அம்மா, மேழியின் பாட்டி.",
+  "replace": "அவள் அவர்கள் இருவரின் அம்மா, மேழியின் பாட்டி.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'set light to the husks underneath to smoke them' — 'புகையடித்தார்கள்' is not natural; say smoked them with the husks",
+  "find": "கீழே உமிகளில் தீ வைத்து புகையடித்தார்கள்.",
+  "replace": "கீழே உமிகளில் தீ வைத்து அதன் புகையால் பலகைகளைப் புகைபிடிக்க வைத்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'bows' are the front ends of the boats, not 'முனைகள்' generally; 'முனைகளிலும்' is acceptable but 'முன்பக்கங்களிலும்' is clearer",
+  "find": "இரண்டு படகுகளின் முனைகளிலும் பூக்கள் இருந்தன.",
+  "replace": "இரண்டு படகுகளின் முன்பக்கங்களிலும் பூக்கள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "sentence fragment: 'அது நனையாமல் இருக்க' should be joined to the previous sentence",
+  "find": "மேழி தன் பாட்டியின் துணியின் பின்பக்கத்தைத் தூக்கிப் பிடித்தாள். அது நனையாமல் இருக்க.",
+  "replace": "மேழி தன் பாட்டியின் துணியின் பின்பக்கத்தை அது நனையாமல் இருக்கத் தூக்கிப் பிடித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the wreck' is the wrecked ship; 'படகு உடைஞ்ச கப்பல்' is wrong — it was a shipwreck, not a boat that broke",
+  "find": "இதுதான் அந்தப் படகு உடைஞ்ச கப்பலிலிருந்து அவர் தலையில தூக்கிட்டு வந்த பலகை.",
+  "replace": "இதுதான் அந்த உடைஞ்ச கப்பலிலிருந்து அவர் தலையில தூக்கிட்டு வந்த பலகை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'The planks wriggled a little' — 'வளையும்' means bend; 'wriggled' is 'நெளிந்தன'",
+  "find": "அலைகள் வந்தபோது பலகைகள் அவள் விரல்களுக்குக் கீழே கொஞ்சம் வளையும்.",
+  "replace": "அலைகள் வந்தபோது பலகைகள் அவள் விரல்களுக்குக் கீழே கொஞ்சம் நெளிந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'I told you about that wood' — she wasn't talking to either son, so 'உங்களுக்கு' (plural, to sons) is wrong; should be 'உனக்கு' or generic",
+  "find": "அந்த மரத்தைப் பத்தி நான் உங்களுக்குச் சொல்லியிருந்தேனே",
+  "replace": "அந்த மரத்தைப் பத்தி நான் சொல்லியிருந்தேனே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'knocking about' is water sloshing, not rolling away",
+  "find": "கீழே கொஞ்சம் தண்ணீர் உருண்டோடியது",
+  "replace": "கீழே கொஞ்சம் தண்ணீர் சலசலத்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "unnatural Tamil: 'She only wants using' means it just needs to be used",
+  "find": "அதை கொஞ்சம் உபயோகப்படுத்தினாத்தான் போதும்",
+  "replace": "அதைக் கொஞ்சம் உபயோகப்படுத்தினாத்தான் போதும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'pushed them a little further apart' — the boats were pushed apart, not just pushed",
+  "find": "கொஞ்சம் தள்ளி விட்டது",
+  "replace": "இரண்டையும் கொஞ்சம் தள்ளி விட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'went up the sand' means she walked up the sand, not climbed onto it",
+  "find": "மணலில் ஏறி, எல்லாரையும் தாண்டி",
+  "replace": "மணலில் நடந்து, எல்லாரையும் தாண்டி",
+  "kept": false
+ }
+]

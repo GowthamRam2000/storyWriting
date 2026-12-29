@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'ants' mistranslated as 'எறும்புப் பூச்சிகள்' (insect pests); and 'trains of ants' is a line of ants, not 'வண்டி விளையாடிக்கொண்டிருந்தோம்'",
+  "find": "குகைப் படிகளில் எறும்புப் பூச்சிகளைப் போல வண்டி விளையாடிக்கொண்டிருந்தோம்",
+  "replace": "குகைப் படிகளில் எறும்புகள் வரிசையாகப் போவது போல விளையாடிக்கொண்டிருந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English says each of us had a box of a different height that he had measured; the Tamil drops 'we had got a box each' and reads as if he made the boxes",
+  "find": "அவர் அளந்து செய்த பெட்டிகள், ஒவ்வொன்றும் வேறு உயரம்.",
+  "replace": "அவர் அளந்து கொடுத்த பெட்டிகள் எங்களுக்கு ஒவ்வொன்றாக இருந்தன, ஒவ்வொன்றும் வேறு உயரம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'the rock gave it back at you like a wall of bread' is turned into 'the rock burned'; the meaning of heat bouncing back is lost",
+  "find": "பாறை சுட்டெரித்தது.",
+  "replace": "பாறை அதை ஒரு ரொட்டிச் சுவர் போல திருப்பித் தந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'one of the king's dancers' is a dancer, not 'ஆட்கள்' (men/servants)",
+  "find": "ஏன் அரசனின் ஆட்களில் ஒருவனை மேலே நிற்க வைக்கவில்லை என்று கேட்டோம்",
+  "replace": "ஏன் அரசனின் நடனக்காரர்களில் ஒருவனை மேலே நிற்க வைக்கவில்லை என்று கேட்டோம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'who had come up in the night' means which parts had risen out of the stone, not 'whose'",
+  "find": "இரவில் யாருடையது வந்திருக்கிறது என்று பார்க்க காலையில் ஓடுவோம்",
+  "replace": "இரவில் எது வெளியே வந்திருக்கிறது என்று பார்க்க காலையில் ஓடுவோம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'he was holding up the god' — Pottu is a boy, so 'அவன்' not 'அவன்' is fine, but 'தாங்கிப் பிடிப்பதாக' is acceptable; the real error is 'எல்லாவற்றிலும் கீழே' — English says the lowest ones, right down by the hip",
+  "find": "பொட்டுவின் கைகள் எல்லாவற்றிலும் கீழே, இடுப்புக்கு அருகில்.",
+  "replace": "பொட்டுவின் கைகள்தான் எல்லாவற்றிலும் கீழே, இடுப்புக்கு அருகில் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "added words not in the English ('எல்லாவற்றுக்கும் மேலே')",
+  "find": "மேலும், எல்லாவற்றுக்கும் மேலே, மக்கள் இங்கே வந்து வழிபடப் போகிறார்கள் என்றான்.",
+  "replace": "மேலும், எல்லாவற்றுக்கும் மேலாக, மக்கள் இங்கே வந்து வழிபடப் போகிறார்கள் என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'he hadn't been paid for the second' means the second year's pay was not given, not that he did not receive it",
+  "find": "இரண்டாவது வருஷத்துக்குக் கூலி கிடைக்கவில்லை.",
+  "replace": "இரண்டாவது வருஷத்துக்குக் கூலி கொடுக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'a cord on each side' is a tendon, not a nerve; and 'standing out like ropes' is plural",
+  "find": "கழுத்தின் இருபுறமும் ஒரு நரம்பு இருக்கும். அவை கயிறு போல வெளியே தெரிந்தன.",
+  "replace": "கழுத்தின் இருபுறமும் ஒரு தசைநார் இருக்கும். அவை கயிறு போல வெளியே தெரிந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "the English says the forehead is in as many parts as it ought to be; the Tamil drops the comparison",
+  "find": "நெற்றி எத்தனை பங்கு இருக்க வேண்டுமோ அத்தனை பங்குதான்.",
+  "replace": "நெற்றி இருக்க வேண்டிய அத்தனை பங்காகவும் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "the English says 'and so it is' (it is indeed beautiful); the Tamil 'அதுதான் அழகு' means 'that is beauty'",
+  "find": "அழகாக இருக்கிறது என்று நினைத்திருப்பீங்க. அதுதான் அழகு.",
+  "replace": "அழகாக இருக்கிறது என்று நினைத்திருப்பீங்க. அது அழகாகத்தான் இருக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the English says 'with bare dusty feet'; the Tamil 'வெறும் கால்களில் புழுதி' is not natural",
+  "find": "வெறும் கால்களில் புழுதி.",
+  "replace": "கால்களில் புழுதி படிந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the English says 'Do you see it, son?'; the Tamil 'பார்த்தியா, தம்பி?' is addressed to a younger brother, not a son",
+  "find": "\"பார்த்தியா, தம்பி?\" என்றார்.",
+  "replace": "\"பார்க்கிறாயா, தம்பி?\" என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "the English says 'You can't think that' (you cannot do it by thinking); the Tamil 'நினைச்சு செய்ய முடியாது' changes the meaning",
+  "find": "அதை நினைச்சு செய்ய முடியாது.",
+  "replace": "அதை நினைத்து மட்டும் செய்ய முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He held up a ladle for eleven weeks' — 'nobody told him he was good' means nobody said he was good at it, not that he was well",
+  "find": "அவன் நல்லா இருந்தான்னு யாரும் சொல்லலை.",
+  "replace": "அவன் நல்லா இருக்கிறான்னு யாரும் சொல்லலை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'I make it nine up there' — 'எனக்குத் தோணுது' is colloquial for 'I feel'; counting gives 'எண்ணிப் பார்க்கிறேன்'",
+  "find": "மேலே ஒன்பது இருக்கு என்று எனக்குத் தோணுது.",
+  "replace": "மேலே ஒன்பது இருக்கு என்று எண்ணிப் பார்க்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'we were never known to be quiet' — 'அமைதியாக இருப்பவர்கள் என்று யாரும் அறியாதவர்கள்' is awkward; natural Tamil is 'அமைதியாக இருக்கிறவர்கள் என்று யாரும் சொன்னதே இல்லை'",
+  "find": "அமைதியாக இருப்பவர்கள் என்று யாரும் அறியாதவர்கள் நாங்கள்.",
+  "replace": "அமைதியாக இருக்கிறவர்கள் என்று யாரும் சொன்னதே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'he was going to say it himself' — 'சொல்லியிருப்பான்' means 'would have said', losing 'was going to'",
+  "find": "அவனே சொல்லியிருப்பான் என்று நினைத்ததாகச் சொல்கிறாள்.",
+  "replace": "அவனே சொல்லப்போகிறான் என்று நினைத்ததாகச் சொல்கிறாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'putting down each foot as if it were the only one he had' — 'அவனுக்கு இருப்பதே அதுவொன்றுதான்' is clumsy; 'அவனுக்கு இருப்பது அந்த ஒரு கால்தான்' is natural",
+  "find": "ஒவ்வொரு காலையும் அவனுக்கு இருப்பதே அதுவொன்றுதான் என்பது போல வைத்து நடந்தான்.",
+  "replace": "ஒவ்வொரு காலையும் அவனுக்கு இருப்பது அந்த ஒரு கால்தான் என்பது போல வைத்து நடந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'It isn't his face' — 'அது அவன் முகம் இல்லை' reads as 'that is not his face'; the meaning is 'it's not his face (that matters)'",
+  "find": "அது அவன் முகம் இல்லை.",
+  "replace": "அது அவன் முகம் அல்ல.",
+  "kept": false
+ }
+]

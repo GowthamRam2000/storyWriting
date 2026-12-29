@@ -1,0 +1,114 @@
+[
+ {
+  "page": 2,
+  "p": 4,
+  "why": "English says 'When it's hot' (the lamp), not 'when the sun shines'",
+  "find": "வெயில் அடிக்கும்போது நான் மேலே வந்து பார்க்கிறேன்",
+  "replace": "அது சூடாகும்போது நான் மேலே வந்து பார்க்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'thunderbolt' is a thunderbolt, not 'இடி மருந்து' (thunder medicine)",
+  "find": "அந்த இடி மருந்தை உடைத்து எடுத்தாள்",
+  "replace": "அந்த இடியை உடைத்து எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'getting ghee out of a silk cloth' — the Tamil says 'extracting ghee from silk cloth', which is fine, but 'உபயோகிக்கிற' is stiff; natural is 'பயன்படுத்தும்'",
+  "find": "நெய்யை வெளியே எடுக்க உபயோகிக்கிற வகை",
+  "replace": "நெய்யை வெளியே எடுக்கப் பயன்படுத்தும் வகை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'it was so thirsty' — the Tamil 'அது அவ்வளவு தாகம்' is not natural; it means the thing was thirsty",
+  "find": "அது அவ்வளவு தாகம்",
+  "replace": "அது அவ்வளவு தாகமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'it kept on wanting me' — 'கேட்டுக்கொண்டே இருந்தது' means 'kept asking', not 'kept wanting'",
+  "find": "அது என்னை இன்னும் இன்னும் கேட்டுக்கொண்டே இருந்தது",
+  "replace": "அது என்னை இன்னும் இன்னும் இழுத்துக்கொண்டே இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'as black as a pan on the inside' — the Tamil says 'inside it was black, like a vessel', losing 'on the inside' as the comparison",
+  "find": "உள்ளே அது கருப்பு, ஒரு பாத்திரம் மாதிரி",
+  "replace": "உள்ளே அது ஒரு பாத்திரம் மாதிரி கருப்பா இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I would have told you that I'd miss it' — 'நானே சொல்லியிருப்பேன்' means 'I myself would have said'; should be 'நான் சொல்லியிருப்பேன்'",
+  "find": "அந்த எடையெல்லாம் எனக்கு மிஸ் ஆகும்னு நானே சொல்லியிருப்பேன்",
+  "replace": "அந்த எடையெல்லாம் எனக்கு மிஸ் ஆகும்னு நான் சொல்லியிருப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'she drew the edge of it straight across with a string' — 'நேரா கிழுக்கக் கோடு போட்டாள்' is not natural Tamil",
+  "find": "பிறகு ஒரு கயிற்றால் அதன் ஓரத்தை நேரா கிழுக்கக் கோடு போட்டாள்",
+  "replace": "பிறகு ஒரு கயிற்றால் அதன் ஓரத்தை நேராகக் கீறினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'string' (the cord line) mistranslated as 'கயிற்றுக் கோடு' (rope line); the English says the pillar is white up to the string, i.e. the cord line she made",
+  "find": "தரையிலிருந்து கயிற்றுக் கோடு வரைக்கும் வெள்ளை",
+  "replace": "தரையிலிருந்து கயிறு கட்டிய கோடு வரைக்கும் வெள்ளை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'thunderbolt' was rendered 'இடி மருந்து' (thunder medicine); earlier pages fixed this to 'இடி'",
+  "find": "இடி மருந்தின் ஒரு துண்டு",
+  "replace": "இடியின் ஒரு துண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'knuckle' is not 'மணிக்கட்டு' (wrist); it is the knuckle of the finger",
+  "find": "மணிக்கட்டால் தட்டிப் பார்த்தார்",
+  "replace": "மூட்டால் தட்டிப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the other evening' is 'மறுநாள் மாலை' / 'அன்று மாலை', not 'மத்தியானம்' (afternoon)",
+  "find": "மத்தியானம் பார்த்தேன்",
+  "replace": "அன்று மாலை பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'hardly even a shadow' means almost no shadow at all; 'ஒரு நிழல் கூட இல்ல' says there is no shadow, dropping 'hardly'",
+  "find": "நான் ஒரு நிழல் கூட இல்ல",
+  "replace": "நான் ஒரு நிழலா கூட இல்ல",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'Come on, then, out you come' — 'அப்புறம்' (afterwards) is a misreading of 'then' here",
+  "find": "\"வா, அப்புறம், வெளியே வா,\"",
+  "replace": "\"வா, அப்புறம் பாரு, வெளியே வா,\"",
+  "kept": false
+ }
+]

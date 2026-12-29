@@ -1,0 +1,186 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'when they're out' means when the eggs hatch, not 'if the chicks come out'",
+  "find": "குஞ்சுகள் வெளியே வந்தால்",
+  "replace": "குஞ்சுகள் பொரிந்ததும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'I don't take it to heart' means she doesn't mind, not 'I won't keep it in mind'",
+  "find": "அதை நான் மனதில் வைத்துக்கொள்ள மாட்டேன்",
+  "replace": "அதை நான் பெரிதாக எடுத்துக்கொள்ள மாட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'they only seem to have a few each' means each has only a few eggs, not 'each gets a few'",
+  "find": "ஆனால் அவர்கள் ஒவ்வொருவரும் சிலதான் பெறுகிறார்கள் போலிருக்கிறது",
+  "replace": "ஆனால் அவர்களுக்கு ஒவ்வொருவருக்கும் சிலதான் முட்டைகள் இருப்பது போலிருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'a pair of small ones' means a pair of small feet, not 'a pair of small legs'",
+  "find": "ஒரு ஜோடி சிறிய கால்கள் இருந்தன",
+  "replace": "ஒரு ஜோடி சிறிய காலடிகள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'lay on your front' is lying face down, not on the belly in this sense; 'வயிற்றில் படுத்து' is not natural for lying prone",
+  "find": "வயிற்றில் படுத்து, சந்தில் கண்ணை வைத்தால்",
+  "replace": "குப்புறப் படுத்து, சந்தில் கண்ணை வைத்தால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'bits of food' is food, not vegetables; 'காய்கறிகள்' adds a wrong meaning",
+  "find": "சிறு துணுக்குக் காய்கறிகளை என் பக்கம் தள்ளிவிடுவாள்",
+  "replace": "சிறு துணுக்கு உணவை என் பக்கம் தள்ளிவிடுவாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'cousin' is not 'தங்கை' (younger sister); the English says cousin",
+  "find": "அதை அவள் ஒரு தங்கையிடம் கொடுத்துவிட்டாள்",
+  "replace": "அதை அவள் ஒரு உறவினரிடம் கொடுத்துவிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'walked on the outsides of her feet' means walking on the outer edges of the feet, not 'on the outside of the legs'",
+  "find": "கால்களின் வெளிப்புறத்தில் நடந்தாள்",
+  "replace": "கால்களின் வெளி ஓரங்களில் நடந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'big ones' refers to big feet, not 'பெரிய கால்கள்' as legs; and 'toes' is 'கால் விரல்கள்'",
+  "find": "மற்றொன்று விரல்களில் வடு உள்ள பெரிய கால்கள்",
+  "replace": "மற்றொன்று கால் விரல்களில் வடு உள்ள பெரிய காலடிகள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'in all that red' means wearing all that red (wedding clothes), not 'in that red dress' as a separate object; also 'வயிற்றில் படுத்திருந்தாள்' should be 'குப்புறப் படுத்திருந்தாள்'",
+  "find": "அந்தச் சிவப்பு உடையில் வயிற்றில் படுத்திருந்தாள்",
+  "replace": "அந்தச் சிவப்பு உடையில் குப்புறப் படுத்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'had a dog' means owned/kept a dog, not ate one",
+  "find": "அதே வாரத்தில் ஒரு நாயை நான் சாப்பிட்டேன்",
+  "replace": "அதே வாரத்தில் ஒரு நாய் என்னிடம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'every day, and then twice a day' — the smoke came every day, then twice a day; the Tamil drops 'every day'",
+  "find": "தினமும் ஒரு முறை, பிறகு தினமும் இரண்டு முறை",
+  "replace": "தினமும் புகை வந்தது, பிறகு தினமும் இரண்டு முறை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'the planks creaked' is கீறின (scratched); creaking is கிரீச்சிட்டன",
+  "find": "பலகைகள் கீறின",
+  "replace": "பலகைகள் கிரீச்சிட்டன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English says 'the goats', not 'white goats'; 'white' added",
+  "find": "வெள்ளை ஆடுகள் இறங்கும் ஆழமில்லாத இடத்தில்",
+  "replace": "ஆடுகள் இறங்கும் ஆழமில்லாத இடத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'eight' is eight goats eaten, not eight people",
+  "find": "அந்த வருடம் எட்டுப் பேரைச் சாப்பிட்டேன்",
+  "replace": "அந்த வருடம் எட்டு ஆடுகளைச் சாப்பிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong relation: 'his brother' is not necessarily elder brother",
+  "find": "அவனுடைய அண்ணனைப் பற்றி",
+  "replace": "அவனுடைய சகோதரனைப் பற்றி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'a corner on it' means a sharp corner, not a corner of the plank",
+  "find": "ஆனால் இவளுக்கு ஒரு மூலை இருந்தது",
+  "replace": "ஆனால் இவளுக்கு ஒரு கூர்மையான மூலை இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'somebody had got that bangle back' is one person, not plural",
+  "find": "யாரோ அந்த வளையலைத் திரும்பப் பெற்றிருந்தார்கள்",
+  "replace": "யாரோ அந்த வளையலைத் திரும்பப் பெற்றிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'just over my head' means right above, not standing on it; 'stood on the new plank' is wrong — it stood over the plank and pushed it",
+  "find": "அது என் தலைக்கு நேர் மேலே நின்றது. புதுப் பலகையில் நின்று அதைத் தள்ளிப் பார்த்தது.",
+  "replace": "அது என் தலைக்கு நேர் மேலே வந்து நின்றது. புதுப் பலகையின் மேல் நின்று அதைத் தள்ளிப் பார்த்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'her front' is her front/chest, not her belly; 'crack' here is the gap, not a street",
+  "find": "முழங்கால்கள் மடியும் சத்தம் கேட்டது, பிறகு வயிறு. அது வேறொரு சந்து.",
+  "replace": "முழங்கால்கள் மடியும் சத்தம் கேட்டது, பிறகு முன்பக்கம். அது வேறொரு விரிசல்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'She had it ready. She'd learned it' — the girl had the message ready and had learned it, not memorised it as a lesson",
+  "find": "அதை மனப்பாடம் செய்திருந்தாள்.",
+  "replace": "அதைத் தயாராக வைத்திருந்தாள். பழகியிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'She said that you'd been keeping a place' — the crocodile has been keeping a place, not the girl",
+  "find": "நீ ஒரு இடம் வைத்துக்கொண்டிருக்கிறேன்னு அவ சொன்னா.",
+  "replace": "நீ ஒரு இடத்தை வைத்துக்கொண்டிருக்கிறாய்னு அவ சொன்னா.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'It was so close that it breathed on me' — the goat was close, not the splash",
+  "find": "மிக அருகில் இருந்தது, என் மேல் மூச்சு விட்டது.",
+  "replace": "அது மிக அருகில் இருந்தது, என் மேல் மூச்சு விட்டது.",
+  "kept": false
+ }
+]

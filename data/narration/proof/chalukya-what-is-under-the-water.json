@@ -1,0 +1,50 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'warm as milk' is 'பால் போல வெதுவெதுப்பாக', not 'சுட்டெடுக்கும்' (burning hot)",
+  "find": "அந்தத் தண்ணீர் பால் போலச் சுட்டெடுக்கும்.",
+  "replace": "அந்தத் தண்ணீர் பால் போல வெதுவெதுப்பாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'warm' translated as 'burning hot'",
+  "find": "\"அது சுட்டெடுத்தது,\" என்றார்.",
+  "replace": "\"அது வெதுவெதுப்பாக இருந்தது,\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It was warm' was translated as 'it was burning hot'; the earlier-page fix uses வெதுவெதுப்பாக, and the same word should be used here",
+  "find": "*அது சுட்டெடுத்தது* என்றார்.",
+  "replace": "*அது வெதுவெதுப்பாக இருந்தது* என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "squatted down means crouched low, not sat",
+  "find": "அவர் காதருகே உட்கார்ந்தேன்",
+  "replace": "அவர் காதருகே குனிந்து உட்கார்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'got to the lamp' is 'reached the lamp', not 'said the lamp'",
+  "find": "விளக்கைச் சொல்லும் இடத்துக்கு வந்தபோது",
+  "replace": "விளக்கு இருக்கும் இடத்துக்கு வந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'bottom step' is the lowest step, not the last step",
+  "find": "கடைசிப் படியில் நின்று",
+  "replace": "கீழ்ப்படியில் நின்று",
+  "kept": false
+ }
+]

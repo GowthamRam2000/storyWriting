@@ -1,0 +1,386 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong word: 'தம்பதி' means a married couple; the English is 'the next pair of arms'",
+  "find": "கூடை அடுத்த தம்பதி கைகளுக்கு வந்தது.",
+  "replace": "கூடை அடுத்த ஜோடி கைகளுக்கு வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'கல் பெஞ்ச்' is English left in Tamil letters; and the bench goes round three sides",
+  "find": "உணவுக் கூடம் ஒரு குகை, மூன்று பக்கமும் கல் பெஞ்ச்.",
+  "replace": "உணவுக் கூடம் ஒரு குகை, மூன்று பக்கமும் கல் இருக்கை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'ஒரு கூடை அவரை காய்ந்து உரிப்பதற்கு' is ungrammatical; the English is shelling a basket of beans",
+  "find": "ஒரு கூடை அவரை காய்ந்து உரிப்பதற்கு எடுக்கும் நேரத்தைப் போலவே எடுத்தது.",
+  "replace": "ஒரு கூடை அவரையை உரிப்பதற்கு எடுக்கும் நேரத்தைப் போலவே எடுத்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 19,
+  "why": "'கை' for the arm; the English has arm lifting the lid and hand going in",
+  "find": "பிறகு அந்தக் கை மூடியை முன்பு இருந்தபடியே வைத்து, அழுத்திக் கீழே இறக்கியது.",
+  "replace": "பிறகு அந்தக் கை மூடியை முன்பு இருந்தபடியே வைத்து, அழுத்தியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'கல் பெஞ்ச்' — English word 'bench' left in Tamil letters; earlier pages fixed to 'கல் இருக்கை'",
+  "find": "கல் பெஞ்சில் பதினேழு துறவிகள்",
+  "replace": "கல் இருக்கையில் பதினேழு துறவிகள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'காலிக் கூடை' is wrong — the basket is empty, not a 'காலி' basket; 'empty basket' = 'காலியான கூடை'",
+  "find": "அவர் காலிக் கூடையைப் பார்த்தார்",
+  "replace": "அவர் காலியான கூடையைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'பெஞ்சில்' — English word left in Tamil letters; use 'இருக்கையில்' as fixed earlier",
+  "find": "பெஞ்சில் ஒரு மெல்லிய சலசலப்பு",
+  "replace": "இருக்கையில் ஒரு மெல்லிய சலசலப்பு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'மிக மெதுவாகப் பேசுவார்' — English 'quietly' is 'மெதுவாக' not 'மிக மெதுவாக' (very slowly); also 'நின்று கேட்பார்கள்' adds 'standing'",
+  "find": "மிக மெதுவாகப் பேசுவார், அதனால் எல்லோரும் எப்போதும் நின்று கேட்பார்கள்.",
+  "replace": "மிக அமைதியாகப் பேசுவார், அதனால் எல்லோரும் எப்போதும் கேட்க நிற்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'பெஞ்சில்' — English word left in Tamil letters",
+  "find": "பாதியை பெஞ்சில் கைக்குக் கை கடத்தி",
+  "replace": "பாதியை இருக்கையில் கைக்குக் கை கடத்தி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'அவரை காய்ந்து உரித்துக்கொண்டிருந்தாள்' — wrong verb; shelling beans is 'அவரையை உரித்துக்கொண்டிருந்தாள்' (as fixed earlier)",
+  "find": "வாசலில் அவரை காய்ந்து உரித்துக்கொண்டிருந்தாள்.",
+  "replace": "வாசலில் அவரையை உரித்துக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 20,
+  "why": "'அவரையே சிந்திவிட்டாள்' — 'அவரை' here reads as 'him'; should be 'அவரையை' (the beans)",
+  "find": "அவள் சிரித்துச் சிரித்து அவரையே சிந்திவிட்டாள்.",
+  "replace": "அவள் சிரித்துச் சிரித்து அவரையைச் சிந்திவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 22,
+  "why": "'வந்ததுங்க' — the monkey is 'அது', not honorific 'அது' with -ங்க; and 'அவிழ்த்திட்டது' should agree",
+  "find": "போன வருஷம் களஞ்சியத்துக்குள் வந்ததுங்க, கோணிப்பையை அவிழ்த்திட்டது.",
+  "replace": "போன வருஷம் களஞ்சியத்துக்குள் வந்த குரங்கு, கோணிப்பையை அவிழ்த்திட்டது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 25,
+  "why": "'தான் வென்றுவிட்டதை' — meaning reversed: he waits for the monkey to find out that it is beaten (defeated), not that he has won",
+  "find": "தான் வென்றுவிட்டதை அது உணரும் வரை காத்திருந்தான்.",
+  "replace": "தான் தோற்றுவிட்டதை அது உணரும் வரை காத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'most of its life' became 'all its life'; and 'steps' are climbed, not 'ஏறினால்' after 'நடந்து' — the English says he walks to the turn then runs the last sixty steps",
+  "find": "வாழ்நாள் முழுவதும் ஒரு சுவரில் உட்கார்ந்திருந்தது",
+  "replace": "வாழ்நாள் பெரும்பகுதியை ஒரு சுவரில் உட்கார்ந்தே கழித்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'as hard as he could go' is running, not climbing; 'ஏறினால்' is wrong here",
+  "find": "கடைசி அறுபது படிகளையும் முடிந்த வேகத்தில் ஏறினால்",
+  "replace": "கடைசி அறுபது அடிகளையும் முடிந்த வேகத்தில் ஓடினால்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'a third of the distance' — the Tamil says 'in the distance'; and 'arrived with time to spare' is 'மிச்ச நேரத்தோடு' which is unclear",
+  "find": "அது தூரத்தில் மூன்றில் ஒரு பங்குதான். மிச்ச நேரத்தோடு வந்து சேர்ந்தது.",
+  "replace": "அது தூரத்தில் மூன்றில் ஒரு பங்குதான். நேரம் மிச்சமிருக்க வந்து சேர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'at the pot' means at the cooking pot, not 'அடுப்படியில்' (at the stove)",
+  "find": "உன் அம்மா நடு இரவில் அடுப்படியில் நிற்க வேண்டியிருக்கும்.",
+  "replace": "உன் அம்மா நடு இரவில் அடுப்பண்டையில் நிற்க வேண்டியிருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'the dew' is பனி (mist) — should be புல்லில் பனித்துளி / பனித்துளி; 'பனி' alone reads as snow/mist",
+  "find": "படிகளில் பனி இருந்தபோது",
+  "replace": "படிகளில் பனித்துளி இருந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'before the sun touched the mark' — 'உணவுக் கூடத் தரையில்' is a sandhi error, should be 'உணவுக் கூடத் தரையில்' → 'உணவுக் கூடத்தின் தரையில்'",
+  "find": "உணவுக் கூடத் தரையில் உள்ள குறியை",
+  "replace": "உணவுக் கூடத்தின் தரையில் உள்ள குறியை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 23,
+  "why": "'bench' was fixed earlier as 'இருக்கை'; here 'பெஞ்சில்' is left",
+  "find": "மந்தலக பெஞ்சில் வரிசையாக வரும்போது",
+  "replace": "மந்தலக இருக்கையில் வரிசையாக வரும்போது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'burnt underneath' is about the rice ball being burnt at the bottom, not 'கருகினதா' as a separate adjective; also 'அடியில' should be 'அடியில்'",
+  "find": "சின்னதா, மோசமானதா, அடியில கருகினதா",
+  "replace": "சின்னதா, மோசமானதா, அடியில் கருகினதா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'He takes it, and he need not trouble with the lid at all' — the lid belongs to the big basket; 'மூடியைத் தொந்தரவு செய்யவே வேண்டியதில்லை' is fine but 'அதை எடுத்துக்குவான்' should be 'அதை எடுத்துக்கொள்வான்'",
+  "find": "அதை எடுத்துக்குவான், மூடியைத் தொந்தரவு செய்யவே வேண்டியதில்லை",
+  "replace": "அதை எடுத்துக்கொள்வான், மூடியைத் தொந்தரவு செய்யவே வேண்டியதில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'scrapings from the bottom of the pot' is the burnt layer scraped from the pot bottom, not 'கீறல்கள்' (scratches)",
+  "find": "சட்டியின் அடியில் ஒட்டிய கீறல்களில் ஒரு சிறு உருண்டையைக் கொடுத்தாள்",
+  "replace": "சட்டியின் அடியில் ஒட்டிய கருகலில் ஒரு சிறு உருண்டையைக் கொடுத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'He stopped' — the monkey stopped, not Mantalaka; 'நின்றான்' makes it Mantalaka",
+  "find": "நின்றான். இதுவரை அப்படிச் செய்ததே இல்லை.",
+  "replace": "குரங்கு நின்றது. இதுவரை அப்படிச் செய்ததே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "same word for 'scrapings' as in p7",
+  "find": "அடியில் ஒட்டிய உருண்டையை எடுத்தது",
+  "replace": "அடியில் ஒட்டிய கருகல் உருண்டையை எடுத்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "wrong meaning: 'looked at him over the rice' — over the rice ball it was holding, not 'அரிசியின் மேல்'",
+  "find": "குரங்கு அரிசியின் மேல் அவனைப் பார்த்தது",
+  "replace": "குரங்கு கையில் வைத்திருந்த சோற்றுப் பந்தத்தின் மேல் அவனைப் பார்த்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "wrong meaning: 'so sour that it made the eyes run to smell it' — the smell makes the eyes water; 'முகர்ந்தாலே கண்ணில் நீர் வரும்' is right but 'அவ்வளவு புளிப்பு' should read 'அவ்வளவு புளிப்பானது'",
+  "find": "ஒரு கோப்பை பச்சை நீர் கிடைத்தது. அவ்வளவு புளிப்பு, முகர்ந்தாலே கண்ணில் நீர் வரும்.",
+  "replace": "ஒரு கோப்பை பச்சை நீர் கிடைத்தது. அவ்வளவு புளிப்பானது, முகர்ந்தாலே கண்ணில் நீர் வரும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 29,
+  "why": "wrong meaning: 'It had gone the other way, a few steps down, to where a little rock cistern was cut beside the path' — the Tamil splits the sentence so the cistern seems to be elsewhere; also 'எதிர்ப் பக்கம்' should be 'எதிர்ப் பக்கமாக'",
+  "find": "எதிர்ப் பக்கம், சில படிகள் கீழே போயிருந்தது. பாதையின் ஓரத்தில் கால்களைக் கழுவ ஒரு சிறிய கல் தொட்டி வெட்டப்பட்டிருந்தது.",
+  "replace": "எதிர்ப் பக்கமாக, சில படிகள் கீழே, பாதையின் ஓரத்தில் கால்களைக் கழுவ ஒரு சிறிய கல் தொட்டி வெட்டப்பட்டிருந்த இடத்துக்குப் போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the law' here is the Dhamma, not a legal statute; 'சட்டம்' means law/court law",
+  "find": "சட்டத்தைப் பற்றிக் கேட்க வந்தேன்",
+  "replace": "தருமத்தைப் பற்றிக் கேட்க வந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'the law' again; also 'எந்த உயிரையும்' adds 'any living being' which is not in the English",
+  "find": "மலையில் எந்த உயிரையும் பயமுறுத்தக் கூடாதுன்னு சொல்கிறது",
+  "replace": "மலையில் எதையும் பயமுறுத்தக் கூடாதுன்னு சொல்கிறது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'two faults' needs plural agreement",
+  "find": "ஒரே விலைக்கு இரண்டு தவறு",
+  "replace": "ஒரே விலைக்கு இரண்டு தவறுகள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'சட்டம்' should be the same word as elsewhere for the law of the hill",
+  "find": "சட்டம் முழுக்க அவன் பக்கம்தான் இருக்கிறது",
+  "replace": "தருமம் முழுக்க அவன் பக்கம்தான் இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 27,
+  "why": "'admiration' is admiration, not pride",
+  "find": "அதில் பெருமை போலத் தெரிந்தது",
+  "replace": "அதில் பாராட்டு போலத் தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 27,
+  "why": "'the law of this hill' should match the word used for the law",
+  "find": "இந்த மலையின் சட்டத்தைக் காப்பாற்றுகிறான்",
+  "replace": "இந்த மலையின் தருமத்தைக் காப்பாற்றுகிறான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 29,
+  "why": "'dodge him' is to avoid/evade him, not to deceive him",
+  "find": "அவனை ஏமாற்ற முயற்சித்தாய்",
+  "replace": "அவனைத் தவிர்க்க முயற்சித்தாய்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'hung over one arm' is 'ஒரு கையில் தொங்கியிருந்தது' (was hanging on one arm), not 'ஒரு கையில்' as if held; also 'it looked like' needs the monkey as subject",
+  "find": "நந்திகவின் சிறிய கூடை ஒரு கையில் தொங்கியிருந்தது. இரண்டாவது நாளின் கயிறு மணிக்கட்டில் சுற்றியிருந்தது. கடன் வாங்கியவனுக்காகக் காத்திருக்கும் செல்வந்த வணிகன் போலத் தெரிந்தது.",
+  "replace": "நந்திகவின் சிறிய கூடை அதன் ஒரு கையில் தொங்கியிருந்தது. இரண்டாவது நாளின் கயிறு அதன் மணிக்கட்டில் சுற்றியிருந்தது. கடன் வாங்கியவனுக்காகக் காத்திருக்கும் செல்வந்த வணிகன் போல அது தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the old creature' rendered as 'வயதான உயிர்' is not natural Tamil for an animal",
+  "find": "வயதான உயிரின் மூக்குத் துவாரங்கள் அசைந்தன.",
+  "replace": "வயதான அந்த உயிரியின் மூக்குத் துவாரங்கள் அசைந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'turned upward' is 'கவிழ்த்து' (turned down); should be 'கவிழ்த்து'→'காட்டி' / 'நீட்டி'",
+  "find": "ஒரு நீண்ட சாம்பல் நிற உள்ளங்கையை மேல்நோக்கிக் கவிழ்த்து, துறவிகள் கிண்ணங்களைப் பிடிப்பது போலப் பிடித்து, காத்திருந்தது.",
+  "replace": "ஒரு நீண்ட சாம்பல் நிற உள்ளங்கையை மேல்நோக்கித் திருப்பி, துறவிகள் கிண்ணங்களைப் பிடிப்பது போலப் பிடித்து, காத்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'கல் பெஞ்சில்' — earlier pages fixed 'பெஞ்ச்' to 'இருக்கை'",
+  "find": "கல் பெஞ்சில் நடந்து",
+  "replace": "கல் இருக்கையில் நடந்து",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'cane lid' is a lid made of cane, not a whip; 'பிரம்பு மூடி' reads as whip-lid",
+  "find": "ஒரு விரலைப் பிரம்பு மூடியில் வைத்து",
+  "replace": "ஒரு விரலைப் பிரம்புக் கூடையின் மூடியில் வைத்து",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'carries the basket up the cliff' — he climbs the cliff carrying the basket, not loads it onto the cliff",
+  "find": "மந்தலக கூடையைப் பாறையில் ஏற்றிக்கொண்டு போகிறான்",
+  "replace": "மந்தலக கூடையை எடுத்துக்கொண்டு பாறையில் ஏறுகிறான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'would not have done on the hill' means such words would not be acceptable on the hill; the Tamil says the opposite",
+  "find": "அவை மலையில் சொல்லியிருந்தால் நன்றாக இருந்திருக்காது",
+  "replace": "அவை மலையில் சொல்லியிருந்தால் அங்கே ஒத்துக்கொள்ளப்பட்டிருக்காது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'He shall have a cake of his own' — the mother says she will make one for the monkey; the Tamil turns it into an order to the son",
+  "find": "\"அதுக்கும் ஒரு அப்பம் செய்து கொடு,\" என்றாள்.",
+  "replace": "\"அதுக்கும் தனியா ஒரு அப்பம் இருக்கட்டும்,\" என்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'that creature' — 'உயிருக்கு' alone is incomplete; needs the creature word used elsewhere",
+  "find": "ஒன்று அந்த உயிருக்கு",
+  "replace": "ஒன்று அந்த உயிரிக்கு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'That was yours' means the cake just eaten was the monkey's own; the Tamil says 'that was for you'",
+  "find": "அது உனக்குத்தான்",
+  "replace": "அது உன்னுடையதுதான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'He had worked it out by then' — 'அதுவரை' means 'until then'; should be 'அதற்குள்'",
+  "find": "அதுவரை அவன் அதைப் புரிந்துகொண்டிருந்தான்",
+  "replace": "அதற்குள் அவன் அதைப் புரிந்துகொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 17,
+  "why": "'He let it take its one' — 'ஒன்றை' is vague; the English means its one cake",
+  "find": "அது ஒன்றை எடுக்கட்டும் என்று விட்டுவிட்டு",
+  "replace": "அது தன் அப்பத்தை எடுக்கட்டும் என்று விட்டுவிட்டு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 20,
+  "why": "'water the beans' — 'அவரைக்கு' is dative; needs accusative 'அவரையை'",
+  "find": "விடியும் முன் எழுந்து அவரைக்கு நீர் விட்டிருப்பான்",
+  "replace": "விடியும் முன் எழுந்து அவரையை நீராட்டியிருப்பான்",
+  "kept": true
+ }
+]

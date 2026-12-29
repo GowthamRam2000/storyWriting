@@ -1,0 +1,82 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'அம்பது தூரம்' is not Tamil; the English says 'so far'",
+  "find": "அப்போ அம்பது தூரம் நடக்க வேண்டாம்",
+  "replace": "அப்போ அந்தத் தூரம் நடக்க வேண்டாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'dragged a stick along underneath' means he dragged the stick along the ground under the cord, not 'brought a stick dragging it along'",
+  "find": "நெய்தலின் மாமா கீழே ஒரு குச்சியை இழுத்துக்கொண்டு வந்தார்.",
+  "replace": "நெய்தலின் மாமா கயிற்றுக்குக் கீழே ஒரு குச்சியை நிலத்தில் இழுத்துக்கொண்டு வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'That's not what I call helpful' means 'that doesn't help me', not 'I won't say it as help'",
+  "find": "\"மரம் மேற்கே இருக்கு. அதை நான் உதவியாகச் சொல்ல மாட்டேன்.\"",
+  "replace": "\"மரம் மேற்கே இருக்கு. அதெல்லாம் எனக்கு உதவியா தெரியல.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'scratching her leg with the other foot' — she scratches one leg with the other foot, not one foot with the other leg",
+  "find": "நெய்தல் ஒரு காலால் மற்றொரு காலைச் சொறிந்துகொண்டிருந்தாள்.",
+  "replace": "நெய்தல் ஒரு காலை மற்றொரு காலால் சொறிந்துகொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'they had spat on it' — they spat on the ground as a vow, not 'swore on the hand'",
+  "find": "ஆற்றங்கரையில் சொல்லியிருந்தாள், கையில் உமிழ்ந்து சத்தியம் செய்திருந்தார்கள்.",
+  "replace": "ஆற்றங்கரையில் சொல்லியிருந்தாள், நிலத்தில் உமிழ்ந்து சத்தியம் செய்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'You spat on it' means she spat on the ground to swear an oath, not 'spat on her hand'; and the tense is past, not future",
+  "find": "நீ கையில உமிழ்ந்து சத்தியம் செய்தே.",
+  "replace": "நீ நிலத்தில் உமிழ்ந்து சத்தியம் செய்தே.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'They can keep their something' means they may keep it for themselves, not 'no need to give'",
+  "find": "அவங்க ஏதாவது கொடுக்க வேண்டாம்",
+  "replace": "அவங்க அதை வைத்துக்கொள்ளட்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "goats turned into clothes",
+  "find": "ஆடைகளுக்காகத்தான்",
+  "replace": "ஆடுகளுக்காகத்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wet sacking turned into a wet gunny bag",
+  "find": "நனைஞ்ச கோணிப் பையைத் தொங்கவிடு",
+  "replace": "நனைஞ்ச கோணிச் சாக்கைத் தொங்கவிடு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'she still did it' turned into 'we still do it'",
+  "find": "இன்னும் அதையே செய்கிறோம் என்று",
+  "replace": "இன்னும் அதையே செய்கிறாள் என்று",
+  "kept": true
+ }
+]

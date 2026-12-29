@@ -1,0 +1,90 @@
+[
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'தாய் மாமன் பிள்ளை' means mother's brother's son; the English is simply 'cousin' (the girl's cousin), so say cousin",
+  "find": "அவன் அந்தப் பெண்ணின் தாய் மாமன் பிள்ளை.",
+  "replace": "அவன் அந்தப் பெண்ணின் உறவினன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'We have four of them back' means four of the men are back (on the boat/at work), not that they returned; the Tamil reads as if four people came back",
+  "find": "நாலு பேர் திரும்பி வந்துவிட்டார்கள்.",
+  "replace": "நாலு பேர் திரும்பவும் மேலே வந்துவிட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'pans' are the salt pans; 'உப்புக் களங்கள்' is fine but 'உப்புக் களங்களில்' should be 'உப்புக் களங்களில்' — the real error is 'ஆறு கூடை உப்பு' missing 'ஆகும்' (amount); also 'எண்ணிக்கொண்டே' should be 'எண்ணிக்கொண்டே' is fine. Fix the missing verb",
+  "find": "உப்புக் களங்களில் தண்ணீர் இல்லாத ஒவ்வொரு நாளும் ஆறு கூடை உப்பு என்று அவள் சொல்கிறாள்.",
+  "replace": "உப்புக் களங்களில் தண்ணீர் இல்லாத ஒவ்வொரு நாளும் ஆறு கூடை உப்பு ஆகும் என்று அவள் சொல்கிறாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong word: பூரணை is not the Tamil word for full moon; it should be பௌர்ணமி",
+  "find": "அமாவாசையிலும் பூரணையிலும் அது மிக உயரமாக வருகிறது",
+  "replace": "அமாவாசையிலும் பௌர்ணமியிலும் அது மிக உயரமாக வருகிறது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong word: பூரணை is not the Tamil word for full moon; it should be பௌர்ணமி",
+  "find": "மீண்டும் பூரணை வரும் வரை",
+  "replace": "மீண்டும் பௌர்ணமி வரும் வரை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'we'd sunk since' means the boat has sunk lower in the water, not that they drowned",
+  "find": "அதற்குப் பிறகு உள்ளே அமிழ்ந்துவிட்டோம்",
+  "replace": "அதற்குப் பிறகு படகு சற்று தாழ்ந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'Her cousin' was translated as 'தாய் மாமன் பிள்ளை' (maternal uncle's son), which is not what the English says and contradicts the earlier fix; use the general word for cousin",
+  "find": "அவளுடைய தாய் மாமன் பிள்ளை விளக்கைப் பிடித்துக்கொண்டிருக்கிறான்.",
+  "replace": "அவளுடைய உறவினன் விளக்கைப் பிடித்துக்கொண்டிருக்கிறான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word for full moon; earlier pages fixed to பௌர்ணமி",
+  "find": "பூரணை நாள்",
+  "replace": "பௌர்ணமி நாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the girl's mother' mistranslated as 'a maternal uncle'",
+  "find": "ஒரு தாய் மாமன்",
+  "replace": "அந்தப் பெண்ணின் அம்மா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'round to you' means bringing the boat to him, not circling it",
+  "find": "உங்கள் படகைச் சுற்றி அழைத்து வருவார்கள்",
+  "replace": "உங்கள் படகை உங்களிடம் கொண்டு வந்து சேர்ப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'cousin' was rendered as 'mother's brother's son'; earlier pages settled on உறவினன்",
+  "find": "என் தாய் மாமன் பிள்ளை அவர் பின்னால் நின்று",
+  "replace": "என் உறவினன் அவர் பின்னால் நின்று",
+  "kept": false
+ }
+]

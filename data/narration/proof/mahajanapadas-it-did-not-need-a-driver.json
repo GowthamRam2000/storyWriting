@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'going' means moving/running, not swimming; 'ஓடுவதில்' is right for running but 'ஓடுவதில்தான்' reads as swimming in context — use 'நகர்வதில்தான்'",
+  "find": "ஓடுவதில்தான் சிரமம் இருந்தது",
+  "replace": "நகர்வதில்தான் சிரமம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'hill' is a hill, not a raised platform; 'மேடு' is a mound — the English says hill, and 'மேட்டின் உச்சி' is fine, but 'ஒரு மேடு' should be 'ஒரு மலை'",
+  "find": "பிறகு ஒரு மேடு இருந்தால் — மேட்டின் உச்சியில்",
+  "replace": "பிறகு ஒரு மலை இருந்தால் — மலையின் உச்சியில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'It would keep turning over on the left' means it kept tipping over to the left, not leaning; 'சாய்ந்து' is leaning",
+  "find": "அது இடப்பக்கம் சாய்ந்து கொண்டே இருக்கும்",
+  "replace": "அது இடப்பக்கம் கவிழ்ந்து கொண்டே இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'as high as the gate' — கோட்டை means fort, not gate",
+  "find": "அது கோட்டையின் உயரம் இருந்தது",
+  "replace": "அது கதவின் உயரம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'bench' translated as மேசை (table)",
+  "find": "ஆறிக்கொண்டு, அது மேசையில் உட்கார்ந்திருந்தது",
+  "replace": "ஆறிக்கொண்டு, அது பெஞ்சில் உட்கார்ந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'dragged it there' is about the thing they brought, not the hill; and 'hill' should stay consistent with the earlier fix 'மலை'",
+  "find": "சூரியன் பின்னால் இருக்க, ஒரு நீண்ட பசுமையான மேடு இருந்தது; நாங்கள் உச்சியில் இருந்தோம். அதை ஒரு துணிக்குள் மூடி இழுத்து வந்திருந்தார்கள்.",
+  "replace": "சூரியன் பின்னால் இருக்க, ஒரு நீண்ட பசுமையான மலை இருந்தது; நாங்கள் உச்சியில் இருந்தோம். அதை ஒரு துணிக்குள் மூடி இழுத்து வந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "hill should be மலை, matching earlier fix",
+  "find": "மேட்டின் மேல் உட்கார்ந்தேன்",
+  "replace": "மலையின் மேல் உட்கார்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: they would have liked nine more (ropes), not 'wanted nine more'",
+  "find": "இன்னும் ஒன்பது வேண்டும் என்று அவர்கள் விரும்பியிருப்பார்கள்",
+  "replace": "இன்னும் ஒன்பது கயிறுகள் கிடைத்திருந்தால் அவர்களுக்கு மிகவும் பிடித்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'there wasn't any more of it to be had' means no more was available, not 'it won't be available'",
+  "find": "அது இன்னும் கிடைக்காது என்றும் சொன்னேன்",
+  "replace": "அது வேறு எங்கும் கிடைக்காது என்றும் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'I let them think that I'd been lucky' — they should think I was lucky, not that I think they are",
+  "find": "நான் அதிர்ஷ்டசாலி என்றே அவர்களை நினைக்க விட்டேன்",
+  "replace": "நான் அதிர்ஷ்டசாலி என்று அவர்கள் நினைக்கும்படி விட்டுவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "phrase no Tamil speaker would say; 'the night you think of it' means when you think of it at night",
+  "find": "அப்படிப்பட்ட ஒன்று எங்கிருந்து வருகிறது என்று எனக்குத் தெரியாது — அதை நினைக்கும் இரவில்",
+  "replace": "அப்படிப்பட்ட ஒன்று எங்கிருந்து வருகிறது என்று எனக்குத் தெரியாது — இரவில் அதைப் பற்றி நினைக்கும்போது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'you can't have it known' — it must not become known",
+  "find": "கோழிகள் இருக்கும் ஒரு முற்றத்திலிருந்து அப்படிப்பட்ட ஒன்று வந்தது என்று தெரிய வந்தால் அது ஒத்துக்கொள்ளாது",
+  "replace": "கோழிகள் இருக்கும் ஒரு முற்றத்திலிருந்து அப்படிப்பட்ட ஒன்று வந்தது என்று தெரிய விடக்கூடாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'It makes it go' is about the string making the toy move, not 'drives it'",
+  "find": "\"இது அதை ஓட்டுது,\" என்றான் மெதுவாக.",
+  "replace": "\"இது அதை ஓட வைக்குது,\" என்றான் மெதுவாக.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'It'd go by itself' — the toy would move on its own, not 'run by itself'",
+  "find": "\"இது தானாகவே ஓடும்ல? அப்படித்தானே? தாத்தா? நீங்க அதைச் சரி செய்தா?\"",
+  "replace": "\"இது தானாகவே நகரும்ல? அப்படித்தானே? தாத்தா? நீங்க அதைச் சரி செய்தா?\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'put my foot on it' means to stop it, not to place the foot on top of it",
+  "find": "அதன் மேல் காலை வைத்திருக்க வேண்டும்.",
+  "replace": "அதைக் காலால் மிதித்து நிறுத்தியிருக்க வேண்டும்.",
+  "kept": true
+ }
+]

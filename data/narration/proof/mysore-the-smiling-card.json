@@ -1,0 +1,154 @@
+[
+ {
+  "page": 1,
+  "p": 2,
+  "why": "the English idiom 'a card has only got one thing to sell' is translated word for word and means nothing in Tamil; the father means a card has only one thing to tell",
+  "find": "சீட்டுக்கு விற்க ஒண்ணே ஒண்ணு தான் இருக்குனு",
+  "replace": "சீட்டு சொல்றதுக்கு ஒண்ணே ஒண்ணு தான் இருக்குனு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "the English says 'she was holding one up to the lamp to dry', but the Tamil says she was holding it in front of the lamp to dry it, losing 'holding up'",
+  "find": "ஒன்றை விளக்குக்கு முன்னால் காய வைத்துக்கொண்டிருந்தபோது",
+  "replace": "ஒன்றை விளக்குக்கு முன்னால் உயர்த்திப் பிடித்து காய வைத்துக்கொண்டிருந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "the English says 'what goes in betel, along with the nut and the leaf'; the Tamil 'பாக்கும் இலையும் போட்டு' wrongly makes the nut and leaf things added in, and the sentence is broken",
+  "find": "வெற்றிலையில் பாக்கும் இலையும் போட்டு, இன்னும் என்ன போடுவார்கள் என்று யோசித்தாள்.",
+  "replace": "பாக்கும் வெற்றிலையும் சேர்த்து வெற்றிலையில் இன்னும் என்ன போடுவார்கள் என்று யோசித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'Seven of fish' is the card name, not a count of fish",
+  "find": "\"ஏழு மீன்,\" என்றார்",
+  "replace": "\"ஏழு மீன் சீட்டு,\" என்றார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'the darlings' is an affectionate word for the cards, not 'my dear'",
+  "find": "\"கண்ணே!\"",
+  "replace": "\"என் செல்லங்கள்!\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'for herself' means for her own use, not 'for her sake'",
+  "find": "அவளுக்காக ஒரு வெள்ளிக் காசும் தந்தார்",
+  "replace": "அவளுக்கென்று ஒரு வெள்ளிக் காசும் தந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'surprise' here is a pleasant surprise, not a shock",
+  "find": "அது ஒரு அதிர்ச்சியாக இருக்க வேண்டும் என்று நினைத்தாள்",
+  "replace": "அது அவருக்கு ஒரு எதிர்பாராத மகிழ்ச்சியாக இருக்க வேண்டும் என்று நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "missing verb: the sentence about the farmer has no verb",
+  "find": "நேர்மையான சிவந்த முகம், முழங்கால்களுக்கு நடுவே ஒரு துணி மூட்டை, முகத்தில் வியர்வை.",
+  "replace": "நேர்மையான சிவந்த முகம், முழங்கால்களுக்கு நடுவே ஒரு துணி மூட்டை, முகத்தில் வியர்வை வழிந்துகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'I'd better not' means he decides not to play the king; the Tamil says he is not placing it, which is close but the sigh and 'better not' is lost — and 'He never made a mistake' has no subject, reading as if the fish never erred",
+  "find": "\"நான் வைக்காமலே இருக்கிறேன்,\" என்று ஒரு மீனைப் போடுவார். ஒரு தவறும் செய்யவில்லை.",
+  "replace": "\"வேண்டாம், வைக்காமலே இருக்கிறேன்,\" என்று ஒரு மீன் சீட்டைப் போடுவார். அவர் ஒரு தவறும் செய்ததில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'squared up the pack' is the card pack, not 'கட்டைச் சீட்டுகள்' (block cards); also 'licked his thumb' — 'கட்டை' alone is unclear",
+  "find": "கட்டை நக்கி, கட்டைச் சீட்டுகளைச் சரிசெய்தார்.",
+  "replace": "கட்டைவிரலை நக்கி, சீட்டுக் கட்டைச் சரிசெய்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'got to the bottom' means he had reached the bottom of the bundle, not 'அடியை எட்டியிருந்தான்' which reads as reaching the floor",
+  "find": "ஏனென்றால் அடியை எட்டியிருந்தான்.",
+  "replace": "ஏனென்றால் மூட்டையின் அடிவரை கை போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'It was coming up like a blush' describes the red mouths appearing like a blush, not 'நாணம் வந்தது போல' (as if shyness came)",
+  "find": "நாணம் வந்தது போல படிப்படியாக வந்தது.",
+  "replace": "அவை ஒரு நாணத்தைப் போல மெல்ல மேலே வந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'They weren't quick' means the people were slow to work it out, not that they were not fast — the Tamil 'வேகமாக இல்லை' is ambiguous and reads as a comment on the people",
+  "find": "அவர்கள் வேகமாக இல்லை, ஆனால் எல்லோருமே சீட்டு ஆடியவர்கள்.",
+  "replace": "அவர்கள் சட்டென்று புரிந்துகொள்ளவில்லை, ஆனால் எல்லோருமே சீட்டு ஆடியவர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'Two of fish' — the soldier names the fish card; earlier pages use 'மீன் சீட்டு'",
+  "find": "\"இரண்டு மீன்.\"",
+  "replace": "\"இரண்டு மீன் சீட்டு.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'She was so happy that she'd eaten three of the oranges' — the Tamil drops 'so happy' and reads as if she ate them out of happiness; also 'It was her' should be 'அது அவள்தான்'",
+  "find": "அவ்வளவு சந்தோஷம், மூன்று ஆரஞ்சுகளைச் சாப்பிட்டுவிட்டாள். அதை அவள் தான் செய்திருந்தாள். அது அவள்.",
+  "replace": "அவ்வளவு சந்தோஷம், மூன்று ஆரஞ்சுகளைச் சாப்பிட்டுவிட்டாள். அதை அவள்தான் செய்திருந்தாள். அது அவள்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'I always wondered' is past, not a continuing present; 'நினைத்துக்கொண்டிருப்பேன்' means 'I would keep thinking'",
+  "find": "அந்த ஆள் எப்படிச் செய்தார்னு எப்பவும் நினைத்துக்கொண்டிருப்பேன்.",
+  "replace": "அந்த ஆள் எப்படிச் செய்தார்னு எப்பவும் யோசித்துக்கொண்டிருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'shutters' is கதவுச் சட்டங்கள் (door frames), not window shutters",
+  "find": "அவரது கதவுச் சட்டங்களை உடைக்கவில்லை",
+  "replace": "அவரது ஜன்னல் கதவுகளை உடைக்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'listened to her' is not 'listened patiently'",
+  "find": "முடிவு வரை பொறுமையாகக் கேட்டார்",
+  "replace": "முடிவு வரை அவள் சொல்வதைக் கேட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'had been in people's families' means they were family possessions, not a household custom",
+  "find": "வீட்டு வழக்கமாக இருந்தவை",
+  "replace": "வீட்டில் தலைமுறைகளாக இருந்தவை",
+  "kept": true
+ }
+]

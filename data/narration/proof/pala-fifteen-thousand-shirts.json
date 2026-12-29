@@ -1,0 +1,98 @@
+[
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'stark naked underneath' means under the blankets, not 'ஒட்டுமொத்தமாக' (altogether)",
+  "find": "உள்ளே ஒட்டுமொத்தமாக நிர்வாணமாக",
+  "replace": "உள்ளே முழுக்க நிர்வாணமாக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'turned them inside out' is உள்ளங்கையைப் புரட்டிப் போட்டார்கள், which means turning a palm; shirts are turned inside out",
+  "find": "உள்ளங்கையைப் புரட்டிப் போட்டார்கள்",
+  "replace": "உள்ளை வெளியாகப் புரட்டிப் போட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'his teeth knocking' is from cold, not biting",
+  "find": "பற்கள் கடிக்கடித்துக்கொண்டு",
+  "replace": "பற்கள் கடகடவெனக் கிடுகிடுத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'warm ashes' is not 'hot ashes'",
+  "find": "சூடான சாம்பலும்",
+  "replace": "இளஞ்சூடான சாம்பலும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'threw him in the air' is not 'threw him in the wind'",
+  "find": "காற்றில் வீசினார்கள்",
+  "replace": "காற்றில் தூக்கி வீசினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'sent the string across' is a message on a string, not a 'rope message'",
+  "find": "கயிற்றுச் செய்தியைத்",
+  "replace": "கயிற்றில் கட்டிய செய்தியைத்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'smooth' describes the man's manner, not softness; 'மென்மையான' means soft to the touch",
+  "find": "விமலா என்ற பெயருடைய மென்மையான, சுறுசுறுப்பான மனிதர் அவர்",
+  "replace": "விமலா என்ற பெயருடைய மென்மையான பேச்சும் சுறுசுறுப்பும் கொண்ட மனிதர் அவர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'had the ear of the king' means he was in the king's favour, not that he hears the king",
+  "find": "மன்னனின் காதில் விழுகிற ஆள்",
+  "replace": "மன்னனின் செவிக்கு நெருக்கமான ஆள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'call you home' means recall him from the field, not summon him to come",
+  "find": "உங்களைத் திரும்பவும் வரவழைக்க வேண்டியிருக்கும் என்று நினைத்திருந்தேன்",
+  "replace": "உங்களைத் திரும்பவும் அழைத்து வரச் சொல்ல வேண்டியிருக்கும் என்று நினைத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'You'll hear it from the Arab traders' is a statement, not an instruction; 'சாப்பிட்டுக்கொண்டே' adds eating dates not in the English",
+  "find": "அரேபிய வணிகர்களிடம், பேரீச்சம்பழம் சாப்பிட்டுக்கொண்டே கேட்பீர்கள்.",
+  "replace": "அரேபிய வணிகர்களிடமிருந்து, அவர்கள் பேரீச்சம்பழம் சாப்பிட்டுக்கொண்டிருக்கும்போது இதைக் கேட்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'odd sleeves' means mismatched sleeves, not single sleeves",
+  "find": "ஒற்றைக் கைகள் நிறைய இருந்தன.",
+  "replace": "ஒத்துப்போகாத கைகள் நிறைய இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "the mule's name is spelled கௌகா elsewhere; கோவேறு கழுதை is the animal, not the name",
+  "find": "என்றாள் கோவேறு கழுதையிடம்.",
+  "replace": "என்றாள் கௌகாவிடம்.",
+  "kept": false
+ }
+]

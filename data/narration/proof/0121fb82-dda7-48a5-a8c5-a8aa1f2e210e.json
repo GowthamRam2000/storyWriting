@@ -1,0 +1,66 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'white as you like' means very white; the Tamil says the opposite",
+  "find": "வெள்ளைன்னு சொல்ல முடியாது, அப்படி இருந்தது",
+  "replace": "வெள்ளைன்னா வெள்ளை, அப்படி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'You put your face in a bucket!' is a taunt; the Tamil says 'keep your mouth shut', wrong meaning",
+  "find": "\"நீ வாயை வச்சுக்கோ!\" என்றாள் கொக்கி.",
+  "replace": "\"உன் மூஞ்சியை ஒரு வாளியில வை!\" என்றாள் கொக்கி.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'அவ அம்மா' means 'her mother'; the English is 'She was sitting'",
+  "find": "அவ அம்மா தரையில உட்கார்ந்து",
+  "replace": "அவ தரையில உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says the Punnai women stood at the front; the Tamil says they stood in front of something, and 'பொண்ணுங்க' is not the word used for these women",
+  "find": "புன்னைப் பொண்ணுங்க முன்னாடி கையைக் கட்டிக்கிட்டு நின்றாங்க.",
+  "replace": "புன்னைப் பெண்கள் முன்னாடி கையைக் கட்டிக்கிட்டு நின்றாங்க.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'he hums' turned into English 'ஹம்மிங்' in Tamil letters",
+  "find": "அவர் ரொம்ப ஹம்மிங் செய்வார்.",
+  "replace": "அவர் ரொம்ப ஹம் கொட்டுவார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'பொண்ணு' should be 'பெண்' as fixed earlier for Punnai women",
+  "find": "புன்னையிலேர்ந்து வந்த பொண்ணு",
+  "replace": "புன்னையிலேர்ந்து வந்த பெண்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "same word for the woman from Punnai's",
+  "find": "புன்னையிலேர்ந்து வந்த பொண்ணைத் தவறுதலா",
+  "replace": "புன்னையிலேர்ந்து வந்த பெண்ணைத் தவறுதலா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'cheaper than throwing it away' is not 'மலசாது' (cheap); it means it costs less than discarding it",
+  "find": "இது மந்திரம் இல்ல, தூக்கி எறியுறதை விட இது மலசாதுன்னு சொல்றா.",
+  "replace": "இது மந்திரம் இல்ல, தூக்கி எறியுறதை விட இது குறைவான செலவுன்னு சொல்றா.",
+  "kept": true
+ }
+]

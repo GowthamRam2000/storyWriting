@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "bench is 'மேசை' (table) here but 'பெஞ்ச்' elsewhere; also 'மேசைக்குக் கீழே' should be the bench he sweeps under",
+  "find": "மேசைக்குக் கீழே பலாவின் நீண்ட சுருள்கள் கிடந்தன",
+  "replace": "பெஞ்சுக்குக் கீழே பலாவின் நீண்ட சுருள்கள் கிடந்தன",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "bench rendered as 'மேசை' (table) instead of 'பெஞ்ச்'",
+  "find": "மேசையின் மேல் ஒரு பெரிய வீணை கிடந்தது",
+  "replace": "பெஞ்சின் மேல் ஒரு பெரிய வீணை கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'தந்திரி' is the name Tantri, not 'தந்திரி' as a common noun; but name is left alone. Real error: 'சுரம் சேர்த்திக்கொண்டிருந்தார்' is not natural Tamil for tuning",
+  "find": "தந்திரி அவருக்காக அதைச் சுரம் சேர்த்திக்கொண்டிருந்தார்",
+  "replace": "தந்திரி அவருக்காக அதைச் சுரம் சரிசெய்துகொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'bench' was translated as மேசை (table); earlier pages fixed it to பெஞ்சு",
+  "find": "மேசையின் மேல் ஓடியது",
+  "replace": "பெஞ்சின் மேல் ஓடியது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'warmed the glue-pot' is சூடாக்கி, not 'made burning hot'",
+  "find": "பசைப் பானையைச் சூடாக்கி அதை அடைத்தார்",
+  "replace": "பசைப் பானையைக் குளிர்காயவைத்து அதை அடைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'a gap you could not slide a hair into' means the gap must be so small that a hair cannot go in; the Tamil says the opposite (a gap big enough to slide a hair)",
+  "find": "காலின் கீழே, ஒரு முடியைக்கூட நுழைக்க முடியாத அளவு இடைவெளி இருந்தால், ஏதாவது ஒன்று தொலைந்துபோகும்.",
+  "replace": "காலின் கீழே, ஒரு முடியைக்கூட நுழைக்க முடியாத அளவுக்குச் சிறிய இடைவெளி இருந்தால், ஏதாவது ஒன்று தொலைந்துபோகும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'Days ago' is 'நாட்களுக்கு முன்பே', not 'நாளைய முன்னாடியே' (which means 'before tomorrow')",
+  "find": "நாளைய முன்னாடியே",
+  "replace": "நாட்களுக்கு முன்பே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'would have given a good deal not to' means he wished he could avoid noticing; the Tamil says he was ready to pay a good sum for it, which is the opposite",
+  "find": "அதற்காக நல்ல தொகையைக் கொடுக்கவும் அவர் தயாராக இருந்தார்.",
+  "replace": "கவனிக்காமல் இருக்க அதிகப் பணம் கொடுக்கவும் அவர் தயாராக இருந்திருப்பார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'You did not so much hear it as get it in the stomach' — the Tamil says 'they feel it in the stomach', changing the person",
+  "find": "அதைக் காதால் கேட்பதை விட, வயிற்றில் உணர்வார்கள்.",
+  "replace": "அதைக் காதால் கேட்பதை விட, வயிற்றில்தான் உணர முடியும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'shavings' are wood shavings, not 'சில்லுகள்' (chips/slices)",
+  "find": "சில்லுகளுக்கு நடுவே ஒரு எலியின் சத்தத்தைக் கேட்பான்.",
+  "replace": "சுரக்கட்டைச் சில்லுகளுக்கு நடுவே ஒரு எலியின் சத்தத்தைக் கேட்பான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'bad tooth' is a decayed tooth, not 'பழுதான பல்'",
+  "find": "மரம் விற்பவனின் பழுதான பல்லின் சீழ்க்கையையும் கேட்பான்.",
+  "replace": "மரம் விற்பவனின் சொத்தைப் பல்லின் சீழ்க்கையையும் கேட்பான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'bent over his anvil' — the anvil is left out",
+  "find": "பட்டறையில் குனிந்து வேலை செய்பவர்.",
+  "replace": "பட்டறையில் தன் பட்டடையின் மேல் குனிந்து வேலை செய்பவர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'brother' is not 'அண்ணன்' (elder brother)",
+  "find": "\"அவருக்கு ஒரு அண்ணன் இருந்தாரா?\"",
+  "replace": "\"அவருக்கு ஒரு சகோதரர் இருந்தாரா?\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'went for a boatman' means he became a boatman, not 'went away as a boatman'",
+  "find": "ஒருத்தர் படகோட்டியாகப் போயிட்டார்.",
+  "replace": "ஒருத்தர் படகோட்டி ஆயிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'as deaf as a stone' — 'கல்லு மாதிரி' is not the idiom; 'கல்லு' should be 'கல்'",
+  "find": "அவருக்கும் காது கேக்காது, கல்லு மாதிரி.",
+  "replace": "அவருக்கும் கல்லு மாதிரி காது கேக்காது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'It's bad luck, isn't it, three of them?' — the Tamil turns it into 'what a cruelty'",
+  "find": "மூணு பேருக்கும் அதே கதைதான். என்ன கொடுமை, இல்லையா?",
+  "replace": "மூணு பேருக்கும் இப்படி ஆனது துரதிர்ஷ்டம்தான், இல்லையா?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'worked at the bridge' — 'சுரக்கட்டையில்' means 'on the shavings'; the bridge is the object",
+  "find": "அந்த இரவு முழுவதும் சுரக்கட்டையில் வேலை செய்தார்.",
+  "replace": "அந்த இரவு முழுவதும் பாலத்தில் வேலை செய்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "bench was translated as table (மேசை); earlier pages fixed to பெஞ்ச்",
+  "find": "மேசையில் நரம்புகள் போட்ட நிலையில் வீணை கிடப்பதைப் பார்த்தான்",
+  "replace": "பெஞ்சில் நரம்புகள் போட்ட நிலையில் வீணை கிடப்பதைப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'came down' means his hand came down on the strings, not that he descended; and 'as well as he had ever played anything' is mistranslated",
+  "find": "கீழ்நோக்கி இறங்கினார். *ஒன்று. இரண்டு. மூன்று. நான்கு.* ஐந்தாவது சுரத்தை, தான் எப்போதும் வாசித்ததில் சிறந்தபடி வாசித்தார்.",
+  "replace": "கையைக் கீழே கொண்டு வந்தார். *ஒன்று. இரண்டு. மூன்று. நான்கு.* ஐந்தாவது சுரத்தை, தான் இதுவரை எதையும் வாசித்ததிலேயே சிறந்தபடி வாசித்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'lifted a little, and ready' describes Magha's face; the Tamil sentence has no subject and reads as if the face rose by itself",
+  "find": "மாகாவின் முகத்தைப் பார்த்தார். கொஞ்சம் உயர்ந்திருந்தது, ஆயத்தமாக இருந்தது.",
+  "replace": "மாகாவின் முகத்தைப் பார்த்தார். அது கொஞ்சம் உயர்ந்திருந்தது, ஆயத்தமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong word: 'சுரக்கட்டை' is the bridge of a veena, but here it is the bridge of the nose",
+  "find": "அதை மறுபடியும் சுரக்கட்டையின் மேல் வைத்தான்",
+  "replace": "அதை மறுபடியும் மூக்கின் பாலத்தின் மேல் வைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "spelling: plural of தவளை is தவளைகள்",
+  "find": "\"தவளைங்க,\" என்றான்.",
+  "replace": "\"தவளைகள்,\" என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'It's my father, isn't it?' misread as 'is it for my father'",
+  "find": "\"இது என் அப்பாவுக்கு இருக்கிறதுதானே?\" என்றான்.",
+  "replace": "\"இது என் அப்பாவால்தானே?\" என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'It's what he's got' misread as 'what he has'",
+  "find": "\"அவருக்கு இருக்கிறதே, அதுதான்.",
+  "replace": "\"அவருக்கு இருக்கிறதே அதுதான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'He told me to be careful of it' means be careful about it, not guard it",
+  "find": "பத்திரமா பார்த்துக்கோன்னுதான் சொன்னார்.",
+  "replace": "அதைப் பத்திரமா கவனிச்சுக்கோன்னுதான் சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'grew out of all sorts of things' means they outgrow such things, not that everything cures itself",
+  "find": "இந்த வயதுப் பையன்களுக்கு எல்லாமே தானாகச் சரியாகிவிடும் என்று சொல்லியிருக்கலாம்.",
+  "replace": "இந்த வயதுப் பையன்களுக்கு இப்படிப்பட்டவை எல்லாம் தானாகவே விட்டுப் போய்விடும் என்று சொல்லியிருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'It might be less' means less than that, not less than a few years",
+  "find": "\"இதுவும் அதைவிடக் குறைவாக இருக்கலாம்.",
+  "replace": "\"அதைவிடக் குறைவாகவும் இருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'fists clenched' means hands closed tight, not covered",
+  "find": "கைகளை இறுக்கமாக மூடிக்கொண்டு",
+  "replace": "கைகளை இறுக்கமாக முஷ்டியாக மூடிக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'paid well for it' means he paid a good price to get it back, not wages",
+  "find": "அதற்கு நல்ல கூலி கொடுத்தார்",
+  "replace": "அதற்கு நல்ல விலை கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'first to be troubled by it' — he was the first to notice it was missing, not the first to be troubled",
+  "find": "அதை முதலில் கவனித்துத் தொந்தரவுபட்டவர் தானே என்றும் சொன்னார்",
+  "replace": "அதை முதலில் கவனித்தவர் தானே என்றும் சொன்னார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'bench' was fixed earlier as பெஞ்சு; மேசை is a table",
+  "find": "ஒரு கருவியை எடுத்து மேசையில் வைப்பார்",
+  "replace": "ஒரு கருவியை எடுத்து பெஞ்சில் வைப்பார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'bridge' of the instrument was fixed earlier as பாலம், not சுரக்கட்டை",
+  "find": "ஒரு விரலைச் சுரக்கட்டையின் மேல் வைப்பான்",
+  "replace": "ஒரு விரலைப் பாலத்தின் மேல் வைப்பான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'leaning on somebody while they laughed' — the Tamil says leaning on them, not on somebody",
+  "find": "யாரோ சிரிக்கும்போது அவர்கள் மேல் சாய்ந்திருப்பது போல இருக்கும்",
+  "replace": "யாரோ சிரிக்கும்போது அவர் மேல் சாய்ந்திருப்பது போல இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'feels like' is உணர்வது, not தெரிவது (which means 'seems')",
+  "find": "இது இப்படித் தெரியும்",
+  "replace": "இது இப்படி உணர்வது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'peg' of a veena is ஆணி, not குமிழ் (knob)",
+  "find": "ஒரு குமிழை இறுக்கிக்கொண்டிருந்தார்",
+  "replace": "ஒரு ஆணியை இறுக்கிக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'bridge' fixed earlier as பாலம்",
+  "find": "மாகாவின் விரல் சுரக்கட்டையின் மேல் கிடந்தது",
+  "replace": "மாகாவின் விரல் பாலத்தின் மேல் கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'quiet one' means soft/quiet note, not slow (மெதுவா)",
+  "find": "அது எப்பவுமே இவ்வளவு மெதுவா இருந்ததா?",
+  "replace": "அது எப்பவுமே இவ்வளவு மெல்லிசையா இருந்ததா?",
+  "kept": false
+ }
+]

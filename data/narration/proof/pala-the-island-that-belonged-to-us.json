@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong person: the English says his cousin Bhadevi, but the Tamil says his younger sister Vilvam",
+  "find": "இதைத் தன் தங்கை வில்வத்திடம் சொன்னான்.",
+  "replace": "இதைத் தன் தங்கை பதேவியிடம் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong person: the headwoman of Kadamba is Bhadevi's grandmother, not Bilva's",
+  "find": "அவள் வில்வத்தின் பாட்டி.",
+  "replace": "அவள் பதேவியின் பாட்டி.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "The English says 'They sent a goat with it' — the goat was sent along with the messenger, not 'also'.",
+  "find": "ஒரு ஆட்டைக் கூட அனுப்பினார்கள்.",
+  "replace": "அதனுடன் ஒரு ஆட்டையும் அனுப்பினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'ditch' is a pit or trench, not a canal (கால்வாய்).",
+  "find": "அல்லது ஒரு கால்வாய்",
+  "replace": "அல்லது ஒரு பள்ளம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'Didn't it come right out as far as this?' means the bank stretched out to this spot; the Tamil says 'didn't it come straight until now', which is wrong.",
+  "find": "இதுவரைக்கும் நேராக வந்ததில்லையா?",
+  "replace": "இந்த இடம் வரைக்கும் நேராக வந்ததில்லையா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'a lump of palm sugar as big as his fist' — கைப்பிடி means a handful, not as big as his fist",
+  "find": "கைப்பிடி அளவு பனங்கட்டியைக் கொடுத்து",
+  "replace": "கை முஷ்டி அளவு பனங்கட்டியைக் கொடுத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'a face like a lamp' — the English means a beaming/pleased face, not a face that glowed like a lamp",
+  "find": "முகம் விளக்கு போல ஒளிர்ந்தது",
+  "replace": "முகம் விளக்கு போல மலர்ந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'as deep as a man' means the depth of a man's height; 'ஒரு மனிதன் உயரம்' is not natural Tamil for depth",
+  "find": "ஒரு மனிதன் உயரம் தோண்டினார்கள்",
+  "replace": "ஒரு மனிதன் உயரத்துக்குத் தோண்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'The water was coming in nearly as fast as he could throw it out' — the Tamil reverses the comparison",
+  "find": "அவன் வெளியே வீசுவதற்கு ஈடாகத் தண்ணீர் உள்ளே வந்துகொண்டிருந்தது",
+  "replace": "அவன் வெளியே வீசுவதற்குக் கிட்டத்தட்ட அதே வேகத்தில் தண்ணீர் உள்ளே வந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'eat it back to back' means eating one meal right after the other; the Tamil says 'looking again and again', which is meaningless here",
+  "find": "திரும்பத் திரும்பப் பார்த்துக்கொண்டு சாப்பிடுவது அறிவுக் குறைவு போலத் தோன்றியது",
+  "replace": "தொடர்ச்சியாகச் சாப்பிடுவது அறிவுக் குறைவு போலத் தோன்றியது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'hadn't been heard from' means no news of her; the Tamil says she disappeared, which is stronger and wrong",
+  "find": "யாரோ ஒருத்தரின் தங்கை முதல் வருஷத்திலிருந்தே காணாமல் போய்விட்டாள் என்று தெரிய வந்தது",
+  "replace": "யாரோ ஒருத்தரின் தங்கையைப் பற்றி முதல் வருஷத்திலிருந்தே எந்தச் செய்தியும் இல்லை என்று தெரிய வந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English says rice on one half; Tamil says நெல் (paddy), a different thing",
+  "find": "ஒரு பாதியில் நெல், இன்னொரு பாதியில் கடுகு",
+  "replace": "ஒரு பாதியில் அரிசி, இன்னொரு பாதியில் கடுகு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'properly settled' means well-set, firmly placed; தீர்க்கப்பட்டால் means 'if resolved', which is wrong",
+  "find": "ஒரு துண்டு சேறு, சரியாகத் தீர்க்கப்பட்டால்",
+  "replace": "ஒரு துண்டு சேறு, சரியாக இறுக வைக்கப்பட்டால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a line apart' means separated by one line; 'ஒரு வரி வித்தியாசம்' reads as a difference of one line of text",
+  "find": "பாட்டு ஒன்றுதான், ஆனால் ஒரு வரி வித்தியாசம்",
+  "replace": "பாட்டு ஒன்றுதான், ஆனால் ஒரு கோட்டு இடைவெளி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: a peg is a முளை? no — 'முளை' means sprout; a peg is 'ஆப்பு'",
+  "find": "சிவப்புத் துணி கட்டிய ஒரு முளை கடந்து போனது",
+  "replace": "சிவப்புத் துணி கட்டிய ஒரு ஆப்பு கடந்து போனது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'two bends down' means two bends downstream, not 'two bends away'",
+  "find": "அதற்குப் பதிலாக இரண்டு வளைவுகள் தூரத்தில் வந்தது",
+  "replace": "அதற்குப் பதிலாக இரண்டு வளைவுகள் கீழே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "word order makes 'Shimuli' the people in front of the river; the river came up in front of the people",
+  "find": "யாரும் கேள்விப்பட்டிராத சிமுலி என்ற மக்களுக்கு முன்னால்",
+  "replace": "யாரும் கேள்விப்பட்டிராத சிமுலி என்ற ஊரார் முன்னால்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "garbled English order: 'the leaf that it was all written on, with the seal'",
+  "find": "அதிகாரியிடம் எல்லாம் எழுதப்பட்ட முத்திரை போட்ட ஓலை இருந்தது",
+  "replace": "எல்லாம் எழுதப்பட்டு முத்திரை போட்ட ஓலையை அதிகாரி கையில் வைத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'as near as he could tell' means as near as he could judge the place, not 'as near as he knew'",
+  "find": "தனக்குத் தெரிந்த அளவுக்கு அருகில்",
+  "replace": "தனக்கு ஊகிக்க முடிந்த அளவுக்கு அந்த இடத்துக்கு அருகில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "missing subject: Shashi held the boat, not an unnamed 'he'",
+  "find": "முடிந்தவரை படகை அதே இடத்தில் நிறுத்தி வைத்திருந்தான்",
+  "replace": "முடிந்தவரை சசி படகை அதே இடத்தில் நிறுத்தி வைத்திருந்தான்",
+  "kept": true
+ }
+]

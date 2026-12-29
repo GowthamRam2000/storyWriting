@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'with my brother' means 'along with my brother', not 'by means of my brother'",
+  "find": "எப்படி நாங்கள் என் தம்பியைக் கொண்டு வெள்ளத்தை அளந்தோம்",
+  "replace": "எப்படி நானும் என் தம்பியும் சேர்ந்து வெள்ளத்தை அளந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'along the line' is the canal line, not 'lengthwise'",
+  "find": "வழி நெடுங்க நெடுங்க எல்லா இடத்திலயும்",
+  "replace": "கால்வாய் வழியெல்லாம் எல்லா இடத்திலயும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "missing subject: 'I can't build' — the father is speaking",
+  "find": "எவ்வளவு உயரமா வந்ததுன்னு தெரியாம புதுசா கட்ட முடியாது",
+  "replace": "எவ்வளவு உயரமா வந்ததுன்னு தெரியாம நான் புதுசா கட்ட முடியாது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'with the leaves' — the leaves are the writing leaves, not ola palm leaves",
+  "find": "நான் கரையில் ஓலைகளுடன் நின்றேன்",
+  "replace": "நான் கரையில் இலைகளுடன் நின்றேன்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'all brown' is the muddy brown water, not 'cloudy'",
+  "find": "எல்லாம் கலங்கலா இருக்கு",
+  "replace": "எல்லாம் கலங்கல் பழுப்பா இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'holding the leaves up out of the wet' — he holds them up so they stay dry",
+  "find": "ஓலைகளை நனைஞ்சுப் போகாம தூக்கிப் பிடிச்சுக்கொண்டே",
+  "replace": "இலைகளை நனையாம தூக்கிப் பிடிச்சுக்கொண்டே",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'I sat down hard' — he fell and sat down heavily, not 'fell to the ground'",
+  "find": "நான் பலமாகத் தரையில் விழுந்து உட்கார்ந்தேன்",
+  "replace": "நான் பலமாக உட்கார்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "consistency: the writing leaves are இலை, not ஓலை",
+  "find": "ஓலைகளுக்கு ஒன்றும் ஆகவில்லை",
+  "replace": "இலைகளுக்கு ஒன்றும் ஆகவில்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'The depths!' is an exclamation, not a command to take the depths",
+  "find": "ஆழத்தை எடு!",
+  "replace": "ஆழம்!",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'splashing over' means wading through the water, not sprinkling water",
+  "find": "தண்ணீரைத் தெளித்துக்கொண்டு வந்தான்",
+  "replace": "தண்ணீரைத் தெறித்துக்கொண்டு வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'I don't mean in my head' — the Tamil says 'I didn't tell you to keep it in mind'",
+  "find": "மனசுல நினைவில் வைக்கச் சொல்லல",
+  "replace": "என் தலையில நினைவில் வைக்கச் சொல்லல",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'skipping to it' means skipping rope to the rhyme, not jumping over it",
+  "find": "குழந்தைகள் அதைத் தாண்டி விளையாடிக்கொண்டிருந்தார்கள்",
+  "replace": "குழந்தைகள் அதைப் பாடிக்கொண்டே கயிறு தாண்டி விளையாடிக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'had enough of brick' is 'செங்கல்லால் போதும்போய்விட்டது' — wrong idiom; 'போதும்போய்விட்டது' is not Tamil",
+  "find": "செங்கல்லால் அவருக்குப் போதும்போய்விட்டது",
+  "replace": "செங்கல்லால் அவருக்குப் போதும், அது போதும் என்று ஆய்விட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'எங்கள் ஊரில் கிடைக்கும் கல்' adds 'ஊரில்' and repeats 'கிடைக்கும்' twice; English says 'our kind of stone comes from a hill'",
+  "find": "எங்கள் ஊரில் கிடைக்கும் கல் இரண்டு நாள் தூரத்தில் ஒரு மலையில் கிடைக்கும்",
+  "replace": "எங்கள் ஊரில் கிடைக்கும் வகைக் கல் இரண்டு நாள் தூரத்தில் ஒரு மலையில் கிடைக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'to be measured from' — Iniyan is the measure, not 'அளந்து கல்லை வெட்டுவதற்காக'",
+  "find": "அவனை அளந்து கல்லை வெட்டுவதற்காக",
+  "replace": "அவனை அளவாக வைத்துக் கல்லை வெட்டுவதற்காக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'climbed up on everything' — 'ஏறி விளையாடினான்' adds playing",
+  "find": "எல்லாவற்றின் மேலும் ஏறி விளையாடினான்",
+  "replace": "எல்லாவற்றின் மேலும் ஏறினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'at the soles of his feet' — 'காலடியில்' is under the feet, not at the soles",
+  "find": "கிரானைட் கல்லில் அவன் காலடியில் ஒரு கோடு கிழித்தார்",
+  "replace": "கிரானைட் கல்லில் அவன் காலின் அடிப்பாகத்தில் ஒரு கோடு கிழித்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'as deep as your finger' — 'விரல் நீளம் ஆழம்' says length, not depth",
+  "find": "ஒவ்வொன்றும் உங்கள் விரல் நீளம் ஆழம்",
+  "replace": "ஒவ்வொன்றும் உங்கள் விரல் அளவு ஆழம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'every one of them sang a bit higher' — 'முந்தையதை விட' is fine but 'சத்தம் போட்டது' loses the singing; keep meaning clear",
+  "find": "ஒவ்வொன்றும் முந்தையதை விடச் சற்று உயரமான சத்தம் போட்டது",
+  "replace": "ஒவ்வொன்றும் முந்தையதை விடச் சற்று உயரமாக ஒலித்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'from the soles of my brother's feet' — 'காலடியிலிருந்து' is from under the feet, not the soles",
+  "find": "என் தம்பியின் காலடியிலிருந்து தாடை வரை",
+  "replace": "என் தம்பியின் காலின் அடிப்பாகத்திலிருந்து தாடை வரை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'send him on after you' — 'உங்கள் பின்னால்' is wrong; it means after you (later), 'உங்களைத் தொடர்ந்து'",
+  "find": "சதுரமாக்கி உங்கள் பின்னால் அனுப்பி வைக்கிறோம்",
+  "replace": "சதுரமாக்கி உங்களைத் தொடர்ந்து அனுப்பி வைக்கிறோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the English says the holes were to be cut in the stone (it), not in the stone for the rod; 'கம்பிக்காகக் கல்லில்' is fine, but 'கல்லில்' is an addition not in the English — the English says 'in it'",
+  "find": "கம்பிக்காகக் கல்லில் துளைகள் வெட்ட வேண்டியிருந்தது",
+  "replace": "கம்பிக்காக அதில் துளைகள் வெட்ட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says the whole village turned out to have a look, i.e. the villagers came; 'ஊர் முழுவதும் பார்க்க வந்தது' reads as the village came, which is acceptable Tamil idiom, but 'வந்தது' should agree with the people — leave; instead check 'மதகு அதன் மேல் நிற்கும்' — the English is future 'was going to stand', so 'நிற்கும்' is fine",
+  "find": "மதகு அதன் மேல் நிற்கும்",
+  "replace": "மதகு அதன் மேல் நிற்கப் போகிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "the English says Kosan had them put a course of flat stones under the footing — 'அடித்தளத்தின் கீழே' means below the footing, but the stones go under the footing to raise it; the English 'under the footing' is correct as written, so leave; check 'கயிற்றுக்கு நேர் வரை வந்து' — 'நேர் வரை' is not natural; should be 'கயிற்றின் அளவுக்கு வந்து'",
+  "find": "மதகின் மேல்பகுதி கயிற்றுக்கு நேர் வரை வந்து",
+  "replace": "மதகின் மேல்பகுதி கயிற்றின் அளவுக்கு வந்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the English says 'I had cut his hair' — 'அவன் தலையை வெட்டிவிட்டேன்' means I cut off his head; should be 'அவன் தலைமுடியை வெட்டிவிட்டேன்'",
+  "find": "அவன் தலையை வெட்டிவிட்டேன்",
+  "replace": "அவன் தலைமுடியை வெட்டிவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the English says 'he must have shrunk it' — 'அவன் அதைச் சுருக்கிக்கொண்டிருக்க வேண்டும்' means he must be shrinking it (ongoing); should be 'அவனே அதைச் சுருக்கியிருக்க வேண்டும்'",
+  "find": "அவன் அதைச் சுருக்கிக்கொண்டிருக்க வேண்டும்",
+  "replace": "அவனே அதைச் சுருக்கியிருக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'சுளிப்பு' is not the word for a frown; 'முகத்தில் ஒரு சிறிய சுளிப்பு' is not natural Tamil; should be 'நெற்றியில் ஒரு சிறிய சுருக்கம்'",
+  "find": "அவர் முகத்தில் ஒரு சிறிய சுளிப்பு",
+  "replace": "அவர் நெற்றியில் ஒரு சிறிய சுருக்கம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "the English says 'That's a lot of packing' — 'அடுக்கு' means a course/layer, not packing; should be 'இது ரொம்ப அதிகமான அடித்தளம்' or 'இது ரொம்ப அதிகமான கல் அடுக்கு'; 'அடுக்கு' alone is acceptable for packing here, leave; check 'இன்னும் கீழே போயிருக்கும்னு நினைச்சேன்' — the English is 'I'd have thought that it would go lower', which is fine",
+  "find": "இது ரொம்ப அதிகமான அடுக்கு",
+  "replace": "இது ரொம்ப அதிகமான கல் அடுக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'along the new stone channel' — the water came along the channel, not 'through' it; and 'green' describes the water",
+  "find": "புதிய கல் வழியே பசுமையாக, விளிம்பு வரை நிறைந்து வந்தது",
+  "replace": "புதிய கல் கால்வாய் வழியே பசுமையாக, விளிம்பு வரை நிறைந்து வந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'the villages sent someone' — the villages are the subject, not 'someone came'",
+  "find": "கடைசி ஊர்களில் இருந்து யாரோ வந்து, தங்களுக்கு ஒன்றும் கிடைக்கவில்லை என்று சொன்னார்கள்",
+  "replace": "கடைசி ஊர்களில் இருந்து யாரையாவது அனுப்பி, தங்களுக்கு ஒன்றும் கிடைக்கவில்லை என்று சொல்லி வைத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'sill' is the bottom edge of the gate, not 'அடித்தளம்' (footing)",
+  "find": "ஆறு அதன் அடித்தளத்துக்குக் கீழேயே சறுக்கி ஓடியது",
+  "replace": "ஆறு அதன் அடிப்பகுதிக்குக் கீழேயே சறுக்கி ஓடியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'chewing something' — the Tamil says 'with a chewing sound', which is not what the English says",
+  "find": "ஏதோ மெல்லும் சத்தத்துடன் கரையில் இறங்கி வந்தான்",
+  "replace": "ஏதோ மென்றுகொண்டே கரையில் இறங்கி வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'sloping along the bank' — he came down the bank at a slant; 'இறங்கி வந்தான்' loses the slant",
+  "find": "கரையில் இறங்கி வந்தான்",
+  "replace": "கரையோரமாகச் சாய்ந்து வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'most years after it' — the Tamil says 'most of the years that came after', which is acceptable, but 'அதற்குப் பிறகு வந்த பெரும்பாலான வருடங்களிலும்' is clumsy; keep meaning",
+  "find": "அதற்குப் பிறகு வந்த பெரும்பாலான வருடங்களிலும் கிடைக்கவில்லை",
+  "replace": "அதற்குப் பிறகு பெரும்பாலான வருடங்களிலும் கிடைக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'came home twice' — the second time is not 'when he came'; also 'bend his neck' is to stoop, and 'gate' is the gate, not the sluice",
+  "find": "இரண்டாம் முறை வரும்போது அம்மாவின் வீட்டுக் கதவைத் தலை வளைத்துத்தான் உள்ளே வர முடிந்தது. விளையாட்டுக்காக அவனை மதகின் பக்கத்தில் நிற்க வைத்தோம்.",
+  "replace": "இரண்டாம் முறை வந்தபோது அம்மாவின் வீட்டுக் கதவைத் தலை வளைத்துத்தான் உள்ளே வர முடிந்தது. விளையாட்டுக்காக அவனை வாசல் கதவின் பக்கத்தில் நிற்க வைத்தோம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'bed' here is the river bed, not the sluice channel; 'sill' is the stone ledge, not a foundation",
+  "find": "படுகம் வறண்டிருக்கும்போது அதில் இறங்கி நடப்பேன். பழைய அடித்தளம் இருந்த இடத்தில் நிற்பேன்.",
+  "replace": "ஆற்றுப் படுகம் வறண்டிருக்கும்போது அதில் இறங்கி நடப்பேன். பழைய கல் விளிம்பு இருந்த இடத்தில் நிற்பேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'eleven and three-quarters' is eleven and three quarters, not eleven and a half",
+  "find": "அவனுக்கு பதினொன்றரை வயது இருந்தபோது",
+  "replace": "அவனுக்கு பதினொன்றே முக்கால் வயது இருந்தபோது",
+  "kept": true
+ }
+]

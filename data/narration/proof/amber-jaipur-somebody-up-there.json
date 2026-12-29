@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'what he'd always supposed one would be' means what he had imagined a lady's laugh would be like; the Tamil says the opposite (that he had not thought so)",
+  "find": "அவன் எப்போதும் பெண்கள் அப்படித்தான் சிரிப்பார்கள் என்று நினைத்திருந்ததும் இல்லை.",
+  "replace": "அவன் எப்போதும் பெண்களின் சிரிப்பு அப்படித்தான் இருக்கும் என்று நினைத்திருந்ததும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'didn't think much of it' means she was not impressed, not that she disliked it greatly",
+  "find": "அவளுக்கு அது பெரியதாகப் பிடிக்கவில்லை",
+  "replace": "அவளுக்கு அதில் பெரிய ஈடுபாடு இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'honk' is a honking sound, not a rasping sound",
+  "find": "கரகரப்பான ஒலி",
+  "replace": "ஒரு ஹார்ன் ஒலி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'gave away' is not 'free of cost'",
+  "find": "இலவசமாகக் கொடுத்துவிட்டான்",
+  "replace": "கொடுத்துவிட்டான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'three deep' means three rows of customers, not three queues",
+  "find": "மூன்று வரிசையாக நின்றார்கள்",
+  "replace": "மூன்று வரிசை ஆழமாக நின்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'polish' here means to refine the stories, not to clean them",
+  "find": "செப்பமாக்குவான்",
+  "replace": "செம்மைப்படுத்துவான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: the leaf is folded down over the gram, not covered with a leaf",
+  "find": "இலையால் மூடினான்",
+  "replace": "இலையை மடித்து மூடினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'honk' was fixed earlier to 'ஒரு ஹார்ன் ஒலி'; keep one word for it",
+  "find": "ஒரு கரகரப்பான ஒலி என்றால் ஆமாம்",
+  "replace": "ஒரு ஹார்ன் ஒலி என்றால் ஆமாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'honk' should match the earlier fix",
+  "find": "கரகரப்பான ஒலி. \"உங்களுக்குக்",
+  "replace": "ஹார்ன் ஒலி. \"உங்களுக்குக்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'rude ones' means cheeky jokes, not bad ones",
+  "find": "காலையில் கெட்ட கதைகள் பிடிக்கும்",
+  "replace": "காலையில் குறும்பான கதைகள் பிடிக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'people' is மக்கள், not மனிதர்கள்",
+  "find": "என்று மனிதர்கள் அவனிடம் கேட்பார்கள்",
+  "replace": "என்று மக்கள் அவனிடம் கேட்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'made her up from the hand' means he invented her from the hand (the hand he used to make the honk)",
+  "find": "கையை வைத்தே அவளை உருவாக்கியிருந்தான்",
+  "replace": "கையைக் கொண்டே அவளைக் கற்பனையில் உருவாக்கியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'the only person he'd ever met' — the Tamil says he had met one person, losing 'only'",
+  "find": "சரியான இடத்தில் சிரிக்கிற ஒரே ஆளை அவன் வாழ்க்கையில் சந்தித்திருந்தான்",
+  "replace": "சரியான இடத்தில் சிரிக்கிற ஒரே ஆள் அவள் மட்டும்தான்; அவன் வாழ்க்கையில் அப்படிச் சிரிப்பவளை வேறு யாரையும் சந்தித்ததில்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'honk' was translated as a rasping sound; earlier pages fixed it as a horn sound",
+  "find": "அது மூன்றாம் மாடியில் இருந்த கரகரப்பான ஒலி.",
+  "replace": "அது மூன்றாம் மாடியில் இருந்த ஹார்ன் ஒலி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'It's my morning for the gram man' means it is her turn to buy gram from the gram seller, not 'the gram man's day'",
+  "find": "\"இன்னைக்கு காலை என் முறை, கடலைக்காரன் நாள்\" என்று சொல்லியிருப்பார்கள்.",
+  "replace": "\"இன்னைக்கு காலை கடலைக்காரனிடம் கடலை வாங்குறது என் முறை\" என்று சொல்லியிருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'Do the barber' means imitate the barber, not 'do the barber' literally",
+  "find": "\"முடிதிருத்துபவனைச் செய்\" என்று சொல்வார்கள்.",
+  "replace": "\"முடிதிருத்துபவனைப் போல் செய்\" என்று சொல்வார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'a very small leaf of gram' means a small leaf holding gram, not gram placed on a leaf",
+  "find": "அவன் பொம்மையின் மடியில் மிகச் சிறிய ஒரு இலையில் கடலையை வைப்பான்.",
+  "replace": "அவன் பொம்மையின் மடியில் மிகச் சிறிய ஒரு கடலை இலையை வைப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'eunuch' mistranslated as 'அண்ணாவி' (elder brother); should be 'அலி'",
+  "find": "அல்லது புதிய அண்ணாவி வந்திருப்பார்",
+  "replace": "அல்லது புதிய அலி வந்திருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He did the camel for them' means he performed the camel act; 'கதையைச் செய்தான்' is wrong",
+  "find": "அவர்களுக்காக ஒட்டகக் கதையைச் செய்தான்.",
+  "replace": "அவர்களுக்காக ஒட்டகத்தைச் செய்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'stood underneath with his head on one side' — 'தலை சாய்த்து' is fine but 'மட்டும் கேட்டது' adds 'only' not in English",
+  "find": "கீழே தலை சாய்த்து நின்றான். புறாக்களின் ஓசை மட்டும் கேட்டது.",
+  "replace": "கீழே தலை சாய்த்து நின்றான். புறாக்களின் ஓசை கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'four deep' means four rows deep, not four standing in a row",
+  "find": "நான்கு வரிசையாக நின்றார்கள்.",
+  "replace": "நான்கு வரிசை ஆழமாக நின்றார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'cut off quite short' — 'சுருக்கமாக நின்றுபோனது' is unclear; should convey the sound was cut off abruptly",
+  "find": "அது அப்படியே சுருக்கமாக நின்றுபோனது.",
+  "replace": "அது அப்படியே அறுபட்டுப் போனது.",
+  "kept": false
+ }
+]

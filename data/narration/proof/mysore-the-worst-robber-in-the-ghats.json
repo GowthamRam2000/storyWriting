@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'showed the drummer how it went' became 'how to sweep'",
+  "find": "மேளக்காரனுக்கு எப்படிப் பெருக்க வேண்டும் என்று காட்டியிருக்கிறேன்",
+  "replace": "மேளக்காரனுக்கு எப்படி வாசிக்க வேண்டும் என்று காட்டியிருக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'Well, I ask you' is an appeal to the listener, not 'thank goodness'",
+  "find": "அப்பாடா, நீங்களே சொல்லுங்கள்.",
+  "replace": "என்ன சொல்வது, நீங்களே சொல்லுங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'The war had been through his village' means the war passed through his village, not 'crossed past' it",
+  "find": "போர் அவன் ஊரைத் தாண்டிப் போயிருந்தது",
+  "replace": "போர் அவன் ஊரின் வழியாகப் போயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he had sold the pots' — the pots were sold (by him), not 'he sold the pots' as a separate act; also the list should read naturally",
+  "find": "ஒரு மனைவி, மூன்று சிறிய குழந்தைகள், பானைகளை விற்றுவிட்டான்.",
+  "replace": "ஒரு மனைவி, மூன்று சிறிய குழந்தைகள், பானைகளையும் விற்றுவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'some women would have given him a coin' — 'இருந்திருந்தால்' makes it 'if some women existed'",
+  "find": "சில பெண்கள் இருந்திருந்தால் அவனுக்கு ஒரு காசு கொடுத்து",
+  "replace": "சில பெண்கள் அவனுக்கு ஒரு காசு கொடுத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "ungrammatical Tamil: 'what I saw was a man with good shoulders' needs a verb",
+  "find": "எனக்குத் தெரிந்தது நல்ல தோள்கள் கொண்ட ஒரு ஆள், யாரும் அவனுக்கு எப்படிச் செய்வது என்று காட்டியதே இல்லை.",
+  "replace": "நான் பார்த்தது நல்ல தோள்கள் கொண்ட ஒரு ஆளை, யாரும் அவனுக்கு எப்படிச் செய்வது என்று காட்டியதே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'no more voice than a kettle' means as little voice as a kettle, not 'more voice than a kettle'",
+  "find": "கெட்டியின் சத்தத்தைவிட அதிகக் குரல் இல்லை அவனுக்கு",
+  "replace": "கெட்டியின் சத்தத்தைவிட அதிகக் குரல் அவனுக்கு இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'I got some soot off the bottom of the cooking pot' — the speaker took the soot, not 'gave' it",
+  "find": "சமையல் பாத்திரத்தின் அடியிலிருந்து கொஞ்சம் புகை கறை எடுத்து அவனுக்குப் புருவம் வரைந்து கொடுத்தேன்",
+  "replace": "சமையல் பாத்திரத்தின் அடியிலிருந்து கொஞ்சம் புகைக்கறை எடுத்து அவனுக்குப் புருவம் வரைந்து கொடுத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'where I had learned it' is 'எங்கே கற்றுக்கொண்டேன்', not 'எங்கே கற்றுக்கொடுத்தார்கள்'",
+  "find": "புட்டா எனக்கு அது எங்கே கற்றுக்கொடுத்தார்கள் என்று கேட்டான்",
+  "replace": "புட்டா அதை நான் எங்கே கற்றுக்கொண்டேன் என்று கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'You find out what they can do already' — what they can do, not what they know",
+  "find": "அவர்களுக்கு ஏற்கனவே என்ன தெரியும் என்று கண்டுபிடி",
+  "replace": "அவர்களால் ஏற்கனவே என்ன செய்ய முடியும் என்று கண்டுபிடி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'he made a face at her, to say he was sorry' — he made a face as if to say sorry, not 'frowned'",
+  "find": "மன்னிப்பு கேட்பது போல முகம் சுளித்தான்",
+  "replace": "மன்னிப்பு கேட்பது போல முகத்தை வைத்துக்கொண்டான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'what we had made on the chillies' — the money earned on the chillies, not 'what we earned in the chillies'",
+  "find": "மிளகாயில் நாங்கள் சம்பாதித்ததை அவனுக்குக் கொடுத்தேன்",
+  "replace": "மிளகாய் விற்றதில் நாங்கள் சம்பாதித்ததை அவனுக்குக் கொடுத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'I looked forward to it' means I eagerly awaited it; 'அதற்காகக் காத்திருப்பேன்' is a literal 'wait for it' that loses the eagerness and the tense",
+  "find": "அதற்காகக் காத்திருப்பேன்.",
+  "replace": "அதற்காக ஆவலோடு காத்திருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a brown one' was turned into 'கலர்' (a colour); the English says brown",
+  "find": "கலர் தலைப்பாகையைப் பார்த்து",
+  "replace": "பழுப்பு நிறத் தலைப்பாகையைப் பார்த்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'the shaft' is the cart pole; 'தண்டின் மேல்' is unclear and 'தண்டு' is not the word used for a cart pole",
+  "find": "வண்டியின் தண்டின் மேல் உட்கார்ந்து",
+  "replace": "வண்டியின் நுகத்தடியின் மேல் உட்கார்ந்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'how he had been getting on' means how he was faring, not 'முன்னேறுகிறான்' (progressing)",
+  "find": "தான் எப்படி முன்னேறுகிறான் என்று சொல்வான்",
+  "replace": "தான் எப்படி நடந்துகொண்டிருக்கிறான் என்று சொல்வான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'how well it carried' means how far the laugh could be heard; 'எவ்வளவு தூரம் அது போகிறது' is a literal rendering that does not read naturally",
+  "find": "எவ்வளவு தூரம் அது போகிறது என்று நினைத்தேன்.",
+  "replace": "எவ்வளவு தூரம் அந்தச் சிரிப்பு கேட்கும் என்று நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'It was two days more' means the detour took two extra days; 'அது இரண்டு நாள் அதிகம்' is not natural Tamil",
+  "find": "அது இரண்டு நாள் அதிகம்.",
+  "replace": "அது இரண்டு நாள் கூடுதலாகும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'That'll be somebody else' is a guess about who the devil is; the Tamil lacks the sense of 'will be'",
+  "find": "\"அது வேறு யாராவது,\" என்றேன்.",
+  "replace": "\"அது வேறு யாராவதாக இருக்கும்,\" என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'I told her not to' means I told her not to say anything; the Tamil 'சொல்லாதே என்றேன்' drops the subject and reads as if I told her not to do something else",
+  "find": "அவள் எதுவும் சொல்லவில்லை, சொல்லாதே என்றேன்.",
+  "replace": "அவள் எதுவும் சொல்லவில்லை, சொல்லாதே என்றேன் அவளிடம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'after the rains' means after the rainy season, not 'the rainy season came'",
+  "find": "பிறகு மழைக்காலம் வந்தது.",
+  "replace": "பிறகு மழைக்காலம் முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'you have your back to the light' means the light is behind you, not that light falls on your back",
+  "find": "முதுகுப் பக்கம் வெளிச்சம் விழாத இடத்தில்",
+  "replace": "வெளிச்சம் முதுகுப் பக்கம் இருக்கும் இடத்தில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'ஒரு வார்த்தைகூட' is a sandhi error; should be 'ஒரு வார்த்தை கூட'",
+  "find": "தேவையில்லாத ஒரு வார்த்தைகூட அவன் பேசவில்லை",
+  "replace": "தேவையில்லாத ஒரு வார்த்தை கூட அவன் பேசவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'மூக்குத்தி' is the nose-stud; a nose-ring is 'மூக்கு வளையம்'",
+  "find": "எனக்கு ஒரு மூக்குத்தி இருக்கிறது",
+  "replace": "எனக்கு ஒரு மூக்கு வளையம் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'அதைக் கழற்ற வேண்டும் என்று சொல்வார்கள்' loses 'supposed to' — it is a custom widows are expected to follow",
+  "find": "விதவைக்கு அதைக் கழற்ற வேண்டும் என்று சொல்வார்கள்",
+  "replace": "விதவை அதைக் கழற்றிவிட வேண்டும் என்பது வழக்கம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'knuckles' means finger joints (விரல் மூட்டுகள்), not knee joints (முழங்கால் மூட்டுகள்)",
+  "find": "எல்லாம் முழங்கால் மூட்டுகள்தான்",
+  "replace": "எல்லாம் விரல் மூட்டுகள்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'wrung out washing' means squeezing washed clothes dry, not drying them in the sun",
+  "find": "நிறைய துணிகளைப் பிழிந்து காயப்போட்டிருக்கிறேன்",
+  "replace": "நிறைய துணிகளைப் பிழிந்திருக்கிறேன்",
+  "kept": true
+ }
+]

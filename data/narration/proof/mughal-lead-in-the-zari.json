@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English idiom 'my stomach went straight through the floor' translated word for word; 'வயிறு காலடியில் விழுந்தது' means nothing in Tamil",
+  "find": "என் வயிறு காலடியில் விழுந்தது",
+  "replace": "என் நெஞ்சு பதறிப்போனது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "the English says the wheel is as high as his chest; the Tamil says only 'my chest height' without saying the wheel is that tall",
+  "find": "அதில் ஒரு பெரிய சக்கரம் இருந்தது, என் மார்பு உயரம்.",
+  "replace": "அதில் என் மார்பு உயரம் கொண்ட ஒரு பெரிய சக்கரம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: 'பட்டடை' is a chopping block; an anvil is 'பட்டறை' (or 'அனல்')",
+  "find": "செங்கல் அளவு சிறிய பட்டடை வைத்திருந்தார்",
+  "replace": "செங்கல் அளவு சிறிய பட்டறை வைத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'என்னால் இழுக்க முடிந்த அளவு' means 'as much as I could pull'; the English is 'as fine as I could pull it' (as thin as possible)",
+  "find": "என் சக்கரத்திலிருந்து ஒரு துண்டு கம்பியை எடுத்தார், என்னால் இழுக்க முடிந்த அளவு மெல்லியது.",
+  "replace": "என் சக்கரத்திலிருந்து ஒரு துண்டு கம்பியை எடுத்தார், என்னால் இழுக்க முடிந்த அளவுக்கு மெல்லியதாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'அதன் மேல் தன் சுத்தியலால் போனார்' is not Tamil; he went along the wire with his hammer",
+  "find": "அதன் மேல் தன் சுத்தியலால் போனார்.",
+  "replace": "அதன் வழியே தன் சுத்தியலால் போனார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'அவர் மூச்சு விட்டால்' means 'if he breathes out'; the English is 'when he breathed'",
+  "find": "அவர் மூச்சு விட்டால் அது மேலும் கீழும் ஆடியது.",
+  "replace": "அவர் மூச்சு விட்டபோது அது மேலும் கீழும் ஆடியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'அமாவாசை' is the new moon day, but 'new moon' here is the day the new moon appears; also 'அடுத்த அமாவாசை' is fine, but 'வெள்ளைத் துணிகளை உடுத்தி' should be 'வெள்ளை உடைகளை உடுத்தி' (clothes, not cloths)",
+  "find": "தன் வெள்ளைத் துணிகளை உடுத்தி",
+  "replace": "தன் வெள்ளை உடைகளை உடுத்தி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'fed the plate' means feeding the wire through the die, not giving food to a plate",
+  "find": "தட்டுக்கு உணவு கொடுப்பேன்",
+  "replace": "தட்டில் கம்பியைச் செலுத்துவேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'it went like honey' means it flowed smoothly, not went down like honey",
+  "find": "தேனைப் போல இறங்கியது",
+  "replace": "தேன் போல மெல்ல ஓடியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'it went, it went' means it kept going on and on",
+  "find": "அது போய்க்கொண்டே இருந்தது",
+  "replace": "அது போய்க்கொண்டே போனது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'there was more' means more wire each night, not that it got longer",
+  "find": "ஒவ்வொரு இரவும் இன்னும் கொஞ்சம் நீளும்",
+  "replace": "ஒவ்வொரு இரவும் இன்னும் கொஞ்சம் கம்பி வளர்ந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'between your finger and thumb' is thumb and forefinger, not thumb and index finger",
+  "find": "கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் இடையே",
+  "replace": "கட்டைவிரலுக்கும் சுட்டி விரலுக்கும் இடையே",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'it went all down his front' means the laugh spilled down his front, not that the laugh fell on his chest",
+  "find": "சிரிப்பு முழுவதும் அவன் மார்பில் கொட்டியது",
+  "replace": "சிரிப்பு அவன் முன்பக்கம் முழுவதும் கொட்டியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'he had his hand spread flat on the spokes to push it round' — the Tamil drops 'to push it round' and reads as if he only placed his palm",
+  "find": "ஆரங்களின் மேல் உள்ளங்கையைத் தட்டையாக வைத்துத் தள்ளினான்",
+  "replace": "ஆரங்களின் மேல் உள்ளங்கையைத் தட்டையாக வைத்துச் சக்கரத்தைத் தள்ளினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'burning' here means feverish, not literally on fire",
+  "find": "அவன் உள்ளுக்குள் எரிந்துகொண்டிருந்தான்",
+  "replace": "அவன் உடம்பு கொதித்துக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'You can't feel anything' is about his sense of touch, not knowing",
+  "find": "உனக்கு எதுவுமே தெரியாது!",
+  "replace": "உனக்கு எதுவுமே உணர முடியாது!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'bench' is the workbench, not a table; also 'give him the bench' is addressed to the brother",
+  "find": "மேசையை அவனுக்குக் கொடுத்துடு",
+  "replace": "பட்டறையை அவனுக்குக் கொடுத்துடு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'It's not about the bench' — same word as above",
+  "find": "இது மேசையைப் பத்தின பேச்சு இல்லை",
+  "replace": "இது பட்டறையைப் பத்தின பேச்சு இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'pulled it round' is pulling the wheel round, not pushing",
+  "find": "மறு கையையும் சக்கரத்தின் மேல் வைத்துத் தள்ளினான்",
+  "replace": "மறு கையையும் சக்கரத்தின் மேல் வைத்துச் சக்கரத்தை இழுத்துச் சுற்றினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'pulled it round again' — same verb as above",
+  "find": "கம்பி பாடியது. மறுபடியும் தள்ளினான்.",
+  "replace": "கம்பி பாடியது. மறுபடியும் சக்கரத்தை இழுத்துச் சுற்றினான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'bench' should be 'பட்டறை' as fixed earlier",
+  "find": "அதை மேசையின் விளிம்பில் வைத்தேன்.",
+  "replace": "அதைப் பட்டறையின் விளிம்பில் வைத்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'the river' is ஆறு, not ஆற்றங்கரை (riverbank)",
+  "find": "ஆற்றங்கரை, மாமரங்கள்",
+  "replace": "ஆறு, மாமரங்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'bench' should be 'பட்டறை' as fixed earlier",
+  "find": "அதை அங்கேயே மேசையில் வைத்துவிட்டேன்.",
+  "replace": "அதை அங்கேயே பட்டறையில் வைத்துவிட்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'bench' is பட்டறை throughout the story, not மேசை",
+  "find": "மேசை போயிடுச்சு!",
+  "replace": "பட்டறை போயிடுச்சு!",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'like a pair of puddings' is a simile for standing helpless, not 'fifteen-day-old fermented batter'",
+  "find": "நாங்கள் இரண்டு பேருமே பதினைந்து நாள் புளித்த மாவு போல நின்றோம்.",
+  "replace": "நாங்கள் இரண்டு பேரும் அப்படியே வெறும் பதுமைகள் போல நின்றோம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'beeswax' is மெழுகு, not 'wax' generally; and 'trodden in round them' means wax pressed into the floor around the holes",
+  "find": "சுற்றிலும் மெழுகு மிதிபட்டிருந்தது.",
+  "replace": "சுற்றிலும் தேன்மெழுகு மிதிபட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'the sun flashing on the spokes' — சுடர் means flame, not the sun",
+  "find": "சுடரில் ஆரங்கள் மின்னின.",
+  "replace": "வெயிலில் ஆரங்கள் மின்னின.",
+  "kept": true
+ }
+]

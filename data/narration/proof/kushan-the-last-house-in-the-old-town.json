@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong word: 'shelling beans' is அவரை, not 'அவரை' as a person; also 'உரித்துக்கொண்டிருந்தாள்' is fine but the object must be அவரைக்காய்",
+  "find": "உட்கார்ந்து அவரை உரித்துக்கொண்டிருந்தாள்",
+  "replace": "உட்கார்ந்து அவரைக்காய் உரித்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'every night' mistranslated as 'இரவு எல்லாம்' (all night); and 'beans' should be அவரைக்காய், matching the earlier fix",
+  "find": "சின்னவங்க எல்லாம் இரவு எல்லாம் அவளைக் கேட்கிறார்கள் என்றாள்",
+  "replace": "சின்னவங்க எல்லாம் ஒவ்வொரு இரவும் அவளைக் கேட்கிறார்கள் என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'gave her some beans to do' — அவரைக்காய், not அவரை",
+  "find": "அவளுக்குக் கொஞ்சம் அவரை உரிக்கக் கொடுத்தாள்",
+  "replace": "அவளுக்குக் கொஞ்சம் அவரைக்காய் உரிக்கக் கொடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'cry at anything' — 'எதுக்கும்' means 'for what'; should be 'எதற்கும்'",
+  "find": "அதை அவங்க தடுக்க முடியாது, எதுக்கும் அழுவாங்க",
+  "replace": "அதை அவங்க தடுக்க முடியாது, எதற்கும் அழுவாங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'niche' is a small recess, not a pit; 'குழி' means hole/pit",
+  "find": "படிக்குப் பக்கத்தில் இருந்த குழியிலிருந்து சின்னக் களிமண் விளக்கை எடுத்தாள்",
+  "replace": "படிக்குப் பக்கத்தில் இருந்த சுவர் மாடத்திலிருந்து சின்னக் களிமண் விளக்கை எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'beans' mistranslated as 'அவரை' (a vegetable); earlier pages fixed it to 'அவரைக்காய்'",
+  "find": "அவள் கைகளை அவரையில் வைத்துக்கொண்டு",
+  "replace": "அவள் கைகளை அவரைக்காயில் வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'gap' is the opening where a house stood, not 'இடைவெளி' (a space between things)",
+  "find": "தெருவுக்கு எதிரே இருந்த இடைவெளியைப் பார்த்துக்கொண்டிருந்தாள்",
+  "replace": "தெருவுக்கு எதிரே இருந்த வெற்றிடத்தைப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'damp' means moist, not 'ஈரமா' alone; 'ஈரப்பசை' is the natural word",
+  "find": "இது ஈரமா இருந்ததுன்னு அவங்களுக்குத் தெரியாது",
+  "replace": "இது ஈரப்பசையா இருந்ததுன்னு அவங்களுக்குத் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'soft' here means sentimental/soft-hearted, not physically soft",
+  "find": "நான் மென்மையானவளா நினைக்கிறியா?",
+  "replace": "நான் மனசு மென்மையானவளா நினைக்கிறியா?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'sitting here because I'm fond of the roof' — 'கூரையின் மேல் ஆசை' is not idiomatic; 'கூரையைப் பிடித்து' or 'கூரை மேல் ஆசை' reads wrong",
+  "find": "நான் *கூரையின்* மேல் ஆசையால் இங்கே உட்கார்ந்திருக்கேன்னு!",
+  "replace": "நான் *கூரையைப்* பிடித்ததால்தான் இங்கே உட்கார்ந்திருக்கேன்னு!",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'got dust in her nose' — 'மூக்கில் தூசி ஏறியிருந்தது' is fine, but 'அதை கெட்டிக்காரத்தனமாகக்' needs sandhi 'அதைக்'",
+  "find": "அவள் அதை கெட்டிக்காரத்தனமாகக் கேட்கவில்லை",
+  "replace": "அவள் அதைக் கெட்டிக்காரத்தனமாகக் கேட்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'a bean' — earlier pages use 'அவரைக்காய்'; 'அவரை' alone is the plant",
+  "find": "தன் கையில் ஒரு அவரை இருப்பதைக் கண்டாள்",
+  "replace": "தன் கையில் ஒரு அவரைக்காய் இருப்பதைக் கண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'He knows about six' — 'ஆறு வீடு' should be 'ஆறு வீடுகள்'",
+  "find": "அவருக்கு ஆறு வீடு மட்டும்தான் தெரியும்",
+  "replace": "அவருக்கு ஆறு வீடுகள் மட்டும்தான் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'the Weepers'' is the name of the street; 'அழுகைகாரங்க வீட்டில்' turns it into a house",
+  "find": "அழுகைகாரங்க வீட்டில் யாரும் இல்லை",
+  "replace": "அழுகைகாரங்க தெருவில் யாரும் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'He could never see the point of making two' means he saw no reason to make two; the Tamil says he could not understand the meaning of making two shoes",
+  "find": "ரெண்டு செருப்பு தைக்கிற அர்த்தமே அவருக்குப் புரியாது",
+  "replace": "ரெண்டு செருப்பு தைக்க வேண்டியதே இல்லை என்று நினைப்பார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'If you wanted a pair you had to tell him' — the Tamil 'தனியா' (separately) is wrong; it means you had to tell him specifically",
+  "find": "ஜோடி வேணும்னா தனியா சொல்லணும்",
+  "replace": "ஜோடி வேணும்னா அவர்கிட்டத் தனியா சொல்லணும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'tell it who it had been' — the house, not the doorway, is being told; 'காலியான வாசலுக்கு' should be the empty hole/house",
+  "find": "கிழவி காலியான வாசலுக்கு நேராக, இரண்டு கைகளையும் கோலின் மேல் வைத்து நின்று, அது யாருடையதாக இருந்தது என்று சொல்வாள்.",
+  "replace": "கிழவி காலியான பொந்துக்கு நேராக, இரண்டு கைகளையும் கோலின் மேல் வைத்து நின்று, அது யாருடையதாக இருந்தது என்று சொல்வாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'Mean' is about a person's character, not stinginess; and the English is 'good-looking'",
+  "find": "\"கஞ்சன். கஞ்சன். கஞ்சன், ஆனா பார்ப்பதற்கு நல்லா இருப்பான்.\"",
+  "replace": "\"கெட்டவன். கெட்டவன். கெட்டவன், ஆனா பார்ப்பதற்கு நல்லா இருப்பான்.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'take a run at it' means run up to the Hole, not start from there",
+  "find": "உடனே வண்டியோடு மலையில் மேலே, பொந்து வீடு வரைக்கும் திரும்பிப் போய், அங்கிருந்து ஆரம்பிக்க வேண்டும்.",
+  "replace": "உடனே வண்டியோடு மலையில் மேலே, பொந்து வீடு வரைக்கும் திரும்பிப் போய், அங்கிருந்து ஓடி வர வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'The General, who wasn't' — he was not a general",
+  "find": "தளபதி, அவர் தளபதி இல்லை.",
+  "replace": "தளபதி, ஆனா அவர் தளபதி இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: the men, not the geese, had the rope round the front of the Geese house",
+  "find": "வாத்துகள் வீட்டின் முன்பக்கம் கயிற்றைச் சுற்றியிருந்தார்கள்.",
+  "replace": "வாத்துகள் வீட்டின் முன்பக்கம் கயிற்றைச் சுற்றிப் போட்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'get warm' is to warm themselves, not to 'see warmth'",
+  "find": "எல்லாரையும் கூப்பிட்டு சூடு பார்க்க வச்சா.",
+  "replace": "எல்லாரையும் கூப்பிட்டு குளிர் காய வச்சா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'you can have it' — the men may now take the house away, not 'we can take it'",
+  "find": "\"இப்போ எடுத்துக்கலாம்.\"",
+  "replace": "\"இப்போ எடுத்துக்கோங்க.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'forty-four' refers to the houses, but the Tamil sentence has no noun and reads as a bare number; also 'at the bottom' is missing",
+  "find": "நாற்பத்து நான்கு வீடுகள். நாகநத கீழே திரும்பி நின்று",
+  "replace": "நாற்பத்து நான்கு வீடுகள் இருந்தன. நாகநத கீழே திரும்பி நின்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Mean' was already fixed to கெட்டவன் on an earlier page; கஞ்சன் means miser",
+  "find": "கஞ்சன், கஞ்சன், கஞ்சன் ஆனா பார்ப்பதற்கு நல்லா இருப்பான்",
+  "replace": "கெட்டவன், கெட்டவன், கெட்டவன் ஆனா பார்ப்பதற்கு நல்லா இருப்பான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'the cheese' is misread as 'பால்கேட்டை' (milk-gate); it is the cheese house",
+  "find": "அழுகைகாரங்க வீட்டைச் சொன்னாள், பால்கேட்டையும் சொன்னாள்",
+  "replace": "அழுகைகாரங்க வீட்டைச் சொன்னாள், பாலாடை வீட்டையும் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'it wasn't standing any longer' means the house was no longer standing; 'நிற்கவே இல்லை' says it never stood",
+  "find": "ஏனென்றால் அது இப்போது நிற்கவே இல்லை",
+  "replace": "ஏனென்றால் அது இப்போது நின்று கொண்டிருக்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'dropped something' is தவறவிட்டிருந்தார், but 'telling it what he thought of it' became 'அதைப் பற்றி என்ன நினைக்கிறார் என்று சொல்லிக்கொண்டிருந்தார்' (saying what he thinks about it), losing that he was scolding the dropped thing",
+  "find": "இரண்டாவது வீட்டுக்குள்ளே யாரோ ஒருவர் ஏதோ தவறவிட்டிருந்தார். தெற்கத்தி பேச்சில் அதைப் பற்றி என்ன நினைக்கிறார் என்று சொல்லிக்கொண்டிருந்தார்.",
+  "replace": "இரண்டாவது வீட்டுக்குள்ளே யாரோ ஒருவர் ஏதோ தவறவிட்டிருந்தார். தெற்கத்தி பேச்சில் அதைப் பற்றி என்ன நினைக்கிறார் என்பதைச் சொல்லிக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'let them take her in' means she allowed them to lead her inside; 'விட்டாள்' alone reads as 'she let them go'",
+  "find": "கொஞ்சம் நேரம் கழித்து அவர்கள் அவளை உள்ளே அழைத்துக்கொண்டு போக விட்டாள்.",
+  "replace": "கொஞ்சம் நேரம் கழித்து அவர்கள் அவளை உள்ளே அழைத்துக்கொண்டு போக அனுமதித்தாள்.",
+  "kept": false
+ }
+]

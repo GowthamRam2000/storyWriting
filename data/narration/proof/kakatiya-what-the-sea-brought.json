@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "fished him out of the sea means rescued him from the water, not caught him like a fish",
+  "find": "அவனைக் கடலிலிருந்து மீன்பிடித்து மேலே கொண்டு வந்தோம்",
+  "replace": "அவனைக் கடலிலிருந்து மீட்டு மேலே கொண்டு வந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the saying is reversed: what the sea brings, the sea gives (back)",
+  "find": "\"கடல் கொடுத்ததைக் கடல் கொடுக்கும்!\"",
+  "replace": "\"கடல் கொண்டு வருவதைக் கடல் திரும்பக் கொடுக்கும்!\"",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "hadn't even cracked means the wax seal was unbroken, not that it could not crack",
+  "find": "அதில் ஒரு அடையாளம் இருந்தது, அது வெடிக்கக்கூட இல்லை",
+  "replace": "அதில் ஒரு அடையாளம் இருந்தது, அது வெடிக்கவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the pillar was put up by order of the king, not written by him; 'எழுப்பப்பட்டது' is wrong for a pillar",
+  "find": "ராஜாவின் உத்தரவுப்படி அது எழுப்பப்பட்டது",
+  "replace": "ராஜாவின் உத்தரவுப்படி அது நாட்டப்பட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English says the king will take his duty, one part in thirty; 'தன் பங்கை' loses 'duty'",
+  "find": "தன் பங்கை, முப்பதில் ஒரு பங்கை எடுத்துக்கொள்வார்",
+  "replace": "தன் உரிமையாக, முப்பதில் ஒரு பங்கை எடுத்துக்கொள்வார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'sacking' is a coarse cloth (கோணி/சாக்குத் துணி), not a sack (கோணிப்பை); the pot shines through the cloth",
+  "find": "கோணிப்பையின் வழியாகவும் மின்னும்",
+  "replace": "சாக்குத் துணியின் வழியாகவும் மின்னும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "added 'வீட்டுக்கும்' — the English says she came round to each of us, not to each house",
+  "find": "இருட்டில் ஒவ்வொருவர் வீட்டுக்கும் வந்து இதைச் சொன்னாள்",
+  "replace": "இருட்டில் ஒவ்வொருவரிடமும் வந்து இதைச் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong word: 'iron pans' are இரும்புப் பானைகள், not சட்டிகள் (bars)",
+  "find": "இரும்புச் சட்டிகள் இருந்த வீட்டுக்குப் போனார். ஆறு சட்டிகளையும்",
+  "replace": "இரும்புப் பானைகள் இருந்த வீட்டுக்குப் போனார். ஆறு பானைகளையும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'a man who's been robbed' is the man who was robbed (கொள்ளை போனவர்), not the thief",
+  "find": "கொள்ளை போனவன் கத்த வேண்டும்",
+  "replace": "கொள்ளை போனவர் கத்த வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'might not take a turn for the worse' is a question of whether he might get worse, not a wish that he shouldn't",
+  "find": "நிலைமை திரும்பக் கெட்டுப்போகக் கூடாதா என்றும்",
+  "replace": "நிலைமை திரும்பக் கெட்டுப்போகலாமா என்றும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'I'm glad that she's dry' is not 'one good thing that she is in a dry place'; the merchant is glad she is dry",
+  "find": "\"இவள் உலர்ந்த இடத்தில் இருப்பதாவது ஒன்று நல்லதுதான்.\"",
+  "replace": "\"இவள் உலர்ந்திருப்பதாவது ஒன்று நல்லதுதான்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'had not eaten any supper' is not 'was sitting on the floor without eating'; he got up from the floor",
+  "find": "சாப்பாடு எதுவும் சாப்பிடாமல் தரையில் உட்கார்ந்திருந்தவன், எழுந்து",
+  "replace": "இரவு உணவு எதுவும் சாப்பிடாமல் தரையில் இருந்தவன், எழுந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'the red seal' is a wax seal; 'மெழுகு முத்திரை' is the term used in p11",
+  "find": "சிவப்பு மெழுகு முத்திரை எல்லோரையும் பார்த்துக்கொண்டிருந்தது",
+  "replace": "சிவப்பு முத்திரை எல்லோரையும் பார்த்துக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'I put her on the bar' means he ran the ship aground on the sandbar; 'ஏற்றினேன்' means loaded it on",
+  "find": "\"நான்தான் அதை மணல் திட்டில் ஏற்றினேன்.\"",
+  "replace": "\"நான்தான் அதை மணல் திட்டில் ஒதுக்கினேன்.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'those who'd fit' means those who could fit inside; 'இடம் பிடித்தவர்கள்' means 'those who grabbed space' — wrong.",
+  "find": "அதனால் உள்ளே வந்தோம், இடம் பிடித்தவர்கள்.",
+  "replace": "அதனால் உள்ளே வந்தோம், இடம் இருந்தவர்கள் மட்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'he hoped people would remember' — the hope is left out",
+  "find": "கழுத்து உடைந்த ஒரு பையனைப் பார்த்தால், அதற்கு தகப்பன் எதிர்ப்பாக இருந்தார் என்று மக்கள் நினைவில் வைத்துக்கொள்ள வேண்டும் என்றும் சொன்னார்.",
+  "replace": "கழுத்து உடைந்த ஒரு பையனைப் பார்த்தால், அதற்குத் தகப்பன் எதிர்ப்பாக இருந்தார் என்று மக்கள் நினைவில் வைத்துக்கொள்வார்களாக என்றும் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'up the road to Orugallu' — the place name is missing and 'ஒருகல்லு' is not a word",
+  "find": "ஒருகல்லு வழியாக நடக்கச் சொல்லி",
+  "replace": "ஒருகல்லு வரை சாலை வழியாக நடக்கச் சொல்லி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong gender: Peramoju is 'she'",
+  "find": "பேரமோஜு ஒரு படகு கட்டியிருக்கிறான். பழைய படகை விட ஆறு முழம் நீளமானது.",
+  "replace": "பேரமோஜு ஒரு படகு கட்டியிருக்கிறாள். பழைய படகை விட ஆறு முழம் நீளமானது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong gender: 'he'll tell you'",
+  "find": "சேமித்து வைத்திருந்தேன் என்று அவன் சொல்வான்.",
+  "replace": "சேமித்து வைத்திருந்தேன் என்று அவள் சொல்வாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong gender: 'we saw him'",
+  "find": "அவன் தண்ணீரருகே படகுக்கு எண்ணெய் தடவிக்கொண்டிருப்பதைப் பார்த்தோம். ஒப்பண்ணா அவனுக்கு உதவிக்கொண்டிருந்தார்.",
+  "replace": "அவள் தண்ணீரருகே படகுக்கு எண்ணெய் தடவிக்கொண்டிருப்பதைப் பார்த்தோம். ஒப்பண்ணா அவளுக்கு உதவிக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'used up all their pots' means they had no spare pots left, not that the pots were empty",
+  "find": "அவர்களிடம் இருந்த பானைகள் எல்லாம் தீர்ந்துவிட்டன.",
+  "replace": "அவர்களிடம் இருந்த பானைகள் எல்லாம் காலியாகிவிட்டன.",
+  "kept": false
+ }
+]

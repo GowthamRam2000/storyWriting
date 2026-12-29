@@ -1,0 +1,242 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'the best end' is the best half of the seal, not 'the best half' in general; also 'board painted' should say he had a board painted",
+  "find": "ஒரு பலகை வரைந்து வைத்தான்",
+  "replace": "ஒரு பலகையில் வரைந்து வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'the best end' means the better half/end of the seal, not 'சிறந்த பாதி'",
+  "find": "அதுதான் உண்மையில் சிறந்த பாதி என்றார்கள்",
+  "replace": "அதுதான் உண்மையில் சிறந்த பக்கம் என்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'a man from the river' means a man who came from the river, not 'நதியிலிருந்து ஒருவன்' (a man from the river as source)",
+  "find": "நதியிலிருந்து ஒருவன் ஒரு மூட்டை வாங்கினான்",
+  "replace": "நதியிலிருந்து வந்த ஒருவன் ஒரு மூட்டை வாங்கினான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'pushed his ridiculous half into the clay' — 'களியில்' means in the clay, but 'அழுத்தினான்' is fine; the issue is 'அது முழுமையாக இருந்தது போலவே' should be 'அது ஒரு முழுமையான பாதியாக இருந்தது போல'",
+  "find": "அது முழுமையாக இருந்தது போலவே கவனமாகக் களியில் அழுத்தினான்",
+  "replace": "அது ஒரு முழுமையான பாதியாக இருந்தது போலவே கவனமாகக் களியில் அழுத்தினான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'under his arm' is கையின் கீழ், which means under the hand; should be அக்குளின் கீழ்",
+  "find": "அந்த ஆள் கையின் கீழ் ஒரு மூட்டையை வைத்திருந்தான்",
+  "replace": "அந்த ஆள் அக்குளின் கீழ் ஒரு மூட்டையை வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'stand' here is the stand the seal is set on, not a vessel; பாத்திரம் is wrong",
+  "find": "அவனுடைய கழுத்து, அவனுடைய பாத்திரம், அவனுடைய இரண்டு அடையாளங்கள்",
+  "replace": "அவனுடைய கழுத்து, அவனுடைய தாங்கி, அவனுடைய இரண்டு அடையாளங்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'no conscience' was turned into 'with no conscience' (மனசாட்சியும் இல்லாத), reversing the meaning",
+  "find": "நிலையான கையும் மனசாட்சியும் இல்லாத எந்த முத்திரை செதுக்கிறவனும்",
+  "replace": "நிலையான கையும் மனசாட்சியும் உள்ள எந்த முத்திரை செதுக்கிறவனும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'front end' is the front half of the seal; முன்பாதி is not a word, and earlier pages use பக்கம் for half",
+  "find": "ஒரு மதிய நேரத்தில் உங்களுக்கு ஒரு முன்பாதியைச் செய்து தருவான்",
+  "replace": "ஒரு மதிய நேரத்தில் உங்களுக்கு ஒரு முன்பக்கத்தைச் செய்து தருவான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'a bale of straw with a head on it' — the Tamil splits it wrongly and drops 'with a head on it'",
+  "find": "நதிக்கு மேலே யாரோ வைக்கோல் மூட்டையை விற்றுக்கொண்டிருந்தான். அதில் இருந்த தலை உண்மையானதை விட மிகவும் சிறப்பாக இருந்தது.",
+  "replace": "நதிக்கு மேலே யாரோ தலையுள்ள ஒரு வைக்கோல் மூட்டையை விற்றுக்கொண்டிருந்தான். அதில் இருந்த தலை உண்மையானதை விட மிகவும் சிறப்பாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'lumps of sealing clay' — களி உருண்டைகள் is fine, but 'sealing clay' should be முத்திரைக் களி to match the story's term",
+  "find": "அவள் மேசையில் ஆறு களி உருண்டைகள் வரிசையாக இருந்தன",
+  "replace": "அவள் மேசையில் ஆறு முத்திரைக் களி உருண்டைகள் வரிசையாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'his own half' — earlier pages use பக்கம் for half; பாதி alone is vague here",
+  "find": "கெட்டா தன் பாதியை எடுத்து",
+  "replace": "கெட்டா தன் பக்கத்தை எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'the best end' — earlier pages fixed this to சிறந்த பக்கம்",
+  "find": "சிறந்த பாதி பற்றி யாரும் எதுவும் சொல்லவில்லை",
+  "replace": "சிறந்த பக்கம் பற்றி யாரும் எதுவும் சொல்லவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'cut the end that people wanted' means the head, not half; 'பாதி' should be 'தலை'",
+  "find": "மக்கள் விரும்புகிற பாதியையே தான் செதுக்குவான்",
+  "replace": "மக்கள் விரும்புகிற தலையையே தான் செதுக்குவான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'would be seen dead with it' means nobody would be caught with it; the Tamil as written says one man is seen with it",
+  "find": "நதியில் அதை வைத்துக்கொண்டு தெரிய வருகிற ஆள் ஒருவன் தான்.",
+  "replace": "நதியில் அதை வைத்துக்கொண்டு யாரும் தெரிய வரமாட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'He got it quite perfect' means he rehearsed it perfectly, not that he did it",
+  "find": "அதை மிகச் சரியாகச் செய்தான்.",
+  "replace": "அதை மிகச் சரியாக ஒத்திகை பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'front half' should be 'முன்பக்கம்' to match the word used for the half throughout",
+  "find": "முன்பாதியைத் தன் கன்னத்தில் அழுத்திப் பிடித்திருந்தான்.",
+  "replace": "முன்பக்கத்தைத் தன் கன்னத்தில் அழுத்திப் பிடித்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'put out one arm behind him' — the boy stretched his arm behind him to imitate a tail; 'வாலுக்காக' is an addition and 'நீட்டினான்' alone is enough",
+  "find": "பின்னால் ஒரு கையை வாலுக்காக நீட்டினான்.",
+  "replace": "பின்னால் ஒரு கையை நீட்டினான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He spat on it' — the man spat on the seal, not 'in it'",
+  "find": "அதில் துப்பினார்.",
+  "replace": "அதன் மேல் துப்பினார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He said that he had bought from this seal for twenty years, and he should have guessed' — the Tamil drops 'he said' and makes the man say 'I should have guessed', which is not what he said",
+  "find": "இந்த முத்திரையிலிருந்து இருபது வருஷமா வாங்கிக்கிட்டு இருக்கிறேன், நான் யூகித்திருக்க வேண்டும் என்றார்.",
+  "replace": "இந்த முத்திரையிலிருந்து இருபது வருஷமா வாங்கிக்கிட்டு இருக்கிறேன், தான் யூகித்திருக்க வேண்டும் என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'half' here is the half of the seal; the story uses 'பக்கம்' for it",
+  "find": "தன் பாதியை எடுத்தான்.",
+  "replace": "தன் பக்கத்தை எடுத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He used to let me carry it' — 'சுமக்க விடுவார்' is not natural; 'சுமக்க அனுமதிப்பார்'",
+  "find": "அதை நான் சுமக்க விடுவார்.",
+  "replace": "அதை நான் சுமக்க அனுமதிப்பார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'on her way to lock up' — 'பூட்ட வரும் வழியில்' says she came to lock; she was on her way to lock up",
+  "find": "பூட்ட வரும் வழியில் விளக்கோடு வந்தாள்.",
+  "replace": "பூட்டப் போகும் வழியில் விளக்கோடு வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'with half an animal each' — 'பாதி மிருகம்' is unclear; each held half of the animal",
+  "find": "ஒவ்வொருவன் கையிலும் பாதி மிருகம்.",
+  "replace": "ஒவ்வொருவன் கையிலும் மிருகத்தின் ஒரு பாதி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'a half' is the half of the seal; use 'பக்கம்' as elsewhere",
+  "find": "கெட்டாவின் விரல்களில் ஒரு பாதியை வைத்தாள்.",
+  "replace": "கெட்டாவின் விரல்களில் ஒரு பக்கத்தை வைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'went in first' is about pressing the seal, not 'அழுத்தினால்' alone; 'in the other one's way' is fine, but 'went in first' should be 'முதலில் களியில் அழுத்தினால்'",
+  "find": "ஒருவன் முதலில் அழுத்தினால்",
+  "replace": "ஒருவன் முதலில் களியில் அழுத்தினால்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'knuckles' is 'மணிக்கட்டு எலும்புகள்' (wrist bones); knuckles are 'விரல் மூட்டுகள்'",
+  "find": "மணிக்கட்டு எலும்புகள் தொட வேண்டும்",
+  "replace": "விரல் மூட்டுகள் தொட வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'lean' here means pressing down on the clay, not 'சாய வேண்டும்' (lean over)",
+  "find": "விளிம்புகளை நெருக்கமாகக் கொண்டு வந்து சாய வேண்டும்",
+  "replace": "விளிம்புகளை நெருக்கமாகக் கொண்டு வந்து அழுத்த வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'forge' here means to counterfeit the seal, not 'போலியாகச் செய்வது' is okay but 'யாராவது போலியாகச் செய்வதைப் பார்க்க வேண்டும்' is unnatural; better 'இதை யாராவது போலியாகச் செய்து காட்ட முடியுமா பார்க்க வேண்டும்'",
+  "find": "இதை யாராவது போலியாகச் செய்வதைப் பார்க்க வேண்டும்",
+  "replace": "இதை யாராவது போலியாகச் செய்து காட்ட முடியுமா பார்க்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'which of them was breathing on the clay' — 'யார் மூச்சு விடுகிறார்' is fine, but 'களியில்' should be 'களியின் மேல்'",
+  "find": "களியில் யார் மூச்சு விடுகிறார்",
+  "replace": "களியின் மேல் யார் மூச்சு விடுகிறார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'asked a seal-cutter about mending it' — 'ஒட்டச் சொல்லிக் கேட்டார்கள்' means asked to glue it; should be 'அதை ஒட்டச் சொல்லிக் கேட்டார்கள்' is close but 'சரிசெய்ய' is mending",
+  "find": "அதை ஒட்டச் சொல்லிக் கேட்டார்கள்",
+  "replace": "அதைச் சரிசெய்ய முடியுமா என்று கேட்டார்கள்",
+  "kept": true
+ }
+]

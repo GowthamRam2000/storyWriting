@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'each farm had the channel to itself for twelve bowls' means twelve bowl-times of water, not 'twelve bowls' as a measure of time; also 'turn and turn about' is 'முறை வைத்து' which is fine, but 'பன்னிரண்டு பானை நேரம்' is awkward",
+  "find": "பன்னிரண்டு பானை நேரம் கால்வாய் கிடைத்தது",
+  "replace": "பன்னிரண்டு பானை முறைக்குக் கால்வாய் கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "Sasya is a girl; the English says 'said Sasya' and the Tamil has the masculine verb ending",
+  "find": "என்றான் சஸ்யா",
+  "replace": "என்றாள் சஸ்யா",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'put that back' means put the turfs back, not 'keep it as it is'",
+  "find": "அதை எடுத்து அப்படியே வச்சிடு!",
+  "replace": "அதை எடுத்து அப்படியே திரும்ப வச்சிடு!",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'I'm not a man who talks' is Sasya speaking about himself; 'கேட்டுப் பாருங்க' is plural/respect, should be singular",
+  "find": "யாரையும் கேட்டுப் பாருங்க.",
+  "replace": "யாரையும் கேட்டுப் பாரு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'Two bowls more' means two extra bowls for him, not 'keep two bowls extra'",
+  "find": "ரெண்டு பானை கூடுதலா, வச்சுக்கோங்க.",
+  "replace": "ரெண்டு பானை கூடுதலா, வச்சுக்கோ.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'the turfs' is plural; the Tamil says 'that turf' singular",
+  "find": "அந்தப் புல்லையும் நான் எடுத்து வச்சிடுறேன்",
+  "replace": "அந்தப் புல் துண்டுகளையும் நான் எடுத்து வச்சிடுறேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'Amra had taken her hair down to scratch' means she let her hair loose in order to scratch her head; the Tamil says she let it loose and kept scratching, and 'தலைமுடியை' is fine but the sense of purpose is lost",
+  "find": "ஆம்ரா தலைமுடியை அவிழ்த்து வைத்து தலையைச் சொறிந்துகொண்டிருந்தாள்.",
+  "replace": "ஆம்ரா தலையைச் சொறிந்துகொள்ள தலைமுடியை அவிழ்த்து விட்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'he was sure he would be able to keep it from her' is past tense; Tamil shifts to present 'நம்புகிறான்'",
+  "find": "மறைத்து வைக்க முடியும் என்று நம்புகிறான்.",
+  "replace": "மறைத்து வைக்க முடியும் என்று நம்பினான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'tipped it out' means she emptied the water out of the bowl; 'தண்ணீரைக் கொட்டுவாள்' is vague and misses 'it' (the bowl)",
+  "find": "தண்ணீரைக் கொட்டுவாள்.",
+  "replace": "பானையைக் கவிழ்த்துக் கொட்டுவாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'took a very small bite out of the edge' — she cut a notch with the shears, not bit it with her teeth",
+  "find": "அவள் விளிம்பில் மிகச் சிறிய கடியைக் கடித்தாள்.",
+  "replace": "அவள் விளிம்பில் மிகச் சிறிய கடியைக் கத்தரித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'She took a bit more, and then a bit more' continues the cutting, not biting",
+  "find": "இன்னும் கொஞ்சம் கடித்தாள். பிறகு இன்னும் கொஞ்சம்.",
+  "replace": "இன்னும் கொஞ்சம் கத்தரித்தாள். பிறகு இன்னும் கொஞ்சம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'counted it from end to end' means from sunrise to sunset, not 'காலை முதல் இரவு வரை'",
+  "find": "மறுநாள் காலை முதல் இரவு வரை முழுவதும் எண்ணிப் பார்த்தாள்.",
+  "replace": "மறுநாள் சூரிய உதயம் முதல் சூரிய அஸ்தமனம் வரை முழுவதும் எண்ணிப் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'the rest' is four people (Sasya and Gaja plus the other three), so 'மற்ற மூவருக்கும்' wrongly says three",
+  "find": "மற்ற மூவருக்கும் தலா பன்னிரண்டு கொடுத்தாள்.",
+  "replace": "மற்றவர்களுக்கும் தலா பன்னிரண்டு கொடுத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'shorter' here means the bowls are shallower/smaller, not 'சுருக்கமாகிவிட்டன' (shrunk in length)",
+  "find": "இப்போது எல்லாப் பானைகளும் சுருக்கமாகிவிட்டன.",
+  "replace": "இப்போது எல்லாப் பானைகளும் கொஞ்சம் தாழ்ந்துவிட்டன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'bite' in the rim should be 'cut' (கத்தரித்தாள்), as fixed earlier",
+  "find": "விளிம்பில் முதல் கடிக்கு எதிர்ப்புறமாக இரண்டாவது கடியைக் கடித்தாள்.",
+  "replace": "விளிம்பில் முதல் கத்தரிப்புக்கு எதிர்ப்புறமாக இரண்டாவது கத்தரிப்பைக் கத்தரித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "rake is a garden tool, not a sickle (அரிவாள்)",
+  "find": "துருவா மகிக்கு ஒரு அரிவாளைக் கடன் கொடுத்தான்.",
+  "replace": "துருவா மகிக்கு ஒரு கரண்டியைக் கடன் கொடுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'as big as beans' mistranslated; 'அவரை' is a person, not beans",
+  "find": "பிறகு அவரை அளவுக்குப் பெரிய சில துளிகள் விழுந்தன.",
+  "replace": "பிறகு அவரைக் காய் அளவுக்குப் பெரிய சில துளிகள் விழுந்தன.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'two bites in its rim' — the story uses கத்தரிப்பு for the bites",
+  "find": "விளிம்பில் இரண்டு கடிகள் இருந்தன.",
+  "replace": "விளிம்பில் இரண்டு கத்தரிப்புகள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'her sleeves' is plural; 'கை சட்டை' should be 'கைச் சட்டைகள்'",
+  "find": "கை சட்டை தோள் வரை நனைந்திருந்தது.",
+  "replace": "கைச் சட்டைகள் தோள் வரை நனைந்திருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'he had never been so fond of her' — 'பிடித்ததே இல்லை' means he never liked her",
+  "find": "அவனுக்கு அவளை இவ்வளவு பிடித்ததே இல்லை.",
+  "replace": "அவனுக்கு அவளை இவ்வளவு பிடித்ததே இல்லை என்று ஆனது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'You'll catch your death' is a warning of illness, not 'die of a cold'",
+  "find": "ஜலதோஷம் பிடிச்சு செத்துடுவ, என் பொண்ணே!",
+  "replace": "ஜலதோஷம் பிடிச்சு உடம்பு கெட்டுப்போகும், என் பொண்ணே!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'relieved' mistranslated as 'மனசு இறங்கியிருந்தது' (felt low)",
+  "find": "அவன் மனசு அப்படி இறங்கியிருந்தது, கண்ணில் நீர் வந்தது.",
+  "replace": "அவனுக்கு அப்படி ஒரு நிம்மதி, கண்ணில் நீர் வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'two extra' — 'கூடுதலாத்தான்' adds an unwarranted 'only'; keep it simple",
+  "find": "எனக்கும் ரெண்டு கூடுதலாத்தான் கொடுத்தா,",
+  "replace": "எனக்கும் ரெண்டு கூடுதலாகக் கொடுத்தா,",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "Sasya is a woman (earlier fix: என்றாள் சஸ்யா)",
+  "find": "என்றான் சஸ்யா",
+  "replace": "என்றாள் சஸ்யா",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "Sasya is a woman",
+  "find": "என்று கத்தினான் சஸ்யா",
+  "replace": "என்று கத்தினாள் சஸ்யா",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "meaning reversed: it was fairer than when they were honest",
+  "find": "நீங்க எல்லாரும் நேர்மையா இருந்தப்பவே இதை விட ரொம்ப நியாயமா இருந்திருக்கு.",
+  "replace": "நீங்க எல்லாரும் நேர்மையா இருந்ததை விட இது ரொம்ப நியாயமா இருந்திருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'in a year or two' misread as 'after a year or two'",
+  "find": "இது ஒரு வருஷமோ ரெண்டு வருஷமோ ஆனா, எல்லாரும் சிரித்து மறந்திருப்பார்கள்.",
+  "replace": "ஒரு வருஷமோ ரெண்டு வருஷமோ ஆனா, இதை எல்லாரும் சிரித்து மறந்திருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'two bites gone' should match the earlier word கத்தரிப்பு",
+  "find": "இரண்டு கடிகள் போன பானையின் மேல்",
+  "replace": "இரண்டு கத்தரிப்புகள் போன பானையின் மேல்",
+  "kept": true
+ }
+]

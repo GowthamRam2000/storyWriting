@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'hollow' is உள்ளே வெற்றியான, which is not natural Tamil; should be உள்ளே காலியான",
+  "find": "ஒரு நீளமான உள்ளே வெற்றியான மூங்கில் இருந்தது",
+  "replace": "ஒரு நீளமான உள்ளே காலியான மூங்கில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "added phrase not in the English",
+  "find": "ஒரு நிச்சயமற்ற நிலை. சிறிது நேரம் அமைதி.",
+  "replace": "சிறிது நேரம் அமைதி.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'They used to go round by the marsh' is past habit, not a single past event",
+  "find": "சதுப்பு நிலம் வழியாகச் சுற்றிப் போனார்கள்.",
+  "replace": "சதுப்பு நிலம் வழியாகச் சுற்றிப் போவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'You could see right through it' means it was transparent, not that you could peer inside",
+  "find": "அதைப் பார்த்தா உள்ளே ஊடுருவிப் பார்க்க முடிந்தது.",
+  "replace": "அதைப் பார்த்தா அதுக்கு வழியாகவே பார்க்க முடிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'I had started to feel it myself' is about the narrator beginning to feel it, not 'it started for me'",
+  "find": "எனக்கே அது தொடங்கிவிட்டது.",
+  "replace": "நானே அதை உணரத் தொடங்கிவிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'softly' is மெதுவாக (slowly); should be மெல்ல",
+  "find": "மிக மெதுவாகச் சொல்வேன்",
+  "replace": "மிக மெல்லச் சொல்வேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'the soot had run' — soot is புகைக்கரி, not மை (ink)",
+  "find": "மை கரைந்து ஓடியிருந்தது",
+  "replace": "புகைக்கரி கரைந்து ஓடியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'I was down before it got light' means she came down from the tree before dawn, not 'came down below'; also 'my own face on' is a disguise phrase, and 'she kept touching me' has the subject mixed up",
+  "find": "விடியும் முன்னே கீழே வந்துவிட்டேன். என் சொந்த முகத்தோடு.",
+  "replace": "விடியும் முன்னே மரத்திலிருந்து கீழே இறங்கிவிட்டேன். என் சொந்த முகத்தோடு.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'when she went by' means when she passed by me, not when I passed",
+  "find": "நான் கடந்து போகும்போது என் தலையில் கை வைப்பாள்.",
+  "replace": "அவள் கடந்து போகும்போது என் தலையில் கை வைப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'You're never warm' — 'சூடு வரமாட்டேங்குதே' is not natural; she means the girl is never warm to the touch",
+  "find": "உனக்கு ஒருபோதும் சூடு வரமாட்டேங்குதே.",
+  "replace": "உன் உடம்பு ஒருபோதும் சூடா இருக்கவே இல்லையே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'right in underneath' means she came right under the tree, not straight down; also 'a step at a time' is fine",
+  "find": "நேராக கீழே, வேர்கள் இருக்கும் இடத்துக்கு வந்தாள்",
+  "replace": "நேராக மரத்துக்கு அடியில், வேர்கள் இருக்கும் இடத்துக்கு வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'புளியங்காய் சாதம்' means raw tamarind fruit rice; tamarind rice is 'புளியோதரை'",
+  "find": "புளியங்காய் சாதம்",
+  "replace": "புளியோதரை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'உனக்கும் ஒரு அம்மா இருந்திருப்பாங்க' mixes singular 'உனக்கு' with plural verb; should be 'இருந்திருப்பா'",
+  "find": "உனக்கும் ஒரு அம்மா இருந்திருப்பாங்க",
+  "replace": "உனக்கும் ஒரு அம்மா இருந்திருப்பா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'அவன்ல இப்போ பெரிசா ஒண்ணும் மிச்சம் இல்லை' is awkward; 'hardly any of him left' is 'அவனில் இப்போ பெரிதாக ஒன்றும் மிச்சம் இல்லை'",
+  "find": "அவன்ல இப்போ பெரிசா ஒண்ணும் மிச்சம் இல்லை",
+  "replace": "அவனில் இப்போ பெரிதாக ஒன்றும் மிச்சம் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'என்னிடம் மரியாதைக் குறைவாக நடந்துகொள்ளக்கூடாது' is not natural; 'so as not to be rude to me' is 'என்னை அவமதிக்காதபடி'",
+  "find": "என்னிடம் மரியாதைக் குறைவாக நடந்துகொள்ளக்கூடாது என்பதற்காக",
+  "replace": "என்னை அவமதிக்காதபடி",
+  "kept": true
+ }
+]

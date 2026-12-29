@@ -1,0 +1,338 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'sleeve' is சட்டை (shirt), not கையின் சட்டை; the English says he nudged it with his sleeve",
+  "find": "கையின் சட்டையால் அதைத் தள்ளிவிட்டான்",
+  "replace": "தன் சட்டைக் கையால் அதைத் தள்ளிவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'a pawn' is a chess piece, not a 'quarter' (காலாள்); also 'for a month' should be 'ஒரு மாதம்'",
+  "find": "ஒருமுறை ஒரு காலாளுக்காக ஒரு மாதம் பேசவே இல்லை",
+  "replace": "ஒருமுறை ஒரு காய்க்காக ஒரு மாதம் பேசவே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'saying so ... and about himself' — the English says each claimed to be the best, and each said it about himself; the Tamil drops the second part and reads awkwardly",
+  "find": "அவ்வளவு காலமாக இருவரும் தன்னைத்தான் சிறந்தவன் என்று சொல்லிக்கொண்டிருந்ததால்",
+  "replace": "அவ்வளவு காலமாக இருவரும் தன்னைத்தான் சிறந்தவன் என்று சொல்லிக்கொண்டும், அதைப் பற்றியே பேசிக்கொண்டும் இருந்ததால்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'herald' is a messenger/crier, not a drummer (முரசறைபவர்)",
+  "find": "அதைச் சொல்ல ஒரு முரசறைபவர் இருந்தார்",
+  "replace": "அதைச் சொல்ல ஒரு அறிவிப்பாளர் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'his thumb on top of his elephant' — the elephant is a chess piece; 'யானையின் மேல்' is fine but the sentence mixes past and present; also 'remembered Farrukh getting up to go' is rendered as 'remembered Farrukh'",
+  "find": "ஃபர்ருக் எழுந்து போகிறதை நினைவில் வைத்திருந்தான்—சாயம் பூசிய சிவப்புத் தாடியுள்ள பருமனான ஒருவர், யானையின் மேல் கட்டைவிரலை வைத்துக்கொண்டு அங்கேயே நின்றார்",
+  "replace": "ஃபர்ருக் எழுந்து போகப் புறப்படுவதை நினைவில் வைத்திருந்தான்—சாயம் பூசிய சிவப்புத் தாடியுள்ள பருமனான ஒருவர், யானையின் மேல் கட்டைவிரலை வைத்துக்கொண்டு அங்கேயே நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 14,
+  "why": "'moves' here are chess moves, not games (ஆட்டங்கள்); and 'a pawn' is a piece, not காலாள்",
+  "find": "ஒரு வருஷத்தில் சுமார் ஒன்பது ஆட்டங்கள் போடலாம். ஒருவருக்கு நான்கு, இன்னொருவருக்கு ஐந்து. முன்பு ஒரு ஆட்டத்தை முடித்து சண்டை போடத் தொடங்குவதற்குள் எடுத்துக்கொண்ட நேரத்தில், இப்போது இருவரும் ஒரு காலாளை மட்டுமே நகர்த்தியிருந்தார்கள்",
+  "replace": "ஒரு வருஷத்தில் சுமார் ஒன்பது நகர்வுகள் செய்யலாம். ஒருவருக்கு நான்கு, இன்னொருவருக்கு ஐந்து. முன்பு ஒரு ஆட்டத்தை முடித்து சண்டை போடத் தொடங்குவதற்குள் எடுத்துக்கொண்ட நேரத்தில், இப்போது இருவரும் ஒரு காயை மட்டுமே நகர்த்தியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "'I have seen better play from a hen' — 'கோழியிடமிருந்தே' is awkward; 'கோழியிடம்' is the natural form",
+  "find": "கோழியிடமிருந்தே இதைவிட நல்ல ஆட்டம் பார்த்திருக்கிறேன்",
+  "replace": "கோழியிடம் கூட இதைவிட நல்ல ஆட்டம் பார்த்திருக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "'I hope that it is hot on YOU' — the Tamil 'உன்மேலேயே அது அதிகமாக இருக்கட்டும்' loses the joke's 'hot on you'; 'வெயில்' is heat, fine, but the sentence should read naturally",
+  "find": "உன்மேலேயே அது அதிகமாக இருக்கட்டும்",
+  "replace": "உன் மேலேயே அது அதிகமாக இருக்கட்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'held it to the light' means held up to the light to look, not showed it in the light",
+  "find": "விளக்கு வெளிச்சத்தில் அதைக் காட்டினார்",
+  "replace": "விளக்கு வெளிச்சத்தில் அதை உயர்த்திப் பிடித்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'pawn' is காய், not காலாள் (foot soldier); one word for one thing",
+  "find": "அந்தப் பாவம் காலாள் உனக்கு என்ன தீங்கு செய்தது",
+  "replace": "அந்தப் பாவம் காய் உனக்கு என்ன தீங்கு செய்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'last for nearly as long as it took the rice to cook' — the Tamil says he could play until the rice was done, losing 'nearly' and the sense of lasting",
+  "find": "சோறு வெந்து முடியும் நேரம் வரை ஆடிக்கொண்டிருக்க முடிந்தது",
+  "replace": "சோறு வெந்து முடியும் நேரம் கிட்டத்தட்ட வரை ஆடிக்கொண்டிருக்க முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'You will never be any good' is about playing chess, not about being a brave warrior; 'too polite' is ரொம்ப பணிவானவன்",
+  "find": "உன்னால் ஒருபோதும் நல்ல வீரனாக முடியாது",
+  "replace": "உன்னால் ஒருபோதும் நல்ல ஆட்டக்காரனாக முடியாது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'You are too polite' needs a verb; 'நீ ரொம்ப பணிவு' is not natural Tamil",
+  "find": "நீ ரொம்ப பணிவு",
+  "replace": "நீ ரொம்ப பணிவானவன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'for him' means longer than usual for him; the Tamil says unusually short",
+  "find": "அவருக்கே அசாதாரணமாக சிறிது நேரம் சும்மா இருந்தார்",
+  "replace": "அவருக்கே அசாதாரணமாக நீண்ட நேரம் சும்மா இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'like a curtain with a hook gone' — சட்டை is a shirt; the English is a curtain (திரைச்சீலை)",
+  "find": "கொக்கி ஒன்று கழன்ற சட்டை போல",
+  "replace": "கொக்கி ஒன்று கழன்ற திரைச்சீலை போல",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'rook' is கோட்டை; 'ஆட்டங்கள்' means games, but the English is moves (நகர்வுகள்)",
+  "find": "உனக்கு மூன்று ஆட்டங்கள் தருகிறேன்",
+  "replace": "உனக்கு மூன்று நகர்வுகள் தருகிறேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'a clean sheet' is a blank sheet of paper, not an empty paper; 'வெற்றுக் காகிதம்' is odd",
+  "find": "வெற்றுக் காகிதத்தை முன்னால் வைத்துக்கொண்டு",
+  "replace": "வெறும் காகிதத்தை முன்னால் வைத்துக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'what he had meant about the hailstorm' — 'meant' is உட்கருத்து, not 'said'",
+  "find": "ஆலங்கட்டி மழையைப் பற்றி அவர் என்ன சொன்னார் என்று",
+  "replace": "ஆலங்கட்டி மழையைப் பற்றி அவர் என்ன உட்கருத்தில் சொன்னார் என்று",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'Pawn to the third square' — காலாள் should be காய், consistent with the rest",
+  "find": "காலாள் மூன்றாம் கட்டத்துக்கு",
+  "replace": "காய் மூன்றாம் கட்டத்துக்கு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong person: 'I would be found out' became 'we'",
+  "find": "தான் கண்டிப்பாகப் பிடிபடுவோம் என்று அவன் உறுதியாக நம்பினான்",
+  "replace": "தான் கண்டிப்பாகப் பிடிபடுவான் என்று அவன் உறுதியாக நம்பினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'moves' should be நகர்வுகள், not ஆட்டங்கள் (games)",
+  "find": "சுமார் நான்கு ஆட்டங்களில் தோற்றுவிடுவான்",
+  "replace": "சுமார் நான்கு நகர்வுகளில் தோற்றுவிடுவான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'sitting in Farrukh's head' is a thought, not literally sitting; 'seen something' is past perfect",
+  "find": "ஃபர்ருக்கின் தலையில் உட்கார்ந்திருந்ததால் இரவில் எழுவான்—அங்கிருந்து ஏதோ ஒன்று பிடிபட்டிருக்கும்",
+  "replace": "ஃபர்ருக்கின் தலைக்குள் இருந்ததால் இரவில் எழுவான்—அங்கிருந்து ஏதோ ஒன்று பிடிபட்டிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'eight games' should be ஆட்டங்கள் (plural)",
+  "find": "ஒரே நேரத்தில் எட்டு ஆட்டம் ஆடக்கூடிய",
+  "replace": "ஒரே நேரத்தில் எட்டு ஆட்டங்கள் ஆடக்கூடிய",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'pawn' should be காலாள் (as fixed earlier), not காலாள்'s move wording; also 'one-square step' = ஒரு கட்டம் நகரும்",
+  "find": "ஒரு கட்டம் மட்டும் நகரும் காலாளின் ஆட்டம்",
+  "replace": "ஒரு கட்டம் மட்டும் நகரும் காலாளின் நகர்வு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'he would have sworn that there was no such move in there' — Tamil says 'இருக்கும் என்று சத்தியம் செய்திருப்பான்' (would have sworn there WAS such a move), opposite meaning",
+  "find": "அங்கே அப்படி ஒரு ஆட்டம் இருக்கும் என்று அவன் சத்தியம் செய்திருப்பான்",
+  "replace": "அங்கே அப்படி ஒரு நகர்வே இல்லை என்று அவன் சத்தியம் செய்திருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'காலாள்' (pawn) was corrected to 'காய்' on earlier pages; keep one word",
+  "find": "ஒரு காலாளுக்காக ஒரு கோட்டையையே வீசி எறிவார்",
+  "replace": "ஒரு காய்க்காக ஒரு கோட்டையையே வீசி எறிவார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'கடிதம் கொண்டு வருபவருக்குத் தண்ணீர் கொடுப்பதற்கு' adds 'கடிதம்' and 'கொடுப்பதற்கு'; the English is 'before the bearer had been given his water'",
+  "find": "கடிதம் கொண்டு வருபவருக்குத் தண்ணீர் கொடுப்பதற்கு முன்பே பதில் தயாராக இருக்கும்",
+  "replace": "கடிதம் கொண்டு வருபவருக்குத் தண்ணீர் தருவதற்கு முன்பே பதில் தயாராக இருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'ஆட்டம் இல்லை' means 'no game'; the English is 'There was no move' (no way to move)",
+  "find": "ஆட்டம் இல்லை. ஜுபைர் எழுதிக் கேட்க முடியாது",
+  "replace": "நகர்வு இல்லை. ஜுபைர் எழுதிக் கேட்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'இவ்வளவு அகங்காரமாக இருக்க முடியும்' is unclear; the English is 'that anybody would be so rude about'",
+  "find": "பலகையில் ஒரே ஒரு கட்டம்தான் இவ்வளவு அகங்காரமாக இருக்க முடியும்",
+  "replace": "பலகையில் ஒரே ஒரு கட்டம்தான் இப்படி அகங்காரமாகப் பேசப்படும் ஒன்று",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'கேட்டதற்கு வருந்துகிறேன்' means 'sorry for asking'; the English is 'I am sorry about the tree'",
+  "find": "*மரத்தைப் பற்றிக் கேட்டதற்கு வருந்துகிறேன்*",
+  "replace": "*மரத்தைப் பற்றி வருந்துகிறேன்*",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'வயிறு கட்டிக்கொண்டு' is not Tamil; the English is 'with his stomach in a knot' (fear)",
+  "find": "வயிறு கட்டிக்கொண்டு போனான்",
+  "replace": "வயிறு கலங்கிக்கொண்டு போனான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'shutters' is கதவுச் சட்டம், not கதவுச் சட்டங்கள் (which reads as door frames); also 'putting up the shutters' = கதவை அடைத்துக்கொண்டிருந்தான்",
+  "find": "அவன் கதவுச் சட்டங்களைப் போட்டுக்கொண்டிருந்த சமயம்",
+  "replace": "அவன் கதவை அடைத்துக்கொண்டிருந்த சமயம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'boiled egg' was earlier fixed as கோழி; here it is வேகவைத்த முட்டை — keep one word for one thing",
+  "find": "வேகவைத்த முட்டையிடமிருந்து இதைவிட நல்ல ஆட்டம் பார்த்திருக்கிறேன் என்று அதில் இருந்தது",
+  "replace": "கோழியிடம் கூட இதைவிட நல்ல ஆட்டம் பார்த்திருக்கிறேன் என்று அதில் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'the move' was fixed as நகர்வு throughout; ஆட்டம் means game",
+  "find": "ஆட்டத்தை எழுதிக்கொள்ளச் சொன்னார்",
+  "replace": "நகர்வை எழுதிக்கொள்ளச் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'played it' = the move, not ஆடிக்கொண்டிருக்கிறேன் (playing the game)",
+  "find": "அதிலிருந்து இதுவரை நான்தான் ஆடிக்கொண்டிருக்கிறேன்",
+  "replace": "அதிலிருந்து இதுவரை நான்தான் அதை எழுதி அனுப்பிக்கொண்டிருக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'best player' was fixed as ஆட்டக்காரர்; வீரர் means warrior",
+  "find": "நான் பார்த்ததில் நீங்கள்தான் சிறந்த வீரர்",
+  "replace": "நான் பார்த்ததில் நீங்கள்தான் சிறந்த ஆட்டக்காரர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'beet' is a vegetable name; பீட் ரூட் is English left in Tamil letters",
+  "find": "பீட் ரூட் போல சிவந்துபோயிருந்தான்",
+  "replace": "பீட் கிழங்கு போல சிவந்துபோயிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'two columns' is இரண்டு பத்திகள் (paragraphs); should be இரண்டு நிரல்கள்",
+  "find": "காகிதம் எடுத்து, இரண்டு பத்திகள் போட வேண்டியிருந்தது",
+  "replace": "காகிதம் எடுத்து, இரண்டு நிரல்கள் போட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'pawn' should be காய், not காலாள் (consistent with earlier fixes)",
+  "find": "\"அந்த *காலாள்!*\" என்றான் ஜுபைர். \"அது உன்னுடையதா! அந்தத் தந்திரமான சின்னக் காலாள்!",
+  "replace": "\"அந்த *காய்!*\" என்றான் ஜுபைர். \"அது உன்னுடையதா! அந்தத் தந்திரமான சின்னக் காய்!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'sick with fright' is பயத்தால் உடம்பு சரியில்லாமல் போய்விட்டது — wrong meaning; she was sick with fear",
+  "find": "\"எனக்குப் பயத்தில் உடம்பு சரியில்லாமல் போய்விட்டது,\" என்றாள் மர்ஜான்.",
+  "replace": "\"எனக்குப் பயத்தால் உடம்பே சரியில்லாமல் போய்விட்டது,\" என்றாள் மர்ஜான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'pawn' should be காய், not காலாள்",
+  "find": "அவளுடைய சிறிய காலாள்களில் ஒன்று அதன் பக்கத்தில் நின்றிருந்தது",
+  "replace": "அவளுடைய சிறிய காய்களில் ஒன்று அதன் பக்கத்தில் நின்றிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'pawn' should be காய், not காலாள்",
+  "find": "அந்தச் சிறிய காலாளை ஒரு கட்டம் தள்ளினார்",
+  "replace": "அந்தச் சிறிய காயை ஒரு கட்டம் தள்ளினார்",
+  "kept": false
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'under a bit of thatch' means the vat is under a thatched roof, not that the thatch is low",
+  "find": "நடுவில் தொட்டி, ஒரு கொஞ்சம் புல்லால் வேயப்பட்ட கீழே.",
+  "replace": "நடுவில் தொட்டி, கொஞ்சம் புல்லால் வேயப்பட்ட ஒரு குடிசைக்குள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'two cousins' is not 'இரண்டு ஒன்றுவிட்ட சகோதரர்கள்' (that means two cousins of each other); the English says the two cousins",
+  "find": "ரெண்டு ஒன்றுவிட்ட சகோதரர்கள் ஒரு துணியைத் தூக்கிக்கொண்டிருந்தார்கள்.",
+  "replace": "அந்த ரெண்டு ஒன்றுவிட்ட சகோதரர்களும் ஒரு துணியைத் தூக்கிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'hold it in the air' is not 'காற்றில்' (in the wind); it means held up in the air",
+  "find": "ஆனால் அதைக் காற்றில் பத்து மூச்சு நேரம் பிடித்து வைத்துப் பாருங்கள்!",
+  "replace": "ஆனால் அதைக் காற்றில் அல்ல, கையில் தூக்கிப் பிடித்து பத்து மூச்சு நேரம் வைத்துப் பாருங்கள்!",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "wrong meaning: 'keep your great thumbs out of it' is a command to keep the thumbs out, not to stop putting them in",
+  "find": "அதோட, உங்க பெரிய கட்டைவிரலை அதிலே விட்டுக்கிட்டு இருக்காதீங்க.",
+  "replace": "அதோட, உங்க பெரிய கட்டைவிரலை அதிலே வைக்காம பார்த்துக்கோங்க.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'where you could hardly hear' means you could not hear well there, not that there was no sound",
+  "find": "அவர்கள் ஓடையின் அருகில் போயிருந்தார்கள். அங்கே சத்தம் கேட்காது.",
+  "replace": "அவர்கள் ஓடையின் அருகில் போயிருந்தார்கள். அங்கே சத்தம் ஒழுங்கா கேட்காது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong word: beans are அவரை, not பயிர் விதைகள் (crop seeds)",
+  "find": "கட்டய்யா பயிர் விதைகளை வைத்துக் கணக்குப் போட்டான்.",
+  "replace": "கட்டய்யா அவரைக் காய்களை வைத்துக் கணக்குப் போட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'caught up a tree' means stuck up a tree, not caught for climbing it",
+  "find": "மரத்தின் மேல் ஏறியதற்காகப் பிடிபட்ட ரெண்டு பையன்களைப் போல",
+  "replace": "மரத்தின் மேல் ஏறி மாட்டிக்கொண்ட ரெண்டு பையன்களைப் போல",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'all but the dogs' — the dogs did not sleep; the Tamil says the whole lane slept, leaving out that the dogs stayed awake",
+  "find": "அன்று இரவு தெரு முழுவதும் தூங்கியது. நாய்கள் மட்டும் தவிப்போடு எழுந்து எழுந்து பார்த்துக்கொண்டிருந்தன.",
+  "replace": "அன்று இரவு நாய்களைத் தவிர தெரு முழுவதும் தூங்கியது. நாய்கள் மட்டும் தவிப்போடு எழுந்து எழுந்து பார்த்துக்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Every other evening' means one evening out of two, not 'the next day'",
+  "find": "ஒவ்வொரு மறு நாள் சாயங்காலமும்",
+  "replace": "ஒவ்வொரு இரண்டாவது சாயங்காலமும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'It's warm' is about the weather being warm, not the sun being too hot",
+  "find": "வெயில் கொஞ்சம் அதிகமா இருக்கு.",
+  "replace": "கொஞ்சம் வெதுவெதுப்பா இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'warm' smell turned into 'hot' (வெதுவெதுப்பான); the English says a warm, stable-like smell",
+  "find": "பழைய வாடை ஒரு வெதுவெதுப்பான வாடை, தொழுவம் போல",
+  "replace": "பழைய வாடை ஒரு இதமான வாடை, தொழுவம் போல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "wrong meaning: 'look on your stick' is a divining stick, not 'கம்பி' (wire/rod)",
+  "find": "நீ போய் உன் கம்பியைப் பாரு",
+  "replace": "நீ போய் உன் கோலைப் பாரு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'against the wall' means standing with their backs to the wall, not 'சுவரோடு சுவராக' (wall to wall)",
+  "find": "சுவரோடு சுவராக",
+  "replace": "சுவரை ஒட்டி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'temple cloth' mistranslated as 'கோயில் துணை' (temple companion)",
+  "find": "இது கோயில் துணை!",
+  "replace": "இது கோயில் துணி!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'exactly the middle' means the middle of the vat, not 'நடுவழியா' (midway)",
+  "find": "அது சரியா நடுவழியா இருந்தது!",
+  "replace": "அது சரியா நடுவுலதான் இருந்தது!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'உதைத்து அடிக்க' means kick, not beat the mats",
+  "find": "பாய்களை உதைத்து அடிக்க அவள் உள்ளே போனாள்.",
+  "replace": "பாய்களை உதைத்துத் தட்ட அவள் உள்ளே போனாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'உங்க வீட்டுக்காரர்' means your husband; here it is the other old man, so it should be 'உங்க ஆளு'",
+  "find": "அப்போ உங்க வீட்டுக்காரர் இராத்திரியிலே",
+  "replace": "அப்போ உங்க ஆளு இராத்திரியிலே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'உங்க வீட்டுக்காரர்' means your husband; here it is the other old man",
+  "find": "ஏன்னா உங்க வீட்டுக்காரர் பகல்லே போதுமான அளவு போடவே விடமாட்டாரே.",
+  "replace": "ஏன்னா உங்க ஆளு பகல்லே போதுமான அளவு போடவே விடமாட்டாரே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'எங்க வீட்டுக்காரர்' means our husband; here it is her own old man",
+  "find": "அப்புறம் எங்க வீட்டுக்காரர் வெளியே வந்து அதைச் சுவைச்சுப் பார்ப்பாரு.",
+  "replace": "அப்புறம் எங்க ஆளு வெளியே வந்து அதைச் சுவைச்சுப் பார்ப்பாரு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'எங்க வீட்டுக்காரர்' means our husband; here it is her own old man",
+  "find": "அப்புறம் எங்க வீட்டுக்காரர் அதைச் சுவைச்சுப் பார்ப்பாரு.",
+  "replace": "அப்புறம் எங்க ஆளு அதைச் சுவைச்சுப் பார்ப்பாரு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'உயிரோடு கவலைப்பட்டிராத' is not natural; the English is 'care passionately'",
+  "find": "யாராவது ஒருவர் உயிரோடு கவலைப்பட்டிராத ஒரு நாள்கூட இல்லை.",
+  "replace": "யாராவது ஒருவர் உயிர்ப்போல கவலைப்பட்டிராத ஒரு நாள்கூட இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'a new vat's a weakling' means it is weak, not 'a weakness'",
+  "find": "ஆனால் புதிய தொட்டி ஒரு பலவீனம்.",
+  "replace": "ஆனால் புதிய தொட்டி ஒரு பலவீனமானது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'skimmed milk' is milk with the cream removed, not thick milk",
+  "find": "அது கெட்டியான பாலின் மெலிதான நீல நிறமாக இருந்தது.",
+  "replace": "அது கெட்டியான பாலிலிருந்து ஆடை எடுத்த பாலின் மெலிதான நீல நிறமாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'வீட்டுக்காரர்' was already fixed to 'ஆளு' on earlier pages",
+  "find": "எங்க வீட்டுக்காரர் நாய்க்குக் கூட",
+  "replace": "எங்க ஆளு நாய்க்குக் கூட",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'over the stake' means across the stake, not standing on it",
+  "find": "அவள் கம்பத்தின் மேல் வைத்து அவனை முறைத்துப் பார்த்தாள்.",
+  "replace": "அவள் கம்பத்தைத் தாண்டி அவனை முறைத்துப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'stick' is கோல், already fixed earlier; கம்பி is wire",
+  "find": "கம்பியையும் மறந்துவிட்டார்.",
+  "replace": "கோலையும் மறந்துவிட்டார்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'you can afford to ask' means you are free to ask, not 'you have courage'",
+  "find": "நீ கேட்கலாம், தைரியம் இருக்கு",
+  "replace": "நீ தாராளமாகக் கேட்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'the day before' is the day before the ships sailed, not 'the day before going'",
+  "find": "போவதற்கு முந்தின நாள் நான் அங்கே இருந்தேன்",
+  "replace": "கப்பல்கள் புறப்படுவதற்கு முந்தின நாள் நான் அங்கே இருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'captains' here are the ship captains who carry news, not leaders",
+  "find": "தலைவர்கள் வருவார்கள்",
+  "replace": "கப்பல் தலைவர்கள் வருவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'pay them the same' means the same amount for good or bad news, not 'for everything'",
+  "find": "நல்ல செய்தியோ கெட்ட செய்தியோ, எல்லாத்துக்கும் ஒரே மாதிரி கொடு",
+  "replace": "நல்ல செய்தியோ கெட்ட செய்தியோ, இரண்டுக்கும் ஒரே மாதிரி கொடு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'take' here means to accept the pearl, not to buy it",
+  "find": "பெரியதைத் தான் வாங்க முடியாது என்றான் அவன்",
+  "replace": "பெரியதைத் தான் ஏற்க முடியாது என்றான் அவன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'a boil' is a swelling/abscess, not a wound",
+  "find": "ஒரு காயம் தவிர",
+  "replace": "ஒரு கட்டி தவிர",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I watched him hear the music' — the narrator watched him as he heard the music, not how he stood",
+  "find": "இசையைக் கேட்டு அவன் எப்படி நின்றான் என்று பார்த்தேன்",
+  "replace": "இசையைக் கேட்டுக்கொண்டிருக்கும்போது அவனைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I'll give him his due' is an idiom; the literal Tamil means nothing",
+  "find": "அவனுக்கு உரியதைக் கொடுக்கிறேன், அவன் கத்தவில்லை",
+  "replace": "அவனுக்கு நியாயம் கொடுக்க வேண்டும், அவன் கத்தவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'crown' is முடி here, but the same word is used for 'hair' elsewhere; use கிரீடம் for the crown",
+  "find": "முடியை ஒரு தலையணையில் வைத்திருந்தான்",
+  "replace": "கிரீடத்தை ஒரு தலையணையில் வைத்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'he had a city, and a crown' — crown should be கிரீடம், consistent with the earlier fix",
+  "find": "ஒரு நகரம் இருந்தது, ஒரு முடி இருந்தது",
+  "replace": "ஒரு நகரம் இருந்தது, ஒரு கிரீடம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'நாலு பேர்' is colloquial; the English is plain narration, and 'நான்கு பேர்' reads naturally",
+  "find": "அங்கே அரசர்கள் ஒவ்வொருவராக மாறினார்கள், நாலு பேர்.",
+  "replace": "அங்கே அரசர்கள் ஒவ்வொருவராக மாறினார்கள், நான்கு பேர்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'காஞ்சி மனிதர்களைப் போல' means 'like Kanchi people' as persons; the English is 'talked like Kanchi people', i.e. like the people of Kanchi do",
+  "find": "காஞ்சி மனிதர்களைப் போலப் பேசினார்கள்",
+  "replace": "காஞ்சிக்காரர்களைப் போலப் பேசினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கேட்கப்பட வேண்டும் என்றே' is a passive construction no Tamil speaker would say; the English is 'on purpose to be asked'",
+  "find": "கேட்கப்பட வேண்டும் என்றே நான் வீட்டுக்குப் போயிருந்தேன்.",
+  "replace": "அவள் என்னிடம் கேட்க வேண்டும் என்றே நான் வீட்டுக்குப் போயிருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'தோல் உரிந்திருந்தது' means the skin had peeled off; the English is 'skinned from the sun', i.e. sunburnt",
+  "find": "தோள்கள் எல்லாம் வெயிலில் தோல் உரிந்திருந்தது",
+  "replace": "தோள்கள் எல்லாம் வெயிலில் கருகியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'அழுகையும் சிரிப்பும் ஒன்றாக வந்ததில் வார்த்தைகள் வெளியே வரவே இல்லை' is a fair rendering; but 'முடிந்துவிட்டது. பத்து நாள் ஆகிவிட்டது' loses 'It had been done for ten days' — the deed was done ten days ago",
+  "find": "முடிந்துவிட்டது. பத்து நாள் ஆகிவிட்டது.",
+  "replace": "முடிந்துவிட்டது. முடிந்து பத்து நாள் ஆகிவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'ஆள்காட்டி விரல்' is the index finger; the English is 'finger and thumb', so 'விரலுக்கும் கட்டைவிரலுக்கும்' is right — no change. But 'கடைசிப் பக்கத்திலிருந்து' is vague; 'from near the end' of the string",
+  "find": "சின்னது, கடைசிப் பக்கத்திலிருந்து",
+  "replace": "சின்னது, மாலையின் கடைசிப் பகுதியிலிருந்து",
+  "kept": true
+ }
+]

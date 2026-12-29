@@ -1,0 +1,266 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'beam' is உத்திரம், not கட்டை; 'oil press' is எண்ணெய் ஆட்டும் கருவி/மரம், and the beam is over it",
+  "find": "எண்ணெய் ஆட்டும் கட்டையின் மேலே ஒரு பெரிய உத்திரம் இருக்கிறது",
+  "replace": "எண்ணெய் ஆட்டும் கருவியின் மேலே ஒரு பெரிய உத்திரம் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'kneel up' means kneel upright on the beam; 'உட்கார' (sit) is wrong",
+  "find": "பெரிய உத்திரத்தின் மேலே முழங்காலிட்டு உட்கார வேண்டும்",
+  "replace": "பெரிய உத்திரத்தின் மேலே முழங்காலிட்டு நிமிர்ந்து நிற்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'You'll have that through' means she will cut right through the beam; the Tamil says 'break it'",
+  "find": "ஒரு நாள் அதை உடைத்துடுவே",
+  "replace": "ஒரு நாள் அதை வெட்டிக் கிழித்துடுவே",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'turning a lump of wet clay over in his fingers' — பிடித்துப் புரட்டுவது is not what the English says; he is rolling/turning it in his fingers",
+  "find": "கையில் ஈரமான களிமண்ணைப் பிடித்துப் புரட்டிக்கொண்டிருந்தார்",
+  "replace": "கையில் ஈரமான களிமண்ணை விரல்களால் புரட்டிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'sealing up presses' — the Tamil says 'when not sealing' which reverses the meaning",
+  "find": "முத்திரை போடாத நேரத்தில் வடக்குச் சுவரருகே இருக்கும் சிறையில் காவல்காரராக இருப்பார்",
+  "replace": "முத்திரை போடும் வேலை இல்லாத நேரத்தில் வடக்குச் சுவரருகே இருக்கும் சிறையில் காவல்காரராக இருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'autumn moon' — இலையுதிர் நிலவு is not natural; 'இலையுதிர் கால நிலவு' or 'கார் நிலவு'",
+  "find": "இலையுதிர் நிலவு நாளில்",
+  "replace": "இலையுதிர் கால நிலவு நாளில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English says he had stopped in the lane; the Tamil says he stood, losing 'stopped'",
+  "find": "சந்தில் அவர் நின்றார்.",
+  "replace": "சந்தில் அவர் நின்றுவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he couldn't see her' became 'she couldn't see'",
+  "find": "கதவு அவருக்குத் தெரியவில்லை. அவளும் தெரியவில்லை.",
+  "replace": "கதவு அவருக்குத் தெரியவில்லை. அவளும் அவருக்குத் தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'the edges coming off' means the edges are fading away, not melting",
+  "find": "அதன் ஓரங்கள் கரைந்து போகும்",
+  "replace": "அதன் ஓரங்கள் மங்கிப் போகும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'It's four years, nearly' — the Tamil says four years are about to pass",
+  "find": "நாலு வருஷம் ஆகப் போகிறது.",
+  "replace": "நாலு வருஷம் ஆகக் கிட்டத்தட்ட ஆகிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'a time that they had no oil to eat with' — the Tamil says one day, not a period",
+  "find": "ஒரு காலம் இருந்தது; அப்போது சாப்பிடுவதற்கே எண்ணெய் இல்லை.",
+  "replace": "ஒரு காலம் இருந்தது; அப்போது சாப்பாட்டுக்குக்கூட எண்ணெய் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'There's nobody to spare' means no one can be spared, not that no one has time",
+  "find": "யாருக்கும் நேரம் இல்லை.",
+  "replace": "யாரையும் விட்டுக் கொடுக்க முடியாது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'niche' is a wall recess, not குழி (pit)",
+  "find": "குழியருகே போகிறாள்",
+  "replace": "சுவர்க் குழியருகே போகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'He's out' means he has come out of prison; 'வாசல்ல வெளியே போறதைப் பார்த்தேன்' is wrong and 'வெளியே வந்துட்டார்' is unclear",
+  "find": "\"வெளியே வந்துட்டார்,\" என்றார் ரக்ஷ. \"வாசல்ல வெளியே போறதைப் பார்த்தேன். ஒல்லியா இருக்கார்.\"",
+  "replace": "\"வெளியே வந்துட்டார்,\" என்றார் ரக்ஷ. \"வாசலைக் கடந்து போறதைப் பார்த்தேன். ஒல்லியா இருக்கார்.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'up the lane' is சந்து, not சந்தை (market)",
+  "find": "திரும்பி, சந்தை நோக்கி மேலே பார்த்தாள்",
+  "replace": "திரும்பி, சந்து வழியே மேலே பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'washerwoman' is வண்ணத்தி, not வண்ணான் (washerman)",
+  "find": "வண்ணான் வீட்டுச் சுவரின் மேலே",
+  "replace": "வண்ணத்தி வீட்டுச் சுவரின் மேலே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'She can hear him shouting' — the one shouting is Tila, not Raksha; and 'Raksha has gone the other way' is about Raksha, so 'அவர்' is right for Raksha but the shouting must be Tila's",
+  "find": "அவர் அப்பாவின் பெயரைக் கத்துவது கேட்கிறது.",
+  "replace": "திலா அப்பாவின் பெயரைக் கத்துவது கேட்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'a dress that's too short' is 'ரொம்பச் சிறிய உடை' (too small), not 'too short'",
+  "find": "ரொம்பச் சிறிய உடையில் நிற்கும் அந்தப் பெண்ணைப் பார்க்கிறாள்.",
+  "replace": "ரொம்பக் குறுகிய உடையில் நிற்கும் அந்தப் பெண்ணைப் பார்க்கிறாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'the dyer' is சாயம் போடுபவர், but 'the washerwoman' was wrongly rendered வண்ணான் வீட்டுக்காரி (dyer's wife); earlier pages fixed it as வண்ணத்தி",
+  "find": "வண்ணான் வீட்டுக்காரி, \"என்ன, எல்லாத்தையுமா?\"",
+  "replace": "வண்ணத்தி, \"என்ன, எல்லாத்தையுமா?\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'does his' means puts out his lamps; 'தன் விளக்குகளை' is added and 'does' is missing",
+  "find": "சாயம் போடுபவர் ஒரு வார்த்தை கூடச் சொல்லாமல் தன் விளக்குகளை அணைத்துவிடுகிறார்.",
+  "replace": "சாயம் போடுபவர் ஒரு வார்த்தை கூடச் சொல்லாமல் அணைத்துவிடுகிறார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'goes along the wall' means walks beside the wall, not 'wall to wall'",
+  "find": "ஈரத் துணியை எடுத்துக்கொண்டு சுவரோடு சுவராக நடந்து அணைக்கிறாள்",
+  "replace": "ஈரத் துணியை எடுத்துக்கொண்டு சுவரோரமாக நடந்து அணைக்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'it goes dark' means the lamp is put out, not 'there is darkness'",
+  "find": "என்கிறார்கள். அங்கே இருள்.",
+  "replace": "என்கிறார்கள். அங்கே இருட்டாகிவிடுகிறது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'They don't say anything to him' — the Tamil omits 'to him'",
+  "find": "அவரிடம் எதுவும் சொல்லவில்லை.",
+  "replace": "அவரிடம் எதுவும் சொல்லவில்லை அவர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'He says that it's absolutely ridiculous' — subject is the man, not 'it'",
+  "find": "இது முற்றிலும் அபத்தம் என்றார்.",
+  "replace": "இது முற்றிலும் அபத்தம் என்றார் அவர்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'They were calling it over the wall' — 'it' (the news) is missing",
+  "find": "\"சுவத்துக்கு மேலே கத்திச் சொல்லிக்கொண்டிருந்தாங்க.\"",
+  "replace": "\"சுவத்துக்கு மேலே அதைக் கத்திச் சொல்லிக்கொண்டிருந்தாங்க.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'It takes her two breaths' means she pauses to breathe twice, not 'takes two breaths'",
+  "find": "கிழவி குனிகிறாள். இரண்டு மூச்சு எடுக்கிறாள்.",
+  "replace": "கிழவி குனிகிறாள். அதற்கு இரண்டு மூச்சு ஆகிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'He's got hold of her sleeve' is 'sleeve' (கை), not 'hand' (கை); the English says sleeve, and the Tamil 'கையைப் பிடித்திருக்கிறான்' means hand. Use 'சட்டையின் கையை'",
+  "find": "அவன் அவளுடைய கையைப் பிடித்திருக்கிறான்.",
+  "replace": "அவன் அவளுடைய சட்டையின் கையைப் பிடித்திருக்கிறான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'It's a long way up, round by the bend' — 'up' (மேலே) is left out; 'ரொம்பத் தூரத்தில்' alone loses the upward direction",
+  "find": "வளைவைச் சுற்றி, ரொம்பத் தூரத்தில்.",
+  "replace": "வளைவைச் சுற்றி, ரொம்பத் தூரத்தில் மேலே.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'you can hear where the plaster stops and the bricks begin' means the sound of his dragging foot tells you where the plaster ends and the bricks start, not that he hears it",
+  "find": "எங்கே சாந்து முடிந்து செங்கல் தொடங்குகிறது என்று கேட்கிறது.",
+  "replace": "எங்கே சாந்து முடிந்து செங்கல் தொடங்குகிறது என்று கேட்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'she's glad of it' means she is glad her uncle is holding her, not glad at the thought of it",
+  "find": "மாமா அவள் கையைப் பிடித்திருக்கிறான். அதை நினைத்து அவளுக்குச் சந்தோஷம்.",
+  "replace": "மாமா அவள் சட்டையின் கையைப் பிடித்திருக்கிறான். அதற்கு அவள் சந்தோஷப்படுகிறாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'he'll lose it' means he will lose the lamp (the light), not that it will vanish from his sight",
+  "find": "அவள் அங்கே ஓடிப்போனால் அவருக்கு அது கண்ணிலிருந்து மறைந்துவிடும்.",
+  "replace": "அவள் அங்கே ஓடிப்போனால் அவருக்கு அது கைநழுவிப் போய்விடும்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'what if it's the feast, and they've all got lamps?' is a fear that everyone has lit lamps, not a statement that it is the feast",
+  "find": "பண்டிகை நாளா இருந்து, எல்லாரும் விளக்கு ஏற்றியிருப்பாங்களோன்னு பயந்தேன்.",
+  "replace": "பண்டிகை நாளா இருக்குமோ, எல்லாரும் விளக்கு ஏற்றியிருப்பாங்களோன்னு பயந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'he's begun to look puzzled' means he looks puzzled, not that he has begun to look around in confusion",
+  "find": "ஆனால் குழப்பமாகப் பார்க்கத் தொடங்கிவிட்டார்.",
+  "replace": "ஆனால் குழப்பமான முகத்துடன் இருக்கத் தொடங்கிவிட்டார்.",
+  "kept": true
+ }
+]

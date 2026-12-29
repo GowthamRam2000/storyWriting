@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "the English says the boat is on the bottom; 'தரையில்' (on the ground) is wrong for a boat in water",
+  "find": "கீழே தரையில் ஒரு படகு",
+  "replace": "கீழே படுகையில் ஒரு படகு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says she felt the boat's weight settle under her into the sand; the Tamil says she felt the weight go down into the sand, losing 'under her'",
+  "find": "படகின் முழு கனமும் அவள் கீழே மணலில் இறங்குவதை உணர்ந்தாள்",
+  "replace": "படகின் முழு கனமும் தன் கீழே மணலில் இறங்குவதை உணர்ந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "the English says 'we draw a thumb less than four' — the boat sinks a thumb less than four spans; the Tamil reverses it and says they sink a thumb less than four",
+  "find": "நாம நான்கு சாண்ல இருந்து ஒரு விரல் குறைவா தண்ணீர்ல மூழ்குவோம்",
+  "replace": "நாம நான்கு சாண்ல இருந்து ஒரு விரல் குறைவாத் தண்ணீர்ல மூழ்குவோம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "the English says the tide was going (ebbing); 'அலை வாங்கிக்கொண்டிருந்தது' is not what is meant",
+  "find": "அலை வாங்கிக்கொண்டிருந்தது",
+  "replace": "அலை வற்றிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'reading the bar' means judging the river's depth; 'ஆழத்தைப் படித்து' is fine but 'தவறவில்லை' for 'hadn't touched once' is wrong — she never touched the pole",
+  "find": "மூன்று வருடத்தில் ஒரு தடவை கூட அவள் தவறவில்லை",
+  "replace": "மூன்று வருடத்தில் ஒரு தடவை கூட அவள் கம்பைத் தொட்டதில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'on the bottom' is the riverbed; earlier pages fixed this to படுகை, so keep one word",
+  "find": "படகு கீழே தரையில் இருக்கிறது",
+  "replace": "படகு கீழே படுகையில் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'weed' is water weed, not கருவேலப் பாசி (a thorny tree); and 'chin' is the bow's front edge",
+  "find": "அங்கே கருவேலப் பாசியின் கருப்புப் பட்டை தண்ணீருக்கு மேலே தெரிந்தது",
+  "replace": "அங்கே பாசியின் கருப்புப் பட்டை தண்ணீருக்கு மேலே தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'seam' is the joint between planks, not 'மூட்டு' (a joint/bundle); 'coir and wadding' is the caulking",
+  "find": "மூட்டு விட்டிருந்தது",
+  "replace": "இணைப்பு விட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'coir' is தென்னை நார், but 'wadding' is not பஞ்சு (cotton); it is the fibre stuffing used for caulking",
+  "find": "அது தென்னை நார், பஞ்சு; மறுபடி தைத்துவிடலாம்",
+  "replace": "அது தென்னை நாரும் நார்க் கசடும்; மறுபடி தைத்துவிடலாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'She'd do for firewood, then, and have a plank in her' — the boat would serve as firewood with a plank in it; 'உதவும்' is weak and 'உள்ளே ஒரு பலகையோட' is awkward",
+  "find": "அப்போ அது விறகுக்குத்தான் உதவும், உள்ளே ஒரு பலகையோட",
+  "replace": "அப்போ அது விறகுக்குத்தான் ஆகும், உள்ளே ஒரு பலகையோட",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'She was on her nose' means the bow was down in the water, not 'resting on the ground'; 'தரையை வைச்சிருந்தது' is wrong",
+  "find": "அது மூக்குல தரையை வைச்சிருந்தது",
+  "replace": "அது மூக்கு வரை தாழ்ந்து கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'It could've been anybody. She made a mistake.' — the father means anyone could have made the mistake, not 'whoever it was, a mistake could have happened'",
+  "find": "யாரா இருந்தாலும் தவறு நடந்திருக்கலாம். அவ தவறு செய்துட்டா.",
+  "replace": "யாருக்கும் இப்படி தவறு நடந்திருக்கலாம். அவ தவறு செய்துட்டா.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'went over them with a finger' means she touched/checked them one by one, not counted them; counting is not in the English here",
+  "find": "விரலால் அவற்றை ஒவ்வொன்றாக எண்ணினாள்",
+  "replace": "விரலால் அவற்றை ஒவ்வொன்றாகத் தொட்டுப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'landing' is the place where the boat lands, not 'கரை' (shore); and 'pepper agent' is மிளகு முகவர், not முகவரும்",
+  "find": "அன்று காலையில் கரையில் சரியாக ஆறு வரிசை தான் இருந்தது. அவள் \"அறுபது\" என்றாள், மிளகு முகவரும் \"அறுபது\" என்றார்",
+  "replace": "அன்று காலையில் படகு இறங்கும் இடத்தில் சரியாக ஆறு வரிசை தான் இருந்தது. அவள் \"அறுபது\" என்றாள், மிளகு முகவரும் \"அறுபது\" என்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'a thumb of water' is a thumb's depth of water; 'ஒரு விரல் அளவு' is a finger's measure, and 'மிச்சம்' should be 'மீதம்'",
+  "find": "ஒரு விரல் அளவு தண்ணீர் தான் மிச்சம் இருக்கும்போது",
+  "replace": "ஒரு கட்டைவிரல் அளவு தண்ணீர் தான் மீதம் இருக்கும்போது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'முகவரோடது' is not natural; the agent's sacks should be 'முகவரின்'",
+  "find": "ரெண்டு முகவரோடது இல்ல",
+  "replace": "ரெண்டு முகவரின் மூட்டை இல்ல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'அவை ... இருந்தது' — plural subject needs plural verb",
+  "find": "அவை முன்பக்கத்துல இருந்தது",
+  "replace": "அவை முன்பக்கத்துல இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'அதுல புல் கட்டியிருக்கு' — the grass is on the sacks, not tied in them",
+  "find": "அதுல புல் கட்டியிருக்கு",
+  "replace": "அவற்றுல புல் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'படகின் குறுக்கே' means across the boat; the English is 'across a boat' — from his boat across to the other",
+  "find": "படகின் குறுக்கே அந்த முடிச்சைப் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "படகிலிருந்து அந்த முடிச்சைப் பார்த்துக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'ஒவ்வொன்றாகப் பார்த்துக்கொண்டிருந்தார்' adds 'one by one' which is not in the English",
+  "find": "அவள் முகத்தை அவர் ஒவ்வொன்றாகப் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "அவள் முகத்தை அவர் பார்த்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'a little way from her' means a short distance away, not right beside her",
+  "find": "அவள் அருகிலேயே சிறிது தூரத்தில் மணலில் உட்கார்ந்தார்",
+  "replace": "அவளிடமிருந்து சிறிது தூரத்தில் மணலில் உட்கார்ந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'twice as many' — the Tamil says only 'looked doubled', losing the comparison",
+  "find": "இரட்டிப்பாக இருப்பது போலத் தெரிந்தது",
+  "replace": "இருப்பதை விட இரட்டிப்பாகத் தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'the bar' is the sandbar, not the river's depth",
+  "find": "அவள் ஆற்றின் ஆழத்தைப் பார்த்தாள்",
+  "replace": "அவள் மணல் திட்டைப் பார்த்தாள்",
+  "kept": true
+ }
+]

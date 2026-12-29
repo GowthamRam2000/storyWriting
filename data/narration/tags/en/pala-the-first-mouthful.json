@@ -1,0 +1,23 @@
+{
+ "text": "3100ef31aed321de5df8edfa4a3ddcd6f074eee8bdcb52920d524f9284ab2e6d",
+ "marks": {
+  "0.0.0": "happy",
+  "0.2.5": "sad",
+  "0.3.3": "happy",
+  "1.3.5": "sad",
+  "1.4.7": "sad",
+  "1.6.0": "whisper",
+  "1.8.0": "whisper",
+  "1.11.1": "sad",
+  "2.1.8": "happy",
+  "2.4.0": "whisper",
+  "3.3.3": "happy",
+  "3.3.9": "sad",
+  "3.5.0": "happy",
+  "4.2.4": "happy",
+  "5.1.5": "happy",
+  "5.7.0": "happy",
+  "5.9.0": "sad",
+  "5.11.0": "sad"
+ }
+}

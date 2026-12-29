@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the idiom 'as if there were anywhere else to look' is rendered so it reads oddly; 'என்று இருப்பதைப் போல' is not natural",
+  "find": "கீழே பார்க்காதே என்று சொல்கிறார்கள். வேறு எங்கே பார்க்க முடியும் என்று இருப்பதைப் போல.",
+  "replace": "கீழே பார்க்காதே என்று சொல்கிறார்கள். வேறு எங்காவது பார்க்க இடம் இருக்கிறது என்பது போல.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'trees have come out' means uprooted; 'வேருடன் பிடுங்கியதுண்டு' is fine but the sentence lacks 'ஆனால்' flow — 'ஆனால் மரங்கள் வேருடன் பிடுங்கியதுண்டு' is needed for the contrast",
+  "find": "ஆனால் மரங்கள் வேருடன் பிடுங்கியதுண்டு.",
+  "replace": "ஆனால் மரங்கள் வேருடன் பிடுங்கப்பட்டதுண்டு.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'plaiting' is rendered 'பின்னிக்கொண்டும்' which is unclear; the English means plaiting rope — 'கயிறு பின்னிக்கொண்டும்'",
+  "find": "பின்னிக்கொண்டும், முணுமுணுத்துக்கொண்டும்",
+  "replace": "கயிறு பின்னிக்கொண்டும், முணுமுணுத்துக்கொண்டும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'he does know it' — 'அது அவனுக்கும் தெரியும்' is fine; but 'Punja told him' is 'சொன்னார்' (respectful) while elsewhere Punja is 'அவன்'; keep consistent",
+  "find": "என்று புஞ்சா அவனிடம் சொன்னார்.",
+  "replace": "என்று புஞ்சா அவனிடம் சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "same person, same verb form",
+  "find": "பிறகு ஒவ்வொரு முறையும் சொல்வதைச் சொன்னார்.",
+  "replace": "பிறகு ஒவ்வொரு முறையும் சொல்வதைச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'It isn't as though he could ever use it' — the Tamil 'எப்போதாவது உபயோகிக்க முடியும் என்பது போலக் கூட இல்லை' is awkward; natural: 'அதை அவன் எப்போதாவது உபயோகிக்கப் போவதாகவும் இல்லை'",
+  "find": "அதை அவன் எப்போதாவது உபயோகிக்க முடியும் என்பது போலக் கூட இல்லை.",
+  "replace": "அதை அவன் எப்போதாவது உபயோகிக்கப் போவதாகவும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'comb' (honeycomb) mistranslated as 'தேன்கூடு' (beehive); the story uses 'தேன்கூடு' for the hive in p1 and p3, so the comb needs its own word",
+  "find": "இதோ தேன்கூடு.",
+  "replace": "இதோ தேனடை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'the comb' must match the word used in p0",
+  "find": "இப்போது தேன்கூடு தெரிந்தது.",
+  "replace": "இப்போது தேனடை தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'behind a comb' mistranslated as 'behind the honeycomb' (தேன்கூடு); also the story uses தேனடை for comb",
+  "find": "அது தேன்கூட்டின் பின்னால் சுற்றி வரும்.",
+  "replace": "அது தேனடையின் பின்னால் சுற்றி வரும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'brother' rendered as தம்பி (younger brother); English does not say younger",
+  "find": "புஞ்சாவுக்கு நாது என்று ஒரு தம்பி இருந்தான்.",
+  "replace": "புஞ்சாவுக்கு நாது என்று ஒரு சகோதரன் இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'his own brother' again made younger brother",
+  "find": "சொந்தத் தம்பியிடமே சொன்னான்.",
+  "replace": "சொந்தச் சகோதரனிடமே சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'comb' mistranslated as தேன்கூடு (honeycomb); should be தேனடை",
+  "find": "ஒரு பழைய தேன்கூட்டின் வடு அவனுக்குக் கிடைத்தது.",
+  "replace": "ஒரு பழைய தேனடையின் வடு அவனுக்குக் கிடைத்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'him' (Punja) turned into honorific அவரிடம்; elsewhere Punja is அவன்",
+  "find": "மேலே போனதும் அவரிடம் கொடுத்துவிடுவேன் என்று நினைத்தான்.",
+  "replace": "மேலே போனதும் அவனிடம் கொடுத்துவிடுவேன் என்று நினைத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'leans out backwards' is leaning outward, not leaning back",
+  "find": "பின்னால் சாய்ந்தான்",
+  "replace": "வெளியே சாய்ந்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'on his stomach' means lying flat on his belly, not crawling",
+  "find": "வயிற்றால் தவழ்ந்து பாறையின் விளிம்பு வரை வந்திருந்தார்",
+  "replace": "வயிற்றைப் பாறையில் வைத்து விளிம்பு வரை வந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'comb' is தேன் அடை/தேன்கூடு, not தேன்கூடு (beehive); earlier pages fixed to தேனடை",
+  "find": "பழைய தேன்கூட்டுக்குப் பின்னால்",
+  "replace": "பழைய தேனடைக்குப் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the back' of the hands is the back of the hand, not முதுகு (back of body)",
+  "find": "முதுகில் நரைமுடி",
+  "replace": "கைகளின் மேற்புறத்தில் நரைமுடி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'walk about on his arms' — the bees walk on his arms, not he walks",
+  "find": "அவன் கைகளில் நடமாடின",
+  "replace": "அவன் கைகளில் அவை நடமாடின",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "Punja is referred to as அவன் in this story (earlier fixes), not அவர்",
+  "find": "பிறகு அவர் நின்றார்",
+  "replace": "பிறகு அவன் நின்றான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "same person reference",
+  "find": "இப்போது அவர் கத்தியைப் பற்றி யோசிக்கவில்லை",
+  "replace": "இப்போது அவன் கத்தியைப் பற்றி யோசிக்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "Punja is அவன் in this story",
+  "find": "என்றார் புஞ்சா",
+  "replace": "என்றான் புஞ்சா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'warm' is வெதுவெதுப்பான, not சூடான (hot)",
+  "find": "ஏதோ சூடானது காலில் வழிந்துகொண்டிருந்தது",
+  "replace": "ஏதோ வெதுவெதுப்பானது காலில் வழிந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "Punja is a man; the story uses அவன் for him (earlier fixes changed அவர் to அவன்)",
+  "find": "புஞ்சா இறுதி வரைக்கும் கயிற்றைப் பிடித்திருந்தார். மேலே வந்ததும் ஒரு கையை நீட்டி, தலைமுடியைப் பிடித்து இழுத்து விளிம்புக்கு மேல் தூக்கினார். பிறகு கயிற்றை அவிழ்த்து, நேர்த்தியாகச் சுருட்டி வைத்தார். கையில் எதுவும் இல்லாமல் மரங்களுக்குள் நடந்து போய்விட்டார்.",
+  "replace": "புஞ்சா இறுதி வரைக்கும் கயிற்றைப் பிடித்திருந்தான். மேலே வந்ததும் ஒரு கையை நீட்டி, தலைமுடியைப் பிடித்து இழுத்து விளிம்புக்கு மேல் தூக்கினான். பிறகு கயிற்றை அவிழ்த்து, நேர்த்தியாகச் சுருட்டி வைத்தான். கையில் எதுவும் இல்லாமல் மரங்களுக்குள் நடந்து போய்விட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "Punja is a man; அவர் should be அவன்",
+  "find": "புஞ்சா கதவைச் சாத்திக்கொண்டு குடிசையில் உட்கார்ந்திருக்கிறார்.",
+  "replace": "புஞ்சா கதவைச் சாத்திக்கொண்டு குடிசையில் உட்கார்ந்திருக்கிறான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "hoe is a digging tool, not an axe",
+  "find": "கையில் கோடரி",
+  "replace": "கையில் மண்வெட்டி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "the English says you hold it by the blade and hold out the other end; the Tamil has the wrong subject and wrong end",
+  "find": "கத்தியின் கூர்முனையைப் பிடிப்பார்கள். மறுமுனையை நீட்டுவார்கள்.",
+  "replace": "கத்தியின் கூர்முனையைப் பிடிப்பாய். மறுமுனையை நீட்டுவாய்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "the English order is 'come back from the dead, and had eaten your dinner every day for two years'; the Tamil reverses it",
+  "find": "இரண்டு வருடமாக ஒவ்வொரு நாளும் உன் சாப்பாட்டைச் சாப்பிட்டுவிட்டு, இறந்தவர்களிடமிருந்து திரும்பி வந்த ஒருவனைப் பார்ப்பது போல",
+  "replace": "இறந்தவர்களிடமிருந்து திரும்பி வந்து, இரண்டு வருடமாக ஒவ்வொரு நாளும் உன் சாப்பாட்டைச் சாப்பிட்ட ஒருவனைப் பார்ப்பது போல",
+  "kept": true
+ }
+]

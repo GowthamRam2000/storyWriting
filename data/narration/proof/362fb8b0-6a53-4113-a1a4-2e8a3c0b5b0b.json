@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "'சாக்கடை' means drain/sewer; the sluice is 'மதகு' (used in the story)",
+  "find": "சாக்கடையின் கல் எடை",
+  "replace": "மதகுக் கல்லின் எடை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'குறையவில்லை' means 'did not decrease' but the English 'It hadn't got less' means the flow did not merely lessen — it stopped dead; needs to read as 'it didn't just slow down'",
+  "find": "குறையவில்லை. அப்படியே நின்றுபோனது",
+  "replace": "கொஞ்சம் கொஞ்சமாகக் குறையவில்லை. அப்படியே நின்றுபோனது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'வெடித்த சேறு' means mud that burst; cracked mud is 'வெடித்துப்போன சேறு'",
+  "find": "மற்ற இடமெல்லாம் வெடித்த சேறு",
+  "replace": "மற்ற இடமெல்லாம் வெடித்துப்போன சேறு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "தங்கை means younger sister; English says cousin",
+  "find": "அவள் தங்கையை ஒரு கால்வாயில் தள்ளிவிட்டதை",
+  "replace": "அவள் ஒன்றுவிட்ட சகோதரியை ஒரு கால்வாயில் தள்ளிவிட்டதை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "walked it down means pushed it down by walking; நடத்தி is wrong",
+  "find": "அதை நடத்தி கீழே இறக்கினாள்",
+  "replace": "அதை மிதித்து மெல்லக் கீழே இறக்கினாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'hardly higher' means almost not higher, but the Tamil says slightly higher",
+  "find": "அதன் உச்சி ஏரியை விடச் சற்றே உயரமாக இருந்தது",
+  "replace": "அதன் உச்சி ஏரியை விடக் கொஞ்சமே உயரமாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'It pulls it all along to this end' — 'எல்லாத் தண்ணீரையும்' adds 'water' which is not in the English; the English says it pulls it (the water) all along to this end",
+  "find": "அது எல்லாத் தண்ணீரையும் இந்தப் பக்கம் இழுக்குது!",
+  "replace": "அது எல்லாத்தையும் இந்தப் பக்கம் இழுத்துக்கிட்டே போகுது!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'We had to stop it running' is past obligation, not 'we must stop it'",
+  "find": "நாங்க அதை ஓடாம நிறுத்தணும்னு ஆச்சு!",
+  "replace": "நாங்க அதை ஓடாம நிறுத்த வேண்டியதாச்சு!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'quite smoothly' is 'மிக மெதுவாக' (very slowly) — wrong meaning",
+  "find": "கரையோரமாக மிக மெதுவாக நழுவிக் கொண்டிருந்தது",
+  "replace": "கரையோரமாக மிகவும் சரளமாக நழுவிக் கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'it did not want to be told' means it would not obey/be commanded; 'கேட்க விரும்பவில்லை' is a word-for-word rendering that means nothing here",
+  "find": "அது கேட்க விரும்பவில்லை",
+  "replace": "அது அடங்க மறுத்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'They walked it up' means they pushed it up by walking/leaning on it; 'நடத்தி மேலே தூக்கினார்கள்' is not natural",
+  "find": "இருவரும் அதை நடத்தி மேலே தூக்கினார்கள்",
+  "replace": "இருவரும் அதை மிதித்து மேலே தள்ளினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'She could feel the stone shuddering' — 'தன் தவாளிப்பில்' is not a Tamil word for groove; use the same word as elsewhere for the groove",
+  "find": "கல் தன் தவாளிப்பில் நடுங்குவதை",
+  "replace": "கல் தன் பள்ளத்தில் நடுங்குவதை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'tank' is the water tank/pond of the story, not 'ஏரி' (lake); keep one word for it",
+  "find": "ஏரியில் தண்ணீர் ஆடியது",
+  "replace": "தொட்டியில் தண்ணீர் ஆடியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'Someone had shouted' is singular; 'கத்தியிருந்தார்கள்' is plural",
+  "find": "யாரோ கரையோரமாக ஏதோ கத்தியிருந்தார்கள்",
+  "replace": "யாரோ கரையோரமாக ஏதோ கத்தியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'their own cut' is their own channel, not 'வாய்க்காலில்' alone; and 'tank' should be தொட்டி consistently (earlier fix used தொட்டி)",
+  "find": "அவர்களுடைய வாய்க்காலில் இறங்கி, அவர்கள் ஏரியில் வந்து",
+  "replace": "அவர்களுடைய சொந்த வாய்க்காலில் இறங்கி, அவர்கள் தொட்டியில் வந்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'There's only you' — the girl says the water goes only to them; 'உங்களுக்குத்தான் போகுது' omits 'only you' meaning; also 'a hand off ours' means a hand's depth from their share",
+  "find": "\"உங்களுக்குத்தான் போகுது,\" என்றாள் அந்தப் பெண். \"எல்லாமே உங்களுக்குத்தான் போகுது.\"",
+  "replace": "\"உங்களுக்கு மட்டும்தான் போகுது,\" என்றாள் அந்தப் பெண். \"எல்லாமே உங்களுக்குத்தான் போகுது.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'It wouldn't pull' means it wouldn't draw water; 'இழுக்காது' is literal but okay; 'a hand off ours' = a hand's depth from our share",
+  "find": "ஆனா எங்க தண்ணீர்லேர்ந்து ஒரு கை அளவு...",
+  "replace": "ஆனா எங்க பங்கிலேர்ந்து ஒரு கை அளவு...",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'tank' is தொட்டி throughout the story (see earlier fixes), not ஏரி",
+  "find": "அவர்கள் ஏரியின் அடியில் ஒரு மர மதகு இருந்தது",
+  "replace": "அவர்கள் தொட்டியின் அடியில் ஒரு மர மதகு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'chuckled' is the water's gurgling sound, not laughing",
+  "find": "கொஞ்சம் குலுங்கிச் சிரித்தது",
+  "replace": "கொஞ்சம் குலுங்கிக் குமிழ்த்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'it stopped chuckling' — the water stopped gurgling",
+  "find": "சிரிப்பு நின்றது",
+  "replace": "குமிழ்ப்பு நின்றது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'hung on it with her whole weight' — she hung on the gate, not on the pull",
+  "find": "முழு எடையையும் போட்டு அதில் தொங்கினாள்",
+  "replace": "தன் முழு எடையையும் போட்டு மதகில் தொங்கினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'By the time that it would move' — by the time the gate would move",
+  "find": "அது நகரும் நேரத்தில் மிச்சப்படுத்த எதுவும் இல்லை",
+  "replace": "அது நகரும் நேரம் வந்தபோது மிச்சப்படுத்த எதுவும் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'It was those rats' — they blamed the rats",
+  "find": "அந்த எலிகள்தான்.",
+  "replace": "அந்த எலிகள்தான் செய்த வேலை என்றார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'before Melur knew what hit them' — before Melur knew what had happened",
+  "find": "மேலூர்காரர்கள் என்ன ஆனதுன்னு தெரியறதுக்குள்ளே",
+  "replace": "மேலூருக்கு என்ன நடக்குதுன்னு தெரியறதுக்குள்ளே",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'went up about it with a stick' — she went up there to protest, carrying a stick",
+  "find": "பூங்கொடி ஒரு கம்பியோடு அதைப் பற்றி அங்கே போனாள்",
+  "replace": "பூங்கொடி ஒரு கம்பியோடு அதைப் பற்றிக் கேட்க அங்கே போனாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'They lost a third, about' — about a third was lost",
+  "find": "மூன்றில் ஒரு பங்கு போய்விட்டது.",
+  "replace": "மூன்றில் ஒரு பங்கு அளவுக்குப் போய்விட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'her aunt Pongodi knew whose fault that was' — the aunt knew, not 'it was known to the aunt'",
+  "find": "அதற்கு யாரு காரணம் என்று பூங்கொடி அத்தைக்குத் தெரிந்திருந்தது.",
+  "replace": "அதற்கு யார் காரணம் என்று பூங்கொடி அத்தைக்குத் தெரிந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'She'd have to begin with the wedge' — the wedge is ஆப்பு; 'ஆப்பில்' is wrong case",
+  "find": "ஆப்பில் தொடங்க வேண்டும்.",
+  "replace": "ஆப்பிலிருந்து தொடங்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'They have never once come at the same time' — both of them never came at the same time",
+  "find": "இருவரும் ஒரே நேரத்தில் ஒருபோதும் வந்ததில்லை.",
+  "replace": "இருவரும் ஒரே நேரத்தில் ஒருபோதும் வந்ததே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'went and did the gate' — she went and saw to the gate (opened/closed it), not just looked",
+  "find": "போய் மதகைப் பார்த்தாள்.",
+  "replace": "போய் மதகைக் கவனித்தாள்.",
+  "kept": true
+ }
+]

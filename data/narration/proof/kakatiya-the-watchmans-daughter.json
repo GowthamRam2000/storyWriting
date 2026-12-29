@@ -1,0 +1,178 @@
+[
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'let off' is a debt forgiven, not a discount; 'தள்ளுபடி ஆனது' says it was discounted",
+  "find": "இது தானே நமக்குத் தள்ளுபடி ஆனது.",
+  "replace": "இது தானே நமக்குத் தள்ளிவிட்ட கடன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'pays me in millet' means he gives millet as payment, not settles accounts",
+  "find": "அவர் கம்பு கொடுத்து கணக்குத் தீர்க்கிறார்.",
+  "replace": "அவர் கம்பு கொடுத்துக் கூலி தருகிறார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong name: the father is Kodiyya, not கொடிய்யா",
+  "find": "கொடிய்யா பாயில் புரண்டார்",
+  "replace": "கோடிய்யா பாயில் புரண்டார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the jar is called பானை here but the English distinguishes pot (given to father) from jar (the big one he sees); the second 'பானை' should be 'ஜாடி' to keep the two objects apart",
+  "find": "அவர் அதிலிருந்து குடித்தார்; பிறகு பானையைப் பார்த்தார்.",
+  "replace": "அவர் அதிலிருந்து குடித்தார்; பிறகு ஜாடியைப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "the jar is called பானை throughout; should be ஜாடி as in the English",
+  "find": "தலைவர் பானையைச் சுற்றி முழுவதுமாக ஒரு சுற்று சுற்றி வந்தார்.",
+  "replace": "தலைவர் ஜாடியைச் சுற்றி முழுவதுமாக ஒரு சுற்று சுற்றி வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "the jar is called பானை; should be ஜாடி",
+  "find": "அவன் கை பானைக்குள் இருந்ததா என்று கேட்டார்கள்.",
+  "replace": "அவன் கை ஜாடிக்குள் இருந்ததா என்று கேட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'தள்ளுபடி ஆனது' is the old wrong rendering already corrected on earlier pages; the English 'It's what we were let off' means the debt was forgiven/let off. Use the corrected phrase.",
+  "find": "இது தானே நமக்குத் தள்ளுபடி ஆனது",
+  "replace": "இது தானே நமக்குத் தள்ளிவிட்ட கடன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'பானை' should be 'ஜாடி' to match the earlier corrected word for jar.",
+  "find": "அந்தப் பானையில் ஒரு தானியமும் மிஞ்சாது",
+  "replace": "அந்த ஜாடியில் ஒரு தானியமும் மிஞ்சாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'பானையின் அருகில்' should be 'ஜாடியின் அருகில்' for consistency.",
+  "find": "பையன் பானையின் அருகில் முப்பது அடிக்குள் வரக் கூடாது",
+  "replace": "பையன் ஜாடியின் அருகில் முப்பது அடிக்குள் வரக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'ஒருவர் பானையிலிருந்து மற்றவர் பானையை நிரப்புவார்கள்' — English 'filled their pots one from the other' means each filled her pot from the other's pot; the Tamil is acceptable. 'பானை' should be 'ஜாடி' for consistency with jar.",
+  "find": "அவர்கள் எப்போதும் ஒருவர் பானையிலிருந்து மற்றவர் பானையை நிரப்புவார்கள்",
+  "replace": "அவர்கள் எப்போதும் ஒருவர் ஜாடியிலிருந்து மற்றவர் ஜாடியை நிரப்புவார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'பானையைத் தன் இடுப்புக்கு உயர்த்தினாள்' — pot should be 'ஜாடி'.",
+  "find": "பானையைத் தன் இடுப்புக்கு உயர்த்தினாள்",
+  "replace": "ஜாடியைத் தன் இடுப்புக்கு உயர்த்தினாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "The sentence is repeated: 'அவள் சொன்னது எல்லாம் உண்மைதான் என்றாள். அவள் அவர்களிடம் சொன்ன அனைத்தும் உண்மைதான் என்றாள்.' The English has one statement: 'She said that it had been true, all of it, everything that she had told them.' Remove the duplication.",
+  "find": "அவள் சொன்னது எல்லாம் உண்மைதான் என்றாள். அவள் அவர்களிடம் சொன்ன அனைத்தும் உண்மைதான் என்றாள்.",
+  "replace": "அவள் அவர்களிடம் சொன்னது எல்லாம் உண்மைதான் என்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'would have stayed' is a conditional, not a statement about honest families",
+  "find": "நேர்மையான குடும்பம் இருந்திருப்பார்கள்.",
+  "replace": "நேர்மையான குடும்பமாக இருந்திருந்தால் அவர்கள் இருந்திருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "name spelling should match the rest of the story (கோடிய்யா)",
+  "find": "கொடிய்யா மீண்டும் உறங்கினார்.",
+  "replace": "கோடிய்யா மீண்டும் உறங்கினார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "name spelling should match the rest of the story (கோடிய்யா)",
+  "find": "கொடிய்யா தன் கோலால் இரண்டு முறை தட்டினார்.",
+  "replace": "கோடிய்யா தன் கோலால் இரண்டு முறை தட்டினார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'eaves' is the roof edge, not 'விளிம்பு'",
+  "find": "விளிம்பின் கீழ் அவ்வளவு இருட்டாக இருந்ததால்",
+  "replace": "கூரையின் விளிம்பின் கீழ் அவ்வளவு இருட்டாக இருந்ததால்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'you told him' — the person told is left out",
+  "find": "குயவன் வீட்டுக்கு வரைக்கும் சுற்றி வந்ததா சொன்னீங்க.",
+  "replace": "குயவன் வீட்டுக்கு வரைக்கும் சுற்றி வந்ததா என்று அவரிடம் சொன்னீங்க.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'நிலம் ... கறுத்து' is wrong: the ground was dark (wet), not blackened; 'கறுத்து' means 'having blackened'",
+  "find": "நிலம் ஒரு கை ஆழத்துக்குக் கறுத்து மென்மையாக இருந்தது",
+  "replace": "நிலம் ஒரு கை ஆழத்துக்குக் கருத்து மென்மையாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'கரண்டியால் தட்டி' adds a ladle not in the English; the measure is struck level with the hand",
+  "find": "ஒவ்வொரு அளவையும் சமமாகக் கரண்டியால் தட்டி, கொட்டும்போது",
+  "replace": "ஒவ்வொரு அளவையும் சமமாகத் தட்டி, கொட்டும்போது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'ஒன்றுக்குத் தள்ளுபடி கொடுக்கப்பட்டிருந்தது' is a word-for-word idiom; one house had been let off (exempted)",
+  "find": "நாற்பது வீடுகள் இருந்தன; ஒன்றுக்குத் தள்ளுபடி கொடுக்கப்பட்டிருந்தது.",
+  "replace": "நாற்பது வீடுகள் இருந்தன; ஒரு வீட்டுக்கு மட்டும் விலக்கு அளிக்கப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'கைதட்டினார்கள்' is plural; English says somebody clapped",
+  "find": "நூற்றுப் பதினாறில் யாரோ கைதட்டினார்கள்.",
+  "replace": "நூற்றுப் பதினாறில் யாரோ கைதட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'கொடிய்யா' should be 'கோடிய்யா' as fixed on earlier pages",
+  "find": "கொடிய்யா தன் தலைப்பாகையைக் கழற்றியிருந்தார்.",
+  "replace": "கோடிய்யா தன் தலைப்பாகையைக் கழற்றியிருந்தார்.",
+  "kept": false
+ }
+]

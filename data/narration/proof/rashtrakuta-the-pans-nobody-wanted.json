@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'went out by the well' means he left the street past the well, not crossed the well",
+  "find": "கையில் எதுவும் இல்லாமல் கிணற்றைக் கடந்து, மீண்டும் மலையேறி மடத்துக்குச் செல்வார்.",
+  "replace": "கையில் எதுவும் இல்லாமல் கிணற்றைக் கடந்து வெளியேறி, மீண்டும் மலையேறி மடத்துக்குச் செல்வார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'it should be the next street' means the next street should not have to be the one to solve it; the Tamil says the opposite",
+  "find": "அது அடுத்த தெருவாக இருக்க வேண்டும் என்று எங்களுக்குத் தோன்றவில்லை.",
+  "replace": "அது அடுத்த தெருவாகவே இருக்க வேண்டும் என்று எங்களுக்குத் தோன்றவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'somebody had heard of' is not 'someone said'; and 'a person laughing' is a person who is laughing, not a person who smiles",
+  "find": "ஒருவர் சொன்னார், ஒரு துறவி ஒருவர் சிரிக்கிற மனிதரைப் பார்த்தால் மட்டுமே சாப்பிடுவாராம்.",
+  "replace": "ஒருவர் சொன்னார், ஒரு துறவி சிரித்துக்கொண்டிருக்கும் ஒருவரைப் பார்த்தால் மட்டுமே சாப்பிடுவாராம் என்று கேள்விப்பட்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'somebody had heard of one who'd wanted' is not 'another person said'",
+  "find": "இன்னொருவர் சொன்னார், ஈரமான தலையை உடைய ஒருவரைப் பார்க்க வேண்டுமாம்.",
+  "replace": "ஈரமான தலையை உடைய ஒருவரைப் பார்க்க வேண்டும் என்று ஒருவர் விரும்புவதாகவும் கேள்விப்பட்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'leaning over to get his head in' means leaning over the well to put his head in, not putting his head inside",
+  "find": "தலையை உள்ளே விட்டுப் பார்க்கச் சாய்ந்திருந்தார், அவ்வளவுதான்.",
+  "replace": "தலையைக் கிணற்றுக்குள் விட்டுப் பார்க்கச் சாய்ந்திருந்தார், அவ்வளவுதான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'passed the end of the street' means walking past the end of the street, not crossing it",
+  "find": "தெரு முடிவைக் கடக்கும்போது, முன்பே எங்களைப் பற்றி ஒரு முடிவுக்கு வந்துவிட்டார் என்பது போல் ஒரு நாள் கூட அவர் நடந்துகொண்டதில்லை.",
+  "replace": "தெரு முடிவைக் கடந்து செல்லும்போது, முன்பே எங்களைப் பற்றி ஒரு முடிவுக்கு வந்துவிட்டார் என்பது போல் ஒரு நாள் கூட அவர் நடந்துகொண்டதில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'boil the juice down' means reduce it by boiling, not 'cut' it; 'குறுக்குவார்கள்' is wrong",
+  "find": "சாற்றைக் காய்ச்சிக் குறுக்குவார்கள்",
+  "replace": "சாற்றைக் காய்ச்சிச் சுண்டக் காய்ச்சுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'soot' is புகைக்கரி, not 'புகைப்படிந்து' (which is not a word)",
+  "find": "முகம் முழுவதும் புகைப்படிந்து தண்ணீருக்கு வெளியே வருவார்கள்",
+  "replace": "முகம் முழுவதும் புகைக்கரி படிந்திருக்க, தண்ணீருக்கு வெளியே வருவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'One doesn't send round to them' means one doesn't send word/message to them; 'ஆள்விட்டு அனுப்புவதில்லை' is not the meaning",
+  "find": "கிளியைப் பற்றி அவர்களுக்கு ஆள்விட்டு அனுப்புவதில்லை",
+  "replace": "கிளியைப் பற்றி அவர்களுக்குச் செய்தி சொல்லி அனுப்புவதில்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'riveted' is riveted with rivets, not 'stitched'; 'தைத்திருந்தார்கள்' is wrong",
+  "find": "அதை அவள் தந்தையின் காலத்தில் தைத்திருந்தார்கள், அவள் காலத்திலும் தைத்திருந்தார்கள்",
+  "replace": "அதை அவள் தந்தையின் காலத்தில் மரையடித்திருந்தார்கள், அவள் காலத்திலும் மரையடித்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I'd get a third for it' means she would get only a third of the price, not 'one part in three' as a share; also the English is a complaint about low price",
+  "find": "அதுக்கு மூணில் ஒரு பங்குதான் கிடைக்கும்!",
+  "replace": "அதுக்கு மூன்றில் ஒரு பங்குதான் கிடைக்கும்!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'Her father had that pan red hot' means her father had heated that pan red hot (used it hard), not that the pan was red hot for her father",
+  "find": "அவ தகப்பனுக்கு அந்தப் பானை சிவப்பாகக் காய்ந்திருக்கு.",
+  "replace": "அவ தகப்பன் அந்தப் பானையைச் சிவப்பாகக் காய்ச்சியிருக்கார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'it was her pearls that put him off' — 'put him off' means repelled/disgusted him, not 'turned him away'",
+  "find": "அவளுடைய முத்துமாலைதான் அவரைத் திருப்பிவிட்டது",
+  "replace": "அவளுடைய முத்துமாலைதான் அவரை வெறுக்க வைத்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'It was like a big bell' describes the sound, not the breaking; 'உடையும் சத்தம்' is wrong meaning",
+  "find": "அது உடையும் சத்தம் கேட்டது. துணி சுற்றிய பெரிய மணி போல் இருந்தது.",
+  "replace": "அது உடையும் சத்தம் கேட்டது. துணி சுற்றிய பெரிய மணி அடிப்பது போல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the family' is not 'படுத்துக்கிடந்த குடும்பத்தை' — 'lying down' is added",
+  "find": "ஆட்டையும், மேளத்தையும், படுத்துக்கிடந்த குடும்பத்தையும் பார்த்துக் கண்களை உயர்த்தியிருந்தார்.",
+  "replace": "ஆட்டையும், மேளத்தையும், குடும்பத்தையும் பார்த்துக் கண்களை உயர்த்தியிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'rivets' is 'தைத்த இடம்' (stitched place); the rivets are the riveted joints",
+  "find": "தைத்த இடத்திலிருந்து அடிப்பாகம் வரைக்கும் பிளந்துவிட்டது.",
+  "replace": "மரையடித்த இடத்திலிருந்து அடிப்பாகம் வரைக்கும் பிளந்துவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'She was soot up to the elbows' means soot covered her, not that she was smoked",
+  "find": "முழங்கை வரை புகை பிடித்திருந்தது.",
+  "replace": "முழங்கை வரை புகைக்கரி படிந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'one of her sleeves was burned off' — 'ஒரு கை முழுவதும் சட்டை' is wrong",
+  "find": "ஒரு கை முழுவதும் சட்டை எரிந்துபோயிருந்தது.",
+  "replace": "அவளுடைய ஒரு சட்டைக் கையே எரிந்துபோயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'round the bend' is an idiom meaning mad; 'behind the well' is a separate place phrase, not 'around the bend behind the well'",
+  "find": "அந்த நேரத்தில் நாங்கள் எல்லோரும் வளைவைச் சுற்றி, கிணற்றுக்குப் பின்னால் இருந்தோம்.",
+  "replace": "அந்த நேரத்தில் நாங்கள் எல்லோரும் பைத்தியம் பிடித்தவர்களாகிவிட்டோம், கிணற்றுக்குப் பின்னால் இருந்தோம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'she'd only got the one free' means only one hand was free, not 'one hand was free' as a separate statement; also 'she knew who it was' is about recognising him",
+  "find": "ஒரே ஒரு கைதான் சுதந்திரமாக இருந்தது. ஒரு கணம் அவள் யார் என்று அறிந்திருக்க மாட்டாள் என்று நினைக்கிறோம்.",
+  "replace": "ஒரே ஒரு கைதான் சுதந்திரமாக இருந்தது. ஒரு கணம் அவள் அவர் யார் என்று அறிந்திருக்க மாட்டாள் என்று நினைக்கிறோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'sooty fingers' means fingers black with soot, not 'smoked fingers'",
+  "find": "அவள் புகை பிடித்த விரல்களால் கொஞ்சம் கொஞ்சமாக அதை அவர் கைகளில் வைத்தாள்.",
+  "replace": "அவள் புகைக்கரி படிந்த விரல்களால் கொஞ்சம் கொஞ்சமாக அதை அவர் கைகளில் வைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'lifted his hand to her' is a greeting gesture, not 'bowed'",
+  "find": "கையை அவளுக்கு உயர்த்தி வணக்கம் செலுத்தினார்",
+  "replace": "கையை அவளுக்கு உயர்த்திக் காட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'he'd have liked to' refers to what he would have liked to do (join them), not 'say'",
+  "find": "அவர் சொல்ல விரும்பியிருப்பார் என்பது தெரிந்தது.",
+  "replace": "அவரும் அதில் சேர விரும்பியிருப்பார் என்பது தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'cold' is about the food being cold, not 'dried up'",
+  "find": "அது ஆறிப்போயிருந்ததால்.",
+  "replace": "அது குளிர்ந்திருந்ததால்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'strangled her' is a wish, not a past conditional",
+  "find": "அவரை நாங்கள் கழுத்தை நெரித்திருப்போம்.",
+  "replace": "அவரை நாங்கள் கழுத்தை நெரித்திருப்போம் என்று தோன்றியது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'sensible' is about the idea, not 'agreeable to wisdom'",
+  "find": "இது அறிவுக்கு ஒத்தது என்று யாரும் சொல்லவில்லை.",
+  "replace": "இது நல்ல யோசனை என்று யாரும் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'frost' is உறைபனி, not உறைநிலை",
+  "find": "காலையில் உறைநிலைதான் என்று சொன்னார்.",
+  "replace": "காலையில் உறைபனிதான் என்று சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "wrong meaning: 'lifted up his eyes to' means he raised his eyes and looked at each one, not 'looked and raised his eyes'",
+  "find": "ஒவ்வொன்றையும் பார்த்துக் கண்களை உயர்த்தினார்.",
+  "replace": "ஒவ்வொன்றையும் பார்க்கக் கண்களை உயர்த்தினார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "wrong meaning: 'with our hands together' is folded hands in prayer, not 'cupped hands'",
+  "find": "கைகளைக் கூப்பிக்கொண்டு",
+  "replace": "கைகளைக் கூப்பி வணங்கிக்கொண்டு",
+  "kept": false
+ }
+]

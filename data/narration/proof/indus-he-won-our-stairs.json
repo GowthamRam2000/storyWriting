@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'beans' (பயிர்கள் = crops) mistranslated; the dice game is played for beans",
+  "find": "அவர்கள் பயிர்களுக்காக மட்டும்தான் என்று சொல்வார்",
+  "replace": "அவர்கள் அவரை விரும்புகிறார்கள் என்று ஒவ்வொரு முறையும் சொல்வார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'It isn't the house' means the house is not what is lost; the Tamil says 'not the house' as if denying it exists",
+  "find": "\"வீடு இல்லை.\"",
+  "replace": "\"வீடு அல்ல.\"",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'It isn't anything that we'll miss' mistranslated as 'we have no loss'",
+  "find": "\"நமக்கு எதுவும் இழப்பு இல்லை.",
+  "replace": "\"நமக்கு எதுவும் இழப்பில்லை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'It's only the stairs' means the stairs are what was lost; the Tamil reads as a bare label",
+  "find": "படிகள்தான்.\"",
+  "replace": "படிகள்தான் போனது.\"",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'when it's hot' rendered as 'when the sun is very hot'; 'hot' is simply hot weather",
+  "find": "வெயில் அதிகமாக இருக்கும்போது மேலே படுத்து உறங்குவோம்",
+  "replace": "வெயில் காலத்தில் மேலே படுத்து உறங்குவோம்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'It looked at me' refers to the goat, but the Tamil 'அது' is ambiguous after 'it was right on the edge'",
+  "find": "அது என்னைப் பார்த்தது.",
+  "replace": "அந்த ஆடு என்னைப் பார்த்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "the English says he went out and was gone a long time, then came home; the Tamil says he came after a long time, dropping the going out",
+  "find": "அன்று சாயங்காலமே வெளியே போனார். நீண்ட நேரம் கழித்து வந்தார்.",
+  "replace": "அன்று சாயங்காலமே வெளியே போனார். நீண்ட நேரம் ஆனது. வீட்டுக்கு வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "brother is called அண்ணன் here but the English says 'my brother' and earlier pages use a different word; also 'Excuse me' is rendered as 'கொஞ்சம் வழி கொடுங்க' which is what the brother says to pass, not the polite word — but keep consistent with p2",
+  "find": "அப்போது என் அண்ணன் புறாவுடன் அந்த வழியாக வந்தான்.",
+  "replace": "அப்போது என் தம்பி புறாவுடன் அந்த வழியாக வந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'her tooth' is a woman's tooth, not 'பல்' (teeth in general); and 'ஒருத்தியிடம்' is fine but 'பல்லைப் பற்றி' should be 'பல் பற்றி'",
+  "find": "அவர்களில் ஒருத்தியிடம் அவர் பல்லைப் பற்றிக் கேட்டார்.",
+  "replace": "அவர்களில் ஒருத்தியிடம் அவர் அவளுடைய பல் பற்றிக் கேட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'He's a thief' — the narrator is thinking about him, so 'இவன்' is wrong; should be 'அவன்'",
+  "find": "நினைத்தேன், இவன் ஒரு திருடன். இவன் ஒரு மாதிரியான படித் திருடன்.",
+  "replace": "நினைத்தேன், அவன் ஒரு திருடன். அவன் ஒரு மாதிரியான படித் திருடன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'nearly forgot to hide' — 'மறந்துவிட்டேன்' drops 'nearly'",
+  "find": "அவ்வளவு கோபம் வந்தது, ஒளிந்துகொள்ள மறந்துவிட்டேன்.",
+  "replace": "அவ்வளவு கோபம் வந்தது, ஒளிந்துகொள்ளக் கிட்டத்தட்ட மறந்துவிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'both sides had a wall' — 'இருபுறமும் சுவர் இருந்தது' should agree in number",
+  "find": "இருபுறமும் சுவர் இருந்தது.",
+  "replace": "இருபுறமும் சுவர்கள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'cushion' is தலையணை, not 'his cushion-place'",
+  "find": "அவர் தன் தலையணையிடம் திரும்பி வந்தார்",
+  "replace": "அவர் தன் தலையணைக்குத் திரும்பி வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'You can't go and stand in someone's yard' is general, not 'nobody can'",
+  "find": "யாரும் ஒருத்தரின் முற்றத்தில் போய் நிற்க முடியாது",
+  "replace": "ஒருத்தரின் முற்றத்தில் போய் நிற்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'I'm not having people win things' means she won't let people win things, not 'win and snatch'",
+  "find": "மக்களிடம் பொருளை வென்று பறிப்பதை நான் விரும்பவில்லை",
+  "replace": "மக்கள் பொருள்களை வென்று எடுத்துக்கொள்வதை நான் அனுமதிக்க மாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'பிஸி' is English in Tamil letters; use a Tamil word",
+  "find": "அவ்வளவு பிஸி.",
+  "replace": "அவ்வளவு வேலை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Excuse me!' is a polite apology, not 'give way'",
+  "find": "\"கொஞ்சம் வழி கொடுங்க!\"",
+  "replace": "\"மன்னிக்கவும்!\"",
+  "kept": false
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'as long as I was' means the block was as long as the narrator, not that the narrator is long; the Tamil says 'as long as me' but the clause is garbled and 'heavier than me' is attached wrongly",
+  "find": "என்னைப் போலவே நீளமான ஒரே பெரிய கட்டி ஆகும் வரை, அது என்னை விட நிறைய கனமாக இருக்கும்",
+  "replace": "என்னைப் போலவே நீளமான ஒரே பெரிய கட்டி ஆகும் வரை இறுக்குவார்கள். அது என்னை விட நிறைய கனமாக இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'his mouth had come open' means his mouth hung open (in surprise), not 'his face was open'",
+  "find": "அவர் முகம் திறந்திருந்ததால்",
+  "replace": "அவர் வாய் திறந்திருந்ததால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'I'm hot' is about feeling hot, not 'warm'",
+  "find": "\"எனக்கு வெப்பமா இருக்கு,\" என்றார்",
+  "replace": "\"எனக்கு வெப்பமா இருக்கு\" என்றார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'I have never liked it since' means he has disliked it ever since, not 'that is why'",
+  "find": "அதனால் தான் அதற்குப் பிறகு அந்தச் சத்தம் எனக்குப் பிடிக்கவே இல்லை.",
+  "replace": "அதற்குப் பிறகு அந்தச் சத்தம் எனக்குப் பிடிக்கவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'for something to say' means just to have something to talk about, not 'in order to say something'",
+  "find": "ஏதாவது பேச வேண்டும் என்பதற்காகச் சொன்னேன்",
+  "replace": "ஏதாவது பேசுவதற்காகச் சொன்னேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'getting clearer' is becoming clearer, not 'will become clear'",
+  "find": "அது இன்னும் தெளிவாகிக்குது",
+  "replace": "அது இன்னும் தெளிவாகிக்கொண்டிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'tar bucket' is a bucket of tar, not a bucket that bought tar",
+  "find": "தார் வாங்கிய பாத்திரத்தைத் தூக்கிக்கொண்டிருந்தார்",
+  "replace": "தார் நிரம்பிய பாத்திரத்தைத் தூக்கிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'middle post' is a post, not a plank",
+  "find": "நடுப் பலகையின் அருகில்",
+  "replace": "நடுக் கம்பத்தின் அருகில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'I wondered what you wanted at half pay' is a question about why he took the job at half pay, not a statement that he came for half pay",
+  "find": "பாதிக் கூலிக்கு எதுக்கு வந்தேன்னு நினைச்சேன்",
+  "replace": "பாதிக் கூலிக்கு எதுக்கு வந்தேன்னு ஆச்சரியமா இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong word: 'creaked' is a sound, not 'scratched'",
+  "find": "படகு கீறிக்கொண்டது",
+  "replace": "படகு கிரீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the rammer is a tool, not a log; 'கட்டையை' means a piece of wood",
+  "find": "ஹர்பால் மறுபக்கத்தில் கட்டையைப் பிடித்தார்",
+  "replace": "ஹர்பால் மறுபக்கத்தில் இறுக்கும் கருவியைப் பிடித்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the crowbar was put under the edge, not inside it",
+  "find": "பெரிய கட்டியின் விளிம்புக்குள் கம்பியைச் செருகினேன்",
+  "replace": "பெரிய கட்டியின் விளிம்புக்குக் கீழே கம்பியைச் செருகினேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "the rammer was let go, not the block",
+  "find": "ஹர்பால் கட்டையை விட்டுவிட்டார்",
+  "replace": "ஹர்பால் இறுக்கும் கருவியை விட்டுவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'he pushed it into the wall of the pit' — the boy pushed the bullock, not the snow; also 'smoothed over the hole' is the pit mouth",
+  "find": "கையால் எட்டிய தூரம் வரை அதைக் குழியின் சுவரில் தள்ளி, குழியை மூடிச் சமப்படுத்தினான்.",
+  "replace": "கையால் எட்டிய தூரம் வரை அதைக் குழியின் சுவரில் தள்ளி, குழியின் வாயை மூடிச் சமப்படுத்தினான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: cough is இருமல், not காய்ச்சல் (fever)",
+  "find": "சிறுவனுக்குக் காய்ச்சல் இருந்தது.",
+  "replace": "சிறுவனுக்கு இருமல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'I couldn't seem to go up there' — 'மனம் வரலை' means didn't feel like it; he could not bring himself to go",
+  "find": "ஆனால் அங்கே போகவே மனம் வரலை.",
+  "replace": "ஆனால் அங்கே போகவே முடியலை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'rammed it in with the others' — இறுக்கிட்டாங்க means pressed tight, not rammed in",
+  "find": "மத்தவற்றோட சேர்த்து இறுக்கிட்டாங்க.",
+  "replace": "மத்தவற்றோட சேர்த்து உள்ளே திணிச்சிட்டாங்க.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'it had been in the wet since winter' — குளிர் காலம் is cold season; the wet is the damp/water",
+  "find": "குளிர் காலத்திலிருந்தே அது ஈரத்தில் கிடக்கிறது.",
+  "replace": "குளிர் காலத்திலிருந்தே அது ஈரத்தில் கிடக்குது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'made me pay for a broken bowl over seven weeks' means he made me pay in instalments for the bowl, not that he took money from me on a seven-week instalment plan; also 'lentils' is பருப்பு, not பருப்பு விதைகள்",
+  "find": "பருப்பு விதைகளை எண்ணுவார். ஒரு உடைந்த கிண்ணத்துக்கு என்னிடம் ஏழு வாரம் தவணையில் பணம் வாங்கினார்.",
+  "replace": "பருப்பை எண்ணுவார். ஒரு உடைந்த கிண்ணத்துக்காக என்னிடம் ஏழு வாரம் தவணை தவணையாகப் பணம் வாங்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the good channel' is the good channel of water, not 'the good way'",
+  "find": "நல்ல வழி நமக்கு முன்னால் அகலமாகத் திறந்திருந்தது.",
+  "replace": "நல்ல வாய்க்கால் நமக்கு முன்னால் அகலமாகத் திறந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'give the word' means give the signal/order, not 'open his mouth and say'",
+  "find": "அவர் வாய் திறந்து சொல்லுவார் என்று காத்திருந்தேன்.",
+  "replace": "அவர் சொல்லுவார் என்று காத்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'Let her trim herself' means let the boat balance itself; 'அது தானா சரியாகட்டும்' is unclear and 'தானா' is not natural here",
+  "find": "\"அது தானா சரியாகட்டும்.\"",
+  "replace": "\"படகு தானாகவே சமநிலைக்கு வரட்டும்.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'baled it over the side in buckets' — 'மோந்து' is not the word for baling water; also 'it was as cold as the hills' needs a verb",
+  "find": "வாளிகளால் மோந்து படகின் பக்கத்தில் வெளியே வீசினோம்.",
+  "replace": "வாளிகளால் அள்ளிப் படகின் பக்கத்தில் வெளியே வீசினோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "missing verb: 'it was as cold as the hills'",
+  "find": "இரவில் அந்தத் திறப்பைச் சுற்றி மலைகள் போலக் குளிர்.",
+  "replace": "இரவில் அந்தத் திறப்பைச் சுற்றி மலைகள் போலக் குளிராக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'The ice made a small ticking, over and over, all the way down' — 'தட்டுச் சத்தம்' is not ticking; 'கீழே போகும் வரை அப்படியே' loses 'over and over'",
+  "find": "பனி சிறு சிறு தட்டுச் சத்தம் போட்டுக்கொண்டே இருந்தது. கீழே போகும் வரை அப்படியே.",
+  "replace": "பனி சிறு சிறு டிக் டிக் சத்தம் போட்டுக்கொண்டே இருந்தது. கீழே போகும் வரை அப்படியே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "sentence has no verb; 'just as it turned grey' needs 'ஆனது'",
+  "find": "இரண்டாவது காலை, வெளிச்சம் சாம்பல் நிறமாக மாறியபோது.",
+  "replace": "இரண்டாவது காலை, வெளிச்சம் சாம்பல் நிறமாக மாறியபோது நடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'a paper from the packers' is left as a bare noun phrase with no verb; Tamil needs a verb",
+  "find": "ஆற்றுக்கு மேலே சுமைகளைக் கட்டியவர்கள் கொடுத்த ஒரு தாள். அதில் அவர்கள் எண்ணிக்கை எழுதியிருந்தது.",
+  "replace": "ஆற்றுக்கு மேலே சுமைகளைக் கட்டியவர்கள் கொடுத்த ஒரு தாளும் அவரிடம் இருந்தது. அதில் அவர்கள் எண்ணிக்கை எழுதியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'maunds' is a weight unit; 'மணங்கள்' means hours",
+  "find": "இருநூற்று பத்து மணங்கள்",
+  "replace": "இருநூற்று பத்து மண்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'That was the season's money for the pair of us' — 'நமக்கு' is wrong person; it is the narrator and Jalal",
+  "find": "அதுதான் அந்தக் காலத்தில் நமக்கு இருவருக்கும் கிடைக்க வேண்டிய பணம்.",
+  "replace": "அதுதான் அந்தக் காலத்தில் எங்கள் இருவருக்கும் கிடைக்க வேண்டிய பணம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'It was in the ice' — 'பனிக்குள்ள இருந்தது' is ungrammatical; needs locative",
+  "find": "அது பனிக்குள்ள இருந்தது.",
+  "replace": "அது பனிக்குள்ளே இருந்தது.",
+  "kept": true
+ }
+]

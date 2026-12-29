@@ -1,0 +1,98 @@
+[
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'the other side' is the other army, not Vadugan's own army",
+  "find": "மறுபக்கம், வடுகன் எங்களுக்குச் சொன்னான், தன் படையைச் சக்கர வடிவில் நிறுத்தியிருந்தது.",
+  "replace": "மறுபக்கம், வடுகன் எங்களுக்குச் சொன்னான், எதிரிப் படையைச் சக்கர வடிவில் நிறுத்தியிருந்ததாம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'sitting up in the dark' is not 'getting up' (எழுந்து); and 'what they are doing' is rendered as 'what is that'",
+  "find": "இதைக் கேட்க இருட்டில் எழுந்து உட்கார்ந்திருக்கிறார்களே, அது என்ன என்று அவர்களைக் கேட்க விரும்புகிறோம்.",
+  "replace": "இதைக் கேட்க இருட்டில் உட்கார்ந்திருக்கிறார்களே, அப்போது அவர்கள் என்ன செய்கிறார்கள் என்று அவர்களைக் கேட்க விரும்புகிறோம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'nearly a funeral' is not 'almost a funeral festival' (சாவு விழா)",
+  "find": "அதற்குப் பிறகு கிட்டத்தட்ட ஒரு சாவு விழா.",
+  "replace": "அதற்குப் பிறகு கிட்டத்தட்ட ஒரு சாவு நடக்கும் நிலை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'since the rains' is 'மழை பிடிச்சதிலிருந்து' (since the rains caught/started), not 'மழை பிடிச்சதிலிருந்து' meaning 'since the rains held' — the idiom is off; 'மழை பிடித்ததிலிருந்து' is not natural for 'since the rains came'",
+  "find": "மழை பிடிச்சதிலிருந்து நான் கொஞ்சம் கொஞ்சமா மெதுவாக வாசிக்கிறேன்",
+  "replace": "மழை பிடித்ததிலிருந்து நான் கொஞ்சம் கொஞ்சமா மெதுவாக வாசிக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'fat bundle' is a thick bundle, not a fat one",
+  "find": "அங்கே ஒரு கொழுத்த ஓலைக் கட்டு இருக்கிறது",
+  "replace": "அங்கே ஒரு தடிமனான ஓலைக் கட்டு இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'has not been untied for so long' — the bundle has not been untied, not 'not untied for a long time'",
+  "find": "அது அவிழ்க்கப்படாத காலம் மிக நீண்டதால், கயிற்றில் எறும்புகள் பிடித்துவிட்டன",
+  "replace": "அது மிக நீண்ட காலமாக அவிழ்க்கப்படவே இல்லை, அதனால் கயிற்றில் எறும்புகள் பிடித்துவிட்டன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'there is always just going to be a thirteenth day' — the story always stops at the thirteenth day",
+  "find": "கூரத்தில் எப்போதும் பதின்மூன்றாம் நாள் வரப்போகிறது என்றே இருக்கும்",
+  "replace": "கூரத்தில் கதை எப்போதும் பதின்மூன்றாம் நாளிலேயே நின்றுவிடும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'has got married' — he got married, not 'marriage happened to him'",
+  "find": "அபிமன்யுவுக்குக் கல்யாணம் ஆகிவிட்டது, புது வில் கிடைத்திருக்கிறது",
+  "replace": "அபிமன்யு கல்யாணம் செய்துகொண்டான், புது வில் கிடைத்திருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'went out along the road to meet them' — they went out on the road to meet them, not 'went to the roadside'",
+  "find": "நாங்கள் சாலையோரம் அவர்களை எதிர்கொள்ளப் போனோம்",
+  "replace": "நாங்கள் சாலையில் அவர்களை எதிர்கொள்ளப் போனோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'his own bundle' — his bundle, not 'his own body'",
+  "find": "பிறகு வந்து, தன் கட்டைத் தானே அவிழ்த்துக்கொள்கிறான்",
+  "replace": "பிறகு வந்து, தன் கட்டைத் தானே அவிழ்க்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'the one in the cold weather' — the leaf read in the cold season, not 'the leaf that comes in winter'",
+  "find": "அது குளிர்காலத்தில் வரும் ஓலை",
+  "replace": "அது குளிர்காலத்தில் வாசிக்கும் ஓலை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'ring after ring' — the rings of the wheel, not 'circle by circle'",
+  "find": "வட்டம் வட்டமாக எல்லாவற்றையும் சொல்கிறான்",
+  "replace": "வளையம் வளையமாக எல்லாவற்றையும் சொல்கிறான்",
+  "kept": false
+ }
+]

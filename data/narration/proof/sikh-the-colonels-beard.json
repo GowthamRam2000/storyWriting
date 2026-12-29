@@ -1,0 +1,114 @@
+[
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'review' is a military inspection, not a fair (மேளா)",
+  "find": "ஒரு பெரிய படை மேளா நடக்கப் போகிறது",
+  "replace": "ஒரு பெரிய படை ஆய்வு நடக்கப் போகிறது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'ride along the lines' means riding past the ranks, not between them",
+  "find": "மன்னர் வரிசைகளுக்கு நடுவே குதிரையில் செல்வார்",
+  "replace": "மன்னர் வரிசைகளின் வழியே குதிரையில் செல்வார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'last' is how long the glue will hold, not 'strike'",
+  "find": "அந்த வெயிலில் பசை எவ்வளவு நேரம் தாக்கும்படி இருக்கும் என்று மீரானிடம் கேட்டேன்",
+  "replace": "அந்த வெயிலில் பசை எவ்வளவு நேரம் தாங்கும் என்று மீரானிடம் கேட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'to make it stickier' is to make it hold better, not to stick more",
+  "find": "இன்னும் கொஞ்சம் ஒட்டிக்கொள்ளும் என்று அதில் தேனைக் கலக்கப் போகிறான்",
+  "replace": "இன்னும் நன்றாக ஒட்டிக்கொள்ளும் என்று அதில் தேனைக் கலக்கப் போகிறான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'up to their necks in the ice' means standing in ice up to the neck, not on ice",
+  "find": "கழுத்து வரை பனிக்கட்டியில் நின்றுகொண்டு கட்டினார்கள்",
+  "replace": "கழுத்து வரை பனிக்கட்டியில் மூழ்கி நின்றுகொண்டு கட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'the trees' is plural, and 'wanted' is past",
+  "find": "அந்த மரங்கள் எங்களுக்கு எப்போதும் வேண்டியிருந்ததை விட அதிகமாக வேண்டியிருந்தது",
+  "replace": "அந்த மரங்கள் எங்களுக்கு இதுவரை வேண்டியிருந்த எதையும் விட அதிகமாக வேண்டியிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'things like it' means things are fond of honey, not that honey likes things",
+  "find": "தேனில் ஒரு தொல்லை இருக்கிறது. அது எதற்கும் பிடிக்கும்.",
+  "replace": "தேனில் ஒரு தொல்லை இருக்கிறது. அது எல்லாவற்றுக்கும் பிடிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'hot wind' is a warm wind, not a burning wind",
+  "find": "என் பின்னால் ஒரு சுடு காற்று வீசியது",
+  "replace": "என் பின்னால் ஒரு வெதுவெதுப்பான காற்று வீசியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'a bit of red beard hanging down on each side' — 'துண்டுகள்' (pieces) is wrong; it is one beard hanging on both sides",
+  "find": "அதன் இரு பக்கமும் சிவப்புத் தாடியின் துண்டுகள் தொங்கிக்கொண்டிருந்தன",
+  "replace": "அதன் இரு பக்கமும் சிவப்புத் தாடி தொங்கிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'He looked a great deal more like a colonel than I did' — the comparison is between the goat and the narrator, not 'more than'",
+  "find": "என்னை விட அது கர்னலைப் போலவே அதிகம் தெரிந்தது",
+  "replace": "அது என்னை விட மிக அதிகமாக ஒரு கர்னலைப் போலத் தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a hundred and twenty paces' — அடி is feet; paces is அடிகள்/காலடிகள்",
+  "find": "நிமிடத்துக்கு நூற்று இருபது அடி",
+  "replace": "நிமிடத்துக்கு நூற்று இருபது காலடிகள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'it left him with one eye' — he lost one eye, not kept only one; 'விட்டுச்சென்றது' reverses the meaning",
+  "find": "அது அவருக்கு ஒரு கண்ணை மட்டுமே விட்டுச்சென்றது",
+  "replace": "அதனால் அவருக்கு ஒரு கண் பார்வையிழந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'nine more than you had' — 'அதிகம்' is fine but 'இது' should refer to the nine; also 'clicked his tongue to his horse' is 'குதிரைக்குச் சப்தம் செய்தார்' which is unclear Tamil",
+  "find": "குதிரைக்குச் சப்தம் செய்தார்",
+  "replace": "குதிரையை நாக்கால் சப்தமிட்டு அழைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'review' was already fixed to ஆய்வு on earlier pages; படை மேளா means a military festival",
+  "find": "அது படை மேளாவுக்கு முந்திய நாள்",
+  "replace": "அது படை ஆய்வுக்கு முந்திய நாள்",
+  "kept": true
+ }
+]

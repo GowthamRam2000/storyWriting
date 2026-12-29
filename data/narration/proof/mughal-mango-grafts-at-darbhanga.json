@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'from one roof after another' means from roof to roof, not 'after a roof'",
+  "find": "பிறகு ஒரு கூரைக்குப் பிறகு ஒரு கூரையிலிருந்து மக்கள் திட்டத் தொடங்கினார்கள்",
+  "replace": "பிறகு ஒரு கூரையிலிருந்து மற்றொரு கூரையாக மக்கள் திட்டத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'nobody'll ever be able to forget him' means no one will forget him, not that he cannot be forgotten",
+  "find": "அப்பா எப்பவும் யாருக்கும் மறக்க முடியாது.",
+  "replace": "அப்பாவை யாரும் ஒருபோதும் மறக்க முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'nephew' is சகோதரன்/சகோதரியின் மகன், not மருமகன் (son-in-law)",
+  "find": "குயவரின் மருமகனுக்கு ஒரு பல் போய்விட்டது",
+  "replace": "குயவரின் சகோதரன் மகனுக்கு ஒரு பல் போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'raked' means he was raking (soil/ash), not stirring with a ladle",
+  "find": "உஸ்தாத் துளசி கரண்டியால் கிளறிக்கொண்டிருந்தார்",
+  "replace": "உஸ்தாத் துளசி கரண்டியால் கிளறி விட்டுக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'the nineteen' are the little trees (saplings), not calves; 'stood in their collars' means collars around them, not rings on their necks",
+  "find": "வியாழக்கிழமை இரவு நேரத்தில் பத்தொன்பது கன்றுகளும் தரையில் வரிசையாக நின்றன. ஒவ்வொன்றுக்கும் கழுத்தில் வளையம்.",
+  "replace": "வியாழக்கிழமை இரவு நேரத்தில் பத்தொன்பது மரக்கன்றுகளும் தரையில் வரிசையாக நின்றன. ஒவ்வொன்றையும் ஒரு வளையம் சுற்றி நிற்க வைத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'Under her breath' means quietly, not slowly",
+  "find": "மெல்ல மெல்லத் திரும்பச் சொல்லிப் பார்த்துக்கொண்டிருந்தாள்.",
+  "replace": "மனதுக்குள்ளேயே மெதுவாகத் திரும்பச் சொல்லிப் பார்த்துக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'wouldn't sell from' means he would not sell cuttings from that tree, not fruit",
+  "find": "அதிலிருந்து அவர் காய் விற்க மாட்டார்.",
+  "replace": "அந்த மரத்திலிருந்து அவர் கிளை விற்க மாட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'was sick with fright' means he was ill from fear, not that his body was unwell",
+  "find": "பயத்துல அவருக்கு உடம்பு சரியில்லை.",
+  "replace": "பயத்துல அவர் உடம்பு கலங்கிப் போனார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'he was hot' means he was hot from the sun; 'வெயில் அடித்தது' says the sun was beating, not that he was hot",
+  "find": "வெயில் அடித்தது.",
+  "replace": "வெயிலில் வேர்த்து வழிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'rake' is a rake, not a ladle (கரண்டி)",
+  "find": "கரண்டியின் நுனியில் தாடையை வைத்துக்கொண்டு",
+  "replace": "ரேக்கின் நுனியில் தாடையை வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'stile' is a fence step/gate, not just a fence (வேலி)",
+  "find": "பின்னால் வேலியின் அருகில்",
+  "replace": "பின்னால் வேலிக் கதவின் அருகில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'up the river' means along the river, not across it",
+  "find": "ஆற்றுக்கு அப்பால் ஒரு ஊரில்",
+  "replace": "ஆற்றின் மேற்கரையில் ஒரு ஊரில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'the clerk riding after' — the clerk rode behind them, not in a cart",
+  "find": "எழுத்தர் பின்னால் வண்டியில் போனார்.",
+  "replace": "எழுத்தர் பின்னால் வந்து கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'avenue' is a tree-lined avenue, not a big street",
+  "find": "ஒரு பெரிய வீதியின் முடிவில்.",
+  "replace": "மரங்கள் அடர்ந்த ஒரு வீதியின் முடிவில்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'knocking in a stake' is driving a stake into the ground, not striking it",
+  "find": "அவன் ஒரு கம்பை அடித்து நடுவதைக் கேட்க முடிந்தது.",
+  "replace": "அவன் ஒரு கம்பை நட்டு அடிப்பதைக் கேட்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong tool: 'billhook' is a curved chopping knife, not a sword-like knife",
+  "find": "நர்கிஸ் பெரிய கத்தியை எடுத்து வந்திருந்தாள்.",
+  "replace": "நர்கிஸ் பெரிய அரிவாளை எடுத்து வந்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'one over' means one extra, not one too many",
+  "find": "என்னட்ட ஓண்ணு அதிகமா இருக்கு.",
+  "replace": "என்னட்ட ஒண்ணு மிச்சமா இருக்கு.",
+  "kept": true
+ }
+]

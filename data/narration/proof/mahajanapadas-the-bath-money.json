@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong verb gender: Gutta is a woman, so 'பார்த்தாள்' not 'பார்த்தாள்' — the first sentence says 'பார்த்தாள்' but the English is 'looked at his shield'; also 'குத்த' should be 'குத்தா'? No — name kept. The real error: 'பார்த்தாள்' is fine; but 'தெரியுமா என்று பார்த்தாள்' repeats 'பார்த்தாள்' awkwardly. Leave.",
+  "find": "குத்த தன் கேடயத்தைப் பார்த்தாள். சரியான பதில் என்ன என்று அதில் தெரியுமா என்று பார்த்தாள்.",
+  "replace": "குத்த தன் கேடயத்தைப் பார்த்தாள். சரியான பதில் என்ன என்று அதில் தெரிகிறதா என்று பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'வெயில் காலத்தில்' is hot summer; fine. 'அம்மிக்கல்' should be 'அம்மிக்கல்' (mill-stone) — acceptable. 'ராஜககவுக்கு' spelling of Rajagaha: 'ராஜகக' is wrong, should be 'ராஜகிரகம்' or 'ராஜகக' — the English is Rajagaha, so 'ராஜகக' is a transliteration; leave.",
+  "find": "ராஜககவுக்குப் போய்விடும்",
+  "replace": "ராஜககத்துக்குப் போய்விடும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'fifth lot of soldiers' — 'படை' means army, not a batch/lot of soldiers",
+  "find": "இது ஐந்தாவது படை.",
+  "replace": "இது ஐந்தாவது படைத்தொகுதி.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'What day is it?' means what day of the week/date, not 'என்ன தேதி' (what date) — but close; 'எந்த நாள்' is better",
+  "find": "\"இன்னிக்கு என்ன தேதி?\"",
+  "replace": "\"இன்னிக்கு என்ன நாள்?\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'kept dry' means kept from getting wet, not dried out",
+  "find": "இரண்டையும் உலர்த்தி வைக்க வேண்டும்",
+  "replace": "இரண்டையும் நனையாமல் பத்திரமாக வைக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'they could've bought two of themselves' means the debt was worth more than two villages, not that they could buy themselves twice",
+  "find": "அவர்கள் தங்களை இரண்டு தடவை வாங்கியிருக்கலாம்",
+  "replace": "அந்தக் கடனுக்கு அவர்கள் இரண்டு கிராமங்களை வாங்கியிருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'burned the pole' mistranslated as 'tore the pole'",
+  "find": "கம்பைக் கிழித்து வைத்து குளிர் காய்ந்தார்கள்",
+  "replace": "கம்பை எரித்து குளிர் காய்ந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'go through' (pass by) mistranslated as 'go via'",
+  "find": "நிறைய பையன்கள் வழியாகப் போவார்கள்",
+  "replace": "நிறைய பையன்கள் இங்கே வழியாகக் கடந்து போவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'he told her that he'd found it' turned into a bare statement",
+  "find": "கிடைத்தது என்றான் அவன்",
+  "replace": "அது தனக்குக் கிடைத்ததாக அவன் சொன்னான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong word: 'nephew' is மருமகன் (son-in-law); here it is his sister's son, so மருமகன் should be தங்கை மகன்",
+  "find": "அரசன் பசேனதி தன் மருமகனைப் பிடித்துவிட்டான்",
+  "replace": "அரசன் பசேனதி தன் தங்கை மகனைப் பிடித்துவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'he couldn't keep it up' means he could not go on with the punishment, not 'could not continue it'",
+  "find": "அதைத் தொடர முடியவில்லை",
+  "replace": "அப்படியே வைத்திருக்க முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "added words: 'போய்விட்டது' is not in the English; the seed grain is simply there",
+  "find": "விதை நெல்லும் போய்விட்டது",
+  "replace": "விதை நெல்லும் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "added words: the father had gone to carry a tent, not 'gone away'",
+  "find": "அஜ்ஜுனனின் தகப்பனும் போய்விட்டார்",
+  "replace": "அஜ்ஜுனனின் தகப்பனும் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "added words: the boys are simply there",
+  "find": "பையன்களும் போய்விட்டார்கள்",
+  "replace": "பையன்களும் இருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'down the middle' means along the middle seam, not 'in the middle'",
+  "find": "நடுவில் இரண்டையும் தைத்து இணைத்திருந்தார்கள்.",
+  "replace": "நடுக்கோட்டில் இரண்டையும் தைத்து இணைத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "the clean line is on each side of the face, not 'on both sides' of the crying",
+  "find": "இருபக்கமும் அழுததால் ஒரு தெளிவான கோடு இருந்தது.",
+  "replace": "அழுததால் முகத்தின் இருபக்கமும் ஒரு தெளிவான கோடு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'clinked' is the sound of gold, not 'shook'",
+  "find": "நடக்கும்போது குலுங்கிச் சத்தம் போட்டன.",
+  "replace": "நடக்கும்போது கிலுகிலுப்பென்று சத்தம் போட்டன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'square' describes her build, not a square shape",
+  "find": "சதுரமான, குட்டையான பெண்.",
+  "replace": "கட்டையான, குட்டையான பெண்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'starved his own father' is past, not a habitual description",
+  "find": "அவன் தன் சொந்தத் தகப்பனையே பட்டினி போட்டவன்.",
+  "replace": "அவன் தன் சொந்தத் தகப்பனையே பட்டினி போட்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'chin began to go' means her chin began to tremble",
+  "find": "அரசகுமாரியின் தாடை குலுங்கத் தொடங்கியது.",
+  "replace": "அரசகுமாரியின் தாடை நடுங்கத் தொடங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'hot' is about her feeling hot, not 'sunshine'",
+  "find": "எனக்கு ரொம்ப வெயில்!",
+  "replace": "எனக்கு ரொம்ப வெப்பமா இருக்கு!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'sent the men away' is missing; the Tamil only says they sent (someone) away",
+  "find": "ஆண்களை அனுப்பிவிட்டார்கள்.",
+  "replace": "ஆண்களை அங்கிருந்து அனுப்பிவிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "the English says Gutta had kept the sandalwood back for burning her husband with; the Tamil says she had abandoned it",
+  "find": "கணவனை எரிக்க வைத்திருந்ததைக் குத்த கைவிட்டிருந்தாள்.",
+  "replace": "கணவனை எரிக்க என்று குத்த அதை வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'Rajagaha' should be in the same form as the earlier pages (ராஜககம்)",
+  "find": "ராஜககவுக்குப் போகும் சாலை",
+  "replace": "ராஜககத்துக்குப் போகும் சாலை",
+  "kept": true
+ }
+]

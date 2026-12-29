@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong word: 'கல்லுலை' is not a Tamil word for quarry; 'கல்லுலை' should be 'கற்சுரங்கம்'",
+  "find": "ஏதோ ஒரு சிறப்பான கல்லுலையிலிருந்து",
+  "replace": "ஏதோ ஒரு சிறப்பான கற்சுரங்கத்திலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "awkward phrase; 'கவலைப்படுகிற ஆள்' is not natural Tamil for a worried man",
+  "find": "சிறிய உருவம் கொண்ட, கவலைப்படுகிற ஆள்",
+  "replace": "சிறிய உருவம் கொண்ட, கவலைப்பட்டுக்கொண்டிருக்கும் ஆள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'Not to speak of it' means 'அதைப் பற்றிப் பேசக்கூடாது' (don't even mention it), not 'சொல்ல முடியாது'",
+  "find": "அவள் \"அதைப் பற்றிச் சொல்ல முடியாது\" என்றுதான் சொன்னாள்.",
+  "replace": "அவள் \"அதைப் பற்றிப் பேசக்கூடாது\" என்றுதான் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong word: 'hand' (a hand's breadth) is not 'inch'",
+  "find": "கல் இன்னும் ஒரு அங்குலம் இறங்கியது",
+  "replace": "கல் இன்னும் ஒரு அங்குல அளவு இறங்கியது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the rest leaned on it, steaming' means the others leaned on the stone, steaming (from the rain/heat), not standing; 'நிற்பார்கள்' adds standing",
+  "find": "மற்றவர்கள் அதில் சாய்ந்துகொண்டு ஆவி பறக்க நிற்பார்கள்",
+  "replace": "மற்றவர்கள் அதில் சாய்ந்துகொண்டு ஆவி பறக்க நின்றார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'get those beans in' means plant/sow the beans, not 'put in a little'",
+  "find": "அப்புறம் அந்த அவரைக் கொஞ்சம் போட்டு முடிக்கணும்",
+  "replace": "அப்புறம் அந்த அவரையைப் போட்டு முடிக்கணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'She had dropped them by the cart' — 'அவற்றைப் போட்டிருந்தாள்' is fine, but 'நான்காவது நாள்' should be 'நான்காவது நாளில்' for natural Tamil",
+  "find": "நான்காவது நாள் அவள் வண்டிக்குப் பக்கத்தில் அவற்றைப் போட்டிருந்தாள்",
+  "replace": "நான்காவது நாளில் அவள் வண்டிக்குப் பக்கத்தில் அவற்றைப் போட்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'He wouldn't' means he wouldn't have any beans / wouldn't plant them; 'அவன் போட மாட்டான்' is unclear, should say he wouldn't plant them",
+  "find": "தம்மாவுக்கு அவரை இல்லை. அவன் போட மாட்டான்.",
+  "replace": "தம்மாவுக்கு அவரை இல்லை. அவன் அவரை போடவும் மாட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'there it was, lying on top' means the needle was lying on top of the ground, not that it was lying on top (of something)",
+  "find": "அது மேலேயே கிடந்தது",
+  "replace": "அது மேலே தரையில் கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'by then' means by that time, not 'for the time being'",
+  "find": "அப்போதைக்கு அவர்களுக்கு வாசல்கள் இருந்தன",
+  "replace": "அப்போதே அவர்களுக்கு வாசல்கள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'I've got a kiln on' means the kiln is lit and working, not that fire has caught the kiln",
+  "find": "எனக்கு சூளையில தீ பிடிச்சிருக்கு",
+  "replace": "என் சூளை இப்போது எரிந்துகொண்டிருக்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'Tomorrow, perhaps' is a suggestion, not 'we'll see tomorrow'",
+  "find": "நாளைக்குப் பார்க்கலாம்",
+  "replace": "நாளைக்கு இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'creaked' is the cart creaking, not 'scratched'",
+  "find": "வண்டி கீறியது",
+  "replace": "வண்டி கிறீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'its bed' is the rut/hollow the wheel made, not a bed",
+  "find": "அது தன் படுக்கையிலிருந்து ஒரு கை அளவு மேலே வந்தது",
+  "replace": "அது தன் குழியிலிருந்து ஒரு கை அளவு மேலே வந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'sleeves' is the sleeve of the garment, not 'shirt'",
+  "find": "கை சட்டையைப் பிடித்துக்கொண்டிருந்தார்கள்",
+  "replace": "சட்டைக் கையைப் பிடித்துக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'his face was against the wheel' — the Tamil reads as if he pressed it there",
+  "find": "அவன் முகம் சக்கரத்தில் அழுத்தியிருந்தது",
+  "replace": "அவன் முகம் சக்கரத்தில் அழுத்திக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'in his turban' — the list was tucked in his turban, not tied on his head",
+  "find": "அதை அவன் அந்த நேரம் முழுவதும் தலையில் கட்டியிருந்தான்",
+  "replace": "அதை அவன் அந்த நேரம் முழுவதும் தலையில் சுற்றியிருந்த துணியில் வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'thorn-knife' is a knife for cutting thorns, not a thorn-cutting plant",
+  "find": "முட்செடி வெட்டும் கத்தி",
+  "replace": "முள் வெட்டும் கத்தி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'a finger too short' means one finger's width short, not 'about a finger'",
+  "find": "ஒரு விரல் அளவு குறைவாக இருந்தது",
+  "replace": "ஒரு விரல் அகலம் குறைவாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'the man with the stone' means the man who owns/keeps the stone, not the one who brought it",
+  "find": "கல்லை எடுத்துட்டு வர்றவன் நான்தான்",
+  "replace": "கல் வைத்திருக்கிறவன் நான்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'He'd brought forty bullocks' — the man from the king brought them, not Tamma; Tamil 'அவன்' is ambiguous and reads as Tamma",
+  "find": "அவன் நாற்பது காளைகளைக் கொண்டு வந்திருந்தான்",
+  "replace": "அந்த ஆள் நாற்பது காளைகளைக் கொண்டு வந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'The Goddis' is a family/group name; 'கொத்திகள்' is a wrong rendering",
+  "find": "கொத்திகளும் அங்கே இருந்தார்கள்",
+  "replace": "கொத்தி வீட்டாரும் அங்கே இருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'It's stuck' — 'சிக்கிக்கிடக்கு' is not natural; the stone is stuck fast",
+  "find": "இது சிக்கிக்கிடக்கு",
+  "replace": "இது சிக்கிக்கொண்டிருக்கு",
+  "kept": true
+ }
+]

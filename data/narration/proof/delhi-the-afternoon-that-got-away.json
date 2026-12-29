@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'பக்கவாட்டில்' means sideways; the pebbles are for counting",
+  "find": "எண்ணுவதற்குப் பக்கவாட்டில் ஒரு ஜாடி நிறையக் கூழாங்கற்கள்",
+  "replace": "எண்ணுவதற்கு ஒரு ஜாடி நிறையக் கூழாங்கற்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "two hundred thousand is இருநூறாயிரம், not இருபதாயிரம் (twenty thousand)",
+  "find": "அந்த நகரத்தில் இருபதாயிரம் பேர் இருந்தார்கள்.",
+  "replace": "அந்த நகரத்தில் இருநூறாயிரம் பேர் இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "number wrong: two hundred thousand is இருநூறாயிரம், not இருபதாயிரம்",
+  "find": "இருபதாயிரம் பேர் கீழே காத்திருந்தார்கள்",
+  "replace": "இருநூறாயிரம் பேர் கீழே காத்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "English 'melons' is தர்பூசணி, not வெள்ளரிக்காய் (cucumber)",
+  "find": "வெள்ளரிக்காய் விற்கிற ஒருவன்",
+  "replace": "தர்பூசணி விற்கிற ஒருவன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'gong' is the gong, not காரி (ghari, a time measure)",
+  "find": "ஏனென்றால் காரி அப்படிச் சொல்லியிருந்தது",
+  "replace": "ஏனென்றால் காங்கு அப்படிச் சொல்லியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'brought him his water' is left out of the first sentence and added after; the order and meaning are muddled",
+  "find": "என்றாள் அஸ்மா. அவள் சலீமின் பேத்தி. கூர்மையான பெண். அவள் அவனுக்குத் தண்ணீர் கொண்டு வந்தாள்.",
+  "replace": "என்றாள் அஸ்மா, அவனுக்குத் தண்ணீர் கொண்டு வந்தபோது. அவள் சலீமின் பேத்தி. கூர்மையான பெண்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'gong' is காங்கு, not காரி (which was already fixed earlier)",
+  "find": "காரியை என்ன தடுத்திருக்கிறது",
+  "replace": "காங்கை என்ன தடுத்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong word: 'gong' is காங்கு, not காரி",
+  "find": "காரி சொன்னது, இன்னும் மூன்று கிண்ணம்",
+  "replace": "காங்கு சொன்னது, இன்னும் மூன்று கிண்ணம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong fruit: 'melon man' is தர்பூசணி விற்கிறவன், not வெள்ளரிக்காய் (cucumber)",
+  "find": "கீழே வெள்ளரிக்காய் விற்கிறவன்",
+  "replace": "கீழே தர்பூசணி விற்கிறவன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'gong' is காங்கு, not காரி",
+  "find": "காரியையும் பார்த்தார்கள்",
+  "replace": "காங்கையும் பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'gong' is காங்கு, not காரி",
+  "find": "காரியில்தான் தவறு இருக்கும்",
+  "replace": "காங்கில்தான் தவறு இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'creaked' is கீறின (scratched); stairs creak = கிரீச்சிட்டன",
+  "find": "படிக்கட்டுகள் கீறின",
+  "replace": "படிக்கட்டுகள் கிரீச்சிட்டன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'steal it back out of their beds' is misread; 'சரி பண்ண' (fix it) is not in the English",
+  "find": "அவங்க படுக்கையிலிருந்து திருடி எடுத்து சரி பண்ணலாம்னு பார்த்தியா",
+  "replace": "அவங்க படுக்கையிலிருந்து திருடி எடுக்கப் போனியா",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "gong was earlier fixed as காங்கு; காரி is wrong",
+  "find": "காரி தொங்கவிடப்பட்ட நாளிலிருந்து",
+  "replace": "காங்கு தொங்கவிடப்பட்ட நாளிலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "gong was earlier fixed as காங்கு",
+  "find": "சூரியனையும் காரியையும் மாறி மாறிப் பார்த்தார்",
+  "replace": "சூரியனையும் காங்கையும் மாறி மாறிப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "gong was earlier fixed as காங்கு",
+  "find": "நான் சூரிய அஸ்தமனத்துக்குக் காரி அடிச்சா",
+  "replace": "நான் சூரிய அஸ்தமனத்துக்குக் காங்கு அடிச்சா",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "gong was earlier fixed as காங்கு",
+  "find": "காரி தப்பா இருந்துச்சுன்னு சொல்லுவாங்க",
+  "replace": "காங்கு தப்பா இருந்துச்சுன்னு சொல்லுவாங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'He did not do it six times' is misread as 'the next one is six times'",
+  "find": "அடுத்தது ஆறு முறை. அதை அவன் செய்யவில்லை.",
+  "replace": "அடுத்ததாக ஆறு முறை அடிக்க வேண்டும். அதை அவன் செய்யவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'he had all the time in the world' means he had plenty of time, not that he had no time",
+  "find": "கையில நேரம் கொஞ்சமும் இல்லாதது போல இருந்துச்சு",
+  "replace": "கையில நிறைய நேரம் இருந்துச்சு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong word: the gong is காங்கு throughout the story, not காரி",
+  "find": "காரியும் அடிச்சுது, காரி ஒருபோதும் தப்பாகாதுன்னு சொன்னார்",
+  "replace": "காங்கும் அடிச்சுது, காங்கு ஒருபோதும் தப்பாகாதுன்னு சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'for the man who had taken over his shop' means the man who took over the shop, not the man who held it",
+  "find": "தன் கடையைப் பிடித்துக்கொண்ட ஆளுக்காக இழுத்தார்",
+  "replace": "தன் கடையை எடுத்துக்கொண்ட ஆளுக்காக இழுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'I have often wondered what it was' asks what it was, not what happened",
+  "find": "எப்பவும் யோசிப்பேன், என்னதான் நடந்ததுன்னு",
+  "replace": "எப்பவும் யோசிப்பேன், அது என்னதான்னு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "wrong meaning: 'not unkindly' means kindly, not without ill will",
+  "find": "கெட்ட மனசில்லாமல் தலையசைத்தார்",
+  "replace": "கனிவாகத் தலையசைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "missing 'again' — he never went to sleep on that stool again",
+  "find": "அந்த ஸ்டூலில் மறுபடி ஒருபோதும் தூங்கியதில்லை",
+  "replace": "அந்த ஸ்டூலில் மறுபடியும் ஒருபோதும் தூங்கியதில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "wrong meaning: 'Pick one' means choose one person, not show one",
+  "find": "\"ஒருத்தனைக் காட்டு,\" என்றான் பீக்கு",
+  "replace": "\"ஒருத்தனைத் தேர்ந்தெடு,\" என்றான் பீக்கு",
+  "kept": true
+ }
+]

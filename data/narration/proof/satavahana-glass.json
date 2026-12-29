@@ -1,0 +1,386 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "English idiom 'at a glance' translated word for word; 'ஒரே பார்வையில்' is fine but 'அதே ஒரு பார்வையில் அதைச் சொல்லியும் விடுவாள்' is awkward and repeats; the English means she says so just as quickly",
+  "find": "அதே ஒரு பார்வையில் அதைச் சொல்லியும் விடுவாள்",
+  "replace": "அதே வேகத்தில் அதைச் சொல்லியும் விடுவாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'It is not taking any heat from me' means it does not draw heat from her; 'எடுத்துக்க மாட்டேங்குது' is fine, but 'என்கிட்டேர்ந்து' is a sandhi/spelling error for 'என்கிட்டிருந்து'",
+  "find": "என்கிட்டேர்ந்து சூடே எடுத்துக்க மாட்டேங்குது",
+  "replace": "என்கிட்டிருந்து சூடே எடுத்துக்க மாட்டேங்குது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong word: 'Carnelian' is 'பவளக்கல்'? No — carnelian is a red chalcedony, 'பவளக்கல்' means coral. The story's red stone is carnelian, 'சிவப்புக் கல்' / 'கெம்புக்கல்'? Use 'பவளக்கல்' consistently? The English 'carnelian' is a red stone; 'பவளக்கல்' is coral, wrong animal/mineral. Use 'சிவப்புக் கல்' as in p16.",
+  "find": "\"பவளக்கல்,\" என்றாள்",
+  "replace": "\"சிவப்புக் கல்,\" என்றாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "same wrong word for carnelian; also 'அந்த அளவு பவளக்கல் மாலை' should match",
+  "find": "அந்த அளவு பவளக்கல் மாலை ஒரு பசுவுக்கு உரியது",
+  "replace": "அந்த அளவு சிவப்புக் கல் மாலை ஒரு பசுவுக்கு உரியது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'at arm's length' means at a distance of an arm's length, not 'கையளவு தூரம்' (a hand's measure); 'கை நீட்டும் தூரத்தில்' is natural",
+  "find": "கையளவு தூரத்தில், ஒரு பெண்ணின் கழுத்தில்",
+  "replace": "கை நீட்டும் தூரத்தில், ஒரு பெண்ணின் கழுத்தில்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "grammar: 'அவளுக்கு பதின்மூன்று வயது' should be 'அவளுக்குப் பதின்மூன்று வயது'",
+  "find": "அவளுக்கு பதின்மூன்று வயது",
+  "replace": "அவளுக்குப் பதின்மூன்று வயது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'hot season' is summer, not 'sunshine time'",
+  "find": "வெயில் காலம் வந்தபோது",
+  "replace": "கோடை காலம் வந்தபோது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'Chavata himself' — the reflexive emphasis is left out",
+  "find": "சாவத தன் இடது காதில்",
+  "replace": "சாவத தானே தன் இடது காதில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'carnelian' is already fixed as சிவப்புக் கல் on earlier pages; keep one word",
+  "find": "பவளக்கல்லா இருக்கும்னு நினைச்சேன். உங்க கடையெல்லாம் பவளக்கல் தானே.",
+  "replace": "சிவப்புக் கல்லா இருக்கும்னு நினைச்சேன். உங்க கடையெல்லாம் சிவப்புக் கல் தானே.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'passed through his hands' means came into his hands, not 'crossed his hand'",
+  "find": "அவர் கையைத் தாண்டி வந்ததிலேயே சிறந்த கல் இது என்று சொன்னார்.",
+  "replace": "அவர் கையில் வந்ததிலேயே சிறந்த கல் இது என்று சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'shake with laughter' — the laughter is left out",
+  "find": "மெதுவாகச் சிரிக்கத் தொடங்கினார். உடல் குலுங்கியது.",
+  "replace": "மெதுவாகச் சிரித்தார். சிரிப்பில் உடல் குலுங்கியது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'carnelian' must be the same word as elsewhere",
+  "find": "அதில் பவளக்கல் மணிகளின் மாலை கிடந்தது.",
+  "replace": "அதில் சிவப்புக் கல் மணிகளின் மாலை கிடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'with a flourish' is not 'as a task'; and 'at the clasp' is left out",
+  "find": "மேசையில் ஒரு துணியை விரித்தான், ஒரு வேலையாக. அதில் சிவப்புக் கல் மணிகளின் மாலை கிடந்தது. நாற்பது மணிகள். குண்டியில் பட்டாணி அளவிலிருந்து, நடுவில் கொட்டைக்காய் அளவு வரை பெரிதாகிக்கொண்டே போகிறது.",
+  "replace": "மேசையில் ஒரு துணியை விறுவிறுப்பாக விரித்தான். அதில் சிவப்புக் கல் மணிகளின் மாலை கிடந்தது. நாற்பது மணிகள். கொக்கியில் பட்டாணி அளவிலிருந்து, நடுவில் கொட்டைக்காய் அளவு வரை பெரிதாகிக்கொண்டே போகிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'She would not have parted with it' is turned into 'she would not have said no'",
+  "find": "வேண்டாம்னு சொல்லியிருக்க மாட்டா. ஆனா அவ பையன் நோயாளி.",
+  "replace": "அதை விட்டுக்கொடுத்திருக்க மாட்டா. ஆனா அவ பையன் நோயாளி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'let it run through his fingers' is not 'made it slide greasily'",
+  "find": "விரல்களுக்கு நடுவே வழவழவென ஓடவிட்டார்.",
+  "replace": "விரல்களுக்கு நடுவே ஓடவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'swung differently from their neighbours' — the comparison is garbled",
+  "find": "மற்றவற்றிலிருந்து வேறு விதமாக ஆடின. மாலை நகர்ந்தபோது.",
+  "replace": "மாலை நகர்ந்தபோது, பக்கத்து மணிகளை விட வேறு விதமாக ஆடின.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 18,
+  "why": "'made up the string' means filled the gap, not 'filled the garland'",
+  "find": "யாரோ ரெண்டை தொலைச்சிட்டு, மாலையை நிரப்பியிருக்காங்க.",
+  "replace": "யாரோ ரெண்டை தொலைச்சிட்டு, அந்த இடத்தை நிரப்பியிருக்காங்க.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'திரும்பி உள்ளே வருவதைப் பார்த்தாள்' reads as if she saw her turn back in; the English is 'saw Todaka turn in from the lane'",
+  "find": "தோடக தெருவிலிருந்து திரும்பி உள்ளே வருவதைப் பார்த்தாள்.",
+  "replace": "தோடக தெருவிலிருந்து உள்ளே வருவதைப் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'உடுக்கைக் கலைஞன்' is a drum-player; a drummer is 'மேளக்காரன்'",
+  "find": "ஒரு உடுக்கைக் கலைஞனின் மனைவி",
+  "replace": "ஒரு மேளக்காரனின் மனைவி",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'முடிச்சை வெளியே எடுத்தாள்' says she took out the knot; the English is 'brought the bundle out'",
+  "find": "அங்கேயே மேல்துண்டுக்குள் இருந்த முடிச்சை வெளியே எடுத்தாள்.",
+  "replace": "அங்கேயே மேல்துண்டுக்குள் இருந்த மூட்டையை வெளியே எடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'அந்தச் சித்திக்குத்தான்' means 'only to that aunt'; the English is 'as much as to anyone'",
+  "find": "எல்லாரையும் விட அந்தச் சித்திக்குத்தான் அதைக் காட்டினாள்.",
+  "replace": "எல்லாருக்கும் காட்டுவது போலவே அந்தச் சித்திக்கும் அதைக் காட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'நெல்லிக்காய் அளவு' is the size of a jujube fruit; the English is 'as big as a jujube stone'",
+  "find": "நெல்லிக்காய் அளவு.",
+  "replace": "நெல்லிக்கொட்டை அளவு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'அவள் கையில் இருந்தது' says it was in her hand; the English is 'the finest thing she had ever been near'",
+  "find": "இப்போது அவள் அருகில் வந்ததிலேயே சிறந்த பொருள் அவள் கையில் இருந்தது.",
+  "replace": "இப்போது அவள் அருகில் வந்ததிலேயே சிறந்த பொருள் அது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 16,
+  "why": "'சுத்தி வர்றதைவிட' is unclear; the English is 'better than anything they send now'",
+  "find": "இப்போ சுத்தி வர்றதைவிட நிறம் நல்லா இருக்கு.",
+  "replace": "இப்போ அவங்க அனுப்புறதைவிட நிறம் நல்லா இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "'சாம்பல் நிறச் சித்தி' is not the word used for the grey aunt earlier; keep one word for one thing",
+  "find": "சாம்பல் நிறச் சித்தி அசையவே இல்லை.",
+  "replace": "சாம்பல் நிறப் பெண் அசையவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'It was well done' refers to Chavata's handling, but 'நல்லா செய்தார்' is unclear; also 'உடுக்கைக் கலைஞன்' should match the earlier fix 'மேளக்காரன்'",
+  "find": "நல்லா செய்தார். ஆனால் அதற்குள் தாமதமாகிவிட்டது. வணிகக் குழுவிலிருந்து மூன்று வணிகர்கள் கேட்டுவிட்டார்கள். உடுக்கைக் கலைஞனின் மனைவி கேட்டுவிட்டாள்.",
+  "replace": "அவர் அதை நன்றாகவே செய்தார். ஆனால் அதற்குள் தாமதமாகிவிட்டது. வணிகக் குழுவிலிருந்து மூன்று வணிகர்கள் கேட்டுவிட்டார்கள். மேளக்காரனின் மனைவி கேட்டுவிட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'உடுக்கைக் கலைஞனின்' should match the earlier fix 'மேளக்காரன்'",
+  "find": "உடுக்கைக் கலைஞனின் மனைவி இன்னொரு நாள் வருவதாக முடிவு செய்தாள்.",
+  "replace": "மேளக்காரனின் மனைவி இன்னொரு நாள் வருவதாக முடிவு செய்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'வெயிலில்' is sunlight, not 'the sun' held up to; and 'பவளக்கல்' should be 'சிவப்புக் கல்' as fixed earlier",
+  "find": "அதுக்குப் பிறகு யாருக்கும் அதை வெயிலில் பிடித்துப் பார்க்க வேண்டிய காரணம் வந்திருக்காது.",
+  "replace": "அதுக்குப் பிறகு யாருக்கும் அதைச் சூரிய ஒளியில் பிடித்துப் பார்க்க வேண்டிய காரணம் வந்திருக்காது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'பவளக்கல்' should be 'சிவப்புக் கல்' as fixed earlier",
+  "find": "சிறிய பவளக்கல் மாலைக்கு உரியது.",
+  "replace": "சிறிய சிவப்புக் கல் மாலைக்கு உரியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'ஒரு நிமிஷம் என்றீங்க' means 'you said one minute', not 'you said, in one moment'",
+  "find": "ஒரு நிமிஷம் என்றீங்க. உட்காரச் சொன்னீங்க.",
+  "replace": "ஒரே நிமிஷத்தில் சொன்னீங்க. உட்காரச் சொன்னீங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'மிக மெதுவாக' means 'very slowly', but English is 'quite gently'",
+  "find": "மிக மெதுவாகச் சொன்னார்.",
+  "replace": "மிக மென்மையாகச் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'அது என் தவறும் கூடத்தான்' is ungrammatical; should be 'என் தவறும் அதே அளவுதான்'",
+  "find": "அது என் தவறும் கூடத்தான்.",
+  "replace": "அது என் தவறும் அதே அளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "drummer's wife should match the earlier fix (மேளக்காரனின் மனைவி), not உடுக்கைக் கலைஞன்",
+  "find": "உடுக்கைக் கலைஞனின் மனைவி அந்தக் குழுவை விட வேகமாக இருந்தாள்",
+  "replace": "மேளக்காரனின் மனைவி அந்தக் குழுவை விட வேகமாக இருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'உண்மையில்லாமல் இருக்குமோ' says 'not true'; the English is 'not what it seemed'",
+  "find": "அந்த அறையில் வேறு எது உண்மையில்லாமல் இருக்குமோ என்று யோசிப்பதாகக் கேட்டார்கள்",
+  "replace": "அந்த அறையில் வேறு எது தோற்றத்துக்கு மாறாக இருக்குமோ என்று யோசிப்பதாகக் கேட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'நான்கு பசுவின் மதிப்பு' is ungrammatical; should be 'நான்கு பசுக்களின் மதிப்பு'",
+  "find": "பேசியதை விட நான்கு பசுவின் மதிப்பு குறைந்துவிட்டதால்",
+  "replace": "பேசியதை விட நான்கு பசுக்களின் மதிப்பு குறைந்துவிட்டதால்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'கிணற்றடியில் கேட்ட செய்தி' is a fragment; the English is 'who had it from the well'",
+  "find": "கிணற்றடியில் கேட்ட செய்தி.",
+  "replace": "அவள் கிணற்றடியில் கேட்ட செய்தி.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'மூன்று வீடு தூரத்தில்' is ungrammatical; should be 'மூன்று வீடுகள் தூரத்தில்'",
+  "find": "மூன்று வீடு தூரத்தில் இருந்த மேல்தளத்தின் படிக்கட்டைப் பார்த்துக்கொண்டிருந்தாள்",
+  "replace": "மூன்று வீடுகள் தூரத்தில் இருந்த மேல்தளத்தின் படிக்கட்டைப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'கொள்ளுக் கொட்டை' is a misreading; the English is roasted gram (வறுத்த கொள்ளு)",
+  "find": "வறுத்த கொள்ளுக் கொட்டை எதுவும் கொண்டு வரவில்லை",
+  "replace": "வறுத்த கொள்ளு எதுவும் கொண்டு வரவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "word order makes 'ஒன்றாக ஏறி' read as 'climbed together'; the English is 'one and then the other'",
+  "find": "இடையில் இருந்த தாழ்வான சுவர்களை ஒன்றாக ஏறி, பிறகு மற்றொன்றாக ஏறி, அவள் முன்னால் வந்து நின்றாள்",
+  "replace": "இடையில் இருந்த தாழ்வான சுவர்களை ஒன்றன் பின் ஒன்றாக ஏறி, அவள் முன்னால் வந்து நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'குரு' means guru/teacher; the English is 'the master' (the jeweller), and 'வெயில்ல' should be 'வெயிலில்'",
+  "find": "குரு திரைக்குப் பின்னாடி அதைக் கண்டுபிடித்திருப்பார்",
+  "replace": "எஜமான் திரைக்குப் பின்னாடி அதைக் கண்டுபிடித்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'வெயில்ல' is a spelling mistake for 'வெயிலில்'",
+  "find": "யாராவது ஒருத்தர் அதை வெயில்ல பிடிச்சுப் பார்த்த உடனே",
+  "replace": "யாராவது ஒருத்தர் அதை வெயிலில் பிடிச்சுப் பார்த்த உடனே",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'hot season' was fixed earlier as கோடை காலம்; keep one word",
+  "find": "வெயில் காலம் முடியும் வரையும்",
+  "replace": "கோடை காலம் முடியும் வரையும்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'stained agate' means a coloured/dyed agate, not 'painted'",
+  "find": "சாயம் பூசிய அகேட்",
+  "replace": "சாயம் ஏற்றிய அகேட்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'the girl at Tagara' — Tagara is a place name, not 'tin'",
+  "find": "தகரத்துப் பெண்ணைப் பற்றி",
+  "replace": "தகரைச் சேர்ந்த பெண்ணைப் பற்றி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'three doors down' — plural needed, as fixed earlier",
+  "find": "மூன்று வீடு தூரத்தில்",
+  "replace": "மூன்று வீடுகள் தூரத்தில்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'carnelian' was fixed earlier as சிவப்புக் கல்; keep one word",
+  "find": "சிறிய பவளக்கல் மாலைக்கு",
+  "replace": "சிறிய சிவப்புக் கல் மாலைக்கு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'behind the counter' is the counter, not the table",
+  "find": "குரு மேசைக்குப் பின்னால் இருந்தார்",
+  "replace": "குரு கவுண்டருக்குப் பின்னால் இருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 15,
+  "why": "'dried berry' — நெல்லிக்காய் is a fresh gooseberry; earlier fix used நெல்லிக்கொட்டை",
+  "find": "உலர்ந்த நெல்லிக்காய் போல",
+  "replace": "உலர்ந்த நெல்லிக்கொட்டை போல",
+  "kept": false
+ }
+]

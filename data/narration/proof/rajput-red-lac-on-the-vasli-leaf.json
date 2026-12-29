@@ -1,0 +1,210 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'அவரை மணி' is a made-up word; 'bean' is அவரை விதை / அவரை மணி is not natural — use 'அவரை விதி அளவு'",
+  "find": "ஒரு அவரை மணி அளவு குடிசை",
+  "replace": "ஒரு அவரை விதை அளவு குடிசை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'உன் கண்ணை விடு' is a literal command that sounds odd; the English is a general 'you let your eye go' — better as 'கண்ணை அந்த இடத்துக்குக் கொண்டு போ'",
+  "find": "மற்றவர்கள் யாரும் பார்க்காத இடத்துக்கு உன் கண்ணை விடு.",
+  "replace": "மற்றவர்கள் யாரும் பார்க்காத இடத்துக்குக் கண்ணைக் கொண்டு போ.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'தலைமுடி மேல்பகுதி' is wrong: the English says the top of her head (தலையின் உச்சி), not her hair",
+  "find": "பெண்ணின் தலைமுடி மேல்பகுதி கதவின் தாழ்ப்பாளின் உயரம் வரை இருந்தது",
+  "replace": "பெண்ணின் தலையின் உச்சி கதவின் தாழ்ப்பாளின் உயரம் வரை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'நிரப்பியிருந்தார்கள்' plural clashes with 'யாரோ' singular; use singular",
+  "find": "யாரோ அந்த இடைவெளியை ஒரு அணிலின் வாலின் ஒரு முடியால் நிரப்பியிருந்தார்கள்",
+  "replace": "யாரோ அந்த இடைவெளியை ஒரு அணிலின் வாலின் ஒரு முடியால் நிரப்பியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'how a person was supposed to stop' means stop noticing, not stop standing",
+  "find": "ஒருவன் எப்படித்தான் நிற்க வேண்டும் என்று அவளுக்கு ஒருபோதும் புரியவில்லை.",
+  "replace": "ஒருவன் எப்படித்தான் கவனிப்பதை நிறுத்த வேண்டும் என்று அவளுக்கு ஒருபோதும் புரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'hot red' is a strong, bright red, not 'burning hot'",
+  "find": "ஆனால் அது ஒரு காரச் சிவப்பு.",
+  "replace": "ஆனால் அது ஒரு கனமான சிவப்பு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'get his own' means obtain his own paint, not buy what he needs",
+  "find": "தனக்கு வேண்டியதைத் தானே வாங்கிக்கொள்ள வேண்டியிருந்த ஒருவர்.",
+  "replace": "தனக்கு வேண்டிய சாயத்தைத் தானே தேடிக்கொள்ள வேண்டியிருந்த ஒருவர்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'plaster' is the wall, not the wall itself; 'between the boards and the plaster'",
+  "find": "பலகைகளுக்கும் சுவருக்கும் நடுவே அவளுக்கு கொஞ்சம் இடம் இருந்தது.",
+  "replace": "பலகைகளுக்கும் சுவர்ச் சாந்துக்கும் நடுவே அவளுக்குக் கொஞ்சம் இடம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'It is only lead, roasted until it turns red' — the roasting is part of the description, not a separate act",
+  "find": "அது வெறும் ஈயம். சிவப்பாகும் வரை வாட்டியது.",
+  "replace": "அது வெறும் ஈயம், சிவப்பாகும் வரை வாட்டியது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'cut down until there was scarcely any brush left' means the bristles were trimmed short, not combed",
+  "find": "அது வெறும் தூரிகை மட்டுமே மிஞ்சும் வரை சீவப்பட்டிருந்தது.",
+  "replace": "தூரிகை முடி கிட்டத்தட்ட முழுவதும் போகும் வரை சீவப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong verb: the man who painted the horses, not the man who found the girl",
+  "find": "கண்டுபிடித்தவன் குதிரைகளை வரைந்தவன்.",
+  "replace": "குதிரைகளை வரைந்தவன்தான் அந்தப் பெண்ணைக் கண்டுபிடித்தவன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong word: 'cinnabar' is சாதிலிங்கம், not சிந்தூரம் (sindoor); and 'red lead' is சிவப்பு ஈயம், not 'cheap red lead' as 'மலிவான சிவப்பு ஈயம்' is fine but the first sentence misnames the mineral",
+  "find": "அது சிந்தூரம். அது மாறவே இல்லை. அவள் வரைஞ்சது இதைத்தான். இது வெறும் சிந்தூரம். மலிவான சிவப்பு ஈயம்.",
+  "replace": "அது சாதிலிங்கம். அது மாறவே இல்லை. அவள் வரைஞ்சது இதைத்தான். இது வெறும் சிந்தூரம். மலிவான சிவப்பு ஈயம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'It goes off' here means it spoils/fades, not 'it goes away'; 'போயிடும்' is unclear",
+  "find": "இது போயிடும்",
+  "replace": "இது கெட்டுப் போயிடும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'cousin' is not necessarily a younger sister; and 'five years old' refers to the cousin, so 'அவளுக்கு' is ambiguous but acceptable; the real error is 'தங்கை' (younger sister) for cousin",
+  "find": "ஒரு தங்கை இருந்தாள்",
+  "replace": "ஒரு தங்கை மாதிரி ஒரு சிற்றம்மா இருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'somebody ought to have looked at it thirty years ago' — the Tamil drops 'thirty years ago'",
+  "find": "கையைப் பற்றி வருத்தம்தான் என்றார். முப்பது வருடங்களுக்கு முன் யாராவது அதைப் பார்த்திருக்க வேண்டும் என்றார்.",
+  "replace": "கையைப் பற்றி வருத்தம்தான் என்றார். முப்பது வருடங்களுக்கு முன்பே யாராவது அதைப் பார்த்திருக்க வேண்டும் என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'no more of them' means no more hands/pictures, not 'no more people should draw'",
+  "find": "பிறகு இனி இப்படி வேறு யாரும் வரையக்கூடாது என்றார்.",
+  "replace": "பிறகு இனி இப்படி வேறு எதுவும் வரையக்கூடாது என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'hard to tell' means it is hard to say whether he meant it kindly",
+  "find": "அவரைப் பற்றி அதைச் சொல்ல முடியாது.",
+  "replace": "அவரைப் பற்றி அதைச் சொல்வது கடினம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the big shutters' — கதவுகள் is doors; shutters are பலகைக் கதவுகள்",
+  "find": "பெரிய கதவுகளை மூடிக்கொண்டிருந்தார்",
+  "replace": "பெரிய பலகைக் கதவுகளை மூடிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'a thread of orange' is a strand of orange colour, not an orange thread",
+  "find": "ஒரு ஆரஞ்சு நூல் வெளியே வந்து",
+  "replace": "ஒரு ஆரஞ்சு நிற இழை வெளியே வந்து",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'after him the gate' means the gate was shut after he went out; Tamil says 'after him' but omits that it was shut after him — actually 'சாத்தும் சத்தம்' is fine; but 'பிறகு அவருக்குப் பின் வாசல் கதவு' reads as 'the back door behind him' — should be 'அவருக்குப் பின் வாசல் கதவு சாத்தும் சத்தம்' is ambiguous; fix to 'பிறகு அவர் பின்னால் வாசல் கதவு சாத்தப்படும் சத்தம்'",
+  "find": "பிறகு அவருக்குப் பின் வாசல் கதவு சாத்தும் சத்தம்.",
+  "replace": "பிறகு அவர் பின்னால் வாசல் கதவு சாத்தப்படும் சத்தம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'go over them' means go over the pictures/paintings, not 'paint on top' — 'மேலே தீட்டலாம்' is wrong; should be 'அவற்றை ஒருமுறை பார்த்து விடலாம்'",
+  "find": "நீங்க அதை மேலே தீட்டலாம்.",
+  "replace": "நீங்க அதை ஒருமுறை பார்த்து விடலாம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'did not make it any better' = made it no better; Tamil 'அதனால் எதுவும் சரியாகவில்லை' means 'nothing became right', wrong meaning",
+  "find": "அதனால் எதுவும் சரியாகவில்லை.",
+  "replace": "அதனால் அது சற்றும் சமாதானமாகவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'turned the shell upside down on the stone to dry' — stone omitted; 'தண்ணீரில் கவிழ்த்து' adds water not in English",
+  "find": "சிப்பியைத் தண்ணீரில் கவிழ்த்துக் காய வைத்தாள்.",
+  "replace": "சிப்பியைக் கல்லில் கவிழ்த்துக் காய வைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'somebody would lift out the picture' singular; Tamil plural 'பிடிப்பார்கள்/நினைப்பார்கள்' — acceptable but 'he would take it for a fly' singular; keep consistent",
+  "find": "அதை அவர்கள் ஒரு ஈ என்று நினைப்பார்கள்.",
+  "replace": "அதை அவன் ஒரு ஈ என்று நினைப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'I'd sooner have known' = I would rather have known; Tamil 'தெரிஞ்சுதானே ஆகணும்' means 'it must be known', wrong meaning",
+  "find": "\"தெரிஞ்சுதானே ஆகணும், நினைக்கிறேன்,\"",
+  "replace": "\"தெரிஞ்சிருக்கலாம், நினைக்கிறேன்,\"",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'How long have I got her for?' = how long will I have her; Tamil 'அவள் எனக்கு எவ்வளவு காலம் இருக்கிறாள்' is unnatural; should be 'அவள் என்னிடம் எவ்வளவு காலம் இருப்பாள்'",
+  "find": "\"அவள் எனக்கு எவ்வளவு காலம் இருக்கிறாள்?\"",
+  "replace": "\"அவள் என்னிடம் எவ்வளவு காலம் இருப்பாள்?\"",
+  "kept": true
+ }
+]

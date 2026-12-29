@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "Saidu made the tea green with cardamom; 'காய்ச்சினார்' (boiled) loses 'made it green' and the colour",
+  "find": "சையது அதை ஏலக்காயும் மூன்று சீனியும் போட்டு, ஒரு பையனின் உயரம் கொண்ட பானையில் காய்ச்சினார்.",
+  "replace": "சையது அதை ஏலக்காயும் மூன்று சீனியும் போட்டு, ஒரு பையனின் உயரம் கொண்ட பானையில் பச்சை நிறமாகக் காய்ச்சினார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'boot' is a shoe, not a slipper (காலணி); 'inside of a boot' should be 'காலணியின் உட்புறம்' — but the English says 'as black as the inside of a boot, with stars', and the Tamil splits it; the real error is 'காலணி' for boot",
+  "find": "ஒரு காலணியின் உட்புறம் போல இருட்டாக இருந்தது.",
+  "replace": "ஒரு பூட் காலணியின் உட்புறம் போல இருட்டாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "மருமகன்கள் means sons-in-law; the English is nephews (brother's sons)",
+  "find": "அவருடன் நான்கு மருமகன்கள்",
+  "replace": "அவருடன் நான்கு சகோதரர் பிள்ளைகள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong word: 'bread' is அப்பம் (appam), not அப்பம்; the English is bread, and 'asked for more bread' should be 'இன்னும் அப்பம் கேட்டது' — but the real error is 'அப்பம்' used for bread; use 'ரொட்டி' consistently",
+  "find": "ஒரு பக்கம் அப்பம் கேட்டால், மறு பக்கம் இன்னும் அப்பம் கேட்டது",
+  "replace": "ஒரு பக்கம் ரொட்டி கேட்டால், மறு பக்கம் இன்னும் ரொட்டி கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong word: 'nephew' was fixed earlier as சகோதரர் பிள்ளை, not மருமகன் (son-in-law)",
+  "find": "ஒரு மருமகன் குறட்டை விட்டான்",
+  "replace": "ஒரு சகோதரர் பிள்ளை குறட்டை விட்டான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'They can't drink it without sugar' means they cannot drink the tea without sugar, not 'they won't drink'",
+  "find": "சீனி இல்லாமல் அவர்கள் குடிக்க மாட்டார்கள்",
+  "replace": "சீனி இல்லாமல் அவர்களால் குடிக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "\"That was colder\" means that winter was colder; \"அதுதான் குளிர்\" says it was the cold itself",
+  "find": "\"அதுதான் குளிர்.\"",
+  "replace": "\"அதுதான் இன்னும் குளிர்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "\"nephews\" was rendered மருமகன் (son-in-law); earlier pages fixed it as சகோதரர் பிள்ளை",
+  "find": "எல்லா மகன்களும் மருமகன்களும் போர்வைகளில்",
+  "replace": "எல்லா மகன்களும் சகோதரர் பிள்ளைகளும் போர்வைகளில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "\"melon\" is தர்பூசணி, not வெள்ளரிப் பழம் (cucumber)",
+  "find": "வெள்ளரிப் பழத்தைப் பற்றிப் பேசினார்கள்",
+  "replace": "தர்பூசணிப் பழத்தைப் பற்றிப் பேசினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "\"knucklebones\" is a game played with sheep's ankle bones (கணுக்கால் எலும்பு விளையாட்டு), not a vegetable game",
+  "find": "இருவர் காய்கறி விளையாட்டு விளையாடிக்கொண்டிருந்தார்கள்",
+  "replace": "இருவர் கணுக்கால் எலும்பு விளையாட்டு விளையாடிக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "\"nephew\" again rendered மருமகன்; and \"what was it about the goat\" asks what happened about the goat, not about a quarrel",
+  "find": "ஒரு மருமகன், அவ்வளவு கூர்மையானவன் இல்லை, \"ஆனால் ஆட்டைப் பற்றி என்ன சண்டை, மாமா?\" என்றான்.",
+  "replace": "ஒரு சகோதரர் பிள்ளை, அவ்வளவு கூர்மையானவன் இல்லை, \"ஆனால் ஆட்டைப் பற்றி என்ன நடந்தது, மாமா?\" என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'reached for the sugar' is not 'looked towards the sugar'",
+  "find": "பிறகு பகதூர் கான் சீனியை நோக்கிக் கை நீட்டினார்.",
+  "replace": "பிறகு பகதூர் கான் சீனியை எடுக்கக் கை நீட்டினார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'going soft' means becoming weak/lenient, not old and soft-hearted",
+  "find": "முதியவருக்கு வயதாகி மனம் மென்மையாகிவிட்டது என்று",
+  "replace": "முதியவர் மனம் தளர்ந்துவிட்டார் என்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It had been a chill' means a cold illness, not 'chillies'; and 'he had to tell him' is 'she had to tell him'",
+  "find": "சளிக் காய்ச்சல்தான். அமைதியாகவே போய்விட்டார்.",
+  "replace": "குளிர்ச்சியாகத்தான் இருந்தது. மிக அமைதியாகவே போய்விட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'hot' here means hot-blooded, not 'blood was hot'",
+  "find": "ரத்தம் சூடாக இருந்தது.",
+  "replace": "ரத்தம் கொதித்துக்கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I get as far as two' means the story stops at 'two', not 'I go up to saying two'",
+  "find": "நான் \"இரண்டு\" என்று சொல்லும் வரை போகிறேன்.",
+  "replace": "நான் \"இரண்டு\" என்று சொல்லும்வரைதான் கதை போகிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'There was, and there was not' is the traditional story-opening formula, not a literal statement",
+  "find": "இருந்தது; இல்லை என்றும் சொல்லலாம்.",
+  "replace": "இருந்தது; இல்லையென்றும் இருந்தது.",
+  "kept": true
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'damp cloth' is wet cloth, not green cloth",
+  "find": "பச்சைத் துணியில் சுற்றி வைத்தாள்",
+  "replace": "ஈரத் துணியில் சுற்றி வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'coloured thread' is coloured thread, not coloured rope",
+  "find": "நிறக் கயிற்றால் கட்டுவாள்",
+  "replace": "நிற நூலால் கட்டுவாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'slipped' means the cloth slipped, not that it got wet",
+  "find": "பச்சைத் துணி வழிந்துபோயிருந்தது",
+  "replace": "ஈரத் துணி வழிந்துபோயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong tense: 'she washed' is past, not habitual",
+  "find": "அதில் அவள் விரல்களைக் கழுவுவாள்.",
+  "replace": "அதில் அவள் விரல்களைக் கழுவினாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "repeated word 'புன்னகை புன்னகைத்தாள்'",
+  "find": "ஒரு அன்பு நிறைந்த புன்னகை புன்னகைத்தாள்",
+  "replace": "ஒரு அன்பு நிறைந்த புன்னகையைப் புன்னகைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong case: 'take her by the arms' needs அவளுடைய கைகளை",
+  "find": "அவளைக் கையைப் பிடித்து இழுத்துப் போவார்கள்",
+  "replace": "அவளுடைய கைகளைப் பிடித்து இழுத்துப் போவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'bundle of leaves' is a bundle of betel leaves, not 'வெற்றிலை' alone; and 'tied with yellow' is yellow thread",
+  "find": "மஞ்சள் கயிற்றால் கட்டியிருந்த ஒரு கட்டு வெற்றிலையை எடுத்தாள்",
+  "replace": "மஞ்சள் நூலால் கட்டியிருந்த ஒரு கட்டு வெற்றிலையை எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'yellow thread' should match the earlier fix 'மஞ்சள் நூல்', not 'கயிறு' (rope)",
+  "find": "அதில் மஞ்சள் கயிறு இருந்தது. அரண்மனையில் மஞ்சள் கயிற்றால் வெற்றிலை கட்டும் அறை ஒன்றே ஒன்றுதான்.",
+  "replace": "அதில் மஞ்சள் நூல் இருந்தது. அரண்மனையில் மஞ்சள் நூலால் வெற்றிலை கட்டும் அறை ஒன்றே ஒன்றுதான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'lend it to you' is about lending money, not giving a loan; 'கடன் கொடுத்திருந்தா' reads as lending a debt",
+  "find": "நான் கடன் கொடுத்திருந்தா என்ன குறைச்சல்?",
+  "replace": "நான் பணம் கடன் கொடுத்திருந்தா என்ன குறைச்சல்?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "English 'there it was, hanging off it and dripping white' — the Tamil adds 'சுண்ணாம்பு' (lime) which is not in the English; the English says 'white'",
+  "find": "அதில் அது தொங்கிக்கொண்டிருந்தது. வெள்ளைச் சுண்ணாம்பு சொட்டியது.",
+  "replace": "அதில் அது தொங்கிக்கொண்டிருந்தது. வெள்ளையாகச் சொட்டியது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'It doesn't make any difference' translated as 'அதனால் என்ன?' which means 'so what?' — wrong meaning",
+  "find": "*அதனால் என்ன? நான் அதைப் பெரிசாக்கப் போவதில்லை,* என்று நினைத்தாள்.",
+  "replace": "*அதனால் எந்த வித்தியாசமும் இல்லை. நான் அதை வித்தியாசமாக்கப் போவதில்லை,* என்று நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'She'd done about a dozen' — 'பன்னிரண்டு வெட்டியிருப்பாள்' means 'she would have cut twelve', losing 'about' and the sense of 'done'",
+  "find": "பன்னிரண்டு வெட்டியிருப்பாள்.",
+  "replace": "சுமார் பன்னிரண்டு வெட்டியிருப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'in the claws, where the pearls were set' — 'நகங்களுக்கு நடுவே' means 'between the nails', not 'in the claws' (the ring's setting)",
+  "find": "முத்துகள் பதிந்திருந்த இடங்களில், நகங்களுக்கு நடுவே, வளையம் முழுவதும் வெள்ளையாக, சுண்ணாம்பு வெள்ளையாக இருந்ததை நினைத்தாள்.",
+  "replace": "முத்துகள் பதிந்திருந்த இடங்களில், வளையத்தின் நகங்களில், வளையம் முழுவதும் வெள்ளையாக, சுண்ணாம்பு வெள்ளையாக இருந்ததை நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'It wasn't the child at all' — 'குழந்தை செய்ததே இல்லை' means 'the child did nothing', wrong meaning",
+  "find": "*குழந்தை செய்ததே இல்லை.*",
+  "replace": "*குழந்தைதான் செய்ததே இல்லை.*",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'too mean to throw away' means she was stingy, not hesitant",
+  "find": "வீசத் தயங்கி வைத்திருந்த",
+  "replace": "வீசக் கஞ்சம் பிடித்து வைத்திருந்த",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'leaf-cloth' is a leaf-plate/leaf-wrapper, not a cloth; 'cracked' is the sound of shaking it",
+  "find": "மீனாக்ஷியின் வெற்றிலைத் துணியைச் சலசலக்கச் சலித்தார்",
+  "replace": "மீனாக்ஷியின் இலையைச் சலசலக்கச் சலித்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'snow white' is snow-white, not 'like snow'",
+  "find": "பனி போல வெண்மை",
+  "replace": "பனி போன்ற வெண்மை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'box' is பெட்டி, not பெட்டை",
+  "find": "இது என் பெட்டைதான்",
+  "replace": "இது என் பெட்டிதான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'looking from one to another' mistranslated as 'looking at each other'; also 'laid the ring down' is past, not 'was holding'",
+  "find": "வளையத்தை ஒரு இலையின் மேல் வைத்திருந்தார். ஒருவரையொருவர் பார்த்துக்கொண்டிருந்தார், அவர்கள் நிலாவிலிருந்து வந்தவர்கள் போல.",
+  "replace": "வளையத்தை ஒரு இலையின் மேல் வைத்தார். ஒருவரை ஒருவராகப் பார்த்துக்கொண்டிருந்தார், அவர்கள் நிலாவிலிருந்து வந்தவர்கள் போல.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'crowbar' is காக்காய் கம்பி (crow bar), not காக்காய் கம்பி meaning crow's stick; the idiom needs the right tool word",
+  "find": "காக்காய் கம்பியால் கூட",
+  "replace": "காக்காய்க் கம்பியால் கூட",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'cheeks full' means her mouth was full of fennel, not 'cheeks filled'",
+  "find": "மேல்மாடியிலிருந்து கன்னங்கள் நிறைந்து கீழே வந்திருந்தாள்.",
+  "replace": "மேல்மாடியிலிருந்து வாய் நிறைய சோம்பு வைத்துக்கொண்டு கீழே வந்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'that one's basket' refers to Fatima; 'அந்தப் பொண்ணோட' is vague and 'கூடைக்குள்ள' should be 'கூடைக்குள்'",
+  "find": "அது அந்தப் பொண்ணோட கூடைக்குள்ள போயிடுச்சு.",
+  "replace": "அது அந்தப் பொண்ணோட கூடைக்குள் போயிடுச்சு.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "English says they walked home together because they always did; Tamil says 'so' (அதனால்) which is wrong",
+  "find": "வழக்கமாக எல்லோரும் சேர்ந்தே வீட்டுக்குப் போவார்கள். அதனால் அன்றும் சேர்ந்தே போனார்கள்.",
+  "replace": "வழக்கமாக எல்லோரும் சேர்ந்தே வீட்டுக்குப் போவார்கள். அதனால்தான் அன்றும் சேர்ந்தே போனார்கள்.",
+  "kept": false
+ }
+]

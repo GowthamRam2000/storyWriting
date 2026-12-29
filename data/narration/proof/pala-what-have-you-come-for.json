@@ -1,0 +1,42 @@
+[
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong word: 'sand' is மணல், not சாண்டோடு",
+  "find": "உள்ளே சாண்டோடு போய் உட்கார வேண்டும்",
+  "replace": "உள்ளே மணலோடு போய் உட்கார வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong tool: 'saw' is ரம்பம், not அரிவாள் (sickle)",
+  "find": "அரிவாள் போன்ற குரல்",
+  "replace": "ரம்பம் போன்ற குரல்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "missing verb: 'he was tired'",
+  "find": "இரண்டாம் வருஷம் சோர்வு.",
+  "replace": "இரண்டாம் வருஷம் அவன் சோர்ந்துபோனான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the whole of the rice' is the rice work, not 'அரிசி வேலை முழுக்க'",
+  "find": "அரிசி வேலை முழுக்க அவள்தான் பார்த்தாள்.",
+  "replace": "அரிசி வேலை முழுவதையும் அவள்தான் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'You picked out the stones' refers to picking stones out of the lentils, not 'கல்லைப் பொறுக்கும்போது'",
+  "find": "கல்லைப் பொறுக்கும்போது மனம் சுதந்திரமாக இருக்கும்.",
+  "replace": "பருப்பில் இருக்கும் கல்லைப் பொறுக்கும்போது மனம் சுதந்திரமாக இருக்கும்.",
+  "kept": false
+ }
+]

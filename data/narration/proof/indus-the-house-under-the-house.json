@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong person: Mother says her mind has got loose, not Grandmother's mind",
+  "find": "அம்மாவின் மனம் தளர்ந்துவிட்டது என்றும், பொறுமையாக இருந்து அவளைத் திருப்பி விட வேண்டும் என்றும் அம்மா சொல்கிறாள்",
+  "replace": "அவளுடைய மனம் தளர்ந்துவிட்டது என்றும், பொறுமையாக இருந்து அவளைத் திருப்பி விட வேண்டும் என்றும் அம்மா சொல்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong word: கொடி (flag) instead of தொடர் (series)",
+  "find": "அப்படியே கீழே கொடி போய்க்கொண்டே இருக்கும்",
+  "replace": "அப்படியே கீழே தொடர்ந்து போய்க்கொண்டே இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "word-for-word English idiom; means nothing in Tamil",
+  "find": "பர்ரி செத்தாலும் கீழே போக மாட்டேன் என்றாள்",
+  "replace": "பர்ரி சாகிறதை விடக் கீழே போக மாட்டேன் என்றாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "awkward literal rendering of 'it meant that'",
+  "find": "ஏனென்றால் அதற்குப் பொருள் காற்று கெட்டுப்போய்விட்டது என்று",
+  "replace": "ஏனென்றால் அது காற்று கெட்டுப்போய்விட்டது என்று அர்த்தம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "Grandmother is called அம்மாள் everywhere else; Parri says அம்மா, which means mother",
+  "find": "அவன் குழியில் இருக்கிறான், அம்மா,",
+  "replace": "அவன் குழியில் இருக்கிறான், அம்மாள்,",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'mind the step' means be careful of the step, not keep the step",
+  "find": "படியைக் கவனமாக வைத்திருக்கச் சொல்லு.",
+  "replace": "படியைக் கவனமாக இருக்கச் சொல்லு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'chip' is a broken-off piece of the jar, not சிப்பு (a shell)",
+  "find": "சுவர்ப் பக்கத்தில் ஒரு சிப்பு இருக்கிறது.",
+  "replace": "சுவர்ப் பக்கத்தில் ஒரு உடைந்த விளிம்பு இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "same word for chip must be used here too",
+  "find": "அந்தச் சிப்பை நெடுநேரம் பார்த்துக்கொண்டிருந்தேன்.",
+  "replace": "அந்த உடைந்த விளிம்பை நெடுநேரம் பார்த்துக்கொண்டிருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'if you're big' means if you are tall, not 'if you are a big person'",
+  "find": "நீ பெரியவனாக இருந்தால், நாலு அடி",
+  "replace": "நீ உயரமாக இருந்தால், நாலு அடி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'we used to keep the salt' is past, not present",
+  "find": "அங்கேதான் உப்பு வைப்போம்",
+  "replace": "அங்கேதான் உப்பு வைப்போம் என்று",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'they came to just about where she stands' — the stairs reach that spot, not 'it came'",
+  "find": "அவள் காலையில் நின்று சுவரில் தட்டும் இடத்துக்கு அப்படியே வந்து சேர்ந்தது",
+  "replace": "அவள் காலையில் நின்று சுவரில் தட்டும் இடத்துக்கு அப்படியே வந்து சேர்ந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'Are they there?' refers to the stairs (plural), not 'is it there'",
+  "find": "அது அங்கே இருக்கிறதா?",
+  "replace": "அவை அங்கே இருக்கிறதா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'They're here' refers to the stairs (plural)",
+  "find": "இதோ இங்கே இருக்கிறது",
+  "replace": "இதோ இங்கே இருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'he told me not to' means he told her not to step on it, not 'don't go there'",
+  "find": "என்னை அங்கே போகாதே என்றார்",
+  "replace": "என்னை அதில் போகாதே என்றார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'my stick was getting short' means the stick was running out of length, not 'getting narrower'",
+  "find": "என் குச்சி குறுகிக்கொண்டே வந்தது",
+  "replace": "என் குச்சி குட்டையாகிக்கொண்டே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'as if it had felt nice' — the Tamil 'அப்போது' (at that time) is wrong; it should be 'அப்போது' → 'அப்போது' meaning 'then'; the English means 'as if it had felt good', so 'அப்போது நன்றாக இருந்திருக்கும் போல' should be 'அது நன்றாக இருந்ததைப் போல'",
+  "find": "அவை விரிந்திருந்தன, அப்போது நன்றாக இருந்திருக்கும் போல.",
+  "replace": "அவை விரிந்திருந்தன, அது நன்றாக இருந்ததைப் போல.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'ஒரே சேரத்தில்' is not natural Tamil for 'together'; use 'ஒரே சேரத்தில்' → 'ஒரே குரலில்'",
+  "find": "எல்லோரும் ஒரே சேரத்தில் \"வேண்டாம்!\" என்றார்கள்.",
+  "replace": "எல்லோரும் ஒரே குரலில் \"வேண்டாம்!\" என்றார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'Even I could see that' — 'அதை நானே பார்த்தேன்' means 'I myself saw it', not 'even I could see'; should be 'அதை நான்கூடப் பார்த்தேன்'",
+  "find": "அதை நானே பார்த்தேன்.",
+  "replace": "அதை நான்கூடப் பார்த்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'Good night' is a night-time farewell, not a greeting; 'இனி இரவு வணக்கம்' is not what a Tamil speaker says",
+  "find": "\"இனி இரவு வணக்கம்,\" என்றாள்.",
+  "replace": "\"இனி இரவு வணக்கம் சொல்கிறேன்,\" என்றாள்.",
+  "kept": false
+ }
+]

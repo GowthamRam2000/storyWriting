@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong word: புறை means a crescent, not pigeons; should be புறா",
+  "find": "டெல்லியின் அந்தப் பகுதி முழுவதும் புறைப் பைத்தியம் பிடித்திருந்தது",
+  "replace": "டெல்லியின் அந்தப் பகுதி முழுவதும் புறாப் பைத்தியம் பிடித்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "கம்பு is millet, not millet grain; the English is a fistful of millet",
+  "find": "கையில் கம்பு நிறைய கேழ்வரகு வைத்துக்கொண்டு",
+  "replace": "கையில் ஒரு பிடி கேழ்வரகு வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "English word left in Tamil letters; needs a Tamil word",
+  "find": "அது ஒரு சீரியஸான பறவை",
+  "replace": "அது ஒரு தீவிரமான பறவை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English 'strange bird' is a bird, not a pigeon; 'புறா' means pigeon",
+  "find": "அந்நியப் புறா உங்கள் கூரையில் இறங்கினால்",
+  "replace": "அந்நியப் பறவை உங்கள் கூரையில் இறங்கினால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'பொத்தன்' is a button; the nickname should be translated as a name",
+  "find": "இதோ என் பொத்தன்!",
+  "replace": "இதோ என் பட்டன்!",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: கிணத்திலேர்ந்து should be கிணற்றிலேர்ந்து",
+  "find": "பாலத்தின் பெரிய கிணத்திலேர்ந்து",
+  "replace": "பாலத்தின் பெரிய கிணற்றிலேர்ந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "English idiom 'yours against mine' rendered word for word; also 'his owner' should be 'its owner'",
+  "find": "உன்கிட்ட இருக்கிறதுக்கு எதிரா என்கிட்ட இருக்கிறது! எது ரெண்டாவது வருதோ, அதோட சொந்தக்காரன்",
+  "replace": "உன் பறவை என் பறவையோட போட்டி! எது ரெண்டாவது வருதோ, அதோட சொந்தக்காரன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'He can't race' left out; 'There's only one of him' mistranslated as 'only one bird'",
+  "find": "அவனால் ஓட்டப் போட முடியாது, என்று சொல்லிக்கொண்டிருந்தான். ஒரே ஒரு பறவைதான் இருக்கு.",
+  "replace": "அவனால் ஓட்டப் போட முடியாது, என்று சொல்லிக்கொண்டிருந்தான். அவன்தான் ஒரே ஒருவன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'the other one's lost' means the other one loses, not 'loses and goes away'",
+  "find": "மற்றவன் தோத்துப் போவான்",
+  "replace": "மற்றவன் தோற்றுப் போவான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'send some way for one' means send for him, not send people a long distance",
+  "find": "அப்படி ஒருவரை வரவழைக்க நிறைய தூரம் ஆட்களை அனுப்ப வேண்டியிருந்தது",
+  "replace": "அப்படி ஒருவரை வரவழைக்க ஆட்களை அனுப்ப வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'Button' is the pigeon's name, already fixed earlier as பட்டன்",
+  "find": "தன் பொத்தன் கூரைச் சுவரில்",
+  "replace": "தன் பட்டன் கூரைச் சுவரில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'உங்க வீட்டு' adds 'your house'; English is 'one of your brown hens'",
+  "find": "உங்க வீட்டு கருத்த கோழிகளில் ஒண்ணு",
+  "replace": "உங்க கருத்த கோழிகளில் ஒண்ணு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'அது' refers to the bird, but Gulab is speaking of Khalil's bird; English 'him'",
+  "find": "அது வழி தவறிப் போகணும்",
+  "replace": "அவன் வழி தவறிப் போகணும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'இடிமின்னல்' is lightning; the bird's name is Thunderbolt",
+  "find": "இடிமின்னல்!",
+  "replace": "இடி!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "nickname must match the earlier fix 'பட்டன்'",
+  "find": "இது பொத்தன்தான்!",
+  "replace": "இது பட்டன்தான்!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "nickname must match the earlier fix 'பட்டன்'",
+  "find": "என் பொத்தன்!",
+  "replace": "என் பட்டன்!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'கூரைப் புறா வீட்டை' is garbled; the English is 'whose loft was to be burned'",
+  "find": "யாருடைய கூரைப் புறா வீட்டை எரிக்க வேண்டும்?",
+  "replace": "யாருடைய கூரை அறையை எரிக்க வேண்டும்?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a third' means a third share, not one-third of the feeling; and 'shouted Thunderbolt' is missing the shouting verb",
+  "find": "இப்போது அவருக்கு மூன்றில் ஒரு பங்குதான் இருந்தது.",
+  "replace": "இப்போது அவருக்கு மூன்றில் ஒரு பங்கே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'shouted' left out; the sentence has no verb for the shout",
+  "find": "\"இடிமின்னல்\" என்று இனி ஒருபோதும் கத்துவதில்லை. ஆற்றங்கரை வரைக்கும் கேட்கும் அளவுக்கு உரத்த குரலில்.",
+  "replace": "\"இடி\" என்று இனி ஒருபோதும் ஆற்றங்கரை வரைக்கும் கேட்கும் அளவுக்கு உரத்த குரலில் கத்துவதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'missed it' means they felt its absence, not that it was less",
+  "find": "குழந்தைகளுக்கு அது கொஞ்சம் குறைவாகவே இருந்தது.",
+  "replace": "குழந்தைகளுக்கு அது கொஞ்சம் இல்லாமல் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'make out the name' means hear/understand the name, not 'hear' at that distance; and 'too far off' is 'மிகவும் தூரத்தில்' fine, but 'கேட்க' should be 'அறிய'",
+  "find": "அவன் மிகவும் தூரத்தில் இருந்ததால் பெயரைக் கேட்க முடியவில்லை.",
+  "replace": "அவன் மிகவும் தூரத்தில் இருந்ததால் பெயரை அறிய முடியவில்லை.",
+  "kept": true
+ }
+]

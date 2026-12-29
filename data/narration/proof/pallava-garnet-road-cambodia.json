@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'on your hands' means a burden to carry, not literally on the head; also the fever sentence is garbled",
+  "find": "இவ்வளவு சுமையைத் தலையில் வைத்துக்கொண்டு",
+  "replace": "இவ்வளவு பொறுப்பைத் தலையில் சுமந்துகொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'since she was seven, when the fever left just the two of them' — the fever left only the two of them alive, not 'left them and went'",
+  "find": "காய்ச்சல் அவர்கள் இருவரையும் மட்டும் விட்டுச் சென்றபோது தொடங்கியது.",
+  "replace": "காய்ச்சல் அவர்கள் இருவரை மட்டும் விட்டுவிட்டுப் போனபோது, அதாவது அவளுக்கு ஏழு வயதிலிருந்தே அது அவள் தலையில் இருக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'she would like people to notice' is a wish, not a demand",
+  "find": "மக்கள் கவனிக்க வேண்டும் என்று அவள் விரும்பினாள்.",
+  "replace": "மக்கள் கவனிப்பார்களாக என்று அவள் விரும்பினாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'மாலுமனிடம்' is not a Tamil word; sailors are மாலுமிகள்",
+  "find": "அதை ஒரு மாலுமனிடம் கொடுத்து அனுப்புவார்கள்",
+  "replace": "அதை ஒரு மாலுமியிடம் கொடுத்து அனுப்புவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'எழுந்து வரும்' is incomplete; the sea rising over her needs 'எழுந்து வரும்' with subject clear",
+  "find": "கடல் எவ்வளவு பெரியது என்று ஒரே நேரத்தில் அவள் மேல் எழுந்து வரும்",
+  "replace": "கடல் எவ்வளவு பெரியது என்பது ஒரே நேரத்தில் அவள் மேல் எழுந்து வரும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'காற்று நிரம்புகிறது' is not natural; the sail fills",
+  "find": "சடசட என்று ஒலிக்கிறது. காற்று நிரம்புகிறது.",
+  "replace": "சடசட என்று ஒலிக்கிறது. பாய் காற்றால் நிரம்புகிறது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'put her down with the ducks man' means seated beside him, not 'வாத்துக்காரன் கூட உட்கார வச்சிருப்பாங்க' which says they made her sit with the ducks man; also 'She'll be along' is 'வந்துடுவா' fine",
+  "find": "வாத்துக்காரன் கூட உட்கார வச்சிருப்பாங்க. வந்துடுவா.",
+  "replace": "வாத்துக்காரன் பக்கத்துல உட்கார வச்சிருப்பாங்க. வந்துடுவா.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'She's by the cook' means she is beside the cook, not 'சமையல்காரன் பக்கத்துல இருக்கா' which reads as the cook is beside her; also 'the captain' is the ship's captain, 'கப்பல் தலைவர்' is fine",
+  "find": "சமையல்காரன் பக்கத்துல இருக்கா.",
+  "replace": "சமையல்காரர் பக்கத்துல இருக்கா.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'She didn't hear him!' is a statement, not a question; 'கேக்கலையா?' asks whether she heard",
+  "find": "அவ கேக்கலையா?",
+  "replace": "அவ கேக்கவே இல்லையே!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'She did' means she did hear him, not 'கேட்டா' which reads as a question 'did she hear?'",
+  "find": "கேட்டா,",
+  "replace": "கேட்டாத்தான்,",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English present tense 'turns round' rendered as past; the cloth is turning now",
+  "find": "மஞ்சள் துணி திரும்பியது.",
+  "replace": "மஞ்சள் துணி திரும்புகிறது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "the English says she never once wondered how it came to be so easy; the Tamil says she never wondered because it was so easy",
+  "find": "எல்லாம் அவ்வளவு சுலபமாக நடந்ததால், அது எப்படி இவ்வளவு சுலபமாகிவிட்டது என்று ஒரு முறைகூட யோசிக்கவில்லை.",
+  "replace": "எல்லாம் அவ்வளவு சுலபமாக நடந்ததே, அது எப்படி இவ்வளவு சுலபமாகிவிட்டது என்று ஒரு முறைகூட யோசிக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'It's a short word, whatever it is' — the Tamil says she doesn't know what the word is, which is not in the English",
+  "find": "என்ன சொல் என்று தெரியவில்லை, ஆனால் சுருக்கமான ஒரு சொல்தான்.",
+  "replace": "என்ன சொல்லோ, சுருக்கமான ஒரு சொல்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'any time will do' turned into 'he won't give at any time'",
+  "find": "எப்போது கொடுத்தாலும் தரவில்லை என்றான் அவன்",
+  "replace": "எப்போது வேண்டுமானாலும் கொடுக்கலாம் என்றான் அவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'sitting on somebody's ducks' — 'மேல் உட்கார்ந்து' reads as sitting on top of the ducks; the English means sitting in someone's duck boat",
+  "find": "யாரோ ஒருவரின் வாத்துகளின் மேல் உட்கார்ந்து",
+  "replace": "யாரோ ஒருவரின் வாத்துப் படகில் உட்கார்ந்து",
+  "kept": false
+ }
+]

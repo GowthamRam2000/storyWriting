@@ -1,0 +1,122 @@
+[
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'tok' was translated as 'தக்', the same as 'tak'; the two sounds must stay different",
+  "find": "முன்பு *தக்* என்று இருந்தது",
+  "replace": "முன்பு *டொக்* என்று இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'flick it with your nail' is 'நகத்தால் கொட்டுவது', not 'ஆணியால்' (with a nail/spike)",
+  "find": "பானையை ஆணியால் கொட்டினால்",
+  "replace": "பானையை நகத்தால் கொட்டினால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'Tok. Tok. Tak.' was translated as 'தக். தக். டக்.', losing the round 'tok' sound",
+  "find": "*தக். தக். டக்.*",
+  "replace": "*டொக். டொக். டக்.*",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "light mistranslated as lamp (விளக்கு); should be வெளிச்சம்",
+  "find": "ஒரு அடி பின்னால், விளக்கை நோக்கி நகர்ந்தாள்",
+  "replace": "ஒரு அடி பின்னால், வெளிச்சத்தை நோக்கி நகர்ந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "light mistranslated as lamp (விளக்கு); should be வெளிச்சம்",
+  "find": "விளக்குக்கு இன்னும் ஒரு அடி அருகில்",
+  "replace": "வெளிச்சத்துக்கு இன்னும் ஒரு அடி அருகில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "chant sound should match the earlier fix *டொக்*",
+  "find": "*தக். தக். தக்.*",
+  "replace": "*டொக். டொக். டொக்.*",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "chant sound should match the earlier fix *டொக்*",
+  "find": "*தக். தக்.*",
+  "replace": "*டொக். டொக்.*",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "chant sound should match the earlier fix *டொக்*",
+  "find": "*தக்*, என்றான் அவன்",
+  "replace": "*டொக்*, என்றான் அவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "sound word already corrected on earlier pages",
+  "find": "*தக்.*",
+  "replace": "*டொக்.*",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "sound word already corrected on earlier pages",
+  "find": "*தக்.*",
+  "replace": "*டொக்.*",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "sound word already corrected on earlier pages",
+  "find": "*தக்*, என்றான் அவன்",
+  "replace": "*டொக்*, என்றான் அவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "dust is தூசி, not மணல் (sand)",
+  "find": "மணல் மட்டும்தான்",
+  "replace": "தூசி மட்டும்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'dust' translated as 'sand' (மணல்); should be தூசி, as fixed earlier",
+  "find": "சூரியன் மணலின் வழியே பலகைகளாகக் கீழே வருகிறது",
+  "replace": "சூரியன் தூசியின் வழியே பலகைகளாகக் கீழே வருகிறது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'a small push' is a slight pressure, not a kick (உதை)",
+  "find": "அது ஒரு சிறிய உதை, அவர் காலின் அடிப்பாகத்தில்.",
+  "replace": "அது ஒரு சிறிய அழுத்தம், அவர் காலின் அடிப்பாகத்தில்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "sound word already fixed to டொக் on earlier pages",
+  "find": "*தக்.*",
+  "replace": "*டொக்.*",
+  "kept": true
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'A finger doesn't sound like a lot' means it seems small, not big",
+  "find": "ஒரு விரல் பெரியதா என்று தோன்றும்.",
+  "replace": "ஒரு விரல் அளவு பெரியதாகத் தோன்றாது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'my cousin' is தம்பி? No — cousin is not brother; use உறவினன்/ஒன்றுவிட்ட சகோதரன்",
+  "find": "என் தம்பி வயிற்றுப்போக்கால் படுத்தான்",
+  "replace": "என் ஒன்றுவிட்ட சகோதரன் வயிற்றுப்போக்கால் படுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'humming' is not singing a song; 'பாட்டுப் பாடுவதை' means singing",
+  "find": "ஆனால் பாட்டுப் பாடுவதை நிறுத்திவிட்டார்",
+  "replace": "ஆனால் முணுமுணுப்பதை நிறுத்திவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'what there was of it' — the water that remained; the Tamil phrase is garbled",
+  "find": "நடுவே தண்ணீர், எஞ்சியிருந்ததில், ஒரு அழுக்கான கண்ணைப் போல",
+  "replace": "நடுவே எஞ்சியிருந்த தண்ணீர் ஒரு அழுக்கான கண்ணைப் போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'thick with writing the whole way down' — the writing runs all the way down the post",
+  "find": "முழுக்க, கீழே இறங்கும் வரை எழுத்துகள் நிறைந்திருந்தன",
+  "replace": "மேலிருந்து கீழே வரை முழுக்க எழுத்துகள் நிறைந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'over the next one' means over the next mark/notch, not 'வரைக்கும்' (up to)",
+  "find": "அடுத்த கீறல் வரைக்கும் ஒரு கை அளவு தண்ணீர்தான் மிச்சம் இருக்கிறது",
+  "replace": "அடுத்த கீறலுக்கு மேலே ஒரு கை அளவு தண்ணீர்தான் மிச்சம் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'he'd got there early' means he arrived early, not that he came quickly",
+  "find": "அவர் சீக்கிரமே வந்திருந்தார்",
+  "replace": "அவர் சீக்கிரமே வந்துவிட்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'as if I was going to fall down something' — he stretched out his arm to steady me, not as if I were about to fall into something",
+  "find": "கையை நீட்டினார், நான் ஏதோ ஒன்றில் விழப்போகிறேன் என்பது போல",
+  "replace": "கையை நீட்டினார், நான் ஏதோ ஒன்றில் விழுந்துவிடப்போவது போல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'when there can't have been more water than would fill a pot' means the water was no more than a potful; the Tamil says there was no water at all",
+  "find": "ஒரு பானையில் அடைக்கும் அளவுக்குக்கூடத் தண்ணீர் இல்லாதபோது",
+  "replace": "ஒரு பானையில் அடைக்கும் அளவுக்குக்கூடத் தண்ணீர் இல்லாத நிலையில்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the god' is the village deity carried round the tank, not the temple deity",
+  "find": "கோயில் தெய்வத்தை ஊரணியைச் சுற்றிக் கொண்டு வந்தார்கள்",
+  "replace": "தெய்வத்தை ஊரணியைச் சுற்றிக் கொண்டு வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'I was so hungry that I'd stopped being hungry' — the Tamil says the hunger grew and then there was no hunger",
+  "find": "பசி அதிகமாகி, இப்போது பசியே இல்லாமல் போயிருந்தது",
+  "replace": "பசி அதிகமாகி, அதனால் பசியே இல்லாமல் போயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "the English says he went over the tiles and into the tank; the Tamil adds 'I got down' and drops 'over'",
+  "find": "சாம்பல் நிற ஓடுகளின் மேல் நடந்தேன், அவை என் காலடியில் சேறாகிக்கொண்டிருந்தன, நான் ஊரணிக்குள் இறங்கினேன்.",
+  "replace": "சாம்பல் நிற ஓடுகளின் மேல் நடந்தேன், அவை என் காலடியில் சேறாகிக்கொண்டிருந்தன, பிறகு ஊரணிக்குள் இறங்கினேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'அடிக்கல் கல்லை' is a wrong word; the bottom stone is 'அடிக்கல்'",
+  "find": "காலால் அடிக்கல் கல்லைத் தேடிப் பிடித்தேன்.",
+  "replace": "காலால் அடிக்கல்லைத் தேடிப் பிடித்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'மலை' should be plural 'மலைகள்' as in the English 'hills' and in paragraph 6",
+  "find": "மற்ற வடிவமாக இருந்தால் சொல் மலை.",
+  "replace": "மற்ற வடிவமாக இருந்தால் சொல் மலைகள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "the English is 'I got my nail right along it' — the Tamil says 'moved along it', losing 'right along'",
+  "find": "நகத்தை அதன் வழியே நகர்த்தியிருந்தேன்",
+  "replace": "நகத்தை அதன் வழியே முழுக்க ஓட்டியிருந்தேன்",
+  "kept": true
+ }
+]

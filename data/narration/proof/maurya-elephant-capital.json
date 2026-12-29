@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'stopped with the cloth in the air' means he froze holding the cloth up, not 'stood holding the cloth in the wind'",
+  "find": "துணியைக் காற்றில் பிடித்தபடி நின்றான்",
+  "replace": "துணியைக் கையில் தூக்கியபடி நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'a man's shoulder' is a person's shoulder, not 'ஆண்' (male)",
+  "find": "ஆணின் தோள் உயரம் கொண்டது",
+  "replace": "ஒரு மனிதனின் தோள் உயரம் கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'below the king's words' means the words are beneath the elephant on the pillar; the Tamil says the elephant stands above the words in the sky",
+  "find": "அரசரின் வார்த்தைகளுக்கு மேலே வானத்தில் நிற்கும்",
+  "replace": "அரசரின் வார்த்தைகள் அதற்குக் கீழே இருக்க, அது வானத்தில் நிற்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'He was a large man' is a full sentence; the Tamil fragment 'பெரிய உடல்காரர்' is not natural",
+  "find": "அவர் பெரிய உடல்காரர். வேர்களைப் போன்ற கைகள்.",
+  "replace": "அவர் உடல்வாகில் பெரியவர். வேர்களைப் போன்ற கைகள் அவருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'clumsy' is not 'ugly'",
+  "find": "ஆனால் இவை அசிங்கமா இருக்கு.",
+  "replace": "ஆனால் இவை தடுமாற்றமா இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'sat in front of it' is 'அதற்கு முன்னால்', not 'அதற்கு முன்னால் உட்கார்ந்திருந்தார்' with 'வந்தார்' added; also 'in front of it' should be 'அதன் முன்னால்'",
+  "find": "மறுநாள் ஒரு துறவி வந்தார். ஒரு மணி நேரம் அதற்கு முன்னால் உட்கார்ந்திருந்தார்.",
+  "replace": "மறுநாள் ஒரு துறவி ஒரு மணி நேரம் அதன் முன்னால் உட்கார்ந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'I've had a general do the back for nothing' means a general did the back for free, not that Bhima had him cut",
+  "find": "ஒரு படைத்தலைவரை வெட்டவே வைச்சிருக்கேன், பின்பக்கம், இலவசமா.",
+  "replace": "ஒரு படைத்தலைவரைக் கொண்டே பின்பக்கத்தை இலவசமா செதுக்க வைச்சிருக்கேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'Over' means 'left over' (மீதி), not 'அதிகமா' (more)",
+  "find": "\"அதிகமா. இன்னும் எவ்வளவு இருக்கு?",
+  "replace": "\"மீதி. இன்னும் எவ்வளவு இருக்கு?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'He leaves me the ears' means he leaves the ears for me to find fault with, not 'lets me find the ears'",
+  "find": "காதுகளை எனக்குக் கண்டுபிடிக்க விட்டு வைக்கிறார்.",
+  "replace": "காதுகளை எனக்குக் குறை சொல்ல விட்டு வைக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'They'd have the trunk off' means they would cut the trunk off, not 'reduce the trunk'",
+  "find": "தும்பிக்கையைக் குறைச்சுடுவாங்க.",
+  "replace": "தும்பிக்கையை வெட்டிடுவாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It's perfect' means flawless, not 'it is right'",
+  "find": "இது சரியா இருக்கு",
+  "replace": "இது அப்படியே திருப்தியா இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I put you in charge' — the governor is giving Loha the responsibility",
+  "find": "ஆய்வாளரே, உங்களைத்தான் பொறுப்பு.",
+  "replace": "ஆய்வாளரே, உங்களைத்தான் இதன் பொறுப்பில் வைக்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'the stick' is the measuring stick; 'கம்பு' is a staff",
+  "find": "மேக அந்தக் கம்பைப் பார்த்திருந்தான்",
+  "replace": "மேக அந்தக் கோலைப் பார்த்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'sit down on top of the pillar' — the elephant sits on the pillar",
+  "find": "தூணின் மேல் உட்காரும்",
+  "replace": "தூணின் மேல் அது உட்காரும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'yoke' is தோள் பட்டை (shoulder yoke), not தோள்பட்டை (shoulder blade); also 'pulling faces at a governor' is 'ஆளுநரைப் பார்த்து முகம் சுளித்ததற்காக'",
+  "find": "கழுத்தின் பின்பக்கம் ஒரு தோள்பட்டையும்",
+  "replace": "கழுத்தின் பின்பக்கம் ஒரு தோள் பட்டையும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'went on, past the poles' — he walked on, not 'மேலே நடந்தான்' (walked up); and 'round the end of the bell' is 'மணியின் முனையைச் சுற்றி'",
+  "find": "தோள்பட்டையை இடம் மாற்றி, மேலே நடந்தான். கம்பங்களைக் கடந்தான். இதழ்கள் கொண்ட மணியின் முனை வழியாக வளைந்து போனான்.",
+  "replace": "தோள் பட்டையை இடம் மாற்றி, தொடர்ந்து நடந்தான். கம்பங்களைக் கடந்தான். இதழ்கள் கொண்ட மணியின் முனையைச் சுற்றிப் போனான்.",
+  "kept": true
+ }
+]

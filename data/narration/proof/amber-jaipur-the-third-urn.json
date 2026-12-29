@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'என் உயரமும், என்னை விட அகலமுமுள்ள' says 'as tall as me and wider than me' — the English says 'as tall as I am, and rounder' (rounder, not wider than me)",
+  "find": "என் உயரமும், என்னை விட அகலமுமுள்ள பெரிய வெள்ளிப் குடங்களில்",
+  "replace": "என் உயரமும் அதைவிடக் குண்டாகவும் இருந்த பெரிய வெள்ளிக் குடங்களில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'as hot as an oven' means the heat was oven-like, not that the sun boiled; 'வெயில் ... கொதித்தது' says the sunshine boiled",
+  "find": "வெயில் அடுப்பு போலக் கொதித்தது",
+  "replace": "வெயில் அடுப்பு போலக் கொதிக்க வைத்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the middle urn' is one urn among the urns; 'நடுவில் இருந்த குடத்தின்' is fine but 'குடம்' should match 'பானை' used later for the same urn",
+  "find": "நடுவில் இருந்த குடத்தின் ஏணியில்",
+  "replace": "நடுவில் இருந்த பானையின் ஏணியில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'I went after it' means he reached in to fetch the rag; the added 'அது உள்ளே விழுந்தது' is not in the English",
+  "find": "அது உள்ளே விழுந்தது, அதை எடுக்க நான் உள்ளே குனிந்தேன்.",
+  "replace": "அதை எடுக்க நான் உள்ளே குனிந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'since Jaipur' is repeated twice; the first mention already says he had worn it since Jaipur, so the second sentence is a clumsy repetition",
+  "find": "ஜெய்ப்பூரிலிருந்து நான் கட்டியிருந்த தலைப்பாகை அவிழ்ந்து உள்ளே மிதந்தது. ஜெய்ப்பூரிலிருந்து வந்ததிலிருந்து நான் அந்தத் தலைப்பாகையை அணிந்திருந்தேன்.",
+  "replace": "ஜெய்ப்பூரிலிருந்து நான் கட்டியிருந்த தலைப்பாகை அவிழ்ந்து உள்ளே மிதந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'she'd told the whole street' means she had boasted about it to the whole street; 'பெருமையாகச் சொல்லியிருந்தாள்' is right but 'என் வேலையைப் பற்றி' adds 'about my deed' which is not in the English",
+  "find": "அவள் தெரு முழுவதற்கும் என் வேலையைப் பற்றிப் பெருமையாகச் சொல்லியிருந்தாள்.",
+  "replace": "அவள் தெரு முழுவதற்கும் பெருமையாகச் சொல்லியிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'they measured it with a stick' is a general fact; the Tamil future 'அளப்பார்கள்' is acceptable, but 'நிறையத் தண்ணீரை வெளியே கொட்டியிருந்தேன்' should say he had slopped water over the side, not poured it out",
+  "find": "நான் நிறையத் தண்ணீரை வெளியே கொட்டியிருந்தேன்",
+  "replace": "நான் நிறையத் தண்ணீரை வெளியே சிந்தியிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'in the cool' means in the cool of the evening, not 'மாலை நேரத்தில்' (evening); and 'hands behind him' is hands behind his back, not folded",
+  "find": "மாலை நேரத்தில் கைகளைக் கட்டிக்கொண்டு",
+  "replace": "குளிர்ந்த நேரத்தில் கைகளைப் பின்னால் கட்டிக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'looked at himself ... going round the curve' — the reflection in the curved urn, not a 'வெண்கலப் பரப்பு' (bronze surface) that is not in the English",
+  "find": "வளைந்த வெண்கலப் பரப்பில் மிக நீளமாகவும் ஒல்லியாகவும் தெரியும் தன் பிம்பத்தைப் பார்ப்பார்",
+  "replace": "வளைந்த குடத்தில் மிக நீளமாகவும் ஒல்லியாகவும் தெரியும் தன் பிம்பத்தைப் பார்ப்பார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'fell on my face' is to fall face down (prostrate), not 'fell at his feet'",
+  "find": "நான் அவர் காலில் விழுந்தேன்",
+  "replace": "நான் குப்புற விழுந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'a stiff tap' means a tap that is hard to turn, not 'இறுகிவிட்டது' (tightened); 'stiff' = திருக முடியாத அளவு இறுகிய",
+  "find": "நடுக்குடத்தின் குழாய் மிகவும் இறுகிவிட்டது என்று சொன்னேன்",
+  "replace": "நடுக்குடத்தின் குழாய் மிகவும் இறுகிப்போய்விட்டது என்று சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'drew the jug myself' — he drew the water himself; the Tamil says he scooped the water, which is fine, but 'எடுக்கிறேன்' in the quote should be 'எடுத்துக்கொள்கிறேன்' to match the servant's action",
+  "find": "\"உங்கள் முதுகை ஏன் சிரமப்படுத்துகிறீர்கள், நானே எடுக்கிறேன்,\"",
+  "replace": "\"உங்கள் முதுகை ஏன் சிரமப்படுத்துகிறீர்கள், நானே எடுத்துக்கொள்கிறேன்,\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'for they'd started to walk' refers to the cows, not the urns; 'grind' is the sound of the urns rubbing",
+  "find": "ஏனென்றால் அவை நகரத் தொடங்கியிருந்தன",
+  "replace": "ஏனென்றால் பசுக்கள் நடக்கத் தொடங்கியிருந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'grind' is the grinding sound of the urns, not just touching",
+  "find": "கப்பல் அசையும் போதெல்லாம் அவை உரசுவது கேட்டது",
+  "replace": "கப்பல் அசையும் போதெல்லாம் அவை உரசும் சத்தம் கேட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'across the top of the sea' means over the surface of the sea, not along a sea route",
+  "find": "கடல் வழியாகக் கொண்டு போகும்போது",
+  "replace": "கடல் மேற்பரப்பின் வழியாகக் கொண்டு போகும்போது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'best spare' means which one can we most easily give up, not sacrifice",
+  "find": "இவற்றில் எதை நாம் தியாகம் செய்யலாம்?",
+  "replace": "இவற்றில் எதை நாம் எளிதாக விட்டுக்கொடுக்கலாம்?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "the English says 'I'm going to give him the one with the tap-water' — a statement, not a question; the Tamil turned it into 'how can I give'",
+  "find": "நான் எப்படி அவரிடம் குழாய்த் தண்ணீர் இருக்கும் குடத்தைக் கொடுப்பது?",
+  "replace": "நான் அவரிடம் குழாய்த் தண்ணீர் இருக்கும் குடத்தைக் கொடுக்கப் போகிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong word: 'நடுக்குடம்' (middle pot) is not what the English says; it is 'that one' — the one with the tap-water",
+  "find": "அந்த நடுக்குடத்தைக் கொடுத்தால்",
+  "replace": "அந்தக் குடத்தைக் கொடுத்தால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "the English says 'I could see the whole ship in her' — the ship was reflected in the shining pot, not 'in its shine'; the Tamil also drops 'with all the lamps on' as a description of the ship",
+  "find": "விளக்குகள் எரியும் கப்பலும், அதில் ஒரு சிறுவன் இருப்பதும் அதன் பளபளப்பில் மிகச் சிறியதாகப் பிரதிபலித்தது.",
+  "replace": "விளக்குகள் எல்லாம் எரிந்த நிலையில் முழுக் கப்பலும், அதில் ஒரு சிறுவனும் அதன் உள்ளே மிகச் சிறியதாகத் தெரிந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I'd done her only that morning' means he had polished/cleaned the pot that morning; 'துடைத்திருந்தேன்' is fine but 'அதை' should refer to the pot consistently — the real slip is 'துடைத்திருந்தேன்' used for a pot he had made ('done' = finished/made). The English 'done her' = finished making her",
+  "find": "அன்று காலையில் தான் நான் அதைத் துடைத்திருந்தேன்.",
+  "replace": "அன்று காலையில் தான் நான் அதைச் செய்து முடித்திருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'The left was gone' means the left-hand tap was gone, not 'இடது பக்கம் இருந்தது போய்விட்டது'",
+  "find": "இடது பக்கம் இருந்தது போய்விட்டது.",
+  "replace": "இடது பக்கக் குழாய் போய்விட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'There was the right one' — the right-hand tap remained",
+  "find": "வலது பக்கம் இருந்தது,",
+  "replace": "வலது பக்கக் குழாய் இருந்தது,",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'he had it to drink' — the Maharaja, not 'நாம்'",
+  "find": "நாம் ஊர் போய்ச் சேர இன்னும் இரண்டு மாதங்கள் ஆகும்; அதைத்தான் அவர்",
+  "replace": "அவர் ஊர் போய்ச் சேர இன்னும் இரண்டு மாதங்கள் ஆகும்; அதைத்தான் அவர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'He gave the right-hand tap a turn, and it dripped' — the tap dripped, not 'சொட்டுச் சொட்டாகத் தான் வந்தது'",
+  "find": "வலது பக்கக் குழாயைத் திருப்பினான், அதில் சொட்டுச் சொட்டாகத் தான் வந்தது.",
+  "replace": "வலது பக்கக் குழாயைத் திருப்பினான், அதிலிருந்து சொட்டியது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'kind face' is a kind face, not 'நல்ல மனது'",
+  "find": "அவருக்கு நல்ல மனது இருந்தது.",
+  "replace": "அவருக்கு அன்பான முகம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'To save your back' — to spare his back, not 'முதுகு வலியைக் குறைக்க'",
+  "find": "உங்கள் முதுகு வலியைக் குறைக்க.",
+  "replace": "உங்கள் முதுகை வருத்தாமல் இருக்க.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'He had it for eleven weeks' — he drank it, not 'அதைக் குடித்தார்' alone; keep the sense of using it",
+  "find": "பதினொரு வாரங்கள் அவர் அதைக் குடித்தார்,",
+  "replace": "பதினொரு வாரங்கள் அவர் அதைப் பயன்படுத்தினார்,",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I do it every week' — he polishes it; 'துடைப்பேன்' is wipe, but 'do it' refers to polishing the cup",
+  "find": "ஒவ்வொரு வாரமும் அதைத் துடைப்பேன்.",
+  "replace": "ஒவ்வொரு வாரமும் அதைப் பளபளக்கச் செய்வேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the two of them' — the two silver pots, not 'இரண்டு குடங்களையும்' ambiguous; keep consistent with 'குடம்'",
+  "find": "அந்த இரண்டு குடங்களையும் பார்ப்பேன்.",
+  "replace": "அந்த இரண்டு வெள்ளிக் குடங்களையும் பார்ப்பேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'Which one did they throw in?' — which pot, not 'எதை'",
+  "find": "\"அவர்கள் எதை உள்ளே வீசினார்கள்?\"",
+  "replace": "\"அவர்கள் எந்தக் குடத்தை உள்ளே வீசினார்கள்?\"",
+  "kept": true
+ }
+]

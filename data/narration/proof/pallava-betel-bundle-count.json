@@ -1,0 +1,154 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "word order makes the sentence fragment; the clause about coming within hearing should come first",
+  "find": "என்று அந்தப் பெண் சொல்லிக்கொண்டிருந்தாள். அரங்கன் காது கேட்கும் தூரத்துக்கு வந்தபோது.",
+  "replace": "என்று அந்தப் பெண் சொல்லிக்கொண்டிருந்தாள், அரங்கன் காது கேட்கும் தூரத்துக்கு வந்தபோது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'wetted on the side that went next to her' means the side touching her body, not 'the next side'",
+  "find": "தனக்கு அடுத்த பக்கம் நனைத்திருந்தார்கள்.",
+  "replace": "தனக்கு உடம்போடு சேர்ந்திருக்கும் பக்கம் நனைத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'somebody's nephew' is தம்பி, not தம்பி (younger brother); use மருமகன்/தம்பி? 'nephew' = சகோதரனின் மகன்; here 'somebody's nephew' = யாரோ ஒருவரின் தம்பி is wrong, should be யாரோ ஒருவரின் மருமகன்",
+  "find": "அவன் யாரோ ஒருவரின் தம்பி என்றே அவள் நினைத்தாள்.",
+  "replace": "அவன் யாரோ ஒருவரின் மருமகன் என்றே அவள் நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "bullock (the animal) mistranslated as bullock cart",
+  "find": "அதில் ஒரு மாட்டு வண்டி காலை உடைத்துக்கொண்டது",
+  "replace": "அதில் ஒரு மாடு காலை உடைத்துக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'sent for a new one' means they have sent for (summoned) a new king, not brought one",
+  "find": "எங்கயோ இருந்து புதுசா ஒண்ணு வரவைச்சிருக்காங்க",
+  "replace": "எங்கயோ இருந்து புதுசா ஒண்ணை வரவழைச்சிருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'be put back between the curtains' is not 'sit down'",
+  "find": "மறுபடியும் திரைகளுக்கு நடுவே போய் உட்காருவான்",
+  "replace": "மறுபடியும் திரைகளுக்கு நடுவே திரும்பவும் விடப்படுவான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'they had gone a little further on' — the others had moved on, not 'gone up'",
+  "find": "அவர்கள் சிறிது தூரம் மேலே போயிருந்தார்கள்",
+  "replace": "அவர்கள் சிறிது தூரம் முன்னால் போயிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'the man's died' — the man of the house died, not 'its person'",
+  "find": "அதோட ஆளு செத்துட்டான்",
+  "replace": "அந்த வீட்டு ஆளு செத்துட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'I've got to know what they were all called' — he must learn their names, not 'get to know'",
+  "find": "அவங்க எல்லோரையும் என்ன பேர்னு தெரிஞ்சுக்கணும்",
+  "replace": "அவங்க எல்லோரையும் என்ன பேர்னு கத்துக்கணும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'கேடு' means harm; the English is 'the gate' (கேட்டை/வாசல்)",
+  "find": "கேடு தெரிந்தது",
+  "replace": "கேட்டைத் தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'கண்கள் எரிச்சலாக' is not natural; the eyes were stinging",
+  "find": "கண்கள் எரிச்சலாக",
+  "replace": "கண்கள் எரிச்சலுற்றன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'நினைக்காத இரவுகள்' reverses the meaning; he did not expect to see it again",
+  "find": "இன்னும் பார்க்க முடியுமா என்று அவன் நினைக்காத இரவுகள் பல இருந்தன",
+  "replace": "இதை மறுபடியும் பார்க்க முடியுமா என்று அவன் நினைக்காத இரவுகள் பல இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'முழங்கால் வரை பொன்னாடை அணிந்த' means a gold shawl; the elephant was dressed in gold down to its knees",
+  "find": "முழங்கால் வரை பொன்னாடை அணிந்த அரச யானை",
+  "replace": "முழங்கால் வரை பொன்னணி பூண்ட அரச யானை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'திரைகள் கட்டி விரிக்கப்பட்டிருந்தன' is unclear; the curtains were tied open",
+  "find": "திரைகள் கட்டி விரிக்கப்பட்டிருந்தன",
+  "replace": "திரைகள் கட்டி விரித்து வைக்கப்பட்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'மாமர இலைகள்' means mango-tree leaves; the English is mango leaves (மா இலைகள்)",
+  "find": "மாமர இலைகள் போட்ட தண்ணீர்ப் பாத்திரங்கள்",
+  "replace": "மா இலைகள் போட்ட தண்ணீர்ப் பாத்திரங்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'மிக மெதுவாகச் சிரித்தார்கள்' means they laughed very slowly; tenderly is 'மிக மென்மையாக'",
+  "find": "அவர்கள் மிக மெதுவாகச் சிரித்தார்கள்",
+  "replace": "அவர்கள் மிக மென்மையாகச் சிரித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'அவன் ஏற வேண்டியதில்லை என்பதற்காக' says so that he need not climb; the English is so that he should not have to climb (himself) — 'அவனே ஏற வேண்டியதில்லை'",
+  "find": "அவன் ஏற வேண்டியதில்லை என்பதற்காக இரண்டு பெரியவர்கள் அவனை முழங்கைகளில் பிடித்துக்கொண்டார்கள்",
+  "replace": "அவனே ஏற வேண்டியதில்லை என்பதற்காக இரண்டு பெரியவர்கள் அவனை முழங்கைகளில் பிடித்துக்கொண்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'எருதின் முதுகு' is an ox's back; the English is the back of an ox — 'எருது போன்ற முதுகு'",
+  "find": "இவளுக்கு எருதின் முதுகு இருக்க வேண்டும்",
+  "replace": "இவளுக்கு எருது போன்ற முதுகு இருக்க வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'தாடை மேலே உயர்ந்திருந்தது, மேலே பார்ப்பதற்காக' is unclear; the English is his chin was up, to see over the top",
+  "find": "தாடை மேலே உயர்ந்திருந்தது, மேலே பார்ப்பதற்காக.",
+  "replace": "மேலே பார்ப்பதற்காக அவன் தாடையை உயர்த்தியிருந்தான்.",
+  "kept": true
+ }
+]

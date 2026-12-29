@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "English 'a crack' (the sound of the tooth breaking) is rendered as a vague 'a sound'; the Tamil should say the tooth broke with a crack",
+  "find": "பிறகு ஒரு சத்தம் கேட்டது.",
+  "replace": "பிறகு ஒரு 'டக்' என்ற சத்தத்தோடு பல் உடைந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "the English says 'when the crack came' — the sound of the blow, not just any noise; the earlier fix uses 'டக்' என்ற சத்தம், so keep one word for it",
+  "find": "சத்தம் வந்தபோது அவன் கையில் ஒரு தட்டு இருந்தது",
+  "replace": "'டக்' என்ற சத்தம் வந்தபோது அவன் கையில் ஒரு தட்டு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "the crack is the sound of the blow, not 'பிறகு ஒரு சத்தம் வந்தது'",
+  "find": "தான் அவமானப்படுத்தப்பட்டதாகவும், பிறகு ஒரு சத்தம் வந்ததாகவும் சொன்னான்",
+  "replace": "தான் அவமானப்படுத்தப்பட்டதாகவும், அப்போது 'டக்' என்ற சத்தம் வந்ததாகவும் சொன்னான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'swear to him' means vouch for Shusun, not swear about who he is",
+  "find": "இவன் யார் என்று சத்தியம் செய்ய இங்கே யாராவது இருக்கிறார்களா என்று கேட்டார்.",
+  "replace": "இவனுக்குச் சாட்சியாகச் சத்தியம் செய்ய இங்கே யாராவது இருக்கிறார்களா என்று கேட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'It was very hot' is about the weather, not sunshine beating down",
+  "find": "மிகவும் வெயில் அடித்தது.",
+  "replace": "மிகவும் வெப்பமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong pronoun: 'he' is the boat mender, not a respectful 'he'",
+  "find": "ஒரு தட்டு அவரை கொண்டு வந்திருந்தான்",
+  "replace": "ஒரு தட்டு அவரையைக் கொண்டு வந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a daughter to feed' misread as 'look after a girl to live'",
+  "find": "அவனுக்கு ஒரு பெண்ணைப் பார்த்துப் பிழைக்க வேண்டும்",
+  "replace": "அவனுக்கு ஒரு பெண்ணுக்குச் சோறு போட வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'last year' mistranslated as 'the year that went by'",
+  "find": "போன வருஷம் பத்து வரை சேர்ந்ததாம்",
+  "replace": "கடந்த வருஷம் பத்து வரை சேர்ந்ததாம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'dreams in our talk' turned into 'talks in her sleep'",
+  "find": "அவள் கனவு பேசுவதைக் கேட்டிருக்கிறானாம்",
+  "replace": "அவள் நம்ம பேச்சிலேயே கனவு காண்பதைக் கேட்டிருக்கிறானாம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'bit on a date' (ate a date) mistranslated as 'bit the date'",
+  "find": "பிறகு உரூர் பேரீச்சம்பழத்தைக் கடித்தான்",
+  "replace": "பிறகு உரூர் ஒரு பேரீச்சம்பழத்தைக் கடித்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'he told me' rendered as 'he told me' with wrong word order/meaning",
+  "find": "'நிரூபிச்சுக் காட்டு' என்றான் என்னைப் பார்த்து",
+  "replace": "'நிரூபிச்சுக் காட்டு' என்றான் என்னிடம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'it was in our talk and not in his' means he answered in our language, not his own",
+  "find": "அது அவன் பேச்சில் இல்லை, நம் பேச்சில்தான் இருந்தது.",
+  "replace": "அது அவன் பேச்சில் அல்ல, நம் பேச்சில்தான் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'he had lost his place' means he lost his thread, not that he forgot where he had come to",
+  "find": "திரும்பியபோது எங்கே வந்திருந்தான் என்று மறந்துபோய்விட்டது.",
+  "replace": "திரும்பியபோது எங்கே நின்றிருந்தான் என்று மறந்துபோய்விட்டது.",
+  "kept": false
+ }
+]

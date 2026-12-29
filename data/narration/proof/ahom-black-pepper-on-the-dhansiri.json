@@ -1,0 +1,314 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "raft is தெப்பம், not படகு (boat); 'raft' must be one word all through",
+  "find": "அந்த ஆகஸ்ட் மாதத்தில் படகில் நாங்கள் மூன்று பேர் இருந்தோம்",
+  "replace": "அந்த ஆகஸ்ட் மாதத்தில் தெப்பத்தில் நாங்கள் மூன்று பேர் இருந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "same word for raft",
+  "find": "படகின் பின்பக்கம் சுழன்று திரும்பும்",
+  "replace": "தெப்பத்தின் பின்பக்கம் சுழன்று திரும்பும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "bow pole is the pole at the front of the raft, not a bow (வில்)",
+  "find": "அவனிடம் வில்லுக் கம்பு இருந்தது",
+  "replace": "அவனிடம் முன்கம்பு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 0,
+  "why": "title must match the bow pole word used in the story",
+  "find": "வில்லுக் கம்பு",
+  "replace": "முன்கம்பு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'I do not believe' is a stronger denial than நினைக்கிறேன்",
+  "find": "நான் செய்ததில்லை என்று நினைக்கிறேன்",
+  "replace": "நான் செய்ததில்லை என்று நம்பவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'between her two paws' is இரு கால்களுக்கு நடுவே (legs); should be paws",
+  "find": "அதை இரு கால்களுக்கு நடுவே தூக்கிப் பிடித்து",
+  "replace": "அதை இரு பாதங்களுக்கு நடுவே தூக்கிப் பிடித்து",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'the tail' is the sweep's tail (துடுப்பின் பின்பக்கம்), not the raft's; and 'raft' should be தெப்பம் as fixed earlier",
+  "find": "படகின் பின்பக்கம் சுழல ஆரம்பித்தது",
+  "replace": "துடுப்பின் பின்பக்கம் சுழல ஆரம்பித்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'raft' should be தெப்பம், consistent with earlier fix",
+  "find": "பிறகு படகு ஒரு பக்கமாக நிமிர்ந்து நின்றது",
+  "replace": "பிறகு தெப்பம் ஒரு பக்கமாக நிமிர்ந்து நின்றது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'lying on his stomach' is குப்புறப் படுத்திருந்தான், not மல்லாந்து (on his back)",
+  "find": "கந்தர்ப மல்லாந்து படுத்திருந்தான்",
+  "replace": "கந்தர்ப குப்புறப் படுத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'set the winnowing trays over the fires' is not 'trays like winnowing fans'",
+  "find": "முறம் போன்ற தட்டுகளைக் குச்சிகளின் மேல் நெருப்புக்கு மேலே வைத்து",
+  "replace": "முறத்தட்டுகளைக் குச்சிகளின் மேல் நெருப்புக்கு மேலே வைத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'as hot as sin' is not 'hot like sin'",
+  "find": "அது பாவம் போலக் காரமாக இருந்தது",
+  "replace": "அது மிகவும் காரமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'he sneezed so hard' is not 'he sneezed that fast'",
+  "find": "அவ்வளவு வேகமாகத் தும்மினார்",
+  "replace": "அவ்வளவு பலமாகத் தும்மினார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'towards midnight' is not 'after midnight'",
+  "find": "நள்ளிரவுக்கு மேல் அது அடங்கியது",
+  "replace": "நள்ளிரவை நெருங்கும்போது அது அடங்கியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'singing it flat' is not 'singing off key'",
+  "find": "சுருதி தவறிப் பாடிக்கொண்டிருந்தான்",
+  "replace": "ஒரே சுருதியில் பாடிக்கொண்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'I was showing off' is not 'I was making mischief'",
+  "find": "நான் வம்பு செய்துகொண்டிருந்தேன்",
+  "replace": "நான் பெருமை பேசிக்கொண்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'passed them' means approved them, not 'crossed them'",
+  "find": "எடை போட்டு, அவற்றைத் தாண்டவிட்டார்",
+  "replace": "எடை போட்டு, அவற்றைத் தேர்ச்சி செய்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'crumb' is a small bit of powder, not 'பொடி' alone; and 'smears' should be 'பூச்சு'",
+  "find": "கீழே ஒரு உலர்ந்த வெள்ளைப் பொடி இருக்க வேண்டும். அங்கே மூன்று சாம்பல் நிறக் கறைகள் இருந்தன",
+  "replace": "கீழே ஒரு உலர்ந்த வெள்ளைத் துகள் இருக்க வேண்டும். அங்கே மூன்று சாம்பல் நிறப் பூச்சுகள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'green by the winter' means mould would grow, not 'பச்சை பிடித்திருக்கும்' which is unclear; 'everything in the jar with it' means the whole jar would be spoiled",
+  "find": "குளிர்காலத்துக்குள் இது பச்சை பிடித்திருக்கும், பானையில் உள்ள எல்லாவற்றுக்கும் அதுவே",
+  "replace": "குளிர்காலத்துக்குள் இதில் பூஞ்சை பிடித்திருக்கும், பானையில் உள்ள எல்லாமும் அதனுடன் கெட்டுப்போயிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'creaking' is 'கீறும் சத்தம்' is wrong; scale creaks = 'தராசு கீச்சிடும் சத்தம்'",
+  "find": "தராசு கீறும் சத்தம் கேட்டது",
+  "replace": "தராசு கீச்சிடும் சத்தம் கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'Who had the bow?' — 'வில்' was fixed earlier to 'முன்கம்பு' (bow pole); keep one word",
+  "find": "வில்லு யாரிடம் இருந்தது?",
+  "replace": "முன்கம்பு யாரிடம் இருந்தது?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'the answer was only that it had not been the bow' — 'வில்லு' should be 'முன்கம்பு'",
+  "find": "பதில் ஒன்றுதான்: வில்லு என்னிடம் இல்லை",
+  "replace": "பதில் ஒன்றுதான்: முன்கம்பு என்னிடம் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'வில்லு' should be 'முன்கம்பு' to match earlier fix",
+  "find": "\"வில்லு என்னிடம் இருந்தது,\" என்றான் கந்தர்ப",
+  "replace": "\"முன்கம்பு என்னிடம் இருந்தது,\" என்றான் கந்தர்ப",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'pause' is 'சிறு அமைதி', not 'நிச்சயமற்ற நேரம்' (uncertain time)",
+  "find": "அப்போது ஒரு நிச்சயமற்ற நேரம்",
+  "replace": "அப்போது ஒரு சிறு அமைதி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'வில்லுக் கம்பில்' should be 'முன்கம்பில்' to match earlier fix; 'my cousin' is 'என் தம்பி/அண்ணன்' — but 'சகோதரன்' is acceptable; keep only the bow-pole fix",
+  "find": "\"நான் வில்லுக் கம்பில் இருந்தேன்,\" என்றான் என் சகோதரன்",
+  "replace": "\"நான் முன்கம்பில் இருந்தேன்,\" என்றான் என் சகோதரன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'went and worked it off' means he went to work off the debt, not that he would pay it back",
+  "find": "கடன் வாங்கி, திருப்பிச் செலுத்த முடியாதவன் போய் வேலை செய்து அதை அடைப்பான்",
+  "replace": "கடன் வாங்கி, திருப்பிச் செலுத்த முடியாதவன் போய் வேலை செய்து அதை அடைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'three winters' is the length of the debt, not 'it came to three winters' as a finished event; also 'three years running' is the three seasons he was to work",
+  "find": "அது மூன்று குளிர்காலங்களாக முடிந்தது",
+  "replace": "அது மூன்று குளிர்காலங்கள் நீடித்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'was to have him' means he was to take him for work, not 'keep him'",
+  "find": "மூன்று வருஷம் தொடர்ச்சியாக அவனை வேலைக்கு வைத்துக்கொள்ள இருந்தார்",
+  "replace": "மூன்று வருஷம் தொடர்ச்சியாக அவனை வேலைக்கு அழைத்துச் செல்ல இருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the thatch was going' means the thatch was wearing out, not 'had gone'",
+  "find": "கூரை போய்க்கொண்டிருந்தது",
+  "replace": "கூரை தேய்ந்து கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'putting pots under the leaks' — the pots are placed under the leaks, not 'below the leaking places' awkwardly; also 'went about on my knees' is fine",
+  "find": "ஒழுகும் இடங்களுக்குக் கீழே பானைகளை வைத்துக்கொண்டிருந்தேன்",
+  "replace": "ஒழுகும் இடங்களுக்கு அடியில் பானைகளை வைத்துக்கொண்டிருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'I told him then' is a supposition, not a completed past; Tamil says 'I had told him'",
+  "find": "அப்போது நான் அவனிடம் சொல்லிவிட்டேன் என்று நீங்கள் நினைப்பீர்கள்",
+  "replace": "அப்போது நான் அவனிடம் சொல்லியிருப்பேன் என்று நீங்கள் நினைப்பீர்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'Don't let him sell you the short' — 'him' is the grass seller; 'குறுகலா விற்க விடாதே' is unclear and wrong",
+  "find": "குறுகலா விற்க விடாதே",
+  "replace": "குறுகியதை உனக்கு விற்க விடாதே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'mind your sweep' — 'sweep' here is the oar stroke; 'துடுப்பைக் கவனமா பார்த்துக்கோ' is acceptable but 'sweep' should be the stroke, not the oar itself",
+  "find": "துடுப்பைக் கவனமா பார்த்துக்கோ",
+  "replace": "உன் துடுப்பு வீச்சைக் கவனமா பார்த்துக்கோ",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'so that it came out sideways' refers to the knot/word coming out muffled; 'வார்த்தை பக்கவாட்டில் வந்தது' is not natural Tamil",
+  "find": "அதனால் வார்த்தை பக்கவாட்டில் வந்தது",
+  "replace": "அதனால் வார்த்தை மழுங்கலாக வந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'What about my sweep?' — 'sweep' is the oar stroke, not the oar",
+  "find": "\"என் துடுப்புக்கு என்ன?\"",
+  "replace": "\"என் துடுப்பு வீச்சுக்கு என்ன?\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'She was blowing on its face' — the subject is the animal (a cow/buffalo), and 'அது' is right, but 'குட்டியோட முகத்தில' means 'on the calf's face', not 'its face'; also 'them' is plural",
+  "find": "அது குட்டியோட முகத்தில ஊதிக்கொண்டிருந்துச்சு",
+  "replace": "அது அதன் முகத்தில ஊதிக்கொண்டிருந்துச்சு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'raft' is தெப்பம் throughout the story, not படகு",
+  "find": "அந்தப் படகில் சிரித்துக்கொண்டு கிடந்தபோது",
+  "replace": "அந்தத் தெப்பத்தில் சிரித்துக்கொண்டு கிடந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'the tray' is தட்டு, not தட்டின் மறுபக்கம் (wrong meaning)",
+  "find": "இரவு முழுவதும் தட்டின் மறுபக்கத்தில்",
+  "replace": "இரவு முழுவதும் தட்டுக்கு அப்பால்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'scrape a leaf from a knife' means the time to scrape a leaf with a knife, not to scrape a leaf off a knife",
+  "find": "கத்தியிலிருந்து ஒரு இலையைச் சுரண்ட எடுக்கும் நேரம்",
+  "replace": "கத்தியால் ஒரு இலையைச் சுரண்டும் நேரம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the splashing' is the sound of his footsteps in the lane, not water",
+  "find": "ஏனென்றால் தண்ணீரில் காலடிச் சத்தம் நின்றது",
+  "replace": "ஏனென்றால் காலடிச் சத்தம் நின்றது",
+  "kept": false
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong word: 'quarries' is குவாரிகள், not கல்லுங்கள்; also 'எதுவும் உடையவில்லை' should be 'எதுவும் உடையாத பட்சத்தில்'",
+  "find": "வெள்ளைக் கல்லுங்களிலிருந்து கோயில் வரைக்கும் பதினாறு எருதுகளோடு நாற்பத்து நான்கு நாள் பயணம்; எதுவும் உடையவில்லை என்றால்.",
+  "replace": "வெள்ளைக் குவாரிகளிலிருந்து கோயில் வரைக்கும் பதினாறு எருதுகளோடு நாற்பத்து நான்கு நாள் பயணம்; எதுவும் உடையாத பட்சத்தில்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'eight haulers' mistranslated as 'எட்டுப் பேரு சாமான் இழுத்தார்கள்' (eight people pulled goods); should be eight haulers",
+  "find": "எட்டுப் பேரு சாமான் இழுத்தார்கள்.",
+  "replace": "எட்டுப் பேர் இழுத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'sledge' is not 'வண்டி' (cart); use ஒரு நீளமான சறுக்கு வண்டி consistently",
+  "find": "பாலம் போல நீளமான ஒரு வண்டி இருந்தது.",
+  "replace": "பாலம் போல நீளமான ஒரு சறுக்கு வண்டி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'sledge' again; keep same word",
+  "find": "அதன் மேலே கல் கிடந்தது.",
+  "replace": "அந்தச் சறுக்கு வண்டியின் மேலே கல் கிடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'sledge' again; keep same word",
+  "find": "வண்டி மரக்கட்டைகளின் மேலே போய்க்கொண்டிருந்தது.",
+  "replace": "சறுக்கு வண்டி மரக்கட்டைகளின் மேலே போய்க்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'as if it were a cow' — the villagers walked beside the stone with hands flat on it; the Tamil says 'the stone was like a cow', which is wrong",
+  "find": "கல் ஒரு மாட்டைப் போல இருந்தது. அதன் பக்கவாட்டில் கையை வைத்து வைத்து, அவர்கள் கூடவே நடந்தார்கள்.",
+  "replace": "கல் ஒரு மாட்டைப் போல இருப்பதாக நினைத்து, அதன் பக்கவாட்டில் கையை வைத்துக்கொண்டு அவர்கள் கூடவே நடந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'a baby that wouldn't thrive' means the baby was not growing well, not that it refused to grow",
+  "find": "அவள் குழந்தை வளர மாட்டேன் என்று இருந்தது",
+  "replace": "அவள் குழந்தை சரியாக வளரவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the bed' is the river bed, not the bank",
+  "find": "ஆற்றங்கரை முழுக்கப் பெரிய பெரிய பாறைகள்",
+  "replace": "ஆற்றுப் படுகை முழுக்கப் பெரிய பெரிய பாறைகள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'diving like a duck' means the front dipped down, not turned upside down",
+  "find": "வண்டியின் மூக்கு வாத்து போலத் தலைகீழாகக் குத்திக்கொண்டே இருந்தது",
+  "replace": "சறுக்கு வண்டியின் முன்பக்கம் வாத்து போலக் குனிந்து கொண்டே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'great turnip' is a nickname; 'கிழங்கே' is a tuber, not a turnip",
+  "find": "பெரிய கிழங்கே",
+  "replace": "பெரிய முள்ளங்கியே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'since the quarry' means since they came from the quarry; the Tamil is garbled",
+  "find": "கல்லுங்களிலிருந்து வந்ததிலிருந்து கேட்டதிலேயே இதுதான் சாமான் இழுக்கிறவங்களுக்கு மிகச் சிறந்த விஷயம் என்று அவர்கள் நினைத்தார்கள்",
+  "replace": "குவாரியிலிருந்து வந்ததிலிருந்து இதுவரை கேட்டதிலேயே இதுதான் இழுக்கிறவங்களுக்கு மிகச் சிறந்த விஷயம் என்று அவர்கள் நினைத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'whip going like a fire' — 'சுழன்றது' (whirled) is not what the English says; the whip was cracking like fire",
+  "find": "சாட்டை நெருப்பு போல சுழன்றது",
+  "replace": "சாட்டை நெருப்பு போல சுட்டது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'crouching there with his hand on the big log' — the Tamil splits it and loses 'crouching there'",
+  "find": "பெரிய கட்டையின் மேலே கையை வைத்து சாஜன் குனிந்திருந்தான்",
+  "replace": "சாஜன் அங்கே குனிந்தபடி பெரிய கட்டையின் மேலே கையை வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'as yellow as turmeric' — the added sentence 'மஞ்சள் பொடி போல' is not in the English and repeats the meaning",
+  "find": "அதில் மஞ்சள் மஞ்சளாக ஒரு கோடு இருந்தது. மஞ்சள் பொடி போல.",
+  "replace": "அதில் மஞ்சள்தூள் போல மஞ்சளாக ஒரு கோடு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Don't you start wanting things to be the matter' — the Tamil says 'don't go and look whether something is wrong', a different meaning",
+  "find": "நீ போய் ஏதாவது குறையா இருக்கான்னு பார்க்காதே",
+  "replace": "நீ ஏதாவது குறை இருக்கணும்னு ஆசைப்படாதே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'It would hardly be the same as taking it' — the Tamil reads 'it would not be like taking it at all', losing 'hardly the same'",
+  "find": "அதை எடுப்பது எடுப்பதாகவே இருக்காது",
+  "replace": "அதை எடுப்பதும் எடுப்பதாக இருக்காது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'There were four girls who wanted one between them' — 'தங்களுக்குள்' means 'among themselves', not 'one between them'",
+  "find": "ஒரு துண்டு தங்களுக்குள் வேண்டும் என்று நாலு பெண்கள் கேட்டார்கள்",
+  "replace": "நாலு பெண்கள் அவர்களுக்குள் ஒன்று வேண்டும் என்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'they had fallen out' — 'சண்டை போட்டுக்கொண்டார்கள்' is too strong; they had quarrelled/fallen out",
+  "find": "அவர்கள் ஒருத்தரோடொருத்தர் சண்டை போட்டுக்கொண்டார்கள்",
+  "replace": "அவர்கள் ஒருத்தரோடொருத்தர் ஊடல் கொண்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'he quite saw it couldn't be managed' — the Tamil drops 'quite' and reads awkwardly",
+  "find": "இது நடக்காது என்று தனக்குப் புரிகிறது என்றார்",
+  "replace": "இது முடியாது என்று தனக்கு நன்றாகவே புரிகிறது என்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'scaffolds' is சாரங்கள் (wrong word); should be சாரக்கட்டுகள்",
+  "find": "பின்னாலே சாரங்களில் ஐம்பது கொத்தனார்கள்",
+  "replace": "பின்னாலே சாரக்கட்டுகளில் ஐம்பது கொத்தனார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'hauler' is not 'சாமான் இழுக்கிறவர்' but the one who hauls the sledge; use இழுக்கிறவர் consistently",
+  "find": "ஒவ்வொரு சாமான் இழுக்கிறவரிடமும் போய் கை கொடுத்தார்",
+  "replace": "ஒவ்வொரு இழுக்கிறவரிடமும் போய் கை கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'hauler' again; and 'with their mouths open' is fine but the word for hauler must match",
+  "find": "சாமான் இழுக்கிறவர்கள் வாயைத் திறந்து கொண்டு தூங்கிக்கொண்டிருந்தார்கள்",
+  "replace": "இழுக்கிறவர்கள் வாயைத் திறந்து கொண்டு தூங்கிக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: Sajan had said on the way back that the little boy would be standing out in the road; the Tamil reverses it",
+  "find": "அவன் சாலையில் நின்றுகொண்டிருப்பான். ஏன்னா சாஜன் திரும்பி வரும்போது கொண்டு வருகிறேன் என்று சொல்லியிருந்தான்.",
+  "replace": "அவன் சாலையில் நின்றுகொண்டிருப்பான் என்று சாஜன் திரும்பி வரும்போது சொல்லியிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'front of the sledge' — earlier pages fixed வண்டி to சறுக்கு வண்டி; keep one word",
+  "find": "வண்டியின் முன்பக்கத்தின் கீழே ஊர்ந்து போனான்",
+  "replace": "சறுக்கு வண்டியின் முன்பக்கத்தின் கீழே ஊர்ந்து போனான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the haulers' — earlier pages fixed சாமான் இழுக்கிறவர்கள் to இழுக்கிறவர்கள்",
+  "find": "சாமான் இழுக்கிறவர்கள் இப்போது விழித்திருந்தார்கள்",
+  "replace": "இழுக்கிறவர்கள் இப்போது விழித்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'the haulers' — same word as earlier pages",
+  "find": "பிறகு சாமான் இழுக்கிறவர்களைப் பார்த்தார்",
+  "replace": "பிறகு இழுக்கிறவர்களைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong number: English says forty-four days, Tamil says forty-four days but 'நாளுக்கு' should be 'நாள்'",
+  "find": "நாற்பத்து நான்கு நாளுக்கு அதைத் தவிர வேறு எதுவும் கிடைக்கவில்லை",
+  "replace": "நாற்பத்து நான்கு நாளாக அதைத் தவிர வேறு எதுவும் கிடைக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'சாமான் இழுக்கிறவர்கள்' should be 'இழுக்கிறவர்கள்' as fixed earlier",
+  "find": "சாமான் இழுக்கிறவர்கள் வரிசையாக முன்னாலே போனார்கள்",
+  "replace": "இழுக்கிறவர்கள் வரிசையாக முன்னாலே போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'ஒரு மூட்டையில்' — the sack was on the sledge, wrapped in grass; 'மூட்டையில்' is fine but 'ஒரு மூட்டையில்' reads as a bundle; keep meaning: in a sack",
+  "find": "புல்லில் சுற்றி ஒரு மூட்டையில் நாற்பத்து மூன்று துண்டுகள் வண்டியில் கிடந்தன",
+  "replace": "புல்லில் சுற்றி ஒரு மூட்டையாகக் கட்டி நாற்பத்து மூன்று துண்டுகள் வண்டியில் கிடந்தன",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'கைகள் ... பூசியிருந்தது' — number agreement; clay was smeared up to the elbows",
+  "find": "குயவனின் கைகள் முழங்கை வரைக்கும் களிமண் பூசியிருந்தது",
+  "replace": "குயவனின் கைகளில் முழங்கை வரைக்கும் களிமண் பூசியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'சாமான் இழுக்கிறவன்' should be 'இழுக்கிறவன்' as fixed earlier",
+  "find": "பத்து நாள் கழித்து ஒரு சாமான் இழுக்கிறவன்",
+  "replace": "பத்து நாள் கழித்து ஒரு இழுக்கிறவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'பிறகு அதை நினைத்து விட்டுவிட்டான்' — English: thought better of it (stopped himself)",
+  "find": "பிறகு அதை நினைத்து விட்டுவிட்டான்",
+  "replace": "பிறகு அதை நினைத்து மனதை மாற்றிக்கொண்டான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'வாசல் படி கேட்ட ஊர்' means 'the village that asked the doorstep'; the English is 'the village with the doorstep'",
+  "find": "வாசல் படி கேட்ட ஊரில்",
+  "replace": "வாசல் படி உள்ள ஊரில்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'மாட்டிவிட்டான்' means tied/hung up; the sack was hung on the back of the sledge — 'மாட்டிவிட்டான்' is fine for hanging, but 'வண்டி' should be 'சறுக்கு வண்டி' to match earlier pages",
+  "find": "வண்டியின் பின்னாலே மாட்டிவிட்டான்",
+  "replace": "சறுக்கு வண்டியின் பின்னாலே மாட்டிவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'கருத்துப்போய்' is not natural; 'burnt nearly black' = 'கறுத்துப்போய்'",
+  "find": "கருத்துப்போய், கம்பி போல மெலிந்திருந்தான்",
+  "replace": "கறுத்துப்போய், கம்பி போல மெலிந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'கல்லுங்கல் மேடு' is not a word; the quarry hill was earlier called 'குவாரி'",
+  "find": "அதோ கல்லுங்கல் மேடு",
+  "replace": "அதோ குவாரி மேடு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'வண்டி' should be 'சறுக்கு வண்டி' to match earlier pages",
+  "find": "ஆனா அது வெறும் காலி வண்டிதான்",
+  "replace": "ஆனா அது வெறும் காலி சறுக்கு வண்டிதான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'அது வண்டியா?' should be 'சறுக்கு வண்டியா?' to match earlier pages",
+  "find": "\"அது வண்டியா?\" என்றாள்",
+  "replace": "\"அது சறுக்கு வண்டியா?\" என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'சாமான் இழுக்கிறவர்கள்' was corrected to 'இழுக்கிறவர்கள்' on earlier pages",
+  "find": "எட்டு சாமான் இழுக்கிறவர்களும் நின்றிருந்தார்கள்",
+  "replace": "எட்டு இழுக்கிறவர்களும் நின்றிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'வண்டியைத் திரும்பிப் பார்த்தான்' should be 'சறுக்கு வண்டியை' to match earlier pages",
+  "find": "வண்டியைத் திரும்பிப் பார்த்தான்",
+  "replace": "சறுக்கு வண்டியைத் திரும்பிப் பார்த்தான்",
+  "kept": true
+ }
+]

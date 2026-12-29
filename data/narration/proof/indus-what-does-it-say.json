@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong word: 'sign' is a sign/board, not 'பலகை' (plank); the plank is mentioned later",
+  "find": "நகரம் வடக்கு வாசலுக்கு மேலே ஒரு பலகை வைக்கப் போகிறது",
+  "replace": "நகரம் வடக்கு வாசலுக்கு மேலே ஒரு அறிவிப்புப் பலகையை வைக்கப் போகிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'The slab was porridge' means the slab had turned to porridge; the Tamil says 'that slab became porridge' with a wrong verb form and misses 'on me'",
+  "find": "அந்தத் தட்டைக் கஞ்சியாகிவிட்டது. ஆனால் அதன் அச்சு என் மேல் பதிந்திருந்தது.",
+  "replace": "அந்தத் தட்டு கஞ்சியாகிவிட்டது. ஆனால் அதன் அச்சு என் மேல் பதிந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'wriggled' means he moved about, not 'rolled and lay there'",
+  "find": "அவன் உருண்டு கிடக்கான்",
+  "replace": "அவன் உருண்டு புரண்டான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'half of something that might have been the square one' — the Tamil word order makes it say 'half of one that might have been square', losing the reference to the square sign",
+  "find": "சதுரமானது என்று இருக்கலாம் என்று ஒன்றின் பாதி இருந்தது.",
+  "replace": "சதுரமானது என்று இருக்கக்கூடிய ஒன்றின் பாதி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'that sort of thing' means that kind of writing, not 'this kind'",
+  "find": "இந்த மாதிரியைப் படிக்கத் தெரிந்தவர்கள்",
+  "replace": "இந்த மாதிரி எழுத்தைப் படிக்கத் தெரிந்தவர்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'gypsum-cutter' is a person who cuts gypsum, not 'one who carves a car'",
+  "find": "ஒரு காரைச் செதுக்குபவன்",
+  "replace": "ஒரு ஜிப்சத்தைச் செதுக்குபவன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'ten nice pieces and no orders' — the Tamil adds 'ஆர்டர்களும்' with a wrong conjunction, making it 'and orders too'",
+  "find": "பத்து நல்ல துண்டுகளும் ஆர்டர்களும் இல்லாதபோது",
+  "replace": "பத்து நல்ல துண்டுகள் இருந்தும் ஆர்டர் இல்லாதபோது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'high time too' means it was overdue, not that time had passed",
+  "find": "அதற்கு நேரம் ஆகிவிட்டது என்றும் சொன்னார்",
+  "replace": "இதற்கு வெகு நேரமாகிவிட்டது என்றும் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'do her shopping' is going to buy things, not going to the market to sell",
+  "find": "சந்தைக்குப் போய்விடுவாள்",
+  "replace": "பிறகு அதை நோக்கித் தலையசைத்துவிட்டு, சாமான்கள் வாங்கப் போவாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'don't get prayed at much' means few people pray for you, not few people who pray",
+  "find": "காரையைச் செதுக்குகிறவனுக்கு வேண்டிக்கொள்கிறவர்கள் அதிகம் கிடையாது, வழக்கமாக",
+  "replace": "ஜிப்சத்தைச் செதுக்குகிறவனுக்காக வேண்டிக்கொள்கிறவர்கள் அதிகம் கிடையாது, வழக்கமாக",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "wrong name: Hadu turned into 'அது'",
+  "find": "அவளுக்கு அது என்ற பெயரில் ஒரு மகன் இருந்தான்.",
+  "replace": "அவளுக்கு ஹாடு என்ற பெயரில் ஒரு மகன் இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "Hadu's name left out, 'அதுவோடது' means nothing",
+  "find": "அதுல ஒண்ணு அதுவோடது. அவனோட அடையாளம்.",
+  "replace": "அதுல ஒண்ணு ஹாடுவோடது. அவனோட அடையாளம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "Hadu's name left out, 'அதுவோடது' means nothing",
+  "find": "\"அதுவோடது எது?\" என்றாள் ருவி.",
+  "replace": "\"ஹாடுவோடது எது?\" என்றாள் ருவி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'stood over us' means stood over them watching, not 'stood on us'",
+  "find": "என்னு எங்கள் மேல் நின்று",
+  "replace": "என்னு எங்களை நின்று கவனித்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'bedded them in again' — 'மறுபடி' should be 'மீண்டும்' for natural Tamil",
+  "find": "நாங்கள் அவற்றை மறுபடி பதித்தோம்",
+  "replace": "நாங்கள் அவற்றை மீண்டும் பதித்தோம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'the watch' is the night watchmen; 'காவலர்கள்' is fine but 'இரவுக் காவலர்கள்' is clearer",
+  "find": "அது காவலர்கள். ஆறு பேர்.",
+  "replace": "அது இரவுக் காவலர்கள். ஆறு பேர்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'spoiled the city's sign' — 'கெடுத்தேன்' is right; but 'not told them' should read 'அவர்களிடம் சொல்லாமல்'",
+  "find": "அவர்களிடம் சொல்லவில்லை. பிறகு கேட்காமலேயே",
+  "replace": "அவர்களிடம் சொல்லாமல், பிறகு கேட்காமலேயே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'put it back up' — 'ஏத்தலாமா' is colloquial for hoisting; 'மீண்டும் நிறுவலாமா' is natural for putting the sign back up",
+  "find": "அதை மறுபடி ஏத்தலாமா?",
+  "replace": "அதை மீண்டும் நிறுவலாமா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'by sunrise' means at sunrise, not before it",
+  "find": "சூரியன் உதிக்கும் முன்னே அது மேலே ஏறிவிட்டது",
+  "replace": "சூரியன் உதிக்கும்போதே அது மேலே ஏறிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'kept nudging' is repeated nudging, not continuous tapping",
+  "find": "பக்கோவைத் தொடர்ந்து தட்டிக்கொண்டிருந்தேன்",
+  "replace": "பக்கோவைத் தொடர்ந்து மெதுவாகத் தட்டிக்கொண்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'far end' is the far end, not the last end",
+  "find": "கடைசி முனை வரைக்கும்",
+  "replace": "தூரமான முனை வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'that's Hadu' — the name was dropped",
+  "find": "சரி, அதான் அது.",
+  "replace": "சரி, அதான் ஹாடு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'polite about it' means she was polite in her response, not that she listened politely",
+  "find": "அவள் மிகவும் பணிவாகக் கேட்டுக்கொண்டாள்",
+  "replace": "அவள் அதை மிகவும் பணிவாகக் கேட்டுக்கொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'moved enough' means he has been moved too much, not that he too has moved",
+  "find": "அவன் அதுவும் நகர்ந்தாச்சு",
+  "replace": "அவன் போதுமான அளவு நகர்த்தப்பட்டுவிட்டான்",
+  "kept": true
+ }
+]

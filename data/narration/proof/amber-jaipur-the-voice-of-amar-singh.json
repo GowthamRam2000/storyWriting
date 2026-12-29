@@ -1,0 +1,90 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'பயிற்றை' is not a word; the spare whistle is 'ஊதுகுழல்'",
+  "find": "வண்டிக்குப் பின்னால் ஒரு உதிரிப் பயிற்றை வைத்து அவன் பயிற்சி செய்துகொண்டிருக்கிறான்",
+  "replace": "வண்டிக்குப் பின்னால் ஒரு உதிரி ஊதுகுழலை வைத்து அவன் பயிற்சி செய்துகொண்டிருக்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'with a sword in him' means a sword stuck in his body, not lying with a sword",
+  "find": "வாசற்படியின் குறுக்கே வாளோடு கிடந்தான்",
+  "replace": "வாசற்படியின் குறுக்கே வாள் குத்தப்பட்ட நிலையில் கிடந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'spare' here is the spare reed/whistle, not 'உதிரி' alone; earlier page fixed it as ஊதுகுழல்",
+  "find": "\"உதிரியை எடு!\" என்றேன் நான். \"உதிரி எங்க?\"",
+  "replace": "\"உதிரி ஊதுகுழலை எடு!\" என்றேன் நான். \"உதிரி ஊதுகுழல் எங்க?\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'I'd never made a noise with it before' means he had never made a sound with his mouth before; the Tamil says 'அதனால் அதுவரை' which turns it into a consequence",
+  "find": "அதனால் அதுவரை நான் சத்தம் போட்டதே இல்லை",
+  "replace": "அதுவரை நான் அதனால் சத்தம் போட்டதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'I'd never have thought of it' means he would never have thought of doing that; the Tamil 'நான் நினைத்தே பார்க்க மாட்டேன்' is not natural and misses the sense",
+  "find": "நான் நினைத்தே பார்க்க மாட்டேன்",
+  "replace": "அப்படி நடந்துகொள்ள நான் நினைத்திருக்கவே மாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'I'd got the horse in too early' means he mentioned the horse too soon in the message; the Tamil says he brought the horse too early",
+  "find": "குதிரையைச் சீக்கிரமே கொண்டு வந்துவிட்டேன்",
+  "replace": "குதிரையைப் பற்றிச் சீக்கிரமே சொல்லிவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'கதையை' (the story) should be 'நாடகத்தை' (the play), as the English says 'the whole play'",
+  "find": "நான் கதையைக் கெடுத்துவிட்டேன்",
+  "replace": "நான் நாடகத்தைக் கெடுத்துவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'குழாய் அடைக்காமல் கொட்டுவது போல்' is a word-for-word rendering; 'crying like a tap' means crying without stopping, like water pouring from a tap",
+  "find": "அவன் குழாய் அடைக்காமல் கொட்டுவது போல் அழுதுகொண்டிருந்தான்",
+  "replace": "அவன் திறந்த குழாய் போல் தொடர்ந்து அழுதுகொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "Kishan said he would never forgive any of us — the Tamil has 'நம்ம யாரையும்' (our people) instead of 'எங்களில் யாரையும்'",
+  "find": "நம்ம யாரையும் அவன் ஒருபோதும் மன்னிக்க மாட்டேன் என்றான்",
+  "replace": "எங்களில் யாரையும் அவன் ஒருபோதும் மன்னிக்க மாட்டேன் என்றான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'My cousin' is தம்பி/தங்கை மகன் or சித்தப்பா மகன் only if paternal uncle's son; 'என் சித்தப்பா மகன்' is a specific relation not in the English — use 'என் ஒன்றுவிட்ட சகோதரன்'",
+  "find": "என் சித்தப்பா மகன் சந்தையில் இருந்தான்",
+  "replace": "என் ஒன்றுவிட்ட சகோதரன் சந்தையில் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'you could hear what he was saying' — the Tamil says 'அவன் சொல்வது தெளிவாகக் கேட்கும்' (clearly), adding 'தெளிவாக' which is not in the English",
+  "find": "அவன் சொன்னான், அவன் சொல்வது தெளிவாகக் கேட்கும் என்று!",
+  "replace": "அவன் சொன்னான், அவன் சொல்வது கேட்கும் என்று!",
+  "kept": false
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'at the head of the beam' means at the front of the beam, not on top of the tree",
+  "find": "நான் அவர்கள் பின்னால், மரத்தின் தலையில் நடந்தேன்.",
+  "replace": "நான் அவர்கள் பின்னால், கட்டையின் முன்னால் நடந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'in the order that it happened' is not 'as it happened'",
+  "find": "நடந்தபடியே சொல்கிறேன்.",
+  "replace": "நடந்த வரிசையில் சொல்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'ironwood' is a tree, not iron",
+  "find": "இரும்பு மரத்தின் தண்டு",
+  "replace": "இரும்புமரத்தின் தண்டு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong name: the Bora is Rudreswar, not Guneswar",
+  "find": "போரா குணேஸ்வர் வரியைப் பாடுவார்.",
+  "replace": "போரா ருத்ரேஸ்வர் வரியைப் பாடுவார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "English word 'miss' left in Tamil letters; use a Tamil word",
+  "find": "அவனை மிகவும் மிஸ் பண்ணினேன்",
+  "replace": "அவனை மிகவும் நினைத்துப் பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'made my uncle take down his shawl' – the shawl is on the uncle's shoulder, not 'on the shoulder'",
+  "find": "மாமாவைத் தோளில் இருந்த சால்வையைக் கழற்றச் சொன்னாள்",
+  "replace": "மாமாவின் தோளில் இருந்த சால்வையைக் கழற்றச் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'go on that rope' is climbing/going up the rope, not 'ஏற' alone; and 'one more' means one more time on the rope, not 'pulling'",
+  "find": "இனிமே அந்தக் கயிற்றில் ஏறக்கூடாது,\" என்றாள் அவள். \"இன்னொரு தடவை இழுத்தா, இந்தக் கையை ஒருபோதும் தூக்க முடியாது.",
+  "replace": "இனிமே அந்தக் கயிற்றில் ஏறக்கூடாது,\" என்றாள் அவள். \"இன்னொரு தடவை ஏறினா, இந்தக் கையை ஒருபோதும் தூக்க முடியாது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'I wonder it didn't burn you' – 'தொட்டதுக்கே கை சுட்டிருக்கக் கூடாதா' is a question, not the intended 'it's a wonder it didn't burn you'",
+  "find": "தொட்டதுக்கே கை சுட்டிருக்கக் கூடாதா!",
+  "replace": "தொட்டதுக்கே கை சுடாமல் போனதே ஆச்சரியம்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'up to the tomb' means towards the tomb, not 'on top of'",
+  "find": "நான் தனியாகக் கல்லறைக்கு மேலே போனேன்.",
+  "replace": "நான் தனியாகக் கல்லறைக்குப் போனேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'as long as my arm' is arm's length, not palm's length",
+  "find": "கையளவு நீளமான பச்சை மூங்கில்",
+  "replace": "கையின் நீளமான பச்சை மூங்கில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'with the joints knocked out' means the joints were removed",
+  "find": "கணுக்கள் அடித்து எடுக்கப்பட்டது",
+  "replace": "கணுக்கள் உடைத்து எடுக்கப்பட்டது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'hum' is a soft humming sound, not a loud 'ஊம்'",
+  "find": "வாய் வைத்து 'ஊம்' என்று ஒலி எழுப்புவார்",
+  "replace": "வாய் வைத்து மெல்லிய சத்தத்தில் ஹூம் என்று ஒலி எழுப்புவார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'you did not hear it so much as have it go through your bones' — the contrast is lost",
+  "find": "அது காதில் கேட்காது, எலும்புகள் வழியாகப் போகும்.",
+  "replace": "அது காதில் கேட்பதைவிட எலும்புகள் வழியாகப் போவதாகவே உணரப்படும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'the nearest I can get' means the closest comparison, not 'close to'",
+  "find": "யாரோ மூச்சு விடுறதுக்கு மிக அருகில் தான் சொல்ல முடியும்.",
+  "replace": "யாரோ மூச்சு விடுவது என்று சொல்வதுதான் அதற்கு மிக நெருக்கமான ஒப்பீடு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'When I stopped' mistranslated as 'when I stood'",
+  "find": "நான் நிற்கும்போது தட்டுவேன்.",
+  "replace": "நான் நிறுத்தியபோது தட்டினேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'the beam' is கட்டை, not கட்டையை (which reads as a brick); 'pass it' means approve it",
+  "find": "சூரியன் உதிக்கும்போது கட்டையை வைக்க வேண்டும். கட்டிடக் கலைஞர் அதைச் சரிபார்க்க வருவார்.",
+  "replace": "சூரியன் உதிக்கும்போது கட்டையை வைக்க வேண்டும். கட்டிடக் கலைஞர் அதை ஒப்புக்கொள்ள வருவார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'white hem' is the hem of a white garment, not 'white colour's edge'",
+  "find": "செருப்புக்கு மேல் வெள்ளை நிறத்தின் விளிம்பு ஒன்று தெரிந்தது.",
+  "replace": "செருப்புக்கு மேல் வெள்ளை உடையின் விளிம்பு ஒன்று தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'soft' left out",
+  "find": "கால்களுள்ள அரிசி மணிகள் போன்ற சிறிய வெள்ளைப் பொருட்களால் நிறைந்திருந்தது",
+  "replace": "கால்களுள்ள அரிசி மணிகள் போன்ற மென்மையான சிறிய வெள்ளைப் பொருட்களால் நிறைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'they eat the rest' — subject and object mixed up",
+  "find": "உள்ளே மிச்சத்தைச் சாப்பிட்டுவிடும்",
+  "replace": "மிச்சத்தை அவை சாப்பிட்டுவிடும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'the whole hill come down on him' — 'மலை முழுவதும்' is wrong; the hill would have collapsed on him",
+  "find": "மலை முழுவதும் அவர் மேலே விழுந்திருக்கும்",
+  "replace": "மலை முழுக்க அவர் மேலே இடிந்து விழுந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'ironwood' should be one word as fixed earlier",
+  "find": "இன்னொரு இரும்பு மரம் குறியிடப்பட்டிருக்கு",
+  "replace": "இன்னொரு இரும்புமரம் குறியிடப்பட்டிருக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'on their own rice' means at their own expense; 'அவர்களின் சொந்த அரிசியில்தான்' reads as if the rice itself does the work",
+  "find": "இரண்டாவது வேலை அவர்களின் சொந்த அரிசியில்தான் செய்ய வேண்டும்.",
+  "replace": "இரண்டாவது வேலையை அவர்களே சொந்தச் செலவில் செய்ய வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'put his arm in a sling' is a medical sling, not a cloth to hang the arm in; the Tamil is unclear",
+  "find": "கையைத் துணியில் தொங்கவிட்டேன்.",
+  "replace": "கையை ஒரு துணியால் கட்டித் தொங்கவிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'singing' is not 'குரல் கொடுத்தாங்க' (shouting out); the uncle asks who was singing",
+  "find": "யார் தான் கடைசியா குரல் கொடுத்தாங்கன்னு நினைக்கிறே?",
+  "replace": "யார் தான் கடைசியா பாடிக்கொண்டிருந்தாங்கன்னு நினைக்கிறே?",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'sap still running' is about the sap, not the trunk running",
+  "find": "அது புதிய தண்டு. சாறு இன்னும் ஓடிக்கொண்டிருந்தது.",
+  "replace": "அது புதிய தண்டு. அதன் சாறு இன்னும் ஊறிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'so cold that it burned' is not 'as if burning'",
+  "find": "அவ்வளவு குளிர், எரிவது போல இருந்தது.",
+  "replace": "அவ்வளவு குளிர், சுடுவது போல இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "missing word: 'each man' — the loop is for each man's chest",
+  "find": "அதில் ஒவ்வொரு ஆளுக்கும் மார்பை வைக்க ஒரு பிரம்பு வளையம்.",
+  "replace": "அதில் ஒவ்வொரு ஆளும் மார்பை வைக்க ஒரு பிரம்பு வளையம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "unnatural Tamil: 'காது கொடுத்துக் கேட்டுக்கொண்டிருந்தேன்' is not how a storyteller says listening",
+  "find": "முகாமிலிருந்து புறப்பட்டதிலிருந்தே காது கொடுத்துக் கேட்டுக்கொண்டிருந்தேன். காது வலிக்கும் வரை.",
+  "replace": "முகாமிலிருந்து புறப்பட்டதிலிருந்தே காதைக் கூர்மையாக்கிக் கேட்டுக்கொண்டிருந்தேன். காது வலிக்கும் வரை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'it stopped clean' means the singing stopped, not 'stood'",
+  "find": "ஒரு காலைப் போல. சுத்தமாக நின்றது.",
+  "replace": "ஒரு காலைப் போல. சுத்தமாக நின்றுவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong meaning: 'there was the wedge to watch' — the wedge had to be watched, not 'because'",
+  "find": "ஏன்னா ஆப்பைக் கவனிக்க வேண்டும்.",
+  "replace": "ஆப்பைக் கவனிக்க வேண்டியிருந்தது.",
+  "kept": true
+ }
+]

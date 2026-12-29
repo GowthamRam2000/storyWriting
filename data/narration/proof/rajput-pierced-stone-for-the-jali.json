@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "setters are the people who set the stone, not roofers",
+  "find": "வெள்ளிக்கிழமை கூரை போடுகிறவர்கள் வருகிறார்கள்",
+  "replace": "வெள்ளிக்கிழமை கல் பொருத்துகிறவர்கள் வருகிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'enough grey coming in under the thatch to see by' means enough grey light, not 'light coming in'",
+  "find": "கூரையின் கீழே வெளிச்சம் வரும் அளவு வெளிச்சம் இருந்தது",
+  "replace": "கூரையின் கீழே பார்ப்பதற்குப் போதுமான சாம்பல் நிற வெளிச்சம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong word: setters are the stone-fitters, not thatchers (consistent with earlier fix)",
+  "find": "காலைச் சாப்பாட்டு நேரத்தில் கூரை போடுகிறவர்கள் வந்தார்கள்",
+  "replace": "காலைச் சாப்பாட்டு நேரத்தில் கல் பொருத்துகிறவர்கள் வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'bench' is a workbench, not a desk; 'hot' is not 'cruel heat'; 'steaming' is not 'steam flying'; 'chalk' is not 'sack'",
+  "find": "ஐந்தாவது நாள் புதிய வரைபடத்துடன் என் மேசையில் இருந்தேன். வெயில் கொடுமையாக இருந்தது. எல்லாம் ஆவி பறந்தன.",
+  "replace": "ஐந்தாவது நாள் புதிய வரைபடத்துடன் என் மேசையில் இருந்தேன். வெயில் அதிகமாக இருந்தது. எல்லாம் ஆவி பறந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'chalk' mistranslated as 'sack'",
+  "find": "சாக்கையைக் கீழே வைத்தேன்.",
+  "replace": "சுண்ணக்கட்டியைக் கீழே வைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'screen' here is the plastered wall surface, not a screen; 'lime' is சுண்ணாம்பு",
+  "find": "என் திரையில் ஒரு வெள்ளைக் கோடு இருந்தது.",
+  "replace": "என் சுவரில் ஒரு வெள்ளைக் கோடு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'in that weather' is not 'in that time'",
+  "find": "அந்தக் காலத்தில் அது கெட்டியாகாது என்று எனக்குத் தெரியும்.",
+  "replace": "அந்த வானிலையில் அது கெட்டியாகாது என்று எனக்குத் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'fault' here is a geological fault, not 'flaw'; and 'what's lime doing in your fault' needs natural Tamil",
+  "find": "உன் குறையில் சுண்ணாம்பு என்ன செய்கிறது?",
+  "replace": "உன் பாறை வெடிப்பில் சுண்ணாம்பு என்ன செய்கிறது?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'fault' again; 'mended it' is 'repaired it', not 'pasted it'",
+  "find": "நாட்டிலேயே அதுதான் சிறந்தது என்று இன்னும் நினைத்தேன். \"அது இப்போ அங்கே இல்லை. நான் ஒட்டிவிட்டேன்,\" என்றேன்.",
+  "replace": "நாட்டிலேயே அதுதான் சிறந்தது என்று இன்னும் நினைத்தேன். \"அது இப்போ அங்கே இல்லை. நான் சரிசெய்துவிட்டேன்,\" என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'the first thing you saw' means the first thing anyone saw, not 'what catches the eye first'",
+  "find": "\"அது கொடுமையாக இருந்தது,\" என்றேன். \"முதல்ல கண்ணில் படுவது அதுதான்.\"",
+  "replace": "\"அது கொடுமையாக இருந்தது,\" என்றேன். \"முதல்ல கண்ணில் பட்டதே அதுதான்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'stood under that' means people stood beneath the fault, not 'stood under it' as a vague phrase; 'honestly broken' is 'genuinely broken'",
+  "find": "\"அதுக்குக் கீழே பாதி பள்ளத்தாக்கு நின்றது,\" என்றார் பர்பத் ஆசிரியர். \"குறை எங்கேன்னு கேட்டாங்க. நீ காட்டினே. நேர்மையா உடைந்த ஒரு பொருளை எடுத்து, அதைப் பொய்யாக்கிட்டே.",
+  "replace": "\"அதுக்குக் கீழே பாதி பள்ளத்தாக்கு நின்றது,\" என்றார் பர்பத் ஆசிரியர். \"பாறை வெடிப்பு எங்கேன்னு கேட்டாங்க. நீ காட்டினே. உண்மையிலேயே உடைந்த ஒரு பொருளை எடுத்து, அதைப் பொய்யாக்கிட்டே.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'setters' are the stone setters, not roofers (consistent with earlier fix)",
+  "find": "என்றார் கூரை போடுகிறவர்களிடம்.",
+  "replace": "என்றார் கல் பொருத்துகிறவர்களிடம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'warm' is not 'burning hot'; and 'I'd been five months on it' means working on the stone, not sitting on it",
+  "find": "வெயிலில் அது சூடாக இருந்தது. சிறிய விளிம்புகள் எல்லாம் தொட்டுப் புலப்பட்டன. ஒவ்வொன்றும் சரியாக இருந்தது. ஐந்து மாதம் அதில் உட்கார்ந்திருந்தேன்.",
+  "replace": "வெயிலில் அது வெதுவெதுப்பாக இருந்தது. சிறிய விளிம்புகள் எல்லாம் தொட்டுப் புலப்பட்டன. ஒவ்வொன்றும் சரியாக இருந்தது. ஐந்து மாதமாக அதில் வேலை செய்து கொண்டிருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'can't cut a straight line to save their lives' — the idiom is lost; it means they can't cut a straight line even to save themselves",
+  "find": "இங்கே சிலர் நேராக ஒரு கோடு கூடக் கிழிக்கத் தெரியாதவர்கள்.",
+  "replace": "இங்கே சிலருக்கு உயிர் போனாலும் நேராக ஒரு கோடு கூடக் கிழிக்கத் தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'overlap by a third' mistranslated as 'மூன்றில் ஒரு பங்கு மேலே ஒன்றின் மேல் விழ வேண்டும்' — meaningless; should say one third of the sweep overlaps the previous one",
+  "find": "மூன்றில் ஒரு பங்கு மேலே ஒன்றின் மேல் விழ வேண்டும்.",
+  "replace": "ஒவ்வொரு அடியும் முந்தைய அடியின் மூன்றில் ஒரு பங்கு மேலே விழ வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'nine points' (star points) mistranslated as 'ஒன்பது கோடுகள்' (nine lines)",
+  "find": "அவனிடம் ஒன்பது கோடுகளுள்ள ஒன்று இருக்கிறது.",
+  "replace": "அவனிடம் ஒன்பது முனைகளுள்ள ஒன்று இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'the chips' (stone chips) rendered as 'கல்லின் சில்லுகள்' — not natural; and 'hot' here is hot to the touch, not 'burning'",
+  "find": "கல்லின் சில்லுகள் மிகவும் சூடாக இருக்கின்றன. கால்களைச் சுடுகின்றன.",
+  "replace": "கல் சில்லுகள் மிகவும் சூடாக இருக்கின்றன. கால்களைச் சுடுகின்றன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'The screen is back up' — the screen (திரை) has been put back up; 'மேலே ஏற்றப்பட்டிருக்கிறது' is not how a screen is raised",
+  "find": "திரை மீண்டும் மேலே ஏற்றப்பட்டிருக்கிறது.",
+  "replace": "திரை மீண்டும் போடப்பட்டிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'It's as big as a hen's egg' — the hole is meant; Tamil sentence lacks the subject and reads as a bare statement",
+  "find": "கோழி முட்டை அளவு இருக்கிறது.",
+  "replace": "அந்த ஓட்டை கோழி முட்டை அளவு இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'He'd put out his hand' — the master put out his hand; Tamil says 'he stretched his hand and moved his thumb over a goose', which is fine, but 'ஒரு வாத்தின் மேல்' should be 'ஒரு வாத்தை'",
+  "find": "ஒரு வாத்தின் மேல் கட்டைவிரலை வைத்து நகர்த்தினார்",
+  "replace": "ஒரு வாத்தைக் கட்டைவிரலால் தொட்டு நகர்த்தினார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'It wasn't until the roof was on that anyone put a line to it' — 'யாரோ ஒரு கயிற்றை வைத்து அளந்தார்கள்' adds 'someone' and 'rope'; the English is 'anyone put a line to it'",
+  "find": "கூரை போட்ட பிறகுதான் யாரோ ஒரு கயிற்றை வைத்து அளந்தார்கள்",
+  "replace": "கூரை போட்ட பிறகுதான் யாராவது ஒரு கோட்டை வைத்து அளந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'He came and stood just here with all the priests and the money people' — the Tamil splits it so the priests and money people seem to be the ones standing; also 'அவர்கள் அவரிடம்' is fine",
+  "find": "அவர் இதே இடத்தில் வந்து நின்றார். பூசாரிகள், பணக்காரர்கள் எல்லோருடனும்.",
+  "replace": "அவர் பூசாரிகள், பணக்காரர்கள் எல்லோருடனும் இதே இடத்தில் வந்து நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'somebody began to cry' — singular; Tamil 'யாரோ அழத் தொடங்கினார்கள்' mixes singular and plural",
+  "find": "யாரோ அழத் தொடங்கினார்கள்",
+  "replace": "யாரோ அழத் தொடங்கினார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'You could mend it, I expect, if you'd a mind to' — 'ஒட்டி விடலாம்' means 'paste/glue it'; the story uses 'சரிசெய்' for mending",
+  "find": "உங்களுக்கு மனம் இருந்தால், ஒட்டி விடலாம் என்று நினைக்கிறேன்",
+  "replace": "உங்களுக்கு மனம் இருந்தால், சரிசெய்யலாம் என்று நினைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'It's out by nearly two' — 'இரண்டு அளவு விலகியிருக்கிறது' is not natural; the measure is off by nearly two",
+  "find": "கிட்டத்தட்ட இரண்டு அளவு விலகியிருக்கிறது",
+  "replace": "கிட்டத்தட்ட இரண்டு அளவுக்கு விலகியிருக்கிறது",
+  "kept": true
+ }
+]

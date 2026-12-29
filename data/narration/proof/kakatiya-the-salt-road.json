@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "rakes are not whips; 'rakes' should be உப்புக் குவிப்பான்கள், not சாட்டை",
+  "find": "சாட்டையில் சாய்ந்து வேடிக்கை பார்த்தார்கள்",
+  "replace": "குவிப்பான்களில் சாய்ந்து வேடிக்கை பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong animal: 'the brown one' is not a bullock (காளை); the English says only 'the brown one'",
+  "find": "குட்டை வாலுள்ள பழுப்புக் காளையும்",
+  "replace": "குட்டை வாலுள்ள பழுப்பு நிறத்தவனும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'gully' is a ravine/பள்ளம், not பள்ளத்தாக்கு (valley)",
+  "find": "பள்ளத்தாக்கில் ஏறிக்கொண்டிருந்தாள். பள்ளத்தாக்கு செங்குத்தாக இருக்கிறது",
+  "replace": "பள்ளத்தில் ஏறிக்கொண்டிருந்தாள். பள்ளம் செங்குத்தாக இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "broken Tamil: 'என் மார்பு உயரம். இந்த இடம் முழுவதும் அகலம்' is not a sentence; English 'as high as my chest and as wide as the whole place'",
+  "find": "என் மார்பு உயரம். இந்த இடம் முழுவதும் அகலம்.",
+  "replace": "என் மார்பு உயரம், இந்த இடம் முழுவதும் அகலம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'The bank was coming down in lumps' means the bank was crumbling/sliding down in clods, not 'was pouring down in lumps'",
+  "find": "கரை கட்டிகளாகக் கொட்டிக்கொண்டிருந்தது",
+  "replace": "கரை கட்டிகளாக உடைந்து சரிந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "awkward/unnatural Tamil: 'என் சற்று முன்னால்' is not grammatical; English 'just ahead'",
+  "find": "என் சற்று முன்னால் காற்றில் ஒரு இடம் இருக்கிறது",
+  "replace": "சற்று முன்னால் காற்றில் ஒரு இடம் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "gully was fixed to பள்ளம் on earlier pages; here it is பள்ளத்தாக்கு (valley)",
+  "find": "பள்ளத்தாக்கில் இறங்க எனக்கு வயது அதிகம்",
+  "replace": "பள்ளத்தில் இறங்க எனக்கு வயது அதிகம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'the edge of the path had gone from under her' means the ground gave way beneath her, not that the edge left her feet",
+  "find": "பாதையின் விளிம்பு அவள் காலடியிலிருந்து போய்விட்டது",
+  "replace": "பாதையின் விளிம்பு அவள் காலடியில் இருந்து விலகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'red mud up to her waist' means she was sunk in red mud up to her waist, not a shelf containing mud",
+  "find": "இடுப்பு வரை சிவப்புச் சேறு உள்ள ஒரு தட்டு போன்ற இடத்தில்",
+  "replace": "இடுப்பு வரை சிவப்புச் சேற்றில் புதைந்த ஒரு தட்டு போன்ற இடத்தில்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'The water was right underneath' means the water was directly below her",
+  "find": "தண்ணீர் நேராகக் கீழே இருந்தது",
+  "replace": "தண்ணீர் நேராக அவளுக்குக் கீழே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "gully was fixed to பள்ளம் on earlier pages",
+  "find": "மழையால் பள்ளத்தாக்கைப் பார்க்க முடியவில்லை",
+  "replace": "மழையால் பள்ளத்தைப் பார்க்க முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'it' is the song, not the water; the song was broken in pieces with water in it (the singer's voice)",
+  "find": "தண்ணீரில் எல்லாம் துண்டு துண்டாக உடைந்திருந்தது",
+  "replace": "எல்லாம் தண்ணீர் கலந்து துண்டு துண்டாக உடைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "gully is பள்ளம், not பள்ளத்தாக்கு (valley), as fixed earlier",
+  "find": "அவர்கள் ஒவ்வொருவராகப் பள்ளத்தாக்கில் மேலே வந்தார்கள்",
+  "replace": "அவர்கள் ஒவ்வொருவராகப் பள்ளத்தில் மேலே வந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a sack hung like an empty udder' — the tenth sack, not 'by the time the tenth came'",
+  "find": "பத்தாவது வரை வந்தபோது, ஒரு மூட்டை காலியான மடியைப் போலத் தொங்கியது",
+  "replace": "பத்தாவது மூட்டை காலியான மடியைப் போலத் தொங்கியது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'came down level with the stone' — the sack hung level with the stone, not came down to the stone's height",
+  "find": "அது கல்லின் உயரத்துக்குக் கிட்டத்தட்ட இறங்கி வந்தது",
+  "replace": "அது கல்லுக்குக் கிட்டத்தட்ட சம உயரத்தில் இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'sat on the ground' — the dish was on the ground, not sitting",
+  "find": "கருப்புத் தட்டு தரையில் உட்கார்ந்திருந்தது",
+  "replace": "கருப்புத் தட்டு தரையில் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'He smelled of other people's cattle' — the smell was of cattle, not of the people",
+  "find": "மற்றவர்களின் மாட்டு வாசனை அவரிடம் இருந்தது",
+  "replace": "மற்றவர்களின் மாடுகளின் வாசனை அவரிடம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'right in front of me' — 'என் நேராக முன்னால்' is not natural Tamil",
+  "find": "என் நேராக முன்னால்.",
+  "replace": "என் நேராக முன்னாலேயே.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'to be sure' — 'உறுதிப்படுத்திக்கொண்டு' is stiff; the sense is making sure",
+  "find": "கொஞ்சம் நகர்த்தி, உறுதிப்படுத்திக்கொண்டு, அவள் காலின் மேல் வைத்தேன்",
+  "replace": "கொஞ்சம் நகர்த்தி, உறுதியாக, அவள் காலின் மேல் வைத்தேன்",
+  "kept": false
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'a long way down it' means far downstream, not 'for a long time'",
+  "find": "அவர்கள் அதற்கு நெடுங்காலம் கீழே வாழ்கிறார்கள்.",
+  "replace": "அவர்கள் அதன் கீழ்ப்பகுதியில் வெகு தூரத்தில் வாழ்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English present tense turned into past; the path is there now",
+  "find": "கரையின் மேலே ஒரு பாதை இருந்தது.",
+  "replace": "கரையின் மேலே ஒரு பாதை இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "name misspelled (கேசவ instead of கேசவன்)",
+  "find": "என்றான் கேசவ சீக்கிரமாக",
+  "replace": "என்றான் கேசவன் சீக்கிரமாக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "the river is called 'the river', not 'Kesava river'",
+  "find": "என்றான் கேசவ நதியிடம்",
+  "replace": "என்றான் நதியிடம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'kept it going away from me' is about the river, not water; the Tamil says 'water' and is clumsy",
+  "find": "தண்ணீரை என்னை விட்டு விலக்கி விட்டுக்கொண்டே வந்தேன்",
+  "replace": "அதை என்னை விட்டு விலக்கி விட்டுக்கொண்டே வந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'roar' here is a loud laugh, not a lion's roar",
+  "find": "கர்ஜனையாகச் சிரிப்பார்",
+  "replace": "கெக்கலித்துச் சிரிப்பார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'he was told not to' means he was told not to cry",
+  "find": "அழக்கூடாது என்று சொல்லப்பட்டிருந்தது",
+  "replace": "அழக்கூடாது என்று அவனுக்குச் சொல்லப்பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'அதன் நோக்கி' is ungrammatical; should be 'அதை நோக்கி'",
+  "find": "அதன் நோக்கி ஓடிப்போய்",
+  "replace": "அதை நோக்கி ஓடிப்போய்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'அவரால் தூக்கப்பட்டுவிட்டான்' is awkward passive; the English is 'He's picked him up'",
+  "find": "அவரால் தூக்கப்பட்டுவிட்டான்.",
+  "replace": "அவர் அவனைத் தூக்கிவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'கேசவ' should be 'கேசவன்' as fixed earlier",
+  "find": "என்றான் கேசவ, அவருடைய கழுத்தில்",
+  "replace": "என்றான் கேசவன், அவருடைய கழுத்தில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'அவன் மேல் பிடி விடவில்லை' is not natural Tamil for 'He won't let go'",
+  "find": "அவன் மேல் பிடி விடவில்லை.",
+  "replace": "அவனை விடவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'தள்ளிப் பிடித்து' means pushed and held; the English is 'holds him off' to look at him",
+  "find": "அவனைத் தள்ளிப் பிடித்து, முகத்தைப் பார்க்கும்படி நிறுத்தினார்.",
+  "replace": "அவனைத் தன்னிடமிருந்து விலக்கிப் பிடித்து, முகத்தைப் பார்க்கும்படி நிறுத்தினார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'மறையும் சூரியன்' means the setting sun, but 'towards the sunset' is the direction where the sun sets; also 'நதியின் வழியாக' reads as across the river rather than along it",
+  "find": "ஒரு கையை நதியின் வழியாகவும், மற்றொரு கையை மறையும் சூரியனை நோக்கியும் நீட்டி",
+  "replace": "ஒரு கையை நதியின் வழியாகவும், மற்றொரு கையை சூரியன் மறையும் திசையை நோக்கியும் நீட்டி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'சித்தப்பா மகன்' is father's brother's son; the English 'cousin' is not specified",
+  "find": "அவனுடைய சித்தப்பா மகன் இருந்த மாதிரி இருந்தார்",
+  "replace": "அவனுடைய உறவினன் இருந்த மாதிரி இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'விளக்கு' means lamp; the English 'light' here is a small red light, not a lamp",
+  "find": "ஒரு சிறிய சிவப்பு விளக்கு",
+  "replace": "ஒரு சிறிய சிவப்பு ஒளி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'warm goat' is a goat giving warmth, not a hot goat; 'சூடான ஆடு' means a hot goat",
+  "find": "முதுகுக்குப் பின்னால் ஒரு சூடான ஆடு இருந்தது.",
+  "replace": "முதுகுக்குப் பின்னால் ஒரு வெதுவெதுப்பான ஆடு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'with your back to the sunset' — the Tamil word order makes it read as 'walk showing your back to the sunset'; also 'மறையும் சூரியனுக்கு' should be 'மறையும் சூரியனை நோக்கி'",
+  "find": "மறையும் சூரியனுக்கு முதுகைக் காட்டி நடக்க வேண்டும்.",
+  "replace": "மறையும் சூரியனை நோக்கி முதுகைக் காட்டி நடக்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'It goes all down his arm' — the thinking runs down the arm; 'இறங்கியது' is fine but 'கை முழுக்க' should be 'கை வழியாக'",
+  "find": "அது அவருடைய கை முழுக்க இறங்கியது.",
+  "replace": "அது அவருடைய கை வழியாக இறங்கியது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'brown and busy' — 'வேகமாக' (fast) is not 'busy'; the river is brown and bustling",
+  "find": "பழுப்பு நிறத்தில், வேகமாக அவர்களை நோக்கி வந்துகொண்டிருந்தது.",
+  "replace": "பழுப்பு நிறத்தில், சுறுசுறுப்பாக அவர்களை நோக்கி வந்துகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'He waits for Father to go' — 'அப்பா போகட்டும் என்று காத்திருந்தான்' means 'waited for Father to leave'; the sense is waiting for Father to decide/go ahead",
+  "find": "அப்பா போகட்டும் என்று காத்திருந்தான்.",
+  "replace": "அப்பா முடிவு செய்யட்டும் என்று காத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'Yesterday he'd have been looking at a bird' — the Tamil 'இருந்திருந்தால்' is awkward; 'நேற்று இருந்தால்' is natural",
+  "find": "நேற்று இருந்திருந்தால் ஒரு பறவையைப் பார்த்துக்கொண்டிருப்பார்.",
+  "replace": "நேற்று இருந்தால் ஒரு பறவையைப் பார்த்துக்கொண்டிருப்பார்.",
+  "kept": false
+ }
+]

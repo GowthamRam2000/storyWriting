@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "English 'groan' (ஊளை) was translated as 'பெருமூச்சு' (sigh); the tiger's sound is a groan",
+  "find": "முடிவில் ஒரு பெருமூச்சு",
+  "replace": "முடிவில் ஒரு ஊளை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "English says he went up to the wall, not over it; 'மேல்' adds 'over'",
+  "find": "சனிக்கிழமையன்று சுவருக்கு மேல் போனார்",
+  "replace": "சனிக்கிழமையன்று சுவருக்குப் போனார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'no one else who knows how' means no one else knows how to do it, not 'nobody knows how it is'",
+  "find": "இன்னும் யாருக்குமே அது எப்படின்னு தெரியாது",
+  "replace": "இதை எப்படிச் செய்யறதுன்னு இன்னும் யாருக்குமே தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'It had been made for a man' — the sleeve was made for a man, not measured for a person",
+  "find": "ஆளுக்கு அளந்து தைத்தது",
+  "replace": "ஒரு ஆளுக்காகத் தைத்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'hot yellow smell' is a pungent smell, not a warm one; 'சூடான' means warm/hot to the touch",
+  "find": "அந்தச் சூடான மஞ்சள் வாசனை",
+  "replace": "அந்தக் காரமான மஞ்சள் வாசனை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'They'd always known her' means the animals knew her, not that they would recognise her; 'அவை' is right for the animals but the tense/meaning is off",
+  "find": "அவை எப்போதும் அவளை அடையாளம் கண்டுகொள்ளும்.",
+  "replace": "அவை எப்போதும் அவளை அடையாளம் கண்டுகொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'with a crack' (the chain snapping taut) is left out",
+  "find": "ஏதோ ஒன்று சங்கிலியின் முடிவு வரை வந்து சட்டென்று நின்றது.",
+  "replace": "ஏதோ ஒன்று சங்கிலியின் முடிவு வரை வந்து சடாரென்று நின்றது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'who used to let her pull his whiskers' — the Tamil says he would allow it, but the past habitual 'used to' is lost and 'அவனுடைய' is clumsy",
+  "find": "அவனுடைய மீசையை அவள் இழுக்க அனுமதிப்பான்.",
+  "replace": "அவள் அவனுடைய மீசையை இழுக்க அனுமதிப்பவன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'You never look sorry' means never look apologetic, not 'look like guilt'",
+  "find": "ஒருபோதும் குற்ற உணர்வு போல பார்க்காதே.",
+  "replace": "ஒருபோதும் மன்னிப்புக் கேட்பது போலப் பார்க்காதே.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'push them across with a pole' — 'அவற்றைத் தள்ள' loses 'across' (the troughs are pushed along)",
+  "find": "பிறகு ஒரு கம்பால் அவற்றைத் தள்ள வேண்டும்.",
+  "replace": "பிறகு ஒரு கம்பால் அவற்றைத் தள்ளிக்கொண்டு போக வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'They drank as if they'd never leave off' — 'இனி ஒருபோதும் நிற்காது' is wrong; it means they would never stop drinking",
+  "find": "இனி ஒருபோதும் நிற்காது என்பது போலக் குடித்தன.",
+  "replace": "குடித்துக்கொண்டே இருப்பது போலக் குடித்தன.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Sundari was the smallest one, at the far end' — the Tamil splits it and loses 'at the far end'",
+  "find": "சுந்தரி எல்லாவற்றிலும் சிறியது. கடைசியில் இருந்தது.",
+  "replace": "சுந்தரி எல்லாவற்றிலும் சிறியது, கடைசி முனையில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'for Ayisha had been going to whistle, and then hadn't' — the Tamil makes it a separate flat statement and loses 'had been going to'",
+  "find": "ஆயிஷா விசில் அடிக்கப் போனாள், அடிக்கவில்லை.",
+  "replace": "ஆயிஷா விசில் அடிக்கப் போனாள், ஆனால் அடிக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'She'd stopped shaking. She started again afterwards.' — 'நடுக்கம் நின்றிருந்தது' is passive and 'தொடங்கியது' has no subject",
+  "find": "நடுக்கம் நின்றிருந்தது. பிறகு மீண்டும் தொடங்கியது.",
+  "replace": "அவளுடைய நடுக்கம் நின்றிருந்தது. பிறகு மீண்டும் நடுங்கத் தொடங்கினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'reeds' is புல் புதர்கள் (grass bushes); reeds are நாணல்",
+  "find": "புல் புதர்களுக்கு நடுவே",
+  "replace": "நாணல்களுக்கு நடுவே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'grating' is an iron grille, not a sieve (சல்லடை)",
+  "find": "ஒரு இரும்புச் சல்லடை இருந்தது",
+  "replace": "ஒரு இரும்புக் கிராதி இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'மறக்கவில்லை' means she did not forget; the English is 'never got over it' — she never got over having to choose.",
+  "find": "அதை அவள் ஒருபோதும் முழுமையாக மறக்கவில்லை",
+  "replace": "அதை அவளால் ஒருபோதும் முழுமையாக மறக்க முடியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'பெரியவை' is not used for the big animals; the English is 'the big ones'.",
+  "find": "போய் பெரியவை ஒவ்வொன்றுக்கும் இரவு வணக்கம் சொன்னாள்",
+  "replace": "போய் பெரியவை ஒவ்வொன்றிடமும் இரவு வணக்கம் சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'மேல்' is wrong here; the English is 'any further than that'.",
+  "find": "வாழ்நாளில் அதுவரைக்கும் மேல் அது எங்கும் போனதில்லை",
+  "replace": "வாழ்நாளில் அதுவரைக்கும் மேலே அது எங்கும் போனதில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'மட்டும்தான்' adds 'only'; the English is 'what she used to do for the goat'.",
+  "find": "ஆட்டுக்கு மட்டும்தான் அப்படிச் செய்வாள்",
+  "replace": "ஆட்டுக்கு அப்படிச் செய்வாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'சல்லடை' is a sieve; the earlier fix uses 'கிராதி' for the grating.",
+  "find": "சல்லடையைத் திறந்து பிடித்திருந்தான்",
+  "replace": "கிராதியைத் திறந்து பிடித்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'சல்லடை' should match 'கிராதி' used earlier for the grating.",
+  "find": "அவர் சல்லடையைப் பார்க்கப் போயிருந்தார்",
+  "replace": "அவர் கிராதியைப் பார்க்கப் போயிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'along the wall' means beside the wall, not through it",
+  "find": "சுவரின் வழியே அவர் அதிக தூரம் போயிருக்கவில்லை",
+  "replace": "சுவரோரமாக அவர் அதிக தூரம் போயிருக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'something' is not named as a tiger in the English; the animal is only described",
+  "find": "அது ஒரு இளம் புலி என்றார்கள்",
+  "replace": "அது ஒரு இளம் விலங்கு என்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'collar mark' is a mark left by a collar, not a collar itself",
+  "find": "அதன் கழுத்தில் கழுத்துப்பட்டையின் தழும்பு இருக்கிறது",
+  "replace": "அதன் கழுத்தில் கழுத்துப்பட்டை அணிந்த தழும்பு இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'Further up' means higher up the forest, not 'if you go up'",
+  "find": "மேலே போனா",
+  "replace": "இன்னும் மேலே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'She's only ever been told how to come' — the subject is the animal, not people",
+  "find": "அவளுக்கு வரக் கற்றுக்கொடுத்திருக்காங்க, அவ்வளவுதான். போகக் கற்றுக்கொடுத்தவங்க யாரும் இல்லை.",
+  "replace": "வருவது எப்படின்னு மட்டும்தான் அவளுக்குச் சொல்லிக் கொடுத்திருக்காங்க. போவது எப்படின்னு யாரும் சொல்லிக் கொடுக்கல.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'She got it wrong' refers to the whistle, not to something coming out wrong",
+  "find": "முதல் தடவை தவறாக வந்தது",
+  "replace": "முதல் தடவை விசில் தவறாக வந்தது",
+  "kept": true
+ }
+]

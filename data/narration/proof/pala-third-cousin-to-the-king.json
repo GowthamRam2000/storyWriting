@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'கொள்ளைப் பேரன்' is wrong; great-grandson is 'கொள்ளுப் பேரன்'",
+  "find": "சகோதரனின் கொள்ளைப் பேரன்",
+  "replace": "சகோதரனின் கொள்ளுப் பேரன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'மூன்று கிராமம் தள்ளி' should be 'மூன்று கிராமம் தள்ளியுள்ள' / natural Tamil",
+  "find": "மூன்று கிராமம் தள்ளி இருந்த ஒரு விவசாயி",
+  "replace": "மூன்று கிராமம் தள்ளியிருந்த ஒரு விவசாயி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'as though it might go off' means as if it might explode/run off; 'பயந்தது போல' adds fear wrongly",
+  "find": "அது வெடித்துவிடுமோ என்று பயந்தது போல அதை",
+  "replace": "அது வெடித்துவிடுமோ என்பது போல அதை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'You wouldn't know that he was anybody' means you would not guess he was a great man; the Tamil says the opposite",
+  "find": "இவன் யாரோ பெரிய ஆள் என்று உங்களுக்குத் தெரியவே தெரியாது",
+  "replace": "இவன் யாரோ பெரிய ஆள் என்று உங்களுக்குத் தெரியாது பாருங்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "Maneka is a woman (she said); the verb is masculine",
+  "find": "என்றான் மனேகா",
+  "replace": "என்றாள் மனேகா",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'the farmer with the wall' is misread as 'சுவர்க்காரர் விவசாயி' (a washerman farmer); it means the farmer who had the wall",
+  "find": "சுவர்க்காரர் விவசாயி",
+  "replace": "சுவர் இருந்த விவசாயி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'cousins' is not 'சொந்தக்காரங்க' (relatives); the story uses cousin for the king's kin",
+  "find": "அதுதான் சொந்தக்காரங்க",
+  "replace": "அதுதான் சொந்தக்காரங்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "Maneka is a woman; the verb should be feminine",
+  "find": "என்றான் மனேகா",
+  "replace": "என்றாள் மனேகா",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "the farmer with the wall was already fixed on an earlier page; this page still has the wrong word",
+  "find": "சுவர்க்காரர் விவசாயி",
+  "replace": "சுவர் இருந்த விவசாயி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'there was hardly one who hadn't got a wall or a well or a sister to talk to because of him' means almost everyone had stopped talking to him; the Tamil says the opposite",
+  "find": "அவனால் ஒரு சுவரோ, ஒரு கிணறோ, ஒரு சகோதரியோ பேசிக்கொள்ளக் கிடைக்காதவர் ஒருவரும் இல்லை",
+  "replace": "அவனால் ஒரு சுவரோடோ, ஒரு கிணற்றோடோ, ஒரு சகோதரியோடோ பேசிக்கொள்ள முடியாதவர் ஒருவரும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'far-fetched' is not 'far' in distance",
+  "find": "அது கொஞ்சம் தூரமான சொந்தம்தான் என்று எனக்கும் தோணியது",
+  "replace": "அது கொஞ்சம் நம்ப முடியாத சொந்தம்தான் என்று எனக்கும் தோணியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "Maneka is a girl (earlier pages fixed என்றாள்), so the verb must be feminine",
+  "find": "மனேகா ஒருவரின் முதுகைப் பார்த்துக்கொண்டிருந்தான்",
+  "replace": "மனேகா ஒருவரின் முதுகைப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He could stay behind that' — the subject is Maneka, not a general 'one'",
+  "find": "விருப்பப்பட்டவரை அதற்குப் பின்னால் நின்றுகொள்ளலாம்",
+  "replace": "அவன் விரும்பியவரை அதற்குப் பின்னால் நின்றுகொள்ளலாம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'third cousin' is the kinship term, not 'third ownership'",
+  "find": "\"மூன்றாம் சொந்தம்,\" என்றான் மனேகா",
+  "replace": "\"மூன்றாம் சொந்தம்,\" என்றாள் மனேகா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'third cousin' mistranslated as 'third ownership'; and Maneka is a girl",
+  "find": "\"இது மூன்றாம் சொந்தம்,\" என்றான்",
+  "replace": "\"இது மூன்றாம் சொந்தம்,\" என்றாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I've got it at home on a pot' — the list is kept on a pot, not scratched on it",
+  "find": "அதை வீட்டில் ஒரு பானையில் கீறி வைத்திருக்கிறேன்",
+  "replace": "அது வீட்டில் ஒரு பானையில் இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "Maneka is a girl",
+  "find": "\"ஆமா,\" என்றான் மனேகா",
+  "replace": "\"ஆமா,\" என்றாள் மனேகா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'got down on them' means he knelt, not sat down",
+  "find": "முழங்காலில் இறங்கி உட்கார்ந்தான்",
+  "replace": "முழங்காலில் இறங்கி நின்றான்",
+  "kept": false
+ }
+]

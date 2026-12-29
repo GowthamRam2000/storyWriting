@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "English idiom 'everything smells of ... other people' translated word for word; 'மற்றவர்களின் வாடை' means nothing natural in Tamil",
+  "find": "எல்லா இடத்திலும் மிளகு, தார், மற்றவர்களின் வாடை.",
+  "replace": "எல்லா இடத்திலும் மிளகு, தார், மனிதர்களின் வியர்வை வாடை அடித்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'say goodbye' is not 'சரி, போய் வா' (that means 'okay, go'); and 'take the next one on the list' is misread as 'try the next people'",
+  "find": "அவர் சரி, போய் வா என்று சொல்லிட்டு, பட்டியல்ல அடுத்தவங்களை எடுத்துப்பார்ப்பார்.",
+  "replace": "அவர் போய் வா என்று சொல்லிட்டு, பட்டியல்ல அடுத்தவங்களைத் தேர்ந்தெடுப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "English 'doesn't get sick' turned into 'doesn't vomit'",
+  "find": "அவளுக்கு வாந்தி வராது.",
+  "replace": "அவளுக்கு உடம்பு சரியில்லாமல் போகாது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "English 'a thing the size of a granary' (a ship) rendered as 'a thing'",
+  "find": "களஞ்சியம் அளவுக்கு இருக்கிற ஒரு பொருள்ல",
+  "replace": "களஞ்சியம் அளவுக்குப் பெரிய ஒரு கப்பல்ல",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'a roar of laughter' turned into 'terrible laughter'",
+  "find": "சிரிப்பொலி பயங்கரமாக எழுந்தது.",
+  "replace": "சிரிப்பொலி கர்ஜனையாக எழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'the time at the ferry' misread as 'boat ride'",
+  "find": "படகுச் சவாரியில் நடந்ததை நினைத்தாள்.",
+  "replace": "கடத்தும்படகில் நடந்ததை நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'I did him a splice' means he made a splice for the man, not just showed one; 'முடிச்சுப் போட்டுக் காட்டினேன்' adds 'showed'",
+  "find": "நான் ஒரு முடிச்சுப் போட்டுக் காட்டினேன்",
+  "replace": "நான் அவருக்கு ஒரு கயிறு பின்னிக் கொடுத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'that's a decent sort of a fellow to have on a ship' is about Thunivan himself being a good man to have on a ship; the Tamil says 'a good person to put on a ship' without the sense of himself",
+  "find": "கப்பல்ல வைக்க ஒரு நல்ல ஆளுன்னு",
+  "replace": "கப்பல்ல வைக்கத் தகுந்த நல்ல ஆளுன்னு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'I said you' means she said he was the better one; the Tamil says 'I said you' as 'I said it was you' but reads as 'I said you' wrongly — should be clear she would say he was better",
+  "find": "நான் உன்னைத்தான் சொன்னேன் என்று சொல்லியிருக்கலாம்",
+  "replace": "நீதான் சிறந்தவன்னு சொல்லியிருக்கலாம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'You're supposed to say the nice thing' — the Tamil says 'they expect you to say the nice thing', losing the 'you're supposed to' and the 'and then he—' link",
+  "find": "நல்லதைச் சொல்லணும்னு எதிர்பார்ப்பாங்க, அப்புறம் அவர்—",
+  "replace": "நீ நல்லதைச் சொல்லணும், அப்புறம் அவர்—",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'So it wouldn't have been us that did it' — the Tamil says 'we would not have been the ones who did it', which is close but the conditional 'so' is lost; also 'did it' means the choosing",
+  "find": "அப்படின்னா அதைச் செய்தவங்க நாம இருந்திருக்க மாட்டோம்.",
+  "replace": "அப்படின்னா அதைத் தேர்ந்தெடுத்தவங்க நாம இருந்திருக்க மாட்டோம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I can see that we're not' — the Tamil 'அப்படி இல்லைங்கிறது எனக்குப் புரியுது' is awkward and drops 'I can see'; natural Tamil needed",
+  "find": "அப்படி இல்லைங்கிறது எனக்குப் புரியுது.",
+  "replace": "நாம ஒரே மாதிரி இல்லைங்கிறது எனக்குப் புரியுது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'She'd like so much to say something else here' — 'தோன்றியது' means 'it seemed', not 'she would like'; and 'goes round it, looking' is 'சுற்றிப் பார்த்தாள்' which is fine, but the first sentence is wrong meaning",
+  "find": "இங்கே வேறு ஏதாவது சொல்லியிருக்கலாமே என்று அவளுக்கு மிகவும் தோன்றியது.",
+  "replace": "இங்கே வேறு ஏதாவது சொல்ல அவளுக்கு மிகவும் ஆசையாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'You told him that it was' — the Tamil 'நீயே' adds 'you yourself', which is not in the English",
+  "find": "அது உண்மைன்னு நீயே அவர்கிட்ட சொன்ன",
+  "replace": "அது உண்மைன்னு நீ அவர்கிட்ட சொன்ன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'they were all expecting the other one' — 'மற்றவனைத்தான்' means 'the other boy', but the English is 'the other one' (the other name); also 'ready to be told how to take it' is rendered as 'waiting for him to say how to take it', which reverses who tells whom",
+  "find": "எல்லாரும் மற்றவனைத்தான் எதிர்பார்த்திருந்தார்கள்.",
+  "replace": "எல்லாரும் மற்றவரைத்தான் எதிர்பார்த்திருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'somebody shouts at her' is singular, not plural; 'in a language' needs the right verb form",
+  "find": "யாரோ அவளை ஒரு மொழியில் கத்தினார்கள்.",
+  "replace": "யாரோ அவளை ஒரு மொழியில் கத்தினான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'shore-line' is the rope from the shore, not 'last shore rope'; and 'coil over her arm' is missing",
+  "find": "கடைசிக் கரைக் கயிறு சுருளாக அவள் கையில் இருந்தது.",
+  "replace": "கரையிலிருந்து வரும் கயிற்றின் சுருள் அவள் கையில் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'with a bit of string and a coconut' — the coconut is not something they had, it is what they used",
+  "find": "சின்ன வயதில் ஒரு துண்டுக் கயிறும் ஒரு தேங்காயும்தான் அவர்களிடம் இருந்தன.",
+  "replace": "சின்ன வயதில் ஒரு துண்டுக் கயிறும் ஒரு தேங்காயும் வைத்து இதையே செய்வார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'picks it out of the air' is not 'from the wind'",
+  "find": "அதைக் காற்றிலிருந்து பிடித்தான்",
+  "replace": "அதைக் காற்றில் பறந்து வரும் நிலையில் பிடித்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'She'd know it from anybody's' means she would recognise his touch from anyone else's",
+  "find": "யாருடைய கையாக இருந்தாலும் அதை அவள் அடையாளம் கண்டுகொள்வாள்.",
+  "replace": "வேறு யாருடைய கையாக இருந்தாலும் அவனுடையதை அவள் அடையாளம் கண்டுகொள்வாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a good one' is a good shout/taunt, not 'a good line'",
+  "find": "நண்டுகளைப் பற்றி ஒரு நல்ல வரி அவள் நினைவில் இருந்தது.",
+  "replace": "நண்டுகளைப் பற்றி ஒரு நல்ல கேலி அவள் நினைவில் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'shade his eyes' is to shield the eyes from the sun, not to lower them",
+  "find": "கண்களைக் கவிழ்ப்பதற்காகவா",
+  "replace": "கண்களைக் கையால் மறைப்பதற்காகவா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'hand over hand' is pulling the rope in hand over hand, not passing it from hand to hand",
+  "find": "கைக்கு கை மாறி வந்தது.",
+  "replace": "கைக்கு கை இழுத்து வந்தாள்.",
+  "kept": true
+ }
+]

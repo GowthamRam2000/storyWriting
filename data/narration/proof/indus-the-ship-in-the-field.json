@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "hoe is a digging tool, not an axe",
+  "find": "ஹேதி கையில் கோடரியுடன் மேலே பார்த்துக்கொண்டிருந்தாள்",
+  "replace": "ஹேதி கையில் மண்வெட்டியுடன் மேலே பார்த்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'somebody would have the ropes' means someone would take the ship's ropes; the Tamil says someone would take the ropes, which is close but 'யாராவது கயிறுகளை எடுத்துக்கொள்வார்கள்' is plural verb with singular subject",
+  "find": "இல்லாவிட்டால் யாராவது கயிறுகளை எடுத்துக்கொள்வார்கள்",
+  "replace": "இல்லாவிட்டால் யாராவது கயிறுகளை எடுத்துக்கொள்வார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'Nine houses took one man each' — the Tamil 'ஒன்பது வீடுகள் ஒவ்வொன்றும் ஒரு ஆளை ஏற்றுக்கொண்டன' is acceptable but 'ஏற்றுக்கொண்டன' is plural; better 'ஒவ்வொரு வீடும் ஒரு ஆளை ஏற்றுக்கொண்டது'",
+  "find": "ஒன்பது வீடுகள் ஒவ்வொன்றும் ஒரு ஆளை ஏற்றுக்கொண்டன",
+  "replace": "ஒன்பது வீடுகளில் ஒவ்வொன்றும் ஒரு ஆளை ஏற்றுக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'sent his dinner down in a pot' — 'கீழே அனுப்பின' is fine, but subject should be each house, singular",
+  "find": "அவனுடைய சாப்பாட்டை ஒரு பானையில் கீழே அனுப்பின",
+  "replace": "அவனுடைய சாப்பாட்டை ஒரு பானையில் கீழே அனுப்பியது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "barley is 'பார்லி', not 'கோதுமை' (wheat)",
+  "find": "கோதுமை மோசமாக இருந்தது",
+  "replace": "பார்லி மோசமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'did the fish with his hands' means he showed the fish with his hands, not catching it",
+  "find": "கைகளால் மீனைப் பிடிப்பது போலச் செய்து காட்டினான்",
+  "replace": "கைகளால் மீனைக் காட்டினான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'give her own children the thin end of the loaf' — 'மெலிந்த துண்டு' is not natural; 'thin end' means the small/thin piece",
+  "find": "ரொட்டியின் மெலிந்த துண்டைக் கொடுப்பாள்",
+  "replace": "ரொட்டியின் மெல்லிய துண்டைக் கொடுப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "English 'with their ropes in' means the ropes are in place/ready; 'கயிறுகளுடன்' says they are holding ropes",
+  "find": "எல்லோரும் கயிறுகளுடன் நின்று கொண்டிருக்க",
+  "replace": "எல்லோரும் கயிறுகளைப் போட்டு நின்று கொண்டிருக்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "English 'kept a thing like that' means kept a secret; 'மறைத்து வைத்ததே இல்லை' reverses the meaning to 'never hid'",
+  "find": "இப்படி ஒரு விஷயத்தை அவள் அதுவரை மறைத்து வைத்ததே இல்லை",
+  "replace": "இப்படி ஒரு விஷயத்தை அவள் அதுவரை காத்து வைத்ததே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "English 'they were on the ground' refers to the stars reflected in the water; 'தரையில் இருந்தன' says they were on the ground",
+  "find": "ஆனால் நட்சத்திரங்கள் இருந்தன. அவை தரையில் இருந்தன.",
+  "replace": "ஆனால் நட்சத்திரங்கள் இருந்தன. அவை தரையில் பிரதிபலித்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'thin end' of the bread is the thin slice, not 'மெலிந்த' (skinny); earlier pages fixed this as 'மெல்லிய'",
+  "find": "அவளும் ரொட்டியின் மெலிந்த துண்டைத்தான் சாப்பிட்டுக்கொண்டிருந்தாள்.",
+  "replace": "அவளும் ரொட்டியின் மெல்லிய துண்டைத்தான் சாப்பிட்டுக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'keeping' here is keeping/holding on to, not hiding; earlier page fixed 'மறைத்து வைத்ததே' to 'காத்து வைத்ததே'",
+  "find": "தன் மாலை நேரங்களை மட்டும்தான் மறைத்து வைத்திருப்பதாக நினைத்திருந்தாள்.",
+  "replace": "தன் மாலை நேரங்களை மட்டும்தான் காத்து வைத்திருப்பதாக நினைத்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'short by about as much as your knee is high' means the water will be lower than knee height, not 'a little less than knee height'",
+  "find": "உங்கள் முழங்கால் உயரத்தில் கொஞ்சம் குறைவாக இருக்கும்.",
+  "replace": "உங்கள் முழங்கால் உயரத்தைவிடக் கொஞ்சம் குறைவாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'the washing flap' is the sound of wet cloth flapping, not cloth flapping",
+  "find": "துணி படபடக்கும் சத்தம் கேட்டது.",
+  "replace": "நனைந்த துணி படபடக்கும் சத்தம் கேட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'the beans' is அவரைச் செடிகள் (a bean crop), not 'அவரை' as a person; also 'அவரைச் செடிகளின்' reads as 'his plants'",
+  "find": "அவரைச் செடிகளின் நடுவே நேராகத் தோண்டினார்கள்",
+  "replace": "அவரைச் செடிகளுக்கு நடுவே நேராகத் தோண்டினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'talk to each other over the top of her head' means they talked above her, ignoring her; 'அவள் தலைக்கு மேலே' is literal and unclear",
+  "find": "அவள் தலைக்கு மேலே ஒருவரோடொருவர் பேசிக்கொண்டார்கள்",
+  "replace": "அவளைக் கடந்து ஒருவரோடொருவர் பேசிக்கொண்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a long bright thread' is a line/streak of light, not a thread of yarn",
+  "find": "ஒரு நீண்ட, பிரகாசமான நூல் போலக் கால்வாய் வழியாக வந்தது",
+  "replace": "முதலில் ஒரு நீண்ட, பிரகாசமான ஒளிக்கோடு போலக் கால்வாய் வழியாக வந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'They were pulling before they knew it' — the town was already pulling without realising; the Tamil says they did not know they had begun",
+  "find": "தாங்கள் இழுக்கத் தொடங்கியது அவர்களுக்கே தெரியவில்லை",
+  "replace": "தெரியாமலேயே அவர்கள் இழுக்கத் தொடங்கியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the small fence went crack' — the fence broke with a crack; 'டொக்' is not the sound of a fence snapping",
+  "find": "சிறிய வேலி 'டொக்' என்று உடைந்தது",
+  "replace": "சிறிய வேலி 'கிரீச்' என்று உடைந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'the steering oar under his arm' — the Tamil says 'under his hand'",
+  "find": "துடுப்பைக் கையின் கீழ் வைத்துக்கொண்டு நின்றார்",
+  "replace": "துடுப்பைக் கக்கத்தில் வைத்துக்கொண்டு நின்றார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'he had to look where he was going' — the subject is Enzu, not 'we'",
+  "find": "எங்கே போகிறோம் என்று பார்க்க வேண்டியதாயிற்று",
+  "replace": "எங்கே போகிறார் என்று பார்க்க வேண்டியதாயிற்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "English 'miss' left in Tamil letters; 'மிஸ் ஆகும்' is not natural Tamil",
+  "find": "அந்த மீனு எனக்கு ரொம்ப மிஸ் ஆகும்",
+  "replace": "அந்த மீனு எனக்கு ரொம்பக் குறையும்",
+  "kept": true
+ }
+]

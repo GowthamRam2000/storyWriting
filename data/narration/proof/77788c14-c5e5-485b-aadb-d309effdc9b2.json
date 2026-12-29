@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'Usher Anban' — the title 'Usher' (court usher) is left out; 'அன்பன்' alone loses who he is",
+  "find": "அந்த நதிக்கு அந்தப் பக்கத்திலிருந்து மல்லிகை வேணும்னு அன்பன் சொன்னார்",
+  "replace": "அந்த நதிக்கு அந்தப் பக்கத்திலிருந்து மல்லிகை வேணும்னு அரசவைக் காவலர் அன்பன் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'gourd flowers' left out; 'yellow' attached to flowers instead of gourd flowers",
+  "find": "குயவர் வீட்டுக் கூரையில் மஞ்சள் பூக்கள்",
+  "replace": "குயவர் வீட்டுக் கூரையில் மஞ்சள் நிற சுரைப் பூக்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'watching them' means watching the basil, not the children",
+  "find": "அது அவர்களைக் கவனிக்கிற ஒரு அண்டை வீட்டுக்காரருக்குச் சொந்தம்",
+  "replace": "அது அதைக் கவனிக்கிற ஒரு அண்டை வீட்டுக்காரருக்குச் சொந்தம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'washing' is laundry hung out, not clothes someone is drying",
+  "find": "யாரோ காயவைத்த துணிகளைத் தாண்டி",
+  "replace": "யாரோ காயப்போட்ட துணிகளைத் தாண்டி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'hanging down in ropes' — the creepers hang, not the wall",
+  "find": "கயிறு போல தொங்கியது",
+  "replace": "கயிறு போல தொங்கியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'hot' here is the sharp burning of pepper, not 'burning quality'",
+  "find": "காரமும் சுடும்தன்மையும்",
+  "replace": "காரமும் கடுமையான சுடுதலும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'wall stuff' is a nickname; 'சுவர்ச்செடி' is a plant name, not what the mother called it",
+  "find": "சுவர்ச்செடின்னு சொல்வாங்க",
+  "replace": "சுவர்ச்சாமான்னு சொல்வாங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'a stone lady' is a statue, not a stone woman; and 'looking surprised' is her expression, not the narrator's surprise",
+  "find": "மேலே ஒரு கல் அம்மையார் இருந்தார், நூறு வருஷமா யாரும் பார்த்திருக்க முடியாது, ஆச்சரியமாகப் பார்த்துக்கொண்டிருந்தார்.",
+  "replace": "மேலே ஒரு கல் சிலை இருந்தது, நூறு வருஷமா யாரும் பார்த்திருக்க முடியாது, ஆச்சரியமான முகத்துடன் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the goddess's' means it belongs to the goddess, not 'is the goddess's own'",
+  "find": "அது அம்மனுக்குச் சொந்தம்!",
+  "replace": "அது அம்மனுடையது!",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'You go through the green part' is about the thread, not the needle",
+  "find": "வெள்ளைப் பகுதி வழியாக அல்ல, பச்சைப் பகுதி வழியாக ஊசியைக் கொண்டு போகணும்.",
+  "replace": "வெள்ளைப் பகுதி வழியாக அல்ல, பச்சைப் பகுதி வழியாக நூலைக் கொண்டு போகணும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: the tickle has been there since the wall, not since coming from the wall",
+  "find": "மூக்கின் நுனியில் ஒரு அரிப்பு, சுவரிலிருந்து வந்ததிலிருந்தே இருந்தது.",
+  "replace": "மூக்கின் நுனியில் ஒரு அரிப்பு, சுவரில் ஏறியதிலிருந்தே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "name left untranslated: Usher Anban should be அரசவைக் காவலர் அன்பன், as fixed earlier",
+  "find": "அப்போது அன்பன் படிகளில் இறங்கி வந்தார்",
+  "replace": "அப்போது அரசவைக் காவலர் அன்பன் படிகளில் இறங்கி வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "name left untranslated: Usher Anban should be அரசவைக் காவலர் அன்பன்",
+  "find": "என்றார் அன்பன்.",
+  "replace": "என்றார் அரசவைக் காவலர் அன்பன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the Usher is the court usher, not 'Anban' the affectionate one; earlier pages fixed this as அரசவைக் காவலர் அன்பன்",
+  "find": "என்றார் அன்பன்.",
+  "replace": "என்றார் அரசவைக் காவலர் அன்பன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the horn is blown, not 'blew itself'; and 'he would argue' is a wish, not a future",
+  "find": "அவர் வாதிடுவார், ஆனால் கொம்பு மறுபடியும் ஊதியது, இரண்டாவது கொம்பு.",
+  "replace": "அவர் வாதிடுவார், ஆனால் இரண்டாவது கொம்பு மறுபடியும் ஊதியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'bare' means uncovered, not closed",
+  "find": "—மூடியிருக்கிறது,",
+  "replace": "—மூடியிருக்கவில்லை,",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "usher is அன்பன், not 'அன்பன்' misread as a name; earlier pages fixed this",
+  "find": "அன்பனின் தலைப்பாகை கழன்று விழுந்தது",
+  "replace": "அரசவைக் காவலர் அன்பனின் தலைப்பாகை கழன்று விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'குத்துக்கால்களால்' means with knees, not fists",
+  "find": "குத்துக்கால்களால் தரையில் அடித்தார்கள்",
+  "replace": "கைகளால் தரையில் அடித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "Usher Anban's name and role left out; 'அன்பன்' alone is unclear",
+  "find": "அன்பன் அவருடன் இருந்தார், தலைப்பாகை இல்லாமல்",
+  "replace": "அரசவைக் காவலர் அன்பன் அவருடன் இருந்தார், தலைப்பாகை இல்லாமல்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'அமாவாசை' is new moon day, not the new moon itself",
+  "find": "அமாவாசைக்கு அதே மாதிரி வேணுமாம்",
+  "replace": "புது நிலவுக்கு அதே மாதிரி வேணுமாம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'செதுக்கிட்டிருந்தேன்' means carving; the poet worked on the poem",
+  "find": "அதை பதினொரு வருஷமா செதுக்கிட்டிருந்தேன்",
+  "replace": "அதை பதினொரு வருஷமா எழுதிட்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'மூக்கு வாங்கினார்' is not Tamil; he sniffed",
+  "find": "பெரிய ஈரமான மூக்கு வாங்கினார்",
+  "replace": "பெரியதாக ஈரமாக மூக்கை இழுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'எனக்கும் அதேதான்' is unclear; he means he too wanted to know",
+  "find": "\"எனக்கும் அதேதான்,\" என்றார் நல்லன்",
+  "replace": "\"எனக்கும் அதே ஆசைதான்,\" என்றார் நல்லன்",
+  "kept": false
+ }
+]

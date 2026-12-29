@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'not so much as a field to show for it' means no land at all to show for his service, not 'not even a field to show'",
+  "find": "காட்டிக்காட்ட ஒரு நிலம் கூட இல்லை",
+  "replace": "ஒரு நிலம் கூட இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'by the back' means she knew them from behind, not 'from the back side'",
+  "find": "எங்கள் ஒவ்வொருவரையும் பின்பக்கத்திலிருந்தே அடையாளம் கண்டுவிடுவாள்",
+  "replace": "எங்கள் ஒவ்வொருவரையும் பின்பக்கத்திலிருந்து பார்த்தே அடையாளம் கண்டுவிடுவாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'get hold of it' means obtain the news, not understand it",
+  "find": "அதைப் புரிந்துகொள்ள எனக்கு ஒரு வாரம் ஆனது",
+  "replace": "அதை அறிந்துகொள்ள எனக்கு ஒரு வாரம் ஆனது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'runners' here are messengers, not race runners",
+  "find": "ஓட்டப்பந்தய ஆட்கள்",
+  "replace": "தூதர்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: 'runners' here are messengers, not race runners; earlier pages fixed this as தூதர்கள்",
+  "find": "ஓட்டப்பந்தய ஆட்கள் தண்ணீர் குடிக்க நிற்பார்கள்",
+  "replace": "தூதர்கள் தண்ணீர் குடிக்க நிற்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'had been asked' means the learned men were consulted, not that a question was put to them",
+  "find": "அவர்களிடம் கேட்கப்பட்டிருந்தது",
+  "replace": "அவர்களிடம் கேட்டுத் தெரிந்துகொள்ளப்பட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "missing subject: 'I looked along our line' needs the speaker as subject",
+  "find": "எங்கள் வரிசையில் பார்த்தேன்",
+  "replace": "எங்கள் வரிசையை நோக்கிப் பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'put a spoon on' is a bet, not placing a spoon on something",
+  "find": "அவன் \"நீங்கள் எதிர்பார்க்காத ஒன்று\" மேல் ஒரு கரண்டியை வைத்திருந்தான்",
+  "replace": "அவன் \"நீங்கள் எதிர்பார்க்காத ஒன்று\" என்று ஒரு கரண்டியைப் பணயம் வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'rest-house' translated as 'வழியோய்வு விடுதி' — wrong word; 'வழியோய்வு' is not a Tamil word for rest-house",
+  "find": "இரண்டாவது வழியோய்வு விடுதி அருகே",
+  "replace": "இரண்டாவது வழிப்பயண விடுதி அருகே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'Oh, are you holding that dear?' — 'நேசமாக' means lovingly, not 'dear' as in a term of address; the woman is calling the hen 'dear'",
+  "find": "\"ஓ, அதை அப்படியே நேசமாக வச்சிருக்கீங்களா?\"",
+  "replace": "\"ஓ, அந்தக் கோழியை அப்படியே தூக்கிப் பிடிச்சிருக்கீங்களா, கண்ணே?\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'rest-house' again — same wrong word, must match",
+  "find": "இரண்டாவது வழியோய்வு விடுதியின் பெண்",
+  "replace": "இரண்டாவது வழிப்பயண விடுதியின் பெண்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'If someone had a loud voice, or a dirty cloth, or fell in a ditch' — the Tamil drops 'had' and reads as if the person fell in a ditch; also 'இவன் எவ்வளவு புண்ணியவான்' loses the sarcastic 'And him so virtuous'",
+  "find": "யாருக்காவது சத்தமான குரல், அழுக்குத் துணி, அல்லது கால்வாயில் விழுந்தால், \"இவன் எவ்வளவு புண்ணியவான்.\"",
+  "replace": "யாருக்காவது சத்தமான குரல் இருந்தாலோ, அழுக்குத் துணி இருந்தாலோ, அல்லது கால்வாயில் விழுந்தாலோ, \"இவன்கூட எவ்வளவு புண்ணியவான்.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'there wasn't one man in four thousand who could have taken an egg' — 'எடுத்திருக்க முடியாது' means could not have taken; the English means no one would have been able to bring himself to take one",
+  "find": "நான்காயிரம் பேரில் ஒருவன்கூட ஒரு முட்டையை எடுத்திருக்க முடியாது",
+  "replace": "நான்காயிரம் பேரில் ஒருவன்கூட ஒரு முட்டையை எடுத்திருக்கத் துணியமாட்டான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'cut it on a stone' is carving, not cutting; 'made us the banner' means made the banner for us",
+  "find": "அதைக் கல்லில் செதுக்கினார்கள், பொன்நூலால் எங்களுக்குக் கொடி செய்தார்கள்.",
+  "replace": "அதைக் கல்லில் செதுக்கி, பொன்நூலால் எங்களுக்குக் கொடி செய்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'marched up and down' means back and forth, not in a line",
+  "find": "தயாராக இருக்க வரிசையாக நடந்து பயிற்சி செய்தோம்",
+  "replace": "தயாராக இருக்க முன்னும் பின்னும் நடந்து பயிற்சி செய்தோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'found that he could manage' — the emperor managed without them",
+  "find": "பேரரசர் தானே சமாளித்துக்கொண்டிருப்பார்",
+  "replace": "பேரரசர் தானே சமாளித்துக்கொள்ள முடியும் என்று கண்டிருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'There was one march, though, that I think about' — present tense, one particular march",
+  "find": "ஆனால் ஒரு அணிவகுப்பைப் பற்றி நினைத்துக்கொண்டிருப்பேன்.",
+  "replace": "ஆனால் ஒரு அணிவகுப்பைப் பற்றி நான் நினைத்துப் பார்ப்பதுண்டு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'It turned out that there was nothing there' — they discovered it",
+  "find": "அங்கே ஒன்றுமில்லை என்று தெரிந்தது.",
+  "replace": "அங்கே ஒன்றுமில்லை என்று தெரியவந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'three days without food' — the Tamil reads as three days without eating at all, and 'days' should be plural",
+  "find": "மூன்று நாள் சாப்பிடாமல் இருந்தோம்",
+  "replace": "மூன்று நாட்களாக உணவில்லாமல் இருந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'stuck to its pole' — the banner was stuck fast to the pole",
+  "find": "தண்டில் ஒட்டிக்கொண்டு",
+  "replace": "தண்டில் ஒட்டியபடி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'split, half to the left and half to the right' — the rank divided into two halves",
+  "find": "முதல் வரிசை அதன் அருகில் வந்து, பாதி இடதுபக்கம், பாதி வலதுபக்கம் என்று பிரிந்தது.",
+  "replace": "முதல் வரிசை அதன் அருகில் வந்து, பாதி இடதுபக்கம், பாதி வலதுபக்கம் என இரண்டாகப் பிரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'with our eyes to the front' — eyes fixed straight ahead",
+  "find": "கண்களை முன்னால் வைத்துக்கொண்டு நடந்தோம்",
+  "replace": "கண்களை நேராக முன்னால் வைத்துக்கொண்டு நடந்தோம்",
+  "kept": true
+ }
+]

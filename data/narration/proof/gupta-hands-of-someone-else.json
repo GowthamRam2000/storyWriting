@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "English word 'best' left in Tamil letters; needs a Tamil word",
+  "find": "அவள் தான் பெஸ்ட்",
+  "replace": "அவள் தான் சிறந்தவள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'plain' (simple, unadorned) mistranslated as 'வெறுமையா' (empty); also 'மெல்லிசா' is not natural Tamil for thin",
+  "find": "மோதிரம் மெல்லிசா, வெறுமையா இருந்தது",
+  "replace": "மோதிரம் மெல்லியதா, எளிமையா இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'down the river' means further along the river, not under it",
+  "find": "ஆற்றுக்குக் கீழே ஒரு பணக்காரப் பெண்ணின் கல்யாணத்துக்கு",
+  "replace": "ஆற்றங்கரையில் தூரத்தில் ஒரு பணக்காரப் பெண்ணின் கல்யாணத்துக்கு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: the ladle was in the cloth, not inside the hand",
+  "find": "அவள் கை முழங்கை வரைக்கும் ஒரு துணியில் கட்டியிருந்தது. பெரிய கரண்டி அதுக்குள்ளே இருந்தது",
+  "replace": "அவள் கை முழங்கை வரைக்கும் ஒரு துணியில் கட்டியிருந்தது. பெரிய கரண்டி அந்தத் துணிக்குள்ளே இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'shut a door in her' means shut a door in her face, not on her face",
+  "find": "யாரோ அவள் முகத்தில் கதவைச் சாத்தியது போல இருந்தது",
+  "replace": "யாரோ அவள் முகத்தில் கதவை அடைத்தது போல இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "grammar: 'உதட்டு' should be 'உதடு'",
+  "find": "அவள் உதட்டு வெள்ளையாயிடுச்சு",
+  "replace": "அவள் உதடு வெள்ளையாயிடுச்சு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'Can it be fish?' is a question about whether fish is possible, not a request",
+  "find": "\"மீன் வைக்க மாட்டாங்களா?\" என்றேன். \"மோதிரம் திரும்பி வர்ற வரைக்கும் மீன் தானே வச்சா என்ன?\"",
+  "replace": "\"மீனா இருக்கும்?\" என்றேன். \"மோதிரம் திரும்பி வர்ற வரைக்கும் மீனா இருக்குமோ?\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'do it for them' means act out the play, not just tell it",
+  "find": "ஆரம்பத்திலிருந்து அவர்களுக்குச் சொல்ல வேண்டியிருந்தது",
+  "replace": "ஆரம்பத்திலிருந்து அவர்களுக்கு நடித்துக் காட்ட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'People came about the ring' — 'பேச' is added",
+  "find": "மோதிரத்தைப் பற்றி பேச மனிதர்கள் வந்தார்கள்",
+  "replace": "மோதிரத்தைப் பற்றி மனிதர்கள் வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'shoes' is plural",
+  "find": "அவர் காலணி மிகவும் சுத்தமாக இருந்தது",
+  "replace": "அவர் காலணிகள் மிகவும் சுத்தமாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'She unwrapped it' — 'காட்டினாள்' is added",
+  "find": "அவளே அதை அவிழ்த்துக் காட்டினாள்",
+  "replace": "அவளே அதை அவிழ்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'warmed it' is சூடாக்கி (made hot); 'warm' should be வெதுவெதுப்பாக்கி",
+  "find": "அதைச் சூடாக்கி",
+  "replace": "அதை வெதுவெதுப்பாக்கி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'குறடு' means a crowbar; the little pliers is 'இடுக்கி'",
+  "find": "சிறிய குறடு எடுத்து",
+  "replace": "சிறிய இடுக்கி எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'You've got to let go of it before it knows you're there' — 'நீ இருக்கிறது தெரியறதுக்கு' is awkward; should be 'நீ அங்கே இருக்கிறது தெரியறதுக்கு'",
+  "find": "நீ இருக்கிறது தெரியறதுக்கு முன்னாடியே",
+  "replace": "நீ அங்கே இருக்கிறது தெரியறதுக்கு முன்னாடியே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "துவாரம் is a Sanskrit word; the story's word for the hole is துவாரம் elsewhere? Use the plain Tamil word for hole, and 'melted a bit of red' is 'சிவப்பை' not 'சிவப்பை உருக்கி' — fine; but 'துவாரத்தை' should be 'ஓட்டையை'",
+  "find": "துவாரத்தைச் சரி செய்தேன்",
+  "replace": "ஓட்டையைச் சரி செய்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'she'd cried' is 'அழுதேன்' (I cried) instead of 'அழுதேன்' → 'அழுதாள்'",
+  "find": "பூ விற்கிற பொம்பளை அழுதேன் என்றாள்",
+  "replace": "பூ விற்கிற பொம்பளை அழுதாள் என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'எங்க பக்கத்தில்' means 'near us'; the English says 'next to us' — 'எங்க பக்கத்தில்' is acceptable but 'எங்களுக்குப் பக்கத்தில்' is clearer; also 'இருட்டுக்கு முன்னாடி' is fine. No change needed.",
+  "find": "எங்க பக்கத்தில் பித்தளைத் தட்டில் இருந்தன",
+  "replace": "எங்களுக்குப் பக்கத்தில் பித்தளைத் தட்டில் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'நல்ல வேகமாக' means 'very fast'; the English is 'quite hard' (effort), so 'நன்றாக' or 'மிகவும்' fits better",
+  "find": "நல்ல வேகமாக முயற்சி செய்தாள்",
+  "replace": "மிகவும் முயற்சி செய்தாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'துடுப்பால்' is an oar; the English says 'pole' (தூண்டில்/கம்பு) — a boatman pushes off with a pole",
+  "find": "அந்த மனிதர் துடுப்பால் தள்ளி படகைக் கிளப்பினார்",
+  "replace": "அந்த மனிதர் கம்பால் தள்ளிப் படகைக் கிளப்பினார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'தெரிந்துகொண்டிருந்தது' is wrong; the chest was still visible — 'தெரிந்துகொண்டிருந்தது' should be 'தெரிந்தது'",
+  "find": "பெட்டி இன்னும் தெரிந்துகொண்டிருந்தது",
+  "replace": "பெட்டி இன்னும் தெரிந்தது",
+  "kept": true
+ }
+]

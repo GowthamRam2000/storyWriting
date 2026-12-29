@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the rope goes round him twice and comes up between his legs — the Tamil says it came up between his legs, but 'வந்தது' is fine; however 'கயிறு அவனைச் சுற்றி இரண்டு முறை சுற்றி' is awkward; also 'தேவையில்லாத ஒரு நொடி அதிகமாக' is unnatural",
+  "find": "கயிறு அவனைச் சுற்றி இரண்டு முறை சுற்றி, கால்களுக்கு நடுவே வந்தது.",
+  "replace": "கயிறு அவனைச் சுற்றி இரண்டு முறை சுற்றி, கால்களுக்கு நடுவே வந்து நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "unnatural Tamil phrase for 'a moment longer than he needs to'",
+  "find": "தேவையில்லாத ஒரு நொடி அதிகமாக அதைப் பிடித்துக்கொண்டு நின்றார்.",
+  "replace": "தேவையானதை விட ஒரு நொடி அதிகமாக அதைப் பிடித்துக்கொண்டு நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "the plain is white and flat — Tamil uses past tense 'இருந்தது' but the English is present; also 'வெயில் அதிகம்' for 'hot' is fine",
+  "find": "சமவெளி வெள்ளையாக, தட்டையாக இருந்தது.",
+  "replace": "சமவெளி வெள்ளையாக, தட்டையாக இருக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'The bricks go up past his nose' — Tamil says 'செங்கல் சுவர்கள்' (brick walls) which adds 'walls'; also 'முதல் ஐந்து முழத்திற்குப் புழுதி வாசனை' is missing 'it smells of' verb",
+  "find": "செங்கல் சுவர்கள் அவன் மூக்குக்கு முன்னால் மேலே போயின.",
+  "replace": "செங்கல்கள் அவன் மூக்குக்கு முன்னால் மேலே போயின.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "missing verb 'smells of dust'",
+  "find": "முதல் ஐந்து முழத்திற்குப் புழுதி வாசனை.",
+  "replace": "முதல் ஐந்து முழத்திற்குப் புழுதி வாசனை வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'by the time that his foot touches the ledge' — Tamil says 'கால்கள் ஒரு தளத்தில் பட்டபோது' (when his feet touched a ledge) — plural 'கால்கள்' but English is singular 'foot'; also 'it is a coin' should be present",
+  "find": "கால்கள் ஒரு தளத்தில் பட்டபோது, வானம் ஒரு நாணயமாக இருந்தது.",
+  "replace": "கால் ஒரு தளத்தில் பட்டபோது, வானம் ஒரு நாணயமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'he climbs down to it by the pegs' — 'ஆணிகள்' means nails, not pegs; pegs in a well are footholds, 'கொடிகள்' or 'படிக்கட்டுகள்' — but 'ஆணிகள்' is wrong animal/tool",
+  "find": "ஆணிகளைப் பிடித்து அதுவரை இறங்கினான்.",
+  "replace": "கொடிகளைப் பிடித்து அதுவரை இறங்கினான்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'it gives a little' — 'அது சற்று அழுத்திக் கொடுத்தது' is unnatural; means the bottom yields slightly under his feet",
+  "find": "அது சற்று அழுத்திக் கொடுத்தது.",
+  "replace": "அது சற்று பதிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'going the other way' means sound travelling the other direction (upward), not 'the other side'",
+  "find": "சத்தம் மறுபக்கம் போகும் என்று அவன் ஒருபோதும் நினைத்ததே இல்லை.",
+  "replace": "சத்தம் மறுதிசையில் போகும் என்று அவன் ஒருபோதும் நினைத்ததே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'He'll have that to use' means he'll use it as an excuse, not to tease his father",
+  "find": "இதை வைத்து அவன் அவரைக் கேலி செய்வான்.",
+  "replace": "இதை வைத்து அவன் அவரிடம் சாக்கு சொல்வான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'It's only sandy' means the soil is just sandy, not 'it's only sand'",
+  "find": "மணல் தான், அவ்வளவுதான்.",
+  "replace": "மணல் கலந்த மண் தான், அவ்வளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'sixty courses of brick' is sixty layers of brick, not sixty rows",
+  "find": "அதுக்கு மேலே அறுபது வரிசை செங்கல் இருக்கு.",
+  "replace": "அதுக்கு மேலே அறுபது அடுக்கு செங்கல் இருக்கு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'remember him' means they will recall him (and stop digging), not 'remind themselves'",
+  "find": "அவன் கத்தினால் அவர்கள் அவனை நினைவுபடுத்திக்கொள்வார்கள், பிறகு நிறுத்திவிடுவார்கள்.",
+  "replace": "அவன் கத்தினால் அவர்கள் அவனை நினைவுபடுத்திக்கொள்வார்கள், பிறகு தோண்டுவதை நிறுத்திவிடுவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'cleared' means cleared out (the well), not 'fixed'",
+  "find": "அதைச் சரி பண்ண முடியுமான்னு பார்க்க",
+  "replace": "அதைத் தூர்வார முடியுமான்னு பார்க்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'put a stone over it' means covered it with a stone, not 'closed it above it'",
+  "find": "அதுக்கு மேலே ஒரு கல்லைப் போட்டு மூடிட்டாங்க.",
+  "replace": "அதன் மேலே ஒரு கல்லைப் போட்டு மூடிட்டாங்க.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'he was by himself' means he came alone, not 'came by himself' as a separate clause",
+  "find": "அப்பா திரும்பி வந்தபோது தனியாகவே வந்தார்.",
+  "replace": "அப்பா திரும்பி வந்தபோது அவர் தனியாகவே வந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'come through with a drum' means they passed through with a drum, not 'brought the drum'",
+  "find": "அரசனின் ஆட்கள் பறையைக் கொண்டு வந்திருந்தார்கள்.",
+  "replace": "அரசனின் ஆட்கள் பறையுடன் வழியே வந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'In here it comes through the bricks' means the sound comes through the bricks into where he is; 'கீழே' (down below) is added and 'வந்தது' should be 'வருகிறது'",
+  "find": "இங்கே கீழே அது செங்கல்களைத் தாண்டியே வந்தது.",
+  "replace": "இங்கே அது செங்கல்களைத் தாண்டியே வருகிறது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'peg' is ஆப்பு, not ஆணி (nail); earlier pages fixed 'pegs' as கொடிகள்",
+  "find": "அவன் ஒரு ஆணியைப் பிடித்துக்கொண்டான்.",
+  "replace": "அவன் ஒரு கொடியைப் பிடித்துக்கொண்டான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'twenty hands' is a measure of height (இருபது கை), not இருபது முழம் (fathoms)",
+  "find": "இருபது முழம் மேலே",
+  "replace": "இருபது கை உயரத்தில் மேலே",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'he's banging up it like a bucket' — he is being hauled up, hitting the wall; 'வாளி போல சுவரில் இடித்துக்கொண்டே' is unclear",
+  "find": "வாளி போல அவன் சுவரில் இடித்துக்கொண்டே மேலே வந்தான்.",
+  "replace": "வாளி போல அவன் சுவரில் இடித்துக்கொண்டே மேலே இழுக்கப்பட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'it is climbing after him' — the roaring wind is climbing after him, not 'பின்னால்'",
+  "find": "அது அவன் பின்னால் ஏறி வந்தது.",
+  "replace": "அது அவனைத் தொடர்ந்து மேலே ஏறி வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'a dip there like the inside of a funnel' — the dip is like the inside of a funnel; the Tamil sentence has no verb and reads oddly",
+  "find": "ஒரு புனல் உள்ளே இருப்பது போல ஒரு பள்ளம்.",
+  "replace": "ஒரு புனலின் உட்பகுதி போல ஒரு பள்ளம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'two hands deep' is two arm-lengths (முழம்), not two hands; and 'wide, and dry' describes the well, so it should not be a separate sentence with 'it was'",
+  "find": "இரண்டு முழம் ஆழம். அகலமாக, வறண்டதாக இருந்தது.",
+  "replace": "இரண்டு முழம் ஆழம். அகலமாகவும் வறண்டதாகவும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'peg' is ஆப்பு, not ஆணி (nail); and 'he does the pegs himself' means he makes them himself",
+  "find": "ஒரு ஆணியைச் சீராக்கிக்கொண்டிருந்தார். ஆணிகளை அவரே செய்வார்.",
+  "replace": "ஒரு ஆப்பைச் சீராக்கிக்கொண்டிருந்தார். ஆப்புகளை அவரே செய்வார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'He used to call him' means the elder brother used to call the boy by something that wasn't a name; the Tamil has the boy calling the brother",
+  "find": "அவனை ஒரு பெயர் இல்லாத ஏதோ ஒன்று என்று அழைப்பான்.",
+  "replace": "அவன் அவனை ஒரு பெயர் இல்லாத ஏதோ ஒன்று என்று அழைப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'creak' is a creaking sound, not a squeak (கிறீச்சல்)",
+  "find": "ஒரு கிறீச்சல் சத்தம்.",
+  "replace": "ஒரு கிரீச் சத்தம்.",
+  "kept": false
+ }
+]

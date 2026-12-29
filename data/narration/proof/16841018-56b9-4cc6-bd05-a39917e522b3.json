@@ -1,0 +1,218 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'a row of saints, and half a saint' — 'அரை ஞானி' means half a sage, not a saint cut off halfway; also 'ஞானிகள்' for saints should match the story's word for saint",
+  "find": "ஒரு வரிசை ஞானிகள், அரை ஞானி, அப்புறம் செங்கல்",
+  "replace": "ஒரு வரிசை புனிதர்கள், பாதி புனிதர், அப்புறம் செங்கல்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'forty-one and a half' — 'நாற்பத்தொன்றரை' means forty-one point five, not forty-one and a half akkam",
+  "find": "நாற்பத்தொன்றரை அக்கம்",
+  "replace": "நாற்பத்தொன்று அரை அக்கம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'with the sun on him' — 'வெயில் அவர் மேலே விழுந்து' is an unfinished phrase; needs a verb",
+  "find": "தினமும் அதே நேரத்துல, வெயில் அவர் மேலே விழுந்து.",
+  "replace": "தினமும் அதே நேரத்துல, வெயில் அவர் மேலே விழுந்துகொண்டிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'on his way to be sorry' is not 'for the purpose of going and being sorry'; the Tamil reads as if he went there to feel sorry",
+  "find": "முகாமின் வேறொரு பக்கம் போய் வருத்தப்படுவதற்காகப் போய்க்கொண்டிருந்தார்.",
+  "replace": "முகாமின் வேறொரு பக்கத்தில் வருத்தப்படப் போய்க்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'had eaten too much' is a state, not 'has eaten too much' as a habit; also 'had a monkey' is past, and 'he really had an eye for it' means he appreciated them, not that he had a good eye",
+  "find": "இவன் மேளம் அடிக்கிறான், இவன் அதிகமா சாப்பிட்டிருக்கான், அவனுக்கு ஒரு குரங்கு இருக்கு. அவர் குலுங்கிச் சிரித்தார். அவருக்கு அதில் நல்ல கண் இருந்தது.",
+  "replace": "இவன் மேளம் அடிக்கிறான், இவன் அதிகமா சாப்பிட்டிருக்கான், அவனுக்கு ஒரு குரங்கு இருந்தது. அவர் குலுங்கிச் சிரித்தார். அவருக்கு அதில் நல்ல மதிப்பு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'they laugh till they have to put their pots down' — the Tamil says they laugh and laugh and have to put the pot down, losing the 'till'",
+  "find": "சிரிச்சு சிரிச்சு பாத்திரத்தைக் கீழே வைக்க வேண்டியிருக்கும்.",
+  "replace": "சிரிச்சு சிரிச்சு பாத்திரத்தைக் கீழே வைக்கிற அளவுக்கு சிரிப்பாங்க.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'hands folded across his front' is not 'tied across his stomach'; 'கட்டியிருக்கான்' suggests tying",
+  "find": "கைகளை வயிற்றின் குறுக்கே கட்டியிருக்கான், அப்படி. ஆமா, நீங்க கட்டியிருக்கிற மாதிரி.",
+  "replace": "கைகளை வயிற்றின் குறுக்கே மடித்து வைத்திருக்கான், அப்படி. ஆமா, நீங்க மடித்து வைத்திருக்கிற மாதிரி.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'went out of his face by degrees' — the Tamil says the news disappeared, not that it faded from his face",
+  "find": "மற்றவர் பற்றிய நல்ல செய்தி அவர் முகத்திலிருந்து படிப்படியாக மறைந்தது.",
+  "replace": "மற்றவர் பற்றிய நல்ல செய்தி அவர் முகத்திலிருந்து படிப்படியாக மறையத் தொடங்கியது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'as close as somebody at the next mat' means very near, but the Tamil says 'far away'",
+  "find": "கல்யாணத்தில் பக்கத்து விரிப்பில் உட்கார்ந்திருப்பவர் தூரத்தில் இருப்பது போல",
+  "replace": "கல்யாணத்தில் பக்கத்து விரிப்பில் உட்கார்ந்திருப்பவர் அருகில் இருப்பது போல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'couldn't do cruel' means he was incapable of cruelty, not 'couldn't carve cruelly'",
+  "find": "அவள் அப்பாவால் கொடுமையாகச் செதுக்க முடியாது",
+  "replace": "அவள் அப்பாவால் கொடுமையாக இருக்க முடியாது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'cross-legged' is not 'folding the legs' (மடித்து) but sitting with legs crossed",
+  "find": "கால்களை மடித்து உட்கார்ந்திருந்தான்",
+  "replace": "கால்களை மடக்கி உட்கார்ந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'It had his nose' — the imp has the father's nose; 'அவனுக்கு' makes it the imp's own",
+  "find": "அவனுக்கு அவருடைய மூக்கு இருந்தது",
+  "replace": "அதற்கு அவருடைய மூக்கு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'It had a crease in the chin' — the imp's chin, not the father's",
+  "find": "தாடையில் ஒரு மடிப்பு இருந்தது",
+  "replace": "அதன் தாடையில் ஒரு மடிப்பு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'my father's grandfather' is the speaker's great-grandfather, not 'our father's grandfather'",
+  "find": "எங்க அப்பாவோட தாத்தா அதுல வேலை செஞ்சாரு",
+  "replace": "என் அப்பாவோட தாத்தா அதுல வேலை செஞ்சாரு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'The king's name's going round the bottom' — the name is carved around the base, not 'going round'",
+  "find": "அடிப்பாகத்துல ராஜாவோட பேர் சுத்திக்கிட்டு இருக்கு",
+  "replace": "அடிப்பாகத்துல ராஜாவோட பேர் சுற்றி வட்டமா செதுக்கியிருக்கு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'To a family from here' means the groom's family is from here; 'இங்கேயிருந்து ஒரு குடும்பத்துக்கு' reads as the marriage being to a family from here — keep but clarify",
+  "find": "இங்கேயிருந்து ஒரு குடும்பத்துக்கு",
+  "replace": "இங்கே இருக்கிற ஒரு குடும்பத்துக்கு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'she was nearly sorry' — 'கொஞ்சம்' weakens it; 'கிட்டத்தட்ட' is closer",
+  "find": "ஒரு நிமிடம் அவளுக்குக் கொஞ்சம் வருத்தமாக இருந்தது",
+  "replace": "ஒரு நிமிடம் அவளுக்குக் கிட்டத்தட்ட வருத்தமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'It could come off' — the tally could be removed; 'எடுக்கலாம்' is fine but 'கழற்றலாம்' is the natural word for taking off something worn",
+  "find": "அதை எடுக்கலாம்",
+  "replace": "அதைக் கழற்றலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "the amount was fixed earlier as 'நாற்பத்தொன்று அரை அக்கம்'; here it reads as forty-one and a half",
+  "find": "\"நாற்பத்தொன்றரை,\" என்றாள் அருவி.",
+  "replace": "\"நாற்பத்தொன்று அரை அக்கம்,\" என்றாள் அருவி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong number: the English says twelve, not twelve-and-a-half",
+  "find": "பன்னெண்டை எண்ணி",
+  "replace": "பன்னிரண்டை எண்ணி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'held it out at arm's length' is 'கையை நீட்டிப் பிடித்தார்', which reads as holding his own hand; the chisel is held out",
+  "find": "உளியை எடுத்து ஒரு கண்ணை மூடி, கருவூல அதிகாரியின் தலை நோக்கி கையை நீட்டிப் பிடித்தார்.",
+  "replace": "உளியை எடுத்து ஒரு கண்ணை மூடி, கருவூல அதிகாரியின் தலை நோக்கி கையை நீட்டி உளியைப் பிடித்துக் காட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'with a ring in it' means the ear has a ring (an earring) in it, not 'putting a ring'",
+  "find": "ஒரு நீளமான தொங்கும் காதை, வளையம் போட்டு, வெளியே கொண்டு வந்தார்",
+  "replace": "ஒரு நீளமான தொங்கும் காதை, அதில் ஒரு வளையத்தோடு, வெளியே கொண்டு வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'dropped off' means it broke off and fell; 'உடைந்து விழுந்தது' is fine but 'கீழ்ப்பாதி' should be 'கீழ்ப்பகுதி'",
+  "find": "காதின் கீழ்ப்பாதி உடைந்து விழுந்தது",
+  "replace": "காதின் கீழ்ப்பகுதி உடைந்து விழுந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'He thought that it was better' — 'நல்லா இருக்குனு' is spoken; keep but 'மறு பக்கம்' should be 'மறுபக்கம்'",
+  "find": "முதலில் ஒரு பக்கம், பிறகு மறு பக்கம்",
+  "replace": "முதலில் ஒரு பக்கம், பிறகு மறுபக்கம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'ask for work on somebody's cattle shed' — 'தொழுவத்தில் வேலை கேட்கலாம்' is fine; 'யாராவது ஒருத்தரின்' is awkward",
+  "find": "யாராவது ஒருத்தரின் தொழுவத்தில் வேலை கேட்கலாம்",
+  "replace": "யாராவது ஒருவரின் தொழுவத்தில் வேலை கேட்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'door-guards' is plural; Tamil has singular 'வாசல் காவலன்'",
+  "find": "சிங்கம், வாசல் காவலன், விரிசல் விழுந்த தேவதை",
+  "replace": "சிங்கங்கள், வாசல் காவலர்கள், விரிசல் விழுந்த தேவதை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'holding up as much of that wall as there was ever going to be' — 'தாங்கிக்கொண்டு' should be 'தாங்கிப் பிடித்துக்கொண்டு'",
+  "find": "அந்தச் சுவரில் இனி எவ்வளவு இருக்குமோ அதைத் தாங்கிக்கொண்டு",
+  "replace": "அந்தச் சுவரில் இனி எவ்வளவு இருக்குமோ அதைத் தாங்கிப் பிடித்துக்கொண்டு",
+  "kept": false
+ }
+]

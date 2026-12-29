@@ -1,0 +1,226 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English says the plasterer puts on as much as the painter can do; the Tamil says the painter does it, mixing up who does what",
+  "find": "ஓவியர் ஒரு நாளில் செய்யக்கூடிய அளவுக்கு மட்டுமே பூசுபவன் பூசுவான்",
+  "replace": "பூசுபவன், ஓவியர் ஒரு நாளில் செய்யக்கூடிய அளவுக்கு மட்டுமே பூசுவான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "the English says she plastered under some of those figures; the Tamil says she had plastered under them, losing the sense of her doing it now",
+  "find": "அவர்களில் சிலருக்குக் கீழே அவள்தான் பூச்சு பூசியிருந்தாள்",
+  "replace": "அவர்களில் சிலருக்குக் கீழே அவள் பூச்சு பூசினாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'toe' is கால் விரல், not கால்விரல் (which reads as 'leg-finger')",
+  "find": "கால்விரல் முதல் தலை உச்சி வரை",
+  "replace": "கால் விரல் முதல் தலை உச்சி வரை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'he was pleased' refers to the elephant, not 'it was happy' as a separate statement; also 'only about nine lines' — 'about' left out",
+  "find": "அங்கே ஒரு யானை நடந்துகொண்டிருந்தது, அது மகிழ்ச்சியாக இருந்தது. அதற்கு ஒன்பது கோடுகள்தான்.",
+  "replace": "அங்கே ஒரு யானை நடந்துகொண்டிருந்தது, அது மகிழ்ச்சியாக இருந்தது. அதற்கு ஒன்பது கோடுகள்தான் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'being silly' is விளையாட்டுத்தனம், not கோமாளித்தனம் (clowning)",
+  "find": "கோமாளித்தனம் செய்யும் குழந்தைக்காகக் காத்திருப்பது போலக் காத்திருந்தார்",
+  "replace": "விளையாட்டுத்தனம் செய்யும் குழந்தைக்காகக் காத்திருப்பது போலக் காத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'quick' here means quicklime (சுண்ணாம்பு விரைவாகக் காய்கிறது is a misreading); the old man says the lime is 'quick'",
+  "find": "அது விரைவாகக் காய்கிறது என்று கத்தினார்",
+  "replace": "அது சுண்ணாம்பு விரைவாகக் காய்கிறது என்று கத்தினார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'in and out of all the kings' — the sound echoed in and out among the painted kings, not 'inside all the kings'",
+  "find": "எல்லா அரசர்களுக்குள்ளும் உள்ளேயும் வெளியேயும் போய் வந்தது",
+  "replace": "எல்லா அரசர்களுக்கு இடையேயும் உள்ளேயும் வெளியேயும் போய் வந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'It was the cart' is not 'வண்டியில வந்ததுதான்' (that's what he came in the cart); it means the cart was the cause",
+  "find": "வண்டியில வந்ததுதான்",
+  "replace": "வண்டிதான் காரணம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'laid it narrower' — she laid the plaster, not painted; and 'a piece as wide as a window' is a patch of plaster, not a cloth",
+  "find": "மறுநாள் அவள் அதை மேலும் குறுகலாகப் பூசினாள். அதைப் பற்றி எதுவும் சொல்லவில்லை. ஒரு ஜன்னல் அகலம் கொண்ட துண்டை அவரால் செய்ய முடியும் என்று நினைத்திருந்தாள்.",
+  "replace": "மறுநாள் அவள் அதை மேலும் குறுகலாகப் பூசினாள். அதைப் பற்றி எதுவும் சொல்லவில்லை. ஒரு ஜன்னல் அகலம் கொண்ட பகுதியை அவரால் பூச முடியும் என்று நினைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a strip left over' is a strip of plaster, not a piece of cloth",
+  "find": "கீழே ஒரு துண்டு மீதமிருந்தது",
+  "replace": "கீழே ஒரு பட்டை மீதமிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'two hands less' means two hand-widths less, not 'two hands' as a measure word alone",
+  "find": "இரண்டு கை அளவு குறைவாகச் செய்தாள்",
+  "replace": "இரண்டு கை அளவு குறைவாகப் பூசினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'laid a small one' — she laid a small patch of plaster, not painted a cloth",
+  "find": "மேளத்துக்காக ஒரு சிறிய துண்டு பூசினாள்",
+  "replace": "மேளத்துக்காக ஒரு சிறிய பகுதியைப் பூசினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'along an edge where it wouldn't show' — the Tamil says 'through an edge that wouldn't be seen', losing 'along' and the sense of a seam",
+  "find": "தெரியாத ஒரு விளிம்பு வழியாக",
+  "replace": "தெரியாத ஒரு விளிம்பின் வழியே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'She'd find herself looking at Ottan's ear and thinking' — the Tamil says 'she noticed herself thinking', which is awkward and changes the sense",
+  "find": "ஒத்தனின் காதைப் பார்த்துக்கொண்டே அரைக் காலை என்று நினைப்பதை அவள் கவனித்தாள்.",
+  "replace": "ஒத்தனின் காதைப் பார்த்துக்கொண்டே அரைக் காலை என்று நினைப்பதை அவள் கவனித்துக்கொண்டிருப்பாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'You're mean with your lime' — 'பிசினறீங்க' is not a Tamil word; it should say he is stingy with the lime",
+  "find": "சுண்ணாம்பை வெச்சு பிசினறீங்க",
+  "replace": "சுண்ணாம்பை வைத்து பிசின்னு பண்றீங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'I'd do a wall as big as a sail' — 'கப்பல் பாய்' is a ship's sail; the English is just 'a sail'",
+  "find": "கப்பல் பாய் அளவு பெரிய சுவரை",
+  "replace": "பாய் அளவு பெரிய சுவரை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'He couldn't put it on as fast as I took it off him' — the Tamil says he couldn't plaster before I finished taking it, which is wrong",
+  "find": "நான் எடுத்து முடிப்பதற்கு முன்னே அவனால் பூச முடியாது.",
+  "replace": "நான் அவனிடமிருந்து எடுத்து முடிப்பதற்கு முன்னே அவனால் பூச முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'I don't believe I ever said good morning to him' — the Tamil has 'not even once' misplaced and reads awkwardly",
+  "find": "அவனுக்கு ஒரு தடவை கூடக் காலை வணக்கம் சொல்லியிருக்க மாட்டேன்னு நினைக்கிறேன்?",
+  "replace": "அவனுக்கு ஒரு தடவை கூடக் காலை வணக்கம் சொல்லியிருக்க மாட்டேன்னு நினைக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'warmed your hands at it' means the painting was warm with life; 'குளிர்காய' means warming oneself in cold, wrong meaning",
+  "find": "அதைப் பார்த்து உங்கள் கைகளைக் கூடக் குளிர்காய வைத்துக்கொள்ளலாம்",
+  "replace": "அதைப் பார்த்தால் உங்கள் கைகள்கூடக் கதகதப்பாகும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'between that and his collar' — 'அந்தப் பூவுக்கும்' is fine, but 'வந்துகொண்டிருந்தார்' for 'riding along' should be 'சென்றுகொண்டிருந்தார்'",
+  "find": "காதுக்குப் பின்னால் ஒரு பூவோடு வந்துகொண்டிருந்தார்",
+  "replace": "காதுக்குப் பின்னால் ஒரு பூவோடு சென்றுகொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'Now, I mean' means 'I mean now, at present'; 'இப்போ, சொல்றேன்' is meaningless",
+  "find": "\"இப்போ, சொல்றேன்.\"",
+  "replace": "\"இப்போதைய நிலையில, சொல்றேன்.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'thicker' means thicker paint, not heavier; 'கனமா' is wrong",
+  "find": "\"அது கனமா இருந்தா என்ன?\"",
+  "replace": "\"அது கெட்டியா இருந்தா என்ன?\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'beat it for twice as long' — the English says twice as long, not double time; and 'with hemp in it' is about the coat, not something to add",
+  "find": "இரட்டிப்பு நேரம் அடிக்க வேண்டும், அதில் சணல் சேர்க்க வேண்டும்.",
+  "replace": "அதை இரண்டு மடங்கு நேரம் அடிக்க வேண்டும், அதில் சணல் இருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'she strained' — she strained the mixture, not 'filtered' it; 'passage' should match the word used elsewhere (வழித்தடம்)",
+  "find": "ஒத்தன் அடித்தான், அவள் வடிகட்டினாள்.",
+  "replace": "ஒத்தன் அடித்தான், அவள் வடிகட்டிப் பிழிந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'put up his cheek' — he raised his cheek to the plaster, not 'brought it near'",
+  "find": "கன்னத்தை அருகில் கொண்டு போனார்",
+  "replace": "கன்னத்தை உயர்த்தி வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a good mouthful of water' — the Tamil word order makes it mean 'water the size of a mouth'",
+  "find": "அதுல நல்ல தண்ணீர் வாயளவு இருக்கு.",
+  "replace": "அதுல ஒரு வாய் நிறைய தண்ணீர் இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the saint' — the figure being painted is a saint; 'துறவி' is a monk/ascetic, not the word used for the saint in this story",
+  "find": "துறவி ஏதோ சொல்லப் போகிறவர் போல இருந்தார்",
+  "replace": "அந்த மகான் ஏதோ சொல்லப் போகிறவர் போல இருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'his friend on the horse' — the friend is the one on the horse; 'குதிரையின் மேல் இருப்பவனிடம்' loses 'friend'",
+  "find": "குதிரையின் மேல் இருப்பவனிடம் அதைச் சொல்லப் போகிறார்.",
+  "replace": "குதிரையின் மேல் இருக்கும் தன் நண்பனிடம் அதைச் சொல்லப் போகிறார்.",
+  "kept": true
+ }
+]

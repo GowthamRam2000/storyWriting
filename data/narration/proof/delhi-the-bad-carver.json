@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 14,
+  "why": "wrong meaning: 'just going to fall' is a present state, not 'about to fall now'",
+  "find": "அது இப்போதுதான் விழப்போகிறது.",
+  "replace": "அது விழப்போகிறது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'It is not a donkey' is a statement, not a command",
+  "find": "அது கழுதை இல்ல.",
+  "replace": "அது கழுதை இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong word: 'points' (chisels) is உளிகள், not உளிகள்? — 'உளிகள்' is correct for chisels; 'bench' is மேசை (table), should be பெஞ்ச்",
+  "find": "மேசையைப் பார்த்தான்.",
+  "replace": "பெஞ்சைப் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong meaning: 'it is not the man who gets into trouble' — தண்டனை அவனுக்கு இல்ல is ambiguous; should say the man is not the one punished",
+  "find": "தண்டனை அவனுக்கு இல்ல.",
+  "replace": "தண்டனை அவனுக்குத்தான் கிடைக்கும் என்று இல்ல.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'slip' here means to make a slip (a mistake), not 'be wrong'",
+  "find": "நீங்க தவறணும்,\" என்றான் ருகன். \"முதல் அடியிலேயே தவறணும், குறுக்கே.",
+  "replace": "நீங்க தவறு செய்யணும்,\" என்றான் ருகன். \"முதல் அடியிலேயே தவறு செய்யணும், குறுக்கே.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'Do the foot' is a carving term (the foot of the stone), not 'that footstep'",
+  "find": "\"அந்தக் காலடியைச் செய்யுங்க!\"",
+  "replace": "\"கல்லின் அடிப்பகுதியைச் செய்யுங்க!\"",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "same term as paragraph 3 must be kept consistent",
+  "find": "\"சரி, நான் அந்தக் காலடியைச் செய்யிறேன்.\"",
+  "replace": "\"சரி, நான் கல்லின் அடிப்பகுதியைச் செய்யிறேன்.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'a block of stone' is a single stone block, not a 'stone group'",
+  "find": "ஒவ்வொருவரின் கால்களுக்கு நடுவே ஒரு கல் தொகுதி.",
+  "replace": "ஒவ்வொருவரின் கால்களுக்கு நடுவே ஒரு கல் துண்டு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "same term as paragraph 5 must be kept consistent",
+  "find": "கல் தொகுதியையே பார்த்துக்கொண்டிருந்தார்.",
+  "replace": "கல் துண்டையே பார்த்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong meaning: 'Yes!' is an exclamation of triumph, not 'ஆமா'",
+  "find": "\"ஆமா!\" என்றான் ருகன் மூச்சை அடக்கி.",
+  "replace": "\"ஆமாம்!\" என்றான் ருகன் மூச்சை அடக்கி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'hands behind his back' is hands clasped behind, not tied; 'sniffed' is மூக்கைச் சிந்தினார், not 'blew his nose'",
+  "find": "கையை முதுகுக்குப் பின்னால் கட்டிக்கொண்டு வரிசையில் வந்தார். அவர்கள் முன்னால் நின்றார். தலையை ஒரு பக்கம் சாய்த்துப் பார்த்தார். மூக்கைச் சிந்தி நடந்து போனார்.",
+  "replace": "கைகளை முதுகுக்குப் பின்னால் வைத்துக்கொண்டு வரிசையில் வந்தார். அவர்கள் முன்னால் நின்றார். தலையை ஒரு பக்கம் சாய்த்துப் பார்த்தார். மூக்கைச் சிந்திக்கொண்டே நடந்து போனார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'his breath was smoking' means his breath showed as vapour; the Tamil reads as if his breath was going away as steam",
+  "find": "மூச்சு ஆவியாகப் போய்க்கொண்டிருந்தது.",
+  "replace": "மூச்சு ஆவியாக வெளியேறிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'at the very end of the winter' is the end of winter, not 'the last day'",
+  "find": "குளிர்காலத்தின் கடைசி நாளில் இன்னும் பிடித்துக்கொண்டிருக்கிறது.",
+  "replace": "குளிர்காலத்தின் கடைசிக் கட்டத்திலும் இன்னும் பிடித்துக்கொண்டிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'over them' means bending over them, not standing on them",
+  "find": "அவர்கள் மேல் நின்றுகொண்டிருந்தார்",
+  "replace": "அவர்கள் மேல் குனிந்துகொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'He looked at him' — Rukan is the one looking at Ziyad, not Ziyad looking at Rukan",
+  "find": "அவனையும், சதுக்கத்தையும், கம்பளத்தில் இருக்கும் அதிகாரியையும் பார்த்தார்",
+  "replace": "அவனையும், சதுக்கத்தையும், கம்பளத்தில் இருக்கும் அதிகாரியையும் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'find out where he was' — he was dazed, not discovering his location",
+  "find": "தான் எங்கே இருக்கிறோம் என்று அவர் தெரிந்துகொள்வதைப் பார்க்க முடிந்தது",
+  "replace": "தான் எங்கே இருக்கிறார் என்று அவர் உணர்வதைப் பார்க்க முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'a hair's breadth off' — the finger was held just above the leaf, not along it",
+  "find": "இலையின் மேல் ஒரு முடி அளவு இடைவெளியில் விரலை வைத்து, அதன் வழியே நகர்த்தினார்",
+  "replace": "இலையின் மேல் ஒரு முடி அளவு இடைவெளியில் விரலை வைத்து, அதைத் தொடர்ந்து நகர்த்தினார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'There was no ink left in his pen' — the pen had run out of ink",
+  "find": "பேனாவில் மை தீர்ந்துவிட்டது",
+  "replace": "பேனாவில் மை இல்லாமல் போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'shouted at him' is not 'picked a quarrel'",
+  "find": "யாரும் அவரைக் கத்தி வம்பிழுக்கவில்லை",
+  "replace": "யாரும் அவரைக் கத்தவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'hot as they were' means the lentils were still hot when tied; the Tamil reads as a separate statement",
+  "find": "பருப்பை ஒரு துணியில் கட்டினாள். சூடாக இருந்ததே.",
+  "replace": "பருப்பை, சூடாக இருந்தபோதே, ஒரு துணியில் கட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'points' here are chisels; 'உளிகள்' is right, but 'கருவிகள்' in the next line should match",
+  "find": "\"அங்கே வேற கருவிகள் இருக்கும்,\"",
+  "replace": "\"அங்கே வேற உளிகள் இருக்கும்,\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'he did not say that he wished it' means he did not say he wished it had not happened; the Tamil says the opposite",
+  "find": "ஆனால் அப்படி நடந்திருக்க வேண்டும் என்று அவர் சொல்லவில்லை.",
+  "replace": "ஆனால் அப்படி நடக்காமல் இருந்திருக்கக் கூடாதா என்று அவர் சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'stone-men' is a compound; 'கல் ஆட்கள்' reads awkwardly",
+  "find": "நானூறு கல் ஆட்கள்.",
+  "replace": "நானூறு கல் மனிதர்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'men from Delhi had carved it' — the Tamil adds 'வந்த' (who came)",
+  "find": "டெல்லியிலிருந்து வந்த ஆட்கள் அதைச் செதுக்கியிருக்கிறார்கள்.",
+  "replace": "டெல்லியைச் சேர்ந்த ஆட்கள் அதைச் செதுக்கியிருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the block' was fixed earlier as 'கல் துண்டு'; 'கல் தொகுதி' is a different word",
+  "find": "கல் தொகுதி இன்னும் அங்கேயே இருந்தது.",
+  "replace": "கல் துண்டு இன்னும் அங்கேயே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'He was fifty before it looked like a city again' — the Tamil says the city became fifty years old",
+  "find": "மறுபடி நகரம் போல ஆக ஐம்பது வயது ஆனது.",
+  "replace": "மறுபடி நகரம் போல ஆக அவனுக்கு ஐம்பது வயது ஆனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'Somebody was always bending over it' — singular, not plural 'they'",
+  "find": "யாராவது எப்போதும் அதன் மேல் குனிந்து, கையை நீட்டி, அதைத் தட்டிவிடுவார்கள்.",
+  "replace": "யாராவது எப்போதும் அதன் மேல் குனிந்து, கையை நீட்டி, அதைத் தட்டிவிடுவார்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'cut each other out of the sky' means to cut down each other's kites, not to cut each other",
+  "find": "ஒருவரையொருவர் வானத்திலிருந்து அறுத்து விழுத்த முயற்சி செய்து கொண்டிருந்தார்கள்",
+  "replace": "ஒருவரையொருவர் பட்டத்தை வானத்திலிருந்து அறுத்து விழுத்த முயற்சி செய்து கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he'd come' refers to Jaimal coming with his fifty rupees, not Bhagat",
+  "find": "மறுநாளே அவர் ஐம்பது ரூபாயைக் கையில் வைத்துக்கொண்டு வந்திருந்தார். அவர் கண்களில் நீர் இருந்தது.",
+  "replace": "மறுநாளே ஜெய்மல் ஐம்பது ரூபாயைக் கையில் வைத்துக்கொண்டு வந்திருந்தார். அவர் கண்களில் நீர் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'she remembered' is turned into 'it came to her mind that there was nothing'",
+  "find": "பிறகு அதை அறுக்க எதுவுமே இல்லை என்று அவள் நினைவுக்கு வந்தது.",
+  "replace": "பிறகு அதை அறுக்க எதுவுமே இல்லை என்று அவளுக்கு நினைவு வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'saving it up' means holding back for the big moment, not protecting",
+  "find": "இருவரும் அதைக் காப்பாற்றி வைத்திருந்தார்கள்",
+  "replace": "இருவரும் அதைக் கட்டி வைத்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: people were pulling in their own kites to watch, not pulling them out",
+  "find": "மக்கள் பார்ப்பதற்காகத் தங்கள் பட்டங்களை இழுத்து விட்டுக்கொண்டிருந்தார்கள்",
+  "replace": "மக்கள் பார்ப்பதற்காகத் தங்கள் பட்டங்களை இழுத்து உள்ளே கொண்டு வந்துகொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'not any bigger than two leaves' means no larger than, not bigger than",
+  "find": "இரண்டு இலைகளை விடப் பெரிதாக இல்லாத அளவுக்குச் சென்றன",
+  "replace": "இரண்டு இலைகளை விடப் பெரியதாக இல்லாத அளவுக்குச் சென்றன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: he had leather on his fingers (a thimble), not leather in them",
+  "find": "விரல்களில் தோல் இருந்தது",
+  "replace": "விரல்களில் தோல் கவசம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'pulled in, and they let go' is about the kite string, not pulling and letting go in general",
+  "find": "அவர்கள் இழுத்தார்கள், விட்டார்கள்.",
+  "replace": "அவர்கள் நூலை இழுத்தார்கள், விட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'it got to him' means it struck him emotionally, not attacked him",
+  "find": "அது அவரைத் தாக்கியதை அவள் பார்த்தாள். அது இருவரையும் ஒரே நேரத்தில் தாக்கியது.",
+  "replace": "அது அவரை உருக்குலைத்ததை அவள் பார்த்தாள். அது இருவரையும் ஒரே நேரத்தில் உருக்குலைத்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'fall' here means faces falling in shame, not wilting",
+  "find": "இவ்வளவு முகங்கள் ஒரே நேரத்தில் வாடுவதை அவள் அதுவரை பார்த்ததே இல்லை.",
+  "replace": "இவ்வளவு முகங்கள் ஒரே நேரத்தில் தாழ்வதை அவள் அதுவரை பார்த்ததே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'too angry to' means they were too angry to saw, not that anger stopped them from doing more",
+  "find": "கோபம் அதற்கு மேல் விடவில்லை",
+  "replace": "கோபத்தில் அரைக்க முடியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'sawing' is அறுப்பது, not அரைப்பது (grinding)",
+  "find": "அவர்கள் அரைப்பதை நிறுத்தியிருந்தார்கள்",
+  "replace": "அவர்கள் அறுப்பதை நிறுத்தியிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'hands in the air' is கைகளை உயர்த்தி, not காற்றில் (in the wind)",
+  "find": "கைகளைக் காற்றில் உயர்த்தி",
+  "replace": "கைகளை உயர்த்தி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'twenty-one years of it' means twenty-one years of talking/arguing, not 'talk of twenty-one years'",
+  "find": "இருபத்தொரு வருடங்களின் பேச்சு இருந்தது",
+  "replace": "இருபத்தொரு வருடங்களாக அவர்கள் பேசிக்கொண்டிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'They were quite nice about it' means they were polite, not that they behaved well about it; 'அதைப் பற்றி' is also wrong",
+  "find": "அவர்கள் அதைப் பற்றி மிக நன்றாகவே நடந்துகொண்டார்கள்",
+  "replace": "அவர்கள் அதைப் பற்றி மிகவும் நயமாகவே பேசினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He could have told them the sun was up' — the conditional is lost; 'சொல்லியிருந்தாலும்' reads as 'even if he had said'",
+  "find": "சூரியன் உதித்துவிட்டது என்று அவர் சொல்லியிருந்தாலும்",
+  "replace": "சூரியன் உதித்துவிட்டது என்று அவர் சொல்லியிருந்தால் கூட",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'She never got to like it' means she never came to like it, not that she could not like it",
+  "find": "அதை அவளால் ஒருபோதும் பிடிக்க முடியவில்லை",
+  "replace": "அதை அவளுக்கு ஒருபோதும் பிடிக்கவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'Basant' is the kite festival; 'பசந்த் நாளில்' is unclear",
+  "find": "பசந்த் நாளில் அவர் தனியாகவே கொட்டகைக்கு மேலே போவார்.",
+  "replace": "பசந்த் பண்டிகை நாளில் அவர் தனியாகவே கொட்டகைக்கு மேலே போவார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'It was all on one side' means the kite was lopsided, not that it leaned to one side",
+  "find": "அது ஒரு பக்கமாகவே சாய்ந்திருந்தது.",
+  "replace": "அது ஒரு பக்கமாகவே சரிந்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'He stood there and he struggled with it' — the struggle is with the words he was about to say",
+  "find": "அவர் அங்கே நின்று போராடினார்.",
+  "replace": "அவர் அங்கே நின்று அதனுடன் போராடினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'He watched it happen, the whole way down' means he watched the kite fall all the way down",
+  "find": "அது நடப்பதை அவர் முழுவதுமாகப் பார்த்தார்.",
+  "replace": "அது கீழே விழுந்து கொண்டே போவதை அவர் முழுவதுமாகப் பார்த்தார்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,250 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'down to Kilur' is 'கீழே' (downwards), not 'கீழூருக்குக் கீழே'",
+  "find": "ஒரு பலகை தண்ணீரைக் கீழூருக்குக் கீழே அனுப்பும்",
+  "replace": "ஒரு பலகை தண்ணீரைக் கீழே கீழூருக்கு அனுப்பும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "ash gourd is வெள்ளைப் பூசணி, not சாம்பல் பூசணிக்காய் (word-for-word 'ash')",
+  "find": "ஒரு சாம்பல் பூசணிக்காய் கொண்டுபோய் கொடுப்பேன்",
+  "replace": "ஒரு வெள்ளைப் பூசணிக்காய் கொண்டுபோய் கொடுப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'drew the Melur board up' means she pulled the board up to open the sluice, not 'pulled it up' as in lifting it out; 'slid through' refers to the water sliding through the opening",
+  "find": "தாமரை மேலூர் பலகையை மேலே இழுத்தாள். அது உருவி வழியே போய் புறப்பட்டது.",
+  "replace": "தாமரை மேலூர் பலகையைத் தூக்கினாள். தண்ணீர் உருவி வழியே நகர்ந்து புறப்பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'a dirty lip of dust and dead leaves' — the lip is the leading edge of the water, not a 'layer'; and 'pushed along in front' is the water pushing them",
+  "find": "முன்னால் அழுக்குப் படலமும் காய்ந்த இலையும் தள்ளிக்கொண்டு போனது.",
+  "replace": "முன்னால் அழுக்கும் காய்ந்த இலையும் தள்ளிக்கொண்டு போனது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'six times as far again' means six times the distance from the tree to the hill, i.e. six times as far again from there",
+  "find": "அங்கிருந்து மேலூரின் முதல் வயல் வரைக்கும் இன்னும் ஆறு மடங்கு தூரம்.",
+  "replace": "அங்கிருந்து மேலூரின் முதல் வயல் வரைக்கும் அதைவிட ஆறு மடங்கு தூரம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "missing subject: 'They stood and watched' — the Tamil has no subject",
+  "find": "நின்று பார்த்தார்கள்.",
+  "replace": "அவர்கள் நின்று பார்த்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'a whole finger' is a measure of water depth (a finger's breadth), not 'one full finger'",
+  "find": "\"அது ஒரு முழு விரல்,\" என்றாள்.",
+  "replace": "\"அது ஒரு விரல் அளவு,\" என்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'seven' here is seven finger-breadths of water, not 'seven fingers'",
+  "find": "உங்க வயல் வரைக்கும் போக ஏழு விரல் வேணும், கொத்தன். ஏழு, கால்வாய்க்கே.",
+  "replace": "உங்க வயல் வரைக்கும் போக ஏழு விரல் அளவு வேணும், கொத்தன். ஏழு, கால்வாய்க்கே.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'crouching with his back to her' — he was squatting, not sitting",
+  "find": "கொத்தன் முதுகை அவளுக்குக் காட்டி உட்கார்ந்திருந்தான்.",
+  "replace": "கொத்தன் முதுகை அவளுக்குக் காட்டி குனிந்து உட்கார்ந்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong tree: banyan is ஆலமரம், not சர்க்கத்து மரம்",
+  "find": "சர்க்கத்து மரத்திலிருந்து",
+  "replace": "ஆலமரத்திலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong leaf: palm leaf is பனை ஓலை, not தாழை இலை",
+  "find": "ஒரு தாழை இலை செருகியிருந்தது",
+  "replace": "ஒரு பனை ஓலை செருகியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'before he could speak' is not 'முன்னாடியே' (which means before he could even speak); natural Tamil is பேசுவதற்கு முன்பே",
+  "find": "பேச முடியும் முன்னாடியே மூன்று கிண்ணம் தண்ணீர் குடித்தார்",
+  "replace": "பேசுவதற்கு முன்பே மூன்று கிண்ணம் தண்ணீர் குடித்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'put their mark' is கையெழுத்து, not தங்க கையெழுத்தை (wrong pronoun form)",
+  "find": "எல்லோருமே தங்க கையெழுத்தைப் போட்டுட்டாங்க",
+  "replace": "எல்லோருமே கையெழுத்தைப் போட்டுட்டாங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'if it fails' is 'அது போய்ச் சேரலைன்னா' — wrong meaning; should be 'அது பலிக்கலைன்னா'",
+  "find": "பாதி பாதி விட்டு, அது போய்ச் சேரலைன்னா, அதை வானம் செய்ததுன்னு வைக்கலாம்",
+  "replace": "பாதி பாதி விட்டு, அது பலிக்கலைன்னா, அதை வானம் செய்ததுன்னு வைக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'so that they can go on living next to each other' — 'வாழ்ந்துக்கலாம்னு' lacks the subject and the sense of continuing",
+  "find": "பக்கத்துல பக்கத்துல வாழ்ந்துக்கலாம்னு",
+  "replace": "அவங்க பக்கத்துல பக்கத்துல வாழ்ந்துக்கலாம்னு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'If the rice dies this way' — the Tamil says 'if you do it this way and the rice dies', adding a condition not in the English",
+  "find": "இப்படிச் செய்தா நெல் செத்துப்போனா, இரண்டு ஊர்காரங்களும் நமக்காக வருத்தப்படுவாங்க.",
+  "replace": "இப்படி நெல் செத்துப்போனா, இரண்டு ஊர்காரங்களும் நமக்காக வருத்தப்படுவாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'The other way' — 'அந்த மாதிரி செய்தா' means 'if you do it like that', not 'the other way'",
+  "find": "அந்த மாதிரி செய்தா, ஒரு ஊரே உன் பேரைத் தெரிஞ்சு வைச்சு, உன் பின்னால துப்பும்.",
+  "replace": "அந்தப் பக்கம் செய்தா, ஒரு ஊரே உன் பேரைத் தெரிஞ்சு வைச்சு, உன் பின்னால துப்பும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'She nearly did it' — 'செய்துவிட்டாள்' says she did it; 'கிட்டத்தட்ட' alone does not carry 'almost did'",
+  "find": "அவள் கிட்டத்தட்ட அதைச் செய்துவிட்டாள்.",
+  "replace": "அவள் கிட்டத்தட்ட அதைச் செய்யப்போனாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'shaken their heads together' — 'தலையை ஆட்டிக்கொண்டு பேசியிருப்பார்கள்' drops 'together' and adds 'talking'",
+  "find": "தலையை ஆட்டிக்கொண்டு பேசியிருப்பார்கள்.",
+  "replace": "ஒருவருக்கொருவர் தலையை ஆட்டியிருப்பார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'Which one doesn't leak?' — 'கால்வாய்' (canal) is added; the English asks which one (of the two boards)",
+  "find": "\"எந்தக் கால்வாய் கசியாது?\"",
+  "replace": "\"எதுல தண்ணி கசியாது?\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'Kilur's' — 'கீழூருங்க' is not a natural answer to 'which one'",
+  "find": "\"கீழூருங்க.\"",
+  "replace": "\"கீழூரு பலகை.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'the person who always did' — 'வழக்கமாகச் செய்கிறவனை' is present tense and vague; it means the one who always used to do it",
+  "find": "வழக்கமாகச் செய்கிறவனைத் தேடி அவள் திரும்பிப் பார்த்தாள்.",
+  "replace": "எப்போதும் அதைச் செய்து கொடுத்தவனைத் தேடி அவள் திரும்பிப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'drew it out' (இழுத்தாள்) is missing; she took hold and pulled it out",
+  "find": "அவள் கீழூர் பலகையைப் பிடித்து இழுத்தாள். புல்லில் வைத்தாள்.",
+  "replace": "அவள் கீழூர் பலகையைப் பிடித்து இழுத்து, புல்லில் வைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'field-gaps' are the small openings in the field bunds, not வாய்க்கால் (channel)",
+  "find": "கையாலேயே வயல் வாய்க்கால்களைத் திறந்தார்கள்",
+  "replace": "கையாலேயே வயல் வரப்புகளில் உள்ள வாய்களைத் திறந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He stood' — subject is Nakkan, not 'she'",
+  "find": "பாதைகள் பிரியும் இடத்தில் கொஞ்ச நேரம் நின்றார்.",
+  "replace": "பாதைகள் பிரியும் இடத்தில் அவன் கொஞ்ச நேரம் நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'she saw him unfold the leaf' — the Tamil drops 'him' and reads as if she read it",
+  "find": "இலையை விரித்து மறுபடியும் படித்ததை அவள் பார்த்தாள்.",
+  "replace": "அவன் இலையை விரித்து மறுபடியும் படிப்பதை அவள் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the neem tree he had stood under himself' — the Tamil says 'the neem tree he stood' (அவனே நின்ற வேம்பு மரம்)",
+  "find": "அவனே நின்ற வேம்பு மரம்",
+  "replace": "அவனே நின்றிருந்த வேம்பு மரம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'She watched him' — the Tamil has 'she watched herself' (அவளைப் பார்த்துக்கொண்டிருந்தாள்)",
+  "find": "வேம்பு மரம் வரைக்கும் அவளைப் பார்த்துக்கொண்டிருந்தாள்.",
+  "replace": "வேம்பு மரம் வரைக்கும் அவள் அவனையே பார்த்துக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'cut the yellow rice' — the Tamil 'அறுத்தார்கள்' is wrong for cutting grain; and 'for the cattle' is fine, but 'மஞ்சளான நெல்' should be 'மஞ்சள் நெல்'",
+  "find": "மேலூரில் மஞ்சளான நெல்லை மாட்டுக்காக அறுத்தார்கள்.",
+  "replace": "மேலூரில் மாட்டுக்காக மஞ்சள் நெல்லை அறுவடை செய்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'on the far side' — the Tamil 'ஏரியைத் தாண்டி' means crossing the tank, and the trailing phrase is ungrammatical",
+  "find": "கொத்தன் தன் அம்மாவின் ஆடுகளைத் தினமும் காலையில் ஏரியைத் தாண்டிக் கூட்டிப்போனான். அந்தப் பக்கம் வழியாக.",
+  "replace": "கொத்தன் தன் அம்மாவின் ஆடுகளைத் தினமும் காலையில் ஏரியின் அந்தப் பக்கமாகக் கூட்டிப்போனான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'put her arm in' — 'கையை உள்ளே விட்டாள்' is fine, but 'எப்போது மூட வேண்டும் என்று யாராவது தெரிந்துகொள்ள வேண்டும்' lacks 'someone had to know' as a statement; keep as is. 'Five fingers' should match the earlier fix 'ஒரு விரல் அளவு' style — 'ஐந்து விரல்' is the measure, acceptable.",
+  "find": "ஐந்து விரல்.",
+  "replace": "ஐந்து விரல் அளவு.",
+  "kept": true
+ }
+]

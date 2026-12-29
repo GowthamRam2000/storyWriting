@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'one pan was a shade lighter' means one pan weighed a little less, not that it was lighter in colour; also 'set the stone just so on the beam' is about balancing the beam, not placing it in the middle",
+  "find": "ஏனென்றால் ஒரு தட்டு மற்றதைவிடக் கொஞ்சம் இலகுவாக இருந்தது. அந்தக் கல்லைச் சரியாக நடுவில் வைத்தால் தராசு நேராக வரும்.",
+  "replace": "ஏனென்றால் ஒரு தட்டு மற்றதைவிடக் கொஞ்சம் குறைவான எடை கொண்டிருந்தது. அந்தக் கல்லைச் சரியாகத் தராசுக் கம்பியில் வைத்தால் தராசு சமமாக வரும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'walking on eggs' means treading very carefully, not literally walking on eggs on the ground",
+  "find": "தரையில் முட்டை மேல் நடப்பது போலக் கவனமாக மொழி பேசினான்.",
+  "replace": "முட்டையின் மேல் நடப்பது போலக் கவனமாக மொழி பேசினான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'as big as...' is left as a meaningless 'ஒரு... அளவு'",
+  "find": "அவை ஒரு... அளவு.",
+  "replace": "அவை... அளவுக்கு இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'when it's hot' became 'when the sun is cruel' — added meaning",
+  "find": "வெயில் கொடுமையாக இருக்கும் நண்பகலில் போவார்கள்.",
+  "replace": "வெயில் அதிகமாக இருக்கும் நண்பகலில் போவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'keep them busy' mistranslated as 'keep them in mind'",
+  "find": "அவற்றைக் கவனத்தில் வைக்க.",
+  "replace": "அவற்றை வேலையில் மூழ்கடிக்க.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'a sort of reason' is not 'two reasons'",
+  "find": "அதற்கு ஒரு விதமான காரணம் இரண்டிருந்தது.",
+  "replace": "அதற்கு ஒரு விதமான காரணம் இருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'be careful of them' mistranslated as 'watch them carefully'",
+  "find": "அவர்களைக் கவனமாகக் கவனிக்க வேண்டும்.",
+  "replace": "அவர்களைப் பத்திரமாகக் கவனிக்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'That was Lobha's' means it was her idea, not 'imagination'",
+  "find": "அது லோபவின் கற்பனை.",
+  "replace": "அது லோபவின் யோசனை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "wrong meaning: 'have something good' is not 'say something good'",
+  "find": "நான் ஏதாவது நல்லதைச் சொல்வதை அவர் விரும்புகிறார்",
+  "replace": "எனக்கு ஏதாவது நல்லது கிடைப்பதை அவர் விரும்புகிறார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'serious boy' mistranslated as 'heavy boy'",
+  "find": "களிமண் பெட்டியுடன் ஒரு கனமான பையன்",
+  "replace": "களிமண் பெட்டியுடன் ஒரு கண்ணியமான பையன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'put down' (record) rendered as 'write in a list'; 'account' is கணக்கு, not பேரேடு",
+  "find": "வெளிநாட்டுக்காரனுக்கு விற்றதெல்லாம் பட்டியலில் எழுத வேண்டும். பருவம் முடிந்ததும் கணக்குப் போட்டு, பேரேட்டை மூடி, தராசை முத்திரையிட்டார்கள்.",
+  "replace": "வெளிநாட்டுக்காரனுக்கு விற்றதெல்லாம் குறித்து வைக்க வேண்டும். பருவம் முடிந்ததும் கணக்குப் போட்டு, கணக்கை முடித்து, தராசை முத்திரையிட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'counter' is கடை மேசை; 'with both arms round it' is அணைத்து, not 'held in front'",
+  "find": "மேசையிலிருந்து ஒரு பானை தேனை எடுத்திருந்தாள். மிகப் பெரியது. இரு கைகளாலும் அதை அணைத்துக்கொண்டு முன்னால் பிடித்து நின்றாள்.",
+  "replace": "கடை மேசையிலிருந்து ஒரு பானை தேனை எடுத்திருந்தாள். மிகப் பெரியது. இரு கைகளாலும் அதை அணைத்துக்கொண்டு நின்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'flattened it out' is தட்டையாக்கினான், not 'tapped it open'",
+  "find": "கையால் அதைத் தட்டி விரித்தான்",
+  "replace": "கையால் அதைத் தட்டையாக்கினான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He has a mark here, where he was burnt' — the Tamil says 'இங்கே வெந்த வடு இருக்கிறது', which drops 'he' and reads as a scar that burned; also 'he whistles' is fine but the mark should be on him",
+  "find": "இங்கே வெந்த வடு இருக்கிறது.",
+  "replace": "இங்கே அவருக்கு வெந்த வடு இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'wet black marks on the roll' — 'எழுத்துகள்' (letters) is wrong; they are marks",
+  "find": "ஈரமான கருப்பு எழுத்துகளைப் பார்த்தாள்",
+  "replace": "ஈரமான கருப்புக் குறிகளைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'What was the thing?' — 'அதிசயம்' (wonder/miracle) is a wrong meaning; it means 'what was it?'",
+  "find": "அந்த அதிசயம் என்ன?",
+  "replace": "அது என்ன?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'nobody could say the names' — 'யாரும் பெயர்களைச் சொல்ல முடியாது' is present tense; should be past",
+  "find": "யாரும் பெயர்களைச் சொல்ல முடியாது.",
+  "replace": "யாரும் பெயர்களைச் சொல்ல முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "beam of the balance is தராசுக் கம்பி, not தராசின் கம்பி",
+  "find": "தன் களிமண்ணைத் தராசின் கம்பியின் மேல் அழுத்திப் பதித்தார்",
+  "replace": "தன் களிமண்ணைத் தராசுக் கம்பியின் மேல் அழுத்திப் பதித்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'put it in' means written into the roll, not 'wrote it'",
+  "find": "அதை எழுதிவிட்டீர்களா?",
+  "replace": "அதை அதில் சேர்த்துவிட்டீர்களா?",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'in his way' means in his own fashion, not 'on his path'",
+  "find": "அவன் தன் வழியில் உண்மையானவன்",
+  "replace": "அவன் தன் போக்கில் உண்மையானவன்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'get to the bottom of it' means read to the end; 'stop' is நிற்பார்கள், not நிற்பார்கள் (stand)",
+  "find": "கடைசி வரை படிப்பார்கள். பிறகு நிற்பார்கள்.",
+  "replace": "கடைசி வரை படித்து முடிப்பார்கள். பிறகு நிறுத்துவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'I have it right' means got it right, not 'understood'",
+  "find": "நான் சரியாகப் புரிந்துகொண்டேன் என்று உறுதிப்படுத்திக்கொள்ளத்தான் விரும்புகிறேன்",
+  "replace": "நான் சரியாகச் சொல்லியிருக்கிறேனா என்று உறுதிப்படுத்திக்கொள்ளத்தான் விரும்புகிறேன்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'let him go' means let him be, not 'leave it'",
+  "find": "விடு, பெண்ணே, விடு, நீ அவனுக்கு எதுவும் கடன்பட்டிருக்கவில்லை",
+  "replace": "போகட்டும், பெண்ணே, போகட்டும், நீ அவனுக்கு எதுவும் கடன்பட்டிருக்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'pull at her arms' means weigh down her arms, not pull them",
+  "find": "அவள் கைகளை இழுக்கத் தொடங்கியிருந்தது",
+  "replace": "அவள் கைகளைக் கனக்கச் செய்யத் தொடங்கியிருந்தது",
+  "kept": false
+ }
+]

@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "cowries are shells, not strings; 'six strings of cowries' is six strings of cowrie shells, and 'கயிறு சோழிகள்' is not natural Tamil",
+  "find": "ஆறு கயிறு சோழிகளையும்",
+  "replace": "ஆறு கயிறு சோழிச் சிப்பிகளையும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'come down the river' means coming downstream, not coming down into the river",
+  "find": "கண்ணாடி வாங்கக் கீழே ஆற்றில் வந்திருந்தவர்",
+  "replace": "கண்ணாடி வாங்க ஆற்றின் கீழ்ப்பகுதியிலிருந்து வந்திருந்தவர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'The horse went crooked' means the horse moves in a crooked (diagonal) line, not that it bends",
+  "find": "குதிரை வளைந்து தான் போகும்",
+  "replace": "குதிரை கோணலாகத் தான் போகும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'The foot soldiers never went back' means they never retreat, not that they never come from behind",
+  "find": "காலாள்கள் ஒருபோதும் பின்னால் வர மாட்டார்கள்",
+  "replace": "காலாள்கள் ஒருபோதும் பின்வாங்க மாட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'a whole boatload was wanted' means a full boatload of beads was needed, not a whole boat",
+  "find": "ஒரு படகு முழுக்க வேண்டும்",
+  "replace": "ஒரு படகு நிறைய வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'smooth' mistranslated as 'நேர்கோட்டு' (straight); should be smooth/even",
+  "find": "அது ஒரு நேர்கோட்டு பச்சைக் குளமாக இருக்க வேண்டியிருந்தது",
+  "replace": "அது ஒரு வழுவழுப்பான பச்சைக் குளமாக இருக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'breathed on them' means blowing breath on them, not 'மேல் மூச்சு விட்டால்'",
+  "find": "அவள் மேல் மூச்சு விட்டால் அவை அசைந்தன",
+  "replace": "அவள் அவற்றின் மேல் மூச்சு விட்டால் அவை அசைந்தன",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "Suvarna is a man ('him', 'இவன்'), so 'தூங்கிக்கொண்டிருந்தார்' should be 'தூங்கிக்கொண்டிருந்தான்'",
+  "find": "சுவர்ணா பாயில் முகத்தில் துணியைப் போட்டு தூங்கிக்கொண்டிருந்தார்",
+  "replace": "சுவர்ணா பாயில் முகத்தில் துணியைப் போட்டு தூங்கிக்கொண்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'his men' (chess pieces) mistranslated as 'his cows' (காய்கள்); also 'picking lint off a sleeve' should be from the cloth/sleeve",
+  "find": "சுவர்ணா தன் காய்களைப் பார்க்காமலேயே நகர்த்துவார், சடக்கென்று, கையிலிருந்து நூல் துகளை எடுப்பது போல.",
+  "replace": "சுவர்ணா தன் காய்களைப் பார்க்காமலேயே நகர்த்துவார், சடக்கென்று, கையுறையிலிருந்து நூல் துகளை எடுப்பது போல.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'seen him like that' mistranslated as 'he was seen' — the father was seen in that state",
+  "find": "இப்படி அவர் ஒரு முறை தான் தெரிந்திருந்தார்.",
+  "replace": "இப்படி அவரை ஒரு முறை தான் பார்த்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'she mustn't make a face like that' — the Tamil drops 'she' and reads as if the father must not make a face",
+  "find": "அப்படி ஒரு முகம் காட்டக் கூடாது என்றும் நேற்று இரவு அவர் அவளிடம் சொல்லியிருந்தார்.",
+  "replace": "அவள் அப்படி ஒரு முகம் காட்டக் கூடாது என்றும் நேற்று இரவு அவர் அவளிடம் சொல்லியிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'There's that' refers to the girl standing there, not to the tower; 'அது இருக்கே' points to the wrong thing",
+  "find": "\"அது இருக்கே,\" என்றார்.",
+  "replace": "\"அவள் இருக்கிறாளே,\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'his king' is the chess king piece, not a king person",
+  "find": "துணியில் தன் ராஜா இருந்த இடத்தைப் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "துணியில் தன் ராஜா காய் இருந்த இடத்தைப் பார்த்துக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'ivory men' are the ivory chess pieces, not elephant-tusk pieces",
+  "find": "யானைத் தந்தக் காய்களை ஒவ்வொன்றாகப் பையில் திரும்ப வைத்தார்",
+  "replace": "தந்தக் காய்களை ஒவ்வொன்றாகப் பையில் திரும்ப வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'for it' means for the furnace and shed, not 'for that' as a reason",
+  "find": "அதுக்காக உங்களோட ஆடுறேன்",
+  "replace": "அதை வைத்து உங்களோட ஆடுறேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'come up the river' means come upriver to his place, not go upstream",
+  "find": "நான் ஆத்துக்கு மேலே போய் ஐந்து வருஷம் உங்களுக்கு அதைச் செய்து தர்றேன்",
+  "replace": "நான் ஆற்றை வழியாக மேலே வந்து ஐந்து வருஷம் உங்களுக்கு அதைச் செய்து தர்றேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "unnatural Tamil: 'made a noise' is not 'சப்தம் செய்தார்'",
+  "find": "அப்பா ஏதோ சப்தம் செய்தார்",
+  "replace": "அப்பா ஏதோ சத்தம் போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: 'காலாள்' means a servant/footman, not a foot soldier (chess pawn); the earlier fix used 'காலாள்கள்' for pawns, so keep one word",
+  "find": "தன் முதல் காலாளை எடுத்து வைத்தார்",
+  "replace": "தன் முதல் காலாள் காயை எடுத்து வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "English word 'humming' left in Tamil letters; also Suvarna is male here (he'd slept all day)",
+  "find": "முழங்கையில் சாய்ந்து ஹம்மிங் செய்தார்",
+  "replace": "முழங்கையில் சாய்ந்து மெல்லப் பாடிக்கொண்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'நல்ல நடத்தை உள்ளவர்' is a stiff phrase; 'நல்ல பழக்கம் உள்ளவன்' is natural",
+  "find": "நல்ல நடத்தை உள்ளவர். பகல் முழுக்கத் தூங்கியிருந்தார். அவர் ஜெயித்துக்கொண்டிருந்தார்.",
+  "replace": "நல்ல பழக்கம் உள்ளவன். பகல் முழுக்கத் தூங்கியிருந்தான். அவன் ஜெயித்துக்கொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'எண்ணிக்கையில் வருமா' is not how a Tamil speaker asks 'does that count?'",
+  "find": "அது எண்ணிக்கையில் வருமா என்று கேட்டாள்",
+  "replace": "அது கணக்கில் வருமா என்று கேட்டாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "English word 'humming' left in Tamil letters; Suvarna is male",
+  "find": "அவர் ஹம்மிங் செய்வதை நிறுத்தியிருந்தார்",
+  "replace": "அவன் மெல்லப் பாடுவதை நிறுத்தியிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'ஒரு தேர் இருந்தது' drops who had it; English says he had a chariot",
+  "find": "ஒரு தேர் இருந்தது",
+  "replace": "ஒரு தேரும் அவனிடம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "poles are not pillars; 'rattling of poles' is the sound of poles being moved",
+  "find": "தூண்கள் கலகலவென்று அசைந்தன",
+  "replace": "கம்புகள் கலகலவென்று அசைந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "Suvarna is a boy; earlier pages fixed 'அவர்' to 'அவன்'",
+  "find": "சுவர்ணா காலிப் பெட்டிக்கு அருகில் எழுந்து நின்றிருந்தார். இரு குதிகால்களையும் துணியின் மேல் வைத்து, ஆற்றை நோக்கி ஒரு செடி போலச் சாய்ந்திருந்தார்.",
+  "replace": "சுவர்ணா காலிப் பெட்டிக்கு அருகில் எழுந்து நின்றிருந்தான். இரு குதிகால்களையும் துணியின் மேல் வைத்து, ஆற்றை நோக்கி ஒரு செடி போலச் சாய்ந்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "Suvarna is a boy; 'என்றார்' should be 'என்றான்'",
+  "find": "எனக்கு இன்னும் நாலு ஆட்டம் வேணும்,\" என்றார்.",
+  "replace": "எனக்கு இன்னும் நாலு ஆட்டம் வேணும்,\" என்றான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "Suvarna is a boy; 'என்றார்' and 'பார்த்தார்' should be 'என்றான்' and 'பார்த்தான்'",
+  "find": "கப்பலைக் கழட்டுறா,\" என்றார். \"அவ கழட்ட மாட்டா. என் பெட்டி அவகிட்ட இருக்கு. எனக்குச் சொந்தமான எல்லாமே அந்தப் படகுல தான். என்கிட்ட முப்பது கட்டுப் பட்டு இருக்கு!\" யானைத் தந்தத்தையும் கரிய காய்களையும் பார்த்தார்.",
+  "replace": "கப்பலைக் கழட்டுறா,\" என்றான். \"அவ கழட்ட மாட்டா. என் பெட்டி அவகிட்ட இருக்கு. எனக்குச் சொந்தமான எல்லாமே அந்தப் படகுல தான். என்கிட்ட முப்பது கட்டுப் பட்டு இருக்கு!\" யானைத் தந்தத்தையும் கரிய காய்களையும் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'உண்மையில் அவர் ஜெயித்திருந்தார்' — Suvarna is a boy",
+  "find": "உண்மையில் அவர் ஜெயித்திருந்தார்; யாரும் பார்க்கலாம்.",
+  "replace": "உண்மையில் அவன் ஜெயித்திருந்தான்; யாரும் பார்க்கலாம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "Suvarna is a boy; 'ஓடினார்', 'கத்தினார்' should be 'ஓடினான்', 'கத்தினான்'",
+  "find": "அவள் என்னவள் என்று அவர் சொன்னார், பிறகு ஓடினார். கருஞ்சிவப்பு சால்வை பின்னால் பறக்க, கரையில் இறங்கி ஓடினார். கரை முழுவதும் அவர் கத்திக்கொண்டே ஓடியது அவர்களுக்குக் கேட்டது. அவளைப் பொறுத்திருக்கச் சொல்லிக் கத்தினார்.",
+  "replace": "அவள் என்னவள் என்று அவன் சொன்னான், பிறகு ஓடினான். கருஞ்சிவப்பு சால்வை பின்னால் பறக்க, கரையில் இறங்கி ஓடினான். கரை முழுவதும் அவன் கத்திக்கொண்டே ஓடியது அவர்களுக்குக் கேட்டது. அவளைப் பொறுத்திருக்கச் சொல்லிக் கத்தினான்.",
+  "kept": false
+ }
+]

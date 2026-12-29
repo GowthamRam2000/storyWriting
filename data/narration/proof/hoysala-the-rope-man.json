@@ -1,0 +1,378 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'whispers' is rendered as 'speaks softly' (மெதுவா பேசும்), losing the whisper; and 'he' (sand) is turned into 'they' (யாரோ)",
+  "find": "மணல் மெதுவா பேசும். நீ எப்பவாவது அங்க கீழே இருந்து யாரோ மெதுவா பேசுறதைக் கேட்டா, அவன் என்ன சொல்றான்னு தெரிஞ்சுக்க நிற்காதே.",
+  "replace": "மணல் கிசுகிசுக்கும். நீ எப்பவாவது அங்க கீழே இருந்து யாரோ கிசுகிசுக்கிறதைக் கேட்டா, அவன் என்ன சொல்றான்னு தெரிஞ்சுக்க நிற்காதே.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong word: 'strip of country' translated as 'பட்டியல்' (a list); should be a stretch of land",
+  "find": "அந்த வறண்ட பட்டியலில்",
+  "replace": "அந்த வறண்ட பகுதியில்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'always flat' (off-key) rendered as 'குரல் தாழ்வாக' (low voice)",
+  "find": "எப்பவும் அதே பாட்டு, எப்பவும் குரல் தாழ்வாக.",
+  "replace": "எப்பவும் அதே பாட்டு, எப்பவும் குரல் சுருதி தவறியே.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "grammar: 'நான்தானேன்' is not natural; question needs 'நான்தானா?'",
+  "find": "கீழே போறது நான்தானேன்?",
+  "replace": "கீழே போறது நான்தானா?",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'about four spans longer' (his height) turned into 'make him four spans long'",
+  "find": "நாலு சாண் நீளமா ஆக்குனா போதும்னா.",
+  "replace": "நாலு சாண் உயரம் கூடினா போதும்னா.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong name: 'Muchchiya' is written 'முச்சிய'",
+  "find": "முச்சிய, சின்னக் கூடையை",
+  "replace": "முச்சியா, சின்னக் கூடையை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'the only one that she had' (her only child) rendered as 'the only person she had'",
+  "find": "அவளுக்கு இருந்த ஒரே ஆள் தயிதான்.",
+  "replace": "அவளுக்கு இருந்த ஒரே பிள்ளை தயிதான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'had not made any fuss' rendered as 'did not fight'",
+  "find": "எதற்கும் சண்டை போடலை.",
+  "replace": "எதற்கும் ஆர்ப்பாட்டம் பண்ணலை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'flat in all the same places' (same off-key notes) rendered as 'low in all the same places'",
+  "find": "எல்லா இடத்திலும் அதே போலத் தாழ்வாகவே இருந்தது.",
+  "replace": "எல்லா இடத்திலும் அதே போலவே சுருதி தவறியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'as tight as a drum' means firm/compact, not 'like a drum' — the comparison is wrong",
+  "find": "மேளம் போல இறுக்கமா இருந்தது",
+  "replace": "மேளம் போல இறுகியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'It was a day' means it would take a day; the Tamil says 'a day will pass' — unclear",
+  "find": "பத்தாவது வளையத்தைப் போட்டா ஒரு நாள் ஆகும்",
+  "replace": "பத்தாவது வளையத்தைப் போட்டா ஒரு நாள் ஆகிடும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'until they had struck the water' — 'கிடைக்கிற வரைக்கும்' says 'until water is available', wrong meaning",
+  "find": "தண்ணீர் கிடைக்கிற வரைக்கும் அதை விட்டுட்டா",
+  "replace": "தண்ணீர் தட்டுற வரைக்கும் அதை விட்டுட்டா",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'sixty houses that did not have to walk' — the Tamil says the people of sixty houses, adding 'ஆளுகள்'",
+  "find": "ஆனா அறுபது வீட்டு ஆளுகள் ஆற்றுக்கு நடக்க வேண்டியிருக்காது",
+  "replace": "ஆனா அறுபது வீடுகள் ஆற்றுக்கு நடக்க வேண்டியிருக்காது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'Thirty wells was a good number' — singular 'கிணறு' should be plural",
+  "find": "முப்பது கிணறு ஒரு நல்ல எண்",
+  "replace": "முப்பது கிணறு ஒரு நல்ல எண்ணம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'he would like it to be thirty-one' — 'ஆனா' (but) is added and the sense is lost",
+  "find": "அது முப்பத்தொன்றா ஆனா அவருக்குப் பிடிக்கும்",
+  "replace": "அது முப்பத்தொன்றா இருந்தா அவருக்குப் பிடிக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Muchchiya, who was young and lazy' — the name is written 'முச்சிய' here but 'முச்சியா' elsewhere; keep one form",
+  "find": "இளமையும் சோம்பேறித்தனமும் கொண்ட முச்சிய, அது நல்ல செய்திதான் என்றான்",
+  "replace": "இளமையும் சோம்பேறித்தனமும் கொண்ட முச்சியா, அது நல்ல செய்திதான் என்றான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Hirekere' is written 'இரேகேரே' here but 'இரேகேரே' elsewhere; also 'எல்லா இடமும்' should be 'எல்லா இடத்திலும்'",
+  "find": "இரேகேரேல எல்லா இடமும் மண் நல்லா இருந்ததுன்னு சொன்னாங்க",
+  "replace": "இரேகேரேல எல்லா இடத்திலும் மண் நல்லா இருந்ததுன்னு சொன்னாங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'You can go up to the hut' — 'மேலே' (up) is added; the English just says go to the hut",
+  "find": "களைப்பா இருந்தா குடிசைக்கு மேலே போங்க",
+  "replace": "களைப்பா இருந்தா குடிசைக்குப் போங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'so that he could be easily found' — 'முடியும்னு' is ungrammatical; needs 'முடியும்படி'",
+  "find": "அவனை எளிதா கண்டுபிடிக்க முடியும்னு அவன் அம்மா அதைச் சாயம் போட்டிருந்தாள்",
+  "replace": "அவனை எளிதா கண்டுபிடிக்க முடியும்படி அவன் அம்மா அதைச் சாயம் போட்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'flat as ever' was already fixed earlier as 'சுருதி தவறியிருந்தது'; 'தாழ்வாகவே' is the old wrong rendering",
+  "find": "எப்பவும் போலத் தாழ்வாகவே",
+  "replace": "எப்பவும் போலவே சுருதி தவறியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'The sixth was wet' — 'நிறைஞ்சு' means 'full', not 'wet'",
+  "find": "ஆறாவது நிறைஞ்சு இருந்தது",
+  "replace": "ஆறாவது ஈரமா இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'It's coming in under the ...' — the Tamil drops 'under' and leaves the sentence incomplete",
+  "find": "மாமா, இது வருது...",
+  "replace": "மாமா, இது கீழே வருது...",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'Somebody is whispering' — earlier pages fixed 'whisper' as 'கிசுகிசு'; keep one word",
+  "find": "யாரோ மெதுவா பேசுறாங்க",
+  "replace": "யாரோ கிசுகிசுக்கிறாங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'It was not loud' — 'சத்தமில்லை' says 'there was no sound', wrong meaning",
+  "find": "கீழிருந்து ஒரு சத்தம் வந்தது. சத்தமில்லை.",
+  "replace": "கீழிருந்து ஒரு சத்தம் வந்தது. சத்தமா இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'like a sack of rice being emptied out' — 'கொட்டுற' is spoken form; use 'கொட்டுவது'",
+  "find": "அரிசி மூட்டையைத் தரையில் கொட்டுற சத்தம் மாதிரி",
+  "replace": "அரிசி மூட்டையைத் தரையில் கொட்டுவது மாதிரி ஒரு சத்தம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'in the sunlight' — 'வெயில்ல' means 'in the sun/heat', not 'in the sunlight'; 'வெயிலில்' is the correct form",
+  "find": "அது வெயில்ல அப்படியே தொங்கியது",
+  "replace": "அது வெயிலில் அப்படியே தொங்கியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'came in at the place where the tenth ring would have been' — 'உள்ளே வந்தது' is wrong; the sand came in (poured in) at that spot",
+  "find": "பத்தாவது வளையம் போட வேண்டிய இடத்தில்தான் அது உள்ளே வந்தது.",
+  "replace": "பத்தாவது வளையம் போட வேண்டிய இடத்தில்தான் அது உள்ளே புகுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'it was horribly flat' — 'தாழ்வாக' means low, not flat (of a voice); the story uses 'சுருதி தவறிய' for flat",
+  "find": "நூல் போல மெல்லியதாக, பயங்கரமாகத் தாழ்வாக இருந்தது.",
+  "replace": "நூல் போல மெல்லியதாக, பயங்கரமாகச் சுருதி தவறியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'It's hanging there' — 'தொங்கிட்டிருக்கு' is the right word; 'தொங்கிட்டிருக்கு' was written as 'தொங்கிட்டிருக்கு' with wrong spelling",
+  "find": "அது அங்க தொங்கிட்டிருக்கு.",
+  "replace": "அது அங்க தொங்கியிருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'hold it back, and then dig' — 'தாங்கிப் பிடிச்சு' means support, not hold back; and 'வெட்டணும்' (cut) is wrong, they must dig",
+  "find": "அதைத் தாங்கிப் பிடிச்சு, அப்புறம் வெட்டணும்.",
+  "replace": "அதைத் தடுத்து நிறுத்தி, அப்புறம் தோண்டணும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'holding a plank still with both his arms round it' — 'கட்டிக்கொண்டு' means embracing/tied; 'அணைத்துப் பிடித்து' is natural",
+  "find": "ஒரு பலகையை இரண்டு கைகளாலும் கட்டிக்கொண்டு அசையாமல் பிடித்திருந்தார்.",
+  "replace": "ஒரு பலகையை இரண்டு கைகளாலும் அணைத்துப் பிடித்து அசையாமல் வைத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'It was about a man with a lazy bullock' — 'மாட்டுக்காரன்' means cowherd; 'சோம்பேறி மாட்டைக் கொண்ட ஒருவன் பத்தின பாட்டு' is closer",
+  "find": "சோம்பேறி மாட்டுக்காரன் பத்தின பாட்டு.",
+  "replace": "சோம்பேறி மாட்டைக் கொண்ட ஒருவனைப் பத்தின பாட்டு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'both flat' means both voices flat in pitch (சுருதி தவறி), not 'low'; earlier pages fixed this the same way",
+  "find": "இரண்டு குரலும் தாழ்வாக, கொஞ்சம் இடைவெளியில்.",
+  "replace": "இரண்டு குரலும் சுருதி தவறி, கொஞ்சம் இடைவெளியில்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'dropped' means he dropped down into the well, not jumped",
+  "find": "பிறகு குதித்தார்.",
+  "replace": "பிறகு கீழே குதித்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'something cracked in his back' is a crack, not a pinch",
+  "find": "முதுகில் ஏதோ ஒன்று கிள்ளியது.",
+  "replace": "முதுகில் ஏதோ ஒன்று கடகடவென உடைந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'eyes screwed up' means eyes squeezed shut tight, not eyes closed",
+  "find": "கண்கள் இறுக மூடியிருந்தன.",
+  "replace": "கண்கள் இறுகக் குவிந்திருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'as long again' means the same amount of time again, not 'the same amount'",
+  "find": "அவன் கால்களை வெட்டியெடுக்க அதே அளவு நேரம் ஆகியது.",
+  "replace": "அவன் கால்களை வெட்டியெடுக்க இன்னும் அதே அளவு நேரம் ஆகியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'teeth chattering' is கடகடவெனக் கூச்சலிட்டன is wrong; teeth chatter = கடகடவெனக் கூட்டிக்கொண்டன",
+  "find": "பற்கள் கடகடவெனக் கூச்சலிட்டன.",
+  "replace": "பற்கள் கடகடவெனக் கூட்டிக்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'go off' means the shaking would stop, not 'become all right'",
+  "find": "அது சரியாகிவிடும் என்றே அவர் எதிர்பார்த்திருந்தார்.",
+  "replace": "அது நின்றுவிடும் என்றே அவர் எதிர்பார்த்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'ten steps' is பத்து அடி (feet) — wrong unit",
+  "find": "கிணற்றின் விளிம்பிலிருந்து பத்து அடி தூரத்தில் இருந்தார்.",
+  "replace": "கிணற்றின் விளிம்பிலிருந்து பத்து அடி எடுத்து வைக்கும் தூரத்தில் இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'do the lining' means setting the rings of the well, not 'putting stones'",
+  "find": "கல் பதிக்கிற வேலையை நான் பார்க்கிறேன்",
+  "replace": "வளையம் பதிக்கிற வேலையை நான் பார்க்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "Hirekere name misread as இரேகேரே",
+  "find": "இரேகேரே பெயரையும் மறுபடி சொல்லவில்லை",
+  "replace": "ஹிரேகேரே பெயரையும் மறுபடி சொல்லவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'he had a story' — the boy had it, not the man",
+  "find": "ஒரு கதை இருந்தது. கட்டை வைக்கும் முன்னே வாசலிலேயே அதைத் தங்கையிடம் சொன்னான்",
+  "replace": "அவனிடம் ஒரு கதை இருந்தது. கட்டை வைக்கும் முன்னே வாசலிலேயே அதைத் தங்கையிடம் சொன்னான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'the plank' is one plank, not a section of it",
+  "find": "பலகையின் பகுதிக்கு வந்ததும்",
+  "replace": "பலகையைப் பற்றிச் சொல்லும் இடத்துக்கு வந்ததும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'he had the gang' — the gang was his, not that it came to him",
+  "find": "கூட்டம் அவனிடம் வந்தது.",
+  "replace": "கூட்டம் அவனிடம்தான் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'wringing their hands' is an idiom; word-for-word it means nothing in Tamil",
+  "find": "கைகளைப் பிசைந்துகொண்டு சொல்வார்கள்",
+  "replace": "கவலையோடு சொல்வார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'made up' means composing new verses, not imagining",
+  "find": "யாரும் புதுசா எதுவும் கற்பனை செய்யலையா?",
+  "replace": "யாரும் புதுசா எதுவும் பாட்டு எழுதலையா?",
+  "kept": false
+ }
+]

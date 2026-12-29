@@ -1,0 +1,354 @@
+[
+ {
+  "page": 0,
+  "p": 15,
+  "why": "'தங்கையின்' means younger sister's; Bodhika is the elder sister, so it should be 'அக்காவின்'",
+  "find": "தங்கையின் முகத்தை நிமிர்ந்து பார்த்தாள்",
+  "replace": "அக்காவின் முகத்தை நிமிர்ந்து பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'Bodhika' is written போதிகவை (accusative) where the subject form போதிக is needed",
+  "find": "போதிகவை எதைச் சொன்னால் பேச வைக்கலாம் என்று நாகிலை விட யாருக்கும் நன்றாகத் தெரியாது",
+  "replace": "போதிக எதைச் சொன்னால் பேச வைக்கலாம் என்று நாகிலை விட யாருக்கும் நன்றாகத் தெரியாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'went on down the lane' means further along the lane, not 'up'",
+  "find": "பிறகு தெருப்பாதையில் மேலே சென்றது",
+  "replace": "பிறகு தெருப்பாதையில் தொடர்ந்து கீழே சென்றது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'wrap on inside out and back to front' — the Tamil says the clothes were upside down, and 'உள்ளேயும் புறமும்' is not natural",
+  "find": "அவள் உடை உள்ளேயும் புறமும் தலைகீழாக இருந்தது",
+  "replace": "அவள் போர்வை உள்ளேயும் புறமும் தலைகீழாகவும் பின்னும் முன்னுமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'lips pressed together' is not 'bitten'; 'white' is paleness, not 'faded'",
+  "find": "தன் உதட்டை மிக இறுக்கமாகக் கடித்து வைத்திருந்தாள். உதடுகள் வெளிறிப்போயிருந்தன",
+  "replace": "தன் உதடுகளை மிக இறுக்கமாக அழுத்தி வைத்திருந்தாள். உதடுகள் வெளுத்துப்போயிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'the first thing she has ever promised' — 'வாழ்க்கையில முதல் முறையா' is a loose rendering; keep the meaning of the first promise",
+  "find": "அவள் வாழ்க்கையில முதல் முறையா கொடுத்த வாக்குறுதியை உடைக்க வைக்கத்தான் பார்த்தே",
+  "replace": "அவள் இதுவரை கொடுத்த முதல் வாக்குறுதியை உடைக்க வைக்கத்தான் பார்த்தே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'looked at the ground' is past, not a habitual 'பார்த்தாள்' with 'வந்ததால்'; and 'peeped' is 'ஒளிந்து பார்த்தாள்' fine, but the first sentence needs the habitual sense",
+  "find": "முன்னால் நடக்கும் மூத்த துறவி தரையைப் பார்த்தாள். நாற்பது வருடமாக அதையே பார்த்து வந்ததால்",
+  "replace": "முன்னால் நடக்கும் மூத்த துறவி தரையையே பார்த்துக்கொண்டிருந்தாள். நாற்பது வருடமாக அதையே பார்த்து வந்ததால்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'cells' are the nuns' rooms, not 'caves'",
+  "find": "பாறைச் சுவரில் குகைகள் சிறிய கருப்புச் சதுரங்களின் வரிசையாக இருந்தன",
+  "replace": "பாறைச் சுவரில் அறைகள் சிறிய கருப்புச் சதுரங்களின் வரிசையாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'which was her sister's' — 'குகை' should be 'அறை' to match 'cells'",
+  "find": "எது தன் தங்கையின் குகை என்று அவளுக்குத் தெரியவில்லை",
+  "replace": "எது தன் தங்கையின் அறை என்று அவளுக்குத் தெரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "'thong' is a leather strap, not 'வார்' (which is a rope/strap but here 'வாரை' is unclear); 'pulled a thong tight' — 'ஒரு வாரை' is fine, but 'பல்லால்' should be 'பற்களால்'",
+  "find": "சமல ஒரு வாரைப் பல்லால் இறுக்கமாக இழுத்தார்",
+  "replace": "சமல ஒரு தோலைப் பற்களால் இறுக்கமாக இழுத்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "the English says she begged the pod from the potter's wife, whose tree bore the sweetest jackfruit; the Tamil makes the pod itself come from the tree and loses 'whose tree'",
+  "find": "அந்தப் பலாப்பழம் மாவட்டத்திலேயே மிக இனிப்பானது என்று சொல்லப்படும் மரத்திலிருந்து வந்தது. குயவனின் மனைவியிடம் கெஞ்சிக் கேட்டு வாங்கியிருந்தாள்.",
+  "replace": "குயவனின் மனைவியிடம் கெஞ்சிக் கேட்டு வாங்கியிருந்தாள். அவள் மரத்தில் மாவட்டத்திலேயே மிக இனிப்பான பலாப்பழம் காய்க்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'she used to go at it' means she would eat it eagerly; the Tamil says she would eat it, which is acceptable, but 'விரும்புவாள்' for 'had loved it so much' is fine — no change needed here",
+  "find": "போதிக அதை மிகவும் விரும்புவாள். விரல்கள் ஒன்றோடு ஒன்று ஒட்டிக்கொள்ளும் வரை சாப்பிடுவாள்.",
+  "replace": "போதிக அதை மிகவும் விரும்புவாள். விரல்கள் ஒன்றோடு ஒன்று ஒட்டிக்கொள்ளும் வரை அதையே சாப்பிட்டுக்கொண்டிருப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'carried it away down the lane' — the earlier fix established 'கீழே சென்றது' for down the lane; 'போனாள்' drops the direction",
+  "find": "பிறகு அதை எடுத்துக்கொண்டு தெருப்பாதையில் போனாள்.",
+  "replace": "பிறகு அதை எடுத்துக்கொண்டு தெருப்பாதையில் கீழே சென்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'It was a very small frog, no bigger than the top of her thumb' — the Tamil omits 'very' and reads awkwardly",
+  "find": "கட்டைவிரல் நுனி அளவுக்குச் சிறிய தவளை அது.",
+  "replace": "கட்டைவிரல் நுனியை விடப் பெரியதல்லாத, மிகச் சிறிய தவளை அது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Nagila would have given the calf to hear it' — the Tamil turns it into 'I would give', changing the narrator's third person to first person",
+  "find": "அந்த அலறலைக் கேட்க வேண்டுமானால் கன்றுக்குட்டியையே கொடுத்துவிடுவேன் என்று நாகில நினைத்தாள்.",
+  "replace": "அந்த அலறலைக் கேட்க வேண்டுமானால் கன்றுக்குட்டியையே கொடுத்துவிடுவாள் என்று நாகில நினைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'She likes knowing which foot the calf has white' — the Tamil 'எந்தக் காலு வெள்ளையோ' is ungrammatical; should be 'எந்தக் காலில் வெள்ளை'",
+  "find": "கன்றுக்குட்டியோட எந்தக் காலு வெள்ளையோ தெரிஞ்சுக்கறதும் பிடிக்கும்!",
+  "replace": "கன்றுக்குட்டியோட எந்தக் கால்ல வெள்ளை இருக்குன்னு தெரிஞ்சுக்கறதும் பிடிக்கும்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'Nagila found, to her fury, that she was crying' — the Tamil says 'when it became known that she was crying', losing 'to her fury'",
+  "find": "நாகில அழுகிறாள் என்று தெரிந்ததும், அவள் கோபத்தில் கத்தினாள்.",
+  "replace": "தான் அழுகிறாள் என்று தெரிந்ததும், நாகிலுக்குக் கோபம் வந்தது; அதனால் கத்தினாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "'in a row of holes in the rock' — earlier fixes established 'அறைகள்' for the cells; 'துளைகள்' (holes) contradicts that and is wrong",
+  "find": "பாறையில் வரிசையாக உள்ள துளைகளில், அந்தச் சட்டம் தெரிந்த பதினொரு பெண்கள் உட்கார்ந்திருந்தார்கள்.",
+  "replace": "பாறையில் வரிசையாக உள்ள அறைகளில், அந்தச் சட்டம் தெரிந்த பதினொரு பெண்கள் உட்கார்ந்திருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 20,
+  "why": "'The path to the cells' — earlier fixes use 'அறை' for cells, not 'குகை'",
+  "find": "குகைகளுக்குப் போகும் பாதை கடைசி வீட்டுக்குப் பின்னால், ஆலமரத்தின் அருகே தொடங்கியது.",
+  "replace": "அறைகளுக்குப் போகும் பாதை கடைசி வீட்டுக்குப் பின்னால், ஆலமரத்தின் அருகே தொடங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'cells' should be அறைகள், as fixed on earlier pages; 'குகைகள்' is caves",
+  "find": "அவள் குகைகளுக்கு மேலே போயிருந்தாள்",
+  "replace": "அவள் அறைகளுக்கு மேலே போயிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'cell' should be அறை, consistent with earlier pages",
+  "find": "அவ குகையில விளக்கு எரிஞ்சிட்டிருந்தது",
+  "replace": "அவ அறையில விளக்கு எரிஞ்சிட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 18,
+  "why": "'that cell' should be அந்த அறை",
+  "find": "அந்தக் குகையிலிருந்து உங்க அம்மா வாசல் வரைக்கும்",
+  "replace": "அந்த அறையிலிருந்து உங்க அம்மா வாசல் வரைக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 19,
+  "why": "'doorway' is கதவுப் படி (step) here; should be கதவு வாசல்",
+  "find": "நான்காவது கதவுப் படியில், பாதி நிழலில்",
+  "replace": "நான்காவது கதவு வாசலில், பாதி நிழலில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "'turned its shaved head away' — திருப்பிக்கொண்டது omits 'away'",
+  "find": "பிறகு அது தன் மொட்டைத் தலையைத் திருப்பிக்கொண்டது.",
+  "replace": "பிறகு அது தன் மொட்டைத் தலையை வேறு பக்கம் திருப்பிக்கொண்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'in three stages' is one action; the Tamil splits it into two sentences, and 'the other way' (opposite direction) is lost",
+  "find": "அவள் மூன்று கட்டங்களாக எழுந்தாள். ஒரு கையை முழங்காலில் ஊன்றிக்கொண்டாள். பாறைத் தளத்தில் எதிர்ப் பக்கம் நடந்து, கடைசிக் கதவுக்கு முந்தைய கதவு வரை போனாள்.",
+  "replace": "அவள் ஒரு கையை முழங்காலில் ஊன்றிக்கொண்டு மூன்று கட்டங்களாக எழுந்தாள். பாறைத் தளத்தில் எதிர்த் திசையில் நடந்து, கடைசிக் கதவுக்கு முந்தைய கதவு வரை போனாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'looked in past her arm' means looking inside over her arm; the Tamil says 'through her hand'",
+  "find": "அவள் கையின் வழியாக உள்ளே பார்த்தாள்.",
+  "replace": "அவள் கையைத் தாண்டி உள்ளே பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'cell' must be the same word as elsewhere in the story (அறை), not குகை",
+  "find": "போதிக துடைத்துக்கொண்டிருந்தது நான்காவது குகை. அதனால் இது அவளுடையது அல்ல. ஆனால் எல்லாக் குகைகளும் ஒரே மாதிரி வெட்டப்பட்டவை",
+  "replace": "போதிக துடைத்துக்கொண்டிருந்தது நான்காவது அறை. அதனால் இது அவளுடையது அல்ல. ஆனால் எல்லா அறைகளும் ஒரே மாதிரி வெட்டப்பட்டவை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'a folded robe' is a garment, not 'உடை' (clothes in general); 'for a pillow' is missing",
+  "find": "அதன் ஒரு முனையில் ஒரு மடித்த உடை தலையணையாக இருந்தது.",
+  "replace": "அதன் ஒரு முனையில் தலையணைக்காக ஒரு மடித்த ஆடை இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'a string of red seeds' is a string of seeds, not a rope of seeds; 'shaped like their grandmother' is weakened to 'looks like'",
+  "find": "அதில் போதிக சிவப்பு விதைகளின் கயிறு, இரண்டு பற்கள் போன சீப்பு, ஒரு நீல இறகு, தங்கள் பாட்டியின் உருவம் போல இருக்கிறது என்று அவள் சொன்ன ஒரு தட்டையான கல் ஆகியவற்றை வைத்திருந்தாள்.",
+  "replace": "அதில் போதிக சிவப்பு விதைகள் கோர்க்கப்பட்ட ஒரு கயிறு, இரண்டு பற்கள் போன சீப்பு, ஒரு நீல இறகு, தங்கள் பாட்டியின் உருவம் போல இருக்கிறது என்று அவள் சொன்ன ஒரு தட்டையான கல் ஆகியவற்றை வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'a face scratched on it that was meant to be Nagila' — the Tamil says 'a face like Nagila', losing 'meant to be'",
+  "find": "நாகிலைப் போல ஒரு முகம் கீறப்பட்ட ஒரு மரப்பட்டைத் துண்டும் இருந்தது.",
+  "replace": "நாகிலின் முகம் என்று கருதி ஒரு முகம் கீறப்பட்ட ஒரு மரப்பட்டைத் துண்டும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'her sister' is the elder sister (Bodhika), not 'தங்கை'",
+  "find": "அவற்றை விட்டுவிட்டுப் போன அளவுக்கு தங்கை தன்னைப் பற்றி அவ்வளவு குறைவாகத்தான் நினைத்திருக்கிறாள் என்று கோபப்பட்டாள்.",
+  "replace": "அவற்றை விட்டுவிட்டுப் போன அளவுக்கு அக்கா தன்னைப் பற்றி அவ்வளவு குறைவாகத்தான் நினைத்திருக்கிறாள் என்று கோபப்பட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'It had never once stopped at one of anything' means she never stopped at one; the Tamil is garbled",
+  "find": "எதிலும் ஒன்றோடு அவள் ஒருபோதும் நின்றதே இல்லை.",
+  "replace": "எதிலும் ஒன்றோடு அவள் ஒருபோதும் நிற்கவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'out of the only stuff she has' — 'கையில இருக்கிற ஒரே பொருளை வைத்து' says 'the one thing in her hand', not 'the only stuff she has'",
+  "find": "அதனால கையில இருக்கிற ஒரே பொருளை வைத்து ஒரு சுவரைக் கட்டியிருக்கா.",
+  "replace": "அதனால அவளிடம் இருக்கிற ஒரே பொருளை வைத்து ஒரு சுவரைக் கட்டியிருக்கா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'small and plain' is 'சிறியதாக, எளிமையாக', not 'வெறுமையாக' (empty)",
+  "find": "மேலிருந்து பார்த்தால் சிறியதாக, வெறுமையாகத் தெரிந்தது.",
+  "replace": "மேலிருந்து பார்த்தால் சிறியதாக, எளிமையாகத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'sister' is elder sister (அக்கா), not younger (தங்கை)",
+  "find": "தன் தங்கையை நிமிர்ந்து பார்க்க வைக்க",
+  "replace": "தன் அக்காவை நிமிர்ந்து பார்க்க வைக்க",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: Sulasa comes out not ill at all, not 'like one who is not ill'",
+  "find": "உடம்பு சரியில்லாதவள் போல இல்லாமல்",
+  "replace": "உடம்பு சரியில்லாமல் இல்லாமல்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'her sister' is her elder sister",
+  "find": "அதே இரவு தன் பாயின் அருகில் தங்கை இருப்பாள்",
+  "replace": "அதே இரவு தன் பாயின் அருகில் அக்கா இருப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'her sister' is her elder sister",
+  "find": "யாரும் பார்க்காமல், தங்கையே அதைக் கட்டி அவிழ்த்தாள்",
+  "replace": "யாரும் பார்க்காமல், அக்காவே அதைக் கட்டி அவிழ்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'wrap' is the same போர்வை used earlier, not உடை",
+  "find": "உடை சரியான பக்கம் திரும்பியிருந்தது",
+  "replace": "போர்வை சரியான பக்கம் திரும்பியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 17,
+  "why": "wrong direction: the feet went on down the lane, not up",
+  "find": "தெருப்பாதையில் மேலே நடந்தன",
+  "replace": "தெருப்பாதையில் தொடர்ந்து கீழே நடந்தன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'தங்கை' means younger sister; Bodhika is the elder sister (as fixed earlier)",
+  "find": "தன் தங்கையின் முகத்தை அறிந்ததை விட",
+  "replace": "தன் அக்காவின் முகத்தை அறிந்ததை விட",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'தங்கை' should be 'அக்கா' — the sister is the elder one",
+  "find": "அவற்றைக் கேட்க தங்கை பெரிதும் விரும்பியிருப்பாள்",
+  "replace": "அவற்றைக் கேட்க அக்கா பெரிதும் விரும்பியிருப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'தங்கையின் முகம்' should be 'அக்காவின் முகம்'",
+  "find": "தங்கையின் முகம் ஒல்லியாகியிருந்தது",
+  "replace": "அக்காவின் முகம் ஒல்லியாகியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'வாந்தி எடுத்தது' is vomiting; the calf was sick (had the runs)",
+  "find": "அவன் வாசலிலேயே வாந்தி எடுத்தது",
+  "replace": "அவன் வாசலிலேயே உடம்பு கெட்டது",
+  "kept": false
+ }
+]

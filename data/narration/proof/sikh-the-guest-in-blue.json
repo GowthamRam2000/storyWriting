@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'he stopped there' means he stopped eating/sat still, not 'stood there' (நின்றுவிட்டார்)",
+  "find": "அங்கேயே நின்றுவிட்டார்.",
+  "replace": "அத்துடன் அவர் நிறுத்திக்கொண்டார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'washed at the well' is not 'bathed in the well'",
+  "find": "காலையில் கிணற்றில் குளித்தார்.",
+  "replace": "காலையில் கிணற்றடியில் கழுவிக்கொண்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "the whole street (people) came in, not the street itself",
+  "find": "பேசுவதற்காகத் தெரு முழுவதும் முற்றத்துக் கதவு வழியாக உள்ளே வந்திருந்தது.",
+  "replace": "பேசுவதற்காகத் தெரு முழுவதும் முற்றத்துக் கதவு வழியாக உள்ளே வந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'uncle' means father's younger brother, not 'my father's younger brother'",
+  "find": "எங்க அப்பாவுக்கு ஒரு தம்பி இருந்தார், அவரும் ஒரு விரதம் எடுத்திருந்தார்.",
+  "replace": "எனக்கு ஒரு சித்தப்பா இருந்தார், அவரும் ஒரு விரதம் எடுத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'helpfully' is not 'with a helpful mind'",
+  "find": "என்றார் பால் விற்பவர் உதவும் மனத்தோடு.",
+  "replace": "என்றார் பால் விற்பவர் உதவி செய்யும் தொனியில்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "he put water in the milk, not 'mixed water into the milk' as a habit; also 'he had put'",
+  "find": "பாலில் இரண்டு முறை தண்ணீர் கலந்திருந்தார்.",
+  "replace": "பாலில் இரண்டு முறை தண்ணீர் விட்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'shutter' here is the shop shutter, not a window shutter",
+  "find": "சாளரக் கதவைச் சரிசெய்தார்.",
+  "replace": "கடையின் சட்டத்தைச் சரிசெய்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'runaway bullock' means a bullock that has run away, not one being chased",
+  "find": "ஒருவன் கட்டுக்கடங்காத காளையைத் துரத்திக்கொண்டு வந்தான்.",
+  "replace": "ஒருவன் தப்பி ஓடிவந்த ஒரு காளையைத் துரத்திக்கொண்டு வந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "English 'lost so much weight' left out; only 'became very thin' is there",
+  "find": "அப்பா மிகவும் இளைத்துப் போயிருந்தார்.",
+  "replace": "அப்பா மிகவும் இளைத்துப் போயிருந்தார், எடையை நிறைய இழந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'He'd stopped sleeping' means he no longer slept; 'தூக்கமே இல்லை' reads as he had no sleep at all",
+  "find": "தூக்கமே இல்லை.",
+  "replace": "தூக்கமே இல்லாமல் போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'he's getting so thin' — 'என்னத்தையோ' adds a wrong 'somehow'",
+  "find": "அவர் என்னத்தையோ இளைச்சுப் போயிட்டார்!",
+  "replace": "அவர் பாவம் இப்படி இளைச்சுப் போயிட்டார்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'what it cost' is the price; 'எவ்வளவு ஆகும்னு' is spoken and vague",
+  "find": "எவ்வளவு ஆகும்னு அவர் சொல்வதைத்தான் நான் காத்திருந்தேன்",
+  "replace": "அதன் விலை என்னவென்று அவர் சொல்வதைத்தான் நான் காத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'She was crying' is 'அவள் அழுதாள்', not 'she cried loudly'",
+  "find": "அவ சத்தம் போட்டு அழுதா.",
+  "replace": "அவ அழுதுகொண்டிருந்தா.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'I didn't like to say anything' means he was reluctant to speak, not that he had no wish to",
+  "find": "எதுவும் சொல்ல விருப்பம் இல்லை.",
+  "replace": "எதுவும் சொல்லத் தயங்கினேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'chalk' is சாக்ப்பொடி, not 'சாக்குப் பொடி' (sack powder)",
+  "find": "சாக்குப் பொடியை நக்கினார்.",
+  "replace": "சாக்ப்பொடியை நக்கினார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'having his hair combed' — someone combs the boy's hair; the Tamil says the boy takes the comb himself",
+  "find": "சீப்பு வாங்கி தலை சீவிக்கொள்ளும் பையன் போல",
+  "replace": "சீப்பால் தலை சீவப்படும் பையன் போல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'The whole street had come in' — the street is people, so the verb must be plural",
+  "find": "தெரு முழுவதும் பார்க்க உள்ளே வந்திருந்தது.",
+  "replace": "தெரு முழுவதும் பார்க்க உள்ளே வந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'We can't just let you walk out of here' mistranslated as 'let you go weak'",
+  "find": "இப்படியே தளர்ந்து போக விட முடியாது.",
+  "replace": "இப்படியே நீங்க வெளியே போக விட முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'looking at her as if she had given him a present' — subject and comparison lost",
+  "find": "ஆனால் தன்னா சிங் அவளைப் பார்த்தார். யாரோ ஒரு பரிசு கொடுத்தது போல.",
+  "replace": "ஆனால் தன்னா சிங் அவளைப் பார்த்தார், அவள் ஏதோ ஒரு பரிசு கொடுத்தது போல.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'melon' is தர்பூசணி, not வெள்ளரிப் பழம் (cucumber)",
+  "find": "ஒரு வெள்ளரிப் பழத்தை எடுத்து",
+  "replace": "ஒரு தர்பூசணிப் பழத்தை எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'making faces at him' means pulling faces, not sulking",
+  "find": "ராது தனக்கு முகம் சுளித்துக்கொண்டிருப்பதைப் பார்த்தார்",
+  "replace": "ராது தனக்கு முகம் கோணிக்கொண்டிருப்பதைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "same fruit word as paragraph 8",
+  "find": "வெள்ளரிப் பழத்தைத் திரும்ப வைத்துவிட்டார்",
+  "replace": "தர்பூசணிப் பழத்தைத் திரும்ப வைத்துவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'up past Attock' — 'up' (northwards) left out",
+  "find": "அட்டக்குக்கு அப்பால் சண்டை நடக்க வேண்டியிருந்தது.",
+  "replace": "அட்டக்குக்கு மேலே வடக்கே சண்டை நடக்க வேண்டியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'ash' is சாம்பல், not 'chalk powder' (சாக்குப் பொடி)",
+  "find": "புதுச் சாக்குப் பொடியால் மறுபடி எழுதுவாள்",
+  "replace": "புதுச் சாக்கினால் மறுபடி எழுதுவாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'bent' is வளிந்தது, not 'swelled' (வீங்கியது)",
+  "find": "பெஞ்சு வளிந்தது",
+  "replace": "பெஞ்சு வீங்கியது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'for our health' idiom rendered wrongly; means 'for fun'",
+  "find": "நாங்க கடை வைச்சிருப்பது சும்மா பொழுது போக்கவா?",
+  "replace": "நாங்க கடை வைச்சிருப்பது சும்மா வேடிக்கை பார்க்கவா?",
+  "kept": false
+ }
+]

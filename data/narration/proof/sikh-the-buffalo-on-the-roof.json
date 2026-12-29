@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'for a long time' mistranslated as 'நேரம் முழுவதும்' (all the time)",
+  "find": "நேரம் முழுவதும் தாடையை நீட்டி நின்றான்",
+  "replace": "நெடுநேரம் தாடையை நீட்டி நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'cousin' rendered as 'உறவினன்', not a natural Tamil word",
+  "find": "அவனுடைய உறவினன் அமர்",
+  "replace": "அவனுடைய ஒன்றுவிட்ட சகோதரன் அமர்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'We'll give him that' means 'we must grant him that', not 'give it to him'",
+  "find": "அதை அவனுக்குக் கொடுக்கத்தான் வேண்டும்",
+  "replace": "அதை அவனுக்கு ஒப்புக்கொள்ளத்தான் வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'They had oiled her' — the oil was put on her, not kept; 'எண்ணெய் வைத்திருந்தார்கள்' means they had oil",
+  "find": "பளபளக்கும் வரை எண்ணெய் வைத்திருந்தார்கள்",
+  "replace": "பளபளக்கும் வரை அவளுக்கு எண்ணெய் வைத்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'horns coming, like two thumbs' — the horns are growing out, not like thumbs; 'கட்டைவிரல் போல' misreads the comparison",
+  "find": "கட்டைவிரல் போல இரண்டு கொம்புகள் முளைத்துக்கொண்டிருந்தன",
+  "replace": "இரண்டு கட்டைவிரல்கள் போல கொம்புகள் முளைத்துக்கொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'had it told to us' — some of us had it told to them, not 'they asked and heard'",
+  "find": "பிறகு சொல்லிக் கேட்டுக்கொண்டார்கள்",
+  "replace": "பிறகு மற்றவர்கள் சொல்லக் கேட்டுக்கொண்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'We have none of us ever seen' — the Tamil drops 'none of us'",
+  "find": "இப்படி ஒருவன் சந்தோஷமாக இருப்பதை நாங்கள் எப்போதும் பார்த்ததே இல்லை",
+  "replace": "இப்படி ஒருவன் சந்தோஷமாக இருப்பதை எங்களில் யாருமே எப்போதும் பார்த்ததில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'She'd always had her chin on his shoulder' — the Tamil is a general statement, not about her",
+  "find": "அவளுடைய தாடை எப்போதும் அவன் தோளில்தான் இருக்கும்",
+  "replace": "அவளுடைய தாடை எப்போதும் அவன் தோளில்தான் இருந்துவந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'he was off his feet for a week' means he could not stand/work, not that he could not stand on his feet; also 'his uncle Bishan' is Bishan, his uncle, not 'his uncle' as a separate person",
+  "find": "அவன் சித்தப்பா பிஷன்தான் அவள் வாலைத் திருகினார். அவர் ஒரு வாரம் காலில் நிற்க முடியாமல் போனார்.",
+  "replace": "அவனுடைய சித்தப்பா பிஷன்தான் அவள் வாலைத் திருகினார். அவர் ஒரு வாரம் வேலைக்குப் போக முடியாமல் படுத்த படுக்கையாகிவிட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'put on flesh' means she grew fat, not 'became thick'",
+  "find": "அவள் கொழுத்தாள்.",
+  "replace": "அவள் உடல் கொழுத்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'looking at the ceiling' is not 'staring at the ceiling' — the mother was looking at the crack in the ceiling; also 'எட்டிப் பார்த்தபோது' is fine",
+  "find": "மேற்கூரையையே பார்த்துக்கொண்டிருந்தார்",
+  "replace": "மேற்கூரையைப் பார்த்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'by Sawan you could have put your finger in' means the crack was wide enough to put a finger into, not 'leave a finger in it'",
+  "find": "அதில் விரலை விட்டுவிடலாம் அளவுக்கு இருந்தது",
+  "replace": "அதில் விரலை விட்டுவிடலாம் அளவுக்கு அகலமாகிவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'seven people never left a room so fast' means nobody ever left a room that fast, not 'they never came out at that speed'",
+  "find": "ஏழு பேர் அந்த அறையை அந்த வேகத்தில் விட்டு வெளியே வந்ததே இல்லையாம்",
+  "replace": "ஏழு பேர் அந்த அறையை விட்டு இவ்வளவு வேகமாக வெளியேறியதே இல்லையாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'up to her knees in their house' means the water in their house was knee-deep, not 'she had knee-deep depth'",
+  "find": "அவர்கள் வீட்டில் அவளுக்கு முழங்கால் அளவு ஆழம்",
+  "replace": "அவர்கள் வீட்டில் தண்ணீர் அவளுக்கு முழங்கால் அளவு ஆழம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'she's given the best milk' is present perfect, not 'is giving'",
+  "find": "ஊரிலேயே சிறந்த பாலைக் கொடுக்கிறாள்",
+  "replace": "ஊரிலேயே சிறந்த பாலைக் கொடுத்திருக்கிறாள்",
+  "kept": true
+ }
+]

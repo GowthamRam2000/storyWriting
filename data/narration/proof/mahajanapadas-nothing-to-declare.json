@@ -1,0 +1,66 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "stool mistranslated as ஸ்தூலம் (statue); should be a stool",
+  "find": "ஒரு ஸ்தூலத்தின் மேல்",
+  "replace": "ஒரு முக்காலியின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'stool' was translated as ஸ்தூலம் (a statue), not a stool; earlier pages use முக்காலி",
+  "find": "அந்த ஸ்தூலம்தான் அதைச் செய்கிறது",
+  "replace": "அந்த முக்காலிதான் அதைச் செய்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong word: 'ஸ்தூலம்' means statue; the English is 'stool', which earlier pages fixed as 'முக்காலி'",
+  "find": "ஒழுங்கில்லாமல் செய்த ஸ்தூலத்தின் கால்கள் போல கால்கள்",
+  "replace": "ஒழுங்கில்லாமல் செய்த முக்காலியின் கால்கள் போல கால்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'பால் பிசைந்து கேட்டேன்' means 'I churned milk and asked'; the English is 'I begged milk for it'",
+  "find": "அதற்குப் பால் பிசைந்து கேட்டேன்",
+  "replace": "அதற்குப் பால் கெஞ்சிக் கேட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'ஸ்தூலம்' is a statue; the English 'stool' was already fixed to 'முக்காலி' on earlier pages",
+  "find": "அப்போது அந்த ஸ்தூலத்தைப் பார்த்தேன்",
+  "replace": "அப்போது அந்த முக்காலியைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'ஸ்தூலத்தில்' is a statue; must be 'முக்காலியில்' as fixed earlier",
+  "find": "ஸ்தூலத்தில் இருந்தவர்",
+  "replace": "முக்காலியில் இருந்தவர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'கட்டணம்' means a fee; the English 'charge' is an accusation",
+  "find": "அப்போது கட்டணம் இருக்கிறது என்றார்",
+  "replace": "அப்போது குற்றச்சாட்டு இருக்கிறது என்றார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'charge' here means an accusation, not a fee; earlier pages already fixed it as குற்றச்சாட்டு",
+  "find": "கட்டணம் இருக்கிறதே என்று பயப்படுகிறேன்",
+  "replace": "குற்றச்சாட்டு இருக்கிறதே என்று பயப்படுகிறேன்",
+  "kept": true
+ }
+]

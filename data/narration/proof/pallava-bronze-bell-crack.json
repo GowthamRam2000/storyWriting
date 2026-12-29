@@ -1,0 +1,82 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'a lump of clay' is a lump, not a block/bar",
+  "find": "ஒரு களிமண் கட்டையின் மேல்",
+  "replace": "ஒரு களிமண் கட்டியின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'half of Kanchi' is half the town, not half the people",
+  "find": "காஞ்சியில் பாதி பேருக்கு எண்ணெய் விற்பார்",
+  "replace": "காஞ்சியில் பாதி ஊருக்கு எண்ணெய் விற்பார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'நடந்தன' means walked; the letters went round the bell, so 'சுற்றி வந்தன'",
+  "find": "நடுவில் சுற்றி முழுக்க எழுத்துகள் நடந்தன",
+  "replace": "நடுவில் சுற்றி முழுக்க எழுத்துகள் வந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'நேரம் எடுத்துச் சொன்னார்' is not natural; he said it for some time",
+  "find": "நேரம் எடுத்துச் சொன்னார்",
+  "replace": "சிறிது நேரம் அதையே சொல்லிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'நல்லா' is spoken form; use 'நன்றாக'",
+  "find": "அங்கேயிருந்து பார்த்தால் நல்லா இருக்குமா",
+  "replace": "அங்கேயிருந்து பார்த்தால் நன்றாக இருக்குமா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: the mirror was passed along, not handed from one person to another",
+  "find": "கண்ணாடியை ஒருவர் கையிலிருந்து இன்னொருவருக்குக் கொடுத்தார்கள்",
+  "replace": "கண்ணாடியை ஒருவர் கையிலிருந்து இன்னொருவர் கைக்குக் கடத்தினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "missing word: the mark it leaves",
+  "find": "அப்போது அது விட்டுத் தடம் சரியாக வரும்",
+  "replace": "அப்போது அது விட்டுச் செல்லும் தடம் சரியாக வரும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'a widow with a lamp to give' means a widow who has a lamp to give, not one who came to give a lamp",
+  "find": "விளக்கு கொடுக்க வந்த ஒரு விதவை இருந்தார்",
+  "replace": "கொடுக்க ஒரு விளக்கு வைத்திருந்த ஒரு விதவை இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'nudge each other' is a gentle push, not a jab with the elbow",
+  "find": "ஒருவரை ஒருவர் முழங்கையால் குத்திக்கொண்டார்கள்",
+  "replace": "ஒருவரை ஒருவர் இடித்துக்கொண்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'a sunny morning' is a morning with sunshine, not a morning when the sun was good",
+  "find": "வெயில் நல்லா இருந்த காலை",
+  "replace": "வெயில் அடித்த காலை",
+  "kept": true
+ }
+]

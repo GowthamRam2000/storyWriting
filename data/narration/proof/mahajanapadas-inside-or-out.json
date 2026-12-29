@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'shelling beans' means removing beans from their pods, not peeling a person; 'அவரை' is the bean, and 'அவரை உரித்துக்கொண்டிருந்தாள்' is the natural phrase",
+  "find": "அவள் அவரை உரித்துக்கொண்டிருந்தாள்",
+  "replace": "அவள் அவரையை உரித்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a mud house with a goat on it' — the goat is on the house, not on a house standing on something; 'மேல்' alone reads as 'on top of a house'",
+  "find": "ஒரு வீட்டின் மேல் ஒரு ஆடு நின்றிருந்தது",
+  "replace": "ஒரு சேற்று வீட்டின் மேல் ஒரு ஆடு நின்றிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'smoke-hole' is the smoke vent of the house; 'புகை போகும் துவாரம்' is a clumsy phrase",
+  "find": "அவள் புகை போகும் துவாரத்திலிருந்து",
+  "replace": "அவள் வீட்டின் புகைப்போக்கியிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'He could have her carried out' means he could have her thrown out, not carried away",
+  "find": "அவளைத் தூக்கிக்கொண்டு போயிருக்கலாம்",
+  "replace": "அவளைத் தூக்கி வெளியே அனுப்பியிருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'They run along the top' — the top of the wall is left out",
+  "find": "ஆடுகளைப் போல மேலே ஓடினார்கள்",
+  "replace": "ஆடுகளைப் போல சுவரின் மேலே ஓடினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'gold stick' is a stick made of gold, not a golden stick; பொன்னான is acceptable but 'பொன்' is the natural word",
+  "find": "ஒரு பொன்னான கோல் இருந்தது",
+  "replace": "ஒரு பொன் கோல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says 'He has a horse, and he doesn't get off' — the Tamil drops the subject and reads oddly",
+  "find": "ஒரு குதிரை இருந்தது, அதிலிருந்து இறங்கவில்லை",
+  "replace": "ஒரு குதிரை இருந்தது, அதிலிருந்து இறங்கவில்லை அவர்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong number: 'seventy years' is எழுபது, not எழுவது",
+  "find": "எழுவது வருஷமா",
+  "replace": "எழுபது வருஷமா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'I've been standing in it' means standing inside the house, not 'in it' as a vague place",
+  "find": "நான் அதுக்குள்ளே நின்னுக்கிட்டிருக்கேன்",
+  "replace": "நான் அதுக்குள்ளேயே நின்னுக்கிட்டிருக்கேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong fruit: melon is not வெள்ளரிக்காய் (cucumber); and 'as big as a melon' should read naturally",
+  "find": "நிலா வெள்ளரிக்காய் அளவு பெருத்த நேரத்தில்",
+  "replace": "நிலா ஒரு முலாம்பழம் அளவு பெருத்த நேரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'each side' is singular in English but Tamil needs 'on both sides there was a tower' — the current phrasing is acceptable, but 'இரு பக்கமும் ஒரு சதுரக் கோபுரம் இருந்தது' reads as one tower; make it two",
+  "find": "இரு பக்கமும் ஒரு சதுரக் கோபுரம் இருந்தது",
+  "replace": "இரு பக்கமும் தலா ஒரு சதுரக் கோபுரம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'It's a good long time' means a long while, not 'good time'",
+  "find": "நல்ல நேரம் கழித்துத்தான் ஏதாவது சொன்னாள்",
+  "replace": "நீண்ட நேரம் கழித்துத்தான் ஏதாவது சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'a day and a half' is one and a half days, not 'one day and half a day'",
+  "find": "ஒரு நாளும் அரை நாளும் ஆகும்",
+  "replace": "ஒன்றரை நாள் ஆகும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'beans' is beans, not 'அவரை' (broad beans)",
+  "find": "கொஞ்சம் அவரையும் கொடுத்து",
+  "replace": "கொஞ்சம் பீன்ஸும் கொடுத்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'There wasn't any more wall' means no more wall to build, not 'no need to build'",
+  "find": "இனி சுவர் கட்ட வேண்டியதில்லை.",
+  "replace": "இனி சுவர் கட்ட வேண்டியதே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'squared it himself' means he cut it square, not 'சதுரமா செதுக்கினான்' (carved it square)",
+  "find": "அதை அவனே சதுரமா செதுக்கினான்",
+  "replace": "அதை அவனே சதுரமாக்கினான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'the daughter's lot' means the daughter's family/people, not 'மகளின் குடும்பம்'",
+  "find": "மகளின் குடும்பம் முன்னால் இருக்கிறது",
+  "replace": "மகளின் ஆட்கள் முன்னால் இருக்கிறார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'gap' here is the gap in the wall, not 'கணவாய்' (mountain pass)",
+  "find": "கணவாய் வழியாகக் காற்று வருகிறது",
+  "replace": "சுவரின் இடைவெளி வழியாகக் காற்று வருகிறது",
+  "kept": true
+ }
+]

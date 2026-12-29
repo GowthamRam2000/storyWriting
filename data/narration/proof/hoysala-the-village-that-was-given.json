@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "cousin (தம்பி = younger brother)",
+  "find": "தன் தம்பிக்கு வீசப்போகிறாள்",
+  "replace": "தன் ஒன்றுவிட்ட சகோதரனுக்கு வீசப்போகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'பனை ஓலை' is the palm leaf; 'தாலி ஓலை' means a different thing",
+  "find": "தன் தாலி ஓலையோடு நடந்துகொண்டே",
+  "replace": "தன் பனை ஓலையோடு நடந்துகொண்டே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "cousin is not 'தம்பி'; earlier pages fixed it as 'ஒன்றுவிட்ட சகோதரன்'",
+  "find": "அவளுடைய தம்பி பல்வய்யா அருகில் நின்றான்",
+  "replace": "அவளுடைய ஒன்றுவிட்ட சகோதரன் பல்வய்யா அருகில் நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "cousin should match the word used earlier",
+  "find": "இத்தவ்வேயும் அவள் தம்பியும் மறுபடியும் பார்க்க வெளியே வந்தார்கள்",
+  "replace": "இத்தவ்வேயும் அவள் ஒன்றுவிட்ட சகோதரனும் மறுபடியும் பார்க்க வெளியே வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ஒருவருக்கு அருகில் ஒருவர்' is not natural; 'அருகருகே' is already used and the English says 'next to each other'",
+  "find": "அங்கே ஒருவருக்கு அருகில் ஒருவர் வேலை செய்தார்கள்",
+  "replace": "அங்கே அருகருகே வேலை செய்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'நிறைய பானைகள்' is a fragment; the English says 'It was a great many pots'",
+  "find": "நிறைய பானைகள். இத்தவ்வேயின் அப்பா",
+  "replace": "அது மிக நிறைய பானைகள். இத்தவ்வேயின் அப்பா",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'வெயில் அதிகமா இருந்தா' means 'if the sunshine is strong'; the English is 'if it was hot'",
+  "find": "வெயில் அதிகமா இருந்தா, தண்ணீர் பானை செய்வோம்",
+  "replace": "வெப்பமா இருந்தா, தண்ணீர் பானை செய்வோம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'ஊளை விட்டார்கள்' means groaned like an animal; the English is 'groan aloud' from the smell",
+  "find": "அதை நினைத்தே சத்தமாக ஊளை விட்டார்கள்",
+  "replace": "அதை நினைத்தே சத்தமாக அலறினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'மனசு நிறைந்த' is not the English 'kind heart'; 'கருணை உள்ள' is natural",
+  "find": "மனசு நிறைந்த ஒரு சமையல்காரர்",
+  "replace": "கருணை உள்ள ஒரு சமையல்காரர்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'டொக்' is not the sound of a pot cracking; the English is 'crack'",
+  "find": "*டொக்* என்று உடைந்தன. *டொக்*.",
+  "replace": "*டக்* என்று உடைந்தன. *டக்*.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'கையை விடப் பெரியதல்லாத' is awkward; the English is 'no bigger than a hand'",
+  "find": "கையை விடப் பெரியதல்லாத ஒரு வளைந்த துண்டை",
+  "replace": "கையை விடப் பெரியதில்லாத ஒரு வளைந்த துண்டை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'சொல்றதைக் கொடுக்கும்னு சொல்றாங்க' is not the English 'It pays what it says it'll pay'",
+  "find": "\"சொல்றதைக் கொடுக்கும்னு சொல்றாங்க,\" என்றார் அரளய்யா.",
+  "replace": "\"சொல்றதைத்தான் கொடுக்கும்,\" என்றார் அரளய்யா.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'அடித்து, மடித்து, மறுபடியும் அடித்து' adds a third action not in the English",
+  "find": "அடித்து, மடித்து, மறுபடியும் அடித்து.",
+  "replace": "அடித்து, மடித்து.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'பொன் நூல்' means gold thread; the English says a gold thread, with a straw",
+  "find": "ஒரு வைக்கோலால் அதற்குப் பொன் நூல் போட்டாள்",
+  "replace": "ஒரு வைக்கோலால் அதற்குப் பொன்னூல் போட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'அவரே அப்படித்தான் இருக்கார்' means 'he is like that'; the English is 'That's him to the life'",
+  "find": "\"அவரே அப்படித்தான் இருக்கார்,\" என்றான் பல்வய்யா மூச்சை அடக்கி.",
+  "replace": "\"அவரை அப்படியே கொண்டு வந்து நிறுத்தியிருக்கு,\" என்றான் பல்வய்யா மூச்சை அடக்கி.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'Hittavve almost wished that he had' means she almost wished he had shouted or knocked over the hut; the Tamil says she wished he had done so, missing 'almost'",
+  "find": "இத்தவ்வே அவர் அப்படிச் செய்திருந்தால் நன்றாக இருந்திருக்கும் என்றுகூட நினைத்தாள்",
+  "replace": "இத்தவ்வே அவர் அப்படிச் செய்திருந்தால் நன்றாக இருந்திருக்கும் என்றுகூட நினைத்தாள். கிட்டத்தட்ட அப்படித்தான் நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'a tax-man' is a tax collector; 'வரி வசூல்காரன்' is fine, but 'அவன் தன் அம்மாவுக்காகக் கேட்டான்' should say he wanted it for his mother",
+  "find": "அதை ஒரு வரி வசூல்காரனுக்கு விற்றது, அவன் தன் அம்மாவுக்காகக் கேட்டான்",
+  "replace": "அதை ஒரு வரி வசூல்காரனுக்கு விற்றார், அவன் தன் அம்மாவுக்காகக் கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'broom' is துடைப்பம், not விளக்கமரம் (lamp stand)",
+  "find": "அதன் பக்கத்தில் விளக்கமரம்.",
+  "replace": "அதன் பக்கத்தில் துடைப்பம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'peepal tree' is அரச மரம்; ஆலமரம் is banyan",
+  "find": "தடம் ஆலமரத்தைக் கடந்து போனது.",
+  "replace": "தடம் அரச மரத்தைக் கடந்து போனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'ford' means ஆற்றின் கடவு, not ஆற்றங்கரை (riverbank)",
+  "find": "சக்கரத்தின் தடத்தை ஆற்றங்கரை வரை பின்தொடர்ந்தார்கள். வண்டிச் சக்கரங்களின் பள்ளங்களுக்கு நடுவே அது காணாமல் போனது.",
+  "replace": "சக்கரத்தின் தடத்தை ஆற்றின் கடவு வரை பின்தொடர்ந்தார்கள். வண்டிச் சக்கரங்களின் பள்ளங்களுக்கு நடுவே அது காணாமல் போனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'On the other side of the ford' is the far side of the crossing, not 'beyond the riverbank'",
+  "find": "ஆற்றங்கரைக்கு அந்தப் பக்கம் மூன்று சாலைகள்.",
+  "replace": "கடவுக்கு அந்தப் பக்கம் மூன்று சாலைகள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'five days off' means five days' journey away, not five days' distance in the north",
+  "find": "வடக்கே ஐந்து நாள் தூரத்தில் ஒரு ஊரில்",
+  "replace": "வடக்கே ஐந்து நாள் பயணத் தூரத்தில் ஒரு ஊரில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'It took your breath away' means it was breathtaking; 'மூச்சு அடங்கும்' reads as 'breath stops' oddly and the next sentence loses the link",
+  "find": "மூச்சு அடங்கும். அது அடங்கவில்லை என்று நடிக்கவும் முடியாது.",
+  "replace": "மூச்சே அடங்கிப்போகும். அது அடங்கவில்லை என்று நடிக்கவும் முடியாது.",
+  "kept": true
+ }
+]

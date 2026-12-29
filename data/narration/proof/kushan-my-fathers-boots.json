@@ -1,0 +1,258 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "guardsman is a soldier, not a watchman; 'காவலாளி' means watchman",
+  "find": "என் அப்பா ஒரு காவலாளி.",
+  "replace": "என் அப்பா ஒரு காவலர்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "felt boots are made of felt, not wool; 'கம்பளி' means woollen",
+  "find": "தடிமனான கம்பளிக் காலணிகள்",
+  "replace": "தடிமனான துணிக் காலணிகள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says 'as thick as your thumb' about the boots; the Tamil sentence is left dangling without a verb",
+  "find": "கட்டைவிரல் அளவு தடிமன், கணுக்காலைச் சுற்றி ஒரு வார்பட்டை.",
+  "replace": "கட்டைவிரல் அளவு தடிமனாக இருந்தன, கணுக்காலைச் சுற்றி ஒரு வார்பட்டையும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'He'd got our language when he was too old for it' means he learned it too late in life, not that he learned it very slowly",
+  "find": "எங்கள் மொழியை அவர் மிகவும் தாமதமாகக் கற்றுக்கொண்டார்.",
+  "replace": "எங்கள் மொழியைக் கற்க அவருக்கு வயது மிகவும் அதிகமாகிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'I am hot in the head with you' is his odd way of saying he is cross; the Tamil says 'my head is burning because of you', which is not what he meant",
+  "find": "\"உன்னால என் தலை சுடுது\" என்று சொல்வார்.",
+  "replace": "\"உன்னால என் தலை காயுது\" என்று சொல்வார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'in all their things' means in full uniform, not 'with full clothes'",
+  "find": "காவலாளிகள் அரசரின் வாசலில் முழு உடையுடன்,",
+  "replace": "காவலாளிகள் அரசரின் வாசலில் முழு சீருடையுடன்,",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "tense: the wedding was still to come, so 'உலகத்தில் உள்ள எல்லோரும் போகிறார்கள்' should be future",
+  "find": "உலகத்தில் உள்ள எல்லோரும் போகிறார்கள்.",
+  "replace": "உலகத்தில் உள்ள எல்லோரும் போகப்போகிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'They fall down dead!' is the child's exaggeration of people fainting; 'செத்து விழுறாங்க' says they fall down dead, and the next line contradicts it",
+  "find": "அவங்க செத்து விழுறாங்க! செத்து விழுறாங்கன்னு உங்களுக்குத் தெரியுமா? அவங்க செக்கல! நீங்கதான்!",
+  "replace": "அவங்க மயங்கி விழுறாங்க! மயங்கி விழுறாங்கன்னு உங்களுக்குத் தெரியுமா? அவங்க மயங்கல! நீங்கதான்!",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'nearly cool' means almost cool, not 'almost had cold'",
+  "find": "குளிர் கிட்டத்தட்ட இருந்தது",
+  "replace": "கிட்டத்தட்டக் குளிர்ச்சியாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'if you didn't know him' is reversed: it should be those who know him well would see it",
+  "find": "அவரை நன்றாக அறிந்தவர்களுக்கு மட்டுமே அது தெரியும்",
+  "replace": "அவரை நன்றாக அறியாதவர்களுக்கு அது தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'over the door' means above the door, not closing the door",
+  "find": "காலையிலேயே கதவை மூடிடும்",
+  "replace": "காலையிலேயே கதவுக்கு மேலே வந்துடும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Kuja' is a name and should stay as written",
+  "find": "அவர் பெயர் குஜ.",
+  "replace": "அவர் பெயர் குஜா.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'எதற்கும்' means 'for anything'; the English is 'the one who hadn't forgiven him'",
+  "find": "எதற்கும் அவரை மன்னிக்காத அந்தப் பாட்டி",
+  "replace": "அவரை மன்னிக்காத அந்தப் பாட்டி",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'பதார்த்தங்கள்' is a Sanskrit word for substances; the English 'things' is a dismissive word for the boots",
+  "find": "அந்தப் பதார்த்தங்களைக் கழட்டுங்க",
+  "replace": "அந்தக் காலணிகளைக் கழட்டுங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'என் கையில் இருந்தது' says 'the one in my hand'; the English is 'mine' (my boot)",
+  "find": "என் கையில் இருந்தது திடீரெனக் கழன்றது",
+  "replace": "என்னுடையது திடீரெனக் கழன்றது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'உள்ளே' is repeated and the lining (உள்ளுறைத் துணி) is not named",
+  "find": "ஆனால் உள்ளே, முழங்காலுக்கு அருகில், ஒரு சிறிய பை போல இருந்தது. உள்ளே இருக்கும் துணி முழுவதும்",
+  "replace": "ஆனால் உள்ளுறைத் துணியில், முழங்காலுக்கு அருகில், ஒரு சிறிய பை போல இருந்தது. அந்த உள்ளுறைத் துணி முழுவதும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'யாரோ ... செய்திருந்தார்கள்' mixes singular and plural; the English is 'Somebody had sat and done'",
+  "find": "யாரோ உட்கார்ந்து இதையெல்லாம் செய்திருந்தார்கள்",
+  "replace": "யாரோ உட்கார்ந்து இதையெல்லாம் செய்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'ஒட்டப்பட்டிருந்தது' means pasted/glued; the English is 'mended' (தைத்து ஒட்டப்பட்டது)",
+  "find": "குதிகால் ஒட்டப்பட்டிருந்தது. ஒட்டியதின் மேல் மீண்டும் ஒட்டப்பட்டிருந்தது.",
+  "replace": "குதிகால் தைத்து ஒட்டப்பட்டிருந்தது. ஒட்டியதின் மேல் மீண்டும் தைத்து ஒட்டப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'அவசரம் இல்லைன்னு' is spoken; the narration should read naturally",
+  "find": "இப்போ அவசரம் இல்லைன்னு சொன்னார்",
+  "replace": "இப்போ அவசரம் இல்லை என்றார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'calling him a great fool of a horse' is her scolding him, not 'திட்டிக்கொண்டே' alone; 'the nicest she'd ever been to him' is about her manner, not a 'முகம்'",
+  "find": "அவரைப் பெரிய முட்டாள் குதிரை என்று திட்டிக்கொண்டே. அதுதான் அவள் அவரிடம் இதுவரை காட்டிய மிக அன்பான முகம்.",
+  "replace": "அவரைப் பெரிய முட்டாள் குதிரை என்று திட்டிக்கொண்டே. அதுதான் அவள் அவரிடம் இதுவரை காட்டிய மிக அன்பான பேச்சு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'he had to go and stand by himself' means he had to go off and stand alone, not that he was forced to stand",
+  "find": "பிறகு அவரே தனியா போய் நிக்க வேண்டியிருந்தது.",
+  "replace": "பிறகு அவரே போய்த் தனியா நின்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'They've all lost it' means everyone has lost the word, not forgotten it",
+  "find": "எல்லாரும் அந்த வார்த்தையை மறந்துட்டாங்க.",
+  "replace": "எல்லாரும் அந்த வார்த்தையைத் தொலைச்சிட்டாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'so that we'd be ready' — he came with boots on to be ready, not 'we could be ready'",
+  "find": "காலணிகளைப் போட்டுக்கொண்டே, தயாராக இருக்கலாம்னு.",
+  "replace": "காலணிகளைப் போட்டுக்கொண்டே, தயாராக இருக்கணும்னு.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'It's fourteen years, that I'm standing at the door' — he has been standing at the door for fourteen years",
+  "find": "பதினான்கு வருஷமா நான் கதவுல நிக்கிறேன்.",
+  "replace": "பதினான்கு வருஷமா நான் கதவுல நின்னுக்கிட்டிருக்கேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'lines' here means the rows of people, not 'camp' (முகாம்)",
+  "find": "அவர் முகாமின் வழியாகவும்",
+  "replace": "அவர் வரிசைகளின் வழியாகவும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'felt' is the felt cloth of the boots, not 'கம்பளி' (wool); and 'drinking' should read naturally",
+  "find": "கம்பளி தண்ணீரைக் குடிப்பதைப் பார்க்க முடிந்தது",
+  "replace": "துணி தண்ணீரை உறிஞ்சுவதைப் பார்க்க முடிந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'moved her washing' means she shifted her washing aside, not 'to another place'",
+  "find": "தன் துணிகளை வேறு இடத்துக்கு நகர்த்தினாள்",
+  "replace": "தன் துணிகளை விலக்கி வைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'running like a gutter' means water pouring out like a drain",
+  "find": "அதிலிருந்து தண்ணீர் ஒரு வடிகால் போல ஓடியது",
+  "replace": "அதிலிருந்து வடிகால் போல தண்ணீர் கொட்டியது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'hot in the foot' is the joke about his foot being sore from being trodden on; 'சுடுது' means burning",
+  "find": "\"உன்னால என் காலு சுடுது!\"",
+  "replace": "\"உன்னால என் காலு காயுது!\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'stood there like a cupboard' — cupboard is a cupboard, not a box",
+  "find": "ஒரு பெட்டி போல நின்றார்",
+  "replace": "ஒரு அலமாரி போல நின்றார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I had it off a horse dealer' means he got the word from the dealer",
+  "find": "அடுத்த குளிர்காலத்தில் ஒரு குதிரை வியாபாரியிடம் கிடைத்தது",
+  "replace": "அடுத்த குளிர்காலத்தில் ஒரு குதிரை வியாபாரியிடமிருந்து அதைக் கேட்டுத் தெரிந்துகொண்டேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'faces the side where the mountains are' — 'அமர்கிறார்' is wrong; he sits facing that side",
+  "find": "மலைகள் இருக்கும் பக்கம் நோக்கி அவர் அமர்கிறார்",
+  "replace": "மலைகள் இருக்கும் பக்கம் பார்த்து அவர் உட்காருகிறார்",
+  "kept": true
+ }
+]

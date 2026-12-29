@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "'புதர்' is a bush, not a fern; the story is about ferns (and para 10 uses புதர் wrongly too)",
+  "find": "புதர்களுக்குள் ஒளிந்திருக்கும் ஒரு ரகசியம்",
+  "replace": "ஃபெர்ன் செடிகளுக்குள் ஒளிந்திருக்கும் ஒரு ரகசியம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'cousin' is not necessarily a younger sister; 'தங்கை' adds a relationship not in the English",
+  "find": "என் தங்கை மல்லிகா முசிறிஸிலிருந்து",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி மல்லிகா முசிறிஸிலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'இல்லையென்றால்' means 'otherwise'; the English is 'or at any rate'",
+  "find": "இல்லையென்றால் ஏதாவது ஒன்று வந்த இடத்தைக் காட்டினேன்",
+  "replace": "அல்லது குறைந்தபட்சம் ஏதாவது ஒன்று வந்த இடத்தைக் காட்டினேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'புதர்' is a bush; the English says fern",
+  "find": "நின்று ஒரு புதரில் ஏதாவது செய்வாள்",
+  "replace": "நின்று ஒரு ஃபெர்ன் செடியில் ஏதாவது செய்வாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'ஓடி வந்து என்னைப் பிடிப்பாள்' means she would catch me; the English is 'come running after me'",
+  "find": "பிறகு ஓடி வந்து என்னைப் பிடிப்பாள்",
+  "replace": "பிறகு ஓடி வந்து என்னைத் தொடர்வாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the English says it was not over the top, i.e. the hill was not finished; the Tamil says 'I thought crossing the hill was enough' and 'it did not cross the hill', which is wrong meaning",
+  "find": "மேட்டைத் தாண்டினால் போதும் என்று நான் நினைத்தேன். ஆனால் அது மேட்டைத் தாண்டவில்லை. இன்னொரு மேடு இருந்தது.",
+  "replace": "அது மேட்டோடு முடிந்துவிடவில்லை. இன்னொரு மேடு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "the English says 'one that's got muddled' (a kurinji bush that has got confused about when to bloom); the Tamil says it bloomed by mistake, which is not what is meant",
+  "find": "சில சமயம் ஒன்று குழம்பிப்போய் பூத்துவிடும்.",
+  "replace": "சில சமயம் ஒன்று குழம்பிப்போய் இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "the English says 'I went to the left of a big rock that I knew. Then we came to a big rock that I knew' — the Tamil repeats the same rock instead of a second one",
+  "find": "எனக்குத் தெரிந்த ஒரு பெரிய பாறையின் இடப்பக்கம் போனேன். பிறகு எனக்குத் தெரிந்த இன்னொரு பெரிய பாறை வந்தது.",
+  "replace": "எனக்குத் தெரிந்த ஒரு பெரிய பாறையின் இடப்பக்கம் போனேன். பிறகு எனக்குத் தெரிந்த ஒரு பெரிய பாறை வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'in the air' mistranslated as 'in the wind'",
+  "find": "வேர்களைக் காற்றில் வைத்துக்கொண்டு",
+  "replace": "வேர்களைக் காற்றில் உயர்த்திக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'It was about as wide as a pig' — the tree's width, not a vague statement",
+  "find": "பன்றியின் அகலம் மட்டுமே இருந்தது",
+  "replace": "அது ஒரு பன்றியின் அகலம் மட்டுமே இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'It was freezing' refers to Mallika's hand, not a simile",
+  "find": "அவள் கை உறைந்துபோனது போல இருந்தது",
+  "replace": "அவள் கை உறைந்துபோயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'in that ridiculous cloth' — she would climb in it, not tie it on",
+  "find": "அந்த அபத்தமான சேலையைக் கட்டிக்கொண்டே அதன் மேல் ஏறியிருப்பாள்",
+  "replace": "அந்த அபத்தமான சேலையோடு அதன் மேல் ஏறியிருப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'wrong year by five' — five years off, not 'five years wrong year'",
+  "find": "ஐந்து வருடம் தவறான வருடம்",
+  "replace": "ஐந்து வருடம் வித்தியாசமாகத் தவறான வருடம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'shout at me' means scold, not 'கத்தி வம்பு செய்யவில்லை'",
+  "find": "என்னைக் கத்தி வம்பு செய்யவில்லை",
+  "replace": "என்னைக் கத்தவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'seemed to get older' — 'போல ஆகிவிட்டார்' is awkward; he looked older",
+  "find": "அவர் இன்னும் வயதானவர் போல ஆகிவிட்டார்",
+  "replace": "அவர் இன்னும் வயதானவர் போலத் தெரிந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "fern is ஃபெர்ன் செடி, not புதர் (bush); consistent with earlier fixes",
+  "find": "மேலே ஒரு புதர் முளைச்சிருக்கிறதே",
+  "replace": "மேலே ஒரு ஃபெர்ன் செடி முளைச்சிருக்கிறதே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "fern is ஃபெர்ன் செடி, not புதர்",
+  "find": "அது ஒரு புதர். அது ஒரு முடிச்சாகக் கட்டப்பட்டிருந்தது.",
+  "replace": "அது ஒரு ஃபெர்ன் செடி. அது ஒரு முடிச்சாகக் கட்டப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'if you go wrong you end up with sailors' — 'கையில் மாட்டுவீங்க' means caught by them; 'end up with' is reaching the sailors' area",
+  "find": "தவறான பக்கம் போனா, கப்பல்காரங்க கையில் மாட்டுவீங்க",
+  "replace": "தவறான பக்கம் போனா, கப்பல்காரங்க கூடத்தான் போய்ச் சேருவீங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "fern is ஃபெர்ன் செடி, not புதர்",
+  "find": "அந்தப் புதரைப் பார்த்து",
+  "replace": "அந்த ஃபெர்ன் செடியைப் பார்த்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "fern is ஃபெர்ன் செடி, not புதர்",
+  "find": "அப்போது அந்த முட்டாள் புதர்களில் இன்னொன்று",
+  "replace": "அப்போது அந்த முட்டாள் ஃபெர்ன் செடிகளில் இன்னொன்று",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'They'd gone off the word' — they had stopped saying that word; 'விட்டுவிட்டார்கள்' is unclear",
+  "find": "அந்த வார்த்தையை அவர்கள் விட்டுவிட்டார்கள்",
+  "replace": "அந்த வார்த்தையை அவர்கள் சொல்வதை நிறுத்திவிட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "fern is ஃபெர்ன் செடி, not புதர்",
+  "find": "அது ஐந்தாவது புதருக்குப் பக்கத்தில் இருந்தது",
+  "replace": "அது ஐந்தாவது ஃபெர்ன் செடிக்குப் பக்கத்தில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "ferns should be ஃபெர்ன் செடிகள், as fixed on earlier pages",
+  "find": "அது அவள் பின்னால், புதர்களுக்கு நடுவே, தாழ்வாக இருந்தது",
+  "replace": "அது அவள் பின்னால், ஃபெர்ன் செடிகளுக்கு நடுவே, தாழ்வாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "wrong meaning: 'I'd have liked to see you not' means he'd like to see her unable to resist picking it",
+  "find": "ஆனால் நீங்கள் பறிக்காமல் இருப்பதைப் பார்க்க நான் விரும்பியிருப்பேன்",
+  "replace": "ஆனால் நீ பறிக்காமல் இருப்பதைப் பார்க்க நான் விரும்பியிருப்பேன்",
+  "kept": true
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'saw no reason' turned into 'he saw'",
+  "find": "இங்கே ஏன் செய்யக்கூடாது என்று அவர் கண்டார்.",
+  "replace": "இங்கே ஏன் செய்யக்கூடாது என்று அவருக்குத் தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "spelling: 'நடச் செய்திருந்தார்' should be 'நடச் செய்திருந்தார்' -> 'நடவு செய்திருந்தார்'",
+  "find": "முசுக்கொட்டைச் செடிகள் நடச் செய்திருந்தார்",
+  "replace": "முசுக்கொட்டைச் செடிகள் நடவு செய்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'வளர்க்கும்போது' (while raising) is not in the English; she says she never took so much trouble over all of them together",
+  "find": "நீங்க எல்லோரையும் சேர்த்து வளர்க்கும்போது இவ்வளவு கஷ்டம் பட்டதே இல்லை.",
+  "replace": "நீங்க எல்லோரையும் சேர்த்து இவ்வளவு கஷ்டம் பட்டதே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'பல்லு' means tooth; 'clove' is 'பூண்டு கிராம்பு'",
+  "find": "இப்போது வெள்ளிக்கிழமை ஒரு பல்லு மட்டும்.",
+  "replace": "இப்போது வெள்ளிக்கிழமை ஒரு பூண்டு கிராம்பு மட்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'from side to side' is இடமிருந்து வலமாக (left to right), not side to side",
+  "find": "இடமிருந்து வலமாக",
+  "replace": "இருபக்கமும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'something coming out of its mouth' is not 'near its mouth'",
+  "find": "ஒன்றின் வாயருகே கண்ணை வைத்துப் பார்த்தால், வாயிலிருந்து ஏதோ வெளியே வருவது தெரியும்.",
+  "replace": "ஒன்றின் வாயிலேயே கண்ணை வைத்துப் பார்த்தால், அதன் வாயிலிருந்து ஏதோ வெளியே வருவது தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'shut themselves up in it' means inside the cocoon, not 'inside that'",
+  "find": "அதற்குள்ளேயே தங்களை மூடிக்கொண்டன.",
+  "replace": "அதற்குள் தங்களை மூடிக்கொண்டன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'a roof with tiles on' is ஓட்டு வீடு (tiled house), not a roof",
+  "find": "ஒவ்வொருவருக்கும் ஓட்டு வீடு அமையும்.",
+  "replace": "ஒவ்வொருவருக்கும் ஓட்டு வேய்ந்த வீடு அமையும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'a quarter of a kos' is கால் கோஸ், not 'quarter kos'",
+  "find": "ஒவ்வொன்றிலும் கால் கோஸ் நூல் இருக்கிறது என்றான்.",
+  "replace": "ஒவ்வொன்றிலும் கால் கோஸ் அளவு நூல் இருக்கிறது என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'You've just got to do it' is 'you only have to do it', not 'must do it'",
+  "find": "வாரம் முடியறதுக்குள்ள செய்யணும், அவ்வளவுதான்.",
+  "replace": "வாரம் முடியறதுக்குள்ள செய்துடணும், அவ்வளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'It's got to' means 'it has to be so', not 'it must go'",
+  "find": "\"போகத்தான் வேணும்,\" என்றான் அவன்.",
+  "replace": "\"அப்படித்தான் ஆகணும்,\" என்றான் அவன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'People boil things every day of the week' means daily, not 'every day' only; also 'புழுக்கள்' should be the same word used for worms throughout (புழு)",
+  "find": "மனிதர்கள் தினமும் ஏதாவது ஒன்றைக் கொதிக்க வைப்பார்கள்.",
+  "replace": "மனிதர்கள் வாரத்தில் ஒவ்வொரு நாளும் ஏதாவது ஒன்றைக் கொதிக்க வைப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'She wished that she could stop' — the Tamil says 'wondered whether she could stop', losing the wish",
+  "find": "அதை நிறுத்திவிடலாமா என்று தோன்றியது.",
+  "replace": "அதை நிறுத்திவிட வேண்டும் என்று அவள் விரும்பினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'It's tiles' — ஓட்டு alone is not the word for roof tiles; needs ஓட்டு வேய்ந்த கூரை / ஓடுகள்",
+  "find": "*இது ஓட்டு.*",
+  "replace": "*இது ஓடுகள்.*",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'the moon was coming in' — நிலா உள்ளே வந்துகொண்டிருந்தது sounds like the moon walking in; natural Tamil is moonlight falling in",
+  "find": "நிலா உள்ளே வந்துகொண்டிருந்தது.",
+  "replace": "நிலாவின் வெளிச்சம் உள்ளே வந்துகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'She looked along the wall' — 'சுவரின் வழியே பார்த்தாள்' means she looked through the wall; should be along the wall",
+  "find": "சுவரின் வழியே பார்த்தாள்.",
+  "replace": "சுவரோரமாகப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'for they'd had to be spread out as they grew' — the Tamil drops 'for' and the trays' subject, reading as if the girl had to spread them",
+  "find": "வளரும்போது பிரித்து வைக்க வேண்டியிருந்தது.",
+  "replace": "வளர வளர அவற்றைப் பிரித்து வைக்க வேண்டியிருந்ததால்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'the one at the end' — 'கடைசியில் இருந்தது' is vague; should be the tray at the end",
+  "find": "கடைசியில் இருந்தது சிறியது.",
+  "replace": "கடைசியில் இருந்த தட்டு சிறியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong person: the English says she shouted for her grandmother, not Gowri",
+  "find": "கௌரி பாட்டியைக் கூப்பிட்டாள்",
+  "replace": "பாட்டியைக் கூப்பிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "\"Go on, then\" is a nudge to go, not \"afterwards\"",
+  "find": "\"போங்க, அப்புறம்,\" என்றாள் கிழவி.",
+  "replace": "\"போங்க, அப்புறம் பார்ப்போம்,\" என்றாள் கிழவி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "\"It's got no mouth to eat with\" — the Tamil says \"no mouth at all\"",
+  "find": "சாப்பிட வாயே இல்லை.",
+  "replace": "சாப்பிடுவதற்கு வாயே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong animal: a moth is a சலவண்டு/அந்துப்பூச்சி, not a butterfly (வண்ணத்துப்பூச்சி)",
+  "find": "ஒரு வண்ணத்துப்பூச்சி அவள் தோளில் ஊர்ந்து வந்தது",
+  "replace": "ஒரு அந்துப்பூச்சி அவள் தோளில் ஊர்ந்து வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong animal, same word used for moths throughout",
+  "find": "மூவாயிரம் வண்ணத்துப்பூச்சியை மறைக்க முடியுமா",
+  "replace": "மூவாயிரம் அந்துப்பூச்சியை மறைக்க முடியுமா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Was it worth it?' — the Tamil question is unnatural; also 'drips' is the sound of water dripping",
+  "find": "\"இது மதிப்புக்குரியதா?\" என்று தன் தாயைக் கேட்டார், மழை பெய்த முதல் இரவில். சத்தமாகக் கேட்க வேண்டியிருந்தது, சொட்டு சத்தம் அதிகம்.",
+  "replace": "\"இதெல்லாம் எதுக்கு?\" என்று தன் தாயைக் கேட்டார், மழை பெய்த முதல் இரவில். சொட்டு நீர் சத்தத்தால் சத்தமாகக் கேட்க வேண்டியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'when it's dry' means when the rain stops, not 'when the sun comes'",
+  "find": "\"வெயில் வந்தப்புறம் கேளு,\" என்றாள் சாகம்மா.",
+  "replace": "\"மழை நின்றப்புறம் கேளு,\" என்றாள் சாகம்மா.",
+  "kept": true
+ }
+]

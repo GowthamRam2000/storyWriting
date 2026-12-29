@@ -1,0 +1,386 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the English says the stylus came to rest halfway across the field, not in the middle of it",
+  "find": "பிறகு ஒரு வயலின் நடுவில் வந்து நின்றது",
+  "replace": "பிறகு ஒரு வயலின் பாதிவழியில் வந்து நின்றது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "Rohita is a man (his cane, he glared); the Tamil uses feminine forms",
+  "find": "கைத்தடியைத் திருப்பிக்கொண்டு, சுவருக்கு அப்பால் இருந்த தலைகளை முறைத்துப் பார்த்தார்",
+  "replace": "கைத்தடியைத் திருப்பிக்கொண்டு, சுவருக்கு அப்பால் இருந்த தலைகளை முறைத்துப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "Hala is a man (old Hala, he sat); the Tamil uses the feminine verb",
+  "find": "\"மோசமான கீறலா?\" என்றார் ஹாலா",
+  "replace": "\"மோசமான கீறலா?\" என்றான் ஹாலா",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "the English says the scratch ran down to the left, not down the left side",
+  "find": "கீறல் மேல் மூலையிலிருந்து இடப்பக்கம் கீழே இறங்கியது",
+  "replace": "கீறல் மேல் மூலையிலிருந்து இடப்புறமாகக் கீழே இறங்கியது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'முழுவதும்' wrongly suggests the whole sound; English is 'all the way from the stream'",
+  "find": "ஆற்றிலிருந்து அவர்கள் வரும் சத்தம் முழுவதும் கேட்டுக்கொண்டே வந்தது",
+  "replace": "ஆற்றிலிருந்து அவர்கள் வரும் சத்தம் தொலைவிலிருந்தே கேட்டுக்கொண்டே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'ரோகிதா' is a man (he/his); the verb ending should be masculine",
+  "find": "என்று ரோகிதா கத்திக்கொண்டிருந்தார்",
+  "replace": "என்று ரோகிதா கத்திக்கொண்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'நேராக அவர் பின்னால் நின்றிருந்தார்' is an awkward sentence fragment; English says he was directly behind him",
+  "find": "மணமகளின் தந்தை. நேராக அவர் பின்னால் நின்றிருந்தார்.",
+  "replace": "மணமகளின் தந்தை. அவருக்கு நேராகப் பின்னால் நின்றிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'உங்க ரெண்டு பேர்ல ஒருத்தருக்கு' is ungrammatical; English is 'one of you'",
+  "find": "உங்க ரெண்டு பேர்ல ஒருத்தருக்குப் பொய்யான ஓலை",
+  "replace": "உங்க ரெண்டு பேர்ல ஒருத்தரிடம் பொய்யான ஓலை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'ஸ்டூல்' is English left in Tamil letters; use the Tamil word",
+  "find": "சில ஸ்டூல் கொண்டு வாங்க",
+  "replace": "சில முக்காலிகளைக் கொண்டு வாங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'in the full light of day' is daylight, not 'பகல் வெயில்' (hot sun); also 'ஏற்றினார்கள்' should agree with singular 'யாரோ'",
+  "find": "யாரோ பகல் வெயிலிலேயே ஒரு விளக்கை ஏற்றினார்கள்",
+  "replace": "யாரோ பகல் வெளிச்சத்திலேயே ஒரு விளக்கை ஏற்றினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'pen' is a writing pen, not 'எழுத்தாணி' (stylus)",
+  "find": "எழுத்தாணியும் பையும் கொடுத்தார்கள்",
+  "replace": "பேனாவும் பையும் கொடுத்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'There was only one bank' means one bank of the stream, not 'கரை' (shore); and 'without it' means without the bank, not 'அதை இழந்து'",
+  "find": "கரை ஒன்றே ஒன்றுதான். எந்த ஓலை தவறோ, அந்த இரண்டு ஆட்களில் ஒருவர் தன் குடும்பம் முழுவதற்கும் முன்னால் அதைக் கேட்க வேண்டும். எழுந்து நிற்க வேண்டும். அதை இழந்து வீட்டுக்கு நடக்க வேண்டும்.",
+  "replace": "ஆற்றங்கரை ஒன்றே ஒன்றுதான். எந்த ஓலை தவறோ, அந்த இரண்டு ஆட்களில் ஒருவர் தன் குடும்பம் முழுவதற்கும் முன்னால் அதைக் கேட்க வேண்டும். எழுந்து நிற்க வேண்டும். அந்தக் கரையை இழந்து வீட்டுக்கு நடக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "Madhavi is on her stool, but the English says she was looking at the ground; 'உட்கார்ந்து' is added",
+  "find": "மாதவி தன் ஸ்டூலில் உட்கார்ந்து தரையைப் பார்த்துக்கொண்டிருந்தாள்",
+  "replace": "மாதவி தன் ஸ்டூலில் தரையைப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'the old crossing' is the old ford/crossing place, not 'பழைய கடவு' (old door)",
+  "find": "பழைய கடவு, ரெண்டு மாமரங்களோடு",
+  "replace": "பழைய ஆற்றுக் கடவு, ரெண்டு மாமரங்களோடு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "Hala is male; earlier pages fixed to 'என்றான்'",
+  "find": "என்றார் ஹாலா. இடது கையை நகர்த்தினார்",
+  "replace": "என்றான் ஹாலா. இடது கையை நகர்த்தினான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "Hala is male",
+  "find": "என்றார் ஹாலா. இரண்டு கைகளையும்",
+  "replace": "என்றான் ஹாலா. இரண்டு கைகளையும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "Hala is male",
+  "find": "\"ஆ,\" என்றார் ஹாலா",
+  "replace": "\"ஆ,\" என்றான் ஹாலா",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "Rohita is male; earlier pages fixed to 'ரோகிதா ... என்றான்'",
+  "find": "என்றார் ரோகிதா. அவர் முகத்தில்",
+  "replace": "என்றான் ரோகிதா. அவன் முகத்தில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "Hala is male",
+  "find": "என்றார் ஹாலா. \"நேரம் ஆகியிருக்கும்",
+  "replace": "என்றான் ஹாலா. \"நேரம் ஆகியிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "Rohita is male",
+  "find": "ரோகிதா வாயைத் திறந்தார். வட்டத்தின் குறுக்கே பதுவைப் பார்த்தார். அவர் மனதில்",
+  "replace": "ரோகிதா வாயைத் திறந்தான். வட்டத்தின் குறுக்கே பதுவைப் பார்த்தான். அவன் மனதில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "Rohita is male",
+  "find": "என்றார் ரோகிதா. \"மிக நியாயமானதுன்னு",
+  "replace": "என்றான் ரோகிதா. \"மிக நியாயமானதுன்னு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'his arm' refers to Hala, male",
+  "find": "அவர் கையின் மேல் பார்க்கும் அளவுக்கு",
+  "replace": "அவன் கையின் மேல் பார்க்கும் அளவுக்கு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "Hala is male",
+  "find": "அவர் அதை முழுவதும் தலைகீழாகத்தான்",
+  "replace": "அவன் அதை முழுவதும் தலைகீழாகத்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "Rohita is a boy; earlier pages fixed his verb to masculine",
+  "find": "ரோகிதா தன் கைத்தடியின் நுனியைப் பதுவிடம் கொடுத்தார்",
+  "replace": "ரோகிதா தன் கைத்தடியின் நுனியைப் பதுவிடம் கொடுத்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "Hala is a man; earlier pages fixed his verb to masculine",
+  "find": "ஹாலா இன்னும் காலி ஸ்டூல்களின் வட்டத்தில் உட்கார்ந்திருந்தார்",
+  "replace": "ஹாலா இன்னும் காலி ஸ்டூல்களின் வட்டத்தில் உட்கார்ந்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'stopped a little short of where she was' means he stopped before reaching her, not that he came and stood",
+  "find": "அவள் இருந்த இடத்தைவிடச் சற்று முன்னால் வந்து நின்றார்",
+  "replace": "அவள் இருந்த இடத்தைவிடச் சற்று முன்னால் வந்து நின்றான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "Hala is a man; earlier pages fixed his verb to masculine",
+  "find": "என்றார் ஹாலா. \"அதுக்குப் பிறகும்",
+  "replace": "என்றான் ஹாலா. \"அதுக்குப் பிறகும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "Hala is a man; earlier pages fixed his verb to masculine",
+  "find": "வாசல் தூணைப் பார்த்து அவர் சற்று புன்னகைத்தார்",
+  "replace": "வாசல் தூணைப் பார்த்து அவன் சற்று புன்னகைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "Hala is a man; earlier pages fixed his verb to masculine",
+  "find": "என்றார் கிழவர்",
+  "replace": "என்றான் கிழவர்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "Hala is a man; earlier pages fixed his verb to masculine",
+  "find": "என்றார் ஹாலா. \"உன் எழுத்தாணியை",
+  "replace": "என்றான் ஹாலா. \"உன் எழுத்தாணியை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'cut' is கீறினாள்; 'put in every stroke' means she pressed hard / made each stroke firmly — 'ஒவ்வொரு கோட்டையும் போட்டாள்' is weak and 'கோடு' is a line, not a stroke of the stylus; also 'the thing' is the leaf",
+  "find": "அவள் கீறினாள். இந்த முறை ஒவ்வொரு கோட்டையும் போட்டாள்.",
+  "replace": "அவள் ஓலையைக் கீறினாள். இந்த முறை ஒவ்வொரு கீறலையும் ஆழமாக இழுத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'turned extremely red' — subject is the nephew, and 'முகம்' alone loses who blushed",
+  "find": "முகம் மிகவும் சிவந்துபோனது.",
+  "replace": "அவன் முகம் மிகவும் சிவந்துபோனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the bank' here is the river bank; earlier pages fixed it as ஆற்றங்கரை, so keep one word",
+  "find": "கரை மாதவிக்குச் சேர்ந்தது.",
+  "replace": "ஆற்றங்கரை மாதவிக்குச் சேர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'began to look at their own' — their own agreements; 'ஒப்பந்தங்களையும்' adds 'also' wrongly",
+  "find": "தங்கள் ஒப்பந்தங்களையும் பார்க்கத் தொடங்கினார்கள்.",
+  "replace": "தங்கள் ஒப்பந்தங்களைப் பார்க்கத் தொடங்கினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "Hala is a man; earlier pages fixed 'என்றார் ஹாலா' to 'என்றான் ஹாலா'",
+  "find": "என்று படித்தார் ஹாலா.",
+  "replace": "என்று படித்தான் ஹாலா.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'he waited, with his face turned up' — he lifted his face, not 'முகத்தை உயர்த்தி' (which sounds like lifting the face off); and Hala is male",
+  "find": "அவர் முகத்தை உயர்த்தி, மிக அமைதியாக, அடுத்த வரிக்குக் காத்திருந்தார்.",
+  "replace": "அவன் முகத்தை உயர்த்தி, மிக அமைதியாக, அடுத்த வரிக்குக் காத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'his eyes were tired' — 'கண்கள் களைத்துவிட்டன' is not natural; and Hala is male",
+  "find": "கண்கள் களைத்துவிட்டன என்று அவரே சொல்வார்.",
+  "replace": "கண்கள் களைத்துவிட்டன என்று அவனே சொல்வான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "Hala is male throughout",
+  "find": "பிறகு அவர் அதைச் சத்தமாகச் சொல்வார்.",
+  "replace": "பிறகு அவன் அதைச் சத்தமாகச் சொல்வான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "Hala is male throughout",
+  "find": "இப்படியாக அவர் எத்தனை விஷயங்களை மாற்றுகிறார் என்று",
+  "replace": "இப்படியாக அவன் எத்தனை விஷயங்களை மாற்றுகிறான் என்று",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'One man's brother' — அண்ணன் means elder brother; English says just brother",
+  "find": "ஒருவனுடைய அண்ணன் எழுதியிருந்தான்",
+  "replace": "ஒருவனுடைய சகோதரன் எழுதியிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'too kind' is 'ரொம்ப நல்லவன்' — 'too' (அளவுக்கு அதிகமாக) is the point of the joke",
+  "find": "'நீ எப்பவும் ரொம்ப நல்லவன்,'",
+  "replace": "'நீ எப்பவும் அளவுக்கு அதிகமா நல்லவன்,'",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'looked at him' — Hala is male",
+  "find": "சித்ரா நிறுத்தி அவரைப் பார்த்தாள்.",
+  "replace": "சித்ரா நிறுத்தி அவனைப் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "Hala is male",
+  "find": "\"இல்லை,\" என்றார் ஹாலா.",
+  "replace": "\"இல்லை,\" என்றான் ஹாலா.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "Hala is male",
+  "find": "என்றார் ஹாலா.",
+  "replace": "என்றான் ஹாலா.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'it was some time before anyone noticed' — the Tamil says 'until someone noticed' which reverses the sense; nobody noticed for a while",
+  "find": "யாராவது கவனிக்கும் வரை கொஞ்சம் நேரம் ஆனது.",
+  "replace": "யாரும் கவனிக்காமல் கொஞ்சம் நேரம் ஆனது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'a leaf wrapped in a cloth' is the leaf itself, not a leaf brought wrapped in cloth; 'எடுத்து வந்திருந்தான்' says he brought it, English says he was carrying it",
+  "find": "மூத்தவன் ஒரு துணியில் சுற்றிய ஓலையை எடுத்து வந்திருந்தான்.",
+  "replace": "மூத்தவன் ஒரு துணியில் சுற்றியிருந்த ஓலையைக் கையில் வைத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "wrong meaning: 'split thumb' is a thumb cut open, not a thumb torn",
+  "find": "அவனுடைய கட்டைவிரல் கிழிந்து, ஒரு துணியில் கட்டப்பட்டிருந்தது.",
+  "replace": "அவனுடைய கட்டைவிரல் வெடித்து, ஒரு துணியில் கட்டப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong word: 'stools' was already rendered as முக்காலிகள் on earlier pages; keep one word for one thing",
+  "find": "ஸ்டூல்களை வட்டமாகப் போட்டிருந்தார்கள். அவற்றில் உட்கார்ந்தவர்கள் ஒவ்வொருவராகப் பேச்சை நிறுத்தினார்கள். சுவரின் பக்கத்தில் இருந்த ஸ்டூல் காலியாகவே விடப்பட்டிருந்தது.",
+  "replace": "முக்காலிகளை வட்டமாகப் போட்டிருந்தார்கள். அவற்றில் உட்கார்ந்தவர்கள் ஒவ்வொருவராகப் பேச்சை நிறுத்தினார்கள். சுவரின் பக்கத்தில் இருந்த முக்காலி காலியாகவே விடப்பட்டிருந்தது.",
+  "kept": false
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "repeated phrase, should be 'one after another'",
+  "find": "ஒவ்வொருவரிடமும் ஒவ்வொருவரிடமும் மன்னிப்புக் கேட்டுக்கொண்டே வந்தான்",
+  "replace": "ஒருவரிடமும் மற்றவரிடமும் மன்னிப்புக் கேட்டுக்கொண்டே வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'lasted nine nights' means he survived/held out nine nights, not 'attacked'",
+  "find": "ஒன்பது இரவுகள் அவன் தாக்கினான்.",
+  "replace": "ஒன்பது இரவுகள் அவன் தாக்குப்பிடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'three vaults full' means three vaults full of money, not 'full of work'",
+  "find": "அவளது அம்மாவுக்கு மூன்று அறைகள் நிறைய வேலை இருந்தது.",
+  "replace": "அவளது அம்மாவுக்கு மூன்று அறைகள் நிறையப் பணம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'could not do it herself' — 'அதை' is unclear; make it 'அவளே'",
+  "find": "அவளால் அதைச் செய்ய முடியவில்லை.",
+  "replace": "அவளே அதைச் செய்ய முடியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'eating the roof off' means eating too much, not literally the roof",
+  "find": "இவ கூரையையே சாப்பிட்டுத் தீர்த்துடுவா",
+  "replace": "இவ வீட்டையே சாப்பிட்டுத் தீர்த்துடுவா",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'meant to' = intended to, not 'came to say'",
+  "find": "சொல்ல வந்திருப்பான்",
+  "replace": "அப்படிச் செய்யவே நினைத்திருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'take out the eleven rupees' = deduct, not take away",
+  "find": "பதினொரு ரூபாயை எடுத்துக்கொண்டு",
+  "replace": "பதினொரு ரூபாயைக் கழித்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'That was the owner' means the cough belonged to the owner, not 'it is for the owner'",
+  "find": "அது சொந்தக்காரனுக்குத்தான்",
+  "replace": "அந்த இருமல் சொந்தக்காரனுக்குத்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'thumb in her mouth' = checking her teeth, not putting a hand in the mouth",
+  "find": "நீங்க ஒரு வாரமா இதோட வாயில கையை விட்டுக்கிட்டே இருக்கீங்க",
+  "replace": "நீங்க ஒரு வாரமா இதோட வாயில கட்டைவிரலை விட்டுப் பார்த்துக்கிட்டே இருக்கீங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'all the others go in after her' = follow her in, not drag them behind",
+  "find": "மத்த எல்லாத்தையும் பின்னாடி இழுத்துக்கிட்டுப் போகும்",
+  "replace": "மத்த எல்லாமே அதுக்குப் பின்னாடி இறங்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'took rather hard' = felt hurt, not 'took it as hardship'",
+  "find": "அதை மால்தி மனதுக்குள் கொஞ்சம் கஷ்டமாக எடுத்துக்கொண்டாள்",
+  "replace": "அதை மால்தி மனதுக்குள் கொஞ்சம் வருத்தமாக எடுத்துக்கொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'whether this was the place, please' — the question is whether this is the place, not whether someone was ill here",
+  "find": "காபூலிலிருந்து வந்த ஒருவன் இங்கே நோய்வாய்ப்பட்டிருந்தானா, இதுதான் அந்த இடமா?",
+  "replace": "காபூலிலிருந்து வந்த ஒருவன் நோய்வாய்ப்பட்டிருந்த இடம் இதுதானா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'sitting against the kos tower' mistranslated as 'leaning on' with a wrong verb form",
+  "find": "அவன் அந்தக் கோட்டைக் கோபுரத்தைச் சாந்திட்டு உட்கார்ந்திருந்தான்",
+  "replace": "அவன் அந்தக் கோட்டைக் கோபுரத்தில் சாய்ந்து உட்கார்ந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'All the colour ran out of his face' mistranslated as blood turning pale",
+  "find": "அவனது முகத்திலிருந்து இரத்தம் வெளுத்து வெளிறிப்போனது",
+  "replace": "அவனது முகத்திலிருந்து நிறமே வெளுத்துப் போனது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'vaults' mistranslated as 'அறைகள்' (rooms); it means the strongroom/treasury",
+  "find": "கௌசருக்கு அந்த அறைகளை இழப்பதுதான்",
+  "replace": "கௌசருக்கு அந்தப் பத்திர அறையை இழப்பதுதான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'kos tower' is a milestone tower, not a fort tower (கோட்டைக் கோபுரம்)",
+  "find": "கோட்டைக் கோபுரம் ஆற்றங்கரையில் உயரமாக, வெண்மையாக நின்றது",
+  "replace": "கல் கோபுரம் ஆற்றங்கரையில் உயரமாக, வெண்மையாக நின்றது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'for about a hundred steps at a time' means she could stay angry for a hundred steps, not only while walking a hundred steps; the added sentence about calming down is not in the English",
+  "find": "நூறு அடி நடக்கும்போது மட்டும் அவளால் கோபப்பட முடிந்தது. அடுத்த நூறு அடியில் அது அடங்கிவிடும்.",
+  "replace": "சுமார் நூறு அடி நடக்கும் நேரத்திற்கு அவளால் கோபமாக இருக்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'there were' is cut off; the English says the baskets had stones, apricots on top, then straw, then stones",
+  "find": "அப்படித்தான் இருந்தன.",
+  "replace": "அப்படித்தான் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'You would have your nine nights' means the nine nights of mourning after death, not 'you would get nine nights'",
+  "find": "ஒன்பது இரவுகள் கிடைக்கும்.",
+  "replace": "ஒன்பது இரவுக் கிரியைகள் நடக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'She was sure of that' means she was sure he had cried for the mule, not that she believed the mule",
+  "find": "அதை அவள் நிச்சயமாக நம்பினாள்.",
+  "replace": "அதைப் பற்றி அவளுக்கு நிச்சயமாகத் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'It was the hand that she kept coming back to' — her mind kept returning to his hand, not to 'that hand's place'",
+  "find": "அவளது மனம் திரும்பத் திரும்ப அந்தக் கையிடம்தான் போனது.",
+  "replace": "அவளது மனம் திரும்பத் திரும்ப அந்தக் கையையே நினைத்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'with her wrists bare' means her wrists were bare, not that her hands were empty",
+  "find": "கைகள் வளையல் இல்லாமல் வெறுமையாக இருந்தன.",
+  "replace": "மணிக்கட்டுகள் வளையல் இல்லாமல் வெறுமையாக இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "Baldev was busy at the front with the bar of the gate — he was handling the gate bar, not locking it; 'வாசலில் தாழ்ப்பாளைப் போட்டுக்கொண்டிருந்தார்' says he was bolting the gate",
+  "find": "பல்தேவ் வாசலில் தாழ்ப்பாளைப் போட்டுக்கொண்டிருந்தார்.",
+  "replace": "பல்தேவ் வாசலின் முன்புறத்தில் தாழ்ப்பாளைக் கையாண்டுகொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong subject: it is Malti who had the breads wrapped in a cloth, not the breads that wrapped themselves",
+  "find": "அடுப்பிலிருந்து எடுத்த மூன்று ரொட்டிகள் துணியில் சுற்றியிருந்தாள்.",
+  "replace": "அடுப்பிலிருந்து எடுத்த மூன்று ரொட்டிகளை ஒரு துணியில் சுற்றியிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'close to' means from nearby, not 'from the side'",
+  "find": "பக்கத்திலிருந்து பார்த்தால் அவன் இன்னும் சிறியவனாகத் தெரிந்தான்.",
+  "replace": "அருகில் பார்த்தால் அவன் இன்னும் சிறியவனாகத் தெரிந்தான்.",
+  "kept": true
+ }
+]

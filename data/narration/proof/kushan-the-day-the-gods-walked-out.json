@@ -1,0 +1,162 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'paint' mistranslated as lime on the wall; the English means the paint on the gods dried after the well",
+  "find": "சுவரில் அடித்த சுண்ணாம்பு காய்வதற்கு முன்பே அது வறண்டு போனது",
+  "replace": "பூச்சு காய்வதற்கு முன்பே அது வறண்டு போனது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a bean plant' mistranslated as 'a crop'",
+  "find": "மாலை வந்தபோது ஒரு பயிர், ஒரு துடைப்பம், அவளுடைய தாத்தா மட்டும் இருந்தார்கள்",
+  "replace": "மாலை வந்தபோது ஒரு அவரைக் கொடி, ஒரு துடைப்பம், அவளுடைய தாத்தா மட்டும் இருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'கல்லுளியன்' is not a Tamil word; a stonecutter is a கல் வெட்டுபவன்",
+  "find": "ஒரு கல்லுளியன்",
+  "replace": "ஒரு கல் வெட்டுபவன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'மண்வெட்டி' is a spade, but the English says hands like spades (big, broad hands); the comparison is to spades, not a spade tool",
+  "find": "கைகள் மண்வெட்டி போல",
+  "replace": "கைகள் பெரிய மண்வெட்டி இலை போல",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'old one' refers to the old well, not 'பழைய கிணறு' as a question about where it was; the English asks where the old one (well) was",
+  "find": "பழைய கிணறு எங்கே இருந்தது?",
+  "replace": "பழையது எங்கே இருந்தது?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'they all listen to it be dry' means they listen for water and hear only a dry sound; 'எல்லோரும் கேட்டார்கள்' is too bare and misses 'dry'",
+  "find": "எல்லோரும் கேட்டார்கள். வறண்ட ஒலிதான் வந்தது.",
+  "replace": "எல்லோரும் காது கொடுத்துக் கேட்டார்கள். வறண்ட சத்தம்தான் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'It was in line with the door' means the well was placed in line with the door; 'கதவுக்கு நேராக இருக்கும் என்று பார்த்து வைத்தார்' is acceptable but 'நேராக' can mean straight; better 'கதவின் நேர்கோட்டில்'",
+  "find": "கதவுக்கு நேராக இருக்கும் என்று பார்த்து வைத்தார்",
+  "replace": "கதவின் நேர்கோட்டில் இருக்கும்படி பார்த்து வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'He's got a rod, and a bag of tools' — the Tamil drops 'he's got' and reads as two separate things; also 'ஒரு கம்பி' is a rod, fine, but the sentence needs 'அவனிடம்'",
+  "find": "ஒரு கம்பி, ஒரு கருவிப் பை இருந்தது.",
+  "replace": "அவனிடம் ஒரு கம்பியும் ஒரு கருவிப் பையும் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'Nadadiaka sees the cart come up again by the back track with half its water slopped out' — the Tamil splits it and loses that she saw the cart come up with half the water spilled",
+  "find": "நததியக பார்த்தாள். வண்டி பின்பக்க வழியாகத் திரும்பி வந்தது. பாதி தண்ணீர் வழிந்து போயிருந்தது.",
+  "replace": "நததியக, வண்டி பின்பக்க வழியாகத் திரும்பி வருவதைப் பார்த்தாள். அதன் பாதி தண்ணீர் வழிந்து போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'it's all the same to me, stone on stone on clay' — Tamil 'கல்லு மேல கல், களிமண் மேல களிமண்' reverses the English order 'stone on stone on clay' and adds 'களிமண் மேல களிமண்'; should be 'கல்லு மேல கல், அதுக்கு மேல களிமண்'",
+  "find": "கல்லு மேல கல், களிமண் மேல களிமண்.",
+  "replace": "கல்லு மேல கல், அதுக்கு மேல களிமண்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'Where's what?' means 'எதுக்கு?' / 'எது எங்கே?' — 'எதுக்கு தண்ணீர்?' means 'why water?' which is wrong",
+  "find": "எதுக்கு தண்ணீர்?",
+  "replace": "எது எங்கே?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'top' (of the hill) turned into 'surface'",
+  "find": "மேற்பரப்பு முழுவதும் வெள்ளைப் பனி படிந்திருக்கும்",
+  "replace": "மேலே முழுவதும் வெள்ளைப் பனி படிந்திருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'It looks like nothing much' means it doesn't look like anything special",
+  "find": "பெரிதாக எதுவும் தெரியவில்லை",
+  "replace": "சாதாரணமாகத்தான் தெரிகிறது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "English 'tastes of cart' rendered as 'வண்டி வாசனை அடிக்குது' (smells of cart) — should be taste",
+  "find": "\"அதுல வண்டி வாசனை அடிக்குது,\" என்று அவளிடம் சொல்கிறார்.",
+  "replace": "\"அதுல வண்டி சுவை அடிக்குது,\" என்று அவளிடம் சொல்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'from the river' — 'நதி வழியாக' means 'via the river'; should be 'நதியிலிருந்து'",
+  "find": "நதி வழியாகக் குடத்துடன் திரும்பி வரும்போது இன்னும் விடியவில்லை.",
+  "replace": "நதியிலிருந்து குடத்துடன் திரும்பி வரும்போது இன்னும் விடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "கல்லுளியன் should be கல் வெட்டுபவன், as fixed on earlier pages",
+  "find": "கல்லுளியன் ஏற்கனவே என்ன எழுத வேண்டும் என்று கேட்கிறான்",
+  "replace": "கல் வெட்டுபவன் ஏற்கனவே என்ன எழுத வேண்டும் என்று கேட்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "கல்லுளியன் should be கல் வெட்டுபவன், as fixed on earlier pages",
+  "find": "ஆனால் கல்லுளியன் தன் கல்லை அளந்துவிட்டான்",
+  "replace": "ஆனால் கல் வெட்டுபவன் தன் கல்லை அளந்துவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'who did it' is who built it, not who made the people",
+  "find": "யார் செய்தார்கள் என்று எழுத வேண்டும்",
+  "replace": "யார் இதைச் செய்தார்கள் என்று எழுத வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'they can come home' is the priests' coming home, not returning to their house",
+  "find": "பூசாரிகள் வீடு திரும்பலாம் என்று சொல்ல",
+  "replace": "பூசாரிகள் திரும்பி வரலாம் என்று சொல்ல",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'they'll never know' is about the priests, not about us",
+  "find": "யாரையோ காத்திருக்க வைத்தோம் என்று அவர்களுக்கு ஒருபோதும் தெரியாது",
+  "replace": "யாரையோ காத்திருக்க வைத்தார்கள் என்று அவர்களுக்கு ஒருபோதும் தெரியாது",
+  "kept": true
+ }
+]

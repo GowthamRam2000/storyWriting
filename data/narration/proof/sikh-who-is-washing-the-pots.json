@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'சுவரோடு சுவராக' means wall to wall; the English says the pots stood against the wall",
+  "find": "பானைகள் சுவரோடு சுவராக, அளவு வரிசையில், தலைகீழாக நின்றன",
+  "replace": "பானைகள் சுவரில் சார்த்து, அளவு வரிசையில், தலைகீழாக நின்றன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'went round behind' means he went behind the pot, not that he sat down behind it; 'knelt down' is missing",
+  "find": "பெரிய பானைக்குப் பின்னால் போய் முழங்காலில் உட்கார்ந்தான்",
+  "replace": "பெரிய பானைக்குப் பின்னால் போய் முழங்காலில் அமர்ந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'very low and steady' describes the scrubbing, not the pace",
+  "find": "மெதுவாக, நிதானமாக, சுற்றி சுற்றிக் கழுவினான்",
+  "replace": "மிகத் தாழ்வாக, நிதானமாக, சுற்றி சுற்றிக் கழுவினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'doorways' are வாசல், not வாசல் நிலைகள்",
+  "find": "மக்கள் வாசல் நிலைகளுக்குள் ஒதுங்கிக்கொள்வார்கள்",
+  "replace": "மக்கள் வாசல்களுக்குள் ஒதுங்கிக்கொள்வார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'burst into tears' means he suddenly started crying",
+  "find": "பையன் அழுது விட்டான்",
+  "replace": "பையன் கதறி அழத் தொடங்கினான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'sleeves wet' is கை சட்டை, not கை மணிக்கட்டு (wrist)",
+  "find": "கை மணிக்கட்டு வரை நனைந்திருக்கிறது",
+  "replace": "கை சட்டைகள் நனைந்திருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'burnt lentils' is கருகிய பருப்பு; 'scraping off' is சுரண்டி எடுத்தல், not கழுவுதல்",
+  "find": "வைக்கோல் கட்டைக் கொண்டு கருகிய பருப்பைச் சுரண்டிக் கழுவுகிறான்",
+  "replace": "வைக்கோல் கட்டைக் கொண்டு கருகிய பருப்பைச் சுரண்டி எடுக்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'leave him out some hot ash' means put out ash for him, not 'வெளியே வைச்சு விடுறேன்' (throw outside)",
+  "find": "நான் அவனுக்கு கொஞ்சம் சுடுசாம்பு வெளியே வைச்சு விடுறேன்",
+  "replace": "நான் அவனுக்குக் கொஞ்சம் சுடுசாம்பு போட்டு வைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'lentils talk' is a made-up phrase; 'வெறும் பருப்பு பேச்சு' means nothing in Tamil",
+  "find": "ஆனா அதெல்லாம் வெறும் பருப்பு பேச்சுதான் என்று நினைத்தாள் ரூபோ",
+  "replace": "ஆனா அதெல்லாம் வெறும் பேச்சுதான் என்று நினைத்தாள் ரூபோ",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'By supper-time' is evening meal, not 'இரவு உணவு' (night meal)",
+  "find": "இரவு உணவு நேரத்துக்குள் அது வயதான பாய் தேவாவுக்குப் போய்ச் சேர்ந்தது",
+  "replace": "சாப்பாட்டு நேரத்துக்குள் அது வயதான பாய் தேவாவுக்குப் போய்ச் சேர்ந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'as thick as an arm' is 'கையை விட தடிமனான' (thicker than an arm); the garland was as thick as an arm",
+  "find": "கையை விட தடிமனான மாலை ஒன்றை எடுத்து வந்திருந்தார்",
+  "replace": "கை அளவுக்குத் தடிமனான மாலை ஒன்றை எடுத்து வந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'gasp' is a sharp intake of breath, not 'மூச்சடக்கம்' (holding the breath)",
+  "find": "ஒரு மூச்சடக்கம், பிறகு ஒரு முணுமுணுப்பு",
+  "replace": "ஒரு மூச்சு இழுப்பு, பிறகு ஒரு முணுமுணுப்பு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'as if they were something hot' — 'சுடுகிற பொருள்' means a thing that burns; 'hot' is 'சுட்ட பொருள்'",
+  "find": "அவை ஏதோ சுடுகிற பொருள் போல",
+  "replace": "அவை ஏதோ சுட்ட பொருள் போல",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It's all that I could think of' means 'that was the only thing I could think of', not 'everything I could think of'",
+  "find": "என்னால யோசிக்க முடிந்ததெல்லாம் இதுதான்",
+  "replace": "என்னால யோசிக்க முடிந்ததே இதுதான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'as black as your hat' is an idiom meaning very black; 'தொப்பி போல கறுப்பாக' is a word-for-word rendering that means nothing in Tamil",
+  "find": "தொப்பி போல கறுப்பாக",
+  "replace": "கரும்புகை போலக் கறுப்பாக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'with the lentils stuck in the bottom of it like tar' — the Tamil splits it into a separate sentence and drops 'in the bottom of it' as a modifier; also 'உள்ளே உட்காரக்கூடிய அந்தப் பானை' is a fragment. Make it read naturally",
+  "find": "மிகப் பெரிய பானையை விளிம்பில் பிடித்தாள். உள்ளே உட்காரக்கூடிய அந்தப் பானை. அடியில் பருப்பு தார் போல ஒட்டியிருந்தது.",
+  "replace": "உள்ளே உட்காரக்கூடிய அளவு மிகப் பெரிய அந்தப் பானையை விளிம்பில் பிடித்தாள். அதன் அடியில் பருப்பு தார் போல ஒட்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'உலகத்தின் முடிவு வந்தது போல' — 'like the end of the world' is fine, but the sentence order makes 'அது ... உருண்டு போனது' awkward; also 'குயவரின் வீட்டு மூலையை' adds 'வீட்டு' (the potter's corner, not his house)",
+  "find": "குயவரின் வீட்டு மூலையைச் சுற்றி அதைக் கொண்டு போனாள்",
+  "replace": "குயவரின் மூலையைச் சுற்றி அதைக் கொண்டு போனாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a pan of hot ash' — 'சுடுசாம்பு நிறைந்த ஒரு பாத்திரம்' is fine; but 'ஒரு மாதமாக என்ன சொல்வது என்று அவள் யோசித்துக்கொண்டிருந்தாள்' should be past perfect 'யோசித்திருந்தாள்'",
+  "find": "ஒரு மாதமாக என்ன சொல்வது என்று அவள் யோசித்துக்கொண்டிருந்தாள்",
+  "replace": "ஒரு மாதமாக என்ன சொல்வது என்று அவள் யோசித்திருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'against the wall' — 'சுவரோடு சுவராக' means wall to wall; earlier fix used 'சுவரில் சார்த்து'",
+  "find": "காலையில் சுவரோடு சுவராக நாற்பது பானைகள் இருந்தன",
+  "replace": "காலையில் சுவரில் சார்த்து நாற்பது பானைகள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'It was all there, right behind her teeth, and it pushed' — 'எல்லாம் பல்லுக்குப் பின்னால் நின்று தள்ளிக்கொண்டிருந்தது' is understandable but 'நின்று' is added; make it natural",
+  "find": "எல்லாம் பல்லுக்குப் பின்னால் நின்று தள்ளிக்கொண்டிருந்தது",
+  "replace": "எல்லாம் பல்லுக்குப் பின்னால் இருந்து தள்ளிக்கொண்டிருந்தது",
+  "kept": false
+ }
+]

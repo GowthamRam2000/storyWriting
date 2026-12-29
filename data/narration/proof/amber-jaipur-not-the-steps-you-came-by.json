@@ -1,0 +1,130 @@
+[
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'came to get away' means she came to escape/be alone, not 'to be alone' as 'ஒதுங்க' suggests; also 'தலை சீவி வைக்கணுமாம்' is fine but 'ஒதுங்க வந்தேன்' is wrong meaning",
+  "find": "நான் இங்கே ஒதுங்க வந்தேன்",
+  "replace": "நான் இங்கே தப்பிச் செல்ல வந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'fold them in half' is the trick for adding 1 to 10, not folding the numbers themselves",
+  "find": "எண்களைப் பாதியாக மடித்தால் போதும்.",
+  "replace": "எண்களை இரண்டிரண்டாகச் சேர்த்தால் போதும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the bottom step' is the lowest step of the steps, not 'அடிப்படி'",
+  "find": "இருவரும் அடிப்படியில் குப்புறப் படுத்து",
+  "replace": "இருவரும் கீழ்ப்படியில் குப்புறப் படுத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "phrase no Tamil speaker would say; 'as pink as anything' means very pink",
+  "find": "அது என்னவோ அளவுக்கு அதிகமா பிங்க்தான்!",
+  "replace": "அது ரொம்பவே பிங்க்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'a silly number to have on one arm' means an odd number is awkward, not 'ஒரு மாதிரி இருக்கு'",
+  "find": "ஒரு கையில ஏழு வைக்கிறது ஒரு மாதிரி இருக்கு.",
+  "replace": "ஒரு கையில ஏழு வைக்கிறது ஒட்டாத எண்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'hot stone' is a stone that is hot, not a stone that burns; 'சுட்ட கல்லில்' means burning stone",
+  "find": "கைகளைச் சுட்ட கல்லில் வைத்து",
+  "replace": "கைகளைச் சுட்டெரிக்கும் கல்லில் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'மறுபுறம்' is added and the sentence is clumsy; the tree is simply on the other side",
+  "find": "மரம் அந்தப் பக்கம் மறுபுறம் இருந்தது",
+  "replace": "மரம் அந்தப் பக்கம்தான் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'எல்லாப் படியிலும்' says every step, but the English says the marks are all over it (the tree)",
+  "find": "எல்லாப் படியிலும் குறி இருக்கு",
+  "replace": "மரம் முழுக்கக் குறி இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'முகம் சுருக்கமாக இருந்தது' means the face was crumpled; 'screwed up' here is a tense, worried face",
+  "find": "முகம் சுருக்கமாக இருந்தது",
+  "replace": "முகம் கலக்கமாகச் சுருங்கியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'கையில் ஒரு துண்டில்' is wrong; the yellow is on her sleeve",
+  "find": "கையில் ஒரு துண்டில் கொஞ்சம் மஞ்சள் பட்டிருந்தது",
+  "replace": "சட்டையின் கையில் கொஞ்சம் மஞ்சள் பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'ஏழு ஒன்பது' is unclear; the English is 'about seven nines' (a sum)",
+  "find": "ஏழு ஒன்பது எவ்வளவுன்னு",
+  "replace": "ஏழு ஒன்பதுகளைப் பற்றி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'நல்ல வேளை' means 'good thing/luck'; English is 'I thought, well'",
+  "find": "நல்ல வேளை, நேர்மையானவன் என்று நினைச்சேன்",
+  "replace": "சரி, நேர்மையானவன்தான் என்று நினைச்சேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'தவறி விழுந்தா' means 'falls down by mistake'; English is 'gets lost'",
+  "find": "வழியில தவறி விழுந்தா",
+  "replace": "வழியில தவறி விட்டா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'தொட முடியாது' adds 'cannot touch'; English is 'you put in your hand'",
+  "find": "கையை உள்ளே விட்டால் தொட முடியாது",
+  "replace": "கையை உள்ளே விட்டால் போல",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'பேசாமல் இருந்தன' means 'remained unspoken'; English is 'they hadn't got to'",
+  "find": "இன்னும் நிறைய விஷயங்கள் அவர்கள் பேசாமல் இருந்தன",
+  "replace": "இன்னும் நிறைய விஷயங்களை அவர்கள் தொடவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'அடிப்படியில்' means 'basically'; English is 'on the bottom step'",
+  "find": "அடிப்படியில் நிற்கும் பெண்களை எண்ணினாள்",
+  "replace": "கடைசிப் படியில் நிற்கும் பெண்களை எண்ணினாள்",
+  "kept": true
+ }
+]

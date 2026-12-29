@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'when the shadows were long' means late afternoon, not 'after a long time'",
+  "find": "நிழல்கள் நீண்ட நேரத்தில் அவள் திரும்பி வந்தாள்",
+  "replace": "நிழல்கள் நீண்டு கிடந்த வேளையில் அவள் திரும்பி வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'lived on almost nothing' is 'எதுவும் இல்லாமல் வாழ்ந்த' (lived with nothing); should be 'கிட்டத்தட்ட எதுவுமே இல்லாமல் வாழ்ந்த'",
+  "find": "எதுவும் இல்லாமல் வாழ்ந்த சில ஆசிரியர்களோடு",
+  "replace": "கிட்டத்தட்ட எதுவுமே இல்லாமல் வாழ்ந்த சில ஆசிரியர்களோடு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'until they hadn't got any answers left' is 'பதில் மீதமில்லாத வரை' (until no answer remained) — should be 'அவர்களிடம் பதில்கள் மீதமில்லாத வரை'",
+  "find": "அவர்களிடம் கேள்விகள் கேட்டாள், அவர்களிடம் பதில் மீதமில்லாத வரை.",
+  "replace": "அவர்களிடம் கேள்விகள் கேட்டாள், அவர்களிடம் பதில்கள் மீதமில்லாத வரை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'we changed over' (swapped sides) is not 'பாத்திரங்களை மாற்றிக்கொண்டோம்' (we changed vessels)",
+  "find": "பிறகு நாங்கள் பாத்திரங்களை மாற்றிக்கொண்டோம்",
+  "replace": "பிறகு நாங்கள் பக்கம் மாறிக்கொண்டோம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'she would be moving on' is 'புறப்பட்டுவிடுவேன்' (I will leave); should be 'புறப்பட்டுவிடுவாள்'",
+  "find": "யாரும் வராவிட்டால் காலையில் புறப்பட்டுவிடுவேன் என்றாள்.",
+  "replace": "யாரும் வராவிட்டால் காலையில் புறப்பட்டுவிடுவாள் என்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'on the far side' means the other side of the road, not 'far side' as distance",
+  "find": "மற்ற எல்லோரையும் போலவே அவரும் தூரப் பக்கமாகக் கடந்து போகப்போனார்",
+  "replace": "மற்ற எல்லோரையும் போலவே அவரும் சாலையின் மறுபக்கமாகக் கடந்து போகப்போனார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'I did it well by then' is about the narrator's skill, not about knowing how to speak",
+  "find": "அப்போதெல்லாம் அதை நன்றாகச் சொல்லத் தெரிந்திருந்தது",
+  "replace": "அப்போதே அதை நன்றாகச் சொல்லத் தெரிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'would you do it?' asks whether he will tread on it, not 'place it'",
+  "find": "அப்படியானால் நீயே வைத்துவிடுவாயா?",
+  "replace": "அப்படியானால் நீயே அதன் மேல் காலை வைப்பாயா?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'I thought that I'd heard wrong' means he thought he had misheard, not that he heard wrongly",
+  "find": "நான் தவறாகக் கேட்டுக்கொண்டேன் என்று நினைத்தேன்",
+  "replace": "நான் தவறாகக் கேட்டுவிட்டேன் என்று நினைத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "wrong meaning: 'got down on his heels' means he crouched down, not sat on his heels",
+  "find": "குதிகாலில் உட்கார்ந்தார், அப்போது அவர் உயரம் குறைந்தது",
+  "replace": "குதிகாலில் அமர்ந்து குனிந்தார், அப்போது அவர் உயரம் குறைந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "wrong meaning: 'keep it' means keep the promise, not 'save' it",
+  "find": "அப்படியானால் அந்த வாக்கை நீ காப்பாத்தலாம்",
+  "replace": "அப்படியானால் அந்த வாக்கை நீ காப்பாற்றிக்கொள்ளலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "English says 'I'd had it for seven days' — she had been waiting for it for seven days, not 'waited' loosely; also 'nobody else had got near it' is fine. The main error is 'ஏழு நாள் காத்திருந்தேன்' which says 'I waited seven days' — acceptable, but 'had it for seven days' means she had been holding/keeping it. Leave if unsure. Actually the real error: 'மன்னிக்க வேண்டும் என்றேன்' is fine.",
+  "find": "ஏழு நாள் காத்திருந்தேன் என்றேன்",
+  "replace": "ஏழு நாள் அதை வைத்திருந்தேன் என்றேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "English 'Nobody had said that I couldn't' means nobody said I couldn't sit there; Tamil says 'nobody said no to me' — wrong meaning",
+  "find": "யாரும் எனக்கு வேண்டாம் என்று சொல்லவில்லை",
+  "replace": "யாரும் என்னால் முடியாது என்று சொல்லவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'cousin' is not necessarily a younger sister; 'தங்கச்சி' narrows it wrongly",
+  "find": "என் தங்கச்சி காட்டில் வழி தவறிப் போனபோது",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி காட்டில் வழி தவறிப் போனபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'along the road' means down the road, not 'on the roadside'",
+  "find": "அவள் அவருடன் சாலையோரமாக, அவர்கள் வாழும் இடத்துக்குப் போனாள்",
+  "replace": "அவள் அவருடன் சாலையில், அவர்கள் வாழும் இடத்துக்குப் போனாள்",
+  "kept": true
+ }
+]

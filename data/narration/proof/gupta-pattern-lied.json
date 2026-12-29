@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "missing full stop at end of sentence",
+  "find": "சத்தியம் செய்து சொல்லியிருந்தது",
+  "replace": "சத்தியம் செய்து சொல்லியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'plain' is rendered as 'empty' (வெறுமை) throughout; the cloth is plain, not empty",
+  "find": "வெறும் துணிக்கு ஒரு செம்பு",
+  "replace": "வெறுமையற்ற துணிக்கு ஒரு செம்பு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'last winter' is போன குளிர்காலம், not 'that was last winter' as a separate sentence; also 'ஏன்னா' is spoken form in narration",
+  "find": "ஏன்னா, சாப்பாடு தயார்னு சொன்னா அவர் வந்துடுவார்",
+  "replace": "ஏனென்றால், சாப்பாடு தயாரென்று சொன்னால் அவர் வந்துவிடுவார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'tiptoed round it' means the house went about quietly around his silence, not 'walked on tiptoe'",
+  "find": "வீடு முழுவதும் காலை நுனியில் நடந்து, அது முடியும் வரைக்கும் காத்திருந்தது",
+  "replace": "வீடு முழுவதும் அவரைச் சுற்றி மெல்ல அடிமேல் அடி வைத்து நடந்து, அது முடியும் வரை காத்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'she did both halves' means she spoke both parts of the conversation, not 'she spoke both halves'",
+  "find": "அம்மா அதுக்குப் பழகி, இரண்டு பாதியையும் அவளே பேசினாள்",
+  "replace": "அம்மா அதற்குப் பழகி, இரண்டு பாதிகளையும் அவளே பேசினாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'that afternoon' is அன்று மதியம், not 'that noon'",
+  "find": "அன்று மதியம் பக்கத்து வீட்டுக் கடைக்காக",
+  "replace": "அன்று பிற்பகல் பக்கத்து வீட்டுக் கடைக்காக",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'holding up a hank of red to drip' means she held it up so it would drip, not 'held it up and let it drip'",
+  "find": "சிவப்பு நூலைச் சுருணையாகத் தூக்கிப் பிடித்து, சொட்ட விட்டுக்கொண்டிருந்தாள்",
+  "replace": "சிவப்பு நூலைச் சுருணையாகத் தூக்கிப் பிடித்து, சொட்ட வைத்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'for a moment' is ஒரு கணம், not 'for a minute'",
+  "find": "ஒரு நிமிடம் அவர் ஏதாவது சொல்லப் போறார்னு",
+  "replace": "ஒரு கணம் அவர் ஏதாவது சொல்லப் போறார்னு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'as plain as milk' means plain/unpatterned, not empty; 'வெறுமையானது' is wrong and inconsistent with the plain cloth",
+  "find": "முழுக்கப் பாலைப் போல வெறுமையானது",
+  "replace": "முழுக்கப் பாலைப் போல வெறுமையற்றது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'plain' cloth means unpatterned, not empty",
+  "find": "\"வெறுமையானதுதான்,\" என்றாள் அம்மா.",
+  "replace": "\"வெறுமையற்றதுதான்,\" என்றாள் அம்மா.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'plain' cloth means unpatterned, not empty",
+  "find": "\"வெறுமையானதுதான்,\" என்றாள் சித்தி.",
+  "replace": "\"வெறுமையற்றதுதான்,\" என்றாள் சித்தி.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'plain' cloth means unpatterned, not empty",
+  "find": "\"வெறுமையானதுதான்,\" என்றார்கள் இரண்டு பாட்டிகளும்",
+  "replace": "\"வெறுமையற்றதுதான்,\" என்றார்கள் இரண்டு பாட்டிகளும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'plain' cloth means unpatterned, not empty",
+  "find": "\"வெறுமையானதுதான்,\" என்றாள் வசந்தி.",
+  "replace": "\"வெறுமையற்றதுதான்,\" என்றாள் வசந்தி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'no two of them were the same' means any two differ, not 'both are not alike'",
+  "find": "இரண்டும் ஒன்று போல இல்லை",
+  "replace": "எந்த இரண்டும் ஒன்று போல இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'plain piece of cloth' means simple/undecorated, not empty; 'வெறுமையான' was already corrected to 'வெறுமையற்ற' elsewhere",
+  "find": "இப்படி வெறுமையான துணியை",
+  "replace": "இப்படி வெறுமையற்ற துணியை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'plain' was translated as 'empty' (வெறுமையானது); earlier pages fixed this as வெறுமையற்றது",
+  "find": "இது வெறுமையானதுதான்.",
+  "replace": "இது வெறுமையற்றதுதான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'plain' again rendered as 'empty'",
+  "find": "வெறுமையானது. மோசமான வேலை.",
+  "replace": "வெறுமையற்றது. மோசமான வேலை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'quite plain' rendered as 'quite empty'",
+  "find": "முழுக்க வெறுமையானது,",
+  "replace": "முழுக்க வெறுமையற்றது,",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'plain' was already fixed to வெறுமையற்ற in earlier pages; here it still says வெறுமையான",
+  "find": "ஆனா அவர் வெறுமையான துணிக்குப் பணம் கொடுத்திருந்தார்",
+  "replace": "ஆனா அவர் வெறுமையற்ற துணிக்குப் பணம் கொடுத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'plain' should match the earlier fix வெறுமையற்ற",
+  "find": "\"வெறுமையானதுதான்னு நான் சொன்னேன், நீங்க கேட்டீங்க. அங்கே உட்கார்ந்திருந்தீங்க. அவங்ககிட்ட வெறுமையானதுன்னு நான் சொல்ல விட்டீங்க.",
+  "replace": "\"வெறுமையற்றதுதான்னு நான் சொன்னேன், நீங்க கேட்டீங்க. அங்கே உட்கார்ந்திருந்தீங்க. அவங்ககிட்ட வெறுமையற்றதுன்னு நான் சொல்ல விட்டீங்க.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'very lightly' is மெதுவாக (slowly), not மெல்ல/இலேசாக; 'in the middle' is not in the English",
+  "find": "ஒவ்வொன்றையும் மிக மெதுவாகத் தொட்டாள். வரிசை மூலையிலிருந்து மேலே போய் நடுவைக் கடந்தது. முன்னால் சில அருகருகே பறந்தன. நடுவில் இடைவெளிகளுடன் ஒரு தளர்ந்த பகுதி இருந்தது.",
+  "replace": "ஒவ்வொன்றையும் மிக இலேசாகத் தொட்டாள். வரிசை மூலையிலிருந்து மேலே போய் நடுவைக் கடந்தது. முன்னால் சில அருகருகே பறந்தன. இடைவெளிகளுடன் ஒரு தளர்ந்த பகுதி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'looking over its shoulder' is தோளுக்கு மேல், not தோளுக்கு மேல் திரும்பிப் பார்த்தது — the phrase is fine, but 'exactly the size of a goose' reads as a separate fragment; join it naturally",
+  "find": "வெறுமையான ஒரு துண்டு வெள்ளைத் துணி, சரியாக ஒரு வாத்தின் அளவு.",
+  "replace": "சரியாக ஒரு வாத்தின் அளவுள்ள வெறுமையான ஒரு துண்டு வெள்ளைத் துணி.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'they gave you a bow' — the subject is the king's men, not an impersonal 'they'; and 'nobody was buying silk' should be யாரும் பட்டு வாங்கவில்லை",
+  "find": "ஏன்னா பட்டு யாரும் வாங்கவில்லை. வடக்கே எங்கோ போர் நடந்துகொண்டிருந்தது. வில்லைக் கொடுத்தார்கள்.",
+  "replace": "ஏன்னா யாரும் பட்டு வாங்கவில்லை. வடக்கே எங்கோ போர் நடந்துகொண்டிருந்தது. அவர்கள் ஒரு வில்லைக் கொடுத்தார்கள்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "The English is a narrator's aside ('we'd like it understood'); the Tamil reads as if the masons are thinking it, and the sentence is clumsy.",
+  "find": "அந்தச் சுவரில் எந்தக் குறையும் இல்லை என்று தெரிந்துகொள்ள வேண்டும் என்று நினைக்கிறோம்.",
+  "replace": "அந்தச் சுவரில் எந்தக் குறையும் இல்லை என்பதைத் தெரிந்துகொள்ள வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'to look after it' means the Maharaja wanted the fort to guard the city, not to maintain the fort; the Tamil says he wanted to maintain it.",
+  "find": "மகாராஜா மேட்டின் மேல் ஒரு கோட்டை கட்டி, அதைப் பராமரிக்க விரும்பினார்.",
+  "replace": "மகாராஜா மேட்டின் மேல் ஒரு கோட்டை கட்டி, அதைக் காவல் காக்க விரும்பினார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'down the hill' means they would have rolled down the slope, not to the foot of the hill.",
+  "find": "மலையின் அடிவாரத்தில் உருண்டு கிடந்திருக்கும்",
+  "replace": "மலையிலிருந்து உருண்டு கீழே கிடந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'gave it a shove' is a push, not a kick.",
+  "find": "ஒரு முனையைப் பிடித்து உதைத்தார்.",
+  "replace": "ஒரு முனையைப் பிடித்துத் தள்ளினார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'about the middle of the night' means around midnight, not just before it",
+  "find": "நடு இரவுக்கு சற்று முன்னால் குளிர் வந்ததாம்.",
+  "replace": "நடு இரவு சுமாராக இருக்கும்போது குளிர் வந்ததாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a drum' is a drum (பறை), not the hourglass-shaped udukkai",
+  "find": "அவர்களிடம் ஒரு உடுக்கை, ஒரு விளக்கு, ஒரு நாய் இருந்தது.",
+  "replace": "அவர்களிடம் ஒரு பறை, ஒரு விளக்கு, ஒரு நாய் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a blue bead' is a small blue dot; 'நீலமான ஒரு புள்ளி' is awkward Tamil",
+  "find": "விளக்கு நீலமான ஒரு புள்ளியாகச் சுருங்கிப்போனதாம்.",
+  "replace": "விளக்கு ஒரு நீலப் புள்ளி அளவுக்குச் சுருங்கிப்போனதாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'trowel' is a mason's trowel (காரைக் கரண்டி), not a mason's ladle",
+  "find": "அதன் மேல் லாகுவின் சொந்தக் கொத்தனார் கரண்டி நட்டு வைக்கப்பட்டிருந்தது.",
+  "replace": "அதன் மேல் லாகுவின் சொந்தக் காரைக் கரண்டி நட்டு வைக்கப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'take your work to bits' means pull it down/dismantle it; 'பிரித்து' alone is weak and the sentence is clumsy",
+  "find": "ஒருவன் இரவு தோறும் உங்கள் வேலையைப் பிரித்து, *பார்த்து*க்கொண்டே இருப்பதை யாருக்குத்தான் பிடிக்கும்?",
+  "replace": "ஒருவன் இரவு தோறும் உங்கள் வேலையை இடித்துத் தள்ளி, *பார்த்து*க்கொண்டே இருப்பதை யாருக்குத்தான் பிடிக்கும்?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'shouted into it' is shouted into the ring, not 'shouted inside it'",
+  "find": "ஒருவன் தரையில் ஒரு வட்டம் வரைந்து, அதற்குள் கத்தினான்.",
+  "replace": "ஒருவன் தரையில் ஒரு வட்டம் வரைந்து, அதை நோக்கிக் கத்தினான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'let them finish' means he let them finish their shouting, not 'let them finish'",
+  "find": "அவன் அவர்களை முடிக்க விட்டான்.",
+  "replace": "அவன் அவர்களைத் திட்டி முடிக்க விட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'used to stop and watch us' is past habit, not 'often came and stood'",
+  "find": "அவர் அடிக்கடி வந்து நின்று எங்களை வேடிக்கை பார்ப்பார்.",
+  "replace": "அவர் வழியில் நின்று எங்களை வேடிக்கை பார்ப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'laughing so hard that he had to hold on to a bush' — he was laughing, not trying to hold back laughter",
+  "find": "சிரிப்பை அடக்க முடியாமல் ஒரு செடியைப் பிடித்துக்கொண்டு நிற்கும் அளவுக்குச் சிரித்தார்.",
+  "replace": "அவ்வளவு கடுமையாகச் சிரித்தார், ஒரு செடியைப் பிடித்துக்கொண்டு நிற்க வேண்டியதாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'he went on for a good while' means he fought on for a long time, not 'until a good time came'",
+  "find": "தலையை இழந்த பிறகும் நல்ல நேரம் வரைக்கும் போராடிக்கொண்டே இருந்தாராம்.",
+  "replace": "தலையை இழந்த பிறகும் நல்ல நேரம் போராடிக்கொண்டே இருந்தாராம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'a kid lost' is a lost goat kid, not a lost goat",
+  "find": "ஏதாவது ஆடு காணாமல் போனா அவர்கிட்ட கேளுங்க.",
+  "replace": "ஏதாவது ஆட்டுக்குட்டி காணாமல் போனா அவர்கிட்ட கேளுங்க.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'looking at our feet' is looking down at one's own feet, not 'looking at our legs'",
+  "find": "எல்லோருமே தங்கள் கால்களைப் பார்த்துக்கொண்டிருப்பதைக் கவனித்தோம்.",
+  "replace": "எல்லோருமே தங்கள் காலடிகளைப் பார்த்துக்கொண்டிருப்பதைக் கவனித்தோம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'bad leg' is the injured leg, not a bad knee; 'knee' is wrong animal/body part",
+  "find": "கெட்ட முழங்காலை நேராக முன்னால் நீட்டியிருந்தார்",
+  "replace": "காயம்பட்ட காலை நேராக முன்னால் நீட்டியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'I'd never have thought of it' means 'I would never have thought of that' — the Tamil says 'I won't think and see'",
+  "find": "இல்லை, நான் நினைச்சே பார்க்க மாட்டேன்",
+  "replace": "இல்லை, நான் அதை நினைத்தே பார்த்திருக்க மாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'He told it about his knee' — the English says knee, but the earlier fix made it the injured leg; keep one word for one thing",
+  "find": "தன் முழங்காலைப் பற்றிச் சொன்னார்",
+  "replace": "தன் காயம்பட்ட காலைப் பற்றிச் சொன்னார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'They draw it on a piece of paper' — 'கோடு போட்டுடுவாங்க' means they draw a line; the sense is they draw it (the plan) on paper",
+  "find": "ஒரு தாள்ல கோடு போட்டுடுவாங்க",
+  "replace": "ஒரு தாள்ல அதை வரைஞ்சுடுவாங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'If it was up to you?' means 'if the decision were yours' — the Tamil says 'if it were in your hand'",
+  "find": "உங்க கையில இருந்தா?",
+  "replace": "உங்க இஷ்டப்படி இருந்தா?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'lain down next to nothing' — the Tamil 'யாரும் இல்லாத இடத்துக்குப் பக்கத்தில்' says 'next to a place where nobody is', not 'next to nothing'",
+  "find": "யாரும் இல்லாத இடத்துக்குப் பக்கத்தில் படுத்துக்கொண்டது",
+  "replace": "எதுவுமே இல்லாத இடத்தில் படுத்துக்கொண்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "set down in a square means placed, not stacked",
+  "find": "அவை ஒரு சதுரமாக, மிகத் துல்லியமாக, ஒரு அறையின் அளவுக்கு அடுக்கி வைக்கப்பட்டிருந்தன.",
+  "replace": "அவை ஒரு சதுரமாக, மிகத் துல்லியமாக, ஒரு அறையின் அளவுக்கு வைக்கப்பட்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "stacks here are the stone piles, not a heap",
+  "find": "கடைசியாக அடுக்கப்பட்ட அந்தக் குவியலின் முன்னால்",
+  "replace": "கடைசியாக அடுக்கப்பட்ட அந்தக் கற்குவியலின் முன்னால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "a thing the size of a cowshed is the work, not a small building",
+  "find": "மாட்டுத்தொழுவம் அளவுக்கு ஒரு சிறிய கட்டிடத்தில் நாற்பது பேர் இருந்தோம்.",
+  "replace": "மாட்டுத்தொழுவம் அளவுக்கு ஒரு வேலையில் நாற்பது பேர் இருந்தோம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "long ones are the long stones, not long stones placed",
+  "find": "நீளமான கற்களை வைக்க அவர் கற்றுக்கொடுத்த எல்லா உத்திகளையும் பயன்படுத்தினோம்.",
+  "replace": "நீளமான கற்களுக்கு அவர் கற்றுக்கொடுத்த எல்லா உத்திகளையும் பயன்படுத்தினோம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'had to be asked' means he had to be persuaded/requested, not 'they asked him and built'",
+  "find": "அவரிடம் கேட்டுத்தான் கட்டினார்கள்.",
+  "replace": "அவரைக் கேட்டுத்தான் கட்ட வேண்டியதாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'He'd set it by the morning' means he had placed it by morning, not 'kept it'",
+  "find": "காலைக்குள் அவர் அதை வைத்திருந்தார்.",
+  "replace": "காலைக்குள் அவர் அதை வைத்துவிட்டிருந்தார்.",
+  "kept": true
+ }
+]

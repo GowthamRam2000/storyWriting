@@ -1,0 +1,282 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'மண்டையோடு' means skull; the English is a bracket (corbel) on the temple",
+  "find": "வேளாபுரம் கோயிலுக்கு ஒரு மண்டையோடு செதுக்கப் போகிறார். அந்தக் கட்டடத்திலேயே மண்டையோடுகள்தான் சிறந்தவை.",
+  "replace": "வேளாபுரம் கோயிலுக்கு ஒரு மண்டையைச் செதுக்கப் போகிறார். அந்தக் கட்டடத்திலேயே மண்டைகள்தான் சிறந்தவை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'நாற்பதுக்கு மேல்' means more than forty; English is about forty",
+  "find": "மொத்தம் நாற்பதுக்கு மேல் இருக்கும்.",
+  "replace": "மொத்தம் நாற்பதுக்கு மேற்பட்டவை இருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'இருந்த மூக்கைச் சிரிப்பு மூக்கு' is garbled; the teacher called her nose cheerful",
+  "find": "நடன ஆசிரியை அவளுக்கு இருந்த மூக்கைச் சிரிப்பு மூக்கு என்று சொல்வார்.",
+  "replace": "நடன ஆசிரியை அவள் மூக்கைச் சிரிப்பு மூக்கு என்று சொல்வார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 18,
+  "why": "'சொல்லிவிடுவார்கள்' is plural; English is 'somebody would tell them'",
+  "find": "யாராவது சொல்லிவிடுவார்கள்.",
+  "replace": "யாராவது சொல்லிவிடுவார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'bracket' is a bracket (a carved support), not a skull; and 'the bone' is the bone in the bracket, not a separate skull",
+  "find": "\"அது ஒரு மண்டையோடுதான்,\" என்று கிணற்றடிப் பெண்களிடம் சொல்வாள் சேமய்வே.",
+  "replace": "\"அது ஒரு மண்டையோடு பொருத்தும் இடம்தான்,\" என்று கிணற்றடிப் பெண்களிடம் சொல்வாள் சேமய்வே.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the bone' is the bone in the bracket, not a skull",
+  "find": "அந்த எலும்பை அரிதாகத்தான் பார்க்கலாம் என்று அவர் சொல்றார். தெரியுமா, எலும்பு. அபூர்வமானது என்று சொல்றார்.",
+  "replace": "அந்த எலும்பை அரிதாகத்தான் பார்க்கலாம் என்று அவர் சொல்றார். தெரியுமா, எலும்பு. அது அபூர்வமானது என்று சொல்றார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'I taught it to her teacher' — she taught the teacher, not the girl",
+  "find": "அதை நான் அவளுக்கு ஆசிரியைக்குக் கற்றுக் கொடுத்தேன்.",
+  "replace": "அதை நான் அவளுடைய ஆசிரியைக்குக் கற்றுக் கொடுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'flat feet' is தட்டையான பாதம், not தட்டைப் பாதம்",
+  "find": "அவளுக்குத் தட்டைப் பாதம் என்று",
+  "replace": "அவளுக்குத் தட்டையான பாதம் என்று",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'came round with sweets' — the two families came to their house with sweets",
+  "find": "இரண்டு குடும்பங்கள் இனிப்புகளோடு வந்தார்கள்.",
+  "replace": "இரண்டு குடும்பங்கள் இனிப்புகளோடு வீட்டுக்கு வந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'arch of her foot' is the instep, not the sole's curve",
+  "find": "காலின் அடிவளைவில் பிடிப்பு வந்து இரவில் எழுப்பிவிடும்.",
+  "replace": "காலின் மேல்பகுதியில் பிடிப்பு வந்து இரவில் எழுப்பிவிடும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "'bring the left one round' — the left elbow, not the left hand",
+  "find": "\"இடது கையைக் கொஞ்சம் சுற்றிக் கொண்டு வர்றியா? இடது முழங்கை.",
+  "replace": "\"இடது முழங்கையைக் கொஞ்சம் சுற்றிக் கொண்டு வர்றியா? இடது முழங்கை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'followed it down' is not 'வழிந்துபோய்' (flowed away); and 'came to a bend' should be 'வளைவுக்கு வந்தாள்'",
+  "find": "விரல் நுனிகளால் அதை வழிந்துபோய், ஒரு வளைவில் வந்து, நின்றாள்.",
+  "replace": "விரல் நுனிகளால் அதை வழியே கீழே நகர்த்தி, ஒரு வளைவுக்கு வந்து, நின்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'mother's cousin' is not 'அம்மாவின் தங்கை' (mother's younger sister)",
+  "find": "இரண்டு ஊர் தூரத்தில் இருக்கும் அம்மாவின் தங்கை இருக்கிறாள்",
+  "replace": "இரண்டு ஊர் தூரத்தில் இருக்கும் அம்மாவின் உறவுக்காரப் பெண் இருக்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'a hundred and ten' is நூற்றுப் பத்து, not நூற்றிப் பத்து",
+  "find": "நூற்றிப் பத்து பேரைக் கேட்டிருந்தாள்",
+  "replace": "நூற்றுப் பத்து பேரைக் கேட்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'மண்டையோட்டை' means a skull; the English is 'the bracket' (a support on the wall), and the earlier fix already settled on 'மண்டை' for the carved head.",
+  "find": "மண்டையோட்டை அண்ணாந்து பார்த்தார்",
+  "replace": "மண்டையை அண்ணாந்து பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "same word: 'the bracket' is not a skull",
+  "find": "எல்லோரும் மண்டையோட்டைப் பார்த்தார்கள்",
+  "replace": "எல்லோரும் மண்டையைப் பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'கண்களை மறைத்து' means covering the eyes; the English is shading the eyes with the hands to look up",
+  "find": "கைகளால் கண்களை மறைத்து",
+  "replace": "கைகளால் கண்களுக்கு நிழல் கொடுத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'ஆடினாள்' means she danced; the English is she rocked (swayed back and forth)",
+  "find": "துணியைத் தலைக்கு மேல் போட்டுக்கொண்டு, ஆடினாள்",
+  "replace": "துணியைத் தலைக்கு மேல் போட்டுக்கொண்டு, ஆடி ஆடி அசைந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "subject 'she' left out; Tamil sentence has no subject",
+  "find": "நான்கு நாள் வீட்டை விட்டு வெளியே வரவில்லை.",
+  "replace": "அவள் நான்கு நாள் வீட்டை விட்டு வெளியே வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'elbows' should be singular 'முழங்கை' as used elsewhere in the story",
+  "find": "முழங்கைகள் ரொம்ப உபயோகமான விஷயங்கள் என்றும்",
+  "replace": "முழங்கை ரொம்ப உபயோகமான விஷயம் என்றும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'some people had none to speak of' means they have no elbows worth mentioning; current Tamil says there is nothing to say about it",
+  "find": "சில பேருக்கு அதைப் பற்றிச் சொல்லக்கூட ஒன்றுமில்லை என்றும்",
+  "replace": "சில பேருக்குச் சொல்லும்படியாக முழங்கையே இல்லை என்றும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It was not unkind' — the Tamil says 'not with bad intent', which is a different meaning",
+  "find": "கெட்ட எண்ணத்தால் அல்ல, அப்படியும் அதிகமில்லை.",
+  "replace": "அது கருணையற்றதாக இல்லை, அப்படியும் அதிகமாக இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'chickpea' is கொண்டைக்கடலை, not பட்டாணி (green peas)",
+  "find": "இரக்கா ஒரு புது வகை பட்டாணி விற்றாள்",
+  "replace": "இரக்கா ஒரு புது வகை கொண்டைக்கடலை விற்றாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'drum-mender' is a person who mends drums; 'மேளம் ஒட்டுகிறவன்' means one who pastes drums",
+  "find": "மேளம் ஒட்டுகிறவன் மிகவும் பணிவாக",
+  "replace": "மேளம் ஒட்டுப்பவன் மிகவும் பணிவாக",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'You were quicker than I'd have been' — the Tamil says 'you managed sooner than I was', which is unclear",
+  "find": "\"நான் இருந்ததை விட நீ சீக்கிரம் சமாளிச்சிட்டே,\"",
+  "replace": "\"நான் சமாளித்திருப்பதை விட நீ சீக்கிரம் சமாளிச்சிட்டே,\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'You knew' is a statement, not a question; the Tamil ends with a question mark",
+  "find": "\"உனக்குத் *தெரியும்*,\" என்றாள் சேமய்வே.",
+  "replace": "\"உனக்குத் *தெரிந்திருந்தது*,\" என்றாள் சேமய்வே.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'He did my knee' means he sculpted her knee; 'செய்தார்' alone is unclear",
+  "find": "\"என் முழங்காலைச் செய்தார்,\" என்றாள்.",
+  "replace": "\"என் முழங்காலைச் செதுக்கினார்,\" என்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'on the drummer' means on the drummer's figure on the temple; current Tamil reads 'in the drummer'",
+  "find": "கிழக்குப் பக்கத்து மேளக்காரனிலே இருக்கு.",
+  "replace": "கிழக்குப் பக்கத்து மேளக்காரன் சிலையிலே இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'And you didn't tell me?' — the Tamil 'அப்போ' (then) is wrong and 'சொல்லலையா' is addressed wrongly",
+  "find": "\"அப்போ நீ *சொல்லலையா*?\"",
+  "replace": "\"அப்புறம் நீ *சொல்லவே இல்லையா*?\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'hot chickpeas' is சுட்ட பட்டாணி; the story uses கொண்டைக்கடலை for chickpeas (earlier fix), and 'up to the temple' is கோயிலுக்கு, not 'மேலே'",
+  "find": "இலைச் சுருளில் சுட்ட பட்டாணியை வைத்துக்கொண்டு கோயிலுக்கு மேலே போவார்கள்",
+  "replace": "இலைச் சுருளில் சூடான கொண்டைக்கடலையை வைத்துக்கொண்டு கோயிலுக்குப் போவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a dancer that had been put up' means a carved dancer figure; 'நடனப் பெண்' means a living dancer girl",
+  "find": "தொண்டகேயவின் குரு செய்த ஒரு நடனப் பெண்ணில்",
+  "replace": "தொண்டகேயவின் குரு செய்த ஒரு நடனப் பெண் சிலையில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a face that one would like to meet' — the Tamil says 'anyone would like her face', losing 'meet'",
+  "find": "'அவளைப் பாருங்க, அவ முகத்தைப் பார்த்தா யாருக்கும் பிடிக்கும்' என்றேன்.",
+  "replace": "'அவளைப் பாருங்க, அவ முகத்தைப் பார்த்தா யாரும் விரும்பிப் பார்ப்பாங்க' என்றேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'strict about the arms' — 'கைகளைப் பற்றி' is ungrammatical; should be 'கைகளைப் பற்றிக் கண்டிப்பானவள்'",
+  "find": "கைகளைப் பற்றி கண்டிப்பானவள் என்று பெயர் எடுத்தாள்.",
+  "replace": "கைகளைப் பற்றிக் கண்டிப்பானவள் என்று பெயர் எடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'Her eyes go up to the clever face' — 'முகத்துக்கு மேலே' means above the face; should be 'முகத்தை நோக்கி'",
+  "find": "கண்கள் அந்தப் புத்திசாலி முகத்துக்கு மேலே போய்",
+  "replace": "கண்கள் அந்தப் புத்திசாலி முகத்தை நோக்கிப் போய்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'it was too good to leave out' means the detail was too good to omit; the Tamil says 'no harm in leaving it out', the opposite",
+  "find": "அதை விட்டுவிடப் பரவாயில்லை என்பதால்",
+  "replace": "அதை விட்டுவிட மனம் வராததால்",
+  "kept": true
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "jaggery is vellam, not white sugar (vellai sarkkarai)",
+  "find": "ஒரு வெள்ளைச் சர்க்கரை அப்பத்தை வைக்கக்கூடிய அளவு",
+  "replace": "ஒரு வெல்லக் கட்டியை வைக்கக்கூடிய அளவு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "bees pouring off into the smoke, not pecking; 'கொட்டிக்கொண்டு இறங்கின' is wrong meaning",
+  "find": "தேனீக்கள் அதற்குள் கொட்டிக்கொண்டு இறங்கின, ரீங்காரமிட்டன.",
+  "replace": "தேனீக்கள் அதற்குள் கொட்டி வழிந்தன, ரீங்காரமிட்டன.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "cousin is 'சித்தி மகள்' (mother's sister's daughter) but here the cousin is on the father's side? No — 'சித்தி மகள்' is a female cousin; the English says 'their cousin' without gender, but Vaigai Akka is female, so keep. However 'முளையருகே' should be 'முளையின் அருகே'",
+  "find": "முளையருகே வயிற்றில் படுத்து",
+  "replace": "முளையின் அருகே வயிற்றில் படுத்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "the tug says she is there — should be 'என்று சொல்வது போல', not imperative 'சொல்ல'",
+  "find": "அவ்வப்போது கொடியில் ஒரு இழுப்பு வரும், அவள் அங்கே இருக்கிறாள் என்று சொல்ல.",
+  "replace": "அவ்வப்போது கொடியில் ஒரு இழுப்பு வரும், அவள் அங்கே இருக்கிறாள் என்று சொல்வது போல.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'slung the pot round on to her back' — the pot is swung round onto her back, not lifted behind her back",
+  "find": "பானையை முதுகுக்குப் பின்னால் தூக்கிப் போட்டாள்",
+  "replace": "பானையைச் சுற்றித் தூக்கி முதுகில் போட்டுக்கொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'her foot has gone through where it was' — her foot went through the broken rung, not slipped",
+  "find": "கார்முகிலின் கால் அந்த இடத்தில் இடறியது",
+  "replace": "கார்முகிலின் கால் அந்த இடத்தில் இடிந்த படியை உடைத்துக்கொண்டு போனது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'hanging by her hands' — she hung on with her hands, not merely was hanging",
+  "find": "கைகளால் தொங்கிக்கொண்டிருந்தாள்",
+  "replace": "கைகளால் பிடித்துத் தொங்கினாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'turning over and over' — the string of honey turned over and over as it fell",
+  "find": "சுற்றிச் சுற்றி விழுந்து கொண்டே போனது",
+  "replace": "புரண்டு புரண்டு கொண்டே போனது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'The ladder settles' — the ladder steadies, not becomes quiet",
+  "find": "ஏணி அமைதியானது",
+  "replace": "ஏணி நிலைத்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'Smoke goes over them and clears' — the smoke passes over the bees and clears",
+  "find": "புகை அவற்றின் மேல் போய் விலகியது",
+  "replace": "புகை அவற்றின் மேல் கடந்து போய் விலகியது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'her sister' — Karmugil is the elder sister (Akka), so 'அக்கா' is right; but 'என் கைகள் திறக்க மாட்டேங்குது' should be 'கைகள் விரிய மாட்டேங்குது' (hands won't open/unclench)",
+  "find": "என் கைகள் திறக்க மாட்டேங்குது",
+  "replace": "என் கைகள் விரிய மாட்டேங்குது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'all wrong' means everything is wrong/off, not upside down",
+  "find": "கீழிருந்து பார்த்தால் எல்லாம் தலைகீழாகத் தெரிந்தது.",
+  "replace": "கீழிருந்து பார்த்தால் எல்லாமே தவறாகத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'her teeth are going' means her teeth are chattering, not making noise",
+  "find": "பற்கள் கூச்சலிட்டன.",
+  "replace": "பற்கள் கடகடவென்று கூச்சலிட்டன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'you let go' is the person being stung who lets go, not 'they'",
+  "find": "அதிகமாகக் கொட்டினால் கையை விட்டுவிடுவார்கள்.",
+  "replace": "அதிகமாகக் கொட்டினால் பிடி விட்டுவிடுவாய்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'put your arms round the person and the ladder both' means both arms around both, not one hand each",
+  "find": "ஆளை ஒரு கையால், ஏணியை மறு கையால் சுற்றிப் பிடிக்க வேண்டும்.",
+  "replace": "ஆளையும் ஏணியையும் சேர்த்து இரு கைகளாலும் சுற்றிப் பிடிக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'cliff' is a steep rock face, not 'பாறை' (rock/boulder)",
+  "find": "பாறைங்கறது எதுவும் இல்ல",
+  "replace": "செங்குத்துப் பாறைங்கறது எதுவும் இல்ல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'peels it up' means she lifts the finger up, not spreads it open",
+  "find": "அதை மெல்ல விரித்தாள்",
+  "replace": "அதை மெல்லத் தூக்கினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'It's like a claw' describes the finger she lifted, not a nail",
+  "find": "நகம் போல இருந்தது",
+  "replace": "நகம் போல வளைந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'which one's hers' means which heartbeat is her own, not 'which is her heart'",
+  "find": "எது தன் இதயம், எது அவள் இதயம் என்று தெரியவில்லை",
+  "replace": "எது தன் இதயத் துடிப்பு, எது அவள் இதயத் துடிப்பு என்று தெரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'fern' is a fern, not a generic plant (செடி)",
+  "find": "ஒரு செடி இருக்கு. செடியைக் கவனி.",
+  "replace": "ஒரு ஃபெர்ன் இருக்கு. ஃபெர்னைக் கவனி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'a verse' is a full song verse, not 'pallavi' (the refrain line)",
+  "find": "ஒரு பாட்டின் ஒரு பல்லவி பாடும் நேரத்தில்",
+  "replace": "ஒரு பாட்டின் ஒரு பாடல் பாடும் நேரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'the ladder swings right out' — the ladder swings outwards, not 'swayed outside'",
+  "find": "ஏணி வெளியே ஆடியது.",
+  "replace": "ஏணி வெளிப்புறமாக ஆடியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'turning on the end of it' — the two of them are turning/spinning at the end of the ladder, not 'circling'",
+  "find": "இரண்டு பேரும் அதன் முனையில் சுற்றினார்கள்.",
+  "replace": "இரண்டு பேரும் அதன் முனையில் சுழன்றார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'two hands come and get Karmugil by the hair, and the rope, and the belt' — the hands grab her by whatever they can, not 'pulled'",
+  "find": "இரண்டு கைகள் வந்து கார்முகிலை முடியிலும், கயிற்றிலும், இடுப்புப் பட்டியிலும், எது கிடைத்ததோ அதைப் பிடித்து இழுத்தன.",
+  "replace": "இரண்டு கைகள் வந்து கார்முகிலை முடியிலும், கயிற்றிலும், இடுப்புப் பட்டியிலும், எது கிடைத்ததோ அதைப் பிடித்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the ladder's gone light' — the ladder has become light (weightless) because she is no longer on it; 'இலகுவாகிவிட்டது' is fine but 'கனம் குறைந்து' is clearer; keep as is if unsure",
+  "find": "ஏணி இலகுவாகிவிட்டது.",
+  "replace": "ஏணியின் கனம் குறைந்துவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "word order makes the simile dangle; it should attach to her turning her hands over",
+  "find": "தென்முகில் அவள் கைகளைப் புரட்டிப் புரட்டிப் பார்ப்பதை வேடிக்கை பார்த்தாள். யாரோ வேறொருத்தர் அங்கே விட்டுப்போனது போல.",
+  "replace": "தென்முகில் அவள் கைகளைப் புரட்டிப் புரட்டிப் பார்ப்பதை வேடிக்கை பார்த்தாள். யாரோ வேறொருத்தர் அங்கே விட்டுப்போனது போல அவள் அவற்றைப் புரட்டிப் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "English 'she won't be heard to say why not' misread; it means she won't be heard saying why",
+  "find": "ஏன் பாடவில்லை என்றும் யாரிடமும் சொல்லமாட்டாள்.",
+  "replace": "ஏன் பாடவில்லை என்று அவள் வாய் திறந்து சொல்வதை யாரும் கேட்க மாட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'him' is a person, not 'one'; and 'the one with the bark' is a nickname for the man",
+  "find": "\"அவரை என்ன சொல்ற?\" என்றாள். \"முதல் ஒண்ணு. பட்டையோட இருக்கிறதே.\"",
+  "replace": "\"அவரை என்ன சொல்ற?\" என்றாள். \"முதல் ஆளு. பட்டையோட இருக்கிறவரே.\"",
+  "kept": true
+ }
+]

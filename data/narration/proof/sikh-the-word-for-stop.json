@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "word order makes it say he was in the army before he found out, and 'பத்து நாள்' should be 'பத்து நாட்கள்'",
+  "find": "நாங்கள் என்ன சொல்கிறோம் என்று தெரிந்துகொள்வதற்கு முன்பே, படையில் பத்து நாள் இருந்தேன்.",
+  "replace": "நாங்கள் என்ன சொல்கிறோம் என்று தெரிந்துகொள்ளும் முன்பு, படையில் பத்து நாட்கள் இருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'எங்கே நின்றிருந்தார் என்று சொல்ல முடியும்' is missing the subject 'he could tell you'",
+  "find": "எங்கே நின்றிருந்தார் என்று சொல்ல முடியும்.",
+  "replace": "எங்கே நின்றிருந்தார் என்று அவரே சொல்லிவிடுவார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'நடந்தே செய்தார்கள்' is not natural; they did it on foot",
+  "find": "அவர்கள் நடந்தே செய்தார்கள்.",
+  "replace": "அவர்கள் கால்நடையாகவே செய்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'ஆடையா' means cloth; a goat is 'ஆடு'",
+  "find": "நீ என்ன, ஆடையா?",
+  "replace": "நீ என்ன, ஆடா?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "English idiom 'underline that' translated word for word; means 'remember that well'",
+  "find": "அதற்குக் கோடு போடுங்கள்.",
+  "replace": "அதை நினைவில் வையுங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'short word' mistranslated as 'குறுகிய சொல்' (narrow word); should be a short/small word",
+  "find": "அது ஒரு குறுகிய சொல்.",
+  "replace": "அது ஒரு சிறிய சொல்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'screamed it in his own private language' — 'தன் சொந்த மொழியிலும்' adds 'also' and loses 'private'; natural fix",
+  "find": "தன் சொந்த மொழியிலும் கத்தினார், அது என்ன மொழியோ.",
+  "replace": "தனக்கே உரிய தனிப்பட்ட மொழியில் கத்தினார், அது என்ன மொழியோ.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'I'll spoil it' — 'எல்லாவற்றையும்' (everything) is added; English says 'it'",
+  "find": "எல்லாவற்றையும் கெடுத்துவிடுவேன்.",
+  "replace": "இதைக் கெடுத்துவிடுவேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'made a noise like frogs' — 'சத்தம் எழுப்பினார்கள்' is fine, but 'தவளைகளைப் போலச் சத்தம்' is acceptable; no fix needed. 'saying his prayers in time' — 'அளவாகச் சொல்வது' means 'in measure', not 'in time/rhythm'",
+  "find": "பக்கத்தில் கரம் தன் பிரார்த்தனையை அளவாகச் சொல்வது கேட்டது.",
+  "replace": "பக்கத்தில் கரம் தன் பிரார்த்தனையைத் தாளத்துடன் சொல்வது கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'beard blown over his shoulder' — தாடை is chin; beard is தாடி",
+  "find": "தாடை தோளுக்கு மேல் பறக்க",
+  "replace": "தாடி தோளுக்கு மேல் பறக்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'stood up in his stirrups' — the stirrups are left out",
+  "find": "அங்கேயே குதிரை மேல் எழுந்து நின்றார்",
+  "replace": "அங்கேயே அங்கவடிகளில் காலை வைத்து எழுந்து நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the sun coming out' — வெயில் is sunshine/heat, not the sun coming out",
+  "find": "அது வெயில் வந்தது போல மின்னியது",
+  "replace": "அது மேகத்தை விட்டு வெளியே வரும் சூரியன் போல மின்னியது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'who would stop when they felt like it' — தேவைப்பட்டால் means 'if needed', wrong meaning",
+  "find": "அவரிடம் தேவைப்பட்டால் நிற்கிற படைவீரர்கள் நிறையப் பேர் இருக்கிறார்கள் என்றார். ஆனால் நிற்க மாட்டார்கள் என்று யாரும் இதுவரை இருந்ததில்லை என்றார்.",
+  "replace": "தனக்கு மனம் வந்தால் நிற்கிற படைவீரர்கள் நிறையப் பேர் தனக்கு இருக்கிறார்கள் என்றார். ஆனால் நிற்கவே மாட்டார்கள் என்று யாரும் இதுவரை இருந்ததில்லை என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'I'd have been lucky if I'd kept my own brother' means he would have been lucky to keep even his own brother with him, not that he was lucky to have kept him",
+  "find": "என் சொந்தத் தம்பியைக் காத்துக்கொண்டா நான் அதிர்ஷ்டசாலி.",
+  "replace": "என் சொந்தத் தம்பியைக் கூடக் காத்துக்கொண்டிருந்தா நான் அதிர்ஷ்டசாலி.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'If nobody had said' means if no one had spoken up, not 'unless someone had said'",
+  "find": "யாராவது சொல்லியிருந்தா தவிர.",
+  "replace": "யாரும் சொல்லியிருக்காவிட்டால்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'I had a word for everything' means he had a name/term for everything, not that he knew a word",
+  "find": "அப்போது எல்லாவற்றுக்கும் ஒரு சொல் எனக்குத் தெரிந்திருந்தது.",
+  "replace": "அப்போது எல்லாவற்றுக்கும் ஒரு பெயர் எனக்குத் தெரிந்திருந்தது.",
+  "kept": false
+ }
+]

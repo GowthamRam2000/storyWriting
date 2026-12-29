@@ -1,0 +1,66 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "English 'I did not hurry' (I did not rush) is mistranslated as 'I went slowly' — the Tamil says the opposite of what is meant; also 'off hind foot' is the outer hind foot, and the dip is under it, not on its side",
+  "find": "அங்கே என் பின்னங்காலின் வெளிப்பக்கத்தில் ஒரு குழி இருந்தது. நான் மெதுவாகவே போவேன்.",
+  "replace": "அங்கே என் வெளிப்புறப் பின்னங்காலுக்குக் கீழே ஒரு குழி இருந்தது. நான் அவசரப்படாமல் போவேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'உள்ளங்கை பக்கம்' means palm side; the English is 'turned in' (inward), and 'ஒரு முடி அளவு' is a literal rendering of 'by a hair' that means nothing in Tamil",
+  "find": "ஒவ்வொண்ணும் உள்ளங்கை பக்கம் திரும்பியிருக்கு, பாருங்க, ஒரு முடி அளவு தான்.",
+  "replace": "ஒவ்வொண்ணும் உள்ளே திரும்பியிருக்கு, பாருங்க, கொஞ்சமா தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'red hill with a goat on it' — the goat is on the hill, not white; 'வெள்ளை' is added and the hill's colour is lost",
+  "find": "ஒரு வெள்ளை ஆடு நின்ற சிவப்பு மலையைக் கடந்தோம்",
+  "replace": "ஒரு ஆடு நின்ற சிவப்பு மலையைக் கடந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'I began to sleep badly' means sleep got worse, not that sleep began to come properly",
+  "find": "எனக்குத் தூக்கம் சரியாக வரத் தொடங்கியது",
+  "replace": "எனக்குத் தூக்கம் சரியில்லாமல் போகத் தொடங்கியது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'inside the boot' is the inside of the leg, not the sole; 'know in your bones' misread as 'in the sole of the foot'",
+  "find": "என் முன்னங்காலின் உட்பக்கம் காலணிக்குள் வீங்கியிருந்தது. பதினொரு நாள் ஒரு பக்கம் இழுத்தால், உள்ளங்காலில் வேரோடு உங்களுக்கு அது எதிர்ப்பக்கம் என்று தெரிந்தால், வீக்கம் முழங்கால் வரை போகும்.",
+  "replace": "என் முன்னங்காலின் உட்பக்கம் காலணிக்குள் வீங்கியிருந்தது. பதினொரு நாள் ஒரு பக்கம் இழுத்தால், எலும்பு வரை உங்களுக்கு அது எதிர்ப்பக்கம் என்று தெரிந்தால், வீக்கம் முழங்கால் வரை போகும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'once we had come round' means once they had turned back, not 'after one round'",
+  "find": "ஒரு சுற்று வந்ததும் எழுந்திருக்கச் சந்தோஷப்படுவேன் என்றேன்.",
+  "replace": "திரும்பி வந்ததும் எழுந்திருக்கச் சந்தோஷப்படுவேன் என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'a hole in the front of them' is a gap in the line of carts, not empty space in front of the carts",
+  "find": "வண்டிகளின் முன்னால் ஒரு எருது அளவுக்குக் காலி இடம் இருந்தது.",
+  "replace": "வண்டிகளுக்கு நடுவே ஒரு எருது அளவுக்கு இடைவெளி இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: the English says the money was meant for something when she got to the sea, not that it would have helped",
+  "find": "கடலுக்குப் போய்ச் சேர்ந்ததும் ஏதோ ஒன்றுக்கு அது உதவியிருக்கும்.",
+  "replace": "கடலுக்குப் போய்ச் சேர்ந்ததும் ஏதோ ஒன்றுக்கு அது என்று வைத்திருந்தாள்.",
+  "kept": true
+ }
+]

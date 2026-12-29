@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'packing' is simply putting into the basket, not tying it up",
+  "find": "நல்ல குழல்களைப் பொட்டியில் வைத்துக் கட்டினாள்",
+  "replace": "நல்ல குழல்களைக் கூடையில் வைத்துப் பொதிந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'with his arms behind his back' means hands clasped behind, not tied",
+  "find": "பாயில் கைகளைப் பின்னால் கட்டிக்கொண்டு நின்ற பையனையும் பார்த்தார்",
+  "replace": "பாயில் கைகளைப் பின்னால் வைத்துக்கொண்டு நின்ற பையனையும் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'finished with the city' means the soldiers were done with it, not that they finished the city",
+  "find": "படைகள் நகரை முடித்தபோது திரும்பக் கூட்டி வந்தவள்",
+  "replace": "படைகள் நகரை விட்டு முடித்தபோது திரும்பக் கூட்டி வந்தவள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'உருளல்' is not the word for the roll in the tune; 'உருளல்' means rolling/tumbling, and the same word is repeated in p8",
+  "find": "மெதுவானது; தேரைப் போலவே அதிலும் ஒரு உருளல் இருந்தது",
+  "replace": "மெதுவானது; தேரைப் போலவே அதிலும் ஒரு ஊஞ்சல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "same word for the roll of the tune, kept consistent",
+  "find": "எங்கோ அந்த உருளல் தானாகவே வந்தது",
+  "replace": "எங்கோ அந்த ஊஞ்சல் தானாகவே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "wrong meaning: 'காய்ந்திருந்தது' means dried; the lip was marked/indented by the reed",
+  "find": "நாணல் அழுத்திய இடத்தில் உதடு காய்ந்திருந்தது",
+  "replace": "நாணல் அழுத்திய இடத்தில் உதட்டில் தழும்பு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "wrong meaning: 'நடந்து காட்டும்போது' means 'when showing by walking'; the English is 'when we've walked it'",
+  "find": "மீதியை நடந்து காட்டும்போது தர்றேன்",
+  "replace": "நாம அதை நடந்து முடிச்சதும் மீதியைத் தர்றேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'never remembered that the door stuck' means he always forgot the door jammed, not that he never thought it would jam",
+  "find": "கதவு சிக்கிக்கொள்ளும் என்று அவன் ஒருபோதும் நினைத்ததே இல்லை.",
+  "replace": "கதவு சிக்கிக்கொள்ளும் என்பதே அவனுக்கு ஒருபோதும் நினைவுக்கு வந்ததில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'தேர்' means chariot; the English is 'car' (the vehicle they burnt), and the same word is used in p6",
+  "find": "தேர் நின்ற இடத்தில் நின்றார்கள்",
+  "replace": "கார் நின்ற இடத்தில் நின்றார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'தேரை' should be 'காரை' for the car",
+  "find": "இரண்டாம் நாள் தேரை எரித்திருந்தார்கள்",
+  "replace": "இரண்டாம் நாள் காரை எரித்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'கை காலோடு சேர்த்து' is unclear; the hand went up and down against his leg",
+  "find": "கிழவர் அவன் பக்கத்தில் நடந்தார், கை காலோடு சேர்த்து கொஞ்சம் மேலும் கீழும் ஆடிக்கொண்டிருந்தது.",
+  "replace": "கிழவர் அவன் பக்கத்தில் நடந்தார், கை காலோடு உரசி கொஞ்சம் மேலும் கீழும் ஆடிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'தேர்' should be 'கார்' for the car that used to turn",
+  "find": "தேர் திரும்பிய பெரிய பாறையைச் சுற்றி வந்தான்",
+  "replace": "கார் திரும்பிய பெரிய பாறையைச் சுற்றி வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong word: 'தேர்' (chariot) should be 'கார்' (car), as fixed on earlier pages",
+  "find": "தேர் வீட்டுக்கு வர்ற வரைக்கும் வாசிப்ப",
+  "replace": "கார் வீட்டுக்கு வர்ற வரைக்கும் வாசிப்ப",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong word: 'தேர்' should be 'கார்'",
+  "find": "தேர் வீட்டுக்கு வர்றது, அதுதான் முடிவு",
+  "replace": "கார் வீட்டுக்கு வர்றது, அதுதான் முடிவு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong word: 'தேர்' should be 'கார்'",
+  "find": "அவங்களுக்குத் தேர் இல்லையின்னா",
+  "replace": "அவங்களுக்குக் கார் இல்லையின்னா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong word: 'தேர்' should be 'கார்'",
+  "find": "தேர் கட்டுவாங்க, நினைக்கிறேன்",
+  "replace": "கார் கட்டுவாங்க, நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the one that stuck' means the door that jammed; the Tamil repeats 'hand on the frame' twice and says 'on the door that sticks'",
+  "find": "இப்போது கதவின் நிலைக்காலில் கையை வைத்து, சிக்கிக்கொள்ளும் அந்தக் கதவில் கையை வைத்து நின்றாள்",
+  "replace": "இப்போது சிக்கிக்கொள்ளும் அந்தக் கதவின் நிலைக்காலில் கையை வைத்து நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'It wants playing' means it needs to be played, not 'read'",
+  "find": "\"அதை வாசிக்கணும்,\" என்றார் சம்பய்யா. \"வாசிக்கலேன்னா அது பிளந்துடும்.\"",
+  "replace": "\"அதை ஊத வேண்டும்,\" என்றார் சம்பய்யா. \"ஊதலேன்னா அது பிளந்துடும்.\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'her face was quite dry' means no tears; 'காய்ந்திருந்தது' sounds like her face was dried up",
+  "find": "எழுந்தபோது அவள் முகம் முற்றிலும் காய்ந்திருந்தது",
+  "replace": "எழுந்தபோது அவள் முகத்தில் கண்ணீரே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'the roll' is the same musical turn called 'ஊஞ்சல்' earlier in the story; 'உருளல்' is a different word",
+  "find": "உருளல் வந்தது. சக்கரங்கள் வந்தன.",
+  "replace": "ஊஞ்சல் வந்தது. சக்கரங்கள் வந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'them' refers to the tunes, not the people; 'அவர்களை' is wrong",
+  "find": "அவன் அவர்களை அங்கே வரைக்கும் வாசித்துக்கொண்டே போகப் போகிறான்.",
+  "replace": "அவன் அவற்றை அங்கே வரைக்கும் வாசித்துக்கொண்டே போகப் போகிறான்.",
+  "kept": true
+ }
+]

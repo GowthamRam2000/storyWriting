@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'பொய்யை' (a lie) should be 'பொய்யன்' (liar), matching 'Mookayi's a liar'",
+  "find": "மூக்காயி பொய்யை. அதை இரண்டாவதாக எழுதுங்கள்.",
+  "replace": "மூக்காயி பொய்யன். அதை இரண்டாவதாக எழுதுங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'நிறைந்தால் எட்டுக் கைப்பிடி' says 'when full, eight handfuls'; the English is 'It holds eight handfuls, level' (a level measure)",
+  "find": "நிறைந்தால் எட்டுக் கைப்பிடி.",
+  "replace": "சமமாக நிரம்பினால் எட்டுக் கைப்பிடி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he got it off a dog' means he took it from a dog, not bought it",
+  "find": "ஏனென்றால் அது ஒரு நாயிடமிருந்து அவன் வாங்கியது",
+  "replace": "ஏனென்றால் அதை அவன் ஒரு நாயிடமிருந்து வாங்கிக்கொண்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'That's Limpy' is a translation of the nickname, not 'sorghum'",
+  "find": "அதாவது சோளம்.",
+  "replace": "அதாவது நொண்டி.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'she' is Mookayi, a female dog; 'ஆள்' means a person",
+  "find": "அது என் ஆள் என்று யாரும் சொல்வதில்லை.",
+  "replace": "அது என் நாய் என்று யாரும் சொல்வதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "sandhi: ஆட்டு + கொழுப்பு",
+  "find": "ஆட்டு கொழுப்பைத் தேய்த்தார்",
+  "replace": "ஆட்டுக் கொழுப்பைத் தேய்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'வேறு வந்தார்' adds 'another/came again'; English is 'came on' (advanced)",
+  "find": "துறவி வேறு வந்தார், அவர் இன்னும் மேடைக்கு வர வேண்டிய நேரம் வரவில்லை.",
+  "replace": "துறவி முன்னால் வந்தார், அவர் இன்னும் மேடைக்கு வர வேண்டிய நேரம் வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'நான் அதைக் கேட்டேன்' means 'I heard it' but 'I heard it go' is the sound of it snapping; also 'காளை முத்திரை' is wrong — it is the bull on the seal, not a bull seal",
+  "find": "நான் அதைக் கேட்டேன். கிரீச். பார்த்தால், காளை முத்திரையின் இடப்பக்கம்",
+  "replace": "அது உடையும் சத்தம் எனக்குக் கேட்டது. கிரீச். பார்த்தால், முத்திரையில் உள்ள காளையின் இடப்பக்கம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'எல்லாமே நேராக இருக்கும்' says they will be straight; English says you'll find they are all straight",
+  "find": "என் பற்களோடு ஒப்பிட்டுப் பார்த்தால், எல்லாமே நேராக இருக்கும்.",
+  "replace": "என் பற்களோடு ஒப்பிட்டுப் பார்த்தால், எல்லாமே நேராக இருப்பதைக் காண்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'கண்ணில் நீர் வழியச் சிரித்துக்கொண்டிருந்தார்' adds laughing; English has tears running down his face",
+  "find": "கண்ணில் நீர் வழியச் சிரித்துக்கொண்டிருந்தார்",
+  "replace": "கண்ணில் நீர் வழிய நின்றுகொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'நான் கேட்டேன்' is incomplete; English is 'I heard him'",
+  "find": "நான் கேட்டேன். \"இதை நான் எழுதவே இல்லையே,\"",
+  "replace": "நான் அவர் சொல்வதைக் கேட்டேன். \"இதை நான் எழுதவே இல்லையே,\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'scoured it with ash' means scrubbed/rubbed with ash, not washed; 'தேய்த்துக் கழுவினேன்' adds washing",
+  "find": "சாம்பலால் மூன்று முறை, உள்ளேயும் வெளியேயும் தேய்த்துக் கழுவினேன்.",
+  "replace": "சாம்பலால் மூன்று முறை, உள்ளேயும் வெளியேயும் தேய்த்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'it had got to be all in time' means the clapping fell into a rhythm, not that everything happened at the right time",
+  "find": "அது எல்லாமே சரியான நேரத்தில் அமைந்துவிட்டது.",
+  "replace": "அது எல்லாமே ஒரே தாளத்தில் அமைந்துவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'They did it from \"My bowl\"' means they started the play from that line; 'என்ற இடத்திலிருந்து ஆரம்பித்தார்கள்' is unclear",
+  "find": "\"என் கிண்ணம்\" என்ற இடத்திலிருந்து ஆரம்பித்தார்கள்.",
+  "replace": "\"என் கிண்ணம்\" என்ற வரியிலிருந்து நாடகத்தை ஆரம்பித்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'It's the actor, for the fat' — the fault is the actor's, for the fat; 'குற்றம்' is added but the sentence reads as if the actor is at fault for the fat, which is right; however 'நாடகத்தில் ஒரு நாயை வைத்ததற்காக' adds 'in the play' which is not in the English",
+  "find": "அரசருடையது — மேலே போக வேண்டுமென்றால் — நாடகத்தில் ஒரு நாயை வைத்ததற்காக.",
+  "replace": "அரசருடையது — மேலே போக வேண்டுமென்றால் — அதில் ஒரு நாயை வைத்ததற்காக.",
+  "kept": false
+ }
+]

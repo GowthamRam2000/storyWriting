@@ -1,0 +1,90 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'serious face' is not 'heavy face'",
+  "find": "நீண்ட கைகள், கனமான முகம்.",
+  "replace": "நீண்ட கைகள், தீவிரமான முகம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'nearer' is 'அருகில்', not 'கொஞ்சம் கொஞ்சமாக அருகில்' (little by little nearer)",
+  "find": "நான் என் பானைகளைக் கொஞ்சம் கொஞ்சமாக அருகில் வைக்கத் தொடங்கினேன்.",
+  "replace": "நான் என் பானைகளை இன்னும் அருகில் வைக்கத் தொடங்கினேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'until very late' is 'மிகவும் இரவாகும் வரை', not 'மிகவும் தாமதமாகும் வரை'",
+  "find": "அந்தச் சுழற்சியை மிகவும் தாமதமாகும் வரை திரும்பத் திரும்ப அடிப்பான்.",
+  "replace": "அந்தச் சுழற்சியை மிகவும் இரவாகும் வரை திரும்பத் திரும்ப அடிப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'knuckles' is விரல் மூட்டு, not முழங்கால் மூட்டு (knee joint)",
+  "find": "கைகளில் முழங்கால் மூட்டிலிருந்து மணிக்கட்டு வரை",
+  "replace": "கைகளில் விரல் மூட்டுகளிலிருந்து மணிக்கட்டு வரை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'under the dancers' means while the dancers are dancing, not 'if the dancers do this'",
+  "find": "நடனக்காரங்க கீழே இப்படிச் செய்தா, அந்த உயரமானவன் காலை உடைச்சுப்பான்.",
+  "replace": "நடனக்காரங்க நடனம் ஆடும்போது இப்படிச் செய்தா, அந்த உயரமானவன் காலை உடைச்சுப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'galling' means humiliating, not 'itching the palm'",
+  "find": "ஏனென்றால் அது நிச்சயம் உள்ளங்கையை அரிக்கும்.",
+  "replace": "ஏனென்றால் அது நிச்சயம் அவமானமாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'break it over his knee' is a threat to break the drum, not a conditional 'if so'",
+  "find": "அப்படியானா, இதை என் முழங்காலில் உடைச்சுப்போடுவேன் என்றான்.",
+  "replace": "நான் கொடுக்கலைன்னா, இதை என் முழங்காலில் உடைச்சுப்போடுவேன் என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'he'd break it' is the boy's threat, not 'I would break it'",
+  "find": "இதை என் முழங்காலில் உடைச்சுப்போடுவேன் என்றான்.",
+  "replace": "இதை அவன் முழங்காலில் உடைச்சுப்போடுவேன் என்றான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'he was to send a drum' — the chief was to send a drummer, not a drum; also the sentence reads as if the hundred men were to be sent with a drum",
+  "find": "அதற்குக் கூப்பிட்டால் நூறு ஆட்களை அனுப்ப வேண்டும். அவர்களுடன் ஒரு மேளமும் அனுப்ப வேண்டியிருந்ததாம்.",
+  "replace": "அதற்குக் கூப்பிட்டால் நூறு ஆட்களை அனுப்ப வேண்டும். அவர்களுடன் ஒரு மேளக்காரனையும் அனுப்ப வேண்டியிருந்ததாம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'a good long way from being the best' — the Tamil says he was not far from being the best, the opposite",
+  "find": "அவன் கேட்டதிலேயே சிறந்தவனாக இருக்க வெகு தூரம் இல்லை.",
+  "replace": "அவன் கேட்டதிலேயே சிறந்தவனாக இருக்க வெகு தூரம் இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'I would not let them take it from me' — the Tamil says nobody let them take it, wrong person",
+  "find": "யாரும் அதை என்னிடமிருந்து எடுக்க விடவில்லை.",
+  "replace": "அவர்களை அதை என்னிடமிருந்து எடுக்க விடவில்லை.",
+  "kept": true
+ }
+]

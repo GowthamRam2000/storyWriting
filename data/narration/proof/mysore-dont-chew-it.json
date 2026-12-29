@@ -1,0 +1,106 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English says 'a pattern of holes', not 'a row of holes'",
+  "find": "அதில் ஓட்டைகள் ஒரு வரிசையாக இருந்தன",
+  "replace": "அதில் ஓட்டைகள் ஒரு வடிவமாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English says 'Don't' was what she said to him the most, not 'in his ear'",
+  "find": "ஏனென்றால் அவன் காதில் அவள் அதைத்தான் அதிகம் சொன்னாள்",
+  "replace": "ஏனென்றால் அவனிடம் அவள் அதைத்தான் அதிகம் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "the name 'Saradha' is added; the English has only 'she'",
+  "find": "என்றாள் சாரதா டாமிடம்",
+  "replace": "என்றாள் அவள் டாமிடம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "the English names the dinner beat (Rat-a-tat, tat) but the Tamil only says 'that'",
+  "find": "சாப்பாட்டுக்கு அடிப்பது அது.",
+  "replace": "சாப்பாட்டுக்கு அடிப்பது ரட்-அ-டட், டட்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "the earth heaps get nearer to the wall every morning, not to the wall's edge",
+  "find": "அவை ஒவ்வொரு காலையிலும் சுவருக்கு அருகில் வந்துகொண்டிருந்தன.",
+  "replace": "அவை ஒவ்வொரு காலையிலும் சுவருக்கு இன்னும் நெருங்கி வந்துகொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'red rims to them' means the rims of his eyes were red, not the edges of the eyes",
+  "find": "கண்களின் விளிம்புகள் சிவந்திருந்தன",
+  "replace": "கண்களைச் சுற்றி விளிம்புகள் சிவந்திருந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'beating the one for going to bed' is the drumbeat that signals bedtime, not a rhythm",
+  "find": "யாரோ தூங்கப் போகும் தாளத்தை அடித்துக்கொண்டிருந்தார்",
+  "replace": "யாரோ தூங்கப் போகும் மேளத்தை அடித்துக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'that shifted them' means the water made them move, not 'at least that moved them'",
+  "find": "அதுவாவது அவர்களை நகர்த்தியது.",
+  "replace": "அதுதான் அவர்களை நகர்த்தியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'fell flat on top of her brother' — she fell on her brother, not face down",
+  "find": "அவள் தம்பி மேல் குப்புற விழுந்தாள்.",
+  "replace": "அவள் தம்பி மேல் விழுந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'bedtime drum' is the drum that signals bedtime, not a rhythm",
+  "find": "தூங்கப் போகும் தாளத்தின் நடுவே",
+  "replace": "தூங்கப் போகும் மேளத்தின் நடுவே",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'the whole black, singed row of them' — the row is black and singed, not 'that black singed row'",
+  "find": "கருகிய அந்தக் கருப்பு வரிசை முழுவதும்",
+  "replace": "கருகிய கருப்பு வரிசை முழுவதும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'it took two of them to lift it down to her' — two people lifted it down to her, not 'needed'",
+  "find": "அதை அவளிடம் இறக்க இரண்டு பேர் தேவைப்பட்டார்கள்.",
+  "replace": "அதை அவளிடம் இறக்க இரண்டு பேர் வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "wrong meaning: 'on the far bank' — 'அப்புறம்' is not 'far bank'; should be 'அக்கரையில்'",
+  "find": "அவர்கள் அப்புறம் தூசியில், வரிசை வரிசையாக, வரிசையாக, சிவப்பு நிறத்தில் போனார்கள்.",
+  "replace": "அவர்கள் அக்கரையில், தூசியில், வரிசை வரிசையாக, வரிசையாக, சிவப்பு நிறத்தில் போனார்கள்.",
+  "kept": true
+ }
+]

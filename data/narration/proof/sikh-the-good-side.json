@@ -1,0 +1,114 @@
+[
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'smiling at something dreadful' means smiling at something terrible, not looking at it",
+  "find": "ஏதோ பயங்கரமான ஒன்றைப் பார்த்துச் சிரிப்பது போல்",
+  "replace": "ஏதோ பயங்கரமான ஒன்றைக் கண்டு சிரிப்பது போல்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong word: 'pestle' is உரல் குச்சி? No — the pestle is the உலக்கை; உரல் is the mortar",
+  "find": "உரல் குச்சி",
+  "replace": "உலக்கை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'I don't think I could ever get over that' means he could never bear/forget seeing her face before she composes it; the Tamil says he could never forget 'it' (the scar), which is not what he says",
+  "find": "அவள் முகத்தைச் சரி செய்துகொள்ள நேரம் கிடைக்கும் முன்னே பார்த்துடுவேன். அதை என்னால ஒருபோதும் மறக்க முடியாது.",
+  "replace": "அவள் முகத்தைச் சரி செய்துகொள்ள நேரம் கிடைக்கும் முன்னே பார்த்துடுவேன். அதை என்னால ஒருபோதும் தாங்கிக்கொள்ள முடியாது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'a man that you could have a talk to' means a man one can talk with, not 'a man I can talk'",
+  "find": "நான் பேசக்கூடிய ஒரு மனுஷன் மாதிரி இருக்கேன்",
+  "replace": "என்னோட பேசக்கூடிய ஒரு மனுஷன் மாதிரி இருக்கேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'by the next day' is the next day, not 'by next morning'",
+  "find": "மறுநாள் காலைக்குள்",
+  "replace": "மறுநாள் ஆகுமுன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'his battery' is his artillery battery, not a tank unit",
+  "find": "தன் பீரங்கிப் படைக்கு",
+  "replace": "தன் பீரங்கிக் கூட்டத்துக்கு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'from the left' means drawn from her left side, not 'on the left side'",
+  "find": "எல்லாமே இடப்பக்கத்திலிருந்து வரையப்பட்டவை",
+  "replace": "எல்லாமே அவள் இடப்பக்கத்திலிருந்து வரையப்பட்டவை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'mark' is a birthmark, not a scar",
+  "find": "ஒரு தழும்பு இருந்தது",
+  "replace": "ஒரு குறி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "same word for the mark",
+  "find": "கரும் சிவப்புத் தழும்பு",
+  "replace": "கரும் சிவப்புக் குறி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'if he knew it was me' — the Tamil word order makes it unclear and awkward",
+  "find": "நான் இது நான்தானான்னு அவருக்குத் தெரியுமான்னு",
+  "replace": "இது நான்தான்னு அவருக்குத் தெரியுமான்னு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'battery' should match the earlier fix 'பீரங்கிக் கூட்டம்'",
+  "find": "பீரங்கிப் படையில் விசாரிக்க ஆள் அனுப்பினார்கள்",
+  "replace": "பீரங்கிக் கூட்டத்தில் விசாரிக்க ஆள் அனுப்பினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'captains' is plural; 'கேப்டன்கள்' is fine, but 'a man by the Delhi Gate' means a man near the Delhi Gate, not searching for him",
+  "find": "கேப்டன்கள் டெல்லி வாசல் அருகே ஒரு ஆளைத் தேடிப் போனார்கள்",
+  "replace": "கேப்டன்கள் டெல்லி வாசல் அருகே இருந்த ஒரு ஆளிடம் போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'There was much less money for gold' means less money was spent on gold, not that money obtained for gold decreased",
+  "find": "தங்கத்துக்குக் கிடைக்கும் பணம் மிகவும் குறைந்துபோனது",
+  "replace": "தங்கத்துக்குச் செலவிடும் பணம் மிகவும் குறைந்துபோனது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'stopped in the middle of talking' means paused while speaking, not stood up",
+  "find": "ரொட்டியின் விலையைப் பற்றிப் பேசிக்கொண்டிருக்கும்போது நடுவில் நிற்பார்",
+  "replace": "ரொட்டியின் விலையைப் பற்றிப் பேசிக்கொண்டிருக்கும்போது நடுவில் நிறுத்துவார்",
+  "kept": true
+ }
+]

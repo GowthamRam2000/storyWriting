@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English says she waved back with the board; Tamil says she lifted and showed it, adding 'showed'",
+  "find": "அவள் பலகையைத் தூக்கிக் காட்டி ஆட்டினாள்.",
+  "replace": "அவள் பலகையைக் கொண்டு கையை ஆட்டினாள்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'across the water' means from the other side of the water; 'தண்ணீருக்கு அக்கரையிலிருந்து' is not natural Tamil",
+  "find": "தண்ணீருக்கு அக்கரையிலிருந்து கத்தினார்",
+  "replace": "தண்ணீரின் மறுகரையிலிருந்து கத்தினார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'went on out toward the bar' — he rowed out, not pushed the boat; 'தள்ளிக்கொண்டு போனார்' is wrong",
+  "find": "படகை மணல் திட்டை நோக்கித் தள்ளிக்கொண்டு போனார்",
+  "replace": "படகை மணல் திட்டை நோக்கித் துடுப்பு போட்டு நகர்த்திக்கொண்டு போனார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'as long as her arm' is length, not 'கையளவு' (handful/size of hand)",
+  "find": "அவள் கையளவு நீளம்",
+  "replace": "அவள் கையின் நீளம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'sanded it out' means rubbed it out with sand; 'மணல் தேய்த்து அழித்து' is unclear",
+  "find": "மணல் தேய்த்து அழித்து",
+  "replace": "மணலால் தேய்த்து அழித்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'Eleven boats were out' — 'வெளியே இருந்தது' means 'was outside'; the boats were out at sea",
+  "find": "பதினொரு படகு வெளியே இருந்தது",
+  "replace": "பதினொரு படகு கடலில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'feeling home along the shore' — 'தட்டித் தடவி' is a wrong idiom; they came feeling their way home",
+  "find": "கரை ஓரமாகத் தட்டித் தடவி வீட்டுக்கு வந்துசேர்ந்தன",
+  "replace": "கரை ஓரமாகத் தடவி தடவி வீட்டுக்கு வந்துசேர்ந்தன",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'the tide had turned' — 'அலை' is a wave, not the tide",
+  "find": "அலை திரும்பியிருந்தது",
+  "replace": "அலை ஓட்டம் திரும்பியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'river mouth' is ஆற்று முகத்துவாரம், not ஆற்று வாய்க்கால் (a channel)",
+  "find": "ஆற்று வாய்க்கால் போல",
+  "replace": "ஆற்று முகத்துவாரம் போல",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'they were on her left' — the bells were on her left, not 'she was on the left'",
+  "find": "பிறகு அவள் இடது பக்கம் இருந்தது",
+  "replace": "பிறகு அவை அவள் இடது பக்கம் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'as big as a baby's head' — the comparison word is missing; 'வெண்கல விளிம்பு' needs a verb",
+  "find": "குழந்தையின் தலை அளவு பெரியது. வெண்கல விளிம்பு.",
+  "replace": "குழந்தையின் தலை அளவுக்குப் பெரியது. வெண்கல விளிம்பு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'loose lips' means lips relaxed, not lips loosened apart; 'blow from the belt' = from the belly",
+  "find": "உதட்டைத் தளர்த்தி, இடுப்பிலிருந்து ஊத வேண்டும்",
+  "replace": "உதட்டைத் தளரவிட்டு, வயிற்றிலிருந்து ஊத வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'her heart was going so hard' — 'அந்த அளவு' is vague and unnatural here",
+  "find": "இதயம் அந்த அளவு பலமாக அடித்துக்கொண்டிருந்தது",
+  "replace": "இதயம் மிக வேகமாக அடித்துக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "missing space between words",
+  "find": "அவனுக்கு வேணும்சரியா ஒரே இடத்துல",
+  "replace": "அவனுக்கு வேணும் சரியா ஒரே இடத்துல",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'A light is' — the answer is a light, not a lamp; 'விளக்கு' alone reads as 'lamp'",
+  "find": "\"விளக்கு,\" என்றான் காவலன்.",
+  "replace": "\"ஒரு வெளிச்சம்,\" என்றான் காவலன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'stool' was misread as 'ஸ்தூலம்' (a philosophical term); it should be 'ஸ்டூல்'",
+  "find": "அவன் ஸ்தூலத்தைப் பார்த்தார்கள். ஸ்தூலத்தைப் பத்தி அவன் மிகவும் பெருந்தன்மையாகவே இருந்தான்.",
+  "replace": "அவன் ஸ்டூலைப் பார்த்தார்கள். ஸ்டூலைப் பத்தி அவன் மிகவும் பெருந்தன்மையாகவே இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'a good one' here is a good line/entry on the board, not a song ('பாட்டு')",
+  "find": "கோடியில் ஒரு நல்ல பாட்டு இருந்தது, நடுவில் ஒரு முடிச்சோடு.",
+  "replace": "கோடியில் ஒரு நல்ல வரி இருந்தது, நடுவில் ஒரு முடிச்சோடு.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'tipping his spoonful on it' means he was pouring a spoonful onto the fire, not tipping his spoon",
+  "find": "சாத்தன் தன் கரண்டியை அதன் மேல் கொட்டிக்கொண்டிருந்தான்.",
+  "replace": "சாத்தன் தன் கரண்டியில் இருந்ததை அதன் மேல் கொட்டிக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'hardly any smoke' means very little smoke, not no smoke at all",
+  "find": "புகையே இல்லை.",
+  "replace": "புகை அதிகமாக இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "unnatural Tamil: 'held it up by the end' is not 'பிடித்துத் தூக்கி'",
+  "find": "முடிந்தவரைக்கும் அதை முனையில் பிடித்துத் தூக்கி நின்றாள்.",
+  "replace": "முடிந்தவரைக்கும் அதை முனையில் பிடித்து உயர்த்திப் பிடித்து நின்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'it came in broken' means the boat came in damaged, not 'came broken'",
+  "find": "உடைந்து வந்தது.",
+  "replace": "உடைந்த நிலையில் வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'its side stove in from the rocks' means the side was smashed in by the rocks",
+  "find": "பாறையில் மோதி பக்கவாட்டில் பிளந்திருந்தது.",
+  "replace": "பாறைகளில் மோதி அதன் பக்கவாட்டு உடைந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'it hit the bottom and lay down' means the boat struck the seabed and settled",
+  "find": "அடியில் மோதி, படுத்துக்கிடந்தது.",
+  "replace": "கடலடியில் மோதி, அப்படியே கிடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "added word 'பாட்டும்' not in English",
+  "find": "\"நண்டு பாட்டும்?\"",
+  "replace": "\"நண்டுமா?\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'put it back' misread as putting the old word back; she changed red to rust and put it back (in the poem)",
+  "find": "*சிவப்பு* என்பதை *துரு* என்று மாற்றி, மறுபடி பழையதை வைத்திருந்தாள்.",
+  "replace": "*சிவப்பு* என்பதை *துரு* என்று மாற்றி, மறுபடி அதையே வைத்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'mango wood' is மாமரக் கட்டை (log) not the wood; and 'there was a wave in it' is a grain/wave in the wood",
+  "find": "மாமரக் கட்டை. அவரே சீவியிருந்தார். அதில் ஒரு அலை வளைவு இருந்தது.",
+  "replace": "மாமரக் கட்டை. அவரே சீவியிருந்தார். அதில் ஒரு அலை போன்ற வளைவு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'Muziris' transliterated inconsistently; earlier pages use முசிறி",
+  "find": "முசிறிஸில்",
+  "replace": "முசிறியில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'Seventy-one, there had been' means seventy-one poems had been made; Tamil reads as if seventy-one existed",
+  "find": "எழுபத்தொன்று இருந்தன.",
+  "replace": "எழுபத்தொன்று பாட்டுகள் எழுதியிருந்தாள்.",
+  "kept": true
+ }
+]

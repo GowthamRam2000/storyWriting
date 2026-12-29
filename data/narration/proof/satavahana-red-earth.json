@@ -1,0 +1,386 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'eyes screwed nearly shut' means eyes almost closed, not fully closed",
+  "find": "கண்களை மூடிக்கொண்டு வெள்ளை நெருப்புக்குள் பார்த்தார்",
+  "replace": "கண்களைக் கிட்டத்தட்ட மூடிக்கொண்டு வெள்ளை நெருப்புக்குள் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "'bank' here is the bank of red earth, not a spade; 'மண்வெட்டி' means spade",
+  "find": "அந்த மண்வெட்டியைக் கண்டுபிடிச்சாரு",
+  "replace": "அந்த மண்குவியலைக் கண்டுபிடிச்சாரு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "same word for 'bank' must be used throughout",
+  "find": "அந்த மண்வெட்டி தான் நம்ம வயல்",
+  "replace": "அந்த மண்குவியல் தான் நம்ம வயல்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'கோடரிகளும்' alone drops 'axe-heads'; the English says the heads wear out",
+  "find": "அரிவாள்களும், கோடரிகளும், வண்டி அச்சாணிகளும் அப்படியே.",
+  "replace": "அரிவாள்களும், கோடரிக் கத்திகளும், வண்டி அச்சாணிகளும் அப்படியே.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'எப்படி எப்படியோ செய்வார்கள்' is not Tamil; the English is 'how things were done'",
+  "find": "எப்படி எப்படியோ செய்வார்கள் என்று பார்க்க விரும்புவான்.",
+  "replace": "எப்படியெல்லாம் செய்வார்கள் என்று பார்க்க விரும்புவான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'உலை நிரப்பப்படும்போது' means the furnace is filled; 'charged' here is loading it with ore and charcoal",
+  "find": "உலை நிரப்பப்படும்போது அதன் அருகில் போக அவனுக்கு அனுமதி இல்லை.",
+  "replace": "உலைக்குப் பொருள் போடும்போது அதன் அருகில் போக அவனுக்கு அனுமதி இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'உருக்கிய மறுநாள்' is not natural; the English is 'the day after the smelting'",
+  "find": "உருக்கிய மறுநாள்.",
+  "replace": "உருக்கு வேலை முடிந்த மறுநாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'கனமா இருந்தது' means heavy; the English is 'thick'",
+  "find": "\"கடைசி நுனி கனமா இருந்தது,\"",
+  "replace": "\"கடைசி நுனி தடிமனா இருந்தது,\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'கவுதாரிகள்' is not the word for partridges; it should be 'கௌதாரிகள்'",
+  "find": "கவுதாரிகள் எங்கே கூடு கட்டுகின்றன",
+  "replace": "கௌதாரிகள் எங்கே கூடு கட்டுகின்றன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'ஒரு கிணத்துக்கு மேல' is not natural; the English is 'nearly a well'",
+  "find": "ஒரு கிணத்துக்கு மேல தோண்டியிருக்கேன்.",
+  "replace": "கிட்டத்தட்ட ஒரு கிணறு அளவு தோண்டியிருக்கேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'இது ஒரு பெரிய தொழிலே இல்ல' adds 'big' and is ungrammatical; the English is 'not much of a trade'",
+  "find": "\"என்னைக் கேட்டா இது ஒரு பெரிய தொழிலே இல்ல.",
+  "replace": "\"என்னைக் கேட்டா இது பெரிய தொழில் ஒன்னும் இல்ல.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'முகம் சூடாகிறது' means the face gets hot; the English is 'getting hot' with embarrassment, i.e. flushing",
+  "find": "அவள் முகம் சூடாகிறது என்று அவளுக்குத் தெரிந்தது.",
+  "replace": "அவள் முகம் சிவக்கிறது என்று அவளுக்குத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'எரிச்ச கரி' is a spelling mistake; it should be 'எரித்த'",
+  "find": "என் தாய்மாமன்கள் அரை மாதம் எரிச்ச கரி ஒரு வண்டி நிறைய வேணும்.",
+  "replace": "என் தாய்மாமன்கள் அரை மாதம் எரித்த கரி ஒரு வண்டி நிறைய வேணும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "'ஆனந்தம்' is too formal for a boy's enjoyment; 'சந்தோஷம்' is what a storyteller would say",
+  "find": "அதில் அவனுக்கு ஆனந்தம்.",
+  "replace": "அதில் அவனுக்குச் சந்தோஷம்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 20,
+  "why": "'தேய்ச்சா' is a spelling mistake; it should be 'தேய்ச்சா' → 'தேய்த்தால்'",
+  "find": "கல்லில் தேய்ச்சா அது ஒரு கோடு விடும்",
+  "replace": "கல்லில் தேய்த்தால் அது ஒரு கோடு விடும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 23,
+  "why": "'சூரியனை உதிக்க வைக்கிறேன்னு நினைக்கிறான்னு' is ungrammatical and mixes the girl's thought into reported speech",
+  "find": "பொண்ணு துருத்தி மிதிக்கிறா, சூரியனை உதிக்க வைக்கிறேன்னு நினைக்கிறான்னு.",
+  "replace": "பொண்ணு துருத்தி மிதிக்கிறா, தான் சூரியனை உதிக்க வைக்கிறதா நினைக்கிறா.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 24,
+  "why": "'அவள் பெருமைப்படுகிற ஒரே விஷயத்தைப் பார்த்துச் சிரித்தான்' says he laughed at seeing the thing; the English is he laughed at the one thing she was proud of",
+  "find": "அவன் அவள் பெருமைப்படுகிற ஒரே விஷயத்தைப் பார்த்துச் சிரித்தான்.",
+  "replace": "அவன் அவள் பெருமைப்படும் ஒரே விஷயத்தைக் கேலி செய்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'bank' is the earth bank (மண்குவியல்), not a spade (மண்வெட்டி)",
+  "find": "அந்த மண்வெட்டி குடியிருப்புக்கு அருகில் இல்லை",
+  "replace": "அந்த மண்குவியல் குடியிருப்புக்கு அருகில் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'a bank of earth' mistranslated as a spade",
+  "find": "அதன் ஒரு பக்கம் மண் வெட்டி ஒன்று நீண்டுகொண்டிருந்தது",
+  "replace": "அதன் ஒரு பக்கம் ஒரு மண்குவியல் நீண்டுகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'sixty paces' is அடி (steps), not அடி (feet)",
+  "find": "அறுபது அடி நீளம் இருக்கும்",
+  "replace": "அறுபது அடி நடை நீளம் இருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'It is only a bank' — மண்வெட்டி is a spade",
+  "find": "இது வெறும் மண் வெட்டி தானே",
+  "replace": "இது வெறும் மண்குவியல் தானே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'sixty paces of the bank' — same spade error",
+  "find": "அவன் அந்த அறுபது அடி மண்வெட்டியை நோக்கிப் பார்த்தான்",
+  "replace": "அவன் அந்த அறுபது அடி நடை நீள மண்குவியலை நோக்கிப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 23,
+  "why": "'I do not care' means 'I don't mind which', not 'whatever I want'",
+  "find": "எனக்கு எது வேணுமோ அது.",
+  "replace": "எனக்கு எது மேலயும் கவலையில்ல.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'the bank' here is the ore bank (மண்குவியல்), not a spade; earlier pages fixed this",
+  "find": "மண்வெட்டி எங்கே இருக்கிறது என்று அவன் யாருக்கும் சொல்லவில்லை",
+  "replace": "மண்குவியல் எங்கே இருக்கிறது என்று அவன் யாருக்கும் சொல்லவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'the bank' is the ore bank, not a spade",
+  "find": "அந்த நாட்களில் மலையில் யாரும் மண்வெட்டிக்குப் போகவில்லை",
+  "replace": "அந்த நாட்களில் மலையில் யாரும் மண்குவியலுக்குப் போகவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'the bank' is the ore bank, not a spade",
+  "find": "ஒரு வீட்டின் நீளத்துக்கு மண்வெட்டி முழுவதுமாக ஆற்றுப் படுகைக்குள் சரிந்திருந்தது",
+  "replace": "ஒரு வீட்டின் நீளத்துக்கு மண்குவியல் முழுவதுமாக ஆற்றுப் படுகைக்குள் சரிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'the fall' is the slumped earth, not a spade",
+  "find": "சரிந்த மண்வெட்டியின் அடியில் கைகளை இடுப்பில் வைத்துக்கொண்டு நின்றார்",
+  "replace": "சரிந்த மண்குவியலின் அடியில் கைகளை இடுப்பில் வைத்துக்கொண்டு நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'our bank' is the ore bank, not a spade",
+  "find": "\"இது எங்க மண்வெட்டி.\"",
+  "replace": "\"இது எங்க மண்குவியல்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'the slumped bank' is the ore bank, not a spade",
+  "find": "சரிந்த மண்வெட்டியைப் பார்த்தார்",
+  "replace": "சரிந்த மண்குவியலைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'brown cloth' is பழுப்பு நிறத் துணி, not பட்டுத் துணி (silk)",
+  "find": "ஒரு பட்டுத் துணியின் துண்டு இன்னும் அங்கே தொங்கிக்கொண்டிருந்தது",
+  "replace": "ஒரு பழுப்பு நிறத் துணியின் துண்டு இன்னும் அங்கே தொங்கிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'bank' here is the earth bank (மண்குவியல்), not a spade; the earlier pages already fixed this word",
+  "find": "மண்வெட்டிக்காக ஊரோடு அவர்கள் சண்டையிடவில்லை",
+  "replace": "மண்குவியலுக்காக ஊரோடு அவர்கள் சண்டையிடவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'no bank worth the fighting' — மண்குவியல், not மண்வெட்டி",
+  "find": "மேலும் அப்போது சண்டையிடுவதற்கு ஏற்ற மண்வெட்டியும் எதுவும் இல்லை",
+  "replace": "மேலும் அப்போது சண்டையிடுவதற்கு ஏற்ற மண்குவியலும் எதுவும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'great-grandfather' is கொள்ளுத்தாத்தா, not தாத்தாவோட அப்பா",
+  "find": "அவள் தாத்தாவோட அப்பா கண்டுபிடித்தவை",
+  "replace": "அவள் கொள்ளுத்தாத்தா கண்டுபிடித்தவை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'millet stalks' are கம்பு வைக்கோல், not கம்புத் தட்டுகள் (trays)",
+  "find": "சாணி விறகுகளையும் கம்புத் தட்டுகளையும் போட்டு வளர்த்தார்கள்",
+  "replace": "சாணி விறகுகளையும் கம்பு வைக்கோலையும் போட்டு வளர்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'the right bank' is the right earth bank (மண்குவியல்), not a spade",
+  "find": "சரியான மண்வெட்டியில சரியான முனையில",
+  "replace": "சரியான மண்குவியலில சரியான முனையில",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'மண்வெட்டி' means hoe; the ore bank is 'மண்குவியல்' (as fixed earlier)",
+  "find": "புதிய மண்வெட்டி கிடைக்கும் வரை இரும்பு இல்லை என்று",
+  "replace": "புதிய மண்குவியல் கிடைக்கும் வரை இரும்பு இல்லை என்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'வளையும்' is future tense; the English is past ('They bent')",
+  "find": "அவை வளையும்.",
+  "replace": "அவை வளையத் தொடங்கின.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'மண்வெட்டி' means hoe; the ore bank is 'மண்குவியல்'",
+  "find": "மழைக்காலத்தின் நடுவில் புதிய மண்வெட்டி கிடைத்தது.",
+  "replace": "மழைக்காலத்தின் நடுவில் புதிய மண்குவியல் கிடைத்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'அவர்கிட்ட' (to them) is wrong; the English is 'I did not tell him'",
+  "find": "எங்கே இருக்குன்னு நான் அவர்கிட்ட சொல்லலை",
+  "replace": "எங்கே இருக்குன்னு நான் அவன்கிட்ட சொல்லலை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'a strap that went across the forehead' and 'a pad of folded cloth for the top of the head' are stated as bare fragments; the English says each person had them",
+  "find": "நெற்றியைக் கடக்கும் ஒரு வார். தலைக்கு மேல் வைக்க ஒரு மடித்த துணி.",
+  "replace": "நெற்றியைக் கடக்கும் ஒரு வாரும், தலைக்கு மேல் வைக்க ஒரு மடித்த துணியும் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'new bank' misread as 'new hoe' (மண்வெட்டி)",
+  "find": "புதிய மண்வெட்டியில் தரையில் படுத்துத் தூங்கினார்கள்.",
+  "replace": "புதிய மண்குவியலில் தரையில் படுத்துத் தூங்கினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'first light' is daybreak, not before dawn",
+  "find": "விடியும் முன்பே நடக்கத் தொடங்கினார்கள்.",
+  "replace": "விடியலிலேயே நடக்கத் தொடங்கினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'ridge' is மலைமுகடு, not முகடு",
+  "find": "தளர்ந்த முகட்டில் இரண்டு தடவை விழுந்தாள்.",
+  "replace": "தளர்ந்த மலைமுகட்டில் இரண்டு தடவை விழுந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'gully' is பள்ளத்தாக்கு, not its edge (விளிம்பு)",
+  "find": "பழைய பள்ளத்தாக்கின் விளிம்பு வழியே போனது.",
+  "replace": "பழைய பள்ளத்தாக்கின் மேல் வழியே போனது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'great-grandfather' was fixed earlier as கொள்ளுத்தாத்தா",
+  "find": "அவள் தாத்தாவோட அப்பா மூன்று வறட்சிக் காலம்",
+  "replace": "அவள் கொள்ளுத்தாத்தா மூன்று வறட்சிக் காலம்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'gully' is பள்ளத்தாக்கு, not its edge",
+  "find": "பழைய பள்ளத்தாக்கின் விளிம்பில் நடக்கும்போது",
+  "replace": "பழைய பள்ளத்தாக்கின் மேல் வழியே நடக்கும்போது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'her cousins' (female speaker's cousins) is not சிற்றப்பா பிள்ளைகள்",
+  "find": "பிறகு அவள் சிற்றப்பா பிள்ளைகள்.",
+  "replace": "பிறகு அவள் தம்பி மாமன் பிள்ளைகள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 17,
+  "why": "'the day after' is the day after tomorrow, not tomorrow",
+  "find": "நாளைக்கு இன்னும் அதிகமா வலிக்கும். நாளைக்கு மறுபடி போறோம்.",
+  "replace": "நாளைக்கு இன்னும் அதிகமா வலிக்கும். நாளைக்கு மறுநாள் மறுபடி போறோம்.",
+  "kept": true
+ }
+]

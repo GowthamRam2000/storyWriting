@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'It's four days, and then never again' means the job is done in four days and never repeated; the Tamil says 'we will never do it again' after four days, which is wrong and adds a 'we'",
+  "find": "நான்கு நாள், அதற்குப் பிறகு அதை ஒருபோதும் செய்ய மாட்டோம்",
+  "replace": "நான்கு நாள் வேலை, அதற்குப் பிறகு இனி ஒருபோதும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "the Tamil says the door opened only as wide as she is, which is not the English; the English says the door opens just wide enough for her to slip in sideways",
+  "find": "கதவு திறந்தது. அவள் உடம்பு அளவுக்குத்தான்.",
+  "replace": "கதவு திறந்தது. அவள் பக்கவாட்டில் உள்ளே போகும் அளவுக்குத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "the clunk of the bar is turned into a vague sound; the bar is the door bar that clunks shut",
+  "find": "தாழ்ப்பாளில் ஒரு சத்தம் கேட்டது.",
+  "replace": "தாழ்ப்பாள் 'டக்' என்று சாத்தியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "the English says one of the twins has got a leg across (over Nasreen's empty place); the Tamil says the leg fell on top of it, which is unclear and wrong",
+  "find": "இரட்டையர்களில் ஒருவனின் கால் அதன் மேல் வந்து விழுந்தது.",
+  "replace": "இரட்டையர்களில் ஒருவன் காலை அந்த இடத்தின் மேல் போட்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'underneath the wall' mistranslated as 'below the wall'; the shutter is high up on the wall, so he stands under it",
+  "find": "அந்த அறையின் சுவருக்குக் கீழே.",
+  "replace": "அந்த அறையின் சுவரின் அடியில்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'hum' mistranslated as 'wrinkling the nose and singing a raga'",
+  "find": "அவள் மூக்குச் சுருக்கி இராகம் போடுவதும் இல்லை.",
+  "replace": "அவள் மூக்கிலிருந்து மெல்லிய சத்தம் எழுப்புவதும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'குடைகளை' means umbrellas; awnings are 'பந்தல்கள்'",
+  "find": "குடைகளை மாட்டுவதற்கு",
+  "replace": "பந்தல்களை மாட்டுவதற்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'வெள்ளை அடிக்கும் மூட்டைகள் ஒரு குவியல் இருந்தது' is ungrammatical; a heap of bags needs plural agreement",
+  "find": "தெருவில் வெள்ளை அடிக்கும் மூட்டைகள் ஒரு குவியல் இருந்தது",
+  "replace": "தெருவில் வெள்ளை அடிக்கும் மூட்டைகளின் குவியல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'ஒரு சத்தம்' is vague; the English is a bang",
+  "find": "ஒரு சத்தம். சாளரம் வெளியே திறந்தது.",
+  "replace": "'டக்' என்று சத்தம். சாளரம் வெளியே திறந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'ஜன்னல் படியில்' is the window step; the ledge is 'ஜன்னல் விளிம்பில்'",
+  "find": "அது ஜன்னல் படியில் சத்தமிட்டுக் கொட்டுவது அவனுக்குக் கேட்டது",
+  "replace": "அது ஜன்னல் விளிம்பில் சத்தமிட்டுக் கொட்டுவது அவனுக்குக் கேட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'பற்கள் கடிக்கும்' is not Tamil; teeth chatter is 'பற்கள் கடகடக்கும்'",
+  "find": "அவன் பற்கள் கடிக்கும் வரை அங்கேயே நின்றான்",
+  "replace": "அவன் பற்கள் கடகடக்கும் வரை அங்கேயே நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'கைக்குள் வழியாக' is not natural Tamil; he squeezes in under someone's arm",
+  "find": "ரஃபி யாரோ ஒருவரின் கைக்குள் வழியாக உள்ளே நுழைந்தான்",
+  "replace": "ரஃபி யாரோ ஒருவரின் கைக்குக் கீழே வழிந்து உள்ளே நுழைந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'காலில் நின்றிருந்தாள்' is a word-for-word rendering of 'on her feet'; it should mean she is standing up, well",
+  "find": "அங்கே அவள் நின்றிருந்தாள். காலில் நின்றிருந்தாள்.",
+  "replace": "அங்கே அவள் எழுந்து நின்றிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'சாளரம்' is used for the shutter; the story uses 'கதவு' for the door and 'ஜன்னல்' for the window, and the English says shutter",
+  "find": "அங்கே சாளரம். வானத்தின் ஒரு சதுரம்.",
+  "replace": "அங்கே கதவு. வானத்தின் ஒரு சதுரம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'சாளரம்' again for the shutter",
+  "find": "அவள் சாளரத்தைப் பார்த்தாள்.",
+  "replace": "அவள் கதவைப் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'eleven days' is the duration of the work, not 'eleven days of work' added; and 'sent a boy round' means they sent a boy to inform, not to enquire",
+  "find": "பதினொரு நாள் வேலை. அது பாலத்தருகே இருக்கிற கடைக்குப் போய்விட்டது. ஒரு பையனை அனுப்பி விசாரித்தார்கள்.",
+  "replace": "பதினொரு நாள். அது பாலத்தருகே இருக்கிற கடைக்குப் போய்விட்டது. ஒரு பையனை அனுப்பிச் சொல்லி விட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "tense: the English is present, and 'he gives everybody one' is a single act, not repeated",
+  "find": "அவன் ஜன்னல் படியில் உட்கார்ந்திருந்தான். கால்களை ஈரத்திலிருந்து மேலே தூக்கி வைத்திருந்தான். சில்லறைக் காசுகளைக் குவியலாக அடுக்கிக்கொண்டிருந்தான். காசுகள் சிறியவை. எல்லோருக்கும் ஒன்று கொடுத்தான். தலையை உயர்த்திப் பார்க்கவில்லை.",
+  "replace": "அவன் ஜன்னல் படியில் உட்கார்ந்திருக்கிறான். கால்களை ஈரத்திலிருந்து மேலே தூக்கி வைத்திருக்கிறான். சில்லறைக் காசுகளைக் குவியலாக அடுக்கிக்கொண்டிருக்கிறான். காசுகள் சிறியவை. எல்லோருக்கும் ஒன்று கொடுக்கிறான். தலையை உயர்த்திப் பார்க்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'I thought you were going like him' means he feared she was becoming like Puran, not that others would make her so",
+  "find": "உன்னையும் அவரைப் போல ஆக்கிவிடுவார்களோ என்று பயந்தேன்.",
+  "replace": "நீயும் அவரைப் போல ஆகிவிடுவாயோ என்று பயந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'I'd got two more' means she had two more days left, not 'there were two more days'",
+  "find": "இன்னும் இரண்டு நாள் இருந்தது. கடைசி நாளை நான் மிச்சம் வைத்திருந்தேன்.",
+  "replace": "இன்னும் இரண்டு நாள் மிச்சம் இருந்தது. கடைசி நாளை நான் சேமித்து வைத்திருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'his hands' is a statement, not 'look at his hands'",
+  "find": "ஆனால் அவருடைய கைகளைப் பார்த்தியே",
+  "replace": "ஆனால் அவருடைய கைகள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'catch her up' means catch up with her, not grab her",
+  "find": "அவன் அவளைப் பிடித்துவிடுவான்.",
+  "replace": "அவன் அவளை வந்து சேர்ந்துவிடுவான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'shove over' is move over, not sit apart",
+  "find": "\"சற்று விலகி உட்காரு\"",
+  "replace": "\"சற்று விலகு\"",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "steps are அடி, not அடி meaning feet; 'twenty steps' is இருபது அடி? no — steps = அடிகள்",
+  "find": "இருபது அடி இடைவெளி",
+  "replace": "இருபது அடிகள் இடைவெளி",
+  "kept": true
+ }
+]

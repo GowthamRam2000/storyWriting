@@ -1,0 +1,146 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'ஓரத்தில், அது எவ்வளவு சப்பையாக இருக்கிறது' is a broken sentence; the English is 'In the border, where it's so dull'",
+  "find": "ஓரத்தில், அது எவ்வளவு சப்பையாக இருக்கிறது.",
+  "replace": "ஓரத்தில், அது எவ்வளவு சப்பையாக இருக்கிறதோ அங்கே.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'முகம் ஊறிப்போன வாரம் போல' is a word-for-word rendering of 'a face like a wet week' and means nothing in Tamil",
+  "find": "அன்று அவள் முகம் ஊறிப்போன வாரம் போல இருந்தது.",
+  "replace": "அன்று அவள் முகம் வாடிப்போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'He had a blue coat' became 'there was a blue coat on the neck'",
+  "find": "கழுத்தில் ரோமம் உள்ள நீலக் கோட்டு இருந்தது.",
+  "replace": "கழுத்தில் ரோமம் உள்ள நீலக் கோட்டு அவர் அணிந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'just so big' became 'the same size'",
+  "find": "அவரிடம் தந்தத்தால் ஆன ஒரு சட்டகம் இருந்தது, அதே அளவுதான்.",
+  "replace": "அவரிடம் தந்தத்தால் ஆன ஒரு சட்டகம் இருந்தது, இவ்வளவுதான் பெரிது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'sweating, though you could see your breath' became 'the cold in which breath is visible'",
+  "find": "வியர்த்துக்கொண்டிருந்தார், மூச்சுக் காற்று தெரியும் குளிர் அது.",
+  "replace": "வியர்த்துக்கொண்டிருந்தார், மூச்சுக் காற்று தெரியும் குளிரிலும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'be sung at' means someone sang at him (scolded him), not 'sing for me'",
+  "find": "அங்கே நின்று எனக்குப் பாடிக் காட்ட வேண்டியிருந்தது.",
+  "replace": "அங்கே நின்று அவர்கள் எனக்குப் பாடிக் காட்ட வேண்டியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'with a shop' means a man who owns a shop, not a shopkeeper picked out for her",
+  "find": "அவர் ஒரு கடைக்காரனை அவளுக்குப் பார்த்து வைத்திருந்தார்.",
+  "replace": "அவர் கடை வைத்திருக்கிற ஒருவரை அவளுக்குப் பார்த்து வைத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong word: bobbins are spools of thread, not 'kundu'",
+  "find": "குண்டியைக் கொண்டு வரும் சிறுவர்கள்",
+  "replace": "நூல் கண்டுகளைக் கொண்டு வரும் சிறுவர்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'tied there' mistranslated as 'sat down'; she was tied there",
+  "find": "அங்கே உட்கார்ந்து முடிந்தாள், விரல்கள் நீலமாகிப்போயின",
+  "replace": "அங்கே கட்டப்பட்டிருந்தாள், விரல்கள் நீலமாகிப்போயின",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'she' is Naseem, not the girl; subject mixed up",
+  "find": "அவள் அதை நிறுத்துவாள் என்று காத்திருந்தாள்",
+  "replace": "நசீம் அதை நிறுத்துவாள் என்று காத்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It was quite right' means the pattern was correct; 'முற்றிலும் சரி' alone reads as 'entirely correct' but the sentence needs to say the pattern was right, and 'as flat as a plate' is a comparison of the pattern, not 'it was flat like a plate' — the Tamil is acceptable but 'தட்டையாக, தட்டு போல' is redundant; also 'she never once laughed' should be 'ஒருமுறைகூடச் சிரிக்கவில்லை' which is fine. Main error: 'We'll say this for her' rendered as 'இதை அவளுக்காகச் சொல்கிறோம்' is a word-for-word idiom that means nothing; it should be 'இதை அவளைப் பற்றிச் சொல்லலாம்' or 'இதற்காகவாவது அவளைப் பாராட்டலாம்'.",
+  "find": "இதை அவளுக்காகச் சொல்கிறோம்: ஒருமுறைகூடச் சிரிக்கவில்லை.",
+  "replace": "இதை அவளைப் பற்றிச் சொல்லலாம்: ஒருமுறைகூடச் சிரிக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It was quite right' — the Tamil 'முற்றிலும் சரி' is fine, but 'ஆனால் தட்டையாக, தட்டு போல இருந்தது' says 'but it was flat, like a plate', which is acceptable; however 'as flat as a plate' is a simile, so 'தட்டு போல' is right. No fix needed here.",
+  "find": "முற்றிலும் சரி. ஆனால் தட்டையாக, தட்டு போல இருந்தது.",
+  "replace": "முற்றிலும் சரி. ஆனால் தட்டு போலத் தட்டையாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'She did' refers to Lajwanti's having told someone what to do; 'அவ சொன்னாதானே' is a question ('she did tell, didn't she?') and misreads the flat statement.",
+  "find": "\"அவ சொன்னாதானே.\"",
+  "replace": "\"அவ சொன்னா.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'behind' here means they were behind in their work (lagging), which 'பின்தங்கியிருந்தோம்' conveys; but 'We were three weeks into doing it all over again, and behind' — the Tamil splits it correctly. 'with his strip and his ruler' — 'வரைபடத் துண்டோடும்' is wrong: 'strip' here is a measuring strip/tape, not a map ('வரைபடம்').",
+  "find": "பர்கத் காலையிலிருந்து இருட்டும் வரை எங்கள் பின்னால் வரைபடத் துண்டோடும் அளவுகோலோடும் நடந்துகொண்டிருந்தார்.",
+  "replace": "பர்கத் காலையிலிருந்து இருட்டும் வரை எங்கள் பின்னால் அளவுத் துண்டோடும் அளவுகோலோடும் நடந்துகொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'on the beam' is the wooden beam overhead, not 'உத்தரக் கட்டை' with 'ஏற்றியிருந்தார்கள்' (lamps lit); the English says lamps were on the beam",
+  "find": "மதியம் உத்தரக் கட்டையில் விளக்குகள் ஏற்றியிருந்தார்கள்.",
+  "replace": "மதியம் உத்தரக் கட்டையில் விளக்குகள் எரிந்துகொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'We tied it' mistranslated as 'we finished'",
+  "find": "நாங்கள் முடிந்தோம்.",
+  "replace": "நாங்கள் அதை முடிந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'She'd sung it down the bench' means she sang it along the bench, not 'பெஞ்சின் வழியே'",
+  "find": "பெஞ்சின் வழியே பாடினாள்.",
+  "replace": "பெஞ்சின் ஒரு முனையிலிருந்து மறு முனை வரை பாடினாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'She picked up the one red, and she tied it' — 'எடுத்து முடிந்தாள்' drops the tying of the red wool",
+  "find": "ஒரு சிவப்பை எடுத்து முடிந்தாள்.",
+  "replace": "ஒரு சிவப்பை எடுத்து அதை முடிந்தாள்.",
+  "kept": true
+ }
+]

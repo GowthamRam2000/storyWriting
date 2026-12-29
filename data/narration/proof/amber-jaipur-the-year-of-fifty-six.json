@@ -1,0 +1,98 @@
+[
+ {
+  "page": 3,
+  "p": 8,
+  "why": "missing verb: 'I had leaves for my supper' is not 'I ate leaves'",
+  "find": "என் இரவு உணவுக்கு இலைகள் சாப்பிட்டேன்.",
+  "replace": "என் இரவு உணவுக்கு இலைகள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'came by' means they passed through, not that they came from our side",
+  "find": "எங்கள் பக்கம் இருந்து வந்த சிலர் வழியில் வந்தார்கள்",
+  "replace": "எங்கள் பக்கம் வழியாகச் சிலர் வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'with my back against her, where it was warm' means my back was against her warm side, not that I lay in a warm place",
+  "find": "அவள் முதுகோடு என் முதுகை வைத்து, சூடாக இருந்த இடத்தில் படுத்துக்கொண்டேன்",
+  "replace": "அவள் முதுகோடு என் முதுகை வைத்து, அவள் சூடாக இருந்த பக்கத்தில் படுத்துக்கொண்டேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'She might do it' means she might manage the journey, not 'bear it'",
+  "find": "அவளால் தாங்க முடியலாம். தாங்குவாள் என்று நினைத்தேன்",
+  "replace": "அவளால் முடியலாம். முடியும் என்று நினைத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'He'd shut my hand up on it' means he had closed my hand over it, not that he held my hand tight",
+  "find": "என் கையை அவர் இறுக்கிப் பிடித்திருந்தார்",
+  "replace": "அதன் மேல் என் கையை அவர் இறுக்கி மூடியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'She'd got so little' means the mother had grown so small/thin, not that she had little of something; 'walked right up before I was sure' is misread",
+  "find": "அவளிடம் மிகக் கொஞ்சமே இருந்தது. அதனால் நான் நேராக நடந்து போய் நின்ற பிறகுதான் அவளை உறுதியாக அடையாளம் கண்டேன்.",
+  "replace": "அவள் மிகவும் சிறுத்துப் போயிருந்தாள். அதனால் நான் நேராக அவள் அருகில் போய் நின்ற பிறகுதான் அவளை உறுதியாக அடையாளம் கண்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'looked past me, down the lane' — direction reversed",
+  "find": "என் பின்னால், வழியில் கண்ணை வைத்துப் பார்த்தாள்.",
+  "replace": "என்னைத் தாண்டி, வழியில் கண்ணை வைத்துப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'There was a calf' — the calf was born, not 'gave birth'",
+  "find": "\"ஒரு கன்று போட்டா,\" என்றேன்.",
+  "replace": "\"ஒரு கன்று இருந்துச்சு,\" என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'she' is the cow, not 'it'",
+  "find": "\"அது சாப்பிட்டுதா?\" என்றார் அப்பா.",
+  "replace": "\"அவ சாப்பிட்டாளா?\" என்றார் அப்பா.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'with his back to me' means facing away from me, not standing behind me",
+  "find": "எனக்குப் பின்புறமாக நின்று அதை நேராக்கினார்.",
+  "replace": "எனக்கு முதுகைக் காட்டி நின்று அதை நேராக்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'with nothing in it' — the grass had no grain in it; 'ஆனால்' added",
+  "find": "முழங்கால் உயரம், பசுமை, சாய்ந்து கிடந்தது. ஆனால் அதில் தானியம் இல்லை.",
+  "replace": "முழங்கால் உயரம், பசுமை, சாய்ந்து கிடந்தது. அதில் தானியம் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'I'd have liked to be able to tell him' — the wish to tell him is left out",
+  "find": "அவரிடம் சொல்லியிருக்கலாம் என்று இருந்தது.",
+  "replace": "அவரிடம் சொல்ல முடிந்திருந்தால் நன்றாக இருந்திருக்கும்.",
+  "kept": true
+ }
+]

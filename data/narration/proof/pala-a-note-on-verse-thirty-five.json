@@ -1,0 +1,58 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'the god Rama' is not the subject of the sentence; the demon king carried off Sita",
+  "find": "அது ராமன் கதை. தெய்வம் ராமனுக்கு அவன் மனைவி சீதையை ஒரு அரக்க அரசன் கவர்ந்து கொண்டான்.",
+  "replace": "அது தெய்வம் ராமனின் கதை. அவன் மனைவி சீதையை ஒரு அரக்க அரசன் கவர்ந்து கொண்டான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'அந்தப் பெயரில் இரண்டாவது ஆள்' is not natural Tamil; 'இரண்டாம் மகிபாலன்' is the right way to say it",
+  "find": "இது மகிபாலன் என்ற அரசன். அந்தப் பெயரில் இரண்டாவது ஆள்.",
+  "replace": "இது இரண்டாம் மகிபாலன் என்ற அரசன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'மருமகன்' means son-in-law; the English says nephew, which is 'மருமகப் பிள்ளை' or 'தம்பியின் மகன்'",
+  "find": "தம்பிக்குப் பிறகு அவன் மருமகன் பீமன் வந்தான்.",
+  "replace": "தம்பிக்குப் பிறகு அவன் தம்பியின் மகன் பீமன் வந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'மையை அரைத்து முடிக்கச் சொல்லியிருக்கிறேன்' adds 'அரைத்து' (grind), which is not in the English; 'get on with the ink' means to go on writing",
+  "find": "மையை அரைத்து முடிக்கச் சொல்லியிருக்கிறேன்.",
+  "replace": "மையை எடுத்து எழுதத் தொடங்கச் சொல்லியிருக்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "hundreds of us is not நூறு பேர் (a hundred)",
+  "find": "நாங்கள் எல்லோரும் கரையைச் சுற்றி நின்றோம். நூறு பேர்.",
+  "replace": "நாங்கள் எல்லோரும் கரையைச் சுற்றி நின்றோம். நூற்றுக்கணக்கானோம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'his uncle' is his father's younger brother, not 'his little father'",
+  "find": "அவன் சிறிய தந்தை இறந்தபோது அழுதான்.",
+  "replace": "அவன் தந்தையின் தம்பி இறந்தபோது அழுதான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "Varendra is a person's name, not a place; 'வரேந்திரம்' makes it a place",
+  "find": "இரண்டாவது, வரேந்திரம்.",
+  "replace": "இரண்டாவது, வரேந்திரன்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "copyists are scribes who copy the books, not authors (எழுத்தாளர்கள்)",
+  "find": "புத்தகங்கள் எழுத்தாளர்களிடமிருந்து எழுதப்பட்டே எங்களிடம் வரும்",
+  "replace": "புத்தகங்கள் எழுத்துப் பிரதி எடுப்பவர்களிடமிருந்து எழுதப்பட்டே எங்களிடம் வரும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'I heard him being very busy with a rope' means the sound of him working with a rope came from outside, not that he was inside",
+  "find": "உள்ளே கயிறோட ரொம்ப பிஸியா இருந்தார், சத்தம் கேட்டது.",
+  "replace": "வெளியே கயிறோட ரொம்ப பிஸியா இருந்தார், சத்தம் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'did cushions' is painting cushions, not writing them",
+  "find": "மெத்தைகளை எழுதினேன்",
+  "replace": "மெத்தைகளை வரைந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'you see through it' means it becomes transparent, not 'you peer through it'",
+  "find": "அதை ஊடுருவிப் பார்க்கத் தோணும்",
+  "replace": "அது ஊடுருவிப் பார்க்கிற மாதிரி தெரியும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: he lay down with a cloth over his eyes, not with a cloth placed in his eye",
+  "find": "கண்ணில ஒரு துணியை வச்சுக்கிட்டு படுத்துக்கிட்டார்",
+  "replace": "கண்ணுல ஒரு துணியைப் போட்டுக்கிட்டு படுத்துக்கிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong word: palm leaf is பனை ஓலை, not தாழை ஓலை",
+  "find": "வெறும் தாழை ஓலைதான்",
+  "replace": "வெறும் பனை ஓலைதான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'seeing to his feet' means tending to his feet, not looking at them",
+  "find": "தன் கால்களைப் பார்த்துக்கிட்டு இருந்தான்",
+  "replace": "தன் கால்களைக் கவனிச்சுக்கிட்டு இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'I thought that I'd feel better' is about feeling better, not 'a little good'",
+  "find": "எனக்கு கொஞ்சம் நல்லா இருக்கும்னு நினைச்சேன்",
+  "replace": "எனக்கு கொஞ்சம் தேவலாம்னு தோணும்னு நினைச்சேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'with each of them' means each page, not 'they'",
+  "find": "அவர்கிட்ட ஒரு பளிங்குக் கல்லின் துண்டு இருந்தது",
+  "replace": "ஒவ்வொரு பக்கத்தோடும் அவர் அப்படிச் செய்வார். அவர்கிட்ட ஒரு பளிங்குக் கல்லின் துண்டு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'so that I could see through it as well' means he moved it so I too could look through it",
+  "find": "ஆனா அவர் பளிங்கை நகர்த்தி வச்சார், நானும் அதன் வழியா பார்க்க முடிஞ்சது",
+  "replace": "ஆனா அவர் பளிங்கை நகர்த்தி வச்சார், நானும் அதன் வழியா பார்க்க முடியும்படி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'the palm tree was one you'd hit your head on' means a palm tree big enough to bump your head on",
+  "find": "அந்தப் பனை மரம் தலையை இடிக்கிற மரம்தான்னு தெரிஞ்சது",
+  "replace": "அந்தப் பனை மரம் தலையை இடிக்கிற அளவு பெரிசுன்னு தெரிஞ்சது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'not in all that time' means not during all that time, not 'all that time'",
+  "find": "நான் அந்த நேரம் முழுக்க அழல",
+  "replace": "அந்த நேரம் முழுக்க நான் அழவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'went to the chest' is not 'பெட்டியிடம் போனார்' (going to a person); also 'அங்கதான்' should be 'அங்கேதான்'",
+  "find": "அப்புறம் பின்பக்கம் இருந்த பெட்டியிடம் போனார். கெட்டுப் போன ஓலைகளை அங்கதான் வைப்பார்.",
+  "replace": "அப்புறம் பின்பக்கம் இருந்த பெட்டியிடம் போனார். கெட்டுப் போன ஓலைகளை அங்கேதான் வைப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'வெடிச்சவை' is not a word; 'cracked' leaves = 'வெடித்தவை'",
+  "find": "வெடிச்சவை, இல்லை யாராவது தும்மினவை.",
+  "replace": "வெடித்தவை, இல்லை யாராவது தும்மினவை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'ஒவ்வொண்ணா' is not natural Tamil; 'one by one' = 'ஒவ்வொன்றாக'",
+  "find": "அவற்றை ஒவ்வொண்ணா பார்த்து, ஒண்ணை எடுத்து,",
+  "replace": "அவற்றை ஒவ்வொன்றாகப் பார்த்து, ஒன்றை எடுத்து,",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'பழசு' is colloquial for 'old'; the leaf is old = 'பழையது'",
+  "find": "அது பழசு. கருத்துப் போயிருந்தது.",
+  "replace": "அது பழையது. கருத்துப் போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'எறும்பை விடப் பெரிசு இல்லை' means 'not bigger than an ant' but reads awkwardly; 'no bigger than an ant' = 'எறும்பை விடப் பெரியதில்லை'",
+  "find": "எறும்பை விடப் பெரிசு இல்லை.",
+  "replace": "எறும்பை விடப் பெரியதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'எழுத முடிஞ்சது' = 'could write'; here he painted/drew the back = 'வரைய முடிஞ்சது'",
+  "find": "முதுகை மட்டும்தான் எழுத முடிஞ்சது.",
+  "replace": "முதுகை மட்டும்தான் வரைய முடிஞ்சது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'நூறு இருக்கும்' is incomplete; 'must have done hundreds' = 'நூறு இருக்கும்' is acceptable but 'நூற்றுக்கணக்கானவை இருக்கும்' is clearer; also 'நாலந்தாவில' should be 'நாலந்தாவில்'",
+  "find": "முப்பது வருஷம் ஆச்சு. நூறு இருக்கும். நாலந்தாவில அவர் இருக்கார்.",
+  "replace": "முப்பது வருஷம் ஆச்சு. நூற்றுக்கணக்கானவை இருக்கும். நாலந்தாவில் அவர் இருக்கார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'எழுதின ஒவ்வொரு புத்தகத்திலயும்' = 'every book I wrote'; here he painted = 'வரைந்த'",
+  "find": "நான் எழுதின ஒவ்வொரு புத்தகத்திலயும் அவர் இருக்கார்.",
+  "replace": "நான் வரைந்த ஒவ்வொரு புத்தகத்திலயும் அவர் இருக்கார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'உங்க கூரை கொஞ்சம் நேரா இருக்கு' = 'your roof is a bit straight'; English 'Your roof's a bit straight' is a remark that roofs sag, so 'நேரா' is right, but 'அது தொங்கணும்' = 'it must hang' is wrong; 'They sag' = 'அவை தொங்கும்'",
+  "find": "\"உங்க கூரை கொஞ்சம் நேரா இருக்கு,\" என்றார். \"அது தொங்கணும்.\"",
+  "replace": "\"உங்க கூரை கொஞ்சம் நேரா இருக்கு,\" என்றார். \"அவை தொங்கும்.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'sent for the book' means they sent word for it to be brought, not that they came to buy it",
+  "find": "அமாவாசையில புத்தகத்தை வாங்கிக்க வந்தாங்க.",
+  "replace": "அமாவாசையில புத்தகத்தைக் கொண்டு வரச் சொல்லி அனுப்பினாங்க.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'laid on the wooden boards' — the boards were placed on top, not the other way; and 'we laid' is past, not a command",
+  "find": "மரப் பலகைகளை மேலே வைத்தோம்.",
+  "replace": "மரப் பலகைகளை மேலே போட்டோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'stopped at the picture' means she paused there, not that she stood on it",
+  "find": "காலைக் கீழே வச்ச பச்சைத் தேவதையின் படத்தில நின்னாங்க.",
+  "replace": "காலைக் கீழே வச்ச பச்சைத் தேவதையின் படத்தில நிறுத்தினாங்க.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'do the cloth' means making the cloth cover, not winding it round",
+  "find": "துணி சுத்துறதில நானும் உதவினேன்.",
+  "replace": "துணி செய்யறதில நானும் உதவினேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'grey to the eyes' means his eyes were grey with dust, not that ash was smeared up to his eyes",
+  "find": "தினமும் இரவு கண் வரைக்கும் சாம்பல் பூசிக்கிட்டு வீட்டுக்கு வருவார்.",
+  "replace": "தினமும் இரவு கண்ணெல்லாம் சாம்பல் பட வீட்டுக்கு வருவார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I went to put it in again' — he went to paint it again, not to put it somewhere",
+  "find": "அதை மறுபடியும் போடப் போனேன்.",
+  "replace": "அதை மறுபடியும் வரையப் போனேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I started at the landing' — the landing is the stair landing, not a bathing ghat",
+  "find": "படித்துறையில ஆரம்பிச்சேன்.",
+  "replace": "படிக்கட்டு மேடையில ஆரம்பிச்சேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'put the gourd on it' means he painted the gourd in the picture",
+  "find": "எப்படியும் சுரைக்காயை அதில போட்டேன்.",
+  "replace": "எப்படியும் சுரைக்காயை அதில வரைந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'listen at a door' means listening with the ear to the door, not 'the door's ear'",
+  "find": "கதவோட காது வச்சுக் கேக்கிற மாதிரி.",
+  "replace": "கதவில காது வச்சுக் கேக்கிற மாதிரி.",
+  "kept": true
+ }
+]

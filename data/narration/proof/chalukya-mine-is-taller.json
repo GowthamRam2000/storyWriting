@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'looked at that step ... for some time' became 'time passed'",
+  "find": "அந்தப் படியைப் பார்க்கக் கடந்து போயிருந்தார். நேரம் போனது.",
+  "replace": "அந்தப் படியைப் பார்த்துக் கொண்டு சிறிது நேரம் நின்றிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'proportions' is about relative size, not 'அளவு சரியா இருக்குதா' (whether the measure is correct)",
+  "find": "அளவு சரியா இருக்குதான்னு தான் கவலை",
+  "replace": "அவற்றின் விகிதம் எப்படி இருக்குதோ அதுதான் கவலை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'he had a gift for it' means he had a knack for falling, not a talent in general",
+  "find": "அதில் அவனுக்கு ஒரு திறமை இருந்தது",
+  "replace": "விழுவதில் அவனுக்கு ஒரு திறமை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'குறைந்தபட்சம்' means 'at least' in the sense of minimum, not 'at least the sticks did'",
+  "find": "குறைந்தபட்சம் கம்புகள் தான் சந்தித்தன.",
+  "replace": "கம்புகளாவது சந்தித்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'தூக்கத் தட்டி' is not a sleeping hut; 'தூக்க' means lifting",
+  "find": "வடக்குக் கூட்டத்தின் தூக்கத் தட்டியின் கதவில்",
+  "replace": "வடக்குக் கூட்டத்தின் தூங்கும் குடிசையின் கதவில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'முயன்றார்கள்' means 'tried'; they simply turned round to go home",
+  "find": "இரண்டு பேரும் திரும்பி வீட்டுக்குப் போக முயன்றார்கள்.",
+  "replace": "இரண்டு பேரும் திரும்பி வீட்டுக்குப் போகப் புறப்பட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'வந்து கொட்டியது' means 'poured in' as in pouring liquid; the whole south gang came pouring over the wall",
+  "find": "சுவரைத் தாண்டி வந்து கொட்டியது.",
+  "replace": "சுவரைத் தாண்டி வந்து குவிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'the south put on another floor' is about the south side of the building, not the south buying an urn; 'வாங்கியது' (bought) is wrong",
+  "find": "தெற்குப் பக்கம் இன்னும் பெரிய கலசம் வாங்கியது.",
+  "replace": "தெற்குப் பக்கம் இன்னும் பெரிய கலசம் போட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the stones were still wet from the wedge — 'ஆப்பிலிருந்து பிரித்த கற்கள்' adds 'split from the wedge'; the English says wet from the wedge",
+  "find": "ஆப்பிலிருந்து பிரித்த கற்கள் இன்னும் ஈரமாக இருக்கும்போதே மேலே ஏற்றினார்கள்.",
+  "replace": "ஆப்பின் ஈரம் இன்னும் காயாமல் இருக்கும்போதே கற்களை மேலே ஏற்றினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "missing 'so as to have longer before she got there' — the Tamil says only that it takes more time, not that she wanted more time before arriving",
+  "find": "அங்கே போய்ச் சேர இன்னும் அதிக நேரம் எடுக்கும்.",
+  "replace": "அங்கே போய்ச் சேர இன்னும் அதிக நேரம் இருக்கட்டுமே என்று.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'his moustache had come unwaxed on one side' means the wax had come off, not melted",
+  "find": "அவருடைய மீசையின் ஒரு பக்கம் மெழுகு கரைந்திருந்தது.",
+  "replace": "அவருடைய மீசையின் ஒரு பக்கத்தில் மெழுகு இல்லாமல் போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English 'Goodness' is an exclamation of surprise, not relief; 'அப்பாடா' means 'thank goodness'",
+  "find": "\"அப்பாடா,\" என்றாள் சின்ன ராணி.",
+  "replace": "\"அடடே,\" என்றாள் சின்ன ராணி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "the English asks whether the younger queen's own side finished first; the Tamil asks whether 'your side' finished first, which is the wrong person",
+  "find": "\"அப்போ உன் பக்கம் முதல்ல போட்டதா?\"",
+  "replace": "\"அப்போ உன் பக்கம் தான் முதல்ல முடிச்சுதா?\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "the English asks which of the two temples had the first urn; the Tamil 'எது முதல்ல?' is incomplete and unclear",
+  "find": "\"எது முதல்ல? யாரு முதல்ல கலசம் போட்டா?\"",
+  "replace": "\"எந்தக் கோயிலுக்கு முதல்ல கலசம் போட்டாங்க? யாரு முதல்ல கலசம் போட்டா?\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'asked to see things' is not 'asked to see goods'",
+  "find": "பொருட்களைப் பார்க்கக் கேட்டார்கள்.",
+  "replace": "பல விஷயங்களைப் பார்க்கக் கேட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'paid for those' means they paid for the legs, not 'paid money for that'",
+  "find": "அதற்குப் பணம் கொடுத்தார்கள்.",
+  "replace": "அவற்றுக்குப் பணம் கொடுத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'said it over her shoulder' is not 'looked back over her shoulder and said'",
+  "find": "தோளுக்கு மேல் திரும்பிப் பார்த்துச் சொன்னாள்.",
+  "replace": "தோளுக்கு மேல் திரும்பிச் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'she thought they might start with that urn' is not 'said she was thinking'",
+  "find": "அந்தக் கலசத்திலிருந்து ஆரம்பிக்கலாம் என்று நினைப்பதாகச் சொன்னாள்.",
+  "replace": "அந்தக் கலசத்திலிருந்து ஆரம்பிக்கலாம் என்று நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'unpull a wedge' means once pulled out it can't be put back; the Tamil says the opposite",
+  "find": "ஆப்பை உருவியெடுத்தால் திரும்ப உள்ளே தள்ள முடியாது.",
+  "replace": "உருவிய ஆப்பைத் திரும்ப உள்ளே தள்ள முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'they'd killed themselves to lift' means they had struggled hard to lift, not 'gave their lives'",
+  "find": "தாங்களே உயிரைக் கொடுத்து மேலே தூக்கிய நல்ல கற்களைக்",
+  "replace": "தாங்கள் பட்ட கஷ்டத்தில் மேலே தூக்கிய நல்ல கற்களைக்",
+  "kept": false
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'caravan' is a group of travellers with pack animals, not 'கூட்டம்' (crowd); 'சிக்கிக்கொண்டிருந்தது' is also wrong tense",
+  "find": "எங்களுடன் ஒரு கூட்டம் சிக்கிக்கொண்டிருந்தது, நாற்பது பேர்",
+  "replace": "எங்களுடன் ஒரு பயணக்கூட்டம் சிக்கிக்கொண்டிருந்தது, நாற்பது பேர்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'கணவாய்' means husband; the mountain pass is 'மலைக்கணவாய்'",
+  "find": "நான் முன்னால் போய் கணவாய் திறந்திருக்கிறதா என்று பார்க்கிறேன்",
+  "replace": "நான் முன்னால் போய் மலைக்கணவாய் திறந்திருக்கிறதா என்று பார்க்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'எழுத்துப்பிழை' means spelling mistake; the English is about how the name is spelled",
+  "find": "எழுத்துப்பிழை எப்படி என்று கேட்காவிட்டால்",
+  "replace": "எழுத்துக்கூட்டல் எப்படி என்று கேட்காவிட்டால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'கெட்டி' is not a Tamil word for kettle; 'கெட்டில்' is the usual word",
+  "find": "அந்தக் கெட்டியைக் கவனமாகப் பிடியுங்கள்",
+  "replace": "அந்தக் கெட்டிலைக் கவனமாகப் பிடியுங்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'pony' is a small horse, not just 'horse'",
+  "find": "குதிரையின் மேல்",
+  "replace": "குதிரைக் குட்டியின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ibex' is a wild goat; the English word is left in Tamil letters",
+  "find": "ஐபெக்ஸ் வேண்டுமா",
+  "replace": "காட்டு ஆடு வேண்டுமா",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'going along with her finger' means following the lines with her finger, not 'going lengthwise'",
+  "find": "விரலால் நீளமாகப் போகிறாள்",
+  "replace": "விரலால் வரிசையாக நகர்ந்து போகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'frowning' is 'புருவம் சுருக்குகிறாள்', not 'நெற்றியைச் சுருக்குகிறாள்'",
+  "find": "நெற்றியைச் சுருக்குகிறாள்",
+  "replace": "புருவத்தைச் சுருக்குகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'boil' is a swelling/abscess, not 'காயம்' (wound)",
+  "find": "அவருக்கு ஒரு காயம் இருந்தது",
+  "replace": "அவருக்கு ஒரு கட்டி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'They shared' means the two sisters shared one inscription/name, not 'shared out'",
+  "find": "அவர்கள் பங்கு போட்டுக்கொண்டார்கள்",
+  "replace": "அவர்கள் ஒன்றைப் பங்கிட்டுக்கொண்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'with a limp' means he walked with a limp, not 'a slant in one leg'",
+  "find": "ஒரு காலில் சாய்வு",
+  "replace": "ஒரு காலில் நொண்டி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says the horse dealer's name is Kamagulya and the nuns' too; the Tamil drops 'name' and reads oddly",
+  "find": "குதிரை வியாபாரியும் காமகுல்யா. கன்னியாஸ்திரிகளும் காமகுல்யா.",
+  "replace": "குதிரை வியாபாரியின் பெயரும் காமகுல்யா. கன்னியாஸ்திரிகளின் பெயரும் காமகுல்யா.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'still wet' means the paint is not yet dry; 'காய்ந்துகூட இல்லை' is awkward",
+  "find": "இன்னும் காய்ந்துகூட இல்லை",
+  "replace": "இன்னும் காயவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'donkey' is the nickname he calls her; 'முட்டாள்' is a different word",
+  "find": "ஓ, முட்டாள், என்னதான் செய்திருக்கிறாய்",
+  "replace": "ஓ, கழுதை, என்னதான் செய்திருக்கிறாய்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'sat back' is not 'leaned back and sat down'",
+  "find": "அவர் பின்னால் சாய்ந்து உட்கார்ந்தபோது",
+  "replace": "அவர் சாய்ந்து உட்கார்ந்தபோது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "incomplete English sentence; Tamil 'அதற்குப் பக்கத்தில்' has no referent and reads oddly",
+  "find": "அது அதற்குப் பக்கத்தில் இருந்தது",
+  "replace": "அது அதன் பக்கத்தில் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'I did all round there' is 'I did all of it around there', not 'I did the whole area'",
+  "find": "முதல் வருடத்தில் அந்தப் பக்கம் முழுவதும் நான்தான் செய்தேன்",
+  "replace": "முதல் வருடத்தில் அந்தப் பக்கமெல்லாம் நான்தான் செய்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'I filled it right up' means filled the space, not filled it completely with work",
+  "find": "காற்று படாத இடம் என்பதால் அதை முழுவதுமாக நிரப்பிவிட்டேன்",
+  "replace": "காற்று படாத இடம் என்பதால் அந்த இடத்தை முழுவதுமாக நிரப்பிவிட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'You could tell, couldn't you' is 'you would be able to tell', not 'could you tell'",
+  "find": "உங்களால் சொல்ல முடிந்ததல்லவா, அம்மா?",
+  "replace": "உங்களால் சொல்லத் தெரியும்தானே, அம்மா?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'That's kind of you' is a compliment, not 'that is kindness'",
+  "find": "அது தயவுதான்",
+  "replace": "அது தயவான பேச்சு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'I'll get round to it' means 'I'll do it in due course', not 'I'll get it done'",
+  "find": "செய்துகொள்கிறேன், நான் எங்கேயும் போகப்போவதில்லை",
+  "replace": "அதைச் செய்ய நாளாகும், நான் எங்கேயும் போகப்போவதில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'a pass to get over' is a mountain pass to cross, not a 'கணவாய்' (a cow's mouth)",
+  "find": "ஒரு கணவாயைக் கடக்க வேண்டியவர்",
+  "replace": "ஒரு மலைக்கணவாயைக் கடக்க வேண்டியவர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'That'll be one copper' means one copper coin, not 'one copper'",
+  "find": "அதற்கு ஒரு செம்பு",
+  "replace": "அதற்கு ஒரு செம்புக் காசு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'people's own' means their own names, not 'சொந்தப் பெயர்கள்' (nicknames); and 'I've got the hands for it' is a skill, not 'திறமை' in the hands",
+  "find": "மக்களுடைய சொந்தப் பெயர்களை எழுதக் கற்றுக்கொள்ளலாம் என்றும் சொல்கிறாள்",
+  "replace": "மக்களுடைய பெயர்களை அவர்களுக்கே எழுதக் கற்றுக்கொள்ளலாம் என்றும் சொல்கிறாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I'd have to say so' — she would have to tell them so, not 'அதைச் சொல்லித்தான் ஆக வேண்டும்' which is vague",
+  "find": "அதைச் சொல்லித்தான் ஆக வேண்டும்",
+  "replace": "அவர்களிடம் அதைச் சொல்லித்தான் ஆக வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'beat the weather' means get ahead of the bad weather, not 'வானிலை மோசமாகும் முன்னே' is acceptable but 'சூப் சாப்பிடவே இல்லையே' is fine; 'I can do you a real one' — a real name, not 'உண்மையான பெயரை'",
+  "find": "உங்களுக்கு ஒரு உண்மையான பெயரைச் செய்து தருகிறேன்",
+  "replace": "உங்களுக்கு ஒரு உண்மையான பெயரைச் செதுக்கித் தருகிறேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'ibex' should be the Tamil word 'காட்டு ஆடு' as fixed earlier, not 'ஐபெக்ஸ்'",
+  "find": "அப்புறம் ஐபெக்ஸைச் செய்கிறேன்",
+  "replace": "அப்புறம் காட்டு ஆட்டைச் செய்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'He goes up here by himself' — the ibex goes up, not 'போகிறார்' (honorific for a person); and 'give him the good horns' is 'கொடுக்கிறேன்' fine but subject should be the goat",
+  "find": "வெறுமையான பாறை இருக்கிற இடத்தில் இங்கே தனியாக மேலே போகிறார், நல்ல கொம்புகளைக் கொடுக்கிறேன்",
+  "replace": "வெறுமையான பாறை இருக்கிற இடத்தில் இங்கே தனியாக மேலே போகிறது, நல்ல கொம்புகளைக் கொடுக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'They do that' refers to the ibexes, so 'அவை' not 'அவர்கள்'",
+  "find": "அவர்கள் அப்படித்தான் செய்வார்கள், உயரத்தில் ஏறிய பிறகு, பின்னால் ஏதாவது சத்தம் கேட்டால்",
+  "replace": "அவை அப்படித்தான் செய்யும், உயரத்தில் ஏறிய பிறகு, பின்னால் ஏதாவது சத்தம் கேட்டால்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I won't put a name to him' — the speaker is the carver, so 'அவருக்குப் பெயர்' is fine, but 'அம்மா' for 'my lady' should be 'அம்மா' acceptable; 'I'd just as soon leave a space' means he would rather leave a blank, not 'பிடித்தம்'",
+  "find": "கொஞ்சம் இடம் விட்டுவிடுவதே எனக்குப் பிடித்தம்",
+  "replace": "கொஞ்சம் இடம் விட்டுவிடுவதே எனக்கு விருப்பம்",
+  "kept": false
+ }
+]

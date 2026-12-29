@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: club (weapon) translated as story",
+  "find": "தன் கதையுடன் நின்றார்",
+  "replace": "தன் கதையுடன் (கதாயுதத்துடன்) நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "idiom word for word: got down on my knees means knelt",
+  "find": "என் பாவம் கால்களில் விழுந்து உட்கார்ந்தேன்",
+  "replace": "மண்டியிட்டு உட்கார்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong tense: the English says one of them had reached down and put a hand on the child's head (past), not 'would put'",
+  "find": "ஒன்பதாம் இரவில் அவர்களில் ஒருவர் கீழே கை நீட்டி, அந்தக் குழந்தையின் தலையில் குளிர்ந்த கையை வைத்திருப்பார்.",
+  "replace": "ஒன்பதாம் இரவில் அவர்களில் ஒருவர் கீழே கை நீட்டி, அந்தக் குழந்தையின் தலையில் குளிர்ந்த கையை வைத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "English 'I think you'll find' is a mild assertion, not 'you will know'",
+  "find": "அவர்களில் அனுபவம் உள்ளவர் அவர் ஒருவர்தான் என்று உங்களுக்குத் தெரியும்.",
+  "replace": "அவர்களில் அனுபவம் உள்ளவர் அவர் ஒருவர்தான் என்று நீங்கள் காண்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "English 'it was as good as over' means 'almost over'; 'கதை முடியப்போகும் நேரத்தில்' says 'when the story was about to end'",
+  "find": "சில பேர் கதை முடியப்போகும் நேரத்தில்தான் கடவுளைக் கும்பிட ஆரம்பிக்கிறார்கள் என்று",
+  "replace": "சில பேர் எல்லாம் முடியப்போகும் நேரத்தில்தான் கடவுளைக் கும்பிட ஆரம்பிக்கிறார்கள் என்று",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "English 'lay down in the middle of it' means she lay down amid the quarrel; the Tamil adds 'noise' and 'without taking off her sandals'",
+  "find": "இப்போது இந்தக் கூச்சலுக்கு நடுவே செருப்பைக் கழிக்காமலேயே படுத்துக்கொண்டாள்.",
+  "replace": "இப்போது அதன் நடுவே காலணிகளைக் கழிக்காமலேயே படுத்துக்கொண்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the thought was a sheep' means the thought counted as a sheep, not 'that thought was a sheep'",
+  "find": "எண்ணம்தான் முக்கியம், அந்த எண்ணம் ஒரு ஆடு என்று",
+  "replace": "எண்ணம்தான் முக்கியம், அந்த எண்ணமே ஒரு ஆடு என்று",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'smiled in a way that made Heliodora go back downstairs' — the smile made her go, not 'it seemed to her she should go'",
+  "find": "அவள் புன்னகைத்த விதத்தில் ஹெலியோதோரவுக்குக் கீழே படிக்கட்டுக்குப் போய்விடத் தோன்றியது.",
+  "replace": "அவள் புன்னகைத்த விதத்தில் ஹெலியோதோர கீழே படிக்கட்டுக்குப் போய்விட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'every god that anybody had ever heard of, up and down the street' — the street is where she asked, not where the gods were heard of",
+  "find": "தெருவில் யாராவது கேள்விப்பட்ட எல்லா தெய்வங்களிடமும் கேட்டேன்.",
+  "replace": "தெருவில் மேலும் கீழும் யாராவது கேள்விப்பட்ட எல்லா தெய்வங்களிடமும் கேட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'the landing' is the stair landing, not 'படிக்கட்டு தளம்'",
+  "find": "படிக்கட்டு தளத்தில் புத்தரின் காலடிச் சுவடு முன்னால் நின்றாள்",
+  "replace": "படிக்கட்டுத் தளத்தில் புத்தரின் காலடிச் சுவடு முன்னால் நின்றாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'led him through the kitchen towards Hariti' — Hariti is a place, not a person to be led towards; 'அதை' (it) for the sheep should be 'அவனை' as used later",
+  "find": "சமையலறை வழியாக அதை ஹாரிதியை நோக்கி அழைத்துச் சென்றாள்.",
+  "replace": "சமையலறை வழியாக அவனை ஹாரிதி நோக்கி அழைத்துச் சென்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'put a garland on top of the ribbon' — 'ரிப்பனுக்கு மேல்' means above the ribbon, not over it on the neck",
+  "find": "ரிப்பனுக்கு மேல் மஞ்சள் பூக்களால் ஒரு மாலை போட்டாள்.",
+  "replace": "ரிப்பனின் மேல் மஞ்சள் பூக்களால் ஒரு மாலை போட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'untied him' — 'அதை' (it) should be 'அவனை' (him), as the sheep is 'அவன்' elsewhere",
+  "find": "அதை அவிழ்த்து, கிணறு வரைக்கும் அழைத்துச் சென்றாள்.",
+  "replace": "அவனை அவிழ்த்து, கிணறு வரைக்கும் அழைத்துச் சென்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'one boot on' is a boot, not a slipper (செருப்பு)",
+  "find": "ஒரு காலில் மட்டும் செருப்பு போட்டுக்கொண்டு வெளியே வந்தார்.",
+  "replace": "ஒரு காலில் மட்டும் பூட் போட்டுக்கொண்டு வெளியே வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'no one had got him' means no one had taken the baby, not 'no one had noticed him'",
+  "find": "யாரும் குழந்தையை எடுத்துக்கொள்ளவில்லை என்றும், சிறிது நேரமாக யாரும் அதைக் கவனிக்கவில்லை என்றும் அவளுக்கு இப்போதுதான் தோன்றியது.",
+  "replace": "யாரும் குழந்தையை எடுத்துக்கொள்ளவில்லை என்றும், சிறிது நேரமாக யாரிடமும் அது இல்லை என்றும் அவளுக்கு இப்போதுதான் தோன்றியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'காட்டு ஆடுகளோடு' means wild goats; the English says wild sheep, and the story's animal is a sheep",
+  "find": "காட்டு ஆடுகளோடு மிக நேர்த்தியாக உடை அணிந்த ஒரு ஆடு வாழ்கிறது",
+  "replace": "காட்டு ஆடுகளோடு மிக நேர்த்தியாக உடை அணிந்த ஒரு செம்மறியாடு வாழ்கிறது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'எல்லோரும் திருப்தியா இருக்கீங்கன்னு நினைக்கிறேன்' means 'I hope everyone is satisfied'; the English is 'I hope that you're satisfied'",
+  "find": "எல்லோரும் திருப்தியா இருக்கீங்கன்னு நினைக்கிறேன்",
+  "replace": "நீ திருப்தியா இருப்பேன்னு நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'ஒரு செருப்போடு' should match the boot already used earlier for Burzmihr",
+  "find": "புர்ஸ்மிஹ்ர் ஒரு செருப்போடு தெருவுக்கு ஓடினார்",
+  "replace": "புர்ஸ்மிஹ்ர் ஒரு பூட்டோடு தெருவுக்கு ஓடினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'வேலை நிறைந்த' is a literal rendering of 'busy' that makes no sense for a noise",
+  "find": "ஈரமான, வேலை நிறைந்த, திருப்தியான ஒரு சத்தம்",
+  "replace": "ஈரமான, பரபரப்பான, திருப்தியான ஒரு சத்தம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'கதையில்' means 'in the story'; the English is 'on his club' (கதாயுதம்)",
+  "find": "அவருடைய கதையில் ஒரு ஒட்டும் கைத் தடம் இருந்தது",
+  "replace": "அவருடைய கதாயுதத்தில் ஒரு ஒட்டும் கைத் தடம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'துண்டு' is a piece; the English is 'crumb' (நொறுக்கல்)",
+  "find": "ஒரே ஒரு துண்டு மட்டும் மீதி இருந்தது",
+  "replace": "ஒரே ஒரு நொறுக்கல் மட்டும் மீதி இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'காது வரை' is 'up to his ears' word for word; natural Tamil is 'தலை வரை'",
+  "find": "காது வரை தேன் பூசியிருந்தது",
+  "replace": "தலை வரை தேன் பூசியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'சுவர்களின் மேலே' is 'along the walls' word for word; the neighbours are along the walls, not on top of them",
+  "find": "சுவர்களின் மேலே அடுத்த வீட்டுக்காரர்களும் சிரித்தார்கள்",
+  "replace": "சுவர்கள் ஓரமாக அடுத்த வீட்டுக்காரர்களும் சிரித்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'பற்களைக் கடித்துக்கொண்டு' means biting her teeth; the English is 'with her teeth together' (பற்களை இறுக்கி)",
+  "find": "அவள் பற்களைக் கடித்துக்கொண்டு அங்கே நின்றாள்",
+  "replace": "அவள் பற்களை இறுக்கிக்கொண்டு அங்கே நின்றாள்",
+  "kept": true
+ }
+]

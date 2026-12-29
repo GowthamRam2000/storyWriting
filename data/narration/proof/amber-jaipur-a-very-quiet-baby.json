@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'reeds' is நாணல், not புல்லாங்குழல் (flute)",
+  "find": "புல்லாங்குழல்களுக்கு நடுவே",
+  "replace": "நாணல்களுக்கு நடுவே",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "missing 'to put in his fort' — the goddess was brought to be placed in his fort",
+  "find": "அவர் ஒரு கல்லில் அமைந்த தேவியைத் தன் கோட்டைக்குக் கொண்டு வந்திருந்தார்.",
+  "replace": "அவர் ஒரு கல்லில் அமைந்த தேவியைத் தன் கோட்டையில் வைக்கக் கொண்டு வந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'with a view' means a house with a view (a good outlook), not 'a good scene' as an object; also 'a view' should be 'ஒரு காட்சி' — acceptable, but 'நல்ல காட்சியுடன்' is awkward; keep meaning clear",
+  "find": "அவர்களுக்கு ஒரு வீடு கொடுக்கப்பட்டிருந்தது, ஒரு நல்ல காட்சியுடன்.",
+  "replace": "அவர்களுக்கு ஒரு வீடு கொடுக்கப்பட்டிருந்தது, அதிலிருந்து ஒரு நல்ல காட்சி தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'they'd had it twice a day' — 'சாப்பிட்டிருந்தார்கள்' is past perfect but the sense is habitual; 'நாளுக்கு இரண்டு வேளை' is fine, but 'சொந்த வீட்டில்' should be 'தன் சொந்த ஊரில்/வீட்டில்' — the English means at home (in Bengal). Keep as is if natural; fix only the tense to habitual",
+  "find": "சொந்த வீட்டில் அவர்கள் நாளுக்கு இரண்டு வேளை மீன் சாப்பிட்டிருந்தார்கள்.",
+  "replace": "சொந்த வீட்டில் அவர்கள் நாளுக்கு இரண்டு வேளை மீன் சாப்பிடுவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "English 'it was coming through the shawl' means the cold was passing through the shawl to her hand; the Tamil says the cold touched her hand, losing 'through the shawl'",
+  "find": "சால்வை வழியாக அந்தக் குளிர் அவள் கையைத் தொட்டது",
+  "replace": "சால்வை வழியாக அந்தக் குளிர் அவள் கையைத் தொட்டுக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'heavy for his age' means heavier than is normal for his age, not heavier than the weight for his age",
+  "find": "வயதுக்கு ஏற்ற எடையைவிட இவன் கனமாக இருக்கிறான்",
+  "replace": "இவன் வயதுக்கு ஏற்றதைவிடக் கனமாக இருக்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'had never had anything against cats' means she had no dislike of cats, not anger",
+  "find": "பூனைகளின் மேல் அவளுக்கு ஒருபோதும் கோபம் இருந்ததில்லை",
+  "replace": "பூனைகளின் மேல் அவளுக்கு ஒருபோதும் வெறுப்பு இருந்ததில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'It's Bengal' means the cat is from Bengal, not that it is Bengal",
+  "find": "இது வங்காளம்",
+  "replace": "இது வங்காளப் பூனை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "English says he was standing on the step waiting to go up to the temple; the Tamil drops 'on the step' and 'up'",
+  "find": "அங்கே ஹரிபதா நின்றுகொண்டிருந்தான். தூய வெள்ளை உடையில், புனித நூலை அணிந்துகொண்டு, கோயிலுக்குப் போகக் காத்திருந்தான்.",
+  "replace": "அங்கே ஹரிபதா படியில் நின்றுகொண்டிருந்தான். தூய வெள்ளை உடையில், புனித நூலை அணிந்துகொண்டு, கோயிலுக்கு மேலே போகக் காத்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "மருமகன் means son-in-law; 'nephew' is மருமகப் பிள்ளை / அண்ணன்-தம்பி மகன்",
+  "find": "இதோ உன் சின்ன மருமகன்!",
+  "replace": "இதோ உன் சின்ன மருமகப் பிள்ளை!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "English says they borrowed a corner of someone else's shawl (to wipe their eyes); 'கடன் வாங்கி கண்களைத் துடைத்துக்கொள்ள' is an addition not in the text",
+  "find": "சிலர் அடுத்தவர் சால்வையின் ஒரு மூலையைக் கடன் வாங்கி கண்களைத் துடைத்துக்கொள்ள வேண்டியதாயிற்று.",
+  "replace": "சிலர் அடுத்தவர் சால்வையின் ஒரு மூலையைக் கடன் வாங்க வேண்டியதாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'you could practically see it' means it was almost visible, not 'you could see it with your eyes'",
+  "find": "அதைக் கண்களால் பார்க்கவே முடிந்தது.",
+  "replace": "கிட்டத்தட்ட அதைக் கண்ணால் பார்க்கவே முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'She stayed there' is 'stood there' in the Tamil; 'நின்றாள்' should be 'இருந்தாள்'",
+  "find": "அவள் அங்கேயே நின்றாள்.",
+  "replace": "அவள் அங்கேயே இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'warm' is 'சூடாக' (hot); should be 'கொஞ்சம் சூடாக' / 'வெதுவெதுப்பாக'",
+  "find": "அது இன்னும் சூடாக இருந்தது.",
+  "replace": "அது இன்னும் வெதுவெதுப்பாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'a very quiet one' refers to the baby's stay/visit, not 'அந்தக் குழந்தை அமைதியானது'",
+  "find": "பிறகு, அந்தக் குழந்தை ரொம்ப அமைதியானது என்றாள்.",
+  "replace": "பிறகு, அந்தக் குழந்தை ரொம்ப அமைதியாக இருந்தது என்றாள்.",
+  "kept": true
+ }
+]

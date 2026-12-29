@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'as tall as a house' is not 'house-high' but 'tall as a house'; also 'two rows of torches' needs the plural marker",
+  "find": "வீட்டு உயரம் உயர்ந்த ஒரு பறவை, இரண்டு வரிசை தீவட்டிகளுக்கு நடுவே",
+  "replace": "வீட்டின் உயரம் மட்டும் உயர்ந்த ஒரு பறவை, இரண்டு வரிசைத் தீவட்டிகளுக்கு நடுவே",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English 'a few mornings later' is 'சில காலைகள் கழித்து', not 'சில நாட்கள் கழித்து'",
+  "find": "சில நாட்கள் கழித்து ஒரு காலையில்",
+  "replace": "சில காலைகள் கழித்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'குரு' means guru; here 'master' is the owner/head of the workshop, 'எஜமான்'",
+  "find": "அவர்தான் அங்கே குரு",
+  "replace": "அவர்தான் அங்கே எஜமான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'புல் ஆணிகள்' is wrong: cane is 'பிரம்பு', not grass",
+  "find": "எண்ணெய் பூசிய இரண்டு சிறிய புல் ஆணிகளில்",
+  "replace": "எண்ணெய் பூசிய இரண்டு சிறிய பிரம்பு ஆணிகளில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'பொம்பளை' is a derogatory word; use 'பெண்'",
+  "find": "ஒரு பொம்பளை அதுக்குள்ள பிள்ளை பெற்றுட்டா",
+  "replace": "ஒரு பெண் அதுக்குள்ள பிள்ளை பெற்றுட்டா",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'தான்கேஸ்வரின்' is a mis-spelling of the name Tankeswar; elsewhere names are transliterated consistently",
+  "find": "தான்கேஸ்வரின் பையனுக்குத்தான் கொம்புகள்",
+  "replace": "டாங்கேஸ்வரின் பையனுக்குத்தான் கொம்புகள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'gasp' is rendered as 'hold the breath' (மூச்சை அடக்கி), but here it means to gasp in awe; also 'வாய் பிளந்து பார்த்தார்கள்' is added",
+  "find": "நிமிர்ந்து உட்கார்ந்து, மூச்சை அடக்கி, மேளம் பைத்தியம் பிடித்து அடிக்கும்போது வாய் பிளந்து பார்த்தார்கள்?",
+  "replace": "நிமிர்ந்து உட்கார்ந்து, மேளம் பைத்தியம் பிடித்து அடிக்கும்போது ஆச்சரியத்தில் மூச்சு வாங்கிப் பார்த்தார்கள்?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'he was to go home, and cough' — 'இரும வேண்டும்' makes it a duty; it means he would end up going home and coughing",
+  "find": "பிறகு அவர் வீட்டுக்குப் போய் இரும வேண்டும், ஒரு முறைகூட வெற்றி பெறாமல்.",
+  "replace": "பிறகு அவன் வீட்டுக்குப் போய் இருமுவான், ஒரு முறைகூட வெற்றி பெறாமல்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'with all the time in the world' means he has plenty of time, not 'the whole world has time'",
+  "find": "அங்கே ஜிபேஸ்வர் கையில் கதாயுதத்தோடு நிற்பார், உலகம் முழுவதும் நேரம் இருக்கும்.",
+  "replace": "அங்கே ஜிபேஸ்வர் கையில் கதாயுதத்தோடு நிற்பார், அவருக்கு எவ்வளவு நேரமும் இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "grammar: 'விளக்குகள் ஏற்றப்பட்டது போலவே' should agree with the plural lamps",
+  "find": "விளக்குகள் ஏற்றப்பட்டது போலவே காஞ்சனுக்குத் தெளிவாகத் தெரிந்தது",
+  "replace": "விளக்குகள் ஏற்றப்பட்டதுபோலவே காஞ்சனுக்குத் தெளிவாகத் தெரிந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: 'crest' is a tuft/comb of feathers, not 'முடிச்சின்' (a knot)",
+  "find": "வெள்ளை முடிச்சின் கீழே மாம்பழம் போல மஞ்சள்",
+  "replace": "வெள்ளைக் கொண்டையின் கீழே மாம்பழம் போல மஞ்சள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'about as strong as a straw' means it is weak, not 'as strong as a straw'",
+  "find": "வைக்கோல் போலவே உறுதியானது",
+  "replace": "வைக்கோலைப் போலவே பலவீனமானது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'stood outside' turned into past tense 'நின்றது'; the English is an imperative imagining ('Imagine ... a full moon standing outside')",
+  "find": "வெளியே முழு நிலவு நின்றது",
+  "replace": "வெளியே முழு நிலவு நிற்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'packed knee to back' means each person's knee against the back of the one in front; the Tamil reads as if their own knee is at their back",
+  "find": "முழங்காலுக்கு முதுகு என நெருக்கமாக அமர்ந்திருந்தார்கள்",
+  "replace": "ஒருவர் முழங்காலோடு மற்றவர் முதுகு என நெருக்கமாக அமர்ந்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'He had been sitting' — the subject Jibeswar is missing in the Tamil sentence",
+  "find": "கவிழ்த்து வைத்த கூடையில் கண்களை மூடிக்கொண்டு, மூச்சைத் திரட்டிக்கொண்டு உட்கார்ந்திருந்தார்.",
+  "replace": "ஜிபேஸ்வர் கவிழ்த்து வைத்த கூடையில் கண்களை மூடிக்கொண்டு, மூச்சைத் திரட்டிக்கொண்டு உட்கார்ந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'beneath the fire' means under the arch of flames, not 'கீழே' alone; 'out he strode' is he came out through it",
+  "find": "பிறகு நெருப்பின் கீழே அவன் நடந்து வெளியே வந்தான்",
+  "replace": "பிறகு நெருப்பு வளைவின் கீழே அவன் நடந்து வெளியே வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'with his club whistling over his head' — the club is his, and it whistles as he swings it; the Tamil reads as a separate sentence",
+  "find": "கதாயுதம் தலைக்கு மேல் விசில் அடித்தது",
+  "replace": "கதாயுதத்தைத் தலைக்கு மேல் சுழற்றி விசில் அடிக்கச் செய்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'வீட்டு உயரம் உயர்ந்தது' means the house's height rose; English says the bird was as tall as a house",
+  "find": "வீட்டு உயரம் உயர்ந்தது!",
+  "replace": "வீட்டின் உயரம் மட்டும் உயர்ந்தது!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'அவனுக்கு உரியதைக் கொடு' is a word-for-word idiom that means nothing in Tamil",
+  "find": "அவனுக்கு உரியதைக் கொடு: அவன் அசையவே இல்லை.",
+  "replace": "அவனுக்கு நியாயம் கொடுக்க வேண்டும்: அவன் அசையவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'அதைக் கீழே கொண்டு வந்தால் போதும் என்று பார்க்காமல் இல்லை' is unclear; English says every child could see he had only to bring the club down",
+  "find": "அந்த மண்டபத்தில் ஒரு குழந்தைகூட அதைக் கீழே கொண்டு வந்தால் போதும் என்று பார்க்காமல் இல்லை.",
+  "replace": "அந்த மண்டபத்தில் ஒரு குழந்தைகூட அதைக் கீழே கொண்டு வந்தால் போதும் என்பதைப் பார்க்காமல் இல்லை.",
+  "kept": true
+ }
+]

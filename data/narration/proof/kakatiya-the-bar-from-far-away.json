@@ -1,0 +1,362 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'under these' means beneath those sounds, not 'below all these'",
+  "find": "இவற்றுக்கு எல்லாம் கீழே, முற்றத்துக்கு அப்பால், சுத்தியடிக்கும் சத்தம் இருந்தது",
+  "replace": "இவற்றுக்கு எல்லாம் அடியில், முற்றத்துக்கு அப்பால், சுத்தியடிக்கும் சத்தம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'no other smith on that road' — the road is left out",
+  "find": "எந்தக் கொல்லனும் அப்படிச் சுத்தியடிக்கவில்லை என்பதால்",
+  "replace": "அந்தத் தெருவில் வேறு எந்தக் கொல்லனும் அப்படிச் சுத்தியடிக்கவில்லை என்பதால்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'let the hammer fall loose on the bare anvil' — the hammer is left loose, not the anvil",
+  "find": "சுத்தியை வெறும் பட்டடையில் தளர விட்டுவிடுவார்",
+  "replace": "சுத்தியை வெறும் பட்டடையில் தளர்வாக விழவிடுவார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong tense: 'she had gone to sleep' is past, not present perfect",
+  "find": "நாற்பத்து நான்கு வருடங்களாக அந்தச் சத்தத்தில் அவள் தூங்கியிருக்கிறாள்",
+  "replace": "நாற்பத்து நான்கு வருடங்களாக அந்தச் சத்தத்தில் அவள் தூங்கியிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'red coals' are embers, not 'red fire lumps'",
+  "find": "சாம்பலின் நடுவே சிவந்த நெருப்புக் கட்டிகள் இருந்தன",
+  "replace": "சாம்பலின் நடுவே சிவந்த கரிகள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'the pin' is the hinge pin, not a nail",
+  "find": "எண்ணெய் தடவியது போல ஆணி உள்ளே சரியாகப் போனது",
+  "replace": "எண்ணெய் தடவியது போல கீல் ஆணி உள்ளே சரியாகப் போனது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'a twist in the handle' is a decorative twist, not a screw; and the sentence about the twist is garbled",
+  "find": "கைப்பிடியில் ஒரு திருகு போட்ட ஒரு கரண்டி. அந்தத் திருக்குக்கும் கரண்டிக்கும் எந்தச் சம்பந்தமும் இல்லை; அழகாக இருப்பதற்காக மட்டுமே அது இருந்தது. கிழவருக்குத் திருகு என்றால் பிரியம்.",
+  "replace": "கைப்பிடியில் ஒரு திருகல் போட்ட ஒரு கரண்டி. அந்தத் திருகலுக்கும் கரண்டிக்கும் எந்தச் சம்பந்தமும் இல்லை; அழகாக இருப்பதற்காக மட்டுமே அது இருந்தது. கிழவருக்குத் திருகல் என்றால் பிரியம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'shoe a pair of bullocks' means fitting iron shoes on the bullocks' hooves, not tying them",
+  "find": "ஒரு இணை மாடுகளுக்குக் குளம்பு கட்ட ஆகும் நேரம் அளவுக்கு நீடிக்கும்",
+  "replace": "ஒரு இணை மாடுகளுக்குக் குளம்பு அடிக்க ஆகும் நேரம் அளவுக்கு நீடிக்கும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong name: the English says Regappa's mother",
+  "find": "ரேகப்பனின் தாய்",
+  "replace": "ரேகப்பாவின் தாய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'when he was alive' is 'இருக்கிற காலத்தில்' which means 'while living now'",
+  "find": "இருக்கிற காலத்தில் இப்படிச் சாப்பிட்டதே இல்லை",
+  "replace": "உயிரோடு இருந்தபோது இப்படிச் சாப்பிட்டதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'came down the road from the north' — the road is not 'வந்த சாலை'",
+  "find": "வடக்கேயிருந்து வந்த சாலையில் ஒரு உடைந்த சக்கரத்துடன் வந்தான்",
+  "replace": "வடக்கேயிருந்து சாலை வழியாக ஒரு உடைந்த சக்கரத்துடன் வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong name: Regappa is ரேகப்பா elsewhere",
+  "find": "ரேகப்ப அதைத் தூக்கியபோது",
+  "replace": "ரேகப்பா அதைத் தூக்கியபோது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "missing words: 'swords that you can bend round your waist'",
+  "find": "இதில் வாள்கள் செய்வார்கள். இடுப்பைச் சுற்றி வளைத்துக் கட்டலாம்.",
+  "replace": "இதில் வாள்கள் செய்வார்கள். அவற்றை இடுப்பைச் சுற்றி வளைத்துக் கட்டலாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'threw up both his arms and shouted' is alarm, not 'ஆரவாரம்' (cheering)",
+  "find": "துக்கப்பா இரண்டு கைகளையும் தூக்கி ஆரவாரம் செய்தான்",
+  "replace": "துக்கப்பா இரண்டு கைகளையும் தூக்கி உரக்கக் கத்தினான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'It doesn't give' means it does not yield/bend, not 'வளைகிறதே இல்லை' said of iron; and 'laid it back' is not 'மெதுவாக'",
+  "find": "\"வளைகிறதே இல்லை. வளையிற இரும்பை நம்பக்கூடாது.\" அதைத் திரும்பவும் பட்டடையில் வைத்து, மெதுவாகத் தட்டிக் கொடுத்தாள்.",
+  "replace": "\"இது கொஞ்சமும் வளையாது. வளையிற இரும்பை நம்பக்கூடாது.\" அதைத் திரும்பவும் பட்டடையில் வைத்து, தட்டிக் கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong name form; the story uses ரேகப்பா",
+  "find": "பயந்தவன் ரேகப்பன்தான்",
+  "replace": "பயந்தவன் ரேகப்பாதான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong tense: his mother heard it",
+  "find": "அவன் தாய் கேட்டாள்",
+  "replace": "அவன் தாய் கேட்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong word: coals are கரிகள், as fixed earlier",
+  "find": "நெருப்புக் கட்டிகளைக் கிளறிக்கொண்டிருந்தான்",
+  "replace": "கரிகளைக் கிளறிக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'we' should be 'he'",
+  "find": "தான் அதற்குள் இருக்கிறோம் என்று",
+  "replace": "தான் அதற்குள் இருக்கிறான் என்று",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'weight' is கனம், not 'கையின் நுனி' (fingertip); the weight is at the end of his arm",
+  "find": "கையின் நுனியில் ஒரு கனம்",
+  "replace": "கையின் நுனியில் ஒரு கனமான பொருள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'spitting sparks' — the thing was spitting sparks, not 'பறக்கவிட்டது'",
+  "find": "விறகு போலப் பொறிகள் பறக்கவிட்டது",
+  "replace": "விறகு போலப் பொறிகளைத் துப்பியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'cake' here is a dry cake, not appam; and 'lumps and crumbs' should read naturally",
+  "find": "உலர்ந்த அப்பம் போலத் துண்டு துண்டாகப் போனது. கட்டிகளாக, பொடிகளாக.",
+  "replace": "உலர்ந்த அப்பம் போலத் துண்டு துண்டாக உடைந்தது. கட்டிகளாகவும் பொடிகளாகவும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'rang' — the hammer rang, not 'ரீங்காரம் செய்தது'",
+  "find": "அது ரீங்காரம் செய்தது",
+  "replace": "அது ஓசை எழுப்பியது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'apron' is முந்தானை? No — a smith's apron is a leather apron; 'முந்தானை' is a sari's end. Use 'கவசம்' or 'மேலாடை'? Better: 'தோல் கவசம்'",
+  "find": "தாத்தாவின் முந்தானையைக் கட்டிக்கொண்டு",
+  "replace": "தாத்தாவின் தோல் கவசத்தைக் கட்டிக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'sleeping cloth' is a cloth worn while sleeping (a dhoti/veshti); 'தூங்கும் துணி' is unnatural",
+  "find": "தன் தூங்கும் துணியுடன்",
+  "replace": "தன் தூக்கத் துணியுடன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'His teeth had begun to chatter' — 'கடிக்கத் தொடங்கின' means bite, not chatter",
+  "find": "அவன் பற்கள் கடிக்கத் தொடங்கின",
+  "replace": "அவன் பற்கள் கடகடவெனக் கூச்சலிடத் தொடங்கின",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'with that hip' — the hip is not something he 'put'; the English says he stood with his weight on one leg, as the old man did, with that hip",
+  "find": "அவர் போலவே ஒரு காலில் பாரத்தைப் போட்டிருந்தாய். அந்த இடுப்பை வைத்து.",
+  "replace": "அவர் போலவே அந்த இடுப்பை வைத்து ஒரு காலில் பாரத்தைப் போட்டிருந்தாய்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'eleven days off' means eleven days' journey away, not 'eleven days' distance'",
+  "find": "பதினொரு நாள் தூரம்.",
+  "replace": "பதினொரு நாள் பயணத் தூரம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "name consistency: elsewhere the boy is ரேகப்பா",
+  "find": "ரேகப்பனின் தாய்",
+  "replace": "ரேகப்பாவின் தாய்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'no give in it' means it would not bend/yield, not 'no curve'",
+  "find": "அதில் வளைவே இல்லை என்று எனக்குத் தெரியும்.",
+  "replace": "அது கொஞ்சமும் வளையாது என்று எனக்குத் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'saw to it' is not 'noticed it'; also 'led him back' is 'அழைத்து வருவான்' not 'அழைத்து வருவான்' after 'கடத்தி'",
+  "find": "அதைக் கவனித்துக்கொண்டவன் துக்கப்பாதான்",
+  "replace": "அதைக் கவனமாகப் பார்த்துக்கொண்டவன் துக்கப்பாதான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'led him back across the yard' — 'கடத்தி' means carried off; should be 'கடந்து'",
+  "find": "கையைப் பிடித்து முற்றத்தைக் கடத்தி அவனைத் திரும்ப அழைத்து வருவான்",
+  "replace": "கையைப் பிடித்து முற்றத்தைக் கடந்து அவனைத் திரும்ப அழைத்து வருவான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'sulking' is not 'ஊமைத்தனமாக இருக்கிறார்' (being mute); 'ஊடல் கொண்டிருக்கிறார்'",
+  "find": "ஊமைத்தனமாக இருக்கிறார்",
+  "replace": "ஊடல் கொண்டிருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'gate' is 'கதவு' but here 'வாசல்' is clearer; and 'behind him' — 'பின்னால்' is fine, but 'gate' should be 'வாசல் கதவு'",
+  "find": "பின்னால் கதவு திறந்திருந்தது",
+  "replace": "பின்னால் வாசல் கதவு திறந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'anvil' is 'பட்டடை' not 'பட்டடை' — spelling 'பட்டடை' is right; but 'ஆணியிலிருந்து' should be 'ஆணியில் இருந்து'",
+  "find": "கிழவரின் சுத்தியை ஆணியிலிருந்து எடுத்திருந்தார்",
+  "replace": "கிழவரின் சுத்தியை ஆணியில் இருந்து எடுத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'It isn't good for you' — 'அது உனக்கு நல்லதல்ல' is fine; but 'You do too much with it' means you use it too much — 'அதை வைத்து நீ ரொம்பவே அதிகம் செய்கிறாய்' is unclear",
+  "find": "அதை வைத்து நீ ரொம்பவே அதிகம் செய்கிறாய்",
+  "replace": "அதை நீ ரொம்பவே அதிகமாக உபயோகிக்கிறாய்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'held out his hand flat' — 'கையை நீட்டி, உள்ளங்கையைத் தட்டையாக விரித்தான்' is fine; but 'let it fall open' means he opened his hand — 'திறந்து விடுவான் போல விட்டான்' is awkward",
+  "find": "கண்களை மூடி, கையை அசைத்து, பிறகு திறந்து விடுவான் போல விட்டான்",
+  "replace": "கண்களை மூடி, கையை அசைத்து, பிறகு உள்ளங்கையைத் திறந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'him' is the boy, not 'the boy' added; also 'he had not looked at him' — 'பையனை' is an addition not in the English",
+  "find": "அதைச் சொல்லும்போது அவன் பையனைப் பார்க்கவே இல்லை.",
+  "replace": "அதைச் சொல்லும்போது அவன் அவனைப் பார்க்கவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'It was very late' mistranslated as 'ரொம்பவே இரவு'",
+  "find": "ரொம்பவே இரவு. காற்று இல்லை.",
+  "replace": "ரொம்பவே இரவு நேரம். காற்று இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'thrown back' means the blanket was pushed aside, not thrown behind",
+  "find": "போர்வை பின்னால் தூக்கி எறியப்பட்டிருந்தது.",
+  "replace": "போர்வை விலக்கப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'it was cut off, as though someone had been anxious about it' — the subject is the ring, not 'someone'",
+  "find": "யாரோ அதைப் பற்றிக் கவலைப்பட்டது போல வெட்டப்பட்டது.",
+  "replace": "யாரோ அதைப் பற்றிக் கவலைப்பட்டது போல அது வெட்டப்பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'நெருப்புக் கட்டிகள்' should be 'கரிகள்' as fixed earlier",
+  "find": "கொஞ்சம் நெருப்புக் கட்டிகளின் ஒளியில்",
+  "replace": "கொஞ்சம் கரிகளின் ஒளியில்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'held off for so long that it nearly fell to pieces' — 'it' is the ring, not the man",
+  "find": "இந்தத் தடவை அவர் அவ்வளவு நேரம் தாமதித்தார், கிட்டத்தட்ட உடைந்தே போய்விடும் போல இருந்தது.",
+  "replace": "இந்தத் தடவை அவர் அவ்வளவு நேரம் தாமதித்தார், அது கிட்டத்தட்ட உடைந்தே போய்விடும் போல இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'held it down hard against the mat' — 'அவன் கையை' is fine but 'யாரையும் தொந்தரவு செய்யப் போகக்கூடாது' should be 'அவன் யாரையும் தொந்தரவு செய்யப் போகக்கூடாது'",
+  "find": "யாரையும் தொந்தரவு செய்யப் போகக்கூடாது என்பதற்காக",
+  "replace": "அவன் யாரையும் தொந்தரவு செய்யப் போகக்கூடாது என்பதற்காக",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'went on too long' — 'நீடித்தது' misses 'too long'",
+  "find": "ரீங்காரம் ரொம்பவே நீடித்தது.",
+  "replace": "ரீங்காரம் ரொம்பவே அதிக நேரம் நீடித்தது.",
+  "kept": false
+ }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'to make her look young' is 'வயசு குறைஞ்ச மாதிரி காட்ட', not 'குதிரையை வயசு குறைஞ்ச மாதிரி காட்ட'",
+  "find": "குதிரையை வயசு குறைஞ்ச மாதிரி காட்ட",
+  "replace": "அதை வயசு குறைஞ்ச மாதிரி காட்ட",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'to see what they had caught' means to see what illness they caught, not 'என்ன பிடித்திருக்கிறது'",
+  "find": "அவற்றுக்கு என்ன பிடித்திருக்கிறது என்று பார்க்க",
+  "replace": "அவற்றுக்கு என்ன நோய் பிடித்திருக்கிறது என்று பார்க்க",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'it's the pens that lost it' — the pens (the keepers) lost the horse, not 'தொழுவம்தான் அதை இழந்தது'",
+  "find": "அப்ப தொழுவம்தான் அதை இழந்தது",
+  "replace": "அப்ப தொழுவத்தவர்கள்தான் அதை இழந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'down from the new mark' means stroking downward from the mark, not 'below the mark'",
+  "find": "அவன் அதன் தோளைத் தடவிக்கொடுத்தான். புது முத்திரையிலிருந்து கீழே.",
+  "replace": "அவன் அதன் தோளைப் புது முத்திரையிலிருந்து கீழ்நோக்கித் தடவிக்கொடுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'must have hurt' is a guess about pain, not 'would have been injured'",
+  "find": "காயம் ஆகியிருக்கும்.",
+  "replace": "வலித்திருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'ridge' here is a scar ridge, not a plain line; 'string' is a cord, not rope",
+  "find": "அது ஒரு வரி. பழையது. கயிறு போல வழவழப்பாக ஆறியிருந்தது.",
+  "replace": "அது ஒரு தழும்பு. பழையது. கயிறு போல வழவழப்பாக ஆறியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'you did it with a hot iron and then ran' — 'சுட்ட இரும்பால்' is not natural; hot iron is 'சூடான இரும்பு'",
+  "find": "சுட்ட இரும்பால் போட்டுவிட்டு ஓட வேண்டும்.",
+  "replace": "சூடான இரும்பால் போட்டுவிட்டு ஓட வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'took trouble' means someone took pains over it, not 'suffered'",
+  "find": "கஷ்டப்பட்டு யாரோ செய்திருந்தாங்க.",
+  "replace": "யாரோ பொறுமையாகச் செய்திருந்தாங்க.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'sailors' is மாலுமிகள்; 'கத்துவதை' is fine but 'நீந்த விட்டு வரும்போது' is awkward; keep meaning: when they swam the horses in",
+  "find": "குதிரைகளை நீந்த விட்டு வரும்போது மாலுமிகள் கத்துவதை நினைத்தான்.",
+  "replace": "குதிரைகளை நீந்த விட்டு அழைத்து வரும்போது மாலுமிகள் கத்துவதை நினைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'the one that they used for stopping' — the word is missing; Tamil reads as if he said the action",
+  "find": "நிற்கச் சொல்லப் பயன்படுத்துவதைச் சொன்னான்.",
+  "replace": "நிற்கச் சொல்ல அவர்கள் பயன்படுத்திய வார்த்தையைச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'stepped over her' is தாண்டி எடுத்து வைத்திருக்கலாம் — awkward; 'climb up' is ஏற முடியாத, fine; 'She's making it easy' — எளக்கமாக்கிக் கொடுக்குது is not a Tamil word",
+  "find": "அவன் அதைத் தாண்டி எடுத்து வைத்திருக்கலாம்.",
+  "replace": "அவன் அதைத் தாண்டி எடுத்து வைக்கும்படி இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'எளக்கமாக்கிக் கொடுக்குது' is not a Tamil word; should be 'எளிதாக்கிக் கொடுக்குது'",
+  "find": "எளக்கமாக்கிக் கொடுக்குது.",
+  "replace": "எளிதாக்கிக் கொடுக்குது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'listening for him' means listening to hear him come, not 'waiting to hear him come' — close, but 'காத்திருந்தது' adds waiting; also 'படுத்த நிலையிலேயே இருந்தது' is fine. Fix 'கேட்கக் காத்திருந்தது' to 'கேட்பதற்காக'",
+  "find": "காதுகளைப் பின்னால் திருப்பி அவன் வருவதைக் கேட்கக் காத்திருந்தது.",
+  "replace": "காதுகளைப் பின்னால் திருப்பி அவன் வருவதைக் கேட்பதற்காகக் காத்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'over the lamp' means across the lamp, not 'on top of the lamp'",
+  "find": "விளக்கின் மேல் இரண்டு பேரும் ஒருவரை ஒருவர் பார்த்தார்கள்.",
+  "replace": "விளக்கைத் தாண்டி இரண்டு பேரும் ஒருவரை ஒருவர் பார்த்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'heard it all over the beach' is about the quarrel being heard, not 'the fight' — but 'சண்டை' is fine; the real error is 'கரையே இறங்கவில்லை' — 'she'd never landed' means she never came ashore, 'கரையில் இறங்கவில்லை' is natural; also 'படகின் பக்கவாட்டில்' — it was the ship, not a boat",
+  "find": "அவள் கரையே இறங்கவில்லை",
+  "replace": "அவள் கரையில் இறங்கவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "ship, not boat",
+  "find": "படகின் பக்கவாட்டில் கடலில் விழுந்தது",
+  "replace": "கப்பலின் பக்கவாட்டில் கடலில் விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'as close up as he could' means cutting close to the skin, not 'மேலேயே' (above)",
+  "find": "முடிந்தவரை மேலேயே",
+  "replace": "முடிந்தவரை வேருடன் நெருக்கமாக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'she had looked round at him as if he'd told her a joke' — the comparison is missing its 'as if'",
+  "find": "அவள் திரும்பிப் பார்த்தாள். அவன் ஒரு கதை சொன்ன மாதிரி.",
+  "replace": "அவன் ஒரு கதை சொன்ன மாதிரி அவள் திரும்பிப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'sticking up' — the brush was sticking up, not merely stretching out",
+  "find": "அங்கே ஒரு தூரிகை மாதிரி மட்டும் நீட்டிக்கொண்டிருந்தது",
+  "replace": "அங்கே ஒரு தூரிகை மாதிரி மட்டும் மேலே நீட்டிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'every night the sea washed it off again' — 'இரவு இரவு' is not natural; 'ஒவ்வொரு இரவும்'",
+  "find": "இரவு இரவு கடல் அதைக் கழுவிவிட்டது",
+  "replace": "ஒவ்வொரு இரவும் கடல் அதைக் கழுவிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'She used to stand and look at him, and stamp' — the Tamil splits into fragments that don't read as a sentence",
+  "find": "அது நின்று அவனைப் பார்த்துக்கொண்டிருக்கும். காலைத் தட்டும். அவன் எழுந்து ஒரு கிளையால் அடித்துக் கொடுக்கும் வரை.",
+  "replace": "அது நின்று அவனைப் பார்த்துக்கொண்டே காலைத் தட்டும், அவன் எழுந்து ஒரு கிளையால் அடித்துக் கொடுக்கும் வரை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong word: 'back rooms' is பின்னறை, not பின்னறை மாடிகள் (back rooms upstairs)",
+  "find": "பின்னறை மாடிகளில் கத்தியோடு ஆட்கள்",
+  "replace": "பின்னறைகளில் கத்தியோடு ஆட்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'a small dry man' — 'உலர்ந்த உடம்பு கொண்ட ஆள்' is not natural; 'உலர்ந்த' describes the man, not his body",
+  "find": "சிறிய, உலர்ந்த உடம்பு கொண்ட ஆள்.",
+  "replace": "சிறிய, உலர்ந்த உடம்புக்காரன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'He had them put a table' — the Tamil says he told them to put a table, which is fine, but 'பொருட்களை' should be 'தன் பொருட்களை' (his things)",
+  "find": "பொருட்களை நேர்கோட்டில் அதில் வைத்தான்.",
+  "replace": "தன் பொருட்களை நேர்கோட்டில் அதில் வைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'stood in the surf' — 'அலைகளுக்கு நடுவே' means between the waves; surf is the breaking water at the shore",
+  "find": "ரங்க அலைகளுக்கு நடுவே நின்றால்",
+  "replace": "ரங்க கரையில் அலை வந்து மோதும் இடத்தில் நின்றால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'with his hands behind him' — 'கைகளைப் பின்னால் கட்டிக்கொண்டு' means hands tied behind; should be hands held behind his back",
+  "find": "கைகளைப் பின்னால் கட்டிக்கொண்டு தொழுவங்களில் நடந்து போவான்.",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு தொழுவங்களில் நடந்து போவான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'he stopped at the torn ear' — 'கிழிந்த காதில் நின்றான்' means he stood in the torn ear; he stopped at the horse with the torn ear",
+  "find": "கிழிந்த காதில் நின்றான்.",
+  "replace": "கிழிந்த காது உள்ள குதிரையிடம் நின்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'with his back to the sea' — 'கடலை முதுகுக்குப் பின்னால் வைத்து' is not natural Tamil",
+  "find": "கடலை முதுகுக்குப் பின்னால் வைத்து சாப்பிடுவான்.",
+  "replace": "கடலை முதுகுக்குப் பின்னால் இருக்கும்படி சாப்பிடுவான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'had his mule's shoes seen to' — 'குளம்புக்கு லாடம் அடிக்க' is fine, but 'ஏற்பாடு செய்தான்' is vague; 'பார்த்துக்கொண்டான்' is closer to 'seen to'",
+  "find": "கோவேறு கழுதையின் குளம்புக்கு லாடம் அடிக்க ஏற்பாடு செய்தான்.",
+  "replace": "கோவேறு கழுதையின் குளம்புக்கு லாடம் அடிக்கப் பார்த்துக்கொண்டான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'She was going sour with it' — 'கெட்டித்துப் போயிருந்தாள்' is not a Tamil expression; she was getting sour/restless",
+  "find": "அதனால் அவள் கெட்டித்துப் போயிருந்தாள்.",
+  "replace": "அதனால் அவள் கசந்து போயிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'She put her ears back at him' — 'காதுகளைப் பின்னால் வைப்பாள்' is not natural; horses lay their ears back",
+  "find": "அவனைப் பார்த்து காதுகளைப் பின்னால் வைப்பாள்.",
+  "replace": "அவனைப் பார்த்து காதுகளைப் பின்னால் சாய்ப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'he had his arms round her neck' — 'கழுத்தைச் சுற்றிக் கைகளைப் போட்டிருப்பான்' is awkward; 'கழுத்தைக் கட்டிக்கொண்டிருப்பான்' is natural",
+  "find": "கழுத்தைச் சுற்றிக் கைகளைப் போட்டிருப்பான்.",
+  "replace": "கழுத்தைக் கட்டிக்கொண்டிருப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'That was the last of the door' — 'அதுதான் கதவின் கடைசி' is incomplete and unnatural; the door was finished",
+  "find": "அதுதான் கதவின் கடைசி.",
+  "replace": "அதோடு கதவு போயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'caught up with her' means reached her, not caught her; 'hold her' is 'stop her'",
+  "find": "கரையில் அவளைப் பிடித்தான். ஆனால் பிடித்து நிறுத்த முடியவில்லை.",
+  "replace": "கரையில் அவளை வந்து சேர்ந்தான். ஆனால் அவளை நிறுத்த முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'There was nothing on her to hold' — nothing to catch hold of",
+  "find": "பிடிக்க அவள் மேல் ஒன்றும் இல்லை.",
+  "replace": "பிடித்துக்கொள்ள அவளிடம் ஒன்றுமே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'the way that she had come up out of it' — the way she had come up out of the sea",
+  "find": "முதல் தடவை கடலிலிருந்து மேலே வந்த வழியே இப்போது கடலை நோக்கிப் போனாள்.",
+  "replace": "முதல் தடவை கடலிலிருந்து மேலே வந்த அதே வழியே இப்போது கடலை நோக்கிப் போனாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'It went right behind the shed' — the path went behind the shed",
+  "find": "அந்த வழி கொட்டகைக்கு நேராகப் பின்னால் போனது.",
+  "replace": "அந்த வழி கொட்டகைக்குப் பின்னால் நேராகப் போனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'with his back to it all' — his back turned to everything",
+  "find": "எல்லாவற்றுக்கும் முதுகு.",
+  "replace": "எல்லாவற்றுக்கும் முதுகு காட்டி.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a leaf' is an ola leaf, not a palm leaf; 'with his figures on' — figures written on it",
+  "find": "அவன் முன்னால் எண்கள் எழுதிய ஒரு ஓலை.",
+  "replace": "அவன் முன்னால் எண்கள் எழுதப்பட்ட ஒரு ஓலை இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'walked round to the front of him' — went around to his front",
+  "find": "ரங்க அவன் முன்னால் போய் நின்றான்.",
+  "replace": "ரங்க அவனைச் சுற்றி வந்து அவன் முன்னால் நின்றான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'What do you make it?' — what count do you make it",
+  "find": "உனக்கு என்ன வருது?",
+  "replace": "உன் எண்ணிக்கையில் என்ன வருது?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'Over the man's shoulder he could see her' — he could see her over the man's shoulder",
+  "find": "அவன் தோளுக்கு மேல் அவளைப் பார்த்தான்.",
+  "replace": "அவன் தோளுக்கு மேல் அவளைப் பார்க்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'There was her long grey face, just above his turban' — her face was just above his turban",
+  "find": "நீண்ட சாம்பல் நிற முகம். அவன் தலைப்பாக்கட்டுக்கு சற்று மேலே.",
+  "replace": "அவன் தலைப்பாக்கட்டுக்குச் சற்று மேலே அவளுடைய நீண்ட சாம்பல் நிற முகம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'He looked straight in front of him, past Ranga's elbow' — looked past Ranga's elbow",
+  "find": "ரங்கவுடைய முழங்கைக்கு அப்பால், நேராக முன்னால் பார்த்தான்.",
+  "replace": "ரங்கவுடைய முழங்கையைத் தாண்டி நேராக முன்னால் பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'He had the same face that he always had' — his face was the same as always",
+  "find": "எப்போதும் இருக்கும் அதே முகம்.",
+  "replace": "எப்போதும் இருப்பது போலவே அதே முகத்தோடு இருந்தான்.",
+  "kept": true
+ }
+]

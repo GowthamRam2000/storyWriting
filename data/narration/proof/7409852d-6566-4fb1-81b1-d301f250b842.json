@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "'வரப்பு' is a field bund, not a rope; 'ஒரு கயிறு' is the rope, so 'two banks' should be 'இரண்டு கரை'",
+  "find": "ஒரு கயிறு, இரண்டு வரப்பு",
+  "replace": "ஒரு கயிறு, இரண்டு கரை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'The marker!' is the stone marker, not 'அந்தக் கல்லை' (that stone, accusative)",
+  "find": "\"அந்தக் கல்லை! அதைப் பாரு!",
+  "replace": "\"அந்தக் குறியை! அதைப் பாரு!",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'வாய்க்கொழுக்கு' is not a Tamil word; the sense is bad language / foul words",
+  "find": "அதிக வாய்க்கொழுக்கு வந்தது",
+  "replace": "அதிக வாய்ச்சண்டை வந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'பனை ஓலையின் கீழே' means under a palm leaf; the hut is thatched with palm, so 'பனை ஓலையால் வேயப்பட்ட குடிசைக்குப் பின்னால்'",
+  "find": "குடிசைக்குப் பின்னால், பனை ஓலையின் கீழே",
+  "replace": "பனை ஓலையால் வேயப்பட்ட குடிசைக்குப் பின்னால்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'ஆற்றங்கரையில்' means on the river bank; the boats come down the river, so 'ஆற்றில்'",
+  "find": "படகுகள் நெல்லை எடுத்துக்கொண்டு ஆற்றங்கரையில் வரும்",
+  "replace": "படகுகள் நெல்லை எடுத்துக்கொண்டு ஆற்றில் வரும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'கத்தி' is a knife; a hoe is 'களைக்கோடாலி'",
+  "find": "அவன் கத்தியை ஊன்றி நின்றான்",
+  "replace": "அவன் களைக்கோடாலியை ஊன்றி நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong word: 'pans' are the flat baskets (muram), not 'kalam' fields",
+  "find": "களங்களின் அடியில் இருந்து கிடைத்ததைக் கைகளால் கீறி எடுக்கத் தொடங்கினான்",
+  "replace": "முறங்களின் அடியில் இருந்து கிடைத்ததைக் கைகளால் கீறி எடுக்கத் தொடங்கினான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'வரப்பு' (field ridge) should be 'கரை' (bank), as fixed earlier",
+  "find": "வரப்பின் நீளம் அளவுக்கு இருந்தது",
+  "replace": "கரையின் நீளம் அளவுக்கு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'வரப்பு' should be 'கரை'",
+  "find": "வரப்பு முழு எடையோடு அவற்றின் மேல் சாய்ந்து",
+  "replace": "கரை முழு எடையோடு அவற்றின் மேல் சாய்ந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'வரப்பு' should be 'கரை'",
+  "find": "வரப்பின் உச்சிக்கு சமமாக உயர்ந்து நின்றது",
+  "replace": "கரையின் உச்சிக்கு சமமாக உயர்ந்து நின்றது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'வரப்பு' should be 'கரை'",
+  "find": "அது வரப்பின் ஒரு முனையிலிருந்து",
+  "replace": "அது கரையின் ஒரு முனையிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'வரப்பு' should be 'கரை'",
+  "find": "அவனுடைய வரப்பின் ஒரு மாட்டின் அளவு துண்டு",
+  "replace": "அவனுடைய கரையின் ஒரு மாட்டின் அளவு துண்டு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'களங்கள்' (fields) should be 'முறங்கள்' (salt pans), as fixed earlier",
+  "find": "அவனுடைய சிறிய சதுரக் களங்கள் எல்லாவற்றின் மேலும்",
+  "replace": "அவனுடைய சிறிய சதுர முறங்கள் எல்லாவற்றின் மேலும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'pans' are salt pans (முறங்கள்), not களங்கள்; earlier pages fixed this word",
+  "find": "அது களங்களுக்குப் பின்னால் இழுத்து வைக்கப்பட்டிருந்தது",
+  "replace": "அது முறங்களுக்குப் பின்னால் இழுத்து வைக்கப்பட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'bank' is கரை, not வரப்பு; earlier pages fixed this word",
+  "find": "தங்கள் நல்ல உலர்ந்த வரப்பில் நின்று கொண்டிருப்பதைப் பார்த்தான்",
+  "replace": "தங்கள் நல்ல உலர்ந்த கரையில் நின்று கொண்டிருப்பதைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'bank' is கரை, not வரப்பு",
+  "find": "அது வரப்பின் வழியே ஒவ்வொரு கம்பத்திலிருந்து",
+  "replace": "அது கரையின் வழியே ஒவ்வொரு கம்பத்திலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'run to the ferry' means run to the ferry place, not call the ferryman",
+  "find": "நாம ஓடிப்போய் கடத்துக்காரனைக் கூப்பிடலாம்",
+  "replace": "நாம ஓடிப்போய் கடத்துக்கு வரலாம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'bank' is கரை, not வரப்பு",
+  "find": "அங்கே வரப்பு இருந்தது. கடல் அதன் மேல் எட்டிப் பார்த்துக்கொண்டிருந்தது",
+  "replace": "அங்கே கரை இருந்தது. கடல் அதன் மேல் எட்டிப் பார்த்துக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'underneath its thatch' means under the thatched roof of the hut, not under a leaf",
+  "find": "அவள் பின்னால், ஓலையின் கீழே, வெள்ளை மலை இருந்தது",
+  "replace": "அவள் பின்னால், பனை ஓலையால் வேயப்பட்ட குடிசைக்குள், வெள்ளை மலை இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'under his arms' means under his armpits, not under his hands",
+  "find": "கயிற்றைத் தன் கைகளுக்கு அடியில் எடுத்துக்கொண்டான்",
+  "replace": "கயிற்றைத் தன் கக்கத்துக்கு அடியில் எடுத்துக்கொண்டான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'not to speak of' means hardly any, not 'not worth speaking of'",
+  "find": "இல்லை, பேசும்படியாகக் கூட வரவில்லை.",
+  "replace": "இல்லை, குறிப்பிடும்படியாகக் கூட வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'sick of the sight of it' means tired of seeing it, not tired of looking at it",
+  "find": "அதைப் பார்த்தே அலுத்துப்போனார்கள்.",
+  "replace": "அதைப் பார்த்துப் பார்த்தே அலுத்துப்போனார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'her forty paces' is the distance from her, not 'their forty feet'",
+  "find": "அவன் அவர்களுடைய நாற்பது அடியில்,",
+  "replace": "அவன் அவளிடமிருந்து நாற்பது அடி தூரத்தில்,",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'until the rains' means until the rains came, not until the rain stopped",
+  "find": "மழை பிடிக்கும் வரைக்கும் ஒவ்வொரு காலையும் வந்தான்.",
+  "replace": "மழை பெய்யத் தொடங்கும் வரைக்கும் ஒவ்வொரு காலையும் வந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'adding something up' is reckoning, not adding and subtracting",
+  "find": "ஏதோ ஒன்றைக் கூட்டிக் கழித்துக்கொண்டிருப்பான்.",
+  "replace": "ஏதோ ஒன்றைக் கணக்குப் போட்டுக்கொண்டிருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'there it was' means the debt was there, not that something stood there",
+  "find": "அங்கே அது நின்றுகொண்டிருந்தது.",
+  "replace": "அங்கே அந்தக் கடன் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'pans' are salt pans, not 'kalangal'",
+  "find": "களங்கள் நிரம்பின.",
+  "replace": "முறங்கள் நிரம்பின.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'marker' is the marker stone, not 'kal' (stone)",
+  "find": "கம்பத்தின் அருகில் அந்தக் கல் இருந்தது.",
+  "replace": "கம்பத்தின் அருகில் அந்தக் குறியீடு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'shoved it back' means pushed it back, not brought it back to the same place",
+  "find": "பிறகு கல்லைப் பிடித்து, தள்ளி, மறுபடியும் அதே இடத்துக்குக் கொண்டு வந்தாள்.",
+  "replace": "பிறகு கல்லைப் பிடித்து, தள்ளி, மறுபடியும் பழைய இடத்துக்குத் தள்ளினாள்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'a rider went through' means a rider passed through, not 'came through'",
+  "find": "ஒரு குதிரை வீரன் வழியாக வந்து",
+  "replace": "ஒரு குதிரை வீரன் வழியாகக் கடந்து போய்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'an elephant's dinner' means the cane becomes the elephant's food, not a feast for the elephant",
+  "find": "இல்லையென்றால், யானைக்கு ஒரு விருந்து.",
+  "replace": "இல்லையென்றால், உங்கள் கரும்பு யானைக்கு உணவாகிவிடும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "grammar: 'மூன்று நாள் இருந்தது' should agree with the plural days",
+  "find": "மூன்று நாள் இருந்தது.",
+  "replace": "மூன்று நாள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'a nice hand' means neat handwriting, not 'beautiful signature'",
+  "find": "கையெழுத்து அழகு",
+  "replace": "கையெழுத்து அழகாக இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'ruled it' means drew lines on the leaf, not 'drew a line' as a single stroke; also 'names' should be plural agreement",
+  "find": "கோடு கூட இழுத்திருந்தான்.",
+  "replace": "கோடுகள் கூட இழுத்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "grammar: பதினொரு பெயர் தான் இருந்தது should agree in plural",
+  "find": "பதினொரு பெயர் தான் இருந்தது.",
+  "replace": "பதினொரு பெயர்கள் தான் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'stacks were in, up to the eaves all round the yard' — the stacks reached the eaves, not 'வரப்பு வரை' (up to the field ridge)",
+  "find": "முற்றத்தைச் சுற்றி வரப்பு வரை அடுக்கியிருந்தன.",
+  "replace": "முற்றத்தைச் சுற்றி வீட்டு ஓரம் வரை அடுக்கியிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'cake' is a cake, not a flatbread (அப்பம்); 'pressed' here means they worked the press, not drove the mill",
+  "find": "சரி, அவர்கள் ஆலையை ஓட்டினார்கள். அதை அவர்களுக்குக் கொடுக்கிறேன். அப்படி ஒரு வாசனையை நீங்கள் எப்போதும் நுகர்ந்திருக்க மாட்டீர்கள். ஒரு அப்பத்துக்குள்ளே இருப்பது போல இருந்தது.",
+  "replace": "சரி, அவர்கள் ஆலையை இறுக்கி வேலை செய்தார்கள். அதை அவர்களுக்குக் கொடுக்கிறேன். அப்படி ஒரு வாசனையை நீங்கள் எப்போதும் நுகர்ந்திருக்க மாட்டீர்கள். ஒரு கேக்குக்குள்ளே இருப்பது போல இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'pans' are the boiling pans, not அடுப்பு (stoves)",
+  "find": "அடுப்புகள் கொதித்தன",
+  "replace": "பாத்திரங்கள் கொதித்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'went lame' means the ox became lame, not a sprain",
+  "find": "மாடு காலைச் சுளுக்கிக்கொண்டது",
+  "replace": "மாடு கால் சுளுக்கி நொண்டியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'bundles' should be the same word as கட்டு used elsewhere",
+  "find": "தன் முப்பது கட்டை முற்றத்தில்",
+  "replace": "தன் முப்பது கட்டுகளை முற்றத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'leaf' here is the palm-leaf list, not ஓலை alone; and 'turn it round' is to turn it towards him",
+  "find": "ஓலையை எடுக்கப் போனேன். அதைப் பற்றி நான் பெருமைப்படவில்லை. சுட்டிக்காட்டுவதற்காகத் திருப்பிப் பார்க்கவே நினைத்தேன்.",
+  "replace": "பட்டியல் ஓலையை எடுக்கப் போனேன். அதைப் பற்றி நான் பெருமைப்படவில்லை. அவனுக்குக் காட்டுவதற்காக அதைத் திருப்பவே நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'It's what it says' — the list says so, not 'it is written like that in the list'",
+  "find": "பட்டியல்ல அப்படித்தான் இருக்கிறது.",
+  "replace": "பட்டியலில் அப்படித்தான் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "missing 'one' — 'I had pictured one' not translated",
+  "find": "கற்பனை செய்திருந்தேன்.",
+  "replace": "ஒன்றைக் கற்பனை செய்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'come round by the lane' is not 'வழியின் வழியே வளைந்து வந்தன'",
+  "find": "நிழலுக்காக வழியின் வழியே வளைந்து வந்தன என்றார்கள் ஆட்கள்.",
+  "replace": "நிழலுக்காக வழியைச் சுற்றி வந்தன என்றார்கள் ஆட்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'They were very sorry' is the men's apology, not 'அவர்களுக்கு'",
+  "find": "அவர்களுக்கு மிகவும் வருத்தம்.",
+  "replace": "அவர்களுக்கு மிகவும் வருத்தமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'You try shouting at one' is a challenge, not an instruction",
+  "find": "ஒரு யானையைக் கத்திப் பாருங்கள்.",
+  "replace": "ஒரு யானையைக் கத்திப் பாருங்கள் பாருங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "missing 'against its knee' — 'முழங்காலில்' alone loses 'against'",
+  "find": "முழங்காலில் தட்டி மண்ணை உதறியது",
+  "replace": "முழங்காலில் தேய்த்து மண்ணை உதறியது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'underneath all of that' means under the elephants, not 'கீழே போனான்'",
+  "find": "அந்த எல்லாவற்றுக்கும் கீழே போனான்.",
+  "replace": "அந்த எல்லாவற்றுக்கும் நடுவே போனான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'He's eleventh' means he is the eleventh person on the list",
+  "find": "அவன் பதினொன்னாவது.",
+  "replace": "அவன் பதினொன்றாவது ஆள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'We were only asked for grass' — passive, not 'எங்களை'",
+  "find": "எங்களைப் புல் மட்டும் தான் வைக்கச் சொன்னார்கள்.",
+  "replace": "எங்களிடம் புல் மட்டும் தான் கேட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "missing 'to be paid for' — the Tamil says payment will be given, but the English is 'to be paid for on the way back'",
+  "find": "திரும்பி வரும் வழியில் பணம் கொடுக்கப்படும்.",
+  "replace": "திரும்பி வரும் வழியில் அதற்குப் பணம் கொடுக்கப்படும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'He'd not brought a blanket' — Tamil says he did not take a blanket, which is close but 'எடுத்துக்கொள்ளவில்லை' implies he didn't take one for himself; better 'கொண்டு வரவில்லை'",
+  "find": "போர்வை எடுத்துக்கொள்ளவில்லை.",
+  "replace": "போர்வை கொண்டு வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'thirty of them' means thirty men, not thirty elephants",
+  "find": "முப்பது யானைகள் மட்டும் மலைகள் வரை போய்ச் சேர்ந்திருக்கலாம் என்று நினைப்பதாகச் சொன்னான்.",
+  "replace": "அவர்களில் முப்பது பேர் மட்டும் மலைகள் வரை போய்ச் சேர்ந்திருக்கலாம் என்று நினைப்பதாகச் சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'pinned up' means the sleeve was pinned, not folded",
+  "find": "வலது கை சட்டை மடித்துக் குத்தப்பட்டிருந்தது.",
+  "replace": "வலது கை சட்டையின் கை பின்னிக் குத்தப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'I was right in front of him' — 'அவன் நேருக்கு நேராக முன்னால் நின்றேன்' is awkward; natural Tamil is 'அவனுக்கு நேர் முன்னால் நின்றேன்'",
+  "find": "அவன் நேருக்கு நேராக முன்னால் நின்றேன்",
+  "replace": "அவனுக்கு நேர் முன்னால் நின்றேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'You're eleventh' — earlier pages fixed this as 'பதினொன்றாவது ஆள்'; 'பதினொன்னாவது' is a spelling mistake and lacks 'ஆள்'",
+  "find": "\"நீ பதினொன்னாவது,\" என்றான் சோமலே.",
+  "replace": "\"நீ பதினொன்றாவது ஆள்,\" என்றான் சோமலே.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'I put my hands down on it, both of them, flat, one on each side' — 'அழுத்தி' adds 'pressing' and the sentence is broken; natural Tamil: 'இரண்டு கைகளையும் அதன் மேல் வைத்தேன், ஒவ்வொரு பக்கமும் ஒன்று, பட்டையாக.'",
+  "find": "இரண்டு கைகளையும் அதன் மேல் வைத்தேன். அழுத்தி, ஒவ்வொரு பக்கமும் ஒன்று.",
+  "replace": "இரண்டு கைகளையும் அதன் மேல் வைத்தேன். ஒவ்வொரு பக்கமும் ஒன்று, பட்டையாக.",
+  "kept": true
+ }
+]

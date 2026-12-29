@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English says he put his head round the door, not opened it",
+  "find": "கதவைத் திறந்து தலையை நீட்டி",
+  "replace": "கதவின் வழியே தலையை நீட்டி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'rap you on the knuckles with the fish' means a fish-shaped stick, not a real fish",
+  "find": "அவள் மீனைக் கொண்டு விரல்களில் அடிப்பாள்",
+  "replace": "அவள் மீன் வடிவக் கோலால் விரல்களில் அடிப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "barley is barley, not wheat",
+  "find": "கோதுமை இருந்தது",
+  "replace": "பார்லி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'it would take' means the habit would catch on, not 'hold on'",
+  "find": "அது பிடித்துக்கொள்ளும் என்று நினைத்தாள். அவளுக்கு அது பிடித்துக்கொண்டது.",
+  "replace": "அது அவனுக்குப் பழகிவிடும் என்று நினைத்தாள். அவளுக்கு அது பழகிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'he had never seen it before' means he forgot it, not that he never saw it in his life",
+  "find": "மறுநாள் காலையில் அவன் வாழ்க்கையில் அதை ஒருபோதும் பார்த்ததே இல்லை.",
+  "replace": "மறுநாள் காலையில் அதை அவன் அதுவரை பார்த்ததே இல்லை என்பது போல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: the man put a curse on his brother-in-law and got the wrong brother-in-law, not 'caught' him",
+  "find": "தவறான மைத்துனனைப் பிடித்துக்கொண்ட மனிதன்",
+  "replace": "தவறான மைத்துனனையே தாக்கிய மனிதன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "the fish is the fish-shaped stick already fixed on an earlier page; keep one word for it",
+  "find": "மீனால் அவன் விரல்களில் அடித்தாள்.",
+  "replace": "மீன் வடிவக் கோலால் அவன் விரல்களில் அடித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'joined them at the foot' means joined at the bottom of the sign, not 'on the leg'",
+  "find": "இரண்டைச் சேர்த்து, காலில் பொருத்தினாள்",
+  "replace": "இரண்டைச் சேர்த்து, அடியில் பொருத்தினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a small upright thing' is a small upright mark, not 'a small straight object'",
+  "find": "அது மூன்று கோடுகள் உள்ள ஒரு சிறிய நேரான பொருள், தூக்கிய கை போல",
+  "replace": "அது மூன்று கோடுகள் உள்ள ஒரு சிறிய நேரான குறி, தூக்கிய கை போல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'took the stick from her' — he took it from her, not from his own hand",
+  "find": "அவன் கையிலிருந்து குச்சியை வாங்கினான்",
+  "replace": "அவளிடமிருந்து குச்சியை வாங்கினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'thirty or forty times' — 'முப்பது நாற்பது' reads as thirty-forty; needs 'or'",
+  "find": "முப்பது நாற்பது முறை",
+  "replace": "முப்பது அல்லது நாற்பது முறை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'the big step' is one step, not 'on the step' with a wrong case; also 'அங்கே' wrongly suggests the two days were spent there only",
+  "find": "பழைய கிடங்கின் பெரிய படியிலும் போட்டான். அங்கே வெண்கல முனையால் போட இரண்டு நாள் ஆனது.",
+  "replace": "பழைய கிடங்கின் பெரிய படியிலும் போட்டான். அதற்கு வெண்கல முனையால் போட இரண்டு நாள் ஆனது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'all over' means everywhere, not 'எங்கெல்லாமோ' (somewhere or other)",
+  "find": "இது *எங்கெல்லாமோ* இருக்கு",
+  "replace": "இது *எல்லா இடத்திலும்* இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'It's got me on it' means his mark is on it, not 'என்னோட குறி'",
+  "find": "அதுல என்னோட குறி இருக்கே.",
+  "replace": "அதுல என்னோட பேர் இருக்கே.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'the man with the pole' is the man carrying the pole, not a lifting pole",
+  "find": "தூக்குக் கம்பியுடன் ஆளும் போவான்",
+  "replace": "கம்பியுடன் ஆளும் போவான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "grammar: 'யாரோ ... சொன்னார்கள்' mixes singular and plural; should be 'சொன்னார்'",
+  "find": "அவர்களுக்கு ஏதோ *சொன்னார்கள்* என்று",
+  "replace": "அவர்களுக்கு ஏதோ *சொன்னார்* என்று",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'கஞ்சி' is rice gruel, not broth; and 'குடித்து முடித்ததும்' says she drank it, while the English is about finishing the broth",
+  "find": "அக்கம்பக்கத்தினர் அவளுக்குக் கஞ்சி கொண்டு வந்தார்கள். ஒவ்வொரு முறையும் அது அவனுடைய பானைகளில் ஒன்றில் வந்தது. குடித்து முடித்ததும்",
+  "replace": "அக்கம்பக்கத்தினர் அவளுக்குக் குழம்பு கொண்டு வந்தார்கள். ஒவ்வொரு முறையும் அது அவனுடைய பானைகளில் ஒன்றில் வந்தது. சாப்பிட்டு முடித்ததும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'எந்தப் பக்கம் சாய்கிறது' is wrong: the English is which way each sign points, and where one leans on another",
+  "find": "ஒவ்வொன்றும் எப்படிப் போகிறது, எந்தப் பக்கம் சாய்கிறது, எது எதன் மேல் சாய்கிறது என்று அவன் பார்க்க வேண்டும் என்பதற்காக.",
+  "replace": "ஒவ்வொன்றும் எப்படிப் போகிறது, எந்தப் பக்கம் காட்டுகிறது, எது எதன் மேல் சாய்கிறது என்று அவன் பார்க்க வேண்டும் என்பதற்காக.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'காய்ந்துவிடாமல்' means drying up; the English is so the edges shouldn't dry out (உலர்ந்துவிடாமல்)",
+  "find": "விளிம்புகள் காய்ந்துவிடாமல் இருக்கத் துணியைச் சுற்றினான்.",
+  "replace": "விளிம்புகள் உலர்ந்துவிடாமல் இருக்கத் துணியைச் சுற்றினான்.",
+  "kept": false
+ }
+]

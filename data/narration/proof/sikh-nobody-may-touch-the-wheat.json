@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'the next village but two' means the village after the next one, i.e. the third village from here; the Tamil says 'beyond the next two villages'",
+  "find": "அடுத்தடுத்த இரண்டு கிராமங்களுக்கு அப்பால்",
+  "replace": "அடுத்த கிராமத்தைத் தாண்டி மூன்றாவது கிராமத்தில்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'swallows' are தகைவிலான்/குருவி, not சுவாலை (which is not a bird name)",
+  "find": "சுவாலைகள் தாழ்வாகப் பறந்தன",
+  "replace": "தகைவிலான்கள் தாழ்வாகப் பறந்தன",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'never ill' turned into 'never was unwell' (double negative)",
+  "find": "ஆனால் ஒருபோதும் உடம்பு சரியில்லாமல் இருந்ததே இல்லை",
+  "replace": "ஆனால் ஒருபோதும் நோய்வாய்ப்பட்டதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'put her nose up like a dog' is sniffing, not raising the nose",
+  "find": "அவள் ஒரு நாயைப் போல மூக்கை உயர்த்தி மோப்பம் பிடித்தாள்",
+  "replace": "அவள் ஒரு நாயைப் போல மூக்கை உயர்த்தி மோப்பம் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'begins to get warm' is not 'starts to become hot'",
+  "find": "அது நடுவில் சூடாகத் தொடங்கும்",
+  "replace": "அது நடுவில் வெதுவெதுப்பாகத் தொடங்கும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'a year's bread' is a year's food grain, not a year's food",
+  "find": "முப்பத்தொரு குடும்பங்களுக்கு ஒரு வருஷத்திற்கான உணவு இருந்தது",
+  "replace": "முப்பத்தொரு குடும்பங்களுக்கு ஒரு வருஷத்திற்கான தானியம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'It doesn't matter why' is not 'they won't look at the reason'",
+  "find": "என்ன காரணம்னு பார்க்க மாட்டாங்க",
+  "replace": "என்ன காரணம்னு கேட்க மாட்டாங்க",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'looked after it' is guarding/tending, not 'kept it safe'",
+  "find": "அவன்தான் அதைக் காத்திருந்தான்",
+  "replace": "அவன்தான் அதைப் பார்த்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'had never spoken' means they had never spoken to each other, not 'for years'",
+  "find": "வருஷக்கணக்கில் பேசாத அந்த இரண்டு ஆண்களும்",
+  "replace": "ஒருவரோடொருவர் பேசாத அந்த இரண்டு ஆண்களும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'someone holding on to them' — each man was held by someone, not one person for all",
+  "find": "ஒவ்வொருவரையும் இடுப்புப் பட்டையில் பிடித்துக்கொள்ள ஒருவர் நின்றார்.",
+  "replace": "ஒவ்வொருவரையும் இடுப்புப் பட்டையில் பிடித்துக்கொள்ள ஒவ்வொருவர் பின்னால் நின்றார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'wedding veils' mistranslated as 'wedding screen/curtain'; 'முகப்புத் திரை' means a front curtain, not a veil",
+  "find": "கல்யாண முகப்புத் திரைகளையும்",
+  "replace": "கல்யாண முகத்திரைகளையும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'halters' rendered as 'கயிறு' (rope), losing the specific word; also 'one lapping over another' turned into 'stuck to one another'",
+  "find": "காளைகளின் கயிறுகளையும் பயன்படுத்தினார்கள்",
+  "replace": "காளைகளின் மூக்குக் கயிறுகளையும் பயன்படுத்தினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'one lapping over another' means overlapping, not sticking together",
+  "find": "ஒன்று மற்றொன்றின் மேல் ஒட்டிக்கொண்டது",
+  "replace": "ஒன்று மற்றொன்றின் மேல் ஒன்று படர்ந்து விழுந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'as big as a mango stone' — the Tamil 'மாம்பழக் கொட்டை அளவு பெரியதும்' is awkward; natural Tamil is 'அளவுக்குப் பெரியதும்'",
+  "find": "மாம்பழக் கொட்டை அளவு பெரியதும்",
+  "replace": "மாம்பழக் கொட்டை அளவுக்குப் பெரியதும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'Then it came down' refers to the rain coming down; 'கொட்டத் தொடங்கியது' (began to pour) adds 'began'",
+  "find": "பிறகு மழை கொட்டத் தொடங்கியது.",
+  "replace": "பிறகு மழை கொட்டியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'without any lids on' — 'மூடி இல்லாமல்' is fine but 'மூடியில்லாமல்' is the natural sandhi form",
+  "find": "இருட்டில் மூடி இல்லாமல் நின்றன",
+  "replace": "இருட்டில் மூடியில்லாமல் நின்றன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'between the posts and the seals' — 'முத்திரைகள்' (stamps/seals) is a mistranslation; the English 'seals' here are the grain sacks/seals of wheat, so 'முத்திரைகளுக்கும்' should be 'கோதுமை மூட்டைகளுக்கும்'",
+  "find": "கம்பங்களுக்கும் முத்திரைகளுக்கும் இடையே",
+  "replace": "கம்பங்களுக்கும் கோதுமை மூட்டைகளுக்கும் இடையே",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'bone dry' translated as 'எலும்பு போல உலர்ந்ததாக' — word-for-word and meaningless in Tamil; means completely dry",
+  "find": "எலும்பு போல உலர்ந்ததாக",
+  "replace": "முற்றிலும் உலர்ந்ததாக",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'With a very fat bride' — the Tamil 'கூட' (also/with) makes it read as 'a very fat bride too', losing the comparison; 'உடன்' or 'கொண்ட' fits",
+  "find": "ரொம்ப கொழுத்த மணமகள் கூட.",
+  "replace": "ரொம்ப கொழுத்த மணமகளைக் கொண்ட கல்யாணம் மாதிரி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'started them off' means set them laughing, not just began",
+  "find": "அதனால் அவர்கள் ஆரம்பித்தார்கள்.",
+  "replace": "அதனால் அவர்களுக்குச் சிரிப்பு பொத்துக்கொண்டு வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'a year's bread' is grain/food for a year, not 'உணவு' alone; keep the earlier word தானியம்",
+  "find": "ஒரு வருஷத்திற்கான உணவு இருந்தது",
+  "replace": "ஒரு வருஷத்திற்கான தானியம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'a pony' is a small horse, not a full குதிரை",
+  "find": "காது வரை சேறு படிந்த ஒரு குதிரையின் மேல்",
+  "replace": "காது வரை சேறு படிந்த ஒரு சிறிய குதிரையின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'tied up with somebody's wedding' means bound with wedding things, not built",
+  "find": "யாரோ ஒருவரின் கல்யாணத்தால் அது கட்டப்பட்டிருந்தது",
+  "replace": "யாரோ ஒருவரின் கல்யாணப் பொருட்களால் அது கட்டப்பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'with his stick' means holding it, not 'உடன்'",
+  "find": "அவன் தன் குச்சியுடன் அதன் முன்னால் எழுந்து நின்றான்.",
+  "replace": "அவன் தன் குச்சியை ஊன்றிக்கொண்டு அதன் முன்னால் எழுந்து நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'got down' from the pony; 'குதிரையிலிருந்து' should match the earlier word",
+  "find": "எழுத்தர் குதிரையிலிருந்து இறங்கினார்.",
+  "replace": "எழுத்தர் சிறிய குதிரையிலிருந்து இறங்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'I had a stomach' means stomach trouble; 'வயிற்றுப் போக்கு' is too specific",
+  "find": "\"எனக்கு வயிற்றுப் போக்கு இருந்தது,\" என்றார்.",
+  "replace": "\"எனக்கு வயிறு சரியில்லை,\" என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'weighed the government's share' — 'எடை போட்டார்' is not natural; use எடை பார்த்தார்",
+  "find": "அரசாங்கத்தின் பங்கை மிகவும் கவனமாக எடை போட்டார்.",
+  "replace": "அரசாங்கத்தின் பங்கை மிகவும் கவனமாக எடை பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'the summer before the fever' means the summer before the fever came, not 'in the summer when fever came'",
+  "find": "காய்ச்சல் வந்த கோடையில் அவன் அதைச் செய்திருந்தான்.",
+  "replace": "காய்ச்சல் வருவதற்கு முந்திய கோடையில் அவன் அதைச் செய்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'pony' was fixed earlier as 'சிறிய குதிரை'; keep one word for one thing",
+  "find": "ஒரு குதிரையின் மேல் வந்துகொண்டிருந்தார்",
+  "replace": "ஒரு சிறிய குதிரையின் மேல் வந்துகொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I thought I owed you three days' is a debt of days, not money; 'கடன் பட்டிருக்கேன்' reads as owing money",
+  "find": "உங்களுக்கு மூணு நாள் கடன் பட்டிருக்கேன்னு நினைச்சேன்",
+  "replace": "உங்களுக்கு மூணு நாள் திருப்பித் தர வேண்டியிருக்குன்னு நினைச்சேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'by noon' is 'நண்பகலுக்குள்', not 'நடுவானுக்குள்'",
+  "find": "நடுவானுக்குள் சுவரின் நிறமே அவருக்கு வந்துவிட்டது",
+  "replace": "நண்பகலுக்குள் சுவரின் நிறமே அவருக்கு வந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'he dropped it on the potter' — the mud fell on the potter, not 'he dropped the potter'",
+  "find": "குயவன் மேலும் தவறவிட்டார்",
+  "replace": "குயவன் மேலும் களிமண்ணைத் தவறவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'Nobody had been so happy ... since anyone could remember' — the Tamil says no one remembers, losing the meaning",
+  "find": "கிராமத்தில் ஒரு அரசாங்க அதிகாரி இருப்பதை நினைத்து இவ்வளவு சந்தோஷப்பட்டது யாருக்கும் நினைவில்லை.",
+  "replace": "கிராமத்தில் ஒரு அரசாங்க அதிகாரி இருப்பதை நினைத்து இவ்வளவு சந்தோஷப்பட்டதை யாரும் நினைவுகூர முடியாத அளவுக்கு அது முதல் முறை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'There wasn't anybody in it' means no handprint was in the new wall yet",
+  "find": "அதில் யாரும் இல்லை.",
+  "replace": "அதில் யாருடைய கைத்தடமும் இல்லை.",
+  "kept": true
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'By dark' means 'இருட்டுவதற்குள்', not 'இருட்டறைக்குள்' (into the dark room)",
+  "find": "\"இருட்டறைக்குள் ஆகணும்,\" என்றார் அறிவன்.",
+  "replace": "\"இருட்டுவதற்குள் ஆகணும்,\" என்றார் அறிவன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'on the boat by dark' mistranslated as 'into the dark room'",
+  "find": "\"இருட்டறைக்குள் கப்பலில் ஏத்திடணும்.",
+  "replace": "\"இருட்டுவதற்குள் கப்பலில் ஏத்திடணும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'hollow down the middle' is a hollow, not a palm-sized hole; 'உள்ளங்கை போன்ற' is wrong",
+  "find": "நடுவில் ஒரு உள்ளங்கை போன்ற துவாரம் இருக்கிற பெரிய சூடான வெங்காயம் போல ஆக்குவார்கள்",
+  "replace": "நடுவில் ஒரு துவாரம் இருக்கிற பெரிய சூடான வெங்காயம் போல ஆக்குவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "the English says the poles are forked; 'நடுவில் பிளவு இருக்கிற' means split in the middle, not forked",
+  "find": "நடுவில் பிளவு இருக்கிற கம்புகள்",
+  "replace": "கவைக் கம்புகள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'swung it round to her' is not 'threw it at her' (வீசினார்); he swung it round towards her",
+  "find": "அதை அவளை நோக்கி வீசினார்",
+  "replace": "அதைச் சுற்றி அவளை நோக்கி நீட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'It' is the red thread, not a mirror; 'கண்ணாடியும்' is wrong",
+  "find": "கண்ணாடியும் அவள் பின்னால் வந்தது",
+  "replace": "அதுவும் அவள் பின்னால் வந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'a cousin' is a relative, not a landlord; 'கம்பின் பிளவை' should be the fork of the pole",
+  "find": "ஒரு சொந்தக்காரன் துணி கழுவும் கம்பை எடுத்துக்கொண்டு உள்ளே நுழைந்தான். நூலுக்குக் கீழே கம்பின் பிளவை மிக மெதுவாக வைத்தான்",
+  "replace": "ஒரு உறவினன் துணி கழுவும் கம்பை எடுத்துக்கொண்டு உள்ளே நுழைந்தான். நூலுக்குக் கீழே கம்பின் கவையை மிக மெதுவாக வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'கண்ணாடியை' (mirror) is wrong; it is the thread being fed out",
+  "find": "கண்ணாடியை வெளியே விட்டுக்கொண்டிருந்தார்",
+  "replace": "நூலை வெளியே விட்டுக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "banana-seller is a person who sells bananas (fruit), not banana stems",
+  "find": "வாழைக்காய் விற்பவன்",
+  "replace": "வாழைப்பழம் விற்பவன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "ditch is a small channel/trench; கால்வாய் is a canal",
+  "find": "ஒரு கால்வாயைத் தாண்டிக்கொண்டிருந்தபோது நூல் அவனிடம் வந்தது. அவன் இன்னும் அதே கால்வாயைத் தாண்டிய நிலையிலேயே இருந்தான்.",
+  "replace": "ஒரு குழியைத் தாண்டிக்கொண்டிருந்தபோது நூல் அவனிடம் வந்தது. அவன் இன்னும் அதே குழியைத் தாண்டிய நிலையிலேயே இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'factor' is the village agent, not 'அறிவன்' (the wise man)",
+  "find": "அறிவன் கூட்டத்தைத் தள்ளிக்கொண்டு உள்ளே வந்தார்",
+  "replace": "ஊர்த் தலைவர் கூட்டத்தைத் தள்ளிக்கொண்டு உள்ளே வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "English word left in Tamil letters; 'ஆர்டர்' should be a Tamil word",
+  "find": "இது *ஆர்டர்* மேல் என்று கத்தினார்",
+  "replace": "இது *ஆர்டர்* பேரில் என்று கத்தினார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong word: 'ditch' was fixed earlier as 'குழி', not 'கால்வாய்'",
+  "find": "கால்வாய், படி, அல்லது தூங்கிக்கொண்டிருக்கிற நாய் காரணமாக",
+  "replace": "குழி, படி, அல்லது தூங்கிக்கொண்டிருக்கிற நாய் காரணமாக",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "banana-seller was fixed earlier as வாழைப்பழம் விற்பவன்; 'வாழைக்காய்' is plantain, not banana",
+  "find": "அது வாழைக்காய் விற்பவனுடையது",
+  "replace": "அது வாழைப்பழம் விற்பவனுடையது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "ditch was fixed earlier as குழி, not கால்வாய்",
+  "find": "கால்வாயைத் தாண்டிக்கொண்டிருந்தவன் அதில் விழுந்தான்",
+  "replace": "குழியைத் தாண்டிக்கொண்டிருந்தவன் அதில் விழுந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'ill used' means badly treated, not 'கெட்ட நடத்தை' (bad behaviour)",
+  "find": "வாழ்க்கையில் இப்படி ஒரு கெட்ட நடத்தை தான் பார்த்ததே இல்லை என்றார்",
+  "replace": "வாழ்க்கையில் இப்படி ஒரு கெட்ட நடத்தைக்கு ஆளானதே இல்லை என்றார்",
+  "kept": true
+ }
+]

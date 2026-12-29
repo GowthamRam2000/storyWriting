@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "barley is barley (கோதுமை is wheat); also 'thickness' is தடிமன், not கனம் (weight)",
+  "find": "ஒரு கோதுமை மணியின் கனம் அளவுக்குத்தான் வந்திருந்தாள்.",
+  "replace": "ஒரு பார்லி மணியின் தடிமன் அளவுக்குத்தான் வந்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'hum' mistranslated as humming in the nose",
+  "find": "அப்போது அவள் மூக்கில் பாடுவாள்.",
+  "replace": "அப்போது அவள் மூக்கில் முணுமுணுப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'hum' mistranslated as humming in the nose",
+  "find": "அன்று அவள் மூக்கில் பாடவே இல்லை.",
+  "replace": "அன்று அவள் மூக்கில் முணுமுணுக்கவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'hum' mistranslated as humming in the nose",
+  "find": "மூக்கில் பாடுவதை நிறுத்திவிட்டாள்.",
+  "replace": "மூக்கில் முணுமுணுப்பதை நிறுத்திவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'only not so red' means the others were less red than the narrator, not the narrator less red than them",
+  "find": "அவை என்னை விட சிவப்பு குறைவு",
+  "replace": "அவை என்னை விட சிவப்பு குறைவானவை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "missing subject: the narrator never saw the workshop again",
+  "find": "அந்த வேலைக்கூடத்தை மறுபடியும் பார்க்கவே இல்லை",
+  "replace": "அந்த வேலைக்கூடத்தை நான் மறுபடியும் பார்க்கவே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'between his finger and his thumb' is thumb and index finger; the Tamil says thumb and forefinger but 'ஆள்காட்டி விரல்' is fine, yet 'ஜன்னல் வெளிச்சத்தில்' adds 'light' not in the English",
+  "find": "ஜன்னல் வெளிச்சத்தில் உயர்த்தி",
+  "replace": "ஜன்னலுக்கு முன்னால் உயர்த்தி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'one stuck behind her ear' refers to a mango flower, not just 'a flower'; and 'from when it was cold' should read naturally",
+  "find": "காதுக்குப் பின்னால் ஒரு பூ வைத்துக்கொண்டு வருவாள்",
+  "replace": "காதுக்குப் பின்னால் ஒரு மாம்பூ வைத்துக்கொண்டு வருவாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'I was given to a jeweller' — the narrator was handed over, not given to a shop; 'நகைக்கடைக்காரன்' is a shopkeeper, 'நகைக் காரன்' or 'நகை விற்பவன்' better; also 'எடை போட்டுக் கொடுத்தான்' is awkward",
+  "find": "எனக்காக வெள்ளியில் எடை போட்டுக் கொடுத்தான்",
+  "replace": "எனக்காக வெள்ளியை எடை போட்டுக் கொடுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'jeweller' is a person who makes/sells jewellery, not a shop; and 'put me on a string with gold on both sides' — the Tamil is acceptable but 'நூலில் கோர்த்தான்' is fine",
+  "find": "என்னை ஒரு நகைக்கடைக்காரனிடம் கொடுத்தார்கள்",
+  "replace": "என்னை ஒரு நகைக் காரனிடம் கொடுத்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'cold neck' is a literal translation; in Tamil a person has a 'cool neck' (குளிர்ந்த கழுத்து) only as an idiom, but the sentence needs a verb to read naturally",
+  "find": "குளிர்ந்த கழுத்து.",
+  "replace": "குளிர்ந்த கழுத்து கொண்டவள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'silver comb' mistranslated as 'silver crown'",
+  "find": "வெள்ளிக் கிரீடம்",
+  "replace": "வெள்ளிச் சீப்பு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'humming' was translated as 'singing through the nose' (மூக்கில் பாட) — the earlier pages already fixed this to முணுமுணுப்பது; also 'I've got no way of humming' is misread as 'I don't know how to hum'",
+  "find": "எனக்கு மூக்கில் பாடத் தெரியாது. பாட யாரும் இல்லை.",
+  "replace": "எனக்கு முணுமுணுக்க வழி இல்லை. முணுமுணுக்க யாரும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'pushed the air about down here' — 'அங்கும் இங்கும்' means here and there, not down here",
+  "find": "மண் அடங்கி இங்கே காற்றை அங்கும் இங்கும் தள்ளினால்",
+  "replace": "மண் அடங்கி இங்கே கீழே காற்றைத் தள்ளினால்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'They'd have called it across the workshop' — 'it' is the name; 'called' is not 'called out to someone'",
+  "find": "வேலைக்கூடத்தில் ஒரு நாளைக்குப் பன்னிரண்டு தடவை கூப்பிட்டிருப்பார்கள்.",
+  "replace": "வேலைக்கூடத்தில் ஒரு நாளைக்குப் பன்னிரண்டு தடவை அந்தப் பெயரைச் சொல்லியிருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'I've been back over all those mornings' — 'முயற்சித்திருக்கிறேன்' adds 'tried'; 'கேட்க' alone is right",
+  "find": "அந்தப் பெயரைக் கேட்க முயற்சித்திருக்கிறேன்.",
+  "replace": "அந்தப் பெயரைக் கேட்பதற்காகக் காது கொடுத்திருக்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I don't suppose that she thought of me again' — the Tamil says she would have thought of me again",
+  "find": "என்னைப் பற்றி மறுபடியும் நினைத்திருப்பாள் என்று நினைக்கவில்லை.",
+  "replace": "என்னைப் பற்றி மறுபடியும் நினைத்திருப்பாள் என்று நினைக்கவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'They put it on a queen, in the middle' — 'on a queen' is not 'on a queen's neck'; 'நடுவில்' is misplaced",
+  "find": "\"அதை ஒரு ராணியின் கழுத்தில் போட்டார்கள், நடுவில்\" என்று சொல்லியிருந்தால், \"நடுவில் சேர்ந்ததா?\" என்று கேட்டிருப்பாள் என்று நினைக்கிறேன்.",
+  "replace": "\"அதை நடுவில் ஒரு ராணியின் மேல் போட்டார்கள்\" என்று சொல்லியிருந்தால், \"அது பொருந்தியதா?\" என்று கேட்டிருப்பாள் என்று நினைக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'I used to say that I was waiting for someone to come' — the Tamil drops 'I used to say'",
+  "find": "நான் எவ்வளவு அற்புதமாக இருக்கிறேன் என்று பார்க்க யாராவது வருவார்கள் என்று காத்திருக்கிறேன் என்று சொல்வேன்.",
+  "replace": "நான் எவ்வளவு அற்புதமாக இருக்கிறேன் என்று பார்க்க யாராவது வருவார்கள் என்று காத்திருக்கிறேன் என்று சொல்வதுண்டு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'between a finger and a thumb' — 'ஆள்காட்டி விரல்' is the index finger, not the thumb",
+  "find": "கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் நடுவே",
+  "replace": "ஒரு விரலுக்கும் கட்டைவிரலுக்கும் நடுவே",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I know what I'd like them to say' — the Tamil turns it into 'I wish that they should say'",
+  "find": "அவர்கள் என்ன சொல்ல வேண்டும் என்று நான் விரும்புகிறேன் என்று எனக்குத் தெரியும்.",
+  "replace": "அவர்கள் என்ன சொல்ல வேண்டும் என்று நான் விரும்புகிறேன் என்பது எனக்குத் தெரியும்.",
+  "kept": true
+ }
+]

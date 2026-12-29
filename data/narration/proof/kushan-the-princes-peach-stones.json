@@ -1,0 +1,114 @@
+[
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'smell it from across a room' means the smell carries across the room, not 'stand across the room'",
+  "find": "அறை முழுவதும் நின்றாலே மணம் வரும் என்றும்",
+  "replace": "அறையின் மறுகோடியில் இருந்தாலும் அதன் மணம் வரும் என்றும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong fruit: blackberries are நாவல் பழம், not கரும்பழம்",
+  "find": "வழியில் கரும்பழங்களை மட்டுமே சந்திப்பார்",
+  "replace": "வழியில் நாவல் பழங்களை மட்டுமே சந்திப்பார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "same fruit name as paragraph 5",
+  "find": "கரும்பழங்களைப் பற்றி அடிக்கடி நினைக்கிறேன்",
+  "replace": "நாவல் பழங்களைப் பற்றி அடிக்கடி நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: அவரை is a vegetable (beans), but the English says he talks to the beans — the Tamil reads 'he talks to himself'",
+  "find": "அவர் அவரையுடன் பேசிக்கொண்டிருக்கிறார்",
+  "replace": "அவர் அவரைக் காய்களுடன் பேசிக்கொண்டிருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "the English says 'the gardener who you said might visit' — the Tamil adds 'is well' and repeats 'said'",
+  "find": "நீ சொன்ன தோட்டக்காரர் வரலாம் என்று சொன்னாயே, அவர் நன்றாக இருக்கிறார் என்று நம்புகிறேன்",
+  "replace": "நீ சொன்னபடி வரலாம் என்று சொன்ன தோட்டக்காரர் நன்றாக இருக்கிறார் என்று நம்புகிறேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'He passed them' means he let out wind (passed gas), not 'sent them'",
+  "find": "அவர் அவற்றை அனுப்பிவிட்டார். எல்லாவற்றையும் அனுப்பிவிட்டார்.",
+  "replace": "அவர் அவற்றை வெளியேவிட்டார். எல்லாவற்றையும் வெளியேவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'Read.' is an instruction to the reader, not 'was read'",
+  "find": "படிக்கப்பட்டது. இதைக் கேப்டனுக்குக் காட்டவில்லை.",
+  "replace": "படி. இதைக் கேப்டனுக்குக் காட்டவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'was out' means he got out of the cart, not jumped down",
+  "find": "வண்டி நிற்கும் முன்னே நான் குதித்து இறங்கிவிட்டேன்",
+  "replace": "வண்டி நிற்கும் முன்னே நான் இறங்கிவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'I'd got quite tired of it' means he was fed up, not that it was enough",
+  "find": "எனக்கு அது போதுமென்றாகிவிட்டது",
+  "replace": "எனக்கு அது போதும் போதும் என்றாகிவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'the other night' is a past night, not the next night",
+  "find": "மறுநாள் இரவு கட்டிலில் படுத்து நினைத்துப் பார்த்தேன்",
+  "replace": "சில நாட்களுக்கு முன் இரவு கட்டிலில் படுத்து நினைத்துப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "awkward repetition; 'slowly' belongs with eating",
+  "find": "ஒரு வேளை நீ எனக்காக ஒன்றைச் சாப்பிட்டு, மெதுவாகச் சாப்பிட்டு, எல்லாவற்றையும் எழுதி அனுப்பு",
+  "replace": "ஒரு வேளை நீ எனக்காக ஒன்றை மெதுவாகச் சாப்பிட்டு, எல்லாவற்றையும் எழுதி அனுப்பு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'Read and passed' is the captain's note meaning 'read and approved', not 'sent'",
+  "find": "படிக்கப்பட்டது, அனுப்பப்பட்டது",
+  "replace": "படித்தேன், அனுமதி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "pink is இளஞ்சிவப்பு, not சிவப்பு (red)",
+  "find": "நிறம் சிவப்பு. அது ஒரு அசட்டுத்தனமான நிறம்",
+  "replace": "நிறம் இளஞ்சிவப்பு. அது ஒரு அசட்டுத்தனமான நிறம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "gate is கேடு (a gate), not கேடு meaning harm; the word was misread",
+  "find": "ஆனால் கேடு திறந்திருக்கிறது",
+  "replace": "ஆனால் வாசல் திறந்திருக்கிறது",
+  "kept": false
+ }
+]

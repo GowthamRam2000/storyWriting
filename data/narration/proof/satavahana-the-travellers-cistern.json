@@ -1,0 +1,362 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'What does it show?' is about the reading on the staff, not 'how much'",
+  "find": "\"எவ்வளவு காட்டுது?\" என்றார் தேரர்.",
+  "replace": "\"என்ன காட்டுகிறது?\" என்றார் தேரர்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'Not quite four' means slightly less than four, not 'not four'",
+  "find": "\"நான்கு, பந்தே. நாலு இல்லை, கொஞ்சம் குறைவு.\"",
+  "replace": "\"நான்கு, பந்தே. நான்கு முழுசாக இல்லை, கொஞ்சம் குறைவு.\"",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'a long day's haul' means a long day's journey away, not a day's pulling",
+  "find": "மலை ஆற்றிலிருந்து ஒரு நாள் முழுவதும் இழுத்துச் செல்லும் தூரத்தில் இருந்தது.",
+  "replace": "மலை ஆற்றிலிருந்து ஒரு நாள் முழுவதும் பயணம் செய்யும் தூரத்தில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a level patch of ground' is a flat patch, not 'சமமான தரை' (equal ground); also the English is one sentence with the neem tree and caravans",
+  "find": "மலையின் அடிவாரத்தில் படிகள் தொடங்கும் இடத்தில் ஒரு சமமான தரை இருந்தது. அங்கே ஒரு வேம்பு மரம். வண்டிப் பயணங்கள் அங்கே நின்றன.",
+  "replace": "மலையின் அடிவாரத்தில் படிகள் தொடங்கும் இடத்தில் ஒரு தட்டையான தரை இருந்தது. அங்கே ஒரு வேம்பு மரம் இருந்தது. வண்டிப் பயணங்கள் அங்கே தங்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'He was in the robe' means he was wearing the monk's robe; 'ஆடையில் இருந்தான்' says nothing",
+  "find": "அவன் ஆடையில் இருந்தான்.",
+  "replace": "அவன் துறவி உடையில் இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'on a strip of millet' is a strip of millet land; 'கம்பு நிலத்தில்' is unclear",
+  "find": "ஒரு துண்டு கம்பு நிலத்தில் நாலு பிள்ளைகளை வளர்த்தவள்.",
+  "replace": "ஒரு துண்டு கம்பு விளையும் நிலத்தில் நாலு பிள்ளைகளை வளர்த்தவள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'going over a recitation' is revising/repeating a recitation, not skimming ('மேலோட்டமாகப் பார்த்துக்கொண்டிருந்தார்')",
+  "find": "ஒரு பாடத்தை மேலோட்டமாகப் பார்த்துக்கொண்டிருந்தார்.",
+  "replace": "ஒரு பாடத்தை மீண்டும் ஒப்புவித்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'takes it down a palm' means the staff drops by a palm's breadth; 'ஒரு உள்ளங்கை அளவு இறக்கும்' is unclear",
+  "find": "ஐம்பது பேர் வண்டிப் பயணம் ஒரு உள்ளங்கை அளவு இறக்கும்.",
+  "replace": "ஐம்பது பேர் கொண்ட வண்டிப் பயணம் வந்தால் தடி ஒரு உள்ளங்கை அளவு குறையும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'What is the mark?' asks about the reading on the staff, not the amount; 'அளவு' is the wrong word here",
+  "find": "\"அளவு என்ன?\" என்றார் தேரர்",
+  "replace": "\"தடி என்ன காட்டுது?\" என்றார் தேரர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'The wet came to a finger under the third ring' means the wet mark was one finger below the third ring; the Tamil says the wetness came down to a finger below, which is unclear and 'வந்திருந்தது' misreads 'came to'",
+  "find": "ஈரம் மூன்றாவது வளையத்துக்கு ஒரு விரல் கீழே வந்திருந்தது.",
+  "replace": "ஈரக் குறி மூன்றாவது வளையத்துக்கு ஒரு விரல் கீழே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'no caravan had passed' — 'அந்த இடையில்' is not natural for 'in between/meanwhile'",
+  "find": "அந்த இடையில் ஒரு வண்டிப் பயணமும் வரவில்லை.",
+  "replace": "இடையில் ஒரு வண்டிப் பயணமும் வந்திருக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'I had thought the heat would take more' means the heat would use up more water; 'குறையும்' (decrease) is the wrong meaning",
+  "find": "வெயிலால இன்னும் கொஞ்சம் குறையும்னு நினைச்சேன்.",
+  "replace": "வெயிலால இன்னும் கொஞ்சம் போயிடும்னு நினைச்சேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'read the staff a little higher than it stood' — 'உயரமாக' (taller) is wrong; the reading is given higher, i.e. more water",
+  "find": "தடியின் அளவை அது நின்ற இடத்தை விடச் சற்று உயரமாகச் சொன்னான்.",
+  "replace": "தடி காட்டும் அளவை அது உண்மையில் நிற்கும் இடத்தை விடச் சற்று அதிகமாகச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'The mark he gave must go down' — 'குறைய வேண்டும்' is right in sense but 'அவன் சொல்லும் அளவு' should be the mark he reports; keep consistent with 'குறி'",
+  "find": "அவன் சொல்லும் அளவு குறைய வேண்டும், இல்லையென்றால் தேரருக்குச் சந்தேகம் வரும்.",
+  "replace": "அவன் சொல்லும் குறி குறைய வேண்டும், இல்லையென்றால் தேரருக்குச் சந்தேகம் வரும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "'the true mark stood a palm under the second ring' — 'உள்ளங்கை' alone is a palm (hand); 'ஒரு உள்ளங்கை அளவு' is needed for a palm's breadth",
+  "find": "இரண்டாவது வளையத்துக்கு ஒரு உள்ளங்கை கீழே நின்றது.",
+  "replace": "இரண்டாவது வளையத்துக்கு ஒரு உள்ளங்கை அளவு கீழே நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'மேலேயுள்ள படியில்' means 'on the step above'; the English is 'on the top step'",
+  "find": "மேலேயுள்ள படியில் முழங்கால்களைக் கட்டிக்கொண்டு உட்கார்ந்தான்",
+  "replace": "மேலான படியில் முழங்கால்களைக் கட்டிக்கொண்டு உட்கார்ந்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "sentence fragment; 'நட்சத்திரங்கள் ... சுற்றி வரும் வரை' needs to be joined to the waiting",
+  "find": "குடங்கள் காத்திருந்தன. நட்சத்திரங்கள் வானத்தில் கால் பங்கு சுற்றி வரும் வரை. பிறகு ஒவ்வொன்றாக அவை போய்விட்டன.",
+  "replace": "குடங்கள் நட்சத்திரங்கள் வானத்தில் கால் பங்கு சுற்றி வரும் வரை காத்திருந்தன. பிறகு ஒவ்வொன்றாக அவை போய்விட்டன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'அது அதைவிட' is muddled; the English is 'yesterday three, when it was a good deal less'",
+  "find": "நேத்து மூணுன்னு சொன்னே, அது அதைவிட நிறையக் குறைவா இருந்துச்சு.",
+  "replace": "நேத்து மூணுன்னு சொன்னே, அப்போ அது இதைவிட நிறையக் குறைவா இருந்துச்சு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'உட்கார்ந்தபோதே' says he decided while sitting; the English is 'on the step'",
+  "find": "படியில் உட்கார்ந்தபோதே முடிவு செய்திருந்தான்",
+  "replace": "படியில் இருந்தபோதே முடிவு செய்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'கிடந்தான்' means lay down; he stayed kneeling with his forehead on the stone",
+  "find": "நெற்றியைப் பாதையின் கல்லில் வைத்துக்கொண்டு கிடந்தான்",
+  "replace": "நெற்றியைப் பாதையின் கல்லில் வைத்துக்கொண்டு அப்படியே இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'தலைப் பின்பக்கத்தை' is not natural Tamil for 'the back of your head'",
+  "find": "உன் தலைப் பின்பக்கத்தைப் பார்த்துக்கொண்டு என்னால பேச முடியாது",
+  "replace": "உன் பின்னந்தலையைப் பார்த்துக்கொண்டு என்னால பேச முடியாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'பட்டை மாதிரி நாக்கு கொண்ட அந்தப் பெண்ணை' — the English is 'the old woman with the tongue like bark'",
+  "find": "பட்டை மாதிரி நாக்கு கொண்ட அந்தப் பெண்ணை நான் பார்க்கல",
+  "replace": "பட்டை மாதிரி நாக்கு கொண்ட அந்தக் கிழவியை நான் பார்க்கல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'மலை வற்றிப்போயிருக்குன்னு' — the English is 'that the hill was low' (water low)",
+  "find": "மலை வற்றிப்போயிருக்குன்னு வழியில் செய்தி அனுப்பியிருக்கலாம்",
+  "replace": "மலையில் தண்ணீர் குறைவுன்னு வழியில் செய்தி அனுப்பியிருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'இல்லறத்தானின்' means a householder's (as a person); the English is 'the householder's words'",
+  "find": "இல்லறத்தானின் வார்த்தைகள் அந்தப் பாறையில் இருக்கு",
+  "replace": "இல்லறத்தானுடைய வார்த்தைகள் அந்தப் பாறையில் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'குரலைக் கேட்டுக்கொண்டு' — the English is 'listen to that village'",
+  "find": "ஏன்னா அந்த ஊரின் குரலைக் கேட்டுக்கொண்டு என்னால இங்கே உட்கார முடியல",
+  "replace": "ஏன்னா அந்த ஊரைக் கேட்டுக்கொண்டு என்னால இங்கே உட்கார முடியல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 16,
+  "why": "'இருள்ல' and 'வெளிச்சத்துல' are colloquial contractions; the narration should read naturally as 'இருளில்', 'வெளிச்சத்தில்'",
+  "find": "நீ இருள்ல ஆரம்பிச்சே. நான் வெளிச்சத்துல தொடர்றேன்.",
+  "replace": "நீ இருளில் ஆரம்பித்தாய். நான் வெளிச்சத்தில் தொடர்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'by the sound of them' means judging by how they looked/sounded, not 'தோற்றத்தை வைத்துப் பார்த்தால்' (by their appearance) — and the sentence is clumsy; also 'நிறுத்த இடம்' should be 'தங்கும் இடம்' as fixed earlier",
+  "find": "அவர்கள் நிறுத்த இடத்தில் வந்து நின்றபோது, அவர்களின் தோற்றத்தை வைத்துப் பார்த்தால், கடைசி நாள்களை மிகக் குறைந்த தண்ணீரிலேயே கடந்திருந்தார்கள்.",
+  "replace": "அவர்கள் தங்கும் இடத்தில் வந்து நின்றபோது, அவர்களின் குரலையும் தோற்றத்தையும் பார்த்தால், கடைசி நாள்களை மிகக் குறைந்த தண்ணீரிலேயே கடந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'forearm' is முழங்கை/முழங்கையின் நீளம், not 'முழக்கை' (which is not a word)",
+  "find": "ஒரு முழக்கையா?",
+  "replace": "ஒரு முழங்கை அளவா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'until the sun was low' means by the time the sun sank low, not 'before the sun sank'",
+  "find": "சூரியன் தாழ்வதற்குள் அதைச் செய்தார்கள்.",
+  "replace": "சூரியன் தாழும் வரை அதைச் செய்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'in the half dark' is half-darkness, not 'in that darkness'",
+  "find": "கரண்டிகளோடு அந்த இருட்டில் தொட்டியின் தரையில் நின்று",
+  "replace": "கரண்டிகளோடு பாதி இருட்டில் தொட்டியின் தரையில் நின்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong animal: 'the beasts' here are the oxen, not generic animals",
+  "find": "மிருகங்கள் தலை குனிந்து நின்று தோலை நக்கின.",
+  "replace": "மாடுகள் தலை குனிந்து நின்று தோலை நக்கின.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'by dark' means before nightfall, not 'within the darkness'",
+  "find": "இப்போவே இருட்டுக்குள் ஆற்றுக்குப் புறப்படுறேன்.",
+  "replace": "இப்போவே இருட்டுவதற்குள் ஆற்றுக்குப் புறப்படுறேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'It was never a price. It was thanks.' — the Tamil 'நன்றி' is a bare noun and reads as a fragment; make it a sentence",
+  "find": "அது ஒருபோதும் விலை இல்லை. நன்றி.",
+  "replace": "அது ஒருபோதும் விலை இல்லை. அது நன்றி.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'a man gives thanks at the place he stops' — 'தான்' is misplaced and the clause reads as 'a man will say thanks at the place he stops' with wrong emphasis",
+  "find": "ஒரு ஆள் தான் நிற்கும் இடத்துல நன்றி சொல்வான்னு மட்டும்தான் சொல்றேன்.",
+  "replace": "ஒரு ஆள் தான் நிற்கும் இடத்தில் நன்றி சொல்வான் என்பதை மட்டும்தான் சொல்றேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'shorter by a cart's length' means the line got shorter, not that it moved a cart's length",
+  "find": "பிறகு ஒரு வண்டியின் நீளம் குறைந்து மீண்டும் நகர்ந்தது.",
+  "replace": "பிறகு ஒரு வண்டியின் நீளம் அளவு குறைந்து மீண்டும் நகர்ந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "wrong meaning: 'two oxen down' means two oxen fell/collapsed, not 'fell down' as in dropped",
+  "find": "ரெண்டு மாடு விழுந்துட்டு. நான் எண்ணினேன்.",
+  "replace": "ரெண்டு மாடு கீழே விழுந்துட்டு. நான் எண்ணினேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'in the dark and the roar' — 'முழக்கம்' means a shout/roar of a voice; the rain's roar is 'பேரொலி'",
+  "find": "இருளிலும் முழக்கத்திலும் பாதையில் ஓடினான்",
+  "replace": "இருளிலும் பேரொலியிலும் பாதையில் ஓடினான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'as Vinhudata had meant it to stand' — the Tamil fragment has no verb and reads as a stray phrase",
+  "find": "விளிம்பில் நின்றது. விண்ஹுதத நினைத்தபடியே.",
+  "replace": "விளிம்பில் நின்றது. விண்ஹுதத நினைத்தபடியே அது நின்றது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'That was the end of the jars under the neem tree' — 'குடங்கள் வருவது' (the jars coming) is wrong; it means the jars being brought there ended",
+  "find": "அதோடு வேம்பு மரத்தின் கீழ் குடங்கள் வருவது முடிந்தது",
+  "replace": "அதோடு வேம்பு மரத்தின் கீழ் குடங்களைக் கொண்டு வருவது முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'on the day of the full moon' — 'முழு நிலா நாளில்' is not natural Tamil; say 'நிறை நிலா நாளில்'",
+  "find": "முழு நிலா நாளில் சிறிய தானியக் கொடைகளோடு",
+  "replace": "நிறை நிலா நாளில் சிறிய தானியக் கொடைகளோடு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'the storekeeper' is 'சேமிப்பாளன்' in this paragraph but 'சேமிப்பறை' is used for the store in p10; keep one word — 'சேமிப்பாளன்' is the person, so p10's 'சேமிப்பறை' is fine, but here 'வண்டிப் பயணம் போன மறுநாள்' should be 'வண்டிப் பயணம் போய்ச் சேர்ந்த மறுநாள்' (the morning after the caravan [left])",
+  "find": "வண்டிப் பயணம் போன மறுநாள் காலையில்",
+  "replace": "வண்டிப் பயணம் போய்ச் சேர்ந்த மறுநாள் காலையில்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'His shoulders opened and bled and hardened' — 'தோள்கள் வெடித்து' is too violent; the skin split open",
+  "find": "தோள்கள் வெடித்து, ரத்தம் வந்து, பிறகு கடினமாகின",
+  "replace": "தோள்கள் பிளந்து, ரத்தம் வந்து, பிறகு கடினமாகின",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'as if it had never been anything else' — the Tamil 'வேறு எப்போதும் அப்படி இருந்ததே இல்லை' says the opposite (it was never like that before)",
+  "find": "வேறு எப்போதும் அப்படி இருந்ததே இல்லை என்பது போல",
+  "replace": "வேறு எதுவுமே அப்படி இருந்ததே இல்லை என்பது போல",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'beyond the dry watercourse and the village and a line of low hills' — 'எல்லாவற்றையும் கடந்து' is added; the dust is beyond them, not crossing them",
+  "find": "வறண்ட நீரோடை, ஊர், ஒரு வரிசை தாழ்வான மலைகள் எல்லாவற்றையும் கடந்து, வெகு தூரத்தில்",
+  "replace": "வறண்ட நீரோடை, ஊர், ஒரு வரிசை தாழ்வான மலைகள் ஆகியவற்றுக்கு அப்பால், வெகு தூரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 18,
+  "why": "'They are not wondering whether the hill has water this month' — 'கவலைப்படல' is a statement of fact, but the English is 'they are not wondering'; also 'அவங்க கவலைப்படல' should be 'அவங்க கவலைப்படவில்லை'",
+  "find": "இந்த மாசம் மலையில தண்ணீர் இருக்குமான்னு அவங்க கவலைப்படல",
+  "replace": "இந்த மாசம் மலையில தண்ணீர் இருக்குமான்னு அவங்க கவலைப்படவில்லை",
+  "kept": false
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'whom the king had put over all this coast' means the king appointed him over the coast, not kept him there",
+  "find": "இந்தக் கடற்கரை முழுவதற்கும் அரசர் அவரை வைத்திருந்தார்",
+  "replace": "இந்தக் கடற்கரை முழுவதற்கும் அரசர் அவரை ஆள வைத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'I burned the board' — the narrator burned it, not the mother",
+  "find": "அரிசி அடுப்புக்குள்ளே போட்டு வீசினாள்",
+  "replace": "அரிசி அடுப்புக்குள்ளே போட்டு வீசினேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'four mornings later' is four days, but 'ஒரு காலைப் பொழுதில்' says 'one morning', which is wrong",
+  "find": "நான்கு நாட்கள் கழித்து, ஒரு காலைப் பொழுதில், பனிமூட்டத்தில்",
+  "replace": "நான்கு நாட்கள் கழித்து, ஒரு காலையில், பனிமூட்டத்தில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'grain' is தானியம், not அரிசி (rice)",
+  "find": "அதில் சில அரிசி மூட்டைகள் இருந்தன",
+  "replace": "அதில் சில தானிய மூட்டைகள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'about my own age' means roughly the same age; 'என்னை வயதான பையன்' means 'a boy who is my age' and reads wrongly",
+  "find": "அவன் என்னை வயதான பையன்",
+  "replace": "அவன் என்னைப் போலவே வயதான பையன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'pole' is துடுப்பு (oar); the boatman leans on the pole (கம்பு/தண்டு)",
+  "find": "துடுப்பில் சாய்ந்தேன்",
+  "replace": "கம்பில் சாய்ந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'turning out his belt' means emptying/searching his belt, not taking it off",
+  "find": "தன் இடுப்புப் பட்டையைக் கழற்றிப் பார்த்துக்கொண்டிருந்தான்",
+  "replace": "தன் இடுப்புப் பட்டையைக் கழற்றி அதைக் கவிழ்த்துப் பார்த்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "missing subject: 'She knew the brothers' — the Tamil sentence has no subject",
+  "find": "அந்தச் சகோதரர்களைத் தெரியும்.",
+  "replace": "அந்தச் சகோதரர்களை அவளுக்குத் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says he would look away, not turn his head; 'தலையைத் திருப்பிக்கொள்வார்' is close but 'பார்வையைத் திருப்பிக்கொள்வார்' is the natural Tamil for looking away",
+  "find": "நான் சரியாகக் கொண்டு வராதபோது தலையைத் திருப்பிக்கொள்வார்.",
+  "replace": "நான் சரியாகக் கொண்டு வராதபோது பார்வையைத் திருப்பிக்கொள்வார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "the English 'I thought that it was very well put' is one sentence; the Tamil splits it into two and repeats 'நல்லா இருந்தது'",
+  "find": "நல்ல உத்தரவு. நல்லா இருந்தது. சொன்ன விதம் நல்லா இருந்தது.",
+  "replace": "நல்ல உத்தரவு. சொன்ன விதம் நல்லா இருந்தது என்று நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "the English says 'I had been told that about my shoulder every day of my life' — the Tamil drops 'that about my shoulder' being told and makes it sound like he heard the words himself",
+  "find": "ஆனால் என் தோளைப் பற்றி இதே வார்த்தைகளை என் வாழ்நாள் முழுவதும் கேட்டுக்கொண்டே வந்திருக்கிறேன்.",
+  "replace": "ஆனால் என் தோளைப் பற்றி இதே விஷயத்தை என் வாழ்நாள் முழுவதும் எனக்குச் சொல்லிக்கொண்டே வந்திருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "the English says 'my mother had it from my father, and he had it from him' — the Tamil uses 'சொல்லியிருப்பார்' (would have told) and loses the chain of who told whom",
+  "find": "என் அம்மாவுக்கு என் அப்பா சொல்லியிருப்பார். அவருக்கு இவரே சொல்லியிருப்பார்.",
+  "replace": "என் அம்மாவுக்கு அது என் அப்பாவிடமிருந்து வந்தது, அப்பாவுக்கு அது இவரிடமிருந்து வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'a copper' is a small coin, not 'one kaasu' as a vague amount; also 'he had a family' is fine, but 'he had been fair' rendered as 'நியாயமாகவே நடந்தார்' is acceptable. The real error is 'அது ஒரு காசு' — should be a copper coin, 'ஒரு செம்புக் காசு'",
+  "find": "அது ஒரு காசு. மிகச் சிறிய தொகைதான்.",
+  "replace": "அது ஒரு செம்புக் காசு. மிகச் சிறிய தொகைதான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'He'd spent it all on presents' — 'பரிசுப் பொருள் வாங்குறதிலேயே' adds 'buying'; he spent it all on presents, i.e. gave it away as presents. Also 'He was pleased with himself, he'd been away' — the Tamil reverses the order and says 'he had gone away and come back', which is close enough; but 'அவனுக்கு அவனையே பெருமையா இருந்தது' is awkward. Keep minimal: fix 'spent it all on presents'",
+  "find": "பரிசுப் பொருள் வாங்குறதிலேயே எல்லாக் காசையும் செலவழித்துட்டான்.",
+  "replace": "பரிசுப் பொருள்களுக்கே எல்லாக் காசையும் செலவழித்துட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'go and get it how he pleased' means he could go and fetch the money however he liked; the Tamil 'காசை எப்படி வேணும்னாலும் போய் வாங்கிட்டு வரச் சொன்னேன்' is garbled word order and says 'I told him to go get the money any way'. Should be 'போய், தனக்கு விருப்பமான வழியில் காசை வாங்கிட்டு வரச் சொன்னேன்'",
+  "find": "வேணும்னா பொருள்களை இங்கே கட்டணத்துக்கு வைச்சிட்டு, காசை எப்படி வேணும்னாலும் போய் வாங்கிட்டு வரச் சொன்னேன்.",
+  "replace": "வேணும்னா பொருள்களை இங்கே கட்டணத்துக்கு வைச்சிட்டு, போய், தனக்கு விருப்பமான வழியில் காசை வாங்கிட்டு வரச் சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'It was to be a surprise' — the Tamil 'அவளுக்கு ஒரு ஆச்சரியப் பரிசு' says 'a surprise gift for her', adding 'gift'; should be 'அது அவளுக்கு ஆச்சரியமாக இருக்க வேண்டும்'",
+  "find": "அது அவளுக்கு. அவளுக்கு ஒரு ஆச்சரியப் பரிசு.",
+  "replace": "அது அவளுக்கு. அவளுக்கு ஆச்சரியமாக இருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'It was not meant for him' is about the pot, not about what he said; the Tamil says 'he did not say again that it was not meant for me'",
+  "find": "இது எனக்காகச் சொல்லவில்லை என்று அவர் மீண்டும் சொல்லவில்லை.",
+  "replace": "அது அவருக்காக அல்ல என்று அவர் மீண்டும் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the well of the boat' is the middle/floor of the boat, not 'நடுவில்' standing; keep the sense of the boat's well",
+  "find": "பிறகு படகின் நடுவில் நின்று என்னைப் பார்த்தார்.",
+  "replace": "பிறகு படகின் உள்ளே நின்று என்னைப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'the bows' is the front of the boat; 'முன்பகுதி' is acceptable but 'முனை' is the natural word for a boat's bow",
+  "find": "படகின் முன்பகுதி தெரியவில்லை.",
+  "replace": "படகின் முனை தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'brought her home' — 'her' is the boat; the Tamil is fine, but 'மூட்டம்' should match 'பனிமூட்டம்' used earlier for mist",
+  "find": "மூட்டம் விலகியபோது",
+  "replace": "பனிமூட்டம் விலகியபோது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'them' refers to the people who come for the ferry, not the mother; 'அவர்களை' is right, but 'அதிகம் பேர் மீதி இருக்க மாட்டார்கள்' is awkward — 'அவர்களில் அதிகம் பேர் மீதி இருக்க மாட்டார்கள்'",
+  "find": "அதிகம் பேர் மீதி இருக்க மாட்டார்கள்",
+  "replace": "அவர்களில் அதிகம் பேர் மீதி இருக்க மாட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'pole' is the ferry pole (கம்பு), not 'துடுப்பு' (oar); earlier pages fixed this to கம்பு",
+  "find": "இதோ துடுப்பு. அந்த முனை நன்றாக உலர்ந்துதான் இருக்கிறது.",
+  "replace": "இதோ கம்பு. அந்த முனை நன்றாக உலர்ந்துதான் இருக்கிறது.",
+  "kept": false
+ }
+]

@@ -1,0 +1,330 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'a bow as tall as himself' became 'a bow as tall as his height' — awkward; 'drawn right back to his ear' (the bowstring) is missing",
+  "find": "அவருக்கு உயரம் முழுவதும் ஒரு வில் இருந்தது. அதைக் காது வரை இழுத்திருந்தார்.",
+  "replace": "அவருக்கு அவரது உயரம் முழுவதும் ஒரு வில் இருந்தது. அதன் நாணியைக் காது வரை இழுத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'two smiling ladies with fans had him by the arms and were flying him up to heaven' — 'flying' became 'taking along'",
+  "find": "அவரைச் சொர்க்கத்துக்கு அழைத்துச் சென்றுகொண்டிருந்தார்கள்",
+  "replace": "அவரைச் சொர்க்கத்துக்குப் பறக்கவைத்துக்கொண்டிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'being very comfortable for ever' — 'for ever' should attach to the sitting, not a separate sentence",
+  "find": "என்றென்றும் மிகவும் சுகமாக இருந்தார்.",
+  "replace": "என்றென்றும் மிகவும் சுகமாக உட்கார்ந்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'It's Bikki's turn' — 'முறை' alone is not natural; 'முறை' needs 'வந்திருக்கிறது'",
+  "find": "இப்போது பிக்கி சொல்ல வேண்டிய முறை",
+  "replace": "இப்போது பிக்கி சொல்ல வேண்டிய முறை வந்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'sixty years ago' — 'வருஷம்' colloquial; use 'வருடம்' consistently",
+  "find": "அறுபது வருஷம் முன்னே",
+  "replace": "அறுபது வருடம் முன்னே",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'you're of his blood' — 'நீ அவருடைய இரத்தம்' is not Tamil; needs 'இரத்தத்தில் வந்தவன்'",
+  "find": "நீ அவருடைய இரத்தம்",
+  "replace": "நீ அவருடைய இரத்தத்தில் வந்தவன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'His knees shook so that he could hear them' — the 'so that' link is lost",
+  "find": "அவன் முழங்கால்கள் நடுங்கும். அந்த நடுக்கத்தை அவனே கேட்க முடியும்.",
+  "replace": "அவன் முழங்கால்கள் நடுங்கும், அந்த நடுக்கத்தை அவனே கேட்கும்படி.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'They were quite cheerful about it' mistranslated as 'their minds weakened'",
+  "find": "அவன் வந்துவிட்டான் என்றதும் அவர்களுக்கு மனம் தளர்ந்தது.",
+  "replace": "அவன் வந்துவிட்டான் என்றதும் அவர்களுக்கு மனம் குதூகலமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'until he could no longer tell which were cows' — the Tamil says he kept grazing them until he could not tell, missing the stop",
+  "find": "எந்த மாடு எது என்று தெரியாத அளவுக்கு மேய்த்துக்கொண்டிருந்தார்.",
+  "replace": "எந்த மாடு எது என்று தெரியாத அளவுக்கு ஆனபிறகும் மேய்த்துக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'rake' is a garden rake, not a rack",
+  "find": "அவர் உடலில் ரேக்கை விடச் சதை இல்லை.",
+  "replace": "அவர் உடலில் அரிவாள் போல ஒட்டியே சதை இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'considering' (i.e. considering how old the story was) left out, making the sentence meaningless",
+  "find": "அதுவே நிறையன்னு எனக்குத் தோணிச்சு, யோசிச்சா.",
+  "replace": "அதுவே நிறையன்னு எனக்குத் தோணிச்சு, அந்தக் கதைக்கு அது போதும்னு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'not to speak of' means 'not even worth mentioning' — the Tamil says 'not even enough to speak', which is a different idea",
+  "find": "பேசுவதற்கு அளவுக்குக்கூட இல்லை",
+  "replace": "அதைப் பற்றிப் பேசவே தேவையில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'thorn pen' is a pen made of thorn branches, not a barbed-wire fence",
+  "find": "முட்கம்பி வேலியில்",
+  "replace": "முட்களால் ஆன தொழுவத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'watching his beans' — he was guarding them, not waiting for them",
+  "find": "தன் அவரையைக் காத்திருந்தார்",
+  "replace": "தன் அவரையைக் காவல் காத்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'a crack right overhead' is a thunderclap, not lightning striking",
+  "find": "சரியா தலைக்கு மேலே ஒரு இடி விழுந்தது",
+  "replace": "சரியாகத் தலைக்கு மேலேயே ஒரு இடி இடித்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'he ran at it' means he ran towards the screaming, not towards the robbers",
+  "find": "அவர் அதை நோக்கி ஓடினார்",
+  "replace": "அந்தக் குரல் வந்த பக்கம் அவர் ஓடினார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'nine brothers' — the Tamil uses the elder-brother word; English says brothers",
+  "find": "ஒன்பது அண்ணன்மார் இருக்காங்க",
+  "replace": "ஒன்பது சகோதரர்கள் இருக்காங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "same word for brothers as in the shout",
+  "find": "அவருக்கு ஒரே ஒரு அண்ணன்தான். அவனும் சந்தையில் இருந்தான்.",
+  "replace": "அவருக்கு ஒரே ஒரு சகோதரன்தான். அவனும் சந்தையில் இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'It was enough of them' means enough of the cows turned back — the Tamil says 'that amount was enough', which loses the cows",
+  "find": "அந்த அளவு போதுமானதாக இருந்தது",
+  "replace": "அவற்றில் போதுமான அளவு பசுக்கள் திரும்பின",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'He looked round and he saw me' — he turned and looked, not 'turned back'",
+  "find": "அவர் திரும்பிப் பார்த்தார். என்னைப் பார்த்தார்.",
+  "replace": "அவர் சுற்றிப் பார்த்தார். என்னைப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "broken sentence; 'until' clause left hanging",
+  "find": "பிக்கி குளத்தின் அருகில் மேலும் கீழும் நடந்துகொண்டிருந்தான். வெயில் மிகவும் தாழ்ந்துபோகும் வரை.",
+  "replace": "வெயில் மிகவும் தாழ்ந்து போகும் வரை பிக்கி குளத்தின் அருகில் மேலும் கீழும் நடந்துகொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'for him' — Eraka is a woman (என்றார் ஏரக), so 'அவருக்கு' not 'அவனுக்கு'",
+  "find": "அதுதான் அவருக்கு மிகவும் கொடுமையான விஷயம்",
+  "replace": "அதுதான் அவளுக்கு மிகவும் கொடுமையான விஷயம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'herd-boy' means the boy who tends the cows, not 'the boy who tends'",
+  "find": "அவன்தான் மேய்க்கிற பையன்",
+  "replace": "அவன்தான் மேய்ப்புப் பையன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'put in two new posts' — நடவில்லை is wrong verb; posts are planted (நட்டவில்லை)",
+  "find": "அவன் நடவில்லை",
+  "replace": "அவன் நட்டுவைக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'the flowers from the new moon' — flowers offered at the new moon, not 'placed on'",
+  "find": "அமாவாசையில் வைத்த மலர்கள் காய்ந்துபோயிருந்தன",
+  "replace": "அமாவாசைக்கு வைத்த மலர்கள் காய்ந்துபோயிருந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'his eyes stung' — கண்கள் எரிச்சலாகின is not natural; eyes smarting",
+  "find": "கண்கள் எரிச்சலாகின",
+  "replace": "கண்கள் எரிச்சலெடுத்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'He drew back his arm' — கையைப் பின்னால் இழுத்தான் means pulled his arm behind him",
+  "find": "கையைப் பின்னால் இழுத்தான்",
+  "replace": "கையைப் பின்வாங்கி ஓங்கினான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'let it slide down behind his back' — தவழவிட்டான் is wrong; the stone slipped down behind him",
+  "find": "அவன் கல்லைப் பின்னால் தவழவிட்டான்",
+  "replace": "அவன் கல்லைப் பின்னால் வழியவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'the one at the top, the one who was sitting down' — one person, not two; the second sentence is a fragment",
+  "find": "மேலே இருப்பவரின் கால்களைக் கழுவினாள். உட்கார்ந்திருப்பவரின் கால்களை. அதற்காக அவள் நீட்டிக்கொள்ள வேண்டியிருந்தது.",
+  "replace": "மேலே உட்கார்ந்திருந்தவரின் கால்களைக் கழுவினாள். அதற்காக அவள் நீட்டிக்கொள்ள வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'bean-pole' mistranslated as 'கம்பு' (millet); also 'அவரைக்' is a typo for 'அவரிடம்'",
+  "find": "அவரிடம் அவரைக் கம்பு இருந்தது.",
+  "replace": "அவரிடம் ஒரு அவரைக் கொடிக் கம்பு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'rake' is a rake, not 'கரண்டி' (spoon)",
+  "find": "அவர் ஒரு கரண்டியைச் சரி செய்துகொண்டிருந்தார்.",
+  "replace": "அவர் ஒரு ரேக்கைச் சரி செய்துகொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "same word for rake must be kept throughout",
+  "find": "அவர் கரண்டியின் மேல் குனிந்தார்.",
+  "replace": "அவர் ரேக்கின் மேல் குனிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'claw of a hand' means the fingers/hand, not 'நகங்கள்' (nails)",
+  "find": "கட்டிலின் ஓரத்தில் இருந்த ஒரு கையின் நகங்களைப் பார்த்தான்.",
+  "replace": "கட்டிலின் ஓரத்தில் இருந்த ஒரு கையைப் பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong word: 'கம்பை' (stick) should be 'கொடிக் கம்பு' (bean-pole), and 'அவரைக் கொண்டு அவரைக்' is garbled",
+  "find": "அவரைக் கொண்டு அவரைக் கம்பைப் பற்றி மீண்டும் சொல்ல வைத்தான்.",
+  "replace": "அவரைக் கொண்டு அவரைக் கொடிக் கம்பைப் பற்றி மீண்டும் சொல்ல வைத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'அவருடன் நடந்தது' means walked with him; the village walked in the funeral procession — 'பின்னால் நடந்தது' is natural",
+  "find": "முழு ஊரும் அவருடன் நடந்தது.",
+  "replace": "முழு ஊரும் அவர் பின்னால் நடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'அவன் அப்பா' should be 'அவன் அப்பா' is fine, but 'பின்னால் வந்து நின்றார்' adds 'came'; English is 'stood back'",
+  "find": "மலர்களைத் தொங்கவிட்டு, பின்னால் வந்து நின்றார்.",
+  "replace": "மலர்களைத் தொங்கவிட்டு, பின்னால் விலகி நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'கிளை' (branch) is wrong; the twig is 'சிறு குச்சி'",
+  "find": "ஆனால் கிளையின் இடத்துக்கு வந்தபோது",
+  "replace": "ஆனால் சிறு குச்சியின் இடத்துக்கு வந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'அதை நோக்கி' was already corrected earlier to the direction of the voice; keep consistent",
+  "find": "அவர் அதை நோக்கி நேராக ஓடினார்.",
+  "replace": "அந்தக் குரல் வந்த பக்கம் அவர் நேராக ஓடினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'அண்ணன்மார்' should be 'சகோதரர்கள்' as fixed earlier",
+  "find": "தன்னுடன் ஒன்பது அண்ணன்மார் இருக்கிறார்கள் என்று கத்தினார்.",
+  "replace": "தன்னுடன் ஒன்பது சகோதரர்கள் இருக்கிறார்கள் என்று கத்தினார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'அந்தப் பகுதி' is a wrong rendering of 'that part' (the praise); 'அந்தப் புகழ்ச்சி' is clearer",
+  "find": "அந்தப் பகுதி அவனுக்கு எல்லாவற்றையும் விட அதிகமாகப் பிடிக்கும்.",
+  "replace": "அந்தப் புகழ்ச்சி அவனுக்கு எல்லாவற்றையும் விட அதிகமாகப் பிடிக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "'அவர்' refers to the one man who could tell; English 'he has not said it yet' — 'அவன்' is the man, not 'அவர்'",
+  "find": "அவர் இன்னும் அதைச் சொல்லவில்லை.",
+  "replace": "அவன் இன்னும் அதைச் சொல்லவில்லை.",
+  "kept": true
+ }
+]

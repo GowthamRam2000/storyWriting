@@ -1,0 +1,466 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "word order makes it say the market's weights are the best stones for throwing in the market; the English says the best throwing stones in the town",
+  "find": "ஊரின் எடைக் கற்கள்தான் சந்தையில் வீசுவதற்கு மிகச் சிறந்த கற்கள்",
+  "replace": "சந்தையின் எடைக் கற்கள்தான் ஊரிலேயே வீசுவதற்கு மிகச் சிறந்த கற்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'thatched roof' is just 'a roof'; the thatch is left out",
+  "find": "அதற்கு ஒரு கூரை இருந்தது, சுவர்கள் இல்லை",
+  "replace": "அதற்கு ஒரு ஓலைக் கூரை இருந்தது, சுவர்கள் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a quarter of a measure' is written as 'quarter measure', which reads as a quarter of something unspecified",
+  "find": "அது கால் அளவு எடை கொண்டது",
+  "replace": "அது ஒரு அளவில் கால் பங்கு எடை கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'stunned an ox' is turned into 'made an ox faint and fall'; the English only says stunned",
+  "find": "அது ஒரு எருதையே மயக்கி விழச் செய்யும்",
+  "replace": "அது ஒரு எருதையே மயங்கச் செய்யும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "'a great deal of trouble' is mistranslated as 'together a big trouble'",
+  "find": "சேர்ந்து பெரிய தொல்லையும் இருக்கும்",
+  "replace": "அத்துடன் பெரிய தொல்லையும் இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "'five pebbles' is written as 'five small stones'; the story's word for the game stones is கற்கள்",
+  "find": "ஐந்து சிறு கற்கள் வேண்டும்",
+  "replace": "ஐந்து கற்கள் வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'left the shed to itself' means he left it unattended, not 'as it pleases'",
+  "find": "கொட்டகையை அதன் போக்கில் விட்டுவிடுவார்",
+  "replace": "கொட்டகையைக் காவல் இல்லாமல் விட்டுவிடுவார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'a fold of her wrap' — the fold is in her cloth, not 'துணியின் மடிப்பு' as a separate thing; also 'grain stores' plural",
+  "find": "துணியின் மடிப்பில் வைப்பாள்",
+  "replace": "துணியின் மடிப்புக்குள் வைப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'heavy for their size' means heavy in proportion to their size, not 'too heavy'",
+  "find": "அளவுக்கு அதிகமான கனம்",
+  "replace": "அளவுக்கு ஏற்ற கனம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'in order of size' — the stones go up in order of size and must be caught in order, smallest last; the Tamil says 'அதே வரிசையில்' which is fine, but 'மிகச் சிறியது கடைசியாக' is a fragment; join it",
+  "find": "அதே வரிசையில் பிடிக்க வேண்டும். மிகச் சிறியது கடைசியாக.",
+  "replace": "அதே வரிசையில் பிடிக்க வேண்டும்; மிகச் சிறியது கடைசியாக.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 22,
+  "why": "'giggled' is not 'கிசுகிசுத்துச் சிரித்தாள்' (whispered and laughed); use a natural word for giggle",
+  "find": "பயில கிசுகிசுத்துச் சிரித்தாள்",
+  "replace": "பயில களுக் என்று சிரித்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'Stop it!' means 'நிறுத்து!' not 'பிடி!' (catch it)",
+  "find": "\"அதைப் பிடி!\" என்று கத்தினாள் பயில.",
+  "replace": "\"அதை நிறுத்து!\" என்று கத்தினாள் பயில.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'a hand's breadth behind it' is a hand's width, not an inch",
+  "find": "ஒரு அங்குல இடைவெளி தவறிவிட்டது.",
+  "replace": "ஒரு கை அகலம் பின்தங்கிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'town wall' is ஊரின் சுவர், not 'ஊரின் சுவரைத் தாண்டி' (crossing the wall)",
+  "find": "கால்வாய் ஊரின் சுவரைத் தாண்டி ஆற்றில் கலக்கும் இடம் வரை போய்விடும்.",
+  "replace": "கால்வாய் ஊரின் சுவரைக் கடந்து ஆற்றில் கலக்கும் இடம் வரை போய்விடும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'a sieveful at a time' — 'ஒரு சல்லடை நிறையாக' is not natural; also 'ஒவ்வொன்றும்' should be 'ஒவ்வொரு முறையும்'",
+  "find": "கால்வாயின் அடியிலிருந்து ஒரு சல்லடை நிறையாகச் சேறு அள்ளி, தண்ணீரில் கழுவினார்கள்.",
+  "replace": "கால்வாயின் அடியிலிருந்து ஒவ்வொரு முறையும் ஒரு சல்லடை நிறையச் சேறு அள்ளி, தண்ணீரில் கழுவினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'ஆற்றுக்குள்ள' is wrong; the stream is ஆறு, and 'into the stream' is ஆற்றுக்குள்",
+  "find": "\"அது ஆற்றுக்குள்ள போயிருக்கும்.\"",
+  "replace": "\"அது ஆற்றுக்குள் போயிருக்கும்.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'The shadow is past the post' — 'நிழல் தூணைத் தாண்டிட்டது' is fine, but 'உங்கப்பா' should be 'உன் அப்பா' for consistency with the rest of the page",
+  "find": "\"சுந்தரிகா. உங்கப்பா வந்திடுவார். நிழல் தூணைத் தாண்டிட்டது.\"",
+  "replace": "\"சுந்தரிகா. உன் அப்பா வந்திடுவார். நிழல் தூணைத் தாண்டிட்டது.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 20,
+  "why": "'in plain sight' is 'வெளிச்சத்தில் தெரியும் இடத்தில்', not 'வெளியே தெரியும் இடத்தில்'",
+  "find": "வெளியே தெரியும் இடத்தில், உருண்டையாக, கருப்பாக, பொறுமையாகக் கிடக்கலாம்.",
+  "replace": "வெளிச்சத்தில் தெரியும் இடத்தில், உருண்டையாக, கருப்பாக, பொறுமையாகக் கிடக்கலாம்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 21,
+  "why": "'குவியலின் மேல்' is awkward; 'குவியலை' is natural",
+  "find": "அவள் பார்வை கால்வாயிலிருந்து சல்லடையில் அள்ளிய கற்களின் குவியலின் மேல் போனது.",
+  "replace": "அவள் பார்வை கால்வாயிலிருந்து சல்லடையில் அள்ளிய கற்களின் குவியலை நோக்கிப் போனது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'a pebble sitting among jewels' — 'சாதாரண' (ordinary) is added; the point is just a pebble among jewels",
+  "find": "நகைகளுக்கு நடுவே உட்கார்ந்திருக்கும் ஒரு சாதாரண சிறு கல்.",
+  "replace": "நகைகளுக்கு நடுவே உட்கார்ந்திருக்கும் ஒரு சிறு கல்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says 'She was sweeping... when her father came back'; the Tamil reverses it, and adds the name Sundarika which is not in the English",
+  "find": "அப்பா தூக்கத்திலிருந்து திரும்பி வந்தபோது, சுந்தரிகா கொட்டகையின் மறுமுனையைப் பெருக்கிக்கொண்டிருந்தாள்.",
+  "replace": "அவள் கொட்டகையின் மறுமுனையைப் பெருக்கிக்கொண்டிருந்தபோது, அப்பா தூக்கத்திலிருந்து திரும்பி வந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'Two measures and a quarter' — 'கால்' alone is unclear; the earlier pages use 'ஒரு அளவில் கால் பங்கு'",
+  "find": "\"இரண்டு அளவும் காலும்.\"",
+  "replace": "\"இரண்டு அளவும் அதில் காலும்.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'The quarter was the smallest' — the quarter is the smallest weight, not 'the smallest thing'",
+  "find": "கால் என்றால் மிகச் சிறியது.",
+  "replace": "கால் என்றால் மிகச் சிறிய எடை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "the English says 'Her father had reached into the niche... and his fingers had closed on something'; the Tamil splits it into two sentences and loses the connection",
+  "find": "அப்பா பார்க்காமலேயே குழியில் கை விட்டார். பத்தாயிரம் தடவை அப்படித்தான் விட்டிருப்பார். அவர் விரல்கள் அவற்றுக்குப் பொருந்தாத ஒன்றைப் பிடித்துக்கொண்டன.",
+  "replace": "அப்பா பார்க்காமலேயே, பத்தாயிரம் தடவை விட்டிருந்ததுபோலவே, குழியில் கை விட்டார். அவர் விரல்கள் அவற்றுக்குப் பொருந்தாத ஒன்றைப் பிடித்துக்கொண்டன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong name: the English says 'said Rohamita' — the father's name is Rohamita, not 'ரோகமித'",
+  "find": "என்றார் ரோகமித விவசாயியிடம்.",
+  "replace": "என்றார் ரோகமிதா விவசாயியிடம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'there was no tomorrow in her' — the Tamil 'நாளை என்ற ஒன்றே இல்லை என்று தோன்றியது' says 'it seemed there was no tomorrow', weakening the meaning",
+  "find": "அவளுக்குள் நாளை என்ற ஒன்றே இல்லை என்று தோன்றியது.",
+  "replace": "அவளுக்குள் நாளை என்ற ஒன்றே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'my small weight is away being cleaned' — 'சுத்தம் செய்யப் போயிருக்கு' is fine, but 'I shall weigh you a half, and we will divide it by eye, you and the dealer together' is mistranslated: the father weighs a half and the farmer and dealer divide it by eye",
+  "find": "அரை அளவு போட்டுத் தர்றேன். அதை நீங்கயும் வியாபாரியும் சேர்ந்து கண்ணால் பாத்துப் பங்கு போட்டுக்கோங்க.",
+  "replace": "அரை அளவு எடை போட்டுத் தர்றேன். அதை நீங்கயும் வியாபாரியும் சேர்ந்து கண்ணால் பாத்துப் பங்கு போட்டுக்கோங்க.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "the English says 'It was the first untrue thing Sundarika had ever heard her father say at that balance'; the Tamil splits it and adds 'அதுதான்' awkwardly, and 'கட்டையையே' should be 'தராசுக் கட்டையையே'",
+  "find": "அந்தத் தராசில் அப்பா சொன்ன முதல் பொய் அதுதான். சுந்தரிகா அதுவரை கேட்டிராத முதல் பொய். அவர் கட்டையையே பார்த்துக்கொண்டு, அசையாத குரலில் அதைச் சொன்னார்.",
+  "replace": "அந்தத் தராசில் அப்பா சொன்னதை சுந்தரிகா அதுவரை கேட்டிராத முதல் பொய் அது. அவர் தராசுக் கட்டையையே பார்த்துக்கொண்டு, அசையாத குரலில் அதைச் சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'He waded it for the length of two fields below the outfall' — 'கால்வாய் வெளியேறும் இடத்துக்குக் கீழே' is right, but 'மறுபடி' (again) is added; the English says 'the next morning before light'",
+  "find": "மறுநாள் விடியும் முன் விளக்கோடு மறுபடி தேடினார்.",
+  "replace": "மறுநாள் விடியும் முன் விளக்கோடு தேடினார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'A stone the size of a berry' — 'நெல்லிக்காய்' (gooseberry) is a specific fruit not in the English; 'ஒரு காய்' or 'ஒரு பெர்ரி' would be closer, but 'நெல்லிக்காய்' is an addition",
+  "find": "ஒரு நெல்லிக்காய் அளவு கல்.",
+  "replace": "ஒரு சிறு காய் அளவு கல்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'The stream is full of pebbles. That was the weight.' — the Tamil says 'சாதாரண கற்கள்' (ordinary stones), which is an addition; the point is pebbles vs. the weight",
+  "find": "ஆறு நிறைய சாதாரண கற்கள் இருக்கு. அது எடைக் கல்லாக இருந்தது.",
+  "replace": "ஆறு நிறைய சிறு கற்கள் இருக்கு. அதுதான் எடைக் கல்லாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 16,
+  "why": "'Then make a pebble into a weight. Grind it.' — 'எடைக் கல்லாக்கு' is not natural Tamil; should be 'எடைக் கல்லாக்கு' → 'எடைக் கல்லாக மாற்று'",
+  "find": "\"அப்போ ஒரு கல்லை எடைக் கல்லாக்கு. அரைத்துக்கோ.\"",
+  "replace": "\"அப்போ ஒரு கல்லை எடைக் கல்லாக மாற்று. அரைத்துக்கோ.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'Rohamita' is spelled 'ரோகமித' here; should match 'ரோகமிதா'",
+  "find": "ரோகமித அடுப்பங்கரையில் உட்கார்ந்தார்.",
+  "replace": "ரோகமிதா அடுப்பங்கரையில் உட்கார்ந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'It was the beginning of all the others' — 'மற்ற எல்லாத்துக்கும் அதுதான் தொடக்கம்' is fine, but 'You put it in one pan and the new stone in the other' is rendered as commands ('வைப்பாய்') where the English is general ('you put')",
+  "find": "அதை ஒரு தட்டில் வைப்பாய். புதுக் கல்லை மறு தட்டில் வைப்பாய். தட்டுகள் சமமாகத் தொங்கும் வரை அரைப்பாய்.",
+  "replace": "அதை ஒரு தட்டில் வைத்து, புதுக் கல்லை மறு தட்டில் வைத்து, தட்டுகள் சமமாகத் தொங்கும் வரை அரைக்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 18,
+  "why": "'You said yourself it is exactly twice the first' — 'முதல் கல்லை விடச் சரியாக இரண்டு மடங்குன்னு' is fine, but 'இரண்டாவது கல்' should be 'இரண்டாவது எடைக் கல்' for consistency",
+  "find": "உங்ககிட்ட இரண்டாவது கல் இருக்கே.",
+  "replace": "உங்ககிட்ட இரண்டாவது எடைக் கல் இருக்கே.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 19,
+  "why": "'How does a man weigh half a stone, when the only thing he has to weigh with is the stone itself?' — the Tamil 'எடை போடுவது' is repeated awkwardly and 'எடை போடுவதற்கு' should be 'எடை போட'",
+  "find": "ஒரு கல்லில் பாதியை எப்படி எடை போடுவது, எடை போடுவதற்கு அந்தக் கல் ஒன்றே இருந்தா?",
+  "replace": "ஒரு கல்லில் பாதியை எப்படி எடை போடுவது, எடை போட அந்தக் கல் ஒன்றே இருந்தா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'very nearly as handsome as the others' — 'மிக நெருக்கமான அழகுடன்' is not natural Tamil",
+  "find": "மற்றவற்றுக்கு மிக நெருக்கமான அழகுடன் இருந்தது",
+  "replace": "மற்றவற்றுக்கு ஏறக்குறைய அந்த அளவுக்கு அழகாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'in three weighings' — 'எடை போடல்களில்' is not a Tamil word",
+  "find": "மணலோடு, மூன்று எடை போடல்களில்.",
+  "replace": "மணலோடு, மூன்று முறை எடை போட்டுச் செய்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'a farmer who was sold a quarter measure' — the farmer buys, not sells; 'வாங்கிய' is right for the farmer, but the dealer who bought should be 'விற்ற'",
+  "find": "கால் அளவு வாங்கிய வியாபாரி, அதே காரணத்துக்காக",
+  "replace": "கால் அளவு விற்ற வியாபாரி, அதே காரணத்துக்காக",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'with the bar trembling level' — 'கட்டை நடுங்கிச் சமமாக நிற்க' is unclear; the bar of the balance",
+  "find": "ரோகமித அவர்களுக்கு நடுவே கட்டை நடுங்கிச் சமமாக நிற்க, இருவராலும் நம்பப்படவில்லை.",
+  "replace": "ரோகமிதா அவர்களுக்கு நடுவே தராசுக் கட்டை நடுங்கிச் சமமாக நிற்க, இருவராலும் நம்பப்படவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'the second tried against two of the first' — 'முதல் கல்லின் இரண்டோடு' is wrong; it means two of the first stone's weight",
+  "find": "இரண்டாவது கல்லை முதல் கல்லின் இரண்டோடு சோதித்ததை",
+  "replace": "இரண்டாவது கல்லை முதல் கல்லின் இரண்டு மடங்கோடு சோதித்ததை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'a river stone of her own, with a cross scratched on it' — the cross is left out",
+  "find": "ஒரு பெண் தன் சொந்த ஆற்றுக் கல்லைக் கொண்டு வந்தாள். அதில் ஒரு குறுக்குக் கீறல் இருந்தது.",
+  "replace": "ஒரு பெண் தன் சொந்த ஆற்றுக் கல்லைக் கொண்டு வந்தாள். அதில் ஒரு குறுக்குக் கீறல் கீறப்பட்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'proposed that true weights be fetched' — 'சொன்னார்' loses 'proposed'; and 'கிழக்கு மற்றும் மேற்கிலிருந்து' word order is awkward",
+  "find": "அருகில் உள்ள இரண்டு சந்தை ஊர்களிலிருந்து, கிழக்கு மற்றும் மேற்கிலிருந்து, உண்மையான எடைகளைக் கொண்டு வரச் சொன்னார்.",
+  "replace": "கிழக்கிலும் மேற்கிலும் உள்ள அருகில் உள்ள இரண்டு சந்தை ஊர்களிலிருந்து உண்மையான எடைகளைக் கொண்டு வர வேண்டும் என்று முன்மொழிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'each set in a padded box' — 'மெத்தென்ற பெட்டியில்' is fine, but 'ஒவ்வொன்றும்' should be 'ஒவ்வொன்றும் ஒரு' — minor; 'கம்பீரமான சங்க ஆள்' is not natural",
+  "find": "ஒவ்வொன்றையும் ஒரு கம்பீரமான சங்க ஆள் தூக்கி வந்தான்.",
+  "replace": "ஒவ்வொன்றையும் ஒரு கம்பீரமான சங்கத்து ஆள் தூக்கி வந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'Yours is light' — 'இலகு' alone is not natural; elsewhere 'இலகுவாக' is used",
+  "find": "\"உங்களுடையது இலகு,\" என்றார் கிழக்கிலிருந்து வந்தவர்.",
+  "replace": "\"உங்களுடையது இலகுவானது,\" என்றார் கிழக்கிலிருந்து வந்தவர்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "'Ours is the standard of the district' — 'தரம்' means quality, not standard weight",
+  "find": "\"எங்களுடையதுதான் இந்தப் பகுதியின் தரம்,\" என்றார் மேற்கிலிருந்து வந்தவர். \"உங்களுடையது கனம்.",
+  "replace": "\"எங்களுடையதுதான் இந்தப் பகுதியின் அளவுகோல்,\" என்றார் மேற்கிலிருந்து வந்தவர். \"உங்களுடையது கனமானது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 22,
+  "why": "'There never was a true one' — 'உண்மையானது என்று ஒன்றே இல்லை' is ungrammatical",
+  "find": "\"உண்மையானது என்று ஒன்றே இல்லை,\" என்றார்.",
+  "replace": "\"உண்மையானது என்று ஒன்றுமே இல்லை,\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'ஏதாவது ஆனால்' is a word-for-word rendering of 'if anything' and means nothing in Tamil",
+  "find": "ஏதாவது ஆனால், அவர்கள் விஷயத்தை இன்னும் மோசமாக்கியிருந்தார்கள்.",
+  "replace": "மாறாக, அவர்கள் விஷயத்தை இன்னும் மோசமாக்கியிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'எந்த ஞானத்தையும் தரவில்லை' misreads 'no wiser' as giving wisdom; the men left no wiser",
+  "find": "சந்தைக்கு அவர்கள் எந்த ஞானத்தையும் தரவில்லை.",
+  "replace": "சந்தையிலிருந்து அவர்கள் எந்த அறிவும் பெறாமலேயே திரும்பினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "spelling: புதுக் கல் should be புதுக் கல் → புதிய கல்",
+  "find": "புதுக் கல் குழியிலேயே இருந்தது.",
+  "replace": "புதிய கல் குழியிலேயே இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'கேட்டால்' placed after the verb reads awkwardly; 'when he is asked' belongs with the first clause",
+  "find": "ரோகமித அவற்றை உபயோகப்படுத்துவார், கேட்டால்.",
+  "replace": "கேட்டால் ரோகமிதா அவற்றை உபயோகப்படுத்துவார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'முடிவுக்கு அவரால் பொறுப்பு சொல்ல முடியாது' is not natural Tamil for 'cannot answer for the result'",
+  "find": "முடிவுக்கு அவரால் பொறுப்பு சொல்ல முடியாது என்று.",
+  "replace": "முடிவுக்கு அவரால் பொறுப்பேற்க முடியாது என்று.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'ஒரு கட்டையால் மூடப்பட்டிருக்கிறது' mistranslates 'with a peg' (a peg, not a plank)",
+  "find": "குழிக்கு இப்போது ஒரு கதவு இருக்கிறது. ஒரு கட்டையால் மூடப்பட்டிருக்கிறது.",
+  "replace": "குழிக்கு இப்போது ஒரு கதவு இருக்கிறது. அதில் ஒரு ஆப்பு இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'இருந்தாலும்' alone is incomplete; the English is 'if it is out at all'",
+  "find": "அந்தக் கல்லில் ஒரு முடி அளவு வித்தியாசம் இருக்கும், இருந்தாலும்.",
+  "replace": "அந்தக் கல்லில் ஒரு முடி அளவு வித்தியாசம் இருக்கும், அதுவும் இருந்தால்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'தனக்குக் கிடைத்த' makes Bhayila find the pebbles for herself; she brought them to Sundarika",
+  "find": "சிறிது காலம் கழித்து பயில தனக்குக் கிடைத்த மிகச் சிறந்த ஐந்து கற்களைக் கொண்டு வந்து கொடுத்தாள்.",
+  "replace": "சிறிது காலம் கழித்து பயில தனக்குக் கிடைத்த மிகச் சிறந்த ஐந்து கற்களைக் கொண்டு வந்து சுந்தரிகாவிடம் கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'கனமாக' (heavily) misreads 'gravely' (seriously)",
+  "find": "அப்பா அவற்றை மணலோடு, கனமாக, ஒவ்வொன்றாக எடை போடுகிறார்.",
+  "replace": "அப்பா அவற்றை மணலோடு, தீவிரமாக, ஒவ்வொன்றாக எடை போடுகிறார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'வெயில் காலத்தில்' means summer; 'dry season' is வறட்சிக் காலம்",
+  "find": "வெயில் காலத்தில் அப்பா அவளை மாமாவின் வண்டியில் அனுப்பினார்.",
+  "replace": "வறட்சிக் காலத்தில் அப்பா அவளை மாமாவின் வண்டியில் அனுப்பினார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'செட்' is English left in Tamil letters; a Tamil word is needed",
+  "find": "பழைய, நல்ல செட்.",
+  "replace": "பழைய, நல்ல தொகுப்பு.",
+  "kept": true
+ }
+]

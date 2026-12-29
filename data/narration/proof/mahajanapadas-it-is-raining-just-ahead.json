@@ -1,0 +1,106 @@
+[
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'got it wet' means they did not wet the mud, not that they themselves were not wet",
+  "find": "அவர்கள் நனைந்திருக்கவில்லை.",
+  "replace": "அவர்கள் அதை நனைக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'sweet on them' means he is fond of them, not 'sticking to them'",
+  "find": "அவனுக்கு அவற்றின் மேல் ஒட்டுதல்",
+  "replace": "அவனுக்கு அவற்றின் மேல் ஒரு பாசம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "grammar: plural verb with singular question 'யாராவது'",
+  "find": "யாராவது அப்படி ஒரு காற்றை உணர்ந்திருக்கிறீர்களா?",
+  "replace": "யாராவது அப்படி ஒரு காற்றை உணர்ந்திருக்கிறாரா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "grammar: plural verb with singular question 'யாராவது'",
+  "find": "யாராவது பார்த்திருக்கிறீர்களா?",
+  "replace": "யாராவது பார்த்திருக்கிறாரா?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'about midnight' means around midnight, not just before it",
+  "find": "நடுநிசிக்கு சற்று முன்னால்",
+  "replace": "நடுநிசி நேரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'They'd still got their loads on, with the ropes tied' — the loads were still tied on with ropes; the Tamil splits this into a stray fragment",
+  "find": "அவற்றின் மேல் சுமைகள் இன்னும் கட்டப்பட்டிருந்தன. கயிறுகள் கட்டியபடி.",
+  "replace": "அவற்றின் மேல் சுமைகள் கயிறுகளால் கட்டப்பட்டபடியே இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'They can't have got another half a day' means they could not have lasted another half day; the Tamil says they could not have travelled",
+  "find": "இன்னும் அரை நாள் கூட அவர்களால் போயிருக்க முடியாது.",
+  "replace": "இன்னும் அரை நாள் கூட அவர்களால் தாக்குப் பிடித்திருக்க முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'since it was no use to anybody there' means it was of no use to anyone there, not that it would be useless there",
+  "find": "ஏனென்றால் அங்கே அது யாருக்கும் பயன்படாது",
+  "replace": "ஏனென்றால் அங்கே அது யாருக்கும் பயன்படவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: the birds' shadows were going over the sand like fish, not that the shadows went like fish",
+  "find": "மணலின் மேல் மீன்களைப் போல நிழல்கள் போயின",
+  "replace": "மணலின் மேல் மீன்களைப் போல அவற்றின் நிழல்கள் போயின",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'brown' is brown, not muddy-coloured",
+  "find": "கலங்கிய நிறம்",
+  "replace": "பழுப்பு நிறம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'sweating a bit' means a little moisture was beading on it, not that it was sweating",
+  "find": "ஒன்று கொஞ்சம் வியர்வை போட்டிருந்தது",
+  "replace": "ஒன்றில் கொஞ்சம் ஈரம் படிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong word: 'chip out of its rim' is a chipped rim, not 'சிப்பு'",
+  "find": "விளிம்பில் சிப்பு உடைந்த பானை வந்தது",
+  "replace": "விளிம்பு உடைந்த பானை வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'they would have been the first to pick up a stone' is a guess about what they would have done, not a statement that they were the first",
+  "find": "கல்லை முதலில் எடுத்தவர்கள் அவர்கள்தான்",
+  "replace": "கல்லை முதலில் எடுத்திருப்பவர்கள் அவர்கள்தான்",
+  "kept": true
+ }
+]

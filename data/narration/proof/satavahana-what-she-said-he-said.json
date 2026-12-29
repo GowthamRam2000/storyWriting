@@ -1,0 +1,354 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "Puse is translating her uncle's words; 'I have never seen' should be 'he has never seen'",
+  "find": "இவ்வளவு நுட்பமாக வெண்கலம் செய்ததை நான் பார்த்ததே இல்லை என்று சொல்கிறார்",
+  "replace": "இவ்வளவு நுட்பமாக வெண்கலம் செய்ததைத் தாம் பார்த்ததே இல்லை என்று சொல்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'a pity' is 'வருத்தம்/குறை'; 'குறை' alone is vague, and 'வேகவைத்த ஆட்டுத் தலை' should be 'ஆட்டின் தலை'",
+  "find": "வேகவைத்த ஆட்டுத் தலை போன்ற முகம் கொண்ட ஒருவனுக்குத் துணி வியாபாரியின் கண் வியக்கத்தக்க அளவு நல்லது; ஆனால் அவனுடைய துணியைச் சிலந்திகள் நெய்திருப்பது ஒரு குறை",
+  "replace": "வேகவைத்த ஆட்டின் தலை போன்ற முகம் கொண்ட ஒருவனுக்குத் துணி வியாபாரியின் கண் வியக்கத்தக்க அளவு நல்லது; ஆனால் அவனுடைய துணியைச் சிலந்திகள் நெய்திருப்பது ஒரு வருத்தம்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'fishy fingers' means suspicious/smelling of fish; 'மீன் வாசனை விரல்களை' is not natural Tamil",
+  "find": "வெள்ளையில் தன் மீன் வாசனை விரல்களை வைக்காமல் இருக்கச் சொல்லுங்கள்",
+  "replace": "வெள்ளையில் தன் மீன் வாடை பிடித்த விரல்களை வைக்காமல் இருக்கச் சொல்லுங்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'when it came down the pass' — the pass is left out",
+  "find": "மேட்டுச் சமவெளியின் நெசவாளர்களிடமிருந்து துணி வந்தால் வாங்குவார்",
+  "replace": "மேட்டுச் சமவெளியின் நெசவாளர்களிடமிருந்து துணி கணவாய் வழியாகக் கீழே வந்தால் வாங்குவார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 21,
+  "why": "'a bladder of wind' is an insult meaning a bag of wind; 'காற்றுப் பையன்' changes it to a boy",
+  "find": "மாமாவைக் காற்றுப் பையன் என்றான்",
+  "replace": "மாமாவைக் காற்றுப் பை என்றான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'the hands of a man who understands cloth' is said of Setapharana, not of the uncle",
+  "find": "துணி புரிந்தவரின் கைகள் — அதைத்தான் என்னைப் பற்றி அவன் சொன்னான் என்று நினைக்கிறேன்",
+  "replace": "துணி புரிந்தவனின் கைகள் — அதைத்தான் அவனைப் பற்றி நான் சொன்னேன் என்று நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong person: 'What did she tell him?' is asked of the girl, not 'what did she tell you'",
+  "find": "அவ உனக்கு என்ன சொன்னா?",
+  "replace": "அவ அவருக்கு என்ன சொன்னா?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong person: the mother said 'fish' to Setapharana, not to the girl",
+  "find": "மீனு என்றா.",
+  "replace": "மீனு என்றாளாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "wrong name: the aunt is Kantika, not கந்திக",
+  "find": "கந்திக, வா, இதைப் பார்",
+  "replace": "கந்திகா, வா, இதைப் பார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong name: the aunt is Kantika, not கந்திக",
+  "find": "கந்திக சிறியவள்",
+  "replace": "கந்திகா சிறியவள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 23,
+  "why": "wrong name: the aunt is Kantika, not கந்திக",
+  "find": "என்றாள் கந்திக புசேவிடம்",
+  "replace": "என்றாள் கந்திகா புசேவிடம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 25,
+  "why": "wrong name: the aunt is Kantika, not கந்திக",
+  "find": "என்றாள் கந்திக.",
+  "replace": "என்றாள் கந்திகா.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong name spelling; the name is Setapharana",
+  "find": "சேதபரண நீளமாகப் பதில் சொல்வார்",
+  "replace": "சேதபரணா நீளமாகப் பதில் சொல்வார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong name spelling; the name is Setapharana",
+  "find": "சேதபரண வயிறு குலுங்கச் சிரிப்பார்",
+  "replace": "சேதபரணா வயிறு குலுங்கச் சிரிப்பார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "wrong name spelling; the name is Setapharana",
+  "find": "சேதபரண கடற்கரையிலிருந்து",
+  "replace": "சேதபரணா கடற்கரையிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "wrong name spelling; the name is Kantika",
+  "find": "சிறந்த சமையல்காரி கந்திக.",
+  "replace": "சிறந்த சமையல்காரி கந்திகா.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 21,
+  "why": "'very gently' is மிக மெதுவாக (slowly); should be மிக மென்மையாக",
+  "find": "மிக மெதுவாக ஒரு தட்டைக்",
+  "replace": "மிக மென்மையாக ஒரு தட்டைக்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'open-sea weather' misread as 'weather open to the sea'; the ship sailed in the last spell of weather fit for the open sea",
+  "find": "கப்பல் கடலுக்குத் திறந்த வானிலையின் கடைசி நாளில் புறப்பட்டது",
+  "replace": "கப்பல் கடலுக்குச் சாதகமான வானிலையின் கடைசி நாளில் புறப்பட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'since he owed for nothing and might buy again' — the uncle's hope is that the fool may buy again; the Tamil splits it into a flat statement",
+  "find": "அவன் கடன் எதுவும் இல்லை. மறுபடி வாங்கவும் வாய்ப்பிருக்கிறது.",
+  "replace": "அவனுக்குக் கடன் எதுவும் இல்லை; மறுபடியும் வாங்கக்கூடும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'get her breath' means to recover, not to gasp for breath",
+  "find": "புசேவுக்கு மூச்சு வாங்க முழு வருடம் கிடைத்தது",
+  "replace": "புசேவுக்கு மூச்சுவிட முழு வருடம் கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "word-for-word rendering of 'I am glad to see you' means nothing in Tamil",
+  "find": "\"நான். சந்தோஷமாக. இருக்கிறேன். உங்களைப். பார்த்ததில்.\"",
+  "replace": "\"உங்களைப். பார்த்ததில். எனக்கு. சந்தோஷம்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'How much' is a question; the Tamil is a bare phrase",
+  "find": "\"எவ்வளவு.\"",
+  "replace": "\"எவ்வளவு. வேண்டும்.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'you can go and play' — the Tamil reads as permission given now, not as the result by the time he sails",
+  "find": "நீ போய் விளையாடலாம்.",
+  "replace": "அப்புறம் நீ போய் விளையாடலாம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'check her by' — the cook is there to verify her words, not to check her",
+  "find": "கப்பலில் சமையல்காரன் இருப்பதால் அவன் அவளைச் சரிபார்த்துவிடுவான்",
+  "replace": "கப்பலில் சமையல்காரன் இருப்பதால் அவன் அவள் சொல்வதைச் சரிபார்த்துவிடுவான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'done' in a bargain is the settled price, not 'finished'",
+  "find": "மலிவு, விலை உயர்ந்தது, முடிந்தது",
+  "replace": "மலிவு, விலை உயர்ந்தது, ஒப்புக்கொண்டேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'leaned forward' rendered twice, the first time as 'sat leaning back'",
+  "find": "கப்பல் முதலாளி இனி சாய்ந்து உட்கார்ந்து அவளுக்காகக் காத்திருக்கவில்லை. பெரிய தலையைச் சாய்த்துக்கொண்டு முன்னால் சாய்ந்தார்.",
+  "replace": "கப்பல் முதலாளி இனி சாய்ந்து உட்கார்ந்து அவளுக்காகக் காத்திருக்கவில்லை. பெரிய தலையைச் சாய்த்துக்கொண்டு முன்னால் குனிந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 18,
+  "why": "'bilge' is the foul water at the bottom of a ship, not a smell",
+  "find": "கப்பலடி நாற்றம்",
+  "replace": "கப்பலடித் தண்ணீர்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 21,
+  "why": "'a dry day' is a day without rain, not a day of drought",
+  "find": "வறட்சியான நாள்",
+  "replace": "மழையில்லாத நாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'hot still morning' is a hot, windless morning; 'வெயில் நின்ற' means the sun stood still",
+  "find": "வெயில் நின்ற ஒரு காலையில்",
+  "replace": "வெயிலும் வெப்பமுமாகக் காற்று அடங்கிய ஒரு காலையில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'the finest' describes the white cloth, not the price; 'அதுவே சிறந்தது' reads as 'that was the best'",
+  "find": "வெள்ளைத் துணியின் விலை. அதுவே சிறந்தது. இருபது மூட்டை.",
+  "replace": "வெள்ளைத் துணியின் விலை. அதுவே மிகச் சிறந்த துணி. இருபது மூட்டை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'cannot quite meet you' means cannot agree to your price; 'பொருந்த முடியவில்லை' is wrong",
+  "find": "என் மாமா உங்களுக்கு முழுமையாகப் பொருந்த முடியவில்லை என்று வருந்துகிறார்; நீங்கள் யோசிக்க முடியுமா...",
+  "replace": "என் மாமாவால் உங்கள் விலைக்கு ஒப்புக்கொள்ள முடியவில்லை என்று வருந்துகிறார்; நீங்கள் யோசிக்க முடியுமா...",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'closed his hand in the air and tucked it under his arm' — 'கையைக் காற்றில் மூடி' is not Tamil; the hand is closed in the air",
+  "find": "கையைக் காற்றில் மூடி, கக்கத்தின் கீழ் வைத்தான்",
+  "replace": "காற்றில் கையை மூடி, கக்கத்தின் கீழ் வைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'quite softly' is a soft voice, not slow speech",
+  "find": "என்றார் யவன மொழியில், மிக மெதுவாக,",
+  "replace": "என்றார் யவன மொழியில், மிக மென்மையாக,",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'him' refers to the shipmaster, so 'அவனிடம்' should be 'அவரிடம்'",
+  "find": "இப்போது அவனிடம் என்ன சொன்னாய்?",
+  "replace": "இப்போது அவரிடம் என்ன சொன்னாய்?",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "'to prove otherwise' means to prove the opposite; 'அதற்கு மாற்றாக' is wrong",
+  "find": "அதற்கு மாற்றாக நிரூபிக்க சேதபரணவிடம் போதுமான மொழி அறிவு இல்லை.",
+  "replace": "அது உண்மையல்ல என்று நிரூபிக்க சேதபரணவிடம் போதுமான மொழி அறிவு இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'stayed on his' means he stayed sitting on his own bale, not 'was in his bale'",
+  "find": "சேதபரண தன் மூட்டையிலேயே இருந்தார்",
+  "replace": "சேதபரணா தன் மூட்டையிலேயே உட்கார்ந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong person: she told him that HE looked forward to seeing it",
+  "find": "அதைப் பார்க்க ஆவலாக இருக்கிறார் என்று நான் அவரிடம் சொன்னேன்",
+  "replace": "அதைப் பார்க்க ஆவலாக இருக்கிறீர்கள் என்று நான் அவரிடம் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'begged him to examine it' is not 'told him to look as closely as he likes'",
+  "find": "அதை எவ்வளவு நெருக்கமாக வேண்டுமானாலும் பார்க்கச் சொல்கிறார் என்று நான் சொன்னேன்",
+  "replace": "அதை நன்றாகப் பரிசோதித்துப் பார்க்கும்படி கெஞ்சினார் என்று நான் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: he was called too fat for any loom, not 'the fattest of all looms'",
+  "find": "மேட்டுச் சமவெளியில் எந்தத் தறிக்கும் மிகக் கொழுத்தவன் என்று தன்னைச் சொன்னதைக் கேட்ட சேதபரண",
+  "replace": "மேட்டுச் சமவெளியில் எந்தத் தறிக்கும் தான் மிகக் கொழுத்தவன் என்று சொன்னதைக் கேட்ட சேதபரணா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'more than I looked for' is 'I expected more', not 'this is more than expected'",
+  "find": "கப்பலடி நாற்றம் அடிக்கிற ஒருவனிடமிருந்து எதிர்பார்த்ததை விட இது அதிகம் என்ற வார்த்தைகளைக் கேட்டபோது",
+  "replace": "கப்பலடித் தண்ணீர் நாற்றம் அடிக்கிற ஒருவனிடமிருந்து இதைவிட அதிகம் எதிர்பார்த்தேன் என்ற வார்த்தைகளைக் கேட்டபோது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "wrong meaning: the uncle heard that the guest thought the dish tasted like a hot coal",
+  "find": "கந்திகவின் சிறந்த உணவு கரிக்கும் நெருப்புக் கட்டி போல இருந்ததாகவும், மீனை எல்லாம் எலும்பு என்று ஓரத்திற்குத் தள்ளிவிட்டதாகவும் மாமா கேட்டார்",
+  "replace": "கந்திகாவின் சிறந்த உணவு கரிக்கும் நெருப்புக் கட்டி போல இருந்ததாகவும், மீனை எல்லாம் எலும்பு என்று ஓரத்திற்குத் தள்ளிவிட்டதாகவும் தன் விருந்தாளி நினைத்ததாக மாமா கேட்டார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "wrong meaning: 'go so long without shouting' is about duration, not about hearing him not shout",
+  "find": "இவ்வளவு நேரம் அவர் கத்தாமல் இருப்பதைக் கேட்டதே இல்லை",
+  "replace": "இவ்வளவு நேரம் அவர் கத்தாமல் இருப்பதைப் பார்த்ததே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "wrong meaning: 'the whole time' is not 'for two years'",
+  "find": "இப்படி இரண்டு வருஷமா அவரைப் பன்றி என்று திட்டிக்கொண்டிருந்த ஒருவருக்கு",
+  "replace": "இப்படி எல்லா நேரமும் அவரைப் பன்றி என்று திட்டிக்கொண்டிருந்த ஒருவருக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 22,
+  "why": "wrong word: 'scales' here are the ship's scales, not a weighing balance",
+  "find": "தராசை மெச்சிய இன்னொருவனையே சந்தித்தார்",
+  "replace": "அவருடைய தராசை மெச்சிய இன்னொருவனையே சந்தித்தார்",
+  "kept": true
+ }
+]

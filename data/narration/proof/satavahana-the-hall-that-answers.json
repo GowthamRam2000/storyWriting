@@ -1,0 +1,466 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'for a sweet' is not 'இனிப்புக்கு' (for a sweet thing); it means 'in exchange for a sweet'",
+  "find": "இனிப்புக்கு, அது ஆலோசனை தருகிறது",
+  "replace": "ஒரு இனிப்புக்கு அது ஆலோசனை தருகிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'cliff' is a steep rock face, not 'பாறை முகடு' (mountain peak)",
+  "find": "இந்த மண்டபம் ஒரு பாறை முகடாக இருந்தது",
+  "replace": "இந்த மண்டபம் ஒரு செங்குத்தான பாறையாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'a hole in the cliff' — the hole is in the rock face, not 'பாறையின் ஒரு துளை'",
+  "find": "ஆறு ஆட்கள் உயரம் உள்ள பாறையின் ஒரு துளையாக இருந்தது",
+  "replace": "ஆறு ஆட்கள் உயரம் உள்ள பாறையில் ஒரு துளையாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'unfinished mound' is 'முடியாத மேடு' (a mound that cannot be done); should be 'முடிக்கப்படாத மேடு'",
+  "find": "முடியாத மேட்டுக்குப் பின்னால்",
+  "replace": "முடிக்கப்படாத மேட்டுக்குப் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'They will chant in here' — 'சொல்வார்கள்' means 'they will say'; should be 'மந்திரம் சொல்வார்கள்' or 'ஓதுவார்கள்'",
+  "find": "இங்கே அவர்கள் சொல்வார்கள்",
+  "replace": "இங்கே அவர்கள் ஓதுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'forty men for every ten' — 'பத்து பேருக்கு நாற்பது பேர் போல' is correct in sense but 'ஒலிக்கும்' should be 'ஒலிப்பார்கள்'",
+  "find": "பத்து பேருக்கு நாற்பது பேர் போல ஒலிக்கும்",
+  "replace": "பத்து பேருக்கு நாற்பது பேர் போல ஒலிப்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "wrong meaning: 'rapped the grey lump with his knuckles' — 'முழங்கையால்' is elbow, not knuckles",
+  "find": "சாம்பல் கட்டியை முழங்கையால் தட்டினார்",
+  "replace": "சாம்பல் கட்டியை விரல் மூட்டுகளால் தட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'scaffold' is சாரம், not சாரத்தின்; the phrase 'laid on the bottom step of the scaffold' is missing the scaffold word correctly — here 'சாரத்தின் கீழ்ப் படியில்' is fine, but 'அவள் தானியத்தின் கடைசிப் பகுதியுடன்' is a mistranslation of 'the last of her grain'",
+  "find": "அவள் தானியத்தின் கடைசிப் பகுதியுடன்",
+  "replace": "அவள் தானியத்தில் மீதியிருந்ததை வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'cutters' (stone-cutters) rendered as வெட்டிகள், which means 'cutters' in a wrong sense; should be கல்லுளிகள்/கல் வெட்டிகள்",
+  "find": "வெட்டிகள் கீழே போய்விட்டபோது",
+  "replace": "கல் வெட்டிகள் கீழே போய்விட்டபோது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'a cake of sweet sesame' — எள் இனிப்பு அப்பம் is awkward; the story uses எள் அப்பம் later, so keep one word",
+  "find": "ஒரு எள் இனிப்பு அப்பம் வைப்பது",
+  "replace": "ஒரு எள் அப்பம் வைப்பது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'where Sihila put him' — சிகில சொன்ன இடத்தில் means 'where Sihila said', not 'put'",
+  "find": "சிகில சொன்ன இடத்தில் நின்று",
+  "replace": "சிகில நிற்க வைத்த இடத்தில் நின்று",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "word order makes the grandfather's saying unclear; 'remembered something his grandfather used to say' should read naturally",
+  "find": "தனக்குத் தெரியாத ஒன்றை யாராவது கேட்டால் தாத்தா எப்போதும் சொல்வார், அது அவனுக்கு நினைவு வந்தது.",
+  "replace": "தனக்குத் தெரியாத ஒன்றை யாராவது கேட்டால் தாத்தா எப்போதும் சொல்வார் என்ற ஒன்று அவனுக்கு நினைவு வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 23,
+  "why": "'it had told him to hurry' — அவசரப்படச் சொன்னது lacks the subject 'it' clearly; also 'yoking up' = எருதுகளைப் பூட்டுவது is fine",
+  "find": "அவசரப்படச் சொன்னது, விடியும் முன்பே அவன் எருதுகளைப் பூட்டிக்கொண்டிருப்பான்.",
+  "replace": "அவசரப்படச் சொன்னது, விடியும் முன்பே தான் எருதுகளைப் பூட்டிக்கொண்டிருப்பதாகச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'grew skilful' means became skilful, not grew up",
+  "find": "ஜயில திறமையாக வளர்ந்தான்",
+  "replace": "ஜயில திறமையாக ஆனான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'the cutters' are the stone cutters; 'வெட்டிகள்' alone is unclear and inconsistent with earlier 'கல் வெட்டிகள்'",
+  "find": "வெட்டிகள் அவனை \"ஏய்\" என்று கூப்பிட்டு",
+  "replace": "கல் வெட்டிகள் அவனை \"ஏய்\" என்று கூப்பிட்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'at the tip' means at the top of the scaffold, not 'கொட்டும் இடத்தில்'",
+  "find": "கொட்டும் இடத்தில் தனியாகக் குரலைப் பயிற்சி செய்யத் தொடங்கினான்",
+  "replace": "உச்சியில் தனியாகக் குரலைப் பயிற்சி செய்யத் தொடங்கினான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'shovelled' is shovelling rubble, not 'அள்ளும்போது' alone; keep the sense of shovelling",
+  "find": "அள்ளும்போது சொற்களை யோசித்தான்",
+  "replace": "மண்ணை அள்ளும்போது சொற்களை யோசித்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'She waited... doing nothing, as she had been told' — the Tamil splits the sentence so 'சொன்னபடி எதுவும் செய்யாமல்' dangles; join it naturally",
+  "find": "நீர்த்தொட்டியின் அருகில் இருந்த ஓய்வு விடுதியில் ஆறு நாள் உட்கார்ந்திருந்தாள். சொன்னபடி எதுவும் செய்யாமல்.",
+  "replace": "சொன்னபடி எதுவும் செய்யாமல், நீர்த்தொட்டியின் அருகில் இருந்த ஓய்வு விடுதியில் ஆறு நாள் உட்கார்ந்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'what if she had been meaning to carry him on... and stopped because of you?' — the Tamil 'உன்னால நின்னுட்டா என்ன ஆகுறது' is garbled and does not convey 'stopped because of you'",
+  "find": "அவள் குழந்தையைத் தூக்கிக்கொண்டு நதிக்கரை ஊர்ல இருக்கிற வைத்தியரிடம் போகலாம்னு இருந்திருந்தா, உன்னால நின்னுட்டா என்ன ஆகுறது?",
+  "replace": "அவள் குழந்தையைத் தூக்கிக்கொண்டு நதிக்கரை ஊர்ல இருக்கிற வைத்தியரிடம் போகலாம்னு இருந்திருந்து, உன்னால நின்னுட்டா என்ன ஆகும்?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'rubble' is broken stone, not 'கல்' alone; earlier pages used 'கல்' for stone; use 'கற்கள்' or 'இடிபாடு'",
+  "find": "நீ கல்லைச் சுமக்கிற ஒரு பையன்",
+  "replace": "நீ இடிபாடுகளைச் சுமக்கிற ஒரு பையன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'She went down the steps without her half of the evening's cakes' — the Tamil omits 'she' as subject and reads awkwardly; also 'அன்று மாலை' should attach to the cakes",
+  "find": "அன்று மாலை அப்பங்களில் தன் பாதியை எடுத்துக்கொள்ளாமல் படிகளில் இறங்கிப் போனாள்.",
+  "replace": "அவள் அன்று மாலை அப்பங்களில் தன் பாதியை எடுத்துக்கொள்ளாமல் படிகளில் இறங்கிப் போனாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "Sihila is the one who brought the travellers to the door; the Tamil says Nandaka did",
+  "find": "வழிப்போக்கர்களை வாசல் வரை அழைத்து வந்தான். சிகில உள்ளே வரவில்லை.",
+  "replace": "சிகில வழிப்போக்கர்களை வாசல் வரை அழைத்து வந்தாள். அவள் உள்ளே வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "Jayila is a woman; the Tamil uses the masculine verb",
+  "find": "சாரத்தின் வழியாக ஜயில அதை அறிந்தான்",
+  "replace": "சாரத்தின் வழியாக ஜயில அதை அறிந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'scaffold' is the wooden frame, not a 'சாரம்'",
+  "find": "சாரத்தின் வழியாக",
+  "replace": "சாரக்கட்டின் வழியாக",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "ஜயில வாய் திறந்தான்",
+  "replace": "ஜயில வாய் திறந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "அவனுக்கு அலுப்பு வந்திருந்தது",
+  "replace": "அவளுக்கு அலுப்பு வந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "கொண்டு போயிருக்கிறானே ஜயில",
+  "replace": "கொண்டு போயிருக்கிறாளே ஜயில",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "அவனுக்குத் தோன்றியது",
+  "replace": "அவளுக்குத் தோன்றியது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "கொடுத்தான்",
+  "replace": "கொடுத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "ஜயில மேட்டைச் சுற்றி வந்தான்",
+  "replace": "ஜயில மேட்டைச் சுற்றி வந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "அவனுக்குத் தெரியவில்லை",
+  "replace": "அவளுக்குத் தெரியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "அரிசித் துணியை எடுத்தான்",
+  "replace": "அரிசித் துணியை எடுத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "Jayila is a woman; masculine verb forms",
+  "find": "அவன் இப்போது விற்ற எருதுகளால்",
+  "replace": "அவள் இப்போது விற்ற எருதுகளால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'came back before them' is not 'before the rains'",
+  "find": "மழைக்கு முன்பே நந்தக திரும்பி வந்தான்.",
+  "replace": "அவர்களுக்கு முன்பே நந்தக திரும்பி வந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'scaffold' should be the same word as elsewhere (சாரக்கட்டு), not சாரம்",
+  "find": "பானையைச் சாரத்தின் அடியில் வைத்து",
+  "replace": "பானையைச் சாரக்கட்டின் அடியில் வைத்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'my quarter' means his share, not a quarter share",
+  "find": "என் கால்பங்கு வாங்கப்பட்டது.",
+  "replace": "என் பங்கு வாங்கப்பட்டது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "Jayila is a girl; feminine verb needed",
+  "find": "ஜயில அதற்கு நன்றி சொன்னான்.",
+  "replace": "ஜயில அதற்கு நன்றி சொன்னாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'the voice' is the hall's voice, not his own",
+  "find": "அந்த நேரத்தில் தன் குரலை அவனால் நம்ப முடியவில்லை.",
+  "replace": "அந்த நேரத்தில் அந்தக் குரலை அவளால் நம்ப முடியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'unfinished mound' must match the earlier fix முடிக்கப்படாத மேட்டு",
+  "find": "முடியாத மேட்டுக்குச் செலுத்திய காணிக்கை",
+  "replace": "முடிக்கப்படாத மேட்டுக்குச் செலுத்திய காணிக்கை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'cutters' should be கல் வெட்டிகள் as fixed earlier",
+  "find": "வெட்டிகள் மலையின் உள்ளே உலர்ந்தபடி",
+  "replace": "கல் வெட்டிகள் மலையின் உள்ளே உலர்ந்தபடி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'left them on the hill' — the bales, not the carts",
+  "find": "வணிகர் கயிறுகளை அறுத்து வண்டிகளை மலையிலேயே விட்டுட்டு",
+  "replace": "வணிகர் கயிறுகளை அறுத்து கட்டுகளை மலையிலேயே விட்டுட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'cutters' should be கல் வெட்டிகள்",
+  "find": "வெட்டிகள் போன பிறகு, மாலையில்",
+  "replace": "கல் வெட்டிகள் போன பிறகு, மாலையில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "Jayila is a girl; feminine verb needed",
+  "find": "ஜயில மேட்டுக்குப் பின்னால் குளிர்ந்த பாறையில் நெற்றியை வைத்து உட்கார்ந்திருந்தான்.",
+  "replace": "ஜயில மேட்டுக்குப் பின்னால் குளிர்ந்த பாறையில் நெற்றியை வைத்து உட்கார்ந்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "word order: 'until he was standing where the ploughman could see him' — the Tamil says the ploughman stood to see him",
+  "find": "உழவன் அவனைப் பார்க்கும்படி நின்றான்.",
+  "replace": "உழவன் அவனைப் பார்க்கும்படி அவன் நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I carry the rubble out' — rubble is இடிபாடுகள், as fixed earlier",
+  "find": "நான் கல்லை வெளியே சுமந்து வர்றேன்.",
+  "replace": "நான் இடிபாடுகளை வெளியே சுமந்து வர்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'for cakes' — the cakes are அப்பங்கள், as fixed earlier",
+  "find": "அப்பங்களுக்காக.",
+  "replace": "அப்பங்களுக்காகத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'the master' is Mulaka, called தலைவர் here but மூலக elsewhere; keep one word",
+  "find": "தலைவர் கடைசி வரை ஒரு வார்த்தை பேசாமல் கேட்டார்.",
+  "replace": "மூலக கடைசி வரை ஒரு வார்த்தை பேசாமல் கேட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'a small grey heap of lead coins' — the heap is of coins, not grey-coloured",
+  "find": "யானைப் படம் பொறித்த ஈயக் காசுகளின் ஒரு சிறிய சாம்பல் நிறக் குவியல் ஆனது.",
+  "replace": "யானைப் படம் பொறித்த ஈயக் காசுகளின் ஒரு சிறிய குவியல் ஆனது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "'rubble to carry' — rubble is இடிபாடுகள், as fixed earlier",
+  "find": "கூரை முடியுற வரைக்கும் சுமக்கக் கல் இருக்கு.",
+  "replace": "கூரை முடியுற வரைக்கும் சுமக்க இடிபாடுகள் இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'கைப்பிடிச் சுவர்' means a parapet wall; the English is a railing round the dome",
+  "find": "சுற்றிலும் ஒரு கைப்பிடிச் சுவருடன் ஒரு குறையற்ற குவிமாடமாக",
+  "replace": "சுற்றிலும் ஒரு கைப்பிடியுடன் ஒரு குறையற்ற குவிமாடமாக",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'சொல்லத் தொடங்கினார்கள்' is 'began to say'; the monks began to chant (ஓதத் தொடங்கினார்கள்)",
+  "find": "உட்கார்ந்து சொல்லத் தொடங்கினார்கள்",
+  "replace": "உட்கார்ந்து ஓதத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'வெட்டி' alone means a liar; the story's word for a cutter is 'கல் வெட்டி'",
+  "find": "தினமும் திட்டிக்கொண்டிருந்த ஒரு வெட்டி வாய் திறந்தபடி",
+  "replace": "தினமும் திட்டிக்கொண்டிருந்த ஒரு கல் வெட்டி வாய் திறந்தபடி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'சுரங்களை' means tunnels; the English is 'long notes' (நீண்ட சுரங்களை → நீண்ட சுரங்களை is wrong, should be நீண்ட சுரங்களை? no: notes = சுரங்கள் is wrong; use 'நீண்ட ஒலிகளை')",
+  "find": "நீண்ட சுரங்களைக் கூரையின் எந்தக் குழி எடுத்துக்கொள்கிறது",
+  "replace": "நீண்ட ஒலிகளைக் கூரையின் எந்தக் குழி எடுத்துக்கொள்கிறது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'சொல்லுதல்' is not the chant; earlier pages use 'ஓதுதல்'",
+  "find": "சொல்லுதல் மிக ஆழமான சுரத்துக்கு இறங்கி",
+  "replace": "ஓதுதல் மிக ஆழமான சுரத்துக்கு இறங்கி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'ஹம் செய்ததில்லை' is English 'hum' in Tamil letters; use a Tamil word",
+  "find": "அங்கே அவன் ஹம் செய்ததில்லை",
+  "replace": "அங்கே அவன் மூக்குச் சுரத்தில் ஒலி எழுப்பியதில்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'கல்லைச் சுமந்தான்' — the story's word for rubble is 'இடிபாடுகள்'",
+  "find": "அவன் ஜயிலவுடன் கல்லைச் சுமந்தான்",
+  "replace": "அவன் ஜயிலவுடன் இடிபாடுகளைச் சுமந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'சொல்லுதல் முடிந்தது' — the chant ended; use 'ஓதுதல்'",
+  "find": "சொல்லுதல் முடிந்தது. கடைசி சுரம்",
+  "replace": "ஓதுதல் முடிந்தது. கடைசி சுரம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'தலையில் இல்லாத ஒரு கூடை' reads 'a basket not on the head'; the English is 'a basket that was not there'",
+  "find": "தலையில் இல்லாத ஒரு கூடையைத் தூக்குவது போலக் குனிந்தான்",
+  "replace": "அங்கே இல்லாத ஒரு கூடையைத் தூக்குவது போலக் குனிந்தான்",
+  "kept": true
+ }
+]

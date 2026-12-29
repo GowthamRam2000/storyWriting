@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "kilt is a garment, not a towel; 'துண்டை' means towel",
+  "find": "துண்டைக் கழற்றி மடித்து வைத்தான்",
+  "replace": "கில்ட்டைக் கழற்றி மடித்து வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong word: 'தார்' means tar, but 'pitch' here is the black resin; the man is the pitch man",
+  "find": "அது தார் ஆள். தார் தண்ணீரைக் கெடுக்கிறதா",
+  "replace": "அது தார் விற்பவன். தார் தண்ணீரைக் கெடுக்கிறதா",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "same wrong word for pitch",
+  "find": "என்றார் தார் ஆள்.",
+  "replace": "என்றார் தார் விற்பவன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'kilt' was translated as 'துண்டு' (cloth/towel); the earlier page already fixed it as 'கில்ட்'",
+  "find": "நல்ல துண்டை உடுத்திக்கொண்டு",
+  "replace": "நல்ல கில்ட்டை உடுத்திக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the pitch man is a tar seller; earlier pages fixed him as தார் விற்பவன், so keep one word",
+  "find": "தார் ஆள் வானத்தைப் பார்த்துக்கொண்டிருந்தார்.",
+  "replace": "தார் விற்பவன் வானத்தைப் பார்த்துக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "same name for the pitch man as fixed earlier",
+  "find": "என்றார் தார் ஆள். \"நான் அதை ருசி பார்த்துக்கொண்டிருந்தேன்.\"",
+  "replace": "என்றார் தார் விற்பவன். \"நான் அதை ருசி பார்த்துக்கொண்டிருந்தேன்.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the English says the missing part is shaped like him; the Tamil says 'as much as I got in', which is a different meaning",
+  "find": "அது… நான் இறங்கின அளவுக்கு. போன பகுதி.",
+  "replace": "அது… நான் இறங்கின உருவத்தில் இருக்கு. போன பகுதி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'warm' is not 'burning hot'; 'சூடாக' means hot, should be 'வெதுவெதுப்பாக'",
+  "find": "செங்கல்கள் சூடாக இருந்தன.",
+  "replace": "செங்கல்கள் வெதுவெதுப்பாக இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'lying flat on her front' is lying on her stomach, not 'வயிற்றில் படுத்து' (which reads oddly); 'குப்புறப் படுத்து' is natural",
+  "find": "கேஷ் வயிற்றில் படுத்து, கன்னத்தை செங்கலில் வைத்திருந்தாள்.",
+  "replace": "கேஷ் குப்புறப் படுத்து, கன்னத்தை செங்கலில் வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'bobbed' means dipped under briefly, not 'ஒரு மூச்சு மூழ்கினாள்' (a breath sank)",
+  "find": "கண்களை மூடி, ஒரு மூச்சு மூழ்கினாள்.",
+  "replace": "கண்களை மூடி, ஒரு நொடி மூழ்கினாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'pitch man' and 'jar woman' should match the earlier fix 'தார் விற்பவன்'; 'குடம் பெண்' is not natural Tamil",
+  "find": "தார் ஆள் குடம் பெண்ணை முத்தமிட்டார்.",
+  "replace": "தார் விற்பவன் குடம் விற்பவளை முத்தமிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'fingernail' is 'நகம்', not 'நகக்கண்' (cuticle)",
+  "find": "அது நகக்கண் அளவு தடிமன்.",
+  "replace": "அது நகம் அளவு தடிமன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'folded very tight' — arms folded, not tied; 'கட்டியிருந்தார்' is wrong verb and gender",
+  "find": "அதற்கு மேலே பர்ராவின் கைகள், மிக இறுக்கமாகக் கட்டியிருந்தார்.",
+  "replace": "அதற்கு மேலே பர்ராவின் கைகள், மிக இறுக்கமாகக் கட்டியிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'in front of the whole city' means with the whole city watching, not 'the whole city sees' as a separate clause; also 'by himself' is missing",
+  "find": "ஊர் முழுவதும் பார்க்க, தனியாக இறங்கினார்",
+  "replace": "ஊர் முழுவதும் பார்க்க, அவர் தனியாக இறங்கினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'pitch man' was left as 'தார் ஆள்'; earlier pages fixed it to தார் விற்பவன்",
+  "find": "என்றார் தார் ஆள். \"ரெண்டு தடவை சொன்னீங்க.\"",
+  "replace": "என்றார் தார் விற்பவன். \"ரெண்டு தடவை சொன்னீங்க.\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'the first one in, with everyone watching' is a description of what she had meant to say, not a sentence about who goes in first",
+  "find": "எல்லாரும் பார்க்க, முதலில் இறங்குபவர்.",
+  "replace": "எல்லாரும் பார்க்கும்போது முதலில் இறங்கியவர்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'He looked at the noise' – the noise and splashing are what he looked at; the Tamil splits it into a separate sentence and loses the link",
+  "find": "சத்தம், தண்ணீர்ச் சலசலப்பு, அவர்கள் உருவாக்கிய நனைந்த சிவப்புத் தரையைப் பார்த்தார்.",
+  "replace": "சத்தத்தையும், தண்ணீர்ச் சலசலப்பையும், அவர்கள் உருவாக்கிய நனைந்த சிவப்புத் தரையையும் பார்த்தார்.",
+  "kept": true
+ }
+]

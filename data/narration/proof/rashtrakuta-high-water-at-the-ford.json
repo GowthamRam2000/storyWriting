@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong tense: the stones are there now, not 'were'",
+  "find": "ஆற்றைக் கடக்க நாற்பத்தொரு கல் படிகள் இருந்தன.",
+  "replace": "ஆற்றைக் கடக்க நாற்பத்தொரு கல் படிகள் இருக்கின்றன.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'that's the end of it' rendered as 'that's the story'",
+  "find": "தண்ணீர் வற்றும் வரை அதுதான் கதை.",
+  "replace": "தண்ணீர் வற்றும் வரை அதோடு முடிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'the marker' is a marker stone, not a marked stone",
+  "find": "குறியுள்ள கல்லிடமாக இறங்கி",
+  "replace": "குறிக்கல் கல்லிடமாக இறங்கி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'a way of putting down a pot' turned into 'a separate job'",
+  "find": "ஆனால் பானையை வைக்கிற விதத்தில் ஒரு தனி வேலை இருக்கிறது.",
+  "replace": "ஆனால் பானையைக் கீழே வைக்கிற விதத்தில் ஒரு தனித்தன்மை இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'he didn't want one' means he didn't want a child, not 'didn't want a child' as a general statement; also 'அவருக்கு' should be 'அவருக்கு ஒரு குழந்தை வேண்டாம்போனது' is acceptable but 'அவருக்கு' refers to the man; the real issue is 'ஒரு குழந்தை' — English says 'one' meaning me, so 'என்னை' is clearer",
+  "find": "அவருக்கு ஒரு குழந்தை வேண்டாம்போனது",
+  "replace": "அவருக்கு என்னை வேண்டாம்போனது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "Gunda and Kunda are two different names; the Tamil repeats Gunda for both",
+  "find": "அவர் பெயர் குண்டா, அல்லது குண்டாவாக இருக்கலாம், அல்லது முண்டாவாக இருக்கலாம்.",
+  "replace": "அவர் பெயர் குண்டா, அல்லது குந்தாவாக இருக்கலாம், அல்லது முண்டாவாக இருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "He boiled the cloth, not the water; 'அதைக் காய்ச்சினார்' refers to the cloth but reads as boiling the water",
+  "find": "தோளில் இருந்த துணியைக் கழற்றி, அதைக் காய்ச்சினார்.",
+  "replace": "தோளில் இருந்த துணியைக் கழற்றி, அதைக் கொதிக்க வைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'அவற்றுக்காக' is for things; the salt is for the oxen",
+  "find": "அவள் அவற்றுக்காகக் கொஞ்சம் உப்பு அனுப்பினாள்.",
+  "replace": "அவள் அவைகளுக்காகக் கொஞ்சம் உப்பு அனுப்பினாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'உருண்டு போய்க்கொண்டிருந்தது' means rolling; the tree was going past",
+  "find": "ஒரு மரம் உருண்டு போய்க்கொண்டிருந்தது.",
+  "replace": "ஒரு மரம் கடந்து போய்க்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'கையாட்டிக் கூப்பிட்டார்' means waved to call; he simply waved at me",
+  "find": "என்னைக் கையாட்டிக் கூப்பிட்டார்.",
+  "replace": "என்னைக் கையாட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'உடம்பு இறுகிப்போயிருந்தது' is not how Tamil says she was stiff",
+  "find": "அவள் உடம்பு இறுகிப்போயிருந்தது.",
+  "replace": "அவள் உடல் விறைத்துப் போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: புட்டிக்காய் is a bottle gourd, but 'stuffed gourds' are காய் நிரப்பிய புட்டிக்காய் — the English says 'He had stuffed gourds', i.e. gourds stuffed with something; the Tamil is fine, but 'அவை போவதைப் பார்த்துக்கொண்டிருந்தேன்' should be 'அவை போவதைப் பார்த்தேன்' — no, leave. Real issue: 'I watched them go' means he watched the gourds being eaten/going; acceptable.",
+  "find": "அவை போவதைப் பார்த்துக்கொண்டிருந்தேன்",
+  "replace": "அவை போவதைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'with the river trying to take my legs off' — 'ஆறு என் கால்களை அறுத்துவிடப் பார்க்கும்போது' means the river tries to cut off my legs; should be 'ஆறு என் கால்களை இழுத்துக்கொண்டு போகப் பார்க்கும்போது'",
+  "find": "ஆறு என் கால்களை அறுத்துவிடப் பார்க்கும்போது",
+  "replace": "ஆறு என் கால்களை இழுத்துக்கொண்டு போகப் பார்க்கும்போது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'He says something was bigger' — 'இன்னும் பெரிசா' means 'even bigger'; should be 'ஏதோ ஒன்று பெரிசா இருந்ததாம்'",
+  "find": "ஏதோ ஒன்று இன்னும் பெரிசா இருந்ததாம்",
+  "replace": "ஏதோ ஒன்று பெரிசா இருந்ததாம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "unnatural Tamil: 'என்ன பெரிசு?' is not what a speaker says for 'What was?'",
+  "find": "என்ன பெரிசு?",
+  "replace": "எது பெரிசு?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'It was your something' — 'உங்க ஏதோ ஒன்று' is unclear; should be 'உங்க ஏதோ ஒன்றுதான்'",
+  "find": "உங்க ஏதோ ஒன்று.",
+  "replace": "உங்க ஏதோ ஒன்றுதான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'ears like two old sandals' — 'காது ரெண்டும் ரெண்டு பழைய செருப்பு மாதிரி' is fine; but 'உன் காது' should be 'உன் காதுகள்'",
+  "find": "உன் காது ரெண்டும் ரெண்டு பழைய செருப்பு மாதிரி இருக்கு",
+  "replace": "உன் காதுகள் ரெண்டும் ரெண்டு பழைய செருப்பு மாதிரி இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'She'd take the lamp down to the edge of the water, and put it on the bank, and go away' — 'வருவாள்' means 'she would come'; should be 'போவாள்'",
+  "find": "கரையில் வைத்துவிட்டு வருவாள்",
+  "replace": "கரையில் வைத்துவிட்டுப் போவாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "who does what mixed up: she gave him the seat and water, not the other way round",
+  "find": "அவளுக்கு ஒரு இருக்கை கொடுத்தாள், ஒரு தம்ளர் தண்ணீர் கொடுத்தாள்.",
+  "replace": "அவனுக்கு ஒரு இருக்கை கொடுத்தாள், ஒரு தம்ளர் தண்ணீர் கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'And he went' has no 'said'; added words",
+  "find": "சொல்லிவிட்டு, கற்களின் மேல் திரும்பிப் போனார்.",
+  "replace": "அவர் கற்களின் மேல் திரும்பிப் போனார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'took a breath' is not 'breathed in'; and the simile is about the roar, not the river",
+  "find": "ஒரு மூச்சு இழுத்தார். பிறகு கர்ஜித்தார். ஆறு இன்னும் மரங்கள் வரைக்கும் நிரம்பியிருப்பது போலவே இருந்தது.",
+  "replace": "ஒரு மூச்சு வாங்கினார். பிறகு கர்ஜித்தார். ஆறு இன்னும் மரங்கள் வரைக்கும் நிரம்பியிருப்பது போலக் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'chest' here is a box, not a body part",
+  "find": "தாத்தாவின் மார்பைக் கவனித்துக்கொள்ள வேண்டும்",
+  "replace": "தாத்தாவின் பெட்டியைக் கவனித்துக்கொள்ள வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "Gunda is a woman; the verb must agree",
+  "find": "குண்டா அங்கே ஏற்கனவே காளைகளை நுகத்தில் பூட்டி நின்றிருந்தார்.",
+  "replace": "குண்டா அங்கே ஏற்கனவே காளைகளை நுகத்தில் பூட்டி நின்றிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'I started to run out' — the 'out' is left out",
+  "find": "நான் ஓடத் தொடங்கினேன்.",
+  "replace": "நான் வெளியே ஓடத் தொடங்கினேன்.",
+  "kept": true
+ }
+]

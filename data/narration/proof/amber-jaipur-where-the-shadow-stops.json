@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "spelling: ஐயா்களே should be ஐயாக்களே",
+  "find": "ஐயா்களே",
+  "replace": "ஐயாக்களே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "barleycorn is கோதுமை மணி, not barley; 'கோதுமை' is wheat",
+  "find": "ஒரு கோதுமை மணி அளவு இடைவெளி",
+  "replace": "ஒரு பார்லி மணி அளவு இடைவெளி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "sleeve is கை சட்டை/கையுறை? 'கையுறை' means glove; sleeve is 'கை சட்டை' or 'உடையின் கை'",
+  "find": "தன் கையுறையிலிருந்து ஒன்றை எடுத்து",
+  "replace": "தன் கை சட்டையிலிருந்து ஒன்றை எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'ஏனென்று என்றால்' is not natural Tamil; the English is 'because he thinks'",
+  "find": "ஏனென்று என்றால், எல்லாம் நன்றாகப் போகிறது என்று அவர் நினைத்தார்.",
+  "replace": "ஏனென்றால், எல்லாம் நன்றாகப் போகிறது என்று அவர் நினைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "word order makes 'he ran his fingers' come after 'out of the sun into the shade and out', which reads as if he went out; the English is 'he goes along it with his fingertips, out of the sun, and into the shade, and out'",
+  "find": "விரல் நுனிகளால் வெயிலிலிருந்து நிழலுக்குள், பிறகு மீண்டும் வெளியே வரும்படி அவர் அதன் மேல் விரல்களை ஓட்டினார்.",
+  "replace": "விரல் நுனிகளால் அவர் அதன் மேல் விரல்களை ஓட்டினார் — வெயிலிலிருந்து நிழலுக்குள், பிறகு மீண்டும் வெயிலுக்கு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'on the east wing' is a place, not 'on top of the east wing'",
+  "find": "மதியம் நிழல் கிழக்கு இறக்கையின் மேல் இருந்தது.",
+  "replace": "மதியம் நிழல் கிழக்கு இறக்கையில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong fruit: melon is தர்பூசணி, not வெள்ளரிப் பழம் (cucumber)",
+  "find": "ஒரு கையில் ஒரு வெள்ளரிப் பழம்",
+  "replace": "ஒரு கையில் ஒரு தர்பூசணிப் பழம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong tense: the English is present, 'there is a place'",
+  "find": "அதனால் முழுவதையும் பார்க்க முடிகிற ஒரு இடம் இருந்தது, எதையும் பார்க்க முடியாத ஒரு இடம் இருந்தது, நடுவில் பாதியைப் பார்க்க முடிகிற இடங்கள் இருந்தன.",
+  "replace": "அதனால் முழுவதையும் பார்க்க முடிகிற ஒரு இடம் இருக்கிறது, எதையும் பார்க்க முடியாத ஒரு இடம் இருக்கிறது, நடுவில் பாதியைப் பார்க்க முடிகிற இடங்கள் இருக்கின்றன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'it's where it just goes' means the shadow just touches the line, not 'the place where it goes correctly'",
+  "find": "அது *சரியா* போகிற இடம்தான் அது.",
+  "replace": "அது *சரியாக* விழுகிற இடம்தான் அது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'a line' here is a line of a poem/verse, not a drawn line; 'next door' means the next line, not the next house",
+  "find": "கொழுத்தவர் ஒரு கோட்டைச் சொன்னார், பிறகு மூலைக்குத் திரும்பிப் போனார். பிறகு மெலிந்தவர் செய்தார், அதே கோட்டைச் சொன்னார்.",
+  "replace": "கொழுத்தவர் ஒரு வரியைச் சொன்னார், பிறகு மூலைக்குத் திரும்பிப் போனார். பிறகு மெலிந்தவர் செய்தார், அதே வரியைச் சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'it's the same one, or it's next door' means the same line or the next line",
+  "find": "அதே கோடு, அல்லது அதற்குப் பக்கத்துக் கோடு.",
+  "replace": "அதே வரி, அல்லது அதற்கு அடுத்த வரி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'the big one' is the big shadow, not 'the big shadow itself' — but 'நிழலையே' adds emphasis not in English; also 'too big' is about the shadow",
+  "find": "பெரிய நிழலையே பார்த்தீங்க",
+  "replace": "பெரிய நிழலைப் பார்த்தீங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'see that there's always a thin rod kept there' — the clerk is told to make sure, not told to keep it himself",
+  "find": "ஒரு மெல்லிய கம்பியை எப்போதும் அங்கே ஒரு கொக்கியில் வைத்திருக்கச் சொல்லி எழுத்தருக்குக் கூறினார்.",
+  "replace": "ஒரு மெல்லிய கம்பியை எப்போதும் அங்கே ஒரு கொக்கியில் வைத்திருக்க வேண்டும் என்று எழுத்தருக்குக் கூறினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'the shadow's near the end of the wing, going up fast' — the shadow is moving up fast, not the wing's end; also 'நிழல் ... இருந்தது' should be 'இருக்கிறது' as in the earlier fix",
+  "find": "நிழல் இறக்கையின் முடிவுக்கு அருகில் இருந்தது, வேகமாக மேலே ஏறிக்கொண்டிருந்தது.",
+  "replace": "நிழல் இறக்கையின் முடிவுக்கு அருகில் இருக்கிறது, வேகமாக மேலே ஏறிக்கொண்டிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கோடு' was fixed to 'வரி' on earlier pages; keep one word for one thing",
+  "find": "அது ஒரு கோட்டின் மேல் இருந்தது, சரியாக அதன் மேலேயே.",
+  "replace": "அது ஒரு வரியின் மேல் இருந்தது, சரியாக அதன் மேலேயே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கோடு' should be 'வரி' as fixed earlier",
+  "find": "அது இனி அந்தக் கோட்டின் மேல் இல்லை. அடுத்த கோட்டுக்குப் பாதி வழியில் போய்விட்டது.",
+  "replace": "அது இனி அந்த வரியின் மேல் இல்லை. அடுத்த வரிக்குப் பாதி வழியில் போய்விட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'warm stone' is 'வெதுவெதுப்பான கல்', not 'சூடான கல்' (burning hot)",
+  "find": "கன்னத்தைச் சூடான கல்லின் மேல்",
+  "replace": "கன்னத்தை வெதுவெதுப்பான கல்லின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'It's only ever just been there' — 'இப்போதுதான் இருந்தது' means 'it was only just there'; the sense is it has only ever just been there",
+  "find": "அது எப்போதும் இப்போதுதான் இருந்தது.",
+  "replace": "அது எப்போதும் அங்கே அப்படியேதான் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'கோடு' should be 'வரி' as fixed earlier",
+  "find": "இன்னும் சில கோடுகள்தான் மீதம் இருந்தன.",
+  "replace": "இன்னும் சில வரிகள்தான் மீதம் இருந்தன.",
+  "kept": false
+ }
+]

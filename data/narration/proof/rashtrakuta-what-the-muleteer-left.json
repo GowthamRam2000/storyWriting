@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong person: the English says 'the man said', but the Tamil says 'அந்த ஆட்கள்' (those people)",
+  "find": "என்றார் அந்த ஆட்கள்",
+  "replace": "என்றார் அந்த ஆண்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'the axles go' means the axles are broken/missing, not that they have gone away",
+  "find": "அச்சாணிகள் போய்விட்டன",
+  "replace": "அச்சாணிகள் உடைந்துவிட்டன",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'as big as a house' describes the woman, not just her belly",
+  "find": "வீட்டைப் போல பெரிய வயிறு",
+  "replace": "வீட்டைப் போல பெரியவள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'the man's bed' is one bed, not several men's",
+  "find": "அந்த ஆட்களின் கட்டில்",
+  "replace": "அந்த ஆணின் கட்டில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'went across to the stable' means he went over to the stable, not across it",
+  "find": "தொழுவத்துக்குக் குறுக்கே போனார்",
+  "replace": "தொழுவத்துக்குப் போனார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'pots' is பானைகள், not சட்டிகள் (jars)",
+  "find": "ஐந்து சட்டிகள்",
+  "replace": "ஐந்து பானைகள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'down at the bridge' means near the bridge, not 'at the foot of the bridge'",
+  "find": "பாலத்தடியில் ஒரு முதிய தம்பதி",
+  "replace": "பாலத்துக்குப் பக்கத்தில் ஒரு முதிய தம்பதி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'call' means come to collect, not 'come and buy'",
+  "find": "எல்லோருமே வந்து வாங்கிக்கொள்வோம் என்று சொல்லியிருந்தார்கள்",
+  "replace": "எல்லோருமே வந்து எடுத்துக்கொள்வோம் என்று சொல்லியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'got the horse down' means brought it down (from the shelf), not took it down",
+  "find": "போய் குதிரையைக் கீழே எடுத்து, தூசி தட்டினேன்",
+  "replace": "போய் குதிரையைக் கீழே இறக்கி, தூசி தட்டினேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'three weeks early' means born three weeks before the due date, not 'three weeks earlier'",
+  "find": "மூன்று வாரம் முன்னதாகவே பிறந்தது",
+  "replace": "மூன்று வாரம் முன்னதாகவே பிறந்துவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "wrong meaning: 'I don't think that my father slept' means he probably did not sleep, not 'I don't think he would have slept'",
+  "find": "என் தந்தை தூங்கியிருப்பார் என்று நினைக்கவில்லை",
+  "replace": "என் தந்தை தூங்கியிருப்பார் என்று எனக்குத் தோன்றவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'before he had it' (his food) left out",
+  "find": "கைகளைக் கழுவிக்கொள்ளலாமா என்று கேட்டார், கைகள் சுத்தமில்லை என்றார்",
+  "replace": "சாப்பிடுவதற்கு முன் முதலில் கைகளைக் கழுவிக்கொள்ளலாமா என்று கேட்டார், கைகள் சுத்தமில்லை என்றார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'couldn't hold them still' mistranslated as 'couldn't keep the hand still'",
+  "find": "கையை அசைக்காமல் வைத்திருக்க முடியவில்லை",
+  "replace": "அவற்றை அசையாமல் பிடித்து வைத்திருக்க முடியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'The same' means 'அதே' (the same thing), not 'அதே நாள்' (the same day)",
+  "find": "அதே நாள்.",
+  "replace": "அதேதான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'sleeves rolled up' is சட்டைக் கைகள், not கையுறைகள் (gloves)",
+  "find": "கையுறைகளை மடித்துக்கொண்டு",
+  "replace": "சட்டைக் கைகளை மடித்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'She was only in them for five weeks' means the baby wore the shirts for five weeks, not that she wore them",
+  "find": "ஐந்து வாரம்தான் அதைப் போட்டிருந்தாள்.",
+  "replace": "ஐந்து வாரம்தான் அவை அவனுக்குப் போட்டிருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'The grindstone people' means the people who came for the grindstone, not people who had a grindstone; 'walked by' is past, and 'called out to them' needs 'அவர்களை'",
+  "find": "அம்மி வைத்தவர்கள் குளிர்காலத்தில் இந்த வழியே நடந்து போனார்கள், நிற்கவில்லை. நான் கூப்பிட்டேன்.",
+  "replace": "அம்மி எடுத்துக்கொள்ள வந்தவர்கள் குளிர்காலத்தில் இந்த வழியே நடந்து போனார்கள், நிற்கவில்லை. நான் அவர்களைக் கூப்பிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'There've been seventy-three things' is present perfect, not past",
+  "find": "எழுபத்து மூன்று பொருட்கள் இருந்தன",
+  "replace": "எழுபத்து மூன்று பொருட்கள் வந்திருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'called for it' means came asking for it, not 'came and asked'",
+  "find": "வந்து கேட்ட ஒரே ஆள் அவர்தான்",
+  "replace": "அதைக் கேட்டு வந்த ஒரே ஆள் அவர்தான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'He'd have given him the house' — the father would have given the house, subject mixed up",
+  "find": "வீட்டையே கொடுத்திருப்பார்",
+  "replace": "வீட்டையே அவருக்குக் கொடுத்திருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'held it up' — 'it' is the baby, not the cart; 'அதை' is wrong gender",
+  "find": "வாசலில் எனக்குக் காட்டுவதற்காக அதைத் தூக்கிப் பிடித்திருந்தாள்",
+  "replace": "வாசலில் எனக்குக் காட்டுவதற்காக அவனைத் தூக்கிப் பிடித்திருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'What did she have?' asks what the baby was, not boy or girl",
+  "find": "\"பையனா, பெண்ணா?\" என்றார்.",
+  "replace": "\"என்ன பிறந்தது?\" என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'I hadn't meant to speak' — 'பேசுவதாக இல்லை' means 'was not going to speak'",
+  "find": "நான் பேசுவதாக இல்லை.",
+  "replace": "நான் பேச வேண்டும் என்று நினைக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'turn them back' means fold the sleeves back, not 'mend'",
+  "find": "என் மனைவி மடித்து விடுவேன் என்றாள்.",
+  "replace": "என் மனைவி அவற்றை மடித்து விடுவேன் என்றாள்.",
+  "kept": true
+ }
+]

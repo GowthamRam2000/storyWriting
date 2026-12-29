@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'I shouldn't go' is the wife's words, not Gokul's; the Tamil says 'I said'",
+  "find": "நான் போகக்கூடாது என்று அவள் சொன்னாள்.",
+  "replace": "அவன் போகக்கூடாது என்று அவள் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a priest' mistranslated as 'குருவி' (a bird); should be 'குரு'",
+  "find": "கடல் கடந்து வரும் ஒரு குருவி நம்மை அழைத்துப் போகிறார்",
+  "replace": "கடல் கடந்து வரும் ஒரு குரு நம்மை அழைத்துப் போகிறார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'I could have told you the figure' means he could have given the number in advance, not 'I could have told you the count'",
+  "find": "எண்ணிக்கையை நான் உனக்குச் சொல்லியிருக்கலாம்",
+  "replace": "அந்த எண்ணிக்கையை முன்பே உனக்குச் சொல்லியிருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'what he goes by' asks what the steersman uses to steer by, not 'what do you steer with' addressed to him",
+  "find": "இப்போது எதை வைத்து வழி பார்க்கிறீர்கள் என்று படகை ஓட்டுகிறவனிடம் கேட்டேன்",
+  "replace": "இப்போது எதை வைத்து வழி பார்க்கிறாய் என்று படகை ஓட்டுகிறவனிடம் கேட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'had us given chocolate' means he arranged for them to be given chocolate, not that he told them to give it",
+  "find": "அவர் எங்களுக்குச் சாக்லேட் கொடுக்கச் சொன்னார்",
+  "replace": "அவர் எங்களுக்குச் சாக்லேட் கொடுக்க ஏற்பாடு செய்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'hot mud' is thick, warm drinking chocolate, not burning hot mud",
+  "find": "அது ஒரு வகை சூடான சேறு",
+  "replace": "அது ஒரு வகை சூடான கெட்டியான பானம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'I'd got a pancake that I had made' means he had brought/kept a pancake he had made; 'வைத்திருந்தேன்' alone loses 'had got'",
+  "find": "நான் சுட்ட ஒரு அப்பம் வைத்திருந்தேன்",
+  "replace": "நான் சுட்ட ஒரு அப்பத்தை எடுத்து வைத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'the figure for the moon' is the moon's position/reading in the book, not a count",
+  "find": "நிலாவின் எண்ணிக்கையைப் பார்த்தேன்",
+  "replace": "நிலாவுக்கான அளவைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'people with tubes' are people who use telescopes, not people who put tubes",
+  "find": "குழாய் வைத்தவர்கள் அதைச் செய்தார்கள்",
+  "replace": "தொலைநோக்கி வைத்தவர்கள் அதைச் செய்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'I'd been right about ours' means he had been right about their own moon, not that what he said came true",
+  "find": "நம்முடையது சரி என்று நான் சொன்னது சரியாகப் போய்விட்டது",
+  "replace": "நம்முடைய நிலா பற்றி நான் சொன்னது சரியாகத்தான் போயிற்று",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'with his tube' is his telescope, not a pipe",
+  "find": "குளிரில் தன் கூரை மேல், குழாயோடு, விரல்கள் விறைத்து",
+  "replace": "குளிரில் தன் கூரை மேல், தொலைநோக்கியோடு, விரல்கள் விறைத்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "tense: he has been dead for ten years, not died ten years ago",
+  "find": "அவர் பத்து வருஷம் முன்னாடியே செத்துப்போயிட்டாராம்",
+  "replace": "அவர் பத்து வருஷமா செத்துப்போயிட்டாராம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'It's dry' means the street is dry (no water/mud), not that it is arid",
+  "find": "அது வறட்சியாக இருக்கிறது",
+  "replace": "அது வறண்டிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "English idiom 'It went on and on' rendered as 'தொடர்ந்து கொண்டே இருந்தது' is acceptable, but 'மற்றதற்கு' is a wrong meaning of 'the other thing' (the boat's rocking); also 'I hadn't known that I'd got so used to it' is garbled",
+  "find": "மற்றதற்கு, அந்த நீண்ட மூச்சுக்கு, பிறகு ஒரு காத்திருப்பு, பிறகு திரும்பவும் வருவது, நான் அவ்வளவு பழகிவிட்டேன் என்று எனக்குத் தெரியவில்லை.",
+  "replace": "அந்த மற்றொன்றுக்கு, அந்த நீண்ட மூச்சுக்கு, பிறகு ஒரு காத்திருப்பு, பிறகு திரும்பவும் வருவது, நான் அவ்வளவு பழகிவிட்டேன் என்று எனக்குத் தெரியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I was being rocked' is past continuous; 'ஆட்டிக்கொண்டிருந்தார்கள்' is fine, but 'Nobody's done that since I was a baby' should be 'குழந்தையாக இருந்ததற்குப் பிறகு' → 'குழந்தையாக இருந்த காலத்துக்குப் பிறகு'",
+  "find": "குழந்தையாக இருந்ததற்குப் பிறகு அப்படி யாரும் செய்ததில்லை.",
+  "replace": "குழந்தையாக இருந்த காலத்துக்குப் பிறகு அப்படி யாரும் செய்ததில்லை.",
+  "kept": true
+ }
+]

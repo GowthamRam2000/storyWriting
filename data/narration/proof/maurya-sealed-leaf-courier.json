@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the leaf was rolled up tight; the Tamil says only 'it was rolled up', losing 'tight'",
+  "find": "அது சுருட்டி வைக்கப்பட்டிருந்தது.",
+  "replace": "அது இறுக்கமாகச் சுருட்டி வைக்கப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "the track goes up to the fort on its hill; 'மலையின் மேலுள்ள' is acceptable but 'நீண்ட தூரம் சுற்றி' misplaces 'a long, long way round' — the road winds a long way round to the fort",
+  "find": "அந்தப் பக்கம் பாதை மலையின் மேலுள்ள கோட்டைக்கு நீண்ட தூரம் சுற்றி ஏறியது.",
+  "replace": "அந்தப் பக்கம் பாதை, மலையின் மேலுள்ள கோட்டைக்கு நீண்ட தூரம் சுற்றி ஏறியது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'at a crossroads' is a place where roads meet, not 'on the way'",
+  "find": "கூடும் வழியில் அன்பாகப் பேசுகிற ஆட்களைப் பற்றியும் சொல்லியிருந்தார்.",
+  "replace": "வழிகள் கூடும் இடத்தில் அன்பாகப் பேசுகிற ஆட்களைப் பற்றியும் சொல்லியிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong word: 'ford' is a shallow crossing, not 'river bank'",
+  "find": "விராஜ் பின்னால் ஆற்றங்கடவைக்குள் இறங்கிக்கொண்டிருந்தான்.",
+  "replace": "விராஜ் பின்னால் ஆற்றின் ஆழமில்லாத கடவைக்குள் இறங்கிக்கொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'if it was no, then we shouldn't hear anything' — the Tamil says 'they said nothing would be known'",
+  "find": "இல்லைன்னா, எதுவும் தெரியாதுன்னு சொன்னாங்க.",
+  "replace": "இல்லைன்னா, எந்தச் செய்தியும் வராதுன்னு சொன்னாங்க.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'the corners have gone up' refers to the corners of the mouth, not 'the mouth's edges' — and 'வாயின் ஓரங்கள்' is awkward",
+  "find": "வாயின் ஓரங்கள் மேலே போய் அப்படியே நின்றுவிட்டன.",
+  "replace": "வாயின் ஓரங்கள் மேலே இழுபட்டு அப்படியே நின்றுவிட்டன.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'white all over and roaring' — 'கரகரவென' is a harsh grating sound, not a river's roar",
+  "find": "எல்லாம் வெள்ளையாக, கரகரவென இரைச்சலோடு.",
+  "replace": "எல்லாம் வெள்ளையாக, கர்ஜனையோடு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'கண்ணைப் பார்த்து வா' means 'come looking at the eye'; the English is a warning to watch your eyes",
+  "find": "*கண்ணைப் பார்த்து வா*",
+  "replace": "*கண்ணைக் கவனி*",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'இலையை உயர்த்தி வைக்க' means to lift the leaf up; he falls on his back so the leaf stays up, not to raise it",
+  "find": "இலையை உயர்த்தி வைக்க முதுகில் விழுந்தான்",
+  "replace": "இலையை மேலே வைத்திருக்க முதுகில் விழுந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'கீழே மிகவும் ஆழம் என்று விராஜுக்குத் தெரிந்தது' says he knew the depth; the English is that he can hear it is a long way down",
+  "find": "கீழே மிகவும் ஆழம் என்று விராஜுக்குத் தெரிந்தது",
+  "replace": "கீழே மிகவும் ஆழம் என்று விராஜுக்குக் கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'கால்கள் தெரியவில்லை' means the feet are not visible; the English is he cannot feel his feet",
+  "find": "கால்கள் தெரியவில்லை. இலை பிடித்த கையும் தெரியவில்லை.",
+  "replace": "கால்கள் உணரவில்லை. இலை பிடித்த கையும் உணரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'அதை அவன் முகத்தில் வீசி எறிவார்கள்' adds 'on his face'; the English is simply they'll throw it back at him",
+  "find": "அதை அவன் முகத்தில் வீசி எறிவார்கள்",
+  "replace": "அதை அவனிடமே திருப்பி வீசி எறிவார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the boy's face is described as a full sentence in English; Tamil needs a verb",
+  "find": "அகன்ற, மென்மையான முகம்.",
+  "replace": "அவனுக்கு அகன்ற, மென்மையான முகம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'holds it out at the end of his arm' means stretching his arm out to read, not holding it",
+  "find": "கண் சரியில்லாததால் கையை நீட்டி அதைப் பிடித்துப் படித்தார்.",
+  "replace": "கண் சரியில்லாததால் கையை நீட்டி அதைப் படித்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "Senaka is a man; 'வந்திருந்தார்' is fine but 'சேனக' needs the case marker for clarity",
+  "find": "சேனக பின்னால் உள்ளே வந்திருந்தார்.",
+  "replace": "சேனக பின்னால் உள்ளே வந்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'would be glad if next year you could send the other' — 'அனுப்பினால் சந்தோஷப்படுவார்' loses 'could' and the request tone",
+  "find": "அடுத்த வருடம் மற்ற ரகத்தை அனுப்பினால் சந்தோஷப்படுவார்.",
+  "replace": "அடுத்த வருடம் மற்ற ரகத்தை அனுப்ப முடிந்தால் சந்தோஷப்படுவார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'it just gets out of him' — 'அது அவனை விட்டே வெளியே வந்தது' is not natural Tamil",
+  "find": "அது அவனை விட்டே வெளியே வந்தது.",
+  "replace": "அது அவனிடமிருந்து தானாகவே வெளியே வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'moves his feet a little further apart' — 'கால்களைச் சற்று அகற்றி நின்றான்' means 'removed his feet', not spread them apart",
+  "find": "வாள் பிடித்தவன் கால்களைச் சற்று அகற்றி நின்றான்.",
+  "replace": "வாள் பிடித்தவன் கால்களைச் சற்று அகலமாக வைத்து நின்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong tense: 'going to say' is future, not present",
+  "find": "தான் அதைச் சொல்லப் போகிறோம் என்று அவனுக்குத் தெரியாது",
+  "replace": "தான் அதைச் சொல்லப் போகிறான் என்று அவனுக்குத் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'hears it' is present tense, and 'the same as they do' means he hears it just as the others do",
+  "find": "மற்றவர்கள் கேட்பது போலவே அவனும் கேட்டான்",
+  "replace": "மற்றவர்கள் கேட்பது போலவே அவனும் கேட்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'wet old eyes' means old eyes that are wet, not 'soaked and rotten'",
+  "find": "அவருடைய கண்கள் நனைந்து பழுத்திருந்தன",
+  "replace": "அவருடைய பழைய கண்கள் நனைந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'hanging on the spear' means tied up/hanging on the spear, not leaning",
+  "find": "ஈட்டியில் சாய்ந்திருந்த சேனகவைப் பார்த்தார்",
+  "replace": "ஈட்டியில் தொங்கிக்கொண்டிருந்த சேனகவைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'had this fort' means held/kept the fort, not 'looked after'",
+  "find": "இந்தக் கோட்டையை நான் இருபத்திரண்டு வருஷமா பார்த்துக்கிட்டு இருக்கேன்",
+  "replace": "இந்தக் கோட்டையை நான் இருபத்திரண்டு வருஷமா வைத்திருக்கேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'a wet morning for it' means a rainy morning for such a thing, not 'this is a wet morning'",
+  "find": "இது ஒரு நனைந்த காலைதான்",
+  "replace": "இப்படி ஒன்றுக்கு இது ஒரு மழைக் காலைதான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'a cousin' is not specified as female; 'உறவுக்காரியோடு' makes it a woman",
+  "find": "ஒரு உறவுக்காரியோடு வந்து சேர்ந்தாள்",
+  "replace": "ஒரு உறவுக்காரனோடு வந்து சேர்ந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'looked for one' is searching, not waiting for it to arrive",
+  "find": "எந்நேரமும் அதைத்தான் எதிர்பார்த்தார்கள்",
+  "replace": "எந்நேரமும் அதைத்தான் தேடிக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: he said he wanted to thank the runner, not that he told someone to thank him",
+  "find": "ஓட்டக்காரனுக்கு நன்றி சொல்லச் சொன்னான்",
+  "replace": "ஓட்டக்காரனுக்கு நன்றி சொல்ல விரும்பினான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'relay house' is the rest house where the relay runners stay; 'ஓட்ட இல்லம்' is not a Tamil word",
+  "find": "ஓட்ட இல்லத்தின் வெளியே",
+  "replace": "ஓட்டக்காரர் தங்குமிடத்தின் வெளியே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'all the ones' means all the songs, not 'as far as she could sing'",
+  "find": "சின்ன வயசுல இருந்து பாடுவ வரைக்கும் எல்லாத்தையும் பாடினா",
+  "replace": "சின்ன வயசுல இருந்து அவன் கேட்ட பாட்டெல்லாம் பாடினா",
+  "kept": true
+ }
+]

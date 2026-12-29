@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "she stood over him and made some shade — the Tamil splits it and says 'she became like a shade', losing that she made the shade by standing over him",
+  "find": "அதனால் அவள் அவர் மேலேயே நின்றாள். முதுகில் தன் உடுக்கையை வைத்திருந்தாள். அவளே ஒரு நிழல் போல் ஆனாள்.",
+  "replace": "அதனால் அவள் முதுகில் உடுக்கையை வைத்துக்கொண்டு அவர் மேலேயே நின்று ஒரு நிழல் செய்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'got hold of the old man under the arms' — 'அக்குளுக்குள் கைகளை விட்டுத் தூக்கினான்' is clumsy; 'அக்குளுக்குள்' is not how one says it",
+  "find": "வேலன் முதியவரை அக்குளுக்குள் கைகளை விட்டுத் தூக்கினான்",
+  "replace": "வேலன் முதியவரை அக்குளில் கைகளை விட்டுத் தூக்கினான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'a generous man' — 'கொடுக்கிற மனிதன்' is too flat; the English says generous",
+  "find": "கொடுக்கிற மனிதன் இருக்கும் இடத்துக்கு நடந்து போக வேண்டும்",
+  "replace": "கொடையாளி இருக்கும் இடத்துக்கு நடந்து போக வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'as soon as someone's eyes are on him, it shut' means his singing shuts off, not that he shuts up at that moment; also 'அதோடு' is odd",
+  "find": "ஆனால் யாருடைய கண்கள் அவன் மேலே படுகிறதோ, அதோடு அடைத்துக்கொள்ளும்.",
+  "replace": "ஆனால் யாருடைய கண்கள் அவன் மேலே படுகிறதோ, அதோடு பாட்டு அடைத்துக்கொள்ளும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'with your harp on your shoulder' is a harp, not a yaaz; 'பசிக்காரனே' is not a natural word for a hungry man",
+  "find": "*யாழைத் தோளில் தூக்கி நிற்கிற பசிக்காரனே, கேள்;",
+  "replace": "*தோளில் யாழைத் தூக்கி நிற்கிற பசிக்காரனே, கேள்;",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'sweet as a dove in the throat' means the water is sweet like a dove's throat, not like a bird inside the throat",
+  "find": "*அங்கே தண்ணீர் தொண்டைக்குள் குருவி போல இனிக்கும்.*",
+  "replace": "*அங்கே தண்ணீர் குருவியின் தொண்டை போல இனிக்கும்.*",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'thorn tree' is a thorny tree, not a thorny implement; 'முட்கருவி' means a thorny tool",
+  "find": "அவள் ஒரு முட்கருவியிலிருந்து இரண்டு கம்புகளை வெட்டினாள்.",
+  "replace": "அவள் ஒரு முட்செடியிலிருந்து இரண்டு கம்புகளை வெட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'She was a drummer' — 'உடுக்கடி ஆட்டுபவள்' is not the word used for a drummer; use the same word as earlier pages",
+  "find": "அவள் உடுக்கடி ஆட்டுபவள்.",
+  "replace": "அவள் உடுக்கு அடிப்பவள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'looked down its nose at you' means it looked at you with contempt, not 'raised its nose and looked down'",
+  "find": "அது மூக்கை உயர்த்தி உங்களைக் கீழே பார்த்தது.",
+  "replace": "அது உங்களை மூக்கின் மேலிருந்து இறக்கிப் பார்த்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'white crust' is dried froth, not salt",
+  "find": "வாயின் இரு ஓரங்களிலும் வெள்ளை உப்பு படிந்திருந்தது.",
+  "replace": "வாயின் இரு ஓரங்களிலும் வெள்ளை நுரை காய்ந்து படிந்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "the path is shaped like a goat's neck, not going round a goat",
+  "find": "ஆட்டின் கழுத்தைச் சுற்றி வழி இரண்டு பக்கமும் போனது.",
+  "replace": "ஆட்டின் கழுத்து போன்ற வழி இரண்டு பக்கமும் பிரிந்து போனது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong animal: hyena is கழுதைப்புலி, not கழுதைப்புலி? — the English is 'hyena', which is கழுதைப்புலி; but 'doves' is புறாக்கள், correct. The error is 'கழுதைப்புலி' should be 'கழுதைப்புலி'? No — fix the bird: 'three-toed kind, doves' means the birds' feet are three-toed, like doves'",
+  "find": "பறவைகளின் காலடிகளும் இருந்தன. மூன்று விரல் கொண்டவை, புறாக்கள்.",
+  "replace": "பறவைகளின் காலடிகளும் இருந்தன. மூன்று விரல் கொண்ட புறாக்களின் காலடிகள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'right' (correct) turned into 'வலப்பக்கம்' (right side)",
+  "find": "அப்படின்னா வலப்பக்கம்தான்",
+  "replace": "அப்படின்னா சரிதான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'the old peacock' translated as 'முதல் மயிலு' (first peacock); should be 'பழைய மயில்'",
+  "find": "அந்த முதல் மயிலு",
+  "replace": "அந்தப் பழைய மயில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'மான்கள்' plural; English has one deer",
+  "find": "மேல் சரிவில் மான்கள் நின்று காலை உதைத்துக்கொண்டு",
+  "replace": "மேல் சரிவில் ஒரு மான் நின்று காலை உதைத்துக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'வாங்கியிருந்தேன்' means bought; English says he had got a horse by then",
+  "find": "அப்பவே எனக்கு ஒரு குதிரை வாங்கியிருந்தேன்.",
+  "replace": "அப்பவே எனக்கு ஒரு குதிரை இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'கொடையாளியாகவே இருந்தான்' repeats 'as' awkwardly; the English says he was just as generous as in the song",
+  "find": "பாட்டில் சொல்லியிருந்ததைப் போலவே கொடையாளியாகவே இருந்தான்",
+  "replace": "பாட்டில் சொல்லியிருந்ததைப் போலவே கொடையாளியாக இருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "Pasan is referred to as 'அவன்' in the same paragraph; keep one pronoun",
+  "find": "சாய்ந்து உட்கார்ந்திருந்தார்",
+  "replace": "சாய்ந்து உட்கார்ந்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'உடுக்கை' is the drum; the English says 'the drum' (the beat/tempo) went round",
+  "find": "உடுக்கை ஒரு சுற்று சுற்றுவதைக் கேட்டான்",
+  "replace": "தாளம் ஒரு சுற்று சுற்றுவதைக் கேட்டான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'கிசுகிசுத்தார்கள்' means whispered; the English is giggled",
+  "find": "யாரோ கிசுகிசுத்தார்கள்",
+  "replace": "யாரோ குலுங்கிச் சிரித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'தவழ்ந்தது' means crawled; the English is limp along",
+  "find": "சந்தத்துக்கு வர முடியாமல் தவழ்ந்தது",
+  "replace": "சந்தத்துக்கு வர முடியாமல் தடுமாறி நடந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "Pasan is 'அவன்' elsewhere; keep one pronoun",
+  "find": "மூலையில் பாசன் போர்வையை முகத்துக்கு மேல் இழுத்திருந்தார்",
+  "replace": "மூலையில் பாசன் போர்வையை முகத்துக்கு மேல் இழுத்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'கொஞ்சம் கெட்டுப்போச்சு' is vague; the English is 'it's a pity about that one place'",
+  "find": "அந்த ஒரு இடம் மட்டும் கொஞ்சம் கெட்டுப்போச்சு",
+  "replace": "அந்த ஒரு இடம் மட்டும் கொஞ்சம் குறையா போச்சு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'எதிர்ப்பக்கமாக' is not natural; the English is 'coming the other way'",
+  "find": "ஒரு முறை எதிர்ப்பக்கமாக ஒரு வயல் வழியே வந்த ஒருவனைச் சந்தித்தார்கள்",
+  "replace": "ஒரு முறை எதிர்த்திசையில் ஒரு வயல் வழியே வந்த ஒருவனைச் சந்தித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'கிண்ணம் காலியாகும் வரை பேச முடியவில்லை' drops the subject; the English is 'he couldn't speak'",
+  "find": "கிண்ணம் காலியாகும் வரை பேச முடியவில்லை",
+  "replace": "கிண்ணம் காலியாகும் வரை அவனால் பேச முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'மொக்கையான வரி' means a dull line; the English is 'a perfectly awful line'",
+  "find": "ஒரு மொக்கையான வரி இருக்கு",
+  "replace": "ஒரு மோசமான வரி இருக்கு",
+  "kept": true
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'a stomach with a leg at each corner' is a horse's body, not 'four corners and a leg in each'",
+  "find": "குதிரை என்றால் நான்கு மூலையிலும் ஒரு காலும், நடுவில் ஒரு வயிறும் உள்ள ஒரு உயிர்.",
+  "replace": "குதிரை என்றால் ஒரு வயிறு, அதன் நான்கு மூலைகளிலும் தலா ஒரு கால் உள்ள உயிர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong name: Old Patience mistranslated as 'Old Fashion'",
+  "find": "ஓல்ட் பேஷன்ஸுக்கும்",
+  "replace": "ஓல்ட் பேஷன்ஸ் என்ற குதிரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong fruit: melon is a melon, not a cucumber",
+  "find": "ஒரு முழு வெள்ளரிப் பழத்தைக் கொடுத்தேன்",
+  "replace": "ஒரு முழு முலாம்பழத்தைக் கொடுத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'on my hands and knees' means crawling on all fours, not standing on the knees",
+  "find": "கையால் கோரி, முழங்காலில் நின்று",
+  "replace": "கைகளையும் முழங்கால்களையும் ஊன்றி, கையால் கோரி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'staring' here means eyes bulging out, not sticking out",
+  "find": "கண்கள் வெளியே துருத்தும்படி செய்தேன்",
+  "replace": "கண்கள் வெளியே பிதுங்கும்படி செய்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'hollows' are the hollows of the body, not the gaps between ribs",
+  "find": "விலாவெலும்புகளுக்கு இடையேயும் உள்ள குழிகளில்",
+  "replace": "விலாவெலும்புகளுக்கு மேலே உள்ள குழிகளிலும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'lean' is to lean on someone, not to stand leaning",
+  "find": "தண்டருக்கு சாய்ந்து நிற்கக் கற்றுக் கொடுத்தேன்",
+  "replace": "தண்டர் மேல் சாய்ந்து கொள்ளக் கற்றுக் கொடுத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'Dear me' is an exclamation of dismay, not 'oh dear'",
+  "find": "\"அடடா,\" என்றார் வாகமிஹிர",
+  "replace": "\"அய்யோ,\" என்றார் வாகமிஹிர",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'before the whole city' means in front of the whole city, not before it",
+  "find": "நகரம் முழுவதற்கும் முன்னால் கொண்டு வருவார்கள்",
+  "replace": "நகரம் முழுவதற்கும் முன்னிலையில் கொண்டு வருவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'to be sociable' means out of friendliness, not to get used to it",
+  "find": "பழகுவதற்காக இன்னொரு வேளை சாப்பிடும்",
+  "replace": "நட்புக்காக இன்னொரு வேளை சாப்பிடும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'the halters' are the ropes, not the horses' names; the Tamil says 'Thunder's rope and Spoon's rope'",
+  "find": "தண்டரின் கயிறும் ஸ்பூனின் கயிறும் என் கை முஷ்டியில் சுற்றியிருந்தது",
+  "replace": "தண்டரின் கயிறும் ஸ்பூனின் கயிறும் என் கை முஷ்டியில் சுற்றியிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'a guard on it' means a guard watching over the hay, not a guard standing guard",
+  "find": "ஒரு காவல்காரன் காவல் காத்தான்",
+  "replace": "அதற்கு ஒரு காவல்காரன் காவல் காத்துக் கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "missing verb: the English says 'He was a little brown man with a cold'",
+  "find": "சளியோடு ஒரு சிறிய, பழுப்பு நிற மனிதர்.",
+  "replace": "சளியோடு ஒரு சிறிய, பழுப்பு நிற மனிதர் அவர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "added words: 'And they put down the hay' has no 'at that moment'",
+  "find": "அந்தச் சமயத்தில் வைக்கோலைக் கீழே போட்டார்கள்.",
+  "replace": "வைக்கோலைக் கீழே போட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'with your bark' is the dog's bark, not palm-leaf manuscripts",
+  "find": "இவ்வளவு தூரம் ஓலைகளோடு வந்திருக்கிறீர்கள்",
+  "replace": "இவ்வளவு தூரம் குரைத்துக் கொண்டு வந்திருக்கிறீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "unnatural Tamil: 'a voice that you didn't notice' is not 'கவனிக்காத குரல்'",
+  "find": "அவருடைய குரல் கவனிக்காத குரல்.",
+  "replace": "அவருடைய குரல் கவனிக்கவே தோன்றாத குரல்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'those seven' means the seven horses, not 'that poor thing'",
+  "find": "அந்த ஏழையும் அரை இரவுக்கு முன்னால் காது வரை நிரப்பியிருந்தேன்",
+  "replace": "அந்த ஏழு குதிரைகளுக்கும் அரை இரவுக்கு முன்னால் காது வரை நிரப்பியிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "Old Patience is a horse's name, not 'Old Fashion'",
+  "find": "ஓல்ட் பேஷன்ஸின் உதட்டில்",
+  "replace": "ஓல்ட் பேஷன்ஸ் என்ற குதிரையின் உதட்டில்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'Somebody shouted' is singular, but the verb is plural",
+  "find": "யாரோ, \"அவை அழுகின்றன!\" என்று கத்தினார்கள்.",
+  "replace": "யாரோ, \"அவை அழுகின்றன!\" என்று கத்தினார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'my cousin's pot' — cousin is male here (the pot-maker), உறவினன் not உறவினள்",
+  "find": "என் உறவினளின் பாத்திரத்தைப் பற்றியும் யோசித்தேன்",
+  "replace": "என் உறவினனின் பாத்திரத்தைப் பற்றியும் யோசித்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'put all of the same stuff on a donkey' — 'on' is மேல், but 'எல்லாம்' placement is awkward; 'அதே பொருளை ஒரு கழுதையின் மேல் எல்லாம் பூசி' reads oddly",
+  "find": "அதே பொருளை ஒரு கழுதையின் மேல் எல்லாம் பூசி",
+  "replace": "அதே பொருளை முழுவதும் ஒரு கழுதையின் மேல் பூசி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'melon' is முலாம்பழம், not வெள்ளரிப் பழம் (cucumber); earlier pages already fixed this word",
+  "find": "வைக்கோலில் அரை வெள்ளரிப் பழம் கிடந்தது",
+  "replace": "வைக்கோலில் அரை முலாம்பழம் கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'You could tell' means 'you could see it in him', not 'one can find out'",
+  "find": "தெரிந்து கொள்ளலாம்.",
+  "replace": "அதைப் பார்த்தே தெரிந்து கொள்ளலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'that afternoon' is மதியம், not மதியம் alone; and 'on account of my hay' — அவரைப் பெரிய மனிதராக்கியது என் வைக்கோல்",
+  "find": "அன்று மதியம் என் வைக்கோலால் அவரைப் பெரிய மனிதராக்கிவிட்டார்கள்.",
+  "replace": "அன்று பிற்பகலில் என் வைக்கோலால் அவரைப் பெரிய மனிதராக்கிவிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the melon' must match the word used for melon",
+  "find": "வெள்ளரிப் பழத்தை விட்டுவிடுவேன்.",
+  "replace": "முலாம்பழத்தை விட்டுவிடுவேன்.",
+  "kept": true
+ }
+]

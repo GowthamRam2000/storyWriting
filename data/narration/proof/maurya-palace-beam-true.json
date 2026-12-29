@@ -1,0 +1,210 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'ஆப்பிட்டவை' is not natural Tamil; use 'ஆப்பு அடித்து இணைத்தவை'",
+  "find": "எல்லாமே ஆப்பிட்டவைதான். பலகைகள் உத்தரங்களில் ஆப்பிட்டவை, உத்தரங்கள் தூண்களில் ஆப்பிட்டவை.",
+  "replace": "எல்லாமே ஆப்பு அடித்து இணைத்தவைதான். பலகைகள் உத்தரங்களில் ஆப்பு அடித்து இணைத்தவை, உத்தரங்கள் தூண்களில் ஆப்பு அடித்து இணைத்தவை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'இதோ?' is not a natural question; the English is 'There you are, you see?'",
+  "find": "பாருங்கள், இதோ?",
+  "replace": "இதோ பாருங்கள், புரிகிறதா?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'அவனைக் கொல்ல முயன்றவர்கள் ... அதிகம்' is ungrammatical; the English compares attempts to dinners",
+  "find": "அவனைக் கொல்ல முயன்றவர்கள் நீங்கள் சாப்பிட்டிருக்கும் உணவுகளை விட அதிகம்.",
+  "replace": "அவனைக் கொல்ல முயன்றவர்களின் எண்ணிக்கை நீங்கள் சாப்பிட்டிருக்கும் உணவுகளை விட அதிகம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'ஒரு விரல் அளவு நீளமாக' means a finger's length long; the English is a finger's breadth longer",
+  "find": "ஆனால் அது ஒரு விரல் அளவு நீளமாக இருந்தது.",
+  "replace": "ஆனால் அது ஒரு விரல் அகலம் அதிக நீளமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'a man called Anta' mistranslated as 'அந்த என்ற பெயருள்ள ஆள்'",
+  "find": "அரசனுடைய பொறுப்பாளரும் அங்கே இருந்தார், அந்த என்ற பெயருள்ள ஆள்.",
+  "replace": "அரசனுடைய பொறுப்பாளரும் அங்கே இருந்தார், அந்தா என்ற பெயருள்ள ஆள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'that Anta' left as 'அந்த அந்த'",
+  "find": "அந்த அந்த குதித்துக்கொண்டே இருந்தார்",
+  "replace": "அந்த அந்தா குதித்துக்கொண்டே இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Now' mistranslated as 'கடைசியில்' (finally)",
+  "find": "கடைசியில், ஒரு விரல் அளவு வேறுபாட்டை மேசையில் பார்ப்பது எளிதுதான்.",
+  "replace": "இப்போது, ஒரு விரல் அளவு வேறுபாட்டை மேசையில் பார்ப்பது எளிதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "the name Anta is written as the Tamil word 'அந்த' (that) instead of the name",
+  "find": "என்றார் அந்த. \"நிறுத்துங்கள் என்றால்",
+  "replace": "என்றார் அந்தா. \"நிறுத்துங்கள் என்றால்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the name Anta is written as 'அந்த'",
+  "find": "என்றார் அந்த. \"நீ செய்யவில்லையே",
+  "replace": "என்றார் அந்தா. \"நீ செய்யவில்லையே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "the name Anta is written as 'அந்த'",
+  "find": "என்றார் அந்த. \"எல்லாத்தையும் எடுங்கள்!\"",
+  "replace": "என்றார் அந்தா. \"எல்லாத்தையும் எடுங்கள்!\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "the name Anta is written as 'அந்த'",
+  "find": "என்றார் அந்த. அவர் முகம் சாம்பலாகிவிட்டது.",
+  "replace": "என்றார் அந்தா. அவர் முகம் சாம்பலாகிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'pull on his cord till his arms came off' — the Tamil says his arms would come off, not that he could pull till they did",
+  "find": "அரசன் கயிற்றை இழுத்து கைகள் கழன்று போகும் வரை இழுக்கலாம்",
+  "replace": "அரசன் கைகள் கழன்று போகும் வரை கயிற்றை இழுத்துக்கொண்டே இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the name Anta is written அந்த instead of அந்தா, as fixed on earlier pages",
+  "find": "என்றார் அந்த. \"இது விழ வேண்டும்!\"",
+  "replace": "என்றார் அந்தா. \"இது விழ வேண்டும்!\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "Anta's name written அந்த instead of அந்தா",
+  "find": "அந்தவையும் அவரோடு சேர்ந்து இழுக்க வைத்தார்",
+  "replace": "அந்தாவையும் அவரோடு சேர்ந்து இழுக்க வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'அந்த அப்படித்தான் நினைத்தார்' is broken; the name is அந்தா",
+  "find": "அந்த அப்படித்தான் நினைத்தார்.",
+  "replace": "அந்தா அப்படித்தான் நினைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the name is அந்தா, not அந்த",
+  "find": "என்றார் அந்த. அந்த அளவுக்கு",
+  "replace": "என்றார் அந்தா. அந்த அளவுக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the name is அந்தா, not அந்த",
+  "find": "என்றார் அந்த. \"நீ பார்த்தாய்.",
+  "replace": "என்றார் அந்தா. \"நீ பார்த்தாய்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "the name is அந்தா, not அந்த",
+  "find": "அவன் அந்தவுக்கு ஒரு பொன் சங்கிலி",
+  "replace": "அவன் அந்தாவுக்கு ஒரு பொன் சங்கிலி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'No one ever did come for him' means no one came to fetch him, not to kill him",
+  "find": "அவனைக் கொல்ல யாரும் என்றுமே வரவில்லை.",
+  "replace": "அவனை அழைத்துச் செல்ல யாரும் என்றுமே வரவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'threading a needle' is 'ஊசியில் நூல் கோர்க்கும்போது' — fine; but 'It came to me' means the thought came to me, not 'it became clear'",
+  "find": "அந்தக் கூடையைப் பற்றி நினைக்கும் வயதுக்கு நான் வளர்ந்த பிறகுதான் அது புரிந்தது.",
+  "replace": "அந்தக் கூடையைப் பற்றி நினைக்கும் வயதுக்கு நான் வளர்ந்த பிறகுதான் அதைப் பற்றி யோசித்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'put his foot in a basket' — 'காலை வைத்து கவிழ்த்துவிட்டார்' adds 'knocked it over'; he stepped into it",
+  "find": "ஆனால் அவரே ஒரு ஆட்டின் அளவு பெரிய கூடையில் காலை வைத்து கவிழ்த்துவிட்டார்.",
+  "replace": "ஆனால் அவரே ஒரு ஆட்டின் அளவு பெரிய கூடையில் காலை வைத்துவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'slip' here is a slip knot (slipknot), not a loose knot",
+  "find": "அவர் அதை ஒரு தளர்வான முடிச்சில் கட்டியிருந்தார்.",
+  "replace": "அவர் அதை ஒரு இழுவை முடிச்சில் கட்டியிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'So nobody would ever look' — 'தேடிப் பார்க்க' adds 'search'; the sense is nobody would ever look into it",
+  "find": "யாரும் என்றுமே தேடிப் பார்க்க மாட்டார்கள்.",
+  "replace": "யாரும் என்றுமே அதைக் கவனிக்க மாட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'beard' is தாடி, not தாடை (jaw)",
+  "find": "அவர் படுத்திருந்தார், தாடை போர்வைக்கு வெளியே.",
+  "replace": "அவர் படுத்திருந்தார், தாடி போர்வைக்கு வெளியே.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'I've made up my mind about it a hundred times' — 'மனதை மாற்றிக்கொண்டேன்' means changed my mind; here it is decided",
+  "find": "நூறு தடவை மனதை மாற்றிக்கொண்டேன்.",
+  "replace": "அதைப் பற்றி நூறு தடவை முடிவு செய்துவிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'They'll be wanting to shut up' — 'கதவைச் சாத்த' adds 'door'; shut up means close the place",
+  "find": "அவர்கள் கதவைச் சாத்த விரும்புவார்கள்.",
+  "replace": "அவர்கள் கதவைச் சாத்தி விட விரும்புவார்கள்.",
+  "kept": true
+ }
+]

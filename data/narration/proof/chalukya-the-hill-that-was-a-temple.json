@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "subject-verb agreement: 'காளைகள்' (plural) needs 'முடிந்தன'",
+  "find": "காளைகள் அதன் மேல் நடந்து ஏற முடிந்தது",
+  "replace": "காளைகள் அதன் மேல் நடந்து ஏற முடிந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'palm leaf' is பனை ஓலை (palmyra leaf), not பனை ஓலை? — the text says 'பனை ஓலையில்' which is correct; but 'வழுக்கி கீழே போனால்' should be 'வழுக்கிக் கீழே போனால்' (sandhi)",
+  "find": "அதில் ஒரு பனை ஓலையில் வழுக்கி கீழே போனால்",
+  "replace": "அதில் ஒரு பனை ஓலையில் வழுக்கிக் கீழே போனால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'by the year she was ten she could sit under it' — the Tamil says 'in the year she was ten' but omits 'she could sit under it' subject; also 'ஆன வருடத்தில்' is awkward, should be 'ஆன வருடத்தில்' → 'ஆன வருடத்தில்' fine; the real issue is 'அதன் கீழே உட்கார முடிந்தது' lacks subject 'அவளால்'",
+  "find": "அவளுக்குப் பத்து வயது ஆன வருடத்தில் அதன் கீழே உட்கார முடிந்தது.",
+  "replace": "அவளுக்குப் பத்து வயது ஆன வருடத்தில் அவளால் அதன் கீழே உட்கார முடிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'it smelled of dust and curds' — 'மண் வாசனை' means smell of earth/soil, but English says dust (புழுதி)",
+  "find": "அதில் மண் வாசனையும் தயிர் வாசனையும் கலந்திருந்தது.",
+  "replace": "அதில் புழுதி வாசனையும் தயிர் வாசனையும் கலந்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'the masons were everywhere, tapping' — 'தட்டிக்கொண்டு' is fine, but 'எங்கும் இருப்பார்கள்' is awkward; more importantly 'Stand away, there!' translated as 'அங்கே நகர்ந்து நில்லுங்க!' is unnatural; should be 'விலகி நில்லுங்கள்'",
+  "find": "\"அங்கே நகர்ந்து நில்லுங்க!\" என்று சத்தம் வரும்",
+  "replace": "\"அங்கே விலகி நில்லுங்க!\" என்று சத்தம் வரும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'உதை' is a kick; the English is a stamp with the heel",
+  "find": "அதிர்ஷ்டத்துக்காக குதிகாலால் ஒரு உதை கொடுப்பாய்",
+  "replace": "அதிர்ஷ்டத்துக்காக குதிகாலால் ஒரு முத்திரை போடுவாய்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong tense: the river came along, not 'வந்தது' as a finished event; also 'முழுவதும் பொன் நிறமாக' reads awkwardly",
+  "find": "ஆறு மலைகளிலிருந்து வந்தது, முழுவதும் பொன் நிறமாக, பிறகு திரும்பியது.",
+  "replace": "ஆறு மலைகளிலிருந்து முழுவதும் பொன் நிறத்தில் வந்து, பிறகு திரும்பியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'a finger at a time' means a finger's width each time, not one finger once",
+  "find": "ஒரு விரல் அளவு ஒரு தடவை",
+  "replace": "ஒரு விரல் அளவு ஒவ்வொரு தடவை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "missing verb: 'you felt it' — the subject is left out",
+  "find": "மலை வழியாக அது மேலே வருவது உணர்ந்தார்கள்",
+  "replace": "மலை வழியாக அது மேலே வருவது உணர முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "ungrammatical: 'இல்லை' should be 'இல்லாமல்'",
+  "find": "வேறு எதுவும் அதன் மேல் போட இல்லை",
+  "replace": "வேறு எதுவும் அதன் மேல் போட இல்லாமல் போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'It's in the way' is 'இது வழியை மறைக்குது', not 'நிக்குது'",
+  "find": "இது வழியில நிக்குது!",
+  "replace": "இது வழியை மறைக்குது!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'He'd heard something in it' refers to her voice, not 'in it' as a place",
+  "find": "அவளுடைய குரலில் ஏதோ ஒன்றைக் கேட்டிருந்தார்",
+  "replace": "அவள் குரலில் ஏதோ ஒன்றைக் கேட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'there wasn't a new top to carry it to' means there was no new place to plant it, not 'no new top'",
+  "find": "ஆனால் கொண்டு போய் நடுவதற்குப் புதிய உச்சி இல்லை.",
+  "replace": "ஆனால் கொண்டு போய் நடுவதற்குப் புதிய இடம் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'a bit more of it standing in the middle of them' — 'it' is the tree, not 'they'",
+  "find": "அவர்கள் நடுவே நின்ற அது கொஞ்சம் கொஞ்சமாக வெளியே தெரிந்தது.",
+  "replace": "அவர்கள் நடுவே அது கொஞ்சம் கொஞ்சமாக வெளியே தெரிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'gave it a stamp with her heel' is a stamp, not a kick; earlier pages fixed this as முத்திரை",
+  "find": "குதிகாலால் ஒரு உதை கொடுத்தாள்",
+  "replace": "குதிகாலால் ஒரு முத்திரை போட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'put against the wall' — 'சுவரின் அருகில்' means near the wall, not against it; also the sentence reads awkwardly",
+  "find": "சுவர் எங்கே இருந்ததோ அங்கே சுவரின் அருகில் வைப்பார்கள்",
+  "replace": "சுவர் எங்கே இருந்ததோ அங்கே சுவரோடு சேர்த்து வைப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'warm' is சூடு (hot); the English stresses warm, not burning hot",
+  "find": "\"சூடா இருக்கு,\" என்றார் தாமோதர. \"அதை நான் நினைக்கவே இல்லை. அது சூடா இருக்கும்னு நான் நினைக்கவே இல்லை.\"",
+  "replace": "\"வெதுவெதுப்பா இருக்கு,\" என்றார் தாமோதர. \"அதை நான் நினைக்கவே இல்லை. அது வெதுவெதுப்பா இருக்கும்னு நான் நினைக்கவே இல்லை.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'She could see that it was' — 'அப்படித்தான் இருக்கிறது என்று பார்க்க முடிந்தது' is not natural Tamil for 'she could see that it was so'",
+  "find": "அது அப்படித்தான் இருக்கிறது என்று அவளால் பார்க்க முடிந்தது.",
+  "replace": "அது அப்படித்தான் இருக்கிறது என்பதை அவளால் பார்க்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'with your back against the tree' — 'மரத்தின் மேல் முதுகைச் சாய்த்து' means leaning the back on top of the tree; should be against the tree",
+  "find": "அங்கேதான் மரத்தின் மேல் முதுகைச் சாய்த்து உட்கார முடியும்.",
+  "replace": "அங்கேதான் மரத்தில் முதுகைச் சாய்த்து உட்கார முடியும்.",
+  "kept": true
+ }
+]

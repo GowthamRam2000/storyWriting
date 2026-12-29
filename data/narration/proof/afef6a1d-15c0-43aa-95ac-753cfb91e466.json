@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'know him from a pirate' means tell him apart from a pirate, not 'is the ship a pirate or him'",
+  "find": "கப்பல் கொள்ளைக்காரனா இவரா என்று தெரிந்துகொள்ளவும்",
+  "replace": "கொள்ளைக்காரனிடமிருந்து இவரை வேறுபடுத்தித் தெரிந்துகொள்ளவும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong word: 'sails' are sails (பாய்), not masts (பாய்மரம்)",
+  "find": "முதல் பாய்மரத்தை, அதிலிருந்த பசை முழுவதும் போகும் வரை வேகவைத்தார்கள். பிறகு இரண்டாவதையும் வேகவைத்தார்கள். நனைந்த பாய்மரம் ஒரு பசுவைப் போல கனமானது.",
+  "replace": "முதல் பாயை, அதிலிருந்த பசை முழுவதும் போகும் வரை வேகவைத்தார்கள். பிறகு இரண்டாவதையும் வேகவைத்தார்கள். நனைந்த பாய் ஒரு பசுவைப் போல கனமானது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong word: 'sail' is பாய், not பாய்மரம்",
+  "find": "பாய்மரத்தை ஒவ்வொரு மடிப்பாகத் தாழ்த்தி",
+  "replace": "பாயை ஒவ்வொரு மடிப்பாகத் தாழ்த்தி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "sail is பாய், not பாய்மரம் (mast); earlier pages fixed this",
+  "find": "பாய்மரம் பச்சை நிறமாக இருந்தது",
+  "replace": "பாய் பச்சை நிறமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "\"hung\" (to dry) misread as \"காய விடணும்\" (to dry in the sun); it means to hang up",
+  "find": "இதைக் காய விடணும்",
+  "replace": "இதைத் தொங்க விடணும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "sail is பாய், not பாய்மரம்",
+  "find": "பாய்மரங்களைத் தொட்டியிலிருந்து எடுத்து",
+  "replace": "பாய்களைத் தொட்டியிலிருந்து எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "\"coming up for air\" means coming up out of the water, not seeing the air",
+  "find": "துணி ஒரு தடவை கூடக் காற்றைக் காணக் கூடாது",
+  "replace": "துணி ஒரு தடவை கூட வெளியே வரக் கூடாது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "\"under her arm\" (armpit) mistranslated as \"in her hand\"",
+  "find": "கையில் வெற்றிலைப் பெட்டியை வைத்திருந்தாள்",
+  "replace": "கக்கத்தில் வெற்றிலைப் பெட்டியை வைத்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "mast is பாய்மரக் கம்பம், not பாய்மரக் கம்பம் used for sail; keep mast as பாய்மரம்",
+  "find": "பாய்மரக் கம்பத்தில் ஏத்துற வரைக்கும்",
+  "replace": "பாய்மரத்தில் ஏத்துற வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'bills' here are money bills/notes, not debt slips",
+  "find": "கடன் சீட்டு வைத்த ஆண்கள்",
+  "replace": "பணத்தாள் வைத்த ஆண்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'sail-sewers' are those who stitch sails, not mast-sewers",
+  "find": "பாய்மரம் தைப்பவர்கள் வரிசையாக நின்றார்கள்",
+  "replace": "பாய் தைப்பவர்கள் வரிசையாக நின்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'sail' was fixed earlier as பாய், not பாய்மரம் (mast)",
+  "find": "முதல் பாய்மரத்தைச் சொட்டச் சொட்ட மேலே இழுத்து",
+  "replace": "முதல் பாயைச் சொட்டச் சொட்ட மேலே இழுத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'bent it to the yard' means tied it to the yard-arm; 'கம்பத்தில்' is vague and 'விரைவாக' loses 'as fast as they could'",
+  "find": "விரைவாகக் கம்பத்தில் கட்டினார்கள்",
+  "replace": "முடிந்தவரை விரைவாகப் பாய்மரக் குறுக்குக் கம்பத்தில் கட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'She's gone blind' is repeated as 'கண்ணை இழந்துட்டா' instead of the same words; also 'frog's shirt' — the English is a chant, leave; fix the second line to match",
+  "find": "அந்தக் கிழவி கண்ணை இழந்துட்டா!",
+  "replace": "அந்தக் கிழவி கடைசியா கண் போயிட்டா!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'sail-sewers' should use the same word as earlier pages (பாய் தைப்பவர்கள்), not பாய்மரம் தைப்பவர்கள்",
+  "find": "பாய்மரம் தைப்பவர்கள் கூச்சலிட்டார்கள்",
+  "replace": "பாய் தைப்பவர்கள் கூச்சலிட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'hanging over the side' — 'பக்கத்தில் தொங்கிக்கொண்டு பார்த்தார்கள்' is vague; they leaned over the ship's side",
+  "find": "பக்கத்தில் தொங்கிக்கொண்டு பார்த்தார்கள்",
+  "replace": "கப்பலின் பக்கவாட்டில் சாய்ந்து தொங்கிக்கொண்டு பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'sails' should be 'பாய்' as fixed earlier, not 'பாய்மரம்'",
+  "find": "இரண்டாவது பாய்மரத்தையும் ஏற்றினார்கள்",
+  "replace": "இரண்டாவது பாயையும் ஏற்றினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'with the one eye' means her single eye, not 'each eye'",
+  "find": "அவள் ஒவ்வொருத்தரையும் ஒவ்வொரு கண்ணால் பார்த்தாள்",
+  "replace": "அவள் தன் ஒற்றைக் கண்ணால் அவர்களை ஒவ்வொருத்தராகப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'sails' should be 'பாய்' as fixed earlier",
+  "find": "அந்தப் பச்சைப் பாய்மரங்கள்",
+  "replace": "அந்தப் பச்சைப் பாய்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'they thought she wasn't hearing them' — the subject is she, not they",
+  "find": "அவர்கள் பேச்சு கேட்கவில்லை என்று நினைத்திருந்தார்கள்",
+  "replace": "அவள் அவர்கள் பேச்சு கேட்கவில்லை என்று நினைத்திருந்தார்கள்",
+  "kept": true
+ }
+]

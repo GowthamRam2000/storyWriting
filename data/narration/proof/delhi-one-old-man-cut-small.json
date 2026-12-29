@@ -1,0 +1,290 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'copyist' is a scribe/copyist, not 'எழுத்தாளர்' (writer); keep one word all through",
+  "find": "நல்ல எழுத்தாளர் ஒருவர், வேலியில் குச்சியை ஓட்டிக்கொண்டு ஓடும் பையனைப் போல எழுதுவார்",
+  "replace": "நல்ல பிரதி எழுத்தாளர் ஒருவர், வேலியில் குச்சியை ஓட்டிக்கொண்டு ஓடும் பையனைப் போல எழுதுவார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'fine copyist' mistranslated as 'எழுத்தாளர்' (writer)",
+  "find": "அவர் ஒரு சிறந்த எழுத்தாளராக இருந்தார்",
+  "replace": "அவர் ஒரு சிறந்த பிரதி எழுத்தாளராக இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'No good copyist does' mistranslated as 'எழுத்தாளர்' (writer)",
+  "find": "நல்ல எழுத்தாளர் யாரும் படிக்க மாட்டார்",
+  "replace": "நல்ல பிரதி எழுத்தாளர் யாரும் படிக்க மாட்டார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'fat' (thick) book mistranslated as 'கனமான' (heavy)",
+  "find": "சிறியதும், கனமானதும், எண்ணெய் படிந்ததுமான புத்தகம்",
+  "replace": "சிறியதும், தடிமனானதும், எண்ணெய் படிந்ததுமான புத்தகம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'pir' transliterated wrongly as 'பீர்' (beer); should be 'பிர்'",
+  "find": "அது *பீர்*. அது மிகவும் சாதாரணமான ஒரு சொல் தான்",
+  "replace": "அது *பிர்*. அது மிகவும் சாதாரணமான ஒரு சொல் தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'brave' is தைரியசாலி, not தைரியம்",
+  "find": "பெரிய உடம்பு, தைரியம், நல்ல அறிவு கொண்ட பெண்",
+  "replace": "பெரிய உடம்பு, தைரியசாலி, நல்ல அறிவு கொண்ட பெண்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'the sheep with the goose in it' is a sheep stuffed with goose, not a goose-stuffed sheep in the sense given; also 'it seems' is missing",
+  "find": "வாத்து நிரப்பிய ஆடு பெரிய வெற்றி",
+  "replace": "வாத்தை உள்ளே வைத்த ஆடு பெரிய வெற்றி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "missing 'it seems'",
+  "find": "மாண்டு முழுவதும் இதைப் பற்றிப் பேசுகிறதாம்",
+  "replace": "மாண்டு முழுவதும் இதைப் பற்றிப் பேசுகிறதாம் என்று தோன்றுகிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong meaning: 'three governors' is மூன்று ஆளுநர்கள், not three people",
+  "find": "மூணு ஆளுங்களுக்குச் சமைச்சிருக்கேன்",
+  "replace": "மூணு ஆளுநர்களுக்குச் சமைச்சிருக்கேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "English left in Tamil letters where a Tamil name is needed",
+  "find": "லேடீஸ் ஃபிங்கர்ஸ்னு ஒரு இனிப்பு இருக்கு",
+  "replace": "அம்மன் விரல்கள்னு ஒரு இனிப்பு இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "idiom translated word for word: 'lose our heads' means to panic",
+  "find": "தலையை இழக்கக் கூடாது",
+  "replace": "தலைகுலைந்து போகக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 18,
+  "why": "wrong meaning: 'kneels on you' is முழங்காலால் அழுத்துவார், not sits on you",
+  "find": "உங்க மேல உட்காருவார்",
+  "replace": "உங்க மேல முழங்காலை வைத்து அழுத்துவார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 22,
+  "why": "wrong meaning: 'serve him up on a bed of rice' is serving on a bed of rice, not serving rice on a bed",
+  "find": "'அரிசிப் படுக்கையில் பரிமாறுங்க.'",
+  "replace": "'அரிசிப் படுக்கையின் மேல் வைத்துப் பரிமாறுங்க.'",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'scrapings of the pots' is the leftover food, not the water used to wash the pots",
+  "find": "பானைகளைக் கழுவிய தண்ணீரில் மீதமானதைக் குடிக்க வருவார்",
+  "replace": "பானைகளில் மீதமான உணவைக் கேட்டு வாங்கச் சாப்பிட வருவார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'outlived everybody who had ever owed him money' means he lived longer than all his debtors",
+  "find": "அவரிடம் கடன் வாங்கிய எல்லோரையும் விட்டு அவர் உயிரோடு இருந்தார்",
+  "replace": "அவரிடம் கடன் வாங்கிய எல்லோரையும் விட அவர் அதிக காலம் உயிரோடு இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'melon' is a melon, not a cucumber",
+  "find": "கையில் பிடிக்க ஒரு வெள்ளரிப் பழம் கொடுத்தார்கள்",
+  "replace": "கையில் பிடிக்க ஒரு வெள்ளரிக்காய் கொடுத்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'asked to be excused' means he asked to be let off, not 'I let him go'",
+  "find": "\"விட்டுட்டேன், விட்டுட்டேன்னு சொல்றாரு,\" என்றான் கறிச்சட்டிப் பையன்.",
+  "replace": "\"விட்டுவிடுங்கன்னு கேட்டுக்கிட்டாரு,\" என்றான் கறிச்சட்டிப் பையன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'edges' here means the loose hair on his body, not the edges of something",
+  "find": "விளிம்புகளைச் சீராக்கினார்கள்.",
+  "replace": "உடம்பில் நீட்டிக்கொண்டிருந்த முடிகளைச் சீராக்கினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'as gold all over as the dome' — the Tamil sentence has no verb and reads incomplete",
+  "find": "மேற்கில் சூரியன் மறையும் நேரத்தில் மசூதியின் குவிமாடம் போல முழுக்கப் பொன்நிறம்.",
+  "replace": "மேற்கில் சூரியன் மறையும் நேரத்தில் மசூதியின் குவிமாடம் போல முழுக்கப் பொன்நிறமாக இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'whispered' is மெதுவாகச் சொன்னார், not 'like a melody'",
+  "find": "\"எவ்வளவு சிறியதுன்னு சொல்லலை,\" என்று மெல்லிசை போலச் சொன்னார்.",
+  "replace": "\"எவ்வளவு சிறியதுன்னு சொல்லலை,\" என்று மெதுவாகச் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'Where is your n?' — the missing letter is the Tamil letter ன், not ன",
+  "find": "உன் *ன* எங்க?",
+  "replace": "உன் *ன்* எங்க?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'soup' left as English in Tamil letters; use the Tamil word",
+  "find": "அவர்கள் சூப்பில் தொடங்கியிருக்கட்டும்",
+  "replace": "அவர்கள் ரசத்தில் தொடங்கியிருக்கட்டும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'special' left as English in Tamil letters",
+  "find": "இது ஏதோ ஸ்பெஷல்.",
+  "replace": "இது ஏதோ விசேஷம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'little fat book' was translated as 'கனமான' (heavy); earlier pages fixed this as 'தடிமனான' (thick)",
+  "find": "சிறிய கனமான சமையல் புத்தகத்தை",
+  "replace": "சிறிய தடிமனான சமையல் புத்தகத்தை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'prodded him' means poked/nudged, not patted ('தட்டிக்கொடுத்தார்' = patted affectionately)",
+  "find": "மிரானை உற்றுப் பார்த்து, அவரைத் தட்டிக்கொடுத்தார்",
+  "replace": "மிரானை உற்றுப் பார்த்து, அவரைத் தட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'One tries' is a general remark; 'ஒருத்தர்' as a standalone subject is odd Tamil — 'ஒருவர்' is the standard form",
+  "find": "\"ஒருத்தர்,\" என்றார், \"காரியத்தைச் சரியாகச் செய்ய முயல வேண்டும்.\"",
+  "replace": "\"ஒருவர்,\" என்றார், \"காரியத்தைச் சரியாகச் செய்ய முயல வேண்டும்.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'as long as her arm' — 'கையின் நீளம் கொண்ட' is awkward; natural Tamil is 'கையின் நீளமுள்ள'",
+  "find": "கையில் கையின் நீளம் கொண்ட ஒரு கத்தி",
+  "replace": "கையில் கையின் நீளமுள்ள ஒரு கத்தி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'came in under somebody's arm' means she ducked in beneath someone's arm; 'கையின் அடியில் நுழைந்து' is unclear — 'கையின் கீழே' or 'யாரோ ஒருவரின் கைக்குக் கீழே' is natural",
+  "find": "யாரோ ஒருவரின் கையின் அடியில் நுழைந்து உள்ளே வந்திருந்தாள்",
+  "replace": "யாரோ ஒருவரின் கைக்குக் கீழே நுழைந்து உள்ளே வந்திருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'honk' is a loud nasal sound, not laughter",
+  "find": "பக்கத்தில் யாரோ ஒரு விதமான குரலில் சிரித்தார்",
+  "replace": "பக்கத்தில் யாரோ ஒரு விதமான மூக்குச் சத்தம் போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a good deal of what he sat on' means he ate a lot of the food he was sitting on, not 'a good share'",
+  "find": "தான் உட்கார்ந்திருந்ததில் நல்ல பங்கு சாப்பிட்டார்",
+  "replace": "தான் உட்கார்ந்திருந்த உணவை நிறையச் சாப்பிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'the little fat book' — fat means thick, as fixed earlier for the same book",
+  "find": "சிறிய கனமான புத்தகம் மாண்டுவுக்குத் திரும்பியது",
+  "replace": "சிறிய தடிமனான புத்தகம் மாண்டுவுக்குத் திரும்பியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a day late' — the messenger was a day late, not the book's return",
+  "find": "ஒரு நாள் தாமதம். அதைக் கொண்டு போன தூதரைக் கொள்ளையடித்தார்கள்",
+  "replace": "அதைக் கொண்டு போன தூதர் ஒரு நாள் தாமதமாக வந்தார். அவரைக் கொள்ளையடித்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'Old Man in Milk' is the book's title; the earlier fix used 'பாலில் முதியவர்'",
+  "find": "பாலில் முதியவர் இல்லாமல் இல்லை",
+  "replace": "பாலில் முதியவர் என்ற புத்தகம் இல்லாமல் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'tent-peg' is a tent peg (கூடார ஆப்பு), not a sprout (முளை)",
+  "find": "கூடார முளை அளவுக்குப் பெரிய ஒரு பல்லை வைத்தாள்",
+  "replace": "கூடார ஆப்பு அளவுக்குப் பெரிய ஒரு பல்லை வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'black pepper' is மிளகு; 'மிளகு' alone is pepper, but the English specifies black pepper",
+  "find": "மிளகு இருந்திருக்கலாம் என்றாள்",
+  "replace": "கருமிளகு இருந்திருக்கலாம் என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'he had only had the milk' — Miran drank only the milk, not 'only' as a limitation",
+  "find": "தான் பால் மட்டுமே குடித்ததாகச் சொன்னார்",
+  "replace": "தான் பாலை மட்டுமே குடித்ததாகச் சொன்னார்",
+  "kept": false
+ }
+]

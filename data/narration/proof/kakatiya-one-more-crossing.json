@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "warm milk turned into burning hot milk",
+  "find": "சுடச்சுடப் பால் குடித்தது போல",
+  "replace": "சுடுசுடுப்பான பால் குடித்தது போல",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "bow pole is a pole, not a spear; 'as straight as the pole is' means as straight as the pole itself",
+  "find": "அவள் கையில் இருக்கும் முனைக் கம்பு கம்பைப் போலவே நேராக இருக்கிறது",
+  "replace": "அவள் கையில் இருக்கும் வில்லுக் கம்பு அந்தக் கம்பைப் போலவே நேராக இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "Tamil number agreement: leaves were (plural)",
+  "find": "அந்த இலைகள் இன்னிக்குக் காலையிலே ஒரு மரத்துல இருந்தது",
+  "replace": "அந்த இலைகள் இன்னிக்குக் காலையிலே ஒரு மரத்துல இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "notches are not evenly spaced, so 'சம தூரம் இல்லாமல்' is right; but 'ஒன்றின் மேல் ஒன்றாக' is fine — no fix needed here",
+  "find": "ஒன்றின் மேல் ஒன்றாக, சம தூரம் இல்லாமல்",
+  "replace": "ஒன்றின் மேல் ஒன்றாக, சம இடைவெளி இல்லாமல்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: கொள்ளை (robbery) instead of கொள்ளு (roasted gram)",
+  "find": "ஒரு தட்டு வறுத்த கொள்ளை வைத்துக்கொண்டு",
+  "replace": "ஒரு தட்டு வறுத்த கொள்ளு வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong word: கொள்ளை (robbery) instead of கொள்ளு (roasted gram)",
+  "find": "கொஞ்சம் கொள்ளை கொடுத்தேன்",
+  "replace": "கொஞ்சம் கொள்ளு கொடுத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong word: கொள்ளை (robbery) instead of கொள்ளு (roasted gram)",
+  "find": "இன்னொரு கைப்பிடி கொள்ளை சாப்பிட்டேன்",
+  "replace": "இன்னொரு கைப்பிடி கொள்ளு சாப்பிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: வேய்யல் is not a word; the roof is கூரை",
+  "find": "வேய்யலும் இருக்கும்",
+  "replace": "கூரையும் இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'jump at it' means eagerly seize the chance, not come eagerly",
+  "find": "அவள் உடனே ஆவலோடு வருவாள் என்று நினைத்திருந்தேன்",
+  "replace": "அவள் உடனே ஆவலோடு அதைப் பிடித்துக்கொள்வாள் என்று நினைத்திருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'take it over at the third notch' is crossing the river at the third notch, not passing a mark",
+  "find": "மூன்றாவது கீறலில் கடக்க வேண்டும் என்று ஆசைப்பட்டுக்கொண்டிருந்தாள்",
+  "replace": "மூன்றாவது கீறலில் ஆற்றைக் கடக்க வேண்டும் என்று ஆசைப்பட்டுக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'roped his bales down' means tied the bales down, not lowered them",
+  "find": "அவனுடைய மூட்டைகளை நடுவில் கட்டி இறக்கினோம்",
+  "replace": "அவனுடைய மூட்டைகளை நடுவில் கட்டிப் பூட்டினோம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "wrong meaning: 'the post' is a separate post, not the pillar; and the water slides by it",
+  "find": "தூண், அதை ஒட்டித் தண்ணீர் சறுக்கிக்கொண்டிருந்தது",
+  "replace": "கம்பம், அதை ஒட்டித் தண்ணீர் சறுக்கிக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'as sweet as you please' means very pleasant; the Tamil asks a question and drops the sense",
+  "find": "முதல் மூன்றில் ஒரு பங்கு தூரம் எவ்வளவு இனிமையாக இருந்தது தெரியுமா.",
+  "replace": "முதல் மூன்றில் ஒரு பங்கு தூரம் மிகவும் இனிமையாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'upstream' is மேல்நிலையிலிருந்து, not மேலிருந்து",
+  "find": "மேலிருந்து எங்களை நோக்கி வந்துகொண்டிருந்தது",
+  "replace": "மேல்நிலையிலிருந்து எங்களை நோக்கி வந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'broadside' means turned sideways across the current; 'swung round broadside' is not சுழன்றது",
+  "find": "தெப்பம் பக்கவாட்டில் சுழன்றது.",
+  "replace": "தெப்பம் குறுக்கே திரும்பியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'she' is the raft; 'it was thinking' should be 'she was thinking'",
+  "find": "அது யோசிப்பது உணர முடிந்தது.",
+  "replace": "அது என்ன செய்யப் போகிறது என்று யோசிப்பது உணர முடிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'lashing of the rail' is the rope binding the rail, not a 'கட்டை' (wooden piece); 'வெட்டி அறுத்தாள்' should be cutting the rope",
+  "find": "தடுப்பின் கட்டை வெட்டி அறுத்தாள்",
+  "replace": "தடுப்பின் கயிற்றை வெட்டி அறுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'the jerk of it' is the sudden pull/jolt, not 'உதைப்பது' (a kick)",
+  "find": "அல்லது அந்த உதைப்பதான் காரணம்",
+  "replace": "அல்லது அந்த இழுவைதான் காரணம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'by the back of his cloth' means holding the cloth at his back, not 'துணியின் பின்பக்கத்தால்' (with the back side of the cloth)",
+  "find": "அவன் துணியின் பின்பக்கத்தால் தேனக்க பிடித்திருந்தாள்",
+  "replace": "அவன் துணியின் பின்பக்கத்தைப் பிடித்திருந்தாள் தேனக்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'with its nose up' — the bullock's nose was up, not 'மூக்கு மேலே' as a dangling phrase; needs to attach to the bullock",
+  "find": "மூக்கு மேலே, எங்காவது போய்க்கொண்டிருப்பது போல",
+  "replace": "மூக்கை மேலே தூக்கி, எங்காவது போய்க்கொண்டிருப்பது போல",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'pulling at somebody's beans' — 'அவரையை' is not a Tamil word for beans; the crop is 'அவரை' (beans)",
+  "find": "யாரோ ஒருவரின் அவரையை இழுத்துக்கொண்டிருந்தன",
+  "replace": "யாரோ ஒருவரின் அவரைக் கொடியை இழுத்துக்கொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'the post' is the measuring post, called கம்பம் earlier in the story; தூண் is a pillar",
+  "find": "தூண் அங்கே கடைசி வெளிச்சத்தில் நின்றது",
+  "replace": "கம்பம் அங்கே கடைசி வெளிச்சத்தில் நின்றது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'standing against the pillar' — the same post, and the Tamil says she leaned on it",
+  "find": "தேனக்க தூணில் சாய்ந்து நின்றாள்",
+  "replace": "தேனக்க கம்பத்தில் சாய்ந்து நின்றாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'made him promise to tell me' — the promise was to Thenakka, not from her",
+  "find": "அப்பாவைப் பற்றி அந்தப் பக்கம் போய் சொல்வேன் என்று வாக்கு வாங்கினேன்.",
+  "replace": "அப்பாவைப் பற்றி அந்தப் பக்கம் போய்ச் சொல்வேன் என்று அவனிடம் வாக்கு வாங்கினேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong word: 'cousin' is not 'சின்னப் பையன்' (little boy); and 'post' should be 'கம்பம்' as fixed earlier",
+  "find": "நாலாவது ஒன்பது வயசுப் பையன், யாரோ ஒருத்தரோட சின்னப் பையன்",
+  "replace": "நாலாவது ஒன்பது வயசுப் பையன், யாரோ ஒருத்தரோட சொந்தக்காரப் பையன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'post' should be 'கம்பம்' as fixed earlier",
+  "find": "தூணில் எந்த இடம் வரைக்கும் ஈரம் வருதுன்னு பாரு",
+  "replace": "கம்பத்தில் எந்த இடம் வரைக்கும் ஈரம் வருதுன்னு பாரு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'gram' is கொள்ளு, not கொள்ளை (fixed earlier)",
+  "find": "நான் விட்டுவந்த தட்டிலிருந்து ஒரு கொள்ளையை எடுத்தாள்",
+  "replace": "நான் விட்டுவந்த தட்டிலிருந்து ஒரு கொள்ளை எடுத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'paid' here means paid the price, not 'enjoyed the sin'",
+  "find": "ஆனா நாம பழியை அனுபவிச்சுட்டோம்னு நினைச்சிருந்தேன்",
+  "replace": "ஆனா நாம அதுக்கான விலையைக் கொடுத்துட்டோம்னு நினைச்சிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'cut them loose' means untie the bullocks, not 'untie them' loosely; also 'shouted to me' is 'என்னைக் கூப்பிட்டுக் கத்தினான்'",
+  "find": "அவற்றை அவிழ்த்துடு என்று என்னைக் கத்தினான்",
+  "replace": "அவற்றை அவிழ்த்துவிடு என்று என்னைக் கூப்பிட்டுக் கத்தினான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'I'd have got to it' means I would have attended to it, not 'I would have done it'",
+  "find": "செஞ்சிருப்பேன். அன்னிக்கு சாயங்காலமே செய்யணும்னு இருந்தேன்.",
+  "replace": "அதைச் செஞ்சிருப்பேன். அன்னிக்கு சாயங்காலமே செய்யணும்னு இருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'shouted at me' is 'என்னைக் கத்தவில்லை' — wrong verb form; should be 'என்னைக் கத்தினவர்கள் யாரும் இல்லை'",
+  "find": "அப்போதும் யாரும் என்னைக் கத்தவில்லை",
+  "replace": "அப்போதும் யாரும் என்னைக் கத்தினதில்லை",
+  "kept": false
+ },
+ {
+  "page": 7,
+  "p": 0,
+  "why": "'we heard that it was a girl' means they heard a girl child was born; the Tamil says 'we heard that a girl child was born' — but the English 'it was a girl' refers to the boat's occupant, not a birth. Also 'got into it on his own feet' is fine. Fix the last sentence.",
+  "find": "பெண் குழந்தை பிறந்ததாகக் கேள்விப்பட்டோம்.",
+  "replace": "அதில் ஒரு பெண் என்று கேள்விப்பட்டோம்.",
+  "kept": false
+ },
+ {
+  "page": 7,
+  "p": 1,
+  "why": "'We'll be the other three short until after the next harvest, or the one after that' — the Tamil says 'the remaining three will be short until the next harvest, or the harvest after that', which reverses the meaning (they will be short until after the harvest).",
+  "find": "அடுத்த அறுவடை வரை, அல்லது அதற்குப் பிறகு வரும் அறுவடை வரை, மீதி மூன்று குறைவாகத்தான் இருக்கும்.",
+  "replace": "அடுத்த அறுவடை முடியும் வரை, அல்லது அதற்கு அடுத்த அறுவடை முடியும் வரை, மீதி மூன்று குறைவாகத்தான் இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 7,
+  "p": 9,
+  "why": "'I went out on that verandah, and I'd started to think which of you I'd have to cut for' — the Tamil says 'நான் அந்தத் தாழ்வாரத்தில் போய் உட்கார்ந்தப்ப' (when I went and sat), adding 'sat' which is not in the English.",
+  "find": "நான் அந்தத் தாழ்வாரத்தில் போய் உட்கார்ந்தப்ப",
+  "replace": "நான் அந்தத் தாழ்வாரத்தில் போனப்ப",
+  "kept": true
+ }
+]

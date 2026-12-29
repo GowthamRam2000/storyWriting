@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'lie down' is not 'bow down and fall flat'",
+  "find": "குனிந்து விழுந்து கிடக்கிறார்கள்",
+  "replace": "பணிந்து கிடக்கிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'came down' is 'came down (south)', not 'came down below'",
+  "find": "எங்களை விழுங்கக் கீழே வந்தான்",
+  "replace": "எங்களை விழுங்க வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "English idiom 'in his pocket' translated word for word",
+  "find": "தன் பாக்கெட்டில் போட்டு வைத்திருந்தான்",
+  "replace": "தன் கையில் வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'view' is 'காட்சி', not 'தெரிவு' (choice)",
+  "find": "அந்தப் பக்கம் எனக்கு நல்ல தெரிவு இருந்தது",
+  "replace": "அந்தப் பக்கம் எனக்கு நல்ல காட்சி தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'against the morning' is 'towards the morning light', not 'against the morning sun'",
+  "find": "காலை வெயிலுக்கு எதிராக ஒரு நெருப்பு நாக்கு போல நான் பாய்ந்தேன்!",
+  "replace": "காலை வெளிச்சத்தை நோக்கி ஒரு நெருப்பு நாக்கு போல நான் பாய்ந்தேன்!",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'four hundred paces' is நானூறு அடிகள், not நானூறு அடி (feet)",
+  "find": "சுமார் நானூறு அடி தூரத்தில்",
+  "replace": "சுமார் நானூறு அடிகள் தூரத்தில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'cooks began on the second batch' means they started cooking the second batch, not frying it",
+  "find": "சமையல்காரர்கள் இரண்டாம் தடவை சுடத் தொடங்கிய நேரத்தில்",
+  "replace": "சமையல்காரர்கள் இரண்டாம் தடவை சமைக்கத் தொடங்கிய நேரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'I very nearly caught on a thorn' means he almost got caught, not that he was about to get caught",
+  "find": "ஒரு முட்செடியில் சிக்கிக்கொள்ளப் போகிறேன் என்று இருந்தது",
+  "replace": "ஒரு முட்செடியில் சிக்கிக்கொள்ளப் போகும் அளவுக்கு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong person: the English says 'you look up', addressed to the reader, not 'they look up'",
+  "find": "அப்போது மேலே பார்ப்பார்கள்",
+  "replace": "அப்போது மேலே பார்ப்பாய்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong person: 'You go to that' is addressed to the reader",
+  "find": "அதை நோக்கிச் செல்வார்கள்",
+  "replace": "அதை நோக்கிச் செல்வாய்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'Really!' is an exclamation of disbelief, not 'poor thing'",
+  "find": "அடப் பாவமே!",
+  "replace": "அப்படியா!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'smooth' is smooth/even, not 'clean'",
+  "find": "அது சுத்தமாக இல்லை",
+  "replace": "அது சீராக இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'shook myself out' is shaking oneself off, not shaking oneself",
+  "find": "நான் இருக்க வேண்டிய இடத்துக்கு வந்து, உதறிக்கொண்டேன்",
+  "replace": "நான் இருக்க வேண்டிய இடத்துக்கு வந்து, உடலை உதறினேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'I heard them see me' — he heard them notice him, not heard that they saw him",
+  "find": "அவர்கள் என்னைப் பார்த்ததைக் கேட்டேன்",
+  "replace": "அவர்கள் என்னைக் கவனித்ததைக் கேட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'cracked' is a sharp crack of the wings, not a click",
+  "find": "சொடக்கென்று சத்தம் போட்டேன்",
+  "replace": "சடாரென்று சத்தம் போட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'in the shallows' is shallow water, not 'water without depth'",
+  "find": "ஆழமில்லாத தண்ணீரில்",
+  "replace": "ஆழம் குறைந்த தண்ணீரில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'all the joy went out of him' — the joy left him, not went away from him",
+  "find": "அவனிடமிருந்து சந்தோஷம் முழுவதும் போய்விட்டது",
+  "replace": "அவனிடம் இருந்த சந்தோஷம் முழுவதும் போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'hand up to his eyes' is shading his eyes, not holding the hand above the eye",
+  "find": "கையைக் கண்ணுக்கு மேல் வைத்து",
+  "replace": "கையைக் கண்ணுக்கு நிழலாக வைத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'four hundred paces' is steps, not feet",
+  "find": "அந்த நானூறு அடி முழுவதும்",
+  "replace": "அந்த நானூறு அடிகள் முழுவதும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'cracking away' means making a cracking sound, not clicking; and 'streaming' means flowing/streaming out, not flying",
+  "find": "நான் பறந்துகொண்டிருந்தேன். வெயிலில் அங்கே சொடக்கென்று சத்தம் போட்டுக்கொண்டு",
+  "replace": "நான் ஊற்றெடுத்துக்கொண்டிருந்தேன். வெயிலில் அங்கே சடாரென்று சத்தம் போட்டுக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'get you' means catch/seize, not attack",
+  "find": "எப்போ அவங்க உன்னைத் தாக்கினாங்க?",
+  "replace": "எப்போ அவங்க உன்னைப் பிடிச்சாங்க?",
+  "kept": false
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the tiger is lying in front of him, not 'kிடந்தது' which is for a dead or inanimate thing lying; also 'உண்மையான பற்கள் போலவே பற்கள்' is awkward; 'அவன் மார்புக்குள்' should be 'அதன் மார்புக்குள்' since the bellows is in the tiger's chest, not Nanja's",
+  "find": "அவன் முன்னால் ஒரு மரப் புலி கிடந்தது. உண்மையான புலி அளவுக்கு நீளமானது. உண்மையான பற்கள் போலவே பற்கள்.",
+  "replace": "அவன் முன்னால் ஒரு மரப் புலி இருந்தது. உண்மையான புலி அளவுக்கு நீளமானது. உண்மையான பற்கள் போன்ற பற்கள்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the bellows is inside the tiger's chest, not Nanja's",
+  "find": "அவன் மார்புக்குள் ஒரு துருத்தி இருந்தது.",
+  "replace": "அதன் மார்புக்குள் ஒரு துருத்தி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'வந்தவர்கள் திடீரென அதைக் கண்டுபிடிக்க வேண்டும்' mistranslates 'come upon it suddenly' — visitors should suddenly come across it, not 'find out' it",
+  "find": "வந்தவர்கள் திடீரென அதைக் கண்டுபிடிக்க வேண்டும்.",
+  "replace": "வந்தவர்கள் திடீரென அதைக் கண்டு திகைக்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'how deep it was' means how deep the sound was, not 'how deep a sound'; and 'lean on it' is leaning against it, not 'lean and listen'",
+  "find": "ஒருவருக்கொருவர் எவ்வளவு ஆழமான சத்தம் என்று சொல்லிக்கொண்டார்கள். புதன்கிழமைக்குள் அவர்களுக்கு ஒரு முழக்கம் கேட்பது போலவே ஆகிவிட்டது. கொஞ்சம் சாய்ந்து கேட்க வேண்டும்.",
+  "replace": "ஒருவருக்கொருவர் அது எவ்வளவு ஆழமான சத்தம் என்று சொல்லிக்கொண்டார்கள். புதன்கிழமைக்குள் அவர்களுக்கு ஒரு முழக்கம் கேட்பது போலவே ஆகிவிட்டது. கொஞ்சம் அதன் மேல் சாய்ந்து கேட்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'your master' is 'உங்க குரு' (teacher/master), not 'உங்க குருவி' (your bird)",
+  "find": "உங்க குருவி எனக்குக் காட்டினார்.",
+  "replace": "உங்க குரு எனக்குக் காட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'பார்ப்பவர்' means a seer/observer; the English is 'keeper' (of the tigers)",
+  "find": "ரங்கி என்ற ஒரு பார்ப்பவர் இருந்தார்",
+  "replace": "ரங்கி என்ற ஒரு காவலர் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'சத்தம் சரி செய்ய' is wrong: the wax is to tune the pipe, not to fix a noise",
+  "find": "சத்தம் சரி செய்ய ஒரு துண்டு மெழுகும் இருந்தது",
+  "replace": "குழாயைச் சரி செய்து ஒலி கூட்ட ஒரு துண்டு மெழுகும் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'Every hair that he had got to its feet' means his hair stood on end, not that each hair stopped",
+  "find": "அவனுக்கு இருந்த ஒவ்வொரு முடியும் நின்று விட்டது",
+  "replace": "அவனுக்கு இருந்த ஒவ்வொரு முடியும் சிலிர்த்து நின்றது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'cut himself' means he had cut himself (a wound), not scratched himself; also 'sleeve' is the sleeve of the sultan's coat, not his hand",
+  "find": "மூன்று இடங்களில் அவர் தன்னையே கீறிக்கொண்டிருந்தார்",
+  "replace": "மூன்று இடங்களில் அவர் தன்னைக் கீறிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'had Nanja say it to him' means Nanja read it out to him, not 'read and showed'",
+  "find": "அதனால் நஞ்சாவை வாசித்துக் காட்டச் சொன்னார்",
+  "replace": "அதனால் நஞ்சாவை அதை வாசித்துச் சொல்லச் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "குருவி means 'sparrow'; the master is குரு (as fixed earlier)",
+  "find": "அவன் குருவி அங்கே இருந்தார்",
+  "replace": "அவன் குரு அங்கே இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'Perfect, Master' mistranslated as 'சரி, குருவி' and 'கத்தும்' (shouts) instead of 'goes'",
+  "find": "சரி, குருவி. அப்படித் தான் கத்தும்.",
+  "replace": "அருமை, குரு. அப்படித் தான் நடக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "குருவி means sparrow; should be குரு",
+  "find": "குருவி, நீங்க செய்தது புலி கத்துற மாதிரி இல்லை",
+  "replace": "குரு, நீங்க செய்தது புலி கத்துற மாதிரி இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "குருவி means sparrow; should be குரு",
+  "find": "திம்மா குருவி முதலில் சிவந்தார்",
+  "replace": "திம்மா குரு முதலில் சிவந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "குருவி means sparrow; should be குரு",
+  "find": "என்றார் திம்மா குருவி",
+  "replace": "என்றார் திம்மா குரு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "குருவி means sparrow; should be குரு",
+  "find": "என்றார் திம்மா குருவி. மரக் குவியலில்",
+  "replace": "என்றார் திம்மா குரு. மரக் குவியலில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "குருவி means sparrow; should be குரு",
+  "find": "குருவி மட்டும் சிரிக்கவில்லை",
+  "replace": "குரு மட்டும் சிரிக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'half his sweets' is பாதி, not 'half of his sweets' as 'பாதியை' alone; 'பாதியை' reads as half of something unspecified — make it his sweets' half",
+  "find": "தன் இனிப்பில் பாதியை எடுத்துக்கொண்டு",
+  "replace": "தன் இனிப்புகளில் பாதியை எடுத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "குருவி means sparrow; should be குரு",
+  "find": "திம்மா குருவி கைகளைக் கட்டிக்கொண்டு",
+  "replace": "திம்மா குரு கைகளைக் கட்டிக்கொண்டு",
+  "kept": true
+ }
+]

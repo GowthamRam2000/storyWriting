@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English idiom 'don't you dare' translated word for word; 'தைரியமா கூட செய்யாதே' is not natural Tamil",
+  "find": "நீ தைரியமா கூட செய்யாதே.",
+  "replace": "அதுக்குக் கையை வைக்காதே.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "the English says one of you goes loose (the string goes slack); 'பட்டம் அறுந்து போகும்' says the kite gets cut, which is the next step, not this one",
+  "find": "அப்புறம் உங்களில் ஒருத்தரின் பட்டம் அறுந்து போகும்.",
+  "replace": "அப்புறம் உங்களில் ஒருத்தரின் நூல் தளர்ந்து போகும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'They crossed' refers to the kite strings crossing, not 'நூல்கள் குறுக்கிட்டன' (strings interfered)",
+  "find": "நூல்கள் குறுக்கிட்டன.",
+  "replace": "நூல்கள் குறுக்காகக் கடந்தன.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'hot plaster' is the roof plaster, not 'சூடான சுவர்' (hot wall)",
+  "find": "தாடையைச் சூடான சுவரில் வைத்துப் படுத்திருந்தார்கள்",
+  "replace": "தாடையைச் சூடான சாந்து தரையில் வைத்துப் படுத்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'it went through his like a hot wire' means her string cut through his string; 'அறுத்துப் போட்டது' is wrong and 'ஆனால்' is added",
+  "find": "ஆனால் அது அவருடைய நூலை ஒரு சூடான கம்பி போல அறுத்துப் போட்டது.",
+  "replace": "அது அவருடைய நூலை ஒரு சூடான கம்பி போல கடந்து போனது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'church window' is a church, not a temple",
+  "find": "கோயில் ஜன்னல் கண்ணாடி",
+  "replace": "தேவாலய ஜன்னல் கண்ணாடி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'fingers in ribbons' means fingers cut to shreds, not lying broken",
+  "find": "இப்போ என் விரல்கள் சிதைந்து கிடக்கின்றன",
+  "replace": "இப்போ என் விரல்கள் துண்டு துண்டாக வெட்டப்பட்டு கிடக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'smooth' is smooth, not slippery",
+  "find": "இது *வழவழ*ன்னு இருக்கு",
+  "replace": "இது *வழுவழு*ன்னு இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'I can't feel anything on it' means no roughness, not 'I don't know'",
+  "find": "அதில் ஒண்ணுமே எனக்குத் தெரியல",
+  "replace": "அதில் எந்தக் கரடுமுரடும் எனக்குத் தெரியல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'picked it up too soon' means Gopali lifted it before it was dry, not that the mark fell",
+  "find": "கோபாலி அதைச் சீக்கிரம் எடுத்ததால் விழுந்த தடம்.",
+  "replace": "கோபாலி அதைச் சீக்கிரம் எடுத்ததால் பதிந்த தடம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: குயவன் மணி means a potter's bell; potter's clay is குயவன் களிமண்",
+  "find": "இது குயவன் மணியே *இல்லை*.",
+  "replace": "இது குயவன் களிமண்ணே *இல்லை*.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'He was so proud of it' is about the potter's pride, not 'he was proud thinking of it'",
+  "find": "அதை நினைச்சு அவர் எவ்வளவு பெருமைப்பட்டார்.",
+  "replace": "அதை நினைத்து அவர் எவ்வளவு பெருமைப்பட்டுக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "missing: 'He was the only one left' — 'left' (remaining) is dropped",
+  "find": "ஒரு குறிப்பிட்ட சிவப்பு நிறம் செய்யத் தெரிந்த ஒரே ஆள் அவர்தான்.",
+  "replace": "ஒரு குறிப்பிட்ட சிவப்பு நிறம் செய்யத் தெரிந்த ஒரே ஆள் அவர்தான், அவர் மட்டுமே மிச்சம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'You've had it on yours' — she put it on his string, not 'I put it on your string too'",
+  "find": "கடந்த குளிர்காலத்திலிருந்தே அதை உன் நூலிலும் பூசியிருக்கே.",
+  "replace": "கடந்த குளிர்காலத்திலிருந்தே அது உன் நூலில் இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'white stone' is not 'வெள்ளைக் கல்' (white stone); the bucket holds white stone powder/ground stone",
+  "find": "உங்களுக்கு ஒரு வாளி வெள்ளைக் கல் வேணும்.",
+  "replace": "உங்களுக்கு ஒரு வாளி வெள்ளைக் கல் பொடி வேணும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'when he was old' is 'வயசான காலத்தில்' (in his old age), not 'when he was older'",
+  "find": "புரா வயசான காலத்தில் பஜாரில் நடந்து போய் பொருட்களை எடுத்துப் பார்ப்பான்.",
+  "replace": "புரா வயசு முதிர்ந்த காலத்தில் பஜாரில் நடந்து போய் பொருட்களை எடுத்துப் பார்ப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'if it was cracked' means he bought cracked ones; the Tamil reads as if the crack were a condition he checked, and 'வெடிப்பு இருந்தா' is awkward",
+  "find": "அவன் அப்பப்போ ஒண்ணு வாங்குவான், வெடிப்பு இருந்தா.",
+  "replace": "வெடிப்பு இருந்தா அப்பப்போ ஒண்ணு வாங்குவான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'He said that he didn't mind' — 'கவலைப்படல என்றான்' is ungrammatical and reads as a question; also 'தேவைக்கு அதிகமாகவே' is not 'more often than you'd think he would need to'",
+  "find": "அவன் கவலைப்படல என்றான். தேவைக்கு அதிகமாகவே அதைச் சொல்லிக்கொண்டிருந்தான்.",
+  "replace": "அவன் கவலைப்படவில்லை என்றான். அவன் சொல்ல வேண்டியதை விட அதிகமாகவே அதைச் சொல்லிக்கொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'They'd ask it as if it was nothing much' — 'பெரிய விஷயம் இல்லை' is fine but the sentence order makes it read as a statement; also 'பெரிய பசங்களில்' should be 'பெரிய பிள்ளைகளில்' for consistency with 'பிள்ளைகள்'",
+  "find": "பெரிய பசங்களில் சிலர் அதைத் தங்கள் அப்பாக்களிடமிருந்து கேள்விப்பட்டிருந்தார்கள்.",
+  "replace": "பெரிய பிள்ளைகளில் சிலர் அதைத் தங்கள் அப்பாக்களிடமிருந்து கேள்விப்பட்டிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'a grandmother' means she was a grandmother, not that she had grandchildren; 'பேரக்குழந்தைகள் இருந்தார்கள்' is acceptable but 'அவள் பாட்டி' is closer",
+  "find": "அவளுக்குப் பேரக்குழந்தைகள் இருந்தார்கள், கூரையில் ஏறுவதற்கு அவளுக்கு உரிமையே இல்லை.",
+  "replace": "அவள் பாட்டி, கூரையில் ஏறுவதற்கு அவளுக்கு உரிமையே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'a stout one who didn't fly' — 'பட்டம் விடாத' means 'who did not fly a kite', but here it means the Maharaja did not fly (in the kite); 'பறக்காத' is needed",
+  "find": "அப்போது இன்னொரு மகாராஜா இருந்தார், பட்டம் விடாத ஒரு பருமனான ஆள்.",
+  "replace": "அப்போது இன்னொரு மகாராஜா இருந்தார், பறக்காத ஒரு பருமனான ஆள்.",
+  "kept": false
+ }
+]

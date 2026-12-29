@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'they are better' means his health is better, not 'they are excellent'",
+  "find": "அவை இப்போது சிறப்பாக இருக்கும் என்று நம்புகிறேன்",
+  "replace": "அவர்கள் இப்போது நலமாக இருப்பார்கள் என்று நம்புகிறேன்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'took hold of my sleeve' — sleeve is கை, but 'என் கையைப் பிடித்து' means took my hand; and 'keys hanging on him' means he carries them, not that they hang from his body",
+  "find": "குளக்கரையில் என் கையைப் பிடித்து",
+  "replace": "குளக்கரையில் என் சட்டைக் கையைப் பிடித்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'keys hanging on him' — he carries the keys, so 'அவரிடம் தொங்குவதால்' is wrong",
+  "find": "எத்தனையோ மடங்களின் சாவிகள் அவரிடம் தொங்குவதால் அவர் குலுங்குகிறார்",
+  "replace": "எத்தனையோ மடங்களின் சாவிகளை அவர் சுமப்பதால் அவர் குலுங்குகிறார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'Gya' is a name; 'ஞா' is a Tamil letter name, not the name transliterated",
+  "find": "அதனால் ஞா நோய்வாய்ப்பட்டிருக்கிறார்",
+  "replace": "அதனால் கியா நோய்வாய்ப்பட்டிருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "Gya is spelled ஞா here but கியா in the earlier fix; keep one spelling",
+  "find": "ஏனென்றால் ஞாதான் அவருக்காகப் பேச வேண்டியிருந்தது",
+  "replace": "ஏனென்றால் கியாதான் அவருக்காகப் பேச வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'It didn't understand that' is about the elephant not understanding the pass, but the Tamil says 'it didn't understand it' with a wrong subject",
+  "find": "அதற்கு அது புரியவில்லை.",
+  "replace": "அதற்கு அந்தக் கணவாய் பற்றிப் புரியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'I shall make them sit up straight' means make them attentive, not sit upright",
+  "find": "நான் அவர்களை நேராக உட்கார வைப்பேன்.",
+  "replace": "நான் அவர்களைக் கவனமாக உட்கார வைப்பேன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'got down in the road' is 'வழியில் இறங்கி', which reads as 'got down from the road'; he dismounted onto the road",
+  "find": "பழைய அரசரின் மருமகன் வழியில் இறங்கி அழுதார்",
+  "replace": "பழைய அரசரின் மருமகன் வழியில் இறங்கி நின்று அழுதார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'come round the corner' is not 'திரும்பி வந்திருந்தார்' (came back); he came round the bend",
+  "find": "இப்போது அவர் ஒரு குதிரையின் மேல், பாடிக்கொண்டே திரும்பி வந்திருந்தார்",
+  "replace": "இப்போது அவர் ஒரு குதிரையின் மேல், பாடிக்கொண்டே வளைவைச் சுற்றி வந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'made me do it again' means he made him write it again, not 'told him to write again'",
+  "find": "அந்தத் தாளில் நான் அழுதேன், மீண்டும் எழுதச் சொன்னார்",
+  "replace": "அந்தத் தாளில் நான் அழுதேன், மீண்டும் எழுத வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'He's never said that he wouldn't' means he never said he would not go; 'திரும்பிச் செல்ல மாட்டேன்' says 'I will not go back'",
+  "find": "திரும்பிச் செல்ல மாட்டேன் என்று அவர் என்றும் சொல்லவில்லை",
+  "replace": "போக மாட்டேன் என்று அவர் என்றும் சொல்லவில்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'My belt's all crinkled where they were' — the belt is creased where the knots were, not shrunk",
+  "find": "அவை இருந்த இடங்களில் என் இடுப்பு சுருங்கியிருக்கிறது",
+  "replace": "அவை இருந்த இடங்களில் என் இடுப்புப் பட்டை சுருக்கம் விழுந்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'They ask each other at night if anyone remembers how it goes' — the question is whether anyone remembers how it goes, not whether anyone remembers",
+  "find": "இது எப்படிப் போகிறது என்று யாருக்காவது நினைவிருக்கிறதா என்று",
+  "replace": "இது எப்படிப் போகிறது என்று யாருக்காவது நினைவிருக்கிறதா என்று இரவில் ஒருவரையொருவர் கேட்டுக்கொள்கிறார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He gets cold' means he feels the cold, not that he likes it",
+  "find": "குளிர் அவருக்குப் பிடிக்கும்",
+  "replace": "குளிர் அவருக்கு வரும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'you asked me for the truth' is a statement, not a command; 'சொல்லுங்கள்' makes it an imperative",
+  "find": "ஏனென்றால் உண்மையைச் சொல்லுங்கள் என்று நீங்கள் கேட்டீர்கள்",
+  "replace": "ஏனென்றால் உண்மையைச் சொல்லச் சொல்லி நீங்கள் கேட்டீர்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He gave me his own little image' — 'தான்' is missing, so it reads as if someone else's image",
+  "find": "அவர் தான் வணங்கிய சிறிய சிலையை எனக்குக் கொடுத்தார்",
+  "replace": "அவர் தானே வணங்கிய சிறிய சிலையை எனக்குக் கொடுத்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "Gya must match the spelling fixed earlier (கியா), not ஞா",
+  "find": "ஞா இருந்தார், மடம் இருந்தது",
+  "replace": "கியா இருந்தார், மடம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'You weren't young' means the addressee was no longer young, not 'not young-looking'",
+  "find": "நீங்கள் இளமையாக இல்லை.",
+  "replace": "நீங்கள் இனி இளையவர் அல்ல.",
+  "kept": false
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 13,
+  "why": "prayer-niche is a small niche in the wall, not a prayer room",
+  "find": "இது தொழுகைக் கூடம்.",
+  "replace": "இது தொழுகைக் கூடு.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "missing verb: 'when it is string' means when it is only string",
+  "find": "கயிறாக இருக்கும்போது எப்போதும் சின்னதாகத்தான் இருக்கும்.",
+  "replace": "கயிறு மட்டுமே போட்டிருக்கும்போது எப்போதும் சின்னதாகத்தான் இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "shuffled in over the string means he stepped over the string line, not on top of the string",
+  "find": "கதவு இருக்கும் இடத்தில், கயிற்றின் மேல் அவர் தடுமாறி உள்ளே வந்தார்.",
+  "replace": "கதவு இருக்கும் இடத்தில், கயிற்றைத் தாண்டி அவர் தடுமாறி உள்ளே வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'lime slaked' means lime soaked in water, not just soaked; 'சுண்ணாம்பு நீரில் ஊறுவதை' is acceptable but 'நீரில்' is added; more importantly 'as deaf as a post' is rendered as 'காது கேட்காதவன்' which loses the idiom but is not wrong. 'செங்கல் பூசுவதை' should be 'செங்கல் பதிப்பதை' (laying bricks), since பூசுவது is plastering.",
+  "find": "அப்போது செங்கல் பூசுவதைத் தானே கற்றுக்கொண்டார்.",
+  "replace": "அப்போது செங்கல் பதிப்பதைத் தானே கற்றுக்கொண்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'barley-water' is translated as 'தண்ணீர்' (plain water), losing barley; and 'He ate a leg' means a chicken leg, not 'காலைச் சாப்பிட்டார்' (ate breakfast).",
+  "find": "வசந்த காலத்திலிருந்து அவரால் தண்ணீர் தவிர வேறு எதுவும் ஜீரணிக்கவில்லை. ஒரு காலைச் சாப்பிட்டார்.",
+  "replace": "வசந்த காலத்திலிருந்து அவரால் பார்லி நீர் தவிர வேறு எதுவும் ஜீரணிக்கவில்லை. ஒரு கோழிக் காலைச் சாப்பிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'pony' is a small horse, not 'குதிரைக் குட்டி' (foal); and 'laying a course' is 'செங்கல் பதித்தார்', not 'செங்கல் பூசிக்கொண்டிருந்தார்' (plastering).",
+  "find": "பல்லக்கை விட்டுவிட்டு ஒரு குதிரைக் குட்டியை வைத்துக்கொண்டார்.",
+  "replace": "பல்லக்கை விட்டுவிட்டு ஒரு சிறிய குதிரையை வைத்துக்கொண்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'laying a course' means laying bricks, not plastering.",
+  "find": "வடக்குப் பக்கத்தில் ஒரு வரிசைச் செங்கல் பூசிக்கொண்டிருந்தார்.",
+  "replace": "வடக்குப் பக்கத்தில் ஒரு வரிசைச் செங்கல் பதித்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "knucklebones is a game played with ankle bones, not vegetables; 'காய்கறி' means vegetable",
+  "find": "பாதாமுக்காகக் காய்கறி விளையாட்டு விளையாடிக்கொண்டிருந்தார்",
+  "replace": "பாதாமுக்காகக் கணுக்கால் எலும்பு விளையாட்டு விளையாடிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'மாத வாடகைக்கு' means monthly rent; they were hired by the month",
+  "find": "மாத வாடகைக்கு அவர்களை ஒப்பந்தம் செய்திருக்கிறோம்",
+  "replace": "மாதம் மாதம் சம்பளம் கொடுத்து அவர்களை ஒப்பந்தம் செய்திருக்கிறோம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'யாரோ வந்து ... நின்றார்கள்' mixes singular and plural; 'somebody' is singular",
+  "find": "இப்போது யாரோ வந்து வெளிச்சத்தில் நின்றார்கள்",
+  "replace": "இப்போது யாரோ வந்து வெளிச்சத்தில் நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "same knucklebones word as paragraph 1; 'காய்கறி' is vegetable",
+  "find": "காய்கறிகளை மேலே வீசி",
+  "replace": "கணுக்கால் எலும்புகளை மேலே வீசி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'cut stone' screen is a stone screen, not a screen made of cut stone; also 'ought to have' is a wish, not a decision",
+  "find": "அந்த ஜன்னலில் வெட்டிய கல்லால் ஆன ஒரு திரை இருக்க வேண்டும் என்று நினைத்தார்.",
+  "replace": "அந்த ஜன்னலில் வெட்டிய கல்லினால் ஆன திரை அமைக்க வேண்டும் என்று நினைத்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'seven points' of a star is கோடி? no — the Tamil word for a star's point is கோடி, but 'ஏழு கோடிகள்' reads as 'seven crores'; use கூர்முனை",
+  "find": "அதில் ஏழு கோடிகள் கொண்ட நட்சத்திரங்கள் இருந்தன.",
+  "replace": "அதில் ஏழு கூர்முனைகள் கொண்ட நட்சத்திரங்கள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'covering the floor with bits of paper' — the paper was spread on the floor, not the floor covered by them as a state",
+  "find": "தரையெல்லாம் காகிதத் துண்டுகள்.",
+  "replace": "தரையெல்லாம் காகிதத் துண்டுகளைப் பரப்பி வைத்திருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'a kettle' is a tea kettle, not a கெட்டி (which means a small box)",
+  "find": "ஒரு கெட்டியும் வாங்கினார்.",
+  "replace": "ஒரு கெட்டிலும் வாங்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'in his shirt sleeves' means without his coat, in his shirt only — 'சட்டைக் கையை மடித்துக்கொண்டு' means rolling up his sleeves, a different thing",
+  "find": "அவர் தன் கல்லறையில் சட்டைக் கையை மடித்துக்கொண்டு உட்கார்ந்து,",
+  "replace": "அவர் தன் கல்லறையில் சட்டையை மட்டும் போட்டுக்கொண்டு உட்கார்ந்து,",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'It got up' — the room (everyone in it) rose; 'அது எழுந்து நிற்கும்' is literal and odd; say the people in the room would stand up",
+  "find": "நான் ஒரு அறைக்குள் நுழைந்தால், அது எழுந்து நிற்கும்.",
+  "replace": "நான் ஒரு அறைக்குள் நுழைந்தால், அங்கே இருப்பவர்கள் எல்லோரும் எழுந்து நிற்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'I wish that I had thought of dying before' — he wishes he had thought of it earlier; the Tamil 'சாகலாம் என்று' loses 'thought of' and reads as 'if I had thought I could die'",
+  "find": "\"சாகலாம் என்று முன்னாடியே நினைத்திருந்தால் நல்லதாகப் போயிருக்கும்,\" என்றார்.",
+  "replace": "\"முன்னாடியே சாகலாம் என்று நினைத்திருந்தால் நல்லதாகப் போயிருக்கும்,\" என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'You cannot make a dome last' means you can't stop halfway; 'நீட்டிக்க' means to lengthen",
+  "find": "குவிமாடத்தை நீட்டிக்க முடியாது.",
+  "replace": "குவிமாடத்தைப் பாதியில் நிறுத்த முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'The master' is the head mason, not 'உஸ்தாத்' (a Muslim honorific); the story's word for him is 'தலைமைக் கொத்தனார்'",
+  "find": "\"உஸ்தாத்தான் போடுவார்,\"",
+  "replace": "\"தலைமைக் கொத்தனார்தான் போடுவார்,\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He weighed it in his hands' — the father, not the lord, is the subject; 'எடை பார்த்தார்' is fine but 'கையில் அதை எடை பார்த்தார்' reads as the lord",
+  "find": "கையில் அதை எடை பார்த்தார்.",
+  "replace": "அதைக் கையில் வைத்து எடை பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'He was a good deal heavier' means the lord was heavier (in weight) than before, not 'கனமாக' in the sense of heavy-handed; also 'நிறைய' is vague",
+  "find": "இப்போது நிறைய கனமாக இருந்தார்.",
+  "replace": "இப்போது அவர் முன்பை விட நிறைய எடையாக இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the great people' is the ones who respected him; the Tamil splits it wrongly and 'quarter' is written as 'கால்பங்கு' (a quarter share) — should be 'கால் பங்கு' meaning a quarter of the crowd; also 'க குழப்பமாக' has a stray letter",
+  "find": "அவரை மதித்தவர்கள் அவர்கள். அந்தப் பெரிய மனிதர்கள் கூட்டத்தில் கால்பங்கு கூட இல்லை.",
+  "replace": "அவரை மதித்த பெரிய மனிதர்கள் அவர்கள். அந்தப் பெரிய மனிதர்கள் கூட்டத்தில் கால் பங்கு கூட இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "stray letter 'க' before 'குழப்பமாக'",
+  "find": "பிரபுவின் மகன்கள் க குழப்பமாகச் சுற்றிப் பார்த்தார்கள்.",
+  "replace": "பிரபுவின் மகன்கள் குழப்பமாகச் சுற்றிப் பார்த்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'very good company' means pleasant to be with, not 'good friendship'",
+  "find": "ஆனால் நல்ல நட்பு.",
+  "replace": "ஆனால் நல்ல உறவாடும் மனிதர்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'seven' here is the number of people who did the work, not 'seven lines'",
+  "find": "ஏழு கோடிகளை வைத்து அது எப்படிச் செய்யப்பட்டது என்று இன்றுவரை யாரும் கண்டுபிடிக்க முடியவில்லை.",
+  "replace": "ஏழு பேர்களை வைத்து அது எப்படிச் செய்யப்பட்டது என்று இன்றுவரை யாரும் கண்டுபிடிக்க முடியவில்லை.",
+  "kept": false
+ }
+]

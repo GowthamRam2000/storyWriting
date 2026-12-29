@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'drone' is the English word for the sustained note, not the instrument tambura",
+  "find": "அதற்குப் பெயர் தம்புரா.",
+  "replace": "அதற்குப் பெயர் ட்ரோன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'cousin' here is a cousin, not a brother",
+  "find": "என் இன்னொரு ஒன்றுவிட்ட சகோதரன்.",
+  "replace": "என் இன்னொரு ஒன்றுவிட்ட சகோதரன் அல்ல, என் இன்னொரு ஒன்றுவிட்ட உறவினன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'He isn't good at that' means he is not good at hiding his happiness, not that he is a bad person",
+  "find": "அதில் அவன் கெட்டவன் இல்லை.",
+  "replace": "அதில் அவன் திறமையானவன் அல்ல.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'pegs' are the tuning pegs of the instrument, not 'குமிழ்கள்' (buttons/buds)",
+  "find": "குமிழ்களுக்கு எண்ணெய் வைக்கும்போது",
+  "replace": "ஆணிகளுக்கு எண்ணெய் வைக்கும்போது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'open to the river on three sides' mistranslated as 'open outside to the river'",
+  "find": "மண்டபம் மூன்று பக்கமும் நதிக்கு வெளியே திறந்திருந்தது",
+  "replace": "மண்டபம் மூன்று பக்கமும் நதிக்கு நேராகத் திறந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'the lord' rendered as 'big man' instead of the lord/master; keep one word through the story",
+  "find": "பெரிய மனிதர் பின்புறம்",
+  "replace": "எஜமானர் பின்புறம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'peg' (tuning peg) mistranslated as 'knob'",
+  "find": "அவன் கை குமிழுக்குப் போவதைப் பார்த்திருந்தேன்",
+  "replace": "அவன் கை ஆணிக்குப் போவதைப் பார்த்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'peg' mistranslated as 'knob'",
+  "find": "மறுபடி குமிழுக்குக் கை வைத்தான்",
+  "replace": "மறுபடி ஆணிக்குக் கை வைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'slate' mistranslated as 'black stone'",
+  "find": "கருங்கல் உடைவது போலச் சத்தம் வந்தது",
+  "replace": "கற்பலகை உடைவது போலச் சத்தம் வந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'bridge' (of the instrument) mistranslated as 'bridge' (over water)",
+  "find": "அது பாலத்தின் மேல் பின்னால் சுருண்டு",
+  "replace": "அது ரபாப்பின் பாலத்தின் மேல் பின்னால் சுருண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'He'd said to' — the subject is Sohrab, not the lord",
+  "find": "அவர் தான் சொல்லியிருந்தார்",
+  "replace": "அவன் தான் சொல்லியிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'the lord' is rendered 'பெரிய மனிதர்' here, but earlier pages fixed it as 'எஜமானர்'; keep one word",
+  "find": "\"நிறுத்தாதே,\" என்றார் பெரிய மனிதர். அதை என்னிடம் தான் சொன்னார்.",
+  "replace": "\"நிறுத்தாதே,\" என்றார் எஜமானர். அதை என்னிடம் தான் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'the lord' again; also 'said the lord' in the last sentence",
+  "find": "\"எனக்கு,\" என்றார் பெரிய மனிதர், \"மிகவும் சத்தமான ஒரு வருடம் போயிருக்கு.\"",
+  "replace": "\"எனக்கு,\" என்றார் எஜமானர், \"மிகவும் சத்தமான ஒரு வருடம் போயிருக்கு.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'the lord' again",
+  "find": "முடிவில் பெரிய மனிதர் கண்களைத் திறந்தார்.",
+  "replace": "முடிவில் எஜமானர் கண்களைத் திறந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'put on a string' (tuning the rabab) mistranslated as 'தந்தி மாத்துற' (change the wire/telegram); should be tuning the strings",
+  "find": "தந்தி மாத்துற வரைக்கும் காத்திருப்பாங்க.",
+  "replace": "கம்பிகளை மாட்டுற வரைக்கும் காத்திருப்பாங்க.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'by favouring' is about showing favouritism, not 'by partiality' as a separate act; also 'he'd ruined' is Qasim, so the Tamil should keep Qasim as subject",
+  "find": "பட்சபாதம் செய்து தன் தந்தையின் வீட்டைக் கெடுத்துவிட்டார் என்றாள் அவள்.",
+  "replace": "காசிம் பட்சபாதம் காட்டித் தன் தந்தையின் வீட்டைக் கெடுத்துவிட்டான் என்றாள் அவள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'she'd ruined Sohrab with shouting' — the Tamil says 'you ruined', and the subject is Bilqis, not Damodar",
+  "find": "கத்திக்கொண்டே சோஹ்ராப்பைக் கெடுத்துவிட்டாய் என்றார் அவர்.",
+  "replace": "கத்திக்கொண்டே சோஹ்ராப்பைக் கெடுத்துவிட்டாள் என்றார் அவர்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'keep to his own side of it' — 'தன் பக்கம் தனியாக இருந்தால்' is not what is meant; she means he should stay on his own side",
+  "find": "அப்படியானால், தன் பக்கம் தனியாக இருந்தால் நன்றி சொல்வேன் என்றாள் அவள்.",
+  "replace": "அப்படியானால், தன் பக்கத்திலேயே இருந்தால் நன்றி சொல்வேன் என்றாள் அவள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'snapped it' — the cord is snapped, not cut with a finger tap; 'விரலால் தட்டி அறுத்தார்கள்' is not right",
+  "find": "சுண்ணாம்பு தடவினார்கள், இறுக்கமாக இழுத்தார்கள், விரலால் தட்டி அறுத்தார்கள்.",
+  "replace": "சுண்ணாம்பு தடவினார்கள், இறுக்கமாக இழுத்தார்கள், பின் இழுத்து அறுத்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'pulled the shutter half across' — 'கதவுச் சட்டத்தை' is the door frame, not the shutter",
+  "find": "சோஹ்ராப் கடைசி அறைக்குள் போய் கதவுச் சட்டத்தைப் பாதி இழுத்து மூடினான்.",
+  "replace": "சோஹ்ராப் கடைசி அறைக்குள் போய் ஜன்னல் கதவைப் பாதி இழுத்து மூடினான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'They asked each other through me' — the Tamil says they told each other messages to me, which reverses the direction",
+  "find": "அவர்கள் ஒருவருக்கொருவர் என்னிடம் தான் செய்தி சொன்னார்கள்.",
+  "replace": "அவர்கள் என்னிடம் வழியாக ஒருவருக்கொருவர் செய்தி சொன்னார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'I'd had about five years' means the narrator was about five years old, not that he had thought for five years",
+  "find": "ஏறக்குறைய ஐந்து வருடம் யோசித்திருந்தேன்.",
+  "replace": "எனக்கு ஏறக்குறைய ஐந்து வயது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'shutter' was earlier fixed as ஜன்னல் கதவு; here it is கதவுச் சட்டம் (door frame), and 'the end' is the last room",
+  "find": "கடைசி அறையின் கதவுச் சட்டத்திடம் சொன்னேன்",
+  "replace": "கடைசி அறையின் ஜன்னல் கதவிடம் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'shutter' should match ஜன்னல் கதவு used earlier",
+  "find": "என் இடத்திலிருந்து கதவுச் சட்டத்தைப் பார்க்க முடிந்தது",
+  "replace": "என் இடத்திலிருந்து ஜன்னல் கதவைப் பார்க்க முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'I'll play' means play the instrument, not read; 'வாசிப்பேன்' is correct for playing an instrument, but 'வந்து இங்கேயே வாசிக்கலாம்' should be 'வந்து அதை வாசிக்கலாம்' — the English says come and use it (the instrument)",
+  "find": "யாருக்கு வேணுமோ அவங்க வந்து இங்கேயே வாசிக்கலாம்",
+  "replace": "யாருக்கு வேணுமோ அவங்க வந்து அதை வாசிக்கலாம்",
+  "kept": true
+ }
+]

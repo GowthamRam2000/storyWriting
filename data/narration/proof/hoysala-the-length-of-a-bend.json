@@ -1,0 +1,346 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: the boy was surprised, not Habbeya",
+  "find": "அப்பேயாவுக்கு ஆச்சரியமாக இருந்தது",
+  "replace": "அவனுக்கு ஆச்சரியமாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'long and wide' means both length and breadth are four hundred bamboos, not 'four hundred long and wide'",
+  "find": "இது நானூறு மூங்கில் நீளமும் அகலமும் கொண்டது",
+  "replace": "இது நானூறு மூங்கில் நீளமும் நானூறு மூங்கில் அகலமும் கொண்டது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'scaffolding' is சாரம், not சாரங்கள்",
+  "find": "கோயில் கட்ட சாரங்களுக்கும்",
+  "replace": "கோயில் கட்ட சாரத்துக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "'lain on his face' is குப்புறப் படுத்து, not வயிற்றில் படுத்து",
+  "find": "வயிற்றில் படுத்து நீண்ட நேரம் கிடந்தான்",
+  "replace": "குப்புறப் படுத்து நீண்ட நேரம் கிடந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'wouldn't get off' is not 'said she wouldn't'; and 'sorry to arrive' means reluctant to arrive, not 'sad'",
+  "find": "அது இறங்க மாட்டேன்னு சொல்லிட்டுச்சு",
+  "replace": "அது இறங்கவே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'sorry to arrive' misread as 'sad'",
+  "find": "இவ்வளவு வருத்தப்படுற மிருகத்தை நான் பார்த்ததே இல்லை",
+  "replace": "வந்து சேர்ந்ததுக்கு இவ்வளவு வருத்தப்படுற மிருகத்தை நான் பார்த்ததே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'moonthil' should be 'moonkil' (on the bamboo)",
+  "find": "அவர் மூங்கில்ல மேல தன் கால்களை நகர்த்தினார்",
+  "replace": "அவர் மூங்கிலின் மேல் தன் கால்களை நகர்த்தினார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'leaning out from the bank' — the tree leans out, not 'sāyndhu nindradhu' (bent and stood)",
+  "find": "கரையிலிருந்து ஒரு பெரிய காட்டு அத்தி மரம் சாய்ந்து நின்றது",
+  "replace": "கரையிலிருந்து ஒரு பெரிய காட்டு அத்தி மரம் வெளியே சாய்ந்து நின்றது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'free hand' is the hand not holding the axe, not 'independent hand'",
+  "find": "தன் சுதந்திரமான கையை மார்பு உயரம் வரைக்கும் தூக்கினார்",
+  "replace": "தன் மறு கையை மார்பு உயரம் வரைக்கும் தூக்கினார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'Who was who?' means 'யாரைச் சொல்ற?' — 'யாரு யாரு' means nothing here",
+  "find": "\"யாரு யாரு?\"",
+  "replace": "\"யாரைச் சொல்ற?\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'that man with the axe' — 'கோடரிக்காரர்' is not natural Tamil",
+  "find": "\"கோடரிக்காரர். நம்மைப் பார்த்துக்கொண்டிருந்தாரு.\"",
+  "replace": "\"கோடரி வச்சிருந்த அந்த ஆளு. நம்மைப் பார்த்துக்கொண்டிருந்தாரு.\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'the same all over' — 'எல்லாத்திலயும் அப்படியே' is unclear",
+  "find": "\"எல்லாத்திலயும் அப்படியே!",
+  "replace": "\"உடம்பு முழுக்க அப்படியே!",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'he's never let me forget it' — 'ஒருபோதும்' is formal; 'ஒரு நாளும்' is natural",
+  "find": "அதை ஒருபோதும் மறக்க விடமாட்டான்",
+  "replace": "அதை ஒரு நாளும் மறக்க விடமாட்டான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'A deer was barking' — deer do not bark in Tamil; the English is a deer's alarm call, but 'குரைத்தது' is for dogs. Use 'கத்தியது'",
+  "find": "காட்டில் ஒரு மான் குரைத்தது",
+  "replace": "காட்டில் ஒரு மான் கத்தியது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'cut a second doorway' mistranslated as 'வழி செஞ்சாகணும்' (make a way); should be cutting a doorway",
+  "find": "மத்த பாதியில இன்னொரு கதவு வைக்க வழி செஞ்சாகணும்",
+  "replace": "மத்த பாதியில இன்னொரு கதவுக்கு வழி வெட்டணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'Every year' mistranslated as 'தினமும்' (daily)",
+  "find": "நான் தினமும் எண்ணெய் தேச்சதால",
+  "replace": "நான் ஒவ்வொரு வருஷமும் எண்ணெய் தேச்சதால",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'to let it cool' (let the quarrel cool) rendered as 'ஆறப்போகுதுன்னு' which reads as 'to go and cool'; natural Tamil is 'சூடு ஆறட்டும்னு'",
+  "find": "ஆறப்போகுதுன்னு என் மாமனார் வீட்டுக்குப் போய் சில நாள் இருந்தேன்",
+  "replace": "சூடு ஆறட்டும்னு என் மாமனார் வீட்டுக்குப் போய் சில நாள் இருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'turned on its side' — 'பக்கவாட்டில் திரும்பி' is fine; but 'ஊர்ப் பொட்டலம்' is not a standard word for village green; 'ஊர்ப் பொதுவெளி' is natural",
+  "find": "ஊர்ப் பொட்டலம் அளவுக்கு அகலமாக இருந்த நதி",
+  "replace": "ஊர்ப் பொதுவெளி அளவுக்கு அகலமாக இருந்த நதி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'he could hear himself singing' — 'தான் பாடுவது போலக் கேட்டது' means 'it sounded as if he sang'; should be 'தான் பாடுவது தனக்கே கேட்டது'",
+  "find": "தான் பாடுவது போலக் கேட்டது",
+  "replace": "தான் பாடுவது தனக்கே கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'could not feel his hands' is 'உணர்வே இல்லை' (no feeling at all) — should be 'கைகளுக்கு உணர்வு இல்லை'",
+  "find": "கைகளுக்கு உணர்வே இல்லை",
+  "replace": "கைகளுக்கு உணர்வு இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'front man' is the man at the front of the raft; 'முன்பக்க ஆள்' is not natural Tamil",
+  "find": "மத்தேய என் முன்பக்க ஆள்",
+  "replace": "மத்தேய என் முன்னாடி நின்னவன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'went over the side' means fell off the raft into the water, not 'fell sideways'",
+  "find": "நான் பக்கவாட்டில் தண்ணீரில் விழுந்தேன்",
+  "replace": "நான் தெப்பத்திலிருந்து தண்ணீரில் விழுந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'He ought not to have done it' — the Tamil drops 'he' and reads as a general rule",
+  "find": "அப்படிச் செய்யக்கூடாது.",
+  "replace": "அவன் அப்படிச் செய்யக்கூடாது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'He used to tell people' — the Tamil says 'other people' and omits 'he'",
+  "find": "எனக்கு வழுக்கை வருதுன்னு மத்தவங்ககிட்ட சொல்லுவான்",
+  "replace": "எனக்கு வழுக்கை வருதுன்னு அவன் மத்தவங்ககிட்ட சொல்லுவான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'wanted to look for a comb' — 'வாங்கலாம்னு சொன்னே' adds 'said' and is not what the English says",
+  "find": "வீட்டுப் போரை முடிக்க ஒரு சீப்பு வாங்கலாம்னு சொன்னே அங்கே தேட விரும்பினான்",
+  "replace": "வீட்டுப் போரை முடிக்க ஒரு சீப்பு தேட விரும்பினான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'I could do it for six' — the carpenter's offer is missing its subject and verb",
+  "find": "நதி வழியா வந்தவங்களுக்கு ஆறு போதும்.",
+  "replace": "நதி வழியா வந்தவங்களுக்கு ஆறு ஹனாவுக்கே தர்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'had got there before him' means Chonne finished the sum first; 'முடிவுக்கு வந்துவிட்டான்' is vague",
+  "find": "கணக்கில் விரைவான சொன்னே அவருக்கு முன்னேயே முடிவுக்கு வந்துவிட்டான்",
+  "replace": "கணக்கில் விரைவான சொன்னே அவருக்கு முன்னேயே கணக்கைப் போட்டு முடித்துவிட்டான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'a hand's breadth' is a hand's width, not 'one hand's worth of height'",
+  "find": "ஒரு கை அளவு உயரம் வளர்ந்திருந்தான்",
+  "replace": "ஒரு கை அகலம் உயரம் வளர்ந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'without warning' means suddenly, not 'without caution'",
+  "find": "எச்சரிக்கை இல்லாமல் ஏறி இறங்கும் குரல்",
+  "replace": "திடீரென்று ஏறி இறங்கும் குரல்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'he had thought of very little else' means he thought of almost nothing else",
+  "find": "அவன் வேறு எதைப் பற்றியும் அதிகம் யோசிக்கவில்லை",
+  "replace": "அவன் வேறு எதைப் பற்றியும் அதிகமாக யோசிக்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'stand back' means recede, not 'withdraw'",
+  "find": "மலைகள் பின்வாங்கத் தொடங்கின",
+  "replace": "மலைகள் பின்னால் விலகத் தொடங்கின",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'she won't stop' refers to the raft, not the fig tree",
+  "find": "இது நிற்காது.",
+  "replace": "அது நிற்காது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'he must have cut enough by now' is a present deduction, not a future guess",
+  "find": "இப்போதைக்கு ஊர் முழுவதற்கும் போதுமான விறகை அவர் வெட்டியிருப்பார்",
+  "replace": "இதுவரைக்கும் ஊர் முழுவதற்கும் போதுமான விறகை அவர் வெட்டியிருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "unnatural Tamil: 'to keep level' needs a verb",
+  "find": "சம உயரத்தில் இருக்க.",
+  "replace": "சம உயரத்தில் இருக்கும்படி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "wrong meaning: 'heard him at it' means heard him practising, not 'heard him practising' as a separate act; also 'preparing' should be 'practising'",
+  "find": "ஒரு வருஷம் முழுவதும் அவர் தயாராகிக்கொண்டிருந்தார். இரவில், எல்லாரும் தூங்கிவிட்டார்கள் என்று நினைக்கும்போது, சொன்னே அவர் பயிற்சி செய்வதைக் கேட்டிருந்தான்.",
+  "replace": "ஒரு வருஷம் முழுவதும் அவர் அதற்குத் தயாராகிக்கொண்டிருந்தார். இரவில், எல்லாரும் தூங்கிவிட்டார்கள் என்று அவர் நினைக்கும்போது, சொன்னே அவர் பயிற்சி செய்வதைக் கேட்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'more than half-way round' means past the halfway point of the bend, not 'crossed more than half in the bend' — the Tamil is awkward; also 'a well, somebody's cow' lost its verb",
+  "find": "வளைவில் பாதிக்கு மேல் கடந்திருந்தார்கள்.",
+  "replace": "வளைவில் பாதிக்கு மேல் கடந்துவிட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'great-nephew' is பேரன்'s son — 'பேரப்பிள்ளை' means grandchild",
+  "find": "உனக்கு ஒரு பேரப்பிள்ளை இருக்கு!",
+  "replace": "உனக்கு ஒரு பேரனின் பிள்ளை இருக்கு!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'front man' was already fixed earlier as 'முன்னாடி நின்னவன்'",
+  "find": "என் முன்பக்க ஆள்!",
+  "replace": "என் முன்னாடி நின்னவன்!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'White ants' are கறையான், not வெள்ளை எறும்பு",
+  "find": "அதை வெள்ளை எறும்பு தின்னுடுச்சு!",
+  "replace": "அதைக் கறையான் தின்னுடுச்சு!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'It fell off in my hand' — the door came off in his hand, not 'fell down in my hand'",
+  "find": "என் கையிலேயே உதிர்ந்து விழுந்துச்சு!",
+  "replace": "என் கையிலேயே கழன்று விழுந்துச்சு!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'as smoothly as a door' — the rock passed across like a door closing; 'மெதுவாக' (slowly) is wrong",
+  "find": "ஒரு கதவு மூடுவது போல மெதுவாக அவர்களுக்கு நடுவே வந்தது",
+  "replace": "ஒரு கதவு மூடுவது போல மென்மையாக அவர்களுக்கு நடுவே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'steered round a log' — he steered the boat around a log, not 'put the oar around'",
+  "find": "ஒரு மரக்கட்டையைச் சுற்றித் துடுப்பு போட்டார்.",
+  "replace": "ஒரு மரக்கட்டையைச் சுற்றி வளைத்து ஓட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'each of them was ashamed at how glad he was' — each was ashamed of his own gladness, not 'ashamed to himself'",
+  "find": "தான் திரும்பி வந்ததில் எவ்வளவு சந்தோஷப்பட்டார் என்று ஒவ்வொருவரும் தனக்குத்தானே வெட்கப்பட்டுக்கொண்டார்கள்.",
+  "replace": "தான் திரும்பி வந்ததில் எவ்வளவு சந்தோஷப்பட்டார் என்று ஒவ்வொருவரும் தனக்குத்தானே வெட்கப்பட்டுக்கொண்டார்.",
+  "kept": true
+ }
+]

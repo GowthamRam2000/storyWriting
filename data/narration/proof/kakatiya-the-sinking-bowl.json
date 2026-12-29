@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong place name: Orugallu became 'on a stone'",
+  "find": "ஒருகல்லில் காலை விடிந்தது",
+  "replace": "ஒருகல்லூரில் காலை விடிந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "wrong place name: Orugallu is ஒருகல்லு, not ஒருகல்லு (which reads 'one stone')",
+  "find": "ஒருகல்லுக்கு இப்போது காலை என்று சொன்னான்",
+  "replace": "ஒருகல்லூருக்கு இப்போது காலை என்று சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'ghati' is a unit of time (24 minutes), not 'katti' (a lump); the Tamil word for a ghati is 'கட்டி' only in the sense of a measure of time, but here it reads as a lump; use 'கடிகை'",
+  "find": "ஒரு முழுக் கட்டி.",
+  "replace": "ஒரு முழுக் கடிகை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'turnips' is a vegetable (கிழங்கு/முள்ளங்கி), not 'கீரை' (greens)",
+  "find": "ஒண்ணு கீரைக்குள்ள போயிருக்கு!",
+  "replace": "ஒண்ணு முள்ளங்கிக்குள்ள போயிருக்கு!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "turnips are முள்ளங்கி, not கீரை (greens); the earlier page already fixed this word",
+  "find": "கீரைக்காரன் வந்தான்",
+  "replace": "முள்ளங்கிக்காரன் வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a whole ghati' is a measure of time, கடிகை, as fixed on the earlier page; கட்டி is a lump",
+  "find": "ஒரு முழுக் கட்டி நேரம்",
+  "replace": "ஒரு முழுக் கடிகை நேரம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'would be hearing about it' means he will be called to account for it, not that he is going to ask",
+  "find": "அதைப் பற்றிக் கேட்கப்போகிறார்",
+  "replace": "அதைப் பற்றிக் கேட்கப்படப் போகிறார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'struck it' means he struck the gong/ghati; கோங்கை is not a word here",
+  "find": "ராசய்ய கோங்கை அடித்தான்",
+  "replace": "ராசய்ய கடிகையை அடித்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'done up his shirt' means buttoned/fixed his shirt properly, not 'fixed it for him'",
+  "find": "அவர் சட்டையைச் சரிசெய்து கொடுத்தார்கள்",
+  "replace": "அவர் சட்டையைச் சரிசெய்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: 'பொண்ணு' (girl) for the woman with a basket; the English says 'a woman'",
+  "find": "ஒரு கூடையோட ஒரு பொண்ணு போனா.",
+  "replace": "ஒரு கூடையோட ஒரு பெண்மணி போனாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'தூணில் விளக்குகளைத் தொங்கவிட்டுக்கொண்டு' says he hung lamps on a pillar; the English is a boy carrying lamps on a pole",
+  "find": "ஒரு பையன் தூணில் விளக்குகளைத் தொங்கவிட்டுக்கொண்டு போனான்.",
+  "replace": "ஒரு பையன் கம்பில் விளக்குகளைத் தொங்கவிட்டுக்கொண்டு போனான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong word: 'கை சட்டையில்' is not Tamil; the English is 'oil on his sleeves'",
+  "find": "கை சட்டையில் எண்ணெய் படிந்திருக்கும்.",
+  "replace": "கை சட்டையின் கையில் எண்ணெய் படிந்திருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'கம்பியின் மேல் தெருவைப் பார்த்துக்கொண்டிருப்பான்' says he looked at the street over the wire; the English is looking out over the rail",
+  "find": "கம்பியின் மேல் தெருவைப் பார்த்துக்கொண்டிருப்பான்.",
+  "replace": "கம்பியின் மேல் சாய்ந்து வெளியே பார்த்துக்கொண்டிருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong word: 'சாளரம்' is a window; the English is 'shutter'",
+  "find": "மேல்மாடிச் சாளரம் அவன் கண்களுக்கு நேர் எதிரே இருந்தது.",
+  "replace": "மேல்மாடிக் கதவு அவன் கண்களுக்கு நேர் எதிரே இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong meaning: 'அது ஒட்டியிருந்தது' says it was stuck; the English is 'It was sticky'",
+  "find": "அது ஒட்டியிருந்தது.",
+  "replace": "அது ஒட்டும் தன்மையாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "wrong meaning: 'போர்வையில் யாரும் இல்லை' says nobody was in the blanket; the English is 'there wasn't anybody in the blanket' meaning the blanket was empty of a person — the Tamil should say the blanket had no one in it, i.e. the person in the blanket was gone",
+  "find": "ஆனால் போர்வையில் யாரும் இல்லை.",
+  "replace": "ஆனால் போர்வைக்குள் யாரும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'ஒருத்தருக்கு ஒருத்தர் கல்யாணம்' is wrong: the English says somebody was going to be married to somebody (who only talks about his bullocks); also 'ஒருத்தரோட ஏணியை' should be 'ஒருத்தரின் ஏணி'",
+  "find": "ஒருத்தருக்கு ஒருத்தர் கல்யாணம் நடக்க இருந்திருக்கும், ஆனா அவர் எப்பவும் காளைகளைப் பத்தி மட்டும்தான் பேசுவாரு. அதை நினைச்சு அவ அழுதிருப்பா, இன்னொருத்தரும் அழுதிருப்பாரு, ஒருத்தரோட ஏணியை நினைச்சு?",
+  "replace": "ஒருத்தருக்கு இன்னொருத்தரோட கல்யாணம் நடக்க இருந்திருக்கும், ஆனா அவர் எப்பவும் காளைகளைப் பத்தி மட்டும்தான் பேசுவாரு. அதை நினைச்சு அவ அழுதிருப்பா, இன்னொருத்தரும் அழுதிருப்பாரு, ஒருத்தரின் ஏணியை நினைச்சு?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'நான்தான் காவல்காரன்னு' reverses the meaning: the warden says it can't be him",
+  "find": "இதுக்குப் பிறகு நான்தான் காவல்காரன்னு காவலர் சொல்றாரு.",
+  "replace": "இதுக்குப் பிறகு நானா இருக்க முடியாதுன்னு காவலர் சொல்றாரு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'கோங்கை' is a leftover English word in Tamil letters; the story's word is கடிகை",
+  "find": "கோங்கை யாரும் நம்ப மாட்டாங்க.",
+  "replace": "கடிகையை யாரும் நம்ப மாட்டாங்க.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'தலை நிமிர்த்தி நிறுத்தினான்' is not what the English says: he set his brother the right way up (after holding him upside down)",
+  "find": "அவன் தம்பியைச் சரியாகத் தலை நிமிர்த்தி நிறுத்தினான்.",
+  "replace": "அவன் தம்பியைச் சரியாகத் தலைகீழாக இருந்து நேராக நிறுத்தினான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong word: 'மருமகன்' means son-in-law; nephew is 'மருமகப் பையன்'",
+  "find": "காவலரின் மருமகன் தூங்கிப்போனான்",
+  "replace": "காவலரின் மருமகப் பையன் தூங்கிப்போனான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "place name miswritten; earlier pages fixed it to ஒருகல்லூரில்",
+  "find": "ஒன்பது நாட்களாக ஒருகல்லில் மணி என்னவென்று சொல்ல முடியவில்லை",
+  "replace": "ஒன்பது நாட்களாக ஒருகல்லூரில் மணி என்னவென்று சொல்ல முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'அவனுக்கு' is wrong; the box is for the old man on the platform, not for the boy",
+  "find": "சுத்தியலை எடுக்க அவனுக்கு நிற்க ஒரு பெட்டியைத் தேடிக் கொடுக்க வேண்டியிருந்தது",
+  "replace": "சுத்தியலை எடுக்க அவருக்கு நிற்க ஒரு பெட்டியைத் தேடிக் கொடுக்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'மேலிருந்து நான்காவது படி' reads as fourth rung from the top; the English is fourth rung from the top counted down, i.e. he climbed to the fourth rung from the top — clearer as 'மேலிருந்து கீழ்நோக்கி நான்காவது படி'",
+  "find": "மேலிருந்து நான்காவது படி வரை ஏறி நின்றான்",
+  "replace": "மேலிருந்து கீழ்நோக்கி நான்காவது படி வரை ஏறி நின்றான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'தனிக் கல்' is not natural; a stray pebble is 'தனியாக ஒரு கல்'",
+  "find": "எங்கும் ஒரு தனிக் கல் இல்லை",
+  "replace": "எங்கும் தனியாக ஒரு கல் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'மேல்மாடிச் சாளரம்' was fixed earlier to 'மேல்மாடிக் கதவு'",
+  "find": "உயரமான வீட்டின் மேல்மாடிச் சாளரம் திறந்திருந்தது",
+  "replace": "உயரமான வீட்டின் மேல்மாடிக் கதவு திறந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'தன் அறிவுக்கு எட்டிய வரை' means 'as far as he knows'; the English is 'that he knew of' — acceptable, but 'அவன் அறிந்த வரை' is closer and natural",
+  "find": "தன் அறிவுக்கு எட்டிய வரை அந்தக் கதவு வழியாக இன்னும் யாரும் உள்ளே வரவில்லை",
+  "replace": "அவன் அறிந்த வரை அந்தக் கதவு வழியாக இன்னும் யாரும் உள்ளே வரவில்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "word order makes the sentence read as 'while I am counting, you are talking to me' — the English is 'You're talking to me while I'm counting'; also 'பற்களைக் கடித்துக்கொண்டு' is fine",
+  "find": "\"நான் *எண்ணிக்கிட்டு* இருக்கும்போது,\" என்றான் கின்னப்பா பற்களைக் கடித்துக்கொண்டு, \"நீங்க என்கிட்ட பேசுறீங்க.\"",
+  "replace": "\"நீங்க என்கிட்ட பேசுறீங்க,\" என்றான் கின்னப்பா பற்களைக் கடித்துக்கொண்டு, \"நான் *எண்ணிக்கிட்டு* இருக்கும்போது.\"",
+  "kept": true
+ }
+]

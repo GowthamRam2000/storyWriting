@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'nobody cries if it falls off a cliff' means nobody mourns the salt, not that nobody cries when it falls",
+  "find": "பாறையிலிருந்து கீழே விழுந்தாலும் யாரும் அழுவதில்லை",
+  "replace": "பாறையிலிருந்து கீழே விழுந்தாலும் யாரும் கவலைப்படுவதில்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'washed' is 'குளித்ததைவிட' but the idiom is about how many times Mihraman has washed himself; also 'more times than Mihraman has washed' should read naturally",
+  "find": "மிஹ்ரமான் குளித்ததைவிட அதிக முறை",
+  "replace": "மிஹ்ரமான் குளித்திருக்கும் முறைகளைவிட அதிக முறை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'somebody has to know' means someone must know the way, not 'must have known'",
+  "find": "காலையில் யாராவது ஒருவருக்கு வழி தெரிந்திருக்க வேண்டும்.",
+  "replace": "காலையில் யாராவது ஒருவருக்கு வழி தெரிய வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'pointing' is 'காட்டியிருந்தேன்', not 'நீட்டியிருந்தேன்' (stretching out)",
+  "find": "மூக்கால் முடிந்த அளவு கடுமையாக நான் அதைப் பின்னால், வலப்பக்கமாக நீட்டியிருந்தேன்.",
+  "replace": "மூக்கால் முடிந்த அளவு கடுமையாக நான் அதைப் பின்னால், வலப்பக்கமாகக் காட்டியிருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'got behind me' means came up behind me, not 'came behind me' as in following",
+  "find": "பெரிய ஆண்களில் ஒருவர் கயிற்றின் முனையுடன் என் பின்னால் வந்தார்.",
+  "replace": "பெரிய ஆண்களில் ஒருவர் கயிற்றின் முனையுடன் என் பின்னால் வந்து நின்றார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'riding on it' means riding on the silk (the load), not 'ஏறியே பயணம் செய்தவர்' which is unclear; also 'greedy' refers to the man, not the silk",
+  "find": "பட்டுக்குச் சொந்தக்காரரான வணிகர் என்று ஒருவர், பட்டின் மேல் ஏறியே பயணம் செய்தவர், அதை நான் பேராசை என்று சொல்வேன்",
+  "replace": "பட்டுக்குச் சொந்தக்காரரான வணிகர் என்று ஒருவர், அந்தப் பட்டின் மேல் அமர்ந்தே பயணம் செய்தவர், அவரை நான் பேராசைக்காரர் என்று சொல்வேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'It is about all that one can do' — 'ஒட்டகத்தால்' wrongly says 'by a camel'; should be 'ஒட்டகம் செய்யக்கூடியது'",
+  "find": "ஒட்டகத்தால் செய்யக்கூடியது அதுவே.",
+  "replace": "ஒட்டகம் செய்யக்கூடியது அதுவே.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'smells hot' is 'hot' not 'burning'; 'சுடுவது போல்' means burning",
+  "find": "சுடுவது போல் மணக்கும், அணைத்து வைத்த விளக்கு போல மணக்கும்.",
+  "replace": "வெப்பமாக மணக்கும், அணைத்து வைத்த விளக்கு போல மணக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'all four blocks' means all four knees/legs; 'நான்கு கட்டிகளோடு' is meaningless",
+  "find": "பிறகு நான்கு கட்டிகளோடு முழங்காலில் இறங்கினேன்.",
+  "replace": "பிறகு நான்கு முழங்கால்களிலும் இறங்கினேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'She' is the camel, feminine; 'அதை' is neuter and wrong",
+  "find": "\"அதை எழுப்புங்க!\" என்று அவர் கத்திக்கொண்டிருந்தார். \"அது பைத்தியம் பிடிச்சிருக்கு!",
+  "replace": "\"அவளை எழுப்புங்க!\" என்று அவர் கத்திக்கொண்டிருந்தார். \"அவள் பைத்தியம் பிடிச்சிருக்கா!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'pulled their pegs' means they pulled up their tether pegs, not plucked their knees",
+  "find": "முட்டுகளைப் பிடுங்கிக்கொண்டு, முட்டாள்கள்,",
+  "replace": "கயிற்று ஆப்புகளைப் பிடுங்கிக்கொண்டு, முட்டாள்கள்,",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'She's got her nose shut in' — the camel has shut her nostrils; 'மூக்கை உள்ளே வைச்சிருக்கு' is unclear",
+  "find": "\"மூக்கை உள்ளே வைச்சிருக்கு.",
+  "replace": "\"மூக்கை அடைச்சிருக்கா.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'on my lee side' means the side away from the wind; 'காற்று விழாத பக்கம்' is clumsy",
+  "find": "என் காற்று விழாத பக்கத்தில் ஒரு மூட்டை போல விழுந்தார்.",
+  "replace": "காற்று படாத என் பக்கத்தில் ஒரு மூட்டை போல விழுந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'காத்தே இல்லையே' is not natural; 'காத்து' is colloquial and inconsistent with 'காற்று'",
+  "find": "\"காத்தே இல்லையே!\" என்றார் மிஹ்ரமான்.",
+  "replace": "\"காற்றே இல்லையே!\" என்றார் மிஹ்ரமான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'காத்து இல்லை' should be 'காற்று இல்லை' for consistency",
+  "find": "சொல்றேன், காத்து இல்லை—",
+  "replace": "சொல்றேன், காற்று இல்லை—",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'the top of the desert' means the surface of the desert, not 'மேற்பரப்பு' alone; 'மேற்பரப்பையும்' is acceptable but 'மேல் மண்ணையும்' is clearer",
+  "find": "பாலைவனத்தின் மேற்பரப்பையும் அது தன்னோடு கொண்டு வந்தது.",
+  "replace": "பாலைவனத்தின் மேல் மண்ணையும் அது தன்னோடு கொண்டு வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'gone down' means sank/buried, not bent over",
+  "find": "கையை முகத்தின் குறுக்கே வைத்துக்கொண்டு குனிந்திருந்தார்",
+  "replace": "கையை முகத்தின் குறுக்கே வைத்துக்கொண்டு மணலில் புதைந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'taken in a lot of the subject' means swallowed sand, not pulled in the topic",
+  "find": "அந்த விஷயத்தையே நிறைய உள்ளே இழுத்திருந்தார்",
+  "replace": "அந்த விஷயத்தை நிறைய விழுங்கியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'a different set of dunes' — set is not தொகுப்பு here",
+  "find": "அவை வேறொரு தொகுப்பு மணல் மேடுகள்",
+  "replace": "அவை வேறு மணல் மேடுகள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'no sun-side or dark-side that anyone could agree about' — the Tamil sentence has no verb and reads oddly",
+  "find": "வெயில் பக்கம் எது, நிழல் பக்கம் எது என்று யாரும் ஒத்துக்கொள்ள முடியாத நிலை",
+  "replace": "எந்தப் பக்கம் வெயில், எந்தப் பக்கம் நிழல் என்று யாரும் ஒத்துக்கொள்ள முடியாதபடி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'by that time' means by then, not 'for the time being'",
+  "find": "அப்போதைக்கு முடிச்சு போடுவதில் அவன் திறமையாகிவிட்டிருந்தான்",
+  "replace": "அதற்குள் முடிச்சு போடுவதில் அவன் திறமையாகிவிட்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'back and to the right' — பின்னால் வலப்பக்கம் is unclear; earlier pages use பின்னால், வலப்பக்கமாக",
+  "find": "நான் விட்ட இடத்திலேயே, பின்னால் வலப்பக்கம்",
+  "replace": "நான் விட்ட இடத்திலேயே, பின்னால், வலப்பக்கமாக",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'the others came into line' — மற்றவை is wrong for people/animals; and 'at the very back' is கடைசியில்",
+  "find": "பின்னால் கயிறுகள் கிறீச்சிட்டன, மற்றவை வரிசையில் சேர்ந்தன. பிறகு ஆண்களின் காலடிகள். கடைசியில் யாரோ இருமிக்கொண்டிருந்தார்.",
+  "replace": "பின்னால் கயிறுகள் கிறீச்சிட்டன, மற்றவர்கள் வரிசையில் சேர்ந்தார்கள். பிறகு ஆண்களின் காலடிகள். எல்லாவற்றுக்கும் பின்னால் யாரோ இருமிக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'for anybody who likes them' is a stray aside that makes no sense in Tamil as written; the English means we reached it when the stars were out, which suits those who like them",
+  "find": "நட்சத்திரங்கள் வெளியே வந்தபோது நாங்கள் அதை அடைந்தோம், நட்சத்திரங்களை விரும்புகிறவர்களுக்காக.",
+  "replace": "நட்சத்திரங்கள் வெளியே வந்தபோது நாங்கள் அதை அடைந்தோம் — நட்சத்திரங்களை விரும்புகிறவர்களுக்கு அது ஏற்ற நேரம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'from her nose' means judging by the camel's nose, not looking at it; and 'taken back and to the right' is 'back and to the right', not 'behind, to the right'",
+  "find": "அதோட மூக்கைப் பார்த்து, அதைப் பின்னால வலப்பக்கமா கூட்டிட்டுப் போகணும்னு",
+  "replace": "அதோட மூக்கை வைத்தே, அதைப் பின்னால், வலப்பக்கமாகக் கூட்டிட்டுப் போகணும்னு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the young ones' are the young camels, not 'younger ones' (people); and 'sell two of the young ones' needs the camel word",
+  "find": "அடுத்த ஊரில் இளையவைகளில் இரண்டை விற்க வேண்டியிருந்தது",
+  "replace": "அடுத்த ஊரில் இளம் ஒட்டகங்களில் இரண்டை விற்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'a fur one' means a fur hat; the Tamil says 'fur was at the edge', which is wrong",
+  "find": "அது ரோமம் விளிம்பில் இருந்த ஒன்று, நான் சொன்னது போல.",
+  "replace": "அது ரோமத்தால் ஆன தொப்பி, நான் சொன்னது போல.",
+  "kept": true
+ }
+]

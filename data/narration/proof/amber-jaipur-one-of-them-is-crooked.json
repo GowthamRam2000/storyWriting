@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'scaffold' is சாரங்கம் (a musical instrument); scaffolding is சாரக்கட்டு",
+  "find": "சாரங்கத்தின் மேல் எட்டு ஆட்கள்",
+  "replace": "சாரக்கட்டின் மேல் எட்டு ஆட்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'cut her feet to ribbons' means her feet were badly cut, not scattered",
+  "find": "அது அவளுடைய கால்களை நறுக்கிச் சிதறடித்திருந்தது",
+  "replace": "அது அவளுடைய கால்களை நறுக்கு நறுக்காகக் கிழித்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'there was not one of them that he couldn't have found in the dark' means he could find any of them in the dark",
+  "find": "இருட்டில் கூட அவற்றில் ஒன்றைக்கூட அவரால் கண்டுபிடிக்க முடியாததாக இல்லை",
+  "replace": "இருட்டில்கூட அவற்றில் எதையும் அவரால் கண்டுபிடிக்க முடியும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'busy man' means a man with much work, not a servant",
+  "find": "அவர் ஒரு வேலைக்காரர்.",
+  "replace": "அவர் ஒரு வேலை மிகுந்த ஆள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'with his hands behind him' is hands clasped behind his back, not tied",
+  "find": "கைகளைப் பின்னால் கட்டிக்கொண்டு அதன் கீழே நடந்து வந்தார்",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு அதன் கீழே நடந்து வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'keep out of the way' means stay out of the way, not stand away from the path",
+  "find": "அசையாமல் நின்று, வழியிலிருந்து விலகி இருக்க வேண்டும்",
+  "replace": "அசையாமல் நின்று, வழியை மறைக்காமல் இருக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'too plastery' means covered in plaster dust, not smeared with paste",
+  "find": "மிகவும் பெரியவர்கள், சாந்து பூசியவர்கள்",
+  "replace": "மிகவும் பெரியவர்கள், சாந்து படிந்தவர்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'held her hand round it' means she cupped her hand around the flame to shield it",
+  "find": "அவள் கையால் அதைச் சுற்றிப் பிடித்துக்கொண்டாள்",
+  "replace": "அவள் கையால் அதைக் கவிழ்த்துப் பிடித்துக்கொண்டாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'that was him' refers to the deep slow voice, not to the anklets",
+  "find": "ஒரு ஆழமான மெதுவான குரல், அதுதான் அவர்",
+  "replace": "ஒரு ஆழமான மெதுவான குரல், அது அவருடையதுதான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'went in on to the stone' means she stepped onto the stone floor inside",
+  "find": "அவள் உள்ளே கல்லின் மேல் சென்று",
+  "replace": "அவள் உள்ளே கல் தரையின் மேல் சென்று",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'in crumbs' means in small pieces, not in pieces of cloth",
+  "find": "துண்டு துண்டாக அவள் அதைப் பார்த்திருந்தாள்",
+  "replace": "சிறு சிறு துண்டுகளாக அவள் அதைப் பார்த்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'He sounded like anybody' means his voice sounded like an ordinary person's",
+  "find": "அவரது குரல் யாருடைய குரல் போலவும் இருந்தது",
+  "replace": "அவரது குரல் சாதாரண மனிதர் குரல் போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'to see it go' means to watch it move, not to see how it moves",
+  "find": "அது எப்படி நகர்கிறது என்று பார்க்கத் தலையைத் திருப்பினார்",
+  "replace": "அது நகர்வதைப் பார்க்கத் தலையைத் திருப்பினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'looking up' means looking upwards, not 'looking at the top'",
+  "find": "மண்டபத்தின் முழு நீளத்திலும் மேலே பார்த்துக்கொண்டே நடந்து வந்தார்",
+  "replace": "மண்டபத்தின் முழு நீளத்திலும் மேல்நோக்கிப் பார்த்துக்கொண்டே நடந்து வந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'You can't see the stars without her' — the Tamil says 'she cannot see the stars without her', wrong subject",
+  "find": "அவ இல்லாம நட்சத்திரங்களைப் பார்க்க முடியாது",
+  "replace": "அவ இல்லாம நட்சத்திரங்களைப் பார்க்க முடியாது, ஐயா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'I thought there ought to be one of them that said so' — the Tamil drops 'of them' and the sense of 'said so'",
+  "find": "அதைச் சொல்றதுக்கு ஒண்ணு இருக்கணும்னு தோணித்து",
+  "replace": "அதைச் சொல்றதுக்கு அவற்றில் ஒண்ணு இருக்கணும்னு தோணித்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'walked round in front' means he walked around to the front of the mirror, not 'walked around in front'",
+  "find": "பிறகு முன்னால் சுற்றி வந்து",
+  "replace": "பிறகு கண்ணாடியின் முன்பக்கம் வந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'with her clean feet' describes Jawahar, not how he looked at her",
+  "find": "ஜவஹரை, சுத்தமான கால்களுடன் பார்த்தார்",
+  "replace": "சுத்தமான கால்களுடன் நின்ற ஜவஹரைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'a steward' is a house official, not a supervisor",
+  "find": "ஆனால் கண்காணிப்பாளர் மறக்கமாட்டார்",
+  "replace": "ஆனால் அரண்மனைப் பொறுப்பாளர் மறக்கமாட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'down by the garden' means near the garden, not beside it",
+  "find": "தோட்டத்தின் அருகே இரண்டாவது மண்டபம்",
+  "replace": "தோட்டத்துக்குப் பக்கத்தில் இரண்டாவது மண்டபம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'with one eye shut' is a habitual squint, not 'closing one eye'",
+  "find": "ஒரு கண்ணை மூடிக்கொண்டு, சுற்றிலும் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "ஒரு கண்ணைச் சுருக்கிக்கொண்டு, சுற்றிலும் பார்த்துக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'she had a steady hand' means her hand did not shake",
+  "find": "அவளுக்குக் கை நடுங்காது",
+  "replace": "அவளுக்குக் கை நடுங்காது, உறுதியாக இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'it would all come out over their heads' means the light spread out above them",
+  "find": "எல்லாம் அவர்கள் தலைக்கு மேலே வெளிப்படும்",
+  "replace": "வெளிச்சம் முழுவதும் அவர்கள் தலைக்கு மேலே பரவும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'she was too tall' means too tall for the doorway, not that she grew tall",
+  "find": "கடைசியில் அவள் மிகவும் உயரமாகிவிட்டாள்",
+  "replace": "கடைசியில் அவள் மிகவும் உயரமாக இருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'stay behind' means she remained there, not 'behind'",
+  "find": "சிறிது நேரம் பின்னால் தங்குவாள்",
+  "replace": "சிறிது நேரம் அங்கேயே தங்கிவிடுவாள்",
+  "kept": false
+ }
+]

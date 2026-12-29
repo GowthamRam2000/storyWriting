@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'மரத்த உருளைகள்' is not natural Tamil; the bobbins are wooden, so 'மர உருளைகள்'",
+  "find": "சிறிய மரத்த உருளைகள் எல்லாம் கிளிக் கிளிக் என்று ஒலித்தன",
+  "replace": "சிறிய மர உருளைகள் எல்லாம் கிளிக் கிளிக் என்று ஒலித்தன",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'spoiled thread' means damaged thread, not torn thread",
+  "find": "கிழிந்த நூலுக்கோ",
+  "replace": "கெட்டுப்போன நூலுக்கோ",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he was sick of it' means he was fed up with the famine, not that he hated it; also 'walked out among them' is 'walked out' (left) among them",
+  "find": "அந்த வருடம் பஞ்சம். அதை அவன் வெறுத்துப் போயிருந்தான்.",
+  "replace": "அந்த வருடம் பஞ்சம். அதைக் கண்டு அவன் சலித்துப் போயிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he had just walked out among them' — he simply walked out along with them, not 'walked in the snow' as a separate act",
+  "find": "அவன் அவர்கள் நடுவே பனியில் நடந்து போனான்.",
+  "replace": "அவன் அவர்கள் நடுவே கிளம்பிப் போனான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he'd got work' is past, not present",
+  "find": "அங்கே ஒரு சால்வை வியாபாரியிடம் வேலை கிடைத்திருக்கிறது.",
+  "replace": "அங்கே ஒரு சால்வை வியாபாரியிடம் வேலை கிடைத்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he was a needleman now' is past",
+  "find": "இப்போது அவன் ஊசிக்காரன்.",
+  "replace": "அப்போது அவன் ஊசிக்காரன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'he was one of those who sewed' is past",
+  "find": "அவற்றை ஒன்றாகத் தைக்கிறவர்களில் அவனும் ஒருவன்.",
+  "replace": "அவற்றை ஒன்றாகத் தைப்பவர்களில் அவனும் ஒருவன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'so finely that you couldn't have found the join' is past",
+  "find": "அவ்வளவு நுட்பமாகத் தைப்பான், ஒரு லென்ஸ் வைத்துப் பார்த்தாலும் சேர்ப்பு தெரியாது.",
+  "replace": "அவ்வளவு நுட்பமாகத் தைத்திருப்பான், ஒரு லென்ஸ் வைத்துப் பார்த்தாலும் சேர்ப்பு தெரியாது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'they're crying out for good hands' means they are desperate for good workers, not that the workers are shouting",
+  "find": "அங்கே நல்ல கைக்காரர்களுக்குக் கூக்குரல் போட்டுக்கிட்டிருக்காங்க",
+  "replace": "அங்கே நல்ல கைக்காரர்களுக்கு ரொம்பத் தேவைப்படுது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'I would like him to be looking out for us' — he would be watching for them, not waiting for them",
+  "find": "அவன் நமக்காகக் காத்திருப்பான்.",
+  "replace": "அவன் நமக்காகக் கவனமாக இருப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'She thought of her brother's hands, with a shawl lying over his knees' — the shawl is in her thought, not a separate statement",
+  "find": "அவளுடைய அண்ணனின் சதுரமான பழுப்பு நிறக் கைகளை நினைத்தாள். ஸ்ரீநகரிலிருந்து வந்த ஒரு சால்வை அவன் முழங்கால்களில் கிடக்கும்.",
+  "replace": "ஸ்ரீநகரிலிருந்து வந்த ஒரு சால்வை அவன் முழங்கால்களில் கிடக்க, அவளுடைய அண்ணனின் சதுரமான பழுப்பு நிறக் கைகளை நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'made up his own nonsense' is not 'அர்த்தமற்ற சொற்கள்' (meaningless words); it is his own invented code words",
+  "find": "தனக்கே உரிய அர்த்தமற்ற சொற்களை உருவாக்கிக்கொள்வான்",
+  "replace": "தனக்கே உரிய கற்பனைச் சொற்களை உருவாக்கிக்கொள்வான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'fall over sideways' is falling over, not laughing and falling",
+  "find": "பக்கவாட்டில் சிரித்து விழுவாள்",
+  "replace": "பக்கவாட்டில் சாய்ந்து விழுவாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'each of them the same as the last' — the Tamil drops 'each'",
+  "find": "ஒவ்வொன்றும் முந்தையதைப் போலவே, சிவப்பும் தங்கமும்",
+  "replace": "ஒவ்வொன்றும் முந்தையதைப் போலவே இருக்கும், சிவப்பும் தங்கமும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'pay' is 'விலை கொடு' (pay a price), not 'விலை கொடு' as in paying for goods; 'pay' here means bear the cost",
+  "find": "அதற்கு விலை கொடுக்க வேண்டியவர் அவளுடைய தந்தைதான்",
+  "replace": "அதற்குப் பணம் கொடுக்க வேண்டியவர் அவளுடைய தந்தைதான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'master's man' is the master's man/overseer, 'எஜமானின் ஆள்' is acceptable but 'கம்பியோடு' should be 'கம்பியுடன்' for natural sandhi",
+  "find": "கையில் கம்பியோடு மேலும் கீழும் நடந்துகொண்டிருந்தான்",
+  "replace": "கையில் கம்பியுடன் மேலும் கீழும் நடந்துகொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'bobbin' is a spool; 'உருளை' is a roller, and 'தங்க நூல் சுற்றிய உருளை' is unclear",
+  "find": "தங்க நூல் சுற்றிய உருளை இருந்தது",
+  "replace": "தங்க நூல் சுற்றிய கதிர் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'rack' is a shelf/stand; 'அலமாரி' is a cupboard, and 'அதில் தடவிப் பார்த்து' is fine but 'நீலத்தை எடுத்தார்' should be 'நீல நூலை எடுத்தார்' for clarity",
+  "find": "அலமாரியை நோக்கிக் கையை உயர்த்தி, அதில் தடவிப் பார்த்து, நீலத்தை எடுத்தார்",
+  "replace": "நூல் அடுக்கை நோக்கிக் கையை உயர்த்தி, அதில் தடவிப் பார்த்து, நீல நூலை எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'come' is an imperative in the message, so 'வா' is right, but the list of words she has should be the word as she knows it; also 'கம்பியோடு இருந்த ஆள்' is clumsy for 'the man with the stick'",
+  "find": "கம்பியோடு இருந்த ஆள் கொட்டாவி விடும்போது",
+  "replace": "கையில் கம்பு வைத்திருந்த ஆள் கொட்டாவி விடும்போது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'ran the finished part through his hands' means he felt it in his hands, not 'left it in his hand and moved it'",
+  "find": "சால்வையின் முடிந்த பகுதியை அவர் கையில் விட்டு, கொஞ்சம் கொஞ்சமாக நகர்த்தினார்",
+  "replace": "சால்வையின் முடிந்த பகுதியைக் கையில் வைத்து, கொஞ்சம் கொஞ்சமாகத் தடவிப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'the paper' is the paper with the marks; 'காகிதத் துண்டு' is fine but 'காகிதத்தை' later should match",
+  "find": "அவர் காகிதத்தைப் பார்க்கக் கேட்டால்",
+  "replace": "அவர் அந்தக் காகிதத்தைப் பார்க்கக் கேட்டால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'needleman' is a needle-worker, not a pedlar; 'ஊசிக்காரன்' was used for the pedlar in p3",
+  "find": "அது வேறு ஏதோ ஒரு ஊசிக்காரனிடம் போயிருக்கலாம்",
+  "replace": "அது வேறு ஏதோ ஒரு தையற்காரனிடம் போயிருக்கலாம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'ask the boy beside him' — the boy is beside the father, not sitting",
+  "find": "பக்கத்தில் உட்கார்ந்திருக்கிற பையனிடம் கேட்க வேண்டியிருந்தது",
+  "replace": "பக்கத்தில் இருக்கிற பையனிடம் கேட்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'for nobody in particular' means for no one in particular, not 'for nothing'",
+  "find": "யாருக்குமே இல்லாததுக்காக",
+  "replace": "குறிப்பாக யாருக்குமில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'darned' is mended with stitches, not sewn all over",
+  "find": "யாரோ அதை முழுவதும் சிறிய தையல்களின் வரிசைகளால் தைத்திருந்தார்கள்",
+  "replace": "யாரோ அதை முழுவதும் சிறிய தையல்களின் வரிசைகளால் ஒட்டைப் போட்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'needleman' should match the word used for the needle-worker",
+  "find": "ஊசிக்காரன் தன் நூல்களைச் சோதித்துப் பார்க்கிறான்",
+  "replace": "தையற்காரன் தன் நூல்களைச் சோதித்துப் பார்க்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'the cousin had the price of a goat' — the cousin was paid the price of a goat, not that he received it",
+  "find": "அந்த உறவினருக்கு ஒரு ஆட்டின் விலை கிடைத்திருந்தது",
+  "replace": "அந்த உறவினருக்கு ஒரு ஆட்டின் விலை கொடுக்கப்பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'He was tying on her straw shoes' — the Tamil says he had already tied them",
+  "find": "அவளுடைய வைக்கோல் செருப்புகளைக் கட்டிவிட்டிருந்தார்",
+  "replace": "அவளுடைய வைக்கோல் செருப்புகளைக் கட்டிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'walk off it' means step off the edge, not lose the way",
+  "find": "நான் வழி தவறி நடந்து, உன்னையும் கூட்டிக்கிட்டுப் போயிடுவேன்",
+  "replace": "நான் அதிலிருந்து தவறி விழுந்து, உன்னையும் கூட்டிக்கிட்டுப் போயிடுவேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It smelled of wool' — the Tamil says 'wool smell' without saying whose; needs 'அதிலிருந்து'",
+  "find": "அதில் கம்பளி வாசனை.",
+  "replace": "அதிலிருந்து கம்பளி வாசனை வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'She said everything that you would have said' — the Tamil adds 'I think' and reads awkwardly",
+  "find": "நீங்கள் சொல்லியிருப்பீர்கள் என்று நினைக்கிறேன், அத்தனையும் சொன்னாள்.",
+  "replace": "நீங்கள் சொல்லியிருப்பீர்கள், அத்தனையும் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'simple' means simple-minded, not mentally ill",
+  "find": "அவனை மனநலம் குறைந்தவன் என்று முடிவு செய்திருந்தான்.",
+  "replace": "அவனை அப்பாவி என்று முடிவு செய்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'calls for that loom' means calls out for the loom (to be brought), not 'gives voice to'",
+  "find": "இப்போது அந்தத் தறிக்குக் குரல் கொடுக்கிற ஒரு பையன் இருக்கிறான்.",
+  "replace": "இப்போது அந்தத் தறியைக் கேட்டு அழைக்கிற ஒரு பையன் இருக்கிறான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'couldn't have told it from the green' — the Tamil adds 'blue' which is not in the English",
+  "find": "பச்சையையும் நீலத்தையும் வேறுபடுத்திப் பார்க்க முடியாத ஒருவன் போட்டிருந்தான்.",
+  "replace": "பச்சையையும் வேறுபடுத்திப் பார்க்க முடியாத ஒருவன் போட்டிருந்தான்.",
+  "kept": false
+ }
+]

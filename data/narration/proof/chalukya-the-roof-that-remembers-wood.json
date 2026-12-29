@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "red stone is செக்கல்/சிவப்புக் கல், not செங்கல் (brick)",
+  "find": "பதினாறு கனமான செங்கல் தூண்கள்",
+  "replace": "பதினாறு கனமான சிவப்புக் கல் தூண்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "slabs are stone slabs, not பலகை (wooden plank)",
+  "find": "கடைசிப் பலகையை மேலே ஏற்றினார்கள்",
+  "replace": "கடைசிக் கல் பாளத்தை மேலே ஏற்றினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "same word for slabs throughout",
+  "find": "பலகைகள் மிகப் பெரியவை",
+  "replace": "கல் பாளங்கள் மிகப் பெரியவை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'on the wall across the road' means the wall on the other side of the road, not the opposite house's wall",
+  "find": "எதிர் வீட்டுச் சுவரில் உட்கார்ந்து",
+  "replace": "சாலைக்கு எதிர்ப்புறம் உள்ள சுவரில் உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "joints of slabs, not streets; 'சந்து' means lane",
+  "find": "\"சந்துகள்தான்,\" என்றார் ஆரியமஞ்சி.",
+  "replace": "\"இடுக்குகள்தான்,\" என்றார் ஆரியமஞ்சி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'எந்த சந்து' means which lane; should be joints",
+  "find": "\"எந்த சந்து?\" என்றான் துக்கி.",
+  "replace": "\"எந்த இடுக்கு?\" என்றான் துக்கி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "slabs are stone, not planks (earlier pages fixed to கல் பாளங்கள்)",
+  "find": "\"பலகைகளுக்கு நடுவில.",
+  "replace": "\"கல் பாளங்களுக்கு நடுவில.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "radish top is the leafy top of a radish, not radish rice",
+  "find": "துக்கி தன் முள்ளங்கிச் சோற்றைப் பார்த்தான்.",
+  "replace": "துக்கி தன் முள்ளங்கிக் கீரையைப் பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "slabs are stone, not planks",
+  "find": "பலகைகள் ஒன்றுக்கொன்று பக்கத்தில் சரிவில் கிடக்கின்றன.",
+  "replace": "கல் பாளங்கள் ஒன்றுக்கொன்று பக்கத்தில் சரிவில் கிடக்கின்றன.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "English stresses 'planks' as the wrong word; Tamil should stress 'slabs'",
+  "find": "\"அதெல்லாம் *பலகை*தானே,\" என்றான் துக்கி. \"இல்லையா? யாரோ ஒருத்தர் ரொம்ப கனமாக்கிட்ட பலகைக் கூரைதான்.",
+  "replace": "\"அதெல்லாம் *கல் பாளம்*தானே,\" என்றான் துக்கி. \"இல்லையா? யாரோ ஒருத்தர் ரொம்ப கனமாக்கிட்ட கல் பாளக் கூரைதான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "pegs them down = ஆணிகளால் இறுக்கினான்; 'ஆணிகளை அடித்தான்' is a different action",
+  "find": "ஆணிகளை அடித்தான்.",
+  "replace": "ஆணிகளால் இறுக்கினான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "daylight left = இன்னும் வெளிச்சம் இருந்தது; 'வெளிச்சம் இருந்தது' loses 'left'",
+  "find": "வெளிச்சம் இருந்தது. ஆனால் இரவு உணவுக்கு மீன் இருந்தது.",
+  "replace": "இன்னும் வெளிச்சம் இருந்தது. ஆனால் இரவு உணவுக்கு மீன் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "run their thumbs along things = கட்டைவிரலால் தடவிப் பார்த்தார்கள் is fine, but 'shout numbers to one another' = ஒருவருக்கொருவர் எண்களைக் கூவிச் சொன்னார்கள்",
+  "find": "எண்களைக் கூவிச் சொன்னார்கள்.",
+  "replace": "ஒருவருக்கொருவர் எண்களைக் கூவிச் சொன்னார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "Tibbi is a girl; 'என்றான்' should be 'என்றாள்'",
+  "find": "\"சீ,\" என்றான் திப்பி.",
+  "replace": "\"சீ,\" என்றாள் திப்பி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'உத்திரம்' is the beam, but the English asks about a rafter; the same word is used for both here",
+  "find": "ஒரு உத்திரத்தின் முனை ஏன் சரிவாக வெட்டப்பட்டிருக்கிறது?",
+  "replace": "ஒரு கூரைத் துண்டின் முனை ஏன் சரிவாக வெட்டப்பட்டிருக்கிறது?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'தாங்கி' means a support, not a bracket; the English word is bracket",
+  "find": "அங்கே ஒரு தாங்கி ஏன்?",
+  "replace": "அங்கே ஒரு மாட்டுக் கை ஏன்?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "Duggi is a girl (திப்பி is feminine elsewhere); the verb should be feminine",
+  "find": "என்றான் துக்கி.",
+  "replace": "என்றாள் துக்கி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'தாங்கி' should be the same word for bracket as in paragraph 1",
+  "find": "அதனால் அவர்கள் தாங்கியைச் செதுக்கினார்கள்.",
+  "replace": "அதனால் அவர்கள் மாட்டுக் கையைச் செதுக்கினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'தாங்கி' should be the same word for bracket as in paragraph 1",
+  "find": "தாங்கிக்கு ஏதாவது வேலை இருக்கட்டும் என்று.",
+  "replace": "மாட்டுக் கைக்கு ஏதாவது வேலை இருக்கட்டும் என்று.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "Duggi is a girl; verb should be feminine",
+  "find": "என்றான் துக்கி. \"இது கீழே போக வேண்டியதில்லையே!\"",
+  "replace": "என்றாள் துக்கி. \"இது கீழே போக வேண்டியதில்லையே!\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "Duggi is a girl; verb should be feminine",
+  "find": "என்றான் துக்கி.",
+  "replace": "என்றாள் துக்கி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'silver fringe' means a fringe of silver, not a silver canopy/pandal",
+  "find": "விளிம்பில் வெள்ளிப் பந்தல் போல குதித்தது",
+  "replace": "விளிம்பில் வெள்ளி விளிம்பு போல குதித்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'potter's stool' is குயவன் தவிசு; 'ஸ்தூலின்' is not a Tamil word",
+  "find": "குயவரின் ஸ்தூலின் காலைப் பார்க்க",
+  "replace": "குயவனின் தவிசின் காலைப் பார்க்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "Tibbi is a girl throughout the story (earlier pages fixed to திப்பி ... என்றாள்)",
+  "find": "திப்பி. தலையில் ஒரு சாக்கைப் போட்டிருந்தான்.",
+  "replace": "திப்பி. தலையில் ஒரு சாக்கைப் போட்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'Did you see it?' is past tense; 'பார்த்தீங்களா' is right but the shout is addressed to Duggi — keep; no change needed here",
+  "find": "\"பார்த்தீங்களா?\" என்றான் சத்தத்தை மீறி.",
+  "replace": "\"பார்த்தீங்களா?\" என்றாள் சத்தத்தை மீறி.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'the peg that split' — ஆணி is a nail; the peg here is a wooden peg, and 'split' is பிளந்த; but 'மீனுக்காக அவசரப்பட்டதால்' is fine. The real error: 'grain' is translated as மரச்சாயலை (wood carving) — grain here means the wood grain, not a carving",
+  "find": "அதில் அவர்கள் மரச்சாயலைச் செதுக்கியிருக்கிறார்கள்",
+  "replace": "அதில் அவர்கள் மரத்தின் சாயலைச் செதுக்கியிருக்கிறார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "same error repeated: 'put in the grain' is not 'carved the carving'",
+  "find": "தன்னிடம் இருந்த சிறிய உளியால் அந்தச் சாயலைச் செதுக்கியிருக்கிறார்",
+  "replace": "தன்னிடம் இருந்த சிறிய உளியால் அந்த மரச்சாயலைச் செதுக்கியிருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'What on earth is that?' — 'இது என்ன அதிசயம்?' means 'what a wonder is this', not 'what on earth is that'",
+  "find": "\"இது என்ன அதிசயம்?\" என்று கேட்பார்கள்",
+  "replace": "\"இது என்ன அதிசயமா?\" என்று கேட்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'A lot of people would get it straight' — 'நேரா விடுவாங்க' means 'would let it go straight', wrong meaning; it means many people would get it right/exact",
+  "find": "நிறைய பேர் அதை நேரா விடுவாங்க",
+  "replace": "நிறைய பேர் அதைச் சரியா செய்வாங்க",
+  "kept": false
+ }
+]

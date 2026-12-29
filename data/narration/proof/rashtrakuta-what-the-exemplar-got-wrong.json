@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong tense: the English is present, 'does five leaves a day'",
+  "find": "ஒவ்வொரு மாணவனும் ஒரு நாளைக்கு ஐந்து ஓலைகள் எடுத்தான்",
+  "replace": "ஒவ்வொரு மாணவனும் ஒரு நாளைக்கு ஐந்து ஓலைகள் எடுக்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'watched other people copy' is a past action, not 'keeps watching'",
+  "find": "பாதி வாழ்க்கை நாற்காலியில் அமர்ந்து மற்றவர்கள் நகல் எடுப்பதைப் பார்த்துக்கொண்டே இருக்கிறார்.",
+  "replace": "பாதி வாழ்க்கை நாற்காலியில் அமர்ந்து மற்றவர்கள் நகல் எடுப்பதைப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong person: 'a pupil' is not specifically a girl",
+  "find": "ஒரு மாணவி நான்காவது அத்தியாயத்தில்",
+  "replace": "ஒரு மாணவன் நான்காவது அத்தியாயத்தில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'finding the basket in the passage' is not 'on the way'",
+  "find": "கமலே வழியில் கூடையைக் கண்டாள்.",
+  "replace": "கமலே நடைபாதையில் கூடையைக் கண்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'for having good handwriting that day' is not 'their handwriting was good'",
+  "find": "அன்று அவர்கள் எழுத்து நன்றாக இருந்ததற்காக.",
+  "replace": "அன்று அவர்களுக்கு எழுத்து நன்றாக இருந்ததற்காக.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "unnatural Tamil for 'felt sick'",
+  "find": "அவர்களுக்கு உடம்பு ஒவ்வாமை ஆனது.",
+  "replace": "அவர்களுக்கு உடம்பு சரியில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'chair' is the seat, not a person; 'நாற்காலியிடம்' means 'to the chair'",
+  "find": "ஒரு மாணவி கையில் ஒரு ஓலையோடு நாற்காலியிடம் வந்தாள்.",
+  "replace": "ஒரு மாணவி கையில் ஒரு ஓலையோடு நாற்காலியில் அமர்ந்திருந்தவரிடம் வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "unnatural Tamil; 'நகல் எடு' is not how a teacher would say 'Copy it'",
+  "find": "\"அதை நகல் எடு.\"",
+  "replace": "\"அதை அப்படியே எழுது.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'எடுத்து முடிச்சிட்டேன்' is vague; English means she has already done the sum",
+  "find": "\"ஆனால் நான் எடுத்து முடிச்சிட்டேன்,\" என்றாள் அவள்.",
+  "replace": "\"ஆனால் நான் அதைச் செய்து முடித்துவிட்டேன்,\" என்றாள் அவள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'எடுத்தாள்' alone loses 'does it all over again'; 'எழுதிக் காட்டினாள்' is added meaning",
+  "find": "அவர் முன்னால் மறுபடியும் முழுவதும் எடுத்தாள். ஒவ்வொரு இரட்டிப்பையும் எழுதிக் காட்டினாள்.",
+  "replace": "அவர் முன்னால் மறுபடியும் முழுவதும் செய்து காட்டினாள். ஒவ்வொரு இரட்டிப்பையும் எழுதினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'சீராக்கு' is not a natural Tamil command for 'Trim it'",
+  "find": "\"சீராக்கு\" என்று சொல்லவில்லை.",
+  "replace": "\"சரி செய்\" என்று சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'நினைக்க நீ இங்கே வரவில்லை' reverses the meaning; English says she is not here to think she knows better",
+  "find": "\"புத்தகத்தை விட உனக்குத்தான் அதிகம் தெரியும் என்று நினைக்க நீ இங்கே வரவில்லை.",
+  "replace": "\"புத்தகத்தை விட உனக்குத்தான் அதிகம் தெரியும் என்று நினைப்பதற்கு நீ இங்கே வரவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'பெட்டியிடம் போனாள்' means 'went to the chest' as if to a person",
+  "find": "பிறகு பெரிய பெட்டியிடம் போனாள்.",
+  "replace": "பிறகு பெரிய பெட்டியின் அருகில் போனாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'மிகச் சமீபத்தியது' is not natural for 'the newest'",
+  "find": "மிகச் சமீபத்தியது மூன்று வருடங்களுக்கு முன் செய்யப்பட்டது.",
+  "replace": "மிகப் புதியது மூன்று வருடங்களுக்கு முன் செய்யப்பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'அது தவறான வருடத்தில்' is unclear; English means the year when it went wrong",
+  "find": "அது தவறான வருடத்தில், நாற்காலியில் புதிதாக உட்கார்ந்தவர் யார்?",
+  "replace": "அது தவறாகப் போன வருடத்தில், நாற்காலியில் புதிதாக உட்கார்ந்தவர் யார்?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'சரிவாக இறங்கியதே இல்லை' is a word-for-word rendering of 'gone downhill' and means nothing natural in Tamil",
+  "find": "அது வாழ்க்கையில் ஒருபோதும் சரிவாக இறங்கியதே இல்லை.",
+  "replace": "அது வாழ்க்கையில் ஒருபோதும் மோசமாகப் போனதே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "English 'which she didn't know he could do' means she did not know he was able to sit on the floor; the Tamil says 'that too he can do, she did not know', which is awkward and unclear",
+  "find": "அவரால் அதுவும் முடியும் என்று அவளுக்குத் தெரியாது.",
+  "replace": "அவரால் தரையில் உட்கார முடியும் என்று அவளுக்குத் தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English 'whoever finds it, that one I'll teach' — the Tamil 'அவர்களுக்குத்தான்' is plural and does not match 'whoever finds it' (singular)",
+  "find": "யார் கண்டுபிடிக்கிறார்களோ, அவர்களுக்குத்தான் நான் சொல்லிக் கொடுப்பேன் என்று நினைத்தேன்.",
+  "replace": "யார் கண்டுபிடிக்கிறாரோ, அவருக்குத்தான் நான் சொல்லிக் கொடுப்பேன் என்று நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English 'I had it all planned' — 'திட்டம் போட்டு வைத்திருந்தேன்' is awkward; natural Tamil is 'திட்டம் போட்டிருந்தேன்'",
+  "find": "எல்லாம் திட்டம் போட்டு வைத்திருந்தேன்.",
+  "replace": "எல்லாம் திட்டம் போட்டிருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "English 'When someone gets to the necklace' — 'மாலையிடம் வரும்போது' means 'when someone comes to the necklace (person)', wrong; should be 'மாலையை அடையும்போது'",
+  "find": "யாராவது மாலையிடம் வரும்போது.",
+  "replace": "யாராவது மாலையை அடையும்போது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "English 'less one' — 'ஒருவர் குறைவு' is not natural; 'ஒருவர் குறைவாக' or 'ஒருவர் கழித்து' is better",
+  "find": "எழுபத்திரண்டு மாணவர்கள், ஒருவர் குறைவு.",
+  "replace": "எழுபத்திரண்டு மாணவர்கள், ஒருவர் கழித்து.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'had seventy-two pupils' is past; 'இருந்தார்கள்' says they existed, not that he had them",
+  "find": "முப்பது வருடத்தில் எழுபத்திரண்டு மாணவர்கள் இருந்தார்கள்.",
+  "replace": "முப்பது வருடத்தில் எழுபத்திரண்டு மாணவர்களைப் பெற்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'dropped her stylus' — she let it fall, not threw it away",
+  "find": "கமலே கையிலிருந்த எழுத்தாணியைக் கீழே போட்டுவிட்டாள்.",
+  "replace": "கமலே கையிலிருந்த எழுத்தாணியைக் கீழே விட்டுவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'exemplar' is the model copy; 'ஓலை' (leaf) is wrong here",
+  "find": "இப்போது நீதான் புது மாதிரி ஓலையைச் செய்கிறாய்.",
+  "replace": "இப்போது நீதான் புது மாதிரிப் பிரதியைச் செய்கிறாய்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'counts things' is a habit, not a continuous action",
+  "find": "அவன் எல்லாவற்றையும் எண்ணிக்கொண்டிருப்பான்.",
+  "replace": "அவன் எல்லாவற்றையும் எண்ணுவான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'எண்ணிடம்' is not a Tamil word; 'number' is எண்",
+  "find": "எண்ணிடம் வந்தார்.",
+  "replace": "எண்ணுக்கு வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'a leaf ... with a mistake in it' — the mistake is in the leaf, not a separate sentence",
+  "find": "நான்காவது அத்தியாயத்தில் ஒரு ஓலை இருக்கிறது. அதில் ஒரு தவறு இருக்கிறது.",
+  "replace": "நான்காவது அத்தியாயத்தில் ஒரு தவறு இருக்கும் ஓலை இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'a wait there' is a pause, not a stop; 'கண்டால்' should be 'தெரிந்தால்'",
+  "find": "அங்கே ஒரு நிறுத்தம் இருப்பதைக் கண்டால்,",
+  "replace": "அங்கே ஒரு தாமதம் இருப்பதைத் தெரிந்தால்,",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'Come up to the chair' — 'நாற்காலியிடம்' is not natural; the chair is where the master sits",
+  "find": "நாற்காலியிடம் வாருங்கள்.",
+  "replace": "நாற்காலியில் அமர்ந்திருப்பவரிடம் வாருங்கள்.",
+  "kept": true
+ }
+]

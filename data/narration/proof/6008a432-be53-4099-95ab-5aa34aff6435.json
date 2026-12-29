@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'bitter' (கசப்பான, கோபமான) turned into 'harsh/stern' (கடுமையானவன்)",
+  "find": "அதனால்தான் அவன் கடுமையானவன் ஆனான்",
+  "replace": "அதனால்தான் அவன் கோபக்காரனானான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'she had him too' means she had eaten him too, not kept him as her own",
+  "find": "அவனையும் அவள் தன்னுடையவனாகவே வைத்திருந்தாள்.",
+  "replace": "அவனையும் அவள் தின்னத்தான் செய்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'she cut him a tooth' means she cut a tooth for him on the comb, not for herself",
+  "find": "யாராவது தின்னப்பட்ட ஒவ்வொரு முறையும் அவளுக்கு ஒரு பல்லைச் செதுக்குவாள்.",
+  "replace": "யாராவது தின்னப்பட்ட ஒவ்வொரு முறையும் அவனுக்காக ஒரு பல்லைச் செதுக்குவாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the same as the others' left out, and 'it was a bit fresher' turned into 'it was a bit new'",
+  "find": "மற்றவற்றைப் போலவே சிவப்பில் தோய்க்கப்பட்டிருந்தன. ஆனால் சற்று புதியதாக இருந்தது.",
+  "replace": "மற்றவற்றைப் போலவே சிவப்பில் தோய்க்கப்பட்டிருந்தன. ஆனால் அந்தச் சிவப்பு சற்றுப் புதியதாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'kept the tiger's accounts for her' means the tiger counted for her, not that someone kept accounts on her behalf",
+  "find": "புலியின் கணக்கை அவளுக்காக வைத்திருக்கிறார்கள்.",
+  "replace": "புலிக்காக அவளுக்குக் கணக்கு வைத்திருக்கிறார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'took it so hard' mistranslated as 'took it big in her mind'",
+  "find": "ஏனென்றால் அவள் எப்போதும் அதை மனதில் பெரிதாக எடுத்துக்கொள்வாள்.",
+  "replace": "ஏனென்றால் அவள் எப்போதும் அதை மனதில் வைத்து வருந்துவாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'a real one' refers to the tiger, not the turban; 'புலியா' is wrong",
+  "find": "ஒருவேளை உண்மையான புலியா இருக்குமோ",
+  "replace": "ஒருவேளை உண்மையான புலியாக இருக்குமோ",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'getting something out of us' is not 'buying something from us'",
+  "find": "எங்களிடமிருந்து ஏதாவது வாங்குவதற்கு வேறு வழியைக் கண்டுபிடித்தான்",
+  "replace": "எங்களிடமிருந்து ஏதாவது வாங்கிக்கொள்வதற்கு வேறு வழியைக் கண்டுபிடித்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong animal: 'bullock' is a bull, not a cow",
+  "find": "ஒரு மாட்டையோ கடன் கொடுப்பான்",
+  "replace": "ஒரு காளையையோ கடன் கொடுப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'I didn't like to leave your comb wrong' means he didn't want to leave her comb misplaced",
+  "find": "உன் சீப்பைத் தப்பா விட்டுட்டேன்னு எனக்குப் பிடிக்கலை.",
+  "replace": "உன் சீப்பைத் தப்பா விட்டுட்டுப் போக எனக்கு மனசில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'got away with it' means escaped punishment, not escaped from it",
+  "find": "நாங்கள் அதிலிருந்து தப்பியிருப்போம் என்று நினைக்கிறேன்",
+  "replace": "நாங்கள் தண்டனையிலிருந்து தப்பியிருப்போம் என்று நினைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'a string of beads' is a rosary, not a bell garland",
+  "find": "கழுத்தில் மணி மாலையுடன்",
+  "replace": "கழுத்தில் ஜபமாலையுடன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "unnatural Tamil for 'work it off'",
+  "find": "வேலை செஞ்சு அடைச்சிடலாம்.",
+  "replace": "வேலை செஞ்சு கடனை அடைச்சிடலாம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'in case anybody asked how we'd dared' means we took only a little so that no one could accuse us of daring to take more; the Tamil says we were afraid of what to do if asked",
+  "find": "யாராவது எப்படித் துணிந்தீர்கள் என்று கேட்டால் என்ன செய்வது என்று பயந்து, நாங்கள் எப்போதும் கொஞ்சமாகவே எடுத்திருந்தோம்.",
+  "replace": "யாராவது எப்படித் துணிந்தீர்கள் என்று கேட்டால் என்ன சொல்வது என்று, நாங்கள் எப்போதும் கொஞ்சமாகவே எடுத்திருந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'stood looking up' — he stood and looked up; 'நல்ல நேரம்' is a wrong rendering of 'a good while'",
+  "find": "நகக் கீறல்களை நிமிர்ந்து பார்த்து நல்ல நேரம் நின்றான்",
+  "replace": "நகக் கீறல்களை நிமிர்ந்து பார்த்து நீண்ட நேரம் நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'They did all nine' means they cut down all nine trees; 'செய்தார்கள்' alone is unclear",
+  "find": "ஒன்பது மரங்களையும் அவர்கள் செய்தார்கள்",
+  "replace": "ஒன்பது மரங்களையும் அவர்கள் வெட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'somebody could pay it' — the debt had to be paid; 'அந்த யாரோ' is not natural Tamil",
+  "find": "அதனால் அந்த யாரோ அதைக் கட்ட வேண்டும்",
+  "replace": "அதனால் அந்த உதவி செய்தவர்தான் அதைக் கட்ட வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'a long way back in the trees' — the sack was dropped far back among the trees, then dragged",
+  "find": "யாரோ ஒரு மூட்டையைப் போட்டு, மரங்களுக்குள் ரொம்ப தூரத்தில் இழுத்தது போல் இருந்தது",
+  "replace": "யாரோ ஒரு மூட்டையை மரங்களுக்குள் ரொம்ப தூரத்தில் போட்டு, பிறகு இழுத்தது போல் இருந்தது",
+  "kept": true
+ }
+]

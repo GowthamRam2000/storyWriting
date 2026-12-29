@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'உரசியது' means rubbed; the sesame groaned (creaked) as it was ground",
+  "find": "எள் அரைபட்டு உரசியது",
+  "replace": "எள் அரைபட்டு கீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'மூக்கில்' means in the nose; the oil came out at the spout",
+  "find": "மூக்கில் எண்ணெய் வழிந்தது",
+  "replace": "குழாய் வழியாக எண்ணெய் வழிந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'சுடச் சுட' means burning hot; the English is only hot",
+  "find": "அவன் மூச்சு சுடச் சுட இருந்தது",
+  "replace": "அவன் மூச்சு வெதுவெதுப்பாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "seasoned wood means well-dried timber, not 'ripe'",
+  "find": "பழுத்ததாக இருக்க வேண்டும்",
+  "replace": "நன்கு காய்ந்ததாக இருக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'older than the house' means he has been here longer than the house has stood, not that he is bigger than the house",
+  "find": "வீட்டை விட அவன் பெரியவன்",
+  "replace": "வீட்டை விட அவன் மூத்தவன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'thought about it' is that she understood, not that it became clear to her",
+  "find": "அப்போதுதான் வெண்ணம்மாவுக்கு அது புரிந்தது",
+  "replace": "அப்போதுதான் வெண்ணம்மா அதைப் பற்றி யோசித்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: the bullock stood on the left side of the yoke, not 'stood on the left side of the yoke made for two' as a separate clause",
+  "find": "இரண்டுக்கான நுகத்தின் இடது பக்கம் நின்றிருந்தது",
+  "replace": "இரண்டு காளைகளுக்கான நுகத்தின் இடது பக்கம் மட்டும் நின்றிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong meaning: he counted out the money on the mounting stone, not 'counted down'",
+  "find": "ஏறி நிற்கும் கல்லின் மேல் சந்தனக்கா கேட்டதை அப்படியே எண்ணிக் கொடுத்தார்",
+  "replace": "ஏறி நிற்கும் கல்லின் மேல் சந்தனக்கா கேட்ட பணத்தை அப்படியே எண்ணிக் கொடுத்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "steps mistranslated as feet (அடி)",
+  "find": "அங்கிருந்து வாசலுக்கு முப்பது அடி",
+  "replace": "அங்கிருந்து வாசலுக்கு முப்பது அடிகள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "steps mistranslated as feet (அடி)",
+  "find": "அவர்கள் மூன்று அடி தூரத்தில் வந்தபோது",
+  "replace": "அவர்கள் மூன்று அடிகள் தூரத்தில் வந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'six steps' is ஆறு அடி (feet) — should be ஆறு அடிகள் or ஆறு காலடிகள்",
+  "find": "ஆறு அடி முன்னால் போனான்",
+  "replace": "ஆறு காலடிகள் முன்னால் போனான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'the red idiot' is Chinnodu the bull; 'முட்டாள்' alone reads as a person — needs the animal word",
+  "find": "சிவப்பு முட்டாள் அவள் பிடரியில் மூச்சு விட்டான்",
+  "replace": "சிவப்புக் காளை முட்டாள் அவள் பிடரியில் மூச்சு விட்டான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'two of them' refers to the bullocks; 'காளை' should be plural 'காளைகள்'",
+  "find": "ரெண்டு காளை, பக்கத்து பக்கத்துல",
+  "replace": "ரெண்டு காளைகள், பக்கத்து பக்கத்துல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'red nose' is a mistranslation of the bull's name; earlier pages fixed it as 'சிவப்புக் காளை முட்டாள்'",
+  "find": "சிவப்பு மூக்கு அவள் முதுகில் தள்ளிக்கொண்டிருந்தது",
+  "replace": "சிவப்புக் காளை முட்டாள் அவள் முதுகில் தள்ளிக்கொண்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'spout' was translated as 'nose' (மூக்கு); earlier pages fixed it as குழாய்",
+  "find": "எண்ணெய் கெட்டியாக, பொன்னிறமாக, மூக்கு வழியாகப் பெரிய பானைக்குள் ஓடியது",
+  "replace": "எண்ணெய் கெட்டியாக, பொன்னிறமாக, குழாய் வழியாகப் பெரிய பானைக்குள் ஓடியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'spout' again rendered as மூக்கு",
+  "find": "அவள் கட்டைவிரலால் மூக்கைத் துடைத்தாள்",
+  "replace": "அவள் கட்டைவிரலால் குழாயைத் துடைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'a drop on that road' means a dip/low spot in the road, not 'a place to fall'",
+  "find": "அந்தச் சாலையில ஒரு விழுந்து போகிற இடம் இருக்கு",
+  "replace": "அந்தச் சாலையில ஒரு தாழ்வான இடம் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'the man' should be one word throughout; elsewhere he is அவன்/அவன்கிட்டே",
+  "find": "அந்த ஆளுக்குக் கொடுத்துடுவேன்",
+  "replace": "அவனுக்குக் கொடுத்துடுவேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'him' turned into 'him (respectful)' அவருக்கு; should match அவனை",
+  "find": "அவருக்குப் *பணம்* கொடுத்துடுவேன்",
+  "replace": "அவனுக்குப் *பணம்* கொடுத்துடுவேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'before it gets hot' is 'வெயில் கடுமையாகுறதுக்கு முன்னே' — awkward; natural Tamil is வெயில் காயுறதுக்கு முன்னே",
+  "find": "நாளைக்கு, வெயில் கடுமையாகுறதுக்கு முன்னே போ",
+  "replace": "நாளைக்கு, வெயில் காயுறதுக்கு முன்னே போ",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'them' refers to the bullocks, not 'காளைகள்' alone; the English says 'There were a lot of them' — the Tamil adds 'காளைகள்' which is fine, but 'இழுத்துக்கொண்டு போகப்படுகிற' is an awkward passive; natural Tamil is 'இழுத்துக்கொண்டு போகிற'",
+  "find": "இழுத்துக்கொண்டு போகப்படுகிற ஏதாவது ஒன்றைத் தேடினாள்",
+  "replace": "இழுத்துக்கொண்டு போகிற ஏதாவது ஒன்றைத் தேடினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'The color was coming up through his dust again' — 'புழுதிக்கு நடுவே' is not natural; 'புழுதியிலிருந்து' or 'புழுதியை விட்டு'",
+  "find": "புழுதிக்கு நடுவே மறுபடியும் சிவப்பு நிறம் ஏறிவந்தது",
+  "replace": "புழுதியிலிருந்து மறுபடியும் சிவப்பு நிறம் ஏறிவந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'my nephew' is தம்பி மகன், but 'என் தம்பி மகன்தான்' is fine; 'அவங்களைப் பார்த்துக்கிறான்' — 'them' is the bullocks, should be 'அவற்றைப் பார்த்துக்கிறான்'",
+  "find": "இப்போ என் தம்பி மகன்தான் அவங்களைப் பார்த்துக்கிறான்",
+  "replace": "இப்போ என் தம்பி மகன்தான் அவற்றைப் பார்த்துக்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'on the edge of a cliff' — 'பாதாள முனை' is not a natural Tamil word; 'பள்ளத்தின் விளிம்பில்' or 'செங்குத்துப் பாறையின் விளிம்பில்'",
+  "find": "இப்போ பாதாள முனையில அவனை வச்சிருக்கீங்கன்னு சொல்றாங்க",
+  "replace": "இப்போ செங்குத்துப் பாறையின் விளிம்பில அவனை வச்சிருக்கீங்கன்னு சொல்றாங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'He turned his bowl round in his hands' — 'கையில் பிடித்திருந்த கிண்ணத்தைச் சுற்றித் திருப்பினார்' is clumsy; 'கையிலிருந்த கிண்ணத்தைச் சுற்றித் திருப்பினார்'",
+  "find": "கையில் பிடித்திருந்த கிண்ணத்தைச் சுற்றித் திருப்பினார்",
+  "replace": "கையிலிருந்த கிண்ணத்தைச் சுற்றித் திருப்பினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'she'd never properly thought what else it might be' — the Tamil word order makes it mean 'she never thought properly' rather than 'she had never properly thought what else it might be'; also 'அது வேறு எதுவாகவும் இருக்கலாமே' is awkward",
+  "find": "இப்போது அது வேறு எதுவாகவும் இருக்கலாமே என்று அவள் ஒருபோதும் சரியாக நினைக்கவே இல்லை என்று புரிந்தது",
+  "replace": "இப்போது அது வேறு எதுவாகவும் இருக்கலாமே என்று அவள் ஒருபோதும் சரியாக யோசித்ததே இல்லை என்று புரிந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'It was for the other one, the grey' — 'சாம்பல் நிறத்துக்கு' means 'for the grey colour'; should be 'சாம்பல் நிறக் காளைக்கு'",
+  "find": "அது மற்றவனுக்காகத்தான்,\" என்றார். \"சாம்பல் நிறத்துக்கு",
+  "replace": "அது மற்றவனுக்காகத்தான்,\" என்றார். \"சாம்பல் நிறக் காளைக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'the off one' means the bullock on the off side (right side); 'ஒண்ணு' loses that; also 'படுத்துக்கிட்டான், அவ்வளவுதான்' is fine spoken Tamil. 'இடத்தைக் காலி பண்ணிடுவான்' for 'leave the room' is a literal idiom that means nothing in Tamil; should be 'தன் பக்கம் மட்டும் நின்னுக்கிட்டு, விலகி நிப்பான்'",
+  "find": "தன் பக்கம் மட்டும் நின்னுக்கிட்டு, இடத்தைக் காலி பண்ணிடுவான்",
+  "replace": "தன் பக்கம் மட்டும் நின்னுக்கிட்டு, விலகி நிப்பான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'he'd walked for nineteen years next to nobody' — 'தனியா சுத்தினான்னு' means 'roamed alone', not 'walked next to nobody'; should be 'யாரும் பக்கத்துல இல்லாமல் பத்தொன்பது வருஷம் நடந்தான்னு'",
+  "find": "பத்தொன்பது வருஷம் யாரும் இல்லாமல் தனியா சுத்தினான்னு",
+  "replace": "பத்தொன்பது வருஷம் யாரும் பக்கத்துல இல்லாமல் நடந்தான்னு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'among a thousand' is about people/things, not bulls; and 'காலையும்' reads as 'morning' instead of 'leg'",
+  "find": "ஆயிரம் காளைகளுக்கு நடுவேயும் அந்த நடையை அவள் அடையாளம் கண்டிருப்பாள். ஒவ்வொரு காலையும் முத்திரை பதிப்பது போல முழங்காலையும் பாதத்தையும் தட்டையாக வைத்து நடந்தான்.",
+  "replace": "ஆயிரம் பேருக்கு நடுவேயும் அந்த நடையை அவள் அடையாளம் கண்டிருப்பாள். ஒவ்வொரு காலையும் முத்திரை பதிப்பது போல முழுமையாகத் தட்டையாக வைத்து நடந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'steps' translated as 'அடி' (feet); earlier pages use 'காலடிகள்'",
+  "find": "இருநூறு அடி நேராகக் கீழே இறங்கியது",
+  "replace": "இருநூறு காலடிகள் நேராகக் கீழே இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'the press' (oil press) mistranslated as 'அரவை' (waterfall)",
+  "find": "ஒருமுறை அரவையின் மூலையில் அவன் மூக்கு உரசிய இடம்",
+  "replace": "ஒருமுறை ஆட்டுக்கடையின் மூலையில் அவன் மூக்கு உரசிய இடம்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'the light shining through it' — the light shone through the ear, not 'flowed through it'",
+  "find": "ஒளி அதன் வழியே பாய்ந்தது",
+  "replace": "ஒளி அதன் வழியே பாய்ந்து தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'very civil' means polite, not 'good habit'",
+  "find": "எப்பவுமே நல்ல பழக்கம்தான்",
+  "replace": "எப்பவுமே மரியாதையாத்தான் இருப்பான்",
+  "kept": true
+ }
+]

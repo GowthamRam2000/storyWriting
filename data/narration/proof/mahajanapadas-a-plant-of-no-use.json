@@ -1,0 +1,74 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'with empty hands' is 'காலிக் கையோடு', which is not Tamil; should be 'வெறுங்கையோடு'",
+  "find": "ஜீவக காலிக் கையோடு திரும்பி வந்தான்",
+  "replace": "ஜீவக வெறுங்கையோடு திரும்பி வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a kind of scrubby thing' left out; the sentence says only 'a plant with yellow flowers'",
+  "find": "மஞ்சள் பூக்கள் கொண்ட ஒரு செடி இருந்தது.",
+  "replace": "மஞ்சள் பூக்கள் கொண்ட ஒரு புதர் போன்ற செடி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "the English says 'the old heron' — a nickname for the teacher, not a comparison ('heron-like old man')",
+  "find": "அந்தக் கொக்கு போன்ற கிழவர் எழுந்தார்",
+  "replace": "அந்தக் கொக்கு என்ற கிழவர் எழுந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'closing the cut' means healing the cut, not 'ஆற்றுவதற்கு' (extinguishing); also 'Did you not try it?' is a question, not a statement",
+  "find": "கையைக் கிழிக்கும் புல் காயத்தை ஆற்றுவதற்கு. \"நீ இதை முயற்சி பார்க்கலையா?\" என்றார் ஆசிரியர். \"இதைத்தானே விரல்களில் சுற்றி வைத்திருந்தே.\"",
+  "replace": "கையைக் கிழிக்கும் புல் காயத்தை ஆற வைப்பதற்கு. \"நீ இதை முயற்சி பார்க்கலையா?\" என்றார் ஆசிரியர். \"இதைத்தானே விரல்களில் சுற்றி வைத்திருந்தாய்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'thrilled' is excitement, not 'உள்ளம் குளிர்ந்து போயிருந்தது' (cooled/relieved)",
+  "find": "அவன் உள்ளம் குளிர்ந்து போயிருந்தது.",
+  "replace": "அவன் உற்சாகத்தில் துள்ளிக்குதித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong fruit: 'melon' is a melon, not a cucumber",
+  "find": "ஒரு வெள்ளரிப் பழம் சாப்பிட்டோம்",
+  "replace": "ஒரு முலாம்பழம் சாப்பிட்டோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'picked one leaf' is plucked, not 'பறித்து' (which is for fruit/flowers); 'rubbed it' should be rubbed between fingers",
+  "find": "ஒரு இலையைப் பறித்து அதைத் தேய்த்தான்",
+  "replace": "ஒரு இலையைக் கிள்ளி அதைத் தேய்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'he looked worried' is a question to the listener, not a statement that he was worried",
+  "find": "தெரியுமா, அவன் கவலைப்பட்டான்.",
+  "replace": "தெரியுமா, அவன் கவலைப்பட்டதாகத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "added 'கழுவுவதற்கு' (washing) not in the English; 'do my own face' means tending to her own face",
+  "find": "காலையில் என் முகத்தைக் கழுவுவதற்கு முன்பே அதற்குத் தண்ணீர் விடுகிறேன்",
+  "replace": "காலையில் என் முகத்தைப் பார்த்துக்கொள்வதற்கு முன்பே அதற்குத் தண்ணீர் விடுகிறேன்",
+  "kept": false
+ }
+]

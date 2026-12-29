@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'ஒவ்வொரு குடும்பத்திலிருந்தும் ஒரு ஆண்' means one man from each family, but the English says fourteen families had a man on that ship; the added sentence is not in the English",
+  "find": "அந்தக் கப்பலில் ஒவ்வொரு குடும்பத்திலிருந்தும் ஒரு ஆண் இருந்தான். அப்படிப் பதினான்கு குடும்பங்கள்.",
+  "replace": "அந்தக் கப்பலில் ஒரு ஆண் இருந்த குடும்பங்கள் பதினான்கு.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'மூடியைச் கொஞ்சம்' — sandhi mistake, should be 'மூடியைக் கொஞ்சம்'",
+  "find": "பானையின் மூடியைச் கொஞ்சம் திறந்து வைத்தால்",
+  "replace": "பானையின் மூடியைக் கொஞ்சம் திறந்து வைத்தால்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'இருந்தபோது ... தெரிந்தது' says it seemed big when it was in her house; the English says it had seemed much bigger in her house (than now)",
+  "find": "செவ்வந்தியின் வீட்டில் இருந்தபோது அது மிகப் பெரியதாகத் தெரிந்தது.",
+  "replace": "செவ்வந்தியின் வீட்டில் இருந்தபோது அது இப்போதை விட மிகப் பெரியதாகத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'a thinner one' means a thinner pot, not a thin person; also the sentence is broken and 'தலை இரண்டு கைகளும்' is ungrammatical",
+  "find": "வலை பின்னுகிற ஒருவன், பொருட்களை அடுக்குவதில் தெரிந்தவன், பானையின் விளிம்பில் கால்களைத் தூக்கி, தலை இரண்டு கைகளும் உள்ளே போட்டு, கிணற்றுக்குள் இருந்து வரும் சத்தம் போல அவன் குரல் வெளியே வந்தது. மெலிந்த இன்னொன்று கொடுங்கள் என்று கேட்டான்.",
+  "replace": "வலை பின்னுகிற ஒருவன், பொருட்களை அடுக்குவதில் தெரிந்தவன், பானையின் விளிம்பில் கால்களைத் தூக்கி, தலையையும் இரண்டு கைகளையும் உள்ளே போட்டு, கிணற்றுக்குள் இருந்து வரும் சத்தம் போல அவன் குரல் வெளியே வந்தது. மெலிந்த இன்னொரு பானை கொடுங்கள் என்று கேட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'who was well' is about health, not 'who is well off'; 'who was born' is about a birth, not 'who gave birth to whom'",
+  "find": "யார் யார் நலமாக இருக்கிறார்கள் என்று ஒரு ஓலையில் எழுதினார். யாருக்கு யார் பிறந்தார்கள் என்று இன்னொன்றில்.",
+  "replace": "யார் யார் நலமாக இருக்கிறார்கள் என்று ஒரு ஓலையில் எழுதினார். யாருக்கு யார் பிறந்திருக்கிறார்கள் என்று இன்னொன்றில்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'could be heard not enjoying it' means the baby's crying was heard, not that the baby was heard crying from one end of the lane to the other",
+  "find": "குழந்தைக்கு அது பிடிக்கவில்லை. தெருவின் ஒரு முனையிலிருந்து மறு முனை வரை அது அழுவது கேட்டது.",
+  "replace": "குழந்தைக்கு அது பிடிக்கவில்லை. தெருவின் ஒரு முனையிலிருந்து மறு முனை வரை அதன் அழுகை கேட்டது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'for once' means 'this time, unlike other times', not 'one time'; 'talk was quite low' means people spoke softly, not slowly",
+  "find": "அன்றைக்கு ஒரு தடவை பேச்சு மிகவும் மெதுவாக இருந்தது.",
+  "replace": "அன்றைக்கு மட்டும் பேச்சு மிகவும் மெதுவாகவே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'twisted coir' is coir rope, not just 'kayiru'; 'by the armful' means in armful bundles",
+  "find": "அவள் மற்றவர்களுக்காகக் கயிறு முறுக்குவாள், கை நிறையக் கட்டி.",
+  "replace": "அவள் மற்றவர்களுக்காகக் கைநிறையக் கயிறு முறுக்கிக் கொடுப்பாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'by the middle of the fourth day' is நான்காம் நாள் நடுப்பகல் (midday), not the middle of the day; should be the middle of the fourth day",
+  "find": "நான்காம் நாள் நடுப்பகலுக்குள் எல்லாம் உள்ளே போய்விட்டது",
+  "replace": "நான்காம் நாள் பாதியிலேயே எல்லாம் உள்ளே போய்விட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'the net man's wife' is the wife of the net-maker, not a servant (வலைக்காரன்)",
+  "find": "வலைக்காரனின் மனைவி",
+  "replace": "வலை பின்னுபவனின் மனைவி",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'getting fatter and fatter' means swelling up, not becoming fat",
+  "find": "கொஞ்சம் கொஞ்சமாகக் கொழுத்துக்கொண்டே போனது",
+  "replace": "கொஞ்சம் கொஞ்சமாகப் பெருத்துக்கொண்டே போனது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'somebody swung it in' is singular; the Tamil has plural ஆர்கள்",
+  "find": "பிறகு யாரோ அதை உள்ளே தூக்கிப் போட்டார்கள்",
+  "replace": "பிறகு யாரோ அதை உள்ளே தூக்கிப் போட்டான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'wore that foot out on the stones' means the child wore out its foot walking on stones, not 'rubbed away the footprint'",
+  "find": "கற்களில் அந்தக் காலடியைத் தேய்த்துப் போட்டது",
+  "replace": "கற்களில் நடந்து அந்தக் காலைத் தேய்த்துப் போட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'shff, shff' is the sound of her hands working; 'சலசல' is a water/rattle sound, and 'ஓடுவது' is odd for hands",
+  "find": "எச்சியின் கைகள் சலசல என்று ஓடுவது கேட்கும்",
+  "replace": "எச்சியின் கைகள் சுரசுர என்று வேலை செய்யும் சத்தம் கேட்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'whose was on whose' means which thing lay on top of which, not 'whose is on whose'",
+  "find": "யாருடையது யாருடையது மேல் என்று அவர்களால் சொல்ல முடியும்",
+  "replace": "எது எதன் மேல் இருக்கிறது என்று அவர்களால் சொல்ல முடியும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'they had them opening it slowly' means they imagined the men opening it slowly, one thing a day",
+  "find": "ஒரு நாளைக்கு ஒரு பொருள் என்று மெதுவாகத் திறந்து, அது நீடிக்க வேண்டும் என்று அவர்கள் நினைத்தார்கள்",
+  "replace": "ஒரு நாளைக்கு ஒரு பொருள் என்று அவர்கள் மெதுவாகத் திறப்பதாக நினைத்துக்கொண்டார்கள், அது நீடிக்க வேண்டும் என்பதற்காக",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'riding low' means the ship sits low in the water, not 'sunk deep'",
+  "find": "கப்பல் தண்ணீரில் ஆழ்ந்து மிதக்க, வந்தான்",
+  "replace": "கப்பல் தண்ணீரில் தாழ்ந்து மிதக்க, வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'they had made him learn it by heart' — the men made him learn it, not 'told him to'",
+  "find": "அதை மனப்பாடம் செய்யச் சொன்னார்கள் என்றான்",
+  "replace": "அதை அவர்கள் மனப்பாடம் செய்ய வைத்தார்கள் என்றான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'They've been offered money' means someone offered them money to buy it; the Tamil says they are offering money",
+  "find": "பணம் கூடக் கொடுக்கிறாங்க",
+  "replace": "அதுக்குப் பணம் தர்றதா சொல்றாங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'lent' means they were given the jar on loan; the Tamil says Sevvandi lent it",
+  "find": "அந்தப் பானையைத் தான் கடன் கொடுத்ததாகச் சொன்னாள் செவ்வந்தி",
+  "replace": "அந்தப் பானை தங்களுக்குக் கடனாகக் கொடுக்கப்பட்டதாகச் சொன்னாள் செவ்வந்தி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'The net man' is the net-maker, same as the earlier fix; 'வலைக்காரன்' means servant",
+  "find": "வலைக்காரன் தலையை முதலில் உள்ளே விட்டான்",
+  "replace": "வலை பின்னுபவன் தலையை முதலில் உள்ளே விட்டான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'That one was red' is a separate pot; 'அது' reads as the same pot",
+  "find": "அது சிவப்பு நிறம்",
+  "replace": "அந்தப் பானை சிவப்பு நிறம்",
+  "kept": true
+ }
+]

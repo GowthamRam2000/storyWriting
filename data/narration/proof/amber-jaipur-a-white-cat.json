@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "painters mistranslated as carpenters",
+  "find": "ஒரு கும்பல் தச்சர்களை",
+  "replace": "ஒரு கும்பல் வண்ணம் பூசுபவர்களை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'walk along by the bottom' means along the foot of the wall, not 'விளிம்பு வழியே' (along the edge)",
+  "find": "நான் கீழே விளிம்பு வழியே, சுவரைத் தொடாமல் நடந்து",
+  "replace": "நான் கீழே சுவரின் அடிவாரத்தில், அதைத் தொடாமல் நடந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'warm' is சூடு; 'சூடா இருக்கியா' asks 'are you hot?' — should be கதகதப்பா",
+  "find": "\"சூடா இருக்கியா? சூடாத் தான் இருப்பேன்னு நினைக்கிறேன்\"",
+  "replace": "\"கதகதப்பா இருக்கியா? கதகதப்பாத் தான் இருப்பேன்னு நினைக்கிறேன்\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I'd lean on that a bit' means she relied on it; 'சாய்வேன்' is literal leaning",
+  "find": "அதன் மேல் கொஞ்சம் சாய்வேன்.",
+  "replace": "அதைக் கொஞ்சம் நம்பியிருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'It didn't come off' means the warmth did not leave his hands; 'அது அவனிடமிருந்து விலகவில்லை' is unclear and the subject is wrong",
+  "find": "அது அவனிடமிருந்து விலகவில்லை.",
+  "replace": "அந்தக் கதகதப்பு அவன் கையை விட்டு விலகவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'He's going to go all the way round the world' — the English is about the colour going round the world, not a person; 'போறார்' makes it a person",
+  "find": "உலகம் முழுக்கச் சுற்றி வந்து, ஆரம்பித்த இடத்துக்கே திரும்பப் போறார்.",
+  "replace": "உலகம் முழுக்கச் சுற்றி வந்து, ஆரம்பித்த இடத்துக்கே திரும்பப் போகுது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'you were really something' means she was a fine sight, not a miracle",
+  "find": "\"நகைக்கடைக்காரர் சொல்றார், நீ ஒரு அதிசயமாம்.\"",
+  "replace": "\"நகைக்கடைக்காரர் சொல்றார், நீ அப்போ ஒரே அழகா இருந்தியாம்.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'warm' was earlier fixed as கதகதப்பான; சூடான means hot",
+  "find": "அது ஒரு மென்மையான, சூடான, முட்டாள்தனமான நிறம்",
+  "replace": "அது ஒரு மென்மையான, கதகதப்பான, முட்டாள்தனமான நிறம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'stood about with their heads back' mistranslated as sitting down",
+  "find": "மக்கள் தெருவில் தலை பின்னால் போக உட்கார்ந்தும் நின்றும் இருந்தார்கள்.",
+  "replace": "மக்கள் தெருவில் தலை பின்னால் போக நின்று கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: கையுறை is a glove, English says sleeve",
+  "find": "உங்கள் கையுறையில் கூட அதைக் காண்பீர்கள்",
+  "replace": "உங்கள் சட்டைக் கையில் கூட அதைக் காண்பீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "warm turned into hot; earlier pages use கதகதப்பா",
+  "find": "ரொட்டி போலச் சூடாக இருந்தது",
+  "replace": "ரொட்டி போலக் கதகதப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "meaning reversed: she sat down so that she would be looked at",
+  "find": "முடிவில், யாராவது பார்ப்பார்கள் என்று உட்கார்ந்தேன்.",
+  "replace": "யாராவது என்னைப் பார்க்க வேண்டும் என்று கடைசியில் அங்கே உட்கார்ந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "missing 'there wasn't any paw' sense: the paw was gone",
+  "find": "ஒன்றை மற்றொன்றின் மேல் வைத்தேன். கால் இல்லை.",
+  "replace": "ஒன்றை மற்றொன்றின் மேல் வைத்தேன். காலே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "velvet is a thing, not a place; 'went back to the velvet' misread",
+  "find": "வெல்வெட்டின் மேல் திரும்பிப் போனதே இல்லை",
+  "replace": "அந்த வெல்வெட்டுக்குத் திரும்பிப் போனதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'caught a thing' means caught nothing at all, not a single object",
+  "find": "அதன் வாழ்நாளில் ஒரு பொருளையும் பிடித்ததில்லை",
+  "replace": "அதன் வாழ்நாளில் ஒன்றையும் பிடித்ததில்லை",
+  "kept": false
+ }
+]

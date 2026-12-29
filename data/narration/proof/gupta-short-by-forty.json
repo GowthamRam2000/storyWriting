@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "English 'ten times as much' misread as 'ten times bigger'; the point is that a dot costs nothing but is worth ten times as much",
+  "find": "ஆனால் பத்து மடங்கு பெரிதாகும்",
+  "replace": "ஆனால் பத்து மடங்கு மதிப்பு வரும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'what's on the leaf will be paid' — the Tamil says 'the thing written on the leaf will be given', missing 'will be paid' and the passive is ungrammatical",
+  "find": "\"ஓலையில் எழுதியிருக்கிறதைக் கொடுக்கப்படும்,\"",
+  "replace": "\"ஓலையில் எழுதியிருக்கிறதுக்குக் கொடுக்கப்படும்,\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'a two with a dot after it' — the Tamil says 'two, then a dot', losing that the dot follows the two",
+  "find": "அவருடைய ஓலையில் இரண்டு, பிறகு ஒரு புள்ளி.",
+  "replace": "அவருடைய ஓலையில் இரண்டு, அதற்குப் பிறகு ஒரு புள்ளி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'straightforward' is not 'honest'; and 'thorn' is முள், not a needle",
+  "find": "அவள் மிகவும் நேர்மையான வயதான பெண். வீட்டில் கொஞ்சம் விளக்குமை இருந்தது, ஒரு முள் இருந்தது.",
+  "replace": "அவள் மிகவும் நேர்மையான வயதான பெண். வீட்டில் கொஞ்சம் விளக்குமை இருந்தது, ஒரு முள்ளும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'his arm shot out at the pits' means he flung his arm out towards the pits; 'உதறினான்' means shook off",
+  "find": "கையைக் குழிகளை நோக்கி உதறினான்",
+  "replace": "கையைக் குழிகளை நோக்கி நீட்டினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'We all believed that we were the only one' — the Tamil says 'I alone did that'",
+  "find": "நான் மட்டும்தான் அப்படிச் செய்தேன் என்று எல்லோரும் நினைத்தோம்",
+  "replace": "தான் மட்டும்தான் அப்படிச் செய்தேன் என்று எல்லோரும் நினைத்தோம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'She was looking at nothing' means she stared blankly; the Tamil says she kept looking at something",
+  "find": "எதையோ பார்த்துக்கொண்டே இருந்தாள்",
+  "replace": "எதையும் பார்க்காமல் வெறித்துப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "Dhanya is a woman; 'he' should be 'she'",
+  "find": "அவன் பார்க்க வேண்டும் என்பதற்காக",
+  "replace": "அவள் பார்க்க வேண்டும் என்பதற்காக",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'paid it' misread as 'gave it'; the pit has been paid for",
+  "find": "அப்போ யாரோ இதைக் கொடுத்திருக்காங்க",
+  "replace": "அப்போ யாரோ இதுக்குப் பணம் கொடுத்திருக்காங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'asked us for the leaves' — 'தான்' wrongly stresses 'he'",
+  "find": "அவன் தான் எங்களை ஓலைகளைக் கேட்டான்",
+  "replace": "அவன் எங்களை ஓலைகளைக் கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'taken aback' is surprise, not shock",
+  "find": "மிகவும் அதிர்ச்சியடைந்தோம்",
+  "replace": "மிகவும் திகைத்துப் போனோம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'read it out' — reading aloud left out",
+  "find": "வீரா அதைப் படித்தான்",
+  "replace": "வீரா அதைச் சத்தமாகப் படித்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'will be paid' — passive left out",
+  "find": "ஓலையில் எழுதியிருக்கிறதைக் கொடுக்கப்படும்",
+  "replace": "ஓலையில் எழுதியிருக்கிறதுக்குக் கொடுக்கப்படும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'along his nose' — the sweat ran down along the nose",
+  "find": "மூக்கு வழியாக வழிந்து வந்து",
+  "replace": "மூக்கின் வழியே வழிந்து வந்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "cousin is not younger brother",
+  "find": "குப்ஜாவின் தம்பி மட்டும் இரண்டு வைத்திருந்தான்",
+  "replace": "குப்ஜாவின் ஒன்றுவிட்ட சகோதரன் மட்டும் இரண்டு வைத்திருந்தான்",
+  "kept": true
+ }
+]

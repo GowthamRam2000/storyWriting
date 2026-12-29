@@ -1,0 +1,266 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "the English says the foreman could not miss him; the Tamil says the foreman would certainly have seen him, which is the opposite",
+  "find": "மேற்பார்வையாளர் கண்டிப்பாகப் பார்த்திருப்பார்.",
+  "replace": "மேற்பார்வையாளர் அவனைத் தவறவிட முடியாத இடத்தில்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'shocking elephant' means an appalling/outrageous elephant, not one that causes shock",
+  "find": "அது ஒரு அதிர்ச்சியான யானை.",
+  "replace": "அது ஒரு அபத்தமான யானை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'set its ears on backwards' — ears turned back, not 'turned behind'",
+  "find": "காதுகளைப் பின்னால் திருப்பினான்",
+  "replace": "காதுகளைப் பின்னோக்கித் திருப்பினான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'rudeness' is முரட்டுத்தனம் / அகௌரவம், not 'lack of respect' as a leftover item; 'மிச்சம்' is added",
+  "find": "இப்போது மரியாதைக் குறைவு மட்டுமே மிச்சம்.",
+  "replace": "இப்போது முரட்டுத்தனம் மட்டுமே மிச்சம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'recited' here means he recited verses aloud; 'கவிதை சொன்னான்' is vague and the sentence order is broken",
+  "find": "சாப்பாட்டு நேரத்தில் ஒரு கல்லின் மேல் நின்றான், முப்பது களைத்த மனிதர்கள் கீழே உட்கார்ந்திருந்தார்கள், கவிதை சொன்னான்.",
+  "replace": "சாப்பாட்டு நேரத்தில் ஒரு கல்லின் மேல் நின்று, கீழே உட்கார்ந்திருந்த முப்பது களைத்த மனிதர்களுக்குப் பாடல்களைச் சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'yard' is முற்றம், not வேலைக்கூடம் (workshop); 'threshold' is வாசல் படி, not படிக்கட்டு (staircase)",
+  "find": "வேலைக்கூடத்தின் நடுவில் ஒரு கல் இருந்தது, அதன் மேல் ஒரு பாய் போட்டிருந்தார்கள். அது பெரிய வாசலின் படிக்கட்டு.",
+  "replace": "முற்றத்தின் நடுவில் ஒரு கல் இருந்தது, அதன் மேல் ஒரு பாய் போட்டிருந்தார்கள். அது பெரிய வாசலின் வாசல் படி.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'blade' of a chisel is its cutting edge, not கத்தி (knife)",
+  "find": "அதன் கத்தியில் ஒரு கீறல் இருந்தது",
+  "replace": "அதன் வெட்டும் விளிம்பில் ஒரு கீறல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'a piece as big as a loaf' — the loaf is the measure of the piece, not the piece of loaf",
+  "find": "அப்பத்தின் அளவு ஒரு துண்டு பியர்ந்து வந்து அவன் காலில் விழுந்தது.",
+  "replace": "ஒரு அப்பத்தின் அளவுக்கு ஒரு துண்டு பியர்ந்து வந்து அவன் காலில் விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'limped' means walked with a limp, not rubbed his leg",
+  "find": "காலைத் தேய்த்துக்கொண்டு படுக்கைக்குத் திரும்பினான்",
+  "replace": "காலைச் சுளுக்கிக்கொண்டு படுக்கைக்குத் திரும்பினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'yard' is முற்றம், not வேலைக்கூடம்",
+  "find": "வேலைக்கூடம் முழுவதும் கல்லைச் சுற்றி நின்றுகொண்டிருந்தது",
+  "replace": "முற்றம் முழுவதும் கல்லைச் சுற்றி நின்றுகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'maul' is a heavy hammer, கொடுவை is a crowbar",
+  "find": "கொடுவையால் தட்டுப்பட்டிருக்கும்",
+  "replace": "கொடுவாங்கியால் தட்டுப்பட்டிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'the block with them' means the stone block was lost too, not that it 'went with them'",
+  "find": "கல்லும் அதனோடு போனது",
+  "replace": "கல்லும் அதனோடு வீணானது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'put his tools into their bag' is a single action, not 'put and began'",
+  "find": "தன் கருவிகளைப் பையில் போட்டுத் தொடங்கினார்",
+  "replace": "தன் கருவிகளைப் பையில் போடத் தொடங்கினார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'only nobody else knew it' means nobody else knew he was the worst boy, not that the fact was unknown",
+  "find": "இப்போது அதுவே ஆகிவிட்டது. ஆனால் அது வேறு யாருக்கும் தெரியாது.",
+  "replace": "இப்போது அதுவே ஆகிவிட்டது. ஆனால் அவன் அப்படி என்று வேறு யாருக்கும் தெரியாது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'குடையைப் பிடிக்கிற ஆளோடு' is a literal rendering; the English 'umbrella-man' is the steward's attendant who carries the umbrella, and 'குடையைப் பிடிக்கிற ஆள்' reads as a man holding an umbrella. Also 'நேர்கோட்டுக் கருவியை மேலே வைத்திருந்தான்' loses 'laid along the top' of the block.",
+  "find": "காரியதரிசி வந்திருந்தார், குடையைப் பிடிக்கிற ஆளோடு.",
+  "replace": "காரியதரிசி வந்திருந்தார், குடை பிடிக்கிற ஆளோடு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'நேர்கோட்டுக் கருவியை மேலே வைத்திருந்தான்' — the straightedge was laid along the top of the block, not merely held up.",
+  "find": "கரிடிகா கல்லுக்கு முன்னால் முழங்காலில் இருந்தான், நேர்கோட்டுக் கருவியை மேலே வைத்திருந்தான்.",
+  "replace": "கரிடிகா கல்லுக்கு முன்னால் முழங்காலில் இருந்து, நேர்கோட்டுக் கருவியைக் கல்லின் மேல் வைத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'கத்தியில கீறல் இருந்த இடம்' — the English says the blade has a notch in it, and the ridge is where the notch is; the Tamil reads as 'the place where there was a scratch on the knife'.",
+  "find": "ஒவ்வொண்ணோட நடுவிலயும் ஒரு சிறிய மேடு இருக்கு, கத்தியில கீறல் இருந்த இடம்.",
+  "replace": "ஒவ்வொண்ணோட நடுவிலயும் ஒரு சிறிய மேடு இருக்கு, கத்தியின் விளிம்பில் கீறல் இருந்த இடம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'நல்ல கவிதைக்காக' — the English is 'for a lot of bad verse'; 'நல்ல' is the opposite of 'bad'.",
+  "find": "நல்ல கவிதைக்காக உன் கையை வெட்டிக்கொள்ளப் போறதை",
+  "replace": "கெட்ட கவிதைகளுக்காக உன் கையை வெட்டிக்கொள்ளப் போறதை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'உன்னைத் துரத்தணும்' — 'You want throwing out' means 'you deserve to be thrown out'; as written it says 'must chase you'.",
+  "find": "உன்னைத் துரத்தணும். ஆனா நான் துரத்த மாட்டேன்.",
+  "replace": "உன்னைத் துரத்தியிருக்கணும். ஆனா நான் துரத்த மாட்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'He'd simply have to be admired' — the English means he would only have to let himself be admired / be admired; 'அவன் பாராட்டப்பட வேண்டியதுதான்' is close but 'எவ்வளவு எளிது என்று அவனுக்குப் புரிந்தது' drops 'all at once' and reads flat. Fix the sense of 'simply'.",
+  "find": "எவ்வளவு எளிது என்று அவனுக்குப் புரிந்தது. அவன் பாராட்டப்பட வேண்டியதுதான்.",
+  "replace": "எவ்வளவு எளிது என்று அவனுக்குப் புரிந்தது. அவன் பாராட்டப்படுவதை மட்டும் ஏற்றுக்கொண்டால் போதும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'காலைச் சாப்பாட்டு நேரத்திலேயே தெரியும்' — the English is 'He's known since breakfast', i.e. he has known; the Tamil reads as a future/general statement.",
+  "find": "காலைச் சாப்பாட்டு நேரத்திலேயே தெரியும்!",
+  "replace": "காலைச் சாப்பாட்டு நேரத்திலேயே அவருக்குத் தெரிஞ்சிருச்சு!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the threshold' was already fixed to 'வாசல் படி' on earlier pages; 'படிக்கட்டு' means staircase",
+  "find": "ஆனால் படிக்கட்டை மறுபடியும் வெட்ட வேண்டியிருந்தது",
+  "replace": "ஆனால் வாசல் படியை மறுபடியும் வெட்ட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'turn it' means cut/shape the stone, not 'செதுக்க' only; 'அதைச் செதுக்க' is fine but 'உதவிய ஆட்களுக்கும்' should be 'உதவியவர்களுக்கும்' — natural Tamil",
+  "find": "அதைச் செதுக்க உதவிய ஆட்களுக்கும்",
+  "replace": "அதைச் செதுக்க உதவியவர்களுக்கும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'the gap in the wall past the threshold' — 'படிக்கட்டைக் கடந்து' should be 'வாசல் படியைக் கடந்து' to keep one word for threshold",
+  "find": "சுவரின் இடைவெளி வழியாக, படிக்கட்டைக் கடந்து வெளியே நடந்தான்",
+  "replace": "சுவரின் இடைவெளி வழியாக, வாசல் படியைக் கடந்து வெளியே நடந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'the piece out of the corner' is a piece broken off the corner of the stone, not 'பியர்ந்த துண்டு' (a torn piece of cloth)",
+  "find": "மூலையில் பியர்ந்த துண்டைப் பார்த்தான்",
+  "replace": "மூலையில் உடைந்து போன துண்டைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'they'd be marching on the new moon' — subject 'they' (the army) is missing; 'அமாவாசையில் புறப்படும்' reads as he will leave",
+  "find": "அமாவாசையில் புறப்படும்.",
+  "replace": "அவர்கள் அமாவாசையில் புறப்படுவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'tipped' is the stone tipping, not the sound",
+  "find": "படியில் காலை வைத்தால் *கொடக்* என்று சத்தம் வந்து சாய்ந்தது.",
+  "replace": "படியில் காலை வைத்தால் *கொடக்* என்று சத்தம் வந்து, கல் சாய்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'mind it' means be careful of it, not watch it",
+  "find": "வீட்டுக்காரி அதைக் கவனமாக இருக்கச் சொன்னாள்.",
+  "replace": "வீட்டுக்காரி அதைக் கவனமாகப் பிடித்துக்கொள்ளச் சொன்னாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'a finger's breadth off the left' means shave off a finger's width from the left side",
+  "find": "இடப்பக்கத்தில் ஒரு விரல் அளவு எடுத்தால் போதும்.",
+  "replace": "இடப்பக்கத்தில் ஒரு விரல் அளவு சீவினால் போதும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'the front was proud' means the front stood up high",
+  "find": "இடப்பக்கம் தாழ்ந்தபோது, முன்பக்கம் உயர்ந்திருந்தது.",
+  "replace": "இடப்பக்கம் தாழ்ந்தபோது, முன்பக்கம் மேடாக நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'notch' is a groove cut in the stone, not a scratch",
+  "find": "கீறல் இருந்தால் அது சிறப்பாகச் செய்ய முடியும் என்று கண்டுபிடித்தான்.",
+  "replace": "ஒரு பள்ளம் வெட்டினால் அது சிறப்பாகச் செய்ய முடியும் என்று கண்டுபிடித்தான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "wrong meaning: 'Mind the light' means watch the lamp, not look at the lamp",
+  "find": "அவன், \"விளக்கைப் பாருங்க\" என்றானாம்.",
+  "replace": "அவன், \"விளக்கைக் கவனமாக வையுங்க\" என்றானாம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong meaning: 'tried it over' means he repeated the verse, not spoke it slowly",
+  "find": "கல்லின் மேல் கையை வைத்து, மிக மெதுவாக அதை மறுபடியும் சொல்லிப் பார்த்தான்.",
+  "replace": "கல்லின் மேல் கையை வைத்து, மிக மெதுவாக அதை மறுபடியும் ஒப்புவித்துப் பார்த்தான்.",
+  "kept": false
+ }
+]

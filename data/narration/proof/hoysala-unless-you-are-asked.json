@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong metal: copper pot, not brass pot",
+  "find": "புதுப் பித்தளைப் பானையின் நிறம் அவளுக்கு",
+  "replace": "புதுச் செம்புப் பானையின் நிறம் அவளுக்கு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'warm' turned into 'hot'; and 'glad to see him' is not 'happy at seeing him' in this phrasing",
+  "find": "அவள் சூடாக இருந்தாள். அவனைப் பார்த்ததில் அவளுக்கு மகிழ்ச்சி.",
+  "replace": "அவள் வெதுவெதுப்பாக இருந்தாள். அவனைக் கண்டதில் அவளுக்கு மகிழ்ச்சி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "cook's wife is wrong: Tammakka is the cook herself, not the cook's wife",
+  "find": "ஒருமுறை சமையல்காரியின் மனைவி தம்மக்கவிடம் அதை முயற்சி செய்து பார்த்தான்.",
+  "replace": "ஒருமுறை சமையல்காரி தம்மக்காவிடம் அதை முயற்சி செய்து பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'He heard himself say it' misread; it means he heard his own words",
+  "find": "அதைத் தானே சொல்வதை அவன் கேட்டுக்கொண்டான்.",
+  "replace": "அதைத் தானே சொல்வதை அவன் காதில் விழுந்தது போல உணர்ந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'red mare' should match the earlier fix 'செம்பழுப்பு நிறக் குதிரை' for consistency",
+  "find": "சிவப்புக் குதிரையைச் சுற்றிச் சுற்றி நடந்தார்.",
+  "replace": "செம்பழுப்பு நிறக் குதிரையைச் சுற்றிச் சுற்றி நடந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'It was early' means the morning was early, not 'time had not grown much'",
+  "find": "நேரம் அதிகமாகியிருக்கவில்லை.",
+  "replace": "காலை இன்னும் அதிகம் ஆகியிருக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'anyone could tell' = யாரும் சொல்லக்கூடியதுதான்; 'யாரும் சொல்லிவிடலாம்' means anyone may tell",
+  "find": "அவருக்கு அவளைப் பிடித்துப்போய்விட்டது, யாரும் சொல்லிவிடலாம்.",
+  "replace": "அவருக்கு அவளைப் பிடித்துப்போய்விட்டது, யாரும் சொல்லக்கூடியதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "'Has she ever thrown anyone?' = யாரையாவது கீழே தள்ளியதுண்டா; 'தூக்கிப் போட்டது' is wrong",
+  "find": "இது யாரையாவது கீழே தூக்கிப் போட்டதுண்டா?",
+  "replace": "இது யாரையாவது கீழே தள்ளியதுண்டா?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 25,
+  "why": "'twitched it off' = உதறி விரட்டினாள்; 'உடலை உதறி' adds 'body'",
+  "find": "அவள் உடலை உதறி அதை விரட்டினாள்.",
+  "replace": "அவள் உதறி அதை விரட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 26,
+  "why": "'would you sell her?' = விற்பீங்களா, not 'விப்பீங்களா' (spelling)",
+  "find": "விப்பீங்களா?",
+  "replace": "விற்பீங்களா?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 27,
+  "why": "'sell' should be விற்க, not விக்க",
+  "find": "எதுக்கும் இதை நான் விக்க மாட்டேன்.",
+  "replace": "எதுக்கும் இதை நான் விற்க மாட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: the gold was counted out, not given",
+  "find": "ஒரு துணியில் பொன்னை எண்ணிக் கொடுக்கப்பட்டது",
+  "replace": "ஒரு துணியில் பொன்னை எண்ணிப் பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: halter is கடிவாளம்? no, கடிவாளம் is bridle; halter is மூக்குக்கயிறு",
+  "find": "குதிரைக்குப் புதிய கடிவாளத்தைப் போட்டிருந்தார்கள். பித்தளை மணிகள் கட்டிய சிவப்புக் கடிவாளம்.",
+  "replace": "குதிரைக்குப் புதிய மூக்குக்கயிற்றைப் போட்டிருந்தார்கள். பித்தளை மணிகள் கட்டிய சிவப்பு மூக்குக்கயிறு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'high piece' is a high stretch of ground, not a high area; also 'bare and windy' needs natural Tamil",
+  "find": "இரண்டாவது நாளில் ஒரு உயரமான பகுதி இருந்தது. வெறிச்சோடியது, காற்று அடிக்கிறது.",
+  "replace": "இரண்டாவது நாளில் ஒரு உயரமான இடம் இருந்தது. மரமில்லாத வெட்ட வெளி, காற்று அடிக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'warm' is வெதுவெதுப்பாக, not சூடாக (burning hot)",
+  "find": "சிறிய நாணயம் மச்சவின் கைக்குள் சூடாகத் தொடங்கியிருந்தது.",
+  "replace": "சிறிய நாணயம் மச்சவின் கைக்குள் வெதுவெதுப்பாகத் தொடங்கியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'some of them did throw it off' refers to the horses throwing off the illness, not throwing something away",
+  "find": "அப்புறம், சில குதிரைகள் அதைத் தூக்கி எறிந்துவிடும்தானே.",
+  "replace": "அப்புறம், சில குதிரைகள் அதை உதறித் தள்ளிவிடும்தானே.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "wrong meaning: 'looked back along her side' means she turned her head and looked back past her flank, not 'through her side'",
+  "find": "தன் விலாப்பக்கம் வழியே பின்னால் பார்த்தாள்",
+  "replace": "தன் விலாப்பக்கம் திரும்பிப் பின்னால் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong word for halter; earlier pages fixed it as மூக்குக்கயிறு",
+  "find": "ஒரு சிவப்புக் கடிவாளம் கிடந்தது",
+  "replace": "ஒரு சிவப்பு மூக்குக்கயிறு கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'he said' refers to the master, not the lady; 'எஜமானரோ' adds a contrast not in the English",
+  "find": "ஆனா எஜமானரோ அம்மா காத்துக்கிட்டு இருக்காங்க",
+  "replace": "ஆனா அவர் அம்மா காத்துக்கிட்டு இருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'raw' means the skin was raw/sore, not red",
+  "find": "அந்த இடம் சிவந்து போயிருந்தது",
+  "replace": "அந்த இடம் புண்ணாகியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'when she was hot' — hot here means feverish, not burning; earlier pages use வெதுவெதுப்பாக",
+  "find": "சூடா இருக்கும்போது நான் தண்ணி கொடுத்திருப்பேன்னு சொன்னார்",
+  "replace": "வெதுவெதுப்பா இருக்கும்போது நான் தண்ணி கொடுத்திருப்பேன்னு சொன்னார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "halter was fixed earlier as மூக்குக்கயிறு, not கடிவாளம்",
+  "find": "காற்றில் கடிவாளத்தின் மணிகள் தாமாகவே சிறிது ஒலித்தன.",
+  "replace": "காற்றில் மூக்குக்கயிற்றின் மணிகள் தாமாகவே சிறிது ஒலித்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'going down into him' is not 'கடந்து போனான்'; he was going back through it in his mind",
+  "find": "மனதில் மீண்டும் அதையே கடந்து போனான்.",
+  "replace": "மனதில் எல்லாவற்றையும் மீண்டும் ஒருமுறை கடந்து பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "halter was fixed earlier as மூக்குக்கயிறு",
+  "find": "சிவப்புக் கடிவாளத்தை எடுத்து",
+  "replace": "சிவப்பு மூக்குக்கயிற்றை எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'She might do' means she might be of use, not 'இது சரியா வரும்'",
+  "find": "\"இது சரியா வரும்னு நினைச்சேன்.",
+  "replace": "\"இவ கை கொடுக்கும்னு நினைச்சேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'no bigger than a lentil' means as small as a lentil, not bigger than one",
+  "find": "பருப்பு அளவுக்கு மேல் பெரிதில்லை.",
+  "replace": "பருப்பு அளவுக்கு மேல் பெரிதாக இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'they had done nothing' means the horses had done no wrong, not 'தப்பு'",
+  "find": "அவை எந்தத் தப்பும் செய்யவில்லை.",
+  "replace": "அவை எதுவும் செய்யவில்லை.",
+  "kept": true
+ }
+]

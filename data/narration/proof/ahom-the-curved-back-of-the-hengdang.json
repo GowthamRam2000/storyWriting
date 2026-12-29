@@ -1,0 +1,114 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'Near the bottom' mistranslated as 'almost at the end'",
+  "find": "அடியில் கிட்டத்தட்ட முடிவில்",
+  "replace": "அடியில் கிட்டத்தட்ட கீழே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'cut the groove' turned into 'carved it down'",
+  "find": "அதை அதில் வைக்கவே அந்த வரியைக் கீழே செதுக்கியிருந்தார்",
+  "replace": "அதை அதில் வைக்கவே அந்த வரியைச் செதுக்கியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'scrap' mistranslated as 'rice'",
+  "find": "சோறையம்",
+  "replace": "பழைய இரும்பு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'He used his good hand' means he used his uninjured hand, not 'did it with the good hand'",
+  "find": "நல்ல கையால் செய்தான்.",
+  "replace": "நல்ல கையைப் பயன்படுத்தினான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "wrong word: 'cane' (the material of the hilt) is not 'சுள்ளி' (twig/firewood); 'red cane' is red cane/rattan",
+  "find": "சிவப்புச் சுள்ளியால்",
+  "replace": "சிவப்புக் கம்பால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'At three' means at three o'clock, not three fingers",
+  "find": "\"மூணு விரலில்,\" என்றார்.",
+  "replace": "\"மூணு மணிக்கு,\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "the English says the fire was banked (covered with ash, embers pushed in), not that the stove was covered; the Tamil splits it into a covered stove plus firewood ends, which is not what is there",
+  "find": "அடுப்பு ஒன்று மூடி வைக்கப்பட்டிருந்தது. விறகுக் கட்டைகளின் நுனிகள் உள்ளே தள்ளப்பட்டிருந்தன.",
+  "replace": "சமையல் அடுப்பு ஒன்று நெருப்பு அணையாமல் மூடி வைக்கப்பட்டிருந்தது; விறகுக் கட்டைகளின் நுனிகள் உள்ளே தள்ளப்பட்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'cut more' means cut more turf, not cut behind him",
+  "find": "அவன் அம்மா பின்னால் இன்னும் வெட்டினாள்.",
+  "replace": "அவன் அம்மா பின்னால் இன்னும் புல்லை வெட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'the sound of hammers' is the sound of hammers, not of a smithy",
+  "find": "இரண்டு மைல் தொலைவில் கொல்லடியின் சத்தம் காற்றில் வந்தது.",
+  "replace": "இரண்டு மைல் தொலைவில் சுத்தியல்களின் சத்தம் காற்றில் வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'the end of one finger was gone' means the tip of a finger was missing, not a whole finger",
+  "find": "ஒரு விரலின் நுனி போயிருந்தது.",
+  "replace": "ஒரு விரலின் நுனி இல்லாமல் போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: 'with her arms straight' means her arms held straight, not stretched out",
+  "find": "கைகளை நேராக நீட்டியபடி அங்கேயே நின்றாள்.",
+  "replace": "கைகளை நேராக வைத்தபடி அங்கேயே நின்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'dropped it' means dropped the spade, not dropped something unnamed",
+  "find": "அவர் தண்ணீரில் இறங்கி, வெளியே வந்து, அதைப் போட்டுவிட்டார்.",
+  "replace": "அவர் தண்ணீரில் இறங்கி, வெளியே வந்து, மண்வெட்டியைப் போட்டுவிட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "wrong meaning: 'brought the spade down flat' means struck with the flat of the spade, not brought it flat",
+  "find": "மண்வெட்டியைத் தட்டையாகக் கொண்டு வந்து அடித்தான், மீண்டும் அடித்தான்.",
+  "replace": "மண்வெட்டியின் தட்டையான பக்கத்தால் அடித்தான், மீண்டும் அடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "wrong meaning: 'Did it hold?' asks whether the spade held, not whether it bore weight",
+  "find": "அது தாங்கிச்சா?",
+  "replace": "அது உடையாம இருந்ததா?",
+  "kept": false
+ }
+]

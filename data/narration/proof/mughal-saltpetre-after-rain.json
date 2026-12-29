@@ -1,0 +1,170 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'hot coal' is a burning coal, not 'கரி' (charcoal); and 'it spits' means the salt crackles/spits, not 'burns'",
+  "find": "ஒரு சிட்டிகை உப்பைக் கரியின் மேல் போடுவார்கள். கெட்டது என்றால், அது சுடும், அதில் சாதாரண உப்பு இருக்கும்.",
+  "replace": "ஒரு சிட்டிகை உப்பைக் கனன்று கொண்டிருக்கும் கரியின் மேல் போடுவார்கள். கெட்டது என்றால், அது பொரியும், அதில் சாதாரண உப்பு இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the crust all down it' — the crust was all along the stick, not 'on top'",
+  "find": "கிளறும் குச்சியில் முழுக்க மேலே கட்டியிருந்தது",
+  "replace": "கிளறும் குச்சியில் முழுக்கக் கீழே வரை கட்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'you think, oh good' is the narrator's own thought, not what they think",
+  "find": "அவர்கள் நம்பிவிட்டால், நல்லது என்று நினைப்பார்கள்.",
+  "replace": "அவர்கள் நம்பிவிட்டால், ஓ, நல்லது என்று நினைப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "idiom translated word for word; 'means something' means it is serious/important",
+  "find": "அதில் ஏதோ ஒரு பொருள் இருக்கிறது",
+  "replace": "அது சாதாரணமானதல்ல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'You take it' is a general instruction, not 'they will take'; and 'where you'd hide the bad stuff' is a place, not 'from where'",
+  "find": "அதை நதி வாசலருகே உள்ள கிடங்குக்குக் கொண்டு போவார்கள்",
+  "replace": "அதை நதி வாசலருகே உள்ள கிடங்குக்குக் கொண்டு போக வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'from where you'd hide the bad stuff' — the storeman reaches to the bottom, the place where bad stuff would be hidden",
+  "find": "கெட்ட பொருளை மறைக்கும் இடத்திலிருந்து எடுத்து",
+  "replace": "கெட்ட பொருளை மறைத்து வைக்கும் இடத்திலிருந்து எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'It's undercut' — the river is eating away the ground under the lane, not 'the bottom is being eroded'",
+  "find": "அடிப்பகுதி அரிக்கப்படுது",
+  "replace": "அடித்தளம் அரிக்கப்படுது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'work it off' means repaying the advance by work, not 'closing it'",
+  "find": "அதை வேலை செய்து அடைத்துவிட வேண்டும்",
+  "replace": "அதை வேலை செய்து திருப்பிச் செலுத்த வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'Get the old man out' — take him out of the lane, not 'from here'",
+  "find": "கிழவரை இங்கேயிருந்து கூட்டிட்டுப் போங்க",
+  "replace": "கிழவரை இந்தத் தெருவை விட்டுக் கூட்டிட்டுப் போங்க",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'What if it wasn't the river?' is a question about a possibility, not 'if it wasn't the river'",
+  "find": "\"அது நதி இல்லையானா?\" என்றேன்.",
+  "replace": "\"அது நதியாக இல்லாமல் இருந்திருந்தால் என்ன?\" என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'Coming down the lane' means rain coming down the street, not 'descending in the street'",
+  "find": "மழை. தெருவில் இறங்கி வர்றது.",
+  "replace": "மழை. தெருவில் கொட்டி வர்றது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'I heard it myself' is 'நானே கேட்டேன்' which reads as 'I asked myself'",
+  "find": "நானே கேட்டேன், எனக்குப் புரிந்துவிட்டது.",
+  "replace": "நானே அதைக் கேட்டேன், எனக்குப் புரிந்துவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'baled out his pit' means he scooped the water out of his pit, not poured it out",
+  "find": "சமையல் பானையால் தன் குழியை வெளியே மொண்டு வார்த்தான்.",
+  "replace": "சமையல் பானையால் தன் குழியில் தேங்கிய தண்ணீரை மொண்டு வெளியே வார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'somebody's daughter was going to have to be married' — the daughter is the one getting married, not 'a girl's wedding'",
+  "find": "யாரோ ஒரு பெண்ணின் கல்யாணம் வேறு ஏதோ ஒன்றில் நடக்க வேண்டியதாகிவிட்டது.",
+  "replace": "யாரோ ஒருவரின் மகளை வேறு ஏதோ ஒன்றில் கட்டிக் கொடுக்க வேண்டியதாகிவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'it's my ditch' — the emphasis is on 'my', not 'that ditch'",
+  "find": "அது என் கால்வாய்.",
+  "replace": "அது என் கால்வாய்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'walk along it' means walk along the line of the lamp, not 'with it'",
+  "find": "விளக்கை என்னிடம் கொடுத்து, அதனுடன் நடக்கச் செய்தாள்.",
+  "replace": "விளக்கை என்னிடம் கொடுத்து, அதன் வழியே நடக்கச் செய்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'would go up the ladder' means he insisted on climbing, not that he liked climbing",
+  "find": "பஷீர் ஏணியில் ஏறுவதே அவருக்குப் பிடிக்கும்.",
+  "replace": "பஷீர் ஏணியில் ஏறுவதை விடவே மாட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'sat astride the beam' — sitting with legs on either side, not spreading legs on top",
+  "find": "உத்திரத்தின் மேல் கால்களை விரித்து உட்கார்ந்து",
+  "replace": "உத்திரத்தின் மேல் கால்களை இருபுறமும் தொங்கவிட்டு உட்கார்ந்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'go out where the pans are' means go out to the place where the pans are, not outside it",
+  "find": "பானைகள் இருக்கும் இடத்துக்கு வெளியே போனால்",
+  "replace": "பானைகள் இருக்கும் இடத்துக்குப் போனால்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'a whole tray of dough gone hard' — the Tamil word order makes it sound like the tray went hard",
+  "find": "கெட்டுப்போன இறுகிய மாவு நிறைந்த ஒரு தட்டு முழுக்க",
+  "replace": "இறுகிப்போன மாவு நிறைந்த ஒரு தட்டு முழுக்க",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'three doors down' is 'மூன்று வீடு தள்ளி' — ungrammatical; should be 'மூன்று வீடு தள்ளி' as 'மூன்று வீடுகள் தள்ளி'",
+  "find": "மூன்று வீடு தள்ளி இருக்கும் வயதான பெண்மணி",
+  "replace": "மூன்று வீடுகள் தள்ளி இருக்கும் வயதான பெண்மணி",
+  "kept": false
+ }
+]

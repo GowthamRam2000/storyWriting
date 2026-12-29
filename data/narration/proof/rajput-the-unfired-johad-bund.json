@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "English says 'It was night, certainly' — 'நிச்சயமாக இரவுதான்' is the meaning; the first sentence 'இரவுதான்' is an added repetition",
+  "find": "இரவுதான். நிச்சயமாக இரவுதான்.",
+  "replace": "நிச்சயமாக இரவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a bank across' is an earthen embankment/bund, not a hill ('மேடை' is a raised platform); 'keep it' means hold the water back",
+  "find": "ஒரு மேட்டைக் கட்டி, ஒரு மலையிலிருந்து இன்னொரு மலை வரைக்கும் குறுக்கே போட்டு, தண்ணீரைத் தேக்குவது",
+  "replace": "ஒரு மண்வரப்பைக் கட்டி, ஒரு மலையிலிருந்து இன்னொரு மலை வரைக்கும் குறுக்கே போட்டு, தண்ணீரைத் தடுத்து நிறுத்துவது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'pale sandy stuff' is the pale sandy soil, not 'sand' alone; 'உதவாது' is fine but 'எதற்கும் உதவாது' is natural",
+  "find": "ஓடையருகே இருக்கிற வெளிர் மணல் எதற்கும் உதவாது என்றார்.",
+  "replace": "ஓடையருகே இருக்கிற வெளிர் மணல் மண் எதற்கும் உதவாது என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'nobody in particular' means she was not anyone important, not 'a woman with nobody'",
+  "find": "யாருமே இல்லாத ஒரு சாதாரணப் பெண்.",
+  "replace": "யாரும் அறியாத ஒரு சாதாரணப் பெண்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'wash out' means the dam will be washed away, not 'dissolve'",
+  "find": "இது கரைந்து போயிடும் என்று அவர் சொல்றார்",
+  "replace": "இது அடித்துச் செல்லப்பட்டுவிடும் என்று அவர் சொல்றார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'வெளியேற்று வழி' is not a natural Tamil word for spillway; 'கலிங்கு' is the usual word",
+  "find": "வெளியேற்று வழி ஒரு பக்கத்தில் இருந்தது",
+  "replace": "கலிங்கு ஒரு பக்கத்தில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'நிறைந்து நிற்க' is not natural; the English means we wanted it full",
+  "find": "ஆனால் நாங்கள்தான் அதை நிறைந்து நிற்க வேண்டும் என்று ஆசைப்பட்டோம்",
+  "replace": "ஆனால் நாங்கள்தான் அது நிறைந்திருக்க வேண்டும் என்று ஆசைப்பட்டோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'அணையின் அடிப்பகுதியில்' means bottom of the dam; the English is the bottom of the bank (மண்வரப்பு, as fixed earlier)",
+  "find": "அவள் அணையின் அடிப்பகுதியில், வெளிப்புறத்தில், கணுக்காலளவு தண்ணீரில் நின்றாள்",
+  "replace": "அவள் மண்வரப்பின் அடிப்பகுதியில், வெளிப்புறத்தில், கணுக்காலளவு தண்ணீரில் நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'அணையிலிருந்தே' should match the bank word used through the story",
+  "find": "அவள் காலைச் சுற்றி இருந்த தண்ணீர் அணையிலிருந்தே வருவதைப் பார்த்தாள்",
+  "replace": "அவள் காலைச் சுற்றி இருந்த தண்ணீர் மண்வரப்பிலிருந்தே வருவதைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'எங்கள் முப்பது கூரைகள் புகை வந்துகொண்டிருந்தன' is ungrammatical; the smoke was coming out of the roofs",
+  "find": "எங்கள் முப்பது கூரைகள் புகை வந்துகொண்டிருந்தன",
+  "replace": "எங்கள் முப்பது கூரைகளிலிருந்தும் புகை வந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'கரைந்து போகுது' means dissolving; the English 'washing out' is being washed away (as fixed earlier)",
+  "find": "இது கரைந்து போகுது, உள்ளே வருது",
+  "replace": "இது அடித்துச் செல்லப்பட்டுப் போகுது, உள்ளே வருது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong word: 'bank' here is the earthen dam, not the dam structure; and 'a bit of the bank' is a piece of the bank, not a piece of the dam",
+  "find": "அது போன இடமெல்லாம் அணையின் ஒரு துண்டையும் தன்னோடு கொண்டு போனது",
+  "replace": "அது போன இடமெல்லாம் மண்வரப்பின் ஒரு துண்டையும் தன்னோடு கொண்டு போனது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: 'blocks' are the stones of the earthen bank, not 'கற்கள்' (stones); and 'the whole bank' is the earthen dam",
+  "find": "அந்தக் கற்கள்! மேலே இருக்கிற கற்களை எடுக்க வேண்டும், இல்லாட்டி அணை முழுசா போயிடும்!",
+  "replace": "அந்தக் கட்டிகள்! மேலே இருக்கிற கட்டிகளை எடுக்க வேண்டும், இல்லாட்டி மண்வரப்பு முழுசா போயிடும்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong word: 'our stones' are the stones of the earthen bank, not 'கற்கள்'",
+  "find": "எங்கள் கற்களில் முதுகு காயப்பட்டிருந்தது",
+  "replace": "எங்கள் கட்டிகளில் முதுகு காயப்பட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong word: 'spillway' was already fixed as 'கலிங்கு' on earlier pages",
+  "find": "வெளியேற்று வழி பத்து அடி தூரத்தில் இருந்தது",
+  "replace": "கலிங்கு பத்து அடி தூரத்தில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'a drop' is a steep fall, not 'விழுங்கு' (a swallow)",
+  "find": "அதன் மறுபக்கம் ஒரு விழுங்கு, கீழே பாறைகள்",
+  "replace": "அதன் மறுபக்கம் ஒரு செங்குத்தான இறக்கம், கீழே பாறைகள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'down the bank' means down the slope of the bank, not 'through the dam'",
+  "find": "அவள் அணையின் வழியாகக் கீழே இறங்குவதைப் பார்த்தோம்",
+  "replace": "அவள் கரையின் வழியாகக் கீழே இறங்குவதைப் பார்த்தோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'block' should be the same word as the earlier 'கட்டிகள்'",
+  "find": "அவள் முதல் கல்லிடம் வந்தாள்",
+  "replace": "அவள் முதல் கட்டியிடம் வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'It went' means the block moved; 'கல் அசைந்தது' should use the same word 'கட்டி'",
+  "find": "கல் அசைந்தது. விளிம்பைத் தாண்டி உருண்டது",
+  "replace": "கட்டி அசைந்தது. விளிம்பைத் தாண்டி உருண்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'lying along the top of the stones' — 'கற்களின்' should be 'கட்டிகளின்'",
+  "find": "கற்களின் மேல் படுத்திருந்தாள்",
+  "replace": "கட்டிகளின் மேல் படுத்திருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'the second' means the second block; 'கல்லை' should be 'கட்டியை'",
+  "find": "இரண்டாவது கல்லைச் செய்தாள்",
+  "replace": "இரண்டாவது கட்டியைச் செய்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'the third one' means the third block; 'கல்லை' should be 'கட்டியை'",
+  "find": "மூன்றாவது கல்லைச் செய்தாள்",
+  "replace": "மூன்றாவது கட்டியைச் செய்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'When somebody thought of it' means when someone remembered her; the Tamil 'யாரோ ஒருவருக்கு அப்போதுதான் நினைவு வந்தது' is vague but acceptable. 'her hands were all open across the palms' — 'அவள் கைகள் உள்ளங்கை முழுவதும் திறந்தபடி இருந்தன' is awkward; better 'அவள் கைகளின் உள்ளங்கைகள் முழுவதும் திறந்திருந்தன'",
+  "find": "அவள் கைகள் உள்ளங்கை முழுவதும் திறந்தபடி இருந்தன",
+  "replace": "அவள் கைகளின் உள்ளங்கைகள் முழுவதும் திறந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'we must be big about it' means be generous/magnanimous; 'அதைப் பெரிய மனதோடு எடுத்துக்கொள்ள வேண்டும்' is understandable but 'பெரிய மனசு பண்ணி எடுத்துக்கொள்ள வேண்டும்' is more natural. Also 'யாரோ ஒருவர் அவசரப்பட்டுச் செய்திருந்தால்' — English 'if a certain person had acted hastily' refers to a specific person, not 'someone'; better 'ஒரு குறிப்பிட்டவர் அவசரப்பட்டுச் செய்திருந்தால்'",
+  "find": "யாரோ ஒருவர் அவசரப்பட்டுச் செய்திருந்தால், அவள் இளையவள், அதைப் பெரிய மனதோடு எடுத்துக்கொள்ள வேண்டும் என்றான்",
+  "replace": "ஒரு குறிப்பிட்டவர் அவசரப்பட்டுச் செய்திருந்தால், அவள் இளையவள், அதைப் பெரிய மனசு பண்ணி எடுத்துக்கொள்ள வேண்டும் என்றான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'We can't explain it to you' — the Tamil 'அதை உங்களால் விளக்க முடியாது' says 'you can't explain it', wrong person; should be 'அதை உங்களுக்கு விளக்க முடியாது'",
+  "find": "அதை உங்களால் விளக்க முடியாது",
+  "replace": "அதை உங்களுக்கு விளக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'on the bank' is the bank of the stream, not a dam; the story uses கரை for bank",
+  "find": "அவளை அணையில் பார்ப்பீர்கள்",
+  "replace": "அவளைக் கரையில் பார்ப்பீர்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a third of the bank' — the bank, not the dam",
+  "find": "இப்போதே அணையின் மூன்றில் ஒரு பகுதியைச் செய்துவிட்டாள்",
+  "replace": "இப்போதே கரையின் மூன்றில் ஒரு பகுதியைச் செய்துவிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'beats it in, a hand deep' means she presses it in to the depth of a hand; 'ஒரு கை அளவு ஆழத்தில்' reads as 'at a depth of one hand'",
+  "find": "பத்ரி சொன்னபடி ஒரு கை அளவு ஆழத்தில் அடித்து இறுக்குவாள்",
+  "replace": "பத்ரி சொன்னபடி ஒரு கை ஆழம் வரைக்கும் அடித்து இறுக்குவாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "English 'no, no' turned into 'ஆமாம், ஆமாம்' (yes, yes), which reverses the meaning",
+  "find": "நாங்கள் எல்லோரும் ஆமாம், ஆமாம், பார்க்க முடியாது என்று சொல்வோம்",
+  "replace": "நாங்கள் எல்லோரும் இல்லை, இல்லை, பார்க்க முடியாது என்று சொல்வோம்",
+  "kept": false
+ }
+]

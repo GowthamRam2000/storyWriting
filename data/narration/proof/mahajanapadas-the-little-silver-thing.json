@@ -1,0 +1,74 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "silver is வெள்ளி, not வெள்ளை (white)",
+  "find": "சிறிய வெள்ளைப் பொருள்",
+  "replace": "சிறிய வெள்ளிப் பொருள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'a whole morning' is a morning, not 'a whole period/season'",
+  "find": "ஒரு காலம் முழுவதும் அதைக் காய்ச்சி",
+  "replace": "ஒரு காலை முழுவதும் அதைக் காய்ச்சி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'He crossed the road when he saw her coming' means he avoided her by crossing the road, not 'if he saw her on the way'",
+  "find": "அவளை வழியில் கண்டால் அவன் சாலையைக் கடந்து போவான்.",
+  "replace": "அவள் வருவதைக் கண்டால் அவன் சாலையைக் கடந்து போவான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the potter' is the man who went off with it in his cheek, not the weaver; the Tamil says the weaver took it out of his mouth",
+  "find": "அவன் வாயிலிருந்து அந்தப் பொருளை எடுத்து அதைத் துடைத்தான். நெசவாளன் அதைப் பார்த்தான்.",
+  "replace": "குயவன் வாயிலிருந்து அந்தப் பொருளை எடுத்து அதைத் துடைத்தான். நெசவாளன் அதைப் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'paid me' is not 'settled accounts'; and 'before it wears off' means before the mood passes, not before he forgets",
+  "find": "\"அவன் எனக்குக் கணக்குத் தீர்த்துட்டான்!\" என்று கத்தினான் சித்தக. \"வெள்ளத்துக்கு! எட்டு வருஷமா ஒரு வார்த்தை கூட எடுக்கலை! இது மறக்கறதுக்கு முன்னாடி ஆட்டுக்காரி அம்மாக்குக் கொடுத்துடுறேன்!\"",
+  "replace": "\"அவன் எனக்குப் பணம் கொடுத்துட்டான்!\" என்று கத்தினான் சித்தக. \"வெள்ளத்துக்கு! எட்டு வருஷமா ஒரு வார்த்தை கூட எடுக்கலை! இந்த மனநிலை மாறறதுக்கு முன்னாடி ஆட்டுக்காரி அம்மாக்குக் கொடுத்துடுறேன்!\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'warm' is not 'burning hot'",
+  "find": "அது சூடாக இருந்தது",
+  "replace": "அது வெதுவெதுப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'it took as long as it takes to boil rice' — the Tamil says only 'just the time to boil rice', losing the comparison",
+  "find": "அரிசி வேகற நேரம் மட்டும்தான் ஆச்சு",
+  "replace": "அரிசி வேகற நேரம் எடுக்குமே, அந்த அளவுதான் ஆச்சு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'the hole in it' (the flaw) is not 'கசடு' (dirt); and 'She couldn't find the hole in it' is about the flaw in the whole affair, not a crack in the pot",
+  "find": "அதில் எங்கே கசடு இருக்கிறது என்று அவளுக்குக் கண்டுபிடிக்க முடியவில்லை.",
+  "replace": "அதில் எங்கே குறை இருக்கிறது என்று அவளுக்குக் கண்டுபிடிக்க முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "rake is a garden tool, not a ladle (கரண்டி)",
+  "find": "அவன் ஒரு கரண்டியைச் சரிசெய்துகொண்டிருந்தான்.",
+  "replace": "அவன் ஒரு கோடரியைச் சரிசெய்துகொண்டிருந்தான்.",
+  "kept": false
+ }
+]

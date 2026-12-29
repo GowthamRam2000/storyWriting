@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'the kingdom' is not 'அரசாங்கம்' (government)",
+  "find": "அந்தக் கோயிலில் அரசாங்கத்தின் சிறந்த சிற்பிகள் வேலை செய்தார்கள்",
+  "replace": "அந்தக் கோயிலில் அரசின் சிறந்த சிற்பிகள் வேலை செய்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'cross monkey' means an angry monkey; the Tamil leaves out 'angry'",
+  "find": "ஒரு சிறிய குரங்கின் தோளில் பிடித்திருந்தாள்",
+  "replace": "ஒரு சிறிய கோபக்காரக் குரங்கின் தோளில் பிடித்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "the sentence is garbled and says the wrong thing about who knew what",
+  "find": "அவளைப் பற்றி அவனுக்கு முன் வாழ்க்கையைப் பற்றி அவளுக்கு அதிகம் தெரியாது",
+  "replace": "அவனுடைய முந்தைய வாழ்க்கையைப் பற்றி அவளுக்கு அதிகம் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'an edge' means the cutting edge of the chisel, not 'ஒரு உளியின் வாய்' (a chisel's mouth); also 'spoiled' is past, and 'உளியின் வாயைக் கெடுத்துவிட்டான்' reads as a different chisel",
+  "find": "ஆனால் ஒரு உளியின் வாயைக் கெடுத்துவிட்டான் என்று அவள் பார்த்தாள்",
+  "replace": "ஆனால் உளியின் கூர்முனையைக் கெடுத்துவிட்டான் என்று அவள் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'sold buttermilk out of a pot' — the pot is what she carried the buttermilk in; 'மோர் வைத்திருப்பாள்' loses 'sold'",
+  "find": "சிற்பிகளுக்கு மோர் விற்பாள். அவள் உடம்பு அளவுக்குப் பெரிய பானையில் மோர் வைத்திருப்பாள்.",
+  "replace": "சிற்பிகளுக்கு மோர் விற்பாள். அவள் உடம்பு அளவுக்குப் பெரிய பானையில் மோரை எடுத்து வந்து விற்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'That's by the pig man' — 'இது பன்றி ஆள் செதுக்கினது' is ungrammatical; needs the genitive",
+  "find": "'இது பன்றி ஆள் செதுக்கினது'ன்னு சொல்வாங்க",
+  "replace": "'இது பன்றி ஆளோட செதுக்கினதுன்னு' சொல்வாங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'her father' — the Tamil says 'அவன் தந்தை' (his father)",
+  "find": "அவன் தந்தை வரிசையில், சுத்தமான தலைப்பாகையோடு",
+  "replace": "அவள் தந்தை வரிசையில், சுத்தமான தலைப்பாகையோடு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'her father's wrists' — the Tamil says 'அவன் தந்தையின்' (his father's)",
+  "find": "ஆனால் அவளுக்கு அவன் தந்தையின் மணிக்கட்டு வலிமை இருந்தது",
+  "replace": "ஆனால் அவளுக்கு அவள் தந்தையின் மணிக்கட்டு வலிமை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'it would go more or less where she told it to' — 'அவள் சொன்ன இடத்துக்கு அது கிட்டத்தட்ட போய்வந்தது' means it went and came back; should be 'went'",
+  "find": "எட்டாம் நாளுக்குள் அவள் சொன்ன இடத்துக்கு அது கிட்டத்தட்ட போய்வந்தது",
+  "replace": "எட்டாம் நாளுக்குள் அவள் சொன்ன இடத்துக்கு அது கிட்டத்தட்டப் போனது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'let drop' means casually mentioned, not 'தவறுதலாகச் சொன்னதை' (said by mistake)",
+  "find": "அதனால் அவன் எப்போதாவது தவறுதலாகச் சொன்னதை எல்லாம் நினைவில் தேடினாள்",
+  "replace": "அதனால் அவன் எப்போதாவது அசட்டையாகச் சொன்னதை எல்லாம் நினைவில் தேடினாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'It had a kind of a ring' — 'இனிமையான ஒலி' adds 'sweet'; 'ring' is a proud, resonant sound",
+  "find": "அதற்கு ஒரு இனிமையான ஒலி இருந்தது",
+  "replace": "அதற்கு ஒரு விதமான கம்பீர ஒலி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'நடனப் பெண்' is the dancer; the watchman speaks to the dancer, so 'அவளிடம்' wrongly makes it Kannale",
+  "find": "\"சுப ராத்திரி, அம்மா,\" என்று அவளிடம் சொல்லிவிட்டு",
+  "replace": "\"சுப ராத்திரி, அம்மா,\" என்று அதனிடம் சொல்லிவிட்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'இவள் இதைப் பார்க்கிறாள்' loses the emphasis of 'just looks' and the present-tense punch",
+  "find": "\"இவள் இதைப் பார்க்கிறாள்,\" என்று குரங்கிடம் சொன்னாள், \"அது பேசுது.\"",
+  "replace": "\"இவள் இதை வெறுமனே பார்க்கிறாள்,\" என்று குரங்கிடம் சொன்னாள், \"அது பேசுது.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'வாய் திறந்து சிரிக்கும் முகம்' adds 'smiling'; the English is his face with his mouth open",
+  "find": "வாய் திறந்து சிரிக்கும் முகத்தை நினைத்துப் பார்த்தாள்",
+  "replace": "வாய் திறந்த முகத்தை நினைத்துப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'அரசர்' is the king; the English is 'the lord' (a nobleman), and the king's brother-in-law is mentioned separately",
+  "find": "அரசர் சுவரோடு நடந்து வந்தார்",
+  "replace": "அந்த ஆட்சியாளர் சுவரோடு நடந்து வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'மேலே நிறைய தங்கம்' is not a sentence; English 'with a great deal of gold on'",
+  "find": "மேலே நிறைய தங்கம்.",
+  "replace": "மேலே நிறைய தங்கம் அணிந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "same: 'அரசர்' should be the lord",
+  "find": "அரசர் நின்றார்",
+  "replace": "ஆட்சியாளர் நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "same: 'அரசர்' should be the lord",
+  "find": "என்று கத்தினார் அரசர்",
+  "replace": "என்று கத்தினார் ஆட்சியாளர்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'அவன் தந்தை' — it is her father (Kannale's), as in the English 'Her father'",
+  "find": "அவன் தந்தை சிரிக்கத் தொடங்கியிருந்தான்",
+  "replace": "அவள் தந்தை சிரிக்கத் தொடங்கியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "same: 'அரசர்' should be the lord",
+  "find": "\"பள்ளிகிராமமா?\" என்றார் அரசர்",
+  "replace": "\"பள்ளிகிராமமா?\" என்றார் ஆட்சியாளர்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'கூட்டத்தில் நல்ல பின்னால் இருந்தது' is ungrammatical; English 'It was a good way back in the crowd'",
+  "find": "கூட்டத்தில் நல்ல பின்னால் இருந்தது.",
+  "replace": "கூட்டத்தில் நல்ல பின்னால், தூரத்தில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'up there' means in the north; 'வடக்கே' is added and 'மேலே' is the meaning",
+  "find": "நதியின் மறுகரையில், வடக்கே ஒரு பெரியவனுக்குச் சிற்பம் செய்திருந்தான்",
+  "replace": "நதியின் மறுகரையில், மேலே ஒரு பெரியவனுக்குச் சிற்பம் செய்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'a lord' is a nobleman, not 'பெரியவன்' (a big man); use one word all through",
+  "find": "அந்தப் பெரியவனின் தம்பிக்கு ஒரு நினைவுக் கல் செய்ய வேண்டியிருந்தது",
+  "replace": "அந்த ஆட்சியாளரின் தம்பிக்கு ஒரு நினைவுக் கல் செய்ய வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the old lord' should match the word used for lord elsewhere",
+  "find": "பழைய பெரியவன் யார் சொன்னதுன்னு கேட்டான்",
+  "replace": "பழைய ஆட்சியாளர் யார் சொன்னதுன்னு கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'the old lord' should match the word used for lord elsewhere",
+  "find": "பழைய பெரியவன் அதை எழுதி வைச்சிருக்கான்னு சொல்றாங்க",
+  "replace": "பழைய ஆட்சியாளர் அதை எழுதி வைச்சிருக்காருன்னு சொல்றாங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'her mother' is the subject of holding the door, not Kannale",
+  "find": "கண்ணலேயை முதுகில் கட்டிக்கொண்டு, அவள் அம்மா கதவைப் பிடித்து மூடி நின்றாள்",
+  "replace": "கண்ணலேயை முதுகில் கட்டிக்கொண்டு, அவன் அம்மா கதவைப் பிடித்து மூடி நின்றாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'by' is the English word on the wall, not 'செய்தவன்'; the Tamil has added a word that is not there",
+  "find": "பிறகு \"செய்தவன்\" என்ற சொல்.",
+  "replace": "பிறகு \"ஆல்\" என்ற சொல்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'a bit uphill' means the patch is slightly raised, not sloping",
+  "find": "கொஞ்சம் சரிவாக இருக்கிறது",
+  "replace": "கொஞ்சம் உயர்ந்திருக்கிறது",
+  "kept": false
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'in three lots of writing' means three scripts/languages, not three kinds of writing",
+  "find": "மூன்று வகை எழுத்தில் எழுதியிருந்தது",
+  "replace": "மூன்று மொழிகளில் எழுதியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'Not one more' means no extra person, not 'not even one more'",
+  "find": "ஒண்ணு கூடக் கூடாது",
+  "replace": "ஒருத்தர் கூட அதிகமா ஏறக் கூடாது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "wrong meaning: 'so cold that it burned her' — the cold stung, not burned hot",
+  "find": "அவளைச் சுடும்படி குளிர்ச்சியாக இருந்தது",
+  "replace": "அவளைச் சுட்டெரிக்கும் அளவுக்குக் குளிர்ச்சியாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'dip and rock' is the boat dipping and rocking, not someone getting off",
+  "find": "யாருக்கும் தொந்தரவு கொடுக்கக் கூடாது என்று யாரோ கவனமாக இறங்குவது போல, அந்தச் சிறிய தொய்வும் ஆட்டமும் வரும்.",
+  "replace": "யாருக்கும் தொந்தரவு கொடுக்கக் கூடாது என்று யாரோ கவனமாக இறங்குவது போல, படகு சற்று தொய்ந்து ஆடும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'leaned against him, half-way over' means the person leaned on him halfway across the river, not that he leaned",
+  "find": "ஒரு துணி விற்பவன், பாதி வழியில் யாரோ தன்னைச் சாய்ந்ததாகச் சொன்னான்.",
+  "replace": "ஒரு துணி விற்பவன், பாதி வழியில் யாரோ தன்னைச் சாய்ந்துகொண்டதாகச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'Not if it's a baby' means even a baby must not be taken; the Tamil says 'even if it is a baby, it's all right'",
+  "find": "குழந்தையா இருந்தாலும் சரி.",
+  "replace": "குழந்தையா இருந்தாலும் கூடாது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'You were in bed with your chest' means chest illness; 'நெஞ்சு சளி' is a cold, not the chest trouble meant",
+  "find": "உனக்கு நெஞ்சு சளியால் படுக்கையில இருந்த.",
+  "replace": "உனக்கு நெஞ்சு வலியால் படுக்கையில இருந்த.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'It rocked' is the boat rocking, not 'படகு ஆடுச்சு' alone; the English subject is the boat, fine, but 'ஒரு தண்ணீரில் விழுந்த சத்தம்' is clumsy Tamil for a splash",
+  "find": "ஒரு தண்ணீரில் விழுந்த சத்தம் கேட்டுச்சு.",
+  "replace": "தண்ணீரில் ஏதோ விழுந்த சத்தம் கேட்டுச்சு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'It's you I'm frightened for' means he fears for her, not that she is afraid",
+  "find": "உனக்குத்தான் பயமா இருக்கு.",
+  "replace": "உன்னை நினைத்துத்தான் எனக்குப் பயமா இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'too sorry' is pity/sorrow, not 'பரிதாபம்' (pity for him); and the sentence order is muddled",
+  "find": "பிறகு அவர்மேல் பரிதாபம் அதிகமாகிவிட்டது. கடைசியில், எல்லாம் சரியாக வர வேண்டும் என்று விரும்புகிறவள் அவள். அதனால்",
+  "replace": "பிறகு அவரை நினைத்து மனம் வருந்தினாள். கடைசியில், எல்லாம் சரியாக வர வேண்டும் என்று விரும்புகிறவள் அவள். அதனால்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'sleeves' mistranslated as 'கை முடிச்சுகள்' (knots)",
+  "find": "மக்களின் கை முடிச்சுகளைப் பிடிக்கிறாள்",
+  "replace": "மக்களின் சட்டைக் கைகளைப் பிடிக்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'had not heard' left out; 'three people' wrongly made to be the potter and his sons",
+  "find": "நகரத்திலிருந்து வந்த மூன்று பேர் மட்டுமே இருந்தார்கள். ஒரு குயவனும் அவனுடைய இரண்டு மகன்களும். அவர்களுக்கு எதுவும் தெரியாது.",
+  "replace": "நகரத்திலிருந்து வந்த ஒரு குயவனும் அவனுடைய இரண்டு மகன்களும்தான், மொத்தம் மூன்று பேர், இதைக் கேட்டிருக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'her grandfather' — the person is not Kajri's grandfather",
+  "find": "யாரோ தாத்தாவின் மார்பில் அடித்தது போல",
+  "replace": "யாரோ அவளுடைய தாத்தாவின் மார்பில் அடித்தது போல",
+  "kept": true
+ }
+]

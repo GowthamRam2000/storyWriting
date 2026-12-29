@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'nobody's ever tried it' means nobody has ever tried to poison the king; the Tamil says nobody has ever done this job",
+  "find": "ஆனால் இதுவரை யாரும் இதைச் செய்து பார்த்ததில்லை",
+  "replace": "ஆனால் இதுவரை யாரும் அவருக்கு விஷம் கொடுக்க முயன்றதில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'If you had two, you'd be eating it' means if you were allowed two mouthfuls you would be eating the dish; the Tamil reads as 'it's as if you were eating it'",
+  "find": "இரண்டு எடுத்துக்கொண்டால், அதைச் சாப்பிடுவது போலத்தான்",
+  "replace": "இரண்டு கவளம் எடுத்துக்கொள்ளலாம் என்றால், அதைச் சாப்பிடுவதுதான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'இன்னும்' (still) is a wrong word; the English means 'I had to taste it'",
+  "find": "நான் இன்னும் அதைச் சுவை பார்க்க வேண்டியிருந்தது",
+  "replace": "நான் அதைச் சுவை பார்க்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'when it was mango' means when he was in a good mood / mango season; 'மாம்பழம் வந்தால்' is a literal misreading of the idiom",
+  "find": "மாம்பழம் வந்தால் அவரது காது என்ன செய்யும் என்று எனக்குத் தெரியும்",
+  "replace": "அவருக்கு மனம் மகிழ்ச்சியாக இருக்கும்போது அவரது காது என்ன செய்யும் என்று எனக்குத் தெரியும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'coming round the corner' means turning a corner, not going around the street",
+  "find": "தெருவைச் சுற்றி வந்து",
+  "replace": "மூலையைச் சுற்றி வந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "groan is not a sigh; 'ஒரு பெருமூச்சு விடுவார்' means he would sigh",
+  "find": "அவர் ஒரு பெருமூச்சு விடுவார்",
+  "replace": "அவர் ஒரு குரல் எழுப்புவார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "jackfruit seeds misread as jackfruit (பலாப்பழம்); the English says seeds",
+  "find": "பலாப்பழ விதைகளோடு",
+  "replace": "பலா விதைகளோடு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'the belly' of the fish is the stomach part, not 'வயிற்றுப் பகுதி' which reads as the eater's belly; also 'in mustard' should say it was cooked in mustard",
+  "find": "வயிற்றுப் பகுதி, கடுகில், தோலை அப்படியே விட்டிருந்தார்",
+  "replace": "மீனின் வயிற்றுப் பகுதி, கடுகில் செய்திருந்தார், தோலை அப்படியே விட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "the English is a question to the king ('Did you ever—'), not a statement of intent",
+  "find": "என்று சொல்லப் போனேன்",
+  "replace": "என்று கேட்கப் போனேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "the ear is the fish's ear; 'காது அசையுமா' reads as the king's ear, and 'ஒன்றும் செய்யவில்லை' loses 'it didn't do anything'",
+  "find": "காது அசையுமா என்று காத்திருந்தேன். ஒன்றும் செய்யவில்லை.",
+  "replace": "மீனின் காது அசையுமா என்று காத்திருந்தேன். அது ஒன்றும் செய்யவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: 'மீனு' is not the fish name used in the story; the English says 'a whole one' and the fish is called ருய் மீன் in the next paragraph",
+  "find": "\"முழு மீனு!\" என்றார்.",
+  "replace": "\"முழு ஒன்று!\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'எடுத்துக்கப் போறது இல்லை' means 'is not going to take'; English is 'No one's going to take it away'",
+  "find": "யாரும் எடுத்துக்கப் போறது இல்லை.",
+  "replace": "யாரும் அதை எடுத்துக்கப் போறது இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "English 'Go on' is a prompt to continue, not 'சொல்லுங்க' repeated; the second 'சொல்லுங்க' should be the prompt",
+  "find": "\"சொல்லுங்க,\" என்றார். \"சொல்லுங்க. எப்படி இருக்கு?\"",
+  "replace": "\"சொல்லுங்க,\" என்றார். \"தொடருங்க. எப்படி இருக்கு?\"",
+  "kept": true
+ }
+]

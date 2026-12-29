@@ -1,0 +1,66 @@
+[
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'explain a hard verse with an easy one' means he would explain the difficult verse by giving an easy one in its place, not 'with' it",
+  "find": "கடினமான பாசுரத்தை எளிதான ஒன்றைக் கொண்டு விளக்குவார்",
+  "replace": "கடினமான பாசுரத்துக்கு எளிதான ஒன்றைச் சொல்லி விளக்குவார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'பூர்ச்ச' is not a Tamil word for birch; the bark is called 'பிர்ச்'",
+  "find": "பூர்ச்ச மரப்பட்டைத் துண்டைத் துணியிலிருந்து எடுத்து",
+  "replace": "பிர்ச் மரப்பட்டைத் துண்டைத் துணியிலிருந்து எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'பூர்ச்ச' is not a Tamil word for birch",
+  "find": "பூர்ச்ச மரப்பட்டையை மறுபடியும் படித்தாள்",
+  "replace": "பிர்ச் மரப்பட்டையை மறுபடியும் படித்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'wrestling match' is a fight, not a shadow",
+  "find": "மல்யுத்தத்தின் நிழல்கூட அதில் இல்லை",
+  "replace": "மல்யுத்தத்தின் சாயல்கூட அதில் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong word: 'தூண்' is a pillar; the English is a pier",
+  "find": "தூணின் ஒரு சிறிய துண்டு தண்ணீரில் விழுந்தது",
+  "replace": "பாலத்தின் ஒரு சிறிய துண்டு தண்ணீரில் விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'two birds on a branch, and two birds having their dinner' — the second is not 'birds eating' but birds at their meal; also 'இவை இரண்டையும்' says 'both of these' where English is 'This is the first time I have seen them' (the pair of verses)",
+  "find": "\"கிளையில இரண்டு பறவைங்க, சாப்பிடுற இரண்டு பறவைங்கன்னு கிடைச்சிருக்கு. இவை இரண்டையும் நான் இப்பத்தான் பார்க்கிறேன்.\"",
+  "replace": "\"கிளையில இரண்டு பறவைங்க, சாப்பாட்டை முடிச்ச இரண்டு பறவைங்கன்னு கிடைச்சிருக்கு. இப்படி இரண்டையும் நான் இப்பத்தான் பார்க்கிறேன்.\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He did it carefully' — the tearing verb is missing in the first sentence; the Tamil splits it awkwardly",
+  "find": "அவர் அதைக் கவனமாகக் கிழித்தார். மேலிருந்து கீழாக.",
+  "replace": "அவர் அதைக் கவனமாகக் கிழித்தார், மேலிருந்து கீழாக.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong person: 'for him' is அவருக்காக, not அவனுக்காக",
+  "find": "அவனுக்காக உள்ளங்கையில் தட்டையாகப் பிடித்து",
+  "replace": "அவருக்காக உள்ளங்கையில் தட்டையாகப் பிடித்து",
+  "kept": true
+ }
+]

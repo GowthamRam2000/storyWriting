@@ -1,0 +1,130 @@
+[
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'come to bits' means fall apart, not break",
+  "find": "அது உடைந்து போயிடும்!",
+  "replace": "அது துண்டு துண்டாகப் போயிடும்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "Nagita is the speaker; the English says 'said Nagita', not 'he said'",
+  "find": "என்றான் நாகித.",
+  "replace": "என்றாள் நாகித.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "Nagita is the speaker; 'whispered' and 'said' are attributed to her, not to him",
+  "find": "என்று நாகித முணுமுணுத்தான்.",
+  "replace": "என்று நாகித முணுமுணுத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "Nagita is the speaker; the English says 'said Nagita'",
+  "find": "என்றான் நாகித.",
+  "replace": "என்றாள் நாகித.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'shoes' is plural; 'செருப்பை' is singular",
+  "find": "அவன் செருப்பைக் கழற்றிவிட்டான்.",
+  "replace": "அவன் செருப்புகளைக் கழற்றிவிட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "Nagita is the speaker; the English says 'Nagita was saying'",
+  "find": "என்று நாகித சொல்லிக்கொண்டிருந்தான்.",
+  "replace": "என்று நாகித சொல்லிக்கொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'dovetail' is a specific joint, not just 'joining planks'; the English says 'a dovetail'",
+  "find": "பலகைகளை இணைக்கும் மரவேலையைப் பற்றி",
+  "replace": "பொருத்துவேலை (டோவ்டெயில்) பற்றி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'It was a sort of asking' — 'asking' is a question/request, not 'கேள்வி' alone; also 'I've thought so since' means 'since then I have thought so'",
+  "find": "அது ஒரு வகையான கேள்வி. அப்புறம் அப்படித்தான் நினைத்தேன்.",
+  "replace": "அது ஒரு வகையான கேட்டல். அதற்குப் பிறகு அப்படித்தான் நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'raw' sob means a rough, unguarded sob; 'மூலையில்லாத' is not a Tamil expression for it",
+  "find": "பெரிய, மூலையில்லாத அழுகை, மாட்டைப் போல",
+  "replace": "பெரிய, அடக்க முடியாத அழுகை, மாட்டைப் போல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "Nagita is a woman (earlier fixes changed to feminine); 'என்றான்' should be 'என்றாள்'",
+  "find": "என்றான் நாகித. கோடரி போன்ற முகம் அவனுக்கு.",
+  "replace": "என்றாள் நாகித. கோடரி போன்ற முகம் அவளுக்கு.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'quietly' is 'மெதுவாக' (slowly), not 'மெல்ல' or 'அமைதியாக'",
+  "find": "ரொம்ப மெதுவாக",
+  "replace": "ரொம்ப அமைதியாக",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'There was a crash' is a loud noise, not 'ஒரு சத்தம்' (a sound)",
+  "find": "ஒரு சத்தம்.",
+  "replace": "ஒரு பேரிரைச்சல்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'was up in the head' means he was excited/proud, not literally inside his head",
+  "find": "நாகித தலைக்குள்ளே இருந்தான்.",
+  "replace": "நாகித மகிழ்ச்சியில் துள்ளிக்குதித்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'set to teach' means he was made to teach, not that he was set to teach the king's daughter; also 'அரசனின் சொந்த மகளுக்கு' is awkward",
+  "find": "அரசனின் சொந்த மகளுக்கு யானை மந்திரத்தைச் சொல்லிக்கொடுக்க வைத்தார்கள்",
+  "replace": "அரசனுடைய சொந்த மகளுக்கு யானை மந்திரத்தைச் சொல்லிக்கொடுக்கும்படி வைத்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'right front' is the front-right leg of the elephant, not 'right front leg' as a person",
+  "find": "அவன் வலது முன் காலாக இருந்தவன்",
+  "replace": "அவன் வலது முன்காலில் இருந்தவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'as much as you'd hold in your hand' means a handful, not 'as much as can be kept in your hand'",
+  "find": "உங்கள் கையில் அடக்கிவைக்கும் அளவுக்குத்தான் என்னிடம் இருக்கிறது",
+  "replace": "உங்கள் கையில் அள்ளிக்கொள்ளும் அளவுக்குத்தான் என்னிடம் இருக்கிறது",
+  "kept": true
+ }
+]

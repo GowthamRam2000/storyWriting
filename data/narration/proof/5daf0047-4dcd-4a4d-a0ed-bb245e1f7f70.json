@@ -1,0 +1,114 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'under the eaves' is the roof edge, not 'விளிம்பின் கீழே' (under the edge)",
+  "find": "சபைக் கட்டிடத்தின் விளிம்பின் கீழே ஒரு தேக்கு பலகை தொங்கவிடப்பட்டிருக்கிறது",
+  "replace": "சபைக் கட்டிடத்தின் கூரை ஓரத்தின் கீழே ஒரு தேக்கு பலகை தொங்கவிடப்பட்டிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'it's black till late' means it stays dark till late, not 'light comes late'",
+  "find": "மழைக்காலத்தில், வெளிச்சம் வர நேரமாகும், போர்வைக்குள் தண்ணீர் ஓடும்.",
+  "replace": "மழைக்காலத்தில், வெளிச்சம் வர நேரமாகும் வரை இருட்டாகவே இருக்கும், போர்வைக்குள் தண்ணீர் ஓடும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'a man with a pot-lid' is one man, not 'one man had a pot-lid with him'",
+  "find": "ஒருவன் கையில் பானை மூடியோடு இருந்தான்",
+  "replace": "ஒருவன் கையில் பானை மூடியை வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'hadn't liked to come in' means he did not want to come into the village, not that he disliked coming inside",
+  "find": "அதனால் உள்ளே வரப் பிடிக்கவில்லை, அங்கேயே தூங்கியிருக்கிறான்",
+  "replace": "அதனால் ஊருக்குள் வர விரும்பவில்லை, அங்கேயே தூங்கியிருக்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'they'd be sick' means envious/jealous, not 'பொறாமையாகப் போகும்' which is not natural Tamil",
+  "find": "அவர்களுக்குப் பொறாமையாகப் போகும்",
+  "replace": "அவர்களுக்குப் பொறாமை தாங்காது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "meaning reversed: they buy our salt and we buy their butter",
+  "find": "அவர்கள் நமக்கு உப்பு வாங்குவார்கள், நாங்கள் அவர்களுக்கு வெண்ணெய் வாங்குவோம்",
+  "replace": "அவர்கள் நம் உப்பை வாங்குவார்கள், நாங்கள் அவர்களின் வெண்ணெயை வாங்குவோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "singular/plural agreement: someone put the beater",
+  "find": "யாரோ அவன் கையில் அடிக்கும் குச்சியைக் கொடுத்தார்கள்",
+  "replace": "யாரோ அவன் கையில் அடிக்கும் குச்சியைக் கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "\"Call it!\" means call out the name, not strike the call",
+  "find": "அழைப்பை அடி!",
+  "replace": "கூப்பிடு!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'got as far as' is not 'ran as far as'",
+  "find": "அந்த இளைஞர்கள் எல்லோரும் சந்தின் முடிவு வரைக்கும் ஓடியிருந்தார்கள்",
+  "replace": "அந்த இளைஞர்கள் எல்லோரும் சந்தின் முடிவு வரைக்கும் போயிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'the other' (the other call) is not 'it'",
+  "find": "காலை அழைப்பைத்தான் அடிக்க நினைத்தான், கை அதை அடித்துவிட்டது",
+  "replace": "காலை அழைப்பைத்தான் அடிக்க நினைத்தான், கை மற்றதை அடித்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'shut up' means closed up (the hand healed into a closed shape), not 'shut up' as in silence; also the hand is the subject",
+  "find": "கை தவறாகவே ஆறியிருந்தது, பறவையின் காலைப் போல மூடிக்கொண்டு",
+  "replace": "கை தவறாகவே ஆறிப்போயிருந்தது, பறவையின் காலைப் போல மூடிக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the English says the boy will never hit the board again unless he is sure; the Tamil reverses it",
+  "find": "உறுதியாகத் தெரியாமல் இனி ஒருபோதும் அந்தப் பலகையை அடிக்க மாட்டான் என்று நினைத்தோம்",
+  "replace": "உறுதியாகத் தெரிந்தால் ஒழிய இனி ஒருபோதும் அந்தப் பலகையை அடிக்க மாட்டான் என்று நினைத்தோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'came out into the square' is coming out into the square, not out of it",
+  "find": "சதுக்கத்துக்கு வெளியே வந்து நின்றோம்",
+  "replace": "சதுக்கத்துக்குள் வந்து நின்றோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'That was all the bullocks' means those were all the bullocks (eleven of them), not 'it was the bullocks'",
+  "find": "அது கிராமத்தின் மேல்கோடியில் இருந்த காளைகள் எல்லாம், பதினொன்று.",
+  "replace": "அவைதான் கிராமத்தின் மேல்கோடியில் இருந்த காளைகள் எல்லாம், பதினொன்று.",
+  "kept": true
+ }
+]

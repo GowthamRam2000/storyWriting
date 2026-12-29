@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "She stopped, not ordered anyone to stop",
+  "find": "சாலையின் சரியான நடுவில் அவள் நிற்கச் சொன்னாள்.",
+  "replace": "சாலையின் சரியான நடுவில் அவள் நின்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word order makes the sentence say the bend is the place where the road arrives; the English says the rock stood at the bend where the road came round from the ferry",
+  "find": "வளைவில் அது நின்றது. படகுத் துறையிலிருந்து சாலை வந்து சேரும் இடம் அது.",
+  "replace": "படகுத் துறையிலிருந்து சாலை வந்து சேரும் வளைவில் அது நின்றது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "the English means the only other thing to look at was each other; the Tamil says 'one another alone were there', which is muddled",
+  "find": "ஏனென்றால் பார்க்க வேறு ஒன்று ஒருவரை ஒருவர் மட்டும்தான் இருந்தார்கள்.",
+  "replace": "ஏனென்றால் பார்க்க வேறு ஒன்று இல்லை; ஒருவரை ஒருவர் மட்டும்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'went swinging off' is not 'வளைந்து போனார்' (bent); he moved along cutting in a swinging rhythm",
+  "find": "பிறகு பாடிக்கொண்டே இடப்பக்கம் வளைந்து போனார்.",
+  "replace": "பிறகு பாடிக்கொண்டே இடப்பக்கம் ஆடி ஆடி நகர்ந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'ruled two lines' means drew lines with a ruler, not tore them with chalk",
+  "find": "சாக்கினால் இரண்டு கோடுகள் கிழித்தார், நடுவே மூன்றாவது ஒன்று.",
+  "replace": "சாக்கினால் இரண்டு கோடுகள் இழுத்தார், நடுவே மூன்றாவது ஒன்று.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: he divided the rock into exactly one half, not divided it 'in the exact half'",
+  "find": "பாறையின் சரியான பாதியில் அதைப் பிரித்தார்.",
+  "replace": "பாறையைச் சரியாக இரண்டு பாதியாகப் பிரித்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: money was on the stall (people paid to watch), not that money began to be tied on it",
+  "find": "ஐந்தாம் நாளுக்குள் அதில் பணம் கட்டத் தொடங்கியது.",
+  "replace": "ஐந்தாம் நாளுக்குள் அதில் பணம் வரத் தொடங்கியது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "Kumuka had chips (stone chips) in his hair — 'செதுக்கிய துகள்கள்' means 'carved particles', wrong meaning",
+  "find": "குமுகவின் தலையில் செதுக்கிய துகள்கள் இருந்தன.",
+  "replace": "குமுகவின் தலையில் கல்லின் துகள்கள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "whispering is not 'மெதுவாகப் பேசினார்' (speaking slowly); it is whispering",
+  "find": "அவர் அவ்வளவு கோபமாக இருந்தார், மெதுவாகத்தான் பேசினார்.",
+  "replace": "அவர் அவ்வளவு கோபமாக இருந்தார், மெல்லக் கிசுகிசுத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'Not with any space round it' — the Tamil says 'if you leave space all round, two won't come', which reverses the meaning",
+  "find": "இரண்டு வராது. சுற்றிலும் இடம் விட்டால் இரண்டு வராது.",
+  "replace": "இரண்டு வராது. சுற்றிலும் இடம் விட்டால் சுத்தமாக வராது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'she'd like it to be one' — the servant reports her wish, not a command; 'பார்க்கணுமாம்' is wrong",
+  "find": "அதை *ஒன்று* என்று பார்க்கணுமாம்.",
+  "replace": "அதை *ஒன்று* என்று வைக்கணும்னு விரும்பறாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'for they had been on their feet for seven days' means they had been standing for seven days, not that they kept standing; the Tamil reads as a separate statement",
+  "find": "ஏழு நாள் நின்றுகொண்டே இருந்தவர்கள்.",
+  "replace": "ஏழு நாள் நின்றுகொண்டே இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'a corner of his sleeve' is the corner of the sleeve, not the tip of the hand",
+  "find": "கையின் ஒரு முனையால் மூக்கைத் துடைத்துக்கொண்டிருந்தார்.",
+  "replace": "சட்டையின் ஒரு முனையால் மூக்கைத் துடைத்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'scramble up with their mouths open' means they climbed up with mouths open; the Tamil says they climbed with mouths open and snatched, missing the climbing sense",
+  "find": "இருவரும் வாய் திறந்து ஏறி, ஒரே உளியைப் பிடித்திழுப்பதைத்தான் பார்த்தார்கள்.",
+  "replace": "இருவரும் வாய் பிளந்து ஏறி வந்து, ஒரே உளியைப் பிடித்திழுப்பதைத்தான் பார்த்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'five blows' is five strokes of the chisel, not five 'அடி' (steps/feet)",
+  "find": "ஐந்து அடி பிடித்தது.",
+  "replace": "ஐந்து உளி அடி பிடித்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'ten oxen' is the reading of the inscription, not a statement about the rock",
+  "find": "சத்தமாகப் படித்தார்கள். அது பத்து மாடுகள்.",
+  "replace": "சத்தமாகப் படித்தார்கள். அது பத்து மாடுகள் என்று படித்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'we've had the one' means they already have one ox, not 'we bought one'",
+  "find": "ஒன்றை நாங்க வாங்கிட்டோம், அம்மா.",
+  "replace": "ஒன்று எங்களிடம் இருக்கிறது, அம்மா.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong word: halters are nose-ropes for oxen, not 'கயிறு' ropes",
+  "find": "ஒன்பது கயிறுகளைக் கொண்டு வந்திருக்கிறோம்.",
+  "replace": "ஒன்பது மூக்குக் கயிறுகளைக் கொண்டு வந்திருக்கிறோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'hands behind them' is hands held behind the back, not tied",
+  "find": "கைகளைப் பின்னால் கட்டி, தூரத்தைப் பார்த்துக்கொண்டிருந்தார்கள்.",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு, தூரத்தைப் பார்த்துக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "word order: the servant was leading the oxen, not walking in front alone",
+  "find": "மிகவும் கோபமான ஒரு வேலைக்காரன் முன்னால் நடந்தான்.",
+  "replace": "மிகவும் கோபமான ஒரு வேலைக்காரன் முன்னால் நடத்திக்கொண்டு போனான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'over the road' means across the road to the other scribe, not 'குறுக்கே' as a barrier",
+  "find": "சாலையின் குறுக்கே சொல்கிறார்.",
+  "replace": "சாலையின் மறுபக்கம் இருப்பவருக்குச் சொல்கிறார்.",
+  "kept": false
+ }
+]

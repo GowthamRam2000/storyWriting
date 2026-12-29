@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'couldn't tell' means could not distinguish/notice, not 'didn't know how to say'",
+  "find": "அதைச் செதுக்கியவன் ஒருவனே அதைச் சொல்லத் தெரியாதவன்",
+  "replace": "அதைச் செதுக்கியவன் ஒருவனுக்கே அதில் தவறு தெரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'as fast as you could point at it' means as fast as one can point, not 'wherever you point'",
+  "find": "எங்கே காட்டினாலும் அந்த இடத்தில் தலைகீழ் கிரேக்கத்தை வேகமாகப் படிப்பாள்",
+  "replace": "நீங்கள் விரலைக் காட்டும் வேகத்தில் தலைகீழ் கிரேக்கத்தைப் படிப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'hold it up to a polished tray' means hold it against a polished tray to read it in reflection",
+  "find": "பளபளக்கும் தட்டில் அதைக் காட்டி உயர்த்த வேண்டும்",
+  "replace": "பளபளக்கும் தட்டின் முன்னால் அதைப் பிடித்துப் பார்க்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "name spelled 'சாம' here but 'ஷாம' elsewhere",
+  "find": "\"சாம!\" என்றார்",
+  "replace": "\"ஷாம!\" என்றார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'seeps' cheese' is sheep's cheese, not goat's",
+  "find": "ஆடுகளின் பாலாடையை",
+  "replace": "செம்மறியாட்டுப் பாலாடையை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'a z' was translated as 'ஸ்' (s), same as the previous letter; should be 'ஸ்' vs 'ஜ்' — the z sound",
+  "find": "ஒரு 'ஸ்' இருந்தது, கனிஸ்க என்றால்",
+  "replace": "ஒரு 'ஜ்' இருந்தது, கனிஜ்க என்றால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'like a man letting the air out of a goatskin' — the comparison to a man is missing, and the sentence reads as if the sound came from the goatskin",
+  "find": "ஆட்டுத் தோலைக் காற்று வெளியேறுவது போல ஒலித்தது.",
+  "replace": "ஆட்டுத் தோலிலிருந்து காற்றை வெளியேவிடும் ஒருவன் போலப் படித்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'feast of the new moon' is full moon, not new moon (அமாவாசை)",
+  "find": "புது அமாவாசை விழாவில்",
+  "replace": "பௌர்ணமி விழாவில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'mint' is the coin-making place, not a printing press (அச்சுக்கூடம்)",
+  "find": "அச்சுக்கூடத்துக்கு அருகில்",
+  "replace": "நாணயச் சாலைக்கு அருகில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'hammers' (சுத்திகள்) mistranslated as 'sounds of hammers'; the English says after the hammers had stopped",
+  "find": "கூட்டுவதற்கு மிகச் சிறந்த நேரம் சுத்திகளின் ஓசை நின்ற பிறகுதான்.",
+  "replace": "கூட்டுவதற்கு மிகச் சிறந்த நேரம் சுத்திகளின் வேலை நின்ற பிறகுதான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'backwards' means reading the letters in reverse order (தலைகீழாக is used earlier for mirror/reversed Greek), but here 'straight off' means without hesitation; 'தலைகீழாக, நேராகப் படித்தாள்' is contradictory. Better: read it backwards, at once.",
+  "find": "தடிக்குப் பக்கத்தில் செதுக்கியதைத் தலைகீழாக, நேராகப் படித்தாள்.",
+  "replace": "தடிக்குப் பக்கத்தில் செதுக்கியதைப் பின்னாலிருந்து முன்னாக, உடனே படித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'அப்பம் எண்ணத்தான்' — 'loaves' is ரொட்டி (used just before as ரொட்டிக்காரர்); அப்பம் is a different food. Also 'கத்துக்க மாட்டான்' should be 'கற்றுக்கொள்ள மாட்டான்'.",
+  "find": "அவரும் அதை அப்பம் எண்ணத்தான் பயன்படுத்துவார்.",
+  "replace": "அவரும் அதை ரொட்டி எண்ணத்தான் பயன்படுத்துவார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'கத்துக்க மாட்டான்' is not natural Tamil for 'won't learn'",
+  "find": "என் பேரனும் கத்துக்க மாட்டான்.",
+  "replace": "என் பேரனும் கற்றுக்கொள்ள மாட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'the king's uncle' is the king's maternal uncle; 'மாமன்' is right, but 'அரசனின் மாமன்' should be 'அரசனுக்கு மாமன்' — natural Tamil; also 'he had thought so out loud' means he said it aloud, which is fine. The real error: 'was now on his way to count the snow on something' — 'பனியை எண்ணிக்கொண்டிருக்கப் போயிருக்கிறார்' says he is already counting; should be 'பனியை எண்ணப் போயிருக்கிறார்'",
+  "find": "இப்போது அவர் ஏதோ ஒன்றின் மேல் இருக்கும் பனியை எண்ணிக்கொண்டிருக்கப் போயிருக்கிறார்.",
+  "replace": "இப்போது அவர் ஏதோ ஒன்றின் மேல் இருக்கும் பனியை எண்ணப் போயிருக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'the palace was sitting on his bullion chest' means the palace depended on his gold; 'அரண்மனையின் ஆட்கள் அவரது பொன் பெட்டியில் உட்கார்ந்திருந்தார்கள்' is word-for-word and means nothing in Tamil",
+  "find": "அரண்மனையின் ஆட்கள் அவரது பொன் பெட்டியில் உட்கார்ந்திருந்தார்கள்.",
+  "replace": "அரண்மனையே அவரது பொன் பெட்டியை நம்பியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'his engraver was shouting at the palace' — 'அரண்மனையின் ஆட்களைப் பார்த்துக் கத்திக்கொண்டிருந்தார்' adds 'ஆட்களை' (people) not in the English; the engraver shouts at the palace itself",
+  "find": "அவரது செதுக்குபவர் அரண்மனையின் ஆட்களைப் பார்த்துக் கத்திக்கொண்டிருந்தார்.",
+  "replace": "அவரது செதுக்குபவர் அரண்மனையைப் பார்த்துக் கத்திக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'where anyone could have kicked it' means it was in a place anyone might kick it; 'யாராவது உதைத்தாலும் உதைக்கக்கூடிய இடம் அது' is awkward and says 'even if someone kicked'",
+  "find": "யாராவது உதைத்தாலும் உதைக்கக்கூடிய இடம் அது.",
+  "replace": "யாராவது உதைத்துவிடக்கூடிய இடம் அது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "bench is a workbench, not a table; 'மேசை' was used for bench earlier",
+  "find": "ஹெலியோஃபிலோஸின் மேசை முனையைத் தடவிப் பார்த்து",
+  "replace": "ஹெலியோஃபிலோஸின் தடியின் முனையைத் தடவிப் பார்த்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'தான் என்ன செய்தோம்' is wrong person; English is 'what he had done'",
+  "find": "தான் என்ன செய்தோம் என்றே அஷ்யாலவுக்கு இன்னும் புரியவில்லை",
+  "replace": "அவர் என்ன செய்தார் என்றே அஷ்யாலவுக்கு இன்னும் புரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'கூட்டுபவன்' is not the sweeper; the sweeper was called 'சுத்திகன்' earlier",
+  "find": "\"கூட்டுபவனால் இல்லை,\" என்றார் கடைசியாக.",
+  "replace": "\"சுத்திகனால் இல்லை,\" என்றார் கடைசியாக.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'ஸ்தூலம்' is a wrong word for stool; the stool was called 'தடி' earlier",
+  "find": "பிறகு ஸ்தூலத்திலிருந்து இறங்கி",
+  "replace": "பிறகு தடியிலிருந்து இறங்கி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'கையுறை' means glove; sleeve is 'கை' or 'சட்டைக் கை'",
+  "find": "கையுறையைப் பயன்படுத்தாதே.",
+  "replace": "சட்டைக் கையால் துடைக்காதே.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'உலை அருகில் இருந்த சிறுவன்' is clumsy; the furnace boy is 'உலைச் சிறுவன்'",
+  "find": "உலை அருகில் இருந்த சிறுவனுக்குப் படித்துக் காட்டினார்.",
+  "replace": "உலைச் சிறுவனுக்குப் படித்துக் காட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'துணியில்' is cloth, but the gravers go into felt",
+  "find": "தன் கருவிகளைத் துணியில் எடுத்து வைக்கத் தொடங்கினார்",
+  "replace": "தன் கருவிகளைத் தோலில் எடுத்து வைக்கத் தொடங்கினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'ஸ்தூலம்' means gross/coarse; the English is a stool",
+  "find": "பிறகு ஸ்தூலத்தில் ஏறி",
+  "replace": "பிறகு ஸ்டூலில் ஏறி",
+  "kept": true
+ }
+]

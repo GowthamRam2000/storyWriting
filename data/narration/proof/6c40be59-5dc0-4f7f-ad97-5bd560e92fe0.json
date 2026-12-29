@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'hill' is மலை, not மலைச் சரிவு (slope); 'burn a small piece of the hill' means a small piece from the hill",
+  "find": "மலைச் சரிவில் ஒரு சிறு துண்டை மட்டும் எரிக்கலாம் என்றுதான் நினைத்தேன்",
+  "replace": "மலையிலிருந்து ஒரு சிறு துண்டை மட்டும் எரிக்கலாம் என்றுதான் நினைத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'as dark as a hat inside' — தொப்பி போல இருட்டு means 'dark like a hat', not 'dark as inside a hat'",
+  "find": "உள்ளே தொப்பி போல இருட்டு.",
+  "replace": "உள்ளே தொப்பிக்குள் இருப்பது போல இருட்டு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong name: Doddanna is written தொட்டன்னா instead of தொட்டண்ணா",
+  "find": "என் பேரன் காரியாவும் தொட்டன்னாவும் மேட்டின் மேல் என்னுடன் இருந்தார்கள். தொட்டன்னா தலைமை மனிதர்.",
+  "replace": "என் பேரன் காரியாவும் தொட்டண்ணாவும் மேட்டின் மேல் என்னுடன் இருந்தார்கள். தொட்டண்ணா தலைமை மனிதர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong name: தொட்டன்னா",
+  "find": "தொட்டன்னா இடுப்பில் கைவைத்துக்கொண்டு திரும்பிப் பார்த்தார்.",
+  "replace": "தொட்டண்ணா இடுப்பில் கைவைத்துக்கொண்டு திரும்பிப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: he was asking them to speak up, not telling them to speak loudly",
+  "find": "அவன் மட்டும் சத்தமாகச் சொல்லச் சொல்லிக் கேட்டுக்கொண்டிருந்தான்.",
+  "replace": "அவன் அவர்களைச் சத்தமாகச் சொல்லச் சொல்லிக் கேட்டுக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'bank' here is the hillside slope, not a river bank; 'வங்கி' is wrong",
+  "find": "பானைகளோடு வங்கியின் வழியே என் பக்கத்திலிருந்து கீழே ஓடுவதைப் பார்த்தேன்",
+  "replace": "பானைகளோடு சரிவின் வழியே என் பக்கத்திலிருந்து கீழே ஓடுவதைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'bank' again mistranslated as வங்கி",
+  "find": "கைகளை ஊன்றி அந்த வங்கியில் மேலே ஏறினேன்",
+  "replace": "கைகளை ஊன்றி அந்தச் சரிவில் மேலே ஏறினேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "name spelling must match தொட்டண்ணா used elsewhere",
+  "find": "தொட்டன்னாவோட கையை வெட்டிடுவாங்க",
+  "replace": "தொட்டண்ணாவோட கையை வெட்டிடுவாங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'stumps' are the cut tree stumps, not 'அடிக்குற்ற மரங்கள்' (trees that were beaten)",
+  "find": "அடிக்குற்ற மரங்களுக்கு நடுவே தானாகவே எரிந்து அணைந்துபோனது",
+  "replace": "வெட்டப்பட்ட மரக்கட்டைகளுக்கு நடுவே தானாகவே எரிந்து அணைந்துபோனது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'மாட்டுப் பாதை' means cattle track; the English is 'the track' (the path/track down the hill), and 'மூன்று வீடுகளும்' says all three houses, but the English is 'three of the houses'",
+  "find": "மாட்டுப் பாதையிலிருந்து வீடுகள் வரைக்கும் ஒரு புல்லுக்கூட மிச்சம் இல்லை. மூன்று வீடுகளும் போய்விட்டன.",
+  "replace": "பாதையிலிருந்து வீடுகள் வரைக்கும் ஒரு புல்லுக்கூட மிச்சம் இல்லை. மூன்று வீடுகள் போய்விட்டன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'காவலாளி' is a watchman; the English is the warden (forest officer), and the name should match தொட்டண்ணா used elsewhere",
+  "find": "\"காவலாளி காலையிலேயே திரும்பி வந்துடுவார்,\" என்றார் தொட்டன்னா.",
+  "replace": "\"வனக் காவலர் காலையிலேயே திரும்பி வந்துடுவார்,\" என்றார் தொட்டண்ணா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "name spelling should match தொட்டண்ணா",
+  "find": "\"மறுபடியும் எண்ணு,\" என்றார் தொட்டன்னா.",
+  "replace": "\"மறுபடியும் எண்ணு,\" என்றார் தொட்டண்ணா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "name spelling should match தொட்டண்ணா",
+  "find": "தொட்டன்னா தன் வலது கையை இடது கையால் பிடித்துக்கொண்டிருந்தார்.",
+  "replace": "தொட்டண்ணா தன் வலது கையை இடது கையால் பிடித்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'அழிச்சிடலாம்' means erase/wipe out; the English is 'scrape one off the leaf'",
+  "find": "\"இலையிலிருந்து ஒண்ணை அழிச்சிடலாம்.",
+  "replace": "\"இலையிலிருந்து ஒண்ணை அழித்து விடலாம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'மரத்துக்கு மரம் தானே, வெட்டினா?' is unclear; the English is 'it's tree for tree, isn't it, if you cut them?'",
+  "find": "மரத்துக்கு மரம் தானே, வெட்டினா?",
+  "replace": "வெட்டினா, மரத்துக்கு மரம் திருப்பித் தரணும்தானே?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: 'சந்தனக் காட்டை' (sandalwood grove) for 'the grove'",
+  "find": "மேலே சந்தனக் காட்டைப் பார்த்தேன்",
+  "replace": "மேலே தோப்பைப் பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "warden was earlier fixed as வனக் காவலர்; காவலாளி means watchman",
+  "find": "காலையில் காவலாளியிடம் போய்",
+  "replace": "காலையில் வனக் காவலரிடம் போய்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "name spelling fixed earlier as தொட்டண்ணா",
+  "find": "தொட்டன்னாவும் அங்கே இருந்தார்",
+  "replace": "தொட்டண்ணாவும் அங்கே இருந்தார்",
+  "kept": true
+ }
+]

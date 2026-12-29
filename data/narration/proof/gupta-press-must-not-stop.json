@@ -1,0 +1,258 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong animal: 'it' refers to the ox, but the Tamil says 'தூண்' (the post) was harnessed and went round",
+  "find": "தூண் அந்தக் குறுக்கு மரத்தின் முனையில் பூட்டப்பட்டிருந்தது. அது சுற்றி, சுற்றி, சுற்றி வந்தது.",
+  "replace": "எருது அந்தக் குறுக்கு மரத்தின் முனையில் பூட்டப்பட்டிருந்தது. அது சுற்றி, சுற்றி, சுற்றி வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong animal: 'it' is the ox, not the post",
+  "find": "இப்படி அது இருபத்திரண்டு பருவங்கள் செய்தது. அது வெள்ளையாக, மிகப் பெரியதாக, மெதுவாக இருந்தது.",
+  "replace": "இப்படி அது இருபத்திரண்டு பருவங்கள் செய்தது. அந்த எருது வெள்ளையாக, மிகப் பெரியதாக, மெதுவாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong animal: the path is worn round the post by the ox, and 'அதன் தலைக்குப் பக்கத்தில்' refers to the ox's head",
+  "find": "அதன் தலைக்குப் பக்கத்தில் வ்ரிஷா என்ற ஒரு மனிதன்",
+  "replace": "அந்த எருதின் தலைக்குப் பக்கத்தில் வ்ரிஷா என்ற ஒரு மனிதன்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong animal: 'it' is the ox, not the post",
+  "find": "அது தன் பெரிய தலையைத் திருப்பி",
+  "replace": "அந்த எருது தன் பெரிய தலையைத் திருப்பி",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'கரண்டியை வைத்து' is not natural; she held the skimmer up",
+  "find": "ஒரு கரண்டியை வைத்து, கொதிக்கும் சாற்றின்",
+  "replace": "ஒரு கரண்டியைப் பிடித்துக்கொண்டு, கொதிக்கும் சாற்றின்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: 'கரும்புக் கட்டை' means a piece of cane; 'armful of cane' is 'கையளவு கரும்பு'",
+  "find": "கையில் கரும்புக் கட்டை அணைத்துக்கொண்டு",
+  "replace": "கையில் கரும்புக் கட்டுகளை அணைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'வண்டி சுமை' is not natural; 'cartloads' is 'வண்டி வண்டியாக'",
+  "find": "அவளிடம் பன்னிரண்டு வண்டி சுமை காத்திருந்தது.",
+  "replace": "அவளிடம் பன்னிரண்டு வண்டி வண்டியாகக் காத்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'அதற்குக் கவிதை சொன்னான்' is unclear; the poet recited to the ox",
+  "find": "வழியாகப் போன ஒரு கவிஞன் அதற்குக் கவிதை சொன்னான்.",
+  "replace": "வழியாகப் போன ஒரு கவிஞன் எருதுக்குக் கவிதை சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'கையைப் பிடித்தது' means held her hand; the English says a hand was on her arm",
+  "find": "ஒரு கை அவள் கையைப் பிடித்தது.",
+  "replace": "ஒரு கை அவள் கையின் மேல் வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'முடிக்கப் போறேன்' means 'I am going to finish'; 'nearly finished' is 'கிட்டத்தட்ட முடிச்சிட்டேன்'",
+  "find": "நான் முடிக்கப் போறேன்.",
+  "replace": "நான் கிட்டத்தட்ட முடிச்சிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'couldn't think of any more' is 'இன்னும் நினைவுக்கு வரவில்லை' (not yet come to mind), should be 'இனி ஒன்றும் நினைவுக்கு வராதபோது'",
+  "find": "இன்னும் நினைவுக்கு வரவில்லை என்றால்",
+  "replace": "இனி ஒன்றும் நினைவுக்கு வராதபோது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'keep her place' means stay at her post, not remember her place",
+  "find": "ஆனால் அவள் தன் இடத்தை மறக்கக்கூடாது.",
+  "replace": "ஆனால் அவள் தன் இடத்தை விட்டு நகரக்கூடாது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'go down the board with her finger' is run her finger down the board, not descend one by one",
+  "find": "விரலால் பலகையில் ஒவ்வொன்றாக இறங்குவாள்.",
+  "replace": "விரலால் பலகையில் மேலிருந்து கீழே வருவாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'cane' here is the sugarcane they bring to the press, not a walking stick; and 'put down the shafts' means they unyoked the cart",
+  "find": "முன்பெல்லாம் அவர்கள் கரும்பைக் கொண்டு வந்து, திரும்பிப் போய்விடுவார்கள். அந்த ஆண்டு கரும்பைக் கொண்டு வந்தார்கள். வண்டியின் கம்புகளைக் கீழே இறக்கிப் போட்டார்கள்.",
+  "replace": "முன்பெல்லாம் அவர்கள் கரும்பைக் கொண்டு வந்து, திரும்பிப் போய்விடுவார்கள். அந்த ஆண்டு கரும்பைக் கொண்டு வந்தார்கள். வண்டியை அவிழ்த்துப் போட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'you were lost' means you would lose your place in the queue, not that you are doomed",
+  "find": "கோழிகளுக்குத் தீனி போடப் போனால் நீங்கள் போய்விட்டீர்கள் என்று அர்த்தம்.",
+  "replace": "கோழிகளுக்குத் தீனி போடப் போனால் உங்கள் இடம் போய்விடும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'holding each other's sleeves' is the idiom for making up; 'கையைப் பிடித்துக்கொண்டு' reads as holding hands",
+  "find": "ஒருவர் மற்றவர் கையைப் பிடித்துக்கொண்டு நிற்பதைப் பார்த்தார்கள்.",
+  "replace": "ஒருவர் மற்றவர் கையைப் பிடித்து நிற்பதைப் பார்த்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'She's not at all well' is left out",
+  "find": "உடம்பு சரியில்லை. பாம்பைப் பத்தித் தெரியாம",
+  "replace": "உடம்பே சரியில்லை. பாம்பைப் பத்தித் தெரியாம",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'the press' is the sugarcane press; 'யந்திரம்' is vague, and the story calls it 'அரவை'",
+  "find": "யந்திரம் இவ்வளவு நன்றாக ஒருபோதும் ஓடியதில்லை.",
+  "replace": "அரவை இவ்வளவு நன்றாக ஒருபோதும் ஓடியதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'Pillar' is the ox's name, already fixed as 'எருது' on earlier pages; 'தூண்' is the post",
+  "find": "தூணைப் பொறுத்தவரை, அது நடந்தது.",
+  "replace": "எருதைப் பொறுத்தவரை, அது நடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'three or four pushes' means he needed a few shoves to get going; 'தள்ளு வேண்டும்' is unclear",
+  "find": "காலையில் இப்போது மூன்று நான்கு தள்ளு வேண்டும்.",
+  "replace": "காலையில் இப்போது மூன்று நான்கு தள்ளு வேண்டியிருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'Pillar' is the ox's name; earlier pages fixed it to எருது, not தூண்",
+  "find": "தூண் சுற்றிக்கொண்டிருந்தது.",
+  "replace": "எருது சுற்றிக்கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'holding him by the head' — the ox's head, not 'its' ambiguous; and 'ran the charcoal down her board' means drawing the charcoal line down the board",
+  "find": "வ்ரிஷா அதன் தலையைப் பிடித்திருந்தான்.",
+  "replace": "வ்ரிஷா எருதின் தலையைப் பிடித்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'took hold of the harness' — the ox's harness/rope, not 'தோல் வாரை' (leather strap) invented; keep consistent with earlier 'வாரை'",
+  "find": "மீண்டும் தோல் வாரைப் பிடித்தாள்.",
+  "replace": "மீண்டும் வாரைப் பிடித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'pulling at her sleeve' is the sleeve, not 'கையை' (hand)",
+  "find": "அவன் அவள் கையை இழுத்தான்.",
+  "replace": "அவன் அவள் சட்டையின் கையை இழுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'there was no more voice in it than there is in a fire' — the Tamil reverses the comparison awkwardly; natural rendering",
+  "find": "நெருப்பில் குரல் இருப்பதை விடக் கூட அதில் குரல் இல்லை.",
+  "replace": "நெருப்பில் குரல் இருப்பதைப் போலக் கூட அதில் குரல் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'She'd known him wait' means she knew he would wait, not that she knew waiting",
+  "find": "காத்திருப்பதை அவள் அறிந்திருந்தாள்.",
+  "replace": "அது காத்திருக்கும் என்று அவளுக்குத் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'He looked like somebody who has had a good dinner' — the ox, not the look, is compared to a man who ate well",
+  "find": "நன்றாகச் சாப்பிட்டவன் பார்வை போல இருந்தது.",
+  "replace": "நன்றாகச் சாப்பிட்டவன் போல அது இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong word: 'harness' is not தோல் வார் (leather strap)",
+  "find": "தோல் வார் கிறீச் என்றது.",
+  "replace": "வார் கிறீச் என்றது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'he let them' means he allowed them to push, not that he gave in",
+  "find": "அது விட்டுக்கொடுத்தது. கோபப்படவில்லை.",
+  "replace": "அது அவர்களைத் தடுக்கவில்லை. கோபப்படவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'he'd always wanted to know' — the ox wanted to know, not 'was fond of'",
+  "find": "ஆனால் அதற்கு அடுத்து என்ன நடக்கும் என்று தெரிந்துகொள்ள ஆசைப்பட்டது.",
+  "replace": "ஆனால் அதற்கு அடுத்து என்ன நடக்கும் என்று எப்போதும் தெரிந்துகொள்ள விரும்பியது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'He can see the lion' — the jackal can see the lion, not 'the lion can be seen'",
+  "find": "சிங்கத்தைப் பார்க்க முடியுது.",
+  "replace": "அது சிங்கத்தைப் பார்க்க முடியுது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'who went for anyone' means the new ox attacked anyone, not 'charged at everyone' as a past event only",
+  "find": "அப்போது ஒரு புது எருது வந்தது. அது யார் மேலும் பாய்ந்தது.",
+  "replace": "அப்போது ஒரு புது எருது வந்தது. அது யார் மேலும் பாயும்.",
+  "kept": true
+ }
+]

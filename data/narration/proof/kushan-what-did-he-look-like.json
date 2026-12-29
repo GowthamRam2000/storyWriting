@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English 'one shoulder bare' means one shoulder uncovered; 'வெறுமையாக' says empty",
+  "find": "ஒரு தோள் வெறுமையாக.",
+  "replace": "ஒரு தோள் மூடாமல்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "English 'down the river to Kaushambi' means along the river; 'ஆற்றங்கரையோரமா' is not natural and the direction is unclear",
+  "find": "ஆற்றங்கரையோரமா கௌசாம்பி வரைக்கும்",
+  "replace": "ஆற்றின் வழியா கௌசாம்பி வரைக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'a bump on his head' is a bump, not a lump of hair; 'கும்பல்' means a crowd/tuft",
+  "find": "தலையில் ஒரு கும்பல்",
+  "replace": "தலையில் ஒரு கும்பு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "same word for the bump must be used again",
+  "find": "கும்பல் வேற ஒண்ணும் இல்லாம என் மச்சான்தான்",
+  "replace": "கும்பு வேற ஒண்ணும் இல்லாம என் மச்சான்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'He had dust up to here' means dust up to a certain height on his body; the Tamil reads as dust up to this place",
+  "find": "இங்கே வரைக்கும் புழுதி",
+  "replace": "இந்த அளவுக்குப் புழுதி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'picks' means a fussy eater who picks at food; 'எடுத்து எடுத்து வைக்கிறவங்களை' does not convey that",
+  "find": "ஒரு புனிதரா இருந்து எடுத்து எடுத்து வைக்கிறவங்களை என்னால பார்க்க முடியாது",
+  "replace": "ஒரு புனிதரா இருந்து சாப்பாட்டை எடுத்து எடுத்து வைக்கிறவங்களை என்னால பார்க்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'stopped' means he would have stopped and spoken to people; 'நின்றிருப்பாரு' alone loses the sense",
+  "find": "அவர் நின்றிருப்பாரு என்பதுதான் முக்கியம்",
+  "replace": "அவர் நின்று பேசியிருப்பாரு என்பதுதான் முக்கியம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'that one could do with it' means that one needs a good dinner, not 'should eat'",
+  "find": "அது சாப்பிடணும்",
+  "replace": "அதுக்கு அப்படி ஒரு நல்ல சாப்பாடு தேவைப்படுது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong vegetable: English says turnips, not cucumbers",
+  "find": "வெள்ளரிக்காய் மூட்டை",
+  "replace": "நூல்கிழங்கு மூட்டை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'early sun' is morning sun, not 'dawn sun' (விடியற்காலை = before sunrise); also 'stood him up' means made him stand",
+  "find": "விடியற்காலை வெயிலில் சுவரருகே நின்றார்",
+  "replace": "காலை வெயிலில் சுவரருகே நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'melon thief' is வெள்ளரிக்காய் திருடன்; the earlier fix changed 'sack of turnips' to நூல்கிழங்கு, so this must match",
+  "find": "வெள்ளரிக்காய் திருடன் அப்போது விடுதலையாகியிருந்தான்",
+  "replace": "நூல்கிழங்கு திருடன் அப்போது விடுதலையாகியிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'sack of turnips' was fixed earlier to நூல்கிழங்கு மூட்டை; here it still says வெள்ளரிக்காய் மூட்டை",
+  "find": "எந்தப் பகுதி வெள்ளரிக்காய் மூட்டையாக இருந்தது",
+  "replace": "எந்தப் பகுதி நூல்கிழங்கு மூட்டையாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'looked for a good while' means looked for a long time, not 'looked at a good time'",
+  "find": "நல்ல நேரம் பார்த்தார்",
+  "replace": "நல்ல நேரம் பார்த்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'And you, daughter' is not 'நீயும் வா'",
+  "find": "\"நீயும் வா, மகளே,\" என்றாள்.",
+  "replace": "\"நீயும் சொல்லு, மகளே,\" என்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'sleeve that smelled of oil' — கைச்சட்டை is not a sleeve; சட்டைக்கை is",
+  "find": "எண்ணெய் வாசனை உள்ள கைச்சட்டை கொண்ட யாராகவும் இருக்கலாம்",
+  "replace": "எண்ணெய் வாசனை உள்ள சட்டைக்கை கொண்ட யாராகவும் இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'She saw one thing by the left nostril that she would do differently' — the second sentence lost 'that she would do differently'",
+  "find": "இடது நாசியின் ஓரத்தில் ஒன்று இருந்தது. அதை வேறு மாதிரி செய்திருப்பாள்.",
+  "replace": "இடது நாசியின் ஓரத்தில் ஒன்றைப் பார்த்தாள். அதைத் தான் வேறு மாதிரி செய்திருப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I might've saved us all the trouble' — meaning reversed: he says he could have saved them the trouble",
+  "find": "நாம எல்லாரும் இவ்வளவு பாடுபட்டதே வீண்.",
+  "replace": "நாம எல்லாரும் இவ்வளவு பாடுபட வேண்டியிருக்காது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'shade them' — கவிழ்த்துக்கொள்ள is 'close the eyes', not shade",
+  "find": "கையை உயர்த்திக் கண்களைக் கவிழ்த்துக்கொள்ளும் நேரத்தில்",
+  "replace": "கையை உயர்த்திக் கண்களுக்கு நிழல் தரும் நேரத்தில்",
+  "kept": true
+ }
+]

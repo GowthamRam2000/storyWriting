@@ -1,0 +1,98 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the Buddha's question is misread: 'Now you know what it's like' is not a question about how she feels",
+  "find": "அப்போது புத்தர், \"இப்போது உனக்கு எப்படி இருக்கிறது என்று தெரிகிறதா?\" என்றார்.",
+  "replace": "அப்போது புத்தர், \"இப்போது அது எப்படி இருக்கும் என்று உனக்குத் தெரிகிறதா?\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'He's got a face like that' refers to the one on her left shoulder; Tamil says 'it has such a face', losing the person",
+  "find": "அதற்கு அப்படி ஒரு முகம் இருக்கிறது.",
+  "replace": "அவனுக்குத்தான் அப்படி ஒரு முகம் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'It makes her go up and down' means the lamp makes her shadow move up and down, not that it seems to sway her",
+  "find": "அது அவளை மேலும் கீழும் ஆட்டுவது போல் தெரியும்.",
+  "replace": "அது அவளுடைய நிழலை மேலும் கீழும் ஆட்டுகிறது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'I'm only borrowing it' is a plea to borrow, not 'I am borrowing'",
+  "find": "நான் கடன் வாங்குறேன், அவ்வளவுதான்.",
+  "replace": "நான் கடன் வாங்கிக்கிறேன், அவ்வளவுதான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'I'm nearly grown up' means almost grown, not already grown",
+  "find": "நான் பெரியவனாகிட்டேன்.",
+  "replace": "நான் கிட்டத்தட்ட பெரியவனாகிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'விறகுக் கூடம்' is a wood store, not the woodshed; 'விறகுக் கட்டடம்' is the shed",
+  "find": "அது விறகுக் கூடம் வரைக்கும் போகிறது",
+  "replace": "அது விறகுக் கட்டடம் வரைக்கும் போகிறது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'ஏழைக் கிழித்துவிட' reads as 'tear the poor woman'; the English means cross out number seven",
+  "find": "ஏழைக் கிழித்துவிட வேண்டியிருந்தது",
+  "replace": "ஏழாவதைக் கிழித்துவிட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'அவன் திரும்பக் கிடைச்சானா' asks about a boy; the English asks 'Did she really get him back?'",
+  "find": "அவன் திரும்பக் கிடைச்சானா?",
+  "replace": "அவள் அவனைத் திரும்பக் கொண்டு வந்தாளா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'டர்னிப்' is English left in Tamil letters; a Tamil word is needed",
+  "find": "ஒரு டர்னிப்",
+  "replace": "ஒரு டர்னிப் கிழங்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'உண்மை எட்டு என்று ஆகலாம்' is not natural Tamil for 'he could be Fact Eight'",
+  "find": "அப்போது அவன் உண்மை எட்டு என்று ஆகலாம் என்றேன்",
+  "replace": "அப்போது அவனை உண்மை எட்டு என்று வைத்துக்கொள்ளலாம் என்றேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "subject mixed up: 'I can't tell you' is the speaker, not 'you can't tell'",
+  "find": "உங்களால் சொல்ல முடியாது",
+  "replace": "உங்களிடம் சொல்ல முடியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'I go and see her sometimes' means occasionally, not 'I will go'",
+  "find": "நான் அவளைப் பார்க்கப் போவேன்.",
+  "replace": "நான் அவளைச் சில சமயம் போய்ப் பார்ப்பேன்.",
+  "kept": true
+ }
+]

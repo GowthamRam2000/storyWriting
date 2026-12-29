@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'across a river' means the other bank, not 'on the other bank'",
+  "find": "ஆற்றுக்கு அக்கரையிலேயே கேட்கிற மாதிரி",
+  "replace": "ஆற்றின் அக்கரை வரைக்கும் கேட்கிற மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'hurried after him' means she hurried behind him, not 'he came behind'",
+  "find": "அவர் பின்னால் விரைந்து வந்தாள்",
+  "replace": "அவர் பின்னாலேயே விரைந்து வந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English idiom 'could not face' translated word for word; 'எதிர்கொள்ள' means confront, not bear/face",
+  "find": "உஸ்மானால் பாட்டிகளை எதிர்கொள்ள முடியாது",
+  "replace": "உஸ்மானால் பாட்டிகளைச் சமாளிக்க முடியாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'below Delhi' is downriver, not south of Delhi",
+  "find": "டெல்லிக்குக் கீழே ஆறு",
+  "replace": "டெல்லிக்குக் கீழ்நோக்கி ஆறு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'a sneak' is a person who sneaks about, not one who finds fault",
+  "find": "மறைமுகமாகக் குறை சொல்பவளாக",
+  "replace": "மறைவாக நடந்து கொள்பவளாக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'a stranger on the road once wished it good evening' — the stranger greeted the sigh, not said good night",
+  "find": "பாதையில் வந்த ஒரு அந்நியர் ஒருமுறை அதற்கு \"சுப ராத்திரி\" என்று சொல்லிவிட்டார்.",
+  "replace": "பாதையில் வந்த ஒரு அந்நியர் ஒருமுறை அதற்கு \"சுப சாயங்காலம்\" என்று வாழ்த்துச் சொல்லிவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'threw a fish' is a vote of support, not literally throwing a fish",
+  "find": "ஒவ்வொருவரும் ஒரு மீனை வீசினார்கள்",
+  "replace": "ஒவ்வொருவரும் அவளுக்கு ஆதரவாக ஒரு மீனை வீசினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "wrong meaning: 'She supposed not' means she thought Champa could not spoil it, not 'I don't think so'",
+  "find": "அப்படியெல்லாம் இல்லையென்றுதான் நினைக்கிறேன் என்றாள்.",
+  "replace": "அப்படிக் கெடுக்க முடியாதுதான் என்று நினைத்தாள் என்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'stand in it' means stand in the water/stream, not 'stand and look'",
+  "find": "அவர் வெளியே வந்து அதில் நின்று பார்க்க வேண்டியிருக்கும்.",
+  "replace": "அவர் வெளியே வந்து அதில் நிற்க வேண்டியிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'the sand was grey with them' means the sand looked grey because of the stars, not that the sand was grey with the stars",
+  "find": "நட்சத்திரங்கள் அவ்வளவு அதிகமாக இருந்தன, மணல் அவற்றால் சாம்பல் நிறமாகக் காட்சியளித்தது.",
+  "replace": "நட்சத்திரங்கள் அவ்வளவு அதிகமாக இருந்தன, அவற்றால் மணல் சாம்பல் நிறமாகத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "the sneak is a person (the sneak who came in the night), not 'speaking ill of someone in secret'",
+  "find": "கதவு, மறைமுகமாகக் குறை சொல்வது, குழி — எல்லாத்தையும் பேசித் தீர்த்தார்கள்.",
+  "replace": "கதவு, மறைவாக நடந்து கொண்டவள், குழி — எல்லாத்தையும் பேசித் தீர்த்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "word order: 'before they do each other an injury' should come before the instruction to run a line",
+  "find": "நடுவிலே ஒரு கயிறு கட்டுங்க. இவங்க ஒருத்தரை ஒருத்தர் காயப்படுத்திக்கிறதுக்கு முன்னாடி.",
+  "replace": "இவங்க ஒருத்தரை ஒருத்தர் காயப்படுத்திக்கிறதுக்கு முன்னாடி, நடுவிலே ஒரு கயிறு கட்டுங்க.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong word: 'raft-load' is a load on a raft, not a bundle of rafts",
+  "find": "முதல் தெப்ப மூட்டையை",
+  "replace": "முதல் தெப்பச் சுமையை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'behind his hand' means shielding his mouth with his hand, not hiding his hand",
+  "find": "கையை மறைத்துக்கொண்டு",
+  "replace": "கையால் வாயை மறைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'இன்னும் கொஞ்சம் கொண்டு வர வேண்டியிருந்தது' leaves out 'the last few' — should say the last few were still to be brought in",
+  "find": "இன்னும் கொஞ்சம் கொண்டு வர வேண்டியிருந்தது.",
+  "replace": "கடைசியாக இன்னும் சிலவற்றைக் கொண்டு வர வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'சங்கிலி ஆளின்' is a word-for-word rendering of 'chain-man' and means nothing; the man with the chain/measuring rope",
+  "find": "சங்கிலி ஆளின் கம்பங்கள்",
+  "replace": "சங்கிலி பிடித்த ஆளின் கம்பங்கள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'யாரும் அவற்றை எடுக்க நினைக்கவில்லை' is a separate sentence that reads as if nobody had thought of taking them up, whereas the English says 'since nobody had thought of taking them up' — the stakes were still standing because of that",
+  "find": "யாரும் அவற்றை எடுக்க நினைக்கவில்லை.",
+  "replace": "யாரும் அவற்றை எடுக்க நினைக்காததால் அப்படியே நின்றன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'உருப்போட்டுப் பார்த்தாள்' is not natural Tamil for turning a thought over in the mind",
+  "find": "அதை உருப்போட்டுப் பார்த்தாள்.",
+  "replace": "அதை மனதில் போட்டு உருட்டிப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'ஒருத்தரை ஒருத்தர் ஏதாவது யோசனை சொல்வார்கள் என்று' — the English is each waiting for the other to think of something, not to say a suggestion",
+  "find": "ஒருத்தரை ஒருத்தர் ஏதாவது யோசனை சொல்வார்கள் என்று இருவருமே காத்திருந்தார்கள்.",
+  "replace": "ஒருத்தரை ஒருத்தர் ஏதாவது யோசனை சொல்வார்களா என்று இருவருமே காத்திருந்தார்கள்.",
+  "kept": false
+ }
+]

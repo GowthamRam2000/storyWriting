@@ -1,0 +1,314 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'just after sunrise' is not 'உதிக்கிறதும் உதிக்காததுமாக'",
+  "find": "நாளை மறுநாள் சூரியன் உதிக்கிறதும் உதிக்காததுமாக நடக்க வேண்டும்",
+  "replace": "நாளை மறுநாள் சூரியன் உதித்த சற்று நேரத்தில் நடக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "jackfruit tree is பலா மரம், not பலாமரம்",
+  "find": "இது *அந்த* பலாமரம் இல்லை",
+  "replace": "இது *அந்த* பலா மரம் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'the youngest aunt' is the youngest of the aunts, not 'among everyone'",
+  "find": "எல்லாரிலும் இளைய அத்தை",
+  "replace": "அத்தைகளில் இளையவள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'take a man where he's going' means taking him to his destination, not 'anyone can take anyone'",
+  "find": "போக வேண்டிய இடத்துக்கு யார் வேணும்னாலும் ஒருத்தனை அழைச்சிட்டுப் போகலாம்.",
+  "replace": "போக வேண்டிய இடத்துக்கு எந்த முட்டாளும் ஒருத்தனை அழைச்சிட்டுப் போயிடலாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'they were going to Velapura' is past continuous, not 'they had gone'",
+  "find": "அவங்க வேளாபுரத்துக்குத்தான் போயிட்டிருந்தாங்க",
+  "replace": "அவங்க வேளாபுரத்துக்குத்தான் போய்க்கொண்டிருந்தாங்க",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'just before it knocked him down' — the bull knocked him down, not 'pushed him away'",
+  "find": "அது அவரைத் தள்ளிவிட்டதற்கு கொஞ்சம் முன்னால்",
+  "replace": "அது அவரைத் தள்ளிவிழச் செய்வதற்குக் கொஞ்சம் முன்னால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong meaning: the garland came off on a thorn tree (got caught there), not 'got stuck'",
+  "find": "மாப்பிள்ளையின் மாலை ஒரு முட்கொடியில் சிக்கிக்கொண்டது.",
+  "replace": "மாப்பிள்ளையின் மாலை ஒரு முட்கொடியில் கழன்று விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "wrong meaning: 'he sat on it' — the drum floated and he sat on the drum",
+  "find": "உடுக்கை மிதந்தது, அவன் அதன் மேல் உட்கார்ந்தான்.",
+  "replace": "உடுக்கை மிதந்தது, அவன் அதன் மேல் உட்கார்ந்துகொண்டான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "wrong meaning: 'they carried the great-uncle in his litter' — the litter was carried, not the great-uncle along with it",
+  "find": "பெரிய தாத்தாவை அவர் பல்லக்கோடு தண்ணீரில் தூக்கிக்கொண்டு போனார்கள்.",
+  "replace": "பெரிய தாத்தாவை அவருடைய பல்லக்கில் தண்ணீருக்கு மேல் தூக்கிக்கொண்டு போனார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "wrong meaning: 'he had stopped to empty the water out of his pot' — he stopped, not 'stood up'",
+  "find": "அப்போது அவன் தன் பானையிலிருந்து தண்ணீரைக் கொட்டுவதற்காக நின்றான்.",
+  "replace": "அப்போது அவன் தன் பானையிலிருந்து தண்ணீரைக் கொட்டுவதற்காக நின்றுவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'found out that it was true' means she discovered the paths really were made for her, not that she found out it was true",
+  "find": "அது உண்மை என்று அவள் தெரிந்துகொண்டபோது அவளுக்கு வயது சுமார் எட்டு.",
+  "replace": "அவர் நடக்கும்போதே வழிகளை உண்டாக்குகிறார் என்பது உண்மைதான் என்று அவள் தெரிந்துகொண்டபோது அவளுக்கு வயது சுமார் எட்டு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'that I know where we're going' — the Tamil says 'they believe we know the way', which is not what he says",
+  "find": "அவங்க எல்லாரையும் தாங்கிப் பிடிக்கிற ஒரே விஷயம், நமக்கு வழி தெரியும்னு அவங்க நம்பிக்கைதான்.",
+  "replace": "அவங்க எல்லாரையும் தாங்கிப் பிடிக்கிற ஒரே விஷயம், நமக்கு வழி தெரியும்னு நான் அறிந்திருப்பதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'mango leaves' is மா இலை, not மாம்பழ இலை (mango-fruit leaf)",
+  "find": "மாம்பழ இலைக் கம்பிகளைக் கட்டித் தொங்கவிட்டிருந்தார்கள்",
+  "replace": "மா இலைத் தொங்கல்களைக் கட்டித் தொங்கவிட்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'pipes' here are the wind instruments (நாகசுரம்), not ferns (பெரணி)",
+  "find": "அட்டைகளையும் பெரணிகளையும் அவர்கள் மன்னித்தார்கள்.",
+  "replace": "அட்டைகளையும் நாகசுரங்களையும் அவர்கள் மன்னித்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'pulled in under the green awning' — the Tamil says 'pulled them in and brought them', which is not what happens",
+  "find": "அவர்களைப் பசுமையான பந்தலுக்குள் இழுத்து வந்து,",
+  "replace": "அவர்களைப் பசுமையான பந்தலுக்குள் இழுத்துக்கொண்டு போய்,",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong word order makes it mean 'never saw him even with a bee' awkwardly; 'தேனீ கூட' reads as 'even a bee'",
+  "find": "அவனை நான் தேனீ கூட இருந்த பார்த்ததே இல்லை",
+  "replace": "அவனை நான் தேனீயோட இருந்ததா பார்த்ததே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'அதைப் பத்தின கவலை' is not natural Tamil for 'a weight off her mind'",
+  "find": "அப்படினா அதைப் பத்தின கவலை அவளுக்குப் போயிடும்!",
+  "replace": "அப்படினா அவ மனசுல இருக்கிற பாரம் கொஞ்சம் இறங்கிடும்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'தங்கள் நாகசுரக்காரர்களை' — the English means the pipers of the other village, not their own",
+  "find": "கிராமத்து நாகசுரக்காரர்கள் தங்கள் நாகசுரக்காரர்களை ஒருவித குழப்பத்தோடு பார்ப்பதைக் கவனித்தாள்.",
+  "replace": "கிராமத்து நாகசுரக்காரர்கள் எதிர் கிராமத்து நாகசுரக்காரர்களை ஒருவித குழப்பத்தோடு பார்ப்பதைக் கவனித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'முழுமையாக விழித்திருந்தார்' is not natural; 'wide awake' = கண் விழித்து",
+  "find": "பெரிய தாத்தா முத்தஜ்ஜ முழுமையாக விழித்திருந்தார்.",
+  "replace": "பெரிய தாத்தா முத்தஜ்ஜ கண் விழித்து விழிப்பாக இருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'உணர்வுகள்' (feelings) added; the English says 'things'",
+  "find": "அவர் முகத்தில் ஒன்றன் பின் ஒன்றாக எத்தனையோ உணர்வுகள் கடந்து போயின.",
+  "replace": "அவர் முகத்தில் ஒன்றன் பின் ஒன்றாக எத்தனையோ விஷயங்கள் கடந்து போயின.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 21,
+  "why": "'மாலை போடுற வரைக்கும் போகாம' is ungrammatical; the English is 'before they get as far as the garlands'",
+  "find": "மாலை போடுற வரைக்கும் போகாம.",
+  "replace": "மாலை போடுற நிலைக்கு வர்றதுக்கு முன்னாடி.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 22,
+  "why": "'தொடை வரை சேறு பூசியிருந்தார்கள்' means mud smeared on them; the English is mud up to their thighs",
+  "find": "தொடை வரை சேறு பூசியிருந்தார்கள்.",
+  "replace": "தொடை வரை சேறு படிந்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'which one it was' means which bridegroom, not 'which is hers'",
+  "find": "என்ன நடக்கிறது, எது அவளுக்கு, அவன் எப்படிப்பட்டவன் என்று சொல்லச் சொல்லி அது கேட்டுக்கொண்டிருந்தது.",
+  "replace": "என்ன நடக்கிறது, அவன் யார், எப்படிப்பட்டவன் என்று சொல்லச் சொல்லி அது கேட்டுக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'grain-chest' is a grain bin, not a haystack",
+  "find": "அவர் ஒரு நெற்குதிரையின் மேல் ஏறி நின்றார்",
+  "replace": "அவர் ஒரு நெல் பெட்டியின் மேல் ஏறி நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'I took them right' means I led them to the right, not 'I called them right side'",
+  "find": "வலது பக்கம்னு அழைச்சிட்டு வந்தேன், அது இடது பக்கமா இருந்தது.",
+  "replace": "வலது பக்கம் என்று நினைத்து அழைச்சிட்டு வந்தேன், அது இடது பக்கமா இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'cut an arrow in it' — the arrow was carved into the tree",
+  "find": "அதுல நான் ஒரு அம்பு கீறியிருந்தேன்.",
+  "replace": "அதுல நான் ஒரு அம்புக் குறி கீறியிருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'cake' here is a sweet, not an appam; keep one word for it",
+  "find": "மறு கையில் ஒரு இனிப்பு அப்பம் இருந்தது.",
+  "replace": "மறு கையில் ஒரு இனிப்பு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'on his elbow' — he propped himself up on one elbow",
+  "find": "பல்லக்கில் முழங்கையில் சாய்ந்து எழுந்தார்.",
+  "replace": "பல்லக்கில் முழங்கையை ஊன்றி எழுந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'cake' should match the word used in p4",
+  "find": "அப்பத்தால் எல்லோரையும் காட்டினார்.",
+  "replace": "இனிப்பால் எல்லோரையும் காட்டினார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'moved up' means made room / shifted along",
+  "find": "எல்லோரும் இடம் விட்டு நகர்ந்தார்கள்.",
+  "replace": "எல்லோரும் இடம் விட்டு நகர்ந்து உட்கார்ந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'when they were lost and did not know it' — the Tamil says 'when they went astray without knowing the way', losing 'did not know it' and the sense of liking it better",
+  "find": "வழி தெரியாமல் தவறி நடக்கும்போது அவர்களுக்கு அது அவ்வளவு பிடித்திருந்தது.",
+  "replace": "வழி தெரியாமல் தவறி நடக்கிறோம் என்று தெரியாதபோது அவர்களுக்கு அது அவ்வளவு பிடித்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'he was awake' turned into 'he would be awake'",
+  "find": "அவர் விழித்திருப்பார் என்று அவளுக்குத் தெரிந்தது.",
+  "replace": "அவர் விழித்திருக்கிறார் என்று அவளுக்குத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'to run across' — the Tamil says 'to run on top of it'",
+  "find": "அதன் மேல் ஓடுவதற்கு",
+  "replace": "அதன் மேல் ஓடிக் கடப்பதற்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'The lucky moment was just after sunrise' — the Tamil repeats the earlier wrong phrase 'sunrise and not sunrise'",
+  "find": "நல்ல நேரம் சூரியன் உதிக்கிறதும் உதிக்காததுமாக இருந்தது.",
+  "replace": "நல்ல நேரம் சூரியன் உதித்த சற்று நேரத்தில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'borrowed garland' — கடன் வாங்கிய means money borrowed; a garland is borrowed",
+  "find": "கடன் வாங்கிய மாலையில்",
+  "replace": "கடனாக வாங்கிய மாலையில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'In the evenings' — மாலைகள் means garlands; evenings is மாலைகளில் only by confusion, should be மாலை நேரங்களில்",
+  "find": "மாலைகளில் அவர் சுவரில் உட்கார்ந்து",
+  "replace": "மாலை நேரங்களில் அவர் சுவரில் உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'It stands to reason' translated word for word, meaningless in Tamil",
+  "find": "அதுவே சரி.",
+  "replace": "அதில் ஒரு தர்க்கம் இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'She took salt men across' — அழைத்துப் போனாள் means took them along, not took them across",
+  "find": "அவள் உப்பு வியாபாரிகளை அழைத்துப் போனாள், யாத்திரிகர்களை அழைத்துப் போனாள், ஒரு தடவை ஒரு நீதிபதியையும் அழைத்துப் போனாள்.",
+  "replace": "அவள் உப்பு வியாபாரிகளைக் கடத்திப் போனாள், யாத்திரிகர்களைக் கடத்திப் போனாள், ஒரு தடவை ஒரு நீதிபதியையும் கடத்திப் போனாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'with the pipes playing' — the story's word for pipes is நாகசுரம், not நாகசுரம் வாசிக்க வாசிக்க (and the earlier fix used நாகசுரங்கள்)",
+  "find": "நாகசுரம் வாசிக்க வாசிக்கக் கொண்டு வரப்பட்டதில்லை",
+  "replace": "நாகசுரங்கள் முழங்கக் கொண்டு வரப்பட்டதில்லை",
+  "kept": false
+ }
+]

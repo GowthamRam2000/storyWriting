@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "extra word 'உதிரி' makes the phrase ungrammatical; 'உதறுவதை' alone is natural",
+  "find": "மீசையில் படிந்த புழுதியை உதிரி உதறுவதை",
+  "replace": "மீசையில் படிந்த புழுதியை உதறுவதை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'never surprised' means nobody could catch them unawares, not that nobody could attack them",
+  "find": "அவர்களை யாரும் எதிர்பாராமல் தாக்க முடியாது",
+  "replace": "அவர்களை யாரும் எதிர்பாராமல் தாக்க முடியாது என்பதல்ல; அவர்கள் ஒருபோதும் எதிர்பாராத நேரத்தில் மாட்டிக்கொண்டதில்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'caravan' is a merchant convoy, not a crowd",
+  "find": "எந்த நாளில் கூட்டம் வரும்",
+  "replace": "எந்த நாளில் வண்டிக்கூட்டம் வரும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'a light' is a lamp, not a fire burning",
+  "find": "ஒரு விளக்கு எரிந்தது",
+  "replace": "ஒரு விளக்கு ஒளிர்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'double sacks' are sacks of double size, not paired sacks",
+  "find": "பெரிய இரட்டை மூட்டைகளில் ஒன்று",
+  "replace": "பெரிய இரட்டிப்பு மூட்டைகளில் ஒன்று",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'I hope so' means he hopes people will think it is salt",
+  "find": "அப்படி நினைச்சாத்தான் எனக்கு சந்தோஷம்",
+  "replace": "அப்படி நினைக்கிறாங்களேன்னு நான் நினைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'slow' describes the man, not how he walks",
+  "find": "பெரிய, மெதுவாக நடக்கிற, அமைதியான ஆள்",
+  "replace": "பெரிய, மெதுவான, அமைதியான ஆள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'nephew' is மருமகன் (son-in-law), not nephew; and 'couldn't be trusted with' is about being trusted, not handing over",
+  "find": "சாப்பாட்டுக்கு என்ன இருக்கிறது என்பதைக்கூட ஒப்படைக்க முடியாத மருமகன் அருகில் இருந்தான்",
+  "replace": "சாப்பாட்டுக்கு என்ன இருக்கிறது என்பதைக்கூட நம்ப முடியாத தம்பி மகன் அருகில் இருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'got down as far as the grey' means when they scraped down to the grey salt at the bottom of the sack, not 'came up to the grey part'",
+  "find": "அவர்கள் சாம்பல் பகுதி வரைக்கும் வந்து சேர்ந்தால் அவர்கள் முகம் எப்படி இருக்கும் என்று பார்த்தான்",
+  "replace": "மூட்டையில் கீழே சாம்பல் நிற உப்பு வரைக்கும் வந்து சேர்ந்தால் அவர்கள் முகம் எப்படி இருக்கும் என்று பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'light behind every screen' — earlier pages fixed this verb as ஒளிர்ந்தது; keep one word for one thing",
+  "find": "தெருவில் உள்ள ஒவ்வொரு திரைக்குப் பின்னாலும் விளக்கு எரிந்திருந்தது",
+  "replace": "தெருவில் உள்ள ஒவ்வொரு திரைக்குப் பின்னாலும் விளக்கு ஒளிர்ந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'to feel if it was hot' is about fever heat, not 'is there fever'",
+  "find": "காய்ச்சல் இருக்கிறதா என்று பார்க்க, அவன் நெற்றியில் கையை வைத்தாள்",
+  "replace": "சூடு இருக்கிறதா என்று பார்க்க, அவன் நெற்றியில் கையை வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'கடன் வாங்கியிருந்தான்' means borrowed on credit; here he borrowed/obtained the bullocks from everyone, not money",
+  "find": "எல்லாக் கூடுதல் காளைகளையும் பேமா கடன் வாங்கியிருந்தான்",
+  "replace": "எல்லாக் கூடுதல் காளைகளையும் பேமா இரவல் வாங்கியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'மாமா மூட்டைகளை மூன்று ஜோடியாகத் தூக்கிப் போடும்போது' loses 'as my uncle swung them up' — the uncle is lifting them, not throwing them",
+  "find": "மாமா மூட்டைகளை மூன்று ஜோடியாகத் தூக்கிப் போடும்போது அவற்றைத் தட்டிக்கொடுத்தான்",
+  "replace": "மாமா மூட்டைகளை மூன்று ஜோடியாகத் தூக்கி வைக்கும்போது அவற்றைத் தட்டிக்கொடுத்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'அந்த அளவு பயம் அவனுக்கு இருந்திருக்கட்டும் என்று நான் விரும்புகிறேன்' is a word-for-word rendering of 'I should like him to have that much' and means nothing natural in Tamil",
+  "find": "அந்த அளவு பயம் அவனுக்கு இருந்திருக்கட்டும் என்று நான் விரும்புகிறேன்",
+  "replace": "அவனுக்கு அந்த அளவு பயம் இருந்தால் நல்லதுதான் என்று நினைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'கையின் கீழே நுழைந்தேன்' is not natural; 'went under his arm' means slipped under his outstretched arm",
+  "find": "நான் அவர் கையின் கீழே நுழைந்தேன்",
+  "replace": "நான் அவர் கையின் அடியில் நுழைந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'வெள்ளைத் துணியில்' omits 'clean' — the cloth was clean white",
+  "find": "ஈரமான சாம்பல் கட்டிகளாக வெள்ளைத் துணியில் கொட்டியது",
+  "replace": "ஈரமான சாம்பல் கட்டிகளாகச் சுத்தமான வெள்ளைத் துணியில் கொட்டியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'காற்றில் பிடித்துக்கொண்டிருந்தான்' means holding it in the air/wind; 'in the air' here means raised up, not yet lowered",
+  "find": "அதை இன்னும் காற்றில் பிடித்துக்கொண்டிருந்தான்",
+  "replace": "அதை இன்னும் கையை உயர்த்தியபடி பிடித்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'நாயைக் கூப்பிட்டு விசிலடித்தார்' adds 'called the dog'; the English is simply whistled to his dog",
+  "find": "நாயைக் கூப்பிட்டு விசிலடித்தார்",
+  "replace": "நாய்க்கு விசிலடித்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "Pema is a girl, so 'sat down' should not be masculine",
+  "find": "பேமா தரையில் உட்கார்ந்துவிட்டான்",
+  "replace": "பேமா தரையில் உட்கார்ந்துவிட்டாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'My cousin's boys' is the uncle's cousin's sons, not 'my uncle' (சித்தப்பா)",
+  "find": "என் சித்தப்பா பசங்ககிட்ட இருக்கு",
+  "replace": "என் சித்தப்பா மகன்கள்கிட்ட இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'ten times' means at most ten, not more than ten",
+  "find": "வாழ்நாளில் பத்து தடவைக்கு மேல் குதிரையில் ஏறியிருப்பாரா என்று எனக்குச் சந்தேகம்",
+  "replace": "வாழ்நாளில் பத்து தடவைக்கு மேல் குதிரையில் ஏறியிருப்பாரா என்று தோன்றவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'they'd sit up there' is the riders waiting, not 'these people'",
+  "find": "இவங்க பாறைகள்ல உட்கார்ந்து, இன்னிக்கும் நாளைக்கும் நாளை மறுநாளும் நமக்காகக் காத்திருப்பாங்க என்று இருந்தது",
+  "replace": "அவங்க பாறைகள்ல உட்கார்ந்து, இன்னிக்கும் நாளைக்கும் நாளை மறுநாளும் நமக்காகக் காத்திருப்பாங்க என்று இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'people' is மக்கள், not மக்க",
+  "find": "நீ மக்ககிட்ட சொல்லிடுவியோன்னு எனக்குப் பயம்",
+  "replace": "நீ மக்கள்கிட்ட சொல்லிடுவியோன்னு எனக்குப் பயம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'rode him down' means rode over him, not collided with the horse",
+  "find": "அவர்களில் ஒருவன் அவரைக் குதிரையுடன் மோதி வீழ்த்தினான்",
+  "replace": "அவர்களில் ஒருவன் குதிரையை ஓட்டி அவர் மேல் ஏறிச் சென்றான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'set' a broken leg is பொருத்துதல், not 'fitted'",
+  "find": "வண்டி சரிசெய்கிற ஒருவர்தான் அதைப் பொருத்தினார்",
+  "replace": "வண்டி சரிசெய்கிற ஒருவர்தான் அதைப் பொருத்தி வைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'put there by myself' means he was sent there on his own, not left alone by others",
+  "find": "என்னை அங்கே தனியாக விட்டிருந்தார்கள்",
+  "replace": "என்னை அங்கே தனியாக அனுப்பியிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'எப்போதும் வரும்; அதற்கு யாரிடமும் அக்கறை இல்லை' — 'it takes no interest' means the salt has no concern for anyone; 'யாரிடமும்' adds 'with anyone' wrongly",
+  "find": "எப்போதும் வரும்; அதற்கு யாரிடமும் அக்கறை இல்லை",
+  "replace": "எப்போதும் வரும்; அதற்கு எதிலும் அக்கறை இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'in broad day' is broad daylight, not 'வெட்ட வெயிலில்' (in the scorching sun)",
+  "find": "வெட்ட வெயிலில், மணிகளைக் கட்டிக்கொண்டு, தெற்குச் சாலையில் போனோம்",
+  "replace": "நடு நாளில், மணிகளைக் கட்டிக்கொண்டு, தெற்குச் சாலையில் போனோம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'my mother was walking beside it' — 'அதன் பக்கத்தில்' means beside the salt, but the English means beside the load/alongside it; also 'நடந்து போய்க்கொண்டிருந்தாள்' is clumsy",
+  "find": "என் தாய் அதன் பக்கத்தில் நடந்து போய்க்கொண்டிருந்தாள்",
+  "replace": "என் தாய் அதனுடன் நடந்து கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'He seemed to be trying' — the Tamil drops 'he' and reads as if the narrator were trying",
+  "find": "ஏதோ ஒன்று நினைவுக்கு வர முயற்சிப்பது போல இருந்தது",
+  "replace": "அவன் ஏதோ ஒன்றை நினைவுக்குக் கொண்டு வர முயற்சிப்பது போல இருந்தது",
+  "kept": true
+ }
+]

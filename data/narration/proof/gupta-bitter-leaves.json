@@ -1,0 +1,74 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "missing full stop at the end of the sentence",
+  "find": "ஒரு பொட்டலம் கொல்லும்",
+  "replace": "ஒரு பொட்டலம் கொல்லும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong meaning: 'putting their water on to boil' means setting it to boil, not taking it off the fire",
+  "find": "தண்ணீரைக் காய்ச்சக் கீழே இறக்கிக் கொண்டிருப்பார்கள்",
+  "replace": "தண்ணீரைக் காய்ச்ச வைத்திருப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'four doors down' means four houses away, not 'four houses off'",
+  "find": "கர்ணிகா நான்கு வீடு தள்ளி",
+  "replace": "கர்ணிகா நான்கு வீடுகள் தள்ளி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'passed the packet down on the end of a stick' means held it out on the tip of a stick, not tied it",
+  "find": "ஒரு குச்சியின் நுனியில் கட்டி அவளுக்குக் கீழே நீட்டினான்",
+  "replace": "ஒரு குச்சியின் நுனியில் வைத்து அவளுக்குக் கீழே நீட்டினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'waded in at his door' means waded through the water to his door, not stepped down and walked",
+  "find": "அவர் வாசலில் இறங்கி நடந்தாள்",
+  "replace": "அவர் வாசலுக்குத் தண்ணீரில் நடந்து போனாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'She said there were nine' mistranslated as 'I tied nine'",
+  "find": "ஒன்பது கட்டினேன் என்றாங்க",
+  "replace": "ஒன்பது இருக்குன்னு சொன்னாங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'hot' is சுட்டிருந்தது (burning hot); English says hot and dry like a stone in the sun",
+  "find": "அது வெயிலில் கிடக்கும் கல் போலச் சுட்டிருந்தது, வறண்டிருந்தது.",
+  "replace": "அது வெயிலில் கிடக்கும் கல் போலச் சூடாகவும் வறண்டும் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'made nine' means she made nine packets, not 'tied nine'",
+  "find": "ஒன்பது கட்டினீங்க, எட்டைக் கொடுத்துட்டீங்க.",
+  "replace": "ஒன்பது பொட்டலம் கட்டினீங்க, எட்டைக் கொடுத்துட்டீங்க.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'cut the end bed' is about the last bed (of the sick), not a mat; 'பாத்தி' is a garden bed",
+  "find": "கடைசிப் பாத்தியை யார் வெட்டினாள் என்று சொன்னாள்",
+  "replace": "கடைசிக் கட்டிலை யார் வெட்டினாள் என்று சொன்னாள்",
+  "kept": false
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: குழாய் means pipe/tap, not the barrel of a cannon",
+  "find": "அதன் குழாயில் இரண்டு மயில்கள் இருக்கின்றன",
+  "replace": "அதன் பீரங்கிக் குழலில் இரண்டு மயில்கள் இருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'frightened to do it again' is not 'they were afraid to fire again' but they were too frightened to fire it again",
+  "find": "மறுபடி சுட அவர்களுக்குப் பயம்",
+  "replace": "மறுபடி சுட அவர்களுக்குப் பயமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'going over him' means passing overhead, not going on top of him",
+  "find": "ஒரு ஆட்டின் அளவு ஏதோ ஒன்று அவன் மேலே போய்க்கொண்டிருந்தது",
+  "replace": "ஒரு ஆட்டின் அளவு ஏதோ ஒன்று அவன் தலைக்கு மேலே போய்க்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'a copper to stand on the flat stone' means a copper coin as the fee for standing there, not 'to see'",
+  "find": "தட்டையான கல்லில் நின்று பார்க்க ஒரு செம்பு",
+  "replace": "தட்டையான கல்லில் நிற்க ஒரு செம்பு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'We'd like to tell you that we did' means we wish we could say we helped; the Tamil says we want to say we helped, which is close but reads as if they did help. Make it clear they did not.",
+  "find": "நாங்கள் உதவினோம் என்று சொல்ல ஆசைப்படுகிறோம்",
+  "replace": "நாங்கள்தான் உதவினோம் என்று சொல்ல ஆசைப்படுகிறோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'You'd see her head going along' — the Tamil 'தலை போவதைப் பார்ப்பீர்கள்' is unclear; it should say her head moving along.",
+  "find": "அவளுடைய தலை போவதைப் பார்ப்பீர்கள்",
+  "replace": "அவளுடைய தலை நகர்ந்து போவதைப் பார்ப்பீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'pedlar' is a travelling seller, not a seller of 'கூட்டுப்பொருள்' (packaged goods)",
+  "find": "ஒரு கூட்டுப்பொருள் விற்பவன் வழியாக வந்திருந்தான்",
+  "replace": "ஒரு சிறுவியாபாரி வழியாக வந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'scorched' means slightly burnt, not 'கருக்கிவிட்டார்கள்' (burnt to charcoal)",
+  "find": "யாரோ வேம்பு மரத்தைக் கருக்கிவிட்டார்கள்",
+  "replace": "யாரோ வேம்பு மரத்தைக் கருகச் செய்துவிட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'pay for it' is paying for the heap, not paying tax ('வரி')",
+  "find": "அதுக்கு வரி கட்டுவியா?",
+  "replace": "அதுக்குப் பணம் கட்டுவியா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "same wrong word 'rate' as tax rate; here it means the price/charge",
+  "find": "மூன்று மடங்கு வரியா? ஒன்பது வருஷத்துக்குமா?",
+  "replace": "மூன்று மடங்கு பணமா? ஒன்பது வருஷத்துக்குமா?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong tool: 'hoe' is a மண்வெட்டி (mattock/hoe), not a கோடரி (axe)",
+  "find": "அதில் ஒரு கோடரியின் தடம் இருந்தது",
+  "replace": "அதில் ஒரு மண்வெட்டியின் தடம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'he'd go white' means his face would turn pale while telling it, not a habitual future; and 'made it up' is 'invented', not 'created'",
+  "find": "கடைசியில் ஹிரானந்த் அதை அப்படி நன்றாகச் சொன்னான், சொல்லும்போது அவன் முகம் வெளிறிப்போகும்.",
+  "replace": "கடைசியில் ஹிரானந்த் அதை அப்படி நன்றாகச் சொல்வான், சொல்லும்போது அவன் முகம் வெளிறிப்போகும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'made it up' = invented; 'உருவாக்கினான்' is 'created'",
+  "find": "அதைத் தானே கற்பனையாக உருவாக்கினான் என்று அவன் மறந்துவிட்டான்.",
+  "replace": "அதைத் தானே கற்பனையாகக் கட்டிவிட்டான் என்று அவன் மறந்துவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'short hoe' is a short-handled hoe (மண்வெட்டி), not an axe (கோடரி); earlier pages already fixed hoe to மண்வெட்டி",
+  "find": "அந்தக் குறுகிய கோடரியை எடுத்துக்கொண்டு",
+  "replace": "அந்தக் குறுகிய கைப்பிடி மண்வெட்டியை எடுத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'hoe' is மண்வெட்டி, not கோடரி (axe); earlier pages already fixed it to மண்வெட்டி",
+  "find": "அந்தக் கோடரியும் அவளிடம் இருக்கிறது",
+  "replace": "அந்த மண்வெட்டியும் அவளிடம் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'hoe' is மண்வெட்டி, not கோடரி (axe)",
+  "find": "கோடரியைத் தோளில் போட்டுக்கொண்டு பின்னால் நின்றாள்",
+  "replace": "மண்வெட்டியைத் தோளில் போட்டுக்கொண்டு பின்னால் நின்றாள்",
+  "kept": true
+ }
+]

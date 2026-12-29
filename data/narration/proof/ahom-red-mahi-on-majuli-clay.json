@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "plum tree is a wrong tree; the English says plum tree, but 'புளிய மரம்' is tamarind. Use 'பிளம் மரம்'",
+  "find": "திங்கட்கிழமை புளிய மரத்தை எடுத்துக்கொண்டது",
+  "replace": "திங்கட்கிழமை பிளம் மரத்தை எடுத்துக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'கலங்கலான' means muddy/cloudy; the English says brown",
+  "find": "கலங்கலான நீர், வேகம்",
+  "replace": "பழுப்பு நிற நீர், வேகம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'கேட்டதாக நடித்தார்கள்' means pretended to have heard; the English says pretended not to have heard",
+  "find": "அல்லது எல்லோரும் கேட்டதாக நடித்தார்கள்",
+  "replace": "அல்லது எல்லோரும் கேட்காததாக நடித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'முட்களால்' means 'with thorns'; the English is 'by the necks' (hooked by the necks)",
+  "find": "கழுத்தைப் பிடித்து முட்களால் இழுத்து",
+  "replace": "கழுத்தைப் பிடித்து இழுத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "plum tree was mistranslated as tamarind tree (புளிய மரம்); earlier pages already fixed it to பிளம் மரம்",
+  "find": "புளிய மரம் இருந்த இடத்துக்குப் பின்னால்",
+  "replace": "பிளம் மரம் இருந்த இடத்துக்குப் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "bean patch mistranslated as a bedspread garden",
+  "find": "படவைத் தோட்டத்தில்",
+  "replace": "அவரைத் தோட்டத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'six hours' became 'six' (river)",
+  "find": "அவற்றுக்கு ஆறு மணி நேரம் தான் குறைஞ்சது!\" என்றாள் அவள். \"ஆறு தான்! அது ஆறு! எல்லோருக்கும் தெரியும் அது ஆறு தான்!",
+  "replace": "அவற்றுக்கு ஆறு மணி நேரம் தான் குறைஞ்சது!\" என்றாள் அவள். \"அது ஆறு தான்! எல்லோருக்கும் தெரியும் அது ஆறு தான்!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: கையுறை is a glove; she rolled up her sleeves",
+  "find": "கையுறையை மேலே தள்ளிவிட்டாள்",
+  "replace": "சட்டையின் கையை மேலே தள்ளிவிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'if we do the forty' is a condition, not a question",
+  "find": "நாற்பது செய்து கொடுத்தா, மற்றவற்றுக்கு",
+  "replace": "நாற்பது செய்து கொடுத்தால், மற்றவற்றுக்கு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: he hung the pot from his knuckle, not his fingertip",
+  "find": "ஒன்றை விரல் முனையில் தொங்கவிட்டு",
+  "replace": "ஒன்றை விரல் மூட்டில் தொங்கவிட்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'Them' points to the heap on the right, so 'அவை' not 'இவை'",
+  "find": "\"இவை,\" என்றார்",
+  "replace": "\"அவை,\" என்றார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "missing verb: 'Seuti was given the pounding'",
+  "find": "சேவுதிக்கு அடிக்கும் வேலை கொடுத்தார்கள். அவள் உயரத்துக்கு ஒரு மர உலக்கை.",
+  "replace": "சேவுதிக்கு அடிக்கும் வேலை கொடுத்தார்கள். அவள் உயரத்துக்கு ஒரு மர உலக்கை கொடுத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'That's a good one' is what he had said about this pot",
+  "find": "'இது நல்ல பானை' என்றிருந்தார் அவர்",
+  "replace": "'இது நல்ல பானை' என்று அவர் சொல்லியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'she grew quite hot' means she got warm from the work, not heat rising",
+  "find": "அவளுக்கு நன்றாக வெப்பம் ஏறியது",
+  "replace": "அவளுக்கு நன்றாக உடம்பு சூடானது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "cousin mistranslated as 'owner'; 'high ground' should be 'raised ground'",
+  "find": "ஆற்றின் அக்கரையில் ஒரு சொந்தக்காரர் இருந்தார். அவரிடம் கொஞ்சம் உயரமான நிலம் இருந்தது.",
+  "replace": "ஆற்றின் அக்கரையில் ஒரு உறவினர் இருந்தார். அவரிடம் கொஞ்சம் உயரமான நிலம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "plum tree was fixed earlier as பிளம் மரம்; புளிய மரம் is tamarind",
+  "find": "புளிய மரத்துக்குப் பின்னால் உள்ள கரையின் அடிப்பகுதி",
+  "replace": "பிளம் மரத்துக்குப் பின்னால் உள்ள கரையின் அடிப்பகுதி",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'frowning' turned into 'forehead shrank'",
+  "find": "குவியலைக் கைகளால் அளந்து பார்த்தாள். நெற்றி சுருங்கியது.",
+  "replace": "குவியலைக் கைகளால் அளந்து பார்த்தாள். முகம் சுருங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'two fists' should be 'two fistfuls'",
+  "find": "இரண்டு முஷ்டி அளவு.",
+  "replace": "இரண்டு கைப்பிடி அளவு.",
+  "kept": false
+ }
+]

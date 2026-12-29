@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'for days' is not 'நாட்கள் பலவாக'",
+  "find": "நாட்கள் பலவாக, போகாயைத் தவிர அதன் அருகில் வந்த எல்லோரையும் பார்த்தும் பிளிறியது.",
+  "replace": "பல நாட்களாக, போகாயைத் தவிர அதன் அருகில் வந்த எல்லோரையும் பார்த்து அது பிளிறியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'கீழே' means below/under; she was under the roof, i.e. inside the cook-shed",
+  "find": "தொரதோய் சமையல் கொட்டகையின் கீழே",
+  "replace": "தொரதோய் சமையல் கொட்டகைக்குள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'பழங்கள்' is wrong; the English says nuts off the palm (coconut)",
+  "find": "அந்த மரத்திலிருந்து கிடைக்கும் பழங்களுக்கு நல்ல விலை கிடைக்கும்",
+  "replace": "அந்தத் தென்னையிலிருந்து கிடைக்கும் கொட்டைகளுக்கு நல்ல விலை கிடைக்கும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'தண்ணீருக்குக் கீழே' means under the water; he went down to the water",
+  "find": "தண்ணீருக்குக் கீழே போனான்",
+  "replace": "தண்ணீருக்கு அருகில் போனான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'தண்டவாளம்' is a railway rail; here it is the fence rail",
+  "find": "அவர் தண்டவாளத்தின் மேல் உட்கார்ந்திருந்தார்",
+  "replace": "அவர் வேலியின் மேல் உட்கார்ந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'against the fence' means leaning on the fence, not sitting on top of it; the earlier fix made it 'on the fence'",
+  "find": "வேலியின் மீது சாய்ந்து உட்கார்ந்திருந்தார்",
+  "replace": "வேலியில் சாய்ந்து உட்கார்ந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'shook' is repeated as a doubled word, which is not natural here",
+  "find": "நின்று உதறியது உதறியது உலுக்கியது",
+  "replace": "நின்று உடலை உதறியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'mud' is சேறு, not சேர்",
+  "find": "இந்தச் சேர் எதுக்கு?",
+  "replace": "இந்தச் சேறு எதுக்கு?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'made up his mind' means decided, not changed his mind",
+  "find": "தான் மனதை மாற்றிக்கொண்ட இடத்தை",
+  "replace": "தான் மனதை முடிவு செய்த இடத்தை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong place name: Garhgaon is கார்காவ், not கர்காவ்",
+  "find": "கர்காவ் வரைக்கும்",
+  "replace": "கார்காவ் வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "neem is வேப்பிலை/வேப்பங்கொழுந்து; வேப்பங்காய் is the fruit, and 'in a bit of fat' is கொழுப்பில் கலந்து",
+  "find": "மஞ்சளும் வேப்பங்காயும், கொஞ்சம் கொழுப்புல கலந்து",
+  "replace": "மஞ்சளும் வேப்பிலையும், கொஞ்சம் கொழுப்புல கலந்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "the money was paid for the cooking; 'காசு கொடுத்திருந்தார்கள்' drops that it was payment for the cooking",
+  "find": "சமையலுக்குக் காசு கொடுத்திருந்தார்கள்",
+  "replace": "சமையலுக்காகக் காசு கொடுத்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'மரம்' should be the palm tree, consistent with the story; 'மனிதன் மார்பளவு' is awkward, and 'யாரோ ஒருவர்' is better than 'யாரோ'",
+  "find": "வயலைப் பார்க்கும் முன்பே மரம் தெரிந்தது. உயரமாக, மெலிதாக, சாய்ந்திருந்தது. அதைச் சுற்றி, மனிதன் மார்பளவு உயரத்தில், யாரோ ஒரு கட்டு மஞ்சள் வைக்கோலைப் பெரிய முடிச்சாகக் கட்டியிருந்தார்கள்.",
+  "replace": "வயலைப் பார்க்கும் முன்பே பனைமரம் தெரிந்தது. உயரமாக, மெலிதாக, சாய்ந்திருந்தது. அதைச் சுற்றி, மனிதன் மார்பு உயரத்தில், யாரோ ஒருவர் ஒரு கட்டு மஞ்சள் வைக்கோலைப் பெரிய முடிச்சாகக் கட்டியிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'பஃப்கள்' is English left in Tamil letters; 'நூறு அடி' should be steps, not feet",
+  "find": "புழுதி சிறு சிறு பஃப்கள் ஆக எழும்பியது. நூறு அடி போனபிறகு,",
+  "replace": "புழுதி சிறு சிறு பிடிகளாக எழும்பியது. நூறு அடி எடுத்து வைத்தபிறகு,",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'மிகக் கடுமையாகப் பார்த்துக்கொண்டே' is not natural Tamil for looking hard/straight ahead",
+  "find": "நேராக முன்னால், மிகக் கடுமையாகப் பார்த்துக்கொண்டே நடந்தாள்.",
+  "replace": "நேராக முன்னால், கண்ணை அசைக்காமல் பார்த்துக்கொண்டே நடந்தாள்.",
+  "kept": true
+ }
+]

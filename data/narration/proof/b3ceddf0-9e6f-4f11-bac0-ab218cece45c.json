@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "English idiom 'never out of each other's pockets' translated word for word; the Tamil phrase means they never move away from each other, which is the opposite of the intended closeness",
+  "find": "அவளும் எங்கள் மாடாவும் எப்போதும் ஒருவரைவிட்டு ஒருவர் விலகுவதே இல்லை",
+  "replace": "அவளும் எங்கள் மாடாவும் எப்போதும் ஒருவரை விட்டு ஒருவர் பிரியவே மாட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "redundant 'எங்கள் பக்கம்' before 'தண்ணீரின் இந்தப் பக்கம்'",
+  "find": "எங்கள் பக்கம் தண்ணீரின் இந்தப் பக்கம் வந்தால்",
+  "replace": "தண்ணீரின் இந்தப் பக்கம் வந்தால்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'put up' (erected) mistranslated as 'நட்டிருந்தார்கள்' (planted)",
+  "find": "அதை எங்கள் தாத்தாக்கள் நட்டிருந்தார்கள்",
+  "replace": "அதை எங்கள் தாத்தாக்கள் நிறுவியிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'came out on her step' means she stood at the doorstep, not sat down; 'watched forty people trying to look as if they weren't carrying anything' — 'உட்கார்ந்து' is added and 'பார்த்துக்கொண்டிருந்தாள்' loses the watching of the forty people",
+  "find": "கதவுப்படியில் வந்து உட்கார்ந்து, நாற்பது பேர் எதுவும் சுமக்காதது போல நடிக்க முயற்சிப்பதைப் பார்த்துக்கொண்டிருந்தாள்",
+  "replace": "கதவுப்படியில் வந்து நின்று, நாற்பது பேர் எதுவும் சுமக்காதது போல நடிக்க முயற்சிப்பதைப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'cane' is sugarcane (கரும்பு), not 'கரும்புக் கட்டு' which reads as a bundle of sugarcane; the English has a bundle of cane",
+  "find": "தலையில் படகு நீளக் கரும்புக் கட்டோடு",
+  "replace": "தலையில் படகு நீளக் கரும்புக் கட்டைச் சுமந்துகொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Puttavva sat up on the first load to show us the way over' — 'வழி காட்டினாள்' is past tense; she sat up to show the way, so it should be 'காட்ட'",
+  "find": "புட்டவ்வா முதல் வண்டியின் மேல் உட்கார்ந்து வழி காட்டினாள்",
+  "replace": "புட்டவ்வா முதல் வண்டியின் மேல் உட்கார்ந்து வழி காட்ட",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Maada walked at the lead bullock's head' — 'முன்னால் நடக்கும் மாட்டின்' means the bullock walking in front; it is the lead bullock of the cart",
+  "find": "மாடா முன்னால் நடக்கும் மாட்டின் தலைக்கருகில் நடந்தான்",
+  "replace": "மாடா முன்னணி மாட்டின் தலைக்கருகில் நடந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'her own brother-in-law's cousin' — 'தங்கையின் கணவனின் சொந்தக்காரன்' says her younger sister's husband's relative; brother-in-law is 'அண்ணனின்/தங்கையின் கணவன்' but 'சொந்தக்காரன்' is vague; 'உறவினன்' is the cousin",
+  "find": "அவள் தங்கையின் கணவனின் சொந்தக்காரன் ஒருவன்",
+  "replace": "அவள் அண்ணனின் கணவனின் உறவினன் ஒருவன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'She saw her, too. She looked her right in the face.' — 'அவளையும் பார்த்தாள்' is ambiguous and repeats 'பார்த்தாள்'; the English means she saw the girl and looked her straight in the face",
+  "find": "அவளையும் பார்த்தாள். நேராக அவள் முகத்தைப் பார்த்தாள்",
+  "replace": "அவளையும் பார்த்தாள். நேராக அவள் முகத்துக்கு நேராகப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'her sister' means elder sister (Nagavva is the elder); தங்கை is younger sister",
+  "find": "என்றாள் அவள் தங்கை",
+  "replace": "என்றாள் அவள் அக்கா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'How could it?' means 'எப்படி முடியும்?' not 'எப்படிப் பரவாயில்லை?'",
+  "find": "எப்படிப் பரவாயில்லை?",
+  "replace": "எப்படி முடியும்?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'collecting from them' is present, not past; and 'he'd often wondered' is past",
+  "find": "பத்து வருடமாக அவர்களிடமிருந்து வசூல் செய்கிறார், நாங்கள் ஏன் ஒருபோதும் கையை ஆட்டுவதில்லை என்று அடிக்கடி யோசித்ததுண்டு என்றார்",
+  "replace": "பத்து வருடமாக அவர்களிடமிருந்து வசூல் செய்து வருகிறார், நாங்கள் ஏன் ஒருபோதும் கையை ஆட்டுவதில்லை என்று அடிக்கடி யோசித்ததுண்டு என்றார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'knuckle' is விரல் மூட்டு, not விரல்",
+  "find": "விரலால் தட்டி, காது கொடுத்துக் கேட்டார்",
+  "replace": "விரல் மூட்டால் தட்டி, காது கொடுத்துக் கேட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'a nuisance' is தொல்லை, not தொல்லையா இருக்கு",
+  "find": "தொல்லையா இருக்கு",
+  "replace": "தொல்லைதான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'four more cakes to pay on a second' means four more cakes of tax, not 'அதிகமா'",
+  "find": "இரண்டாம் தரத்துக்கு நாலு கட்டி அதிகமா வரி கட்டணும்",
+  "replace": "இரண்டாம் தரத்துக்கு நாலு கட்டி வரி கட்டணும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'a shade finer' is கொஞ்சம் மென்மையானது/நுட்பமானது; 'நுட்பமா இருக்கு' is not natural spoken Tamil",
+  "find": "கொஞ்சம் நுட்பமா இருக்கு",
+  "replace": "கொஞ்சம் நுட்பமானது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'Sanni took that off' means she took it off the fire; 'இறக்கினா' is unclear",
+  "find": "சன்னிதான் அதை இறக்கினா",
+  "replace": "சன்னிதான் அதை அடுப்பிலிருந்து இறக்கினா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'You snatch' is habitual, not past; 'பறிச்சுக்குவே' is past",
+  "find": "நீ பறிச்சுக்குவே. எப்பவுமே பறிச்சுக்குவே.",
+  "replace": "நீ பறிச்சுக்கிறவ. எப்பவுமே பறிச்சுக்கிறவ.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'bench' is மேடை? No, it is a bench; but 'மேடை' is used consistently. 'Somebody pushed somebody' is one person pushing another, not each other",
+  "find": "யாரோ ஒருவரை ஒருவர் தள்ளினார்",
+  "replace": "யாரோ ஒருவரைத் தள்ளினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'with her good hem wet' means her good sari's hem was wet; 'நல்ல சேலையின் விளிம்பு நனைந்த நிலையில்' is acceptable but 'கரையில்' should be 'கரையில் நின்று'",
+  "find": "சன்னி கரையில், நல்ல சேலையின் விளிம்பு நனைந்த நிலையில்",
+  "replace": "சன்னி கரையில் நின்று, நல்ல சேலையின் விளிம்பு நனைந்த நிலையில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 21,
+  "why": "'We had thirty years at it before' means they had been not speaking for thirty years before, not 'பேசாமல் இருந்திருக்கிறோம்' (which is present perfect and omits 'at it')",
+  "find": "அதற்கு முன்பே முப்பது வருடம் பேசாமல் இருந்திருக்கிறோம்",
+  "replace": "அதற்கு முன்பே முப்பது வருடம் இப்படியே இருந்திருக்கிறோம்",
+  "kept": false
+ }
+]

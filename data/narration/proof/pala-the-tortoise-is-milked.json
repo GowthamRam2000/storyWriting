@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'out of the rain' means he came in from the rain, not soaked by it",
+  "find": "அவர் நேற்று இரவு மழையில் நனைந்து வந்தார்.",
+  "replace": "அவர் நேற்று இரவு மழையிலிருந்து வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'with one string on a gourd' — the gourd is the instrument body, not a string on it",
+  "find": "ஒரு சுரைக்காயில் ஒரே ஒரு கம்பி இருந்தது.",
+  "replace": "ஒரு சுரைக்காயில் ஒரே ஒரு தந்தி கட்டியிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'theirs is the one you come to' — the house, not the people",
+  "find": "அவர்கள் வீட்டுக்குத்தான் வருவார்.",
+  "replace": "அவர்கள் வீட்டுக்குத்தான் வருவீர்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'காய்களை' means unripe fruit/vegetables; tamarind pods are 'காய்' but 'பழைய காய்களை' reads as old vegetables; the English says old pods, and the same word 'புளியங்காய்' is used later",
+  "find": "பழைய காய்களை உதறினான்",
+  "replace": "பழைய புளியங்காய்களை உதறினான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'கீழ்க்கிளையில்' is the lower branch; the English says the lowest branch",
+  "find": "கீழ்க்கிளையில் ஒன்றை வைத்தார்கள்",
+  "replace": "கீழ்மோட்டுக் கிளையில் ஒன்றை வைத்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "word order changed the meaning: in the Tamil the rain falls into her mouth, but the English says she lies there with the rain falling in (on her)",
+  "find": "மழை வாய்க்குள் விழுந்துகொண்டிருந்தது. அவள் அப்படியே கிடந்தாள்.",
+  "replace": "மழை விழுந்துகொண்டிருக்க அவள் அப்படியே கிடந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'கையில் கொடுத்துக்கொண்டிருந்தார்' means handing into her hand; the English says handing up bundles to her on the roof",
+  "find": "அவர் அம்மாவுக்குக் கட்டுகளைக் கையில் கொடுத்துக்கொண்டிருந்தார்.",
+  "replace": "அவர் அம்மாவுக்குக் கட்டுகளை மேலே கொடுத்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "English idiom 'you'd never find a bucket for it' rendered word for word; means too much to fit in a bucket",
+  "find": "அதில் அவ்வளவு அதிகமாக இருக்கும், அதற்கு வாளியே கிடைக்காது?",
+  "replace": "அதில் அவ்வளவு அதிகமாக இருக்கும், ஒரு வாளியிலும் அடங்காது?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'quietly' is softly, not slowly",
+  "find": "மிகவும் மெதுவாகப் பாடினார்",
+  "replace": "மிகவும் மெல்லப் பாடினார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'with his one string' is the single string he carries, not 'that one string'",
+  "find": "பிறகு அந்த ஒரு கம்பியுடன் கரையோரமாக நடந்து போனார்.",
+  "replace": "பிறகு தன் ஒரே கம்பியுடன் கரையோரமாக நடந்து போனார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'does the others' means he performs the other plays, not 'tries'",
+  "find": "மற்றவற்றையும் பூசு முயற்சி செய்தான்.",
+  "replace": "மற்றவற்றைப் பூசு நடத்தினான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'a frog who's willing' is a frog willing to take the part, not one that is pleased",
+  "find": "ஆனால் விருப்பப்படும் தவளையை அவனால் கண்டுபிடிக்க முடியவில்லை.",
+  "replace": "ஆனால் ஒத்துக்கொள்ளும் தவளையை அவனால் கண்டுபிடிக்க முடியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'moves the mats' means she shifts them aside to make room for him to sit",
+  "find": "அம்மா பாய்களை விலக்கிக் கொடுத்தாள்.",
+  "replace": "அம்மா பாய்களை விலக்கி வைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'It's gone on for ever' is about how long it has been going on, not when it began",
+  "find": "இது என்றோ தொடங்கியது போல அவனுக்குத் தோன்றியது.",
+  "replace": "இது என்றும் முடிவில்லாமல் தொடர்வது போல அவனுக்குத் தோன்றியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'And' should be 'மேலும்', not 'ஆனால்' (but)",
+  "find": "*ஆனால் தினமும் விருந்தினர்கள் வருகிறார்கள்.*",
+  "replace": "*மேலும் தினமும் விருந்தினர்கள் வருகிறார்கள்.*",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'going at it' means eating fast, not walking",
+  "find": "இருட்டிலிருந்து நடந்து வந்தவர் சாப்பிடுவது போல வேகமாகச் சாப்பிட்டார்.",
+  "replace": "இருட்டிலிருந்தே நடந்து வந்தவர் சாப்பிடுவது போல வேகமாகச் சாப்பிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'Have you got enough there?' asks about the food in his bowl, not whether he is full",
+  "find": "\"உங்களுக்குப் போதுமா?\" என்றாள்.",
+  "replace": "\"உங்களுக்கு அங்கே போதுமான அளவு இருக்கா?\" என்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'like the time when the cow went' compares her face to that time, not to the cow's",
+  "find": "மாடு போன நேரத்தில் இருந்தது போல இருக்கும்.",
+  "replace": "மாடு போன அந்த நேரத்தில் இருந்தது போல இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'a good bowlful' means a good amount in the bowl, not a good bowl",
+  "find": "நல்ல கிண்ணம் நிறைய இருந்தது.",
+  "replace": "கிண்ணம் நிறைய நல்ல அளவு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'I feel sick' means feeling ill, not about to vomit",
+  "find": "வாந்தி வர்ற மாதிரி இருக்கு",
+  "replace": "உடம்பு சரியில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'the man with the chest' is the man with the box, not a chest pain sufferer",
+  "find": "நெஞ்சு வலிக்காரர்",
+  "replace": "பெட்டிக்காரர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'the fire' is the cooking fire, not a stove",
+  "find": "அடுப்பையே பார்த்துக்கொண்டிருந்தார்",
+  "replace": "நெருப்பையே பார்த்துக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'He doesn't think that he's ever seen her do that' is a thought, not a question",
+  "find": "கிண்ணத்துடன் அவள் உட்கார்ந்ததை அவன் எப்போதாவது பார்த்திருக்கிறானா என்று தோன்றியது",
+  "replace": "கிண்ணத்துடன் அவள் உட்கார்ந்ததை அவன் என்றும் பார்த்ததே இல்லை என்று தோன்றியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'She's got plenty of room, she tells him' — she is the one speaking",
+  "find": "அவளிடம் நிறைய இடம் இருக்கிறது என்றாள் அவள்",
+  "replace": "அவளிடம் நிறைய இடம் இருக்கிறது என்றாள் அவனிடம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'He can't have tamarinds twice' — the tamarind story, not 'the same story'",
+  "find": "ஒரே கதையை இரண்டு முறை சொல்ல முடியாது",
+  "replace": "புளியங்காயை இரண்டு முறை சாப்பிட்டதாகச் சொல்ல முடியாது",
+  "kept": true
+ }
+]

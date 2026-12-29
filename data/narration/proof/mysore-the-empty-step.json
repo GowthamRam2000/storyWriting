@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong unit: 'a hand and a half wide' is a hand's breadth, not inches",
+  "find": "அது ஒன்றரை அங்குல அகலம் இருந்தது",
+  "replace": "அது ஒன்றரை அங்குலம் அகலம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'wicked child' is a scolding, not 'clever child'",
+  "find": "கெட்டிக்காரக் குழந்தையே",
+  "replace": "கெட்ட குழந்தையே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong person: the English says Kamala was her father's sister (i.e. the speaker's father's sister), not Venkamma's father's sister",
+  "find": "கமலா வெங்கம்மாவின் தந்தையின் சகோதரி",
+  "replace": "கமலா அவள் தந்தையின் சகோதரி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'in her good silk' means her good silk sari, not 'with her good silk sari'",
+  "find": "அவள் தன் நல்ல பட்டுச் சேலையுடன் பின்வாசல் வழியாக வெளியேறினாள்",
+  "replace": "அவள் தன் நல்ல பட்டுச் சேலையைக் கட்டிக்கொண்டு பின்வாசல் வழியாக வெளியேறினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'She left him for your grandfather' means she left the player for the grandfather; the Tamil says she left him for the grandfather's sake",
+  "find": "அவனை உங்க தாத்தாவுக்காக விட்டுட்டுப் போனா",
+  "replace": "அவனை விட்டுட்டு உங்க தாத்தாவுக்குப் போயிட்டா",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'It's for the steps' means the thing is meant for the steps (to be put on them), not 'it is for the steps' as a bare statement; also 'putting them up' is putting the figures on the steps",
+  "find": "அது படிகளுக்குத்தான். நாம படிகள் போடுவோம்னு அவளுக்குத் தெரியும்",
+  "replace": "அது படிகளில் வைக்கத்தான்னு அவளுக்குத் தெரியும். நாம அதைப் படிகளில் வைப்போம்னு அவளுக்குத் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'I couldn't throw them away' — 'them' refers to the figures, and the Tamil 'அதைத் தூக்கிப் போட' is singular and means 'lift and throw'",
+  "find": "என்னால அதைத் தூக்கிப் போட முடியுமா?",
+  "replace": "என்னால அவற்றைத் தூக்கிப் போட முடியுமா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'I ran and put it back for you to find' — she put it back on the step, not 'took it and placed it'",
+  "find": "ஓடிப்போய் அதை எடுத்து, நீ கண்டுபிடிக்கிற மாதிரி வைச்சேன்",
+  "replace": "ஓடிப்போய் அதைத் திரும்பப் படியில் வைச்சேன், நீ கண்டுபிடிக்கிற மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'I've left out a sari on the back wall every year since' — 'left out' is leaving a sari out (for her), not 'விட்டு வருவேன்' (leaving and coming back)",
+  "find": "அதுக்கப்புறம் ஒவ்வொரு வருஷமும் பின்சுவர்ல ஒரு சேலையை விட்டு வருவேன்",
+  "replace": "அதுக்கப்புறம் ஒவ்வொரு வருஷமும் பின்சுவர்ல ஒரு சேலையை வெளியே வைச்சிட்டு வருவேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'looked from the one to the other' means she looked from one woman to the other, not 'looked at each other'",
+  "find": "பத்மினி ஒருத்தரை ஒருத்தர் பார்த்தாள்",
+  "replace": "பத்மினி ஒருத்தரைப் பார்த்து மற்றவரைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'where she was keeping them' is about the dolls, not about her",
+  "find": "அவை எங்கே இருக்கிறாள் என்று நினைத்துக்கொண்டிருந்தேன்",
+  "replace": "அவற்றை எங்கே வைத்திருக்கிறாள் என்று நினைத்துக்கொண்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'he wasn't using it' means he wasn't smiling; 'அதைச் சிரிக்கவில்லை' is not Tamil",
+  "find": "ஆனால் அவன் அதைச் சிரிக்கவில்லை",
+  "replace": "ஆனால் அவன் அதைப் பயன்படுத்தவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong measure: 'a hand and a half' is a hand's breadth, not an inch; and 'அவளை' (her) should be 'அவளிடமிருந்து'",
+  "find": "சிவப்புத் துணியில் அவளை விட்டு ஒன்றரை அங்குலம் தள்ளி நகர்த்தினார்",
+  "replace": "சிவப்புத் துணியில் அவளிடமிருந்து ஒன்றரை அங்குலம் தள்ளி நகர்த்தினார்",
+  "kept": true
+ }
+]

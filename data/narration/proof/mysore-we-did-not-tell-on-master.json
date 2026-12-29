@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "missing 'we' — 'எங்கள் தெரியும்' is ungrammatical; should be 'எங்களுக்குத் தெரியும்'",
+  "find": "அவருக்கு எங்கள் தெரியும் என்று தெரியாது என்று நாங்கள் நினைத்தோம்",
+  "replace": "அவருக்கு எங்களுக்குத் தெரியும் என்று தெரியாது என்று நாங்கள் நினைத்தோம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "meaning reversed: English says 'we didn't tell him that we knew', Tamil says 'we didn't tell him that he knew'",
+  "find": "அதனால் அவருக்குத் தெரியும் என்று நாங்கள் அவரிடம் சொல்லவில்லை.",
+  "replace": "அதனால் எங்களுக்குத் தெரியும் என்று நாங்கள் அவரிடம் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'We'd had no idea' means we did not know, not 'nothing was known to us' — the Tamil says 'we knew nothing about it', which is close but the English is 'we had no idea (how much work it takes)'; also 'தேவைப்பட்டது' is past tense for a general truth",
+  "find": "பள்ளி நடத்துவதற்கு மிக அதிக வேலை தேவைப்பட்டது. அதைப் பற்றி எங்களுக்கு எதுவும் தெரியாது.",
+  "replace": "பள்ளி நடத்துவதற்கு எவ்வளவு அதிக வேலை தேவை என்று எங்களுக்குத் தெரியவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'at the height of a hand' — 'ஒரு கையின் உயரத்தில்' is not natural; and 'சுவரோரமாக, படிகளின் மேல்' loses 'along by the wall and up the steps'",
+  "find": "அது அவருடைய கதவிலிருந்து சுவரோரமாக, படிகளின் மேல், ஒரு கையின் உயரத்தில் சென்றது.",
+  "replace": "அது அவருடைய கதவிலிருந்து சுவரோரமாக, படிகளின் வழியே மேலே, ஒரு கை உயரத்தில் சென்றது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'looking at each of them for exactly as long as the last' — the Tamil 'கடைசியதைப் பார்த்த அதே நேரம்' is ungrammatical and unclear",
+  "find": "அவர் வரிசையோரமாக நடந்து, தலையசைத்துக்கொண்டே, ஒவ்வொன்றையும் கடைசியதைப் பார்த்த அதே நேரம் பார்ப்பார்.",
+  "replace": "அவர் வரிசையோரமாக நடந்து, தலையசைத்துக்கொண்டே, ஒவ்வொன்றையும் முந்தையதைப் பார்த்த அதே நேரம் பார்ப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'as if it was only by the way' — 'அது வழியில் சொல்வது போல' is a word-for-word idiom that means nothing in Tamil",
+  "find": "சாதாரணக் குரலில், அது வழியில் சொல்வது போல,",
+  "replace": "சாதாரணக் குரலில், தற்செயலாகச் சொல்வது போல,",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'one of us had better do it' — 'செய்வது நல்லது என்று சொல்வார்' turns it into 'he would say it is better', mixing up who says what",
+  "find": "எங்களில் ஒருவர் அதைச் செய்வது நல்லது என்று சொல்வார்.",
+  "replace": "எங்களில் ஒருவர் அதைச் செய்வதே நல்லது என்று சொல்வார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'for it was going to be his turn on Tuesday' — 'முறை வரப்போகிறது' is not natural; 'his turn' is 'அவன் முறை'",
+  "find": "ஏனெனில் செவ்வாய்க்கிழமை அவன் முறை வரப்போகிறது.",
+  "replace": "ஏனெனில் செவ்வாய்க்கிழமை அவன் முறை வர இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'You're all coming along' means improving/progressing; 'முன்னேறிக்கொண்டு வருகிறீர்கள்' is acceptable but 'எல்லோரும்' placement is awkward",
+  "find": "\"நீங்கள் எல்லோரும் முன்னேறிக்கொண்டு வருகிறீர்கள்,\" என்றார் மாஸ்டர்.",
+  "replace": "\"நீங்கள் எல்லோரும் நல்ல முன்னேற்றம் அடைந்துகொண்டு வருகிறீர்கள்,\" என்றார் மாஸ்டர்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ஒழுங்கான மனிதர்' means 'an orderly man'; English is 'tidy' (neat in appearance)",
+  "find": "மெலிந்த, ஒழுங்கான மனிதர்",
+  "replace": "மெலிந்த, சுத்தமான தோற்றமுள்ள மனிதர்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'ஏழு ஒன்பது' is not how a sum is said; seven nines = seven times nine",
+  "find": "ஏழு ஒன்பது எவ்வளவு",
+  "replace": "ஏழு ஒன்பது முறை எவ்வளவு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'பட்டியை' means a list; the bag's strap/buckle is 'வார்ப்பட்டி'",
+  "find": "தன் பையின் பட்டியை அவிழ்த்து",
+  "replace": "தன் பையின் வார்ப்பட்டியை அவிழ்த்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'ஒரு தடவை போட்டுக்கொள்ளத்தான்' is meaningless; English is 'put a tick'",
+  "find": "ஒரு தடவை போட்டுக்கொள்ளத்தான்",
+  "replace": "ஒரு டிக் குறி போடுவதற்குத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'இருமல் போல' means 'like a cough'; English is 'sneezed'",
+  "find": "தொட்டா இருமல் போல சத்தமாகத் தும்மினான்",
+  "replace": "தொட்டா மிகச் சத்தமாகத் தும்மினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'hot' is 'சுட்ட' (burning hot); 'as if it was hot' should be 'சுடுவது போல'",
+  "find": "சுட்ட பாத்திரம் போல புத்தகத்தை எடுத்தான்",
+  "replace": "சுடுவது போல புத்தகத்தை எடுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'close black writing' means densely packed small print, not 'நெருக்கமான' (intimate)",
+  "find": "அது நெருக்கமான கறுப்பு எழுத்து.",
+  "replace": "அதில் நெருக்கமாகக் கறுப்பு எழுத்து.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'words as long as your arm' is an idiom; 'கையை விட நீளமான சொற்கள்' is literal nonsense",
+  "find": "அதில் கையை விட நீளமான சொற்கள் இருந்தன.",
+  "replace": "அதில் மிக நீளமான சொற்கள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'digging of wells' mistranslated; 'வெட்டு வதை' is wrong and meaningless",
+  "find": "'கிணறு — வெட்டு — வதைப் — பற்றி,'",
+  "replace": "'கிணறு — வெட்டு — வதைப் — பற்றி' என்பதற்குப் பதிலாக 'கிணறுகள் — வெட்டு — வதைப் — பற்றி' அல்ல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'took a run at it' means he tried again with a run-up; 'ஓட்டம் எடுத்து' is unclear",
+  "find": "பின்னால் போய், ஓட்டம் எடுத்து, மறுபடியும் முயன்றான்.",
+  "replace": "பின்னால் போய், ஓடிவந்து, மறுபடியும் முயன்றான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'On manure' is the chapter title; 'எரு — பற்றி' breaks it oddly",
+  "find": "'எரு — பற்றி,'",
+  "replace": "'எருவைப் — பற்றி,'",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'blow on the ink' means blowing on the wet ink to dry it; 'மையை ஊதினார்' is unclear",
+  "find": "மையை ஊதினார்",
+  "replace": "மையை உலர்த்த ஊதினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'adding up' means counting us up, not 'gathering'",
+  "find": "அவர் கூட்டிக்கொண்டிருப்பதைப் பார்க்க முடிந்தது",
+  "replace": "அவர் எண்ணிக்கொண்டிருப்பதைப் பார்க்க முடிந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'எங்கள் இருக்கும் பக்கம்' is ungrammatical; should be 'நாங்கள் இருந்த பக்கம்'",
+  "find": "எங்கள் இருக்கும் பக்கம் முகத்தைத் திருப்பியிருந்தார்",
+  "replace": "நாங்கள் இருந்த பக்கம் முகத்தைத் திருப்பியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "put it down here means write it down, not write and keep",
+  "find": "இதை நான் எழுதி வைக்க வேண்டும்",
+  "replace": "இதை நான் எழுத வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "Dodda is a name, not a verb; 'heard Dodda' means heard Dodda speak",
+  "find": "தொட்டா வாசித்ததைக் கேட்டீர்களா",
+  "replace": "தொட்டா பேசியதைக் கேட்டீர்களா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the inspector wrote it down, not the teacher; 'he said' refers to the inspector",
+  "find": "இப்படித் தவறு போலத் தோன்றும் ஒன்றைத் தான் ஒருபோதும் எழுதியதில்லை என்றார்",
+  "replace": "இப்படித் தவறு போலத் தோன்றும் ஒன்றைத் தான் ஒருபோதும் எழுதியதில்லை என்றார் ஆய்வாளர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "they took back the field, not bought it back",
+  "find": "நிலத்தைத் திரும்ப வாங்கிக்கொண்டார்கள்",
+  "replace": "நிலத்தைத் திரும்பப் பிடுங்கிக்கொண்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "settled the rice means arranged who would give rice, not decided the rice",
+  "find": "எங்கள் அம்மாக்கள் அரிசியை முடிவு செய்தார்கள்",
+  "replace": "எங்கள் அம்மாக்கள் அரிசி விஷயத்தை முடிவு செய்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "the best class I ever had means the best class he had ever taught, not the best he had seen",
+  "find": "நான் பார்த்த சிறந்த வகுப்பு அது",
+  "replace": "நான் நடத்திய சிறந்த வகுப்பு அது",
+  "kept": true
+ }
+]

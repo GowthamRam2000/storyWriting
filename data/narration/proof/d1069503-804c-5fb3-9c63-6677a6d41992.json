@@ -1,0 +1,202 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "word order: he put it over his head with his bad hand before he remembered",
+  "find": "தன் கெட்ட கையால் அதைத் தலைக்கு மேல் கொண்டு போய்விடுவான், பிறகுதான் நினைவு வரும்",
+  "replace": "நினைவு வருவதற்கு முன்பே தன் கெட்ட கையால் அதைத் தலைக்கு மேல் கொண்டு போய்விடுவான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "subject missing: she asked him to reach her down the pot",
+  "find": "பெரிய பானையை எடுத்துத் தரச் சொன்னாள்",
+  "replace": "பெரிய பானையை எடுத்துத் தரும்படி அவனிடம் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "English is 'What are you?' not 'What are you doing?'",
+  "find": "\"நீ என்ன செய்றே?\" என்றாள் அக்கம்மா",
+  "replace": "\"நீ என்ன?\" என்றாள் அக்கம்மா",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'shoulders' here means shoulders (joints) she set back, not people",
+  "find": "நகரத்தில் யாரை விடவும் அதிக தோள்களை அவள் சரிசெய்திருக்கிறாள்",
+  "replace": "நகரத்தில் யாரை விடவும் அதிக தோள்களை அவள் சரிசெய்து வைத்திருக்கிறாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'He ought to rest it' refers to his arm, not the flask",
+  "find": "\"இது ஓய்வெடுக்கணும்,\" என்றாள்",
+  "replace": "\"இதை ஓய்வெடுக்க விடணும்,\" என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'putting it on' means pretending, not acting in general; 'lying about' means idling, not lying down",
+  "find": "பயத்துனாலதான் இப்படி நடிக்கிறே!",
+  "replace": "பயத்துனாலதான் இப்படி நடிக்கிறே! பயந்திருக்கேன்னு நடிக்கிறே!",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'lying about' is idling, not lying in the sun",
+  "find": "நீயோ வெயில்ல கிடந்து கையை",
+  "replace": "நீயோ சும்மா சுற்றிக்கிட்டு கையை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'hit him in the eye with his fist' — the Tamil says 'struck with the hand' and loses 'in the eye'",
+  "find": "மல்லய்யா அவன் கண்ணுல குத்தினான், கையால,",
+  "replace": "மல்லய்யா தன் முஷ்டியால் அவன் கண்ணில் அடித்தான்,",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'finished with the walls' means finished working on the walls, not talking to them",
+  "find": "அப்பா சுவர்களோட பேசி முடிக்கிற வரைக்கும் காத்திருந்தாள்.",
+  "replace": "அப்பா சுவர்களை வேலை செய்து முடிக்கிற வரைக்கும் காத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'running it through his fingers' is letting the earth slip through his fingers, not playing with it",
+  "find": "மண்ணை விரல்களுக்கு இடையே விட்டு விளையாடிக்கொண்டிருந்தார்.",
+  "replace": "மண்ணை விரல்களுக்கு இடையே விட்டு விட்டுக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'She couldn't feel her feet' means her feet went numb, not that she couldn't see them",
+  "find": "கால்களே தெரியவில்லை",
+  "replace": "கால்களே உணர முடியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'Go under him' is a wrestling instruction: get beneath him, not 'go under' as a separate command; the Tamil repeats 'கீழே போ' wrongly",
+  "find": "கீழே போ. அவன் கீழே போ, இப்போ,",
+  "replace": "அவன் கீழே போ. இப்போ அவன் கீழே போ,",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'suck in his breath' is இழுத்து விடவில்லை (let out), should be இழுத்துக்கொள்ளவில்லை",
+  "find": "காற்றை இழுத்து விடவில்லை, எதையும் பிடித்துக்கொள்ளவில்லை",
+  "replace": "மூச்சை இழுத்துக்கொள்ளவில்லை, எதையும் பிடித்துக்கொள்ளவில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'hold him down' is அடக்கிப் பிடிக்க, not 'needed' — Father and three others held him down",
+  "find": "அவனை அடக்கிப் பிடிக்க அப்பாவும் மற்றவர்களில் மூன்று பேரும் தேவைப்பட்டார்கள்",
+  "replace": "அவனை அடக்கிப் பிடிக்க அப்பாவும் மற்றவர்களில் மூன்று பேரும் வேண்டியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'sat back on her heels' means she sat back on her heels, not leaned on them",
+  "find": "குதிகால்களில் சாய்ந்து உட்கார்ந்தாள்",
+  "replace": "குதிகால்களின் மேல் சாய்ந்து உட்கார்ந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'That was his right' means the right arm, not 'the cloth was his right hand'",
+  "find": "\"துணி கட்டியிருந்தது அவனோட வலது கை,\" என்றார் அப்பா. \"இது இடது.\"",
+  "replace": "\"துணி கட்டியிருந்தது அவனோட வலது கை,\" என்றார் அப்பா. \"இப்போ இது இடது கை.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I threw him' — she threw him into the pit, not 'threw him away'",
+  "find": "குழியில போய் அவனைத் தூக்கி வீசினேன்",
+  "replace": "குழியில போய் அவனைத் தூக்கிப் போட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'crossed it off' is 'கோட்டி விட்டார்கள்' — wrong word; should be 'கோடிட்டு விட்டார்கள்'",
+  "find": "அதை அவர்கள் கோட்டி விட்டார்கள்",
+  "replace": "அதை அவர்கள் கோடிட்டு விட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'had been given a man from the hills' — the man was given to Mallayya as his opponent, not 'போட்டியாகக் கொடுக்கப்பட்டான்'",
+  "find": "மல்லய்யாவுக்கு மலைப்பகுதியிலிருந்து ஒருவன் போட்டியாகக் கொடுக்கப்பட்டான்",
+  "replace": "மல்லய்யாவுக்கு மலைப்பகுதியிலிருந்து ஒருவன் கொடுக்கப்பட்டான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'did the boards' is 'பலகைகளைச் செய்தாள்' — she oiled/rubbed the boards, not made them",
+  "find": "வழக்கம்போல பலகைகளைச் செய்தாள்",
+  "replace": "வழக்கம்போல பலகைகளைத் தேய்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'with his arm across him in the sling' — 'கையைத் தொங்குப் போட்டு மார்போடு கட்டியிருந்தான்' is not natural; the arm is bound across the chest in a sling",
+  "find": "கையைத் தொங்குப் போட்டு மார்போடு கட்டியிருந்தான்",
+  "replace": "கையை மார்போடு கட்டித் தொங்கப் போட்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He was putting on weight' — 'உடல் கொஞ்சம் கொஞ்சமாகக் கனக்கத் தொடங்கியிருந்தது' adds 'slowly' and loses the subject; simpler: he was gaining weight",
+  "find": "உடல் கொஞ்சம் கொஞ்சமாகக் கனக்கத் தொடங்கியிருந்தது",
+  "replace": "அவன் உடல் கனக்கத் தொடங்கியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the ball of the right one' is the ball of the foot, not 'அடிப்பாகம்' (sole)",
+  "find": "வலது காலின் அடிப்பாகம்",
+  "replace": "வலது காலின் அடிக்கால் பகுதி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'over the sling' means looking past/over the sling, not 'தொங்கு போட்ட கையின் வழியாக'",
+  "find": "ஹம்பா தொங்கு போட்ட கையின் வழியாக அவளைப் பார்த்தான்",
+  "replace": "ஹம்பா தொங்கு போட்ட கையின் மேலாக அவளைப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'Which foot did you go in on?' — 'காலை வச்சு உள்ளே போனே' is unclear; it means which foot did you step in with",
+  "find": "நீ எந்தக் காலை வச்சு உள்ளே போனே?",
+  "replace": "நீ எந்தக் காலை முன்னே வச்சு உள்ளே போனே?",
+  "kept": true
+ }
+]

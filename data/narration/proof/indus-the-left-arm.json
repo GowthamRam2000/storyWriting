@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "missing verb 'எடுத்தது'",
+  "find": "இந்த ஒன்று அவருக்கு ஒன்பது நாள் எடுத்தது",
+  "replace": "இந்த ஒன்று அவருக்கு ஒன்பது நாள் எடுத்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'twist' is the spiral/twist of the shell, not 'திருகல்' (a screw)",
+  "find": "நடுவில் இருக்கும் திருகலை உடைத்து எடுப்பீர்கள்",
+  "replace": "நடுவில் இருக்கும் சுருளை உடைத்து எடுப்பீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'where the shell had begun to turn in on itself' — the shell curls inward there, not shrinks",
+  "find": "அங்கே சிப்பி தானாக உள்ளே சுருங்கத் தொடங்கியிருக்கும்",
+  "replace": "அங்கே சிப்பி தானாக உள்ளே சுருளத் தொடங்கியிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'put in the ground' is burial, not 'தரையில போடும்போது'",
+  "find": "அவளை தரையில போடும்போது",
+  "replace": "அவளைப் புதைக்கும்போது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'sawing' is cutting with a saw, not playing it",
+  "find": "ரம்பம் வாசித்துக்கொண்டிருந்தார்",
+  "replace": "ரம்பத்தால் அறுத்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'Is there any message?' is a question, not a request to say something",
+  "find": "\"ஏதாவது செய்தி சொல்லணுமா?\"",
+  "replace": "\"ஏதாவது செய்தி இருக்கா?\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'set hard' means hardened, not turned to stone",
+  "find": "அது கல்லாகக் கெட்டிப்பட்டுப்போய்விட்டது",
+  "replace": "அது கெட்டியாகிவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'twist' is the spiral coil, already fixed as சுருள் on an earlier page",
+  "find": "நடுவில் இருந்த திருகலை உடைத்து எடுத்தார்",
+  "replace": "நடுவில் இருந்த சுருளை உடைத்து எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'plain' means simple/unadorned, not empty; 'வெறுமையான' means empty",
+  "find": "வெறுமையான ஒன்று கேட்டிருந்தாள். அவர் அதை வெறுமையாக்கினார். அவர் எவ்வளவு வெறுமையாக்கினார் என்றால்",
+  "replace": "எளிமையான ஒன்று கேட்டிருந்தாள். அவர் அதை எளிமையாக்கினார். அவர் எவ்வளவு எளிமையாக்கினார் என்றால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'grew out of it' means she outgrew the ring, not that it tightened",
+  "find": "வளர்ந்து அது இறுகிப்போகும் வரை அதை அணிந்திருந்தாள்",
+  "replace": "அது அவளுக்குப் பொருந்தாத அளவுக்கு அவள் வளரும் வரை அதை அணிந்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'kink' is a bend/twist, not crookedness; 'கோணல்' is wrong here",
+  "find": "அது கோணலின் மேலே இருக்கும் அம்புக்குறி",
+  "replace": "அது வளைவின் மேலே இருக்கும் அம்புக்குறி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'took the cloth away out of his hand' — 'பிடுங்கிக்கொண்டாள்' is rough; she gently took it",
+  "find": "அவர் கையிலிருந்த துணியை அவள் பிடுங்கிக்கொண்டாள்",
+  "replace": "அவர் கையிலிருந்த துணியை அவள் மெதுவாக வாங்கிக்கொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'மூச்சுக்குழாயில்' means windpipe; 'under his breath' is மெல்ல/முணுமுணுப்பாக",
+  "find": "வழியில் மூச்சுக்குழாயில் முணுமுணுத்துப் பார்த்தார்",
+  "replace": "வழியில் மெல்ல முணுமுணுத்துப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'மாட்டுச் சாணத்தின் வாசனை' is dung smell; English is cattle smell",
+  "find": "மாட்டுச் சாணத்தின் வாசனை",
+  "replace": "மாட்டு வாசனை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'நேத்திக்கு முந்தின நாள்' is not natural; 'day before yesterday' is முந்தா நாள்",
+  "find": "நேத்திக்கு முந்தின நாள்",
+  "replace": "முந்தா நாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'வெயில் அதிகம்' is sunshine; English is 'It's been hot'",
+  "find": "வெயில் அதிகம்",
+  "replace": "வெப்பம் அதிகம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'சில்லு' is a chip of stone/coin; a chip in a pot is 'உடைந்த விளிம்பு'",
+  "find": "ஒன்றில் ஒரு சில்லு உடைந்திருந்தது",
+  "replace": "ஒன்றின் விளிம்பு உடைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong pronoun: Elin is a girl, 'him' is Obu; 'எலின் ... இருந்தாள்' then 'அவரை' refers to him wrongly",
+  "find": "எலின் குளிர்ந்த அறையில் இருந்தாள். ஒரு பாயில், தூய்மையான துணியில். அவரை மட்டும் உள்ளே போக விட்டார்கள்.",
+  "replace": "எலின் குளிர்ந்த அறையில் இருந்தாள். ஒரு பாயில், தூய்மையான துணியில். அவளை மட்டும் உள்ளே போக விட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'stuck up' (hair standing up) mistranslated as 'சிலிர்த்து' (bristling); it should be standing up",
+  "find": "எப்போதும் அங்கேதான் முடி சிலிர்த்து நின்றது.",
+  "replace": "எப்போதும் அங்கேதான் முடி நிமிர்ந்து நின்றது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'digging with it' — 'அதனால்' wrongly makes the hand the cause; should be 'அதைக் கொண்டு'",
+  "find": "அதனால் அவள் தோண்டியிருந்தாள், பால் கறந்திருந்தாள், பதினாறு வருஷம் பானைகளைத் தூக்கியிருந்தாள்.",
+  "replace": "அதைக் கொண்டு அவள் தோண்டியிருந்தாள், பால் கறந்திருந்தாள், பதினாறு வருஷம் பானைகளைத் தூக்கியிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'It wasn't a matter of turning it' mistranslated as 'திருப்புவதில் பிரச்சினை இல்லை' (no problem in turning)",
+  "find": "திருப்புவதில் பிரச்சினை இல்லை.",
+  "replace": "திருப்புவதில் பிரச்சினை இல்லை என்பதல்ல.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'வளையத்தை' (the ring) is wrong here; the English says 'it' — the arrowhead she took from his hand",
+  "find": "அவர் கையிலிருந்து வளையத்தை எடுத்து",
+  "replace": "அவர் கையிலிருந்து அதை எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'அவகிட்ட' is spoken; the girl's line is fine, but 'வளையல்' (bangle) should be 'வளையம்' (ring) to match the story",
+  "find": "குழந்தைக்கான வளையல் அது",
+  "replace": "குழந்தைக்கான வளையம் அது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'கையால் தொட்டுத் தொட்டு' means 'by touching repeatedly'; the English is 'brown with handling'",
+  "find": "கையால் தொட்டுத் தொட்டு அது பழுப்பேறியிருந்தது",
+  "replace": "கையால் அதிகம் தொட்டதால் அது பழுப்பேறியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'சில்லு உடைந்த பானை' — earlier fix used 'விளிம்பு உடைந்த' for the chipped pot; keep one word",
+  "find": "சில்லு உடைந்த பானை அவள் கைக்குப் பக்கத்தில்",
+  "replace": "விளிம்பு உடைந்த பானை அவள் கைக்குப் பக்கத்தில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'கரடுமுரடான வளையம்' — the English says 'the lumpy one' (the ring), and 'கரடுமுரடான' means rough; 'கட்டிக் கட்டியான' matches paragraph 1",
+  "find": "கரடுமுரடான வளையம் அவள் மணிக்கட்டுக்குப் பக்கத்தில்",
+  "replace": "கட்டிக் கட்டியான வளையம் அவள் மணிக்கட்டுக்குப் பக்கத்தில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'மேசையில்' — the English says 'on the bench'",
+  "find": "மேசையில் ஒரு சிப்பி இருந்தது",
+  "replace": "பெஞ்சில் ஒரு சிப்பி இருந்தது",
+  "kept": true
+ }
+]

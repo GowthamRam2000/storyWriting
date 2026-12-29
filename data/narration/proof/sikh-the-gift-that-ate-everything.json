@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the village says to put down the beans; the Tamil wrongly says 'him too'",
+  "find": "அவர்கள் அவரையும் சொல்கிறார்கள், அவரையும் பட்டியலில் போடச் சொல்கிறார்கள்.",
+  "replace": "அவர்கள் அவையையும் பட்டியலில் போடச் சொல்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "jowar is sorghum, not maize (சோளம்)",
+  "find": "நான்கு வண்டிகள் பச்சைச் சோளம்",
+  "replace": "நான்கு வண்டிகள் பச்சை ஜோவார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the tank went down by a hand means the water level dropped by a hand's breadth",
+  "find": "தொட்டியில் தண்ணீர் ஒரு கை அளவு குறைந்தது",
+  "replace": "தொட்டியின் தண்ணீர் ஒரு கை அளவு இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "added 'என்று சொல்கிறார்' not in the English",
+  "find": "அதை நீங்கள் கழித்துவிடலாம் என்று சொல்கிறார்.",
+  "replace": "அதை நீங்கள் கழித்துவிடலாம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong animal: the grey one is a bullock, not a horse",
+  "find": "சாம்பல் நிறக் குதிரையின் அடியில்",
+  "replace": "சாம்பல் நிற மாட்டின் அடியில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'between their ears' means between the two ears, not between the ears of different animals",
+  "find": "காதுகளுக்கு நடுவே இறகுகள் வைத்தீர்கள்",
+  "replace": "இரு காதுகளுக்கும் நடுவே இறகுகள் வைத்தீர்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'where they come from' is the place they came from, not where they were born",
+  "find": "அவை பிறந்த இடத்தில்",
+  "replace": "அவை வந்த இடத்தில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'he pressed too hard' means he pressed the thumb too hard, not that his pressure became too much",
+  "find": "அவர் அழுத்தம் அதிகமாகிவிட்டது",
+  "replace": "அவர் அதிகமாக அழுத்திவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'down to the last bean' means down to the last grain; 'அவரை' is a bean, not a grain",
+  "find": "கடைசி அவரை வரைக்கும்",
+  "replace": "கடைசி மணி வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'twenty-three pairs' — the Tamil says 'இருபத்து மூன்று ஜோடி இருந்தது' with wrong verb agreement; 'இருந்தன'",
+  "find": "இருபத்து மூன்று ஜோடி இருந்தது",
+  "replace": "இருபத்து மூன்று ஜோடி இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'putting it in' means putting it in the letter, not in a list; 'பட்டியலில்' is wrong here",
+  "find": "இதை நான் பட்டியலில் போடுவது தலைவருக்குத் தெரியாது",
+  "replace": "இதை நான் கடிதத்தில் சேர்ப்பது தலைவருக்குத் தெரியாது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'தொழுவ அலுவலகம்' is not a Tamil word; the office of the stables is 'தொழுவத்தின் அலுவலகம்'",
+  "find": "தொழுவ அலுவலகத்திலிருந்து",
+  "replace": "தொழுவத்தின் அலுவலகத்திலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'பதினைந்து ஜோடி மாடுகள்' — the English says 'fifteen pairs', i.e. fifteen yoke-pairs of bullocks, not fifteen pairs of bullocks; and the earlier pages use 'ஜோடி' for the yoke-pairs",
+  "find": "இங்கே பதினைந்து ஜோடி மாடுகள் ஒரு வாரமாக",
+  "replace": "இங்கே பதினைந்து ஜோடி ஒரு வாரமாக",
+  "kept": false
+ }
+]

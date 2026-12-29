@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'You don't know me from a crow' means you have no reason to trust me, not that a crow doesn't know me",
+  "find": "என்னை உங்களுக்குக் காக்கைக்கும் தெரியாது",
+  "replace": "என்னை உங்களுக்கு எதுவுமே தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "added 'your sister' — the English says 'I'd never hear the last of it', not that the sister would scold",
+  "find": "இதைத் தொலைச்சிட்டா என் தங்கை என்னை விடமாட்டா",
+  "replace": "இதைத் தொலைச்சிட்டா அதைப் பற்றிப் பேச்சு முடியவே முடியாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English says 'We'd had two more customers when the old lady came' — the Tamil says 'we saw two more customers', losing the 'when she came' link",
+  "find": "இன்னும் இரண்டு வாடிக்கையாளர்களைப் பார்த்தோம். அப்போது அந்த வயதான பெண் வந்தாள்.",
+  "replace": "இன்னும் இரண்டு வாடிக்கையாளர்கள் வந்திருந்தார்கள். அப்போது அந்த வயதான பெண் வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'the week that we were married' means the week of their wedding, not 'the week he got married' — but the bigger error is 'எட்டு எடைக்கற்கள்' for 'eight weights'; also 'உலகத்தில் வேறு எதிலும் அவை செய்யப்படவில்லை' says they were not made of anything else, whereas the English says there is nothing else in the world they are made from",
+  "find": "எட்டு எடைக்கற்கள். உலகத்தில் வேறு எதிலும் அவை செய்யப்படவில்லை.",
+  "replace": "எட்டு எடைகள். உலகத்தில் வேறு எந்தப் பொருளிலும் அவை செய்யப்படவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'You'll tell him, won't you, when he comes?' — the Tamil 'சொல்வீங்க, இல்லையா?' is fine, but 'உங்களுக்கு எவ்வளவு நேர்மையான முகம்' is not natural Tamil for 'You've such an honest face'",
+  "find": "உங்களுக்கு எவ்வளவு நேர்மையான முகம்.",
+  "replace": "உங்கள் முகம் எவ்வளவு நேர்மையாக இருக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "English says 'all hot' (from running), not 'sweating in the sun'",
+  "find": "வெயிலில் வேர்த்து",
+  "replace": "வேர்த்துப் போய்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "subject missing; 'he' became doubtful",
+  "find": "சந்தேகம் வந்துவிட்டது. காதைச் சொறிந்தார்.",
+  "replace": "அவருக்குச் சந்தேகம் வந்துவிட்டது. காதைச் சொறிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "English says 'he couldn't do it' (sell), not 'couldn't give'",
+  "find": "ஐந்துக்கு அவரால் தர முடியவில்லை. பத்துக்கும் முடியவில்லை.",
+  "replace": "ஐந்துக்கு அவரால் விற்க முடியவில்லை. பத்துக்கும் முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 16,
+  "why": "Tamil needs a case ending: 'எங்கள் நாற்பதை' is ungrammatical",
+  "find": "எங்கள் நாற்பதை சிவப்புப் பையில் போட்டார்.",
+  "replace": "எங்கள் நாற்பதைச் சிவப்புப் பையில் போட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'He wouldn't let himself run' means he held himself back from running; the Tamil reads as if he did not permit someone else",
+  "find": "ஓட அனுமதிக்கவில்லை தன்னை",
+  "replace": "தன்னை ஓட விடவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'He'd been two short' means he was short by two, not that he gave two less",
+  "find": "அவர் இரண்டு குறைவாகக் கொடுத்தார்",
+  "replace": "அவரிடம் இரண்டு குறைவாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'It wasn't ten' means the shortfall was not ten; the Tamil says 'if it had been ten short'",
+  "find": "பத்துக் குறைவாக இருந்திருந்தால், துணியைத் திரும்ப வைக்கச் சொல்லியிருப்பீர்கள்.",
+  "replace": "பத்துக் குறைவாக இருந்திருக்காது, இருந்திருந்தால் துணியைத் திரும்ப வைக்கச் சொல்லியிருப்பீர்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'It wasn't none' means there was some shortfall; 'சுத்தமாகக் குறைவில்லை' says there was no shortfall at all",
+  "find": "சுத்தமாகக் குறைவில்லை.",
+  "replace": "குறைவே இல்லை என்பதும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'She'd come inside the hour' means she would come within the hour; the Tamil says she came",
+  "find": "அவள் ஒரு மணி நேரத்துக்குள் வந்தாள்.",
+  "replace": "அவள் ஒரு மணி நேரத்துக்குள் வந்துவிடுவாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'We'd given it to them' — the Tamil past tense is right, but 'கொடுத்தோம்' should be 'கொடுத்திருந்தோம்' to match 'had given'",
+  "find": "நாங்கள்தான் அவர்களுக்குக் *கொடுத்தோம்*.",
+  "replace": "நாங்கள்தான் அவர்களுக்குக் *கொடுத்திருந்தோம்*.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'flax' is ஆளி, not ஆளி விதை (flaxseed)",
+  "find": "ஆளி விதையில் போட்டுவிட்டேன்",
+  "replace": "ஆளியில் போட்டுவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'each other's awnings' means one another's awnings; the Tamil says everyone entered one person's shed",
+  "find": "எல்லோரும் ஒருவர் கொட்டகையில் ஒருவர் புகுந்து",
+  "replace": "எல்லோரும் ஒருவர் கொட்டகையில் மற்றவர் புகுந்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I'm no good at explaining' means I am bad at explaining, not that I am not a bad person",
+  "find": "விளக்கம் சொல்வதில் நான் ஒன்றும் கெட்டவள் அல்ல",
+  "replace": "விளக்கம் சொல்வதில் நான் ஒன்றும் சோற்றுக்கு உதவமாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'Well' is a hesitant pause, not 'அப்பாடா' (relief)",
+  "find": "\"அப்பாடா\" என்றார்",
+  "replace": "\"அப்படியா\" என்றார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'putting it into the pans' — the guard is weighing things in his mind, not literally; and 'first one thing and then the other' is missing",
+  "find": "ஒன்றை முதல் தட்டிலும் மற்றொன்றை இரண்டாவது தட்டிலும் போட்டுப் பார்ப்பது எனக்குத் தெரிந்தது",
+  "replace": "ஒன்றை முதல் தட்டிலும் மற்றொன்றை இரண்டாவது தட்டிலும் போட்டுப் பார்ப்பது போல அவர் மனதில் அளந்து பார்ப்பது எனக்குத் தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'That was the winter' — the Tamil reads as if the forty was the winter",
+  "find": "அதுதான் குளிர்காலம்.",
+  "replace": "அது குளிர்காலம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'I'd have known, that morning' — the Tamil has no subject and reads oddly",
+  "find": "அன்று காலையில் தெரிந்திருக்கும்.",
+  "replace": "அன்று காலையில் எனக்குத் தெரிந்திருக்கும்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says 'if I caught one', not 'if anyone was caught'",
+  "find": "யாராவது ரத்தினங்களோடு பிடிபட்டால்",
+  "replace": "ரத்தினங்களோடு ஒருவனை நான் பிடித்தால்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "the English says 'the leader', not 'the bullock walking in front'",
+  "find": "முன்னால் நடக்கிற காளைக்கு இரண்டாவது ஒன்று உண்டு",
+  "replace": "தலைமைக் காளைக்கு இரண்டாவது ஒன்று உண்டு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong tense: 'had put' is past perfect, not 'was keeping'",
+  "find": "அப்பா முதல் மூட்டையை தராசில் வைத்திருந்தார்",
+  "replace": "அப்பா முதல் மூட்டையைத் தராசில் வைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "English 'Eat your rice' left out; only 'Eat' is there",
+  "find": "\"சாப்பிடு\" என்றார் அப்பா.",
+  "replace": "\"சோறு சாப்பிடு\" என்றார் அப்பா.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'naturally' translated word for word as இயற்கையாகவே, which means 'by nature' and sounds odd here",
+  "find": "இயற்கையாகவே",
+  "replace": "இயல்பாகவே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'trains' (mule trains) mistranslated as வண்டிகள் (carts); the cart of hay is a separate thing",
+  "find": "பணம் கட்டிய பிறகு வண்டிகள் நேராகப் போவதில்லை.",
+  "replace": "பணம் கட்டிய பிறகு கோவேறு கழுதைகள் நேராகப் போவதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "typo: ஏபென் should be ஏறென் (just risen)",
+  "find": "அதன் மேல் சூரியன் ஏபென் கிளம்பியிருந்தது",
+  "replace": "அதன் மேல் சூரியன் ஏறென் கிளம்பியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'took up some more from the river' — he took wet black sand from the river; 'மறுபடி கையை விட்டு' is unclear, should be 'மறுபடி கையை விட்டு' → 'மறுபடியும் கையை விட்டு'",
+  "find": "மறுபடி கையை விட்டு ஆற்றிலிருந்து",
+  "replace": "மறுபடியும் கையை விட்டு ஆற்றிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'I had him!' means 'I caught him' — 'அவன் என்னிடம் மாட்டிக்கொண்டான்' is fine; 'ரத்தினங்களைப் பற்றி கொஞ்சம்' sandhi: 'பற்றிக் கொஞ்சம்'",
+  "find": "ரத்தினங்களைப் பற்றி கொஞ்சம் வருத்தம் இருந்தது",
+  "replace": "ரத்தினங்களைப் பற்றிக் கொஞ்சம் வருத்தம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'about as long as my arm' — 'என் கை நீளத்தில்' means hand-length, should be 'என் கையின் நீளத்தில்' or 'என் கை அளவு'; also 'இருபது இருக்கும்' is fine",
+  "find": "என் கை நீளத்தில் இருந்தன",
+  "replace": "என் கை நீளம் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'a million' is exaggerated but 'ஒரு லட்சம்' is a different number; also 'things that grow on them' means the berries growing on the vines",
+  "find": "அவற்றில் விளையும் பொருள்களை நான் ஒரு லட்சம் தடவை எடை போட்டிருப்பேன்",
+  "replace": "அவற்றில் விளையும் பொருள்களை நான் பத்து லட்சம் தடவை எடை போட்டிருப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'as if it might be hurt' — 'காயப்பட்டிருக்குமோ என்று பயந்து' adds 'fearing' and reads as if the bundle was wounded",
+  "find": "கட்டு காயப்பட்டிருக்குமோ என்று பயந்து அதைத் திருப்பிப் பார்த்தான்",
+  "replace": "கட்டு காயப்பட்டிருக்குமோ என்பது போல அதைத் திருப்பிப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'a lord' is a big man, not 'பெரிய மனுஷன்' (an elder); 'his plant' should be 'அவன் செடி'",
+  "find": "அந்தக் கடற்கரையில ஒரு பெரிய மனுஷன் இருக்கான். அவன் தாத்தா இதுல செல்வந்தன் ஆனான், அவன் அப்பா இன்னும் செல்வந்தன் ஆனான். இது என்னுடையதுன்னு சொல்றான், இது என் செடின்னு சொல்றான்.",
+  "replace": "அந்தக் கடற்கரையில ஒரு பெரிய பிரபு இருக்கான். அவன் தாத்தா இதுல செல்வந்தன் ஆனான், அவன் அப்பா இன்னும் செல்வந்தன் ஆனான். இது என்னுடையதுன்னு சொல்றான், இது என் செடின்னு சொல்றான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'mean little stuff' means poor, worthless stuff, not 'சாதாரண சிறிய பொருள்'",
+  "find": "ஆனால் அது சாதாரண சிறிய பொருள், யாரும் இலவசமாகக் கூட வாங்க மாட்டார்கள்",
+  "replace": "ஆனால் அது அற்பமான சிறிய பொருள், யாரும் இலவசமாகக் கூட வாங்க மாட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'walk in front of a bullock' — the bullock is the one that pulls the plough, so 'காளையின் முன்னால்' is the wrong direction",
+  "find": "அப்புறம் இனி யாரும் காளையின் முன்னால் நடக்க வேண்டியதில்லை",
+  "replace": "அப்புறம் இனி யாரும் காளையை முன்னால் வைத்து நடக்க வேண்டியதில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'that lord' should match the earlier fix 'பிரபு', not 'பெரிய மனுஷன்'",
+  "find": "அந்தப் பெரிய மனுஷன் அதைப் பற்றி என்ன செய்வார் என்று அவருக்கும் தெரியும்",
+  "replace": "அந்தப் பிரபு அதைப் பற்றி என்ன செய்வார் என்று அவருக்கும் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'more or less' means 'குறையொன்றுமில்லாமல் அல்லது குறைவாக' — 'குறையொன்றுமில்லை' means 'nothing lacking', wrong meaning",
+  "find": "ஒரு மூட்டை, மிளகு, குறையொன்றுமில்லை",
+  "replace": "ஒரு மூட்டை, மிளகு, கொஞ்சம் குறைவாகவோ அதிகமாகவோ",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'read his ledger after him' means check his accounts after him, not read behind him",
+  "find": "அப்பா எழுதியதைப் பின்னால் படித்துப் பார்ப்பார்",
+  "replace": "அப்பா எழுதிய கணக்கை அவருக்குப் பிறகு சரிபார்ப்பார்",
+  "kept": true
+ }
+]

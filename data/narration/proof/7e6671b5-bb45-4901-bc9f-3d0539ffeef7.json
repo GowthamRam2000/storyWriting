@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'a frown on his face' is a scowl, not a sneer",
+  "find": "முகத்தில் சுளிப்போடு",
+  "replace": "முகத்தில் சிடுசிடுப்போடு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'ride three days' means travel on horseback for three days, not ride to get here",
+  "find": "ஒருவன் இங்கே வர மூன்று நாள் குதிரை சவாரி செய்து வருவான்",
+  "replace": "ஒருவன் மூன்று நாள் குதிரை சவாரி செய்து இங்கே வருவான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'two patches' means two pieces sewn on as patches, not 'two pieces'",
+  "find": "இரண்டு துண்டுகள் போட்ட ஒரு சேணப்பையும்",
+  "replace": "இரண்டு துண்டுகள் ஒட்டு வைத்த ஒரு சேணப்பையும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'tent-peg' is a tent peg, not a tent spike used for sewing; the patch looked as if it had been done with a tent-peg",
+  "find": "அவருடையது கூடார முளையால் தைத்தது போல இருந்தது.",
+  "replace": "அவருடையது கூடார ஆப்பால் தைத்தது போல இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'He asked me to read it over to him' means he asked me to read it aloud to him, not to read it to myself",
+  "find": "அதை எனக்கே படித்துக் காட்டச் சொன்னார்.",
+  "replace": "அதை அவருக்குப் படித்துக் காட்டச் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'You said you'd had it read to you three times' means someone read it to her three times, not that she asked for it to be read three times",
+  "find": "அதை மூன்று தடவை படித்துக் காட்டச் சொன்னீர்கள்,",
+  "replace": "அதை உங்களுக்கு மூன்று தடவை படித்துக் காட்டியதாகவும்,",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'it made him feel ill' means it made him feel sick, not that reading it would cause an allergy",
+  "find": "போலாவுக்கு அதைப் படித்தால் உடம்புக்கு ஒவ்வாமை வரும் என்றான்.",
+  "replace": "அதைக் கேட்டால் போலாவுக்கு உடம்பு சரியில்லாமல் போகும் என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'வழி கேட்டது' means 'asked the way'; the English is that the cavalry wanted to get past",
+  "find": "ஒரு படை வீரர்களின் கூட்டம் வழி கேட்டது",
+  "replace": "ஒரு படை வீரர்களின் கூட்டம் வழியைக் கடந்து போக முயன்றுகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'அவர் பொருட்களை அங்கேதான் வைத்திருப்பார்' is a general statement; the English is 'where he kept things'",
+  "find": "அவர் பொருட்களை அங்கேதான் வைத்திருப்பார்",
+  "replace": "அவர் பொருட்களை வைத்திருந்த இடம் அது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'ஒன்பது வருடத்தில்' should be 'ஒன்பது வருடங்களில்' for 'in nine years'",
+  "find": "ஒன்பது வருடத்தில் என்னிடம் ஒரு வார்த்தை கூடச் சொன்னதில்லை",
+  "replace": "ஒன்பது வருடங்களில் என்னிடம் ஒரு வார்த்தை கூடச் சொன்னதில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'I'd want to know' is about her wanting to know, not 'if I had one'",
+  "find": "எனக்கு இருந்தால் தெரிந்துகொள்ள விரும்புவேன்.",
+  "replace": "எனக்கு இருந்தால் நானும் தெரிந்துகொள்ள விரும்புவேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'sounds as if I'd nothing to do' means it sounds as if he has no work to do, not 'I have no other work'",
+  "find": "இல்லை, அதை எழுதாதீங்க, எனக்கு வேற வேலை இல்லை என்று நினைப்பா.",
+  "replace": "இல்லை, அதை எழுதாதீங்க, எனக்கு ஒண்ணுமே செய்ய வேலையில்லை என்று நினைப்பா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'she'll wonder what I'm doing at the well' — அவ நினைப்பா reads as 'she will think', should be 'she will wonder'",
+  "find": "அதை எழுதாதீங்க, நான் கிணத்தடியில் என்ன பண்ணிக்கிட்டு இருக்கேன்னு அவ நினைப்பா.",
+  "replace": "அதை எழுதாதீங்க, நான் கிணத்தடியில் என்ன பண்ணிக்கிட்டு இருக்கேன்னு அவ யோசிப்பா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'I told him that I'd see what I could do' — the speaker is the narrator, so 'என்றேன்' is right but the sentence lacks 'I told him'",
+  "find": "நான் பார்த்துக்கொள்கிறேன் என்றேன்.",
+  "replace": "என்னால் முடிந்ததைப் பார்ப்பேன் என்று அவரிடம் சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'I don't suppose that's any use to you' means he doubts it is of any use to the narrator, not 'it won't be of any use'",
+  "find": "இது உங்களுக்கு எந்த உபயோகமும் இருக்காது என்று நினைக்கிறேன்.",
+  "replace": "இது உங்களுக்கு எந்த உபயோகமும் இருக்கும்னு தோணலை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'Not really' answers 'any use to you' — 'அப்படியெல்லாம் இல்லை' is vague; 'அதிகம் இல்லை' fits",
+  "find": "\"அப்படியெல்லாம் இல்லை\" என்றேன்.",
+  "replace": "\"அதிகம் இல்லை\" என்றேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'Not all the leagues of Malwa can divide us' — 'எத்தனை காத தூரமும்' is not natural; 'எத்தனை காதம் தொலைவு' is",
+  "find": "மால்வாவின் எத்தனை காத தூரமும் நம்மைப் பிரிக்க முடியாது",
+  "replace": "மால்வாவின் எத்தனை காதம் தொலைவானாலும் நம்மைப் பிரிக்க முடியாது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'I was cross with him, because I'd got other people waiting' — the Tamil drops 'because' and reads as two separate facts",
+  "find": "எனக்கு அவர் மேல் கோபம் வந்தது, வேற ஆட்கள் காத்திருந்தார்கள்.",
+  "replace": "வேற ஆட்கள் காத்திருந்ததால் எனக்கு அவர் மேல் கோபம் வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'eyelids' is not a part of the letter; the letter had the eyelids in it (the drawing)",
+  "find": "கண் இமைகளைப் பற்றிய பகுதி அதில் இருந்தது.",
+  "replace": "கண் இமைகள் அதில் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'as near to being excited as I ever saw him' means he was almost excited, not that the narrator had never seen him so excited",
+  "find": "நான் அவரை அந்த அளவுக்கு உற்சாகமாகப் பார்த்ததே இல்லை.",
+  "replace": "நான் அவரை உற்சாகத்துக்கு இவ்வளவு அருகில் பார்த்ததே இல்லை.",
+  "kept": false
+ }
+]

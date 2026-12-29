@@ -1,0 +1,114 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'very hot' is வெயில் அதிகமாக இருந்தது, not 'மிகவும் வெயில் அதிகமாக இருந்தது' which is clumsy and doubled",
+  "find": "அன்று மதியம் மிகவும் வெயில் அதிகமாக இருந்தது",
+  "replace": "அன்று மதியம் வெயில் மிகவும் அதிகமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'the ants can't stand it' means ants dislike it; 'வாசனை பிடிக்காது' says they dislike the smell, which is close but the English is about the vetiver itself",
+  "find": "எறும்புகளுக்கு அதன் வாசனை பிடிக்காது",
+  "replace": "எறும்புகளுக்கு அது பிடிக்காது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'cracking' is 'வெடித்துக்கொண்டிருந்தன' (bursting); here the leaves are splitting/cracking, and 'a leaf's got' is singular",
+  "find": "அவை வெடித்துக்கொண்டிருந்தன",
+  "replace": "அவை விரிசல் விட்டுக்கொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'bend for you' means it will become pliable/bend easily, not 'வளையும்' (will curl)",
+  "find": "பிறகு அது உங்களுக்கு வளையும்",
+  "replace": "பிறகு அது உங்களுக்கு எளிதாக வளையும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'Oru cried' — the name Oru was left out",
+  "find": "மானைப் பற்றிய ஒரு கவிதையைப் படித்து ஒரு அழுதான்",
+  "replace": "மானைப் பற்றிய ஒரு கவிதையைப் படித்து ஓரு அழுதான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'a thing' is 'ஒரு பொருள்'; 'ஒரு பொருளின்' is fine, but 'விரலை வைத்து' should be 'விரலை வைத்துப் படிக்காமல்' — the English is 'put your finger along every line and not read it'",
+  "find": "ஒரு பொருளின் ஒவ்வொரு வரியிலும் விரலை வைத்து, அதைப் படிக்காமல் இருக்க முடியாது",
+  "replace": "ஒரு பொருளின் ஒவ்வொரு வரியிலும் விரலை வைத்துப் படிக்காமல் இருக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'stretching' is stretching their bodies, not stretching out arms and legs and shaking them; 'கைகால்களை நீட்டி விறைப்புத் தெளித்துக்கொண்டிருந்தார்கள்' is not what the English says",
+  "find": "எல்லாரும் கைகால்களை நீட்டி விறைப்புத் தெளித்துக்கொண்டிருந்தார்கள்",
+  "replace": "எல்லாரும் உடலை நீட்டி விறைப்புத் தெளித்துக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'they had all been hot, too' means the people who carried it were hot (in the heat) sometimes; the Tamil says the sun was very hot for them, which changes the meaning",
+  "find": "அவர்களுக்கும் சில சமயம் வெயில் அதிகமாகத்தான் இருந்திருக்கும்",
+  "replace": "அவர்களும் சில சமயம் வெயிலில் வெந்திருப்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'the seven' is the seven verses, not 'ஏழை' (the poor woman)",
+  "find": "அதனால் ஏழையும் எழுதி எடுத்தோம்",
+  "replace": "அதனால் ஏழு வரிகளையும் எழுதி எடுத்தோம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'at the back' is the back of the top shelf, not the back shelf",
+  "find": "பின்பக்க அலமாரியின் மேல் தட்டிலிருந்து",
+  "replace": "மேல் தட்டின் பின்பக்கத்திலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'he puts his hand up to knock' is a place on the shelf, not a future action",
+  "find": "அவன் கையை உயர்த்தித் தட்டப் போகிற இடம் வரைக்கும் வருவீர்கள்",
+  "replace": "அவர் கையை உயர்த்தித் தட்டும் இடம் வரைக்கும் வருவீர்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'two' refers to the two leaves, not two verses",
+  "find": "இரண்டு இலைகளை மறந்துட்டீங்கன்னு",
+  "replace": "இரண்டு மறந்துட்டீங்கன்னு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'that one' is the poem, not 'that poem'",
+  "find": "அந்தக் கவிதையையே படித்துக் காட்டுவோம்",
+  "replace": "அதையே படித்துக் காட்டுவோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'very hot' is weather, not 'sunlight is high'",
+  "find": "மிகவும் வெயில் அதிகமாக இருக்கும்போது",
+  "replace": "மிகவும் வெப்பமாக இருக்கும்போது",
+  "kept": true
+ }
+]

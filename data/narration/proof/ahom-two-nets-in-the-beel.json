@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'weights' (net weights) mistranslated as 'கனங்கள்' (heavy things); should be 'கனங்கள்' meaning weights is wrong — use 'கல்லுகள்' or 'எடைகள்'",
+  "find": "வலையில் கனங்களைக் கட்டிக்கொண்டிருந்தேன்",
+  "replace": "வலையில் எடைகளைக் கட்டிக்கொண்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'I went to put my hand through' is not a question about whether to put it",
+  "find": "மறுபக்கம் கை விடலாமா என்று பார்த்தேன்",
+  "replace": "மறுபக்கம் கை விட்டுப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'as long as my arm' is not 'the size of my hand'",
+  "find": "என் கையளவு நீளமுள்ள ஒரு ரோஹு மீன்",
+  "replace": "என் கையின் நீளமுள்ள ஒரு ரோஹு மீன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: 'வளிந்திருந்தன' is not a word; 'bent' is வளைந்திருந்தன",
+  "find": "அந்த மூங்கில்கள் வில்லைப் போல வளிந்திருந்தன",
+  "replace": "அந்த மூங்கில்கள் வில்லைப் போல வளைந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'rubbing his hands' is not 'கைகளைத் தேய்த்துக்கொள்வார்' (that means rubbing them raw); and 'so as not to wear them out' refers to the fish, not his hands",
+  "find": "கைகளைத் தேய்த்துக்கொள்வார். மெதுவாக. கை தேய்ந்துவிடக் கூடாது என்பதற்காக.",
+  "replace": "கைகளைத் தேய்த்துக்கொள்வார். மெதுவாக. மீன்கள் தேய்ந்துவிடக் கூடாது என்பதற்காக.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'lies down with her face to the wall' means facing the wall, not looking at it",
+  "find": "சுவரைப் பார்த்தபடி படுத்துக்கொண்டார்",
+  "replace": "சுவரை நோக்கிப் படுத்துக்கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'facing the other way' refers to the cow, not a separate sentence; Tamil reads as if something else turned around",
+  "find": "எதிர்ப் பக்கமாகத் திரும்பியிருந்தது.",
+  "replace": "அவள் எதிர்ப் பக்கமாகத் திரும்பியிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'bellied out like a sail' — 'வயிறு வீங்கி' is literal and odd for a fence; 'பாய் போல விரிந்து' is natural",
+  "find": "பாய் போல வயிறு வீங்கி நிற்கிறது",
+  "replace": "பாய் போல விரிந்து நிற்கிறது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'cane' is பிரம்பு, but 'ties' (கயிறுகள்) are being described; the English says the ties were cane, thick as a wrist",
+  "find": "என் மணிக்கட்டு அளவு தடிமனான பிரம்பு.",
+  "replace": "என் மணிக்கட்டு அளவு தடிமனான பிரம்புக் கயிறுகள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "the English says 'by then', meaning by that time; 'அப்போதைக்கு' means 'for the time being'",
+  "find": "அப்போதைக்கு அரிசி வேகும் நேரம் அளவுக்கு",
+  "replace": "அதற்குள் அரிசி வேகும் நேரம் அளவுக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "the English says the fence goes off across the lake with all the fish behind it; the Tamil puts the fish behind the fence",
+  "find": "அதோ வேலி, ஏரியைக் கடந்து போகிறது. பின்னால் அவை எல்லாம்.",
+  "replace": "அதோ வேலி, ஏரியைக் கடந்து போகிறது. அதன் பின்னால் அவை எல்லாம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'by the lotus' means along the lotus plants, not through them",
+  "find": "தாமரைகள் வழியாகப் போக வேண்டும்",
+  "replace": "தாமரைகள் ஓரமாகப் போக வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'made their living' is not 'வயிறு கழுவும் காலம்'",
+  "find": "அந்தக் காலம்தான் மக்கள் வயிறு கழுவும் காலம்",
+  "replace": "அந்தக் காலம்தான் மக்கள் வாழ்க்கை நடத்தும் காலம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'in the middle' means out in the middle of the water, not 'நடுவே' among people",
+  "find": "எல்லோரும் நடுவே பெரிய வலைகளுடன் இறங்கியிருந்தார்கள்",
+  "replace": "எல்லோரும் நடுத்தண்ணீரில் பெரிய வலைகளுடன் இறங்கியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'in to the waist' means standing waist-deep, not 'இடுப்பளவு தண்ணீரில் நிற்போம்' as a habit",
+  "find": "விடியற்காலையிலிருந்தே இடுப்பளவு தண்ணீரில் நிற்போம்",
+  "replace": "விடியற்காலையிலிருந்தே இடுப்பளவு தண்ணீரில் இருப்போம்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'it never came out again' means the illness never left her, not 'அது போகவே இல்லை'",
+  "find": "அதற்குப் பிறகு அது போகவே இல்லை",
+  "replace": "அதற்குப் பிறகு அது அவரை விட்டு நீங்கவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong word: 'poling' is pushing the boat with a pole, not rowing with an oar",
+  "find": "அவர்கள் துடுப்பு போடுவதை நிறுத்தியிருந்தார்கள்",
+  "replace": "அவர்கள் கழியால் தள்ளுவதை நிறுத்தியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "missing verb: the Tamil sentence has no verb",
+  "find": "அங்கே தட்டையான கரை. அதில் ஒரு மரத்துண்டு.",
+  "replace": "அங்கே தட்டையான கரை இருந்தது. அதில் ஒரு மரத்துண்டு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "wrong meaning: 'the sun was on it all day' means the sun beat on it, not 'அதன் மேல் வெயில்'",
+  "find": "நாள் முழுவதும் அதன் மேல் வெயில்.",
+  "replace": "நாள் முழுவதும் அதன் மேல் வெயில் அடித்துக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "wrong meaning: 'by August' means as August came, not 'ஆகஸ்ட் ஆகும்போது'",
+  "find": "ஆகஸ்ட் ஆகும்போது தார் உரிந்து பலகைகள் விரிவது தெரியும்",
+  "replace": "ஆகஸ்ட் வந்ததும் தார் உரிந்து பலகைகள் விரிவது தெரியும்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong meaning: 'He was waiting for it' means he was waiting for the answer, not 'அதற்காகத்தான் காத்திருந்தான்'",
+  "find": "அதற்காகத்தான் காத்திருந்தான்",
+  "replace": "பதிலுக்காகத்தான் காத்திருந்தான்",
+  "kept": true
+ }
+]

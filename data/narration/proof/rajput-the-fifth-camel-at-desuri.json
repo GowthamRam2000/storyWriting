@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'had never got over the winter' means the saddle never recovered from winter damage, not 'was never right in winter'",
+  "find": "குளிர்காலத்தில் அது ஒருபோதும் சரியாகவில்லை.",
+  "replace": "குளிர்காலத்தின் பாதிப்பிலிருந்து அது இன்னும் மீளவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'caravan-master' is the leader of the caravan, not a cart driver",
+  "find": "வண்டிக்காரர் தலைவர்",
+  "replace": "வண்டி வரிசையின் தலைவர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "English says she 'was good with camels' as a reason; Tamil turns it into a past action and drops the 'since' link",
+  "find": "அவள் ஒட்டகங்களை நல்ல முறையில் கவனித்தாள். யாராவது சரி என்று சொல்லும் வரை பேசுவதை நிறுத்தவில்லை.",
+  "replace": "அவள் ஒட்டகங்களை நல்ல முறையில் கவனிப்பவளாகவும் இருந்தாள், யாராவது சரி என்று சொல்லும் வரை பேசுவதை நிறுத்தவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'plaited goat hair' mistranslated as 'வளையல் போட்ட ஆட்டு முடி' (goat hair with bangles); should be braided/plaited goat hair",
+  "find": "மணிக்கட்டு அளவு தடிமனான வளையல் போட்ட ஆட்டு முடி",
+  "replace": "மணிக்கட்டு அளவு தடிமனான பின்னப்பட்ட ஆட்டு முடி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'got the hemp knife round it' — 'அதன் மேல் வைத்து' loses the sense of getting the knife around/under the strap",
+  "find": "சணல் கத்தியை அதன் மேல் வைத்து அறுத்தான்",
+  "replace": "சணல் கத்தியை அதன் கீழே கொண்டு போய் அறுத்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'gave one heave and was up on her feet' — 'ஒரு தள்ளு தள்ளி' is unclear; she heaved herself up",
+  "find": "ஒட்டகம் ஒரு தள்ளு தள்ளி, உள்ளேயிருந்த சுவரை ஒட்டி எழுந்து நின்றது",
+  "replace": "ஒட்டகம் ஒரு உதைப்பு உதைத்து, உள்ளேயிருந்த சுவரை ஒட்டி எழுந்து நின்றது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'shook herself' rendered as 'உடலை உதறி உதறியது' — awkward repetition",
+  "find": "உடலை உதறி உதறியது",
+  "replace": "உடலை உதறிக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the cliff is the starting point of the thorn tree's growth, not the place it grew out of; 'வளர்ந்திருந்தது' should be 'வளர்ந்திருந்தது' with the cliff as source — 'பாறையிலிருந்து' is fine, but the sentence order splits the meaning; also 'கீழே' fragment is acceptable. No change needed.",
+  "find": "அது பாறையிலிருந்து நேராக வெளியே வளர்ந்திருந்தது. காலணியை வீசி எறியக்கூடிய தூரத்தில் கீழே.",
+  "replace": "அது பாறையிலிருந்து காலணியை வீசி எறியக்கூடிய தூரத்தில் கீழே நேராக வெளியே வளர்ந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'which end is his head' is a question among the rescuers, not an instruction to look",
+  "find": "எது தலை எது கால் என்று பாரு",
+  "replace": "எது தலை எது கால் என்று கேட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "the two of them going at it by the door was heard, not 'kept hearing' as a subjectless verb; and 'கேட்டுக்கொண்டிருந்தது' needs the sound as subject",
+  "find": "கதவருகில் அந்த இரண்டு பேரும் சண்டை போடுவது கேட்டுக்கொண்டிருந்தது.",
+  "replace": "கதவருகில் அந்த இரண்டு பேரும் சண்டை போடும் சத்தம் கேட்டுக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'I don't mind' means 'எனக்குப் பரவாயில்லை', not 'எனக்குக் குறையில்லை'",
+  "find": "நான் சொன்னேன், 'எனக்குக் குறையில்லை.'",
+  "replace": "நான் சொன்னேன், 'எனக்குப் பரவாயில்லை.'",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'I got into the first thing I saw' — 'பொருள்' is a thing/object; here it means the first offer/arrangement he saw",
+  "find": "கண்ணில் பட்ட முதல் பொருளுக்குள்ளே ஏறிக்கொண்டேன்.",
+  "replace": "கண்ணில் பட்ட முதல் வாய்ப்புக்குள்ளே ஏறிக்கொண்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I didn't get in any bale' — 'ஏறலை' is fine but 'எந்த மூட்டைக்குள்ளும்' should read naturally as 'எந்த மூட்டையிலும்'",
+  "find": "நான் எந்த மூட்டைக்குள்ளும் ஏறலை.",
+  "replace": "நான் எந்த மூட்டையிலும் ஏறலை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "spelling of பெயர்களை",
+  "find": "பேருகளைச் சொல்லியே ஆகணும்",
+  "replace": "பெயர்களைச் சொல்லியே ஆகணும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "sleeve is கை சட்டை/கையுறை? 'sleeve' = கைப்பட்டை; கையுறை is glove",
+  "find": "கையுறையிலிருந்து முட்களை எடுத்துக்கொண்டிருந்தான்",
+  "replace": "கைப்பட்டையிலிருந்து முட்களை எடுத்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'lost down a crack' means a voice so faint it could vanish into a crack; the Tamil is garbled",
+  "find": "குரல் விரல் இடுக்கில் தொலைந்து போகும்படி இருந்தது",
+  "replace": "குரல் சுவர் இடுக்கில் தொலைந்து போகும்படி மெலிதாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'cotton' here is cotton wool on his head; the Tamil sentence order makes it read as if cotton was at the top of the viewing",
+  "find": "இளைஞனை மேலிருந்து கீழ் வரை பார்த்தாள். மேலே இன்னும் நிறைய பருத்தி இருந்தது. அங்கிருந்து கால்வரை பார்த்தாள்.",
+  "replace": "இளைஞனை மேலிருந்து கீழ் வரை பார்த்தாள். அவன் தலையில் இன்னும் நிறைய பஞ்சு இருந்தது. அங்கிருந்து கால்வரை பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'chin on his fist' is தாடையை, not நெற்றியை",
+  "find": "நெற்றியை முஷ்டியில் வைத்து உட்கார்ந்தார்",
+  "replace": "தாடையை முஷ்டியில் வைத்து உட்கார்ந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'for nothing at all' — the walking was in vain; the Tamil reads as if the walking itself went away",
+  "find": "குஜராத்திலிருந்து ஒவ்வொரு அடியும் நடந்து வந்தது வெறுமனே போய்விட்டது",
+  "replace": "குஜராத்திலிருந்து ஒவ்வொரு அடியும் நடந்து வந்ததெல்லாம் வீணாகப் போய்விட்டது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'delighted with herself' — the camel was pleased; 'அதற்கு மிகுந்த சந்தோஷம்' is flat and misses 'with herself'",
+  "find": "அதற்கு மிகுந்த சந்தோஷம்",
+  "replace": "அது மிகவும் மகிழ்ச்சியாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'it' refers to the quarrel, not to anything named; 'சண்டை' was added but the English says only 'it would stop'",
+  "find": "வளைவைச் சுற்றினால் சண்டை நின்றுவிடும் என்று அவன் நினைத்திருந்தான்",
+  "replace": "வளைவைச் சுற்றினால் அது நின்றுவிடும் என்று அவன் நினைத்திருந்தான்",
+  "kept": true
+ }
+]

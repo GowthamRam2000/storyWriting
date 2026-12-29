@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "wrong meaning: 'I heard you stop' is a title, not 'I heard that you stop'",
+  "find": "நான் நிற்கிறாய் என்று கேட்டேன்",
+  "replace": "நீ நிற்கிறாய் என்று கேட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'brown and wide' turned into a list of nouns; the lake is brown, wide and full",
+  "find": "பழுப்பு நிறம், அகலம், இன்று இரவு விளிம்பு வரை நிரம்பி தள்ளுகிறது",
+  "replace": "பழுப்பு நிறமாக, அகலமாக, இன்று இரவு விளிம்பு வரை நிரம்பித் தள்ளுகிறது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong name: Davikka is written as 'தவிக்காதான்'",
+  "find": "தவிக்காதான். கரையின் பின்பக்கம்",
+  "replace": "தவிக்கா. கரையின் பின்பக்கம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'rice stalks' is நெல் தாள்கள் (stalks of paddy); the stalks stuck to her arms are நெற்பயிர் தண்டுகள்",
+  "find": "கைகளில் நெல் தாள்கள் ஒட்டியிருக்கின்றன",
+  "replace": "கைகளில் நெற்பயிர்த் தண்டுகள் ஒட்டியிருக்கின்றன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'about as far down as you could throw a shoe' means the depth is roughly a shoe's throw; the Tamil says 'at a distance where you could throw a shoe', which is unclear",
+  "find": "கல் கால்வாயின் அடியில், ஒரு செருப்பை வீசக்கூடிய தூரத்தில் உட்கார்ந்திருக்கிறாள்",
+  "replace": "கல் கால்வாயின் அடியில், ஒரு செருப்பை வீசினால் விழும் அளவு ஆழத்தில் உட்கார்ந்திருக்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'clear the spill' is about clearing the water that has spilled over; 'வழிவை' is not a word",
+  "find": "அப்போ அவங்க வழிவைத்தான் சரி செய்ய வேண்டியிருக்கும்",
+  "replace": "அப்போ அவங்க வழிந்த தண்ணீரைத்தான் வெளியேற்ற வேண்டியிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'Not two days before' means they could not wait even two days; the Tamil reads as 'if there were two more days', reversing the sense",
+  "find": "இன்னும் ரெண்டு நாள் இருந்தா. ரெண்டு நாள்ல அவங்க எடுத்துக்கலாம்",
+  "replace": "ரெண்டு நாள் கூடக் காத்திருக்க மாட்டாங்க. ரெண்டு நாள் கழிச்சு அவங்க எடுத்துக்கலாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'has known her all her life' — 'வாழ்நாள் முழுவதும்' alone does not say 'all her life' clearly; 'அவளை' with 'அறிவாள்' is fine, but the phrase should read 'பிறந்ததிலிருந்தே'",
+  "find": "ஜாஜிம்மா அவளை வாழ்நாள் முழுவதும் அறிவாள்",
+  "replace": "ஜாஜிம்மா அவளைப் பிறந்ததிலிருந்தே அறிவாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'another arm' mistranslated as 'another hand'",
+  "find": "ஒரு கை இருக்கிறது. அதில் இன்னொரு கை இருக்கிறது.",
+  "replace": "ஒரு கை இருக்கிறது. அதில் இன்னொரு கையும் இருக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'the lake goes out underneath her' — 'வெளியேறுகிறது' loses the sense of the water rushing away under her",
+  "find": "ஏரி அவள் கீழே குமுறும் சத்தத்தோடு வெளியேறுகிறது.",
+  "replace": "ஏரி அவள் கால்களுக்குக் கீழே குமுறும் சத்தத்தோடு வெளியேறுகிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'spill' is the overflow channel, not 'வழி' (path); 'வழிவிலிருந்து' is unclear",
+  "find": "மரத்தை வழிவிலிருந்து அகற்றிவிட்டார்கள்",
+  "replace": "மரத்தை வழிந்த நீரிலிருந்து அகற்றிவிட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'nobody has said that she didn't' — the Tamil says 'nobody has said she did not escape', which is the opposite of the English point (nobody has said she didn't go in)",
+  "find": "ஏனென்றால் அவள் தப்பவில்லை என்று யாரும் சொல்லவில்லை, பாருங்கள்.",
+  "replace": "ஏனென்றால் அவள் உள்ளே போகவில்லை என்று யாரும் சொல்லவில்லை, பாருங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'After all that!' means after all that trouble, not 'after everything was over'",
+  "find": "எல்லாம் முடிஞ்ச பிறகு!",
+  "replace": "இவ்வளவு நடந்த பிறகும்!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'gold sticking up like hair' is the standing paddy stubble; 'பொன் நிறம்' (gold colour) is a misreading of 'gold'",
+  "find": "அங்கங்கே கொஞ்சம் பொன் நிறம் முடி போல் நீட்டிக்கொண்டிருக்கிறது",
+  "replace": "அங்கங்கே கொஞ்சம் பொன்னிற முடி போல் நீட்டிக்கொண்டிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'looks across all those people straight at Jajimma' — 'கடந்து' is not natural here",
+  "find": "அவள் அந்த ஆட்கள் அனைவரையும் கடந்து ஜாஜிம்மாவையே நேராகப் பார்க்கிறாள்",
+  "replace": "அவள் அந்த ஆட்கள் அனைவரையும் தாண்டி ஜாஜிம்மாவையே நேராகப் பார்க்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'raw scar' means a fresh, unhealed scar, not a green one; 'பச்சை வடு' reads as a green scar",
+  "find": "இப்போது புல்லில் ஒரு நீண்ட பச்சை வடு இருக்கிறது",
+  "replace": "இப்போது புல்லில் ஒரு நீண்ட புதிய வடு இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'as flat and good as a cow' — 'good' (healthy, well) is left out",
+  "find": "ஏரி அதன் பக்கத்தில் ஒரு பசு போல் தட்டையாகவும் அமைதியாகவும் படுத்திருக்கிறது",
+  "replace": "ஏரி அதன் பக்கத்தில் ஒரு பசு போல் தட்டையாகவும் நன்றாகவும் படுத்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'four mornings of husking' — the husking is what she did for the headman's wife, not 'நெல் குத்திக்கொடுத்த'",
+  "find": "தலைவரின் மனைவிக்கு நான்கு காலை நெல் குத்திக்கொடுத்த பிறகுதான் அது கிடைத்தது",
+  "replace": "தலைவரின் மனைவிக்கு நான்கு காலை நெல் குத்திக் கொடுத்த பிறகுதான் அது கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'It was Korroju' — the Tamil adds 'சொன்னார்' (said), which is not in the English",
+  "find": "கொர்ரோஜுதான் சொன்னார். அவர் என் பின்னால இருந்தார்",
+  "replace": "கொர்ரோஜுதான். அவர் என் பின்னால இருந்தார்",
+  "kept": true
+ }
+]

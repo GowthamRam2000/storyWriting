@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'unless you put it up your nose' is a joke, not a condition for seeing your hand",
+  "find": "கையை மூக்குக்குள் விட்டுப் பார்த்தால்தான் சொந்தக் கையே தெரியும்",
+  "replace": "மூக்குக்குள் விரலை விட்டுப் பார்த்தாலும் சொந்தக் கையே தெரியாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'when they let go' is 'விட்டுவிட்டால்' (if they let go), not 'விட்டுவிட்டால், அது திரும்பிச் சென்றது' — the English says when they let go, her neck went back, with eight men still on the end of it",
+  "find": "விட்டுவிட்டால், அது திரும்பிச் சென்றது. அதன் முனையில் எட்டு பேர் தொங்கிக்கொண்டிருந்தார்கள்.",
+  "replace": "அவர்கள் விட்டுவிட்டபோது, அது திரும்பிச் சென்றது. அதன் முனையில் எட்டு பேர் தொங்கிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'You want to light a fire under her' is a suggestion, not an order; 'மூட்டணும்' reads as 'must light'",
+  "find": "\"அவள் கீழே நெருப்பு மூட்டணும்,\" என்றார் ஒரு சிப்பாய்.",
+  "replace": "\"அவள் கீழே நெருப்பு மூட்டினால் என்ன,\" என்றார் ஒரு சிப்பாய்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'hot embers' is 'கனல்' (glowing embers), not 'சுட்ட நெருப்புக் கரிகள்' (burnt charcoal bits)",
+  "find": "சுட்ட நெருப்புக் கரிகளைக் கொஞ்சம் அருகில் போட்டு, ஒரு குறிப்பு கொடுத்தார்.",
+  "replace": "கொஞ்சம் கனல்களை அருகில் போட்டு, ஒரு குறிப்பு கொடுத்தார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'You could see it go all the way in' — the pepper going in, not how far it goes",
+  "find": "உள்ளே எவ்வளவு தூரம் போகிறது என்று பார்க்க முடிந்தது.",
+  "replace": "அது உள்ளே முழுக்கப் போவதைப் பார்க்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'not one other thing' means she had nothing else besides the dress and gold; the Tamil says the gold was what was left over",
+  "find": "நிறைய தங்கம். அதுவே அவளுக்கு மிச்சம்.",
+  "replace": "நிறைய தங்கம். அதைத் தவிர வேறு எதுவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'turning blue' is from the cold; 'நீலமாகிக்கொண்டிருந்தாள்' is not natural Tamil",
+  "find": "அவள் நீலமாகிக்கொண்டிருந்தாள்.",
+  "replace": "குளிரில் அவள் உடல் நீலம் பூத்துக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'a long way off in the white' — the white is the fog/snow, not a 'white mist' inside which something howled",
+  "find": "வெள்ளை மூட்டத்துக்குள் எங்கோ தூரத்தில் அப்போதைக்கப்போது ஏதோ ஊளையிட்டது.",
+  "replace": "வெண்மையான மூட்டத்துக்கு அப்பால் எங்கோ தூரத்தில் அப்போதைக்கப்போது ஏதோ ஊளையிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'the doctor's patient' — 'வைத்தியரின்' is fine, but 'என்ன இருந்ததோ அது நகர்ந்துவிட்டது என்று தெரிந்தது' is awkward; the English says it turned out that whatever it was had moved",
+  "find": "என்ன இருந்ததோ அது நகர்ந்துவிட்டது என்று தெரிந்தது.",
+  "replace": "என்னவோ ஒன்று நகர்ந்துவிட்டது என்று தெரியவந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'I supply the sultan's own granary' — 'சப்ளை செய்கிறேன்' is English left in Tamil letters; a Tamil word is needed",
+  "find": "சுல்தானின் களஞ்சியத்துக்கே நான்தான் சப்ளை செய்கிறேன்.",
+  "replace": "சுல்தானின் களஞ்சியத்துக்கே நான்தான் சரக்கு சேர்க்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'They came in at the gate, that was all' means they simply came in at the gate; the Tamil 'வாசலில் வந்து நுழைவதுதான்' is awkward and unclear.",
+  "find": "வாசலில் வந்து நுழைவதுதான். இருபது பேர்.",
+  "replace": "வாசலில் வந்து நுழைந்தார்கள், அவ்வளவுதான். இருபது பேர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'You'll be thinking, then shut the gate' means you may think: then shut the gate; the Tamil reads as an instruction 'shut the gate' without the 'you'll be thinking'.",
+  "find": "வாசலை மூடுங்கள் என்று நினைக்கிறீர்கள்.",
+  "replace": "வாசலை மூடுங்கள் என்று நினைக்கிறீர்களா?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'a grey scarf tied over his face' — the Tamil says 'சாம்பல் நிறத் துணி' (ash-coloured cloth), losing 'scarf'; and 'கண்கள் சுருங்குவதைப் பார்த்தேன்' is fine. Fix the scarf.",
+  "find": "முகத்தில் சாம்பல் நிறத் துணி கட்டியிருந்தார்.",
+  "replace": "முகத்தில் சாம்பல் நிறத் துண்டு கட்டியிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'scared half out of their wits' — the Tamil 'பாதி உயிர் போகிற மாதிரி பயந்து' is acceptable; but 'ஒரு மாதிரி மூக்குச் சத்தம்' is a fragment, not a sentence, and 'snort' should read as a snort of laughter.",
+  "find": "ஒரு மாதிரி மூக்குச் சத்தம்.",
+  "replace": "ஒரு விதமான மூக்குச் சிரிப்புச் சத்தம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'They would have to climb over' — the Tamil omits 'over' and reads as if they climb up from below; also 'with two hands to hold on by' is left as a fragment",
+  "find": "அவர்கள் ஒவ்வொருவராகத்தான் ஏறி வர வேண்டும். திமிலுக்கு மேலே, பிறகு கழுத்தில் கீழே. இரண்டு கைகளால் பிடித்துக்கொண்டு.",
+  "replace": "அவர்கள் ஒவ்வொருவராகத்தான் அதன் மேல் ஏறி வர வேண்டும். திமிலுக்கு மேலே, பிறகு கழுத்தில் கீழே. இரண்டு கைகளால் பிடித்துக்கொண்டு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It got the horse as well' — 'அது' has no clear referent; the camel is the subject",
+  "find": "குதிரையையும் அது பிடித்தது.",
+  "replace": "குதிரையையும் அவள் பிடித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He kept on stopping at ditches' — 'நின்றுகொண்டிருந்தான்' means he stood still, not that he kept stopping",
+  "find": "அவன் அடிக்கடி குழிகளில் நின்றுகொண்டிருந்தான்.",
+  "replace": "அவன் அடிக்கடி குழிகளில் நின்றுவிடுவான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'They toasted her in soup' — 'வாழ்த்துச் சொன்னார்கள்' loses the drinking-a-toast sense",
+  "find": "சூப்பை வைத்து அவளுக்கு வாழ்த்துச் சொன்னார்கள்.",
+  "replace": "சூப்பைக் குடித்து அவளுக்கு வாழ்த்துச் சொன்னார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I'm only moving them out of the damp' — 'வெறும் விலக்கத்தான் செய்கிறேன்' is not natural Tamil",
+  "find": "\"நான் இவற்றை ஈரத்திலிருந்து வெறும் விலக்கத்தான் செய்கிறேன்,\"",
+  "replace": "\"நான் இவற்றை ஈரத்திலிருந்து வெறுமனே விலக்குகிறேன்,\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He had three helpings' — 'மூன்று தடவை சாப்பிட்டார்' means he ate three times, not three helpings",
+  "find": "அவர் மூன்று தடவை சாப்பிட்டார்.",
+  "replace": "அவர் மூன்று தடவை உணவு வாங்கிச் சாப்பிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'shook herself' is உடலை உதிர்த்தாள் (shed her body); should be உடலை உстிர்த்தாள்/உடலைக் குலுக்கினாள்",
+  "find": "உடலை உதிர்த்தாள்",
+  "replace": "உடலைக் குலுக்கினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'turned right round' — சரியாகத் திரும்பினாள் means 'turned correctly'; should be 'அங்கேயே சுற்றித் திரும்பினாள்'",
+  "find": "சரியாகத் திரும்பினாள்",
+  "replace": "அங்கேயே சுற்றித் திரும்பினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Any fool could have told you that' means anyone could have said it; current Tamil says 'could have told any fool'",
+  "find": "எந்த முட்டாளிடமும் இதைச் சொல்லியிருக்கலாம்",
+  "replace": "எந்த முட்டாள்கூட இதைச் சொல்லியிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'pulling at his lip' is உதட்டை இழுத்துக்கொண்டிருந்தார், not biting it",
+  "find": "உதட்டைக் கடித்துக்கொண்டிருந்தார்",
+  "replace": "உதட்டை இழுத்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'just in case' — 'யாராவது வந்தால் என்று' adds 'if someone comes'; should be 'எதற்கும்'",
+  "find": "யாராவது வந்தால் என்று.",
+  "replace": "எதற்கும் என்று.",
+  "kept": true
+ }
+]

@@ -1,0 +1,330 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'தோல் வாரில்' is not the harness; use the same word for harness",
+  "find": "கிழவரின் ஒரு கை தோல் வாரில் இருந்தது",
+  "replace": "கிழவரின் ஒரு கை தோல் கயிற்றில் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'கிழிந்த காதில்' repeats 'கிழ' and reads as a torn ear; the English is a big ragged ear with a notch",
+  "find": "மறு கை காதில் கீறல் விழுந்திருந்த பெரிய கிழிந்த காதில் இருந்தது",
+  "replace": "மறு கை கீறல் விழுந்திருந்த பெரிய கந்தல் காதில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'கெட்ட முழங்கால்' means a bad/evil knee; the English is a bad knee that will not bend",
+  "find": "அவருடைய கெட்ட முழங்கால் மடியாது",
+  "replace": "அவருடைய முழங்கால் வலி காரணமாக மடியாது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'முழு பலத்துடன் தூக்கினான்' adds 'with full strength'; the English is simply heaves",
+  "find": "பிர்ஜு முழு பலத்துடன் தூக்கினான்",
+  "replace": "பிர்ஜு தள்ளினான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'கால் ஊனமான பசு அவன்தான்' says the cow is him; it should be the one with the lame cow",
+  "find": "கால் ஊனமான பசு அவன்தான்",
+  "replace": "கால் ஊனமான பசு வைத்திருப்பவன் அவன்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'காதுக்குப் பின்னால்' is behind the ears; the English is tucks his toes in behind the ears (of the elephant), i.e. behind the ears",
+  "find": "அவர் தன் கால் விரல்களைக் காதுக்குப் பின்னால் சொருகிக்கொண்டார்",
+  "replace": "அவர் தன் கால் விரல்களை யானையின் காதுகளுக்குப் பின்னால் சொருகிக்கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'மழைக்காலத்திலிருந்து' means since the rainy season; the English is since the rains",
+  "find": "மழைக்காலத்திலிருந்து இது மோசமாகிக்கொண்டே வந்தது",
+  "replace": "மழை பெய்ததிலிருந்து இது மோசமாகிக்கொண்டே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'முக்கியமான வார்த்தைகள் முப்பது தான்' is awkward; the English is there are only about thirty of those that matter",
+  "find": "முக்கியமான வார்த்தைகள் முப்பது தான்",
+  "replace": "முக்கியமான வார்த்தைகள் சுமார் முப்பது மட்டும்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'அவர்களுக்கே சேராத' means not belonging to them (the people); the English is a word that does not belong to them (the words) at all",
+  "find": "சில சமயம் அவர்களுக்கே சேராத ஒரு வார்த்தையைச் சொல்கிறார்",
+  "replace": "சில சமயம் அவற்றுக்கே சேராத ஒரு வார்த்தையைச் சொல்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'நம்பினான்' is past tense; the English is he is nearly sure",
+  "find": "இது பாவம் என்று அவன் கிட்டத்தட்ட உறுதியாக நம்பினான்",
+  "replace": "இது பாவம் என்று அவன் கிட்டத்தட்ட உறுதியாக நம்புகிறான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'தன்னைத் தானே நினைத்து கோபப்படும்போது' adds 'thinking of himself'; the English is when he is cross with himself",
+  "find": "தன்னைத் தானே நினைத்து கோபப்படும்போது அவர் செய்கிற ஒன்று மட்டும்தான்",
+  "replace": "தன்னைத் தானே நினைத்துக் கோபப்படும்போது அவர் செய்கிற ஒன்று மட்டும்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'நடந்தது' is past tense; the English is Bhola walks (present)",
+  "find": "போலா நடந்தது",
+  "replace": "போலா நடக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'greedy' is 'பேராசைக்காரன்', not 'கொழுப்பு பிடித்தது' (which means angry/stubborn)",
+  "find": "அது கொழுப்பு பிடித்தது, அந்த யானை",
+  "replace": "அது பேராசைக்காரன், அந்த யானை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'flapping one ear' — the elephant flaps its ear, not shakes it; and 'so that it looks as if he had been told to' is about the elephant obeying",
+  "find": "தலை குனிந்து, ஒரு காதை ஆட்டிக்கொண்டு மெதுவாக நடக்கும். யாரோ அதற்குக் கட்டளை இட்டது போலத் தெரியும்.",
+  "replace": "தலை குனிந்து, ஒரு காதை ஆட்டிக்கொண்டு மெதுவாக நடக்கும். யாரோ அதற்குக் கட்டளை இட்டதுபோல் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'mist' is பனி (snow); mist is பனிமூட்டம்",
+  "find": "பனிக்கு அப்பால் தொலைவில்",
+  "replace": "பனிமூட்டத்திற்கு அப்பால் தொலைவில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'you can feel him thinking' — the elephant's thinking, not the leg's",
+  "find": "அதன் நினைப்பு கையில் தெரிந்தது",
+  "replace": "அது யோசிப்பதைக் கையில் உணர முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'yelling' is குரைத்துக்கொண்டே (barking); they burst out yelling",
+  "find": "புல்லிலிருந்து குரைத்துக்கொண்டே பாய்ந்தன",
+  "replace": "புல்லிலிருந்து கத்திக்கொண்டே பாய்ந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'the white eye' is the elephant's eye; 'வெள்ளைக் கண்' reads as a white eye",
+  "find": "அவை வெள்ளைக் கண்ணின் பக்கமாக வந்திருந்தன",
+  "replace": "அவை யானையின் வெள்ளைக் கண்ணின் பக்கமாக வந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'bad knee' was fixed earlier as வலி; keep one word for it",
+  "find": "சிகந்தரின் கெட்ட முழங்காலில்",
+  "replace": "சிகந்தரின் வலி முழங்காலில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'தோல் வார்' is not a Tamil word for harness; earlier pages fixed it to 'தோல் கயிறு'",
+  "find": "பிர்ஜுவின் மடியில் போலாவின் தோல் வார் கிடந்தது",
+  "replace": "பிர்ஜுவின் மடியில் போலாவின் தோல் கயிறு கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'வாரை' should match the same word for harness used elsewhere",
+  "find": "ஆனாலும் பிர்ஜு வாரைக் கீழே வைக்கும் வரை",
+  "replace": "ஆனாலும் பிர்ஜு கயிற்றைக் கீழே வைக்கும் வரை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'late that night' is 'அந்த இரவு நன்றாக ஆழமானபோது' — awkward; 'நள்ளிரவில்' is natural",
+  "find": "ஆனால் அந்த இரவு நன்றாக ஆழமானபோது",
+  "replace": "ஆனால் அந்த இரவு நள்ளிரவில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "English present tense turned into past; the ramp is there now",
+  "find": "ஆற்றிலிருந்து வரிசைகளுக்கு ஒரு சாய்வுப் பாதை மேலே வந்தது.",
+  "replace": "ஆற்றிலிருந்து வரிசைகளுக்கு ஒரு சாய்வுப் பாதை மேலே வருகிறது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'flaps round the donkey's head' misread as 'flew around'",
+  "find": "அது கழுதையின் தலைசுற்றிப் பறந்தது.",
+  "replace": "அது கழுதையின் தலையைச் சுற்றிப் படபடத்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'throw themselves against the walls' means they press themselves to the walls, not hit themselves",
+  "find": "மக்கள் சுவர்களில் தங்களை அடித்துக்கொண்டு ஒதுங்கினார்கள்.",
+  "replace": "மக்கள் சுவர்களில் தங்களை அழுத்திக்கொண்டு ஒதுங்கினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'in the air' is not 'in the wind'",
+  "find": "போலாவின் ஒரு கால் காற்றில் உயர்ந்திருந்தது.",
+  "replace": "போலாவின் ஒரு கால் காற்றில் தூக்கி நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'as if he could get to him from up there' — the Tamil says 'as if it is possible', losing the doubt",
+  "find": "மேலிருந்தே அந்தச் சிறுவனை எட்டிப் பிடிக்க முடியும் என்பது போல கையை நீட்டினார்.",
+  "replace": "மேலிருந்தே அந்தச் சிறுவனை எட்டிப் பிடித்துவிடலாம் என்பது போலக் கையை நீட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'go on' is a command to the elephant to move forward, not 'go up'",
+  "find": "அதற்கு *மேலே போ* என்று பொருள்.",
+  "replace": "அதற்கு *முன்னால் போ* என்று பொருள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'grindstone' is அம்மிக்கல், but 'size of a grindstone' needs the comparison word",
+  "find": "அது ஒரு அம்மிக்கல் அளவு பெரியது.",
+  "replace": "அது ஒரு அம்மிக்கல் அளவுக்குப் பெரியது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong tense: the English is present, 'he is in charge'",
+  "find": "வரிசைகளின் பொறுப்பு அவரிடம் இருந்தது.",
+  "replace": "வரிசைகளின் பொறுப்பு அவரிடம் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong tense: 'he comes himself' is present",
+  "find": "மாலையில் அவரே வந்தார்.",
+  "replace": "மாலையில் அவரே வருவார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'I said the other' means he said the other word, not 'I didn't say it'",
+  "find": "நான் அதைச் சொல்லலை, இன்னொண்ணைச் சொன்னேன்.",
+  "replace": "நான் அதைச் சொல்லாம இன்னொண்ணைச் சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'He's not disobedient' — 'நடக்கலை' adds 'walking'",
+  "find": "அது கீழ்ப்படியாமல் நடக்கலை",
+  "replace": "அது கீழ்ப்படியாமல் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'He walks when he is told to' mistranslated as 'it walked when told'",
+  "find": "சொன்னபோது அது நடந்தது",
+  "replace": "சொன்னபோது அவன் நடந்தான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'he' (the driver) turned into 'it'",
+  "find": "ஆனால் வரிசைகளின் வழியே போகும்போது அது தன் தலையைத் திருப்பி",
+  "replace": "ஆனால் வரிசைகளின் வழியே போகும்போது அவன் தன் தலையைத் திருப்பி",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'not looking where he is going' mistranslated as 'where are we going'",
+  "find": "எங்கே போகிறோம் என்று பார்க்காததால் ஒரு வாளியை உதைத்துக் கவிழ்த்தது",
+  "replace": "எங்கே போகிறான் என்று பார்க்காததால் ஒரு வாளியை உதைத்துக் கவிழ்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'Sikandar is asleep' present tense, and 'he' is Sikandar",
+  "find": "சிகந்தர் தூங்கிக்கொண்டிருந்தார்",
+  "replace": "சிகந்தர் தூங்கிக்கொண்டிருக்கிறார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'warm' turned into 'hot'",
+  "find": "அது சூடாக இருந்தது",
+  "replace": "அது கதகதப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'his hands have not lost anything' — 'they know' refers to the hands, not the needle",
+  "find": "ஊசியைக் கையில் கொடுத்தால் அது தெரியும்",
+  "replace": "ஊசியைக் கையில் கொடுத்தால் அவை தெரிந்துகொள்ளும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'bad leg' should match earlier 'வலி முழங்கால்'",
+  "find": "கெட்ட காலை ஒரு கோணிப் பையின் மேல் உயர்த்தி வைத்திருப்பார்",
+  "replace": "வலி காலை ஒரு கோணிப் பையின் மேல் உயர்த்தி வைத்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'the edge' is the edge of the strap, not a log",
+  "find": "கட்டையின் விளிம்பில் தன் கட்டைவிரலை வைத்து",
+  "replace": "பட்டையின் விளிம்பில் தன் கட்டைவிரலை வைத்து",
+  "kept": true
+ }
+]

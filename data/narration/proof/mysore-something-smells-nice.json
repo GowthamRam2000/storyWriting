@@ -1,0 +1,106 @@
+[
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong pronoun: the English 'he' is the dog, but Tamil uses the respectful 'அவர்' used for Mirza Sahib",
+  "find": "மூக்கை மேல்நோக்கி வைத்துக்கொண்டு அவர் தூங்கிக்கொண்டிருந்தார்",
+  "replace": "மூக்கை மேல்நோக்கி வைத்துக்கொண்டு அது தூங்கிக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'past its best' means overripe, not 'about to go bad'",
+  "find": "மூலையில் கெட்டுப்போகும் நிலையில் ஒரு பலாப்பழம் இருந்தது",
+  "replace": "மூலையில் கெட்டுப்போன ஒரு பலாப்பழம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'she sat the wood in that' means she put the wood inside the jackfruit, not 'அதற்குள்'",
+  "find": "அதற்குள் அந்த மரத்துண்டை வைத்தாள்",
+  "replace": "அந்தப் பலாப்பழத்துக்குள் அந்த மரத்துண்டை வைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "Lingi is the carter, a man; the verb should be masculine",
+  "find": "என்றாள் லிங்கி",
+  "replace": "என்றார் லிங்கி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'to be burned on' means the kings had smaller fires to burn things on, not that they were burned",
+  "find": "அதில் எரிக்கப்படுவதற்கு அரசர்களுக்கே சிறிய நெருப்புகள் இருந்திருக்கும்",
+  "replace": "அதில் எரிப்பதற்கு அரசர்களுக்கே சிறிய நெருப்புகள் இருந்திருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'it got into the goats' means the smoke got into the goats, not that it went into the goats",
+  "find": "ஆடுகளிலும் போனது",
+  "replace": "ஆடுகளுக்குள்ளும் போனது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'the baby ... stopped' means the baby stopped crying, not that it stopped its crying as an object",
+  "find": "அழுதுகொண்டிருந்ததே, அழுகையை நிறுத்தியது",
+  "replace": "அழுதுகொண்டிருந்ததே, அழுவதை நிறுத்தியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'It must have been like being shouted at by angels' means the nose was so big it was as if angels were shouting at him",
+  "find": "தேவதைகள் தன்னைக் கூப்பிட்டுக் கத்துவது போல அவருக்கு இருந்திருக்கும்",
+  "replace": "தேவதைகளே தன்னைக் கூப்பிட்டுக் கத்துவது போல அவருக்கு இருந்திருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'coming up the road' means coming along the road, not upward",
+  "find": "சாலையில் மேல்நோக்கி வந்துகொண்டிருந்தார்",
+  "replace": "சாலையில் வந்துகொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'against the wall' means leaning against the wall, not wall to wall",
+  "find": "சுவரோடு சுவராக ஒரே வரிசையில் உட்கார்ந்திருந்த",
+  "replace": "சுவரில் சாய்ந்து ஒரே வரிசையில் உட்கார்ந்திருந்த",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'I never smelled it burn' means he never smelled it burning, not that he never smelled the burning",
+  "find": "அது *எரிவதை* நான் ஒருபோதும் முகர்ந்ததே இல்லை",
+  "replace": "அது *எரியும்போது* அதன் வாசனையை நான் ஒருபோதும் முகர்ந்ததே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'stretched out his hands to it' means toward the fire, not toward the floor",
+  "find": "கைகளை நெருப்பை நோக்கி நீட்டினார்",
+  "replace": "கைகளை அந்த நெருப்பை நோக்கி நீட்டினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'as wide as your hand' — 'கையின் அகலத்துக்கு' is unnatural; should be 'கை அகலத்துக்கு'",
+  "find": "கையின் அகலத்துக்கு தங்கம் அதில் இருந்தது",
+  "replace": "கை அகலத்துக்குத் தங்கம் அதில் இருந்தது",
+  "kept": true
+ }
+]
