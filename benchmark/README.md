@@ -2,7 +2,7 @@
 
 Real output from the retired Indian Empires generation pipeline, rendered for reading and review.
 
-This directory is the "show, don't tell" half of the project's [main argument](../README.md):
+This directory is an early experiment from the project. It argues
 that long-form creative writing is a usable, *objective* benchmark for frontier models, because
 its failures are specific and countable.
 
@@ -32,5 +32,4 @@ not an opinion; it's a match against a named pattern.
   controlled model comparison. Per-story model attribution across historical runs is informal.
 - Infra has been stripped: the original outputs carried signed image URLs and project
   identifiers; those are removed here. Only the creative text and the scores remain.
-- The rigorous, controlled multi-model comparison is [roadmap](../README.md#roadmap), gated on
-  API budget — not yet done.
+- The rigorous, controlled multi-model comparison has not been done.

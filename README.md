@@ -1,152 +1,114 @@
 <div align="center">
 
-# Tales of Indian Empires — and what building it taught us about benchmarking frontier models
+# Tales of Indian Empires
 
-**An illustrated storybook built with AI, and the accidental benchmark we found inside it.**
+**460 illustrated stories from 23 Indian empires, to read or listen to in Tamil and English.**
 
-<img src="docs/assets/hero.png" alt="Tales of Indian Empires — illustrated stories" width="720">
+Entry for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), December 2026
+
+<img src="docs/assets/map.jpg" alt="A 3D map of India in 1263 CE, with the capitals of that year and a timeline of every empire" width="820">
 
 </div>
 
----
+## Why it exists
 
-## Two things at once
+Many of us grew up on Tenali Rama and the Panchatantra, and always wanted one more story. Then school turned the same kingdoms into dates to memorise.
 
-This repository is two things, and the second one surprised us more than the first.
+This is the book for that child. The stories are about ordinary people inside real empires: a stubborn camel, two neighbours at war over a goat, a king who can't decide what colour to paint his city. They are free to read and free to hear, in the language you grew up with.
 
-1. **A real product.** [Tales of Indian Empires](#the-product) is an illustrated storybook for readers of all ages — historically grounded short stories set in the Chola, Pandya, Maurya, Gupta, Maratha, and two dozen other Indian empires and dynasties. It runs a FastAPI backend behind a Next.js reader, and it is going live as an actual book anyone can read.
+## What you can do
 
-2. **An objective benchmark for creative writing** — which we did not set out to build. We set out to write *good* stories. In the attempt we learned that frontier models can't yet do that reliably, that their failures are surprisingly *specific*, and that specificity is exactly what makes long-form creative writing one of the better underused benchmarks for measuring frontier progress. This README is mostly about that.
-
-## Built with GPT Sol and GPT Terra
-
-Tales of Indian Empires also became an experiment in **human-directed, multi-agent creative work**. Two specialized GPT collaborators played distinct roles in the curated authoring path:
-
-- **GPT Sol — story architect and lead writer.** Sol helped turn an empire, occupation, place, and historical constraint into a complete dramatic premise; drafted and repaired long-form prose; and protected character motivation, scene momentum, and earned endings across multiple pages.
-- **GPT Terra — adversarial editor and verifier.** Terra challenged convenient plot turns, continuity gaps, period-breaking language, weak emotional payoffs, repeated AI phrasing, political or religious sensitivity, and illustrations that did not match their scenes.
-
-They were not asked to agree with each other. Sol's work had to survive Terra's critique, deterministic quality gates, and a final human read before publication. Failed drafts were repaired surgically or rejected rather than published merely because they were fluent.
-
-This is separate from the retired automatic generation pipeline described below. Sol and Terra were **creative collaborators used during selected agent-authored and editorial batches**, not hidden runtime dependencies. The design, division of responsibility, safeguards, and limitations are documented in **[docs/AI_COLLABORATION.md](docs/AI_COLLABORATION.md)**.
-
----
-
-## The thing we actually found
-
-We started from an earnest place: use the best models available to write children's stories worth keeping. Models are *famous* for prose. This should have been easy.
-
-It was not. The central finding, stated plainly:
-
-> **Fluent prose is not storytelling.** Every frontier model writes clean, even beautiful, sentences. Almost none of them can tell a 3,000-word story that holds a single voice, lets a character actually change, builds and releases tension, and ends on something *earned* instead of a moral stapled to the last page.
-
-Sentence-level fluency is saturated. It's a solved problem and therefore a *bad* discriminator between models. Story-level craft is not solved — and the gap between the two widens precisely as models get better at the surface. That gap is where the signal is.
-
-### Why this makes a good *objective* benchmark
-
-"Good writing is subjective" is the reflexive objection. It's also wrong in the way that matters here, because you don't have to measure *good*. You measure *bad* — and **bad AI writing has a fingerprint**:
-
-- the **youth-authority-reward** arc: the child teaches the adults, everyone nods, order is restored;
-- **stock idioms** and dead metaphors reached for on autopilot;
-- a **motif echoed** until it's wallpaper ("the light from the doorway," four times);
-- every thread **tied off with a lesson**;
-- **modern therapy-speak** in a ninth-century mouth;
-- the **"it wasn't just X, it was Y"** cadence, over and over;
-- dialogue-tag tics, repeated anchor phrases, over-explanation of its own imagery.
-
-These are *enumerable*. Once you can **name** a tell, you can **count** it — and counting is objective. This repo does exactly that: [`backend/app/pipeline/story_quality.py`](backend/app/pipeline/story_quality.py) is over 700 lines of deterministic detectors, one per failure mode. It is taste, operationalized.
-
-Four properties make this a good benchmark, not just a vibe:
-
-| Property | Why it matters |
+| | |
 |---|---|
-| **Failure is machine-detectable** | A single glaring tell (`"set the bow down"` ×4) is instantly, automatically disqualifying. |
-| **Success is expensive to fake** | A story with *no* tells **and** a real voice can only come from a model that genuinely has the capability. The asymmetry is the point. |
-| **It can't be gamed or memorized** | There's no test set to leak. Every prompt — an empire, a craft, an age band — is a fresh generation with no answer key to overfit. |
-| **It measures what we care about** | Sustained coherence, restraint, theory of mind, and taste over thousands of tokens — capabilities that matter well beyond fiction, and that code/math evals barely touch. |
+| **Travel** | Drag through 2,500 years on a 3D map, then fly down through the clouds into a capital. |
+| **Read** | Turn the pages of an illustrated book by hand, or look inside a painting. |
+| **Listen** | The painting fills the screen and slowly moves, and the words light up as they are spoken. |
+| **Switch** | Change between Tamil and English for the stories, the narration and the site itself. |
+| **Ask** | Lolita the owl answers questions about the story and its history, in the language you ask in. |
 
-### See it, don't take our word for it
+<p align="center">
+  <img src="docs/assets/listen-tamil.jpg" alt="The listening screen in Tamil, with the spoken line highlighted beside the painting" width="49%">
+  <img src="docs/assets/book.jpg" alt="A story open as a book, with a painting on the left page" width="49%">
+</p>
 
-The [`benchmark/`](benchmark/) directory has real output from that pipeline. Each sample shows the **story**, its **objective scorecard** (recorded at generation time, not added after the fact), and the **specific defects the detectors caught**:
+## Built with Sarvam
 
-→ **[benchmark/SCORECARD.md](benchmark/SCORECARD.md)**
+| Sarvam product | What it does here | Code |
+|---|---|---|
+| **Bulbul v4 Pro** (`bulbul:v4-pro`) | Narrates all 460 stories in both languages, about 229 hours of audio. | [`scripts/narrate_stories.py`](scripts/narrate_stories.py) |
+| **Sarvam-105B** (`sarvam-105b`) | Answers readers' questions live, streamed as it writes. | [`reader_qa.py`](backend/app/routers/reader_qa.py), [`sarvam_client.py`](backend/app/services/sarvam_client.py) |
+| **Token Factory** (`deepseekv4.1-flash-1214`) | Writes the Tamil stories, proofreads them, and marks how each line should be acted. | [`scripts/narrate_stories.py`](scripts/narrate_stories.py) |
 
-| Story | Empire | QA | Literary | Adversarial | Flags |
-|---|---|---|---|---|---|
-| [The Ink of the Bitter Neem](benchmark/samples/the-ink-of-the-bitter-neem.md) | Pandya | 0.94 | 0.94 | 0.88 | 5 |
-| [The Pearl-Driller's Breath](benchmark/samples/the-pearl-driller-s-breath.md) | Pandya | 0.94 | 0.94 | 0.82 | 12 |
-| [The Copper Charter of Kudamukku](benchmark/samples/the-copper-charter-of-kudamukku.md) | Chola | 0.91 | — | — | 0 |
-
----
-
-## How you drag a frontier model up to "publishable"
-
-The other half of the finding: it took a **pipeline, not a prompt**. You cannot ask a model for a great story and get one. What worked at the time was a multi-stage, **hybrid multi-model** assembly line, each stage gated by the detectors:
+### How a story gets its voice
 
 ```
-outline  →  outline-review  →  page-writing  →  story-doctor  →  line-edit
-   →  AI-prose-pass  →  adversarial-repair  →  QA scoring  →  illustration
+English story ─► Tamil text ─► proofread ─► emotion tags ─► Bulbul v4 Pro ─► audio + line timings
+                 └──────── Token Factory ────────┘
 ```
 
-Different stages ran on different models, because different models are good at different jobs.
+- **Voices are cast per story.** Roopa tells the English ones. Gokul tells most of the Tamil ones, with Vijay for grave stories and Aravind for eerie ones.
+- **Lines are acted.** Sentences are marked happy, sad, angry, afraid, confused, whispered or shouted, with a laugh, sigh or cry where one belongs.
+- **Names stay the same.** Each empire has one agreed Tamil spelling for every name, so a character is never spelt or said two ways.
+- **Words follow the voice.** Every recording is saved with its line timings, which light up the words and let you tap a line to jump to it.
 
-**That pipeline was retired in December 2026 and its code is no longer in the tree** (it remains in git history). Stories are now written by one agent, checked by the deterministic gates in `scripts/`, and read cold by a second agent before they are published. The detectors stayed.
+### How the owl stays honest
 
-The fact that it takes this much scaffolding to lift a frontier model to "children's-book publishable" **is itself the result.**
+- She answers from the story, the page you are on and notes about the empire, and says when historians aren't sure.
+- She replies in the script you typed, whether that is Tamil, Hindi, Telugu, Bengali or another Indian language.
+- The fixed part of every prompt comes first, so Sarvam's prompt cache can reuse it.
+- She is for signed-in adults, with a daily limit. Reading and listening need no account.
 
-### Models evaluated so far
+### Added during the hackathon
 
-Honest about where this stands:
+We have been building Tales of Indian Empires for a while. The library, the map and the owl were already here. These parts were added for the hackathon:
 
-- **Configured and run in the retired pipeline:** `gemini-3.5-flash` (outline / story-writing / QA) and `glm-5.2` (page-writing / doctoring / line-edit / prose-pass / adversarial-repair).
-- **Early, informal, hands-on impressions:** Nemotron 3 Super, Qwen, and DeepSeek were tried during exploration but **not** in controlled A/Bs — treat any comparison as anecdotal for now.
-- **Not yet done:** a rigorous, controlled multi-model run on identical prompts, scored end-to-end by the detectors, producing a real leaderboard. That's the roadmap below — it's gated on **API budget and time**, not on the method. The method is already here.
+- Tamil text for every story and for the site
+- Narration of every story in Tamil and English
+- The listening screen, with moving paintings and words that follow the voice
+- Depth for the rest of the paintings, which is what lets them move
 
-> ⚠️ This is **not** a finished leaderboard. Model attribution across historical runs is informal. What *is* solid and reproducible is the detector suite. The invitation is to bring compute and make the comparison rigorous.
+## Tech stack
 
----
+| Layer | Built with |
+|---|---|
+| **Frontend** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, Zustand |
+| **Backend** | Python 3.14, FastAPI, Pydantic, httpx, structlog |
+| **AI, voice and language** | Sarvam Bulbul v4 Pro, Sarvam-105B, DeepSeek V4.1 Flash on Sarvam Token Factory |
+| **AI, stories and art** | Claude for the stories, Gemini image models for the paintings |
+| **Data** | Firestore, Cloud Storage, Firebase Authentication |
+| **Hosting** | Cloud Run |
 
-## <a name="the-product"></a>The product
+<p align="center">
+  <img src="docs/assets/hampi.jpg" alt="Flying into a 3D model of Hampi at night" width="820">
+</p>
 
-Tales of Indian Empires is a working full-stack app, not a demo:
+## Run it yourself
 
-- **Backend** — FastAPI, Sarvam for reader questions, Gemini image models for illustration, Firestore + Cloud Storage for persistence, deployed on Cloud Run.
-- **Frontend** — a Next.js reader with a page-turning book UI, auth, and progress tracking.
-- **Content** — ~25 empires with historically researched fact sheets (`scripts/empire_fact_sheets/`) and a house style codified in [`docs/WRITING_VOICE_GUIDE.md`](docs/WRITING_VOICE_GUIDE.md).
+You need Python 3.14 with [`uv`](https://docs.astral.sh/uv/), Node.js 22 or later, a Firebase project with Authentication and Firestore, a Cloud Storage bucket, and a [Sarvam API key](https://docs.sarvam.ai).
 
-## Repository layout
+A new setup starts with an empty library. The live site's stories sit in its own database, and the recordings are too large for this repository.
 
+**1. Settings.** Copy the example and fill in your own values.
+
+```bash
+cp .env.example .env
 ```
-backend/
-  app/pipeline/        story_quality  ← the detectors
-  app/services/        gemini/imagen/sarvam clients, firestore, storage
-  app/routers/         stories, images, reader_qa
-backend/cloudrun.env.example.yaml   ← deployment settings template
-frontend/              Next.js reader app
-benchmark/             curated real output + objective scorecards   ← start here
-scripts/               story checks, publishing, image tools + per-empire fact sheets
-docs/                  architecture, API spec, writing-voice guide
+
+The website reads its own file. Copy the `NEXT_PUBLIC_*` lines into it:
+
+```bash
+grep '^NEXT_PUBLIC_' .env > frontend/.env.local
 ```
 
-## Running it locally
-
-### Prerequisites
-
-- Python 3.14 and [`uv`](https://docs.astral.sh/uv/)
-- Node.js 22+
-- A Firebase project with Authentication and Firestore
-- A Google Cloud project with Vertex AI and Cloud Storage enabled
-- Optional provider credentials for the model routes you enable
-
-**Backend** (Python 3.14, [uv](https://docs.astral.sh/uv/)):
+**2. Backend**, at http://localhost:8000
 
 ```bash
 cd backend
 uv sync
-cp cloudrun.env.example.yaml cloudrun.env.yaml   # then fill in your own values
 uv run uvicorn app.main:app --reload
 ```
 
-**Frontend** (Node 22):
+**3. Frontend**, at http://localhost:3000
 
 ```bash
 cd frontend
@@ -154,29 +116,35 @@ npm install
 npm run dev
 ```
 
-Configuration is entirely environment-driven — see [`.env.example`](.env.example) for the full list of keys (Firebase, Vertex/Gemini, GCS, Sarvam). No secret is committed; you supply your own.
+**4. Narration** (optional). This needs `ffmpeg`, runs from the repository root, and uses paid Sarvam credits. The steps and their commands are at the top of [`scripts/narrate_stories.py`](scripts/narrate_stories.py).
 
-For a deeper setup and operating guide, see:
+### Checks
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Firebase setup](docs/FIREBASE_SETUP.md)
-- [API specification](docs/API_SPEC.md)
-- [AI collaboration: GPT Sol and Terra](docs/AI_COLLABORATION.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
+```bash
+cd backend && uv run ruff check app tests && uv run pytest
+```
 
-## Roadmap
+```bash
+cd frontend && npm run typecheck && npm run lint && npm run build
+```
 
-- [ ] Controlled multi-model benchmark: identical prompts, one variable, detector-scored end to end.
-- [ ] Publish per-model **failure signatures** — the characteristic way each model breaks.
-- [ ] Expand the detector suite and calibrate it against human judgments.
-- [ ] Grow empire coverage and ship the reader.
+## Where things are
 
-## License
+```
+backend/app/        the API: stories, pictures, recordings, accounts and the owl
+frontend/           the website: map, library, book and listening screen
+scripts/            story checks, publishing and narration
+data/agent_stories/ the stories, with a plan for each empire
+data/narration/     Tamil text, voice casting, name spellings and emotion tags
+docs/               setup, design and writing guides
+```
 
-- **Code** is released under the [MIT License](LICENSE).
-- **Creative content is not.** The story text, generated illustrations, and empire artwork in `data/agent_stories/`, `benchmark/`, `frontend/public/`, and the live product are © the author, all rights reserved — see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). The stories are a product; please don't redistribute them. The *method*, detectors included, is yours to use and extend.
+More detail: [Firebase setup](docs/FIREBASE_SETUP.md) · [Design](frontend/DESIGN.md) · [Writing voice](docs/WRITING_VOICE_GUIDE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-## A note to reviewers
+## Fact and fiction
 
-If you're here to poke holes: good. The most useful pushback is on the **detectors** — which failure modes are missing, which fire falsely, and whether the scores track your own read of the prose. Open an issue. And if you have the API budget to run the controlled comparison we haven't, that's the contribution this repo most wants.
+The empires, places and trades are real. The people in the stories are imagined, and every story is labelled as AI fiction. The stories, paintings, Tamil text and voices are all made with AI.
+
+## Licence
+
+The code is under the [MIT License](LICENSE). The stories, paintings, Tamil text and recordings are not: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
