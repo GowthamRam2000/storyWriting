@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'fourteen beds of it' means fourteen beds of jasmine, not fourteen beds in general",
+  "find": "பதினான்கு பாத்திகள் இருந்தன.",
+  "replace": "இப்படிப் பதினான்கு பாத்திகள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'the garland' is the jasmine garland, not a garland in general; 'மாலை' alone can mean evening",
+  "find": "மாலையைப் பற்றித் தெரிந்துகொள்ள வேண்டும்",
+  "replace": "மல்லிகை மாலையைப் பற்றித் தெரிந்துகொள்ள வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'she'd no fight in her' means she had no spirit to struggle, not 'no courage to fight'",
+  "find": "ஆனால் அவளிடம் போராடும் தைரியம் இல்லை",
+  "replace": "ஆனால் அவளிடம் போராடும் உற்சாகம் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'she'd come home from the shrine at sunrise' — the sunrise is when she comes home, not when the sun rises",
+  "find": "சூரியன் உதிக்கும்போது சன்னிதியிலிருந்து வீடு திரும்பி",
+  "replace": "சூரியன் உதிக்கையில் சன்னிதியிலிருந்து வீடு திரும்பி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'somebody who cared' is a person who cares about the garland, not someone who cares about it in the abstract",
+  "find": "அது அதைப் பற்றி அக்கறைப்படுகிறவனாகத்தான் இருக்க வேண்டும்",
+  "replace": "அது மாலையைப் பற்றி அக்கறைப்படுகிறவனாகத்தான் இருக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'narrow' is குறுகிய, not ஒடுக்கம்",
+  "find": "அது சிறிய சுவடு, ஒடுக்கமாக இருந்தது",
+  "replace": "அது சிறிய சுவடு, குறுகியதாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'he always smelled nice' — he smelled nice, not 'a nice smell came'",
+  "find": "எப்போதும் நல்ல வாசனை வருவான்",
+  "replace": "எப்போதும் நல்ல வாசனை அடிப்பான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'about as long as her arm' is roughly the length of her arm, not 'only as long as her arm'",
+  "find": "அது அவள் கையின் நீளம் மட்டுமே இருந்தது",
+  "replace": "அது அவள் கையின் நீளம் அளவுக்கு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong meaning: 'I've always wanted to do it' — he wanted to go out in the dark himself, not 'to do that'",
+  "find": "எனக்கு எப்பவுமே அதைச் செய்யணும்னு ஆசை",
+  "replace": "எனக்கு எப்பவுமே அப்படி வெளியே போகணும்னு ஆசை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'first miss' is a missed day, not a missed morning",
+  "find": "முதல் தவறிய காலை புதன்கிழமை",
+  "replace": "முதல் தவறிய நாள் புதன்கிழமை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'the god in yesterday's flowers' means the god was wearing yesterday's flowers",
+  "find": "அங்கே இறைவன் நேற்றைய பூக்களில் இருந்தார்",
+  "replace": "அங்கே இறைவன் நேற்றைய பூக்களை அணிந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'He wasn't next along from anybody' means he was not next in line after anyone",
+  "find": "அவர் யாருக்கும் அடுத்தவர் இல்லை",
+  "replace": "அவர் யாருக்கும் அடுத்த வரிசையில் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'It didn't say anywhere on the leaf that you had to have grown them' — the Tamil says 'you yourself' and drops the 'anywhere' sense awkwardly",
+  "find": "ஓலையில் எங்கும் பூக்களை நீயே பயிரிக்க வேண்டும் என்று எழுதப்படவில்லை",
+  "replace": "ஓலையில் எங்கும் பூக்களை நீயே பயிரித்திருக்க வேண்டும் என்று எழுதப்படவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'We might as well' means there is nothing better to do; the Tamil reads as 'let it be like that'",
+  "find": "அப்படியேதான் இருக்கட்டும்",
+  "replace": "வேறு என்ன செய்ய",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'It'll be noon' means noon, not 'good time'",
+  "find": "நல்ல நேரம்தான் ஆகும்.",
+  "replace": "நண்பகல்தான் ஆகும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'went by' means she steered time by that star, not 'kept' it",
+  "find": "அவன் தாய் வைத்து நேரம் பார்ப்பாள்",
+  "replace": "அவன் தாய் அதை வைத்து நேரம் பார்ப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'He said the names of the garland families in order, his great-great-grandmother, and hers' — the Tamil says 'his great-great-grandmother, her great-great-grandmother', which is not what the English says; the English means he named the garland families in order, starting with his great-great-grandmother and hers (i.e. the line of mothers). The Tamil 'அவன் கொள்ளுப்பாட்டி, அவள் கொள்ளுப்பாட்டி' is confusing and reads as two different people.",
+  "find": "மாலை கட்டும் குடும்பங்களின் பெயர்களை வரிசையாகச் சொன்னான், அவன் கொள்ளுப்பாட்டி, அவள் கொள்ளுப்பாட்டி.",
+  "replace": "மாலை கட்டும் குடும்பங்களின் பெயர்களை வரிசையாகச் சொன்னான் — அவன் கொள்ளுப்பாட்டி, அவள் கொள்ளுப்பாட்டி என்று.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'shook me' is உலுக்கினாள், not உதட்டி எழுப்பினாள் (woke me by nudging)",
+  "find": "என் அம்மா என்னை உதட்டி எழுப்பினாள்",
+  "replace": "என் அம்மா என்னை உலுக்கி எழுப்பினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'pretend' is நடிக்க, not நடித்துக்கொள்; and 'lie down and shut my eyes' should read naturally",
+  "find": "மத்தியானம் படுத்து, கண்ணை மூடி, நான் வேற யாரோன்னு நடித்துக்குவேன்",
+  "replace": "மத்தியானம் படுத்து, கண்ணை மூடி, நான் வேற யாரோன்னு நினைச்சுக்குவேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'They'd have been ashamed of me' — the Tamil says 'how much they would be ashamed', losing the conditional past",
+  "find": "எல்லாரும் என்னை நினைச்சு எவ்வளவு வெட்கப்படுவாங்க",
+  "replace": "எல்லாரும் என்னை நினைச்சு எவ்வளவு வெட்கப்பட்டிருப்பாங்க",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'where it was' means the place where the names used to be read out, not 'where the place is'",
+  "find": "சித்தா அங்கேயே இருந்து, அந்த இடம் எங்கே என்று கேட்டுக்கொண்டிருப்பான்.",
+  "replace": "சித்தா அங்கேயே இருந்து, அது எந்த இடத்தில் என்று கேட்டுக்கொண்டிருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'You could hear how much he was enjoying it' is a statement, not an invitation to listen",
+  "find": "அவன் எவ்வளவு சந்தோஷப்படுகிறான் என்று கேட்டுக்கொள்ளலாம்.",
+  "replace": "அவன் எவ்வளவு சந்தோஷப்படுகிறான் என்று கேட்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'a word that Sidda hadn't known that Marulasidda knew' — the Tamil reverses who knew what",
+  "find": "மருளசித்தாவுக்கு அந்த வார்த்தை தெரியும் என்று சித்தாவுக்குத் தெரியாது.",
+  "replace": "மருளசித்தாவுக்கு அந்த வார்த்தை தெரியும் என்று சித்தா நினைத்ததே இல்லை.",
+  "kept": false
+ }
+]

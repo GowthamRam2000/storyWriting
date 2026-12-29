@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'round the bend' is the bend in the river, not 'turning around'",
+  "find": "கப்பல் திரும்பும் முனையைச் சுற்றி வருவதற்கு முன்னே",
+  "replace": "கப்பல் வளைவைச் சுற்றி வருவதற்கு முன்னே",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'as clean as teeth' means clean/white like teeth, not 'white like teeth'",
+  "find": "அப்போது அவை பற்களைப் போல வெள்ளையாக இருக்கும்.",
+  "replace": "அப்போது அவை பற்களைப் போல சுத்தமாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "idiom translated word for word; 'once they've been about a bit' means once they've been handled/kept a while",
+  "find": "இவை கொஞ்சம் கையை மாறினால் போதும்.",
+  "replace": "இவை கொஞ்சம் கையில் அலைந்தால் போதும்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'a little bit of something that used to be alive' is a bit of the snail stuck in each shell, not 'stuck on'",
+  "find": "ஒவ்வொரு சங்கிலும் உயிரோடு இருந்த ஒன்றின் சிறு துணுக்கு ஒட்டியிருந்தது.",
+  "replace": "ஒவ்வொரு சங்கிலும் முன்பு உயிரோடு இருந்த ஒன்றின் சிறு துணுக்கு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'She had the nose' means she inherited the good nose, not 'the nose came to her'",
+  "find": "மூக்கு மட்டும் அவளுக்கு வந்திருந்தது.",
+  "replace": "மூக்கு மட்டும் அவளுக்குக் கிடைத்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'got rid of his' means he has sold/used up his shells, not 'emptied his share'",
+  "find": "எண்ணெய் விற்கிறவர் இப்போதுதான் தன் பங்கைக் காலி பண்ணியிருக்கார்.",
+  "replace": "எண்ணெய் விற்கிறவர் இப்போதுதான் தன்னிடம் இருந்ததைக் காலி பண்ணியிருக்கார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'மறவனும்' means a Maravar man; the English is 'the other man'",
+  "find": "மறவனும் அப்படியே",
+  "replace": "மற்றவனும் அப்படியே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'அது எங்கே போயிற்று' means where it went; the English is where it had been",
+  "find": "அது எங்கே போயிற்று என்று சொல்லிவிடலாம்",
+  "replace": "அது எங்கே இருந்தது என்று சொல்லிவிடலாம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'உங்க' is plural/respect; the wife addresses her husband as 'your'",
+  "find": "உங்க சிறந்த இடுப்புப் பட்டையிலே",
+  "replace": "உன் சிறந்த இடுப்புப் பட்டையிலே",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'சூதாட்டம்' is gambling; the English is playing dice",
+  "find": "சூதாட்டத்தை விட்டுட்டேன்னு",
+  "replace": "பகடை ஆட்டத்தை விட்டுட்டேன்னு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'குருக்கள்' is plural; the English is 'the priest'",
+  "find": "குருக்கள், தனக்கு யாரும் எதுவும் வைத்துவிட்டுப் போகவில்லை என்று சொல்லியிருந்தார்",
+  "replace": "குரு, தனக்கு யாரும் எதுவும் வைத்துவிட்டுப் போகவில்லை என்று சொல்லியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'shouting at him' is not 'கத்தி வம்பு செய்தார்கள்' (picking a quarrel); they were scolding him",
+  "find": "எல்லோரும் அவரைக் கத்தி வம்பு செய்தார்கள்.",
+  "replace": "எல்லோரும் அவரைக் கத்திக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'a ring on it' is a ring-shaped mark, not 'வட்டத் தழும்பு' (a scar)",
+  "find": "அதில் ஒரு வட்டத் தழும்பு இருந்தது.",
+  "replace": "அதில் ஒரு வட்ட வடு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'It must have been right up to the top' — the bowl was full to the brim; 'விளிம்பு வரைக்கும் நிறைஞ்சிருக்கும்' is fine but 'அது' is missing as subject",
+  "find": "விளிம்பு வரைக்கும் நிறைஞ்சிருக்கும்!",
+  "replace": "அது விளிம்பு வரைக்கும் நிறைஞ்சிருக்கும்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'It went by the potters'' — the trail went past the potters' houses, not 'பிறகு' (then)",
+  "find": "பிறகு குயவர்கள் வீட்டுப் பக்கம் போயிற்று.",
+  "replace": "குயவர்கள் வீட்டுப் பக்கம் போயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'stood to pick it up' means could bear to pick it up, not 'could lift it'",
+  "find": "மறுபடி தூக்க முடிந்திருந்தால் திருப்பிக் கொண்டு வந்திருப்பேன் என்று சொன்னார்.",
+  "replace": "மறுபடி அதைத் தொட்டுத் தூக்கிப் பிடிக்க மனம் வந்திருந்தால் திருப்பிக் கொண்டு வந்திருப்பேன் என்று சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'She could do the whole town' means she could sniff out the whole town",
+  "find": "இவளால் ஊர் முழுக்கச் செய்ய முடியும்!",
+  "replace": "இவளால் ஊர் முழுக்க முகர்ந்து பார்க்க முடியும்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'paid in them' means paid in cowries, not 'paid with it'",
+  "find": "மற்றவர்களைப் போலவே அவருக்கும் அதனால் பணம் கொடுத்திருந்தார்கள்.",
+  "replace": "மற்றவர்களைப் போலவே அவருக்கும் சங்குகளில்தான் கூலி கொடுத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'It would have to be underneath' means the cowries must be under the salt",
+  "find": "அதனால் அது கீழேதான் இருக்க வேண்டும்.",
+  "replace": "அதனால் சங்குகள் உப்புக்குக் கீழேதான் இருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'where it went' means where the smell led, not 'where it went'",
+  "find": "அது எங்கே போயிற்று என்று தெரிந்துகொள்ள மட்டுமே விரும்பினாள்.",
+  "replace": "அந்த வாடை எங்கே இழுத்துச் செல்கிறது என்று தெரிந்துகொள்ள மட்டுமே விரும்பினாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'get in behind the snail' means go past the snail's smell, not 'cross the snail's smell'",
+  "find": "நத்தை வாடையைத் தாண்டிப் போக வேண்டும்.",
+  "replace": "நத்தை வாடையைக் கடந்து அதற்குப் பின்னால் போக வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'as if it was somebody big standing in a door' — the snail is like a big person in the doorway, not 'if a big person stood'",
+  "find": "வாசலில் ஒரு பெரிய ஆள் நின்றால் எப்படி நகர்ந்து போவோமோ அப்படி அதைக் கடந்து போக வேண்டும்.",
+  "replace": "வாசலில் ஒரு பெரிய ஆள் நின்று கொண்டிருப்பது போல அதைக் கடந்து போக வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'it was all that they had of her' means it was the only thing left of Mother, not 'what they got from her'",
+  "find": "அவள் இறந்தபோது அவளிடமிருந்து அவர்களுக்குக் கிடைத்தது அதுவொன்றுதான்.",
+  "replace": "அவள் இறந்தபோது அவளிடமிருந்து அவர்களுக்கு எஞ்சியிருந்தது அதுவொன்றுதான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'there'd been nothing in the market but trouble' — the market had only trouble, not 'nothing but trouble in the shop'",
+  "find": "ஒரு வாரமாகக் கடையில் தொல்லையைத் தவிர வேறு எதுவும் இல்லை.",
+  "replace": "ஒரு வாரமாகச் சந்தையில் தொல்லையைத் தவிர வேறு எதுவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'do anyone's house' means find out about anyone's house, not 'கண்டுபிடிக்க' (find); and 'if you'd a mind to' is a condition, not a question tag",
+  "find": "உனக்கு மனசிருந்தா யாருடைய வீட்டையும் நீ கண்டுபிடிக்க முடியும், இல்லையா",
+  "replace": "உனக்கு மனசிருந்தா யாருடைய வீட்டையும் நீ கண்டுபிடிச்சிடுவே",
+  "kept": false
+ }
+]

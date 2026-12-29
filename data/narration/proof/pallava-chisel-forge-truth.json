@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'பூச்சி' means insect; the English is dust (புழுதி)",
+  "find": "முழங்கை வரை பூச்சி. அந்தப் பூச்சி இனி கழுவினாலும் போகாது.",
+  "replace": "முழங்கை வரை புழுதி. அந்தப் புழுதி இனி கழுவினாலும் போகாது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'கையின் மேல் பகுதி' is not the arm; the English is the arm (கை முழுவதும் / தோள் வரை உள்ள கை)",
+  "find": "கையின் மேல் பகுதியைப் பார்த்தார்.",
+  "replace": "கையைத் தோள் வரை பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'எழுத்தர்' is a scribe/writer; the English is a clerk, and the same word must be used in paragraph 10",
+  "find": "ஒரு எழுத்தருடனும்",
+  "replace": "ஒரு குமாஸ்தாவுடனும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'எழுத்தாளர்' means author; the English is the clerk, so it must match paragraph 1",
+  "find": "எழுத்தாளரைத் திரும்பிப் பார்த்தார். எழுத்தாளரும்",
+  "replace": "குமாஸ்தாவைத் திரும்பிப் பார்த்தார். குமாஸ்தாவும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'முழங்காலில் உட்கார்ந்து' means sitting on the knee; English is kneeling",
+  "find": "நல்லன் முழங்காலில் உட்கார்ந்து",
+  "replace": "நல்லன் முழங்காலில் அமர்ந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'அசைவதை நிறுத்திவிட்டன' is awkward; English is 'had stopped moving'",
+  "find": "அவரது இரண்டு கட்டைவிரல்களும் அசைவதை நிறுத்திவிட்டன",
+  "replace": "அவரது இரண்டு கட்டைவிரல்களும் அசைவதை நிறுத்தியிருந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'நரம்பை' means nerve; English is the grain (of the wood)",
+  "find": "நரம்பைச் சரியாகப் பொருத்தியிருந்தேன்",
+  "replace": "இழையைச் சரியாகப் பொருத்தியிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'பணத்தைப் பார்ப்பவர்' is not a keeper; English is the keeper (of the place)",
+  "find": "என்றார் பணத்தைப் பார்ப்பவர்",
+  "replace": "என்றார் காவலர்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'wrist' is மணிக்கட்டு, not 'small puddles' (சிறு குட்டைகள்); the English says he steered him over the puddles",
+  "find": "சிறு குட்டைகளைத் தாண்டிக் கூட்டி வந்தார்",
+  "replace": "சிறு குட்டைகளைத் தாண்டி அவரை அழைத்து வந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'wrist' is மணிக்கட்டு; 'விரல்' (finger) is wrong",
+  "find": "மணிக்கட்டை அவர் படிப்பது போலவே விரலை ஓட்டிப் பார்த்தார்",
+  "replace": "மணிக்கட்டை அவர் படிப்பது போலவே கையை ஓட்டிப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'the keeper' was fixed earlier as காவலர்; பணத்தைப் பார்ப்பவர் is wrong",
+  "find": "அவர் பணத்தைப் பார்ப்பவரைப் பார்த்து, கைகளை அகல விரித்தார்",
+  "replace": "அவர் காவலரைப் பார்த்து, கைகளை அகல விரித்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'the keeper' was fixed earlier as காவலர்",
+  "find": "என்றார் பணத்தைப் பார்ப்பவர்",
+  "replace": "என்றார் காவலர்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "the keeper of the money was already fixed to காவலர் on earlier pages; keep one word for one thing",
+  "find": "என்றார் பணத்தைப் பார்ப்பவர்",
+  "replace": "என்றார் காவலர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'keeper' was translated as 'பணத்தைப் பார்ப்பவர்' (one who looks at money); earlier pages fixed it to 'காவலர்'",
+  "find": "என்றார் பணத்தைப் பார்ப்பவர்",
+  "replace": "என்றார் காவலர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'She was so angry that she could hardly see where she put her feet' — the Tamil lost 'so angry that' and reads as a broken sentence",
+  "find": "அவ்வளவு கோபம். எங்கே காலை வைக்கிறாள் என்றே தெரியவில்லை.",
+  "replace": "அவ்வளவு கோபம் வந்தது, எங்கே காலை வைக்கிறாள் என்றே தெரியவில்லை.",
+  "kept": true
+ }
+]

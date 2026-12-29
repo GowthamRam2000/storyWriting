@@ -1,0 +1,98 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "English title says 'Grows Melons' (a person who grows melons), not 'fruit-bearing'",
+  "find": "பழம் விளைவிக்கும் கானாவின் முறையீடு",
+  "replace": "பழம் பயிரிடும் கானாவின் முறையீடு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "same word for melon-grower as in the title",
+  "find": "முறையீட்டாளர் கானா, பழம் விளைவிப்பவர்.",
+  "replace": "முறையீட்டாளர் கானா, பழம் பயிரிடுபவர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong word: 'rows of melons' became 'rows of fruits'",
+  "find": "பதினான்கு வரிசை பழங்கள்",
+  "replace": "பதினான்கு வரிசை முலாம்பழங்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'dropped the gate' is not 'bolted the gate'",
+  "find": "கதவைத் தாழ்ப்பாளிட்டு, அதை நிறுத்த ஒரு மரத்துண்டை அடித்து வைத்தாள்",
+  "replace": "கதவைக் கீழே போட்டு, அது நகராமல் இருக்க ஒரு மரத்துண்டை அடித்து வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong word: melons are முலாம்பழங்கள், not பழங்கள்",
+  "find": "என் பழங்களை நினைத்தேன்",
+  "replace": "என் முலாம்பழங்களை நினைத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'have you down' is not 'lower you down'",
+  "find": "இல்லையா உன்னைக் கீழே இறக்கிவிடுவேன்",
+  "replace": "இல்லையா உன்னைக் கீழே தள்ளிவிடுவேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'பழம்' means fruit; the story is about melons, and earlier pages use 'முலாம்பழம்'",
+  "find": "ஒரு பழம் என்ன செய்யும் என்று சொல்கிறேன். மூன்றாம் நாள் இலைகள் தொங்கும். ஐந்தாம் நாள் காகிதம் போல ஆகும். அதற்குப் பிறகு பழம் உள்ளிருந்து தன்னையே தின்று கொள்ளும்.",
+  "replace": "ஒரு முலாம்பழம் என்ன செய்யும் என்று சொல்கிறேன். மூன்றாம் நாள் இலைகள் தொங்கும். ஐந்தாம் நாள் காகிதம் போல ஆகும். அதற்குப் பிறகு முலாம்பழம் உள்ளிருந்து தன்னையே தின்று கொள்ளும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'He had only to get the days right' means it was his job to record the days correctly, not that only he had to do it",
+  "find": "புத்தகத்தில் நாட்களைச் சரியாகக் குறிக்க வேண்டியது அவருக்கு மட்டும்தான்.",
+  "replace": "புத்தகத்தில் நாட்களைச் சரியாகக் குறிப்பது அவருடைய வேலை மட்டுமே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'melons' should be the same word used throughout the story (முலாம்பழங்கள்), not the generic பழங்கள்",
+  "find": "பிறகு பழங்களை நினைப்பேன்",
+  "replace": "பிறகு முலாம்பழங்களை நினைப்பேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'how long it had been boiling' — the Tamil says 'how long it is boiling' and has a stray ஆ",
+  "find": "எவ்வளவு நேரமா கொதிக்குது என்று கேட்டாள்",
+  "replace": "எவ்வளவு நேரமாகக் கொதிக்கிறது என்று கேட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'melons' should be முலாம்பழங்களை, matching the rest of the story",
+  "find": "கானாவுக்குத் தன் பழங்களைப் பற்றிக் கவலை",
+  "replace": "கானாவுக்குத் தன் முலாம்பழங்களைப் பற்றிக் கவலை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong word: 'melons' was translated as generic fruit 'பழங்களை' instead of the story's word 'முலாம்பழங்களை'",
+  "find": "பழங்களை விட இது மோசம்",
+  "replace": "முலாம்பழங்களை விட இது மோசம்",
+  "kept": false
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "English says she had me hold the lamp while she cut it; Tamil says she told me to stand holding the lamp, losing the connection and the 'had me'",
+  "find": "அதை விளக்கு பிடித்து நிற்கச் சொன்னாள்",
+  "replace": "அதை வெட்டும்போது விளக்கைப் பிடித்து நிற்கச் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "English says 'You can't really see what you're making'; Tamil says 'you don't know what you're making'",
+  "find": "நீ என்ன செய்கிறாய் என்று உனக்கே தெரியாது",
+  "replace": "நீ என்ன செய்கிறாய் என்று உனக்கே சரியாகத் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "English 'Hold still, avva' is addressed to the grandmother; Tamil 'ஆத்தா' is a different address form and the sentence is fine otherwise, but 'அவள்' for the grandmother after 'என் பாட்டியிடம்' is acceptable; the real slip is 'ஆத்தா' for 'avva'",
+  "find": "\"அசையாம இருங்க, ஆத்தா,\"",
+  "replace": "\"அசையாம இருங்க, அவ்வா,\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'ஒருகல்லுக்காக வாங்குபவன்' is a word-for-word rendering of 'bought for Orugallu' and means nothing in Tamil; Orugallu is a place name",
+  "find": "ஒருகல்லுக்காக வாங்குபவன்",
+  "replace": "ஒருகல்லுக்கு வாங்குபவன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'என் நூலையும்' says 'my thread too', but the English is 'my cloth' (the market cloth)",
+  "find": "என் நூலையும் பார்க்கச் சொன்னாள்",
+  "replace": "என் துணியையும் பார்க்கச் சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'இவளை விட்டு நீங்க கேக்கிற காசை' means 'the money you ask leaving her out'; the English is 'what they'd pay you for her'",
+  "find": "இவளை விட்டு நீங்க கேக்கிற காசை வெச்சு",
+  "replace": "இவளுக்காக அவங்க உங்களுக்குக் கொடுக்கிற காசை வெச்சு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'அரை அங்குலம்' is half an inch; 'half a hand wide' is half a hand's breadth",
+  "find": "அரை அங்குல அகலம்",
+  "replace": "அரைக் கை அகலம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'அறுக்கவில்லை' means 'did not cut'; the English is 'didn't break one (thread)'",
+  "find": "ஒரு நூல் கூட அறுக்கவில்லை",
+  "replace": "ஒரு நூல் கூட அறுந்துபோகவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: உசிரம் means life, not shoulder; the English is 'shaken'",
+  "find": "யாரோ என்னை உசிரம் பிடித்து எழுப்பியதால்",
+  "replace": "யாரோ என்னை உலுக்கி எழுப்பியதால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'You expect something' is general, not 'they expect'; also 'எதிர்பார்ப்பார்கள்' should be 'எதிர்பார்ப்பீர்கள்'",
+  "find": "ஏதாவது சத்தம் வரும் என்று எதிர்பார்ப்பார்கள்.",
+  "replace": "ஏதாவது சத்தம் வரும் என்று எதிர்பார்ப்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'He'll find a market cloth' means he will see the cloth is market cloth, not that he will get one",
+  "find": "சந்தைத் துணி கிடைக்கும்.",
+  "replace": "அது சந்தைத் துணி என்று பார்ப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'He'll think we're not to be trusted' — நம்ப மாட்டான் says 'he won't believe', missing 'think'",
+  "find": "நம்ப மாட்டான்.",
+  "replace": "நம்ப முடியாதவர்கள் என்று நினைப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'warp' is the lengthwise threads of the loom; 'நூல் தொடர்' is not the word used for it",
+  "find": "பாதி நூல் தொடரைப் போட",
+  "replace": "பாதி பாவைப் போட",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'must have been hot' is 'சுட்டிருக்கும்' (burning hot); the English only says hot",
+  "find": "சுட்டிருக்கும் அளவு அருகில்",
+  "replace": "சூடாக இருக்கும் அளவு அருகில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'She'd never once told a lie about it' means she never lied about her blindness; the Tamil reads as if she never lied about the thread",
+  "find": "இதைப் பற்றி அவள் ஒருபோதும் பொய் சொன்னதில்லை",
+  "replace": "அதைப் பற்றி அவள் ஒருபோதும் பொய் சொன்னதில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'I did sixty-six for him' means she wove sixty-six (pieces/measures) for him; 'நூற்றேன்' is not a word and drops the doing",
+  "find": "அவனுக்கு அறுபத்தி ஆறு நூற்றேன்.",
+  "replace": "அவனுக்கு அறுபத்தி ஆறு நெய்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'You sit with a black cloth on your knee, so it'll show' — the cloth is spread on the knee so that what appears will show on it",
+  "find": "முழங்காலில ஒரு கருப்புத் துணியை விரித்து வெச்சுக்கணும். அதில தெரியும்.",
+  "replace": "முழங்காலில ஒரு கருப்புத் துணியை விரித்து வெச்சுக்கணும், அதில தெரியணும். அதைப் பார்த்துக்கிட்டே இருக்கணும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'I was very clever' — the Tamil says 'I am very cleverness'",
+  "find": "நான் ரொம்ப சாமர்த்தியம்.",
+  "replace": "நான் ரொம்ப சாமர்த்தியமானவள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'They found her a husband' — the subject is 'they', not the grandmother",
+  "find": "கவலைப்படாத ஒரு புருஷனைப் பார்த்து கட்டிக் கொடுத்தாங்க.",
+  "replace": "கவலைப்படாத ஒரு புருஷனைத் தேடிக் கட்டிக் கொடுத்தாங்க.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'I went and found some water, to see' — she went to look at her face in water; the Tamil adds 'my face' but loses 'found some water'",
+  "find": "நான் போய் தண்ணியில என் முகத்தைப் பார்ப்பேன்.",
+  "replace": "நான் போய் தண்ணி தேடிப் பிடிச்சு என் முகத்தைப் பார்ப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'your mother can cut my throat next' — 'அடுத்து' is misplaced, reading as 'after my throat'",
+  "find": "என் தொண்டையை அடுத்து உன் அம்மா அறுத்துக்கட்டும்.",
+  "replace": "அடுத்து என் தொண்டையை உன் அம்மா அறுத்துக்கட்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'It was starting to get grey' means dawn was breaking, not 'விடியத் தொடங்கியிருந்தது' (started to dawn) — close enough, but 'தறியில் பாதி பனி' is wrong: the loom was half fog and half string, i.e. the loom looked half fog; also 'யாரோ சண்டை போட்டு முடிந்தது போல' misses 'something that had been in a fight'",
+  "find": "தறியில் பாதி பனி, பாதி கயிறு. யாரோ சண்டை போட்டு முடிந்தது போலத் தெரிந்தது.",
+  "replace": "தறி பாதி பனி, பாதி கயிறு. யாரோ சண்டை போட்டு முடிந்தது போலத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'string' should be consistent with the thread/நூல் used elsewhere; 'கயிறு' is rope",
+  "find": "பாதி கயிறு",
+  "replace": "பாதி நூல்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'the place where hers was knotted onto mine' — 'அவனுடைய நூல்' says his thread, but it was her thread knotted onto mine",
+  "find": "அவனுடைய நூல் என் நூலோடு முடிச்சுப் போட்ட இடத்தைத் தொட்டான்.",
+  "replace": "அவளுடைய நூல் என் நூலோடு முடிச்சுப் போட்ட இடத்தைத் தொட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'I had it in my mouth' means the words were on the tip of her tongue; 'வார்த்தைகள் என் வாயில் இருந்தன' is literal and odd",
+  "find": "வார்த்தைகள் என் வாயில் இருந்தன.",
+  "replace": "வார்த்தைகள் என் நாக்கின் நுனியில் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'He'd given her a place on the cart' is a separate sentence; the Tamil merges it into 'they went off in the cart' and drops 'he'",
+  "find": "நண்பகல் சுமாருக்கு அவர்கள் வண்டியில் ஏறி வழியில் போய்விட்டார்கள். வண்டியில் அவளுக்கு ஒரு இடம் கொடுத்திருந்தான்.",
+  "replace": "நண்பகல் சுமாருக்கு அவர்கள் வழியில் போய்விட்டார்கள். வண்டியில் அவளுக்கு ஒரு இடம் கொடுத்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'under her breath' means softly, not 'in her windpipe'",
+  "find": "மூச்சுக்குழாய்க்குள் அது சுற்றுவது கேட்டது.",
+  "replace": "மெல்ல அவள் எண்ணுவது கேட்டது.",
+  "kept": true
+ }
+]

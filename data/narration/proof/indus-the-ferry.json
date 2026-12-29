@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'extra' (unusually high) turned into 'அதிகமாக இருந்தது' (was more); the river was unusually full",
+  "find": "ஆறு அதிகமாக இருந்தது",
+  "replace": "ஆறு வழக்கத்தைவிட நிறைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'I like to be fair to it' means I want to give the river its due, not 'be fair to it' as a person",
+  "find": "அதனிடம் நியாயமாக இருக்க விரும்புகிறேன்",
+  "replace": "அதற்கு உரியதைக் கொடுக்க விரும்புகிறேன்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'I had to get out and push' — he got out of the boat and pushed it, not 'இறங்கி தள்ள'",
+  "find": "நான் இறங்கி தள்ள வேண்டியிருந்தது",
+  "replace": "நான் படகிலிருந்து இறங்கி அதைத் தள்ள வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'pole' is துடுப்பு (oar); the boatman's pole is கம்பு/தண்டு",
+  "find": "என் கையில் துடுப்பு இருந்தது",
+  "replace": "என் கையில் கம்பு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'pole' should match the same word used for the boatman's pole",
+  "find": "நான் பின்னால் துடுப்போடு நிற்பேன்",
+  "replace": "நான் பின்னால் கம்போடு நிற்பேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'ferry' is the boat, not the ferry landing",
+  "find": "படகுத் துறையில் எல்லாம் கேட்கும்",
+  "replace": "படகில் எல்லாம் கேட்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'proposals' here means marriage proposals, not talks",
+  "find": "இரண்டு விவாகப் பேச்சுகள் வந்திருக்கின்றன",
+  "replace": "இரண்டு திருமணப் பேச்சுகள் வந்திருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'wring out your bed' means the bed is soaked, not squeezing water into it",
+  "find": "படுக்கையைப் பிழிஞ்சு தண்ணீ பிடிக்கணுமாம்",
+  "replace": "படுக்கையைப் பிழிந்து உலர்த்த வேண்டியிருக்குமாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'nine beads' is the ferry fare; 'மணிகள்' means bells",
+  "find": "ஆடுகளோடு சேர்த்து ஒன்பது மணிகள்",
+  "replace": "ஆடுகளோடு சேர்த்து ஒன்பது மணிகள்தான் கூலி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'there we are, then' is a quiet closing remark, not 'we've gone'",
+  "find": "சரி, அப்பாடா, இப்போ போயிட்டோம்",
+  "replace": "சரி, அப்புறம் என்ன, போயிட்டோம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'paid me in blue ones' means blue beads, not settling accounts",
+  "find": "அவர் எனக்கு நீல மணிகளில் கணக்குத் தீர்த்தார்",
+  "replace": "அவர் எனக்கு நீல மணிகளிலேயே கூலி கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'You'll have nobody left to carry' is the river's loss, not the speaker's",
+  "find": "உன்னைக் கடத்த ஆளே மிச்சம் இருக்க மாட்டாங்க",
+  "replace": "உன்னைக் கடக்க ஆளே மிச்சம் இருக்க மாட்டாங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'goats' misread as 'sarees' (ஆடை); should be ஆடு",
+  "find": "உனக்கு ஆடைக்கு விலை வேற!",
+  "replace": "உனக்கு ஆடுகளுக்கு விலை வேற!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'stepped in' translated as ஏறினார்கள் (climbed in); they stepped into the boat",
+  "find": "அவர்கள் ஏறினார்கள், விளிம்பைப் பார்த்துக்கொண்டார்கள்",
+  "replace": "அவர்கள் படகில் ஏறினார்கள், விளிம்பைப் பார்த்துக்கொண்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'pole' is கம்பு, not துடுப்பு (oar); earlier pages already fixed this",
+  "find": "நான் துடுப்போடு பின்னால் நின்றேன்",
+  "replace": "நான் கம்போடு பின்னால் நின்றேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'There we are, then' is not 'we have arrived'; it means 'that's done, then'",
+  "find": "சரி, அப்பாடா, இப்போ வந்துட்டோம்",
+  "replace": "சரி, அப்புறம் என்ன, வந்துட்டோம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'felt in his cloth' means he searched in his cloth bundle; துணியில் துழாவினார் is unclear",
+  "find": "துணியில் துழாவினார்",
+  "replace": "துணியில் கையை விட்டுத் துழாவினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'to be asked about his mother by a landing' — the landing (துறை) is the one asking, not the person; the Tamil reverses who asks",
+  "find": "ஒரு துறை என்னிடம் அவன் அம்மாவைப் பற்றிக் கேட்க அந்தக் கரையில் யாரும் இனி வரப்போவதில்லை",
+  "replace": "ஒரு துறையிடம் அவன் அம்மாவைப் பற்றிக் கேட்க அந்தக் கரையில் யாரும் இனி வரப்போவதில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'held' means the hens were held (carried), not 'held in the hand' as a modifier; also 'pole' was fixed earlier as கம்பு, not துடுப்பு (oar)",
+  "find": "கையில் பிடித்த ஏழு கோழிகளோடும்",
+  "replace": "கையில் பிடித்துக்கொண்ட ஏழு கோழிகளோடும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'pole' is கம்பு throughout the story (earlier fixes), not துடுப்பு",
+  "find": "மூலைகளுக்குத் துடுப்பைப் பிடித்துக்கொள்ள வேண்டும்",
+  "replace": "மூலைகளுக்குக் கம்பைப் பிடித்துக்கொள்ள வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'post' is கம்பம்/கம்பு; கம்பி is wire",
+  "find": "கம்பியில் நான்கு வெளிறிய தழும்புகள்",
+  "replace": "கம்பத்தில் நான்கு வெளிறிய தழும்புகள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'two lines across it' means two lines running across the bed, not 'crosswise'",
+  "find": "அதில் இரண்டு கோடுகள் குறுக்கே",
+  "replace": "அதில் இரண்டு கோடுகள் குறுக்காக ஓடின",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'put something in it' — 'ஒன்றை' is vague; the English is 'something'",
+  "find": "அதில் ஒன்றை வைத்து",
+  "replace": "அதில் ஏதோ ஒன்றை வைத்து",
+  "kept": true
+ }
+]

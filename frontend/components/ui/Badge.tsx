@@ -1,6 +1,9 @@
+"use client";
+
 import { BookOpen, Bookmark, Crown, HelpCircle, Lock, Star, type LucideIcon } from "lucide-react";
 import type { AchievementId } from "@/stores/uiStore";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 interface BadgeProps {
   achievement: AchievementId;
@@ -35,6 +38,7 @@ export const ALL_ACHIEVEMENTS = Object.keys(ACHIEVEMENTS) as AchievementId[];
  * are a quiet translucent disc with a dashed ring and a lock.
  */
 export function AchievementBadge({ achievement, size = "md", locked = false, showLabel = true, className }: BadgeProps) {
+  const say = useSay();
   const { label, icon: Icon, fill } = ACHIEVEMENTS[achievement];
   const disc = size === "sm" ? "size-14" : "size-20";
   const icon = size === "sm" ? "size-6" : "size-8";
@@ -61,11 +65,11 @@ export function AchievementBadge({ achievement, size = "md", locked = false, sho
       </span>
       {showLabel ? (
         <span className={cn("text-[0.9375rem] font-semibold leading-snug", locked ? "text-ink-soft" : "text-ink")}>
-          {label}
-          {locked ? <span className="sr-only"> (locked)</span> : null}
+          {say(label)}
+          {locked ? <span className="sr-only">{" "}{say("(locked)")}</span> : null}
         </span>
       ) : (
-        <span className="sr-only">{locked ? `${label} (locked)` : label}</span>
+        <span className="sr-only">{locked ? `${say(label)} ${say("(locked)")}` : say(label)}</span>
       )}
     </div>
   );

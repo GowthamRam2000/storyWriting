@@ -1,0 +1,114 @@
+[
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'came home to a wedding' means she ended up at a wedding house; the Tamil says she was in a wedding house when she came back, which is close but the soldier, washerwomen and boy are three separate rescuers, not 'மூவரும்' (all three) since there are four people",
+  "find": "ஒரு சிப்பாய், இரண்டு வண்ணாரப் பெண்கள், ஒரு ஆட்டுக்குட்டியோடு வந்த ஒரு பையன் — முன்பே அவளை அறிந்தவன் — மூவரும் சேர்ந்து அவளைத் திரும்பக் கொண்டு வந்தார்கள்",
+  "replace": "ஒரு சிப்பாய், இரண்டு வண்ணாரப் பெண்கள், ஆட்டுக்குட்டியோடு வந்த ஒரு பையன் — முன்பே அவளை அறிந்தவன் — எல்லாரும் சேர்ந்து அவளைத் திரும்பக் கொண்டு வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'She used to go anywhere' — 'தனியாக' (alone) is added; the English does not say alone",
+  "find": "ஆம்பரில் அவள் எங்கேயும் தனியாகப் போவாள்",
+  "replace": "ஆம்பரில் அவள் எங்கேயும் போவாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'with its tail on' means the onion's stalk/root end, not its head",
+  "find": "அது தலைப்பகுதியோடு இருந்த ஒரு பெரிய சிவப்பு வெங்காயம்",
+  "replace": "அது தண்டோடு இருந்த ஒரு பெரிய சிவப்பு வெங்காயம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'ரொக்கம்' means cash, not bread",
+  "find": "ஒரே தட்டு ரொக்கத்தை",
+  "replace": "ஒரே தட்டு ரொட்டியை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong person: he told her, so 'you' not 'they'",
+  "find": "அவன் தான் அவளிடம் தவற மாட்டீர்கள் என்று சொல்லியிருந்தான்",
+  "replace": "அவன் தான் அவளிடம் தவற மாட்டாய் என்று சொல்லியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'by the look of it' means she had been sitting there a while, not that time had passed",
+  "find": "பார்த்தால் நேரம் ஆகிவிட்டது போல இருந்தது",
+  "replace": "பார்த்தால் கொஞ்ச நேரமாக அங்கே உட்கார்ந்திருப்பது போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'take them down' means take the onions down off the doors, not untie them",
+  "find": "அதனால நான் போய் இதெல்லாம் கழட்டி வைக்கிறேன்",
+  "replace": "அதனால நான் போய் இதெல்லாம் கீழே எடுத்து வைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'melon' is தர்பூசணி, not வெள்ளரிக்காய் (cucumber)",
+  "find": "அப்பா ஒரு வெள்ளரிக்காயை முயற்சித்தார்",
+  "replace": "அப்பா ஒரு தர்பூசணியை முயற்சித்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'somebody had it for breakfast' — the melon was eaten, not 'they'",
+  "find": "அதை யாரோ காலை உணவாகச் சாப்பிட்டுவிட்டார்கள்",
+  "replace": "அதை யாரோ காலை உணவாகச் சாப்பிட்டுவிட்டார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'There was always somebody who'd go for the salt' — someone was always there to go",
+  "find": "உப்பு வாங்கப் போக யாராவது எப்போதும் இருப்பார்கள்",
+  "replace": "உப்பு வாங்கப் போக யாராவது எப்போதும் இருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'She could see forty others' — subject left out",
+  "find": "அதே மாதிரியான நாற்பது ஜன்னல்களைப் பார்க்க முடியும்",
+  "replace": "அதே மாதிரியான நாற்பது ஜன்னல்களை அவளால் பார்க்க முடியும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He was asked about it' — passive turned into 'they asked'",
+  "find": "அப்போது அதைப் பற்றிக் கேட்டார்கள்",
+  "replace": "அப்போது அதைப் பற்றி அவனிடம் கேட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He was the planner's clerk himself' — himself left out",
+  "find": "காலப்போக்கில் அவனே திட்டம் வரைபவரின் எழுத்தரானான்",
+  "replace": "காலப்போக்கில் அவனே திட்டம் வரைபவரின் எழுத்தராக ஆனான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'She liked to be the one who led' — 'போக வேண்டும்' adds obligation",
+  "find": "அவள் தான் முன்னால் நடத்தப் போக வேண்டும் என்று விரும்புவாள்",
+  "replace": "அவளே முன்னால் நடத்துபவளாக இருக்க விரும்புவாள்",
+  "kept": true
+ }
+]

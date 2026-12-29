@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'composed one of each' means he wrote a poem for each man, not 'threw' one",
+  "find": "இரண்டு பேருக்கும் தனித்தனியாக ஒன்று வீசினார்",
+  "replace": "இரண்டு பேருக்கும் தனித்தனியாக ஒரு பாடல் இயற்றினார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'hands behind him' is hands behind his back, not tied",
+  "find": "கைகளைப் பின்னால் கட்டிக்கொண்டு",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong tense: 'he's having a fight' is happening now, not going to happen",
+  "find": "அவர் சண்டை போடப்போறாரு",
+  "replace": "அவர் சண்டை போட்டுக்கிட்டிருக்காரு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'made him a good one' means made him a good milkman, not 'did something good for him'",
+  "find": "நீங்க அவருக்கும் ஒரு நல்லதைச் செய்திருப்பீங்க",
+  "replace": "நீங்க அவரையும் ஒரு நல்ல பால் விற்பவரா ஆக்கியிருப்பீங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'does my horse for me' means acts as my horse, not 'does horse work'",
+  "find": "தல்பத் மாமா எனக்குக் குதிரை வேலை செய்வாரு",
+  "replace": "தல்பத் மாமா எனக்குக் குதிரையா நடிப்பாரு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'கம்பியும் கத்தியும்' says wire and knife; the English is where bar joins blade (the bar of iron and the blade being welded)",
+  "find": "கம்பியும் கத்தியும் சேரும் இடத்தில்",
+  "replace": "இரும்புக் கம்பியும் கத்தியும் சேரும் இடத்தில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'சுடச்சுட' means piping hot; the English is white hot (heated till white)",
+  "find": "பால் போல வெண்மையாகவும் சுத்தமாகவும் சுடச்சுட வேண்டும்",
+  "replace": "பால் போல வெண்மையாகவும் சுத்தமாகவும் வெள்ளைச் சூடாக வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'சுத்தியலை வீச' is not natural; hammering on it is 'சுத்தியால் அடிக்க'",
+  "find": "மிகச் சத்தமாக சுத்தியலை வீசத் தொடங்கினான்",
+  "replace": "மிகச் சத்தமாக சுத்தியால் அடிக்கத் தொடங்கினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'அவை போதுமான அளவுக்கு நல்லதா இருக்கிறதை நான் பார்த்துக்கிறேன்' is word-for-word and unclear; the English is 'I'll see to it that they're good enough'",
+  "find": "*அவை போதுமான அளவுக்கு நல்லதா இருக்கிறதை நான் பார்த்துக்கிறேன்*",
+  "replace": "*அவை போதுமான அளவுக்கு நல்லதாக இருக்கும்படி நான் பார்த்துக்கொள்கிறேன்*",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'முழங்கால்களின் மேல்' leaves the sentence without a verb; the English is 'with those two horrible things across his knees'",
+  "find": "அந்த இரண்டு பயங்கரமான பொருட்களும் முழங்கால்களின் மேல், அவற்றை",
+  "replace": "அந்த இரண்டு பயங்கரமான பொருட்களையும் முழங்கால்களின் மேல் வைத்துக்கொண்டு, அவற்றை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'ஆரஞ்சு உடை' is the orange coat (the person in it); 'நடந்து வந்தது' should be 'நடந்து வந்தார்' for the person, and 'எடுக்க' should be 'எடுக்க' as purpose — 'தன் கத்தியை எடுக்க' is fine, but the subject needs a person verb",
+  "find": "ஆரஞ்சு உடை உள்ளே நடந்து வந்தது, தன் கத்தியை எடுக்க",
+  "replace": "ஆரஞ்சு உடை உள்ளே நடந்து வந்தார், தன் கத்தியை எடுக்க",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'குளம்' is a pond; the English is 'the ford' (ஆற்றின் கடவு)",
+  "find": "குளமும் தாத்தாக்களும்",
+  "replace": "ஆற்றுக் கடவும் தாத்தாக்களும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'ஓரம்' means edge; 'skirt' of a coat is its hem/பாவாடை-like lower part — 'ஓரத்திற்குப் பின்னால்' reads as behind the edge; use 'சட்டையின் கீழ்ப்பகுதிக்குப் பின்னால்'",
+  "find": "ஆரஞ்சு உடையின் ஓரத்திற்குப் பின்னால்",
+  "replace": "ஆரஞ்சு உடையின் கீழ்ப்பகுதிக்குப் பின்னால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'கஞ்சன்' is a miser (person); 'hard as a miser' — the Tamil 'கஞ்சனைப் போல கடினமானது' is literal and odd; natural Tamil: 'கஞ்சன் மனம் போல கடினமானது'",
+  "find": "கஞ்சனைப் போல கடினமானது",
+  "replace": "கஞ்சன் மனம் போல கடினமானது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'மேலே சென்ற மீசை' means a moustache that went up (physically); the English 'the moustache that went up' refers to his upturned moustache — 'மேலே வளைந்த மீசை' is natural",
+  "find": "மேலே சென்ற மீசைக்குக் கீழே",
+  "replace": "மேலே வளைந்த மீசைக்குக் கீழே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'தம்பி' and 'பையா' both used; English says 'old fellow' then 'boy' — 'தம்பி' for old fellow is wrong (Suraj calls Dalpat 'old fellow'); use 'நண்பரே'",
+  "find": "பரவாயில்லை, தம்பி. என் கத்தியைப் பாரு, பையா!",
+  "replace": "பரவாயில்லை, நண்பரே. என் கத்தியைப் பாரு, பையா!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'orange by green' means the orange blade beside the green blade, not 'orange near green'",
+  "find": "ஆரஞ்சுக்கு அருகில் பச்சை",
+  "replace": "ஆரஞ்சும் பச்சையும் அருகருகே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'a good bit' means a good insult, not 'a good word'",
+  "find": "ஒரு நல்ல வார்த்தை வருவதைப் பார்த்தபோது",
+  "replace": "ஒரு நல்ல கேலி வருவதைப் பார்த்தபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'look down at their belts' means they lowered their eyes to their belts, not 'went down'",
+  "find": "தங்கள் இடுப்புக் கச்சைகளைப் பார்த்து இறங்கி, சந்தேகப்படத் தொடங்கியதை",
+  "replace": "தங்கள் இடுப்புக் கச்சைகளைப் பார்த்துக்கொண்டு, சந்தேகப்படத் தொடங்கியதை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'தட்டுகள்' means plates; the English 'knocks' (hammer blows) is 'தட்டுகள்' only in the sense of knocking — here it should be 'சுத்தியல் சத்தங்கள்'",
+  "find": "அதற்குப் பிறகு தட்டுகள் வரவில்லை",
+  "replace": "அதற்குப் பிறகு சுத்தியல் சத்தங்கள் வரவில்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'சலோனி' is not a Tamil word; a sieve is 'சல்லடை'",
+  "find": "ஒரு பெரிய தட்டையான சலோனியுடன்",
+  "replace": "ஒரு பெரிய தட்டையான சல்லடையுடன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'தாழ்ப்பாள் போட்ட மரக் கதவின் மேல்' means on top of the door; the English is 'against the bolted wood'",
+  "find": "தாழ்ப்பாள் போட்ட மரக் கதவின் மேல் முதுகைச் சாய்த்து",
+  "replace": "தாழ்ப்பாள் போட்ட மரக் கதவில் முதுகைச் சாய்த்து",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'உறவினன்' is not natural Tamil; a cousin is 'உறவினர்' or 'சொந்தக்காரன்'",
+  "find": "நகரத்திலிருந்து ஒரு உறவினனை அழைத்து வந்திருந்தார்கள்",
+  "replace": "நகரத்திலிருந்து ஒரு சொந்தக்காரனை அழைத்து வந்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'உறவினன்' again; keep one word for cousin",
+  "find": "உறவினன் சுவரைப் பிடித்துக்கொள்ள வேண்டியிருந்தது",
+  "replace": "சொந்தக்காரன் சுவரைப் பிடித்துக்கொள்ள வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'அந்த மட்டும்' is a misreading of 'Hum me the tune'; it should be 'அந்தப் பாட்டை'",
+  "find": "அந்த மட்டும் எனக்கு முணுமுணுத்துக் காட்டு",
+  "replace": "அந்தப் பாட்டை எனக்கு முணுமுணுத்துக் காட்டு",
+  "kept": true
+ }
+]

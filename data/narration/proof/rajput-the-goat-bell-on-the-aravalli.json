@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong animal: 'buck' is a male goat, not a buffalo",
+  "find": "பழைய கருப்பு ஆட்டுக்கடாவின்",
+  "replace": "பழைய கருப்பு ஆட்டுக் கடாவின்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'ponies' is குதிரைக்குட்டிகள், not குதிரைகள்",
+  "find": "இரண்டு குதிரைகளும் ஒரு விலையும்",
+  "replace": "இரண்டு குதிரைக்குட்டிகளும் ஒரு விலையும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "stream is a dry stream bed, not a river bank",
+  "find": "வறண்ட ஆற்றங்கரையில்",
+  "replace": "வறண்ட ஆற்றுப் படுகையில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'leave the rest to me' mistranslated as 'leave it in my sight'",
+  "find": "மத்ததை என் பார்வையிலே விடு",
+  "replace": "மத்ததை என்கிட்டே விட்டுடு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'poured' means they streamed in, not 'poured and came'",
+  "find": "அவை கொட்டிக்கொண்டு வந்தன",
+  "replace": "அவை கொட்டக் கொட்ட வந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'sat against a tree' means leaning on the tree, not sitting near it",
+  "find": "அவன் ஒரு மரத்தின் அருகில் தன் கம்பை வைத்துக்கொண்டு உட்கார்ந்தான்",
+  "replace": "அவன் ஒரு மரத்தில் சாய்ந்து தன் கம்பை வைத்துக்கொண்டு உட்கார்ந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'their stomachs' plural — each goat's stomach was round like a drum",
+  "find": "வயிறு மேளம் போல உருண்டிருந்தது",
+  "replace": "வயிறுகள் மேளம் போல உருண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'whisper to each one' — 'மெல்லச் சொல்லி' is vague; 'காதில் மெல்லச் சொல்லி' is what a Tamil storyteller says",
+  "find": "ஒவ்வொன்றின் அருகிலும் போய் மெல்லச் சொல்லி, தள்ள வேண்டியிருந்தது",
+  "replace": "ஒவ்வொன்றின் அருகிலும் போய் அதன் காதில் மெல்லச் சொல்லி, தள்ள வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'over the gap' — 'இடைவெளியின் வழியே' loses the sense of going over the wall gap",
+  "find": "இடைவெளியின் வழியே வெளியேறிக்கொண்டிருந்தன",
+  "replace": "சுவரின் இடைவெளியைத் தாண்டி வெளியேறிக்கொண்டிருந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'She'd had the best night of her life' — the Tamil sentence has no verb",
+  "find": "அதன் வாழ்க்கையின் சிறந்த இரவு அது",
+  "replace": "அதன் வாழ்க்கையின் சிறந்த இரவு அதுவாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'spark' is a spark, not a flying thing; 'பொறி' means trap",
+  "find": "ஒரு பொறி பறந்தது",
+  "replace": "ஒரு தீப்பொறி பறந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'stile' is a step over a wall, not a staircase",
+  "find": "படிக்கட்டை நோக்கி",
+  "replace": "சுவர்த் தாண்டுப் படியை நோக்கி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "same word for 'stile' as in paragraph 3",
+  "find": "படிக்கட்டுக்கு நேர் எதிரே",
+  "replace": "சுவர்த் தாண்டுப் படிக்கு நேர் எதிரே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'with their hair on end' means hair standing up, not dishevelled",
+  "find": "தலைமுடி கலைந்து",
+  "replace": "தலைமுடி சிலிர்த்து நின்றது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'cut so much as a twig' means they did not cut even a twig, but the Tamil says they did not cut a twig either (in addition to boiling water)",
+  "find": "அவங்க தண்ணி காய்ச்சுவதுக்குக் கூட ஒரு *சுள்ளியைக்* கூட நாங்க வெட்டல.",
+  "replace": "அவங்க தண்ணி காய்ச்சுவதுக்காகக் கூட ஒரு *சுள்ளியைக்* கூட நாங்க வெட்டல.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'What did you want them for?' asks why they wanted the trees, not why they cut them",
+  "find": "இதை எதுக்கு வெட்டினே?",
+  "replace": "இதை எதுக்கு வேணும்னு வெட்டினே?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'he was from the other side of the ridge' is about where he comes from, not where he is",
+  "find": "தான் மேட்டுச் சரிவின் மறுபக்கம் இருப்பதாகச் சொன்னான்.",
+  "replace": "தான் மேட்டுச் சரிவின் மறுபக்கத்திலிருந்து வருவதாகச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'நிலா மறையிற நேரத்துல' is not natural; moonset is 'நிலா மறையும் நேரம்'",
+  "find": "நிலா மறையிற நேரத்துல",
+  "replace": "நிலா மறையும் நேரத்துல",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'தரையோடு தரையா' is a garbled phrase; the English is 'down to the ground'",
+  "find": "புல்லைத் தரையோடு தரையா மேய்ந்துட்டன",
+  "replace": "புல்லைத் தரை வரைக்கும் மேய்ந்துட்டன",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'பின்னால் கையை விட்டு' means 'let go of the hand behind'; the English is 'put his hand behind him'",
+  "find": "பின்னால் கையை விட்டு, லாலாவின் சட்டையின் முனையைப் பிடித்தார்",
+  "replace": "கையைப் பின்னால் கொண்டு போய், லாலாவின் சட்டையின் முனையைப் பிடித்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'தீவட்டி' is a firebrand; the English is a torch (light)",
+  "find": "தன் தீவட்டியை உயர்த்திச் சுவருக்கு மேல் பார்த்தார்",
+  "replace": "தன் விளக்கை உயர்த்திச் சுவருக்கு மேல் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'அது தன் அப்பாவை எப்படித் தொட்டது என்று லாலா பார்த்தான்' is awkward; the English is 'Lala saw it get to his father'",
+  "find": "அது தன் அப்பாவை எப்படித் தொட்டது என்று லாலா பார்த்தான்",
+  "replace": "அது தன் அப்பாவை எட்டியதை லாலா பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'he would have asked for twenty' is past unreal; Tamil needs the conditional form",
+  "find": "தான் இருபது கேட்டிருப்பேன் என்று",
+  "replace": "தான் இருபது கேட்டிருப்பார் என்று",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'boiling the children's water' — காய்ச்சுவது is right, but 'கிணற்றுக் கயிற்றுக்கும்' is fine; the sentence 'அந்தப் பணம்' is added and breaks the flow",
+  "find": "விறகு வாங்குவதற்கும் அந்தப் பணம்.",
+  "replace": "விறகு வாங்குவதற்கும் அவற்றை விற்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'in the white glare' is the white heat of the sun, not 'வெள்ளை வெயில்' which is not said; and 'stood' is added — they were on the road",
+  "find": "அப்படியே எழுபத்திரண்டு ஆடுகள் சாலையில், வெள்ளை வெயிலில், முன்னால் யாருமில்லாமல் நின்றன.",
+  "replace": "அப்படியே எழுபத்திரண்டு ஆடுகள் சாலையில், வெள்ளை வெயிலில், முன்னால் யாருமில்லாமல் போய்க்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'காது கொடுத்துக் கேட்டன' is not natural Tamil for turning to listen",
+  "find": "திரும்பி, காது கொடுத்துக் கேட்டன",
+  "replace": "திரும்பி, காதை உயர்த்திக் கேட்டன",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'They had bellies like barrels' is plural — each of them had a barrel-like belly",
+  "find": "வயிறு பீப்பாய் போல இருந்தது.",
+  "replace": "வயிறுகள் பீப்பாய் போல இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'let me be simple' means let me stay simple-minded, not 'அறிவு கம்மியா இருக்கிறதை விட்டு வைச்சிருக்க'",
+  "find": "நான் அறிவு கம்மியா இருக்கிறதை விட்டு வைச்சிருக்கக் கூடாதா என்று கேட்டிருப்பான்.",
+  "replace": "நான் அப்பாவியா இருக்கிறதை விட்டு வைச்சிருக்கக் கூடாதா என்று கேட்டிருப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'his free hand' is the hand not holding the pole — 'விடுதலையான கை' is not said",
+  "find": "விடுதலையான கையை உயர்த்தித் தலைப்பாக்கட்டைப் பிடித்துக்கொண்டிருந்தார்.",
+  "replace": "மறு கையை உயர்த்தித் தலைப்பாக்கட்டைப் பிடித்துக்கொண்டிருந்தார்.",
+  "kept": true
+ }
+]

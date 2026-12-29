@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'standing in front of an elephant' — the hundredth elephant is standing in front of the others, not in front of one elephant",
+  "find": "நூறாவது யானை, முட்களால் ஆன வேலியின் அருகில், கடைசி முனையில் ஒரு யானையின் முன்னால் நின்றுகொண்டிருந்தது.",
+  "replace": "நூறாவது யானை, முட்களால் ஆன வேலியின் அருகில், கடைசி முனையில் மற்ற யானைகளுக்கு முன்னால் நின்றுகொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'blew' is 'ஊதியது' (spat/blown out), not 'வீசியது' (threw)",
+  "find": "முழு வாளியையும் வேலிக்கு அப்பால் வீசியது.",
+  "replace": "முழு வாளியையும் வேலிக்கு அப்பால் ஊதித் தள்ளியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "rake is a garden tool, not a sickle",
+  "find": "மோடா அரிவாள் போல மெலிந்தவன்.",
+  "replace": "மோடா கம்பி போல மெலிந்தவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "missing 'he' — Moda says the elephant never drank it",
+  "find": "\"இவன் அதை ஒருபோதும் குடித்ததே இல்லை,\"",
+  "replace": "\"அவன் அதை ஒருபோதும் குடித்ததே இல்லை,\"",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong animal part: the elephant's ear, not behind the ear",
+  "find": "மோடா யானையின் கிழிந்த காதுக்குப் பின்னால் சொறிந்தான்.",
+  "replace": "மோடா யானையின் கிழிந்த காதைச் சொறிந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: he liked having his tongue slapped, not slapping it himself",
+  "find": "அவன் தன் நாக்கில் தட்டுவதை விரும்புகிறான் என்று தெரிந்துகொண்டாள்.",
+  "replace": "அவன் நாக்கில் தட்டினால் விரும்புகிறான் என்று தெரிந்துகொண்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "brewhouse is where the drink is brewed, not a boiling shed",
+  "find": "காய்ச்சும் கட்டடத்தின் படியில்",
+  "replace": "கள் காய்ச்சும் கட்டடத்தின் படியில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'it made as much difference as if you had blown it at the rain' means the horns had no effect, not that there was no difference",
+  "find": "மழையைப் பார்த்து ஊதியது போலவே அதனால் எந்த வித்தியாசமும் இல்லை.",
+  "replace": "மழையைப் பார்த்து ஊதியது போலவே அதனால் எந்தப் பயனும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'Bukka was standing square across the front of the cart' — the Tamil says he stood in front of the cart, losing 'square across' (blocking it sideways)",
+  "find": "புக்க வண்டியின் முன்னால் நேராக நின்றுகொண்டிருந்தான்.",
+  "replace": "புக்க வண்டியின் முன்னால் குறுக்கே நேராக நின்றுகொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'Push him' — Bukka is a male elephant; Tamil has 'அவளை' (her)",
+  "find": "அவளைத் தள்ளு.",
+  "replace": "அவனைத் தள்ளு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'Thunder came. He was put to the other side.' — 'அவன்' is wrong; Thunder is a female elephant (தாமரைக்காலி, இடி are feminine)",
+  "find": "அவன் மறுபக்கம் வைக்கப்பட்டான்.",
+  "replace": "அவள் மறுபக்கம் வைக்கப்பட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'nine vats' — தொட்டிகள் is a different word; the story uses வாளி for vats",
+  "find": "ஒன்பது தொட்டிகள் இருந்தன.",
+  "replace": "ஒன்பது வாளிகள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'a great deal lying about' — பொருட்கள் (things) is vague and adds a word not in the English; 'நிறைய' alone carries it",
+  "find": "சமவெளியில் நிறைய பொருட்கள் கிடந்தன.",
+  "replace": "சமவெளியில் நிறைய கிடந்தன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'with his hands behind him' — கைகளைப் பின்னால் கட்டிக்கொண்டு means hands tied behind; he simply held them behind his back",
+  "find": "கைகளைப் பின்னால் கட்டிக்கொண்டு, மெதுவாக, புக்கவைச் சுற்றி முழுவதும் நடந்தார்.",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு, மெதுவாக, புக்கவைச் சுற்றி முழுவதும் நடந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'sober' — 'போதை அடிக்காதது' is not natural Tamil for an elephant that is not drunk",
+  "find": "\"இந்த யானை,\" என்றார் அவர், \"போதை அடிக்காதது.\"",
+  "replace": "\"இந்த யானை,\" என்றார் அவர், \"குடி இல்லாதது.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'She thought they'd be whipped' — 'அடி கிடைக்கும்' is vague; the English is specifically a whipping",
+  "find": "அவர்களுக்கு அடி கிடைக்கும் என்று நினைத்தாள்.",
+  "replace": "அவர்களுக்கு சாட்டை அடி கிடைக்கும் என்று நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'He's the only one of them who listens' — 'கேக்கிறவன்' means asks; 'listens' is கேட்கிறவன்",
+  "find": "இவன் மட்டும்தான் அவைகள்ல கேக்கிறவன்!",
+  "replace": "இவன் மட்டும்தான் அவைகள்ல கேட்கிறவன்!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the others' means the other elephants, not things",
+  "find": "மற்றவைகளை எங்கே வைப்பாங்க?",
+  "replace": "மற்ற யானைகளை எங்கே வைப்பாங்க?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'make a row' means make a noise, not just shout; and the elephants are referred to as அவை, not அவைகள்",
+  "find": "அவைகளை அவுத்துவிடு. சத்தம் போடும். பெரும்பாலும் வீட்டுக்கே திரும்பி வந்துடும்.",
+  "replace": "அவைகளை அவுத்துவிடு. கூச்சல் போடும். பெரும்பாலும் வீட்டுக்கே திரும்பி வந்துடும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'He might say no' — the elephant is the subject, so it should be அவன், not அது",
+  "find": "அது போகாம இருக்கலாம்",
+  "replace": "அவன் போகாம இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'He said no to the bucket' — the elephant is the subject; அது is wrong",
+  "find": "வாளிக்கு அது வேண்டாம்னு சொல்லிடுச்சே",
+  "replace": "வாளிக்கு அவன் வேண்டாம்னு சொல்லிட்டானே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'less one' means one fewer, not 'one less' as a separate sentence; also 'as much as before, less one' should read naturally",
+  "find": "காய்ச்சும் கட்டடத்துக்கு முன்பு போலவே காய்ச்சச் சொல்லப்பட்டது. ஒன்று குறைவாக.",
+  "replace": "கள் காய்ச்சும் கட்டடத்துக்கு முன்பு போலவே, ஒன்று குறைவாகக் காய்ச்சச் சொல்லப்பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'ran away, so that he'd follow' means she ran so he would follow her, not 'he would come behind'",
+  "find": "அவன் பின்னால் வரும்படி ஓடிப்போனாள்",
+  "replace": "அவன் பின்னால் வரும்படி அவள் ஓடிப்போனாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "English word 'please' left in Tamil letters; use a Tamil word",
+  "find": "ப்ளீஸ்",
+  "replace": "தயவுசெய்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'a little crooked to the hedge' means slightly askew against the hedge, not 'bent'",
+  "find": "அது வேலிக்கு சற்று வளைந்து நின்றது",
+  "replace": "அது வேலிக்கு சற்று சாய்ந்து நின்றது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'somebody's washing' is laundry, not just cloth",
+  "find": "தலையில் யாரோ ஒருவரின் துணி இருந்தது",
+  "replace": "தலையில் யாரோ ஒருவரின் துவைத்த துணிகள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'the road to himself' means the road was his alone, not 'only for him'",
+  "find": "அதனால் வழி அவனுக்கு மட்டுமே இருந்தது",
+  "replace": "அதனால் வழி அவன் மட்டுமே செல்லும் வழியாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'heard her step, up on the stones' means her step on the stones, not 'on the stones' as a place she was",
+  "find": "கற்களின் மேல் இருந்த அவளுடைய நடையை அவன் கேட்டிருந்தான்",
+  "replace": "கற்களின் மேல் அவள் நடந்து வந்த சத்தத்தை அவன் கேட்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'went off between two walls to the river' describes the lane going to the river, not a separate sentence",
+  "find": "இரண்டு சுவர்களுக்கு நடுவே ஆற்றுக்குப் போனது",
+  "replace": "இரண்டு சுவர்களுக்கு நடுவே ஆற்றுக்குப் போகும் சந்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'who was riding behind' means the general was riding behind, not 'coming behind'",
+  "find": "பின்னால் வந்துகொண்டிருந்தவர்",
+  "replace": "பின்னால் யானையில் வந்துகொண்டிருந்தவர்",
+  "kept": true
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'cliff all the way round' is a steep drop, not a hill; and 'cliff' was rendered as குன்று (hillock) instead of பள்ளத்தாக்கு/செங்குத்துப் பாறை",
+  "find": "மலையின் உச்சியில் இருந்தது, சுற்றிலும் குன்று.",
+  "replace": "மலையின் உச்சியில் இருந்தது, சுற்றிலும் செங்குத்தான பாறை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'she was going to be allowed to lock up' — the permission is for Kashi, not a passive 'அனுமதி கிடைக்கும்'",
+  "find": "இனி அவள்தான் பூட்ட அனுமதி கிடைக்கும்.",
+  "replace": "இனி அவள்தான் பூட்ட அனுமதி கிடைக்கும் என்று ஆனது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "awkward phrase: 'குன்றின் உச்சியில் வழியாக' is not natural Tamil",
+  "find": "குன்றின் உச்சியில் வழியாக வீட்டுக்குப் போனாள்",
+  "replace": "குன்றின் உச்சியின் வழியாக வீட்டுக்குப் போனாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'சாவி' (key) is used where the English says 'the place where it had gone over' — the place where the grain had spilled over",
+  "find": "சாவி குன்றைத் தாண்டிப் போன இடத்துக்கு நடந்து போனார்",
+  "replace": "தானியம் கொட்டிய இடத்துக்கு நடந்து போனார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'ஓடிப்போகிற ஆளை' means a person running away; the English is a runner who carries the message",
+  "find": "இன்னைக்கே ஒரு ஓடிப்போகிற ஆளை அனுப்புறேன்",
+  "replace": "இன்னைக்கே ஒரு செய்தியாளனை அனுப்புறேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'குன்றின் வழியாக' means 'through the hill'; the English is 'up the cliff' — the established word for cliff is 'பாறை'",
+  "find": "அதைக் குன்றின் வழியாக மேலே சுமந்து வந்து",
+  "replace": "அதைப் பாறையில் மேலே சுமந்து வந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'மேகத்துக்கு நடுவே' is not natural; 'மேகங்களுக்கு நடுவே'",
+  "find": "மேகத்துக்கு நடுவே மூக்கை உயர்த்திக்கொண்டு",
+  "replace": "மேகங்களுக்கு நடுவே மூக்கை உயர்த்திக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'யாரோ ஒருத்தியின் மனைவி' means 'some woman's wife'; English is 'somebody's wife'",
+  "find": "யாரோ ஒருத்தியின் மனைவி",
+  "replace": "யாரோ ஒருவரின் மனைவி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'அரசரின் கோட்டையாகும் முன்னமே' is awkward; 'அரசரின் கோட்டையாக மாறும் முன்னமே'",
+  "find": "இந்த மலை அரசரின் கோட்டையாகும் முன்னமே",
+  "replace": "இந்த மலை அரசரின் கோட்டையாக மாறும் முன்னமே",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'no nearer than it was' means it has not come any closer, not 'as far as before'",
+  "find": "ஆனால் முன்பு இருந்ததைப் போலவே தூரத்தில் இருக்கிறது",
+  "replace": "ஆனால் முன்பை விடச் சற்றும் நெருங்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'warm' is not 'burning hot'",
+  "find": "சூடாக, புழுதி கலந்து, இனிப்பாக",
+  "replace": "வெதுவெதுப்பாக, புழுதி கலந்து, இனிப்பாக",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'could hear it' is past ability, not present tense",
+  "find": "அதைக் காதால் கேட்க முடிகிறது என்று சிலர் சொல்வார்கள்",
+  "replace": "அதைக் காதால் கேட்க முடியும் என்று சிலர் சொல்வார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'hot' rendered as 'சூடாக' but the earlier fix set 'warm' as 'வெதுவெதுப்பாக'; here the sun is hot, so keep 'சூடாக' — no change needed. However 'நாளின் நடுப்பகுதியில்' is unnatural; 'நாள் நடுப்பகுதியில்' is better.",
+  "find": "நாளின் நடுப்பகுதியில் கற்கள் நிற்க முடியாத அளவுக்குச் சூடாகிவிட்டன",
+  "replace": "நாள் நடுப்பகுதியில் கற்கள் நிற்க முடியாத அளவுக்குச் சூடாகிவிட்டன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English says the creaking could be heard all over the hill; Tamil drops 'you could hear' and makes the beams creak 'on the whole hill'.",
+  "find": "மேற்கூரை உத்திரங்கள் முழு மலையிலும் கிரீச்சிட்டன. ஈரம் வெளியேறுவதால் *டிக்*, *டிக்* என்று சத்தம் கேட்டது.",
+  "replace": "முழு மலையிலும் மேற்கூரை உத்திரங்கள் கிரீச்சிடுவது கேட்டது. ஈரம் வெளியேறுவதால் *டிக்*, *டிக்* என்று சத்தம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'She was just going past the door' is a continuous action; Tamil turns it into a future 'is about to pass'.",
+  "find": "தானியக் கிடங்கின் கதவைக் கடக்கப் போகிறாள்.",
+  "replace": "தானியக் கிடங்கின் கதவைக் கடந்து கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'with his foot on the wall' — the havaldar pushed with his foot against the wall; Tamil 'சுவரில் காலை வைத்தும்' is acceptable but 'சுவரில் காலால் தள்ளியும்' is clearer. Also 'as thick as a hand is wide' is 'கை அகலம் தடிமன்' — acceptable.",
+  "find": "ஹவல்தார் சுவரில் காலை வைத்தும் அசைக்க முடியாத கதவு",
+  "replace": "ஹவல்தார் சுவரில் காலால் தள்ளியும் அசைக்க முடியாத கதவு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'It went back and back into the dark' describes the jars receding into the dark; Tamil 'இருளுக்குள் பின்னால் பின்னால் போய்க்கொண்டே இருந்தது' is vague and the subject is unclear.",
+  "find": "இருளுக்குள் பின்னால் பின்னால் போய்க்கொண்டே இருந்தது. குடம் பின்னால் குடம்.",
+  "replace": "இருளுக்குள் குடம் பின்னால் குடம் என்று தொடர்ந்து போய்க்கொண்டே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'It was sticking about as far out of the lock as the tip of your tongue' — the bolt stuck out of the lock; Tamil 'நாக்கின் நுனி அளவுக்குத்தான்' adds 'only', weakening the comparison.",
+  "find": "பூட்டிலிருந்து நாக்கின் நுனி அளவுக்குத்தான் வெளியே நீட்டியிருந்தது.",
+  "replace": "பூட்டிலிருந்து நாக்கின் நுனி அளவுக்கு வெளியே நீட்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'But it was very quiet' means the yard was very quiet, not that what she said was quiet.",
+  "find": "அவள் தனக்குத்தானே சொல்லியிருந்தாள். ஆனால் அது மிகவும் அமைதியாக இருந்தது.",
+  "replace": "அவள் தனக்குத்தானே சொல்லியிருந்தாள். ஆனால் சுற்றிலும் மிகவும் அமைதியாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'if they'd all pulled together, once, with nobody saying that it was locked' — Tamil reverses the condition into 'if nobody had said it was locked', changing the meaning.",
+  "find": "எல்லோரும் ஒன்றாக ஒரு தடவை இழுத்திருந்தால், பூட்டியிருக்கிறது என்று யாரும் சொல்லியிருக்காவிட்டால்—",
+  "replace": "எல்லோரும் ஒன்றாக ஒரு தடவை இழுத்திருந்தால்—பூட்டியிருக்கிறது என்று யாரும் சொல்லாமல்—",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong word: 'cliff' is குன்று in this story, not குன்றில் இருந்து; also 'off the cliff' = குன்றிலிருந்து கீழே தூக்கிப் போடுவாங்க",
+  "find": "நம்ம மூணு பேரையும் குன்றில இருந்து தூக்கிப் போட்டுடுவாங்க",
+  "replace": "நம்ம மூணு பேரையும் குன்றிலிருந்து கீழே தூக்கிப் போட்டுடுவாங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "the runner carries the letter; 'ஒரு கடிதத்தோட ஒரு ஆள் போயிருக்கான்' is clumsy and the second sentence drops 'with it'",
+  "find": "ஒரு கடிதத்தோட ஒரு ஆள் போயிருக்கான். அந்தக் கடிதத்தில பூட்டியிருக்குன்னு எழுதியிருக்கு! அவர் சாவியை அனுப்புவார்! ஒருத்தரை அனுப்புவார், புத்தகத்தோட, திறந்து எண்ணிப் பார்க்க!",
+  "replace": "ஒரு கடிதத்தை வைத்துக்கொண்டு ஒரு ஆள் போயிருக்கான். அந்தக் கடிதத்தில பூட்டியிருக்குன்னு எழுதியிருக்கு! அவர் சாவியை அனுப்புவார்! சாவியோட ஒருத்தரை அனுப்புவார், புத்தகத்தோட, திறந்து எண்ணிப் பார்க்க!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'with his one ear towards them' means he turned his good ear to them; 'ஒரே காதை' reads as 'only one ear'",
+  "find": "ஒரே காதை அவர்களை நோக்கி வைத்துக்கொண்டு",
+  "replace": "தன் ஒரு காதை அவர்களை நோக்கி வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'stood there the longest' is about how long he stood, not 'more than everyone else'",
+  "find": "இளம் போர்வீரன் மட்டும் எல்லோரையும் விட நீண்ட நேரம் அங்கேயே நின்றான்",
+  "replace": "இளம் போர்வீரன் மட்டும் எல்லோரையும் விட அதிக நேரம் அங்கேயே நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'popped out on to the step' — it came out, not fell",
+  "find": "கடைசியில் படியின் மேல் வெளியே விழுந்து உட்கார்ந்தது",
+  "replace": "கடைசியில் படியின் மேல் வெளியே வந்து உட்கார்ந்தது",
+  "kept": true
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English 'with the red' means red ink; 'சிவப்பு மையுடன்' is fine, but 'ஒரு தலைப்பை முடித்திருந்தாள் — பொறுமை பற்றி' should read 'பொறுமை' as the heading itself, not 'about patience'",
+  "find": "ஒரு தலைப்பை முடித்திருந்தாள் — பொறுமை பற்றி",
+  "replace": "ஒரு தலைப்பை முடித்திருந்தாள் — பொறுமை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English 'I wish there were six of her' — the Tamil says 'it would be good if there were six people like this', losing 'of her'",
+  "find": "இப்படி ஆறு பேர் இருந்தால் நன்றாக இருக்குமே என்று தோன்றியது",
+  "replace": "இவளைப் போல ஆறு பேர் இருந்தால் நன்றாக இருக்குமே என்று தோன்றியது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "English 'we had a book of medicine with a joke in it' — the Tamil says the joke fell into the book, wrong meaning",
+  "find": "மருந்து புத்தகத்தில் ஒரு நகைச்சுவை போய் விழுந்துவிட்டது",
+  "replace": "மருந்து புத்தகத்தில் ஒரு நகைச்சுவை வந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "English 'his eyes on his bill' — 'கணக்குப் பில்' is not natural Tamil for a bill/account",
+  "find": "கண் தன் கணக்குப் பில்லில்",
+  "replace": "கண் தன் பில்லில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "Keshav shouted at him, not chased him away",
+  "find": "கேசவ் அவரைக் கத்தி விரட்டினான்",
+  "replace": "கேசவ் அவரைக் கத்தினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "pressed them under the stone and sat on top himself",
+  "find": "பெரிய கல்லின் கீழே வைத்து அழுத்தினேன், அதன் மேல் நானும் உட்கார்ந்தேன்",
+  "replace": "பெரிய கல்லின் கீழே வைத்து அழுத்தினேன், அதன் மேல் நானும் அமர்ந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "took it to Hamid, not gave it to him",
+  "find": "ஹமீத்திடம் ஷாலிமார் தோட்டத்தில் கொடுத்தேன்",
+  "replace": "ஷாலிமார் தோட்டத்தில் ஹமீத்திடம் கொண்டு போனேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'it's freezing' means it is very cold, not 'it freezes'; and 'உறைகிறது' is not the natural word here",
+  "find": "அப்புறம், உறைகிறதுன்னு சொல்றார்.",
+  "replace": "அப்புறம், உறைஞ்சு போகுதுன்னு சொல்றார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "second occurrence of the same phrase",
+  "find": "இல்லை. உறைகிறதுன்னு சொல்றார்.",
+  "replace": "இல்லை. உறைஞ்சு போகுதுன்னு சொல்றார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'in his sleeve' is his sleeve, not a glove; and 'I could see the shape of them' means he could make out the shape of the notes",
+  "find": "அவர் கையுறையில் இருபது ரூபாய் இருந்தது; அதன் வடிவம் எனக்குத் தெரிந்தது.",
+  "replace": "அவர் சட்டைக் கையில் இருபது ரூபாய் இருந்தது; அதன் வடிவம் எனக்குத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'as red as a heading' — the Tamil 'தலைப்பு போல' is unclear; 'தலைப்பு எழுத்து போல' conveys the printed red heading",
+  "find": "தலைப்பு போல அவன் முகம் சிவந்துவிட்டது.",
+  "replace": "தலைப்பு எழுத்து போல அவன் முகம் சிவந்துவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'இலையையும்' means leaves; the English says 'all sixteen' pages, and the story uses 'பக்கம்' for page",
+  "find": "பதினாறு இலையையும் மறுபடியும் செய்து தருவதாகச் சொன்னேன்",
+  "replace": "பதினாறு பக்கத்தையும் மறுபடியும் செய்து தருவதாகச் சொன்னேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'உறைகிறது' is not natural Tamil for 'it's freezing'; the earlier pages use 'உறைஞ்சு போகுது'",
+  "find": "கதவைச் சாத்துங்கள், உறைகிறது",
+  "replace": "கதவைச் சாத்துங்கள், உறைஞ்சு போகுது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'சிவப்பு வேலைக்காக' is unclear; the English means to do the red lettering",
+  "find": "சிவப்பு வேலைக்காக",
+  "replace": "சிவப்பு எழுத்துக்காக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'bump' is a small uneven spot, not a swelling",
+  "find": "கோட்டில் ஒரு வீக்கம்.",
+  "replace": "கோட்டில் ஒரு குமிழ்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'work-roll' is the shop's account book, not a work account",
+  "find": "வேலைக் கணக்கை இன்று வரை பூர்த்தி செய்தேன்",
+  "replace": "கணக்குப் புத்தகத்தை இன்று வரை பூர்த்தி செய்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'Returned. Door.' is the entry written under Hamid's name, not a heading",
+  "find": "ஹமீத் என்ற பேருக்குக் கீழே, திருப்பிக் கொடுக்கப்பட்டது. கதவு. என்று எழுதினேன்.",
+  "replace": "ஹமீத் என்ற பேருக்குக் கீழே, திருப்பிக் கொடுத்துவிட்டார். கதவு. என்று எழுதினேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'second-best knife' is the next best knife, not the second best",
+  "find": "என் இரண்டாவது சிறந்த கத்தியை விற்றேன்.",
+  "replace": "என் இரண்டாம் தரக் கத்தியை விற்றேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'the man by the mosque' is the man near the mosque, not a man who is beside it",
+  "find": "பள்ளிவாசல் பக்கத்தில் இருக்கிற ஆளிடமிருந்து",
+  "replace": "பள்ளிவாசல் அருகில் இருக்கும் ஆளிடமிருந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'the writing' here is the particular piece of writing, not writing in general",
+  "find": "அந்த எழுத்து கிடைக்கிற இடம் இதுதானா என்று கேட்டார்.",
+  "replace": "அந்த எழுத்து வாங்கக் கிடைக்கிற இடம் இதுதானா என்று கேட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'have everybody in' means welcome everyone in, not let everyone in",
+  "find": "எல்லோரையும் உள்ளே விட வேண்டும் என்பது பற்றியதாம்.",
+  "replace": "எல்லோரையும் உள்ளே வரவேற்க வேண்டும் என்பது பற்றியதாம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: the brothers came to stay for a week, not merely came for a week",
+  "find": "ஒரு வாரத்துக்குத்தான் வந்தார்கள்.",
+  "replace": "ஒரு வாரத்துக்குத்தான் தங்க வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'pushed the shutter to' means pulled the shutter closed, not pushed it in",
+  "find": "கதவுச் சட்டத்தை முடிந்தவரை உள்ளே தள்ளி அடைத்தார்.",
+  "replace": "கதவுச் சட்டத்தை முடிந்தவரை இழுத்து அடைத்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'four more waiting' means four more customers waiting for the same work, not four people standing there",
+  "find": "இன்னும் நாலு பேர் காத்திருக்கிறார்கள்.",
+  "replace": "இன்னும் நாலு பேர் இதே வேலைக்குக் காத்திருக்கிறார்கள்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the English says the stem came out crooked and the leaf was rubbed with ash and oil and trodden on; the Tamil drops the rubbing and says only that ash and oil were smeared",
+  "find": "சாம்பலும் எண்ணெயும் பூசி, மேலே மிதித்தேன்",
+  "replace": "சாம்பலும் எண்ணெயும் பூசித் தேய்த்து, மேலே மிதித்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "the English says old Jivi is from the potters (the potters' lane); the Tamil says 'from the potters' street' which is not what is meant",
+  "find": "குயவர் வீதியைச் சேர்ந்த முதிய ஜீவி",
+  "replace": "குயவர்களைச் சேர்ந்த முதிய ஜீவி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "the English says the holy man sat on that very step and leaned on the leaf, which is why the stem is crooked; the Tamil splits it into two separate facts and loses the link",
+  "find": "அவர் அதே படிக்கட்டில் உட்கார்ந்தார். தண்டு கோணலாகப் போனதற்குக் காரணம் அவர் அதன் மேல் சாய்ந்ததுதான்.",
+  "replace": "அவர் அதே படிக்கட்டில் உட்கார்ந்து அதன் மேல் சாய்ந்ததால் தண்டு கோணலாகப் போனது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'she'd got a lot more to say' is about Jivi having more to tell, not about talking to her",
+  "find": "அப்போது வெள்ளத்தைப் பற்றி அவளிடம் இன்னும் நிறைய பேச இருந்தது.",
+  "replace": "அப்போது வெள்ளத்தைப் பற்றி அவளிடம் சொல்ல இன்னும் நிறைய இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'Who draws on the leaf?' is about drawing on the leaf, not drawing water",
+  "find": "இந்த இலையில் யார் தண்ணீர் எடுக்கிறது?",
+  "replace": "இந்த இலையில் யார் வரைந்தது?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "idiom translated word for word; 'I'll give him that' means conceding a point, not giving something",
+  "find": "அதை அவருக்குக் கொடுக்கத்தான் வேண்டும்.",
+  "replace": "அதை ஒப்புக்கொள்ளத்தான் வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'drawn on it' misread as drawing water; the leaf was drawn on (marked)",
+  "find": "மற்ற எல்லோருடனும் அவர்கள் அதில் தண்ணீர் எடுத்தார்களாம்.",
+  "replace": "மற்ற எல்லோருடனும் அவர்களும் அதில் வரைந்தார்களாம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'the dyers' is the dyers' lane, not the washermen's lane",
+  "find": "அந்த முறையை வண்ணார் வீதிக்காரர்களுக்கு விற்கத்தான்",
+  "replace": "அந்த முறையை வண்ணார்கள் வீதிக்காரர்களுக்கு விற்கத்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'felt sick' rendered as a phrase no Tamil speaker would say",
+  "find": "எனக்கு உடம்பு கிடந்தது.",
+  "replace": "எனக்கு உடம்பு சரியில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'thrown my father's job down after it' — the job is thrown after the leaf, not after the job",
+  "find": "என் தந்தையின் வேலையையும் அதற்குப் பிறகு வீசியிருப்பார்கள்.",
+  "replace": "என் தந்தையின் வேலையையும் அதற்குப் பின்னாலேயே வீசியிருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'niece' is தம்பி மகள், not தம்பி மகள்? — the English says niece, the Tamil says 'தம்பி மகளை' which is brother's daughter; but the girl with two pots is the niece, so 'தம்பி மகளை' is right. However 'அவள் தம்பி மகளை' — the subject is the goldsmith's wife, so 'தன் தம்பி மகளை' is needed",
+  "find": "இரண்டு பானை வைத்திருந்த அவள் தம்பி மகளை ஓட விட்டாள்",
+  "replace": "இரண்டு பானை வைத்திருந்த தன் தம்பி மகளை ஓட விட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'in his good white shawl' means he picked them up with/into his shawl, not 'with' it; 'சால்வையுடன்' is wrong",
+  "find": "தன் நல்ல வெள்ளைச் சால்வையுடன் எடுத்து, பணப்பையில் போட்டார்",
+  "replace": "தன் நல்ல வெள்ளைச் சால்வையில் ஒவ்வொன்றாக எடுத்து, பணப்பையில் போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'எழுத்தர் வீதி' and 'தானிய வியாபாரிகள் வீதி' should be 'எழுத்தர்கள் வீதி' and 'தானிய வியாபாரிகள் வீதி' — the lane is named after the people, and the second one is missing 'வீதி'",
+  "find": "மறுநாள் காலையில் எழுத்தர் வீதி வரவில்லை. தானிய வியாபாரிகள் வீதியும் வரவில்லை.",
+  "replace": "மறுநாள் காலையில் எழுத்தர்கள் வீதி வரவில்லை. தானிய வியாபாரிகள் வீதியும் வரவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'துறவி' means a monk/ascetic; the English 'holy man' here is a saintly man, and 'துறவி' is not the word used elsewhere for him",
+  "find": "துறவி வந்த நாளைக் கணக்குப் போட்டு எடுத்துவிட்டார்கள்.",
+  "replace": "அந்த மகான் வந்த நாளைக் கணக்குப் போட்டு எடுத்துவிட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'இன்னும் செய்யாத' is ungrammatical; the English is 'Don't make any more'",
+  "find": "இன்னும் செய்யாத.",
+  "replace": "இனி வேறு எதுவும் செய்யாதே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'கோணலான தண்டுடன்' — the English says 'with the bend in it', and the earlier page established the bend is in the stem; but 'தண்டு' was the word used, so keep it, yet 'உள்ளது' should be 'உள்ள இலை' for clarity",
+  "find": "பிறகு வளையங்கள் உள்ளது, பூ, மீன், மரம்.",
+  "replace": "பிறகு வளையங்கள் உள்ள இலை, பூ, மீன், மரம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'செருப்பு' is a slipper/sandal; the English 'boot' is a shoe — 'காலணி' or 'பூட்ஸ்' fits better",
+  "find": "ஒரு செருப்பாகவும் இருக்கலாம்.",
+  "replace": "ஒரு காலணியாகவும் இருக்கலாம்.",
+  "kept": false
+ }
+]

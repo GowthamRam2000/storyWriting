@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'I'm up to my neck' means fully busy, not out of breath",
+  "find": "நான் மூச்சுத் திணறுற அளவுக்கு வேலை!",
+  "replace": "நான் வேலையிலேயே மூழ்கியிருக்கேன்!",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'start new curd' is காய்ச்சுவது (boiling) instead of setting curd; also 'wouldn't miss a jar' means she wouldn't notice losing one jar",
+  "find": "பழைய தயிரில் ஒரு கரண்டி வைத்து புதுத் தயிர் காய்ச்சுவது போல",
+  "replace": "பழைய தயிரில் ஒரு கரண்டி வைத்துப் புதுத் தயிர் கட்டுவது போல",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'wouldn't miss a jar' = she wouldn't notice one jar missing, not 'wouldn't pay attention'",
+  "find": "ஒரு ஜாடியை அவள் கவனிக்கவே மாட்டாள்",
+  "replace": "ஒரு ஜாடி குறைந்தாலும் அவள் கவனிக்க மாட்டாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'warm' is வெதுவெதுப்பாக, not சூடாக (hot)",
+  "find": "அவை சூடாக ஒன்றைத் தொட்டன",
+  "replace": "அவை வெதுவெதுப்பாக ஒன்றைத் தொட்டன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "repetition of தலை; the head came up over the wall",
+  "find": "கையைத் தொடர்ந்து, தலையில் துண்டு கட்டிய ஒரு தலை வந்தது",
+  "replace": "கையைத் தொடர்ந்து, துண்டு கட்டிய ஒரு தலை மேலே வந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'So was I' means 'I too was picking figs', not 'the same'",
+  "find": "\"நானும் அதேதான்,\" என்றாள் மாலதி",
+  "replace": "\"நானும் அத்திப் பழம் பறிக்கத்தான் வந்தேன்,\" என்றாள் மாலதி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'hollow sort of clonk' means the sound of an empty jar, not 'a jar that is empty inside'",
+  "find": "உள்ளே காலியாக இருக்கிற ஜாடியின் சத்தம் அது",
+  "replace": "உள்ளே காலியாக இருக்கும் ஜாடி போன்ற உள்ளங்கை சத்தம் அது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'up to his neck' means deeply busy; the Tamil says out of breath",
+  "find": "மூச்சுத் திணறுற அளவுக்கு வேலை இருக்குன்னு",
+  "replace": "வேலையிலேயே மூழ்கியிருக்கேன்னு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'ninety lengths' is a measure of cloth, not 'ninety lengths to do'",
+  "find": "எனக்கு தொண்ணூறு நீளம் செய்யணும்",
+  "replace": "எனக்கு தொண்ணூறு முழம் நெய்யணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'he'll never miss a jar' means he won't notice one jar missing",
+  "find": "ஒரு ஜாடியை இவர் கவனிக்கவே மாட்டாரு",
+  "replace": "ஒரு ஜாடி குறைந்தாலும் இவர் கவனிக்க மாட்டாரு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'the vat's gone right off' means the vat has gone bad; 'கெட்டுப் போச்சு' is right but 'முழுசா' adds 'completely'",
+  "find": "அப்போ தொட்டி முழுசா கெட்டுப் போச்சு",
+  "replace": "அப்போ தொட்டி கெட்டுப் போச்சு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'it's sound' means the vat is in good condition, not 'it hasn't gone bad'",
+  "find": "நல்ல தொட்டி, கெட்டுப்போகல",
+  "replace": "நல்ல தொட்டி, உறுதியா இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'I believe that I can hear it' — the Tamil says 'it seems to me it is still there'",
+  "find": "அது இன்னும் இருக்கிற மாதிரி எனக்குத் தோணுது",
+  "replace": "அது இன்னும் ஏதோ சொல்ற மாதிரி எனக்குக் கேட்குது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'like an ox down a narrow lane' — 'தெரு' is street; the English is a narrow lane",
+  "find": "குறுகிய தெருவில் ஒரு மாடு வருவது போல",
+  "replace": "குறுகிய வழியில் ஒரு மாடு வருவது போல",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'washing other people's sheets' — 'துணிகள்' is clothes, not sheets",
+  "find": "அடுத்தவங்க துணிகளைத் துவைக்க வேண்டியதுதான்",
+  "replace": "அடுத்தவங்க விரிப்புகளைத் துவைக்க வேண்டியதுதான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'It took four journeys' — 'நான்கு தடவை போக வேண்டியிருந்தது' says four trips had to be made, not four journeys of carrying",
+  "find": "நான்கு தடவை போக வேண்டியிருந்தது",
+  "replace": "நான்கு தடவை போய் வர வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'What poor woman?' asks about the woman, not about sin",
+  "find": "\"எந்தப் பாவம்?\" என்றாள் மாலதி.",
+  "replace": "\"எந்தப் பாவத்தை?\" என்றாள் மாலதி.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'warm water' is வெதுவெதுப்பான நீர், not சுடுநீர் (boiling water)",
+  "find": "சிறிது சுடுநீரில் மசித்துக் கொடுத்தார்கள்",
+  "replace": "சிறிது வெதுவெதுப்பான நீரில் மசித்துக் கொடுத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'settled it by turns, ten and ten' — the Tamil omits that they settled it",
+  "find": "முடிவு செய்தார்கள்: மாறி மாறி, பத்து பத்து.",
+  "replace": "முடிவு செய்தார்கள்: மாறி மாறி, பத்து பத்து தடவை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'the first song of the morning' is not 'காலைச் சூரியனுக்கான' (for the morning sun); it is simply the morning's first song",
+  "find": "காலைச் சூரியனுக்கான முதல் பாட்டைப் பாடத் தொடங்கினார்",
+  "replace": "காலையின் முதல் பாட்டைப் பாடத் தொடங்கினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'உணர்ச்சிவசப்படுற பருவம்' means an emotional stage; the English is a delicate stage of the vat",
+  "find": "இப்போ கொஞ்சம் உணர்ச்சிவசப்படுற பருவம்",
+  "replace": "இப்போ கொஞ்சம் நுட்பமான பருவம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'களம்' is a threshing floor; the English is another family's yard",
+  "find": "இன்னொரு குடும்பத்தின் களத்தில்",
+  "replace": "இன்னொரு குடும்பத்தின் முற்றத்தில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'இதுவரை இவ்வளவு நல்லதா இல்லை' is not natural Tamil for 'Never better!'",
+  "find": "இதுவரை இவ்வளவு நல்லதா இல்லை!",
+  "replace": "இதைவிட நல்லதா இருக்கவே முடியாது!",
+  "kept": false
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'to buy salt' became 'buy salt' as a command/imperative, missing the purpose",
+  "find": "தன் ஊருக்கு உப்பு வாங்க",
+  "replace": "தன் ஊருக்கு உப்பு வாங்க வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'a morning' became 'a morning time' but 'ஒரு காலைப் பொழுதில்' is fine; however 'எடுத்திருக்க முடியும்' should be 'எடுத்திருக்க முடியும்' — leave; instead fix 'முதல் தடவை வாங்கியதை' to 'முதல் தடவை வாங்கிய உப்பை' for clarity",
+  "find": "முதல் தடவை வாங்கியதை யாராலும் சாப்பிட்டுத் தீர்த்திருக்க முடியாது",
+  "replace": "முதல் தடவை வாங்கிய உப்பை யாராலும் சாப்பிட்டுத் தீர்த்திருக்க முடியாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'inland' means away from the sea, 'கடலிலிருந்து' is added but acceptable; 'குளங்களை' for 'pans' (salt pans) should be 'உப்புக் களங்களை'",
+  "find": "இருட்டில் தனியாகக் குளங்களைச் சுற்றி வந்தார்",
+  "replace": "இருட்டில் தனியாக உப்புக் களங்களைச் சுற்றி வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'pushed it under her rice' means she pushed the fish under her rice (to hide/keep it), 'சாதத்துக்குள் தள்ளிவைத்தாள்' is acceptable; 'புது மீன்' should be 'புதிய மீன்'",
+  "find": "இவ்வளவு புது மீன் தான் வாங்கியதே இல்லை",
+  "replace": "இவ்வளவு புதிய மீன் தான் வாங்கியதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'what a very green place it must be' — 'பசுமையாக இருக்கும்' is fine; but 'அவன் அம்மா' refers to the groom's mother, consistent",
+  "find": "அந்த இடம் எவ்வளவு பசுமையாக இருக்கும் என்று சொன்னாள்",
+  "replace": "அந்த இடம் எவ்வளவு பசுமையான இடமாக இருக்கும் என்று சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'May the sun shine on them' became 'May the sun beat down on them' (அடிக்கட்டும் = burn/beat), too harsh; should be 'ஒளி வீசட்டும்'",
+  "find": "இவர்கள் மேல் வெயில் அடிக்கட்டும்",
+  "replace": "இவர்கள் மேல் வெயில் ஒளி வீசட்டும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'rice people' means the rice-side family, 'நெல் கரையில் இருந்தவர்கள்' is okay but 'நெல் கரையில்' is odd; better 'நெல் தரப்பினர்'",
+  "find": "இப்போது நெல் கரையில் இருந்தவர்களின் முறை",
+  "replace": "இப்போது நெல் தரப்பினரின் முறை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'she kept leaving room' means she left space for Tenmoli, not that she noticed she was leaving space",
+  "find": "தான் இடம் விட்டுக்கொண்டே போவதைக் கவனித்தாள்",
+  "replace": "தான் இடம் விட்டுக்கொண்டே போனாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'lay on her own side of it' — she lay on her own side of the mat, not on her own side of the whole mat",
+  "find": "இரவில் முழுப் பாயும் அவளுக்கே; அதில் தன் பக்கத்திலேயே படுத்துக்கொண்டாள்",
+  "replace": "இரவில் முழுப் பாயும் அவளுக்கே; அதில் தன் பக்கத்தில் படுத்துக்கொண்டாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'walk behind a buffalo' — the buffalo is the animal she walks behind, not 'எருமைப் பின்னால்' (which reads as 'behind the buffalo' but the word order is odd); also 'வண்டி நிறைய உப்பு வாங்க வருபவர்கள்' adds 'buying salt' which is not in the English",
+  "find": "வண்டி நிறைய உப்பு வாங்க வருபவர்கள் செய்திகள் கொண்டு வந்தார்கள்",
+  "replace": "வண்டி நிறைய எடுத்துக்கொண்டு போக வருபவர்கள் செய்திகள் கொண்டு வந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'the pans' are the salt pans, not 'குளங்கள்' (ponds)",
+  "find": "குளங்கள் திரும்பத் திரும்ப வெள்ளை, வெள்ளை, வெள்ளையாக மாறின",
+  "replace": "உப்புக் களங்கள் திரும்பத் திரும்ப வெள்ளை, வெள்ளை, வெள்ளையாக மாறின",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'he had begun to say numbers to himself at dinner and nearly smile' — 'nearly smile' is not 'கொஞ்சம் சிரிக்கவும் தொடங்கியிருந்தார்' (begun to smile a little)",
+  "find": "சாப்பாட்டின் போது தனக்குத்தானே எண்களைச் சொல்லிக்கொள்ளத் தொடங்கியிருந்தார், கொஞ்சம் சிரிக்கவும் தொடங்கியிருந்தார்",
+  "replace": "சாப்பாட்டின் போது தனக்குத்தானே எண்களைச் சொல்லிக்கொள்ளத் தொடங்கியிருந்தார், கிட்டத்தட்ட சிரிக்கவும் தொடங்கியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'sails' is பாய்மரங்கள் (masts/sails), but the list is of things to cover the salt with — sails as cloth; 'with mats and palm leaf and sails' should be பாய்களோடும் பனை ஓலையோடும் பாய்மரத் துணிகளோடும்",
+  "find": "பாயோடும் பனை ஓலையோடும் பாய்மரங்களோடும்",
+  "replace": "பாய்களோடும் பனை ஓலையோடும் பாய்மரத் துணிகளோடும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'the pans' are the salt pans, not water ponds; elsewhere fixed as உப்புக் களங்கள்",
+  "find": "காலையில் குளங்கள் விளிம்பு வரை நிரம்பி",
+  "replace": "காலையில் உப்புக் களங்கள் விளிம்பு வரை நிரம்பி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'the pans' are the salt pans, not water ponds",
+  "find": "குளங்களை நினைத்து, அழுதுகொண்டிருப்பாள்",
+  "replace": "உப்புக் களங்களை நினைத்து, அழுதுகொண்டிருப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'how she herself would be brave' is about her, not 'we'",
+  "find": "தான் எப்படித் தைரியமாக இருப்போம் என்றும்",
+  "replace": "தான் எப்படித் தைரியமாக இருக்க வேண்டும் என்றும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'there was always next year' is a statement, not 'we will say'",
+  "find": "அடுத்த வருஷம் எப்போதும் இருக்கும் என்று சொல்வோம் என்றும்",
+  "replace": "அடுத்த வருஷம் எப்போதும் இருக்கும் என்றும் சொல்வோம் என்றும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'up to their shins' is knee-deep, not ankle-deep",
+  "find": "கணுக்கால் வரை தண்ணீரில்",
+  "replace": "முழங்கால் வரை தண்ணீரில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "Tenmoli says 'Uppu' (a nickname for Uppaatti), not 'salt'",
+  "find": "\"அய்யோ, உப்பு,\" என்றாள் தேன்மொழி. \"அய்யோ, உப்பு.\"",
+  "replace": "\"அய்யோ, உப்பு,\" என்றாள் தேன்மொழி. \"அய்யோ, உப்பாட்டி.\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'what she was going to say' left out",
+  "find": "என்ன சொல்லப் போகிறோம் என்று அவள் முழுவதும் தயார் செய்திருந்தாள்",
+  "replace": "என்ன சொல்லப் போகிறாள் என்று அவள் முழுவதும் தயார் செய்திருந்தாள்",
+  "kept": true
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'linings' means the inner lining of a coat, not embroidery",
+  "find": "பட்டு பூத்தையல் போடுவது",
+  "replace": "மேலங்கியின் உட்புறத் துணி தைப்பது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'dressed like what she was' mistranslated as 'dressed like whoever she is'",
+  "find": "தான் யாரோ அதுபோல உடுத்திக்கொண்டு",
+  "replace": "தான் யாரோ அதுபோல அல்ல, தான் யாரோ அதற்கேற்றபடி உடுத்திக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'கவனம் கலைந்ததற்குக் காரணம்' is added; the English says he said it was a moth",
+  "find": "கவனம் கலைந்ததற்குக் காரணம் ஒரு அந்துப்பூச்சி என்றார்",
+  "replace": "அது ஒரு அந்துப்பூச்சி என்றார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'கடைக்கு' (to the shop) is added; the English says people began to drop in",
+  "find": "பல விதமான ஆட்கள் கடைக்கு வரத் தொடங்கினார்கள்",
+  "replace": "பல விதமான ஆட்கள் வரத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'மாட்டிப் பார்க்க' is wrong; she came to try things on",
+  "find": "\"என் அண்ணனுக்காக\" மாட்டிப் பார்க்க வந்தாள்",
+  "replace": "\"என் அண்ணனுக்காக\" என்று சொல்லி, உடுத்திப் பார்க்க வந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'இறுக்கமா இருக்கணும்' means 'be tight'; the English is 'Tighter there'",
+  "find": "அங்கே இறுக்கமா இருக்கணும்",
+  "replace": "அங்கே இன்னும் இறுக்கமா இருக்கணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'ஐந்து பேருடன்' means with five people; the English is five other people",
+  "find": "இருட்டு அறையில் ஐந்து பேருடன் இருப்பது போல் இருந்தது",
+  "replace": "இருட்டு அறையில் மற்ற ஐந்து பேருடன் இருப்பது போல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'தான் மட்டும்தான் தனியாக இருக்கிறோம்' is ungrammatical; each was sure he was alone",
+  "find": "ஒவ்வொருவரும் தான் மட்டும்தான் தனியாக இருக்கிறோம் என்று நம்பிக்கொண்டிருந்தார்கள்",
+  "replace": "ஒவ்வொருவரும் தான் மட்டும்தான் தனியாக இருக்கிறோம் என்று நம்பிக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'கைகளைக் கட்டிக்கொண்டு' means arms tied; the English is folded arms",
+  "find": "அந்தப் பெரியவர்கள் எல்லாம் கைகளைக் கட்டிக்கொண்டு அமர்ந்திருப்பார்கள்",
+  "replace": "அந்தப் பெரியவர்கள் எல்லாம் கைகளைக் கட்டி அமர்ந்திருப்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'நிறம் வெளுத்துப் போனது' is wrong; the colour went out of his face",
+  "find": "அவர் முகத்திலிருந்து நிறம் மெதுவாக வெளுத்துப் போனது",
+  "replace": "அவர் முகத்திலிருந்து நிறம் மெதுவாக வெளுத்து மறைந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'lining' was translated as embroidery (பூத்தையல்); the earlier fix already set the word for lining",
+  "find": "இன்னும் பட்டு பூத்தையல் வேலை இருந்தது. அதைப் பற்றி எதுவும் சொல்லப்படவில்லை. அதற்காகச் சாம்பல் நிறப் பட்டு வைத்திருந்தார்கள்.",
+  "replace": "இன்னும் உட்புறத் துணி தைக்க வேண்டியிருந்தது. அதைப் பற்றி எதுவும் சொல்லப்படவில்லை. அதற்காகச் சாம்பல் நிறப் பட்டு வைத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'lining' again rendered as embroidery; the red silk is used only to line the sleeves",
+  "find": "கைப்பகுதிக்கு மட்டும் அதைப் பட்டு பூத்தையலாகப் போட்டாள்.",
+  "replace": "கைப்பகுதிக்கு மட்டும் அதை உட்புறத் துணியாகப் போட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'cuff' is the sleeve end, not a 'கைச்சட்டை' (handcuff)",
+  "find": "தழும்பு உள்ள கையை ஒரு கைச்சட்டைக்குள் விட்டு",
+  "replace": "தழும்பு உள்ள கையை ஒரு கைப்பட்டையின் உள்ளே விட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'that person' is deliberately gender-neutral in English; the Tamil switches to feminine, and 'when that person was six' is dropped",
+  "find": "\"அந்த ஆளுக்கு நான் குதிரை சவாரி கத்துக்கொடுத்தேன்,\" என்றான் சுவரைப் பார்த்து. \"அப்போ அவளுக்கு வயசு ஆறு.",
+  "replace": "\"அந்த ஆளுக்கு நான் குதிரை சவாரி கத்துக்கொடுத்தேன்,\" என்றான் சுவரைப் பார்த்து. \"அப்போ அந்த ஆளுக்கு வயசு ஆறு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'a cat on to the roofs' means not even a cat could fit on the roofs; the Tamil says a cat could not be placed there",
+  "find": "கூரைகளில் ஒரு பூனையைக் கூட வைக்க முடியாது",
+  "replace": "கூரைகளில் ஒரு பூனைக்குக் கூட இடம் இருக்காது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'a bow across her shoulders' is a sash/ribbon, not a bow (வில்)",
+  "find": "தோள்களில் ஒரு வில்.",
+  "replace": "தோள்களில் ஒரு பட்டை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'ordinary, clever face' is one face with two qualities; the Tamil splits it into 'ordinary appearance, but a sharp face'",
+  "find": "பழுப்பு நிறம், சோர்வு, சாதாரணத் தோற்றம், ஆனால் கூர்மையான முகம்.",
+  "replace": "பழுப்பு நிறம், சோர்வு, சாதாரணமான ஆனால் கூர்மையான முகம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'lords' are noblemen, not 'பெரியவர்கள்' (elders)",
+  "find": "பின்னால் பெரியவர்கள் குதிரைகளில் வந்தார்கள்.",
+  "replace": "பின்னால் பிரபுக்கள் குதிரைகளில் வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'cuff' must be the sleeve end, matching the earlier fix; 'சட்டை' is the whole shirt",
+  "find": "கரும் சட்டை அவள் மணிக்கட்டிலிருந்து பின்னால் விழுந்தது.",
+  "replace": "கரும் கைப்பட்டை அவள் மணிக்கட்டிலிருந்து பின்னால் விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'She saw her notice' means she saw that the sultan had noticed the red; the Tamil reads as 'she saw what she noticed'",
+  "find": "அவள் கவனித்ததைப் பார்த்தாள்.",
+  "replace": "சுல்தான் அதைக் கவனித்ததைப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the great lords' is பிரபுக்கள், as fixed earlier; 'பெரியவர்கள்' means elders",
+  "find": "மதியம் பெரியவர்களின் வேலைக்காரர்கள் ஒவ்வொருவராக வந்தார்கள்.",
+  "replace": "மதியம் பிரபுக்களின் வேலைக்காரர்கள் ஒவ்வொருவராக வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'second-best trousers' means the next best pair, not 'the second best'",
+  "find": "எஜமானின் இரண்டாவது சிறந்த கால்சட்டையை எடுத்தான்.",
+  "replace": "எஜமானின் இரண்டாவது நல்ல கால்சட்டையை எடுத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'he would find that people had short memories' is a promise, not a prediction",
+  "find": "மக்களின் நினைவு குறுகியது என்று அவர் காண்பார்.",
+  "replace": "மக்கள் விரைவில் மறந்துவிடுவார்கள் என்று அவர் காண்பார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'the lords' is பிரபுக்கள், as fixed earlier",
+  "find": "பெரியவர்கள் கலகம் செய்தார்கள்.",
+  "replace": "பிரபுக்கள் கலகம் செய்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'He did not trouble to buy anything' means he didn't bother to buy",
+  "find": "எதையும் வாங்க அவன் சிரமப்படவில்லை.",
+  "replace": "எதையும் வாங்க அவன் அலட்டிக்கொள்ளவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'who it was that made that thing' is about the person, not the cloth",
+  "find": "அந்தத் துணியை யார் தைச்சாங்க?",
+  "replace": "அதை யார் தைச்சாங்க?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'She had not said a word about it' — she had not spoken, not 'had not said'",
+  "find": "அவள் அதைப் பற்றி ஒரு வார்த்தை கூடச் சொல்லியிருக்கவில்லை.",
+  "replace": "அவள் அதைப் பற்றி ஒரு வார்த்தை கூடச் சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'It was the best coat I ever cut' — the coat was the best, not 'that was the best'",
+  "find": "நான் வெட்டினதுல அதுதான் சிறந்த மேலங்கி.",
+  "replace": "நான் வெட்டியதிலேயே அதுதான் சிறந்த மேலங்கி.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'wooden stand' — ஸ்டாண்ட் is English; use a Tamil word",
+  "find": "ஜன்னல் அடியில் ஒரு மர ஸ்டாண்ட் இருந்தது. மேலங்கியை மாட்டி, தாங்கள் என்ன செய்கிறோம் என்று மக்களுக்குக் காட்டும் ஸ்டாண்ட்.",
+  "replace": "ஜன்னல் அடியில் ஒரு மரத் தூக்கணம் இருந்தது. மேலங்கியை மாட்டி, தாங்கள் என்ன செய்கிறோம் என்று மக்களுக்குக் காட்டும் தூக்கணம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'pinned up at the shoulder so that it hung with the arm raised' — the sleeve hung as if the arm were raised",
+  "find": "தோளில் ஊசியால் குத்தி, கை உயர்ந்திருப்பது போல தொங்கவிட்டிருந்தார்கள்.",
+  "replace": "தோளில் ஊசியால் குத்தி, கை உயர்ந்திருப்பது போல் தொங்கவிட்டிருந்தார்கள்.",
+  "kept": false
+ }
+]

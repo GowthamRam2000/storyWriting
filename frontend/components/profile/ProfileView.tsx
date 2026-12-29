@@ -15,8 +15,10 @@ import { World3D } from "@/components/world/World3D";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { usePhone } from "@/hooks/usePhone";
 import { empires } from "@/lib/empires";
+import { LanguageButton } from "@/components/layout/LanguageButton";
 import { ThemeButton } from "@/components/layout/ThemeButton";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 export type ProfileUser = {
   displayName: string | null;
@@ -79,7 +81,8 @@ export function ProfileView({
   onSignOut: () => void;
   account: ReactNode;
 }) {
-  const name = user?.displayName?.trim() || (user ? "Reader" : "Your reading");
+  const say = useSay();
+  const name = user?.displayName?.trim() || (user ? say("Reader") : say("Your reading"));
   const wide = useMediaQuery("(min-width: 48rem)");
   const phone = usePhone();
   const markers = useRef(new Map<string, HTMLElement>());
@@ -122,7 +125,7 @@ export function ProfileView({
         <div className="light:hidden absolute inset-0 bg-[linear-gradient(90deg,rgb(var(--shade)/0.85)_0%,rgb(var(--shade)/0.35)_40%,transparent_62%)] max-md:bg-[linear-gradient(180deg,rgb(var(--shade)/0.6)_0%,transparent_30%,transparent_55%,var(--color-limewash)_100%)]" aria-hidden />
         <div className="light:hidden absolute inset-x-0 bottom-0 h-40 bg-[linear-gradient(180deg,transparent,var(--color-limewash))]" aria-hidden />
         <div className="pointer-events-none absolute inset-0 hidden light:md:block bg-[linear-gradient(90deg,rgb(199_233_243/0.94)_0%,rgb(199_233_243/0.86)_24%,transparent_48%)]" aria-hidden />
-        <ul className="absolute inset-0 overflow-hidden" aria-label="Empires where you have finished a story">
+        <ul className="absolute inset-0 overflow-hidden" aria-label={say("Empires where you have finished a story")}>
           {lit.map((e) => (
             <li
               key={e.id}
@@ -134,7 +137,7 @@ export function ProfileView({
             >
               <Link
                 href={`/empires/${e.id}/`}
-                aria-label={`${e.name}, ${lamps[e.id]} finished`}
+                aria-label={say("{0}, {1} finished", e.name, lamps[e.id])}
                 className="group absolute flex h-11 -translate-x-[1.375rem] -translate-y-1/2 items-center rounded-full"
               >
                 <span className="flex h-9 items-center gap-1.5 rounded-full border border-turmeric/60 bg-indigo-night light:border-gold-ink/60 light:bg-paper px-2 text-gold-ink transition-colors group-hover:bg-turmeric group-hover:text-on-gold group-focus-visible:bg-turmeric group-focus-visible:text-on-gold">
@@ -152,12 +155,12 @@ export function ProfileView({
             <h1 className="text-display-1 mt-5 break-words text-on-dark">{name}</h1>
             <p className="mt-3 max-w-[30ch] font-display text-[1.25rem] leading-snug text-on-dark/90 sm:text-[1.5rem]">
               {lit.length
-                ? `Your lamps burn in ${lit.length} of ${empires.length} empires.`
-                : "Finish a story and its lamp lights up here."}
+                ? say("Your lamps burn in {0} of {1} empires.", lit.length, empires.length)
+                : say("Finish a story and its lamp lights up here.")}
             </p>
             <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-[0.95rem] text-on-dark-soft sm:text-[1.0625rem]">
               {user?.email ? <p className="break-all">{user.email}</p> : null}
-              {readingSince ? <p>Reading since {readingSince}</p> : null}
+              {readingSince ? <p>{say("Reading since {0}", readingSince)}</p> : null}
             </div>
           </div>
         </div>
@@ -166,17 +169,17 @@ export function ProfileView({
       <div className="page-shell px-4 phone:flex phone:flex-col sm:px-6">
         <section aria-labelledby="stats-title" className="phone:pt-10 pt-2 md:pt-4 light:md:pt-10">
           <h2 id="stats-title" className="sr-only">
-            Your reading in numbers
+            {say("Your reading in numbers")}
           </h2>
           <dl className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-            <Stat icon={BookCheck} value={stats.finished} label={stats.finished === 1 ? "Story finished" : "Stories finished"} />
-            <Stat icon={BookOpen} value={stats.pagesRead} label={stats.pagesRead === 1 ? "Page read" : "Pages read"} />
-            <Stat icon={Hourglass} value={stats.inProgress} label={stats.inProgress === 1 ? "Story in progress" : "Stories in progress"} />
+            <Stat icon={BookCheck} value={stats.finished} label={stats.finished === 1 ? say("Story finished") : say("Stories finished")} />
+            <Stat icon={BookOpen} value={stats.pagesRead} label={stats.pagesRead === 1 ? say("Page read") : say("Pages read")} />
+            <Stat icon={Hourglass} value={stats.inProgress} label={stats.inProgress === 1 ? say("Story in progress") : say("Stories in progress")} />
             <Stat
               icon={Trophy}
               value={stats.achievements}
-              suffix={`of ${ALL_ACHIEVEMENTS.length}`}
-              label={stats.achievements === 1 ? "Achievement earned" : "Achievements earned"}
+              suffix={say("of {0}", ALL_ACHIEVEMENTS.length)}
+              label={stats.achievements === 1 ? say("Achievement earned") : say("Achievements earned")}
             />
           </dl>
         </section>
@@ -189,13 +192,13 @@ export function ProfileView({
 
         <section aria-labelledby="continue-title" className="phone:-order-2 phone:pt-2 pt-14 md:pt-20">
           <h2 id="continue-title" className="text-display-3 text-ink">
-            Continue reading
+            {say("Continue reading")}
           </h2>
           <div className="mt-6">
             {continueItems.length === 0 ? (
               <EmptyShelf />
             ) : continueLoading && continueItems.every((item) => !item.story) ? (
-              <LeafLoader label="Finding your stories" className="rounded-[var(--radius-card)] border border-tint/10 bg-paper" />
+              <LeafLoader label={say("Finding your stories")} className="rounded-[var(--radius-card)] border border-tint/10 bg-paper" />
             ) : (
               <ContinueShelf items={continueItems} />
             )}
@@ -205,7 +208,7 @@ export function ProfileView({
         {bookmarks.length > 0 ? (
           <section aria-labelledby="bookmarks-title" className="pt-14 md:pt-20">
             <h2 id="bookmarks-title" className="text-display-3 text-ink">
-              Bookmarks
+              {say("Bookmarks")}
             </h2>
             <ul className="mt-6 grid gap-3 md:grid-cols-2 2xl:grid-cols-3 4xl:grid-cols-4">
               {bookmarks.map((b) => (
@@ -222,7 +225,7 @@ export function ProfileView({
                         {b.title}
                       </span>
                       <span className="mt-0.5 block text-[0.9375rem] text-ink-soft">
-                        {b.pages.length === 1 ? `Part ${b.pages[0]}` : `Parts ${b.pages.join(", ")}`}
+                        {b.pages.length === 1 ? say("Part {0}", b.pages[0]) : say("Parts {0}", b.pages.join(", "))}
                       </span>
                     </span>
                   </Link>
@@ -236,10 +239,10 @@ export function ProfileView({
           <section aria-labelledby="achievements-title">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
               <h2 id="achievements-title" className="text-display-3 text-ink">
-                Achievements
+                {say("Achievements")}
               </h2>
               <p className="text-[0.95rem] text-ink-soft">
-                {unlocked.length} of {ALL_ACHIEVEMENTS.length} earned
+                {say("{0} of {1} earned", unlocked.length, ALL_ACHIEVEMENTS.length)}
               </p>
             </div>
             <ul className="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 rounded-[var(--radius-card)] border border-tint/10 bg-[radial-gradient(120%_100%_at_50%_0%,var(--color-indigo-raised),var(--color-indigo)_60%)] px-4 py-8 min-[420px]:grid-cols-3 sm:grid-cols-5 sm:px-6">
@@ -251,41 +254,46 @@ export function ProfileView({
             </ul>
             {unlocked.length === 0 ? (
               <p className="mt-4 max-w-[60ch] text-[0.95rem] leading-relaxed text-ink-soft">
-                Open your first story to earn the first one. Finishing stories, asking questions and saving bookmarks
-                earn the rest.
+                {say("Open your first story to earn the first one. Finishing stories, asking questions and saving bookmarks earn the rest.")}
               </p>
             ) : null}
           </section>
 
           <section aria-labelledby="settings-title">
             <h2 id="settings-title" className="text-display-3 text-ink">
-              Settings
+              {say("Settings")}
             </h2>
             <div className="mt-6 divide-y divide-tint/10 rounded-[var(--radius-card)] border border-tint/10 bg-paper">
               <div className="hidden items-center justify-between gap-4 px-5 py-3 phone:flex">
-                <p className="text-[1.0625rem] font-semibold text-ink">Light theme</p>
+                <p className="text-[1.0625rem] font-semibold text-ink">{say("Light theme")}</p>
                 <ThemeButton />
+              </div>
+              <div className="flex items-center justify-between gap-4 px-5 py-3 sm:px-6">
+                <div>
+                  <p className="text-[1.0625rem] font-semibold text-ink">{say("Language")}</p>
+                  <p className="text-[0.95rem] text-ink-soft">{say("Stories, voices and buttons.")}</p>
+                </div>
+                <LanguageButton className="border border-tint/20 px-5" />
               </div>
               <LargerTextSwitch checked={largerText} onChange={onLargerTextChange} />
               <div id="account" className="scroll-mt-24 px-5 py-5 sm:px-6">
-                <h3 className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">Account</h3>
+                <h3 className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">{say("Account")}</h3>
                 <div className="mt-3">
                   {account ?? (
                     <p className="max-w-[60ch] text-[0.95rem] leading-relaxed text-ink-soft">
-                      You&apos;re reading without an account, and you don&apos;t need one. Adults can{" "}
+                      {say("You're reading without an account, and you don't need one. Adults can")}{" "}
                       <Link
                         href="/auth/login/?redirect=%2Fprofile%2F"
                         className="font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink"
                       >
-                        sign in
-                      </Link>{" "}
-                      to ask the owl questions.
+                        {say("sign in")}
+                      </Link>{" "}{say("to ask the owl questions.")}
                     </p>
                   )}
                 </div>
               </div>
               <div className="flex flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-6">
-                <p className="text-[0.95rem] text-ink-soft">Your bookmarks and the pages you&apos;ve read are saved on this device only.</p>
+                <p className="text-[0.95rem] text-ink-soft">{say("Your bookmarks and the pages you've read are saved on this device only.")}</p>
                 {user ? (
                   <Button
                     variant="outline"
@@ -293,7 +301,7 @@ export function ProfileView({
                     className="text-madder-ink hover:border-madder/50 hover:bg-madder-soft focus-visible:outline-gold-ink"
                   >
                     <LogOut aria-hidden />
-                    Sign out
+                    {say("Sign out")}
                   </Button>
                 ) : null}
               </div>
@@ -302,14 +310,14 @@ export function ProfileView({
         </div>
 
         {/* The footer's links, for phones, which have no footer. */}
-        <nav aria-label="About this site" className="hidden pt-12 phone:block">
-          <h2 className="text-display-3 text-ink">About this site</h2>
+        <nav aria-label={say("About this site")} className="hidden pt-12 phone:block">
+          <h2 className="text-display-3 text-ink">{say("About this site")}</h2>
           <ul className="mt-4 divide-y divide-tint/10 rounded-[var(--radius-card)] border border-tint/10 bg-paper">
             {[
-              { href: "/about/", label: "How the stories are made" },
-              { href: "/disclaimer/", label: "Disclaimer" },
-              { href: "/terms/", label: "Terms" },
-              { href: "/privacy/", label: "Privacy" },
+              { href: "/about/", label: say("How the stories are made") },
+              { href: "/disclaimer/", label: say("Disclaimer") },
+              { href: "/terms/", label: say("Terms") },
+              { href: "/privacy/", label: say("Privacy") },
             ].map(({ href, label }) => (
               <li key={href}>
                 <Link href={href} className="flex min-h-14 items-center justify-between px-5 text-[1.0625rem] font-semibold text-ink">
@@ -364,6 +372,7 @@ function Stat({ value, label, suffix, icon: Icon }: { value: number; label: stri
 }
 
 function ContinueShelf({ items }: { items: ContinueItem[] }) {
+  const say = useSay();
   const withStory = items.filter((item) => item.story);
   const without = items.filter((item) => !item.story);
   return (
@@ -386,12 +395,12 @@ function ContinueShelf({ items }: { items: ContinueItem[] }) {
                 <p className="font-display text-[1.2rem] font-semibold leading-tight text-ink">{item.title}</p>
                 {item.total > 0 ? (
                   <p className="mt-0.5 text-[0.9375rem] text-ink-soft">
-                    Part {item.page} of {item.total}
+                    {say("Part {0} of {1}", item.page, item.total)}
                   </p>
                 ) : null}
               </div>
               <Link href={item.href} className={buttonVariants({ variant: "outline" })}>
-                Continue from part {item.page}
+                {say("Continue from part {0}", item.page)}
               </Link>
             </li>
           ))}
@@ -402,6 +411,7 @@ function ContinueShelf({ items }: { items: ContinueItem[] }) {
 }
 
 function EmptyShelf() {
+  const say = useSay();
   return (
     <div className="flex flex-col items-start gap-5 rounded-[var(--radius-card)] border border-tint/10 bg-paper px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-8">
       <div className="flex items-start gap-4">
@@ -409,28 +419,29 @@ function EmptyShelf() {
           <BookOpen className="size-5" aria-hidden />
         </span>
         <div>
-          <p className="font-display text-[1.3rem] font-semibold leading-tight text-ink">No stories started yet</p>
+          <p className="font-display text-[1.3rem] font-semibold leading-tight text-ink">{say("No stories started yet")}</p>
           <p className="mt-1 max-w-[52ch] text-[0.95rem] leading-relaxed text-ink-soft">
-            Pick an empire in the library and start a story. Your place is saved here as you read.
+            {say("Pick an empire in the library and start a story. Your place is saved here as you read.")}
           </p>
         </div>
       </div>
       <Link href={LIBRARY} className={cn(buttonVariants({ variant: "primary" }), "shrink-0")}>
-        Browse the library
+        {say("Browse the library")}
       </Link>
     </div>
   );
 }
 
 function LargerTextSwitch({ checked, onChange }: { checked: boolean; onChange: (value: boolean) => void }) {
+  const say = useSay();
   return (
     <div className="flex items-center justify-between gap-6 px-5 py-5 sm:px-6">
       <div>
         <h3 id="larger-text-label" className="font-sans text-[1.0625rem] font-semibold leading-normal tracking-normal text-ink">
-          Larger text
+          {say("Larger text")}
         </h3>
         <p id="larger-text-hint" className="mt-0.5 text-[0.95rem] leading-snug text-ink-soft">
-          Makes text across the site a little bigger on this device.
+          {say("Makes text across the site a little bigger on this device.")}
         </p>
       </div>
       <button

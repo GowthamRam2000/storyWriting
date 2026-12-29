@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "wrong number: 'kilns' is plural, so 'சூளைகளை'",
+  "find": "செங்கல் சூளையைத் தாண்டி",
+  "replace": "செங்கல் சூளைகளைத் தாண்டி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "same plural for the brick kilns",
+  "find": "செங்கல் சூளை வரைக்கும் போயிருக்கேன்",
+  "replace": "செங்கல் சூளைகள் வரைக்கும் போயிருக்கேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "sandhi: 'சூரஜுக்கு' should be 'சூரஜுக்குப்' before 'பத்தொன்பது'",
+  "find": "சூரஜுக்கு பத்தொன்பது வயது",
+  "replace": "சூரஜுக்குப் பத்தொன்பது வயது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'knocked' (bumped) is not 'இடித்துவிட்டால்' (crushed/broken)",
+  "find": "அது இடித்துவிட்டால் என்ன?",
+  "replace": "அது இடிபட்டால் என்ன?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'by the wrong end' is not 'தலைகீழாக' (upside down)",
+  "find": "அதைத் தலைகீழாகத் தூக்கினால் என்ன?",
+  "replace": "அதைத் தவறான பக்கமாகத் தூக்கினால் என்ன?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'he liked it' means he liked the idea of going, not 'wanted to go'",
+  "find": "அவனும் எங்கும் போயிருந்ததில்லை; போக விரும்பினான் மட்டும்தான்.",
+  "replace": "அவனும் எங்கும் போயிருந்ததில்லை; ஆனால் போகும் எண்ணம் மட்டும் அவனுக்குப் பிடித்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'all brown and thin' describes the camel-rider's look, not 'கறுத்து' (black)",
+  "find": "அவன் ஒட்டகத்தில் ஏறி வருவான், கறுத்து ஒல்லியாக.",
+  "replace": "அவன் ஒட்டகத்தில் ஏறி வருவான், பழுப்பு நிறத்தில் ஒல்லியாக.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'the mother' is the rete (star plate), not 'அம்மா' (mother)",
+  "find": "அதில் எல்லாம் சுற்றும், அம்மாவும் தட்டும் வலையும்.",
+  "replace": "அதில் எல்லாம் சுற்றும், நட்சத்திரத் தட்டும் தட்டும் வலையும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'send word' is to send a message, not 'ஆளனுப்புவார்கள்' (send a person)",
+  "find": "ஆளனுப்புவார்கள்.",
+  "replace": "செய்தி அனுப்புவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'held down in black pitch' is a substance, not a colour",
+  "find": "கருப்பு நிற பிசினில் அழுத்திப் பிடிக்கப்பட்டிருக்கும்",
+  "replace": "கருப்புப் பிசினில் அழுத்திப் பிடிக்கப்பட்டிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "the sentence is broken and the meaning of 'until they were shaken' is lost",
+  "find": "அசையும் வரை பொருட்களை அப்படியே பிடித்து வைக்க",
+  "replace": "அவை அசையும் வரை பொருட்களை அப்படியே பிடித்து வைக்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "the English says he grinned round the pin in his cheek, not that his cheek hurt",
+  "find": "அதைக் கன்னத்தில் வைத்துக்கொண்டு அவன் சிரித்த சிரிப்பில் கன்னம் வலித்தது",
+  "replace": "அதைக் கன்னத்தில் வைத்துக்கொண்டு அவன் சிரித்ததில் கன்னம் வலித்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'It had been there' means the camel had been to those places, not 'it went there'",
+  "find": "அது அங்கே போயிருந்தது. எல்லா நகரங்களுக்கும் போயிருந்தது.",
+  "replace": "அது அங்கே இருந்தது. எல்லா இடங்களுக்கும் போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong person: 'that'll be me' is Nabeel, not 'it'",
+  "find": "ஒரு வாரத்தில் அது நானாக இருப்பேன்!",
+  "replace": "ஒரு வாரத்தில் அதுவாக நானே இருப்பேன்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "word order makes the counting happen 'until' he waited; the steward counted the money first",
+  "find": "பணத்தைக் குவியலாக, பெட்டியின் விளிம்பில் வரிசையாக எண்ணும் வரை, பையைக் கையில் பிடித்துக்கொண்டு மாமா யாகூப்பைக் காத்திருக்க வைத்தான்.",
+  "replace": "பணத்தைக் குவியலாக, பெட்டியின் விளிம்பில் வரிசையாக எண்ணி முடிக்கும் வரை, பையைக் கையில் பிடித்துக்கொண்டு மாமா யாகூப்பைக் காத்திருக்க வைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "English says he grabbed at the trunk (the camel's trunk/body), not the box; 'பெட்டியைப் பிடித்தான்' is wrong meaning",
+  "find": "பெட்டியைப் பிடித்தான். கையைப் பெட்டியின் மேல் நீட்டினான்.",
+  "replace": "ஒட்டகத்தைப் பிடித்தான். கையைப் பெட்டியின் மேல் நீட்டினான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'shouted at him' is 'கத்தினான்', not 'கத்தி வம்பிழுத்தான்' (picked a quarrel); and 'would have liked it' is 'அவனுக்குப் பிடித்திருக்கும்', not 'கத்தியிருந்தால்'",
+  "find": "யாரும் அவனைக் கத்தி வம்பிழுக்கவில்லை. அதற்கு அவன் தன்னைத் தயார் செய்திருந்தான். கத்தியிருந்தால் அவனுக்குப் பிடித்திருக்கும்.",
+  "replace": "யாரும் அவனைக் கத்தவில்லை. அதற்கு அவன் தன்னைத் தயார் செய்திருந்தான். யாராவது கத்தியிருந்தால் அவனுக்குப் பிடித்திருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'told them' was left out; 'laid the pin on the anvil' is one action, not 'had kept it'",
+  "find": "ஆணியைப் பட்டடையில் வைத்திருந்தான், குதிரையைப் பக்கத்தில் வைத்திருந்தான். பிறகு அவர்களிடம் சொன்னான்.",
+  "replace": "ஆணியைப் பட்டடையில் வைத்தான், குதிரையைப் பக்கத்தில் வைத்தான். பிறகு அவர்களிடம் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'going round and back' — the bow goes round and back, not 'round and round'",
+  "find": "மிக மெதுவாக, சுற்றிச் சுற்றி.",
+  "replace": "மிக மெதுவாக, சுற்றியும் பின்னும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'how it sounded' is about the way it sounded, not 'its sound'",
+  "find": "மிக மோசமான விஷயம் அதன் சத்தம்.",
+  "replace": "மிக மோசமான விஷயம் அது எப்படி ஒலித்தது என்பதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'I've never had one fall out' means none of his rings ever fell out; 'என்னுடையது' wrongly makes it 'mine'",
+  "find": "என்னுடையது ஒருபோதும் கழன்று விழுந்ததே இல்லை.",
+  "replace": "என் வளையம் ஒருபோதும் கழன்று விழுந்ததே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'stepped round him' means he walked past/around him, not 'encircled him'",
+  "find": "திரிலோசன் அவனைச் சுற்றி வளைத்து நடந்தான்.",
+  "replace": "திரிலோசன் அவனைச் சுற்றி வந்து நடந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'What's there, I mean?' is a question; the Tamil is a statement",
+  "find": "அங்கே என்ன இருக்கு, அதைச் சொல்றேன்?",
+  "replace": "அங்கே என்ன இருக்கு, அதான் கேட்கிறேன்?",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'had the gate all ready' means he was ready to describe it, not that it was in his memory",
+  "find": "வாசலும் யானைகளும் அவன் நினைவில் தயாராக இருந்தன.",
+  "replace": "வாசலையும் யானைகளையும் பற்றிச் சொல்ல அவன் தயாராக இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'she likes to be talked to' means she likes someone to talk with her, not to keep talking at her",
+  "find": "அவளிடம் பேசிக்கொண்டே இருக்க வேண்டும்.",
+  "replace": "அவளிடம் பேசிக்கொண்டிருக்க வேண்டும்.",
+  "kept": false
+ }
+]

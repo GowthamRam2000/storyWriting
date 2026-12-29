@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong word: 'கம்பி' means wire/rod, but the English is a flag pole; 'கம்பம்' is the pole",
+  "find": "ஒரு பெண் கம்பியைப் பிடித்துக்கொண்டு நின்றாள்",
+  "replace": "ஒரு பெண் கம்பத்தைப் பிடித்துக்கொண்டு நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "madder root is மஞ்சள் வேர் (turmeric), not the red dye root; should be மருதாணி வேர்",
+  "find": "மஞ்சள் வேரும் வேண்டும்",
+  "replace": "மருதாணி வேரும் வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'we don't let it stand' means we don't leave it to soak; the Tamil says the opposite",
+  "find": "நாம அதை அப்படியே விட்டுடுவோம்",
+  "replace": "நாம அதை அப்படியே ஊற விடமாட்டோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'too strong' here means the dye is too concentrated, not spicy",
+  "find": "அது ரொம்ப காரமா இருந்தா",
+  "replace": "அது ரொம்ப கடுமையா இருந்தா",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'a lump of wind, and a gap' — the wind comes in gusts with gaps between; 'காற்றுக் கட்டி' is not natural Tamil",
+  "find": "ஒரு காற்றுக் கட்டி, ஒரு இடைவெளி",
+  "replace": "ஒரு காற்றுப் பிடி, ஒரு இடைவெளி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'கம்பி' is wire; the pole is 'கம்பம்' (already fixed earlier)",
+  "find": "ஈரமாகவே கம்பியின் மேல் போட்டார்கள்",
+  "replace": "ஈரமாகவே கம்பத்தின் மேல் போட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'a crack' is a sound, not 'சத்தம்' alone; 'ஒரு சத்தத்துடன்' loses the crack",
+  "find": "அவன் நெஞ்சில் உணர்ந்த ஒரு சத்தத்துடன் அது விரிந்தது",
+  "replace": "அவன் நெஞ்சில் உணர்ந்த ஒரு சடார் சத்தத்துடன் அது விரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'He looked for a good long time' means he looked for a long while, not 'நல்ல நேரம் பார்த்தார்' (looked for an auspicious time)",
+  "find": "கொடியை மேலே பார்த்தார். நல்ல நேரம் பார்த்தார்.",
+  "replace": "கொடியை மேலே பார்த்தார். நீண்ட நேரம் பார்த்துக்கொண்டே இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "the English says he pointed behind the headland; the Tamil says 'the place he pointed' and then points at the sky, mixing up who points where",
+  "find": "என்று அவன் காட்டிய முனைக்குப் பின்னால், வானத்தைத் தவிர வேறு எதுவும் இல்லாத இடத்தைக் காட்டினான்",
+  "replace": "என்று சொல்லி, முனைக்குப் பின்னால் வானத்தைத் தவிர வேறு எதுவும் இல்லாத இடத்தைக் காட்டினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'bare' means their bodies were bare (no clothes), not 'empty'",
+  "find": "உடம்பு வெறுமையாக",
+  "replace": "உடம்பு வெறுமையாக, ஆடையில்லாமல்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'as deaf as a post' — a post, not a log/plank; and the Tamil says 'a plank'",
+  "find": "ஒரு மரக்கட்டை போலச் செவிடாகிப் போயிருந்தான்",
+  "replace": "ஒரு கம்பம் போலச் செவிடாகிப் போயிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'You felt it come up through the sand' — the Tamil has no subject and reads oddly",
+  "find": "மணலின் வழியாக அது மேலே வருவது உணர்ந்தது.",
+  "replace": "மணலின் வழியாக அது மேலே வருவது உனக்கு உணர்ந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'if it doesn't come' — the Tamil 'வரலை என்றால்' is a question, not the thought",
+  "find": "வரலை என்றால் என்ன ஆகும் என்று நினைத்தான்.",
+  "replace": "அது வரவில்லை என்றால் என்ன ஆகும் என்று நினைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'it wasn't until nearly noon' — the Tamil drops 'nearly'",
+  "find": "அது வந்தபோது மதியம் ஆகும் நேரம்.",
+  "replace": "அது வந்தபோது மதியம் ஆகும் நேரம் ஆகியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'a good bed' here means a good bed of oysters, not a sleeping place; 'அந்த இடம்' loses the meaning",
+  "find": "அது ஒரு நல்ல படுக்கை, அந்த இடம்;",
+  "replace": "அது ஒரு நல்ல சிப்பிப் படுக்கை, அந்த இடம்;",
+  "kept": true
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'no bigger than a grain of millet' means it is at most that size, not 'not even as big as'",
+  "find": "கம்பு அளவுக்குக்கூட இல்லை",
+  "replace": "கம்பு மணி அளவுக்கு மேல் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'You tie the leg' is addressed to the reader, not 'they tie'",
+  "find": "காலைக் கட்டுவார்கள்",
+  "replace": "காலைக் கட்டு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'lying on your back' refers to the passenger being carried, not the mother; the Tamil says 'he lies' ambiguously after 'they carry', but the subject is the person being taken across",
+  "find": "அவர் மல்லாந்து படுத்திருப்பார்",
+  "replace": "கடத்தப்படுபவர் மல்லாந்து படுத்திருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'I can hear it' — the Tamil 'கேக்குது' is fine in speech, but 'கேக்குது என்று நினைக்கிறேன்' drops the emphasis of 'I think I can hear it'; keep as is if spoken style, but 'கேக்குது' should be 'கேட்குது' for spelling",
+  "find": "கேக்குது. கேக்குது என்று நினைக்கிறேன்",
+  "replace": "கேட்குது. கேட்குது என்று நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'hot' (fever) turned into 'burning hot'",
+  "find": "அவனுக்கு உடம்பு சுடுது",
+  "replace": "அவனுக்கு உடம்பு சூடா இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'Is that what you go on?' means 'is that what you travel on?'",
+  "find": "அதன் மேல்தானா போவீங்க?",
+  "replace": "அதன் மேல்தானா போறீங்க?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong gender: Sardaro is a man",
+  "find": "என்றாள் சர்தாரோ",
+  "replace": "என்றான் சர்தாரோ",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'goes in first' is entering the water, not getting down",
+  "find": "சர்தாரோ முதலில் இறங்கினாள்",
+  "replace": "சர்தாரோ முதலில் இறங்கினான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: the woman lies behind her hiding her face, not lying on her back",
+  "find": "அந்தப் பெண் அவள் பின்னால் மல்லாந்து படுத்து, முகத்தை மறைத்துக்கொண்டாள்",
+  "replace": "அந்தப் பெண் அவன் பின்னால் படுத்து, முகத்தை மறைத்துக்கொண்டாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong meaning: 'shoves off' is pushing off from the bank",
+  "find": "அவள் தோலைத் தள்ளி விட்டாள்",
+  "replace": "அவள் தள்ளி விட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong direction: 'point yourself up the river' means facing upstream, not turning yourself toward the river",
+  "find": "நதியின் மேல் நோக்கி உங்களைத் திருப்பி",
+  "replace": "நதியின் மேல்நோக்கி உங்களைத் திருப்பி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'down by the back leg' means near the back leg, not under it",
+  "find": "பின்னங்காலுக்குக் கீழே",
+  "replace": "பின்னங்காலுக்குப் பக்கத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "spelling: கேக்குது should be கேட்குது (as fixed earlier)",
+  "find": "கேக்குது என்று நினைக்கிறேன்",
+  "replace": "கேட்குது என்று நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'with nothing under it' means nothing beneath the water, not beneath the ropes",
+  "find": "கீழே எதுவும் இல்லை.",
+  "replace": "அதற்குக் கீழே எதுவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'no bigger than a grain of millet' means it is at most millet-grain size, not smaller than that",
+  "find": "கம்பு அளவுக்குக்கூட இல்லை",
+  "replace": "கம்பு மணி அளவுக்கு மேல் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong subject: the skin is folding up, not she",
+  "find": "அவள் கீழே சுருங்கிக்கொண்டிருக்கிறது",
+  "replace": "அது கீழே சுருங்கிக்கொண்டிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'skin' (தோல்) is mistranslated as 'கமுவின் தோல்' (Gamu's skin); it should be the skin bag",
+  "find": "கமுவின் தோல், அதனால் இரண்டு முறை கட்டப்பட்டிருக்கிறது.",
+  "replace": "கமுவின் தோல்பை, அதனால் இரண்டு முறை கட்டப்பட்டிருக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "English 'She hears it first' — the sound is heard first, not 'the sound was heard first' with no subject; also 'as large as a house' refers to the rock",
+  "find": "முதலில் சத்தம் கேட்டது. கடக்கும் இடத்துக்குக் கீழே, நடு நதியில், வீடு அளவுக்குப் பெரியது.",
+  "replace": "முதலில் அதன் சத்தம் கேட்டது. கடக்கும் இடத்துக்குக் கீழே, நடு நதியில், வீடு அளவுக்குப் பெரிய பாறை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'lying on his own skin' means lying on his back (on his own skin), not on the skin float",
+  "find": "இப்போது அவன் தன் தோலின் மேல் படுத்து",
+  "replace": "இப்போது அவன் மல்லாந்து படுத்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'rude noise' is an impolite sound, not 'disrespectful'",
+  "find": "ஒரு நீண்ட, மரியாதையற்ற சத்தம் போட்டு",
+  "replace": "ஒரு நீண்ட, அநாகரிகமான சத்தம் போட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong meaning: 'hot' here is feverish heat, not burning; earlier pages fixed this as சூடா இருக்கு",
+  "find": "\"இவனுக்கு சுடுவதில்லை,\" என்றாள் பாரி.",
+  "replace": "\"இவனுக்கு சூடா இல்லை,\" என்றாள் பாரி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong meaning: 'hot' here is feverish heat, not burning",
+  "find": "\"கமு! இவனுக்கு இப்போ சுடுவதில்லை! நாம அதைக் கழுவிட்டோம்!\"",
+  "replace": "\"கமு! இவனுக்கு இப்போ சூடா இல்லை! நாம அதைக் கழுவிட்டோம்!\"",
+  "kept": true
+ }
+]

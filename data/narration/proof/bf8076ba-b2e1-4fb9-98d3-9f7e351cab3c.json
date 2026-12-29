@@ -1,0 +1,98 @@
+[
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: thatch blew up in the night, it did not catch fire",
+  "find": "அங்கேதான் இரவில் கூரை பற்றி எரிந்தது",
+  "replace": "அங்கேதான் இரவில் கூரை பிய்த்துக்கொண்டு பறந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'burns' (தழும்புகள்) turned into 'scars'; the English says burn marks as thick as bark",
+  "find": "முழங்கை வரை பட்டை போல கனத்த தழும்புகள் இருந்தன",
+  "replace": "முழங்கை வரை பட்டை போல கனத்த தீக்காயங்கள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'burning the tin off' means burning the tin away, not the tin burning off by itself",
+  "find": "அதுக்கு மேல தகரம் எரிஞ்சு போகும்",
+  "replace": "அதுக்கு மேல தகரத்தை எரிச்சு எடுத்துடுவேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'It might be in the core' is rendered as a question ('is it inside?') instead of 'it might be in the core'",
+  "find": "அது உள்ளே இருக்கிறதா இருக்கலாம்.",
+  "replace": "அது உள்ளுக்குள் இருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'I've poured on a sweat before' means pouring while the mould is sweating; the Tamil says 'I have poured when there was sweat'",
+  "find": "வியர்வை இருக்கும்போது ஊத்தியிருக்கேன்.",
+  "replace": "வியர்வை வர்ற நிலையிலேயே ஊத்தியிருக்கேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "meaning reversed: English says he knew it as well as she did, since he wasn't looking at her when he said it; Tamil says she told him",
+  "find": "அதை அவளுக்குச் சொன்னபோது அவளைப் பார்க்காததால், அவருக்கும் அது தெரியும் என்று அவளுக்குப் புரிந்தது.",
+  "replace": "அதைச் சொன்னபோது அவளைப் பார்க்காததால், அவளுக்குத் தெரிந்ததுபோலவே அவருக்கும் அது தெரியும் என்று அவளுக்குப் புரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'inside out' means turned outward, not 'from inside to outside'",
+  "find": "உள்ளேயிருந்து வெளியே புரட்டப்பட்டு",
+  "replace": "வெளிப்புறமாகப் புரட்டப்பட்டு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Rake out the fire' means pull the fire out of the furnace, not 'remove and throw away'",
+  "find": "தீயை விலக்கி எறியுங்க",
+  "replace": "தீயை வெளியே இழுத்துப் போடுங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'it stood to reason' means it was obvious, not 'they understood'",
+  "find": "அதைத் தனியாக விட்டிருந்தால் எல்லாம் நன்றாகவே இருந்திருக்கும் என்று அவர்களுக்குப் புரிந்தது",
+  "replace": "அதைத் தனியாக விட்டிருந்தால் எல்லாம் நன்றாகவே இருந்திருக்கும் என்பது அவர்களுக்குத் தெளிவாகவே தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'somebody trod them in' — the subject is singular 'somebody', so the verb should be singular",
+  "find": "யாரோ அவற்றை மிதித்து உள்ளே புதைத்தார்கள்",
+  "replace": "யாரோ அவற்றை மிதித்து உள்ளே புதைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'scoured it with sand and tamarind' — tamarind, not tamarind fruit",
+  "find": "மணலாலும் புளியங்காயாலும் தேய்த்தார்கள்",
+  "replace": "மணலாலும் புளியங்கூழாலும் தேய்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'It hummed right down into the ground' means the sound went down into the ground, not that the bell sank into the ground",
+  "find": "அது தரைக்குள் இறங்கும் வரை ஒலித்தது",
+  "replace": "அதன் ஓசை தரைக்குள் இறங்கும் வரை ஒலித்தது",
+  "kept": true
+ }
+]

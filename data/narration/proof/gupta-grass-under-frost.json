@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "word order makes 'a long black tail' sound like a separate sentence; also 'half done' means half grown, and 'I judged' is past",
+  "find": "அவளுக்கு இரண்டு கால்கள் இருந்தன. தவறான பக்கம் ஒரு நீண்ட கருப்பு வால் இருந்தது. நான் நிறைய மனிதர்கள் வளர்வதைப் பார்த்திருக்கிறேன். அவள் பாதி வளர்ந்திருக்கிறாள் என்று நினைத்தேன்.",
+  "replace": "அவளுக்கு இரண்டு கால்கள், தவறான பக்கத்தில் ஒரு நீண்ட கருப்பு வால் இருந்தன. நான் நிறைய மனிதர்கள் வளர்வதைப் பார்த்திருக்கிறேன். அவள் பாதி வளர்ந்திருப்பாள் என்று நினைத்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'who whistle' is a defining clause; the Tamil fragment 'ஊளையிடும்' stands alone and reads wrong",
+  "find": "அவர்கள் சிவப்பு நாய்கள். காட்டு நாய்கள். ஊளையிடும்.",
+  "replace": "அவர்கள் ஊளையிடும் காட்டு நாய்கள், சிவப்பு நிறமானவை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'leave the rest to look after itself' means they leave the rest of you alone; the Tamil reads as if the rest is left to fend for itself",
+  "find": "மீதியை அதுவே பார்த்துக்கொள்ளட்டும் என்று விட்டுவிடும்.",
+  "replace": "மீதியை அப்படியே விட்டுவிடும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'what you are lying down for' means the calf you are lying down to give birth to; the Tamil is word-for-word and meaningless",
+  "find": "இல்லைன்னா, நீங்க படுத்திருக்குறதுக்காக எதுக்காகக் காத்திருக்கிறீங்களோ அதை வச்சுக்கலாம்னு நினைச்சோம்.",
+  "replace": "இல்லைன்னா, நீங்க படுத்திருக்குறதுக்காகக் காத்திருக்கிற கன்றை வச்சுக்கலாம்னு நினைச்சோம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'her teeth were knocking together' is chattering, not biting",
+  "find": "அவள் பற்கள் ஒன்றோடொன்று கடித்துக்கொண்டிருந்தன.",
+  "replace": "அவள் பற்கள் ஒன்றோடொன்று கிடுகிடுத்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "the dog was bitten by another dog; 'உடனே கடிபட்டது' reads as if it bit itself",
+  "find": "ஏதோ சொல்லத் தொடங்கியது. உடனே கடிபட்டது.",
+  "replace": "ஏதோ சொல்லத் தொடங்கியது. உடனே அதை யாரோ கடித்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "the English says they made no more sound than a shadow; the Tamil says they did not even make a sound like a shadow",
+  "find": "நிழல் போலக் கூடச் சத்தம் வைக்கவில்லை.",
+  "replace": "நிழலை விட அதிகச் சத்தம் எழுப்பவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'when the moon was over the river' means the moon was above the river, not that it crossed the river",
+  "find": "நிலா ஆற்றைக் கடந்தபோது",
+  "replace": "நிலா ஆற்றுக்கு மேலே இருந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'held on with everything I had' — the Tamil says 'held myself', losing the meaning of holding on",
+  "find": "என்னால் முடிந்த எல்லாப் பலத்தையும் கொண்டு என்னைப் பிடித்துக்கொண்டேன்",
+  "replace": "என்னால் முடிந்த எல்லாப் பலத்தையும் கொண்டு அப்படியே பிடித்துக்கொண்டேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'You cannot do it' — 'தடுக்க' (stop) is added; the English is simply 'you cannot do it'",
+  "find": "உன்னால் அதைத் தடுக்க முடியாது",
+  "replace": "உன்னால் அதைச் செய்ய முடியாது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'they are yours' — 'அவை' is plural, but the English 'they' refers to the calves (the ones you lick); singular 'அது' is needed for one calf",
+  "find": "நீ நக்கினால் அவை உன்னுடையவை",
+  "replace": "நீ நக்கினால் அது உன்னுடையது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'You're not to' is addressed to the calf, not to Tara; the Tamil reads as if Tara is told not to come",
+  "find": "\"வா, வா. நீ வரக் கூடாது. நீ வரவே கூடாது. இதைச் செய்யறவங்க நிறைய பேர் இருக்காங்க.\"",
+  "replace": "\"வா, வா. நீ செத்துப் போகக் கூடாது. நீ செத்துப் போகவே கூடாது. இதைச் செய்யறவங்க நிறைய பேர் இருக்காங்க.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'all four of my stomachs' — the Tamil 'என் நான்கு வயிற்றிலும்' is ungrammatical",
+  "find": "என் நான்கு வயிற்றிலும் ஒரு கல் போட்டது போல உணர்ந்தேன்.",
+  "replace": "என் நான்கு வயிறுகளிலும் ஒரு கல் போட்டது போல உணர்ந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'with no warmth in it' — 'சூடு' means heat; 'வெதுவெதுப்பு' is warmth",
+  "find": "அதில் சூடு இல்லை",
+  "replace": "அதில் வெதுவெதுப்பு இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'thin place' means a narrow gap, not a thin spot",
+  "find": "முள்ளில் இருந்த மெலிசான இடத்துக்கு வெளியே",
+  "replace": "முட்களுக்கு நடுவே இருந்த குறுகலான இடத்துக்கு வெளியே",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'two' means two calves; 'ரெண்டு போட்டிருக்கீங்க' is unclear",
+  "find": "ரெண்டு போட்டிருக்கீங்கன்னு பார்க்கிறேன்",
+  "replace": "ரெண்டு கன்று போட்டிருக்கீங்கன்னு பார்க்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'kept our side' means kept to our side of the bargain",
+  "find": "நாங்க எங்க பக்கத்தைக் காப்பாத்திட்டோம்",
+  "replace": "நாங்க எங்க பக்கம் சொன்னபடி நடந்துட்டோம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'the calf had the cloth' — the cloth was on the calf, not that the calf owned it",
+  "find": "கன்றுக்கு அந்தத் துணி போர்த்தியிருந்தது",
+  "replace": "கன்றின் மேல் அந்தத் துணி போர்த்தியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a bundle of thorn' — 'முள்ளை' should be 'முட்களை'",
+  "find": "ஒரு கட்டு முள்ளை முதுகில் கட்டிக்கொண்டாள்",
+  "replace": "ஒரு கட்டு முட்களை முதுகில் கட்டிக்கொண்டாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'planted the stick upright in the end of it' — 'அதன் முனையில்' is unclear; it is the end of the line",
+  "find": "மீதமிருந்த கம்பை அதன் முனையில் நேராக நட்டாள்",
+  "replace": "மீதமிருந்த கம்பைக் கோட்டின் முடிவில் நேராக நட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'looked across it' — 'குறுக்கே' means across the line, but 'என்னைப் பார்த்தாள்' needs the line as the divider",
+  "find": "கோட்டின் குறுக்கே என்னைப் பார்த்தாள்",
+  "replace": "கோட்டைக் கடந்து என்னைப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'draws the line' is not 'கோட்டைக் கிழிக்கிறாள்' (tears the line); also 'burning stick' is a stick that is burning, not a stick that burns",
+  "find": "எரியும் கம்பால் கோட்டைக் கிழிக்கிறாள்",
+  "replace": "எரிந்துகொண்டிருக்கும் கம்பால் கோட்டைக் கிழிக்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'keeps them off' is 'விரட்டுகிறது' (drives them away); 'keeps them off' means stops them from crossing",
+  "find": "அதுதான் அவைகளை விரட்டுகிறது என்று நினைத்துக்கொண்டிருக்கிறாள்",
+  "replace": "அதுதான் அவைகளைத் தடுக்கிறது என்று நினைத்துக்கொண்டிருக்கிறாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'went for the plough' means went to fetch the plough, not to pull it",
+  "find": "என் மகன் கலப்பையை இழுக்கப் போனான்",
+  "replace": "என் மகன் கலப்பையை எடுக்கப் போனான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'warm' is 'வெதுவெதுப்பான', not 'சூடான' (hot); the story uses 'வெதுவெதுப்பு' earlier",
+  "find": "இளம் பசுக்கள் நடுவில், சூடான இடத்தில் படுத்திருக்கின்றன",
+  "replace": "இளம் பசுக்கள் நடுவில், வெதுவெதுப்பான இடத்தில் படுத்திருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'with my back to the black grass' means my back is turned towards the black grass, not facing it",
+  "find": "கருப்புப் புல்லை நோக்கி என் முதுகை வைத்து, அங்கேயே",
+  "replace": "கருப்புப் புல்லை முதுகுக்குப் பின்னால் வைத்து, அங்கேயே",
+  "kept": false
+ }
+]

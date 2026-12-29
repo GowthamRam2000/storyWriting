@@ -1,12 +1,12 @@
 "use client";
 
+import type { Say } from "@/stores/languageStore";
+
 /**
  * User-visible copy for Lolita, the reader Q&A guide. Plain and warm: no
- * exclamation marks, no mascot chatter (DESIGN.md, Voice). Kept out of the component so
- * new locales only need a new entry in `OWL_STRINGS`.
+ * exclamation marks, no mascot chatter (DESIGN.md, Voice). Written in
+ * English here; the Tamil for each line is in lib/tamil.ts.
  */
-export type OwlLocale = "en";
-
 export interface OwlStrings {
   /** Owl persona name, reused inside the other strings. */
   owlName: string;
@@ -66,16 +66,13 @@ export interface OwlStrings {
   stopVoiceInput: string;
 }
 
-const en: OwlStrings = {
+const en = {
   owlName: "Lolita",
   voiceLocale: "en-IN",
   panelTitle: "Ask about this story",
   panelAriaLabel: "Ask about this story: questions answered by Lolita, the story guide",
   launcherOpen: "Ask about this story",
   launcherClose: "Close",
-  pageStatus: (page) => `Lolita, on part ${page}`,
-  questionsLeft: (remaining) =>
-    remaining === 1 ? "1 question left today" : `${remaining} questions left today`,
   comeBackTomorrow: "No questions left today. More tomorrow.",
   emptyTitle: "Curious about something in the story?",
   emptyBody:
@@ -85,13 +82,6 @@ const en: OwlStrings = {
   selectionRemove: "Remove the passage",
   selectionPlaceholder: "What do you want to know about this?",
   askAboutSelection: "Ask about this",
-  fallbackStarters: (empireLabel) => [
-    `Who ruled the ${empireLabel}?`,
-    "What does *empire* mean?",
-    `Where was the ${empireLabel}?`,
-    `What is one surprising fact about the ${empireLabel}?`,
-    `How did people live in the ${empireLabel}?`,
-  ],
   signInRequired: "Sign in to ask a question about this story.",
   aiNotice: "Lolita is an AI and can be wrong. Please don't type personal details.",
   gateSignedOutTitle: "Asking needs an adult's account",
@@ -110,10 +100,6 @@ const en: OwlStrings = {
   errorTitle: "Lolita couldn't answer that",
   retry: "Try again",
   voiceUnsupported: "Voice input doesn't work in this browser. Try Chrome, or type your question.",
-  groundedInStory: (pages) =>
-    pages.length === 1
-      ? `Based on part ${pages[0]} of the story`
-      : `Based on parts ${pages.join(", ")} of the story`,
   uncertainNote: "Historians aren't fully sure about this.",
   inputLabel: "Your question",
   inputPlaceholder: "Why was the temple built?",
@@ -132,21 +118,21 @@ const en: OwlStrings = {
   stopVoiceInput: "Stop listening",
 };
 
-const OWL_STRINGS: Record<OwlLocale, OwlStrings> = { en };
-
-const DEFAULT_LOCALE: OwlLocale = "en";
-
-function isOwlLocale(value: string): value is OwlLocale {
-  return value in OWL_STRINGS;
-}
-
-/** Base language tag of the browser preference; "en" when unavailable. */
-export function getOwlLocale(): OwlLocale {
-  if (typeof navigator === "undefined") return DEFAULT_LOCALE;
-  const base = (navigator.language || "").split("-")[0]?.toLowerCase() ?? "";
-  return isOwlLocale(base) ? base : DEFAULT_LOCALE;
-}
-
-export function getOwlStrings(locale: OwlLocale = getOwlLocale()): OwlStrings {
-  return OWL_STRINGS[locale] ?? OWL_STRINGS[DEFAULT_LOCALE];
+/** The guide's words in the reader's language. */
+export function owlStrings(say: Say): OwlStrings {
+  const said = Object.fromEntries(Object.entries(en).map(([key, words]) => [key, typeof words === "string" ? say(words) : words]));
+  return {
+    ...(said as unknown as OwlStrings),
+    pageStatus: (page) => say("Lolita, on part {0}", page),
+    questionsLeft: (remaining) => (remaining === 1 ? say("1 question left today") : say("{0} questions left today", remaining)),
+    groundedInStory: (pages) =>
+      pages.length === 1 ? say("Based on part {0} of the story", pages[0]) : say("Based on parts {0} of the story", pages.join(", ")),
+    fallbackStarters: (empire) => [
+      say("Who ruled the {0}?", empire),
+      say("What does *empire* mean?"),
+      say("Where was the {0}?", empire),
+      say("What is one surprising fact about the {0}?", empire),
+      say("How did people live in the {0}?", empire),
+    ],
+  };
 }

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { Said } from "@/components/ui/Said";
 import { StatusBand } from "@/components/legal/StatusBand";
 
 export default function ErrorPage({
@@ -20,22 +21,22 @@ export default function ErrorPage({
 
   return (
     <StatusBand
-      kicker="Page error"
+      kicker={<Said>{"Page error"}</Said>}
       image="/images/capitals/pallava-empire.jpg"
-      title="Something went wrong loading this page."
+      title={<Said>{"Something went wrong loading this page."}</Said>}
       actions={
         <>
           <Button size="lg" onClick={reset}>
             <RotateCcw className="size-5" aria-hidden />
-            Try again
+            <Said>Try again</Said>
           </Button>
           <Link href="/" className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "bg-indigo-night/45 backdrop-blur-sm")}>
-            Home
+            <Said>Home</Said>
           </Link>
         </>
       }
     >
-      <p>It may be a connection problem. Try again, or go back to the home page and pick up from there.</p>
+      <p><Said>It may be a connection problem. Try again, or go back to the home page and pick up from there.</Said></p>
     </StatusBand>
   );
 }

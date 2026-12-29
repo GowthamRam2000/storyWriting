@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong word: கணை means arrow; a bell on an anklet is கணை? no — the bell is 'கிண்கிணி'/'மணி'; here 'ஒரு மணி' is the natural word",
+  "find": "ஒரு கணை காணாமல் போன கொலுசு",
+  "replace": "ஒரு மணி காணாமல் போன கொலுசு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'காலைக் கம்பத்தில்' reads as 'morning post'; the English is 'her heel against the post' — the heel is missing",
+  "find": "காலைக் கம்பத்தில் வைத்து",
+  "replace": "குதிகாலைக் கம்பத்தில் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'அவள் சுத்தியல்' is not a sentence; the hammer is what makes the tik-tik sound",
+  "find": "டிக்-டிக் என்றால் அவள் சுத்தியல், அதைத் தட்டையாக்குகிறது",
+  "replace": "டிக்-டிக் என்றால் அவள் சுத்தியல் அடிக்கும் சத்தம், அதைத் தட்டையாக்குகிறாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'பட்டறை மேடை' is a workshop platform; the English is Sita's anvil (பட்டடை)",
+  "find": "சீதாவின் பட்டறை மேடையில்",
+  "replace": "சீதாவின் பட்டடையில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'three yards' is மூன்று கஜம், not முக்கால் முழம் (three-quarters of a cubit)",
+  "find": "முக்கால் முழம், முகத்திரைக்கு",
+  "replace": "மூன்று கஜம், முகத்திரைக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'a copper' is a copper coin (செம்புக் காசு), not a lotus (தாமரைக் காசு)",
+  "find": "வழியில் ஒரு தாமரைக் காசு கிடைத்தது",
+  "replace": "வழியில் ஒரு செம்புக் காசு கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'ஒரு ஈ சத்தம் கூடக் கேட்டது' says a fly's noise was heard, not 'I could hear a fly'; also the subject is missing",
+  "find": "ஒரு ஈ சத்தம் கூடக் கேட்டது",
+  "replace": "ஒரு ஈயின் சத்தம் கூடக் கேட்கும் அளவுக்கு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'brown' mistranslated as 'கலர்' (colour)",
+  "find": "அது கலர், களிமண் பாட்டிலில் வருகிறது",
+  "replace": "அது பழுப்பு நிறம், களிமண் பாட்டிலில் வருகிறது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'the syrup' is not 'மருந்து' (medicine); the story calls it syrup",
+  "find": "அந்த மருந்து, சொல்கிறேன்",
+  "replace": "அந்தச் சாறு, சொல்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'ledge' is not 'அலமாரி விளிம்பு' (shelf edge); it is a wall ledge",
+  "find": "அலமாரி விளிம்பில்",
+  "replace": "சுவர் விளிம்பில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'dribble' (a trickle) mistranslated as 'வழுக்கை' (bald patch)",
+  "find": "ஒரு நீளமான பச்சை வழுக்கை இருந்தது",
+  "replace": "ஒரு நீளமான பச்சை வழிவு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'flat, like a plank' — 'நேராக' (straight) is wrong; flat is 'தட்டையாக'",
+  "find": "சீதா இருந்தாள், பலகை போல நேராக",
+  "replace": "சீதா இருந்தாள், பலகை போல தட்டையாக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'anvil' is 'பட்டடை', not 'பட்டறை மேடை' (workshop platform); earlier pages already fixed this word",
+  "find": "பட்டறை மேடையில் இருந்தது",
+  "replace": "பட்டடையில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'அலமாரி விளிம்பு' (shelf edge) is wrong; the ledge is the wall ledge, and earlier pages already fixed this to 'சுவர் விளிம்பு'",
+  "find": "ஆரோக்கியமான ஆளுக்கு அலமாரி விளிம்பு வரை ஒன்பது அடிகள்",
+  "replace": "ஆரோக்கியமான ஆளுக்குச் சுவர் விளிம்பு வரை ஒன்பது அடிகள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'பட்டறை மேடை' (forge platform) is wrong; the anvil is 'பட்டடை', as fixed on earlier pages",
+  "find": "பட்டறை மேடை வரை போய்",
+  "replace": "பட்டடை வரை போய்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'பொய் சொன்னது கம்பி மட்டும்தான்' means 'only the wire told a lie' — the English is 'only the wire was lying (there)'",
+  "find": "பொய் சொன்னது கம்பி மட்டும்தான்",
+  "replace": "கம்பி மட்டும்தான் அங்கே கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'a big soft bump' is a soft thud, not a 'தட்டு' (plate/tray)",
+  "find": "சேர்ந்து ஒரு பெரிய மென்மையான தட்டு",
+  "replace": "சேர்ந்து ஒரு பெரிய மென்மையான தட்டுச் சத்தம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'ledge' was already fixed to சுவர் விளிம்பு on earlier pages; 'அலமாரி விளிம்பு' is wrong",
+  "find": "அலமாரி விளிம்பு வரை வந்தன",
+  "replace": "சுவர் விளிம்பு வரை வந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'my syrup' was fixed to 'அந்தச் சாறு' on earlier pages; 'மருந்து' is wrong",
+  "find": "என் மருந்தை வைத்துக்கொண்டு",
+  "replace": "என் சாற்றை வைத்துக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "creak, creak is a sound, not 'scratch'; and 'kept that child alive' is 'உயிரோட வச்சிருக்கேன்' — fine, but 'அவர் வைத்திருந்தார்' is a word-for-word rendering of 'He had' that means nothing in Tamil",
+  "find": "தெருவில் கீறல், கீறல் என்று நடந்து போனார்",
+  "replace": "தெருவில் கிரீச், கிரீச் என்று நடந்து போனார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He had' rendered literally as 'அவர் வைத்திருந்தார்' means nothing; it should confirm he did keep the child alive",
+  "find": "அது உண்மைதான். அவர் வைத்திருந்தார்.",
+  "replace": "அது உண்மைதான். அவர் உயிரோட வைத்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'She'd sounded sorry, for a pair of scissors' — the Tamil says 'கத்தரிக்கோல் போன்ற குரல்கூட' (a voice like scissors), which is wrong; it means she sounded sorry about a pair of scissors",
+  "find": "கத்தரிக்கோல் போன்ற குரல்கூட வருத்தமாகத்தான் ஒலித்தது.",
+  "replace": "ஒரு கத்தரிக்கோலுக்காகக் கூட அவள் வருத்தப்பட்டதாகத்தான் ஒலித்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'It ought to go dnnnng' — the Tamil has 'ராஜபுத்திர-மேவார்', nonsense; it should be the ringing sound",
+  "find": "அது ராஜபுத்திர-மேவார் என்று ஒலிக்க வேண்டும்",
+  "replace": "அது டணார் என்று ஒலிக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'a copper' is a copper coin; 'தாமரைக் காசு' is a lotus coin, wrong coin (earlier pages fixed to செம்புக் காசு)",
+  "find": "பத்து கஜத்துக்கு ஒரு தாமரைக் காசு.",
+  "replace": "பத்து கஜத்துக்கு ஒரு செம்புக் காசு.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "அலமாரி விளிம்பு was already corrected to சுவர் விளிம்பு on earlier pages; the bottle is on a ledge along the wall",
+  "find": "அலமாரி விளிம்பில் பாட்டிலை நேராக்குகிறாள்",
+  "replace": "சுவர் விளிம்பில் பாட்டிலை நேராக்குகிறாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "coppers are செம்புக் காசுகள், not தாமரைக் காசுகள் (already fixed earlier)",
+  "find": "குடுவையில் எத்தனை தாமரைக் காசுகள் இருக்கின்றன",
+  "replace": "குடுவையில் எத்தனை செம்புக் காசுகள் இருக்கின்றன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "a bit of bamboo in between is a bamboo screen, not a curtain; and the sentence needs a verb",
+  "find": "நடுவில் கொஞ்சம் மூங்கில் திரை.",
+  "replace": "நடுவில் கொஞ்சம் மூங்கில் திரை இருக்கிறது.",
+  "kept": false
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "English 'between one heartbeat and the next' means the gap between two consecutive beats; the Tamil says 'between the next heartbeat and the one after that'",
+  "find": "துளை அடுத்த இதயத் துடிப்புக்கும் அதற்கு அடுத்ததுக்கும் நடுவே போக வேண்டும்",
+  "replace": "துளை ஒரு இதயத் துடிப்புக்கும் அடுத்த துடிப்புக்கும் நடுவே போக வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "English 'That made four' means the count of broken pearls reached four; the Tamil says 'it became four'",
+  "find": "அது நான்காகிவிட்டது.",
+  "replace": "இப்போது நான்காகிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "English 'a box lined with cotton' means cotton lining inside the box; 'பருத்தி வரிசையிட்ட' is not natural Tamil",
+  "find": "பருத்தி வரிசையிட்ட ஒரு பெட்டியில்",
+  "replace": "பருத்தி வைத்து வரிசைப்படுத்திய ஒரு பெட்டியில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'his' refers to the person whose knee is against yours, not an elder brother; 'அண்ணன்' is added",
+  "find": "அண்ணனின் முழங்காலோடு உன் முழங்காலை வைத்திருந்தால், அவன் இதயமும் இருக்கு.",
+  "replace": "அவனுடைய முழங்காலோடு உன் முழங்காலை வைத்திருந்தால், அவன் இதயமும் இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he got the drops wrong' means he counted the drops wrongly, not that he let them fall wrongly",
+  "find": "துளிகளைத் தவறாக விட்டதால் அவன் கவனித்தான்.",
+  "replace": "துளிகளைத் தவறாக எண்ணியதால் அவன் கவனித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "unnatural Tamil: 'காது கொடுத்துக் கேட்பது' is not how one says listening for something",
+  "find": "யாரோ ஒருவருக்காகக் காது கொடுத்துக் கேட்பது போல்.",
+  "replace": "யாரோ ஒருவருக்காகக் காது வைத்துக் கேட்பது போல்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong case: 'at the Inspector' instead of 'the Inspector had'",
+  "find": "காளியன் ஆய்வாளரிடம் வெள்ளி முனை போட்ட ஒரு கம்பு இருந்தது",
+  "replace": "ஆய்வாளர் காளியனிடம் வெள்ளி முனை போட்ட ஒரு கம்பு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'கோபப்படுகிற ஆள்' is not natural; English is habitual 'a man who got angry'",
+  "find": "கோபப்படுகிற ஆள் அல்ல அவர்",
+  "replace": "கோபப்படும் ஆள் அல்ல அவர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'முத்துகள்' added; English says only 'the pink ones'",
+  "find": "இளஞ்சிவப்பு முத்துகளுக்கு இப்படி நடக்கும்",
+  "replace": "இளஞ்சிவப்பு அவற்றுக்கு இப்படி நடக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'போதும்' means 'is enough', not 'she'll have'",
+  "find": "அவளுக்கு ஏழு முத்துக் கழுத்தணி போதும்",
+  "replace": "அவளுக்கு ஏழு முத்துக் கழுத்தணி அமையும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'ஸ்டூல்' is English in Tamil letters; use Tamil word",
+  "find": "ஒரு ஸ்டூலை இழுத்துப் போட்டு",
+  "replace": "ஒரு சிறிய மர நாற்காலியை இழுத்துப் போட்டு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'இறுக்கி' is a verb; the clamp is a noun, 'இறுக்கி' should be 'இறுக்கும் கருவி'",
+  "find": "அதை இறுக்கியில் வைத்து",
+  "replace": "அதை இறுக்கும் கருவியில் வைத்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'It does two at once' means it beats twice together, not 'two beats at a time' as a rate",
+  "find": "அது ஒரே நேரத்துல ரெண்டு அடிக்கு.",
+  "replace": "அது ஒரே நேரத்துல ரெண்டு அடிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'turned it round' is turning the hand over, not looking around",
+  "find": "வலது கையை முன்னால் உயர்த்தி, சுற்றிப் பார்த்தார்.",
+  "replace": "வலது கையை முன்னால் உயர்த்தி, அதைத் திருப்பிப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'in his good cloth' means wearing his good clothes, not 'with his good cloth'",
+  "find": "நல்ல துணியோடு தரையில் உட்கார்ந்தார்.",
+  "replace": "நல்ல துணியைக் கட்டிக்கொண்டு தரையில் உட்கார்ந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "wrong meaning: 'hands like feet' means hands as clumsy as feet, not 'hands are like legs'",
+  "find": "குப்பனுக்குக் கையே *காலு* மாதிரி.",
+  "replace": "குப்பனுக்குக் கைகள் *காலு* மாதிரி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'too long' means longer than needed, not just long",
+  "find": "வில் அவனுக்கு நீளமாக இருந்தது",
+  "replace": "வில் அவனுக்கு அதிக நீளமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'wrong place, on the left' — the brother stood on the left, which was the wrong side",
+  "find": "அண்ணன் அவனுக்குப் பக்கத்தில் தவறான இடத்தில், இடப்பக்கம் நின்றார்",
+  "replace": "அண்ணன் அவனுக்குப் பக்கத்தில், தவறான பக்கம், இடப்பக்கம் நின்றார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He put his knee against Chittan's' — the subject is Velavan (he), not Chittan",
+  "find": "தன் முழங்காலை சிட்டனின் முழங்காலோடு வைத்தார்",
+  "replace": "தன் முழங்காலைச் சிட்டனின் முழங்காலோடு வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'It didn't matter. It wasn't on the bow' — the knee's beating was not on the bow's rhythm",
+  "find": "அது வில்லின் மேல் இல்லை",
+  "replace": "அது வில்லின் தாளத்தில் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'him' is Velavan, not 'அண்ணன்' (brother); the English says he was looking round for him",
+  "find": "அவன் அண்ணனைச் சுற்றிப் பார்த்துக்கொண்டிருந்தான்.",
+  "replace": "அவனைச் சுற்றிப் பார்த்துக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'He bought a longer straw' — the subject is Chittan, not Velavan; the Tamil wrongly makes Velavan the one who comes late and talks to customers",
+  "find": "அவன் ஒரு நீளமான வைக்கோலை வாங்கினான். வேலவன் தினமும் காலையில் கடைக்கு வந்தார், எப்போதும் போல, கொஞ்சம் தாமதமாக, படிக்கட்டில் ஒரு படி ஒரு படியாக ஏறி. வாடிக்கையாளர்களிடம் பேசுவார். அதில் அவர் நல்லவர்.",
+  "replace": "அவன் ஒரு நீளமான வைக்கோலை வாங்கினான். அவன் தினமும் காலையில் கடைக்கு வந்தான், எப்போதும் போல, கொஞ்சம் தாமதமாக, படிக்கட்டில் ஒரு படி ஒரு படியாக ஏறி. வாடிக்கையாளர்களிடம் பேசுவான். அதில் அவன் நல்லவன்.",
+  "kept": false
+ }
+]

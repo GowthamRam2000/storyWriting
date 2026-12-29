@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'since breakfast' means from breakfast time, not 'from the breakfast'",
+  "find": "காலைச் சாப்பாட்டிலிருந்தே அங்கேயே இருந்தது",
+  "replace": "காலைச் சாப்பாட்டிலிருந்து அங்கேயே இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'somebody that he used to like' is a person he once liked, not 'someone who held on in old days'",
+  "find": "பழைய நாட்களில் பிடித்திருந்த ஒருவரின் கால் போல அதைப் பார்த்தான்",
+  "replace": "முன்பு தனக்குப் பிடித்திருந்த ஒருவரின் கால் போல அதைப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'All that has mended' means the injuries healed, not 'everything joined together'",
+  "find": "எல்லாம் சேர்ந்துகொண்டது",
+  "replace": "அவை எல்லாம் சரியாகிவிட்டன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "block is a wooden beam, not a stone",
+  "find": "நீளமான சிவப்புக் கல்லை",
+  "replace": "நீளமான சிவப்பு மரக்கட்டையை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'how it goes' means how it will turn out; 'எப்படி முடியும்' reads as 'how it can be finished'",
+  "find": "அதனால் எப்படி முடியும் என்று யாருக்கும் தெரியவில்லை",
+  "replace": "அதனால் அது எப்படி வரும் என்று யாருக்கும் தெரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'walk it in' means they carry it in on foot, not lift it; 'தூக்கிக்கொண்டு' adds lifting",
+  "find": "அதைத் தூக்கிக்கொண்டு உள்ளே வந்தார்கள்",
+  "replace": "அதைத் தாங்கிக்கொண்டு உள்ளே வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Master Pasanna' is a name/title, not 'Pasanna the teacher'",
+  "find": "பசன்னா குருவி அதை நோக்கி ஓடினார்",
+  "replace": "குரு பசன்னா அதை நோக்கி ஓடினார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'ஏதோ ஒன்றை வைத்து விளக்குமாற்றால் வேலை செய்யத் தொடங்கினர்' is garbled; the English says they all found something to do with a broom",
+  "find": "எல்லாரும் ஏதோ ஒன்றை வைத்து விளக்குமாற்றால் வேலை செய்யத் தொடங்கினர்.",
+  "replace": "எல்லாரும் விளக்குமாற்றை வைத்து ஏதாவது வேலை செய்யத் தொடங்கினர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'feels silly' is not 'laughs to herself'",
+  "find": "பிறகு தனக்குத்தானே சிரிப்பு வந்தது, கையை விட்டுவிட்டாள்.",
+  "replace": "பிறகு தனக்குத்தானே அசட்டுத்தனமாகத் தோன்றியது, கையை விட்டுவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'If you didn't mind' is not 'if you have no problem'",
+  "find": "உனக்குப் பிரச்சினை இல்லைன்னா.",
+  "replace": "உனக்கு ஒரு பிரச்சினையும் இல்லைன்னா.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'farther than he has been' means farther than he has gone before, not 'that is the distance'",
+  "find": "ஒரு வருடமாக அவன் போனதிலேயே அதுதான் தூரம்.",
+  "replace": "ஒரு வருடமாக அவன் போனதைவிட இது தூரம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'His head goes out into the light, and then his shoulders' — both head and shoulders come out into the light",
+  "find": "தலையும் தோள்களும் வெளிச்சத்துக்குள் வெளியே வந்தன.",
+  "replace": "தலை வெளிச்சத்துக்குள் வெளியே வந்தது, பிறகு தோள்களும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'It's upside down, and it's got wind in its hair' — the wind is in the hair, not the hair flying in the wind",
+  "find": "காற்றில் முடி பறந்தது.",
+  "replace": "தலைகீழாக இருந்தது, முடியில் காற்று வீசியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'He does the sun god' — the Tamil says 'sculpted the sun', dropping 'god'; also 'a lotus in each hand' is singular in Tamil",
+  "find": "முதல் சுவரில் சூரியனைச் செதுக்கினான். இரண்டு மாதம் ஆனது. அது அழகாக இருந்தது. இரு கைகளிலும் ஒரு தாமரை.",
+  "replace": "முதல் சுவரில் சூரியக் கடவுளைச் செதுக்கினான். இரண்டு மாதம் ஆனது. அது அழகாக இருந்தது. இரு கைகளிலும் தலா ஒரு தாமரை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'He used to keep his back to the edge' — 'முதுகைக் காட்டி உட்காருவான்' adds 'sit' and reads oddly; 'முதுகைக் காட்டி' alone is the meaning",
+  "find": "முன்பு விளிம்புக்கு முதுகைக் காட்டி உட்காருவான்.",
+  "replace": "முன்பு விளிம்புக்கு முதுகைக் காட்டியிருப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'He chews' is 'மெல்லுகிறான்', not 'மெல்ல நைந்தான்' (which means 'he wore down slowly')",
+  "find": "மெல்ல நைந்தான்.",
+  "replace": "மெல்லுகிறான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'Master Pasanna' — the name order was fixed earlier as 'குரு பசன்னா'; here it is still 'பசன்னா குருவி'",
+  "find": "பசன்னா குருவி கீழே தாழ்வாரத்தில் இருந்தார்",
+  "replace": "குரு பசன்னா கீழே தாழ்வாரத்தில் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He comes up it three rungs at a time' — 'ஒரு முறைக்கு மூன்று படிகள்' is not the idiom; 'மூன்று படிகள் ஒரே தாவாக' is natural",
+  "find": "ஒரு முறைக்கு மூன்று படிகள் ஏறி வந்தான்",
+  "replace": "மூன்று படிகள் ஒரே தாவாக ஏறி வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong word: மேற்கல் is not a word; the top stone is மேற்கல்/மேல்கல் — here 'top stone' should be மேலே உள்ள கல்லுக்கு",
+  "find": "மேற்கல் கல்லுக்கு நேரா கீழே சுற்றி ஒரு வட்டமா முகங்கள்",
+  "replace": "மேலே உள்ள கல்லுக்கு நேரா கீழே சுற்றி ஒரு வட்டமா முகங்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong verb: Paka is a woman, so என்றாள்",
+  "find": "என்றான் பாகா",
+  "replace": "என்றாள் பாகா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "name order wrong: earlier pages fixed it to குரு பசன்னா",
+  "find": "பசன்னா குருவி பொதுவாக அங்கே விளக்குமாற்றோடு இருப்பார்",
+  "replace": "குரு பசன்னா பொதுவாக அங்கே விளக்குமாற்றோடு இருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "wrong word: மாலைகளில் means garlands; evenings is மாலைகளில் — should be மாலை நேரங்களில்",
+  "find": "ஆனால் சில மாலைகளில் கீழ்ப் படியில்",
+  "replace": "ஆனால் சில மாலை நேரங்களில் கீழ்ப் படியில்",
+  "kept": false
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'been wrong' is not 'had done wrong'; she was mistaken, not at fault",
+  "find": "அவள் தவறு செய்திருந்தாள், அவ்வளவுதான்",
+  "replace": "அவள் தவறாக நினைத்திருந்தாள், அவ்வளவுதான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'see your nose in them' means the stone was polished so shiny you could see your reflection, not just your nose",
+  "find": "மூக்குப் பிம்பம் தெரியும் அளவுக்கு",
+  "replace": "உங்கள் முகம் பிம்பமாகத் தெரியும் அளவுக்கு",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'they did six' means they weighed six stones, not 'made six stones'",
+  "find": "ஆறு கற்களைச் செய்தார்கள்",
+  "replace": "ஆறு கற்களை எடை போட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'licked it and wiped it' — he licked it and wiped it, not washed it",
+  "find": "அவன் அதை நக்கிக் கழுவினான்",
+  "replace": "அவன் அதை நக்கித் துடைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "English 'dropped it' means she let it fall; 'தவறவிட்டிருந்தாள்' means she missed/lost it",
+  "find": "ஒரு முறை அதைத் தவறவிட்டிருந்தாள்",
+  "replace": "ஒரு முறை அது அவள் கையிலிருந்து நழுவி விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "English 'bounced on the step' — the stone bounced, not 'jumped'",
+  "find": "படியில் குதித்தது, *டிக், டிக்*",
+  "replace": "படியில் துள்ளிக் குதித்தது, *டிக், டிக்*",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "English 'There is one' is the seller's claim; Tamil 'ஆனால் ஒன்று இல்லை' reads as a plain statement, losing 'said'",
+  "find": "என்றாள். ஆனால் ஒன்று இல்லை.",
+  "replace": "என்றாள். ஆனால் உண்மையில் ஒன்று இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "English 'bead-seller' is the seller of beads (counting-pebbles), not a seller of bells",
+  "find": "மணி விற்பவனின் மனைவி",
+  "replace": "சில்லு விற்பவனின் மனைவி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "English 'stopped with it in the air' — 'காற்றில் நிறுத்தி நிறுத்திவிட்டாள்' is not natural Tamil and repeats 'நிறுத்தி'",
+  "find": "பிறகு கையைக் காற்றில் நிறுத்தி நிறுத்திவிட்டாள்.",
+  "replace": "பிறகு கையைக் காற்றில் நீட்டியபடியே நின்றுவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "English 'made her feel sick' means it made her feel ill/queasy; 'உடம்பு கசக்க வைத்தது' is not the right idiom",
+  "find": "அதுதான் அவளுக்கு உடம்பு கசக்க வைத்தது.",
+  "replace": "அதுதான் அவளுக்கு உடம்பு சரியில்லாதது போல் உணர வைத்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'the second stone and the smallest one together' means the second stone plus the smallest stone; 'அதாவது' makes it read as a definition",
+  "find": "மூன்று. அதாவது இரண்டாவது கல்லும் மிகச் சிறிய கல்லும் சேர்ந்தது.",
+  "replace": "மூன்று. அதாவது இரண்டாவது கல்லும், அதில் மிகச் சிறிய கல்லும் சேர்ந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'It had never crossed her mind to look' — she never thought of checking; the Tamil says she did not think she should check, and 'பரிசோதித்துப் பார்க்க' is stiff",
+  "find": "அதைப் பரிசோதித்துப் பார்க்க வேண்டும் என்று அவள் நினைவுக்கே வரவில்லை.",
+  "replace": "அதை எடை போட்டுப் பார்க்க வேண்டும் என்ற எண்ணமே அவளுக்கு வரவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'He's got his onions' means he has his onion trade going, not that he is selling onions right now; also 'விற்றுக்கிட்டு இருக்கான்' is present continuous",
+  "find": "அவன் நல்லாத்தான் இருக்கான். வெங்காயம் விற்றுக்கிட்டு இருக்கான்.",
+  "replace": "அவன் நல்லாத்தான் இருக்கான். வெங்காயக் கடை நடத்திக்கிட்டு இருக்கான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'I know he was' means she knows he was a goldsmith, not 'I know what he is'",
+  "find": "தெரியும் அவன் என்னவென்று.",
+  "replace": "தெரியும், அவன் தங்கக் கொல்லன்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'I took my mother's earrings away from him' — she took them back from him; 'திரும்ப வாங்கிட்டு வந்தேன்' is clumsy and the 'away from him' is muddled",
+  "find": "எங்கம்மாவோட தோடத்தை நானே அவன்கிட்ட இருந்து திரும்ப வாங்கிட்டு வந்தேன்.",
+  "replace": "எங்கம்மாவோட தோடத்தை நானே அவன்கிட்ட இருந்து வாங்கிட்டு வந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'Do you think that I want to go past those onions every day... knowing?' — the Tamil turns it into 'do I like it?' and loses 'knowing'",
+  "find": "நான் மட்டும் தெரிஞ்சுக்கிட்டே, மிச்ச வாழ்க்கை முழுவதும் அந்த வெங்காயக் கடை வழியா போகணுமா, அது எனக்குப் பிடிக்குமா?",
+  "replace": "தெரிஞ்சுக்கிட்டே, மிச்ச வாழ்க்கை முழுவதும் அந்த வெங்காயக் கடை வழியா போகணும்னு நான் விரும்புவேனா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'I expect that he does' means she thinks he does think about it; the Tamil says 'he thinks, I think'",
+  "find": "அவன் நினைக்கிறான், நான் நினைக்கிறேன்,",
+  "replace": "அவன் நினைக்கிறான் என்றே நினைக்கிறேன்,",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'sitting at the gate with the box on her knees and the lid shut' — the lid shut detail is lost and the word order is off",
+  "find": "வாசலில் உட்கார்ந்து, பெட்டியை மூடியபடி மடியில் வைத்திருந்தாள்.",
+  "replace": "வாசலில் உட்கார்ந்து, மூடிய பெட்டியை மடியில் வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'She hadn't called him a thief quietly. She had done it here.' — the Tamil turns it into a question and adds 'இல்லை'",
+  "find": "அவள் அவனை மெதுவாகத்தான் திருடன் என்று சொன்னாள்? இல்லை, இங்கேதான் சொன்னாள்.",
+  "replace": "அவள் அவனை மெதுவாகத் திருடன் என்று சொல்லவில்லை. இங்கேதான் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'chip' is a small broken piece, not 'சிப்பு' (which means a shell); and 'I did it myself' means she chipped it",
+  "find": "அதுல ஒரு சிப்பு இருக்கு",
+  "replace": "அதுல ஒரு சிறு உடைப்பு இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'who had taken back a bracelet' — the Tamil says they gave it back, reversing who did what",
+  "find": "யார் ஒரு வளையலைத் திரும்பக் கொடுத்தார்கள்",
+  "replace": "யார் ஒரு வளையலைத் திரும்ப வாங்கிக்கொண்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I weighed everything that I had' — 'என்கிட்ட இருந்த எல்லாத்தையும்' means everything I owned; the English means everything he had (on him), and 'எடை போட்டுப் பார்த்தேன்' is fine, but 'எல்லாத்தையும்' should be 'எல்லாவற்றையும்' for natural written Tamil",
+  "find": "என்கிட்ட இருந்த எல்லாத்தையும் எடை போட்டுப் பார்த்தேன்",
+  "replace": "என்கிட்ட இருந்த எல்லாவற்றையும் எடை போட்டுப் பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'It's that stone' — 'அந்தக் கல்லிலதான் குறை' adds 'குறை' (shortage) which is not in the English; he means the stone is the cause",
+  "find": "'அந்தக் கல்லிலதான் குறை'னு தோணிச்சு",
+  "replace": "'அந்தக் கல்லாலதான் இது'னு தோணிச்சு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'until he came to the white one' — the Tamil drops 'வரை' (until), making it read as a separate statement",
+  "find": "மூலைக்கு மூலை சுற்றினான். வெண்மையான மூலைக்கு வந்தான்.",
+  "replace": "மூலைக்கு மூலை சுற்றினான். வெண்மையான மூலைக்கு வரும் வரை சுற்றிக்கொண்டே இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'Onions is cold work' — 'பனமான வேலை' is not Tamil; 'குளிரான வேலை' is meant (cold work, i.e. work done in the cold)",
+  "find": "வெங்காயம் வேலை பனமான வேலை",
+  "replace": "வெங்காயம் உரிக்கிறது குளிரான வேலை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'You can walk back up there slowly' — 'அந்த வழியா' (that way) is added; the English says walk back up there",
+  "find": "அந்த வழியா மெதுவா திரும்பி நடந்து போங்க",
+  "replace": "அங்கே மெதுவா திரும்பி நடந்து போங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'They were settling it among themselves' — 'சரிசெய்துகொண்டிருந்தார்கள்' is vague; 'தீர்த்துக்கொண்டிருந்தார்கள்' fits settling a dispute",
+  "find": "அவர்கள் தங்களுக்குள்ளேயே அதைச் சரிசெய்துகொண்டிருந்தார்கள்",
+  "replace": "அவர்கள் தங்களுக்குள்ளேயே அதைத் தீர்த்துக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'He put it down in front of her with a thump' — 'தூக்கிப் போட்டான்' means threw it; 'தூக்கி வைத்தான்' or 'படார்'னு வைத்தான்' is the thump",
+  "find": "அவன் அதை அவள் முன்னால் தூக்கிப் போட்டான்",
+  "replace": "அவன் அதை அவள் முன்னால் படாரென வைத்தான்",
+  "kept": true
+ }
+]

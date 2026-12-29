@@ -1,0 +1,226 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'சித்தி மகள்' means aunt's daughter; cousin is 'சித்தி/சிறியப்பா மகள்' generally, but here the English just says cousin — 'சித்தி மகள்' is a specific cousin and may be wrong; better 'ஒன்றுவிட்ட சகோதரி'",
+  "find": "சலிக்கா அவளுடைய சித்தி மகள்",
+  "replace": "சலிக்கா அவளுடைய ஒன்றுவிட்ட சகோதரி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'கோபுரத்தில் மேலே ஏற்றுகிற ஆட்கள்' — the setters up on the tower lift the bricks; 'ஏற்றுகிற' is fine but 'தூக்க வேண்டியவர்கள்' repeats; the real issue is 'கோடு உள்ளதைக் கேட்க' should be 'கோடு உள்ள செங்கல்களைக் கேட்க'",
+  "find": "கோடு உள்ளதைக் கேட்கத் தொடங்கியிருந்தார்கள்",
+  "replace": "கோடு உள்ள செங்கல்களைக் கேட்கத் தொடங்கியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'அதை அவளுக்கு முகரப் பார்த்தான்' means 'he tried to smell it'; English is 'he let her smell it'",
+  "find": "அதை அவளுக்கு முகரப் பார்த்தான்",
+  "replace": "அதை அவளுக்கு முகர வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'buried two husbands from it' means she buried them from that yard, not by treading",
+  "find": "அப்படி மிதித்தே இரண்டு புருஷர்களைப் புதைத்திருந்தாள்",
+  "replace": "அந்த முற்றத்திலேயே இரண்டு புருஷர்களைப் புதைத்திருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong word: 'grunt' is a low sound, not a roar",
+  "find": "ஒரு கர்ஜனையோடு முழங்காலில் இறங்கி",
+  "replace": "ஒரு முணுமுணுப்போடு முழங்காலில் இறங்கி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the English says she carried the basket back under a cloth of dirty washing; the Tamil says she covered it with dirty cloth and carried it inside, which is not what happened",
+  "find": "அழுக்குத் துணியால் மூடி, அதற்குள் வைத்துத் தூக்கி வந்தாள்.",
+  "replace": "அழுக்குத் துணிகளுக்குள் மறைத்து வைத்துத் தூக்கி வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "clay is called களிமண் in the same paragraph, but here the lumps are called கற்கள் (stones)",
+  "find": "பெரிய கற்களை ஒரு சுத்தியலால் உடைத்தாள்.",
+  "replace": "பெரிய கட்டிகளை ஒரு சுத்தியலால் உடைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the English says the whole firing came out lighter; the Tamil says the whole kiln came out light, and 'big one' is turned into 'big kiln'",
+  "find": "முழுச் சூளையும் இலகுவாக வந்தால், அது பெரிய சூளையாக இருக்க வேண்டும் என்று விரும்பினாள்.",
+  "replace": "முழுச் சுடுதலும் இலகுவாக வந்தால், அது பெரிய சுடுதலாக இருக்க வேண்டும் என்று விரும்பினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "the English says the setters are waiting for this lot; the Tamil says 'ஏத்துற ஆட்கள்' (people who load), which is not the same word and is not used elsewhere",
+  "find": "ஏத்துற ஆட்கள் காத்திருக்காங்க.",
+  "replace": "அடுக்குற ஆட்கள் காத்திருக்காங்க.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "spelling: கைளை → கைகளை",
+  "find": "கைளை இறுக்கிக் கட்டிக்கொண்டு",
+  "replace": "கைகளை இறுக்கிக் கட்டிக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'one firing' is one firing of the kiln, not 'ஒரு சூளை' (a kiln)",
+  "find": "மூன்று புள்ளிக்கு எதிராக: ஒரு சூளை.",
+  "replace": "மூன்று புள்ளிக்கு எதிராக: ஒரு சுடுதல்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "term for the setters should match the earlier fix 'அடுக்குற ஆட்கள்'",
+  "find": "ஏத்துற ஆட்களிடம்",
+  "replace": "அடுக்குற ஆட்களிடம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'the rains after next' means the rains of the year after next, not 'அடுத்த வருஷம் பின் பருவமழை'",
+  "find": "அடுத்த வருஷம் பின் பருவமழை.",
+  "replace": "அடுத்த வருஷம் போய் அதற்கு அடுத்த வருஷம் பருவமழை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'since dawn' is from daybreak, not 'விடியுமுன்பே' (before dawn)",
+  "find": "விடியுமுன்பே குழி வழியில்",
+  "replace": "விடியும்போதே குழி வழியில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'You could see it sitting in her mouth' means the words were ready on her tongue, not that her mouth was stuffed",
+  "find": "வாயில் அடைத்துக்கொண்டிருப்பது தெரிந்தது.",
+  "replace": "அது அவள் நாக்கின் நுனியில் இருப்பது தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'the clean one' is the clean-shaven man, not 'சுத்தமானவன்'",
+  "find": "சுத்தமானவன், இனிப்பு கொடுத்தவன்.",
+  "replace": "சவரம் செய்தவன், இனிப்பு கொடுத்தவன்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'on her own poor knees' means she knelt herself, not 'fell on her knees'; 'பாவம்' is wrong",
+  "find": "தன் பாவம் முழங்காலில் இறங்கி",
+  "replace": "தன் பாவப்பட்ட முழங்கால்களில் இறங்கி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'went through the clay' means she sifted/checked the clay, not 'சலித்து' (strained); and 'with a lamp' is missing",
+  "find": "விளக்கு வைத்து, களிமண்ணைச் சலித்து, கற்களை எடுத்தாள்",
+  "replace": "விளக்கு வைத்து, களிமண்ணைச் சோதித்து, கற்களை எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'splash' is the sound of bricks falling in water; 'தண்ணீரில் விழுந்த சத்தத்தைக் கேட்டு' adds water and loses the splash",
+  "find": "தண்ணீரில் விழுந்த சத்தத்தைக் கேட்டு, கழுத்தை நீட்டிப் பார்த்தார்கள்",
+  "replace": "செங்கல்கள் தண்ணீரில் விழுந்த தெறிச்சலையும் சத்தத்தையும் கேட்டு, கழுத்தை நீட்டிப் பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'turning a chip over and over' — 'புரட்டிப் புரட்டிப் பார்ப்பதைப் பார்க்கலாம்' is clumsy; 'செங்கல் துண்டு' is fine but the verb should be natural",
+  "find": "ஒரு செங்கல் துண்டை விரல்களில் புரட்டிப் புரட்டிப் பார்ப்பதைப் பார்க்கலாம்",
+  "replace": "ஒரு செங்கல் துண்டை விரல்களில் புரட்டிப் புரட்டிக் கொண்டிருப்பதைப் பார்க்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'burnt eyebrows' means singed/scorched eyebrows, 'கருகியிருந்தன' is acceptable; but 'master' here is a master builder, 'தலைசிறந்த கலைஞர்' is too vague",
+  "find": "அவர் ஒரு தலைசிறந்த கலைஞர்",
+  "replace": "அவர் ஒரு தலைசிறந்த கொத்தனார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'wasn't half thick enough' means it was far from thick enough, not 'பாதி அளவுக்குக்கூட இல்லை'",
+  "find": "அதன் கனம் பாதி அளவுக்குக்கூட இல்லை",
+  "replace": "அதன் கனம் தேவையான அளவில் பாதியும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'he'd save that roof, and very likely the lives of the men under it' — 'காப்பாற்றலாம்' loses 'very likely'",
+  "find": "கீழே இருக்கும் ஆட்களின் உயிரையும் காப்பாற்றலாம்",
+  "replace": "கீழே இருக்கும் ஆட்களின் உயிரையும் அநேகமாகக் காப்பாற்றலாம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'You work with it' — 'நீ இதைக் கையாளுறே' is wrong; she works with the husk/clay, and 'கையாளுறே' is not natural",
+  "find": "நீ இதைக் கையாளுறே",
+  "replace": "நீ இதைக் கொண்டு வேலை செய்யுறே",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'What do you put in them?' — 'அவற்றுக்குள்' refers to bricks; 'அவற்றுக்குள் என்ன போடுறீங்க?' is okay but 'என்ன போடுறீங்க' should be singular 'போடுறே' since he addresses her",
+  "find": "அவற்றுக்குள் என்ன போடுறீங்க?",
+  "replace": "அவற்றுக்குள் என்ன போடுறே?",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'She looked him straight in the eyes' — 'அவர் கண்களை' should be 'அவருடைய கண்களை'",
+  "find": "அவர் கண்களை நேராகப் பார்த்தாள்",
+  "replace": "அவருடைய கண்களை நேராகப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'his whole face folded up with kindness and understanding' — 'மடங்கியது' is a literal translation that means nothing in Tamil",
+  "find": "பிறகு அவர் முகம் முழுவதும் அன்பிலும் புரிதலிலும் மடங்கியது",
+  "replace": "பிறகு அவர் முகம் முழுவதும் அன்பிலும் புரிதலிலும் மென்மையாக மலர்ந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'laid one of them along his nose' — 'ஒரு விரலை மூக்கின் பக்கம் வைத்தார்' is vague; he laid a finger of husk along his nose",
+  "find": "ஒரு விரலை மூக்கின் பக்கம் வைத்தார்",
+  "replace": "ஒரு விரலை மூக்கின் நீளவாக்கில் வைத்தார்",
+  "kept": true
+ }
+]

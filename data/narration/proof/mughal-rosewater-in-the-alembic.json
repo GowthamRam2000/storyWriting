@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'cousin' (female) is தங்கை (younger sister); English says cousin, not sister",
+  "find": "என்றாள் என் தங்கை",
+  "replace": "என்றாள் என் ஒன்றுவிட்ட சகோதரி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong kinship term: 'aunt' was rendered as சித்தி (mother's younger sister), but the earlier page fixed it as ஒன்றுவிட்ட சகோதரி (cousin-sister); keep one word for one person",
+  "find": "என் சித்தி படியில் நின்றிருந்தாள்",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி படியில் நின்றிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "same person, same term as fixed earlier",
+  "find": "என்றாள் சித்தி. என் மணிக்கட்டுகளைத்",
+  "replace": "என்றாள் என் ஒன்றுவிட்ட சகோதரி. என் மணிக்கட்டுகளைத்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'the big still' is the big distillation pot, not a factory (ஆலை)",
+  "find": "பெரிய ஆலையின் கழுத்துப் பகுதியில்",
+  "replace": "பெரிய வடிகலனின் கழுத்துப் பகுதியில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'had thirty-one jars for him' means he was to get them, not that he owned them; 'out of forty' is left out",
+  "find": "நாற்பதில் முப்பத்தொரு பானைகள் அவருக்கு இருந்தன",
+  "replace": "நாற்பதில் முப்பத்தொரு பானைகள் அவருக்காக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'where the light would come through' — the light comes through the cloth, not 'through it' vaguely",
+  "find": "வெளிச்சம் அதன் வழியே வரும்",
+  "replace": "வெளிச்சம் அதன் வழியே விழும் வகையில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'receiver' was fixed earlier as வடிகலன்; பாத்திரம் is a different word",
+  "find": "அந்த இரவில் பாத்திரத்தில் இருந்ததுதான் அது",
+  "replace": "அந்த இரவில் வடிகலனில் இருந்ததுதான் அது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'Leave it out' means don't put it out for him, not 'let it out'",
+  "find": "அதை வெளியே விட்டுடுங்க",
+  "replace": "அதை விட்டுடுங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'passed his hand across the top, once, towards his nose' — the hand goes across the top of the jar towards his nose; the Tamil reads as if the hand went up to his nose",
+  "find": "கையை மேலே ஒருமுறை தன் மூக்கை நோக்கிக் கொண்டு போனார்",
+  "replace": "கையை மேலே ஒருமுறை தன் மூக்கை நோக்கிக் கொண்டு சென்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I sat beside my aunt' — சித்தி was fixed earlier as ஒன்றுவிட்ட சகோதரி",
+  "find": "நான் சித்திக்குப் பக்கத்தில் உட்கார்ந்திருந்தேன்",
+  "replace": "நான் என் ஒன்றுவிட்ட சகோதரிக்குப் பக்கத்தில் உட்கார்ந்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'His mouth went soft' means his mouth relaxed, not 'became slow'",
+  "find": "அவரது வாய் மெதுவாகிவிட்டது",
+  "replace": "அவரது வாய் தளர்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "சித்தி was fixed earlier as ஒன்றுவிட்ட சகோதரி",
+  "find": "சித்தி பேசவில்லை",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி பேசவில்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "சித்தி was fixed earlier as ஒன்றுவிட்ட சகோதரி",
+  "find": "என்றாள் சித்தி",
+  "replace": "என்றாள் என் ஒன்றுவிட்ட சகோதரி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'aunt' should match the earlier fix 'என் ஒன்றுவிட்ட சகோதரி'",
+  "find": "சித்தி தன் தலையணையில் முழுமையாகத் திரும்பி என்னைப் பார்க்க உட்கார்ந்தாள்",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி தன் தலையணையில் முழுமையாகத் திரும்பி என்னைப் பார்க்க உட்கார்ந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'aunt' should match the earlier fix",
+  "find": "என்றாள் சித்தி. \"எல்லாரிடமும் சொல்லிட்டேன்",
+  "replace": "என்றாள் என் ஒன்றுவிட்ட சகோதரி. \"எல்லாரிடமும் சொல்லிட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'still' (the distilling vessel) translated as 'ஆலை' (factory); earlier fix used 'வடிகலன்'",
+  "find": "ஆலையைக் கவனிக்கிறவளுக்கு",
+  "replace": "வடிகலனைக் கவனிக்கிறவளுக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'aunt' should match the earlier fix",
+  "find": "சித்தி தன் சேலையின் முடிச்சை அவிழ்த்து எண்ணினாள்",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி தன் சேலையின் முடிச்சை அவிழ்த்து எண்ணினாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'ஆலையை' means a factory/temple; the story's still is 'வடிகலன்' as fixed earlier",
+  "find": "பெரிய ஆலையை எடுத்துப் போக இரண்டு ஆட்கள் வந்தார்கள்",
+  "replace": "பெரிய வடிகலனை எடுத்துப் போக இரண்டு ஆட்கள் வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'சித்தி' was corrected to 'என் ஒன்றுவிட்ட சகோதரி' on earlier pages",
+  "find": "\"அதை எதுக்கு எடுக்கிறீங்க?\" என்றாள் சித்தி.",
+  "replace": "\"அதை எதுக்கு எடுக்கிறீங்க?\" என்றாள் என் ஒன்றுவிட்ட சகோதரி.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'ஆலையை' means a factory/temple; should be 'வடிகலன்'",
+  "find": "போய் சிறிய ஆலையைப் பார்த்தாள்",
+  "replace": "போய் சிறிய வடிகலனைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'சித்தி' was corrected to 'என் ஒன்றுவிட்ட சகோதரி' on earlier pages",
+  "find": "\"ஆனா அது ரோஜா இல்லையே,\" என்றாள் சித்தி.",
+  "replace": "\"ஆனா அது ரோஜா இல்லையே,\" என்றாள் என் ஒன்றுவிட்ட சகோதரி.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'சித்தி' was corrected to 'என் ஒன்றுவிட்ட சகோதரி' on earlier pages",
+  "find": "\"என் கட்டைவிரல் எங்கே வைக்கணும்?\" என்றாள் சித்தி.",
+  "replace": "\"என் கட்டைவிரல் எங்கே வைக்கணும்?\" என்றாள் என் ஒன்றுவிட்ட சகோதரி.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "சித்தி should be the established ஒன்றுவிட்ட சகோதரி",
+  "find": "சித்தி அதை ஒரு சிறிய தட்டில் கொட்டினாள்",
+  "replace": "என் ஒன்றுவிட்ட சகோதரி அதை ஒரு சிறிய தட்டில் கொட்டினாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "சித்தி should be the established ஒன்றுவிட்ட சகோதரி",
+  "find": "\"மழை,\" என்றாள் சித்தி.",
+  "replace": "\"மழை,\" என்றாள் என் ஒன்றுவிட்ட சகோதரி.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "சித்தி should be the established ஒன்றுவிட்ட சகோதரி",
+  "find": "என்றாள் சித்தி. \"இல்லை, அப்படி இல்லை.",
+  "replace": "என்றாள் என் ஒன்றுவிட்ட சகோதரி. \"இல்லை, அப்படி இல்லை.",
+  "kept": false
+ }
+]

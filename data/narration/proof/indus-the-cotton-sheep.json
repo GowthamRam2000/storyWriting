@@ -1,0 +1,138 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'பொலிவாக' means shining, not fluffy; the English says 'as fluffy as a cloud'",
+  "find": "மேகம் போலப் பொலிவாக இருந்தது",
+  "replace": "மேகம் போலப் பஞ்சு பஞ்சாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'ஆண்டுக்காலம்' is not a Tamil word; the English is 'the time of year'",
+  "find": "இது ஆண்டுக்காலம்",
+  "replace": "இது இந்தக் காலம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong subject: the grandfather is eating, not the rope",
+  "find": "தாத்தா ஒரு கயிற்றைச் சாப்பிட்டுக்கொண்டிருந்தது.",
+  "replace": "தாத்தா ஒரு கயிற்றைச் சாப்பிட்டுக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'clipped' refers to the goat's hair, not wool; and the question is whether it is clipped or left to grow",
+  "find": "வருடத்துக்கு எத்தனை தடவை அதன் கம்பளி வெட்டப்படுகிறது என்று கேட்டான், வெட்டுகிறார்களா அல்லது காத்திருக்கிறார்களா என்று கேட்டான்.",
+  "replace": "வருடத்துக்கு எத்தனை தடவை அதன் முடி வெட்டப்படுகிறது என்று கேட்டான், வெட்டுகிறார்களா அல்லது வெட்டாமல் விட்டுவிடுகிறார்களா என்று கேட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'bald patch' is a bare patch, not a scar",
+  "find": "இடது பக்கத்தில் ஒரு வழுக்கைத் தழும்பு வரத் தொடங்கியது.",
+  "replace": "இடது பக்கத்தில் ஒரு வழுக்கை இடம் வரத் தொடங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'a piece out of the middle of Grandfather' is the cotton wool, not just 'பஞ்சி' — the English says 'it took a piece out of the middle of Grandfather about as big as a cushion'; the Tamil says it took cotton, which is acceptable, but 'தலையணை அளவுக்குப் பஞ்சியை' is fine. However 'நிறைய வெறும் ஆடு தெரிந்தது' is awkward; better 'நிறைய வெறும் ஆடுதான் தெரிந்தது'",
+  "find": "அது இருந்த இடத்தில் நிறைய வெறும் ஆடு தெரிந்தது.",
+  "replace": "அது இருந்த இடத்தில் நிறைய வெறும் ஆடுதான் தெரிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'It's the time of year' — 'இது ஆண்டுக்காலம்' is not natural Tamil; earlier fix already changed it to 'இது இந்தக் காலம்'",
+  "find": "\"இது ஆண்டுக்காலம்,\" என்றான் ஏ-இலி.",
+  "replace": "\"இது இந்தக் காலம்,\" என்றான் ஏ-இலி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'making his ears hot' means making him blush; 'யார் சூடாக்குகிறார்கள்' is literal and wrong",
+  "find": "தன் காதுகளை யார் சூடாக்குகிறார்கள் என்று அவனால் சொல்லியிருக்க முடியாது",
+  "replace": "தன் காதுகளை யார் சிவக்க வைத்தார்கள் என்று அவனால் சொல்லியிருக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I think' left out; 'தானே' turns it into a question",
+  "find": "இருபது ஷெக்கேல் தானே. இதோ இருக்கு.",
+  "replace": "இருபது ஷெக்கேல் என்று நினைக்கிறேன். இதோ இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'He'd stopped laughing' — subject is Ea-ili, not the laughter",
+  "find": "சிரிப்பு நின்றுவிட்டது.",
+  "replace": "அவன் சிரிப்பு நின்றுவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'sell him anything' means he outwits the seller; the Tamil says the opposite",
+  "find": "அவர்கிட்ட எதையும் விற்க அவ்வளவு சீக்கிரம் எழுந்திருக்கவே முடியாதுன்னு மத்தவங்ககிட்ட சொல்வார்.",
+  "replace": "அவருக்கு எதையும் விற்க அவ்வளவு சீக்கிரம் எழுந்திருக்கவே முடியாதுன்னு மத்தவங்ககிட்ட சொல்வார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'expecting him by the new moon' means she was waiting for him to return by the new moon, not that she was pregnant; also 'அமாவாசைக்குள்' is odd, use 'அமாவாசைக்கு'",
+  "find": "அவள் அமாவாசைக்குள் அவன் வருவான் என்று காத்திருந்தாள்",
+  "replace": "அவள் அமாவாசைக்கு அவன் வருவான் என்று காத்திருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a hundred and forty lengths of cloth' — நீளத் துணிகள் is not natural; say நீளமான துணிகள்",
+  "find": "நூற்று நாற்பது நீளத் துணிகள்",
+  "replace": "நூற்று நாற்பது நீளமான துணிகள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'steersman' is the helmsman of the ship, not 'தலைவன்' (chief); and he sent the silver home with him, not 'gave it to him'",
+  "find": "மீதி வெள்ளியைத் தன் தலைவனிடம் கொடுத்து வீட்டுக்கு அனுப்பினான்",
+  "replace": "மீதி வெள்ளியைத் தன் தண்டுவலிக்காரனிடம் கொடுத்து வீட்டுக்கு அனுப்பினான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'fig sap' is the sap of the fig tree, not fig milk; use அத்தி மரத்தின் பால்",
+  "find": "ஒரு பானை அத்திப் பாலும்",
+  "replace": "ஒரு பானை அத்தி மரத்தின் பாலும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'He'd found out that he liked the taste of the sap' — the goat found out, so it should be 'அதற்கு' not 'தனக்கு'",
+  "find": "அத்திப் பாலின் சுவை தனக்குப் பிடித்துவிட்டது என்று அது கண்டுபிடித்துவிட்டது",
+  "replace": "அத்தி மரத்தின் பாலின் சுவை அதற்குப் பிடித்துவிட்டது என்று அது கண்டுபிடித்துவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'in one white sock' — a sock is a காலுறை, not a sack (சாக்கு)",
+  "find": "ஒரு வெள்ளைச் சாக்கை மட்டும் போட்டுக்கொண்டு",
+  "replace": "ஒரு வெள்ளைக் காலுறையை மட்டும் போட்டுக்கொண்டு",
+  "kept": true
+ }
+]

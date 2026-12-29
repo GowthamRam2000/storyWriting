@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "river is ஆறு, not ஆறு (six); 'ஆறு பெருகினா' reads as 'if six swells'",
+  "find": "ஆறு பெருகினா பத்து",
+  "replace": "நதி பெருகினா பத்து",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "aunts are அத்தைகள், not சித்திகள் (siddhas)",
+  "find": "அவளுடைய இரண்டு சித்திகளையும்",
+  "replace": "அவளுடைய இரண்டு அத்தைகளையும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'my back's broken' means his back is ruined/aching, not literally broken; 'உடைந்துவிட்டது' is too literal",
+  "find": "என் முதுகு உடைந்துவிட்டது, என் கழுத்து உடைந்துவிட்டது",
+  "replace": "என் முதுகு கெட்டுப்போய்விட்டது, என் கழுத்து கெட்டுப்போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'sits it up against the trunk' means he props the book upright against the trunk, not lays it down; and 'so that it can see the road' is the purpose of propping it up",
+  "find": "புத்தகத்தை மரத்தின் அடிப்பகுதியில் சாய்த்து வைத்தான். அதனால் அதற்குச் சாலை தெரிந்தது.",
+  "replace": "புத்தகத்தை மரத்தின் அடிப்பகுதியில் நிமிர்த்திச் சாய்த்து வைத்தான். அதனால் அதற்குச் சாலை தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'wraps it round the red one' means he wraps his cloth around the red book, not around a red cloth",
+  "find": "அதைச் சிவப்புத் துணியைச் சுற்றி வைத்தான்",
+  "replace": "அதைச் சிவப்புப் புத்தகத்தைச் சுற்றி வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'two old women' are women, not 'முதியவர்கள்' (which reads as old men)",
+  "find": "இரண்டு முதியவர்கள் ஒரு பாயின் கீழே நடந்து போனார்கள்",
+  "replace": "இரண்டு முதிய பெண்கள் ஒரு பாயின் கீழே நடந்து போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "fix already made on an earlier page: 'broken' here is the crick, not literally broken",
+  "find": "என் முதுகு உடைந்துவிட்டது என்று நினைத்தான். என் கழுத்து உடைந்துவிட்டது என்று நினைத்தான்.",
+  "replace": "என் முதுகு கெட்டுப்போய்விட்டது என்று நினைத்தான். என் கழுத்து கெட்டுப்போய்விட்டது என்று நினைத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'Sling it over' means toss it across to him, not throw it away; 'அக்கரைக்குக் கொண்டு போயிடுறேன்' is fine but the second sentence should say toss it over",
+  "find": "\"அதைத் தூக்கி எறிஞ்சு அனுப்புங்க.\"",
+  "replace": "\"அதைத் தூக்கி இங்கே வீசுங்க.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'showing off to a girl' is not 'வம்பு செய்து' (teasing); he is showing off",
+  "find": "ஒரு பெண்ணிடம் வம்பு செய்துகொண்டிருந்தான்",
+  "replace": "ஒரு பெண்ணிடம் தன் பெருமையைக் காட்டிக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'copyist' is the one who copied the book, not 'எழுத்தாளர்' (author)",
+  "find": "எழுத்தாளர் அது முழுமையான ஞானத்தைப் பற்றியது என்று சொல்லியிருந்தார்",
+  "replace": "புத்தகத்தை எழுதியவர் அது முழுமையான ஞானத்தைப் பற்றியது என்று சொல்லியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'red cloth' here is the book wrapped in red cloth; earlier pages fixed this as சிவப்புப் புத்தகம்",
+  "find": "சிவப்புத் துணியைப் பார்த்துக்கொண்டே",
+  "replace": "சிவப்புப் புத்தகத்தைப் பார்த்துக்கொண்டே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'between the third and the fourth' (child) left out",
+  "find": "மூன்றாவதுக்கும் நான்காவதுக்கும் நடுவே இன்னொன்று இருந்தது என்றும் சொன்னான்.",
+  "replace": "மூன்றாவது, நான்காவது பிள்ளைகளுக்கு நடுவே இன்னொன்று இருந்தது என்றும் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'It wasn't any weight at all' means it was no burden, not that it had no weight",
+  "find": "அதற்கு எந்த எடையும் இல்லை.",
+  "replace": "அது அவனுக்கு எந்தச் சுமையும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'Seven Aunts' is a star name; சித்திகள் is wrong, earlier pages fixed it as அத்தைகள்",
+  "find": "கலப்பை, ஏழு சித்திகள்.",
+  "replace": "கலப்பை, ஏழு அத்தைகள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'the river's up' is the river being in flood, not rising; earlier pages fixed ஆறு to நதி",
+  "find": "ஆறு பெருகினால் பத்து நாள்தான் என்று அவன் சொல்லியிருந்தான்.",
+  "replace": "நதியில் வெள்ளம் வந்தால் பத்து நாள்தான் என்று அவன் சொல்லியிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'gate' is வாசல் (doorway), not வாசல்; 'real gate' is a proper gate",
+  "find": "உண்மையான வாசல் இருந்தது",
+  "replace": "உண்மையான கேட் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'there isn't' means the sick person is no longer ill, not 'is no more'",
+  "find": "நோய்வாய்ப்பட்டிருந்து, இப்போது இல்லை என்ற நிலையில் வரும் அந்தச் சோர்வு",
+  "replace": "நோய்வாய்ப்பட்டிருந்து, இப்போது குணமாகிவிட்ட நிலையில் வரும் அந்தச் சோர்வு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'it doesn't like the smoke' is about the book disliking smoke, not 'it won't smoke'",
+  "find": "அதற்குப் புகை பிடிக்காது",
+  "replace": "அதற்குப் புகை பிடிப்பது பிடிக்காது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English 'He looks to see if she's a fool. He looks as hard as he can' — the second sentence is left out",
+  "find": "அவர் முட்டாளா என்று பார்க்க முழு முயற்சி செய்தான்.",
+  "replace": "அவர் முட்டாளா என்று பார்க்க முழு முயற்சி செய்தான். முடிந்தவரை உற்றுப் பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'dry room' is a dry room, not 'drought'",
+  "find": "நல்ல வறட்சியான அறை",
+  "replace": "நல்ல உலர்ந்த அறை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "cowries are shells, not conches; 'string of cowries' is a string of shells, and 'சங்கு மாலை' means a conch garland",
+  "find": "நல்ல ஒரு சங்கு மாலை.",
+  "replace": "நல்ல ஒரு சங்கு மணி மாலை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'used to company' means used to having people around, not used to being alone",
+  "find": "அது தனியா இருக்கப் பழகிடுச்சே.",
+  "replace": "அதுக்குத்தான் ஆளுங்க கூடப் பழகிடுச்சே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the man with the feather' is a nickname; 'இறகு வைத்தவன்' is a literal word-for-word rendering",
+  "find": "இறகு வைத்தவன் அவனை அக்கரைக்குக் கொண்டு போனான்.",
+  "replace": "இறகுக்காரன் அவனை அக்கரைக்குக் கொண்டு போனான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'a bit bent' describes his posture as he walks, not that he was bent",
+  "find": "சிறிது வளைந்திருந்தான்.",
+  "replace": "சிறிது கூனிக்கொண்டே நடந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'he feels how light he is' — 'இலகுவாக' is a Sri Lankan word; 'இலேசாக' is the natural Tamil",
+  "find": "தான் எவ்வளவு இலகுவாக இருக்கிறோம் என்று உணர்ந்தான்.",
+  "replace": "தான் எவ்வளவு இலேசாக இருக்கிறோம் என்று உணர்ந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'behind nothing' means behind empty air, not 'nothing behind it'",
+  "find": "கை விரிந்திருந்தது. ஆனால் அதற்குப் பின்னால் எதுவும் இல்லை.",
+  "replace": "கை விரிந்திருந்தது. ஆனால் அதற்குப் பின்னால் வெறும் காற்று மட்டுமே இருந்தது.",
+  "kept": false
+ }
+]

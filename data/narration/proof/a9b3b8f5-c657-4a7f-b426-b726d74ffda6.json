@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'a gentleman' is not 'a big man'",
+  "find": "அவர் நாக்பூரின் ஒரு பெரிய மனிதர்.",
+  "replace": "அவர் நாக்பூரின் ஒரு கனவான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'a trouble of some sort' is not 'a fight'",
+  "find": "ஏதோ ஒரு சண்டை வரப்போகிறது.",
+  "replace": "ஏதோ ஒரு சிக்கல் வரப்போகிறது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'a little running vine' is a vine, not a running line",
+  "find": "அதில் தங்கத்தில் ஒரு சிறிய ஓடும் கொடி, சிறிய இலைகள்.",
+  "replace": "அதில் தங்கத்தில் ஒரு சிறிய படரும் கொடி, சிறிய இலைகள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "sleeve is கை சட்டை, not கையுறை (glove); cuff is கைப்பட்டை",
+  "find": "வெள்ளைக் கையுறையைத் தீப்பிழம்பில் விட்டிருந்தாள்",
+  "replace": "வெள்ளைக் கை சட்டையைத் தீப்பிழம்பில் விட்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "sleeve is கை சட்டை, not கையுறை (glove)",
+  "find": "மகாதேவ் கையுறையை எடுத்தார்",
+  "replace": "மகாதேவ் கை சட்டையை எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "red one is the red sleeve, not a red shirt",
+  "find": "நீயும் சிவப்புச் சட்டையிலும் அதே மாதிரி செய்",
+  "replace": "நீயும் சிவப்புக் கை சட்டையிலும் அதே மாதிரி செய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "one for each cuff, not one for each glove",
+  "find": "ஒவ்வொரு கையுறைக்கும் ஒன்று",
+  "replace": "ஒவ்வொரு கைப்பட்டைக்கும் ஒன்று",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "sleeve is கை, not கையுறை (glove); earlier pages fixed கையுறை to கை சட்டை",
+  "find": "கையைக் கையுறையில் நுழைத்தார்",
+  "replace": "கையைக் கையில் நுழைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'Everyone who was anyone' means all the important people, not 'whoever whoever'",
+  "find": "யார் யாரோ எல்லோரும் அவர் பின்னால் குதிரை மேல் போக வேண்டும்",
+  "replace": "முக்கியமானவர்கள் எல்லோரும் அவர் பின்னால் குதிரை மேல் போக வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "cuffs are கைப்பட்டை, not கையுறை (glove)",
+  "find": "கையுறைகளைப் பார்த்தான்",
+  "replace": "கைப்பட்டைகளைப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'They're good for it' means they are good for paying, not that they know how to pay",
+  "find": "அவங்களுக்குப் பணம் கொடுக்கத் தெரியும்",
+  "replace": "அவங்க பணம் கொடுப்பதில் குறை வைக்க மாட்டாங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'very struck by it' means impressed, not pleased; 'பிடித்துப்போனது' is wrong meaning",
+  "find": "ஜெனரலுக்கு அது மிகவும் பிடித்துப்போனது.",
+  "replace": "ஜெனரலுக்கு அது மிகவும் பிடித்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'sat in his shirt' means he sat without his coat; 'சட்டையைக் கழற்றிவிட்டு' says he took off his shirt",
+  "find": "அதனால் சட்டையைக் கழற்றிவிட்டு உட்கார்ந்தார்.",
+  "replace": "அதனால் சட்டையோடு உட்கார்ந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'cuffs' here means the gold-thread cuffs (கைப்பட்டை) he is embroidering, not handcuffs/gloves; earlier pages fixed this word to கைப்பட்டை",
+  "find": "அவர் அங்கே *என் கையுறைகளோட* இருக்கார்",
+  "replace": "அவர் அங்கே *என் கைப்பட்டைகளோட* இருக்கார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'vine' is the gold-thread vine motif; earlier pages fixed கொடி to படரும் கொடி",
+  "find": "அவர் *கொடி* கேட்டார்!",
+  "replace": "அவர் *படரும் கொடி* கேட்டார்!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'fell in over the sill' means he fell in across the threshold into the room, not onto the doorstep",
+  "find": "தலைமுடியில் இலைகளோடு வாசல்படியின் மேல் விழுந்தார்",
+  "replace": "தலைமுடியில் இலைகளோடு வாசல்படியைத் தாண்டி உள்ளே விழுந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'crack' (a gap) mistranslated as 'doorway'; 'he watched' is Hira, not Balkrishna",
+  "find": "அவர் கதவுச் சந்து வழியாகத் தெருவைப் பார்த்துக்கொண்டிருந்தார்.",
+  "replace": "ஹீரா ஒரு இடுக்கு வழியாகத் தெருவைப் பார்த்துக்கொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'sleeves' should be the same word used for the sleeve-band throughout (கைப்பட்டை), not கையுறை (glove)",
+  "find": "மக்களின் கையுறைகளைப் பார்க்கக் கேட்டுக்கொண்டிருக்கிறார்கள்",
+  "replace": "மக்களின் கைப்பட்டைகளைப் பார்க்கக் கேட்டுக்கொண்டிருக்கிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'cuffs' is கைப்பட்டை throughout the story, not கையுறை (glove)",
+  "find": "கையுறைகளை உள்ளே மடித்துவிட்டார்",
+  "replace": "கைப்பட்டைகளை உள்ளே மடித்துவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'red sleeve' is சிவப்புக் கைப்பட்டை, not கையுறை",
+  "find": "அவரது கண்கள் சிவப்புக் கையுறையிலேயே இருந்தன",
+  "replace": "அவரது கண்கள் சிவப்புக் கைப்பட்டையிலேயே இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'cuffs' is கைப்பட்டை, not கையுறை",
+  "find": "கையுறைகளில் எதுவுமே இல்லை",
+  "replace": "கைப்பட்டைகளில் எதுவுமே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'It was early' means the morning was early, not that time was short",
+  "find": "நேரம் அதிகமாகவில்லை.",
+  "replace": "பொழுது அதிகமாகவில்லை.",
+  "kept": true
+ }
+]

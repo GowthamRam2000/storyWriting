@@ -1,0 +1,138 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'when nobody was ill' mistranslated as 'on days when someone was ill'",
+  "find": "யாருக்கும் உடம்பு சரியில்லாத நாள்களில் பதினொரு பேர்",
+  "replace": "யாருக்கும் உடம்பு சரியில்லாதபோது பதினொரு பேர்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'cousin' mistranslated as 'younger brother'",
+  "find": "என்றான் தம்பி முறையினன்",
+  "replace": "என்றான் ஒன்றுவிட்ட சகோதரன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'as happy as he had ever been' mistranslated as 'happier than ever before'",
+  "find": "வாழ்வில் அதுவரை அவன் அடைந்திராத மகிழ்ச்சி அது",
+  "replace": "அதுவரை அவன் அடைந்திருக்கும் மகிழ்ச்சியிலேயே மிக அதிகமான மகிழ்ச்சி அது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'soft sort of whump' rendered as 'slowly'",
+  "find": "கூரை மெதுவாகப் பட் என்று பற்றிக்கொண்டது",
+  "replace": "கூரை மெல்லிய பட் என்ற சத்தத்துடன் பற்றிக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'cut the two wheels underneath with every spoke' — the Tamil says each spoke was cut, losing that he carved the wheels with all their spokes",
+  "find": "கீழே இரண்டு சக்கரங்களைச் செதுக்கினார். ஒவ்வொரு ஆரமும் வெட்டப்பட்டது.",
+  "replace": "கீழே இரண்டு சக்கரங்களைச் செதுக்கினார். ஒவ்வொரு ஆரத்தையும் வெட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'hung over his father's shoulder' is a continuous action; 'நின்றான்' makes it standing",
+  "find": "அப்பாவின் தோள்மேல் சாய்ந்து நின்றான்.",
+  "replace": "அப்பாவின் தோள்மேல் சாய்ந்துகொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'the way that men dressed for travelling' — 'கோலம்' is wrong word for dress",
+  "find": "பயணம் போகிறவர்கள் அணியும் கோலம் அது.",
+  "replace": "பயணம் போகிறவர்கள் அணியும் உடை அது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'went round for days with a cross, unfinished look' — 'நாள்கணக்கில்' is not natural; 'குறுக்கும் நெடுக்குமாக' misreads 'cross'",
+  "find": "நாள்கணக்கில் குறுக்கும் நெடுக்குமாக, முடிக்காத வேலையோடு அலைந்தார்.",
+  "replace": "பல நாள்கள் குறுக்கும் நெடுக்குமான, முடிக்காத தோற்றத்தோடு அலைந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: the line ran up from the bottom of the stone, not down; and the wheel fell by Lalia's foot, not the edge",
+  "find": "கல்லின் அடிப்பகுதியிலிருந்து ஒரு கோடு மேலே ஓடியது.",
+  "replace": "கல்லின் அடிப்பகுதியிலிருந்து ஒரு கோடு மேல்நோக்கி ஓடியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the wheel rolled and fell over by Lalia's foot; 'சாய்ந்தது' alone loses 'fell over'",
+  "find": "ஒரு சக்கரம் கொஞ்சம் தூரம் உருண்டது. லலியவின் காலடியில் சாய்ந்தது.",
+  "replace": "ஒரு சக்கரம் கொஞ்சம் தூரம் உருண்டது. லலியவின் காலடியில் விழுந்து கிடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'cousin' should use the same word as the earlier fix (ஒன்றுவிட்ட சகோதரன்)",
+  "find": "தம்பி முறையினன்",
+  "replace": "ஒன்றுவிட்ட சகோதரன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'There was the king's daughter' is misread as 'இருந்தது' (it existed); it means the king's daughter was one who told them",
+  "find": "ஆம், இருந்தது. அரசனின் மகள், நிச்சயமாக.",
+  "replace": "ஆம், இருந்தாள். அரசனின் மகள், நிச்சயமாக.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "Lalia is a girl; 'watching' is past continuous, not 'was watching him'",
+  "find": "லலிய அம்மாவையே பார்த்துக்கொண்டிருந்தான்.",
+  "replace": "லலிய அம்மாவையே பார்த்துக்கொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'Come here a moment, would you?' is a request, not 'come, mother'",
+  "find": "இங்கே கொஞ்சம் வா, தாயே.",
+  "replace": "இங்கே கொஞ்சம் வர்றியா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'That's what it looks like' is about the gate/doom, not 'it is looking'",
+  "find": "அதுதான் அது பார்க்கிறது",
+  "replace": "அதுதான் அது போலத் தெரிகிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'one small shake of the head' is a shake, not a nod",
+  "find": "ஒரு சிறிய தலையசைப்பு கொடுத்தாள்",
+  "replace": "சிறியதாகத் தலையை ஆட்டினாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "wrong meaning: the cart went out through the yard gate, not under it",
+  "find": "முற்றத்து வாசலின் கீழே வெளியே போனது",
+  "replace": "முற்றத்து வாசல் வழியே வெளியே போனது",
+  "kept": true
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'கையின் கையால்' is nonsense; the English is 'with his sleeve'",
+  "find": "கையின் கையால் ஆணிகளில் ஒட்டிய சேற்றைத் துடைத்தார்",
+  "replace": "கையுறையால் ஆணிகளில் ஒட்டிய சேற்றைத் துடைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'top of Musa's head' is தலைமுடி (hair), not the top of the head",
+  "find": "மூசாவின் தலைமுடியைப் பார்க்கக்கூட முடிந்தது",
+  "replace": "மூசாவின் தலை உச்சியைப் பார்க்கக்கூட முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'without knocking' became 'without touching' (தட்டாமல்) — the knocking is the point of the story",
+  "find": "யாரும் அந்த நிலத்தைத் தட்டாமல் கடந்து போகவில்லை",
+  "replace": "யாரும் அந்த நிலத்தைத் தட்டிக் கேட்காமல் கடந்து போகவில்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'his father' was mistranslated as 'அவர் அப்பா' (someone else's father)",
+  "find": "\"யார்?\" என்று அவர் அப்பா கேட்பார்",
+  "replace": "\"யார்?\" என்று அவன் அப்பா கேட்பார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'a week's notice' is a week's advance warning, not a week's ultimatum/alert",
+  "find": "ஒரு வார எச்சரிக்கையில் சொந்த வீட்டை விட்டு விரட்டப்பட்டவர்கள்",
+  "replace": "ஒரு வாரம் முன்னதாக அறிவிப்புக் கொடுத்து சொந்த வீட்டை விட்டு விரட்டப்பட்டவர்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'behind a ring of aunts' means the aunts stood around her, not 'also stood'",
+  "find": "சுற்றிலும் சித்திமார்கள் கூட நின்றார்கள்",
+  "replace": "சுற்றிலும் சித்திமார்கள் வட்டமிட்டு நின்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'melons' is தர்பூசணி, not வெள்ளரிப் பழம் (cucumber)",
+  "find": "கால்கள் வெள்ளரிப் பழம் அளவுக்கு வீங்கியிருந்தன",
+  "replace": "கால்கள் தர்பூசணிப் பழம் அளவுக்கு வீங்கியிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'at one time or another' means at some time or other, not 'ever'",
+  "find": "ஏனென்றால் அவர் எப்போதாவது ஒரு சமயம் அவர்களைப் பார்த்துச் சிரித்திருந்தார் என்பதை எல்லாரும் கேட்டிருந்தார்கள்",
+  "replace": "ஏனென்றால் எப்போதாவது ஒரு சமயம் அவர் தங்களைப் பார்த்துச் சிரித்திருக்கிறார் என்பதை எல்லாரும் கேட்டிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'That's when I was two' means that mark was made when he was two",
+  "find": "அது எனக்கு இரண்டு வயசு. அது அஞ்சு வயசு, எனக்கு அம்மை வந்திருந்தது.",
+  "replace": "அது எனக்கு இரண்டு வயசாக இருந்தபோது. அது அஞ்சு வயசாக இருந்தபோது, எனக்கு அம்மை வந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'those' is plural; 'அதுவும்' is singular",
+  "find": "\"அதுவும் என்ன?\" என்றார் இல்யாஸ்.",
+  "replace": "\"அவையும் என்ன?\" என்றார் இல்யாஸ்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'That was before I was born' means the mark was made before his birth, not that it existed when he was born",
+  "find": "\"நான் பொறக்கும்போதே அது இருந்தது.",
+  "replace": "\"நான் பொறப்பதற்கு முன்பே அது இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'melon rind' is தர்பூசணித் தோல், not வெள்ளரித் தோல் (cucumber)",
+  "find": "அவர்களில் ஒருவன் வெள்ளரித் தோலை வீசினான்",
+  "replace": "அவர்களில் ஒருவன் தர்பூசணித் தோலை வீசினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'hawk' is பருந்து; வல்லூறு is falcon",
+  "find": "நீதிபதியின் மகன் வல்லூறுடன் சற்று முன்னால் நடந்துகொண்டிருந்தான்",
+  "replace": "நீதிபதியின் மகன் பருந்துடன் சற்று முன்னால் நடந்துகொண்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'whole trees in it' — the river was carrying whole trees, not trees carrying the river",
+  "find": "மரங்களை முழுதாகச் சுமந்துகொண்டு போய்க்கொண்டிருந்தது",
+  "replace": "முழு மரங்களையும் சுமந்துகொண்டு போய்க்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'swung out sideways' means it swung out to the side, not opened",
+  "find": "கதவு பக்கவாட்டில் மெதுவாகத் திறந்து சாய்ந்தது",
+  "replace": "கதவு பக்கவாட்டில் மெதுவாக வெளியே சாய்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'missed the ford' is 'துறையைத் தவறவிட்டான்'; 'ஆழம் தெரியாமல்' is added and wrong",
+  "find": "ஆழம் தெரியாமல் துறையைத் தவறவிட்டான்",
+  "replace": "துறையைத் தவறவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He knew it' is அவன், not அவர்",
+  "find": "அவரைப் பயிர்களுக்கு அப்பாலிருந்தே அதை அடையாளம் கண்டான்",
+  "replace": "பயிர்களுக்கு அப்பாலிருந்தே அவன் அதை அடையாளம் கண்டான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'a stud' is a single nail; 'யாரோ' is singular, so verb must agree",
+  "find": "யாரோ கீல்களுக்கு எண்ணெய் விட்டிருந்தார்கள்",
+  "replace": "யாரோ கீல்களுக்கு எண்ணெய் விட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'straight up to it' — 'அதன் வரை' is not natural Tamil",
+  "find": "குடிசைகளிலிருந்து நேராக அதன் வரை வந்தது",
+  "replace": "குடிசைகளிலிருந்து நேராக அதுவரை வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'the biggest one' — பெரியவள் is ambiguous; she is the eldest of the three",
+  "find": "பெரியவள் கையை உயர்த்தி தட்டினாள்",
+  "replace": "அவர்களில் பெரியவள் கையை உயர்த்தித் தட்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'The goat went round' means it went around the door, not encircled them",
+  "find": "ஆடு சுற்றி வளைத்துப் போனது",
+  "replace": "ஆடு கதவைச் சுற்றிப் போனது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'picking beans' — அவரை is the person, not the beans",
+  "find": "அவரைப் பறித்துக்கொண்டிருந்த ஒரு கிழவியிடம்",
+  "replace": "அவரைப் பயிர்களைப் பறித்துக்கொண்டிருந்த ஒரு கிழவியிடம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'standing up on its end' — 'நேராக நின்றுகொண்டு' loses the 'on its end'",
+  "find": "பெரிய வெள்ளத்தில், நேராக நின்றுகொண்டு, யாரோ நடப்பது போல",
+  "replace": "பெரிய வெள்ளத்தில், ஒரு முனையில் நேராக நின்றுகொண்டு, யாரோ நடப்பது போல",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'It makes you feel that you've arrived' — 'நாமும்' adds 'also'",
+  "find": "நாமும் ஏதோ ஒரு இடத்துக்கு வந்துட்டோம் என்று தோணும்",
+  "replace": "ஏதோ ஒரு இடத்துக்கு வந்துட்டோம் என்று தோணும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'his and the short one' — 'அந்தச் சிறியதும்' is unclear; it is the short ladder",
+  "find": "இரண்டும் இருந்தன. அவனுடையதும் அந்தச் சிறியதும்.",
+  "replace": "இரண்டும் இருந்தன. அவனுடையதும் அந்தக் குட்டி ஏணியும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'They had children here who had been two, and four, and six' — the cuts were made when the children were that age",
+  "find": "இங்கே இரண்டு, நாலு, ஆறு வயதுக் குழந்தைகள் இருந்தார்கள்",
+  "replace": "இங்கே இரண்டு, நாலு, ஆறு வயதாக இருந்த குழந்தைகள் இருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'He looked so old' — 'வயதானவராகத் தெரிந்தார்' is flat; 'மிகவும்' overstates",
+  "find": "அவர் மிகவும் வயதானவராகத் தெரிந்தார்",
+  "replace": "அவர் மிகவும் முதிர்ந்தவராகத் தெரிந்தார்",
+  "kept": false
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'sit on my hands' means sitting with hands under oneself, not folding them",
+  "find": "கையை மடித்து அதன் மேல் உட்காரச் சொன்னார்கள்",
+  "replace": "கைகளை உடம்புக்கு அடியில் வைத்து உட்காரச் சொன்னார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "word order makes it say the three legs are above the box; the box stands on three legs",
+  "find": "தரையின் நடுவிலே மூன்று கால்கள் மேலே ஒரு பெட்டி",
+  "replace": "தரையின் நடுவிலே மூன்று கால்களின் மேலே ஒரு பெட்டி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'done' here means painted, not taken out",
+  "find": "மந்திரிகளையெல்லாம் எடுத்து முடித்தார். நண்பர்களையெல்லாம் எடுத்து முடித்தார். மல்லர்களையும் எடுத்தார்.",
+  "replace": "மந்திரிகளையெல்லாம் வரைந்து முடித்தார். நண்பர்களையெல்லாம் வரைந்து முடித்தார். மல்லர்களையும் வரைந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'do us' means paint us, not take us",
+  "find": "இப்போ அவருக்கு எங்களை எடுக்கணும்னு தோணித்து",
+  "replace": "இப்போ அவருக்கு எங்களை வரையணும்னு தோணித்து",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'could do' means could paint",
+  "find": "மகாராணிகளை எடுக்க முடியாது. அது முறையாக இருக்காது. ஆனால் எடுத்து வருகிற, சுமக்கிற யாரையும் எடுக்கலாம்.",
+  "replace": "மகாராணிகளை வரைய முடியாது. அது முறையாக இருக்காது. ஆனால் எடுத்து வருகிற, சுமக்கிற யாரையும் வரையலாம்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'done seven times' means painted seven times",
+  "find": "அவளை ஏழு தடவை எடுத்திருந்தார்",
+  "replace": "அவளை ஏழு தடவை வரைந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'black and blue' is an idiom for bruising, not 'blue fruit'",
+  "find": "நீலம் பழம் ஆக்கிட்டேனாம்",
+  "replace": "உடம்பெல்லாம் கருநீலமாக்கிட்டேனாம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'get round the entire palace' means going around it, not climbing",
+  "find": "அரண்மனை முழுவதும், ஒவ்வொரு விளக்கும் ஏறி முடிக்க என்னால் முடியும்",
+  "replace": "அரண்மனை முழுவதும் சுற்றி, ஒவ்வொரு விளக்கையும் முடிக்க என்னால் முடியும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'I didn't want to be done' means she didn't want to be painted",
+  "find": "என்னை எடுக்க வேண்டாம் என்றுதான் நினைத்தேன்",
+  "replace": "என்னை வரைய வேண்டாம் என்றுதான் நினைத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'when she wasn't leaving' means she was always seen leaving",
+  "find": "இவளை நான் போகிற நேரத்திலே மட்டும்தான் பார்த்திருக்கேன்",
+  "replace": "இவளை நான் போகாத நேரத்திலே பார்த்ததே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'Let's have her' means let's paint her",
+  "find": "இவளையே எடுத்துக்கலாம்",
+  "replace": "இவளையே வரையலாம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'When I breathed I rang' means she jingled like bells, not that a sound came",
+  "find": "மூச்சு விட்டால் சலங்கை போலச் சத்தம் வந்தது",
+  "replace": "மூச்சு விட்டால் சலங்கை போலக் கிலுகிலுப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "the English says 'open the—' (the window/roof), not the door",
+  "find": "யாராவது கதவைத் திறங்க",
+  "replace": "யாராவது அதைத் திறங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'He was very nice about it' means he was kind/understanding, not that he didn't take it seriously; 'did me again' is the portrait, so 'எடுத்தார்' should be 'வரைந்தார்'",
+  "find": "அவர் அதைப் பெரிதாக எடுத்துக்கொள்ளவில்லை. என்னை மறுபடியும் எடுத்தார்.",
+  "replace": "அவர் அதைப் பற்றி மிகவும் நல்லவராகவே இருந்தார். என்னை மறுபடியும் வரைந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'did me with an iron thing' is the portrait again, not 'எடுத்தார்'",
+  "find": "பின்னாலிருந்து கழுத்தைப் பிடிக்க ஒரு இரும்புச் சாதனத்தை வைத்து எடுத்தார்.",
+  "replace": "பின்னாலிருந்து கழுத்தைப் பிடிக்க ஒரு இரும்புச் சாதனத்தை வைத்து வரைந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'used up five' refers to the five portraits, so 'எடுத்தார்' should be 'வரைந்தார்'",
+  "find": "ஐந்து தடவை எடுத்தார்.",
+  "replace": "ஐந்து தடவை வரைந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'got theirs, on cards' means they got their portraits; 'எடுத்தார்' should be 'வரைந்தார்'",
+  "find": "ஆனால் மற்றவர்கள் எல்லாரும் தங்கள் படங்களை வாங்கியிருந்தார்கள்.",
+  "replace": "ஆனால் மற்றவர்கள் எல்லாரும் தங்கள் படங்களை வரைந்து வாங்கியிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'They'd got their chins up' is plural, so 'தாடைகள்' not 'தாடை'",
+  "find": "தாடை உயர்ந்திருந்தது.",
+  "replace": "தாடைகள் உயர்ந்திருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'ஒரு சிவப்புக் கண்ணாடித் துண்டு' is a fragment; the English says it was all red from a red pane in the window",
+  "find": "உள்ளே எல்லாம் சிவப்பாக இருந்தது. ஜன்னலிலே ஒரு சிவப்புக் கண்ணாடித் துண்டு.",
+  "replace": "உள்ளே எல்லாம் சிவப்பாக இருந்தது. ஜன்னலிலே இருந்த ஒரு சிவப்புக் கண்ணாடித் துண்டினால் அப்படி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'நட்டு நட்டு வைத்திருந்தார்' is not natural; glasses stood on their edges like plates",
+  "find": "அதிலே கண்ணாடிகள் தட்டுகள் போல நட்டு நட்டு வைத்திருந்தார்.",
+  "replace": "அதிலே கண்ணாடிகள் தட்டுகள் போல நின்று கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'கையிலே சட்டையிலே சாய்த்துப் பார்த்தா' — English says tipped against your sleeve",
+  "find": "ஆனால் கையிலே சட்டையிலே சாய்த்துப் பார்த்தா சரியாகத் தெரியும்.",
+  "replace": "ஆனால் சட்டைக் கையிலே சாய்த்துப் பார்த்தா சரியாகத் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'கடைசி வரிசையின் முடிவிலே' — English says the bottom row",
+  "find": "கடைசி வரிசையின் முடிவிலே சில ஒரு பக்கமாக வைக்கப்பட்டிருந்தன.",
+  "replace": "கீழ் வரிசையின் முடிவிலே சில ஒரு பக்கமாக வைக்கப்பட்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'பாத்திரம் கவிழப்போகிறது' — English says the pot was just going (boiling)",
+  "find": "மேசை இருந்தது. பாத்திரம் கவிழப்போகிறது.",
+  "replace": "மேசை இருந்தது. பாத்திரம் கொதித்துக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'தூக்கிப் போட' means lift and throw; English says throw it away",
+  "find": "இதை என்னால தூக்கிப் போட முடியலை",
+  "replace": "இதை என்னால எறிஞ்சு போட முடியலை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'He was quick, for a king' means he was quick for a king, not 'that is speed for a king'",
+  "find": "ராஜாவுக்கு அது வேகம்",
+  "replace": "ராஜாவுக்கு அதுவும் வேகம்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'done four hundred of them' means painted four hundred, not 'taken'",
+  "find": "நான் நானூறு எடுத்திருக்கேன்",
+  "replace": "நான் நானூறு வரைந்திருக்கேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'forty lamps to do' means forty lamps to paint, not 'to climb'",
+  "find": "நாற்பது விளக்கு ஏற வேண்டும்",
+  "replace": "நாற்பது விளக்கு வரைய வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'down both flights of stairs' means descended, not climbed",
+  "find": "நீண்ட நடைபாதை முழுவதையும் ஏறி முடித்துவிட்டேன்",
+  "replace": "நீண்ட நடைபாதை முழுவதையும் கடந்து முடித்துவிட்டேன்",
+  "kept": true
+ }
+]

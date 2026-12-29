@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong word: 'counter' is a shop counter, not a table; 'பீடம்' is a pedestal/altar",
+  "find": "இது ஒரு பணமாற்றுப் பீடம், பாருங்கள்.",
+  "replace": "இது ஒரு பணமாற்று மேசை, பாருங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'before I was warm' means before I had even warmed up (just arrived), not 'before my heat cooled'",
+  "find": "நான் சூடு ஆறுவதற்குள் ஆணி அடிக்கப்பட்டிருப்பேன்",
+  "replace": "நான் சூடாகுவதற்குள் ஆணி அடிக்கப்பட்டிருப்பேன்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'going back to her grandfather's day' means the coins date back to her grandfather's time, not that the row extends back to it",
+  "find": "அவள் தாத்தாவின் காலம் வரை போகிறது",
+  "replace": "அவை அவள் தாத்தாவின் காலம் வரை பழையவை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'since they were both four' mistranslated as 'from the age of four'",
+  "find": "இருவருக்கும் வயது நான்கு முதல் இஷ்ரியின் தோழி",
+  "replace": "இருவருக்கும் வயது நான்காக இருந்ததிலிருந்தே இஷ்ரியின் தோழி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'saving up for a donkey' — the money is being saved to buy a donkey, not for the donkey's sake",
+  "find": "கழுதை வாங்குவதற்காகப் பணம் சேமித்துக்கொண்டிருந்தாள்",
+  "replace": "ஒரு கழுதை வாங்குவதற்காகப் பணம் சேமித்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'Cheat' is a cheat, not a liar",
+  "find": "அவளைப் பொய்யன் என்றான்",
+  "replace": "அவளை ஏமாற்றுபவள் என்றான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "English 'shut up again' means the fingers close again, not 'shut up' as in stop talking; 'மூடிக்கொள்கின்றன' is fine but 'மீண்டும் மூடிக்கொள்கின்றன' after 'கொஞ்சம் அவசரமாக' reads oddly; the real error is 'மேலே இருக்கிற குரல்' — natural Tamil is 'மேலே இருந்து ஒரு குரல்'",
+  "find": "மேலே இருக்கிற குரல் ஏதோ சந்தோஷமாகச் சொல்கிறது",
+  "replace": "மேலே இருந்து ஒரு குரல் ஏதோ சந்தோஷமாகச் சொல்கிறது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'went right across the town' means he went all the way across town; 'நகரத்தின் மறுகோடி வரைக்கும்' is acceptable, but 'வசந்த காலத்திலிருந்தே கடன்' drops 'he'd owed it' — needs a verb",
+  "find": "வசந்த காலத்திலிருந்தே கடன்.",
+  "replace": "வசந்த காலத்திலிருந்தே அதைக் கடன்பட்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'He'd got his arm back' means he had drawn his arm back (to throw); 'கையைப் பின்னால் கொண்டு போயிருந்தார்' is not natural Tamil for drawing the arm back",
+  "find": "கையைப் பின்னால் கொண்டு போயிருந்தார்.",
+  "replace": "கையைப் பின்னுக்கு இழுத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'He'd got as far as the shoes' means he had reached the shoes in his list, not 'come as far as the shoes'",
+  "find": "காலணிகள் வரைக்கும் வந்திருந்தான்",
+  "replace": "காலணிகளுக்கு வந்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'counter' should be the same word as the earlier fix (மேசை), not 'table'",
+  "find": "கும்தி பஜாரில் ஒரு மேசை இருக்கிறது",
+  "replace": "கும்தி பஜாரில் ஒரு பணமாற்று மேசை இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'busy' grain-merchant means one with many customers, not 'full of work'",
+  "find": "ஒரு பெரிய, வேலை நிறைந்த தானிய வியாபாரியிடம்",
+  "replace": "கூட்டம் நிறைந்த ஒரு பெரிய தானிய வியாபாரியிடம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'said it was a mistake' — the subject is Ishri, not an impersonal 'a mistake happened'",
+  "find": "தவறு நடந்துவிட்டது என்றாள்",
+  "replace": "அது ஒரு தவறு என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'whom he'd given me to' — the Tamil says 'to whom he gave', dropping 'me'",
+  "find": "தான் யாருக்குக் கொடுத்தான் என்பதை",
+  "replace": "தான் என்னை யாருக்குக் கொடுத்தான் என்பதை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong number: 'முந்நூற்று பன்னிரண்டு' is 312? Actually 'முந்நூற்று' = 300, but the standard form is 'முந்நூற்றுப் பன்னிரண்டு' with sandhi; also 'மாதத்தின் கடைசி நாள் அது' is awkward",
+  "find": "முந்நூற்று பன்னிரண்டு",
+  "replace": "முந்நூற்றுப் பன்னிரண்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'கெட்ட காசு' means a bad coin; the English 'wicked fellow' is a person, and the coin is speaking of itself as a fellow",
+  "find": "இதோ ஒரு கெட்ட காசு",
+  "replace": "இதோ ஒரு கெட்ட காசுக்காரன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'அவன்' for the grain-merchant should match the narrator's 'he' consistently; also 'அவனுக்கு நினைவிருக்கும் என்று எதிர்பார்க்கக் கூடாது' is muddled — the merchant says he can't be expected to remember",
+  "find": "அவன் என்னை யாரோ ஒரு தாழ்ந்த ஆளிடமிருந்து வாங்கினான், அவனுக்கு நினைவிருக்கும் என்று எதிர்பார்க்கக் கூடாது, நான் திரும்பக் கொடுத்துவிடுகிறேன், நன்றி.",
+  "replace": "அவன் என்னை யாரோ ஒரு தாழ்ந்த ஆளிடமிருந்து வாங்கினான், அவனுக்கு நினைவிருக்கும் என்று எதிர்பார்க்கக் கூடாது, என்னைத் திரும்பக் கொடுத்துவிடுகிறேன், நன்றி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'மேசைக்கு அடியில்' — the counter is 'மேசை' elsewhere, fine; but 'கையை விட்டு' should be 'கையை நீட்டி'",
+  "find": "மேசைக்கு அடியில் கையை விட்டு சுத்தியலை எடுத்தார்",
+  "replace": "மேசைக்கு அடியில் கையை நீட்டி சுத்தியலை எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'அதை ஒலிக்க வைத்தேன்' — she rang the bell, not the coin; the English 'I didn't ring it' refers to the bell. Also 'அவன் போன பிறகுதான்' is fine.",
+  "find": "அவன் போன பிறகுதான் நான் அதை ஒலிக்க வைத்தேன்",
+  "replace": "அவன் போன பிறகுதான் நான் மணியை அடித்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'They were happier than when they'd been cheating. You'd think they would remember it.' — the second sentence is a wish/expectation, not a statement that they will remember; also 'என்று தோன்றுகிறது' reads as 'it seems', which is wrong",
+  "find": "அதை அவர்கள் நினைவில் வைத்திருப்பார்கள் என்று தோன்றுகிறது.",
+  "replace": "அதை அவர்கள் நினைவில் வைத்திருப்பார்கள் என்று நினைக்கத் தோன்றுகிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'யாரோ ஒருவர் ... கொண்டு போனார்கள்' — singular subject with plural verb; the English is 'Somebody went round'",
+  "find": "யாரோ ஒருவர் தூய்மைக்காரனின் வீட்டுக்கு ஒரு நல்ல வெள்ளி ரூபாயும், அதைவிட மிகப் பெரிய மாவுப் பையும் கொண்டு போனார்கள்",
+  "replace": "யாரோ ஒருவர் தூய்மைக்காரனின் வீட்டுக்கு ஒரு நல்ல வெள்ளி ரூபாயும், அதைவிட மிகப் பெரிய மாவுப் பையும் கொண்டு போனார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'She did it in four' means four blows/strokes, not 'in four' as a bare number",
+  "find": "அவள் நான்கு அடிகளில் அடித்தாள்.",
+  "replace": "அவள் நான்கு அடிகளில் ஆணியை அடித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'It was from the Amritsar mint' — 'அடித்தது' alone is unclear; the coin was struck at the mint",
+  "find": "அது அமிர்தசரசு காசாலையில் அடித்தது, கிட்டத்தட்ட புதிது.",
+  "replace": "அது அமிர்தசரசு காசாலையில் அடித்த காசு, கிட்டத்தட்ட புதிது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'She didn't mean anything by it' — 'எந்தக் கெட்ட எண்ணத்தோடும்' adds 'bad' which is not in the English",
+  "find": "அவள் எந்தக் கெட்ட எண்ணத்தோடும் அதைச் செய்யவில்லை.",
+  "replace": "அவள் அதை எந்த எண்ணத்தோடும் செய்யவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'It was as true as a bell' — 'முழுக்க உண்மையானது' is a literal rendering; the sense is the ring was true/pure like a bell",
+  "find": "மணி போல முழுக்க உண்மையானது.",
+  "replace": "மணி போல உண்மையான ஒலி.",
+  "kept": false
+ }
+]

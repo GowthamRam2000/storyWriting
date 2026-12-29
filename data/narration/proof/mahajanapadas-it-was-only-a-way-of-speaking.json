@@ -1,0 +1,98 @@
+[
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'bent double' is bending over, not bending down to the knees",
+  "find": "முழங்கால் வரை குனிந்து",
+  "replace": "இடுப்பு வரை குனிந்து",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "English 'They're on my jasmine' left out; the added words about silver are not in the English",
+  "find": "இவங்க என் மல்லிகைச் செடியில எல்லாம் வெள்ளியைப் போட்டுட்டாங்க",
+  "replace": "இவங்க என் மல்லிகைச் செடியில இருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'a hand's breadth at a time' means little by little, not 'one hand's breadth after another'",
+  "find": "ஒரு கை அளவு ஒரு கை அளவாக மாறுவதைப் பார்ப்பது",
+  "replace": "கொஞ்சம் கொஞ்சமாக மாறுவதைப் பார்ப்பது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'He'd have told you that he knew it by heart' — he would have claimed to know it by heart",
+  "find": "தன் தோட்டத்தை நினைவில் வைத்திருக்கிறேன் என்று அவரே சொல்லியிருப்பார்",
+  "replace": "தன் தோட்டம் மனப்பாடமாகத் தெரியும் என்று அவரே சொல்லியிருப்பார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'It had been something to lie on' — a place to lie on, not 'only'",
+  "find": "படுத்துக்கொள்ள ஒரு இடமாக மட்டுமே இருந்தது",
+  "replace": "படுத்துக்கொள்ள ஒரு இடமாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'It was because he had buried a dog there' — the bare patch was because of the buried dog",
+  "find": "அங்கே அவர் ஒரு நாயைப் புதைத்திருந்ததால் அப்படி",
+  "replace": "அங்கே அவர் ஒரு நாயைப் புதைத்திருந்ததே அதற்குக் காரணம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'It wasn't green any more' — the silver was not green, not 'no more greenery'",
+  "find": "பசுமை இனி இல்லை",
+  "replace": "அது இனி பச்சையாக இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'He kept in front of them' means he stayed in front of them, not walked; and 'it had got smaller' is the grass patch shrinking",
+  "find": "இன்னும் புல் மீதியிருக்கும் பகுதியில், அவர்களுக்கு முன்னால் நடந்தார். திரும்பிப் பார்க்கும்போதெல்லாம் அது சுருங்கியிருந்தது.",
+  "replace": "இன்னும் புல் மீதியிருக்கும் பகுதியில், அவர்களுக்கு முன்னால் நின்றார். திரும்பிப் பார்க்கும்போதெல்லாம் அது சுருங்கிக்கொண்டே இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'He couldn't remember any of it' — the Tamil says nothing was in memory, losing 'couldn't remember'",
+  "find": "இப்போது அதில் எதுவும் நினைவில் இல்லை. இது மட்டும்தான் மீதி.",
+  "replace": "இப்போது அதில் எதுவும் அவருக்கு நினைவில் இல்லை. இது மட்டும்தான் மீதி.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'never spent it on anything before that he would want to look at' — the Tamil says he never spent on anything useful, wrong meaning",
+  "find": "இதுவரை பார்த்துப் பிரயோஜனப்படும் எதற்கும் பணம் செலவழித்ததே இல்லை என்று.",
+  "replace": "இதுவரை தான் பார்க்க விரும்பும் எதற்கும் அதைச் செலவழித்ததே இல்லை என்று.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'They had come up to it on three sides' — the Tamil says they had come up to that point on three sides, wrong meaning",
+  "find": "மூன்று பக்கமும் அவர்கள் அதுவரை வந்திருந்தார்கள்.",
+  "replace": "மூன்று பக்கமும் அவர்கள் அதை நெருங்கி வந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'His voice wasn't behaving' means his voice was unsteady, not 'in his hand'",
+  "find": "குரல் கையில் இல்லை",
+  "replace": "குரல் குலைந்தது",
+  "kept": true
+ }
+]

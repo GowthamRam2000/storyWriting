@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "cousin (தம்பி = younger brother) is wrong; the English says cousin",
+  "find": "அவளின் தம்பி குச்சிகளைக் கொண்டு வந்தான்",
+  "replace": "அவளின் ஒன்றுவிட்ட சகோதரன் குச்சிகளைக் கொண்டு வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "cousin again rendered as தம்பி",
+  "find": "என்றான் தம்பி",
+  "replace": "என்றான் ஒன்றுவிட்ட சகோதரன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'got up a little straighter' means they straightened up / held themselves a little more upright as they passed, not 'walked' — 'நிமிர்ந்து நடந்தார்கள்' adds walking; better 'சற்று நிமிர்ந்து சென்றார்கள்'",
+  "find": "சற்று நிமிர்ந்து நடந்தார்கள்",
+  "replace": "சற்று நிமிர்ந்து சென்றார்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'I'll do them both' means test/try both leaves, 'பரிசோதிப்பேன்' is acceptable; 'do it in front of the whole street' — 'தெரு முழுக்க முன்னாலேயே' is awkward; natural Tamil 'தெரு முழுக்க முன்னால்' or 'தெருவே பார்க்கச் செய்து காட்டுவேன்'",
+  "find": "தெரு முழுக்க முன்னாலேயே செய்து காட்டுவேன்",
+  "replace": "தெருவே பார்க்கச் செய்து காட்டுவேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "repeated word, not natural Tamil",
+  "find": "தயிர் போல வெள்ளையாக வெள்ளையாக அரைத்தாள்",
+  "replace": "தயிர் போல வெள்ளையாக அரைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'for a good while' is not 'நல்ல நேரம்'",
+  "find": "நல்ல நேரம் அதையே செய்தாள்",
+  "replace": "சிறிது நேரம் அதையே செய்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "duplicated clause added; English has one sentence",
+  "find": "\"அவங்க அந்தக் கிணத்தைத் தோண்டுவதைப் பார்த்தேன் என்று சொல்வாள். அதிலிருந்து உப்பு நீர் வந்தது.",
+  "replace": "\"அதிலிருந்து உப்பு நீர் வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'forge something' means to fake/forge a document, not 'write secretly'",
+  "find": "அவர்கள் எதையாவது கள்ளமாக எழுதுபவர்கள் போலவே தெரியவில்லை",
+  "replace": "அவர்கள் எதையாவது போலியாகச் செய்பவர்கள் போலவே தெரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'They were very much alike' refers to the two leaves, not 'both' of two people; also 'இரண்டும்' is fine but the sentence needs the leaves as subject",
+  "find": "இரண்டும் ஒரே மாதிரி இருந்தன, குறுகலாக, கருத்த நிறத்தில்",
+  "replace": "அவை இரண்டும் ஒரே மாதிரி இருந்தன, குறுகலாக, கருத்த நிறத்தில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'She drew her finger along the edge' — 'கோட்டை இழுத்து' adds a line not in the English; she ran her finger along",
+  "find": "எழுத்து இல்லாத ஓரத்தில் விரலை நீட்டி, கோட்டை இழுத்து, விரலை உயர்த்தினாள்",
+  "replace": "எழுத்து இல்லாத ஓரத்தில் விரலை வைத்து நகர்த்தி, விரலை உயர்த்தினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'She'd put her finger to it, and drawn it along' — 'கோட்டை இழுத்தாள்' again adds a line; and 'still listening to herself explain' means she was still explaining aloud",
+  "find": "விரலை வைத்து, கோட்டை இழுத்தாள்; அதே சமயம் தான் சொல்வதைத் தானே கேட்டுக்கொண்டிருந்தாள்",
+  "replace": "விரலை வைத்து, அதன் மேல் நகர்த்தினாள்; அதே சமயம் தான் விளக்குவதைத் தானே கேட்டுக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'as if she had drawn the line in blood' — 'கிழித்தது' means tore, not drew",
+  "find": "அவள் ரத்தத்தால் கோடு கிழித்தது போல",
+  "replace": "அவள் ரத்தத்தால் கோடு வரைந்தது போல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'old ones' misread as 'old leaves'",
+  "find": "பழைய இலைகள் இப்படித்தான் இருக்கும்",
+  "replace": "பழையவை இப்படித்தான் இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'let her' (allow her to speak) turned into 'let her escape'",
+  "find": "அவர் அவளைத் தப்பிக்க விடப் போகிறார்.",
+  "replace": "அவர் அவளைப் பேச விடப் போகிறார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'trying to let her' mistranslated as 'trying to let her go'",
+  "find": "அவர் அவளை விடவே முயற்சித்துக்கொண்டிருந்தார் என்று அவள் நினைத்தாள்.",
+  "replace": "அவர் அவளைப் பேசவே விட்டுக்கொண்டிருந்தார் என்று அவள் நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'All to the house of' misread as 'entirely to so-and-so's house'",
+  "find": "*முழுவதும் இன்னாருடைய வீட்டுக்கே*",
+  "replace": "*எல்லாம் இன்னாருடைய வீட்டுக்கே*",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'he'd seen to that' means he had made sure of it, not that he was watching it",
+  "find": "அது பெரிய தொகை ஆகாது என்று அவரே பார்த்துக்கொண்டிருந்தார்",
+  "replace": "அது பெரிய தொகை ஆகாது என்று அவரே கவனம் வைத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'The lane went home' means the people in the lane went off to their homes",
+  "find": "தெரு வீடு வீடாகக் கலைந்தது",
+  "replace": "தெருவில் இருந்தவர்கள் வீடு வீடாகக் கலைந்து போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'it was us or them' means it was either us or them, not 'we are not, then they'",
+  "find": "நாமதான் இல்லைன்னா அவங்க என்றாங்க",
+  "replace": "நாம இல்லைன்னா அவங்கதான் என்றாங்க",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'beans' is அவரை, not 'அவரை' meaning 'him'",
+  "find": "அதில் அவரைப் பயிரிட்டார்கள்",
+  "replace": "அதில் அவரைக் கொடிகளைப் பயிரிட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'running up and down the rows' — the Tamil says she ran between the rows, not up and down them",
+  "find": "வரிசைகளுக்கு நடுவே ஓடியாடுவதைப் பார்க்க முடிந்தது",
+  "replace": "வரிசைகளில் மேலும் கீழுமாக ஓடியாடுவதைப் பார்க்க முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'bundles to look at' — the Tamil says they brought bundles 'to see', dropping 'to look at'",
+  "find": "ஆட்கள் பார்க்க வேண்டும் என்று கட்டுகளைக் கொண்டு வந்தார்கள்",
+  "replace": "ஆட்கள் பார்க்கக் காட்டக் கட்டுகளைக் கொண்டு வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'followed the letters along with her finger' — the Tamil says she followed the letters one by one, losing 'with her finger'",
+  "find": "விரலை நீட்டி எழுத்துகளை ஒவ்வொன்றாகத் தொடர்ந்து பார்ப்பாள்",
+  "replace": "விரலால் எழுத்துகளை ஒவ்வொன்றாகத் தொடர்ந்து பார்ப்பாள்",
+  "kept": true
+ }
+]

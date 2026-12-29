@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'warm from the kiln' is not 'new heat'; and 'thick' (height) is mistranslated as 'weight' (கனம்)",
+  "find": "அது சூளையிலிருந்து வந்த புது வெப்பத்தோடு இருந்தது",
+  "replace": "அது சூளையிலிருந்து வந்த புது வெப்பத்தில் இன்னும் சூடாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'one thick' means height/thickness, not weight",
+  "find": "அதன் நீளம் நான்கு, அகலம் இரண்டு, கனம் ஒன்று.",
+  "replace": "அதன் நீளம் நான்கு, அகலம் இரண்டு, உயரம் ஒன்று.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'there isn't a step' means no ridge/step between the two bricks, not 'no height'",
+  "find": "எந்த உயரமும் இல்லை.",
+  "replace": "எந்த வித்தியாசமும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'the colour of a knife' — the river is described in the present, and 'நிறத்தில் இருந்தது' reads as past; also 'கத்தியின் நிறம்' is fine, keep tense natural",
+  "find": "ஆறு கத்தியின் நிறத்தில் இருந்தது.",
+  "replace": "ஆறு கத்தியின் நிறத்தில் இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'She likes to look the other way, down her street' — 'மற்ற பக்கம்' is vague; 'down her street' means along her street",
+  "find": "அவள் மற்ற பக்கம், தன் தெருவைப் பார்க்க விரும்பினாள்.",
+  "replace": "அவள் மறுபக்கம் திரும்பி, தன் தெருவை நோக்கிப் பார்க்க விரும்பினாள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a drain in the middle with a cover on it' — 'மூடியோடு' is unclear; 'மூடியுள்ள' is natural",
+  "find": "நடுவில் ஒரு மூடியோடு ஒரு கால்வாய் இருந்தது.",
+  "replace": "நடுவில் மூடியுள்ள ஒரு கால்வாய் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'how you stack a bowl' — 'பானையை' is a pot; a bowl is 'கிண்ணம்'",
+  "find": "பானையை எப்படி அடுக்குவது",
+  "replace": "கிண்ணத்தை எப்படி அடுக்குவது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'one thick' is height, not weight; earlier page already fixed to உயரம்",
+  "find": "அது நீளம் நான்கு, அகலம் இரண்டு, கனம் ஒன்று.",
+  "replace": "அதன் நீளம் நான்கு, அகலம் இரண்டு, உயரம் ஒன்று.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "English present tense turned into past; he comes in the afternoon",
+  "find": "அவன் மதியம் வந்தான், தெற்குத் தெருவழியாக.",
+  "replace": "அவன் மதியம் வருகிறான், தெற்குத் தெருவழியாக.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'loaded with cloth' — the cloth is on the donkey, not that he loaded it",
+  "find": "அவன் கழுதையில் துணி மூட்டைகள் ஏற்றியிருந்தான்.",
+  "replace": "அவன் கழுதையில் துணி மூட்டைகள் ஏற்றப்பட்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "bowls were stacked with the big ones underneath — பானை is a pot, கிண்ணம் is a bowl (as fixed earlier)",
+  "find": "பானைகள் பெரியவை கீழே இருக்கும்படி அடுக்கப்பட்டிருந்தன.",
+  "replace": "கிண்ணங்கள் பெரியவை கீழே இருக்கும்படி அடுக்கப்பட்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "bowl again should be கிண்ணம், consistent with earlier fix",
+  "find": "பானையைக் கீழே வைத்தாள்.",
+  "replace": "கிண்ணத்தைக் கீழே வைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'bowls' should be கிண்ணம், as fixed earlier; பானை is a pot",
+  "find": "பானையை எப்படி அடுக்கணும்",
+  "replace": "கிண்ணத்தை எப்படி அடுக்கணும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'coat' is not மேலாடை (upper garment); use அங்கி",
+  "find": "மேலாடையிலிருந்து ஒரு கயிற்றை எடுத்தான்",
+  "replace": "அங்கியிலிருந்து ஒரு கயிற்றை எடுத்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'பானை' (pot) should be 'கிண்ணம்' to match the earlier fixes for the same pot",
+  "find": "தன் பழுப்புப் பானையைப் பற்றி",
+  "replace": "தன் பழுப்புக் கிண்ணத்தைப் பற்றி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'பக்கத்து பக்கமாக' is not natural Tamil for 'side by side'",
+  "find": "ஒரு கால்வாய் மூடியின் மேல் பக்கத்து பக்கமாக வைத்தார்கள்",
+  "replace": "ஒரு கால்வாய் மூடியின் மேல் அருகருகே வைத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'கனத்தில்' (weight) misreads 'thickness'",
+  "find": "ஒரு இலையின் கனத்தில் நீளமாக இருந்தது",
+  "replace": "ஒரு இலையின் தடிமனில் நீளமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'கேட்டாள்' means 'asked'; here she hears",
+  "find": "பிறகு அவன் சிரிக்கிறான் என்று கேட்டாள்",
+  "replace": "பிறகு அவன் சிரிக்கிறான் என்று கேட்டுக்கொண்டாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong word: 'கிடங்கு' is a warehouse; the story's word is 'கடை' (store)",
+  "find": "கிடங்கைப் பற்றியும் அந்த விரலைப் பற்றியும் சொன்னபோது",
+  "replace": "கடையைப் பற்றியும் அந்த விரலைப் பற்றியும் சொன்னபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong word: 'தெருவழியாக' is a street; the English says the south road",
+  "find": "அவன் காலையில் போனான், தெற்குத் தெருவழியாக.",
+  "replace": "அவன் காலையில் போனான், தெற்குச் சாலை வழியாக.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'அது அப்படியே சரியாக இருந்தது' says it was perfect, but he will tell them it was perfect",
+  "find": "அவன் இருபது நாள் வழியில் இருப்பான்; பிறகு முப்பது பேரிடம் அது அப்படியே சரியாக இருந்தது என்று சொல்வான்.",
+  "replace": "அவன் இருபது நாள் வழியில் இருப்பான்; பிறகு முப்பது பேரிடம் அது அப்படியே சரியாக இருந்ததென்று சொல்வான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong word: 'கிடங்கின்' is a warehouse; the story's word is 'கடை'",
+  "find": "கிடங்கின் படிக்கட்டின் அடியில் நின்றாள்.",
+  "replace": "கடையின் படிக்கட்டின் அடியில் நின்றாள்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'argued on' means being argued about / disputed, not 'வாதம் செய்யப்படுவது' (being argued at); also the English is 'what it's like to be argued on' — the Tamil should read naturally",
+  "find": "வாதம் செய்யப்படுவது எப்படி இருக்கும் என்று சொல்கிறேன்.",
+  "replace": "என்னைப் பற்றி வாதம் செய்வது எப்படி இருக்கும் என்று சொல்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'He doesn't press until he's sure' — 'உறுதியாக நம்பினால்' means 'if he believes firmly', wrong meaning; it is 'until he is sure'",
+  "find": "உறுதியாக நம்பினால் மட்டுமே அழுத்துவார்.",
+  "replace": "உறுதியாகத் தெரிந்த பிறகே அழுத்துவார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'people come in out of the noise' — 'சத்தத்திலிருந்து வெளியே வரும்' means coming out of the noise, but they come in from the noise",
+  "find": "சத்தத்திலிருந்து வெளியே வரும் மனிதர்களின்",
+  "replace": "சத்தத்திலிருந்து உள்ளே வரும் மனிதர்களின்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'It finds a place under my ribs and gives it a turn' — 'அதைத் திருப்புகிறது' is ambiguous; the thumb gives a turn there, and 'என் விலாவுக்குக் கீழே' should be 'என் விலாவின் கீழே'",
+  "find": "என் விலாவுக்குக் கீழே ஒரு இடத்தைக் கண்டுபிடித்து அதைத் திருப்புகிறது.",
+  "replace": "என் விலாவின் கீழே ஒரு இடத்தைக் கண்டுபிடித்து அங்கே ஒரு திருப்பு திருப்புகிறது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'They eat their dinner on either side of the same wall' — 'இரு பக்கங்களிலும்' is fine, but 'சாப்பிடுகிறார்கள்' should be 'உணவு சாப்பிடுகிறார்கள்'? No — the real error is 'மகதத்திலிருந்து ஒருவரிடம் வாங்க வருகிறார்கள்' — 'ஒருவரிடம்' is vague; English says people come from Magadha to buy the one and from Bhangala to buy the other",
+  "find": "மகதத்திலிருந்து ஒருவரிடம் வாங்க வருகிறார்கள், பங்காலாவிலிருந்து மற்றவரிடம் வாங்க வருகிறார்கள்.",
+  "replace": "மகதத்திலிருந்து ஒன்றை வாங்க வருகிறார்கள், பங்காலாவிலிருந்து மற்றொன்றை வாங்க வருகிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'how did they come to be doing you' — 'சேர்ந்து' (together) is added; English asks how they came to be making you",
+  "find": "அப்போ அவங்க ரெண்டு பேரும் சேர்ந்து *உன்னை* எப்படிச் செய்ய வந்தாங்க?",
+  "replace": "அப்போ அவங்க ரெண்டு பேரும் *உன்னை* எப்படிச் செய்யத் தொடங்கினாங்க?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'He'd like it to be by both of them, please' — 'இருவரின் கையாலும் ஆக வேண்டும்' is acceptable, but 'அவன் விரும்புகிறான்' should be polite request; more importantly 'காரணம், நான் ராணிக்காக' is incomplete — it means 'I am for the queen'",
+  "find": "காரணம், நான் ராணிக்காக.",
+  "replace": "காரணம், நான் ராணியின் பக்கம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "extra word 'எனக்கு' makes the sentence ungrammatical",
+  "find": "எனக்கு உணர்ந்தேன்.",
+  "replace": "எனக்கு உணர்வு வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'கொஞ்சம் கொஞ்சமாக' means little by little; English is 'a very little'",
+  "find": "கொஞ்சம் கொஞ்சமாக நடுங்கியது",
+  "replace": "மிகக் கொஞ்சமாக நடுங்கியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'sleeping-cloth' is a cloth he sleeps in, not a cloth he wraps around himself",
+  "find": "தூங்கும் துணியைச் சுற்றிக்கொண்டு",
+  "replace": "தூங்கும் துணியைப் போர்த்துக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'stool' left as English word in Tamil letters",
+  "find": "தன் ஸ்டூலை இழுத்துப் போட்டார்",
+  "replace": "தன் முக்காலியை இழுத்துப் போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'warm' turned into 'hot'",
+  "find": "சூடாக இருந்தது",
+  "replace": "வெதுவெதுப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: 'cream' is வெண்ணெய் (butter); the English says 'like cream' (பாலாடை/கிரீம் போல)",
+  "find": "வெண்ணெய் போல மென்மையான பொருள்",
+  "replace": "கிரீம் போல மென்மையான பொருள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: 'burnt rice husk' is எரித்த அரிசித் தோல்; husk is உமி",
+  "find": "கொஞ்சம் எரித்த அரிசித் தோலும்",
+  "replace": "கொஞ்சம் எரித்த அரிசி உமியும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'It was cold' — the clay was cold, not 'it was cold' as a state; also 'went up over my foot' means it covered the foot, not 'crossed over'",
+  "find": "குளிராக இருந்தது. என் காலைத் தாண்டி மேலே வந்தது, முழங்காலைத் தாண்டி மேலே வந்தது.",
+  "replace": "குளிர்ச்சியாக இருந்தது. என் காலை மூடி மேலே வந்தது, முழங்காலை மூடி மேலே வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'He's on the other side of me' — the other side of the statue, not 'my other side'",
+  "find": "என் மறுபக்கத்தில்!",
+  "replace": "என் மறுபுறத்தில்!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'it's got a hum to it, very low' — the bronze has a low hum, not 'a very faint sound'",
+  "find": "அதில் மிக மெல்லிய ஒரு ஓசை.",
+  "replace": "அதில் மிகத் தாழ்ந்த ஒரு முணுமுணுப்பு இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'file it' means to smooth with a file, not 'rub away'",
+  "find": "அவர்கள் எப்போதும் அதைத் தேய்த்து அழிப்பார்கள்.",
+  "replace": "அவர்கள் எப்போதும் அதை ராவியால் தேய்ப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'go over her' means to pass over her, not 'from top to bottom'",
+  "find": "கடைசியில் மணலும் ஒரு சுரண்டியும் கொண்டு அவளை மேலிருந்து கீழே தேய்த்து,",
+  "replace": "கடைசியில் மணலும் ஒரு சுரண்டியும் கொண்டு அவளை மேலே தேய்த்து,",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'very warm' is வெதுவெதுப்பாக, not சூடாக",
+  "find": "மிகவும் சூடாக இருக்கிறது.",
+  "replace": "மிகவும் வெதுவெதுப்பாக இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'the first of me' is the first drop of her, not 'my first drop'",
+  "find": "என் முதல் துளி சொட்டுவதைக் கேட்கிறேன்.",
+  "replace": "என்னிலிருந்து முதல் துளி சொட்டுவதைக் கேட்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'liked it still' means liked it motionless, not 'liked that it was still'",
+  "find": "ஒருவருக்கு அது அசையாமல் இருப்பது பிடித்திருந்தது.",
+  "replace": "ஒருவருக்கு அது அசையாமல் இருப்பதே பிடித்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'If it looks like rain' is a condition, not a question",
+  "find": "மழை வர்ற மாதிரி இருந்தா.",
+  "replace": "மழை வர்ற மாதிரி இருந்தா, அப்போ.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'It doesn't' is 'அது இல்லை' but here it answers 'does it look like rain' — 'மழை வராது'",
+  "find": "\"அது இல்லை\" என்றாரா?",
+  "replace": "\"மழை வராது\" என்றாரா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'pass it' is to pass the message on, not 'carry it'",
+  "find": "நான்தான் அதைக் கடத்த வேண்டும்",
+  "replace": "நான்தான் அதை அடுத்தவருக்குச் சொல்ல வேண்டும்",
+  "kept": true
+ }
+]

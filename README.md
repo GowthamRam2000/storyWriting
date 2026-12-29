@@ -1,152 +1,117 @@
-<div align="center">
+# Tales of Indian Empires
 
-# Tales of Indian Empires — and what building it taught us about benchmarking frontier models
+<img src="docs/assets/hero.png" alt="The home screen: a 3D map of India in 1263 CE with its capitals, above a timeline of empires" width="820">
 
-**An illustrated storybook built with AI, and the accidental benchmark we found inside it.**
+A web app for reading and listening to illustrated historical fiction, in Tamil and English. Readers explore a 3D map of India through time, open a story as a book, or have it read aloud.
 
-<img src="docs/assets/hero.png" alt="Tales of Indian Empires — illustrated stories" width="720">
+This README is about the project and its code: how it started, what changed along the way, how it works now, and how to run it.
 
-</div>
+## How it was developed
 
----
+**July 2026: a writing pipeline.** The first version was an experiment. Could a chain of language models write a story worth reading? A FastAPI backend passed each draft through outlining, writing, editing and scoring, and a simple Next.js site showed the result. The models wrote clean sentences, but the stories shared the same shapes, voices and endings. We began writing code to catch those faults, which became [`story_quality.py`](backend/app/pipeline/story_quality.py).
 
-## Two things at once
+**November 2026: a better reader.** Work moved from generating text to the experience of reading it. The interface was redesigned, and the question-and-answer helper learned which page a reader was on and which language they were using.
 
-This repository is two things, and the second one surprised us more than the first.
+**December 2026: a rebuild.** Three decisions shaped the code that is here now:
 
-1. **A real product.** [Tales of Indian Empires](#the-product) is an illustrated storybook for readers of all ages — historically grounded short stories set in the Chola, Pandya, Maurya, Gupta, Maratha, and two dozen other Indian empires and dynasties. It runs a FastAPI backend behind a Next.js reader, and it is going live as an actual book anyone can read.
+- **The automatic pipeline was removed.** One AI agent now writes, a second one that did not write the text checks it, and nothing is published without a person's approval. The code's job changed from writing to checking.
+- **The site became a place to explore.** A 3D map with a timeline replaced the list of titles, with a flight from the map down into each capital.
+- **Phones got their own design.** Squeezing the desktop layout onto a small screen didn't work, so phones have separate components for exploring, reading and finishing.
 
-2. **An objective benchmark for creative writing** — which we did not set out to build. We set out to write *good* stories. In the attempt we learned that frontier models can't yet do that reliably, that their failures are surprisingly *specific*, and that specificity is exactly what makes long-form creative writing one of the better underused benchmarks for measuring frontier progress. This README is mostly about that.
+**Late December 2026: two languages and a voice.** The newest work added Tamil throughout, narration in both languages, and a listening screen that keeps the words in step with the voice. These parts were built during the Sarvam Year-End Hackathon.
 
-## Built with GPT Sol and GPT Terra
+## How it works
 
-Tales of Indian Empires also became an experiment in **human-directed, multi-agent creative work**. Two specialized GPT collaborators played distinct roles in the curated authoring path:
+```
+                 ┌───────────── Cloud Run ─────────────┐
+Browser ───────► │ Next.js site ─────► FastAPI backend │
+   ▲             └───────────────────────┬─────────────┘
+   │                                     ├─► Firestore       text, accounts, progress
+   │                                     ├─► Cloud Storage   pictures, Tamil text, timings
+   │                                     └─► Sarvam-105B     answers to questions
+   └── recordings, straight from Cloud Storage
+```
 
-- **GPT Sol — story architect and lead writer.** Sol helped turn an empire, occupation, place, and historical constraint into a complete dramatic premise; drafted and repaired long-form prose; and protected character motivation, scene momentum, and earned endings across multiple pages.
-- **GPT Terra — adversarial editor and verifier.** Terra challenged convenient plot turns, continuity gaps, period-breaking language, weak emotional payoffs, repeated AI phrasing, political or religious sensitivity, and illustrations that did not match their scenes.
+Narration and Tamil text are made ahead of time by a script, so no reader ever waits for a model to translate or speak.
 
-They were not asked to agree with each other. Sol's work had to survive Terra's critique, deterministic quality gates, and a final human read before publication. Failed drafts were repaired surgically or rejected rather than published merely because they were fluent.
+### Frontend
 
-This is separate from the retired automatic generation pipeline described below. Sol and Terra were **creative collaborators used during selected agent-authored and editorial batches**, not hidden runtime dependencies. The design, division of responsibility, safeguards, and limitations are documented in **[docs/AI_COLLABORATION.md](docs/AI_COLLABORATION.md)**.
+- **Map:** Three.js with custom shaders. Capitals are modelled by Blender scripts and loaded as small binary files.
+- **Reader:** pages turn by hand on both desktop and phone, with separate components for each.
+- **Listening:** paragraph timings light up the words, and pressing a paragraph jumps the recording to it.
+- **State:** small Zustand stores for the reader, travel between pages, language and theme.
+- **Accessibility:** reduced motion, text size, letter shape and spacing are all supported.
 
----
+The rules behind the interface are in [`frontend/DESIGN.md`](frontend/DESIGN.md).
 
-## The thing we actually found
+### Backend
 
-We started from an earnest place: use the best models available to write children's stories worth keeping. Models are *famous* for prose. This should have been easy.
+- **API:** FastAPI routers for stories, empires, pictures, accounts, progress and questions.
+- **Limits:** [`middleware.py`](backend/app/middleware.py) limits each visitor and counts a story and all its parts once, so opening the audio doesn't cost extra.
+- **Questions:** [`reader_qa.py`](backend/app/routers/reader_qa.py) streams each answer. It works out the script a reader typed in, treats story and reader text as untrusted, and keeps the fixed part of the prompt first so it can be cached.
 
-It was not. The central finding, stated plainly:
+### Sarvam
 
-> **Fluent prose is not storytelling.** Every frontier model writes clean, even beautiful, sentences. Almost none of them can tell a 3,000-word story that holds a single voice, lets a character actually change, builds and releases tension, and ends on something *earned* instead of a moral stapled to the last page.
+| Used for | Model | Code |
+|---|---|---|
+| Narration in Tamil and English | Bulbul v4 Pro | [`narrate_stories.py`](scripts/narrate_stories.py) |
+| Answering readers' questions | Sarvam-105B | [`sarvam_client.py`](backend/app/services/sarvam_client.py) |
+| Tamil translation, proofreading and emotion tags | DeepSeek V4.1 Flash on Sarvam's API | [`narrate_stories.py`](scripts/narrate_stories.py) |
 
-Sentence-level fluency is saturated. It's a solved problem and therefore a *bad* discriminator between models. Story-level craft is not solved — and the gap between the two widens precisely as models get better at the surface. That gap is where the signal is.
+`narrate_stories.py` runs in steps: fetch, prepare, translate, proof, tag, voice, upload. Each one keeps its finished work, so a stopped run carries on where it left off.
 
-### Why this makes a good *objective* benchmark
+### Quality checks
 
-"Good writing is subjective" is the reflexive objection. It's also wrong in the way that matters here, because you don't have to measure *good*. You measure *bad* — and **bad AI writing has a fingerprint**:
+These run without calling a model:
 
-- the **youth-authority-reward** arc: the child teaches the adults, everyone nods, order is restored;
-- **stock idioms** and dead metaphors reached for on autopilot;
-- a **motif echoed** until it's wallpaper ("the light from the doorway," four times);
-- every thread **tied off with a lesson**;
-- **modern therapy-speak** in a ninth-century mouth;
-- the **"it wasn't just X, it was Y"** cadence, over and over;
-- dialogue-tag tics, repeated anchor phrases, over-explanation of its own imagery.
-
-These are *enumerable*. Once you can **name** a tell, you can **count** it — and counting is objective. This repo does exactly that: [`backend/app/pipeline/story_quality.py`](backend/app/pipeline/story_quality.py) is over 700 lines of deterministic detectors, one per failure mode. It is taste, operationalized.
-
-Four properties make this a good benchmark, not just a vibe:
-
-| Property | Why it matters |
+| Script | What it looks for |
 |---|---|
-| **Failure is machine-detectable** | A single glaring tell (`"set the bow down"` ×4) is instantly, automatically disqualifying. |
-| **Success is expensive to fake** | A story with *no* tells **and** a real voice can only come from a model that genuinely has the capability. The asymmetry is the point. |
-| **It can't be gamed or memorized** | There's no test set to leak. Every prompt — an empire, a craft, an age band — is a fresh generation with no answer key to overfit. |
-| **It measures what we care about** | Sustained coherence, restraint, theory of mind, and taste over thousands of tokens — capabilities that matter well beyond fiction, and that code/math evals barely touch. |
+| [`gate_agent_stories.py`](scripts/gate_agent_stories.py) | Length, anachronisms, repeated sentences, reused names |
+| [`check_pack_similarity.py`](scripts/check_pack_similarity.py) | Texts whose vocabulary is too close |
+| [`check_pack_variety.py`](scripts/check_pack_variety.py) | Narrators, voices and endings used too often, caught at the planning stage |
 
-### See it, don't take our word for it
+## What we learned
 
-The [`benchmark/`](benchmark/) directory has real output from that pipeline. Each sample shows the **story**, its **objective scorecard** (recorded at generation time, not added after the fact), and the **specific defects the detectors caught**:
+- **Fluent is not the same as good.** Language models rarely write a bad sentence, but they repeat themselves across a whole collection. That only shows up when you compare many texts at once.
+- **Checks should point, not decide.** Editing a text just to satisfy a script makes it worse. Factual errors block publishing; style findings are only places to reread.
+- **Separate the writer from the reviewer.** An agent checking its own work misses what a fresh reader sees.
+- **Translation needs fixed names.** Without one agreed spelling for each name, a character changes from page to page and the voice says it differently each time.
+- **Do slow work early.** Making the speech, translation, picture depth and 3D models in advance keeps the site quick and its running costs low.
 
-→ **[benchmark/SCORECARD.md](benchmark/SCORECARD.md)**
+## Tech stack
 
-| Story | Empire | QA | Literary | Adversarial | Flags |
-|---|---|---|---|---|---|
-| [The Ink of the Bitter Neem](benchmark/samples/the-ink-of-the-bitter-neem.md) | Pandya | 0.94 | 0.94 | 0.88 | 5 |
-| [The Pearl-Driller's Breath](benchmark/samples/the-pearl-driller-s-breath.md) | Pandya | 0.94 | 0.94 | 0.82 | 12 |
-| [The Copper Charter of Kudamukku](benchmark/samples/the-copper-charter-of-kudamukku.md) | Chola | 0.91 | — | — | 0 |
+| Layer | Built with |
+|---|---|
+| Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, Zustand |
+| Backend | Python 3.14, FastAPI, Pydantic, httpx, structlog |
+| AI | Sarvam Bulbul v4 Pro, Sarvam-105B, DeepSeek V4.1 Flash, Claude, Gemini |
+| Data and accounts | Firestore, Cloud Storage, Firebase Authentication |
+| Hosting | Google Cloud Run |
+| Tooling | uv, Ruff, pytest, ESLint, GitHub Actions |
 
----
+## Run it locally
 
-## How you drag a frontier model up to "publishable"
+You need Python 3.14 with [`uv`](https://docs.astral.sh/uv/), Node.js 22 or later, a Firebase project with Authentication and Firestore, a Cloud Storage bucket, and a [Sarvam API key](https://docs.sarvam.ai). [Firebase setup](docs/FIREBASE_SETUP.md) covers the Google side. A new setup starts with an empty database.
 
-The other half of the finding: it took a **pipeline, not a prompt**. You cannot ask a model for a great story and get one. What worked at the time was a multi-stage, **hybrid multi-model** assembly line, each stage gated by the detectors:
+**1. Settings.** Copy the example and fill in your own values. The website reads its own file, so copy the public lines across.
 
-```
-outline  →  outline-review  →  page-writing  →  story-doctor  →  line-edit
-   →  AI-prose-pass  →  adversarial-repair  →  QA scoring  →  illustration
-```
-
-Different stages ran on different models, because different models are good at different jobs.
-
-**That pipeline was retired in December 2026 and its code is no longer in the tree** (it remains in git history). Stories are now written by one agent, checked by the deterministic gates in `scripts/`, and read cold by a second agent before they are published. The detectors stayed.
-
-The fact that it takes this much scaffolding to lift a frontier model to "children's-book publishable" **is itself the result.**
-
-### Models evaluated so far
-
-Honest about where this stands:
-
-- **Configured and run in the retired pipeline:** `gemini-3.5-flash` (outline / story-writing / QA) and `glm-5.2` (page-writing / doctoring / line-edit / prose-pass / adversarial-repair).
-- **Early, informal, hands-on impressions:** Nemotron 3 Super, Qwen, and DeepSeek were tried during exploration but **not** in controlled A/Bs — treat any comparison as anecdotal for now.
-- **Not yet done:** a rigorous, controlled multi-model run on identical prompts, scored end-to-end by the detectors, producing a real leaderboard. That's the roadmap below — it's gated on **API budget and time**, not on the method. The method is already here.
-
-> ⚠️ This is **not** a finished leaderboard. Model attribution across historical runs is informal. What *is* solid and reproducible is the detector suite. The invitation is to bring compute and make the comparison rigorous.
-
----
-
-## <a name="the-product"></a>The product
-
-Tales of Indian Empires is a working full-stack app, not a demo:
-
-- **Backend** — FastAPI, Sarvam for reader questions, Gemini image models for illustration, Firestore + Cloud Storage for persistence, deployed on Cloud Run.
-- **Frontend** — a Next.js reader with a page-turning book UI, auth, and progress tracking.
-- **Content** — ~25 empires with historically researched fact sheets (`scripts/empire_fact_sheets/`) and a house style codified in [`docs/WRITING_VOICE_GUIDE.md`](docs/WRITING_VOICE_GUIDE.md).
-
-## Repository layout
-
-```
-backend/
-  app/pipeline/        story_quality  ← the detectors
-  app/services/        gemini/imagen/sarvam clients, firestore, storage
-  app/routers/         stories, images, reader_qa
-backend/cloudrun.env.example.yaml   ← deployment settings template
-frontend/              Next.js reader app
-benchmark/             curated real output + objective scorecards   ← start here
-scripts/               story checks, publishing, image tools + per-empire fact sheets
-docs/                  architecture, API spec, writing-voice guide
+```bash
+cp .env.example .env
 ```
 
-## Running it locally
+```bash
+grep '^NEXT_PUBLIC_' .env > frontend/.env.local
+```
 
-### Prerequisites
-
-- Python 3.14 and [`uv`](https://docs.astral.sh/uv/)
-- Node.js 22+
-- A Firebase project with Authentication and Firestore
-- A Google Cloud project with Vertex AI and Cloud Storage enabled
-- Optional provider credentials for the model routes you enable
-
-**Backend** (Python 3.14, [uv](https://docs.astral.sh/uv/)):
+**2. Backend**, at http://localhost:8000
 
 ```bash
 cd backend
 uv sync
-cp cloudrun.env.example.yaml cloudrun.env.yaml   # then fill in your own values
 uv run uvicorn app.main:app --reload
 ```
 
-**Frontend** (Node 22):
+**3. Frontend**, at http://localhost:3000
 
 ```bash
 cd frontend
@@ -154,29 +119,37 @@ npm install
 npm run dev
 ```
 
-Configuration is entirely environment-driven — see [`.env.example`](.env.example) for the full list of keys (Firebase, Vertex/Gemini, GCS, Sarvam). No secret is committed; you supply your own.
+**4. Narration** (optional). This needs `ffmpeg` and paid Sarvam credits. The commands are at the top of [`narrate_stories.py`](scripts/narrate_stories.py).
 
-For a deeper setup and operating guide, see:
+### Checks
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Firebase setup](docs/FIREBASE_SETUP.md)
-- [API specification](docs/API_SPEC.md)
-- [AI collaboration: GPT Sol and Terra](docs/AI_COLLABORATION.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
+GitHub Actions runs these on every pull request.
 
-## Roadmap
+```bash
+cd backend && uv run ruff check app tests && uv run pytest
+```
 
-- [ ] Controlled multi-model benchmark: identical prompts, one variable, detector-scored end to end.
-- [ ] Publish per-model **failure signatures** — the characteristic way each model breaks.
-- [ ] Expand the detector suite and calibrate it against human judgments.
-- [ ] Grow empire coverage and ship the reader.
+```bash
+cd frontend && npm run typecheck && npm run lint && npm run build
+```
 
-## License
+## Code layout
 
-- **Code** is released under the [MIT License](LICENSE).
-- **Creative content is not.** The story text, generated illustrations, and empire artwork in `data/agent_stories/`, `benchmark/`, `frontend/public/`, and the live product are © the author, all rights reserved — see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). The stories are a product; please don't redistribute them. The *method*, detectors included, is yours to use and extend.
+```
+backend/app/routers/      API endpoints
+backend/app/services/     Firestore, storage, Sarvam and Gemini clients
+backend/app/pipeline/     text quality checks
+backend/tests/            backend tests
+frontend/app/             pages
+frontend/components/      map, reader, listening screen and phone layouts
+frontend/stores/          shared state
+frontend/scripts/         3D capitals, covers and picture depth
+scripts/                  checks, publishing and narration
+docs/                     setup, API and design notes
+```
 
-## A note to reviewers
+See also [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md).
 
-If you're here to poke holes: good. The most useful pushback is on the **detectors** — which failure modes are missing, which fire falsely, and whether the scores track your own read of the prose. Open an issue. And if you have the API budget to run the controlled comparison we haven't, that's the contribution this repo most wants.
+## Licence
+
+The code is under the [MIT License](LICENSE). The creative content is not: see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).

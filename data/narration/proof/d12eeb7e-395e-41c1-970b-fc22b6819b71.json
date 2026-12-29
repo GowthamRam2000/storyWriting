@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'I can tell you some of it' is 'I can tell you part of it', not 'I will tell a little in the story'",
+  "find": "அதனால கதையில கொஞ்சம் நான் சொல்றேன், மீதியை நீங்களே முடிவு செஞ்சுக்கோங்க.",
+  "replace": "அதனால அதில் கொஞ்சம் நான் சொல்றேன், மீதியை நீங்களே முடிவு செஞ்சுக்கோங்க.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'gravel' is சரளை, not கற்கழுவாரம் (which is not a word)",
+  "find": "நாங்க வைரத்துக்காகக் கற்கழுவாரம் கழுவுவோம்.",
+  "replace": "நாங்க வைரத்துக்காகச் சரளை கழுவுவோம்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "same wrong word repeated",
+  "find": "ஒரு பருவம் முழுக்கக் கற்கழுவாரம் கழுவினாலும் கல்லைத் தவிர வேற எதுவும் கிடைக்காது.",
+  "replace": "ஒரு பருவம் முழுக்கச் சரளை கழுவினாலும் சரளையைத் தவிர வேற எதுவும் கிடைக்காது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'he liked to be wrong about it' means he liked to cheat on the count, not that he liked making mistakes",
+  "find": "எண்ணிக்கையில தவறு செய்ய அவனுக்குப் பிடிக்கும்.",
+  "replace": "எண்ணிக்கையில அவன் ஏமாத்தறதுக்குப் பிடிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'a sort of tick in my head' is a counting habit, not a throbbing pain",
+  "find": "என் தலையில ஒரு விதமான எண்ணும் துடிப்பு இருந்தது.",
+  "replace": "என் தலையில ஒரு விதமான எண்ணும் பழக்கம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'something looking at me' is a thing, not 'one' (ஒண்ணு)",
+  "find": "அப்போ ஒண்ணு என்னைப் பார்த்துக்கொண்டு இருந்தது.",
+  "replace": "அப்போ ஏதோ ஒண்ணு என்னைப் பார்த்துக்கொண்டு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'I owed him more than when I came' — the Tamil says he had kept more debt, not that he owed more",
+  "find": "வந்தப்போ இருந்ததை விட அப்போ அவனுக்கு அதிகக் கடன் வைத்திருந்தேன்",
+  "replace": "வந்தப்போ இருந்ததை விட அப்போ அவனுக்கு அதிகக் கடன் பட்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'It's too good' means it is too good a stone, not 'it's too much/over the top'",
+  "find": "இது ரொம்ப ஓவரா இருக்கு",
+  "replace": "இது ரொம்ப நல்ல கல்லா இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'sent his servant off to look for a bullock that wasn't lost' — the Tamil says 'to search for the lost bullock', reversing the meaning",
+  "find": "தொலைஞ்சு போன மாட்டைத் தேடிட்டு வரச் சொல்லி வேலையாளை அனுப்பினான்",
+  "replace": "தொலைஞ்சு போகாத மாட்டைத் தேடிட்டு வரச் சொல்லி வேலையாளை அனுப்பினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'set his weights on it, in a row' — the Tamil omits 'on it' (on the cloth)",
+  "find": "எடைகளை பல் வரிசை போல ஒழுங்கா அடுக்கி வைத்தான்",
+  "replace": "எடைகளை அதில பல் வரிசை போல ஒழுங்கா அடுக்கி வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'wouldn't sit' is not 'said she wouldn't sit'",
+  "find": "கங்கம்மா உட்கார மாட்டேன்னு சொன்னாள்.",
+  "replace": "கங்கம்மா உட்காரவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'He let it drop' — 'போட்டான்' means 'put', not 'let it drop'",
+  "find": "அவன் அதைப் போட்டான். தட்டு ஒரு மாதிரி நடுங்கியது.",
+  "replace": "அவன் அதை விட்டான். தட்டு ஒரு மாதிரி நடுங்கியது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'as if that would make a difference' — the Tamil says 'as if he thought it would bring a difference', a clumsy rendering",
+  "find": "அது வேறுபாடு கொண்டு வரும்னு நினைச்சதுபோல ரொம்ப மெதுவா வைத்தான்.",
+  "replace": "அதனால ஏதாவது மாறும்னு நினைச்சதுபோல ரொம்ப மெதுவா வைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'you owe him for the sacking' means the sack (of grain) is owed to him, not that you are indebted to him for the sack",
+  "find": "சாக்குக்கும் அவனுக்கு நீ கடன்பட்டிருக்க",
+  "replace": "அந்தச் சாக்கு அவனுக்கு நீ திருப்பிக் கொடுக்க வேண்டியிருக்கு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'warmed it in my hands' is not 'made it hot'; and 'bedded the stone in that' means the stone was set in the pitch",
+  "find": "அதை கையில வைத்து சூடாக்கினேன். கல் குதிக்காம இருக்க அதில அதைப் பதித்து வைத்தோம்.",
+  "replace": "அதைக் கையில வைத்துக் கொஞ்சம் சூடாக்கினேன். கல் குதிக்காம இருக்க அந்தத் தாரில கல்லைப் பதித்து வைத்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'My eye was better' means my aim was better, not that my eye saw better than his",
+  "find": "என் கண் அவனை விட நல்லா பார்த்தது.",
+  "replace": "என் கை அவனை விட நல்லா குறி வைக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'a tap' is a light blow, not a plate ('தட்டு')",
+  "find": "ஒரு தட்டு மட்டும்.",
+  "replace": "ஒரு லேசான அடி மட்டும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'He'll know that it was broken last night, by somebody who didn't want him to see how big it was' — the Tamil says the opposite: 'he'll know that someone who did not want to see how big it was broke it'",
+  "find": "எவ்வளவு பெரிசுன்னு பார்க்க விரும்பாதவன் உடைச்சிருப்பான்னும் தெரிஞ்சுக்குவான்.",
+  "replace": "அதை எவ்வளவு பெரிசுன்னு அவன் பார்க்கக் கூடாதுன்னு நினைச்சவன்தான் நேத்து ராத்திரி உடைச்சிருப்பான்னும் தெரிஞ்சுக்குவான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'dead part of the night' is the middle of the night, not the middle part of the night in general; 'நடுப்பகுதி' is fine but 'இரவின் நடுப்பகுதி' reads as a part of the night rather than the dead of night — acceptable, leave; instead fix 'அழைச்சுக்கிட்டுப் போனாள்' → 'கூட்டிக்கிட்டுப் போனாள்' (she took us down, not invited us)",
+  "find": "அவள் எங்களைத் தண்ணீருக்கு அழைச்சுக்கிட்டுப் போனாள்",
+  "replace": "அவள் எங்களைத் தண்ணீருக்குக் கூட்டிக்கிட்டுப் போனாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'against the sky' means silhouetted against the sky, not 'facing the sky'",
+  "find": "வானத்துக்கு எதிரா அதைக் கொஞ்சம் பார்க்க முடிஞ்சது",
+  "replace": "வானத்தின் பின்னணியில அதைக் கொஞ்சம் பார்க்க முடிஞ்சது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'wrap a thing like that in pitch' — 'தார்' is tar/pitch, but 'தாரில சுத்தி' is not natural; also 'what I owed for the sacking' is the debt for the sack, not 'கடன்பட்டிருக்கேன்' alone",
+  "find": "அப்படிப்பட்ட ஒண்ணை தாரில சுத்தி, முடியில கட்டி வைக்கலாம்னு நினைச்சேன்",
+  "replace": "அப்படிப்பட்ட ஒண்ணைத் தாரில் சுத்தி, முடியில் கட்டி வைக்கலாம்னு நினைச்சேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'what a fool I'd be' — 'இருப்பேன்னு' is fine, but 'என் துண்டை' adds 'my piece' which is not in the English (the thing thrown is the sack/stone); keep 'துண்டு' only if earlier pages used it — replace with 'என் பங்கை'",
+  "find": "நான்தான் என் துண்டை வீசி, அவன் வீசலைன்னா",
+  "replace": "நான்தான் என் பங்கை வீசி, அவன் வீசலைன்னா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'swung back our arms' means drew our arms back, not threw backwards",
+  "find": "மூணுல நாங்க இரண்டு பேரும் கையைப் பின்னாடி வீசி, முடிஞ்ச அளவு வேகமா, நதிக்கு மேல வீசினோம்",
+  "replace": "மூணுல நாங்க இரண்டு பேரும் கையைப் பின்னுக்கு இழுத்து, முடிஞ்ச அளவு வேகமா, நதிக்கு மேல வீசினோம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'I count things' is counting, not counting objects/things; 'பொருட்களை' adds 'objects'",
+  "find": "நான் பொருட்களை எண்ணுவேன்னு சொன்னேன்ல",
+  "replace": "நான் எப்பவும் எண்ணிக்கிட்டே இருப்பேன்னு சொன்னேன்ல",
+  "kept": false
+ }
+]

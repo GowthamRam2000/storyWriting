@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "the English is cut off mid-sentence ('NOT ON THE—'); the Tamil adds 'of that brick' which is not in the English and makes the shout about one brick",
+  "find": "\"அந்தச் செங்கல்லின் மேலே—\" என்று கத்தினார் மொரோ.",
+  "replace": "\"அந்தச் செங்கல்களின் மேலே—\" என்று கத்தினார் மொரோ.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the dog's print is described as signing underneath the cat's print; 'கீழே' is wrong, it should be 'அதன் கீழே'",
+  "find": "கீழே கையெழுத்துப் போட்டது போல.",
+  "replace": "அதன் கீழே கையெழுத்துப் போட்டது போல.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English says she did mean to throw the last one; Tamil says she was about to, losing the 'did mean'",
+  "find": "கடைசி ஒன்றையும் வீசுவதாகத்தான் இருந்தாள்.",
+  "replace": "கடைசி ஒன்றையும் வீசுவதாகத்தான் நினைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "English says she brought a stick and a boy; Tamil says they came together, dropping that Hasha brought them",
+  "find": "குறிகள் உள்ள ஒரு கம்பியும், அந்தக் கம்பியைச் சுமக்க ஒரு பையனும் கூட வந்தார்கள்.",
+  "replace": "குறிகள் உள்ள ஒரு கம்பியையும், அந்தக் கம்பியைச் சுமக்க ஒரு பையனையும் கூட அழைத்து வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "English 'laying and measuring' means laying bricks and measuring; Tamil 'தரை போட்டவங்க' says laying floors",
+  "find": "தரை போட்டவங்க, அளந்தவங்க.",
+  "replace": "செங்கல் போட்டவங்க, அளந்தவங்க.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'no two were the same' mistranslated as 'the two must not be together'",
+  "find": "இரண்டும் ஒன்றாக இருக்கக் கூடாது",
+  "replace": "இரண்டும் ஒன்றுபோல் இருக்கக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'gone purple with it' means purple with the effort of keeping quiet, not 'unable to hold back the silence'",
+  "find": "அமைதியை அடக்க முடியாமல் அவர் முகம் ஊதா நிறமாகிவிட்டது",
+  "replace": "அதை அடக்கி வைத்ததில் அவர் முகம் ஊதா நிறமாகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong number: English says NOT ON THE— (the wall), Tamil says 'on that brick'",
+  "find": "\"அந்தச் செங்கல்லின் மேலே—\" என்று கத்தினார் மொரோ.",
+  "replace": "\"அந்தச் சுவரின் மேலே—\" என்று கத்தினார் மொரோ.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong word: 'களம்' means field/battlefield, not the yard",
+  "find": "அதற்குப் பிறகு களமும் நிரம்பியது.",
+  "replace": "அதற்குப் பிறகு முற்றமும் நிரம்பியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "missing verb: 'பெரிய தட்டையான செருப்புகள்' is a fragment with no verb",
+  "find": "பெரிய தட்டையான செருப்புகள். ஒவ்வொரு அடியிலும்",
+  "replace": "பெரிய தட்டையான செருப்புகளைப் போட்டுக்கொண்டு வந்தான். ஒவ்வொரு அடியிலும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'எப்படிப் போகிறார்கள்' means how they are going, not how they are getting along",
+  "find": "அவர்கள் எப்படிப் போகிறார்கள் என்று கேட்க மட்டுமே வந்திருந்தான்.",
+  "replace": "அவர்கள் எப்படி இருக்கிறார்கள் என்று கேட்க மட்டுமே வந்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'குதிகால்' is the heel of the foot; English 'heel' here is the heel of a shoe",
+  "find": "குளம்பு, குதிகால், கால் விரல், கோழி, முழங்கால்",
+  "replace": "குளம்பு, செருப்புக் குதிகால், கால் விரல், கோழி, முழங்கால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'went along with the stick' means she walked along tapping the clay with the stick, not 'in a line'",
+  "find": "பின்னா குச்சியை வைத்துக்கொண்டு வரிசையாக நடந்தாள்.",
+  "replace": "பின்னா குச்சியை வைத்துக்கொண்டு அதைத் தட்டிக்கொண்டே நடந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'the turning round' is the cat turning round, not 'looking back'",
+  "find": "திரும்பிப் பார்த்ததைச் சொன்னார்.",
+  "replace": "பூனை திரும்பியதைச் சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'what was wrong' means what had gone wrong, not 'what got spoiled'",
+  "find": "என்ன கெட்டுப்போச்சு என்று பார்க்க வாசலுக்கு வந்தார்கள்.",
+  "replace": "என்ன ஆயிற்று என்று பார்க்க வாசலுக்கு வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'new moon' is அமாவாசை (dark moon); the new moon day is பிறை/புதுப்பிறை — but here 'by the new moon' means the new-moon day; the Tamil used is the opposite phase",
+  "find": "அமாவாசைக்குள் அஷாவின் தரை போடப்பட்டது",
+  "replace": "புதுப்பிறைக்குள் அஷாவின் தரை போடப்பட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'Mind the cat' means watch out for the cat (don't step on it), not 'step carefully on the cat'",
+  "find": "\"பூனையைக் கவனமா மிதிக்கணும்\" என்று சொல்வாள்",
+  "replace": "\"பூனையைக் கவனிச்சு மிதிக்கணும்\" என்று சொல்வாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'she wasn't gone for as long as it takes to say so' means she was back almost at once; the Tamil says she did not stay even that long, which is the opposite",
+  "find": "சொல்லும் நேரத்துக்குக்கூட அங்கே நிற்கவில்லை",
+  "replace": "அதைச் சொல்லும் நேரத்துக்குக்கூட அங்கே நிற்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a brick that it liked the feel of' — the Tamil drops 'feel' and says 'a brick it liked'",
+  "find": "தனக்குப் பிடித்த ஒரு செங்கலைக் கண்டுபிடித்தது",
+  "replace": "தொட்டுப் பார்க்கத் தனக்குப் பிடித்த ஒரு செங்கலைக் கண்டுபிடித்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'all four of them' refers to the four feet (in and out), not 'all four were there'",
+  "find": "நான்கும் இருந்தன. ஒவ்வொன்றும் வேறு வேறு.",
+  "replace": "நான்கு கால்களும் இருந்தன. ஒவ்வொன்றும் வேறு வேறு.",
+  "kept": true
+ }
+]

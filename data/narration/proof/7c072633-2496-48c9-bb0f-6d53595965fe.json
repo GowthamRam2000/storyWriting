@@ -1,0 +1,194 @@
+[
+ {
+  "page": 1,
+  "p": 4,
+  "why": "the English says she painted a thick stripe of ash down him; 'வெள்ளைக் கோடு' (white line) is wrong because the ash is grey until it dries",
+  "find": "நெற்றியிலிருந்து கால்வரை அவன் மேல் ஒரு தடிமனான வெள்ளைக் கோடு பூசினாள்",
+  "replace": "நெற்றியிலிருந்து கால்வரை அவன் மேல் ஒரு தடிமனான சாம்பல் கோடு பூசினாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "the ash turns from grey to white, not from red to white",
+  "find": "சாம்பல் சிவப்பிலிருந்து வெள்ளையாக மாறிக்கொண்டிருந்தது",
+  "replace": "சாம்பல் சாம்பல் நிறத்திலிருந்து வெள்ளையாக மாறிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'quarter of the time' mistranslated as 'கால நேரத்தில் நான்கில் ஒரு பங்கில்'",
+  "find": "கால நேரத்தில் நான்கில் ஒரு பங்கில்",
+  "replace": "காலத்தில் நான்கில் ஒரு பங்கில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'under that' (under the roof) mistranslated as 'அந்தக் கூரைக்குக் கீழே'",
+  "find": "அந்தக் கூரைக்குக் கீழே நூறு பேர் இருந்திருப்பாங்க",
+  "replace": "அதுக்குக் கீழே நூறு பேர் இருந்திருப்பாங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'with the heat' mistranslated as 'வெயிலில்' (in the sun)",
+  "find": "வெயிலில் அது வெளியே வந்திருக்கும்",
+  "replace": "வெப்பத்தில் அது வெளியே வந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "English word 'perfect' left in Tamil letters",
+  "find": "அது பர்ஃபெக்டா இருக்குன்னு",
+  "replace": "அது குறையில்லாம இருக்குன்னு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'without counting your uncle's' mistranslated as 'விட்டுட்டு'",
+  "find": "உன் மாமாவோடதை விட்டுட்டு",
+  "replace": "உன் மாமாவோடதைக் கணக்கில் விடாம",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'Take your time' mistranslated as 'நிதானமா செய்'",
+  "find": "நிதானமா செய்",
+  "replace": "அவசரப்படாமப் பாரு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'the only one that she'd ever heard go tup' is misread as 'the only tup she heard'; the sentence loses its meaning",
+  "find": "அவள் கேட்ட ஒரே ஒரு டுப், சாலையிலிருந்தே கேட்டிருக்கக்கூடிய ஒன்று.",
+  "replace": "அவள் டுப் என்று கேட்ட ஒரே ஒன்று, சாலையிலிருந்தே கேட்டிருக்கக்கூடிய ஒன்று.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'from across the yard' means from the other side of the yard, not 'standing across'",
+  "find": "முற்றத்தைக் கடந்து நின்னிருந்து கேட்டா",
+  "replace": "முற்றத்துக்கு அந்தப் பக்கம் இருந்து கேட்டா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 16,
+  "why": "'came away at the knees' means the knees broke off; 'அறுந்தாள்' alone is unclear",
+  "find": "நடனப் பெண் முழங்காலில் அறுந்தாள்.",
+  "replace": "நடனப் பெண்ணின் முழங்கால்கள் அறுந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'what it took out of her' means how much it drained her, not how much went away from her",
+  "find": "அவளிடமிருந்து எவ்வளவு போய்விட்டது என்று தெரிகிறது என்று அவர்கள் சொன்னார்கள்",
+  "replace": "அது அவளை எவ்வளவு களைத்துப் போட்டிருக்கிறது என்று தெரிகிறது என்று அவர்கள் சொன்னார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'he said that he'd be sitting down, for a change' — the stone figure would be sitting, not 'he'",
+  "find": "மாற்றத்துக்கு உட்கார்ந்துகொண்டே இருக்கிற மிருகம் இது என்று சொல்லியிருந்தார்",
+  "replace": "மாற்றத்துக்கு இந்த மிருகம் உட்கார்ந்த நிலையில் இருக்கும் என்று சொல்லியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'rain blowing in on his back' is rain blowing in, not beating on his back",
+  "find": "மழை அவர் முதுகில் அடித்துக்கொண்டிருந்தது",
+  "replace": "மழை அவர் முதுகில் வீசிக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'You go round behind it' means carving around behind the pearl, not going around behind",
+  "find": "பின்னால் சுற்றி, ஒரு துகள் ஒரு துகளாக எடுக்க வேண்டும்",
+  "replace": "அதன் பின்னால் சுற்றி, ஒரு துகள் ஒரு துகளாகச் செதுக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'I haven't got an ear' means she has no ear for it, not that she has no ears",
+  "find": "எனக்குக் காதே இல்லை!",
+  "replace": "எனக்குக் காது கேட்காது!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'he had bandages on his fingers' — the dancer, not the pillar",
+  "find": "அவன் விரல்ல கட்டு போட்டிருந்தான்",
+  "replace": "அவன் விரல்களில் கட்டு போட்டிருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'say it to this one' refers to the other ear, not 'this ear'",
+  "find": "இப்ப இந்தக் காதுல சொல்லு",
+  "replace": "இப்ப இந்தப் பக்கத்துல சொல்லு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'This side's going' means his hearing on that side is going, not 'this side is going and coming'",
+  "find": "இந்தப் பக்கம் போயிட்டு வருது.",
+  "replace": "இந்தப் பக்கம் காது போயிட்டு வருது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'apprentices' is not 'servants'; and 'I put my good side to it' means he turned his good ear towards it",
+  "find": "நான் வேலைக்காரப் பசங்களைப் பார்ப்பேன். அவங்க சந்தோஷமா இருந்தா நான் தலையாட்டுவேன். வியாழக்கிழமை அந்த மிருகத்தைத் தட்டிப் பார்த்தேன். நல்ல காதை அதுக்கு நேரா வைத்தேன்.",
+  "replace": "நான் பயிற்சி வேலைக்காரப் பசங்களைப் பார்ப்பேன். அவங்க சந்தோஷமா இருந்தா நான் தலையாட்டுவேன். வியாழக்கிழமை அந்த மிருகத்தைத் தட்டிப் பார்த்தேன். நல்ல காதை அதுக்கு நேரா வைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I've got her. She can do it' — 'her' is the ear, not a person",
+  "find": "எனக்கு அவ இருக்கா. அவ செய்வா.",
+  "replace": "எனக்கு அது இருக்கு. அது கேக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'with the bandages' — the bandages are part of what she told him, not 'up to the bandage'",
+  "find": "கட்டு வரை எல்லாவற்றையும் சொன்னாள்.",
+  "replace": "கட்டுகள் வரை எல்லாவற்றையும் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'nine yards' is nine courtyards, not nine 'muttram' as a measure; and 'tapped their own' means their own pillar",
+  "find": "ஒன்பது முற்றம் இருக்கு",
+  "replace": "ஒன்பது முற்றங்கள் இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'something gave' means something loosened/gave way, not 'something left'",
+  "find": "ஒரு தட்டு தட்டினார். ஏதோ விட்டது.",
+  "replace": "ஒரு தட்டு தட்டினார். ஏதோ தளர்ந்தது.",
+  "kept": true
+ }
+]

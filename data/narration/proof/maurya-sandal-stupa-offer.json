@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'went into it' means the offering went into the stupa, not 'went into itself'",
+  "find": "யார் எதைக் கொடுத்தாலும் அது அதற்குள்ளேயே போய்ச் சேர்ந்தது",
+  "replace": "யார் எதைக் கொடுத்தாலும் அது அந்த ஸ்தூபிக்குள்ளேயே போய்ச் சேர்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'turned to paste' is a paste, not specifically white paste",
+  "find": "அது வெள்ளைக் குழம்பாக மாறும் வரை",
+  "replace": "அது குழம்பாக மாறும் வரை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong word: 'sleeve' is கை, not கையுறை (glove)",
+  "find": "தன் கையுறையில் வைத்துக்கொண்டான்",
+  "replace": "தன் கையில் வைத்துக்கொண்டான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'எல்லாருக்கும் தெரியும், யாராவது அதை வாங்குவார்கள் என்று' is ungrammatical and misses 'somebody who'd buy it'; also 'கட்டைவிரல் நகம்' should be 'கட்டைவிரல் நகம் அளவு' — fine — but the sentence needs a person who knows a buyer",
+  "find": "சந்தையில் எல்லாருக்கும் தெரியும், யாராவது அதை வாங்குவார்கள் என்று.",
+  "replace": "சந்தையில் எல்லாருக்கும் அதை வாங்குகிற ஒருவன் தெரிந்திருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'கையுறை' means glove; the English is 'sleeve' (கை சட்டை/சட்டைக் கை)",
+  "find": "கையைக் கையுறைக்குள் விட்டு ஒரு காசை எடுத்தான்.",
+  "replace": "கையைச் சட்டைக் கைக்குள் விட்டு ஒரு காசை எடுத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong word: 'sleeve' is சட்டைக் கை, not கையுறை (glove); earlier pages already fixed this",
+  "find": "நீங்க அதை உங்க கையுறைக்குள்ளே போட்டுக்கிறீங்க!",
+  "replace": "நீங்க அதை உங்க சட்டைக் கைக்குள்ளே போட்டுக்கிறீங்க!",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong word: 'sleeve' is சட்டைக் கை, not கையுறை (glove)",
+  "find": "கையுறைக்குள்ளே, கேட்டீர்களா?",
+  "replace": "சட்டைக் கைக்குள்ளே, கேட்டீர்களா?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'kneel' is முழங்காலில் அமர்ந்திருக்க வேண்டும், not நின்றிருக்க வேண்டும் (standing)",
+  "find": "அதைச் செய்ய முழங்காலில் நின்றிருக்க வேண்டும்",
+  "replace": "அதைச் செய்ய முழங்காலில் அமர்ந்திருக்க வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'climb up and sit on the top' is a literal rendering; the English idiom means something absurdly impossible, and 'உச்சியில்' is unclear",
+  "find": "மேலே ஏறி உச்சியில் உட்காரச் சொன்னது போல என்னைப் பார்த்தார்",
+  "replace": "மேலே ஏறி மரத்தின் உச்சியில் உட்காரச் சொன்னது போல என்னைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'have their names read' means their names will be read out, not that they will hear them",
+  "find": "தங்கள் பெயர்களைக் கேட்பார்கள்.",
+  "replace": "தங்கள் பெயர்களைக் கேட்க வைப்பார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'sat down with it all round her' — she sat with her dress spread around her, not the glare",
+  "find": "வெயிலில் அதைச் சுற்றி விரித்துக்கொண்டு உட்கார்ந்தாள்.",
+  "replace": "உடையைச் சுற்றிலும் விரித்துக்கொண்டு வெயிலில் உட்கார்ந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'out of his sleeve' — earlier pages fixed கையுறை to சட்டைக் கை",
+  "find": "அவன் கையுறையிலிருந்து ஒரு பொருளை எடுத்து",
+  "replace": "அவன் சட்டைக் கையிலிருந்து ஒரு பொருளை எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'with clean cloth' means wearing clean clothes, not carrying cloth",
+  "find": "மூன்று மகன்களையும் தூய்மையான துணியுடன் கூட்டி வந்திருந்தான்",
+  "replace": "மூன்று மகன்களையும் தூய்மையான உடையுடன் கூட்டி வந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'Vasavas were in front' — the family, not the man alone",
+  "find": "வாசவர்கள் முன்னால் நின்றார்கள்.",
+  "replace": "வாசவர் குடும்பத்தார் முன்னால் நின்றார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'bricks and lime, then sandalwood' — the list of names went by like water; 'செங்கற்கள்' is fine but 'தண்ணீர் போல ஓடியது' needs its subject clear",
+  "find": "செங்கற்கள், சுண்ணாம்பு, பிறகு சந்தனம். தண்ணீர் போல ஓடியது.",
+  "replace": "செங்கற்கள், சுண்ணாம்பு, பிறகு சந்தனம். பெயர்கள் தண்ணீர் போல ஓடின.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'looked at the ground, and was pleased' — 'மனம் நிறைந்தான்' is acceptable but 'மகிழ்ந்தான்' is the plain sense",
+  "find": "குண்டான ஆள் தரையைப் பார்த்தான். மனம் நிறைந்தான்.",
+  "replace": "குண்டான ஆள் தரையைப் பார்த்தான். மகிழ்ந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'for her' means on her behalf; 'அவன் சார்பாக' wrongly makes it a man",
+  "find": "அவன் சார்பாக அவர் அதைச் சொல்லப் போவதில்லை.",
+  "replace": "அவள் சார்பாக அவர் அதைச் சொல்லப் போவதில்லை.",
+  "kept": true
+ }
+]

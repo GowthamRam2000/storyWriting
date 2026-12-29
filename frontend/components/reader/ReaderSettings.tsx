@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, type ReactNode, type RefObject } from "react";
+import { LanguageButton } from "@/components/layout/LanguageButton";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { BookGlyph, ScrollGlyph } from "@/components/icons/Glyphs";
@@ -27,6 +28,7 @@ import {
   TYPEFACE_LABEL,
   faceClass,
 } from "@/components/reader/readerTheme";
+import { useSay } from "@/stores/languageStore";
 
 interface ReaderSettingsProps {
   theme: Theme;
@@ -67,6 +69,7 @@ export function ReaderSettings({
   onClose,
   triggerRef,
 }: ReaderSettingsProps) {
+  const say = useSay();
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -96,7 +99,7 @@ export function ReaderSettings({
     <motion.div
       ref={ref}
       role="dialog"
-      aria-label="Reading settings"
+      aria-label={say("Reading settings")}
       tabIndex={-1}
       initial={{ opacity: 0, y: -6 }}
       animate={{ opacity: 1, y: 0 }}
@@ -112,23 +115,27 @@ export function ReaderSettings({
       {/* Stays in view while the controls scroll beneath it. */}
       <div className={cn("sticky top-0 z-10 grid h-28 place-items-center overflow-hidden border-b border-tint/15 px-5 text-center phone:hidden [@media(max-height:520px)]:h-20", t.page, t.text)} aria-hidden>
         <p className={cn(faceClass(prefs), FONT_SIZE_CLASS[prefs.fontSize], LINE_HEIGHT_CLASS[prefs.lineHeight])}>
-          The river bent here, and the road bent with it.
+          {say("The river bent here, and the road bent with it.")}
         </p>
       </div>
 
       <div className="space-y-6 p-4 sm:p-5">
-        <div role="group" aria-label="Text size">
-          <Legend>Text size</Legend>
+        <div className="flex items-center justify-between gap-4">
+          <Legend>{say("Language")}</Legend>
+          <LanguageButton className="border border-tint/20 px-5" />
+        </div>
+        <div role="group" aria-label={say("Text size")}>
+          <Legend>{say("Text size")}</Legend>
           <div className="flex items-center gap-2 rounded-[var(--radius-control)] bg-tint/[0.06] p-1">
-            <SizeButton label="Smaller text" disabled={size <= 0} onClick={() => setPrefs({ fontSize: FONT_SIZES[size - 1] })} glyph="text-[1rem]" />
+            <SizeButton label={say("Smaller text")} disabled={size <= 0} onClick={() => setPrefs({ fontSize: FONT_SIZES[size - 1] })} glyph="text-[1rem]" />
             <p className="flex-1 text-center text-[0.95rem] font-semibold" aria-live="polite">
-              {FONT_SIZE_LABEL[prefs.fontSize]}
+              {say(FONT_SIZE_LABEL[prefs.fontSize])}
             </p>
-            <SizeButton label="Larger text" disabled={size >= FONT_SIZES.length - 1} onClick={() => setPrefs({ fontSize: FONT_SIZES[size + 1] })} glyph="text-[1.6rem]" />
+            <SizeButton label={say("Larger text")} disabled={size >= FONT_SIZES.length - 1} onClick={() => setPrefs({ fontSize: FONT_SIZES[size + 1] })} glyph="text-[1.6rem]" />
           </div>
         </div>
         <Segmented
-          legend="Letter shapes"
+          legend={say("Letter shapes")}
           value={prefs.typeface}
           options={["book", "clear", "wide"] as Typeface[]}
           onChange={(typeface) => setPrefs({ typeface })}
@@ -138,26 +145,26 @@ export function ReaderSettings({
               <span className={cn("text-[1.35rem] leading-none", TYPEFACE_CLASS[value])} aria-hidden>
                 Aagl
               </span>
-              {TYPEFACE_LABEL[value]}
+              {say(TYPEFACE_LABEL[value])}
             </>
           )}
         />
         <Segmented
-          legend="Letter and word spacing"
+          legend={say("Letter and word spacing")}
           value={prefs.letterSpacing}
           options={["normal", "wide", "wider"] as LetterSpacing[]}
           onChange={(letterSpacing) => setPrefs({ letterSpacing })}
-          render={(value) => LETTER_SPACING_LABEL[value]}
+          render={(value) => say(LETTER_SPACING_LABEL[value])}
         />
         <Segmented
-          legend="Line spacing"
+          legend={say("Line spacing")}
           value={prefs.lineHeight}
           options={["compact", "normal", "comfortable", "loose"] as LineHeight[]}
           onChange={(lineHeight) => setPrefs({ lineHeight })}
-          render={(value) => LINE_HEIGHT_LABEL[value]}
+          render={(value) => say(LINE_HEIGHT_LABEL[value])}
         />
         <Segmented
-          legend="Page colour"
+          legend={say("Page colour")}
           value={theme}
           options={THEMES}
           onChange={setTheme}
@@ -171,13 +178,13 @@ export function ReaderSettings({
               >
                 A
               </span>
-              {READER_THEMES[value].label}
+              {say(READER_THEMES[value].label)}
             </>
           )}
         />
         {hasVoice ? (
           <Segmented
-            legend="Reading voice speed"
+            legend={say("Reading voice speed")}
             value={String(aids.voiceRate)}
             options={VOICE_RATES.map((r) => r.id)}
             onChange={(id) => setPrefs({ voiceRate: Number(id) })}
@@ -186,21 +193,21 @@ export function ReaderSettings({
         ) : null}
         <div className="space-y-1">
           <Toggle
-            label="Line guide"
-            hint="Dims the page except the lines you are on."
+            label={say("Line guide")}
+            hint={say("Dims the page except the lines you are on.")}
             checked={aids.guide}
             onChange={(guide) => setPrefs({ guide })}
           />
           <Toggle
-            label="Keep pages still"
-            hint="No turning leaves or moving light."
+            label={say("Keep pages still")}
+            hint={say("No turning leaves or moving light.")}
             checked={aids.still}
             onChange={(still) => setPrefs({ still })}
           />
           {layout === "book" ? (
             <Toggle
-              label="Page sounds"
-              hint="A soft rustle when you pull a page over."
+              label={say("Page sounds")}
+              hint={say("A soft rustle when you pull a page over.")}
               checked={aids.pageSound}
               onChange={(pageSound) => setPrefs({ pageSound })}
             />
@@ -208,7 +215,7 @@ export function ReaderSettings({
         </div>
         {layout ? (
           <Segmented
-            legend="Pages"
+            legend={say("Pages")}
             value={layout}
             options={["book", "scroll"] as Layout[]}
             onChange={setLayout}
@@ -216,7 +223,7 @@ export function ReaderSettings({
             render={(value) => (
               <>
                 {value === "book" ? <BookGlyph className="size-6" /> : <ScrollGlyph className="size-6" />}
-                {value === "book" ? "Open book" : "Scrolling page"}
+                {value === "book" ? say("Open book") : say("Scrolling page")}
               </>
             )}
           />

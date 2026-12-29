@@ -1,0 +1,154 @@
+[
+ {
+  "page": 1,
+  "p": 12,
+  "why": "cousin is not younger sister",
+  "find": "எல்லியின் தங்கை பேச்சிதான்",
+  "replace": "எல்லியின் ஒன்றுவிட்ட சகோதரி பேச்சிதான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'asked if they'd like to pay' is not 'wanted to pay'; also 'five coins' should be 'the five coins'",
+  "find": "அந்த ஐந்தையும் அவர்களே கட்ட விரும்புகிறார்களா என்று கேட்டார்கள்.",
+  "replace": "அந்த ஐந்து காசையும் அவர்களே கட்ட விரும்புகிறார்களா என்று கேட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong animal: gulls are கடற்காக்கைகள், not காக்கைகள்",
+  "find": "காக்கைகளைத் தொடர்ந்து ஒரு வெள்ளாடு மேலே ஏறியது.",
+  "replace": "கடற்காக்கைகளைத் தொடர்ந்து ஒரு வெள்ளாடு மேலே ஏறியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'pull it down' is not 'break it'; also 'pull it down' is the action of pulling the heap down",
+  "find": "ஒரே நேரத்தில் அவற்றை உடைக்கத் தொடங்கினார்கள்",
+  "replace": "ஒரே நேரத்தில் அதை இழுத்துக் கீழே கொண்டு வரத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'dug out' means dug out from under the heap, not 'dug out' of the ground; 'வெளியே தோண்டி எடுக்க' is unclear",
+  "find": "வெளியே தோண்டி எடுக்க வேண்டியிருக்கும்",
+  "replace": "அதிலிருந்து தோண்டி எடுக்க வேண்டியிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'they'd never have believed' is past unreal, not 'they would never have thought'",
+  "find": "அவர்கள் நினைத்திருக்கவே மாட்டார்கள்",
+  "replace": "அவர்கள் நம்பியிருக்கவே மாட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'leaning on the wood' is the tide pressing against the wood, not the tide leaning",
+  "find": "மரத்தின் மேல் அது சாய்ந்து நிற்பது கேட்டது",
+  "replace": "மரத்தில் அது சாய்ந்து அழுத்துவது கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'along the wall' is the sea wall, not 'கரையோரம்' (shore); and 'They were white' refers to the village/people, so 'அவர்கள்' is fine but the wall is missed",
+  "find": "ஊர் முழுவதும் கரையோரம் நின்றுகொண்டிருந்தது.",
+  "replace": "ஊர் முழுவதும் கடற்கரைச் சுவரோரம் நின்றுகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'flats' are the flat ground/mudflats, not 'உப்பங்கழிகள்' (backwaters)",
+  "find": "தண்ணீர் உப்பங்கழிகளின் மேல் வெளியேறிக்கொண்டிருந்தது.",
+  "replace": "தண்ணீர் சமதரையின் மேல் வழிந்தோடிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "grammar: 'அவை நல்ல குவியல்கள். குவியல் இருக்க வேண்டிய அளவுதான் இருந்தன' — number mismatch and awkward",
+  "find": "அவை நல்ல குவியல்கள். குவியல் இருக்க வேண்டிய அளவுதான் இருந்தன.",
+  "replace": "அவை நல்ல குவியல்கள். ஒரு குவியல் இருக்க வேண்டிய அளவுதான் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'cutting the last notch' — she is cutting/making the last notch, not 'போட்டுக்கொண்டிருந்தாள்' alone; 'கீறலைப் போடுதல்' is acceptable but 'வெட்டிக்கொண்டிருந்தாள்' is closer",
+  "find": "கடைசிக் கீறலைப் போட்டுக்கொண்டிருந்தாள்.",
+  "replace": "கடைசிக் கீறலை வெட்டிக்கொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'It took them until noon to find it' — 'it' is the money/coin; 'அதைக் கண்டுபிடிக்க' is vague but acceptable; 'அதற்கு இரண்டு காளைகள் செலவானது' should be 'இரண்டு காளைகள் இழந்தார்கள்/செலவழிந்தன' — 'செலவானது' is odd for bullocks",
+  "find": "அதற்கு இரண்டு காளைகள் செலவானது.",
+  "replace": "அதற்கு இரண்டு காளைகளை இழந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'And that one' — he points to a heap, so 'இதுவும்' (also this) is wrong; should be 'அதுவும்' or 'இந்தக் குவியலும்'",
+  "find": "\"இதுவும்,\" என்றார் மதிப்பீட்டாளர்.",
+  "replace": "\"அதுவும்,\" என்றார் மதிப்பீட்டாளர்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'He'd got one foot over the side when he stopped' — he had put one foot over the side and then stopped; 'வைத்தபோது அவர் நின்றார்' is awkward and misses 'over the side'",
+  "find": "ஒரு காலைப் படகின் பக்கத்தின் மேல் வைத்தபோது அவர் நின்றார்.",
+  "replace": "ஒரு காலைப் படகின் பக்கவாட்டில் வைத்தபோது அவர் நின்றார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "wrong meaning: 'he put away his leaf' — 'ஓலை' is the palm-leaf; 'எடுத்து வைத்தார்' means 'took and kept', but 'put away' is 'ஒதுக்கி வைத்தார்' — minor; more important: 'ஆனால்' (but) is added, not in English",
+  "find": "தன் ஓலையை எடுத்து வைத்தார். ஆனால் அவர் வெகு தூரம் போனபிறகு,",
+  "replace": "தன் ஓலையை எடுத்து வைத்தார். அவர் வெகு தூரம் போனபிறகு,",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'the pan next to the gate' is a salt pan, not a backwater; 'உப்பங்கழி' means backwater",
+  "find": "கதவுக்குப் பக்கத்தில் அவனுடைய உப்பங்கழி இருந்தது.",
+  "replace": "வாசலுக்குப் பக்கத்தில் அவனுடைய உப்பங்களம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'not a hundred and fifty of you' means even for one person it's not enough, let alone 150; the Tamil says 'don't even mention 150 people'",
+  "find": "நூற்று ஐம்பது பேரா என்றால் சொல்லவே வேண்டாம்.",
+  "replace": "நூற்று ஐம்பது பேர் சாப்பிடுவதைப் பற்றிச் சொல்லவே வேண்டாம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'putting an edge on a heap' means shaping the edge of the heap, not smoothing it",
+  "find": "ஒரு குவியலுக்கு விளிம்பு சீராக்குவார்.",
+  "replace": "ஒரு குவியலின் விளிம்பைச் சீராக்குவார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'if there'd only been a spoonful to each' means even with a spoonful per heap they'd make forty; the Tamil says 'for each person'",
+  "find": "ஒவ்வொருவருக்கும் ஒரு கரண்டி மட்டுமே இருந்திருந்தாலும் நாற்பது செய்திருப்பார்கள்.",
+  "replace": "ஒவ்வொரு குவியலுக்கும் ஒரு கரண்டி மட்டுமே இருந்திருந்தாலும் நாற்பது செய்திருப்பார்கள்.",
+  "kept": false
+ }
+]

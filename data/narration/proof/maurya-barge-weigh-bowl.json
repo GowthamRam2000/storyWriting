@@ -1,0 +1,50 @@
+[
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'let her have it' means he allowed her to keep the book, not that he kept her",
+  "find": "அதனால் அவளையே வைத்துக்கொண்டார்",
+  "replace": "அதனால் அவளிடமே அதை விட்டுவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 19,
+  "why": "wrong word: 'stool' is 'ஸ்டூல்', not 'ஸ்தூலம்' (which means gross/physical)",
+  "find": "துலா அவளுக்கு ஸ்தூலத்தைக் கொடுத்தாள்",
+  "replace": "துலா அவளுக்கு ஸ்டூலைக் கொடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'He is told' is passive; the Tamil says 'he was told', which is fine, but 'மூட்டைகளோடு போய்விட்டது' loses 'was lost with all sacks' — the boat went with the sacks, not the sacks went. Also 'எதிர்க் கரை' is fine. Leave.",
+  "find": "இரவில் வளைவில் படகு மோதியது, மூட்டைகளோடு போய்விட்டது",
+  "replace": "இரவில் வளைவில் படகு மோதி, மூட்டைகளோடு போய்விட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "English 'Barly' (misspelling of barley) left untranslated; the Tamil should give the grain name",
+  "find": "பார்லி, நூற்று ஆறு மூட்டை",
+  "replace": "பார்லி, பார்லி, நூற்று ஆறு மூட்டை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "the English says 'she wiped it, and gave it to him' — the Tamil drops 'gave it to him'",
+  "find": "அவள் அதைத் துடைத்துக் கொடுத்தாள்.",
+  "replace": "அவள் அதைத் துடைத்து அவரிடம் கொடுத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'it was about as far as from here to the wall' means the distance was short; the Tamil reads as a plain statement of distance",
+  "find": "இங்கிருந்து சுவர் வரைக்கும் தான் தூரம்.",
+  "replace": "இங்கிருந்து சுவர் வரைக்கும் உள்ள தூரம் தான்.",
+  "kept": true
+ }
+]

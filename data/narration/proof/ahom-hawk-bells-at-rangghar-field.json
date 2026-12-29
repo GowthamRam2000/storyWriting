@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong name: Bikram is written as Vikram",
+  "find": "அவனை விக்ரம் என்று அழைக்கிறார்கள்",
+  "replace": "அவனை பிக்ரம் என்று அழைக்கிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'warm' is not 'hot'",
+  "find": "எப்போதும் சூடாகவே இருப்பான்",
+  "replace": "எப்போதும் வெதுவெதுப்பாகவே இருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "warm air is வெதுவெதுப்பான காற்று, not சூடான காற்று (burning hot)",
+  "find": "சூடான காற்று இருந்தது",
+  "replace": "வெதுவெதுப்பான காற்று இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'the longest feather but one' means second longest, not 'all but one'",
+  "find": "அது நீளமான இறகுகளில் ஒன்றைத் தவிர மிக நீளமானது.",
+  "replace": "அது நீளமான இறகுகளில் இரண்டாவது நீளமானது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'held it against mine' means compared it with my feather, not held it in front of it",
+  "find": "என் இறகுக்கு எதிரே வைத்துப் பார்த்தான்",
+  "replace": "என் இறகோடு ஒப்பிட்டுப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'the stump of my feather' is the remaining base of the feather, not 'அடி'",
+  "find": "அதன் ஒரு பாதி என் இறகின் அடிக்குள் போனது, மறு பாதி அவளுடைய இறகின் அடிக்குள் போனது.",
+  "replace": "அதன் ஒரு பாதி என் இறகின் மீதியுள்ள தண்டுக்குள் போனது, மறு பாதி அவளுடைய இறகின் மீதியுள்ள தண்டுக்குள் போனது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'in a bad temper' is about the herons' mood, not 'hard-hearted'",
+  "find": "மூன்று கொக்குகள் இருந்தன, மனம் கடுமையாக.",
+  "replace": "மூன்று கொக்குகள் இருந்தன, மனம் கடுத்து.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'I shook myself' is the bird shaking its body, not 'shaking off the body'",
+  "find": "நான் உடலை உதிரி, கால்களைச் சேர்த்துக்கொண்டேன்.",
+  "replace": "நான் உடலை உதறி, கால்களைச் சேர்த்துக்கொண்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "missing 'with the field perch' — the boy was walking behind with it",
+  "find": "அவன் பின்னால் வயல் கம்பத்துடன் நடந்து வந்துகொண்டிருந்தான்.",
+  "replace": "அவன் வயல் கம்பத்துடன் பின்னால் நடந்து வந்துகொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'ten strokes' heard across the yard; 'என்று கேட்டேன்' makes it sound like he asked",
+  "find": "முற்றத்தில் பத்து அடிகள் என்று கேட்டேன்.",
+  "replace": "முற்றத்தின் குறுக்கே பத்து அடிகள் விழுவதைக் கேட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He did not say that I was his' — the boy did not claim the hawk as his own",
+  "find": "நான் அவனுடையவள் என்று சொல்லவில்லை.",
+  "replace": "நான் அவனுக்குச் சொந்தம் என்று சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'crack in the wall' is விரிசல், not வெடிப்பு",
+  "find": "சுவரின் வெடிப்புக்கு எதிரே அதை உயர்த்திப் பிடித்து அப்படியே நின்றான்.",
+  "replace": "சுவரின் விரிசலுக்கு எதிரே அதை உயர்த்திப் பிடித்து அப்படியே நின்றான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'I do not think that it is an oversight' means he does not believe it is a mistake, but the Tamil says 'I do not think it is negligence' — the negation is attached to the wrong idea",
+  "find": "அது அலட்சியம் என்று நான் நினைக்கவில்லை.",
+  "replace": "அது தவறுதலாக நடப்பது என்று நான் நினைக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'set the basket down against it' means he set it down leaning against the door, not 'on the door'",
+  "find": "கூடையைக் கதவின் மீது சாய்த்து வைத்தான்",
+  "replace": "கூடையைக் கதவில் சாய்த்து வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'It is the end that is next to the wall' refers to the end of the perch, not 'that side'",
+  "find": "சுவருக்கு அடுத்த பக்கம் அது.",
+  "replace": "சுவருக்கு அடுத்த முனை அது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'he believes that he knows what it means to me' — the Tamil says he thinks he knows what it means, dropping 'to me'",
+  "find": "அது எனக்கு என்ன பொருள் என்று தனக்குத் தெரியும் என்று நினைக்கிறான்.",
+  "replace": "அது எனக்கு என்ன பொருள் என்று தனக்குத் தெரியும் என்று அவன் நம்புகிறான்.",
+  "kept": true
+ }
+]

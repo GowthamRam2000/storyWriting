@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'rag round his wrist' is mistranslated as 'wound a cloth around the burn'",
+  "find": "சுட்ட இடத்தில் கிழவைச் சுற்றியிருந்தான்",
+  "replace": "சுட்ட இடத்தில் கிழியை மணிக்கட்டில் சுற்றியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "Bhadra is a woman; the Tamil uses masculine verb forms",
+  "find": "வேலை செய்தான். நடப்பதைப் பெரும்பாலும் பார்த்துக்கொண்டிருந்தான்.",
+  "replace": "வேலை செய்தாள். நடப்பதைப் பெரும்பாலும் பார்த்துக்கொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "Bhadra is a woman; the Tamil uses masculine verb form",
+  "find": "என்றான் பத்ரா. தண்ணீருக்காகத் தொட்டிக்கு வந்திருந்தான்.",
+  "replace": "என்றாள் பத்ரா. தண்ணீருக்காகத் தொட்டிக்கு வந்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'They don't last' means the men don't survive the quarries; the Tamil says 'that's how it is there'",
+  "find": "அங்கே அப்படியே தான். தூசிதான்.",
+  "replace": "அங்கே அப்படி நீடிக்க மாட்டாங்க. தூசிதான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "Bhadra is a woman; the Tamil uses masculine verb form",
+  "find": "பத்ரா வாளியுடன் அங்கே நின்றான்.",
+  "replace": "பத்ரா வாளியுடன் அங்கே நின்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'like his own father's' refers to Bhadra's father; the Tamil uses masculine possessive",
+  "find": "அவன் தந்தையின் கட்டைவிரல் போல",
+  "replace": "அவள் தந்தையின் கட்டைவிரல் போல",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "Bhadra is a woman; the Tamil uses masculine verb form",
+  "find": "என்றான். ஆனால் அதன் அளவை அவன் முஷ்டியில்",
+  "replace": "என்றாள். ஆனால் அதன் அளவை அவள் முஷ்டியில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'laid it across the anvil' — 'குறுக்காக' (crosswise) is not in the English; it is laid on the anvil",
+  "find": "அதை பட்டடையின் மேல் குறுக்காக வைத்து",
+  "replace": "அதைப் பட்டடையின் மேல் வைத்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'He saw how it would shut, and the bone just there, on the inside, where it would rub' — the bone is inside the ring, not inside the leg; the Tamil reads as if the bone is inside",
+  "find": "உள்ளே அந்த எலும்பு இருக்கும் இடத்தில் அது உரசும் என்றும் பார்த்தான்.",
+  "replace": "அது எப்படி மூடும் என்றும், உள்ளே இருக்கும் அந்த எலும்பில் எங்கே உரசும் என்றும் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'He was always wherever she was' — 'எங்கேயோ' means 'somewhere', not 'wherever'",
+  "find": "அவள் எங்கேயோ அங்கே அவனும் இருப்பான்.",
+  "replace": "அவள் எங்கே இருந்தாலும் அவனும் அங்கே இருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'by the quarries he won't have a foot' — 'குவாரிக்குப் போகும்போது' says 'when he goes to the quarries', not 'by the quarries'",
+  "find": "குவாரிக்குப் போகும்போது அவருக்குக் காலே இருக்காது.",
+  "replace": "குவாரிகளுக்குப் போகும்போது அவருக்குக் காலே இருக்காது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'You make it!' is an order; 'தயாரிக்கிறீங்க' is a statement ('you are making it')",
+  "find": "நீங்க தயாரிக்கிறீங்க!",
+  "replace": "நீங்க தயாரிக்கணும்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'he puts his on hot' — 'சூடாகவே போடுவான்' is unclear; the meaning is he fits it on while it is still hot",
+  "find": "அவன் சூடாகவே போடுவான்.",
+  "replace": "அவன் சுடச் சுடவே போட்டு விடுவான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'take the edges off' — 'தீத்து விடு' means 'burn it off'; the edges must be filed/ground off",
+  "find": "விளிம்புகளைத் தீத்து விடு",
+  "replace": "விளிம்புகளைத் தேய்த்து விடு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'went out past the spear' — 'ஈட்டியைக் கடந்து' is not natural; 'past' means beyond the spear",
+  "find": "ஈட்டியைக் கடந்து வெளியே போனாள்.",
+  "replace": "ஈட்டியைத் தாண்டி வெளியே போனாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong verb: 'தீத்தான்' means 'extinguished'; the English is 'took off the edges' (filed them away)",
+  "find": "விளிம்புகளைத் தீத்தான்.",
+  "replace": "விளிம்புகளைத் தேய்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'மூச்சுக்குழலில்' means 'in the windpipe'; 'under his breath' is 'மூச்சுக்கு மீறாமல்' / 'மெல்ல'",
+  "find": "மூச்சுக்குழலில் மெதுவாகச் சொன்னான்.",
+  "replace": "மூச்சுக்கு மீறாமல் மெதுவாகச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'இரும்புக் கம்பி' adds 'iron'; the English says only 'the bar'",
+  "find": "இரும்புக் கம்பி குறைந்துபோனதால்",
+  "replace": "கம்பி குறைந்துபோனதால்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'கைகோர்த்து நிற்பது' is not natural for two pieces of iron; 'holding hands' = 'கைகோர்த்திருப்பது'",
+  "find": "இரண்டு இரும்புத் துண்டுகள் கைகோர்த்து நிற்பது மட்டும்தான்.",
+  "replace": "இரண்டு இரும்புத் துண்டுகள் கைகோர்த்திருப்பது மட்டும்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'தீரா அவன் தலையில் அடித்திருந்தார்' reads as Dhira hitting Bhadra's head; the English is Dhira smacking his own head",
+  "find": "அதற்காகத் தீரா அவன் தலையில் அடித்திருந்தார்.",
+  "replace": "அதற்காகத் தீரா தன் தலையில் அடித்துக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'எரிந்து பொறி பறக்கின்றன' adds 'burning and sparks'; 'spitting white' = 'வெண்மையாகச் சுட்டெறிக்கின்றன'",
+  "find": "வெண்மையாக எரிந்து பொறி பறக்கின்றன.",
+  "replace": "வெண்மையாகச் சுட்டெறிக்கின்றன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'held it open side up' — the open side is the inside of the half-moon, not 'திறந்த பக்கம்'; also the half-moon description lost 'அரைவட்டம்' as a noun and the rivet holes are along the ends",
+  "find": "திறந்த பக்கம் மேல்நோக்கி அதைப் பிடித்திருந்தான். கருப்பு நிற அரைவட்ட இரும்பு, நுனிகளில் ஆணிக் குழிகள், எண்ணெய் வைத்து மினுமினுக்க வைத்திருந்தான்.",
+  "replace": "உள்ளே இருக்கும் பக்கம் மேல்நோக்கி அதைப் பிடித்திருந்தான். கருப்பு நிறத்தில் தடிமனான அரைவட்ட இரும்பு, நுனிகளில் ஆணிக் குழிகள், எண்ணெய் வைத்து மினுமினுக்க வைத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'a knuckle on wood' is a knuckle rapping on wood, not a knee joint",
+  "find": "மரத்தில் முழங்கால் மூட்டு தட்டினால் வரும் சத்தம் போல",
+  "replace": "மரத்தில் விரல் மூட்டால் தட்டினால் வரும் சத்தம் போல",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'தீத்திருக்கான்' is the old wrong word for 'filed'; earlier pages fixed it to 'தேய்த்தான்'",
+  "find": "விளிம்புகளைக் கூடத் தீத்திருக்கான்.",
+  "replace": "விளிம்புகளைக் கூடத் தேய்த்திருக்கான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'மிக மெதுவாக' means very slowly; the English is 'so quietly'",
+  "find": "மிக மெதுவாகப் பேசினாள்.",
+  "replace": "மிக மெல்லிய குரலில் பேசினாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'எப்படிக் கேட்பதுன்னு' is repeated twice; the second sentence is 'I couldn't think of any way to do it'",
+  "find": "எப்படிக் கேட்பதுன்னு ஒரு வழியும் தோணலை.",
+  "replace": "அதைச் செய்ய ஒரு வழியும் தோணலை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'நதி' is a Sanskrit word; the story uses 'ஆறு' throughout",
+  "find": "நதி பெருக்கெடுத்திருக்கு.",
+  "replace": "ஆறு பெருக்கெடுத்திருக்கு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'காலைச் சக்கரத்தில்' reads as 'on the morning wheel'; it is 'her foot on the wheel'",
+  "find": "காலைச் சக்கரத்தில் வைத்தாள்",
+  "replace": "காலைச் சக்கரத்தின் மேல் வைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'அங்கேயே' means 'right there'; the English is 'just there' pointing at the spot on the iron",
+  "find": "அங்கேயே நல்லா ஒரு குத்து குத்தினா?",
+  "replace": "இதோ இந்த இடத்தில் நல்லா ஒரு குத்து குத்தினா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'கயிற்றால் கட்டப்பட்டிருந்தது' is passive; the English says the cover was laced down",
+  "find": "கடைசி வண்டியின் மூடி கயிற்றால் கட்டப்பட்டிருந்தது.",
+  "replace": "கடைசி வண்டியின் மூடி கயிற்றால் இறுக்கிக் கட்டப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'கட்டப்பட்ட மூடியிடம்' is awkward; the English is 'to the lacing'",
+  "find": "கடைசியாக, கட்டப்பட்ட மூடியிடம்.",
+  "replace": "கடைசியாக, கயிற்றுக் கட்டிடம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'screaming at us like a kite' means shouting angrily, not tearing us with a kite",
+  "find": "பட்டம் போல எங்களைக் கத்தி கிழிச்சா",
+  "replace": "பட்டம் போல எங்களைக் கத்திக்கொண்டே இருந்தா",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'had the whole village out with torches' means she got the whole village out with torches, not chased them",
+  "find": "அந்தம்மை முழு ஊரையும் தீவட்டியோட துரத்தி விட்டா",
+  "replace": "அந்தம்மை முழு ஊரையும் தீவட்டியோட கூட்டிக்கிட்டு வந்துட்டா",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "Bhadra is a woman; verb should be feminine",
+  "find": "வந்துகொண்டிருப்பதை பத்ரா பார்த்தான்",
+  "replace": "வந்துகொண்டிருப்பதை பத்ரா பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "Bhadra is a woman; verb should be feminine",
+  "find": "\"அது என்னுடையது,\" என்றான் பத்ரா",
+  "replace": "\"அது என்னுடையது,\" என்றாள் பத்ரா",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "Bhadra is a woman; verb should be feminine",
+  "find": "மறுபடியும் சொன்னான்",
+  "replace": "மறுபடியும் சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "Bhadra is a woman; verb should be feminine",
+  "find": "\"வேற யாரும் அதைத் தொடலை,\" என்றான்",
+  "replace": "\"வேற யாரும் அதைத் தொடலை,\" என்றாள்",
+  "kept": false
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'And there was' is not 'பின்னர்' (afterwards); it simply adds another person",
+  "find": "பின்னர் பனிமொழியும் இருந்தாள்.",
+  "replace": "பனிமொழியும் இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'let it stand' is 'விட்டு வைப்பேன்' (leave it), not 'ஒரு வாரம் விட்டு வைப்பேன்' (leave it for a week)",
+  "find": "அவர் அதை ஒரு வாரம் விட்டு வைப்பேன் என்று சொன்னது வியாழக்கிழமை.",
+  "replace": "அவர் அதை அப்படியே விட்டு வைப்பேன் என்று சொன்னது வியாழக்கிழமை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'we've gone over it' means we have discussed it, not thought about it many times",
+  "find": "அதை நாங்கள் பலமுறை யோசித்துப் பார்த்திருக்கிறோம்",
+  "replace": "அதை நாங்கள் ஏற்கனவே பலமுறை பேசிப் பார்த்திருக்கிறோம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'I didn't dare tell you' is about her not daring, not about having no companion",
+  "find": "உன்கிட்ட சொல்லத் துணை இல்லை",
+  "replace": "உன்கிட்ட சொல்லத் துணிவு இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'touched them' refers to the two people, not 'them' as a vague group; also 'reached out' is missing",
+  "find": "கையை நீட்டி அவர்களைத் தொடவே முடியும்",
+  "replace": "கையை நீட்டி அவர்களைத் தொடவும் முடியும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'she had them right there in her mouth' means the words were on the tip of her tongue, not that they stayed in her mouth",
+  "find": "அந்தச் சொற்கள் வாயிலேயே இருந்தன என்று பின்னர் எங்களிடம் சொன்னாள்",
+  "replace": "அந்தச் சொற்கள் நாக்கின் நுனியிலேயே இருந்தன என்று பின்னர் எங்களிடம் சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'the beam' is a wooden beam, not a tree",
+  "find": "மரத்திலிருந்து விரல்களை ஒவ்வொன்றாக எடுத்தாள்",
+  "replace": "உத்திரத்திலிருந்து விரல்களை ஒவ்வொன்றாக எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'grey with husk' means covered in husk, not ash-coloured",
+  "find": "உமி படிந்த சாம்பல் நிறத்தில்",
+  "replace": "உமி படிந்த உடலோடு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'throw a line' is a fishing line, not a thread",
+  "find": "ருக்குவுக்கு அப்பப்போ ஒன்றிரண்டு நூல் போடுவாள்",
+  "replace": "ருக்குவுக்கு அப்பப்போ ஒரு தூண்டில் போடுவாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'I'd half thought that it would be the other one' — the master half expected the other woman to ask for the cloth, not that she would be available",
+  "find": "அந்த மற்றவள்தான் கிடைப்பாள் என்று பாதியாக நினைத்திருந்தேன்",
+  "replace": "அந்த மற்றவள்தான் கேட்பாள் என்று பாதியாக நினைத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'I was waiting for her to ask' — he was waiting for her to ask, not for her to be allowed to ask",
+  "find": "அவள் கேட்கட்டும் என்று காத்திருந்தேன்",
+  "replace": "அவள் கேட்பாளா என்று காத்திருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'we saw her do it again' — she looked at Panimozhi's face and at all of them again, not that she put her hands behind her back again",
+  "find": "எங்கள் எல்லோரையும் ஒரு பார்வையில் அளந்தாள். அவள் மீண்டும் அதைச் செய்வதைப் பார்த்தோம்.",
+  "replace": "எங்கள் எல்லோரையும் ஒரு பார்வையில் அளந்தாள். அவள் மீண்டும் அப்படிப் பார்ப்பதைப் பார்த்தோம்.",
+  "kept": false
+ }
+]

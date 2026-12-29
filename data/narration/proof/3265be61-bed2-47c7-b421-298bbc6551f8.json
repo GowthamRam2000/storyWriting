@@ -1,0 +1,82 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'a hole bundel' means a whole bundle, not a full bundle of leaves; 'முழுக் கட்டை' reads as a full block/log",
+  "find": "பெரியசாமி எனக்கு ஒரு முழுக் கட்டைக் கொடுத்தார்",
+  "replace": "பெரியசாமி எனக்கு ஒரு முழுக் கட்டு ஓலையைக் கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'a man shouted at me' is not 'drove me away shouting'",
+  "find": "ஒரு ஆள் என்னைக் கத்தி விரட்டினார்",
+  "replace": "ஒரு ஆள் என்னைக் கத்தினார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "awkward Tamil: 'அப்போது' makes it read 'then'; the English is 'so that'",
+  "find": "அப்போது ஒரு பொருள் இல்லாத போதும் அதை உன்னிடம் வைத்திருக்க முடியும் என்று",
+  "replace": "ஒரு பொருள் இல்லாத போதும் அதை உன்னிடம் வைத்திருக்க முடியும் என்பதற்காகத்தான் என்று",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the English says his hand is getting better, not better than before; 'முன்னைவிட' is added",
+  "find": "என் கை முன்னைவிட நன்றாக வருகிறது",
+  "replace": "என் கை நன்றாக வருகிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the English says 'my spelling is not', meaning his spelling is not getting better; the Tamil says 'my spelling is not like that', which is unclear",
+  "find": "என் எழுத்துப்பிழை அப்படி இல்லை.",
+  "replace": "என் எழுத்துப்பிழை அப்படி நன்றாக வரவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'the ten sign' is the symbol for ten, not 'பத்தின் அடையாளம்' which reads as a sign belonging to ten",
+  "find": "சிறிய எண்களைப் பத்தின் அடையாளத்துக்குப் பக்கத்தில் வைக்க வேண்டும்.",
+  "replace": "சிறிய எண்களைப் பத்து என்பதற்கான அடையாளத்துக்குப் பக்கத்தில் வைக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "the clerk is the one who added it up on his fingers, not the owner",
+  "find": "எழுத்தர் அதைப் படித்துக் காட்டினார். விரல்களில் கூட்டிப் பார்த்தார். பிறகு மறுபடியும் கூட்டிப் பார்த்தார். இருநூற்று நாற்பத்தொன்பது வருகிறது என்று சொன்னார்.",
+  "replace": "எழுத்தர் அதைப் படித்துக் காட்டினார். விரல்களில் கூட்டிப் பார்த்தார். பிறகு மறுபடியும் கூட்டிப் பார்த்தார். இருநூற்று நாற்பத்தொன்பது வருகிறது என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'Get your cloth on' means put on your cloth (clothes), not take it",
+  "find": "துணியை எடுத்துக்க",
+  "replace": "துணியைக் கட்டிக்கொள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'head man' is the head of the workers, not 'தலைவர்' (leader); and 'our end' means our side",
+  "find": "அப்பா மறுபடியும் தலைவர்.",
+  "replace": "அப்பா மறுபடியும் தலைவராக இருக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'I asked him once if he'd like me to teach him' — the Tamil says 'shall I teach' but the 'would you like' is lost; also 'too old' is said of himself, fine; 'I'd have liked to have seen it coming' — 'முன்னாடியே' is colloquial but acceptable",
+  "find": "ஒரு முறை, நான் அவருக்குக் கற்பிக்கட்டுமா என்று கேட்டேன்.",
+  "replace": "ஒரு முறை, அவருக்கு நானே கற்பிக்கட்டுமா என்று கேட்டேன்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'It followed' rendered as 'தொடர்ந்தது' which means nothing in Tamil; should be 'அதனால் வரும் முடிவு'",
+  "find": "நிதானமாகப் பார்த்தால், அந்தக் களஞ்சியத்தில் ஐந்து கல் அவருக்குத் தேவைப்படாது என்பது தொடர்ந்தது.",
+  "replace": "நிதானமாகப் பார்த்தால், அந்தக் களஞ்சியத்தில் ஐந்து கல் அவருக்குத் தேவைப்படாது என்பது அதனால் வரும் முடிவு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'two bits of string' is துணித் துண்டுகள் (cloth pieces), not string; should be கயிறு",
+  "find": "அப்போது அவள் கால்கள் இரண்டு துணித் துண்டுகள் போல இருந்தன.",
+  "replace": "அப்போது அவள் கால்கள் இரண்டு கயிற்றுத் துண்டுகள் போல இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'He had plainly done it so often that he no longer knew he was doing it' — the Tamil splits this into two sentences and loses the 'so often that' link; also 'எத்தனை முறை செய்திருப்பார் என்று தெரிந்தது' is not what the English says",
+  "find": "இதை அவர் எத்தனை முறை செய்திருப்பார் என்று தெரிந்தது. செய்கிறோம் என்ற உணர்வே அவருக்கு இப்போது இல்லை.",
+  "replace": "இதை அவர் எத்தனை முறை செய்திருப்பார் என்று தெரியும் அளவுக்கு அடிக்கடி செய்திருந்தார்; இப்போது அதைச் செய்கிறோம் என்ற உணர்வே அவருக்கு இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'where her father had been' means the place her father had been sitting, not 'stood'",
+  "find": "தந்தை நின்ற தட்டில் கைகால்களால் ஏறி",
+  "replace": "தந்தை இருந்த தட்டில் கைகால்களால் ஏறி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "wrong word: 'beam' here is the weighing beam (தராசுக் கம்பி), not a balance scale (தராசு)",
+  "find": "தராசுக் கம்பைப் பார்த்தார்",
+  "replace": "தராசுக் கம்பியைப் பார்த்தார்",
+  "kept": false
+ }
+]

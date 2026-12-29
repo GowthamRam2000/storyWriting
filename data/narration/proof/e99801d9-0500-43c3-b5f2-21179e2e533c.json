@@ -1,0 +1,90 @@
+[
+ {
+  "page": 0,
+  "p": 10,
+  "why": "the English says 'the fine' (fine sand), not 'for plastering work'",
+  "find": "நாளைக்கு மறுநாள் சாந்து வேலைக்கு இரண்டு வண்டி நயமான மணல் வேணும்",
+  "replace": "நாளைக்கு மறுநாள் நயமான மணல் இரண்டு வண்டி வேணும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "wrong word: 'canes' here are bamboo canes, not whips (கழி = stick, but 'கழிகள்' reads as whips/sticks; the bamboo pieces are what the sieve is made of)",
+  "find": "அதில் ஆறு கழிகள் இருந்தன",
+  "replace": "அதில் ஆறு மூங்கில் குச்சிகள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'மரத்தின் மீது முதுகைச் சாய்த்து' means leaning the back on top of the tree; English is against the tree",
+  "find": "அவர்கள் மரத்தின் மீது முதுகைச் சாய்த்து உட்கார்ந்தார்கள்",
+  "replace": "அவர்கள் மரத்தில் முதுகைச் சாய்த்து உட்கார்ந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'அவ்வப்போது' means occasionally; English is they kept on starting to laugh",
+  "find": "அவ்வப்போது சிரிக்கத் தொடங்கினார்கள்",
+  "replace": "அடிக்கடி சிரிக்கத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'மணல்' is sand; English is grit (small stones)",
+  "find": "அதற்குப் பதிலாக மலையின் மணல் நிறைய கைகளில் ஏறியிருந்தது",
+  "replace": "அதற்குப் பதிலாக மலையின் சிறு கற்கள் நிறைய கைகளில் ஏறியிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'கழிகள்' is not the word for canes; earlier pages fixed it as மூங்கில் குச்சிகள்",
+  "find": "ஒவ்வொருவரிடமும் மூன்று கழிகள்",
+  "replace": "ஒவ்வொருவரிடமும் மூன்று மூங்கில் குச்சிகள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'பாட்டியின் முழங்காலுக்குக் கீழே' means under her knee; English is under her elbow",
+  "find": "இருவரும் பாட்டியின் முழங்காலுக்குக் கீழே உட்கார்ந்திருந்தவர்கள்",
+  "replace": "இருவரும் பாட்டியின் முழங்கைக்குக் கீழே உட்கார்ந்திருந்தவர்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'தேய்க்க வேண்டும்' is rubbing; English is drawing it past the edge of a shell",
+  "find": "ஒரு சிப்பியின் விளிம்பில் தேய்க்க வேண்டும்",
+  "replace": "ஒரு சிப்பியின் விளிம்பில் இழுத்து விட வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "English is over first then under / under first; the Tamil says from top to bottom",
+  "find": "அவள் மேலிருந்து கீழாக நெய்திருந்தாள். அவன் கீழிருந்து மேலாக நெய்திருந்தான்.",
+  "replace": "அவள் மேலே போட்டு பிறகு கீழே நெய்திருந்தாள். அவன் கீழே போட்டு பிறகு மேலே நெய்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'taking in some washing' means taking in laundry to wash for money, not giving clothes to be washed",
+  "find": "யாராவது துணி துவைக்கக் கொடுத்தால் நல்லது என்று சொன்னாள்",
+  "replace": "யாராவது துணி துவைக்கக் கொடுத்தால் அதை வாங்கி துவைத்துப் பணம் சம்பாதிக்கலாம் என்று சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'She noticed that she said that' — the Tamil says 'we say that', losing 'she noticed'",
+  "find": "அப்படித்தான் சொல்கிறோம் என்று அவள் கவனித்தாள்",
+  "replace": "அப்படித்தான் தான் சொல்கிறோம் என்று அவள் கவனித்தாள்",
+  "kept": true
+ }
+]

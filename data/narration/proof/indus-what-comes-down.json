@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'a gentleman' is a man, not an elderly person",
+  "find": "மூலையில் ஒரு பெரியவர் இருக்கிறார்",
+  "replace": "மூலையில் ஒரு பணக்காரர் இருக்கிறார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "cousin is தங்கச்சி (younger sister), not cousin; and the English says 'at my cousin's', not 'at my younger sister's house'",
+  "find": "நாங்க என் தங்கச்சி வீட்டிலேயே அதிகம் இருக்கிறோம்",
+  "replace": "நாங்க என் ஒன்றுவிட்ட சகோதரி வீட்டிலேயே அதிகம் இருக்கிறோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "cousin again rendered as தங்கச்சி; also 'his drain' is the cousin's (male) drain, so அவளுடைய is wrong",
+  "find": "அவள் தங்கச்சி ஆறு வருடங்களுக்கு முன்பே இறந்துவிட்டாள் என்று எனக்குத் தெரியும். அவளுடைய கால்வாயையும் நான்தான் சுத்தம் செய்தேன்.",
+  "replace": "அவள் ஒன்றுவிட்ட சகோதரன் ஆறு வருடங்களுக்கு முன்பே இறந்துவிட்டான் என்று எனக்குத் தெரியும். அவனுடைய கால்வாயையும் நான்தான் சுத்தம் செய்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "the woman is Ama Renn, not 'that girl'; பெண் is wrong for an elderly woman",
+  "find": "நான் அந்தப் பெண்ணின் வீட்டுக் கதவில்",
+  "replace": "நான் அந்த அம்மாவின் வீட்டுக் கதவில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'have them in' means take them into your house, not bring them along",
+  "find": "அப்போது பக்கத்து வீட்டுக்காரர்கள் அவர்களைத் தங்கள் வீட்டுக்கு அழைத்து வர வேண்டும்.",
+  "replace": "அப்போது பக்கத்து வீட்டுக்காரர்கள் அவர்களைத் தங்கள் வீட்டுக்குள் அழைத்துச் செல்ல வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'it might be your drain the next time' — the Tamil says the drain may get blocked, not that it may be your turn",
+  "find": "ஏனென்றால் அடுத்த முறை உங்கள் கால்வாய் அடைக்கலாம் என்று எல்லோருக்கும் தெரியும்.",
+  "replace": "ஏனென்றால் அடுத்த முறை உங்கள் கால்வாயாகவும் இருக்கலாம் என்று எல்லோருக்கும் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'left one overnight' means he never left a drain blocked overnight, not that he kept it blocked all night",
+  "find": "ஒரு கால்வாயையும் இரவு முழுவதும் அடைத்து வைத்ததில்லை.",
+  "replace": "ஒரு கால்வாயையும் அடைத்தபடி இரவு வரை விட்டுவைத்ததில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'the man at the top' means the man at the top of the street, not the upper end of the street",
+  "find": "தெருவின் மேல்முனையில் இருந்தவர்",
+  "replace": "தெருவின் மேல்கோடியில் இருந்தவர்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'I don't like the look of it' means it looks bad, not 'I don't like it'",
+  "find": "இது எனக்குப் பிடிக்கல. சில நாள் ஆகும்போல.",
+  "replace": "இது நல்ல மாதிரி தெரியல. சில நாள் ஆகும்போல.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'You'd have us' means you would take us in, not 'if we were blocked you would come'",
+  "find": "நாங்க அடைஞ்சா நீங்க வருவீங்கதானே.",
+  "replace": "நாங்க அடைஞ்சா நீங்க எங்களை வைத்துக்கொள்வீங்கதானே.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'She'd have had any of us' means she would have taken any of us in, not 'kept' us",
+  "find": "எங்களில் யாரையும் அவள் வைத்திருப்பாள்.",
+  "replace": "எங்களில் யாரையும் அவள் வைத்துக்கொள்வாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'lentils, with an egg in' — the egg was cooked in the lentils, not merely placed there; 'சமைத்தார்கள்' also adds 'cooked'",
+  "find": "அவர்கள் பருப்பு சமைத்தார்கள், அதில் ஒரு முட்டையும் போட்டிருந்தார்கள்.",
+  "replace": "அவர்கள் பருப்பு வைத்திருந்தார்கள், அதில் ஒரு முட்டையும் போட்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'done an egg' means cooked an egg, not 'put an egg'",
+  "find": "குயவரின் மனைவி முட்டை போட்டிருந்தார்.",
+  "replace": "குயவரின் மனைவி ஒரு முட்டை சமைத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'did a fish' means cooked a fish, not 'kept a fish'",
+  "find": "அதனால் மணியக்காரர் மீன் வைத்தார், அதிலும் இஞ்சி சேர்த்தார்.",
+  "replace": "அதனால் மணியக்காரர் ஒரு மீன் சமைத்தார், அதிலும் இஞ்சி சேர்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'the gentleman from the corner' — 'சால்வைக்காரர்' means 'the shawl-man', a wrong reading of 'the one with the shawl'",
+  "find": "மூலையில் உள்ள சால்வைக்காரர் சிரித்துச் சிரித்து, முதுகில் தட்டிவிட வேண்டியதாயிற்று.",
+  "replace": "மூலையில் உள்ள சால்வை போட்டவர் சிரித்துச் சிரித்து, முதுகில் தட்டிவிட வேண்டியதாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'asked him who his baker was' — 'ரொட்டி சுட்டது யார்' asks who baked it, not who his baker is",
+  "find": "அவரிடம் ரொட்டி சுட்டது யார் என்று கேட்டாள்.",
+  "replace": "அவரிடம் அவருடைய ரொட்டிக்காரர் யார் என்று கேட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong word: 'bead-man' is a bead seller, not a tax collector (மணியக்காரர்)",
+  "find": "அம ரென்ன் மணியக்காரர் வீட்டில் ஏதோ சொல்லியிருந்தாள்.",
+  "replace": "அம ரென்ன் மணிவிற்பவர் வீட்டில் ஏதோ சொல்லியிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong word: 'barley' is பார்லி, not பார்லி; the English word is left in Tamil letters where a Tamil word is needed",
+  "find": "வாரம் ஒரு கூடை பார்லி வரத் தொடங்கியது",
+  "replace": "வாரம் ஒரு கூடை கம்பு வரத் தொடங்கியது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "same word for barley as in paragraph 3",
+  "find": "கொஞ்சம் பார்லி இருந்தது.",
+  "replace": "கொஞ்சம் கம்பு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'taken away from me' is என்னிடமிருந்து பிடித்துக்கொண்டு, which means grabbed; should be taken away",
+  "find": "தெருவின் கீழ்ப்பாதியை என்னிடமிருந்து பிடித்துக்கொண்டு,",
+  "replace": "தெருவின் கீழ்ப்பாதியை என்னிடமிருந்து பறித்துக்கொண்டு,",
+  "kept": true
+ }
+]

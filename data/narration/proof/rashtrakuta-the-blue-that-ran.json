@@ -1,0 +1,306 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "English present tense 'was marrying' rendered as past 'செய்து வைத்தார்'; the wedding is still to come",
+  "find": "அவர் லக்கவேயை ஆற்றுக்கு அக்கரையில் உள்ள ஒரு குடும்பத்துக்குக் கல்யாணம் செய்து வைத்தார். அதுவும் கெளரவமாகச் செய்தார்.",
+  "replace": "அவர் லக்கவேயை ஆற்றுக்கு அக்கரையில் உள்ள ஒரு குடும்பத்துக்குக் கல்யாணம் செய்து வைக்கிறார். அதுவும் கெளரவமாகச் செய்கிறார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'until it's done with coming off' means until the colour stops coming off; the Tamil says 'until it fades'",
+  "find": "வெளுத்துப் போகிற வரைக்கும்.",
+  "replace": "நிறம் வருவது நிற்கிற வரைக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'from dark to dark' means from one night to the next, not 'from dawn to dawn'",
+  "find": "விடிய விடிய துணிகளை இழுத்தாள்",
+  "replace": "இரவு முதல் இரவு வரை துணிகளை இழுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'knuckles' is விரல் மூட்டுகள், not விரல்கள்",
+  "find": "நீலமான விரல்களை வாயில் வைத்து",
+  "replace": "நீலமான விரல் மூட்டுகளை வாயில் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'laid the strip against the edge of a finished cloth' is about comparing the colour, not 'looked'; and 'plenty where that came from' means plenty of colour still left in the strip",
+  "find": "பிறகு அந்தத் துண்டை ஒரு முடிந்த துணியின் விளிம்பில் வைத்துப் பார்த்தாள். அந்த நிறம் இன்னும் நிறையவே இருந்தது.",
+  "replace": "பிறகு அந்தத் துண்டை ஒரு முடிந்த துணியின் விளிம்போடு வைத்துப் பார்த்தாள். அதிலிருந்து இன்னும் நிறையவே வரும் என்று தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'shifted himself across so that she couldn't see past him' — he moved himself across, not hid her",
+  "find": "அவர் தன்னைக் குறுக்கே நகர்த்திக்கொண்டு, அவள் பார்க்க முடியாதபடி மறைத்தார்.",
+  "replace": "அவர் தன்னைக் குறுக்கே நகர்த்திக்கொண்டு, அவளால் அவருக்கு அப்பால் பார்க்க முடியாதபடி நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "English word 'pack' left in Tamil letters; 'packed' is அடுக்கி வைத்தார்கள்",
+  "find": "இலைகள் வைத்து அடுக்கிப் பேக் செய்தார்கள்",
+  "replace": "இலைகள் வைத்து அடுக்கி வைத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'ஒரு குடை' is an umbrella; the English is an awning (pandal/tarpaulin)",
+  "find": "குடை ஒன்றுதான் இருந்தது",
+  "replace": "பந்தல் ஒன்றுதான் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'அக்னி' is fire, but the English is the sacred fire for the couple; also 'மணமகன் மணமகளுக்கான' is awkward",
+  "find": "மணமகன் மணமகளுக்கான அக்னியும் அணைந்தது",
+  "replace": "மணமக்களுக்கான அக்னியும் அணைந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'சேறு நிறைந்த குட்டை' is a muddy pond; the English is a puddle",
+  "find": "சேறு நிறைந்த குட்டையைச் சுற்றி",
+  "replace": "சேறு நிறைந்த சிறு குட்டையைச் சுற்றி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'கையொப்பங்களைப் போட்டிருந்தார்கள்' means signing names; the English is leaving handprints",
+  "find": "தங்கள் கையொப்பங்களைப் போட்டிருந்தார்கள்",
+  "replace": "தங்கள் கைரேகைகளைப் பதித்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'கைரேகை' is a fingerprint; the English is a handprint",
+  "find": "ஒரு சிறிய கைரேகை இருந்தது",
+  "replace": "ஒரு சிறிய கைத்தடம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'முகம் ஒரு பூட் போல' is unnatural; the English is 'a face like a boot'",
+  "find": "முகம் ஒரு பூட் போல",
+  "replace": "முகம் ஒரு பூட் போன்றது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'கைரேகை' is a fingerprint; the English is an arm-mark",
+  "find": "தோள் வரை ஒரு கைரேகை இருந்தது",
+  "replace": "தோள் வரை ஒரு கைத்தடம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'he had her hand on the back of his neck' — the English says he had her hand, i.e. his hand was on the back of her neck; the Tamil has it backwards",
+  "find": "அவனுடைய கழுத்தின் பின்புறம் அவளுடைய கை இருந்தது. விரல்கள் எல்லாம் விரிந்த நிலையில். அவனுடைய இரு காதுகளிலும் அவளுடைய கைகள் இருந்தன.",
+  "replace": "அவனுடைய கை அவளுடைய கழுத்தின் பின்புறம் இருந்தது. விரல்கள் எல்லாம் விரிந்த நிலையில். அவனுடைய இரு காதுகளிலும் அவளுடைய கைகள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'in the worst of it' is about the worst of the smearing, not heavy rain; 'மழை' is added",
+  "find": "ஏனென்றால் மழை மிகக் கடுமையாக வந்தபோது, மரத்தடியில் ஒரு பசு தஞ்சம் புகுவது போல எல்லோரும் அவளை நோக்கிப் போனார்கள்.",
+  "replace": "ஏனென்றால் எல்லாம் மிகக் கடுமையாக நடந்தபோது, மரத்தடியில் ஒரு பசு தஞ்சம் புகுவது போல எல்லோரும் அவளை நோக்கிப் போனார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'She'd been found by a mirror' means she discovered her own state in a mirror, not that she recognised herself",
+  "find": "கண்ணாடியில் பார்த்துத்தான் அவள் தெரிந்துகொண்டாள்.",
+  "replace": "கண்ணாடியில் பார்த்துத்தான் அவளுக்குத் தெரிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'came away with some of it' — those who held her up got some of the colour on them too",
+  "find": "தாங்கிப் பிடித்தவரிடமும் கொஞ்சம் ஒட்டிக்கொண்டது.",
+  "replace": "தாங்கிப் பிடித்தவருக்கும் கொஞ்சம் ஒட்டிக்கொண்டது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'Every time that she got her breath' — each time she caught her breath, not 'whenever she was out of breath'",
+  "find": "மூச்சு வாங்கியதும் தலை நிமிர்ந்து பார்ப்பாள்.",
+  "replace": "மூச்சு வாங்கி முடிந்ததும் தலை நிமிர்ந்து பார்ப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'a dry cloth' — the Tamil says 'உலர்ந்த துணி' with a plural verb; also 'அவர்கள் காட்டிய இடத்தில்' adds 'showed'",
+  "find": "யாரோ அவளுக்கு ஒரு உலர்ந்த துணி கொடுத்திருந்தார்கள்.",
+  "replace": "யாரோ அவளுக்கு ஒரு உலர்ந்த துணியைக் கொடுத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'where they put her' is simply the place they seated her, not 'showed'",
+  "find": "அணைந்துபோன அக்னிக்கு அருகில் அவர்கள் காட்டிய இடத்தில் உட்கார்ந்தாள்.",
+  "replace": "அணைந்துபோன அக்னிக்கு அருகில் அவர்கள் உட்கார வைத்த இடத்தில் உட்கார்ந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'put out a hand to take it from her' — she reached out to take it, she did not take it",
+  "find": "லக்கவே கையை நீட்டி அதை வாங்கினாள்.",
+  "replace": "லக்கவே கையை நீட்டி அதை வாங்க முயன்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'a pat' means a light touch, not a knock; 'தட்டு' is wrong",
+  "find": "அது ஒரு தட்டு அல்ல, ஒரு பூச்சு அல்ல",
+  "replace": "அது ஒரு தட்டல் அல்ல, ஒரு பூச்சு அல்ல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the lines in the skin' — the skin lines of the hand that pressed it, not 'யாருடையதோ'",
+  "find": "அவ்வளவு அழுத்தமாக அழுத்தப்பட்டிருந்தது, யாருடையதோ தோல் வரிகள் தெரிந்தன.",
+  "replace": "அவ்வளவு அழுத்தமாக அழுத்தப்பட்டிருந்தது, அது யாருடையதோ அவர்களுடைய தோல் வரிகள் தெரிந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'held there' — the hand was held there, not 'பிடித்து வைக்கப்பட்டிருக்க'",
+  "find": "இரவின் பெரும்பகுதி அங்கேயே அது பிடித்து வைக்கப்பட்டிருக்க வேண்டும்.",
+  "replace": "இரவின் பெரும்பகுதி அங்கேயே அது அழுத்தி வைக்கப்பட்டிருக்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'as though it was on somebody else' — the sentence is left incomplete in Tamil",
+  "find": "லக்கவேயும் அதைப் பார்த்தாள். வேறு யாருடைய கையில் இருப்பது போல.",
+  "replace": "லக்கவேயும் அதைப் பார்த்தாள். வேறு யாருடைய கையில் இருப்பது போல அவள் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'as wide as a thumbnail' — கட்டைவிரல் is the thumb, not the thumbnail",
+  "find": "கட்டைவிரல் அளவு அகலமுள்ள ஒரு பட்டை சுத்தமான பழுப்பு நிறத் தோல்.",
+  "replace": "கட்டைவிரல் நகம் அளவு அகலமுள்ள ஒரு பட்டை சுத்தமான பழுப்பு நிறத் தோல்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'she had taken hold of the ends of her fingers' — Jakkave held Lakkave's fingers, not her own",
+  "find": "ஜக்கவே தன் விரல் நுனிகளை மிக மெதுவாகப் பிடித்திருப்பதை உணர்ந்தாள்.",
+  "replace": "ஜக்கவே லக்கவேயின் விரல் நுனிகளை மிக மெதுவாகப் பிடித்திருப்பதை உணர்ந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'in front of her' means in front of the girl, i.e. facing her; the Tamil says she stood in front of herself",
+  "find": "பெண்ணுக்கு முதுகைக் காட்டி, அவள் முன்னால் நின்றாள்.",
+  "replace": "பெண்ணுக்கு முதுகைக் காட்டி, பெண்ணுக்கு எதிரே நின்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'It wore off his hand' means the dye faded from his hand, not disappeared; 'மறைந்தது' is wrong",
+  "find": "எட்டு அல்லது ஒன்பது நாட்களில் அவர் கையிலிருந்து அது மறைந்தது.",
+  "replace": "எட்டு அல்லது ஒன்பது நாட்களில் அவர் கையிலிருந்து அந்த நிறம் மங்கிப்போனது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'a hank of white cotton' is a skein/bundle of cotton thread, not a spool; and 'the end vat' is the last vat",
+  "find": "ஜக்கவே ஒரு நூல் சுருளை எடுத்து, கடைசித் தொட்டியின் விளிம்பில் கட்டினாள்.",
+  "replace": "ஜக்கவே ஒரு கட்டு வெள்ளைப் பருத்தி நூலை எடுத்து, கடைசித் தொட்டியின் விளிம்பில் கட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'a piece from that vat' — the English says a piece (of cloth), not 'a cloth'; and 'rinsed for a week' means washed for a week, not 'without washing'",
+  "find": "அந்தத் தொட்டியிலிருந்து ஒரு வாரம் கழுவாமல் இனி ஒரு துணியும் வெளியே அனுப்பக்கூடாது என்பதற்காகவும்.",
+  "replace": "அந்தத் தொட்டியிலிருந்து ஒரு வாரம் கழுவிய பிறகே இனி ஒரு துணியும் வெளியே அனுப்பக்கூடாது என்பதற்காகவும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'It was a joke against themselves' — 'அவர்களுக்கு எதிரான' reads as a joke against them by others; it should be a joke on themselves",
+  "find": "அந்த நூல் குஞ்சம் அவர்களுக்கு எதிரான ஒரு நகைச்சுவைதான்.",
+  "replace": "அந்த நூல் குஞ்சம் அவர்களே தங்களைக் கேலி செய்துகொள்ளும் ஒரு நகைச்சுவைதான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'covering up' means covering the cloths/vats, not 'பொருட்களை' (goods)",
+  "find": "அவர்கள் பொருட்களை மூடிக்கொண்டிருந்த நேரம்.",
+  "replace": "அவர்கள் துணிகளை மூடிக்கொண்டிருந்த நேரம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'She asked the price of a red' — 'a red' is a red cloth, not 'சிவப்புத் துணியின் விலை' (the price of the red cloth)",
+  "find": "சிவப்புத் துணியின் விலையைக் கேட்டாள்.",
+  "replace": "ஒரு சிவப்புத் துணியின் விலையைக் கேட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'The sort that comes off' means the colour that washes out; 'வெளுத்துப் போகிற' means turns white, which is not the same",
+  "find": "\"வெளுத்துப் போகிற மாதிரி.\"",
+  "replace": "\"நிறம் போகிற மாதிரி.\"",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'pushed up her sleeve' is 'கையுறையை' (glove) — wrong word; it is the sleeve of her cloth",
+  "find": "கையுறையை மேலே தள்ளினாள்.",
+  "replace": "கை மேலே தள்ளினாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'work a gold bangle off over her hand' — 'கையின் மேல் இழுத்து' is not natural; she worked it off over her hand",
+  "find": "ஒரு தங்க வளையலைக் கழற்றத் தொடங்கினாள். கையின் மேல் இழுத்து.",
+  "replace": "ஒரு தங்க வளையலைக் கையின் மேல் இழுத்துக் கழற்றத் தொடங்கினாள்.",
+  "kept": true
+ }
+]

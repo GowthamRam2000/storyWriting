@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'You'll have it' means 'you will find it written down', not 'you will bring it'",
+  "find": "நீங்க அதைக் கொண்டு வருவீங்க",
+  "replace": "நீங்க அதை எழுதி வைத்திருப்பீங்க",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong word: 'அப்பம்' is a sweet pancake, not a loaf of bread",
+  "find": "ஒரு அப்பத்தைப் போல அது தடிமனாக இருந்தது",
+  "replace": "ஒரு ரொட்டியைப் போல அது தடிமனாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "who does what mixed up: 'அவரது தந்தை' means 'his father', but the English is 'His father' = Mohan's father, Shankar",
+  "find": "அவரது தந்தை வேகமாக எழுதுபவர்",
+  "replace": "அவன் தந்தை வேகமாக எழுதுபவர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'loose leaves' means தளர்ந்த தாள்கள், not 'torn leaves' (கிழிந்த)",
+  "find": "அவை பேரேட்டிலிருந்து கிழிந்த தாள்கள்",
+  "replace": "அவை பேரேட்டிலிருந்து தளர்ந்த தாள்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'rings where rain had got in' is about water stains, not 'where rain fell'",
+  "find": "எப்போதோ மழை பட்ட இடத்தில் வளையங்கள் இருந்தன",
+  "replace": "எப்போதோ மழை புகுந்த இடத்தில் வளையங்கள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'one corner had already caught' means the corner had caught fire",
+  "find": "ஒரு மூலை ஏற்கனவே பிடித்துக்கொண்டிருந்தது",
+  "replace": "ஒரு மூலை ஏற்கனவே பற்றிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'the hand' is the handwriting, not the face",
+  "find": "முகத்தை அறிவது போலவே எழுத்தையும் அறிந்திருந்தான்",
+  "replace": "முகத்தை அறிவது போலவே கையெழுத்தையும் அறிந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'His father' is அவன் தந்தை, not 'his father' as அவரது தந்தை",
+  "find": "அவரது தந்தை எழவில்லை",
+  "replace": "அவன் தந்தை எழவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'You can't' is a prohibition, not 'you must not' as a statement",
+  "find": "நீங்க கூடாது.",
+  "replace": "நீங்க அதைச் செய்யக் கூடாது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "barley is கோதுமை? No — barley is பார்லி; கோதுமை is wheat",
+  "find": "கோதுமையில் பனி உறைந்திருந்தது",
+  "replace": "பார்லியில் பனி உறைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "stakes are கழிகள், not முள்கள் (nails)",
+  "find": "முள்களின் கட்டும் இருந்தது",
+  "replace": "கழிகளின் கட்டும் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'came loose' is தளர்ந்தன, not தளர்ந்து வந்தன",
+  "find": "இரண்டு தாள்கள் தளர்ந்து வந்தன",
+  "replace": "இரண்டு தாள்கள் தளர்ந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "paces are அடிகள்/காலடிகள்; அடி here reads as feet",
+  "find": "வடக்கே நாற்பது அடி",
+  "replace": "வடக்கே நாற்பது காலடி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'under its breath' is மூச்சடக்கி? No — it means in a low voice, மெல்ல",
+  "find": "முழு ஊரும் மூச்சடக்கி அவனுடன் எண்ணியது",
+  "replace": "முழு ஊரும் மெல்ல அவனுடன் எண்ணியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'lent' is கடன் கொடுக்கப்பட்டது; 'கடன் கொடுத்ததுதான்' says 'it was the one that lent'",
+  "find": "கடன் கொடுத்ததுதான். கடன் கொடுக்கும்போது என் அப்பா அங்கே இருந்தார்!",
+  "replace": "கடனாகக் கொடுக்கப்பட்டதுதான். கடனாகக் கொடுக்கும்போது என் அப்பா அங்கே இருந்தார்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'That it's so?' means 'that it is true?' — 'இது அப்படியே இருக்கிறதா' is meaningless",
+  "find": "\"இது அப்படியே இருக்கிறதா?\"",
+  "replace": "\"இது உண்மைதான்னு?\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'கங்கை' means the river Ganges; the English is 'ember' (a glowing coal)",
+  "find": "கங்கை மிகக் கவனமாகப் பக்கத்தின் மூலையை நோக்கிக் கீழே வருவதை",
+  "replace": "கனல் மிகக் கவனமாகப் பக்கத்தின் மூலையை நோக்கிக் கீழே வருவதை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'நீங்கதான் எழுதினீங்களா' means 'did you write it yourself'; the English asks 'did you copy it?'",
+  "find": "நீங்கதான் எழுதினீங்களா?",
+  "replace": "நீங்க அதைப் பார்த்து எழுதினீங்களா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'There was not anything that they could tell which would not take away the well' means anything they told would lose the well; the Tamil splits it into two sentences and loses the link",
+  "find": "சொல்லக்கூடியதாக எதுவும் இல்லை. எதைச் சொன்னாலும் கிணறு போய்விடும்.",
+  "replace": "அவர்கள் சொல்லக்கூடிய எதையும் சொன்னால் கிணறு போய்விடும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a ditch' is a drainage channel; வாய்க்கால் is a canal, too big",
+  "find": "ஒரு வாய்க்கால் விஷயமாக",
+  "replace": "ஒரு கால்வாய் விஷயமாக",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the oil press' is the oil-pressing mill, not an engine",
+  "find": "எண்ணெய் ஆட்டும் இயந்திரத்தின் பின்னால்",
+  "replace": "எண்ணெய் ஆட்டும் ஆலையின் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'never let him come level' means Mohan was never allowed to draw level with him, not 'same height'",
+  "find": "ஒருபோதும் சம உயரத்திற்கு வரவிடமாட்டார்",
+  "replace": "ஒருபோதும் தன்னுடன் சமமாக வரவிடமாட்டார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'barley' was translated as 'wheat' (கோதுமை); earlier pages fixed this to பார்லி",
+  "find": "கோதுமை அவள் முழங்கால் வரை வளர்ந்து",
+  "replace": "பார்லி அவள் முழங்கால் வரை வளர்ந்து",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'seven fields of wheat' — the crop is barley, and 'fields' should be நிலங்கள் of barley",
+  "find": "ஏழு கோதுமை நிலங்களை இழந்திருந்தான்",
+  "replace": "ஏழு பார்லி நிலங்களை இழந்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'oil press' was fixed earlier as ஆலை, not இயந்திரம்",
+  "find": "எண்ணெய் ஆட்டும் இயந்திரத்தின் பின் அறையில்",
+  "replace": "எண்ணெய் ஆட்டும் ஆலையின் பின் அறையில்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'cracked, with the dust in the cracks' became a broken fragment with no verb; needs to read as a description of the heels",
+  "find": "கீழே இறங்கி மேலே வரும். வெடிப்புகள், வெடிப்புகளுக்குள் புழுதி.",
+  "replace": "கீழே இறங்கி மேலே வந்துகொண்டிருந்தன. வெடிப்புகள், வெடிப்புகளுக்குள் புழுதி.",
+  "kept": true
+ }
+]

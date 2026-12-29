@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'old ministers' mistranslated as 'aged eleven' (வயதான); should be 'பதினொரு முதிய மந்திரிகள்'",
+  "find": "உள்ளே பதினொரு வயதான மந்திரிகள் இருந்தார்கள்",
+  "replace": "உள்ளே பதினொரு முதிய மந்திரிகள் இருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'had the words down to hardly any' means they had shortened the words to almost nothing, not forgotten them",
+  "find": "வார்த்தைகளைக் கிட்டத்தட்ட மறந்துவிட்டார்கள்",
+  "replace": "வார்த்தைகளைக் கிட்டத்தட்டச் சுருக்கிவிட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'Not for a long time yet' means it will be a long time before dark; the Tamil says 'there is still time', which is vague and wrong",
+  "find": "\"இன்னும் நேரம் இருக்கு.\"",
+  "replace": "\"இன்னும் நெடுநேரம் இருக்கு.\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'No' is the answer to 'what time does it get dark' — he is saying no, not yet; Tamil has 'ஆமா' (yes)",
+  "find": "\"ஆமா,\" என்றார் அவர்.",
+  "replace": "\"இல்லை,\" என்றார் அவர்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'shouted at him' is not 'threatened him with shouting'",
+  "find": "உள்ளே வந்து அவரைக் கத்தி மிரட்டினார்",
+  "replace": "உள்ளே வந்து அவரைக் கத்தினார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'hardly longer than a ladle' means slightly shorter, not longer",
+  "find": "அது கரண்டியை விடச் சற்றே நீளமாக இருந்தது",
+  "replace": "அது கரண்டியை விடச் சற்றே குட்டையாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'this very morning' — the old lady's well was fixed today, not the king's; and 'she was weeping' is left as a separate sentence",
+  "find": "அரசர் இன்னைக்கே என் கிணத்தைப் பார்த்து சரிசெய்து விட்டாராம். ஆனா நாளைக்குள்ள அவர் செத்துப்போவாராம். அதான் அழுகிறாங்க.",
+  "replace": "அரசர் இன்னைக்கே என் கிணத்தைப் பார்த்து சரிசெய்து விட்டாராம். ஆனா நாளைக்குள்ள அவர் செத்துப்போவாராம் என்றாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "missing 'couldn't' — Tamil says 'I can't let you do that', but English is 'I couldn't let you do that'; also 'நீ செத்துப்போவ' is a command, not 'you'd be killed'",
+  "find": "\"நீ செத்துப்போவ,\" என்றார் அவர். \"அதை நான் உன்னைச் செய்ய விட முடியாது.",
+  "replace": "\"நீ செத்துப்போவே,\" என்றார் அவர். \"அதை நான் உன்னைச் செய்ய விட முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "missing 'again' — they made him king again",
+  "find": "மறுநாளும் அரசனாக்கினார்கள்.",
+  "replace": "மறுநாளும் மீண்டும் அரசனாக்கினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'let him keep it' = let him keep the throne, not 'he may keep it'",
+  "find": "அரச பதவியை அவனே வைத்துக்கொள்ளட்டும் என்றார்கள்.",
+  "replace": "அரச பதவியை அவனே வைத்துக்கொள்ள விட்டுவிட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "spelling: கோபாலன் should be கோபாலா (Gopala)",
+  "find": "அவனுக்கு கோபாலன் என்று பெயர் வைத்தார்கள்.",
+  "replace": "அவனுக்குக் கோபாலா என்று பெயர் வைத்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'cut it in copper' = engraved it on copper, not 'பொறித்து வைத்தார்கள்' with 'வந்து'",
+  "find": "பிறகு செப்புத் தகட்டில் பொறித்து வைத்தார்கள்.",
+  "replace": "பிறகு அதைச் செப்புத் தகட்டில் பொறித்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'her neck would get hot' = she would feel hot/flushed, not 'சூடாகிவிடும்'",
+  "find": "அவளுடைய கழுத்து சூடாகிவிடும்.",
+  "replace": "அவளுக்குக் கழுத்து சூடாகிவிடும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'He'd got a bit more frightened, if anything' = he had become a little more frightened",
+  "find": "பயம் கொஞ்சம் அதிகமாகிவிட்டது.",
+  "replace": "பயம் கொஞ்சம் அதிகமாகிவிட்டது அவருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'pushed up something that wasn't there' — he pushed up something that wasn't there (a cap/hat), not 'தள்ளினார்' alone; also 'looked to see that nobody was coming' = checked that no one was coming",
+  "find": "யாரும் வருகிறார்களா என்று பார்த்தார்.",
+  "replace": "யாரும் வரவில்லை என்று உறுதி செய்துகொண்டார்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,258 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'two of me' means two men like the narrator, not two elephants; 'elephants' is added",
+  "find": "அல்லது என்னைப் போன்ற இரண்டு யானைகள் போகலாம்",
+  "replace": "அல்லது என்னைப் போன்ற இரண்டு பேர் போகலாம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a skin of dressed stone' — 'தோல்' is literal skin; here it means a facing/layer of stone",
+  "find": "அதற்கு வெளிப்புறம் செதுக்கிய கல்லால் ஒரு தோல், உட்புறம் இன்னொரு தோல்.",
+  "replace": "அதற்கு வெளிப்புறம் செதுக்கிய கல்லால் ஒரு படலம், உட்புறம் இன்னொரு படலம்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'a sling of iron cramps' — 'கயிற்றைத் தூக்கிக்கொண்டு' adds 'rope'; sling here is a carrying strap/bundle",
+  "find": "இரும்புக் கவ்விகளின் ஒரு கயிற்றைத் தூக்கிக்கொண்டு வந்தான்",
+  "replace": "இரும்புக் கவ்விகளின் ஒரு கட்டைத் தூக்கிக்கொண்டு வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'two skins' must match the word used in p1",
+  "find": "இரண்டு தோல்களுக்கு நடுவே கொட்டிக்கொண்டிருந்தார்கள்",
+  "replace": "இரண்டு படலங்களுக்கு நடுவே கொட்டிக்கொண்டிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'It would be a shame if somebody were to count the jaggery' — the threat is lost; 'என்ன ஆகும்' is a question, not a warning",
+  "find": "யாராவது வெல்லத்தை எண்ணிப் பார்த்தா என்ன ஆகும்?",
+  "replace": "யாராவது வெல்லத்தை எண்ணிப் பார்த்தால் கஷ்டம்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: slab is a stone slab, not a plank (பலகை)",
+  "find": "ஒரு பலகையைத் தூக்கி, கீழே குடைந்து ஒரு குழி செய்து, பானையை அங்கே வறண்ட இடத்தில் வைத்து, பலகையை அதன் மேல் இறக்கினான்",
+  "replace": "ஒரு கற்பலகையைத் தூக்கி, கீழே குடைந்து ஒரு குழி செய்து, பானையை அங்கே வறண்ட இடத்தில் வைத்து, கற்பலகையை அதன் மேல் இறக்கினான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong word: parapet is the low wall edge, not a corner (மூலை)",
+  "find": "அவன் மதில் சுவரின் ஒரு மூலையைப் பிடித்துக்கொண்டு",
+  "replace": "அவன் மதில் சுவரின் விளிம்பைப் பிடித்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'warm stone' is சூடான கல் (hot); should be வெதுவெதுப்பான கல்",
+  "find": "வெயிலில், சூடான கல்லுக்கு அடியில்",
+  "replace": "வெயிலில், வெதுவெதுப்பான கல்லுக்கு அடியில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'He can feel something' — 'ஏதோ ஒன்றை உணர்கிறான்' is fine; 'he's listening' translated as 'காது கேட்கிறான்' (he can hear) loses the emphasis; better 'காது கொடுத்துக் கேட்கிறான்'",
+  "find": "இவனைப் பாருங்கள், காது கேட்கிறான்!",
+  "replace": "இவனைப் பாருங்கள், காது கொடுத்துக் கேட்கிறான்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'take hold of himself' means to steady/compose himself, not to lift himself; the Tamil says he lifted himself like a heavy thing",
+  "find": "தூக்க வேண்டிய ஒரு கனமான பொருளைத் தூக்குவது போல தன்னைத் தானே தூக்கிக்கொள்வதைப் பார்த்தேன்",
+  "replace": "தூக்க வேண்டிய ஒரு கனமான பொருளைத் தூக்குவது போல அவன் தன்னைத் தானே திடப்படுத்திக்கொள்வதைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'It's mine' — 'என் பொருள்தான்' is vague; the jaggery is his, so 'அது என்னுடையதுதான்'",
+  "find": "நான்தான். என் பொருள்தான். என் வெல்லத்தின் வாசனைதான் இவனுக்கு.",
+  "replace": "நான்தான். அது என்னுடையதுதான். என் வெல்லத்தின் வாசனைதான் இவனுக்கு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "garbled Tamil for 'groaned'",
+  "find": "பலகை க கிரோன் செய்தது",
+  "replace": "பலகை கீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word for the slab; earlier pages fixed it as கற்பலகை",
+  "find": "பலகை கீச்சிட்டது, மேலே வந்தது",
+  "replace": "கற்பலகை கீச்சிட்டது, மேலே வந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong word for the slab; earlier pages fixed it as கற்பலகை",
+  "find": "ஆனால் பலகை சாய்ந்ததும்",
+  "replace": "ஆனால் கற்பலகை சாய்ந்ததும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'dressed white block' is a cut stone block, not a white stone; 'cow' is the size comparison",
+  "find": "ஒரு பசுவின் அளவுக்கு வெள்ளைச் செதுக்கிய கல் மெதுவாக நகர்ந்தது",
+  "replace": "ஒரு பசுவின் அளவுக்கு வெள்ளையாகச் செதுக்கப்பட்ட ஒரு கல் மெதுவாக நகர்ந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'soft voice' is a gentle voice, not a slow one",
+  "find": "மிக மெதுவான குரலில்",
+  "replace": "மிக மென்மையான குரலில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I backed' means I stepped backwards, not I came behind",
+  "find": "நான் பின்னால் வந்தேன்.",
+  "replace": "நான் பின்னால் நகர்ந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'உண்மையை நன்றாக அறிந்தவர்கள்' is a literal rendering of 'knew better'; in Tamil it should say they knew the truth of the matter",
+  "find": "உண்மையை நன்றாக அறிந்தவர்கள் சிலர் இருந்தார்கள்",
+  "replace": "இதன் உண்மை என்னவென்று நன்றாகத் தெரிந்தவர்கள் சிலர் இருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'ஏதோ ஒரு துகளை' — 'crumb' is a small bit of something, not dust; and the English says he looked at it and at me",
+  "find": "அவர் தரையிலிருந்து ஏதோ ஒரு துகளை எடுத்துப் பார்த்தார். பிறகு என்னையும் பார்த்தார்.",
+  "replace": "அவர் தரையிலிருந்து ஏதோ ஒரு சிறு துணுக்கை எடுத்துப் பார்த்தார். அதையும் என்னையும் மாறி மாறிப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'அறிக்கை போடுவது' is not natural; 'to be able to report' means to be able to say so",
+  "find": "ஆனால் அறிவாளி யானை என்று அறிக்கை போடுவது நல்லது.",
+  "replace": "ஆனால் அறிவாளி யானை என்று சொல்ல முடிவதும் ஒரு நல்ல விஷயம்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'பேராசைக்கார யானையின் பலத்தில்' — 'on the strength of' means because of, not physical strength",
+  "find": "பேராசைக்கார யானையின் பலத்தில் யாருக்கும் பதவி உயர்வு கிடைக்காது.",
+  "replace": "பேராசைக்கார யானையை வைத்துக்கொண்டு யாருக்கும் பதவி உயர்வு கிடைக்காது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'தூக்கிலிட' means to hang; the English says 'hang a man for stealing' — here 'hang' is the punishment, but the sentence is about punishing one and rewarding the other; 'தூக்கிலிட' is too strong and wrong for the contrast",
+  "find": "சுண்ணாம்பைத் திருடிய ஒருவனைத் தூக்கிலிட முடியாது, அதில் கலக்கும் வெல்லத்தைத் திருடிய பையனின் தலையைத் தட்டிக்கொடுக்கவும் முடியாது என்று விளக்கிச் சொன்னார்.",
+  "replace": "சுண்ணாம்பைத் திருடிய ஒருவனுக்குத் தண்டனை கொடுத்துவிட்டு, அதில் கலக்கும் வெல்லத்தைத் திருடிய பையனின் தலையைத் தட்டிக்கொடுக்க முடியாது என்று விளக்கிச் சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'அதில் ஒரு பொந்து இருக்கிறது என்று நிச்சயம் தெரிகிறது' — the English says 'I am sure that there is one', i.e. a hole in the argument",
+  "find": "அதில் ஒரு பொந்து இருக்கிறது என்று நிச்சயம் தெரிகிறது. ஆனால் அந்தப் பொந்தை என்னால் கண்டுபிடிக்க முடியவில்லை.",
+  "replace": "அதில் ஒரு பொந்து இருக்கிறது என்று எனக்கு நிச்சயமாகத் தெரிகிறது. ஆனால் அந்தப் பொந்து எங்கே என்று என்னால் கண்டுபிடிக்க முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'ஒன்பது வருடம் அங்கே இருந்தாள்' — 'She had been there for nine years' means she had worked there nine years before this, not that she stayed there afterwards",
+  "find": "அவள் கொத்தனார்களுக்குத் தண்ணீர் சுமக்கப் போனாள். ஒன்பது வருடம் அங்கே இருந்தாள்.",
+  "replace": "அவள் கொத்தனார்களுக்குத் தண்ணீர் சுமக்கப் போனாள். ஒன்பது வருடமாக அங்கேதான் இருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'அசௌகரியமாக உட்கார்ந்த ஒன்றை' is a word-for-word rendering of 'sat so awkwardly' and means nothing in Tamil",
+  "find": "ஆனால் இது போல அசௌகரியமாக உட்கார்ந்த ஒன்றை நினைவில் கொள்ளவில்லை.",
+  "replace": "ஆனால் இது போல மனதுக்கு இவ்வளவு கஷ்டமாகப் பதிந்த ஒன்றை நினைவில் கொள்ளவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'என் சாப்பாட்டில் பிடிக்கவில்லை' is not the idiom; 'went off my food' means he lost his appetite",
+  "find": "என் சாப்பாட்டில் பிடிக்கவில்லை.",
+  "replace": "எனக்குச் சாப்பாட்டில் நாட்டம் போய்விட்டது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'the sun is on it' means sunlight falls on the stair, not that the sun beats down on it; also 'a bend' should be a turn in the stair, not a 'முனை' (tip/end)",
+  "find": "சூரியன் உதிக்கும் நேரத்திலிருந்தே அதன் மேல் வெயில் அடிக்கும்",
+  "replace": "சூரியன் உதிக்கும் நேரத்திலிருந்தே அதன் மேல் வெயில் படும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'a bend' is a turn in the stairway, not a 'முனை' (tip/end); same word used in p2",
+  "find": "பாதி வழியில் ஒரு முனை இருக்கிறது",
+  "replace": "பாதி வழியில் ஒரு வளைவு இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "same 'bend' word; 'அந்த முனையிலிருந்து' should match",
+  "find": "அந்த முனையிலிருந்து கீழே சுண்ணாம்பு ஆலை",
+  "replace": "அந்த வளைவிலிருந்து கீழே சுண்ணாம்பு ஆலை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'at that bend' — same word for bend",
+  "find": "அந்த முனையில் படிக்கட்டு என் வழியைக் கடக்கிறது",
+  "replace": "அந்த வளைவில் படிக்கட்டு என் வழியைக் கடக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'to be admired' — people bring him down so that he may be admired, not 'to see him'",
+  "find": "காலையில் என்னைப் பார்க்க அழைத்துக் கொண்டு வருவார்கள்",
+  "replace": "காலையில் என்னைப் பாராட்ட அழைத்துக் கொண்டு வருவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'lets me' means he allows me to search him, not 'lets me be searched'",
+  "find": "அவன் நின்று என்னைச் சோதிக்க விடுகிறான்",
+  "replace": "அவன் நின்று என்னைச் சோதிக்க அனுமதிக்கிறான்",
+  "kept": false
+ }
+]

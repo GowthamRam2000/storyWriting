@@ -1,0 +1,98 @@
+[
+ {
+  "page": 2,
+  "p": 0,
+  "why": "missing 'with a cough' — the trader's cough is left out",
+  "find": "பெரிய உடம்பு, இருமல்.",
+  "replace": "பெரிய உடம்பு, இருமல் உள்ளவர்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the ones with the bite' is about the bite mark, not 'having a bite'",
+  "find": "கடி இருக்கிறதுகள்தான் எனக்கு வேணும்",
+  "replace": "கடி விழுந்தவைதான் எனக்கு வேணும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong word: 'மெல்லிசு' is not a Tamil word; 'மெல்லியது' is needed",
+  "find": "மெல்லிசு, பளபளப்பு, எந்த வாசனையும் இல்லை",
+  "replace": "மெல்லியது, பளபளப்பானது, எந்த வாசனையும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'rolled away with him' means the stool rolled away as he sat, not that it rolled away along with him",
+  "find": "அவளுடைய ஸ்டூலில் உட்கார வேண்டியதாயிற்று; அது அவனோடு உருண்டு போயிற்று.",
+  "replace": "அவளுடைய ஸ்டூலில் உட்கார வேண்டியதாயிற்று; அவன் உட்கார்ந்ததும் அது உருண்டு போயிற்று.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'every hair of it' is about the tooth, not hair; 'முடி' should be 'பல்'",
+  "find": "அதுல ஒவ்வொரு முடியா சுத்தி வந்திருப்பான்!",
+  "replace": "அதுல ஒவ்வொரு பல்லையும் சுத்தி வந்திருப்பான்!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'There were four hundred thousand of me' means four hundred thousand of my kind, not 'I was four hundred thousand'",
+  "find": "நான் நாலு லட்சம் இருந்தேன், அது நல்ல எண்ணம் என்று நினைத்திருந்தேன்;",
+  "replace": "என் இனத்தில் நாலு லட்சம் பேர் இருந்தார்கள், அது நல்ல எண்ணம் என்று நினைத்திருந்தேன்;",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'There was no thump in it' means there was no thumping sound/beat in the rolling",
+  "find": "அதில் தட்டு இல்லை.",
+  "replace": "அதில் தட்டுப்படும் சத்தம் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'hadn't heard' means the priest had not heard the news, not that it hadn't reached his ears",
+  "find": "இன்னும் இந்த விஷயம் காதில் விழவில்லை.",
+  "replace": "இந்த விஷயம் அவருக்கு இன்னும் தெரியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'somebody' is singular; 'தேடினார்கள்' is plural",
+  "find": "யாரோ சரியான அளவு மரத்துண்டு தேடினார்கள்",
+  "replace": "யாரோ சரியான அளவு மரத்துண்டு தேடினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'two tables' is a drumming term; 'மேசைகள்' means furniture",
+  "find": "இரண்டு மேசைகள் இருக்காம்",
+  "replace": "இரண்டு தாளங்கள் இருக்காம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'a machine that had got it from a machine' — the Tamil reverses who got it from whom",
+  "find": "ஒரு மெஷினிடமிருந்து அதை வாங்கிய இன்னொரு மெஷினில் இருந்து வந்தது",
+  "replace": "ஒரு மெஷினிடமிருந்து அதை வாங்கிய இன்னொரு மெஷினிலிருந்து வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'You'd hardly have known it for a poppy' — 'கண்டுபிடிக்கவே முடியாது' is too strong and misses 'hardly'",
+  "find": "அது கசகசிப் பூ என்று கண்டுபிடிக்கவே முடியாது",
+  "replace": "அது கசகசிப் பூ என்று அடையாளம் கண்டுகொள்வதே கஷ்டம்",
+  "kept": false
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'steward' is translated as 'ராயசம்' (the man's name) instead of 'காரியக்காரர்'",
+  "find": "ராயசத்தின் வாங்குதல் புளிய மரத்தடியில், சந்தில் நடந்தது.",
+  "replace": "காரியக்காரரின் வாங்குதல் புளிய மரத்தடியில், சந்தில் நடந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'your steward' — the steward is not named Rayasam here; 'ராயசத்துக்கு' wrongly uses the name",
+  "find": "உங்க ராயசத்துக்கு முகம் எப்படி இருக்கு தெரியுமா",
+  "replace": "உங்க காரியக்காரருக்கு முகம் எப்படி இருக்கு தெரியுமா",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'both hands on the top of her stick' — 'கையில் இரண்டு கைகளையும்' is wrong; it should be both hands on the stick",
+  "find": "கையில் இரண்டு கைகளையும் கைத்தடியின் மேல் வைத்து",
+  "replace": "இரண்டு கைகளையும் கைத்தடியின் மேல் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'smooth' (smooth surface) turned into 'soft' (மென்மையாக)",
+  "find": "அது எவ்வளவு மென்மையாக இருக்கிறது என்று பார்த்தான்",
+  "replace": "அது எவ்வளவு சமதளமாக இருக்கிறது என்று பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'stuck his long neck in through the gap' — the gap is in the fence/hedge, not a mat; 'பாயின் ஓட்டை' is wrong",
+  "find": "பாயின் ஓட்டையின் வழியாகத் தன் நீண்ட கழுத்தை நீட்டி உள்ளே பார்த்தான்",
+  "replace": "வேலியின் இடைவெளியின் வழியாகத் தன் நீண்ட கழுத்தை நீட்டி உள்ளே பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'steward' was fixed earlier as காரியக்காரர்; ராயசம் is not the same word",
+  "find": "ராயசத்தின் ஆள் அறுபது இலை எடுத்தார்",
+  "replace": "காரியக்காரரின் ஆள் அறுபது இலை எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'after a while they went' mistranslated as 'after a few days my eye went'",
+  "find": "அப்புறம் கொஞ்ச நாள் கழிச்சு என் கண்ணு போச்சு. அத்தோட அது முடிஞ்சுதுன்னு நினைச்சேன்.",
+  "replace": "அப்புறம் கொஞ்ச நேரம் கழிச்சு அவங்க போயிட்டாங்க. அத்தோட அது முடிஞ்சுதுன்னு நினைச்சேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'top row' mistranslated as 'மேல் வரிசை' (upper row); here it means the last/remaining row at the top of the yard wall",
+  "find": "முற்றுச் சுவரை ஒட்டிய மேல் வரிசை",
+  "replace": "முற்றுச் சுவரை ஒட்டிய கடைசி வரிசை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'let go' means she released the leaf after feeling it, not 'let go of her hand'",
+  "find": "அவள் தொட்டுப் பார்த்து, கையை விட்டுவிடுவாள்",
+  "replace": "அவள் தொட்டுப் பார்த்து, அதை விட்டுவிடுவாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'his own older brother' — 'தன் அண்ணன்' is fine but 'அவரே' makes it 'he himself looked like his brother'; natural Tamil needs 'தன் சொந்த அண்ணனைப் போல'",
+  "find": "அவரே தன் அண்ணனைப் போலத் தெரிந்தார்",
+  "replace": "அவர் தன் சொந்த அண்ணனைப் போலத் தெரிந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'stopped at one that was high up' — she stopped at a leaf, not 'stood in a leaf'",
+  "find": "உயரத்தில் இருந்த ஒரு இலையில் அவள் நின்றாள்",
+  "replace": "உயரத்தில் இருந்த ஒரு இலையில் அவள் நின்றுவிட்டாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'as broad as Obanna's hand' — 'கையளவு அகலம்' is awkward; 'ஓபன்னாவின் கையின் அகலம்' is natural",
+  "find": "ஓபன்னாவின் கையளவு அகலம் இருந்தது",
+  "replace": "ஓபன்னாவின் கையின் அகலம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'it was doing it by itself' — the greenness seemed to shine on its own; 'பச்சை நிறம்' as subject is acceptable but 'அந்தப் பச்சையே' is closer",
+  "find": "அந்தப் பச்சை நிறம், தானாகவே பிரகாசிப்பது போல இருந்தது",
+  "replace": "அந்தப் பச்சையே தானாகவே பிரகாசிப்பது போல இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'Come in here to me now' — 'என் வீட்டுக்கு' adds 'house' not in the English; 'என்னிடம்' is closer",
+  "find": "இப்பவே என் வீட்டுக்கு உள்ளே வா",
+  "replace": "இப்பவே என்னிடம் உள்ளே வா",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'You were in the house' — 'இருந்த' should be 'இருந்தே' (second person)",
+  "find": "நீ வீட்டுக்கு உள்ளே இருந்த",
+  "replace": "நீ வீட்டுக்கு உள்ளே இருந்தே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'You were crying' — 'அழுதுகிட்டு இருந்த' should be 'அழுதுகிட்டு இருந்தே'",
+  "find": "அழுதுகிட்டு இருந்த. இங்கேயே நிக்கலாம்",
+  "replace": "அழுதுகிட்டு இருந்தே. இங்கேயே நிக்கலாம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'He stopped' refers to Sanjeeva (the father), but 'அவர்' after 'ஓபன்னா' is ambiguous; 'அப்பா' makes it clear",
+  "find": "அவர் நின்றுவிட்டார்",
+  "replace": "அப்பா நின்றுவிட்டார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "English 'I had one' is said twice; the Tamil repeats the leaf phrase instead of the short 'ஒன்று'",
+  "find": "\"என் கையில ஒரு இலை இருந்தது,\" என்றாள் காமக்கா. சற்று உரக்கவே பேசினாள். குரல் நடுங்கியது. \"என் கையில ஒரு இலை இருந்தது.",
+  "replace": "\"என் கையில ஒன்று இருந்தது,\" என்றாள் காமக்கா. சற்று உரக்கவே பேசினாள். குரல் நடுங்கியது. \"என் கையில ஒன்று இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'for the buying' refers to the weighing/buying of leaves; 'வாங்குதல் நேரத்தில்' is unclear, should be the weighing time",
+  "find": "வாங்குதல் நேரத்தில் செய்வது போல",
+  "replace": "எடை போடும் நேரத்தில் செய்வது போல",
+  "kept": false
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "cousin is not younger brother; 'தம்பி முறையான' says younger brother",
+  "find": "நானும் என் தம்பி முறையான உண்ணனும்",
+  "replace": "நானும் என் சித்தப்பா மகன் உண்ணனும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'a duck could have overtaken it' means the water was so slow a duck could pass it, not that a duck would have crossed it",
+  "find": "ஒரு வாத்து அதைத் தாண்டிப் போயிருக்கும்",
+  "replace": "ஒரு வாத்துகூட அதை முந்திப் போயிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'lay down' means the water settled and spread out, not that it lay down like a person",
+  "find": "வயலுக்குள் இறங்கிப் படுத்துக்கொண்டது",
+  "replace": "வயலுக்குள் இறங்கிப் பரவிக்கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'It took all day' means it took the whole day, not 'it became one day'",
+  "find": "இது ஒரு நாள் முழுவதும் ஆச்சு",
+  "replace": "இதுக்கு ஒரு நாள் முழுவதும் ஆச்சு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'watching a leaf go by' is the water carrying a leaf past him, not him watching a leaf travel",
+  "find": "அவன் ஒரு இலையைப் போகிறதைப் பார்த்துக்கொண்டிருக்கும்போது",
+  "replace": "அவன் ஒரு இலையை வழியே போக விட்டுக்கொண்டிருக்கும்போது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'I put my foot down into it' means his foot went into the water, not that he stepped down into it",
+  "find": "எழுந்து பார்த்தேன். காலை வைத்தால் தண்ணீரில் இறங்கியது.",
+  "replace": "எழுந்தேன். காலை வைத்தால் தண்ணீரில் இறங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "English says 'not on my side' — the Tamil says 'only on my side', reversing the meaning",
+  "find": "என் பக்கம் மட்டும்தான்",
+  "replace": "என் பக்கத்தில் மட்டுமல்ல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'brown' is translated as 'கலங்கலாக' (muddy/turbid), which is a different word",
+  "find": "கலங்கலாக, மெல்ல நடந்துகொண்டிருந்தது",
+  "replace": "பழுப்பு நிறமாக, மெல்ல நடந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'hollow logs' mistranslated as 'logs with a hollow inside' and the number 'some' turned into 'two'; also 'palm trunks' left out",
+  "find": "வெள்ளத்தில் அடித்து வந்த உள்ளே குழி உள்ள மரத்துண்டுகள் இரண்டு இருந்தன.",
+  "replace": "வெள்ளத்தில் அடித்து வந்த உள்ளே குழியான பனை மரத்துண்டுகள் சில இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'precipice' (a steep drop) mistranslated as 'பள்ளம்' (pit)",
+  "find": "என்னுடையதோ ஒரு பள்ளம்.",
+  "replace": "என்னுடையதோ ஒரு படுகுழி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'for there was nobody else with nothing to do' mistranslated as 'no one else had work'",
+  "find": "வேறு யாருக்கும் அப்போது வேலை இல்லை.",
+  "replace": "வேறு யாருக்கும் அப்போது ஒன்றுமே செய்ய இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'split them' (split the logs) mistranslated as 'split them open'",
+  "find": "அவற்றைப் பிளந்தோம், உள்ளே குடைந்தோம், மறுபடியும் கட்டினோம்.",
+  "replace": "அவற்றைப் பிளந்து, உள்ளே குடைந்து, மறுபடியும் கட்டினோம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'straight as you please' rendered as 'வளைவே இல்லாமல்' (without a bend), which is not what the English says",
+  "find": "அது ஆற்றிலிருந்து நேராக, வளைவே இல்லாமல், அந்த இடைவெளிக்கு மேலே போயிற்று.",
+  "replace": "அது ஆற்றிலிருந்து நேராக, வளைவே இல்லாமல், அந்த இடைவெளிக்கு மேலே நீண்டு போயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'went over as well' (the stone was carried away too) mistranslated as 'crossed over'",
+  "find": "அதுவும் தாண்டிப் போயிற்று.",
+  "replace": "அதுவும் அடித்துக்கொண்டு போயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'like a person who's going to ask you for the loan of some money' — 'கடன் கேட்கப் போகிறவன்' is awkward; natural Tamil is 'கடன் வாங்க'",
+  "find": "கொஞ்சம் பணம் கடன் கேட்கப் போகிறவன் போல.",
+  "replace": "கொஞ்சம் பணம் கடன் வாங்கப் போகிறவன் போல.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'It had nothing to do with strolling' — 'மெல்ல நடப்பதற்கும்' is a literal rendering; the sense is 'wandering about'",
+  "find": "அதற்கு மெல்ல நடப்பதற்கும் சம்பந்தம் இல்லை.",
+  "replace": "அதற்குச் சுற்றித் திரிவதற்கும் சம்பந்தம் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'washes out' means the channel gets washed away/eroded, not 'melts'",
+  "find": "ஒருபோதும் கரைந்து போவதே இல்லை!",
+  "replace": "ஒருபோதும் அடித்துச் சென்று விடுவதே இல்லை!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'he'd got it right' is about Unnan being right, not about what he said",
+  "find": "அவன் சொன்னதுதான் சரின்னு.",
+  "replace": "அவன் சொன்னதுதான் சரியாப் போச்சுன்னு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'it was pure luck that it stood up' — the channel held up; the Tamil drops 'stood up'",
+  "find": "என் கால்வாய்... அதாவது ஆறு அந்தப் பக்கமாக வந்ததே வெறும் அதிர்ஷ்டம்தான்.",
+  "replace": "என் கால்வாய்... அதாவது ஆறு அந்தப் பக்கமாக வந்தபோது அது நின்றதே வெறும் அதிர்ஷ்டம்தான்.",
+  "kept": true
+ }
+]

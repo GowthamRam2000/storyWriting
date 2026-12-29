@@ -1,0 +1,338 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'swear at' is not 'scold as words come to mouth'; the English means curse it",
+  "find": "அதைச் சற்று உயர்த்தி, வாய்க்கு வந்தபடி திட்ட வேண்டும்.",
+  "replace": "அதைச் சற்று உயர்த்தி, திட்ட வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "awkward, unnatural Tamil for 'the nearest he had ever come to a joke'",
+  "find": "அவர் ஒரு நகைச்சுவை சொன்னதாகத் தெரிந்த மிக அருகிலான நிகழ்வு அதுதான்.",
+  "replace": "அவர் ஒரு நகைச்சுவைக்கு இவ்வளவு நெருக்கமாக வந்ததே இதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "wrong meaning: 'in order not to be hungry' turned into 'unable to bear hunger'",
+  "find": "இரவில் பசி தாங்க முடியாததால், இருட்டியதும் தெருவே முழுவதும் படுக்கைக்குப் போய்விடும்.",
+  "replace": "இரவில் பசி எடுக்காமல் இருக்க, இருட்டியதும் தெருவே முழுவதும் படுக்கைக்குப் போய்விடும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "baby brother is தம்பி, not தங்கை",
+  "find": "லக்கப்பே தன் தங்கையைக் கூட்டி வந்திருந்தாள்",
+  "replace": "லக்கப்பே தன் தம்பியைக் கூட்டி வந்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "the baby is a boy, so the verbs must be masculine",
+  "find": "இப்போது அவள் அழுவதே இல்லை. ஆந்தை போன்ற பெரிய கண்களால் சுற்றுமுற்றும் பார்த்துக்கொண்டே இருப்பாள். எடையும் ஆந்தை அளவுக்குத்தான் இருந்தது.",
+  "replace": "இப்போது அவன் அழுவதே இல்லை. ஆந்தை போன்ற பெரிய கண்களால் சுற்றுமுற்றும் பார்த்துக்கொண்டே இருப்பான். எடையும் ஆந்தை அளவுக்குத்தான் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'There was the one that you swore at' — the door you curse at, not 'whichever door you must scold'",
+  "find": "எந்தக் கதவில் திட்ட வேண்டுமோ அதுவும் உண்டு.",
+  "replace": "திட்டத் தோன்றும் ஒரு கதவும் உண்டு.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'on the day after the new moon' is the day after amavasai, not amavasai itself",
+  "find": "அமாவாசைக்கு மறுநாள் உள்ளே போய்",
+  "replace": "அமாவாசை முடிந்த மறுநாள் உள்ளே போய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "pack-bullocks are சுமை மாடுகள், not buffaloes",
+  "find": "சுமை எருமைகள், நிறைய. ஒவ்வொரு எருமையின் மேலும் காலி மூட்டைகள்.",
+  "replace": "சுமை மாடுகள், நிறைய. ஒவ்வொரு மாட்டின் மேலும் காலி மூட்டைகள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "bullocks must match the word used in p12",
+  "find": "குறைந்தபட்சம் எருமைகளைப் பார்த்தாவது இருக்க வேண்டும். அவர்கள் எருமைகளைப் பார்க்கவில்லை.",
+  "replace": "குறைந்தபட்சம் மாடுகளைப் பார்த்தாவது இருக்க வேண்டும். அவர்கள் மாடுகளைப் பார்க்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'did not touch his own' means he did not touch his own share, not 'his share'",
+  "find": "தந்தை தன் பங்கைத் தொடவே இல்லை.",
+  "replace": "தந்தை தன் கஞ்சியைத் தொடவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'ought to have been wonderful' is 'it should have been wonderful', not 'it must be wonderful'",
+  "find": "அது அற்புதமாக இருக்க வேண்டும்.",
+  "replace": "அது அற்புதமாக இருந்திருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'he found that he could not swallow it' — 'he found' is left out",
+  "find": "ஆனால் அவனால் விழுங்க முடியவில்லை.",
+  "replace": "ஆனால் அவனால் அதை விழுங்க முடியவில்லை என்று தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'he looked round the room, at the pots...' — the list is what he looked at, not separate sentences",
+  "find": "அறையைச் சுற்றிப் பார்த்தான். பாத்திரங்கள், கொக்கி, கெம்பளவின் முதுகு.",
+  "replace": "அறையைச் சுற்றிப் பார்த்தான் — பாத்திரங்கள், கொக்கி, கெம்பளவின் முதுகு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'as though somebody was going to ask him questions' — singular, not plural",
+  "find": "யாரோ தன்னிடம் அதைப் பற்றிக் கேள்வி கேட்கப் போகிறார்கள் என்பது போல இருந்தது.",
+  "replace": "யாரோ தன்னிடம் அதைப் பற்றிக் கேள்வி கேட்கப் போகிறார் என்பது போல இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'rice' is அரிசி, but the gruel is made of rice; 'wrong with the rice' should be 'wrong with the gruel'",
+  "find": "அரிசியில ஏதாவது தப்பா?",
+  "replace": "கஞ்சியில ஏதாவது தப்பா?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'knelt down by the bed' — she knelt, not sat",
+  "find": "அம்மா கட்டிலின் அருகில் முழங்காலிட்டு உட்கார்ந்திருந்தாள்.",
+  "replace": "அம்மா கட்டிலின் அருகில் முழங்காலிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'so that they should not talk' — the keys should not make a sound, not 'they'",
+  "find": "அவை சத்தம் போடக்கூடாது.",
+  "replace": "அவை சத்தம் போடக்கூடாது என்பதற்காக.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'he did not like to swear' — 'did not like' is not 'did not want'",
+  "find": "அம்மாவின் முன்னால் திட்ட விருப்பமில்லை.",
+  "replace": "அம்மாவின் முன்னால் திட்ட அவனுக்கு விருப்பமில்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'getting out of the way' is 'வழி விடுகிற', not 'வழி விடுகிற' as a participle; also 'very old men' — 'மிகப் பழைய ஆட்கள்' is fine, but the phrase needs 'வழி விடுகிற' to read naturally",
+  "find": "வழி விடுகிற மிகப் பழைய ஆட்களைப் போல இருந்தன.",
+  "replace": "வழி விடும் மிகப் பழைய ஆட்களைப் போல இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'he was going to climb right up to the top of the hill of rice, and slide' — 'slide' is 'வழுக்கி வருவான்' (slide down), but 'climb right up' should be 'ஏறி' and 'slide' should be 'வழுக்குவான்'",
+  "find": "அரிசி மலையின் உச்சி வரை ஏறி, வழுக்கி வருவான்.",
+  "replace": "அரிசி மலையின் உச்சி வரை ஏறி, வழுக்குவான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'the light went out from it, on and on' — 'went out' here means spread out, not extinguished; 'வெளிச்சம் ... நீண்டு பரவியது' is acceptable, but 'கல் தரையின் மேல்' should be 'கல் தரையில்'",
+  "find": "வெளிச்சம் ஒரு வயல் அளவு பெரிய கல் தரையின் மேல் நீண்டு பரவியது.",
+  "replace": "வெளிச்சம் ஒரு வயல் அளவு பெரிய கல் தரையில் நீண்டு பரவியது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'Where is it?' — 'எங்கே?' alone is incomplete; 'it' is the rice",
+  "find": "\"எங்கே?\" என்றான் நொனபேய.",
+  "replace": "\"அது எங்கே?\" என்றான் நொனபேய.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "wrong meaning: 'There are seven ...' — 'ஏழு கதவு' is ungrammatical; should be 'ஏழு கதவுகள்'",
+  "find": "ஏழு கதவு இருக்கு...",
+  "replace": "ஏழு கதவுகள் இருக்கு...",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "wrong meaning: 'by his toe' — 'கால் விரலருகே' is fine, but 'அவனது கால் விரலருகே' needs 'அருகே'",
+  "find": "அவனது கால் விரலருகே ஏதோ இருந்தது.",
+  "replace": "அவனது கால் விரலுக்கு அருகே ஏதோ இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "wrong meaning: 'a soft kind of a patter, going by in the night' — 'பதபதப்பை' is a sound, but 'போன' should be 'கடந்து போன'",
+  "find": "இரவில் போன ஒரு மென்மையான பதபதப்பை நினைத்தான்.",
+  "replace": "இரவில் கடந்து போன ஒரு மென்மையான பதபதப்பை நினைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'கை சரியில்லை' is not the idiom; 'பொய் சொல்வதில் உனக்கு கை சரியில்லை' means nothing natural — he thinks you lie badly",
+  "find": "பொய் சொல்வதில் உனக்கு கை சரியில்லை என்று அவருக்குத் தோன்றுகிறது",
+  "replace": "பொய் சொல்வதில் உனக்குக் கை சரியில்லை என்று அவர் நினைக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'ஒரு மணி அரிசி' — 'grain' is a grain of rice, not a 'மணி' (bell/measure)",
+  "find": "ஒரு மணி அரிசி கூட அவர் எடுத்துக்கொள்ளவில்லை",
+  "replace": "ஒரு அரிசி மணி கூட அவர் எடுத்துக்கொள்ளவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "bullocks were earlier fixed as மாடுகள்; எருமை is buffalo",
+  "find": "எருமைகளும்",
+  "replace": "மாடுகளும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "bullocks were earlier fixed as மாடுகள்; எருமை is buffalo",
+  "find": "எருமைகளைப் பார்த்தது",
+  "replace": "மாடுகளைப் பார்த்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'இரண்டாவது மழை காலம் தவறிய பிறகுதான்' — the second rains failed, not 'the second rainy season'",
+  "find": "இரண்டாவது மழை காலம் தவறிய பிறகுதான்",
+  "replace": "இரண்டாவது மழை தவறிய பிறகுதான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'inside out' means the shawl was worn wrong side out, not upside down",
+  "find": "உள்ளேயும் வெளியேயும் தலைகீழாக",
+  "replace": "தலைகீழாக, உள்ளே வெளியேயாக",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the baby is a boy (he), not a girl",
+  "find": "இவளுக்கும் கிடைச்சுது. இவளுக்குத்தான் அதிகம். ஆரம்பிச்சப்போ இவ எவ்வளவு சின்னமா இருந்தா. இவளைப் பாருங்க!",
+  "replace": "இவனுக்கும் கிடைச்சுது. இவனுக்குத்தான் அதிகம். ஆரம்பிச்சப்போ இவன் எவ்வளவு சின்னமா இருந்தான். இவனைப் பாருங்க!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'three hundred and nine of it' refers to the rice, not to people",
+  "find": "அந்த அரிசி, முந்நூற்று ஒன்பது பேர், மூச்சு விட்டுக்கொண்டிருந்தார்கள்.",
+  "replace": "அந்த அரிசி, முந்நூற்று ஒன்பது பேர் அளவு, மூச்சு விட்டுக்கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "bullocks were earlier fixed as மாடுகள்; keep one word",
+  "find": "எருமைகளை நதிக்கரை கிராமங்கள் வழியா",
+  "replace": "மாடுகளை நதிக்கரை கிராமங்கள் வழியா",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'They cut off the hand' is a general statement, not a future one",
+  "find": "அரிசிக்காகக் கையை வெட்டுவாங்க.",
+  "replace": "அரிசிக்காகக் கையை வெட்டுவாங்களாம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He was to have had it in a few years, with the ring on his belt' — the ring is on the belt, not the gate; word order makes it read as the gate coming with a ring",
+  "find": "சில ஆண்டுகளில் வளையத்துடன் இடுப்புப் பட்டியில் அது அவனுக்கு வந்திருக்கும்.",
+  "replace": "சில ஆண்டுகளில் இடுப்புப் பட்டியில் வளையத்துடன் அது அவனுக்கு வந்திருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He had practised the tilt' — the leaning walk, not leaning in general",
+  "find": "சாய்ந்து நடப்பதைப் பயிற்சி செய்திருந்தான்.",
+  "replace": "ஒரு பக்கம் சாய்ந்து நடப்பதைப் பயிற்சி செய்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'with a stone on each corner' — the stones were placed on the leaf, not by the people",
+  "find": "நான்கு மூலைகளிலும் ஒரு கல்லை வைத்திருந்தார்கள்.",
+  "replace": "நான்கு மூலைகளிலும் ஒரு கல் வைக்கப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'one grain at a time' — 'ஒரு மணி ஒரு மணியாக' reads as one bell at a time",
+  "find": "ஒரு மணி ஒரு மணியாக எடுக்கத் தொடங்கினார்.",
+  "replace": "ஒரு அரிசி மணி ஒரு அரிசி மணியாக எடுக்கத் தொடங்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'to the grain' means exactly equal, not 'one grain's difference'",
+  "find": "ஒரே அளவு கொடுத்தாள், ஒரு மணி அளவு கூட வித்தியாசமில்லாமல்.",
+  "replace": "ஒரே அளவு கொடுத்தாள், ஒரு அரிசி மணி அளவு கூட வித்தியாசமில்லாமல்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'bullocks' is மாடுகள் throughout the story, not எருமைகள் (buffaloes)",
+  "find": "மற்றவர்களின் எருமைகளின் தலையைப் பிடித்து நடத்தினான்.",
+  "replace": "மற்றவர்களின் மாடுகளின் தலையைப் பிடித்து நடத்தினான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'he had been told not to' — the subject is Nonabeya, not 'they'",
+  "find": "ஆனால் அவனுக்குச் சொல்லக் கூடாது என்று சொல்லியிருந்தார்கள்.",
+  "replace": "ஆனால் அவன் சொல்லக் கூடாது என்று அவனுக்குச் சொல்லப்பட்டிருந்தது.",
+  "kept": true
+ }
+]

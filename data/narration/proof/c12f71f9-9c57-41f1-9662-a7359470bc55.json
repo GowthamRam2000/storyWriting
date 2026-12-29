@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'hearing about it' is not 'asking about it'; also 'வருஷமா' is colloquial and the tense is off",
+  "find": "அதைப் பற்றி அங்குவை பதினான்கு வருஷமா கேட்டுக்கொண்டே வந்தாள்",
+  "replace": "அதைப் பற்றி அங்குவை பதினான்கு வருஷமாகக் கேட்டுக்கொண்டே வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'drain' is where the water drains off, not 'let the water out'",
+  "find": "புதுக் கோயிலின் கூரை தண்ணீரை வெளியே விட வேண்டிய மூலையில்",
+  "replace": "புதுக் கோயிலின் கூரையிலிருந்து தண்ணீர் வடிய வேண்டிய மூலையில்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'boiled eggs' is வேகவைத்த முட்டை, not 'boiled egg' as a single egg; and 'went up in flames' means the mane blazed, not rose like fire",
+  "find": "வேகவைத்த முட்டை போன்ற கண்கள், நெருப்புப் போல மேலே எழும்பும் பிடரி",
+  "replace": "வேகவைத்த முட்டைகள் போன்ற கண்கள், நெருப்பாய்ப் பற்றி எரியும் பிடரி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'clear of the wall' means away from the wall, not 'not touching the wall'",
+  "find": "மக்கள் தலைக்கு மேலே, சுவரில் படாமல், துப்பும்",
+  "replace": "மக்கள் தலைக்கு மேலே, சுவரிலிருந்து விலகி, துப்பும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'hands behind him' is hands behind his back, not tied behind",
+  "find": "மிருகத்தின் முன்னால் கைகளைப் பின்னால் கட்டிக்கொண்டு நின்றார்",
+  "replace": "மிருகத்தின் முன்னால் கைகளைப் பின்பக்கம் வைத்துக்கொண்டு நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "brushwood is a heap of twigs/bushes, not 'செடி குவியல்' (a heap of plants); and 'rang' is 'ஒலித்தது', not 'தட்டினா மணி போல ஒலித்தது' (added 'like a bell when struck')",
+  "find": "வீட்டின் அளவுக்கு ஒரு செடி குவியலில். சிவப்பாக, முழுமையாக வெளியே வந்தது. தட்டினா மணி போல ஒலித்தது.",
+  "replace": "வீட்டின் அளவுக்கு ஒரு சுள்ளிக் குவியலில். சிவப்பாக, முழுமையாக வெளியே வந்தது. ஒலி எழுப்பியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'one of his ears was off' means it had come off, not 'had come loose and gone'",
+  "find": "அவன் காது ஒன்று கழன்று போயிருந்தது",
+  "replace": "அவன் காது ஒன்று கழன்று விழுந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: Tevan stood over the horse's head, not 'on top of it'",
+  "find": "மழையில் அதன் மேல் நின்றார்",
+  "replace": "மழையில் அதன் அருகில் நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'passed the lime across' means she handed it over to Nallammai; 'நீட்டினாள்' alone loses the direction and the object",
+  "find": "சுண்ணாம்பை நீட்டினாள்.",
+  "replace": "சுண்ணாம்பை அவளிடம் நீட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'take it back a bit' means push the tongue back in a little, not 'take it back'",
+  "find": "கொஞ்சம் பின்னாடி வாங்கிக்கலாம்",
+  "replace": "கொஞ்சம் உள்ளே தள்ளிவிடலாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'he'd still have one' means he would still have a tongue, not 'one tongue'",
+  "find": "படுத்திருந்தா கூட அவனுக்கு ஒரு நாக்கு இருக்கும்",
+  "replace": "படுத்திருந்தா கூட அவனுக்கு நாக்கு இருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'having it looked at' means someone examining it, not 'testing him'",
+  "find": "அவனை யாரோ பரிசோதனை செய்ற மாதிரி இருக்கும்",
+  "replace": "அதை யாரோ பரிசோதிக்கிற மாதிரி இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'isn't supposed to' means he is not meant to do it, not 'need not'",
+  "find": "அவன் அப்படிச் செய்ய வேண்டியதில்லை",
+  "replace": "அவன் அப்படிச் செய்யக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'the great curled thing' is the tongue; 'பொருள்' is vague and wrong here",
+  "find": "அந்தப் பெரிய சுருண்ட பொருள் வெளியே வந்துகொண்டிருந்தது",
+  "replace": "அந்தப் பெரிய சுருண்ட நாக்கு வெளியே வந்துகொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'I do the mixing' is 'I am the one who mixes', not 'I am a mixer'",
+  "find": "நான் களி பிசைக்கிறவள்",
+  "replace": "நான் தான் கலவையைப் பிசைவேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'It didn't trouble to start' means it did not begin gradually — the Tamil says the opposite ('படிப்படியாகத் தொடங்கவே இல்லை' is fine, but 'கொட்டத் தொடங்கியது' then 'தொடங்கவே இல்லை' contradicts); also 'like somebody emptying a pan' lost 'pan'",
+  "find": "பிறகு அது கொட்டத் தொடங்கியது. படிப்படியாகத் தொடங்கவே இல்லை. ஒரே சீராக, முழுவதும் வந்தது. யாரோ ஒரு பாத்திரத்தைக் கொட்டி விட்டது போல.",
+  "replace": "பிறகு அது கொட்டியது. படிப்படியாகத் தொடங்கவே இல்லை. ஒரே சீராக, முழுவதுமாக வந்தது. யாரோ ஒரு பாத்திரத்தைக் கொட்டி விட்டது போல.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'She was too old to run' — the Tamil says she was very old to run, losing 'too ... to'",
+  "find": "ஓடுவதற்கு அவர் மிகவும் வயதானவர்.",
+  "replace": "ஓட முடியாத அளவுக்கு அவர் வயதானவர்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'The first one only cracked it' — 'வெறும் வெடித்தது மட்டும்தான்' is awkward; the blow cracked it",
+  "find": "முதல் அடியில் அது வெறும் வெடித்தது மட்டும்தான்.",
+  "replace": "முதல் அடியில் அது வெடித்தது மட்டும்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'running through and through it' means running in and out of the water, not playing along its path",
+  "find": "சிறு பிள்ளைகள் அதன் வழியே ஓடி ஓடி விளையாடினார்கள்",
+  "replace": "சிறு பிள்ளைகள் அதன் வழியே ஓடியும் திரும்பியும் ஓடிக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'he took out his leaf' — the subject is Tevan, not the old lady",
+  "find": "அவர் தன் ஓலையை எடுத்து எழுத முயற்சி செய்தார். மழை அவர் முழங்கையிலிருந்து வழிந்துகொண்டிருந்தது.",
+  "replace": "அவன் தன் ஓலையை எடுத்து எழுத முயற்சி செய்தான். மழை அவன் முழங்கையிலிருந்து வழிந்துகொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'Her sister' is Anguvai's elder sister Nallammai, not 'தங்கை'",
+  "find": "தங்கை முதுகைத் திருப்பிக்கொண்டு ஏதோ ஒன்றில் மும்முரமாக இருந்தாள்",
+  "replace": "அக்கா முதுகைத் திருப்பிக்கொண்டு ஏதோ ஒன்றில் மும்முரமாக இருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'sausage' is a sausage, not 'தொத்திரைக்கறி' (a vegetable dish)",
+  "find": "அது ஒரு தொத்திரைக்கறி போல வந்தது",
+  "replace": "அது ஒரு தொத்திரைக்காய் போல வந்தது",
+  "kept": true
+ }
+]

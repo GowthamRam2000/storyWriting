@@ -1,0 +1,250 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says the drip is coming through the roof onto her pillow; the Tamil says a drop fell on the pillow, losing the ongoing drip",
+  "find": "கூரையிலிருந்து ஒரு துளி அவள் தலையணையில் விழுந்தது",
+  "replace": "கூரையிலிருந்து ஒரு துளி அவள் தலையணையில் விழுந்து கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says the two stream beds are dry for the whole year except a few days; the Tamil says water comes only a few days, which is close but the 'dry' is lost",
+  "find": "வருடம் முழுக்க வறண்டே இருக்கும், சில நாட்கள் மட்டுமே தண்ணீர் வரும்",
+  "replace": "வருடம் முழுக்க வறண்டே இருக்கும், சில நாட்கள் மட்டுமே தவிர",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'they run along the walls, and shout' — the water runs along the walls, not the people; the Tamil makes people run and shout",
+  "find": "எல்லோரும் சுவர்களின் வழியே ஓடி, கத்தினர்.",
+  "replace": "தண்ணீர் சுவர்களின் வழியே ஓடியது, மக்கள் கத்தினர்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'barley' is பார்லி, an English word in Tamil letters; the Tamil word is needed",
+  "find": "இது பார்லி!",
+  "replace": "இது வாற்கோதுமை!",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'made of stone and clay' — 'கல்லும் களிமண்ணும் கலந்து' reads as stone and clay mixed together, not a bank built of them",
+  "find": "கல்லும் களிமண்ணும் கலந்து தெருவின் அகலத்தில் கட்டப்பட்டிருக்கிறது.",
+  "replace": "கல்லும் களிமண்ணும் கொண்டு தெருவின் அகலத்தில் கட்டப்பட்டிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'under a pot' — the bread is carried under a pot to keep it dry; 'பாத்திரத்தின் கீழே வைத்து' says she put it under a vessel",
+  "find": "லச்சு அவருக்கு ரொட்டியை ஒரு பாத்திரத்தின் கீழே வைத்து, சூப்பாக மாறாமல் கொண்டு போனாள்.",
+  "replace": "லச்சு அவருக்கு ரொட்டியை ஒரு பாத்திரத்தின் கீழே மூடி, சூப்பாக மாறாமல் கொண்டு போனாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'ஏனென்று என்றால்' is not natural Tamil; the English is 'because Nimma is listening'",
+  "find": "ஏனென்று என்றால் நிம்மா கேட்டுக் கொண்டிருந்தாள்",
+  "replace": "ஏனென்றால் நிம்மா கேட்டுக் கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'இது அழுகிறது இல்லை' is ungrammatical; also 'She' is the bank, not 'it'",
+  "find": "இது அழுகிறது இல்லை. இது உள்ளே இருக்கிறதே, அது வெளியே வருது.",
+  "replace": "இது அழுவது இல்லை. இது உள்ளே இருக்கிறதே, அது வெளியே வருது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'இதுவரை தாங்கியதே இல்லை' means 'has never held', but the English is 'never had to hold'",
+  "find": "இவ்வளவு தண்ணீரை இதுவரை தாங்கியதே இல்லை.",
+  "replace": "இவ்வளவு தண்ணீரை இதுவரை தாங்க வேண்டியதே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'மதகைத் திறங்க' is not a natural imperative; the English is 'Open the sluice!'",
+  "find": "மதகைத் திறங்க!",
+  "replace": "மதகைத் திறங்கள்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'உப்பங்கழி' is a backwater, not 'the salt' (the sea)",
+  "find": "உப்பங்கழியில் போய் விழுந்தது",
+  "replace": "உப்புக் கடலில் போய் விழுந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'வெட்டின் அடிப்பாகத்தைக் கரைத்து' means 'dissolve the bottom of the cut'; the English is 'eat away'",
+  "find": "தண்ணீர் வெட்டின் அடிப்பாகத்தைக் கரைத்து",
+  "replace": "தண்ணீர் வெட்டின் அடிப்பாகத்தைக் கொரித்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'ஒருபோதும் நிற்காது' is unclear; the English is 'you'll never stop it'",
+  "find": "ஒருபோதும் நிற்காது.",
+  "replace": "அதை ஒருபோதும் நிறுத்த முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'his bank' is the bank of the stream he is responsible for, not 'கரை' (shore); and 'tell a man to do that' is a command, not 'கட்டளை இடப்போவதில்லை'",
+  "find": "அது அவருடைய கரை என்றாள். அவருக்கு அது தெரியும். அப்படிச் செய்யச் சொல்லி ஒரு ஆளை அவள் கட்டளை இடப்போவதில்லை.",
+  "replace": "அது அவருடைய கரை என்றாள். அவருக்கு அது தெரியும். அப்படிச் செய்யச் சொல்லி அவள் ஒரு ஆளைக் கட்டளை இடப்போவதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'he put up crooked' means he himself put up the shelf crooked, not 'தானே மாட்டிய'",
+  "find": "கோணலாகத் தானே மாட்டிய அலமாரியைப் பார்த்தார்",
+  "replace": "தானே கோணலாக மாட்டிய அலமாரியைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'Somebody's got the hen' means someone is carrying the hen, not holding it",
+  "find": "யாரோ கோழியைப் பிடித்துக் கொண்டிருந்தார்.",
+  "replace": "யாரோ கோழியை எடுத்துக் கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'tearing off the beams' is pulling them down, not 'கழற்றினர்'",
+  "find": "கூரையில் ஆண்கள் நின்று உத்தரங்களைக் கழற்றினர்.",
+  "replace": "கூரையில் ஆண்கள் நின்று உத்தரங்களைப் பிடுங்கினர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'the big crowbar, the bronze one' — the crowbar is bronze, not 'வெண்கலக் கழண்டி' (brass)",
+  "find": "பெரிய வெண்கலக் கழண்டியைக் கையில் வைத்திருந்தார்.",
+  "replace": "பெரிய வெண்கலக் கம்பியைக் கையில் வைத்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'I'm only going to knock' means he will knock (on the bank/door) — 'தட்டப் போறேன்' is fine, but 'போய் கொஞ்சம்' adds 'a little' and 'going'",
+  "find": "நான் போய் கொஞ்சம் தட்டப் போறேன், அவ்வளவுதான்.",
+  "replace": "நான் தட்டப் போறேன், அவ்வளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'lip' of the bank is the edge, not 'lips' (உதடு)",
+  "find": "உதடு ஒரு ரொட்டியின் அளவுக்கு மெலியும் வரை தோண்டினர்.",
+  "replace": "விளிம்பு ஒரு ரொட்டியின் அளவுக்கு மெலியும் வரை தோண்டினர்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'She can see his back' — Lachu is the one who can see, not an impersonal statement",
+  "find": "அவரது முதுகைப் பார்க்க முடிந்தது.",
+  "replace": "அவளால் அவரது முதுகைப் பார்க்க முடிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'sits down' of a wall means it collapses; உட்கார்ந்து கொண்டது is literal and meaningless",
+  "find": "பின்சுவர் உட்கார்ந்து கொண்டது.",
+  "replace": "பின்சுவர் இடிந்து விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'salt flats' was changed earlier to உப்புக் கடலில்; keep one word",
+  "find": "உப்பங்கழியை நோக்கிப் போயிற்று",
+  "replace": "உப்புக் கடலை நோக்கிப் போயிற்று",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'on his front' is lying face down, not on his belly (வயிற்றின் மேல்)",
+  "find": "அப்பா வயிற்றின் மேல் படுத்துக்கொண்டு",
+  "replace": "அப்பா குப்புறப் படுத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'She's stopped at the rock' — the water has stopped; 'நின்னுட்டா' is unclear spoken form",
+  "find": "அது பாறையில நின்னுட்டா.",
+  "replace": "அது பாறையில நின்றுட்டா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'white pebble' is a small stone; கல் alone is just 'stone'",
+  "find": "மேல் படியில் ஒரு வெள்ளைக் கல் இருந்தது.",
+  "replace": "மேல் படியில் ஒரு வெள்ளைக் கூழாங்கல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong word: 'அவரைக்காய்' (beans) should be 'அவரைக்காய்களுக்கு' — but the real error is 'அவரைக்காய்க்கு' singular; also 'கிடந்தன' for tanks is odd but acceptable. Main fix: 'அவரைக்காய்க்கு' → 'அவரைக்காய்களுக்கு'",
+  "find": "அவர்கள் அவரைக்காய்க்கு தினமும் தண்ணீர் விடலாம்",
+  "replace": "அவர்கள் அவரைக்காய்களுக்கு தினமும் தண்ணீர் விடலாம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'உப்பங்கழி' was corrected earlier to 'உப்புக் கடல்' — keep one word through the story",
+  "find": "அது எங்கோ உப்பங்கழியில், அவர்கள் இருவரின் குறிகளுடன் போயிருக்கும்.",
+  "replace": "அது எங்கோ உப்புக் கடலில், அவர்கள் இருவரின் குறிகளுடன் போயிருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'அவரைக்காய்' should be plural 'அவரைக்காய்கள்' to match 'beans'",
+  "find": "அவரைக்காய் கொண்டு வந்தனர், ஒரு முக்காலியைக் கொண்டு வந்தனர்",
+  "replace": "அவரைக்காய்கள் கொண்டு வந்தனர், ஒரு முக்காலியைக் கொண்டு வந்தனர்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'அவர்களுக்கு ஏதாவது கொடுக்க வேண்டும் என்று நினைத்தனர். அங்கே இருப்பதோ தண்ணீர்தான்.' — English 'They want to give them something, and it's what there is' means water is the only thing available; the Tamil is acceptable but 'அங்கே இருப்பதோ' is slightly off; better 'கிடைப்பதோ'",
+  "find": "அவர்களுக்கு ஏதாவது கொடுக்க வேண்டும் என்று நினைத்தனர். அங்கே இருப்பதோ தண்ணீர்தான்.",
+  "replace": "அவர்களுக்கு ஏதாவது கொடுக்க வேண்டும் என்று நினைத்தனர். கிடைப்பதோ தண்ணீர்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'மேட்டில் நீண்ட தூரம்' is not natural Tamil for 'a long way up'; should be 'மேட்டில், நீண்ட தூரத்தில்'",
+  "find": "அது ஒரு வறண்ட வீடு, மேட்டில் நீண்ட தூரம்.",
+  "replace": "அது ஒரு வறண்ட வீடு, மேட்டில், நீண்ட தூரத்தில்.",
+  "kept": true
+ }
+]

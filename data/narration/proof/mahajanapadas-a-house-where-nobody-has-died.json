@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "ஆர்ந்துகொண்டிருந்தாள் is not a word; the verb for picking over/sorting lentils is ஆராய்ந்துகொண்டிருந்தாள்",
+  "find": "பருப்பு ஆர்ந்துகொண்டிருந்தாள்",
+  "replace": "பருப்பு ஆராய்ந்துகொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "தோளில் சாலை is wrong: shawl is துப்பட்டா, not சாலை (road)",
+  "find": "தோளில் சாலை இல்லை",
+  "replace": "தோளில் துப்பட்டா இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'கடுகு ஜாடி' adds 'mustard' which is not in the English; the jar is just 'the jar'",
+  "find": "கடுகு ஜாடி உயரமான அலமாரியில் இருந்தது",
+  "replace": "ஜாடி உயரமான அலமாரியில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'அதெல்லாம் என் அம்மா' means 'that's all my mother' — wrong meaning; English is 'Well, there was my mother'",
+  "find": "\"அதெல்லாம் என் அம்மா,\" என்றாள்",
+  "replace": "\"அதெல்லாம் இல்லை, என் அம்மா இருந்தாள்,\" என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'அது வேறு ஒன்றைப் பற்றிச் சொன்னாள்' is ungrammatical; English is 'She's saying it about something else'",
+  "find": "அது வேறு ஒன்றைப் பற்றிச் சொன்னாள்",
+  "replace": "அவள் அதை வேறு ஒன்றைப் பற்றிச் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'அவர்களிடம் சொன்னவர்' means 'the one who told them' — wrong direction; English is 'The man who tells them is old'",
+  "find": "அவர்களிடம் சொன்னவர் வயதானவர்",
+  "replace": "அவர்களிடம் சொல்பவர் வயதானவர்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'சோன என்ற குழந்தை கூரையிலிருந்து விழுந்தவள்' is a broken sentence; needs a verb",
+  "find": "சோன என்ற குழந்தை கூரையிலிருந்து விழுந்தவள்",
+  "replace": "சோன என்ற குழந்தை கூரையிலிருந்து விழுந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'The mistress says, would you like to sit down?' — the Tamil adds 'உள்ளே வந்து' (come inside), which is not in the English",
+  "find": "எஜமானி சொல்றாங்க, உள்ளே வந்து உட்கார்ந்துக்கிறீங்களா?",
+  "replace": "எஜமானி சொல்றாங்க, உட்கார்ந்துக்கிறீங்களா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'smoke in the lane' means smoke filling the lane, not 'covered with smoke'",
+  "find": "தெருவில் புகை மூடியிருந்தது",
+  "replace": "தெருவில் புகை நிறைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'She doesn't believe that it can do any good now' — the Tamil says the opposite (she does not believe it will be useless)",
+  "find": "இப்போது அதனால் எந்தப் பயனும் இருக்காது என்று அவள் நம்பவில்லை",
+  "replace": "இப்போது அதனால் எந்தப் பயனும் இருக்கும் என்று அவள் நம்பவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'It'd be the one house' — 'அதுவாவது ஒரு வீடு' loses the meaning of the one house",
+  "find": "அதுவாவது ஒரு வீடு",
+  "replace": "அதுவாவது ஒரே ஒரு வீடாக இருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'She's got her hand flat on the front of her dress' — 'வைத்திருந்தாள்' is not 'flat'",
+  "find": "தன் சேலையின் முன்பக்கத்தில் கையை வைத்திருந்தாள்",
+  "replace": "தன் சேலையின் முன்பக்கத்தில் கையை விரித்து வைத்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'Her voice is all right until the middle' — 'நடுவில் வரும் வரை' is unclear; the voice holds till the middle of the sentence",
+  "find": "நடுவில் வரும் வரை குரல் சரியாகவே இருந்தது",
+  "replace": "பாதி வரை குரல் சரியாகவே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'He'd have been eleven' — 'ஆகியிருக்கும்' is a guess about the past; 'இருந்திருப்பான்' is the natural form",
+  "find": "அவனுக்கு பதினொரு வயது ஆகியிருக்கும்",
+  "replace": "அவனுக்குப் பதினொரு வயது இருந்திருப்பான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'anything behind you' means a secret kept from her, not something physically behind her",
+  "find": "உனக்குப் பின்னால் ஏதோ ஒண்ணு இருக்கக் கூடாதுன்னு நினைச்சேன்",
+  "replace": "உனக்கு எதுவும் மறைவா இருக்கக் கூடாதுன்னு நினைச்சேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'you couldn't keep him out of it' means she couldn't keep him away from the water",
+  "find": "தண்ணீரை விட்டு அவனை வெளியே கொண்டு வரவே முடியாது",
+  "replace": "தண்ணீரை விட்டு அவனை விலக்கவே முடியாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: the lamps go right down (flame sinks low), not 'lowered'",
+  "find": "விளக்குகள் முற்றிலும் தாழ்ந்தன",
+  "replace": "விளக்குகள் முழுக்கத் தாழ்ந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'all the way over' means her hand moves across his head, not 'fully'",
+  "find": "அவள் கை மெதுவாக, முழுக்க முழுக்க நகர்ந்து, நின்றது",
+  "replace": "அவள் கை மெதுவாக, முழுவதும் நகர்ந்து, நின்றது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'seed' is விதை, not கடுகு (mustard); the English says 'the seed'",
+  "find": "கடுகு கிடைச்சதான்னு என்கிட்டே கேப்பார்",
+  "replace": "விதை கிடைச்சதான்னு என்கிட்டே கேப்பார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the grove' is தோப்பு, not காடு (forest)",
+  "find": "காட்டுக்குப் போய் அவரிடம் சொல்வதாகச் சொன்னாள்",
+  "replace": "தோப்புக்குப் போய் அவரிடம் சொல்வதாகச் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'stool' left in English letters; needs a Tamil word",
+  "find": "ஒரு ஸ்டூல் கூட இல்லை",
+  "replace": "ஒரு முக்காலி கூட இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'it's awful how hungry she is' turned into an address to the reader; should be her own feeling",
+  "find": "எவ்வளவு பசி என்று பாருங்கள்",
+  "replace": "எவ்வளவு பசியாக இருக்கிறது அவளுக்கு",
+  "kept": true
+ }
+]

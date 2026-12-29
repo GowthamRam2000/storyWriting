@@ -1,0 +1,322 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a great silver rope of water' — 'நூல்' means thread; a rope is 'கயிறு'",
+  "find": "ஒரு பெரிய வெள்ளி நூல் போல தண்ணீர்",
+  "replace": "ஒரு பெரிய வெள்ளிக் கயிறு போல தண்ணீர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'grating' is left as English in Tamil letters; a Tamil word is needed",
+  "find": "அந்தக் கிராத்திங் தான்",
+  "replace": "அந்தக் கம்பிக் கிராத்தி தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'grating' left as English in Tamil letters",
+  "find": "தெருவின் நடுவில் ஒரு கல் கிராத்திங் இருந்தது.",
+  "replace": "தெருவின் நடுவில் ஒரு கல் கிராத்தி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'a pot in each hand' — 'ஒவ்வொரு கையிலும் ஒரு பாத்திரம்' is redundant with 'கையில்'",
+  "find": "அவள் கையில் ஒவ்வொரு கையிலும் ஒரு பாத்திரம் இருந்தது.",
+  "replace": "அவள் ஒவ்வொரு கையிலும் ஒரு பாத்திரம் வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'with different flags' — 'கொண்டு வந்தார்கள்' adds 'brought'; they came with flags",
+  "find": "மராத்தியர்கள் வந்தார்கள். வேறு கொடிகள் கொண்டு வந்தார்கள்.",
+  "replace": "மராத்தியர்கள் வேறு கொடிகளுடன் வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'brother' is not necessarily elder; 'அண்ணன்' means elder brother",
+  "find": "நீ உன் அண்ணனை அனுப்புறது தான் நல்லது!",
+  "replace": "நீ உன் தம்பியை அனுப்புறது தான் நல்லது!",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'round' here means the water-carrying route, not a circle; and 'lane' should match the word used later (தெரு)",
+  "find": "வார்டிலேயே சிறந்த வட்டம் அவனுக்குத்தான்.",
+  "replace": "வார்டிலேயே சிறந்த வழி அவனுக்குத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'It's only that I thought you'd like to know' — the Tamil says 'I only told you so you'd know', losing 'you'd like to'",
+  "find": "நீ தெரிஞ்சுக்குவேன்னு தான் சொன்னேன்.",
+  "replace": "நீ தெரிஞ்சுக்குவேன்னு நினைச்சேன், அதான் சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'a quarter full' is கால் பங்கு நிரப்பினாள் — should be 'filled a skin a quarter full' naturally: கால் பங்கு வரை நிரப்பினாள்",
+  "find": "ஒரு தோலைக் கால் பங்கு நிரப்பினாள்.",
+  "replace": "ஒரு தோலைக் கால் பங்கு வரை நிரப்பினாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'grating' should use the same word fixed earlier (கிராத்தி), not கிராத்திங்",
+  "find": "அந்தக் கிராத்திங்கை நீ கடக்கணும்.",
+  "replace": "அந்தக் கம்பிக் கிராத்தியை நீ கடக்கணும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'grating' should match the fixed word கிராத்தி",
+  "find": "தினமும் கிராத்திங் வரும் போது அதைப் பற்றி நினைப்பாள்.",
+  "replace": "தினமும் கிராத்தி வரும் போது அதைப் பற்றி நினைப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'Her toe went out by itself' — 'நீண்டது' means stretched/grew long; the toe stuck out",
+  "find": "அவள் கால் விரல் தானாகவே நீண்டது.",
+  "replace": "அவள் கால் விரல் தானாகவே வெளியே நீட்டியது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'three doors further on' means three houses past, not 'after crossing three houses' — but the bigger error is 'கிராத்திங்' left as English in Tamil letters; earlier pages fixed it to 'கம்பிக் கிராத்தி'",
+  "find": "கிராத்திங் பின்னால் இருந்தது.",
+  "replace": "கம்பிக் கிராத்தி பின்னால் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'a carrier' here is a water carrier; 'தண்ணீர் சுமக்கிறவன்' is fine but 'நிலையான கால்கள்' is a word-for-word rendering of 'a steady pair of legs' that means nothing in Tamil",
+  "find": "நிலையான கால்கள் கொண்ட ஒரு தண்ணீர் சுமக்கிறவன் வேண்டும்.",
+  "replace": "உறுதியாக நடக்கக்கூடிய ஒருவன் தண்ணீர் சுமக்க வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "English word 'மிஸ்' left in Tamil letters where a Tamil word is needed",
+  "find": "எனக்கு அது கொஞ்சம் மிஸ் ஆகுது,",
+  "replace": "எனக்கு அது கொஞ்சம் இல்லாமல் இருக்கு,",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'கிராத்திங்' left as English in Tamil letters; earlier pages use 'கம்பிக் கிராத்தி'",
+  "find": "கிராத்திங்கின் வழியாகச் சிணுக்கு, சிணுக்கு என்று கீழே போய்விட்டது.",
+  "replace": "கம்பிக் கிராத்தியின் வழியாகச் சிணுக்கு, சிணுக்கு என்று கீழே போய்விட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: bricks are செங்கற்கள், not செங்கல்",
+  "find": "அது செங்கல் சுரங்கம்.",
+  "replace": "அது செங்கற்கள் கொண்ட சுரங்கம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "English word 'grating' left in Tamil letters; earlier pages use கம்பிக் கிராத்தி",
+  "find": "அது கிராத்திங் வழியாகக் கோடுகளாகக் கீழே வந்தது.",
+  "replace": "அது கம்பிக் கிராத்தி வழியாகக் கோடுகளாகக் கீழே வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "the light shone on the water and the reflections wriggled up the walls; the Tamil makes the light itself wriggle",
+  "find": "தண்ணீரில் பட்டு மின்னியது. சுவர்களில் எல்லாம் நெளிந்து ஏறியது.",
+  "replace": "தண்ணீரில் பட்டு மின்னியது. அதன் ஒளி சுவர்களில் எல்லாம் நெளிந்து ஏறியது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "mouthpiece is வாய்ப்பகுதி; the object is the mouthpiece of the pipe, called வாய்ப்பாக்கு",
+  "find": "அதன் நடுவே வாய்ப்பகுதி ஆழம் குறைவான இடத்தில் ஒரு பக்கமாகக் கிடந்தது.",
+  "replace": "அதன் நடுவே வாய்ப்பாக்கு ஆழம் குறைவான இடத்தில் ஒரு பக்கமாகக் கிடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "stones are கற்கள், not செங்கற்கள் (bricks)",
+  "find": "செங்கற்கள் செருப்பு வழியாகக் காலைச் சுட்டன.",
+  "replace": "கற்கள் செருப்பு வழியாகக் காலைச் சுட்டன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'a good deal shorter' means much shorter, not 'very short'",
+  "find": "மிகக் குட்டையாக இருந்தது",
+  "replace": "மிகவும் குட்டையாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'from the spring' means from the water spring, not the spring season",
+  "find": "வசந்த காலத்தில் ஆப்கான்களுக்குத் தண்ணீர் சுமந்தபோது",
+  "replace": "ஊற்றில் ஆப்கான்களுக்குத் தண்ணீர் சுமந்தபோது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'let go of the wrong hand' means let go of the wrong person's hand, not 'wrong hand'",
+  "find": "கையைத் தவறான கையிலிருந்து விட்டுவிட்ட குழந்தைகள்",
+  "replace": "தவறான கையை விட்டுவிட்ட குழந்தைகள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'laughing at something' means laughing about something, not thinking of something",
+  "find": "ஏதோ ஒன்றை நினைத்துச் சிரித்துக் கொண்டிருந்தாள்",
+  "replace": "ஏதோ ஒன்றைப் பார்த்துச் சிரித்துக் கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'put the cup back' means put it back in place, not 'took and placed'",
+  "find": "பிறகு கோப்பையை எடுத்து வைத்தாள்.",
+  "replace": "பிறகு கோப்பையைத் திரும்ப வைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'hot' is not 'burning hot'; 'அதிகமாகி' is wrong grammar",
+  "find": "வெப்பம் அதிகமாகி செங்கற்கள் டிக் டிக் என்று சத்தம் போட்டன",
+  "replace": "வெப்பம் அதிகமாக இருந்ததால் செங்கற்கள் டிக் டிக் என்று சத்தம் போட்டன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'wet skin' is a water-skin, not wet skin",
+  "find": "நனைந்த தோலுடன்",
+  "replace": "நனைந்த தண்ணீர்த் தோலுடன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'water-carrier' is a person who carries water, not a woman; 'drain' is a grating",
+  "find": "ஒரு தண்ணீர் சுமக்கிறவள் நின்று",
+  "replace": "ஒரு தண்ணீர் சுமக்கிறவன் நின்று",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'drain' should be the grating word used all through the story",
+  "find": "ஒரு கழிவுநீர்க் குழாய் அருகே",
+  "replace": "ஒரு கம்பிக் கிராத்தி அருகே",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'down on his front with a lamp' means lying face down, not lying down to look",
+  "find": "விளக்குடன் குப்புறப் படுத்துப் பார்ப்பார்",
+  "replace": "விளக்குடன் குப்புறப் படுத்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கிராத்திங்' is English left in Tamil letters; use the story's word",
+  "find": "அந்தக் கிராத்திங் வழியாகத் தண்ணீர் போவதைப் பார்த்ததே ஒரு வழி தான்",
+  "replace": "அந்தக் கம்பிக் கிராத்தி வழியாகத் தண்ணீர் போவதைப் பார்த்ததே ஒரு வழி தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'warm' is not 'burning hot'",
+  "find": "சூடு பிடிப்பது போல இருக்கும் என்று தெரியாது",
+  "replace": "உடம்பு சூடாக இருப்பது போல இருக்கும் என்று தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'tied it' means tied the mouth of the skin, not tied it with rope",
+  "find": "கயிற்றால் கட்டினாள்",
+  "replace": "வாயைக் கட்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'Let it lean' means let the water lean to one side; the Tamil is garbled and meaningless",
+  "find": "அது அதை உன் மேலே சாயவிடு என்று அர்த்தம்.",
+  "replace": "அதை அப்படியே சாயவிடு என்று அர்த்தம்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'grating' should be the same word used throughout the story (கம்பிக் கிராத்தி), not English in Tamil letters",
+  "find": "கிராத்திங் இருந்தது.",
+  "replace": "கம்பிக் கிராத்தி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'went over' means she went over the grating, not fell on her stomach",
+  "find": "குப்புற விழும் போது கட்டையைக் கட்டைவிரலால் இழுத்து விட்டாள்.",
+  "replace": "கிராத்தியைக் கடக்கும்போது கட்டையைக் கட்டைவிரலால் இழுத்து விட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'the whole skinful' is the water in the skin, not the skin itself",
+  "find": "தோல் முழுவதும் ஒரே மூச்சில் ஒரு பெரிய இரைச்சலுடன் வெளியே வந்தது.",
+  "replace": "தோலில் இருந்த தண்ணீர் முழுவதும் ஒரே மூச்சில் ஒரு பெரிய இரைச்சலுடன் வெளியே வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'too good to last' means it was too good to continue; the Tamil says the opposite",
+  "find": "இது இவ்வளவு நல்லா இருக்காதுன்னு எனக்குத் தெரியும்!",
+  "replace": "இவ்வளவு நல்லதா நீடிக்காதுன்னு எனக்குத் தெரியும்!",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'her chin was bleeding' — the Tamil says her chin oozed blood, awkward; make it natural",
+  "find": "அவள் தாடை இரத்தம் கசிந்தது.",
+  "replace": "அவள் தாடையில் இரத்தம் கசிந்தது.",
+  "kept": true
+ }
+]

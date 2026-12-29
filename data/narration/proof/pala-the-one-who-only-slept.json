@@ -1,0 +1,178 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'The old abbot' is the subject; Tamil says 'he' without saying who, and 'தானாகவே' (by itself) is added",
+  "find": "வயதான அவர் பிரச்சினையை விரும்பவில்லை. கடைசியில் அது தானாகவே வெளிப்படும் என்று சொன்னார்.",
+  "replace": "வயதான தலைமைத் துறவி பிரச்சினையை விரும்பவில்லை. கடைசியில் அது வெளிப்படும் என்று சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'It was the custom' — the custom is left out",
+  "find": "முறைப்படி நாங்கள் ஒவ்வொருவராகச் சொல்ல வேண்டும்.",
+  "replace": "ஒவ்வொருவராக முறை வைத்துச் சொல்வது எங்கள் வழக்கம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'own that he hadn't got a word in his head' — 'தலையில்' is wrong; it means he had nothing memorised",
+  "find": "தன் தலையில் ஒரு வார்த்தை கூட இல்லை என்று ஒப்புக்கொள்ள வேண்டும்",
+  "replace": "தனக்கு ஒரு வார்த்தை கூட மனப்பாடம் இல்லை என்று ஒப்புக்கொள்ள வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'I want to be fair to us' — 'நினைக்கிறேன்' (I think) is wrong; it is 'I want to be'",
+  "find": "நாங்கள் நியாயமாக நடந்துகொண்டதாக நினைக்கிறேன்.",
+  "replace": "நாங்கள் நியாயமாக நடந்துகொள்வதாக இருக்கட்டும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'He said that he'd be glad to' — 'சொல்வேன்' (I will say) is wrong; he said he would be glad",
+  "find": "சந்தோஷமாகச் சொல்வேன் என்று அவன் சொன்னான்.",
+  "replace": "சந்தோஷமாகச் செய்வேன் என்று அவன் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'The seat ... was as high as your knee' — the old seat was knee-high; Tamil makes it a general rule",
+  "find": "சொல்கிறவனுக்கான ஆசனம் முழங்கால் உயரம்தான் இருக்கும்.",
+  "replace": "சொல்கிறவனுக்கான ஆசனம் முழங்கால் உயரம்தான் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'I had them build one' — 'ஒன்றைச் செய்யச் சொன்னேன்' is fine, but 'வீட்டு உயரத்தில்' should be 'வீட்டு உயரம்'",
+  "find": "வீட்டு உயரத்தில் ஒன்றைச் செய்யச் சொன்னேன்.",
+  "replace": "வீட்டு உயரம் உள்ள ஒன்றைச் செய்யச் சொன்னேன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'looking for them' — 'படிகளைத் தேடுவான்' is right, but 'அதைச் சுற்றிச் சுற்றி வந்து' should be 'அதைச் சுற்றி வந்து'",
+  "find": "அவன் அந்தச் சிரிப்போடு அதைச் சுற்றிச் சுற்றி வந்து படிகளைத் தேடுவான் என்று நினைத்தேன்.",
+  "replace": "அவன் அந்தச் சிரிப்போடு அதைச் சுற்றி வந்து படிகளைத் தேடுவான் என்று நினைத்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'He was out for his stroll' — 'போயிருந்தான்' suggests he had gone somewhere; he was out walking there",
+  "find": "அவன் உலாவப் போயிருந்தான்.",
+  "replace": "அவன் உலாவிக்கொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'We'd seen to that' means we had arranged it, not 'we saw it'",
+  "find": "அதை நாங்கள் பார்த்துக்கொண்டோம்.",
+  "replace": "அதற்கு நாங்கள் ஏற்பாடு செய்திருந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'court' here is the courtyard, not முற்றம் alone; 'முற்றம்' is fine but 'court' = முற்றம் is acceptable; instead fix 'கூரைகளும் நிறைந்திருந்தன' to natural Tamil",
+  "find": "முற்றம் முழுவதும் நிறைந்திருந்தது, கூரைகளும் நிறைந்திருந்தன.",
+  "replace": "முற்றம் முழுவதும் மக்களால் நிறைந்திருந்தது, கூரைகளிலும் மக்கள் நிறைந்திருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'laid it on the wood' means he placed his hand on the wooden chair, not 'on the tree'",
+  "find": "ஒரு கையை உயர்த்தி மரத்தின் மேல் வைத்தான்.",
+  "replace": "ஒரு கையை உயர்த்தி மர ஆசனத்தின் மேல் வைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "awkward, unnatural Tamil comparison",
+  "find": "நான் உங்களுக்கு எவ்வளவு அருகில் இருக்கிறேனோ, அந்த அளவுக்கு அருகில் அதற்கு அருகில் உட்கார்ந்திருந்தேன்.",
+  "replace": "நான் உங்களுக்கு எவ்வளவு அருகில் இருக்கிறேனோ, அந்த அளவுக்கு அருகில் அந்த ஆசனத்திற்கு அருகில் உட்கார்ந்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'pulling his robe straight' is straightening his robe, not 'fixing' it; also 'cushion' = தலையணை is acceptable but 'மெத்தை' is better for a seat cushion",
+  "find": "கால்களை மடக்கி, உடையைச் சரிசெய்துகொண்டு தலையணையில் உட்கார்ந்திருந்தான்.",
+  "replace": "கால்களை மடக்கி, உடையை இழுத்து நேராக்கிக்கொண்டு மெத்தையில் உட்கார்ந்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "grammar: 'எல்லாமே சொல்லப்பட்டுவிட்டன' — 'எல்லாம்' takes singular verb",
+  "find": "எல்லாமே சொல்லப்பட்டுவிட்டன.",
+  "replace": "எல்லாமே சொல்லப்பட்டுவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'giggled' is a suppressed laugh, not whispering; and 'one of my two' means one of the two people I had told",
+  "find": "யாரோ கிசுகிசுத்துச் சிரித்தார்கள். என் இரண்டு தோழர்களில் ஒருவன்.",
+  "replace": "யாரோ வாயைப் பொத்திக்கொண்டு சிரித்தார்கள். என் இரண்டு பேரில் ஒருவன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'looked down between his knees, over the edge' — he looked down over the edge, between his knees; the Tamil order is confusing",
+  "find": "முழங்கால்களுக்கு நடுவே, விளிம்புக்கு மேல் கீழே பார்த்தான்.",
+  "replace": "முழங்கால்களுக்கு நடுவே வழியாக, விளிம்பின் மேலிருந்து கீழே பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'It wasn't unkind' means his look was not unkind; 'கடுமையாக' is harsh, acceptable, but 'கருணையற்றதாக' is closer",
+  "find": "அது கடுமையாக இல்லை.",
+  "replace": "அது கருணையற்றதாக இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'examined in it' means tested on it, not 'wrote an exam'",
+  "find": "இதில் நான் தேர்வு எழுதியிருந்தேன்.",
+  "replace": "இதைப் பற்றி என்னிடம் தேர்வு எடுத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'carrying a lamp round' is carrying it about, not circling it",
+  "find": "அதுவரை ஒரு விளக்கைச் சுற்றிச் சுற்றிக் கொண்டு திரிந்திருக்கிறேன்",
+  "replace": "அதுவரை ஒரு விளக்கைக் கையில் வைத்துக்கொண்டு திரிந்திருக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'It came down to us' means the voice came down to the listeners, not that it came down below them",
+  "find": "எங்களுக்குக் கீழே வந்தது",
+  "replace": "எங்களை நோக்கிக் கீழே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'the ones who are cold to be warm' means those who are cold should become warm, not that they are getting cold",
+  "find": "குளிர்வடைகிறவர்கள் கதகதப்பாக இருக்கவும்",
+  "replace": "குளிர்வடைந்தவர்கள் கதகதப்பாக இருக்கவும்",
+  "kept": false
+ }
+]

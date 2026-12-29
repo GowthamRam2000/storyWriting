@@ -1,0 +1,442 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "'raiders' mistranslated as 'those who come'; should be raiders/attackers",
+  "find": "வருகிறவர்களுக்கு ஒரு சமிக்ஞை இருந்தது",
+  "replace": "படையெடுத்து வருபவர்களுக்கு ஒரு சமிக்ஞை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'It's the rule' rendered as 'விதி' (fate); should be a rule/order",
+  "find": "விதி ஒன்று இருந்தது",
+  "replace": "ஒரு விதி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'warm' turned into 'hot' (சூடாக); English says warm",
+  "find": "உள்ளே சூடாக இருந்தது",
+  "replace": "உள்ளே வெதுவெதுப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'Their father's calling' means he is shouting/calling out, not 'called'",
+  "find": "அவர்கள் அப்பா கூப்பிட்டார்",
+  "replace": "அவர்கள் அப்பா கூப்பிட்டுக் கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'kept this hill' means looked after/guarded it; 'காத்திருந்தார்' means waited",
+  "find": "இந்த மலையைக் காத்திருந்தார்",
+  "replace": "இந்த மலையைக் காத்து வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'six of them to the big fort' — the six towers lead up to the fort; Tamil reads as 'six towers, up to the fort' but 'பின் பதினாறு' loses 'more'",
+  "find": "பின் பதினாறு. அரசனின் நகரம் வரை.",
+  "replace": "பின் இன்னும் பதினாறு. அரசனின் நகரம் வரை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'it's the hill that gets it' means the rain falls on the hill, not that the hill is rain",
+  "find": "மலைக்குத்தான் மழை.",
+  "replace": "மலைக்குத்தான் மழை பெய்யும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'as dry as a bone' is about the plain being dry, not lying like a bone",
+  "find": "கீழே எலும்பு போல வறண்டு கிடந்தது.",
+  "replace": "கீழே எலும்பு போல வறண்டு கிடக்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: he is crouching, not sitting bent over",
+  "find": "அவன் நனைந்த பாறையில் குனிந்து உட்கார்ந்திருந்தான்.",
+  "replace": "அவன் நனைந்த பாறையில் குனிந்து நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'drift away' is not 'melt away'",
+  "find": "மெலிந்து கரைந்து போக வேண்டும் என்று நினைத்தான்.",
+  "replace": "மெலிந்து காற்றில் கரைந்து போக வேண்டும் என்று நினைத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "the English says the fire line is past the big tree, not that it crossed it",
+  "find": "பெரிய மரத்தைத் தாண்டிவிட்டது.",
+  "replace": "பெரிய மரத்தைக் கடந்துவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "thatch is a roof covering; 'ஓலை' means palm leaf, wrong material",
+  "find": "நல்ல தடிமனான புல் ஓலை. இரு கை ஆழம். கம்புகளின் மேல்.",
+  "replace": "கம்புகளின் மேல் நல்ல தடிமனான புல் வேய்ந்த கூரை. இரு கை ஆழம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'கையாரமாக' is not a Tamil word; the English is 'in armfuls'",
+  "find": "அடியிலிருந்து கையாரமாக ஓலையைக் கிழித்து எடுத்தான்.",
+  "replace": "அடியிலிருந்து கைநிறையக் கிழித்து எடுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "the thatch is torn out, not 'ஓலை' (palm leaf)",
+  "find": "கம்புகளோடு சேர்த்து கோபுரத்தில் திணித்தான்.",
+  "replace": "கம்புகளோடு சேர்த்து அதைக் கோபுரத்தில் திணித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "English 'They've let theirs go out' means they let their fire die out, not 'let the fire go out'",
+  "find": "அவர்கள் தீயை அணைந்துவிட விட்டிருக்கிறார்கள்.",
+  "replace": "அவர்கள் தங்கள் தீயை அணைந்துவிட விட்டிருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "the lights run away from him along the edge of the world, not 'விலகி ஓடும்'",
+  "find": "உலகின் விளிம்பில் அரசனின் கட்டில்வரை அவனிடமிருந்து விலகி ஓடும் ஒரு வரிசை விளக்குகள்.",
+  "replace": "உலகின் விளிம்பு வழியாக அரசனின் கட்டில்வரை அவனிடமிருந்து விலகிச் செல்லும் ஒரு வரிசை விளக்குகள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "English 'He's lit it' — he lit the next hill's fire, not 'he had lit it'",
+  "find": "அவன் மூட்டியிருந்தான்.",
+  "replace": "அவன்தான் அதை மூட்டியிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'they can be heard', not 'they hear'",
+  "find": "இப்போது அவர்கள் கேட்கிறார்கள்.",
+  "replace": "இப்போது அவர்களின் சத்தம் கேட்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: he is standing at the head of the path, not 'stood'",
+  "find": "பாதையின் தலைப்பில் நின்றான்.",
+  "replace": "பாதையின் தொடக்கத்தில் நின்று கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: the flowers hang over his face so that he cannot see where he is going",
+  "find": "எங்கே போகிறோம் என்று பார்க்க முடியவில்லை.",
+  "replace": "எங்கே போகிறான் என்று பார்க்க முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: he reins in his horse",
+  "find": "கடிவாளத்தை இழுத்தார்.",
+  "replace": "குதிரையைக் கடிவாளத்தால் இழுத்து நிறுத்தினார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'my niece' is his brother's daughter, not his younger sister's daughter",
+  "find": "இவன் என் தங்கச்சி மகளைக் கல்யாணம் பண்ணிக்கிறான்!",
+  "replace": "இவன் என் அண்ணன் மகளைக் கல்யாணம் பண்ணிக்கிறான்!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: he points down the road with the axe",
+  "find": "அதைக் கொண்டு சாலையைக் காட்டினான்.",
+  "replace": "அதைக் கொண்டு சாலையில் கீழ்நோக்கிக் காட்டினான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "wrong meaning: he goes through everything the men on the towers are ever told",
+  "find": "கோபுரத்தில் இருக்கிறவர்களுக்குச் சொல்லப்படும் எல்லாவற்றையும் அவர் மனதில் ஓட்டிப் பார்த்தார்.",
+  "replace": "கோபுரத்தில் இருக்கிறவர்களுக்குச் சொல்லப்படும் எல்லாவற்றையும் அவர் மனதில் ஒவ்வொன்றாக ஓட்டிப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English present tense turned into past; the pony is there now",
+  "find": "அடியில் ஊரில் ஒரு குதிரை இருந்தது.",
+  "replace": "அடியில் ஊரில் ஒரு குதிரை இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'pot still on the fire' — the pot is still on the fire, not 'still there'",
+  "find": "அடுப்பில் ஒரு பானை இன்னும் இருந்தது.",
+  "replace": "அடுப்பில் ஒரு பானை இன்னும் இருந்துகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English present tense turned into past",
+  "find": "சாலையில் ஒரு கன்று நின்றது.",
+  "replace": "சாலையில் ஒரு கன்று நிற்கிறது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English present tense turned into past",
+  "find": "அதன் தாயைக் காணவில்லை. கொஞ்ச தூரம் அவனுடன் ஓடி வந்தது.",
+  "replace": "அதன் தாயைக் காணவில்லை. கொஞ்ச தூரம் அவனுடன் ஓடி வருகிறது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'a girl ... with a goat in her arms, and she's walking along fast asleep' — the goat is in her arms, not a kid; and the sentence is broken",
+  "find": "குஞ்சியின் வயதுள்ள ஒரு பெண். கையில் ஒரு ஆட்டுக்குட்டி. நடந்துகொண்டே ஆழ்ந்து தூங்கினாள்.",
+  "replace": "குஞ்சியின் வயதுள்ள ஒரு பெண், கையில் ஒரு ஆட்டை வைத்துக்கொண்டு, நடந்துகொண்டே ஆழ்ந்து தூங்கிக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'beds on their heads' — கட்டில் is a cot; beds here are bedding",
+  "find": "கட்டில்களைத் தலையில் சுமந்தார்கள்.",
+  "replace": "படுக்கைப் பொருட்களைத் தலையில் சுமந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'over the top of him' — they look over his head, not 'somewhere above his head'",
+  "find": "அவன் தலைக்கு மேல் எங்கோ எதிரி எங்கே இருக்கிறான் என்று தேடினார்கள்.",
+  "replace": "அவன் தலைக்கு மேலே பார்த்து, எதிரி எங்கே இருக்கிறான் என்று தேடினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'he sits down ... and laughs' is Hanuma, not the officer; Tamil says the officer laughed",
+  "find": "பிறகு சாலையின் ஓரத்தில் உட்கார்ந்து சிரித்தார். யாராவது தண்ணீர் கொண்டு வரும் வரை சிரித்துக்கொண்டே இருந்தார்.",
+  "replace": "பிறகு சாலையின் ஓரத்தில் உட்கார்ந்து சிரித்தான். யாராவது தண்ணீர் கொண்டு வரும் வரை சிரித்துக்கொண்டே இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'bad' is not 'spoiled'; the valley is the bad part",
+  "find": "பள்ளத்தாக்குத்தான் கெட்டுப்போயிருந்தது.",
+  "replace": "பள்ளத்தாக்குத்தான் மோசமான இடம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'they're looking for them' — the ones who came back are searching for the missing",
+  "find": "அவர்களைத் தேடிக்கொண்டிருந்தார்கள்.",
+  "replace": "திரும்பி வந்தவர்கள் அவர்களைத் தேடிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'It would have been ready' — the crop, not the stalk",
+  "find": "இன்னும் ஒன்பது நாளில் அது முற்றியிருக்கும்.",
+  "replace": "இன்னும் ஒன்பது நாளில் அது முற்றியிருக்கும். (அது = வயல்) — இன்னும் ஒன்பது நாளில் வயல் முற்றியிருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'stopping in bed' means staying in bed, not refusing to get out of it",
+  "find": "நான் கட்டிலை விட்டு எழுந்திரிக்கவே மாட்டேன்.",
+  "replace": "நான் கட்டிலிலேயே படுத்துக்கிடப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'there's nothing for her to hang it from' — no support to hang it on",
+  "find": "ஆனால் தொங்கவிட எதுவும் இல்லை.",
+  "replace": "ஆனால் அதைத் தொங்கவிட எதுவுமே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'visitors' — they have had visitors, not guests for a feast",
+  "find": "அவர்களுக்கு விருந்தாளிகள் வந்திருந்தார்கள்.",
+  "replace": "அவர்களிடம் வந்திருந்தவர்கள் இருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'sold his wood' — he had sold his wood (past perfect), not simply sold it",
+  "find": "ஒருத்தன் விறகை வித்துட்டான்.",
+  "replace": "ஒருத்தன் தன் விறகை வித்துட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'put those off their hills' — removed them from their posts on the hills",
+  "find": "அவங்களை மலைப் பொறுப்பிலிருந்து இறக்கிட்டோம்.",
+  "replace": "அவங்களை அவங்க மலைகளிலிருந்து இறக்கிட்டோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'you're to keep the post' — the governor says he may keep the post",
+  "find": "உனக்கு எவ்வளவு காலம் வேணுமோ அவ்வளவு காலம் இந்தப் பொறுப்பை வச்சுக்கோன்னு சொன்னார்.",
+  "replace": "உனக்கு எவ்வளவு காலம் வேணுமோ அவ்வளவு காலம் இந்தப் பொறுப்பை வச்சுக்கோ என்று சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'you weren't to know that' — you couldn't have known",
+  "find": "அது உனக்குத் தெரியாதுல்ல",
+  "replace": "அது உனக்குத் தெரிந்திருக்காதுல்ல",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'quite sorry' is 'a good deal sorry', not 'a lot of sorrow'",
+  "find": "அவருக்கு அதைப் பற்றி நிறைய வருத்தம் இருந்தது.",
+  "replace": "அவருக்கு அதைப் பற்றி மிகவும் வருத்தம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'getting smaller' is a continuing action; 'போகப் போக' is fine but 'சிறுத்துக்கொண்டே இருந்தார்கள்' should be 'சிறுத்துக்கொண்டே வந்தார்கள்' for natural narration",
+  "find": "போகப் போகச் சிறுத்துக்கொண்டே இருந்தார்கள்",
+  "replace": "போகப் போகச் சிறுத்துக்கொண்டே வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'That came under a heading' means it was listed under a heading; the Tamil is a literal, meaningless rendering",
+  "find": "அது ஒரு தலைப்பின் கீழ் வந்திருந்தது",
+  "replace": "அது ஒரு தலைப்புக்குள் அடங்கியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'sorting it' — 'பிரித்துக்கொண்டிருந்தான்' means separating; sorting is 'பிரித்து வைத்துக்கொண்டிருந்தான்'",
+  "find": "அதைப் பிரித்துக்கொண்டிருந்தான்",
+  "replace": "அதைப் பிரித்து வைத்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'If he stops he hears the calf' — the Tamil says the calf's voice was heard, losing 'if he stops'",
+  "find": "நின்றால் கன்றின் குரல் கேட்டது",
+  "replace": "நின்றால் கன்றின் குரல் கேட்கும்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'It was low' — 'தாழ்வா' is not a Tamil word; should be 'தாழ்வாக'",
+  "find": "அது தாழ்வா இருந்தது. தாழ்வா, அகலமா இருந்தது",
+  "replace": "அது தாழ்வாக இருந்தது. தாழ்வாக, அகலமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'He's looking at his leg' — present tense; 'பார்த்தார்' is past",
+  "find": "அவர் தன் காலைப் பார்த்தார்",
+  "replace": "அவர் தன் காலைப் பார்த்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'He finds that he isn't going to' — the Tamil drops 'he finds' and the sense of deciding not to ask",
+  "find": "கேட்கப் போவதில்லை என்று தெரிந்தது",
+  "replace": "கேட்கப் போவதில்லை என்று அவனுக்குப் புரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'with her back to them' — 'அவர்களை முதுகுக்குப் பின்னால் விட்டு' is a literal, unnatural phrase",
+  "find": "அவர்களை முதுகுக்குப் பின்னால் விட்டு நின்றாள்",
+  "replace": "அவர்களுக்கு முதுகைக் காட்டி நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'He can't see anything shine' — 'பளிச்சென்று எதுவும் தெரியவில்லை' means nothing was visible brightly; should be 'எதுவும் பளிச்சிடுவதைப் பார்க்க முடியவில்லை'",
+  "find": "பளிச்சென்று எதுவும் தெரியவில்லை",
+  "replace": "எதுவும் பளிச்சிடுவதைப் பார்க்க முடியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'தாழ்வா' is not a Tamil word; should be 'தாழ்வாக'",
+  "find": "தாழ்வா இருக்கு",
+  "replace": "தாழ்வாக இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'அகலமா' should be 'அகலமாக'",
+  "find": "அகலமா இருக்கு",
+  "replace": "அகலமாக இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'There's smoke going up from the suppers' — 'இரவு உணவிலிருந்து' means from the supper (food); should be from the cooking fires of supper",
+  "find": "இரவு உணவிலிருந்து புகை மேலே எழுந்தது",
+  "replace": "இரவு உணவுக்காக மூட்டிய அடுப்புகளிலிருந்து புகை மேலே எழுந்தது",
+  "kept": true
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'stand' is rendered as 'keep standing' (நின்றுகொண்டே இருப்போம்), but the herons stand and then walk; also 'we think' is turned into 'keep thinking'",
+  "find": "நாங்கள் நின்றுகொண்டே இருப்போம். பார்ப்பதற்கு எளிதாகத் தெரிந்தாலும் அது கடினமான வேலை.",
+  "replace": "நாங்கள் நிற்போம். பார்ப்பதற்கு எளிதாகத் தெரிந்தாலும் அது கடினமான வேலை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'we think' should be a single act, not 'keep thinking'",
+  "find": "ஒருவருக்கொருவர் சரியான இடைவெளியில், நாங்கள் யோசித்துக்கொண்டே இருப்போம்.",
+  "replace": "ஒருவருக்கொருவர் சரியான இடைவெளியில், நாங்கள் யோசிப்போம்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'wasn't standing any more' means the bird fell, not 'stopped standing'",
+  "find": "பிறகு எங்களில் ஒருவர் நிற்காமல் போய்விடுவார்.",
+  "replace": "பிறகு எங்களில் ஒருவர் நிற்கவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'sixty paces' is sixty steps, not sixty feet (அடி)",
+  "find": "அறுபது அடி தூரத்தில் ஒரு காக்கையையும் அடித்தான்.",
+  "replace": "அறுபது அடி எடுத்து வைக்கும் தூரத்தில் ஒரு காக்கையையும் அடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'tread on it' means trample the crop, not 'step on top'",
+  "find": "அவை மேலே மிதிக்குது",
+  "replace": "அவை அதை மிதிக்குது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'a claw waving' is a crab's claw, not a nail",
+  "find": "ஒரு நகம் ஆட்டிக்கொண்டிருக்கும்",
+  "replace": "ஒரு நண்டுக் கால் ஆட்டிக்கொண்டிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'the crabs thought it was very good of him' — the crabs were pleased with him, not that he seemed helpful",
+  "find": "நண்டுகளுக்கு அவன் மிகவும் உதவியாக இருப்பதாகத் தோன்றியது",
+  "replace": "நண்டுகளுக்கு அவன் மிகவும் நல்லவன் என்று தோன்றியது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "word-for-word idiom that means nothing in Tamil; 'not to speak of' = let alone",
+  "find": "அவை அதையும் சாப்பிடுவதில்லை; சொல்லும்படியாக இல்லை.",
+  "replace": "அவை அதையும் சாப்பிடுவதில்லை; அதைப் பற்றிச் சொல்லவே வேண்டாம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: the crabs were sitting at their front doors with their eyes on stalks, not stretching their eyes out",
+  "find": "எல்லாம் தங்கள் வீட்டு வாசலில் உட்கார்ந்து, கண்களைத் தண்டுகள் மேல் நீட்டி வைத்திருந்தன",
+  "replace": "எல்லாம் தங்கள் வீட்டு வாசலில் உட்கார்ந்து, தண்டுகளின் மேல் கண்களை வைத்திருந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'with the gate shut tight at the top' — the gate is at the top of the field, not the gate shut at the top; also 'standing, bent over and muddy' describes the rest of the rice",
+  "find": "மீதி நின்றுகொண்டிருந்தது; வளைந்து, சேறு பூசி, மதகு மேலே இறுக்கமாக மூடியிருந்தது.",
+  "replace": "மீதி இருந்த நெல் வளைந்து, சேறு பூசி நின்றுகொண்டிருந்தது; மேலே மதகு இறுக்கமாக மூடியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'in a heap' — the two boys were asleep in a heap against the gate, not hugging each other",
+  "find": "அதில் சாய்ந்து இரண்டு பையன்கள் ஒன்றோடொன்று கட்டிப்பிடித்தபடி தூங்கிக்கொண்டிருந்தார்கள்.",
+  "replace": "அதில் சாய்ந்து இரண்டு பையன்கள் ஒன்றோடொன்று சேர்ந்து குவிந்தபடி தூங்கிக்கொண்டிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'We'll have it all again tomorrow' — meaning the fish will be back again, not that they will fix everything",
+  "find": "நாளைக்கு எல்லாத்தையும் மறுபடி சரி பண்ணிடலாம்",
+  "replace": "நாளைக்கு எல்லாமே மறுபடி இப்படியே இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He had got rather a nice face' — the Tamil word order makes it sound like the creature has a face, not that he has a nice face",
+  "find": "அலகு இல்லாத ஒரு உயிருக்கு அவனுக்கு நல்ல முகம் இருந்தது.",
+  "replace": "அலகு இல்லாத ஒரு உயிருக்கு அவனுக்கு அழகான முகம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'a pleasure' is a mild pleasure, not 'a comfort'",
+  "find": "அது ஒரு சுகம்.",
+  "replace": "அது ஒரு இனிமை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'there's a wasp in the air' means the stone flies like a wasp, not a sound of a wasp",
+  "find": "காற்றில் ஒரு குளவி பறக்கும் சத்தம் வரும்.",
+  "replace": "காற்றில் ஒரு குளவி பறப்பது போல் கல் பாயும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'between two of us' means the stone passes between two of us, not placed between",
+  "find": "எங்களில் இரண்டு பேருக்கு நடுவே ஒரு கல்லை வைத்து,",
+  "replace": "எங்களில் இரண்டு பேருக்கு நடுவே கல் பாயும்படி எறிந்து,",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I missed them for years' means he failed to hit them for years, not that he missed their presence",
+  "find": "நான் எத்தனை வருஷமா அவற்றைத் தவறவிட்டேன்.",
+  "replace": "நான் எத்தனை வருஷமா அவற்றை அடிக்காமல் விட்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'whose idea it was to hang on' means who thought of staying on, not who wanted to hang",
+  "find": "யாருக்குத்தான் பிடித்துத் தொங்க வேண்டும் என்ற எண்ணம் வந்தது,",
+  "replace": "யாருக்குத்தான் இங்கேயே நின்றுவிட வேண்டும் என்ற எண்ணம் வந்தது,",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'We heard about it at length' means they heard a lot about it, not that they kept listening",
+  "find": "அதைப் பற்றி நீளமாகக் கேட்டுக்கொண்டிருந்தோம்.",
+  "replace": "அதைப் பற்றி நிறையக் கேள்விப்பட்டோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'at a proper distance' means a good distance away, not at regular intervals",
+  "find": "வரப்பு முழுவதும் சரியான இடைவெளியில்,",
+  "replace": "வரப்பு முழுவதும் போதுமான தூரத்தில்,",
+  "kept": false
+ }
+]

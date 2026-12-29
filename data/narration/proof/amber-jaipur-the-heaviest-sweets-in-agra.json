@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "cousin is தம்பி? No — 'cousin' should be தம்பி only if younger brother; cousin = உறவினர்/தம்பி is wrong. Use 'என் உறவினன் தன்னா'",
+  "find": "என் தம்பி தன்னா கம்பின் முனைப்பக்கம் பிடிப்பான்",
+  "replace": "என் உறவினன் தன்னா கம்பின் முனைப்பக்கம் பிடிப்பான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "word order makes 'அவர்கள் அவருக்காகப் பிரார்த்தனை செய்வார்கள் என்று' a dangling fragment; join it to the previous sentence",
+  "find": "மரியாதையாக நடந்துகொண்ட பிரபுக்களுக்கும் இனிப்புகளை அனுப்பிக்கொண்டிருந்தார். அவர்கள் அவருக்காகப் பிரார்த்தனை செய்வார்கள் என்று.",
+  "replace": "மரியாதையாக நடந்துகொண்ட பிரபுக்களுக்கும் இனிப்புகளை அனுப்பிக்கொண்டிருந்தார், அவர்கள் அவருக்காகப் பிரார்த்தனை செய்வார்கள் என்று.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'He just jerked his thumb' means he gave a silent signal to go ahead; the Tamil says he merely pointed his thumb, losing the meaning",
+  "find": "கட்டைவிரலை மட்டும் சுட்டிக் காட்டினார்.",
+  "replace": "கட்டைவிரலால் சைகை காட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'groan' is a low moan of pain, not a scream",
+  "find": "அவர் அலறுவார்.",
+  "replace": "அவர் முனகுவார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'சர்பத்' is a drink, not syrup; the English says 'syrup'",
+  "find": "இது சர்பத்",
+  "replace": "இது பாகு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "same wrong word carried over",
+  "find": "சரி, சர்பத்தான்",
+  "replace": "சரி, பாகுதான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'soft' is 'மெதுவாக' (slowly); it should be 'மென்மையாக'",
+  "find": "திடீரென, மெதுவாக இறங்கியது",
+  "replace": "திடீரென, மென்மையாக இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "steps translated as feet (அடி); should be steps (அடிகள்)",
+  "find": "வாசல் முப்பது அடி தூரத்தில் இருந்தது",
+  "replace": "வாசல் முப்பது அடிகள் தூரத்தில் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "bread translated as rice (அரிசி); should be bread (ரொட்டி)",
+  "find": "நான் ராம் சிங்கின் அரிசியைச் சாப்பிட்டவன்",
+  "replace": "நான் ராம் சிங்கின் ரொட்டியைச் சாப்பிட்டவன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "steps translated as feet (அடி); should be steps (அடிகள்)",
+  "find": "இருபது அடி.",
+  "replace": "இருபது அடிகள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "steps translated as feet (அடி); should be steps (அடிகள்)",
+  "find": "ஐம்பது அடி எண்ணினேன்",
+  "replace": "ஐம்பது அடிகள் எண்ணினேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'a man in the bed' is not 'one person lying'; 'his arm hanging out' — the Tamil says 'hand hanging out' which is fine, but 'கட்டிலில் ஒருவர் படுத்திருந்தார்' loses 'all night' being about a man in the bed; also 'செருப்பு' for shoes is acceptable. Main error: 'கை வெளியே தொங்க' should be 'கையை வெளியே தொங்கவிட்டு'",
+  "find": "கட்டிலில் ஒருவர் படுத்திருந்தார், கை வெளியே தொங்க, அதில் காப்பு.",
+  "replace": "கட்டிலில் ஒருவர் படுத்திருந்தார், கையை வெளியே தொங்கவிட்டு, அதில் காப்பு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'crossed the road' means they avoided him, not literally walked across the road; also 'பெரிய உடம்பு' is awkward for 'a big man'",
+  "find": "முந்தின இரவு அவருடன் சாப்பிட்டவர்களில் சிலர் சாலையைக் கடந்து போனார்கள்.",
+  "replace": "முந்தின இரவு அவருடன் சாப்பிட்டவர்களில் சிலர் அவரைக் கண்டுகொள்ளாமல் விலகிப் போனார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "missing 'couldn't' — the Tamil says 'எங்களுக்கு உணவு போட முடியாது' which reads as a statement, not 'he couldn't feed us'",
+  "find": "எங்களுக்கு உணவு போட முடியாது.",
+  "replace": "எங்களுக்கு உணவு போட முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'under all their noses' means right under their eyes, not 'under everyone's nose' literally; also 'எல்லோர் மூக்குக்கும் கீழே' is not natural Tamil",
+  "find": "எப்படி அவர் எல்லோர் மூக்குக்கும் கீழே ஒரு கூடையில் வெளியேறினார் என்று.",
+  "replace": "எப்படி அவர் எல்லோர் கண்முன்னாலேயே ஒரு கூடையில் வெளியேறினார் என்று.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'It was about a goat and a half' refers to the weight of the load, not 'it was the size of one and a half goats'",
+  "find": "ஒன்றரை ஆடு அளவுதான் இருந்தது.",
+  "replace": "ஒன்றரை ஆடு எடை இருந்தது.",
+  "kept": true
+ }
+]

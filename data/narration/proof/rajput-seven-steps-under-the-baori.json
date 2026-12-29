@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'too bad for the steps' means his chest was too bad to climb the steps, not too bad to climb up to the steps",
+  "find": "மார்பு படிகளுக்கு ஏற முடியாத அளவு மோசமாகிவிட்டபோது",
+  "replace": "மார்பு படிகளில் ஏற முடியாத அளவு மோசமாகிவிட்டபோது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'hear a hollow by knocking' is about detecting a hollow sound, not asking whether it is empty",
+  "find": "தட்டிப் பார்த்து உள்ளே காலியாக இருக்கிறதா என்று எப்படிக் கேட்பது என்று",
+  "replace": "தட்டிப் பார்த்து உள்ளே காலியாக இருக்கிறதா என்று எப்படித் தெரிந்துகொள்வது என்று",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'take it by the arm and move it' means gently moving the child away, not leading it off",
+  "find": "யாராவது அதைக் கையைப் பிடித்து அழைத்துச் செல்வார்கள்",
+  "replace": "யாராவது அதைக் கையைப் பிடித்து அங்கிருந்து நகர்த்திவிடுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "unnatural Tamil: 'எனக்கு அது நம்பிக்கை இல்லை' is not how a Tamil speaker says 'I don't believe it'",
+  "find": "எனக்கு அது நம்பிக்கை இல்லை",
+  "replace": "எனக்கு அது நம்பவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the patch' is the repaired part of the wall, not 'that part'; 'stopped' is missing the sense of pausing mid-bite",
+  "find": "அவள் அந்தப் பகுதியில் முதுகைச் சாய்த்து உட்கார்ந்து சாப்பிட்டுக்கொண்டிருந்தாள். திடீரென ரொட்டியைக் கையில் வைத்தபடி நின்றுவிட்டாள்.",
+  "replace": "அவள் சுவரில் ஒட்டப்பட்ட பகுதியில் முதுகைச் சாய்த்து உட்கார்ந்து சாப்பிட்டுக்கொண்டிருந்தாள். ரொட்டியைக் கையில் வைத்தபடியே அவள் சாப்பிடுவதை நிறுத்தினாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'நம்பிக்கை இல்லை' means 'no hope'; the earlier fix was 'நம்பவே இல்லை'",
+  "find": "அது நம்பிக்கை இல்லை என்று கிராமத்தில் எல்லோரிடமும் சொல்லியிருந்தாள்",
+  "replace": "அது நம்பவே இல்லை என்று கிராமத்தில் எல்லோரிடமும் சொல்லியிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'felt along the lime' is feeling with the hand along the lime plaster, not touching with a finger; 'crack' should be one word throughout",
+  "find": "சுண்ணாம்பைத் தடவி விரலை வைத்துப் பார்த்தாள். கடைசியில் ஒரு வெடிப்பைக் கண்டுபிடித்தாள்.",
+  "replace": "சுண்ணாம்புச் சுவரில் கையால் தடவி வந்தாள். கடைசியில் ஒரு விரிசலைக் கண்டுபிடித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "same word for 'crack' as above",
+  "find": "அதன் நுனியை வெடிப்பில் வைத்து",
+  "replace": "அதன் நுனியை விரிசலில் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'wait to be sure' is not 'wait to confirm life'; she holds her hand at their noses and waits to feel their breath",
+  "find": "சம்பா கன்றுகளின் மூக்கு முன்னால் கையை வைத்து, உயிர் இருக்கிறதா என்று உறுதி செய்யக் காத்திருக்க வேண்டியிருந்தது.",
+  "replace": "சம்பா கன்றுகளின் மூக்கு முன்னால் கையை வைத்து, மூச்சு வருகிறதா என்று உறுதிப்படுத்தக் காத்திருக்க வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'held it away from her' means she held the bowl at arm's length to look at it, not away from her face",
+  "find": "அவள் கிண்ணத்தைத் தன் முகத்திலிருந்து விலக்கிப் பிடித்துப் பார்த்தாள்.",
+  "replace": "அவள் கிண்ணத்தைத் தன்னிடமிருந்து விலக்கிப் பிடித்துப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'bar' is the bar/rod they all held, not an iron pot",
+  "find": "அந்த இரும்புச் சட்டியில் ஒவ்வொருவருக்கும் ஒரு கை இருந்தது.",
+  "replace": "அந்தக் கம்பியில் ஒவ்வொருவருக்கும் ஒரு கை இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'more and more faintly' means the steps fade, not 'as you go up they fade'",
+  "find": "மேலே போகப் போக மங்கலாகின.",
+  "replace": "மேலும் மேலும் மங்கலாகின.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'dark patch' is a wet/dark spot, not a black stain",
+  "find": "பன்னா அந்தக் கரும் திட்டு இருந்த இடத்தில் குனிந்து உட்கார்ந்தாள்.",
+  "replace": "பன்னா அந்தக் கரும் பகுதி இருந்த இடத்தில் குனிந்து உட்கார்ந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'chalk marks' are chalk marks, not lime marks",
+  "find": "சுவரில் சுண்ணக்குறிகள் இருந்தன.",
+  "replace": "சுவரில் சாக்கிக்கோல் குறிகள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "English 'I told you so' left as a literal Tamil phrase that sounds odd; 'I told you' is the natural rendering",
+  "find": "அம்மா ஒருபோதும், நான் சொன்னேன்ல என்று சொல்லவில்லை.",
+  "replace": "அம்மா ஒருபோதும், நான் சொன்னேனே என்று சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'been sick' means vomited, not fell ill",
+  "find": "உடம்பு சரியில்லாம போனா வந்து என்கிட்ட சொல்வே.",
+  "replace": "வாந்தி எடுத்தா வந்து என்கிட்ட சொல்வே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: the trough was standing with a wet sack over it; the Tamil says the sack was covered",
+  "find": "அங்கே அவள் தொட்டி ஈரமான சாக்கு மூடியிருந்தது.",
+  "replace": "அங்கே அவள் தொட்டி ஈரமான சாக்கு மூடிய நிலையில் நின்றது.",
+  "kept": true
+ }
+]

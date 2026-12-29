@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says twenty-four, then corrects to twenty-five; the Tamil has twenty-five twice",
+  "find": "இதில் இருபத்தைஞ்சு வளையல் இருக்கிறது. இல்லை, இருபத்தைஞ்சு.",
+  "replace": "இதில் இருபத்து நாலு வளையல் இருக்கிறது. இல்லை, இருபத்தைஞ்சு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'You owe me for seven loads' is about the speaker being owed, not Nelu owing money",
+  "find": "எனக்கு ஏழு மூட்டைக்குக் காசு தர வேண்டியிருக்கிறது.",
+  "replace": "எனக்கு ஏழு மூட்டைக்குக் காசு கொடுக்க வேண்டியிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'It's all over your face, like soup' — the soup is on the face, not the face like soup",
+  "find": "உங்க முகத்துல எல்லாம் தெரியுது, சூப் மாதிரி.",
+  "replace": "உங்க முகத்துல சூப் மாதிரி எல்லாம் தெரியுது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'a bit more…' means the figure should be more complete, not 'more' in quantity",
+  "find": "கொஞ்சம் அதிகமா இருக்கும்னு நினைச்சேன்",
+  "replace": "கொஞ்சம் முழுமையா இருக்கும்னு நினைச்சேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'put his head in at the gate' is the ox putting its head in, not stretching it out",
+  "find": "மாடு வாசல்ல தலையை நீட்டி எட்டிப் பார்த்தது",
+  "replace": "மாடு வாசல்ல தலையை உள்ளே கொண்டு வந்து எட்டிப் பார்த்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'sliding down into my armpit' means the bangles slid down to the armpit, not flowed down from it",
+  "find": "இருபத்தைஞ்சு வளையல் என் கக்கத்துல வழிந்து இறங்கிட்டிருந்தது",
+  "replace": "இருபத்தைஞ்சு வளையல் என் கக்கத்துக்குள்ள வழிந்து இறங்கிட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'came round the front' means he came around to the front of her, not simply came forward",
+  "find": "ஆனா அவர் முன்னாடி வந்து",
+  "replace": "ஆனா அவர் என் முன்னாடி வந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'turns to me' is turning towards her, not turning to her side",
+  "find": "அப்புறம் என்னைப் பக்கம் திரும்பி",
+  "replace": "அப்புறம் என்னை நோக்கித் திரும்பி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'I'm not stopping' means 'I won't stop/leave', not 'I'm not going to stand here'",
+  "find": "நான் இங்கே நிற்கப் போறதில்லை.",
+  "replace": "நான் நிற்கப் போறதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'ox-strap' is a strap for an ox, not a whip (சாட்டை)",
+  "find": "மாட்டுச் சாட்டை வாங்கப் போனேன்",
+  "replace": "மாட்டு வாரம் வாங்கப் போனேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'seeing that it doesn't catch' is 'it must not catch fire', not 'it must not stick'",
+  "find": "அது பத்திக்கக் கூடாது.",
+  "replace": "அது தீப்பிடிக்கக் கூடாது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: the sun had come round onto the wall, not fallen on it",
+  "find": "வெயில் சுவர்ல வந்து விழுந்திருந்தது",
+  "replace": "வெயில் சுற்றி வந்து சுவர்ல விழுந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'I wasn't going to go' means he would not leave",
+  "find": "இருந்தாலும் நான் போகப் போறதில்லை",
+  "replace": "இருந்தாலும் நான் போகப் போறதில்லைன்னு தான் இருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: he held out his hand flat, not flattened his palm",
+  "find": "கையை நீட்டி, உள்ளங்கையைத் தட்டையாக்கினார்",
+  "replace": "கையை நீட்டி, உள்ளங்கையைத் தட்டையா விரித்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: the arms and legs were too long, not 'it was'",
+  "find": "கைகள் ரொம்ப நீளமா இருந்தது. கால்கள் இரண்டு குச்சி மாதிரி இருந்தது",
+  "replace": "கைகள் ரொம்ப நீளமா இருந்தன. கால்கள் இரண்டு குச்சி மாதிரி இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: the back of the hand was turned in, not the palm",
+  "find": "பின்பக்கம் உள்ளங்கை திரும்பியிருக்கிறது",
+  "replace": "கையின் பின்பக்கம் உள்ளே திரும்பியிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: he was waiting for you to go home, not waiting until you go",
+  "find": "நீங்க வீட்டுக்குப் போற வரைக்கும் காத்திருந்தேன்",
+  "replace": "நீங்க வீட்டுக்குப் போகணும்னு காத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'spoiled for want of a bit of heat' means not enough heat, not too much",
+  "find": "கொஞ்சம் சூடு குறைஞ்சு அவள் கெட்டுப் போகக் கூடாது",
+  "replace": "கொஞ்சம் சூடு குறைஞ்சு அவள் கெட்டுப் போகக் கூடாதுன்னு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong body part: elbow is முழங்கை, not முழங்கால் (knee)",
+  "find": "ஒரு முழங்கால் தெரிந்தது",
+  "replace": "ஒரு முழங்கை தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'he gave a very good price' is the buyer paying, not the seller",
+  "find": "நல்ல விலை கொடுத்தார்",
+  "replace": "நல்ல விலை கொடுத்தார் அவர்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'looking down her nose at them' is looking down on them, not raising her nose",
+  "find": "மூக்கு உயர்த்தி அவங்க எல்லாரையும் பார்த்துக்கிட்டிருந்தாள்",
+  "replace": "அவங்க எல்லாரையும் மூக்கு உயர்த்திப் பார்த்துக்கிட்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'craning up at her on tiptoe' is stretching up to look at her, not standing on tiptoe",
+  "find": "கால் நுனியில நின்னு அவளைப் பார்த்துக்கிட்டிருந்தாங்க",
+  "replace": "கால் நுனியில நின்னு அவளை நிமிர்ந்து பார்த்துக்கிட்டிருந்தாங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'one of them would turn round and see' — the speaker fears they will see him",
+  "find": "அவங்கள்ல ஒருத்தர் திரும்பி என்னைப் பார்த்துடுவாங்கன்னு நினைச்சேன்",
+  "replace": "அவங்கள்ல ஒருத்தர் திரும்பி என்னைப் பார்த்துடுவாங்கன்னு பயந்தேன்",
+  "kept": false
+ }
+]

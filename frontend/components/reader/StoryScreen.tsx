@@ -17,6 +17,8 @@ import type { Empire } from "@/types";
 import { useNavigationProgress } from "@/components/ui/NavigationProgress";
 import { useTravelStore } from "@/stores/travelStore";
 import { cn } from "@/lib/utils";
+import { useStoryInLanguage } from "@/hooks/useStoryInLanguage";
+import { useLanguageStore, useSay } from "@/stores/languageStore";
 
 const LOADING_PHRASES = [
   "Opening the story",
@@ -73,11 +75,12 @@ function ReaderStage({
 
 // useSearchParams needs a Suspense boundary in a client page (Next 16).
 export function StoryScreen() {
+  const say = useSay();
   return (
     <Suspense
       fallback={
         <main className="flex h-full min-h-0 items-center justify-center bg-indigo-night">
-          <LeafLoader label="Opening the story" onDark />
+          <LeafLoader label={say("Opening the story")} onDark />
         </main>
       }
     >
@@ -87,6 +90,7 @@ export function StoryScreen() {
 }
 
 function StoryReader() {
+  const say = useSay();
   const params = useParams<{ empireId: string; storyId: string }>();
   const { empireId, storyId } = params;
   // ?page=N (1-based) opens straight at that page, e.g. from a bookmark.
@@ -99,11 +103,18 @@ function StoryReader() {
   const start = useNavigationProgress((s) => s.start);
   const done = useNavigationProgress((s) => s.done);
 
-  const [story, setStory] = useState<Story | null>(null);
+  const [fetched, setStory] = useState<Story | null>(null);
+  const story = useStoryInLanguage(fetched);
+  const tamil = useLanguageStore((s) => s.language === "ta");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [phraseIndex, setPhraseIndex] = useState(0);
   const [attempt, setAttempt] = useState(0);
+
+  // Asked for beside the story, not after it: useStoryInLanguage then finds the words already on their way.
+  useEffect(() => {
+    if (tamil && storyId) api.getStoryText(storyId, "ta").catch(() => {});
+  }, [tamil, storyId]);
 
   useEffect(() => {
     if (!storyId) return;
@@ -156,35 +167,35 @@ function StoryReader() {
     return () => window.clearInterval(id);
   }, [loading]);
 
-  if (loading) {
+  if (loading || (fetched && !story)) {
     return (
       <main className="flex h-full min-h-0 items-center justify-center bg-indigo-night">
-        <LeafLoader label={LOADING_PHRASES[phraseIndex]} onDark />
+        <LeafLoader label={say(LOADING_PHRASES[phraseIndex])} onDark />
       </main>
     );
   }
 
   const backHref = empire ? `/empires/${empireId}/` : "/empires/";
-  const backLabel = empire ? empire.name : "All empires";
+  const backLabel = say(empire ? empire.name : "All empires");
 
   if (error || !story) {
     return (
       <ReaderStage empire={empire} backHref={backHref} backLabel={backLabel}>
-        <p className="hud-label text-gold-ink">{empire ? empire.name : "Tales of Indian Empires"}</p>
-        <h1 className="mt-4 text-display-2 text-balance">We couldn&apos;t open this story</h1>
+        <p className="hud-label text-gold-ink">{say(empire ? empire.name : "Tales of Indian Empires")}</p>
+        <h1 className="mt-4 text-display-2 text-balance">{say("We couldn't open this story")}</h1>
         <p className="mt-4 max-w-[52ch] text-[1.125rem] leading-relaxed text-ink-soft">
-          {error || "This story isn't in the library any more. Pick another one from the shelf."}
+          {say(error || "This story isn't in the library any more. Pick another one from the shelf.")}
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           {error ? (
             <button type="button" onClick={() => setAttempt((n) => n + 1)} className={buttonVariants({ variant: "primary", size: "lg" })}>
               <RefreshCw aria-hidden />
-              Try again
+              {say("Try again")}
             </button>
           ) : null}
           <Link href={backHref} className={buttonVariants({ variant: error ? "outline-dark" : "primary", size: "lg" })}>
             <ArrowLeft aria-hidden />
-            {empire ? `Back to the ${empireName}` : "Browse all empires"}
+            {empire ? say("Back to the {0}", empireName) : say("Browse all empires")}
           </Link>
         </div>
       </ReaderStage>
@@ -197,6 +208,7 @@ function StoryReader() {
       <BookReader
         key={story.id}
         story={story}
+        english={fetched}
         initialPage={startPage ? startPage - 1 : 0}
         initialView={startPage ? "reading" : "title"}
         initialAsk={startPage !== null && search.get("ask") === "1"}

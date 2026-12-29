@@ -1,0 +1,162 @@
+[
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'cousin' (female) is தங்கை மகள், not தங்கை மகள்? Actually 'cousin' = தங்கை மகள் is wrong; cousin is தங்கை/அக்கா மகள் or தம்பி/தங்கை — 'Punna's cousin' should be 'புண்ணவின் உறவினள்' or 'புண்ணவின் தங்கை' — but 'தங்கை மகள்' means niece. Fix to 'புண்ணவின் உறவினள்'",
+  "find": "புண்ணவின் தங்கை மகள்",
+  "replace": "புண்ணவின் உறவினள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'took down her washing' = துணிகளைக் கழற்றி எடுத்தாள் is wrong; washing = துவைத்த துணிகள், took down = கீழே எடுத்தாள்",
+  "find": "தன் துணிகளைக் கழற்றி எடுத்தாள்",
+  "replace": "தன் துவைத்த துணிகளைக் கீழே எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'a hundred paces' = நூறு அடி is wrong; pace = அடி (step) but 'அடி' means foot; use 'நூறு அடிகளுக்கு' — actually 'நூறு அடி' is ambiguous; better 'நூறு காலடி'",
+  "find": "நூறு அடி அகலம்",
+  "replace": "நூறு காலடி அகலம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "cousin is உறவினள், not தங்கை மகள் (already fixed earlier)",
+  "find": "புண்ணவின் தங்கை மகள் அதை விட்டுவிட்டாள்",
+  "replace": "புண்ணவின் உறவினள் அதை விட்டுவிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "cousin is உறவினள், not தங்கை மகள்",
+  "find": "என்றாள் புண்ணவின் தங்கை மகள்",
+  "replace": "என்றாள் புண்ணவின் உறவினள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "idiom 'a peg in her beans' turned into nonsense; she was still cross/annoyed",
+  "find": "அவள் அவரைக் கொடியில் இன்னும் ஒரு முளை இருக்கத்தான் செய்தது.",
+  "replace": "அவளுக்கு இன்னும் கொஞ்சம் கோபம் அடங்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "paces = காலடி, not அடி (already fixed earlier)",
+  "find": "நூறு அடி வெறும் வெட்ட வெளி",
+  "replace": "நூறு காலடி வெறும் வெட்ட வெளி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "paces = காலடி",
+  "find": "அது ஐம்பது அடியாகக் கூட இருக்கலாம்",
+  "replace": "அது ஐம்பது காலடியாகக் கூட இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'raft' is a தெப்பம், not a படகு; and 'a man with a raft' is 'தெப்பம் வைத்திருக்கிற ஒருவன்'",
+  "find": "அங்கே ஒரு படகு வைத்திருக்கிற ஒருவன் இருக்கிறான்",
+  "replace": "அங்கே தெப்பம் வைத்திருக்கிற ஒருவன் இருக்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'melon skins' is தர்பூசணித் தோல்கள், not வெள்ளரித் தோல்கள் (cucumber); and 'used to leave ... everywhere' is a past habit, not a question",
+  "find": "அவர்கள் எங்கெல்லாம் வெள்ளரித் தோல்களைப் போட்டுவிட்டுப் போவார்கள்",
+  "replace": "அவர்கள் எல்லா இடங்களிலும் தர்பூசணித் தோல்களைப் போட்டுவிட்டுப் போவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: 'துட்டை' is not a pole; the English is 'pole' (a long stick)",
+  "find": "தோளில் துட்டைத் தூக்கிக்கொண்டு",
+  "replace": "தோளில் கம்பைத் தூக்கிக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'Hundred' is the name of their group, not 'நூறு பக்கம்'",
+  "find": "அவனும் நூறு பக்கம்தான்.",
+  "replace": "அவனும் நூறு குழுவைச் சேர்ந்தவன்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'sick cow' is a cow that is ill, not a sick person with a cow",
+  "find": "யாராவது நோயாளி மாட்டோடு வருவார்கள்.",
+  "replace": "யாராவது நோய்வாய்ப்பட்ட மாட்டோடு வருவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'get out of the way of it' means to avoid/escape it, not to forget it",
+  "find": "அதை மறந்துவிடுவது கஷ்டம்.",
+  "replace": "அதைத் தவிர்ப்பது கஷ்டம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'we don't do fish' is not 'we don't sell fish'",
+  "find": "ஆனால் நாங்கள் மீன் விற்பதில்லை.",
+  "replace": "ஆனால் நாங்கள் மீன் தருவதில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'cousin' was fixed earlier as உறவினள்",
+  "find": "புண்ணவின் தங்கை மகள் சொல்கிறாள்",
+  "replace": "புண்ணவின் உறவினள் சொல்கிறாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'she doesn't suppose we'll be there' is about the future, not about being there at that moment",
+  "find": "அப்போது நாங்கள் அங்கே இருப்போமென்று அவள் நினைக்கவில்லையாம்.",
+  "replace": "அப்போது நாங்கள் அங்கே இருப்போமென்று அவள் நினைக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong word: துட்டை is not the pole; earlier pages use கம்பு",
+  "find": "இங்கே துட்டை ஓட்டத் தெரிந்தவர் யாரும் இல்லை.",
+  "replace": "இங்கே கம்பை ஓட்டத் தெரிந்தவர் யாரும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'paces' was fixed earlier as காலடி",
+  "find": "அது நூறு அடி அகலம், தெரியுமா?",
+  "replace": "அது நூறு காலடி அகலம், தெரியுமா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'paces' was fixed earlier as காலடி",
+  "find": "ஐம்பது அடிதான் என்று சிலர் சொல்லுவார்கள்.",
+  "replace": "ஐம்பது காலடிதான் என்று சிலர் சொல்லுவார்கள்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'with the sun just over the palms' means the sun was just above the palms, not 'sleeping'",
+  "find": "சூரியன் பனை மரங்களுக்கு மேலே கொஞ்சம் தூக்கத்தில் இருந்தது",
+  "replace": "சூரியன் பனை மரங்களுக்கு மேலே கொஞ்சம் உயர்ந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'by his heels' means holding him upside down by the heels, not 'pulling up his heel'",
+  "find": "அவன் குதிகாலைப் பிடித்துத் தூக்கி அந்தக் கல்லை வெளியே எடுக்காமல்",
+  "replace": "அவனைக் குதிகாலைப் பிடித்துத் தலைகீழாகத் தூக்கி அந்தக் கல்லை வெளியே எடுக்காமல்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'by the third rake line from the end' — 'முனையிலிருந்து' means from the tip/end point, not from the far end of the floor",
+  "find": "முனையிலிருந்து மூன்றாவது வாரிக் கோட்டின் அருகில்",
+  "replace": "கடைசி வாரிக் கோட்டிலிருந்து மூன்றாவது கோட்டின் அருகில்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'I'd lift him up' means lift him up in his arms, not hug him",
+  "find": "அப்போது நான் அவனைத் தூக்கி அணைத்துக்கொள்வேன்",
+  "replace": "அப்போது நான் அவனைத் தூக்கி எடுத்துக்கொள்வேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'ஊர்ந்து தேடினான்' adds 'searching'; English is just crawled over the floor",
+  "find": "அந்தத் தரையில் அவன் ஊர்ந்து தேடினான்",
+  "replace": "அந்தத் தரையில் அவன் ஊர்ந்து சென்றான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'வெள்ளரிக்காய்' is cucumber; English says melon",
+  "find": "வெள்ளரிக்காய் போல",
+  "replace": "வெள்ளரிப் பழம் போல",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'சலிக்கிறவர்கள்' means people who are bored/annoyed; sorters are those who sift",
+  "find": "சலிக்கிறவர்கள் சல்லடைகளைக் கிட்டத்தட்ட நழுவவிட்டார்கள்",
+  "replace": "சலிக்கும் ஆட்கள் சல்லடைகளைக் கிட்டத்தட்ட நழுவவிட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'அப்பாடா' is an exclamation of relief; English 'Well!' here is surprise",
+  "find": "அப்பாடா! அப்படி ஒரு உணர்ச்சிவசப்பட்ட பெண்ணை",
+  "replace": "அடடா! அப்படி ஒரு உணர்ச்சிவசப்பட்ட பெண்ணை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'மணல் பகுதி' is a sand area; 'strip' here is a strip of field",
+  "find": "அடுத்த மணல் பகுதியிலிருந்து",
+  "replace": "அடுத்த வரப்புப் பகுதியிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "ferry is a boat crossing, not a harbour",
+  "find": "துறைமுகத்தில் இருப்பான்",
+  "replace": "ஆற்றுப் படித்துறையில் இருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "the headman's fifth is owed on the day the stone is found; the Tamil splits the sentence and loses the connection",
+  "find": "அப்போது நான்கு நேர்மையான வேலையாட்களிடம், ஒரு வாரத்துக்கு முன்பே அது எடுக்கப்படுவதைப் பார்த்தேன் என்றும், அவர்களிடமிருந்தும் தலைவரிடமிருந்தும் மறைத்தேன் என்றும் சொல்ல வேண்டியிருக்கும். அப்படி ஏதாவது கிடைத்தால் அன்றே தலைவருக்கு ஐந்தில் ஒரு பங்கு சேர வேண்டும். ஒரு பையனின் குணத்துக்காக என்று யாரிடமும் ஒரு வார்த்தை சொல்லாமல் இருந்தேன்.",
+  "replace": "அப்போது நான்கு நேர்மையான வேலையாட்களிடம், ஒரு வாரத்துக்கு முன்பே அது எடுக்கப்படுவதைப் பார்த்தேன் என்றும், அப்படி ஏதாவது கிடைத்தால் அன்றே தலைவருக்கு ஐந்தில் ஒரு பங்கு சேர வேண்டும் என்றும், அவர்களிடமிருந்தும் தலைவரிடமிருந்தும் அதை மறைத்தேன் என்றும், ஒரு பையனின் குணத்துக்காக என்று யாரிடமும் ஒரு வார்த்தை சொல்லாமல் இருந்தேன் என்றும் சொல்ல வேண்டியிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'It didn't come out as it used to' refers to the words he spoke, not to his coming",
+  "find": "என்றேன். முன்பு போல வரவில்லை.",
+  "replace": "என்றேன். அது முன்பு போல வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'the yoke' is the carrying pole, not 'தண்டு' (stick); and 'shifted' is 'மாற்றினான்'",
+  "find": "தண்டை இடம் மாற்றினான்",
+  "replace": "தூக்குக் கம்பை இடம் மாற்றினான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'in case he had been frightened' — the boy, not the speaker, was frightened; 'put it back there' means back on the drying floor",
+  "find": "அவன் பயந்து போய் அதைத் திரும்ப அங்கே வைத்திருப்பானோ என்று.",
+  "replace": "அவன் பயந்து அதைத் திரும்ப அங்கே வைத்திருப்பானோ என்று.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'ruining his skin' is 'தோலைக் கிழட்டிக்கொண்டிருக்க' — wrong verb; 'கிழிக்க' is to scratch/tear",
+  "find": "இங்கே வந்து தோலைக் கிழட்டிக்கொண்டிருக்க மாட்டான்",
+  "replace": "இங்கே வந்து தோலைக் கிழித்துக்கொண்டிருக்க மாட்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'He knew what he'd put down on that floor' — 'என்ன வைத்தான்' is fine, but 'அவனுக்குத் தெரியும்' should be past 'தெரிந்தது' to match 'He knew'",
+  "find": "தான் அந்தத் தரையில் என்ன வைத்தான் என்று அவனுக்குத் தெரியும்.",
+  "replace": "தான் அந்தத் தரையில் என்ன வைத்தான் என்று அவனுக்குத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong word: 'ferry' was translated as harbour; earlier pages fixed it to river bank",
+  "find": "துறைமுகத்தில் இருப்பான்",
+  "replace": "ஆற்றுப் படித்துறையில் இருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'for a reason' means deliberately, not 'for some reason'",
+  "find": "ஒரு காரணத்துக்காகக் காலிக் கூடையைப் பிடித்துக்கொண்டு",
+  "replace": "ஒரு நோக்கத்தோடு காலிக் கூடையைப் பிடித்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'between his two pots' means the pots hang on either side of him, not that he walked between them",
+  "find": "தன் இரண்டு பானைகளுக்கு நடுவே மேலே வந்தான்",
+  "replace": "தன் இரு பானைகளையும் தூக்கிக்கொண்டு மேலே வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'the whole bank was gold' means the bank looked golden in the light",
+  "find": "கரை முழுவதும் பொன்னிறமாக இருந்தது",
+  "replace": "கரை முழுவதும் பொன்மயமாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "wrong word: 'yoke' was translated as 'thandu' (pole); earlier pages fixed it to 'thookku kambu'",
+  "find": "குவண்ணா தண்டை விட்டுவிட்டான்",
+  "replace": "குவண்ணா தூக்குக் கம்பை விட்டுவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'got his small arm back' means he drew his arm back to throw, not 'took it behind'",
+  "find": "சிறிய கையைப் பின்னால் கொண்டு போய்",
+  "replace": "சிறிய கையைப் பின்னால் இழுத்து",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'with the rake' is the rake she is using, not 'with a sound'",
+  "find": "அவன் சித்தி வாரியுடன் சத்தம் போட்டுக்கொண்டிருப்பது கேட்டது",
+  "replace": "அவன் சித்தி வாரியைக் கொண்டு வேலை செய்யும் சத்தம் கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'there was not one single word of it that either of us could ever say' — the Tamil sentence has no verb and loses the meaning",
+  "find": "இதில் ஒரு வார்த்தை கூட யாரிடமும் சொல்ல முடியாத நிலை எங்கள் இருவருக்கும்.",
+  "replace": "இதில் ஒரு வார்த்தை கூட எங்கள் இருவரில் யாரும் யாரிடமும் என்றும் சொல்ல முடியாது.",
+  "kept": true
+ }
+]

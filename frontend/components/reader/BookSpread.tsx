@@ -15,6 +15,7 @@ import { renderStoryMarkdown } from "@/lib/safe-markdown";
 import { inkOf, lightOf } from "@/lib/geo";
 import { useTravelStore } from "@/stores/travelStore";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 const TOP = 44;
 const FOOT = 56;
@@ -614,6 +615,7 @@ type TypesetProps = {
 
 /** One story page set in book columns and slid to the wanted spread. */
 function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts, empireId, color, decorated, live = false, plate = false, leans = false, onLook, proseRef, onArtError, onArtSize }: TypesetProps) {
+  const say = useSay();
   const page = pages[place.page];
   if (!page) return null;
   const layout = layouts[place.page];
@@ -645,7 +647,7 @@ function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts
           >
             <StoryArt
               src={artUrl}
-              alt={live ? page.imageDescription || `Illustration for page ${place.page + 1}` : ""}
+              alt={live ? page.imageDescription || say("Illustration for page {0}", place.page + 1) : ""}
               sizes="50vw"
               priority={live}
               decoding="sync"
@@ -660,7 +662,7 @@ function Typeset({ pages, place, box, margin, t, prefs, failed, wideArt, layouts
               className="absolute bottom-4 right-4 pointer-fine:opacity-0 pointer-fine:transition-opacity pointer-fine:group-hover/art:opacity-100 pointer-fine:focus-visible:opacity-100"
               onClick={
                 onLook &&
-                ((e) => onLook({ src: artUrl, alt: page.imageDescription || `Illustration for part ${place.page + 1}`, from: e.currentTarget.parentElement!.getBoundingClientRect() }))
+                ((e) => onLook({ src: artUrl, alt: page.imageDescription || say("Illustration for part {0}", place.page + 1), from: e.currentTarget.parentElement!.getBoundingClientRect() }))
               }
             />
           </div>
@@ -713,12 +715,13 @@ function Gutter({ t }: { t: ReaderThemeTokens }) {
 
 /** The numbers at the foot of both pages. A page that is all picture goes without, as in print. */
 function Folios({ left, total, plate, margin, t }: { left: number; total: number; plate: boolean; margin: number; t: ReaderThemeTokens }) {
+  const say = useSay();
   return (
     <div className={cn("pointer-events-none absolute inset-x-0 bottom-4 z-10 flex justify-between font-sans text-[1rem] tabular-nums", t.soft)} style={{ paddingInline: margin }}>
       <span aria-hidden>{plate ? "" : left}</span>
       <span>
-        <span className="sr-only">Pages {left} and </span>
-        {left + 1} of {total}
+        <span className="sr-only">{say("Pages {0} and", left)}{" "}</span>
+        {say("{0} of {1}", left + 1, total)}
       </span>
     </div>
   );

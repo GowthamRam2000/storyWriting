@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "wrong fruit: melons are வெள்ளரிக்காய்/தர்பூசணி, not வெள்ளரிகள் (cucumbers)",
+  "find": "ஏரியில் வெள்ளரிகள்",
+  "replace": "ஏரியில் வெள்ளரிக்காய்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong fruit, same as title",
+  "find": "ஏரியின் அடியில் வெள்ளரிகளை நட்டார்கள்",
+  "replace": "ஏரியின் அடியில் வெள்ளரிக்காய்களை நட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong fruit, same as title",
+  "find": "எவ்வளவு கீழே போனாலும் வெள்ளரிகள் அவ்வளவு பெரிதாக வளரும்",
+  "replace": "எவ்வளவு கீழே போனாலும் வெள்ளரிக்காய்கள் அவ்வளவு பெரிதாக வளரும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong fruit, same as title",
+  "find": "ஒரு பக்கம் வெள்ளரி",
+  "replace": "ஒரு பக்கம் வெள்ளரிக்காய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong word: 'முற்றல' is not natural; 'முற்றவில்லை' is needed",
+  "find": "ஆனா இவை இன்னும் முற்றல",
+  "replace": "ஆனா இவை இன்னும் முற்றவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong fruit: melon is வெள்ளரிக்காய், not வெள்ளரி",
+  "find": "ஒரு வெள்ளரியாகும்",
+  "replace": "ஒரு வெள்ளரிக்காயாகும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong fruit: melon is வெள்ளரிக்காய், not வெள்ளரி",
+  "find": "இருபத்தெட்டு வெள்ளரிகள்",
+  "replace": "இருபத்தெட்டு வெள்ளரிக்காய்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong word: 'முற்றல' is not natural; 'முற்றவில்லை' is needed",
+  "find": "இவை இன்னும் முற்றல",
+  "replace": "இவை இன்னும் முற்றவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong fruit: melon is வெள்ளரிக்காய், not வெள்ளரி",
+  "find": "தன் வெள்ளரிகளைக் குனிந்து பார்த்தார்",
+  "replace": "தன் வெள்ளரிக்காய்களைக் குனிந்து பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'the hand had turned into an arm' — the Tamil says 'the hand was a hand, now it became an elbow'; 'arm' is கை/தோள், not முழங்கை (elbow)",
+  "find": "கை ஒரு கையாக இருந்தது, இப்போது ஒரு முழங்கையாக மாறியிருந்தது",
+  "replace": "கை இப்போது ஒரு முழுக் கையாக மாறியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "melons are வெள்ளரிக்காய், not வெள்ளரி (cucumber); earlier pages fixed this",
+  "find": "வெள்ளரிகளை ஒவ்வொன்றாகப் புரட்டிப்போட்டாள்",
+  "replace": "வெள்ளரிக்காய்களை ஒவ்வொன்றாகப் புரட்டிப்போட்டாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "melons are வெள்ளரிக்காய்; also 'a melon on either side of her' is missing 'of her'",
+  "find": "இரு பக்கமும் ஒரு வெள்ளரி",
+  "replace": "இரு பக்கமும் ஒரு வெள்ளரிக்காய்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'sensible' means நடைமுறை அறிவுள்ள / சரியானது, not நேர்மை (honesty)",
+  "find": "அது அவ்வளவு நேர்மையாக இருந்ததால்",
+  "replace": "அது அவ்வளவு நடைமுறையாக இருந்ததால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'on his side of the string' — the Tamil says 'on his side' but drops the string (கயிறு)",
+  "find": "கயிற்றின் அவர் பக்கம் உட்கார்ந்து",
+  "replace": "கயிற்றின் அவர் பக்கத்தில் உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: melon is வெள்ளரிக்காய், not வெள்ளரி (cucumber)",
+  "find": "ஒரு வெள்ளரியைக் கையில் எடுத்தாள்",
+  "replace": "ஒரு வெள்ளரிக்காயைக் கையில் எடுத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong word: melon is வெள்ளரிக்காய்",
+  "find": "அந்தக் கையின் மேல் ஒரு வெள்ளரி",
+  "replace": "அந்தக் கையின் மேல் ஒரு வெள்ளரிக்காய்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong word: melon is வெள்ளரிக்காய்",
+  "find": "அவன் வெள்ளரியை விடவில்லை",
+  "replace": "அவன் வெள்ளரிக்காயை விடவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong fruit: melon is தர்பூசணி, not வெள்ளரி (cucumber)",
+  "find": "வெள்ளரி மிதக்கும், கொஞ்சம் நேரம் கொடுத்தால்",
+  "replace": "தர்பூசணி மிதக்கும், கொஞ்சம் நேரம் கொடுத்தால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'known them all' means he knew all the melons by name, not 'everything'",
+  "find": "அவனுக்கும் எல்லாவற்றின் பெயரும் தெரிந்திருந்தது",
+  "replace": "அவனுக்கும் அவற்றின் பெயரெல்லாம் தெரிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'for anyone who could get it' — 'எடுக்கத் தெரிந்தவனுக்கு' means 'one who knows how to take'",
+  "find": "எடுக்கத் தெரிந்தவனுக்குத்தான்",
+  "replace": "எடுத்துக்கொள்ளத் தெரிந்தவனுக்குத்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'She went over' — she went over to him, not 'she herself went'",
+  "find": "எதுவும் பேசவில்லை. அவளே போனாள்.",
+  "replace": "எதுவும் பேசவில்லை. அவனிடம் போனாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong fruit: melon is தர்பூசணி",
+  "find": "தன் இரண்டு வெள்ளரிகளில் ஒன்றைப் புரட்டி",
+  "replace": "தன் இரண்டு தர்பூசணிகளில் ஒன்றைப் புரட்டி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong fruit: melon is தர்பூசணி",
+  "find": "முழுமையான ஆறு வெள்ளரிகளுக்கு",
+  "replace": "முழுமையான ஆறு தர்பூசணிகளுக்கு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "the English 'if ...' is left unfinished; the Tamil adds a wrong meaning ('money you would have got anyway')",
+  "find": "நீங்க எப்படியும் வாங்கியிருக்கிற பணம் தானே, இது...",
+  "replace": "நீங்க வாங்கியிருப்பீங்களே, அதுதானே இது...",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'who you're sure in front of' means in front of whom you are sure; the Tamil says 'what you say with certainty'",
+  "find": "யார் முன்னால எதை உறுதியா சொல்றேன்னு",
+  "replace": "யார் முன்னால எதை உறுதியா சொல்றீங்கன்னு",
+  "kept": false
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'the summer before last' means the summer before last year, not the end of last summer",
+  "find": "முந்தைய கோடையின் இறுதியில்",
+  "replace": "நேற்று முன்தினம் வந்த கோடையில்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'slept across the entrance' — the Tamil says he would lie with his feet in a sack, missing that he slept across the doorway",
+  "find": "வாசலின் குறுக்கே கால்களை ஒரு சாக்கில் வைத்துக்கொண்டு படுத்திருப்பார்",
+  "replace": "வாசலின் குறுக்கே படுத்து, கால்களை ஒரு சாக்கில் வைத்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'He couldn't pass a dog' means he could not walk past a dog without petting it; the Tamil reads as he would never pass a dog",
+  "find": "ஒரு நாயைக் கடந்து போக மாட்டான்",
+  "replace": "ஒரு நாயைப் பார்த்தால் தடவாமல் போக மாட்டான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong grain: 'நெல்லின் உமி' is paddy husk, but the English says husks of barley",
+  "find": "நெல்லின் உமி. காய்க்கும் முன்னே அறுத்த வாற்கோதுமையின் உமி.",
+  "replace": "வாற்கோதுமையின் உமி. காய்க்கும் முன்னே அறுத்த வாற்கோதுமையின் உமி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'போனான்' is past tense; the English says he goes now, one night in four",
+  "find": "இப்போது பீம் குகைக்கு தனியாகவே போனான்.",
+  "replace": "இப்போது பீம் குகைக்கு தனியாகவே போவான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "English 'to count' left as a bare infinitive; needs a finite verb",
+  "find": "எண்ணிப் பார்க்க.",
+  "replace": "எண்ணிப் பார்க்கப் போனான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'the mist was so thick' turned into 'the mist was so thick on the ridge' as a statement about the mist, losing 'so thick that'",
+  "find": "முகட்டில் பனி அவ்வளவு அடர்த்தியாக இருந்தது. ஒரு கையைப் பாறையில் வைத்துக்கொண்டு ஏறினான்.",
+  "replace": "முகட்டில் பனி அவ்வளவு அடர்த்தியாக இருந்ததால், ஒரு கையைப் பாறையில் வைத்துக்கொண்டு ஏறினான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'eating its way along the sacks' rendered as 'through the sacks'",
+  "find": "சாக்குகளை வழியாகக் கொரித்துக்கொண்டிருந்தது",
+  "replace": "சாக்குகளை நெடுகக் கொரித்துக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'a heap of hay on top of it' turned into 'a heap of hay on top'",
+  "find": "மேல் வைக்கோல் குவியலை அடுக்கி",
+  "replace": "அதன் மேல் வைக்கோல் குவியலை அடுக்கி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the English says they sent out twenty boys every morning to find something for the horses; the Tamil drops 'அனுப்புவார்களாம்' and reads as if the boys were sent to see whether something would turn up",
+  "find": "தினமும் காலையில் இருபது பையன்களை அனுப்புவார்களாம், குதிரைகளுக்கு ஏதாவது கிடைக்குமா என்று.",
+  "replace": "தினமும் காலையில் குதிரைகளுக்கு ஏதாவது கிடைக்குமா என்று இருபது பையன்களை அனுப்புவார்களாம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "the English 'you big fool' is addressed to Bhim; the Tamil 'பெரிய முட்டாள்' stands alone as a label",
+  "find": "பெரிய முட்டாள்.",
+  "replace": "பெரிய முட்டாளே.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "the English says he sweeps the chaff up in the horse lines; the Tamil 'பெருக்கி எடுப்பான்' is not what a Tamil speaker says for sweeping up",
+  "find": "குதிரைத் தொழுவத்தில அதைப் பெருக்கி எடுப்பான்.",
+  "replace": "குதிரைத் தொழுவத்தில அதைக் கூட்டிப் பெருக்குவான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'by spring that would mean the donkeys' — the Tamil says 'when spring comes, that means the donkeys', losing the sense that the donkeys would suffer",
+  "find": "வசந்தம் வந்தால் அதன் பொருள் கழுதைகள்தான்.",
+  "replace": "வசந்தம் வந்தால் அதன் பலன் கழுதைகளுக்குத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'He could scrape gum' — the Tamil drops 'he' and reads like an instruction; also 'கீழ்ச் சரிவுகளில்' should be 'கீழ்ச் சரிவுகளிலுள்ள'",
+  "find": "கீழ்ச் சரிவுகளில் மரங்களிலிருந்து பிசினைச் சுரண்டிக்கொண்டு இருக்கலாம்.",
+  "replace": "கீழ்ச் சரிவுகளிலுள்ள மரங்களிலிருந்து அவன் பிசினைச் சுரண்டிக்கொண்டு இருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'he had none free' means both his hands were full; the Tamil says 'there was nothing empty in his hand', which is not Tamil",
+  "find": "அவன் கையில் ஒன்றும் காலியாக இல்லை.",
+  "replace": "அவன் கையில் இரண்டும் நிறைந்திருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'She put up her hand to him' — the Tamil adds 'showed' (காட்டினாள்), which is not in the English",
+  "find": "கையை உயர்த்திக் காட்டினாள்.",
+  "replace": "கையை உயர்த்தினாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'Girdhar called him by his name' — the Tamil 'அழைத்தார்' reads as 'called out to him', not 'called him by his name'",
+  "find": "கிர்தார் அவனைப் பெயர் சொல்லி அழைத்தார்.",
+  "replace": "கிர்தார் அவனைப் பெயர் சொல்லியே கூப்பிட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'blow through its nose' is a snort; 'சத்தம் போட்டது' is vague and the sentence is ungrammatical",
+  "find": "ஒரு குதிரை மூக்கால் சத்தம் போட்டது கேட்டது.",
+  "replace": "ஒரு குதிரை மூக்கால் சீறி மூச்சு விட்டது கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'dropped' is not 'bent down'; he dropped flat",
+  "find": "அவன் குனிந்து விழுந்தான்.",
+  "replace": "அவன் சட்டென்று குப்புற விழுந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'leading it' with a rope is added; the English only says he was leading it",
+  "find": "ஒரு பையன் அதைக் கயிற்றில் அழைத்து வந்தான்.",
+  "replace": "ஒரு பையன் அதை அழைத்து வந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'அவங்க கிட்ட' is spoken slang for 'with them'; the question is what they have up there",
+  "find": "அங்கே மேலே அவங்க கிட்ட என்ன இருக்கு?",
+  "replace": "அங்கே மேலே அவர்களிடம் என்ன இருக்கு?",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'He was about like Mangal' means he was about the same age/size as Mangal, not 'just like Mangal'",
+  "find": "அவன் மங்கள் மாதிரியேதான் இருந்தான்.",
+  "replace": "அவன் மங்களின் வயதை ஒத்தவனாகவே இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'as you would follow it if you had something to carry' — the comparison is to someone carrying a load, not just anyone going",
+  "find": "ஏதாவது சுமந்து போகிறவன் பார்ப்பது போல.",
+  "replace": "ஏதாவது சுமந்து கொண்டு போகிறவன் பாதையைப் பின்தொடர்வது போல.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'He was too hungry not to think of it' — the Tamil splits it into two flat sentences and loses the 'too...not to' sense",
+  "find": "அவ்வளவு பசியோடு இருந்தான். நினைக்காமல் இருக்க முடியாது.",
+  "replace": "அவ்வளவு பசியோடு இருந்ததால் அதை நினைக்காமல் இருக்க முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'warm one' is a warm spring, not 'hot spring' (சூடான); and 'They do that on a cold day' refers to the spring smoking",
+  "find": "\"சூடான ஊற்று,\" என்றான் லாடு. \"குளிர்ந்த நாள்ல அப்படித்தான் இருக்கும்.",
+  "replace": "\"வெதுவெதுப்பான ஊற்று,\" என்றான் லாடு. \"குளிர்ந்த நாள்ல அதுவே புகையும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'blue scarf' — துணி is just 'cloth'; the English says scarf",
+  "find": "நீலத் துணியைக் காதுகளைச் சுற்றி",
+  "replace": "நீலத் தாவணியைக் காதுகளைச் சுற்றி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'every fourth night' means once in four nights, not 'one night for every four nights'",
+  "find": "நான்கு இரவுக்கு ஒரு இரவு,",
+  "replace": "நான்கு இரவுகளுக்கு ஒருமுறை,",
+  "kept": true
+ }
+]

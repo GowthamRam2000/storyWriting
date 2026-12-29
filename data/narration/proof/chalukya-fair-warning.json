@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English 'warn you' misread as 'warn about me'",
+  "find": "என்னைப் பற்றி உங்களுக்கு எச்சரிக்கை கொடுக்க வந்திருக்கேன்",
+  "replace": "உங்களுக்கு எச்சரிக்கை கொடுக்க வந்திருக்கேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'come against you' means attack, not leap on",
+  "find": "உங்க மேல பாய்வேன்",
+  "replace": "உங்களைத் தாக்க வருவேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a melon' is தர்பூசணி, not வெள்ளரிக்காய் (cucumber)",
+  "find": "ஒரு வெள்ளரிக்காயை வைத்துப் பயிற்சி செய்தார்",
+  "replace": "ஒரு தர்பூசணியை வைத்துப் பயிற்சி செய்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the day after the new moon' is the day after amāvāsai, not amāvāsai itself",
+  "find": "அமாவாசைக்கு மறுநாள் என்று ஒரு நாளைக் குறித்திருந்தார்",
+  "replace": "அமாவாசைக்கு அடுத்த நாள் என்று ஒரு நாளைக் குறித்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'hadn't been told to stop' means they were not told to stop being friends; the translation says they were not told to stand",
+  "find": "நிற்கச் சொல்லப்படாததால்",
+  "replace": "நிறுத்தச் சொல்லப்படாததால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'the gap' is a place (a gap in the hedge/wall), not a distance; 'இடைவெளி வரும் வரை' means 'until a gap came'",
+  "find": "இடைவெளி வரும் வரை இருவரும் ஒரு வார்த்தை பேசவில்லை",
+  "replace": "அந்த இடைவெளி வரும் வரை இருவரும் ஒரு வார்த்தை பேசவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'It's the strap' — the strap is the subject, not 'this is the strap'; also 'வார்' should be 'வார்ப்பட்டி' consistently? keep simple: 'அது தான் வார்'",
+  "find": "இல்ல, இது எச்சரிக்கை இல்ல. இது வார். அது போயிடுச்சு.",
+  "replace": "இல்ல, இது எச்சரிக்கை இல்ல. அது வார். அது போயிடுச்சு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'You'd be no match for me' — 'ஈடு இல்ல' is incomplete; needs 'ஈடு இல்லாதவன்'",
+  "find": "அதை வைத்துக்கிட்டு நீ எனக்கு எந்த வகையிலும் ஈடு இல்ல",
+  "replace": "அதை வைத்துக்கிட்டு நீ எனக்கு எந்த வகையிலும் ஈடு இல்லாதவன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'Try that' — 'முயற்சி பாருங்க' is not natural; say 'இதைப் பிடிச்சு பாருங்க'",
+  "find": "இதை முயற்சி பாருங்க",
+  "replace": "இதைப் பிடிச்சுப் பாருங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'He could put it through a bracelet' — the arm could go through a bracelet (a saying for a strong arm); 'வளையத்துக்குள் கையை நுழைத்து எறியும் திறன்' adds 'throwing'",
+  "find": "வளையத்துக்குள் கையை நுழைத்து எறியும் திறன் அவருக்கு இருந்தது.",
+  "replace": "வளையத்துக்குள் கையை நுழைக்கும் அளவுக்கு மெலிந்த கை அவருக்கு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'did up' means buttoned/fastened, not 'closed well'",
+  "find": "இரண்டு கோட்டுகளுமே நன்றாக மூடவில்லை.",
+  "replace": "இரண்டு கோட்டுகளுமே மூடிக்கொள்ள முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'get it to be the size that it used to be' is about remembering its size, not growing it",
+  "find": "ஆனால் அது முன்பு இருந்த அளவுக்கு வளர வைக்க அவரால் முடியவில்லை.",
+  "replace": "ஆனால் அது முன்பு இருந்த அளவுக்கு நினைவுக்கு வரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong meaning: 'you could have heard an ant' means it was so quiet you could hear an ant",
+  "find": "ஆனால் ஒரு எறும்பின் சத்தம்கூடக் கேட்டிருக்கும்.",
+  "replace": "ஆனால் ஒரு எறும்பு நடக்கும் சத்தம்கூடக் கேட்டிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "wrong meaning: 'backed up behind it' means the eleven years were held back, not stuck in his throat",
+  "find": "பதினொரு ஆண்டுகள் அவர் தொண்டைக்குள் அடைத்துக்கொண்டு நின்றன.",
+  "replace": "பதினொரு ஆண்டுகளின் கதை அவர் வாய்க்குப் பின்னால் அடைத்துக்கொண்டு நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'wanted their walk back' means they wanted the trouble of coming to be undone, not 'asked back the walking'",
+  "find": "அவர்கள் நடந்து வந்ததைத் திரும்பக் கேட்டார்கள்.",
+  "replace": "தாங்கள் நடந்து வந்த கஷ்டத்தைத் திரும்பக் கேட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'in those terrible coats' — 'சேர்ந்து' wrongly added",
+  "find": "இருவரும் அந்தப் பயங்கரமான கோட்டுகளோடு சேர்ந்து தெருவில் நடந்து போனார்கள்.",
+  "replace": "இருவரும் அந்தப் பயங்கரமான கோட்டுகளைப் போட்டுக்கொண்டு தெருவில் நடந்து போனார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'You'd have thought that it might be' — the Tamil says 'it seems one might think so', wrong sense",
+  "find": "அப்படி இருந்திருக்கலாம் என்று நினைக்கத் தோன்றும்.",
+  "replace": "அப்படி இருந்திருக்கலாம் என்று நீங்கள் நினைத்திருப்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'I'd got as far as \"I have come to\"' — the Tamil says 'I came as far as saying', losing the sense of stopping at those words",
+  "find": "'நான் வந்திருக்கேன்' என்று சொல்லும் வரைக்கும் வந்தேன்.",
+  "replace": "'நான் வந்திருக்கேன்' என்று சொல்லும் அளவுக்கு வந்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'They might have had eleven years of that' — the Tamil says 'those eleven years might have gone like that', wrong meaning",
+  "find": "அந்தப் பதினொரு ஆண்டுகளும் அப்படியே போயிருக்கலாம்.",
+  "replace": "அப்படி அவர்களுக்குப் பதினொரு ஆண்டுகள் கழிந்திருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'No one said that it wasn't' — the Tamil reads 'no one said it wasn't there', wrong meaning",
+  "find": "அது இல்லை என்று யாரும் சொல்லவில்லை.",
+  "replace": "அது சுரைக்காய் இல்லை என்று யாரும் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'by the rains' means by the time the rains came, not 'at the time of rain'",
+  "find": "மழை பெய்யும் நேரத்துக்கு அது கற்களுக்கு மேல் ஏறிவிட்டது.",
+  "replace": "மழை பெய்யும் சமயத்துக்கு அது கற்களுக்கு மேல் ஏறிவிட்டது.",
+  "kept": false
+ }
+]

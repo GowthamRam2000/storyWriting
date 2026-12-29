@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'boat pole' is a pole for pushing the boat, not an oar; and 'as big as his father' means as tall/grown as his father, not 'உயரம் வளரும் வரை' which is awkward",
+  "find": "ஒரு படகுத் துடுப்பும்",
+  "replace": "ஒரு படகுக் கம்பும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'as big as his father' — 'தன் தந்தையின் உயரம் வளரும் வரை' is unnatural; should be 'தன் தந்தையைப் போல் பெரியவன் ஆகும் வரை'",
+  "find": "மீதம் ராமகா தன் தந்தையின் உயரம் வளரும் வரை சாப்பிடப் போதும்",
+  "replace": "மீதம் ராமகா தன் தந்தையைப் போல் பெரியவன் ஆகும் வரை சாப்பிடப் போதும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'at the pots and the poling' — 'துடுப்பிலும்' means oar; the poling is pushing with a pole, matching 'boat pole'",
+  "find": "பாத்திரங்களிலும் துடுப்பிலும்",
+  "replace": "பாத்திரங்களிலும் கம்பு தள்ளுவதிலும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "steering oar is the boat's கம்பு, not துடுப்பு (paddle); earlier pages fixed this word",
+  "find": "துடுப்பின் கீச்சொலியை அது செய்தது",
+  "replace": "கம்பின் கீச்சொலியை அது செய்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: the real dog swam out to them, not came swimming by itself",
+  "find": "உண்மையான ஒரு நாய் நீந்தி வந்துவிட்டது",
+  "replace": "உண்மையான ஒரு நாய் அவர்களை நோக்கி நீந்தி வந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "the men shouldn't see, not the others",
+  "find": "மற்றவர்கள் பார்க்கக் கூடாது என்பதற்காக",
+  "replace": "ஆட்கள் பார்க்கக் கூடாது என்பதற்காக",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "perch is the bird's கம்பு, not 'near the stick'",
+  "find": "இருட்டில் கம்புக்கு அருகில் உயர்த்திப் பிடிப்பான்",
+  "replace": "இருட்டில் கம்பில் இருக்கும் கிளிக்கு உயர்த்திப் பிடிப்பான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'fluffed up' is இறகுகளைப் பூரிக்க வைத்து, not 'பூரிக்க வைத்து'",
+  "find": "இறகுகளைப் பூரிக்க வைத்து",
+  "replace": "இறகுகளைப் பூரிக்க வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'He had turned over' is the reason the talk stopped; the Tamil reads as a separate statement",
+  "find": "அது நின்றது. அவன் புரண்டிருந்தான்.",
+  "replace": "அவன் புரண்டதால் அது நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'It mixed them up with frogs' means it confused the information with frogs, not mixed its voice with frogs' calls",
+  "find": "தவளைகளின் குரலோடு கலந்து கொடுத்தது",
+  "replace": "தவளைகளைப் பற்றியும் கலந்து கொடுத்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'could have wrung its neck' is a wish, not a possibility",
+  "find": "அவன் அதன் கழுத்தை நெறித்திருக்கக்கூடும்",
+  "replace": "அவன் அதன் கழுத்தை நெறித்திருக்கலாம் என்று தோன்றியது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'at the end of everything' means at the end of every sentence",
+  "find": "எதன் முடிவிலும்",
+  "replace": "எல்லாவற்றின் முடிவிலும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'Two days after the big bend' is a time, not a distance",
+  "find": "பெரிய வளைவுக்குப் பிறகு இரண்டு நாள்",
+  "replace": "பெரிய வளைவுக்குப் பிறகு இரண்டு நாள் கழித்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'sitting on his chest' is a chest, not a box",
+  "find": "தன் பெட்டியின் மேல் உட்கார்ந்து",
+  "replace": "தன் மார்பின் மேல் உட்கார்ந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'five years' should be written as a Tamil word, not a spoken form",
+  "find": "ஐந்து வருஷமா",
+  "replace": "ஐந்து வருஷமாக",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'after the afternoon' is wrong; the English means 'in the afternoon'",
+  "find": "மறுநாள் மதியம் கழித்து நாணல்கள் தொடங்கின",
+  "replace": "மறுநாள் மதியம் நாணல்கள் தொடங்கின",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'at the pole' means holding the pole, not 'in the oar'",
+  "find": "அவன் துடுப்பில் இருந்தான்",
+  "replace": "அவன் கம்பைப் பிடித்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'quicker' is a comparison, not 'this is the quick way'",
+  "find": "\"இதுதான் சீக்கிரம்.\"",
+  "replace": "\"இதுதான் சீக்கிரம் போகும் வழி.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'he could have shouted' means he could have called out, not 'could have shouted' as a past possibility of shouting at them; also 'it was only that he'd looked' — the reason he didn't jump was Aprakhaka's neck",
+  "find": "கத்தியிருக்கக்கூடும். ஆனால் ஒரு முறை ஏற்கனவே சொல்லிவிட்டான்.",
+  "replace": "கூப்பிட்டிருக்கலாம். ஆனால் ஒரு முறை ஏற்கனவே சொல்லிவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'to the perch' — the nut is held up to the perch where the parrot sits, not 'near the pole'",
+  "find": "கம்புக்கு அருகில் உயர்த்திப் பிடித்து",
+  "replace": "கிளி இருக்கும் கம்புக்கு உயர்த்திப் பிடித்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'shook itself' is இறகுகளை உதறியது, not 'shed its body'",
+  "find": "கிளி உடலை உதிர்த்தது",
+  "replace": "கிளி உடலை உதறியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'He sleeps on it' — 'it' is the matter/plan, not 'on top of it'",
+  "find": "\"அவன் அதன் மேலே தூங்குறான்.",
+  "replace": "\"அவன் அதைப் பற்றி யோசித்தபடி தூங்குவான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'Who'll do the fat one?' means who will deal with the fat man, not 'who will look after him'",
+  "find": "கொழுத்தவனை யார் கவனிப்பா?",
+  "replace": "கொழுத்தவனை யார் கவனிப்பா? நானே கவனிக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the perch' is the bird's perch, not 'கம்பு' (pole); and the bird was screaming, not 'கத்திக்கொண்டே இருக்கும்போதே'",
+  "find": "அவன் அப்ரகாகவை நோக்கிப் போகவில்லை, கம்பை நோக்கிப் போனான். ராமகா, பறவை கத்திக்கொண்டே இருக்கும்போதே, விளக்குமாற்றுக் கைப்பிடியைச் சுற்றி வீசினான்.",
+  "replace": "அவன் அப்ரகாகவை நோக்கிப் போகவில்லை, கிளி இருக்கும் கம்பை நோக்கிப் போனான். ராமகா, பறவை கத்திக்கொண்டே இருக்கும்போது, விளக்குமாற்றுக் கைப்பிடியைச் சுற்றி வீசினான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'got up off his chest' — Aprakhaka was lying on his chest (மார்பு), not on a chest (பெட்டி)",
+  "find": "அப்ரகாக தன் பெட்டியிலிருந்து எழுந்தார்.",
+  "replace": "அப்ரகாக தன் மார்பிலிருந்து எழுந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'ticking' is the boat's small creaking sound, not 'கிளம்பும்' (setting off)",
+  "find": "படகு கிளம்பும் சிறு ஓசை",
+  "replace": "படகு கீச்சிடும் சிறு ஓசை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'soup' should be 'சூப்'",
+  "find": "எல்லாவற்றிலும் சூப்பு இருந்தது",
+  "replace": "எல்லாவற்றிலும் சூப் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'pole' is the boat pole (கம்பு), not an oar (துடுப்பு); earlier pages fixed this word",
+  "find": "துடுப்பு போட ஐந்து பேர் மட்டுமே",
+  "replace": "கம்பு தள்ள ஐந்து பேர் மட்டுமே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'he lived forty days back up the river' — the creditor lives upstream, not the speaker; also 'owner' should be the creditor",
+  "find": "ஆனால் அவர் ஆற்றின் மேல்பக்கமாக நாற்பது நாள் தூரத்தில் வசிக்கிறார். கடனோ இங்கே. அதன் உரிமையாளன்",
+  "replace": "ஆனால் கடன் கொடுத்தவர் ஆற்றின் மேல்பக்கமாக நாற்பது நாள் தூரத்தில் வசிக்கிறார். கடனோ இங்கே. அதன் உரிமையாளன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'perch' is the bird's perch, not a pole (கம்பு); the captain points at the bird's perch",
+  "find": "ஒரு விரலைக் கம்பை நோக்கி நீட்டினான்",
+  "replace": "ஒரு விரலைக் கிளி இருக்கும் கம்பை நோக்கி நீட்டினான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'hardly even tried' — the Tamil says he made no effort at all",
+  "find": "கடைசி இருபது நாளில் ராமகா முயற்சியே செய்யவில்லை",
+  "replace": "கடைசி இருபது நாளில் ராமகா முயற்சியே செய்யவில்லை எனலாம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'brass on' means brass fittings, not a brass lock",
+  "find": "பித்தளைப் பூட்டு போட்ட நல்ல கூண்டு",
+  "replace": "பித்தளை வேலைப்பாடு உள்ள நல்ல கூண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'rail' is the ship's railing, not a handle-wall",
+  "find": "கப்பலின் கைப்பிடிச் சுவரில் இருந்தது",
+  "replace": "கப்பலின் கைப்பிடியில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'bundle of twigs' is a broom of twigs (தழைக்கட்டு), not firewood (விறகு)",
+  "find": "துறையை ஒரு கட்டு விறகுகளால் பெருக்கிக்கொண்டிருந்தாள்",
+  "replace": "துறையை ஒரு கட்டு தழைகளால் பெருக்கிக்கொண்டிருந்தாள்",
+  "kept": true
+ }
+]

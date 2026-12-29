@@ -1,0 +1,290 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'the price of beans' is an idiom for something worthless; 'பயிர் விலை' (crop price) is not the idiom and sounds odd",
+  "find": "அவரவர்களுக்குப் பயிர் விலை சொல்ற மாதிரி இருக்கு",
+  "replace": "காசுக்கு ஒரு மதிப்புமில்லாத விஷயம் சொல்ற மாதிரி இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'a mango leaf' is 'மாம்பழ இலை' (mango fruit leaf); should be 'மாமர இலை'",
+  "find": "மாம்பழ இலையின் அளவு",
+  "replace": "மாமர இலையின் அளவு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'great-great-grandfather' is 'முப்பாட்டன் தாத்தா'? No — 'முப்பாட்டன்' alone is great-grandfather; great-great-grandfather is 'நான்காம் தலைமுறை முன்னோர்' / 'முப்பாட்டன் தாத்தா' is not standard. Use 'முப்பாட்டன் தாத்தா' is unclear; better 'நான்கு தலைமுறை முன்னோர்'",
+  "find": "அவனுடைய முப்பாட்டன் தாத்தா அதை ஏற்றி வைத்தார்",
+  "replace": "அவனுடைய நான்கு தலைமுறை முன்னோர் அதை ஏற்றி வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'had it all cut on a stone' means the gift was inscribed on stone, not that he carved everything himself",
+  "find": "எல்லாவற்றையும் ஒரு கல்லில் செதுக்கி வைத்திருந்தார்",
+  "replace": "இவை எல்லாவற்றையும் ஒரு கல்லில் செதுக்கி வைத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'with somebody standing over him' means someone supervising him, not literally standing on him",
+  "find": "அப்போது யாராவது அவன் மேல் நின்று கவனித்துக்கொண்டிருப்பார்கள்",
+  "replace": "அப்போது யாராவது அவனைக் கவனித்துக்கொண்டிருப்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the English says he ate the onion at the far end of the porch, facing the other way, in case of accidents; the Tamil says he sat down facing the other way and ate, which is close, but 'ஏதாவது ஆபத்து நேர்ந்தால் என்று' is a word-for-word rendering of 'in case of accidents' and reads oddly; also the sister's instruction is fine",
+  "find": "ஏதாவது ஆபத்து நேர்ந்தால் என்று அப்படிச் செய்தான்",
+  "replace": "ஏதாவது ஆபத்து நேர்ந்துவிடக் கூடாது என்பதற்காக அப்படிச் செய்தான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'அதிடம்' is not a natural Tamil form; the dative is 'அதிடம்' → 'அதனிடம்'",
+  "find": "நன்றாகத்தான் இருக்கிறது என்று அதிடம் சொன்னான்",
+  "replace": "நன்றாகத்தான் இருக்கிறது என்று அதனிடம் சொன்னான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'அதிடம்' again; also 'காற்றையும் தாண்டி' is a misreading of 'Through wind, and so on'",
+  "find": "\"தொண்ணூறு ஆண்டுகள்,\" என்றான் அதிடம், மெதுவாக. \"காற்றையும் தாண்டி, அதெல்லாம்.\"",
+  "replace": "\"தொண்ணூறு ஆண்டுகள்,\" என்றான் அதனிடம், மெதுவாக. \"காற்று, அதெல்லாம் தாண்டி.\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'அதிடம்' again",
+  "find": "அதிடம் நியாயமாகப் பேச முயற்சி செய்தான்",
+  "replace": "அதனிடம் நியாயமாகப் பேச முயற்சி செய்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'Please' is left as English in Tamil letters; a Tamil word is needed",
+  "find": "\"ப்ளீஸ்,\" என்றான்",
+  "replace": "\"தயவுசெய்து,\" என்றான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'முப்பாட்டன் தாத்தா' is a garbled form; the English is 'great-great-grandfather'",
+  "find": "முப்பாட்டன் தாத்தாவை நினைத்தான்",
+  "replace": "நான்கு தலைமுறை முன்னோரை நினைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'fire-stick' is a fire-drill stick, not a matchstick; 'தீக்குச்சி' means matchstick",
+  "find": "ஒரு தீக்குச்சியும் கொஞ்சம் பஞ்சும் இருந்தன",
+  "replace": "ஒரு தீ உராயும் குச்சியும் கொஞ்சம் பஞ்சும் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'got down on the floor' means sat down on the floor, not just sat",
+  "find": "தரையில் உட்கார்ந்து, குச்சியை",
+  "replace": "தரையில் இறங்கி உட்கார்ந்து, குச்சியை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'raw' means the palms were rubbed sore, not burnt",
+  "find": "கைகள் தோல் உரிந்து வெந்தன",
+  "replace": "உள்ளங்கைகள் தேய்ந்து வெந்து போயின",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'No one on earth could have told' means no one could have noticed the difference",
+  "find": "உலகத்தில் யாராலும் இதைக் கண்டுபிடிக்க முடியாது",
+  "replace": "உலகத்தில் யாராலும் இதில் வேறுபாடு தெரிந்திருக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'in a sick kind of way' describes his calm, not a sick person",
+  "find": "ஒரு நோயாளி போன்ற அமைதி",
+  "replace": "ஒருவித நோயுற்ற அமைதி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'sister' here is his elder sister; 'அக்கா' is right, but the sentence needs to read naturally",
+  "find": "அவனுடைய அக்கா. ஓடி வந்துகொண்டிருந்தாள்.",
+  "replace": "அவனுடைய அக்காதான் ஓடி வந்துகொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'propped up against the wall with a rolled quilt behind him' — the quilt was behind him, not held by others",
+  "find": "பின்னால் ஒரு சுருட்டிய போர்வை வைத்திருந்தார்கள்",
+  "replace": "பின்னால் ஒரு சுருட்டிய போர்வையை வைத்து அவரைச் சாய்த்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'the colour of old ghee' — 'பழைய நெய் நிறம் அவருக்கு' is awkward Tamil",
+  "find": "பழைய நெய் நிறம் அவருக்கு",
+  "replace": "பழைய நெய்யின் நிறத்தில் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'steady flame' means a steady, unwavering flame; 'நேரா' is not the right word",
+  "find": "சுடர் நல்லா நேரா இருக்கா?",
+  "replace": "சுடர் நல்லா நிலையா இருக்கா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'in between' means between the evening and morning visits, not 'meanwhile'",
+  "find": "இடையில் அவன் தாத்தாவின் பாயின் கடைசியில் உட்கார்ந்திருப்பான்.",
+  "replace": "அவ்விருவருக்கும் இடையில் அவன் தாத்தாவின் பாயின் கடைசியில் உட்கார்ந்திருப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'kept on coming in' is 'வந்துகொண்டே இருந்தார்கள்', not 'வந்து பார்த்துக்கொண்டிருந்தார்கள்'",
+  "find": "ஊரார் தொடர்ந்து வந்து சிதய்யவைப் பார்த்துக்கொண்டிருந்தார்கள்.",
+  "replace": "ஊரார் தொடர்ந்து வந்து சிதய்யவைப் பார்த்துக்கொண்டே இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'he had to stand there' — 'அவன் காட்ட வேண்டியிருந்தது' means he had to show it",
+  "find": "சுத்தமான வேட்டியுடன் அதன் பக்கத்தில் நின்று அவன் காட்ட வேண்டியிருந்தது.",
+  "replace": "சுத்தமான வேட்டியுடன் அதன் பக்கத்தில் அவன் நின்று காட்ட வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'in a very low voice' is 'மிக மெதுவான குரலில்' — 'மெதுவான' means slow, not low",
+  "find": "மிக மெதுவான குரலில், இது உண்மையா என்று கேட்டார்.",
+  "replace": "மிக மெல்லிய குரலில், இது உண்மையா என்று கேட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'I'd hate it' is 'எனக்குப் பிடிக்காது' — too weak; 'பிடிக்கவே பிடிக்காது'",
+  "find": "எல்லாரும் நல்லவர்களா நடந்துக்கிறாங்கன்னா எனக்குப் பிடிக்காது.",
+  "replace": "எல்லாரும் நல்லவர்களா நடந்துக்கிறாங்கன்னா எனக்குப் பிடிக்கவே பிடிக்காது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'until he was as old as that himself' — 'அந்த வயதாகும்' is incomplete; needs 'அந்த வயதுக்கு வரும்'",
+  "find": "அவனே அந்த வயதாகும் வரைக்கும் அது அவன் உள்ளேயே இருக்கும்.",
+  "replace": "அவனே அந்த வயதுக்கு வரும் வரைக்கும் அது அவன் உள்ளேயே இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'down to a wedding' means going to a wedding, not 'கீழே போயிருந்தார்' (went down below)",
+  "find": "என் அப்பா ஒரு கல்யாணத்துக்குக் கீழே போயிருந்தார்",
+  "replace": "என் அப்பா ஒரு கல்யாணத்துக்குப் போயிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'as black as the inside of a cow' — 'வயிற்றுக்குள்ளே' is the belly, not the inside of a cow",
+  "find": "பசுவின் வயிற்றுக்குள்ளே இருப்பது போல கருப்பா இருந்துச்சு",
+  "replace": "பசுவின் உள்ளே இருப்பது போல கருப்பா இருந்துச்சு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'He was so ashamed' — 'அவருக்கு எவ்வளவு வெட்கம்' reads as a question/exclamation of shame; the meaning is that he felt great shame",
+  "find": "அவருக்கு எவ்வளவு வெட்கம், பாவம்.",
+  "replace": "அவருக்கு ரொம்ப வெட்கமாக இருந்தது, பாவம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'he used to drink' — 'குடிக்கிற ஆள்' is present tense; should be past habitual",
+  "find": "ஆனா அவர் குடிக்கிற ஆள்.",
+  "replace": "ஆனா அவர் குடிப்பார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'You did the voice!' — 'குரல்ல பேசினீங்க' is not the intended meaning; he means he put on the voice (the god's voice)",
+  "find": "நீங்க அந்தக் குரல்ல பேசினீங்க!",
+  "replace": "நீங்க அந்தக் குரலைப் பேசினீங்க!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'Thirty-four times there has been one of us up there' — 'இருந்திருக்கார்' is singular and misses 'one of us'; also 'ஒருத்தர்' should be 'ஒருத்தர்' with the sense of one of us",
+  "find": "முப்பத்து நாலு தடவை நம்மில் ஒருத்தர் அங்கே இருட்டில் இருந்திருக்கார்.",
+  "replace": "முப்பத்து நாலு தடவை நம்மில் ஒருத்தர் அங்கே இருட்டில் இருந்திருக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "தீக்குச்சி means a matchstick; the English is the fire-stick used to light the lamp",
+  "find": "தீக்குச்சியோட புது பஞ்சு வச்சிடு",
+  "replace": "தீ உராயும் குச்சியோட புது பஞ்சு வச்சிடு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "தீக்குச்சி means a matchstick; the English is the fire-stick",
+  "find": "தீக்குச்சியோட திட்டிக்கிட்டிருந்தார்",
+  "replace": "தீ உராயும் குச்சியோட திட்டிக்கிட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "holding the child by the hand, not in the hand",
+  "find": "ஒரு குழந்தையைக் கையில் பிடித்திருந்தாள்",
+  "replace": "ஒரு குழந்தையைக் கையைப் பிடித்து அழைத்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "the English says he knew how it was done, not how to say it",
+  "find": "எப்படிச் சொல்வது என்று அவனுக்கு நன்றாகத் தெரியும்",
+  "replace": "எப்படிச் செய்வது என்று அவனுக்கு நன்றாகத் தெரியும்",
+  "kept": true
+ }
+]

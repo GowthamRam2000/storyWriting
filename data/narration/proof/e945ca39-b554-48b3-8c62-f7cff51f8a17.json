@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the English 'a pipe isn't curious about the water' is a comparison; the Tamil says the pipe has no interest, losing the 'isn't curious' sense — but more importantly 'குழாய்க்கு' should be 'குழாய்க்கும்' to match 'எனக்கும்'",
+  "find": "குழாய்க்கு தண்ணீரைப் பற்றி ஆர்வம் இருக்காது",
+  "replace": "குழாய்க்கும் தண்ணீரைப் பற்றி ஆர்வம் இருக்காது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'managed to say it' means someone finally spoke up; 'யாரோ ஒருவர் அதைச் சொல்ல முடிந்தது' is ungrammatical — should be 'யாரோ ஒருவரால் அதைச் சொல்ல முடிந்தது'",
+  "find": "பிறகு யாரோ ஒருவர் அதைச் சொல்ல முடிந்தது",
+  "replace": "பிறகு யாரோ ஒருவரால் அதைச் சொல்ல முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'ford' is a shallow crossing, not 'ஆற்றங்கரை' (riverbank); 'there was no ford' means the crossing was gone",
+  "find": "இரண்டாம் நாள் காலையில் ஆற்றங்கரைக்கு வந்தேன், ஆற்றங்கரையே இல்லை",
+  "replace": "இரண்டாம் நாள் காலையில் ஆற்றைக் கடக்கும் இடத்துக்கு வந்தேன், கடக்கும் இடமே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'she thought' — the Tamil 'என்றாள்' says 'she said', which changes who is speaking; also 'ஒரு காலத்தில் அது கடலாக இருந்திருக்கும்' should keep 'she thought'",
+  "find": "ஒரு காலத்தில் அது கடலாக இருந்திருக்கும் என்றாள், இல்லையென்றால் இனி கடலாகப் போகிறது",
+  "replace": "ஒரு காலத்தில் அது கடலாக இருந்திருக்கும் என்று அவள் நினைத்தாள், இல்லையென்றால் இனி கடலாகப் போகிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'knock' is the leaf tapping against the chest, not 'sitting'",
+  "find": "அது உட்கார்ந்து தட்டுவதை உணர முடிந்தது",
+  "replace": "அது மார்பில் தட்டுவதை உணர முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'the same thing underneath coming up' is the sun coming up from below, not 'the same substance'",
+  "find": "பிறகு அதே பொருள் கீழிருந்து மேலே வந்துகொண்டிருந்தது",
+  "replace": "பிறகு அதே சூரியன் கீழிருந்து மேலே வந்துகொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'bearing round to the left' means drifting/curving to the left, not 'bending'",
+  "find": "நான் இடப்புறமாக வளைந்து போய்க்கொண்டிருந்தேன்",
+  "replace": "நான் இடப்புறமாக விலகிப் போய்க்கொண்டிருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'on my hands and knees' means crawling on all fours, not 'rubbing/wearing away'; 'தேய்ந்து' is wrong",
+  "find": "இதை நான் கைகளிலும் முழங்கால்களிலும் தேய்ந்து செய்தேன் என்று புரிந்துகொள்வீர்கள்.",
+  "replace": "இதை நான் கைகளிலும் முழங்கால்களிலும் ஊர்ந்து செய்தேன் என்று புரிந்துகொள்வீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'my best hand' means the hand I write best with, not 'beautiful hand'",
+  "find": "என் அழகான கையால் எழுதினேன்",
+  "replace": "என் நல்ல கையால் எழுதினேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'not that I had any' means he had no spit at all; the Tamil reads as 'if there was spit'",
+  "find": "ஒரு துளி உமிழ்நீரால் முடிச்சை முத்திரை போட்டேன், உமிழ்நீர் இருந்தால்",
+  "replace": "ஒரு துளி உமிழ்நீரால் முடிச்சை முத்திரை போட்டேன், உமிழ்நீர் என்னிடம் இருந்தால் தானே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'half-way down' is half-way down the sky, not half descended",
+  "find": "சூரியன் பாதி இறங்கியிருப்பதைப் பார்த்தேன்",
+  "replace": "சூரியன் வானத்தில் பாதி இறங்கியிருப்பதைப் பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'he was just going to run away' — he was about to run, not already running",
+  "find": "அவன் ஓடப்போய்க்கொண்டிருந்தான்",
+  "replace": "அவன் ஓடப்போகிற நேரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'one hand in the air' is raised, not 'in the wind'",
+  "find": "ஒரு கையைக் காற்றில் உயர்த்தி",
+  "replace": "ஒரு கையைக் காற்றில் உயர்த்தி வைத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'with one ear' means he had only one ear, not that he had no ear",
+  "find": "ஒரு காது இல்லாத, பருமனான",
+  "replace": "ஒரே காது உள்ள, பருமனான",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'palm juice' is பனங்கள்/பனை வெள்ளம்? 'பனை வெள்ளம்' is not the drink; palm juice is பனங்காடி",
+  "find": "பனை வெள்ளம், பழையது வேண்டாம்",
+  "replace": "பனங்காடி, பழையது வேண்டாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'sooner than have that silence' means he would rather go through both than face that silence; the Tamil says the opposite",
+  "find": "அந்த அமைதியை விட, அந்த இரண்டையும் ஒரே நாளில் மீண்டும் அனுபவித்துவிடுவேன்",
+  "replace": "அந்த அமைதியைக் காட்டிலும், அந்த இரண்டையும் ஒரே நாளில் மீண்டும் அனுபவிப்பதே மேல்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'I told it to the ground' means he spoke to the ground, not looked at it",
+  "find": "தரையைப் பார்த்தபடி சொன்னேன்",
+  "replace": "தரையிடம் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'ford' is the crossing place, not the river bank; earlier pages fixed it as கடக்கும் இடம்",
+  "find": "ஆற்றங்கரையைப் பற்றிச் சொன்னேன்",
+  "replace": "ஆற்றைக் கடக்கும் இடத்தைப் பற்றிச் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'who it was that he was hanging' — the chief is hanging the narrator, not someone else",
+  "find": "நான் யாரைத் தூக்கிலிடப் போகிறார் என்று அவர் தெரிந்துகொள்வதுதான்",
+  "replace": "அவர் யாரைத் தூக்கிலிடப் போகிறார் என்று அவர் தெரிந்துகொள்வதுதான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'went across' is the salt crossing, not 'உப்பைக் கடந்து'",
+  "find": "அந்த உப்பைக் கடந்து போய் திரும்பி வரவே இல்லையாம்",
+  "replace": "அந்தக் கடக்கும் இடத்தைக் கடந்து போய் திரும்பி வரவே இல்லையாம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He sent it over that?' — 'that' is the salt/crossing, not 'இதன் வழியா'",
+  "find": "அதை இதன் வழியா அனுப்பியிருக்காரா?",
+  "replace": "அதை அந்தக் கடக்கும் இடத்தின் வழியா அனுப்பியிருக்காரா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'have it' means to eat/drink it, not 'குடிக்க'",
+  "find": "அதைக் குடிக்க வேண்டியிருந்தது",
+  "replace": "அதைச் சாப்பிட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'And whatever she is having!' is the refrain about the woman's drink; 'சாப்பிட்டுக்கிட்டிருக்காளோ' loses the drink",
+  "find": "அவள் என்ன சாப்பிட்டுக்கிட்டிருக்காளோ அதுவும்!",
+  "replace": "அவள் என்ன குடித்துக்கொண்டிருக்கிறாளோ அதுவும்!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'that salt' is the salt crossing, not 'உப்பை'",
+  "find": "அந்த உப்பை இன்னும் இரண்டு முறை கடந்தேன்",
+  "replace": "அந்தக் கடக்கும் இடத்தை இன்னும் இரண்டு முறை கடந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'charged me' means asked me for money, not 'காசு வாங்கியிருக்க மாட்டேன்' (I would not have taken money)",
+  "find": "உன்னிடம் ஒருபோதும் காசு வாங்கியிருக்க மாட்டேன் என்றாள்",
+  "replace": "உன்னிடம் ஒருபோதும் காசு கேட்டிருக்க மாட்டேன் என்றாள்",
+  "kept": false
+ }
+]

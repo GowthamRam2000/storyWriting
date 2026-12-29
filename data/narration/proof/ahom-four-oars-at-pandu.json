@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'moved them a little farther apart' is about the two fingers, not distance",
+  "find": "கொஞ்சம் அதிக தூரத்தில் விரித்தான்",
+  "replace": "அவற்றைக் கொஞ்சம் அதிகமாக விலக்கினான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'in a fog so thick that you had to ask who you were talking to' — the Tamil says 'so thick you couldn't breathe'",
+  "find": "மூச்சுப் பிடிக்காத அளவு அடர்ந்த பனிமூட்டம். யாரிடம் பேசுகிறோம் என்று கேட்டுத்தான் தெரிந்துகொள்ள வேண்டும்.",
+  "replace": "யாரிடம் பேசுகிறோம் என்று கேட்டுத்தான் தெரிந்துகொள்ள வேண்டிய அளவு அடர்ந்த பனிமூட்டம்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'passed a thing that wasn't right' means approved it; the Tamil says 'never crossed'",
+  "find": "சரியில்லாத ஒன்றை அவர் வாழ்நாளில் ஒருபோதும் தாண்டவிட்டதில்லை",
+  "replace": "சரியில்லாத ஒன்றை அவர் வாழ்நாளில் ஒருபோதும் அனுமதித்ததில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'where it's dark' — 'முன்னாடி' needs the locative",
+  "find": "முன்னாடி, இருட்டா இருக்கிற இடத்துல",
+  "replace": "முன்னாடியே, இருட்டா இருக்கிற இடத்துல",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'gone through' means the chisel went right through the wood; 'உள்ளே போயிட்டதா' says 'gone inside'",
+  "find": "அது உள்ளே போயிட்டதா?",
+  "replace": "அது ஊடுருவிப் போயிட்டதா?",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "'He'd have to be looking' means he would have to actually look; the Tamil says he'd have to search",
+  "find": "பார்க்கணும்னு அவர் தேடணும்.",
+  "replace": "அவர் பார்க்கணும்னா பார்த்தாத்தான் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'a puddle' is a small pool of water, not coconut water; 'தேங்காய்த் தண்ணீர்' is an addition",
+  "find": "ஒரு சிறு தேங்காய்த் தண்ணீர் குட்டை இருந்தது",
+  "replace": "ஒரு சிறு நீர்க்குட்டை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'மரக்கட்டை' means a log/block of wood, not a knot; the English is about a knot in the wood",
+  "find": "மரக்கட்டை உதிர்ந்ததுன்னு சொல்லிடலாம். மரக்கட்டை உதிர்வது சாதாரணம்தானே.",
+  "replace": "முடிச்சு உதிர்ந்ததுன்னு சொல்லிடலாம். முடிச்சு உதிர்வது சாதாரணம்தானே.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'தாம்' is a wrong rendering of the name 'Dam' (Dambaru); elsewhere it is 'தம்பரு'",
+  "find": "தெரிஞ்சுக்குவார், தாம், அவர்",
+  "replace": "தெரிஞ்சுக்குவார், தம்பரு, அவர்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'உன்னை நான் அனுமதிக்க மாட்டேன்' is not Tamil; the English is 'I'm not letting you—'",
+  "find": "உன்னை நான் அனுமதிக்க மாட்டேன்—",
+  "replace": "நான் உன்னை அதைச் செய்யவிட மாட்டேன்—",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'தாம்' is a wrong rendering of the name 'Dam'",
+  "find": "என்றான் காலியா. \"தாம். அவங்க",
+  "replace": "என்றான் காலியா. \"தம்பரு. அவங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'as plain as anything' means clearly visible, not 'hiding nothing'",
+  "find": "எதையும் மறைக்காமல் தெளிவாக",
+  "replace": "மிகவும் தெளிவாக",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'up to the horn' means up to the horn handle of the awl, not 'deer-horn handle'",
+  "find": "மான் கொம்புக் கைப்பிடி வரை",
+  "replace": "கொம்புக் கைப்பிடி வரை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'across the bow' is the front of the boat, not 'across the front side'",
+  "find": "முன்பக்கத்தின் குறுக்கே",
+  "replace": "படகின் முன்பக்கத்தின் குறுக்கே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "English left in Tamil letters: 'war' should be the Tamil word for war",
+  "find": "போர்க்கப்பல்ல",
+  "replace": "போர்க்கப்பலில",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'saw' is the saw (a tool), not 'அரிவாள்' (sickle); and 'waited for the saw' means waited for the sawing to begin",
+  "find": "தம்பரு அரிவாள் குரலை எதிர்பார்த்துக் காத்திருந்தான்.",
+  "replace": "தம்பரு ரம்பத்தின் சத்தத்தை எதிர்பார்த்துக் காத்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'for the fire being too hot' — the fire was too hot, not that he made it too hot; 'அதிகமா மூட்டினதுக்கு' adds that he stoked it",
+  "find": "நெருப்பை அதிகமா மூட்டினதுக்கு",
+  "replace": "நெருப்பு அதிகமா சுட்டதுக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'plane that rubbish off' means plane/shave off the damaged part with a plane, not scrape off rubbish",
+  "find": "அந்தக் குப்பையை எல்லாம் சுரண்டி எடுத்து",
+  "replace": "அந்தக் கெட்டுப்போன பகுதியைச் சீவி எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'There's four of them that don't leak' — four boats don't leak; the Tamil says 'only four boats have a leak'",
+  "find": "நாலு படகுக்குத்தான் கசிவு இல்லை.",
+  "replace": "நாலு படகுகளுக்கு மட்டும்தான் கசிவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'Up it went' refers to the road going up, not the clay; the Tamil makes the clay climb",
+  "find": "ஆற்றிலிருந்து மேலே, சொட்டுநீர் வடிகிற மரங்களுக்கு நடுவே அது ஏறிச் சென்றது.",
+  "replace": "ஆற்றிலிருந்து மேலே, சொட்டுநீர் வடிகிற மரங்களுக்கு நடுவே அந்த வழி ஏறிச் சென்றது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'Third oar from the front' is the oar's place in the boat, not 'the third oar' as an object; also 'Hajo' is written அஜோ instead of ஹாஜோ",
+  "find": "முன்னால் இருந்து மூன்றாவது துடுப்பு. அதை அஜோவைச் சேர்ந்த இருமல் உள்ள ஒரு பையனுக்குக் கொடுத்துவிட்டார்கள்.",
+  "replace": "முன்னால் இருந்து மூன்றாவது துடுப்பு. அதை ஹாஜோவைச் சேர்ந்த இருமல் உள்ள ஒரு பையனுக்குக் கொடுத்துவிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'he didn't see how he could ever tell him so' — 'ever' is left out, and 'அண்ணனிடம்' adds 'elder brother' where the English has 'him'",
+  "find": "இதை எப்படி அண்ணனிடம் சொல்வதென்று அவனுக்குத் தெரியவில்லை.",
+  "replace": "இதை எப்படி அவனிடம் சொல்வதென்று அவனுக்கு ஒருபோதும் தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'He's only done five' means he has carved only five petals so far, not 'he has carved only five now'",
+  "find": "அவர் இப்போ ஐந்து தானே செதுக்கியிருக்காரு.",
+  "replace": "அவர் இதுவரை ஐந்து தானே செதுக்கியிருக்காரு.",
+  "kept": true
+ }
+]

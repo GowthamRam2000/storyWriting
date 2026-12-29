@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English 'that colour' left out; the question is about the colour, not just 'like this'",
+  "find": "இது இப்படி இருக்க வேண்டுமா?",
+  "replace": "இது இந்த நிறத்தில் இருக்க வேண்டுமா?",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'holding it over her arm' mistranslated as 'put it on her hand'; the cloth is draped over her arm",
+  "find": "அதைக் கையில் போட்டு வைத்திருந்தார்.",
+  "replace": "அதைக் கையில் தொங்கவிட்டுப் பிடித்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'three days off' means three days' distance away, not three days' travel time",
+  "find": "அதற்காக மூன்று நாள் தூரத்திலிருந்து மக்கள் வருவார்கள்.",
+  "replace": "அதற்காக மூன்று நாள் பயணத் தூரத்திலிருந்து மக்கள் வருவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'And there it stayed' means the colour stayed like that; 'அவ்வளவுதான்' adds 'that's all'",
+  "find": "அவ்வளவுதான். அது அப்படியே நின்றுவிட்டது.",
+  "replace": "அப்படியே அது அந்த நிறத்திலேயே நின்றுவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'keep her warm' turned into 'keep it hot'",
+  "find": "அதைச் சூடாக வைக்க வேண்டும்.",
+  "replace": "அதைக் குளிராமல் பார்த்துக்கொள்ள வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'held it against her arm' is translated as 'held it in her hand'",
+  "find": "கையில் வைத்தாள்",
+  "replace": "கையோடு சேர்த்து வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'with a boy to hold the umbrella' — the boy came along to hold the umbrella, not merely 'also came'",
+  "find": "குடை பிடிக்க ஒரு பையன் கூட வந்தான்",
+  "replace": "குடை பிடிக்க ஒரு பையனும் கூட வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'did something for a gold necklace' means it suited/enhanced a gold necklace, not that the colour added beauty to the necklace",
+  "find": "மேட்டிலிருந்து மேகம் வருது என்ற அந்த நிறம் தங்க நகைக்கு அழகு சேர்த்தது.",
+  "replace": "மேட்டிலிருந்து மேகம் வருது என்ற அந்த நிறம் தங்க நகையை அழகாகக் காட்டியது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong word: 'தவிடுக் கூடம்' is a bran room; the English is a bran bucket",
+  "find": "மச்சக்கா தவிடுக் கூடத்தை எடுத்துக்கொண்டு முற்றத்தில் ஆடினாள்.",
+  "replace": "மச்சக்கா தவிடு வாளியை எடுத்துக்கொண்டு முற்றத்தில் ஆடினாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: 'பெண்கள்' (women) for 'girls'; and 'படிக்கட்டில்' should be 'படியில்' (step)",
+  "find": "ஆற்றங்கரையில் பெண்கள் அவளுடன் படிக்கட்டில் உட்கார மாட்டார்கள்.",
+  "replace": "ஆற்றங்கரையில் சிறுமிகள் அவளுடன் படியில் உட்கார மாட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'மணம் அடிக்குது' means a smell is coming; the English is 'you can smell it' (the rain)",
+  "find": "மணம் அடிக்குது.",
+  "replace": "மழை வாசனை அடிக்குது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'ஊக்கப்படுத்தினா' means encourage; 'get her really going' is about the pot heating up",
+  "find": "அவளை நல்லா ஊக்கப்படுத்தினா போதும்.",
+  "replace": "அவளை நல்லா சூடாக்கினா போதும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'காத்துல பறந்து போச்சுன்னு' — 'blew away' is 'காற்றில் பறந்து போச்சு'",
+  "find": "காத்துல பறந்து போச்சுன்னு சொல்லிடலாம்.",
+  "replace": "காற்றில் பறந்து போச்சுன்னு சொல்லிடலாம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'அவள் தூங்கிப் போவாள்' (she would fall asleep) should be past habitual 'அவள் தூங்குவாள்'",
+  "find": "அந்தச் சத்தத்தில்தான் அவள் தூங்கிப் போவாள்.",
+  "replace": "அந்தச் சத்தத்தில்தான் அவள் தூங்குவாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'ஒரு சத்தம் கேட்டது' is vague; the English is a creak",
+  "find": "ஒரு சத்தம் கேட்டது.",
+  "replace": "ஒரு கிறீச்சல் சத்தம் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'as good as said' means almost said, not 'said the same as'",
+  "find": "அவர் சொன்ன மாதிரியே—",
+  "replace": "அவர் சொன்னதாகவே ஆயிற்று—",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'There won't be any of her to leave' means nothing of her will be left over",
+  "find": "அவளை விட்டுப் போகிறதுக்கு அவளில் எதுவும் மீதி இருக்காது",
+  "replace": "அவளில் எதுவும் மீதி இருக்காது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'six' here means six vats of dye, not six cloths",
+  "find": "ஆறு துணி செய்து தரலாம்",
+  "replace": "ஆறு தொட்டி செய்து தரலாம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "Sankavva is the one who did the six, not Narasimha Setti",
+  "find": "அவர் ஆறு துணி செய்தார். அவர் செய்த எதற்கும் குறைவில்லாதவை அவை.",
+  "replace": "அவள் ஆறு தொட்டி செய்தாள். அவள் செய்த எதற்கும் குறைவில்லாதவை அவை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'a cook' is a woman here, so the verb should agree",
+  "find": "ஒரு சமையல்காரர் இருந்தார்",
+  "replace": "ஒரு சமையல்காரி இருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'just turning' means the cloth was just taking the dye, not changing colour",
+  "find": "அது இப்போதுதான் நிறம் மாறிக்கொண்டிருந்தது.",
+  "replace": "அது இப்போதுதான் நிறம் பிடித்துக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'nobody had asked for it' means no one had ordered it",
+  "find": "யாரும் அதைக் கேட்கவில்லை.",
+  "replace": "யாரும் அதைக் கேட்டு வாங்கவில்லை.",
+  "kept": false
+ }
+]

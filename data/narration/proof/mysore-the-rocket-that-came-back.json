@@ -1,0 +1,178 @@
+[
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'there wasn't any basket' means the basket was blown away, not that it never existed; 'இல்லாமல் போனது' reads as 'it went missing'",
+  "find": "முதல் கூடை இல்லாமல் போனது",
+  "replace": "முதல் கூடை சிதறிப் போனது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "same as above for the second basket",
+  "find": "இரண்டாவது கூடையும் இல்லாமல் போனது",
+  "replace": "இரண்டாவது கூடையும் சிதறிப் போனது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'as proud as a hen' — the comparison is left out; 'பெருமையாக இருந்தது' is flat",
+  "find": "எனக்குப் பெருமையாக இருந்தது",
+  "replace": "கோழி போல எனக்குப் பெருமையாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'like somebody who has left something on the fire' means someone hurrying back to check on it, not someone who has just put something on the fire",
+  "find": "அடுப்பில் ஏதோ வைத்துவிட்டு விட்டவர் போல",
+  "replace": "அடுப்பில் ஏதோ வைத்துவிட்டு வந்தவர் திரும்பி வருவது போல",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "English idiom 'You, with the ears' rendered literally; in Tamil the natural call is 'காது உள்ளவனே'",
+  "find": "காது வைத்தவனே, சொல்",
+  "replace": "காது உள்ளவனே, சொல்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'doubled back' means he turned back the way he came, not 'went round'",
+  "find": "சமையல்கட்டைச் சுற்றித் திரும்பினார்",
+  "replace": "சமையல்கட்டைக் கடந்து பின்னோக்கித் திரும்பினார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'very quick for a man of his age' means he was surprisingly fast, not that he had speed suited to his age",
+  "find": "அவர் வயதுக்கு ஏற்ற வேகம் அவருக்கு இருந்தது",
+  "replace": "அவர் வயதுக்கு அப்படி ஒரு வேகம் அவருக்கு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'குழாய்களை' means pipes; the English is tubes (rocket tubes)",
+  "find": "குழாய்களை அடுக்கி வைத்திருக்கும்",
+  "replace": "குழல்களை அடுக்கி வைத்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'கொட்டகையின் ஒரு முனையில் உள்ளே போயின' is clumsy; the English says they went in at one end",
+  "find": "நீளமான கொட்டகையின் ஒரு முனையில் உள்ளே போயின",
+  "replace": "நீளமான கொட்டகையின் ஒரு முனை வழியாக உள்ளே போயின",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'முழங்கால்கள் தாடை வரை உயர்ந்திருந்தன' loses that he came out with his knees up to his chin",
+  "find": "வெங்கோபா வெளியே வந்தார். முழங்கால்கள் தாடை வரை உயர்ந்திருந்தன.",
+  "replace": "வெங்கோபா முழங்கால்களைத் தாடை வரை உயர்த்திக்கொண்டு வெளியே வந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'பலகை போல நேராகக் குதித்தார்' — he went in flat like a plank, not jumped",
+  "find": "பலகை போல நேராகக் குதித்தார்",
+  "replace": "பலகை போல நேராகத் தண்ணீரில் படுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'கடைசிப் பகுதியை' — the last bit of powder, not a part",
+  "find": "கடைசிப் பகுதியை ஒரே தடவையில் போட்டுவிட்டது",
+  "replace": "கடைசி வெடிமருந்தையும் ஒரே தடவையில் கொட்டிவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'ஆய்வாளர்' is a translator/inspector of texts; here it is the inspector (of rockets)",
+  "find": "ஆய்வாளரின் தலை",
+  "replace": "இன்ஸ்பெக்டரின் தலை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'வயிற்றில் படுத்திருந்த' — lying on their stomachs is குப்புறப் படுத்திருந்த",
+  "find": "வயிற்றில் படுத்திருந்த இருநூறு பேரையும்",
+  "replace": "குப்புறப் படுத்திருந்த இருநூறு பேரையும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English 'You'll find this out for yourselves' is plural; Tamil has singular நீ",
+  "find": "இதை நீயே கண்டுபிடிப்பாய். நீ ஒரு விஷயத்தைச் சொல்லப் போகிறாய். ஒரு சிறிய இடைவெளி இருக்கும். அதில் வேறு யாராவது விழுவார்களா என்று காத்திருப்பாய்.",
+  "replace": "இதை நீங்களே கண்டுபிடிப்பீர்கள். நீங்கள் ஒரு விஷயத்தைச் சொல்லப் போகிறீர்கள். ஒரு சிறிய இடைவெளி இருக்கும். அதில் வேறு யாராவது விழுவார்களா என்று காத்திருப்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'with his head bare' means without his turban/headgear, not 'with nothing on his head'",
+  "find": "தலைக்கு எதுவும் இல்லாமல் கருவூலத்தின் முன்னால் போய் நின்று",
+  "replace": "தலைப்பாகை இல்லாமல் கருவூலத்தின் முன்னால் போய் நின்று",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "English 'It hurt him in the damp' is a past state; Tamil present tense 'வலிக்கும்' reads as a general fact",
+  "find": "ஈரத்தில் அவருக்கு வலிக்கும்.",
+  "replace": "ஈரத்தில் அவருக்கு வலித்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'looked along it' means sighting along the bamboo to check straightness; 'அதன் வழியே பார்த்தேன்' means looked through it",
+  "find": "அதன் வழியே பார்த்தேன். இரண்டு தடவை பார்த்தேன்.",
+  "replace": "அதை நேராகப் பிடித்து ஓரக் கண்ணால் பார்த்தேன். இரண்டு தடவை பார்த்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "same 'looked along it' error",
+  "find": "குச்சியை உயர்த்தி, அதன் வழியே பார்த்தார்.",
+  "replace": "குச்சியை உயர்த்தி, ஓரக் கண்ணால் அதை நேராகப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'fifty thousand' is the number of sticks he cut, not 'more than fifty thousand'",
+  "find": "ஐம்பதாயிரம் குச்சிகளுக்கு மேல் வெட்டியிருப்பேன்.",
+  "replace": "ஐம்பதாயிரம் குச்சிகள் வெட்டியிருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'stood up at my wedding' means he stood by me at the wedding, not that he conducted it",
+  "find": "என் கல்யாணத்தில் நின்று நடத்தினார்.",
+  "replace": "என் கல்யாணத்தில் என் பக்கம் நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "same 'looked along' error",
+  "find": "ஆனால் ஒவ்வொன்றையும் அவர் வழியே பார்த்தார்.",
+  "replace": "ஆனால் ஒவ்வொன்றையும் அவர் ஓரக் கண்ணால் நேராகப் பார்த்தார்.",
+  "kept": false
+ }
+]

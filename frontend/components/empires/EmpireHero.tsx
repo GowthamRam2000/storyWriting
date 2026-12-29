@@ -1,3 +1,5 @@
+"use client";
+
 import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,10 +10,11 @@ import { buttonVariants } from "@/components/ui/button";
 import { WEATHER, emblemInk } from "@/lib/geo";
 import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
+import { useSay, type Say } from "@/stores/languageStore";
 
 /** When and where, in one line. */
-export function empireFacts(empire: Empire, capital?: string) {
-  return [empire.timePeriod, empire.region, capital && `ruled from ${capital}`].filter(Boolean).join(", ");
+export function empireFacts(empire: Empire, capital: string | undefined, say: Say) {
+  return [say(empire.timePeriod), say(empire.region ?? ""), capital && say("ruled from {0}", capital)].filter(Boolean).join(", ");
 }
 
 /**
@@ -20,7 +23,8 @@ export function empireFacts(empire: Empire, capital?: string) {
  * brought the reader here is not repeated; this adds what the map did not say.
  */
 export function EmpireHero({ empire, capital, children }: { empire: Empire; capital?: string; children: ReactNode }) {
-  const facts = empireFacts(empire, capital);
+  const say = useSay();
+  const facts = empireFacts(empire, capital, say);
   return (
     <section
       aria-labelledby="empire-title"
@@ -37,7 +41,7 @@ export function EmpireHero({ empire, capital, children }: { empire: Empire; capi
           </span>
           <div className="min-w-0">
             <h1 id="empire-title" className="font-title text-balance text-[clamp(2.1rem,1.4rem+2.6vw,5.5rem)] leading-[0.98]">
-              {empire.name}
+              {say(empire.name)}
             </h1>
             <p className="mt-1.5 max-w-[70ch] text-[1rem] leading-snug text-on-dark sm:text-[1.0625rem] 3xl:text-[1.25rem]">{facts}</p>
           </div>
@@ -45,10 +49,10 @@ export function EmpireHero({ empire, capital, children }: { empire: Empire; capi
         <Link
           href="/"
           className={cn(buttonVariants({ variant: "outline-dark", size: "md" }), "shrink-0 bg-indigo-night/60 backdrop-blur-sm max-sm:w-11 max-sm:px-0")}
-          aria-label="Back to the map"
+          aria-label={say("Back to the map")}
         >
           <CompassGlyph className="size-6" />
-          <span className="max-sm:hidden">Map</span>
+          <span className="max-sm:hidden">{say("Map")}</span>
         </Link>
       </div>
 

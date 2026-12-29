@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'tell them' is 'சொல்வேன்', not 'சொல்லிக் கொடுப்பேன்' (teach)",
+  "find": "என்ன செய்திருப்பேன் என்று சொல்லிக் கொடுப்பேன்",
+  "replace": "என்ன செய்திருப்பேன் என்று சொல்வேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'He was the only one that knew' means only he knew about it, not 'only he knows about me'",
+  "find": "என்னைப் பற்றி அவனுக்கு மட்டும்தான் தெரியும்",
+  "replace": "இதைத் தெரிந்தவன் அவன் ஒருவன்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'taken my feet one at a time and set them on the rungs' — the Tamil says he put the feet on the rungs, but 'கீழே வரும் வரை' is left dangling and reads oddly",
+  "find": "என் கால்களை ஒவ்வொன்றாக எடுத்து படிகளில் வைத்தான், கீழே வரும் வரை",
+  "replace": "என் கால்களை ஒவ்வொன்றாக எடுத்துப் படிகளில் வைத்து, கீழே வரும் வரை அப்படியே அழைத்து வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'It was a few less then' — 'அப்போது கொஞ்சம் குறைவாக இருந்தது' is unclear; needs 'படிகள்'",
+  "find": "அப்போது கொஞ்சம் குறைவாக இருந்தது",
+  "replace": "அப்போது படிகள் கொஞ்சம் குறைவாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'I told him the whole of the story' — the Tamil drops 'him'",
+  "find": "வியாபாரியும் ஏழு திருடர்களும் கதையை முழுசாகச் சொன்னேன்",
+  "replace": "வியாபாரியும் ஏழு திருடர்களும் கதையை அவனிடம் முழுசாகச் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'You came out of a little hole on to a kind of shelf' — the Tamil reads as if the shelf was 'a kind of plate' and the sentence is broken; also 'அகலம்' needs 'இருந்தது'",
+  "find": "ஒரு சிறிய துவாரத்திலிருந்து வெளியே வந்தீர்கள், வெளிப்பக்கம் சுற்றி ஒரு விதமான தட்டு இருந்தது, இந்தப் பாய் அளவுக்கு அகலம்",
+  "replace": "ஒரு சிறிய துவாரத்திலிருந்து வெளியே வந்தீர்கள்; வெளிப்பக்கம் சுற்றி ஒரு வகையான தட்டு போன்ற இடம் இருந்தது, இந்தப் பாய் அளவுக்கு அகலம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'கூரையாகக் குத்திக் கொடுத்தேன்' is wrong: pointed = கூர்மையாக்கினேன், not roof",
+  "find": "ஒவ்வொரு சந்தையும் கூரையாகக் குத்திக் கொடுத்தேன்",
+  "replace": "ஒவ்வொரு சந்தையும் கூர்மையாக்கிக் கொடுத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'கேட்டிருப்பேன்' means I would have heard; English is 'I'd have heard how quiet it was' — but the Tamil reads as if he would have heard, missing 'how quiet it was' as the object; better: எவ்வளவு அமைதியாக இருந்தது என்று தெரிந்திருக்கும்",
+  "find": "எவ்வளவு அமைதி என்று கேட்டிருப்பேன்",
+  "replace": "எவ்வளவு அமைதியாக இருந்தது என்று தெரிந்திருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "word order makes 'ஒருவனைத் தெரியும் என்றார்' mean 'he knew a man' but the sentence is tangled; also 'கல்லைக் கையில் வைத்துக்கொண்டே' should be 'கல்லோடு' (with the stone still in his arms)",
+  "find": "ஒருவன் கல்லைக் கையில் வைத்துக்கொண்டே கீழே கொண்டு வரப்பட்டான், அந்தக் கல் இப்போது அவன் வாசற்படியாக இருக்கிறது என்று ஒருவனைத் தெரியும் என்றார்.",
+  "replace": "கல்லைக் கையோடு வைத்துக்கொண்டே கீழே கொண்டு வரப்பட்ட ஒருவனைத் தெரியும் என்றார்; அந்தக் கல் இப்போது அவன் வாசற்படியாக இருக்கிறதாம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'as warm as a loaf' means warm like fresh bread, not hot; 'சூடாக' is hot",
+  "find": "ஒரு ரொட்டி போலச் சூடாக இருந்தான்",
+  "replace": "ஒரு ரொட்டி போல வெதுவெதுப்பாக இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'just the other way about' means the opposite way, not upside down",
+  "find": "தலைகீழாத்தான் இருக்கு",
+  "replace": "அதற்கு நேர்மாறாத்தான் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'I didn't stop being frightened' means the fear never left him, not that it never went away at all",
+  "find": "எனக்குப் பயம் போகவே இல்லை",
+  "replace": "எனக்குப் பயம் போகவே இல்லாமல் போகவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'my ears rang' is ringing in the ears, not the ear splitting",
+  "find": "பயத்தில் காது கிழிந்தது போல் சத்தம் வந்தது",
+  "replace": "பயத்தில் காதுகளில் ரீங்காரம் அடித்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'each put in what we liked' is 'ஒவ்வொருவரும் தனக்குப் பிடித்ததைப் போட', not 'எங்களை ஒவ்வொருவரையும்'",
+  "find": "அய்தெக் எங்களை ஒவ்வொருவரையும் தனக்குப் பிடித்ததைப் போடச் சொன்னார்",
+  "replace": "அய்தெக் ஒவ்வொருவரும் தனக்குப் பிடித்ததைப் போடச் சொன்னார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'lying on your stomach' is 'குப்புறப் படுத்திருக்க', not 'வயிற்றின் மேல் படுத்திருக்க'",
+  "find": "வயிற்றின் மேல் படுத்திருக்க வேண்டும்",
+  "replace": "குப்புறப் படுத்திருக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'legs out in front of him on a box' — the legs are stretched out, not resting on the box",
+  "find": "கால்களை ஒரு பெட்டியின் மேல் நீட்டி வைத்திருந்தான்",
+  "replace": "கால்களைத் தனக்கு முன்னால் ஒரு பெட்டியை நோக்கி நீட்டி வைத்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'cushion' is 'மெத்தை', not 'தலையணை'",
+  "find": "நீதிபதி தன் தலையணையிலிருந்து விழுவார்",
+  "replace": "நீதிபதி தன் மெத்தையிலிருந்து விழுவார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'He likes the kite' is 'அவனுக்குப் பருந்து கதை பிடிக்கும்', not 'பருந்து பிடிக்கும்'",
+  "find": "அவனுக்குப் பருந்து பிடிக்கும்",
+  "replace": "அவனுக்குப் பருந்து கதை பிடிக்கும்",
+  "kept": false
+ }
+]

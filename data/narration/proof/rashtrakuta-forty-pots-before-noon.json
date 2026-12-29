@@ -1,0 +1,154 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong verb: 'stuck his stick in' is ஊன்றினார், not ஊடுருவினார் (pierced)",
+  "find": "தன் கோலை அங்கே ஊடுருவினார்",
+  "replace": "தன் கோலை அங்கே ஊன்றினார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'fair' here means light-skinned, not honest",
+  "find": "அவள் மிகவும் நேர்மையானவள்",
+  "replace": "அவள் மிகவும் வெள்ளையானவள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "jowar is sorghum (சோளம் is maize); the story uses jowar for the bread",
+  "find": "சோளம் என்றேன். ஒரு வெங்காயமும் இருந்தது.",
+  "replace": "ஜோவர் என்றேன். ஒரு வெங்காயமும் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "English says I did the mango (ate it) down to the stone, not that I told about it",
+  "find": "கொட்டையைச் சுவைக்கும் வரை முழுவதும் சொன்னேன்.",
+  "replace": "கொட்டையைச் சுவைக்கும் வரை முழுவதும் சாப்பிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'pointed' is 'சுட்டிக்காட்டினாள்', not 'வெறும் கையால்' (with her bare hand) — added meaning",
+  "find": "வெறும் கையால் சுட்டிக்காட்டினாள்",
+  "replace": "சுட்டிக்காட்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'quench' here means quenching the chisels (தணிக்க), not 'தணிக்கவே செய்யலாம்' which reads as 'we can certainly quench'",
+  "find": "அப்போ தணிக்கவே செய்யலாம்",
+  "replace": "அப்போ தணிக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'சுத்திகள்' (chisels) should be 'சுத்திகளை' is a misspelling of 'உளிகளை' (chisels); also 'சுத்திகளை நிறுத்திய சத்தம்' is not natural",
+  "find": "சுத்திகளை நிறுத்திய சத்தம் கேட்டது",
+  "replace": "உளிகளின் சத்தம் நின்றது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'விளிம்பைச் செதுக்கியது' (carved the edge) — the English is 'doing the edge himself', i.e. finishing the edge",
+  "find": "அது கொகாசா ஐயா தானே விளிம்பைச் செதுக்கியது",
+  "replace": "அது கொகாசா ஐயா தானே விளிம்பைச் செப்பனிட்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'விரிசலில்' (in the crack) — the leaf was held in the crack of the spring, but 'let it run in' means the water ran into the leaf; also 'வழிந்து விழ' is not natural",
+  "find": "ஒரு இலையை விரிசலில் வைத்து, தண்ணீர் அதில் வழிந்து விழ விட்டேன்",
+  "replace": "ஒரு இலையை விரிசலில் வைத்து, தண்ணீர் அதில் வழிந்து விழும்படி விட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'நட்சத்திரங்கள் மேலே கடந்து போகும் வரை' — the stars had gone right over (crossed the sky), not 'above'",
+  "find": "நட்சத்திரங்கள் மேலே கடந்து போகும் வரை காத்திருந்தேன்",
+  "replace": "நட்சத்திரங்கள் மேலிருந்து கடந்து போகும் வரை காத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'அவர்களைக் கடந்து வந்தேன்' (I came past them) — the English is 'I came by with my two pots and stopped', i.e. I came along carrying them",
+  "find": "இரண்டு பானைகளுடன் அவர்களைக் கடந்து வந்தேன். நின்றேன்.",
+  "replace": "இரண்டு பானைகளுடன் அவர்கள் அருகே வந்து நின்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'நான் அங்கே நின்ற நேரம் அதிகமாகிவிட்டது' — the English is 'I stood there so long that the pole hurt'",
+  "find": "நான் அங்கே நின்ற நேரம் அதிகமாகிவிட்டது. கழி வலிக்கத் தொடங்கியது.",
+  "replace": "நான் அங்கே நின்ற நேரம் அதிகமாகிவிட்டதால் கழி வலிக்கத் தொடங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: he was leaning on the pot, not on the top",
+  "find": "உச்சியில் சாய்ந்துகொண்டிருந்தார்",
+  "replace": "பானையில் சாய்ந்துகொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: she looked straight at it (the hill), not 'at that'",
+  "find": "அவள் அதையே நேராகப் பார்த்தாள்",
+  "replace": "அவள் அதையே உற்றுப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "missing meaning: her knees gave way",
+  "find": "பிறகு அவள் முழங்கால்கள் தளர்ந்தன",
+  "replace": "பிறகு அவள் முழங்கால்கள் தளர்ந்து போயின",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "wrong meaning: the stone came up out of the dust with the sun on it",
+  "find": "சூரிய ஒளியுடன் தூசியிலிருந்து அது மேலே எழுந்தது",
+  "replace": "சூரிய ஒளி பட அது தூசியிலிருந்து மேலே எழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'with a rim to it' is a rim around the pot, not a separate thing; 'a kind of a bud' is a bud-like knob on top",
+  "find": "ஒரு விளிம்பு இருந்தது. மேலே ஒரு மொட்டு போல் இருந்தது.",
+  "replace": "அதற்கு ஒரு விளிம்பு இருந்தது. மேலே ஒரு மொட்டு போன்ற குமிழ் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'climbed over' means climbed over the trench/edge to reach her, not 'ஏறிப்போய்'",
+  "find": "அதை எடுத்துக்கொண்டு அவளை நோக்கி ஏறிப்போய் கொடுத்தேன்.",
+  "replace": "அதை எடுத்துக்கொண்டு குழியைத் தாண்டி ஏறி அவளிடம் கொடுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'getting up all along the trench' means rising up along the length of the trench, not 'எழுந்துகொண்டிருந்தார்கள்' (standing up)",
+  "find": "குழி முழுவதும் அவர்கள் கைகளாலும் முழங்கால்களாலும் எழுந்துகொண்டிருந்தார்கள்.",
+  "replace": "குழி முழுவதும் அவர்கள் கைகளாலும் முழங்கால்களாலும் தவழ்ந்து மேலே வந்துகொண்டிருந்தார்கள்.",
+  "kept": false
+ }
+]

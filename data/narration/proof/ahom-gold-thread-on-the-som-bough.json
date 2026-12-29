@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "Bhaben is her cousin, not her younger brother; 'தம்பி முறையினன்' says younger brother",
+  "find": "பாபேன் என் தம்பி முறையினன்",
+  "replace": "பாபேன் என் தம்பி முறை உறவினன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "Lakhimi is her cousin, not her younger sister",
+  "find": "அங்கே என் தங்கை லகிமி",
+  "replace": "அங்கே என் தம்பி முறை உறவினள் லகிமி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong word: 'நூற்காரி' is not a natural Tamil word for a reeler; 'நூல் நூற்கிறவள்' is what a storyteller would say",
+  "find": "பல மைல் தூரத்துக்கு அவள்தான் சிறந்த நூற்காரி.",
+  "replace": "பல மைல் தூரத்துக்கு அவள்தான் சிறந்த நூல் நூற்கிறவள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'நரைச்சூடு' means grey hair, but the English says 'grey bits' (patches of grey)",
+  "find": "நரைச்சூடு இருக்கு.",
+  "replace": "நரைத்த முடி இருக்கு.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'கூரைக்கும் வேலை இருந்தது' says the roof had work; the English means the roof needed repairing",
+  "find": "எங்களுக்கு நாற்பது மரங்கள் இருந்தன, கூரைக்கும் வேலை இருந்தது.",
+  "replace": "எங்களுக்கு நாற்பது மரங்கள் இருந்தன, கூரையும் சரிசெய்ய வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'உயர்த்திப் பிடித்து' means lifted up; the English is 'held it up to the light'",
+  "find": "வெளிச்சத்தில் அதை உயர்த்திப் பிடித்து,",
+  "replace": "வெளிச்சத்தில் அதைக் காட்டிப் பார்த்து,",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "wrong meaning: 'இலையுதிர் காலம்' is autumn, but the English says 'in the autumn' meaning the next season's crop; also 'இன்னொண்ணு' is too colloquial for the narrator's voice",
+  "find": "இலையுதிர் காலத்தில் இன்னொண்ணு இருக்கு.",
+  "replace": "இலையுதிர் காலத்தில் இன்னொரு போகம் இருக்கு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'எந்தக் காரணத்துக்கும் உதவாது' means 'won't help for any reason'; English is 'they're no good' (not good for the worms).",
+  "find": "அவை எந்தக் காரணத்துக்கும் உதவாது.",
+  "replace": "அவை எதற்கும் உதவாது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'மூலைக் கோணத் தட்டை' is a mistranslation; 'three-cornered tray' is a tray with three corners — 'முக்கோணத் தட்டு'.",
+  "find": "மூலைக் கோணத் தட்டைத் தூக்கிக்கொண்டு",
+  "replace": "முக்கோணத் தட்டைத் தூக்கிக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'off the top trees' means the upper part of the trees, not 'மேல் மரங்கள்' (trees above)",
+  "find": "மேல் மரங்களிலிருந்து ஏழு நூல்கண்டுகளை",
+  "replace": "மரங்களின் மேற்பகுதியிலிருந்து ஏழு நூல்கண்டுகளை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'hated him' is past tense, not 'did not like him'",
+  "find": "எனக்கு அவரைப் பிடிக்கவில்லை",
+  "replace": "எனக்கு அவரைப் பிடிக்காமல் போனது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'let them boil too long' means she was going to allow it, not 'வேகவிட' (let it cook) — the sense is 'வேக விடுவாள்' is fine but 'அதிக நேரம் வேகவிடப் போனாள்' reads as 'was going to leave them to boil'; keep meaning clear",
+  "find": "அவள் அவற்றை அதிக நேரம் வேகவிடப் போனாள்",
+  "replace": "அவள் அவற்றை அதிக நேரம் வேக விடுவாள் என்றிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'It went like a ditch' describes the water turning brown like ditch water; 'ஒரு வாய்க்கால் போல ஆனது' is unclear",
+  "find": "ஒரு வாய்க்கால் போல ஆனது",
+  "replace": "வாய்க்கால் தண்ணீர் போல பழுப்பாகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'she wasn't pretending' means she was not acting; 'நடிப்பது இல்லை' is not natural Tamil",
+  "find": "அவள் நடிப்பது இல்லை என்று எனக்குப் புரிந்தது",
+  "replace": "அவள் நடிக்கவில்லை என்று எனக்குப் புரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'She'd gone a colour that I'd never seen' means her face changed to a colour I had never seen, not 'a colour I was not used to'",
+  "find": "அவள் முகம் எனக்குப் பழக்கமில்லாத ஒரு நிறமாகிவிட்டது",
+  "replace": "அவள் முகம் நான் ஒருபோதும் பார்த்திராத ஒரு நிறமாகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'I'd like to say that I spoke up at once' means the narrator wishes to say it, not 'I said it at once'",
+  "find": "உடனே பேசினேன் என்று சொல்ல விரும்புகிறேன்",
+  "replace": "உடனே பேசிவிட்டேன் என்று சொல்ல விரும்புகிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'She was Aunt, or she was Mother' means she was called by those names; 'அவள் சித்தி, இல்லை அம்மா' reads as a statement about what she is, not what people called her",
+  "find": "அவள் சித்தி, இல்லை அம்மா.",
+  "replace": "அவளைச் சித்தி என்று கூப்பிடுவார்கள், இல்லை அம்மா என்று கூப்பிடுவார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'It does matter' is the opposite of 'பரவாயில்லைன்னு இல்லை', which is awkward and unclear",
+  "find": "\"பரவாயில்லைன்னு இல்லை,\" என்றாள் சித்தி தலிமி.",
+  "replace": "\"அது முக்கியம்தான்,\" என்றாள் சித்தி தலிமி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'put the back of her hand against her nose' — 'மூக்கின் மேல்' means on top of the nose, not against it",
+  "find": "கையின் பின்புறத்தை மூக்கின் மேல் வைத்தாள்.",
+  "replace": "கையின் பின்புறத்தை மூக்கில் வைத்துக்கொண்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He's been here every day' — 'வந்திருக்கார்' is present perfect; the English is present perfect continuous, he has been coming every day",
+  "find": "அவர் தினமும் இங்கே வந்திருக்கார்.",
+  "replace": "அவர் தினமும் இங்கே வந்துகொண்டேதான் இருக்கார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'It wasn't the mats' — 'பாய் இல்லை' is a bare noun phrase, not natural Tamil for 'it wasn't the mats'",
+  "find": "\"பாய் இல்லை. நான்தான்.",
+  "replace": "\"பாய்தான் காரணம் இல்லை. நான்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'A look of real horror came over his face' — 'பயம்' is fear; 'horror' here is shock/dismay, and 'முகத்தில் தெரிந்தது' loses 'came over'",
+  "find": "அவர் முகத்தில் உண்மையான பயம் தெரிந்தது.",
+  "replace": "அவர் முகத்தில் உண்மையான அதிர்ச்சி பரவியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'She laughed until she had to sit down on the chopping block, with her cloth over her mouth, and her shoulders were shaking' — the Tamil splits this into separate sentences and loses 'until'",
+  "find": "வெட்டும் கட்டையில் உட்காரும் அளவுக்குச் சிரித்தாள். துணியை வாயின் மேல் வைத்துக்கொண்டு, தோள்கள் ஆடிக்கொண்டிருந்தன.",
+  "replace": "வெட்டும் கட்டையில் உட்கார வேண்டியிருக்கும் அளவுக்குச் சிரித்தாள். துணியை வாயின் மேல் வைத்துக்கொண்டு, தோள்கள் ஆடிக்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'told him' is அவரிடம், not அவரிடம் அவரிடம்; 'she's told him' = அவள் அவரிடம்",
+  "find": "அவர் இதை அவரிடம் பத்தொன்பது தடவை சொல்லிவிட்டாள்",
+  "replace": "அவள் இதை அவரிடம் பத்தொன்பது தடவை சொல்லிவிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'cocoons' are கூட்டுப்புழுக்கள், not கூடுகள் (nests)",
+  "find": "அந்தக் கெட்ட கூடுகளின் ஒரு முழுக் கூடை",
+  "replace": "அந்தக் கெட்ட கூட்டுப்புழுக்களின் ஒரு முழுக் கூடை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'eleven more weeks' means eleven weeks of work left, not eleven weeks in the basket",
+  "find": "கூடையில் இன்னும் பதினொரு வாரம் இருக்கிறது",
+  "replace": "கூடையில் இன்னும் பதினொரு வாரம் வேலை இருக்கிறது",
+  "kept": false
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'இல்லையா என்றால்' is not natural Tamil for 'or not at all'",
+  "find": "இருபதுக்கும் சேர்த்துத்தான் கொடுப்பார், இல்லையா என்றால் ஒன்றுமே இல்லை.",
+  "replace": "இருபதுக்கும் சேர்த்துத்தான் கொடுப்பார், இல்லாவிட்டால் ஒன்றுமே வாங்க மாட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'உசத்தியான' is not a word; 'உசாத்தியான' means sound/strong",
+  "find": "உசத்தியான சிப்பி ஓசை கொடுக்கும்.",
+  "replace": "உசாத்தியான சிப்பி ஓசை கொடுக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'ஆணி' means nail (metal); the English is finger-nail",
+  "find": "ஓரங்களில் ஆணி மாதிரி மெல்லியவை.",
+  "replace": "ஓரங்களில் விரல் நகம் மாதிரி மெல்லியவை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'put her thumbnail on it' is not 'place the thumbnail there'; she puts her thumbnail on the bangle",
+  "find": "கட்டைவிரல் நகத்தை அந்த இடத்தில் வைப்பாள்",
+  "replace": "கட்டைவிரல் நகத்தை அதன் மேல் வைப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'there was only a line if you knew' means the line was visible only to someone who knew about it",
+  "find": "இரண்டாவது முறை, தெரிந்தவர்களுக்கு மட்டுமே கோடு தெரிந்தது",
+  "replace": "இரண்டாவது முறை, தெரிந்தவர்களுக்கு மட்டுமே கோடு தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'the bead that the crack went through' is the bead the crack ran through, not the bead the crack ran along",
+  "find": "வெடிப்பு ஓடிய முத்தை",
+  "replace": "வெடிப்பு ஊடுருவிய முத்தை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "English idiom 'that's cutting' translated word for word; means this is fine work",
+  "find": "இப்போ இது வெட்டு",
+  "replace": "இப்போ இது அருமையான வேலை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'with his nose nearly on them' means close to the bangles, not 'on it' (singular)",
+  "find": "மூக்கு கிட்டத்தட்ட அதன் மேலே விழும்படி வைத்து",
+  "replace": "மூக்கு கிட்டத்தட்ட அவற்றின் மேலேயே விழும்படி வைத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'went on' means continued, not 'went up'",
+  "find": "பிறகு அது மேலே நகர்ந்தது",
+  "replace": "பிறகு அது தொடர்ந்து நகர்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'That's all of them, then' means all are counted/accounted for, not 'everything is right'",
+  "find": "அப்போ எல்லாமே சரியா இருக்கு",
+  "replace": "அப்போ எல்லாமே இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'taking her by the wrist to lead her round the fire' is not 'மணமகன் வீட்டார் மணமகனைச் சுற்றி நடத்த'",
+  "find": "அவளை மணமகன் வீட்டார் மணமகனைச் சுற்றி நடத்த அழைத்தபோது",
+  "replace": "அவளை மணமகன் வீட்டார் மணமகனைச் சுற்றி வர அழைத்துச் சென்றபோது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'She was holding her arm like this, up against her front' — the arm was held against her own front, not 'இப்படி, இப்படி'",
+  "find": "முழு நேரமும் கையை இப்படி, இப்படித் தன் முன்னாடி வச்சிருந்தா",
+  "replace": "முழு நேரமும் கையை இப்படித் தன் முன்னாடி வச்சிருந்தா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "spelling: உசத்தியானது should be உசாத்தியானது (as fixed earlier)",
+  "find": "உசத்தியானது அப்படி உடையாது",
+  "replace": "உசாத்தியானது அப்படி உடையாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'those are Sembi's, from Korkai' — the bangles are Sembi's, not 'இது கொற்கையில செம்பியோடது'",
+  "find": "இது கொற்கையில செம்பியோடது",
+  "replace": "இது கொற்கையிலிருந்து செம்பியோடது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'on the saw' means working at the saw, not 'in the saw'",
+  "find": "வாச்சியில் அவனுக்கும் ஒரு பையன் இருக்கிறான்",
+  "replace": "வாச்சியில் அவனுக்கும் ஒரு பையன் வேலை செய்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'He does it hard' means he scratches hard, not fast",
+  "find": "வேகமாகப் போடுவான்",
+  "replace": "உறுதியாகப் போடுவான்",
+  "kept": true
+ }
+]

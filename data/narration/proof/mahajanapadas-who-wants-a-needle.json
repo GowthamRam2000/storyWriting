@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "shutter is a window shutter, not a door",
+  "find": "கதவு திறந்து கொண்டது",
+  "replace": "ஜன்னல் கதவு திறந்து கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'Good afternoon' is a greeting; 'நல்ல மதியம்' is not what a Tamil speaker says",
+  "find": "\"நல்ல மதியம்.\"",
+  "replace": "\"மதிய வணக்கம்.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "English 'it was so hard that it creaked' was replaced by an invented phrase about fingers not bending",
+  "find": "அது விரல்களால் கூட மடங்காத அளவு கடினமாக இருந்தது",
+  "replace": "அது கடினமாக இருந்ததால் கிறீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'grunted' mistranslated as 'made a sound in the throat'",
+  "find": "தொண்டையில் ஒரு சத்தி வைத்தார்",
+  "replace": "தொண்டையில் 'ஹம்' என்று ஒலித்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'tipped it up' means turned it upside down; 'slid out' is not 'flowed out'",
+  "find": "அதைத் தலைகீழாகக் கவிழ்த்தான். இன்னொன்று வெளியே வழிந்தது",
+  "replace": "அதைத் தலைகீழாகக் கவிழ்த்தான். இன்னொன்று வெளியே சரிந்து வந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'hands behind them' means hands behind their backs, not tied",
+  "find": "கைகளைப் பின்னால் கட்டிக்கொண்டு",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'the join' mistranslated as 'meeting'",
+  "find": "சந்திப்பு எங்கே என்று சொல்ல முடியாது",
+  "replace": "எங்கே இணைந்திருக்கிறது என்று சொல்ல முடியாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'What's it made of?' is about the material, not 'what did you make it in'",
+  "find": "\"எதில் செய்தே?\"",
+  "replace": "\"எதில் செய்திருக்கே?\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'Would you ask someone to fetch a bowl of water?' is a request to have someone bring water, not a question about permission",
+  "find": "\"ஒரு பாத்திரத்தில் தண்ணீர் கொண்டு வரச் சொல்லலாமா?\"",
+  "replace": "\"ஒரு பாத்திரத்தில் தண்ணீர் கொண்டு வரச் சொல்லுங்களேன்?\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'on its point' means standing the needle on its tip, not 'at its tip'",
+  "find": "அதன் முனையில், இரண்டு விரல்களுக்கு நடுவே நிறுத்தினான்",
+  "replace": "அதன் கூர்முனையில், இரண்டு விரல்களுக்கு நடுவே நிறுத்தினான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'got down on their hands and knees' means kneeling on all fours, not crawling",
+  "find": "எல்லோரும் கை-கால்களில் தவழ்ந்து படுத்தார்கள்",
+  "replace": "எல்லோரும் கை-கால்களை ஊன்றி மண்டியிட்டுப் படுத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "Kakudha is a woman (she), so the verb should be feminine",
+  "find": "ககுத திரும்பிப் பார்த்தார்",
+  "replace": "ககுத திரும்பிப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "the villagers lined up at Kakudha's door, but 'அவன்' is masculine; Kakudha is a woman",
+  "find": "ஊர் முழுவதும் அவன் வாசலில் வரிசையாக நின்றது",
+  "replace": "ஊர் முழுவதும் அவள் வாசலில் வரிசையாக நின்றது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'Go on' means 'come on, go ahead', not 'வாங்க, சொல்லுங்க'",
+  "find": "\"வாங்க, சொல்லுங்க,\" என்றார்கள் அவனிடம்.",
+  "replace": "\"சரி, தொடருங்கள்,\" என்றார்கள் அவனிடம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'they'd got a good eye' means the needles had a good eye; Tamil says 'நல்ல ஊசிக் கண் இருந்தது' without subject, reads as if he had it",
+  "find": "மென்மையாக இருந்தன. நல்ல ஊசிக் கண் இருந்தது.",
+  "replace": "மென்மையாக இருந்தன. அவற்றுக்கு நல்ல ஊசிக் கண் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'he was fair' means he was just/fair-minded; 'நேர்மையானவன்' is fine but the sentence lacks a verb, reads as a fragment",
+  "find": "நேர்மையானவன். எல்லோருக்கும் பிடித்தவன்.",
+  "replace": "நேர்மையானவன்; எல்லோருக்கும் பிடித்தவன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'It was a kind of leaning' — 'சாய்வு' means a slope; here it is a leaning towards, an urge",
+  "find": "அது ஒரு வித சாய்வு.",
+  "replace": "அது ஒரு வித ஈர்ப்பு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He'd get as far as the third case' — 'உறை' means sheath/cover; 'case' here is the third stage/step of the work",
+  "find": "மூன்றாவது உறை வரைக்கும் வருவான்.",
+  "replace": "மூன்றாவது கட்டம் வரைக்கும் வருவான்.",
+  "kept": false
+ }
+]

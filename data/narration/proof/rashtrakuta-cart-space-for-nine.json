@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong word: 'கண்ணுக்குக் கண்' means eye for an eye; the oxen looked each other in the eye",
+  "find": "ஒன்றையொன்று கண்ணுக்குக் கண் பார்த்தன",
+  "replace": "ஒன்றையொன்று கண்ணோடு கண் பார்த்தன",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "number agreement: two cubits is plural",
+  "find": "அந்த இரண்டு முழமும் மூக்குகளுக்கு நடுவே இருந்தது",
+  "replace": "அந்த இரண்டு முழமும் மூக்குகளுக்கு நடுவே இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "missing subject: 'you did back one' — the ox",
+  "find": "ஒன்றைப் பின்னோக்கி நடத்தினாலும்",
+  "replace": "எருதைப் பின்னோக்கி நடத்தினாலும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'தோராயம்' means estimate, not manner; 'நிற்கும் தோராயத்தில்' is meaningless",
+  "find": "அவர் நிற்கும் தோராயத்திலேயே",
+  "replace": "அவர் நிற்கும் விதத்திலேயே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'கட்டைவிரல்' is the thumb, but 'finger and thumb' means the index finger and the thumb",
+  "find": "கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் நடுவே",
+  "replace": "ஆள்காட்டி விரலுக்கும் கட்டைவிரலுக்கும் நடுவே",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'அளவைக்காரன்' means a measurer of grain/volume; here it is one who measures lengths",
+  "find": "அந்த ஊரிலேயே சிறந்த அளவைக்காரன்",
+  "replace": "அந்த ஊரிலேயே சிறந்த அளப்பவன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong animal part: 'வால்' is a tail; the carts stood nose to tail, i.e. one behind the other, so 'மூக்கு முதல் மூக்கு வரை'",
+  "find": "அவை மூக்கு முதல் வால் வரை ஒட்டி நின்றன",
+  "replace": "அவை மூக்கு முதல் மூக்கு வரை ஒட்டி நின்றன",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'ஒரு பக்கம்' means one side; the English is 'one lot' (one group of carters)",
+  "find": "ஒரு பக்கம் போகிறேன் என்று சொன்னால் போதும்",
+  "replace": "ஒரு கூட்டம் போகிறோம் என்று சொன்னால் போதும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'வைக்கோல்' (straw) is added; the English says only 'four coppers'",
+  "find": "இரண்டாம் நாளுக்குள் வைக்கோல் நான்கு காசு ஆனது",
+  "replace": "இரண்டாம் நாளுக்குள் நான்கு காசு ஆனது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'முதுகு வலி' means back pain; the English says 'it was his back' (his back was the reason)",
+  "find": "முதுகு வலி என்று சொன்னார்",
+  "replace": "முதுகுதான் காரணம் என்று சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'தலைமுடியின் உச்சி' is the crown of the hair; the English is the tops of their heads",
+  "find": "அவர்களின் தலைமுடியின் உச்சியை வைத்தே",
+  "replace": "அவர்களின் தலை உச்சியை வைத்தே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'முடி வளர்ந்துவிட்டது' (hair grew back) is added; the English says the first one wanted doing again",
+  "find": "அதற்குள் முதல் ஆளுக்கு மீண்டும் முடி வளர்ந்துவிட்டது",
+  "replace": "அதற்குள் முதல் ஆளுக்கு மீண்டும் முடி வெட்ட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'வெள்ளரிக்காய்' is cucumber; the English says a middling melon",
+  "find": "நடுத்தர அளவு வெள்ளரிக்காய் அளவுக்கு எடை இருந்தது",
+  "replace": "நடுத்தர அளவு முலாம்பழம் அளவுக்கு எடை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'நல்லா இருக்கச் சொல்லுங்க' means 'tell her to be well'; the English is 'tell her well done'",
+  "find": "நல்லா இருக்கச் சொல்லுங்க",
+  "replace": "நல்ல வேலை செய்ததாகச் சொல்லுங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'if the other side would care to go back' means the other side going back, not 'turning back' by itself; also 'I'd think none the worse of them' is 'I wouldn't think less of them'",
+  "find": "மறு பக்கம் திரும்பிப் போக விரும்பினால், அதனால் அவர்களைப் பற்றித் தான் குறைவாக எதுவும் நினைக்க மாட்டேன் என்றார்.",
+  "replace": "மறு பக்கம் திரும்பிப் போக விரும்பினால், அதனால் அவர்களைப் பற்றி நான் குறைவாக எதுவும் நினைக்க மாட்டேன் என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'straddling it' means sitting astride the wall, not spreading the legs",
+  "find": "அவன் சுவரின் மேல் கால்களை விரித்து உட்கார்ந்திருந்தான்.",
+  "replace": "அவன் சுவரின் மேல் கால்களை விரித்து அதன் மேல் அமர்ந்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'there's just room if they bend' — the oxen bend, not 'a little bending'",
+  "find": "கொஞ்சம் வளைந்தால் இடம் இருக்கும்.",
+  "replace": "எருதுகள் கொஞ்சம் வளைந்தால் இடம் இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'a lane' is a narrow street, not a market (சந்தை)",
+  "find": "சந்தைத் தவிர வேறு எங்கும் அது போயிருந்ததே இல்லை.",
+  "replace": "ஒரு சந்துத் தெருவைத் தவிர வேறு எங்கும் அது போயிருந்ததே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'the two cubits' is the gap in the wall, not a place to sit; 'feet hanging' over it",
+  "find": "அந்த இரண்டு முழ இடத்தில் கால்களைத் தொங்கவிட்டு உட்கார்ந்து",
+  "replace": "அந்த இரண்டு முழ இடைவெளியின் மேல் கால்களைத் தொங்கவிட்டு உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "number agreement: a hundred bales were turning yellow",
+  "find": "கீழே நூறு மூட்டை பருத்தி மஞ்சளாகிக்கொண்டிருந்தது",
+  "replace": "கீழே நூறு மூட்டை பருத்தி மஞ்சளாகிக்கொண்டிருந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'holding on to his own bales with both arms' mistranslated as tying them",
+  "find": "தன் மூட்டைகளை இரண்டு கைகளாலும் கட்டிக்கொண்டிருந்தார்",
+  "replace": "தன் மூட்டைகளை இரண்டு கைகளாலும் அணைத்துப் பிடித்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'He was crying with laughter' — subject left out, reads as if the bales were crying",
+  "find": "சிரிப்பில் கண்ணீர் வந்துகொண்டிருந்தது",
+  "replace": "அவர் சிரித்துச் சிரித்துக் கண்ணீர் விட்டுக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'goat's grandson' is a nickname; needs the translated form",
+  "find": "ஆட்டுக்கு பேரன் என்று திட்டினேனே",
+  "replace": "ஆட்டுப் பேரன் என்று திட்டினேனே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'went over the top, across the bales' — they climbed over the bales, not walked on top of them",
+  "find": "மேலே மூட்டைகளின் மேல் ஏறி நடந்துதான் அதைச் செய்தார்கள்",
+  "replace": "மூட்டைகளின் மேல் ஏறிக் கடந்துதான் அதைச் செய்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'marked it all out with posts and ropes' — posts and ropes were used to mark the spaces, not to measure",
+  "find": "கம்பிகளாலும் கயிறுகளாலும் ஒன்பது இடங்களை அளந்து குறித்திருந்தான்",
+  "replace": "கம்பிகளாலும் கயிறுகளாலும் ஒன்பது இடங்களைக் குறித்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'each the width of a cart and a hand over' — a hand's width extra, not 'a hand's worth left over'",
+  "find": "ஒவ்வொன்றும் ஒரு வண்டி அகலம், அதோடு ஒரு கை அளவு மிச்சம்",
+  "replace": "ஒவ்வொன்றும் ஒரு வண்டி அகலம், அதோடு ஒரு கை அளவு கூடுதலாக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'It was Kesiga's, and it was the end one, and tight' — the gap was the last one and tight",
+  "find": "அது கேசிகாவுடையது. கடைசி இடம். மிகவும் இறுக்கம்.",
+  "replace": "அது கேசிகாவுடையது. கடைசி இடம். மிகவும் இறுக்கமான இடம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'You couldn't have got a cat down there with it' — no room to put even a cat beside the cart",
+  "find": "அதனோடு சேர்த்து ஒரு பூனையைக்கூட அங்கே இறக்க முடியாது",
+  "replace": "அதனோடு சேர்த்து ஒரு பூனையைக்கூட அங்கே வைக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'since he had learned to count them' — since he learned to count the carts",
+  "find": "எண்ணக் கற்றுக்கொண்டதிலிருந்து அது எதுவுமில்லாமல் இருப்பதை அவன் ஒருபோதும் பார்த்ததே இல்லை",
+  "replace": "வண்டிகளை எண்ணக் கற்றுக்கொண்டதிலிருந்து அது எதுவுமில்லாமல் இருப்பதை அவன் ஒருபோதும் பார்த்ததே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "yard is கொட்டகை (barn) elsewhere; here it is the open yard where they eat",
+  "find": "அவர்கள் எல்லோரும் கொட்டகையில் ஒன்றாகச் சாப்பிட்டார்கள்",
+  "replace": "அவர்கள் எல்லோரும் முற்றத்தில் ஒன்றாகச் சாப்பிட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'six days' straw' means straw for six days, not six days of straw",
+  "find": "ஆறு நாள் வைக்கோல்.",
+  "replace": "ஆறு நாளுக்கு வைக்கோல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'the rain had been in the bales' — rain got into the bales, not fell into them",
+  "find": "மழை மூட்டைகளுக்குள் இறங்கிவிட்டது.",
+  "replace": "மழை மூட்டைகளுக்குள் இறங்கியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'he said' left out; the towns bought from the hill people, not the other way",
+  "find": "இரு ஊர்களுமே மலை மக்களிடமிருந்து வாங்கிக்கொண்டனவாம்.",
+  "replace": "இரு ஊர்களுமே மலை மக்களிடமிருந்து வாங்கிக்கொண்டன என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'upper one and lower one' are the two towns, not upper/lower village names",
+  "find": "இப்போது மேலூரில் நான்கு, கீழூரில் மூன்று.",
+  "replace": "இப்போது மேல் ஊரில் நான்கு, கீழ் ஊரில் மூன்று.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'a way of standing' — தோராயம் is not a way; earlier pages fixed this to விதம்",
+  "find": "ஆனா அவருக்கு ஒரு நிற்கும் தோராயம் இருந்தது.",
+  "replace": "ஆனா அவருக்கு ஒரு நிற்கும் விதம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'finger and thumb' — order reversed; earlier pages fixed to ஆள்காட்டி விரல் first",
+  "find": "கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் நடுவே",
+  "replace": "ஆள்காட்டி விரலுக்கும் கட்டைவிரலுக்கும் நடுவே",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'yard' here is the open yard, not the barn",
+  "find": "கொட்டகை முழுக்க, ஒருவர் பின் ஒருவராக",
+  "replace": "முற்றம் முழுக்க, ஒருவர் பின் ஒருவராக",
+  "kept": true
+ }
+]

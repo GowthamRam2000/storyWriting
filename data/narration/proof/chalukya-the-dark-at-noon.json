@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'in up to the chin' means standing in water up to the chin, not 'in the water'",
+  "find": "குறைந்த முக்கியத்துவம் உள்ளவர்கள் தாடை வரை தண்ணீரில் இருந்தார்கள்",
+  "replace": "குறைந்த முக்கியத்துவம் உள்ளவர்கள் தாடை வரை தண்ணீரில் நின்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'dripping' means water dripping off them, not 'dripping water'",
+  "find": "மூச்சை அடக்கி, தண்ணீர் சொட்டச் சொட்ட நின்றார்கள்",
+  "replace": "மூச்சை அடக்கி, உடலில் தண்ணீர் சொட்ட நின்றார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'under a mat on two sticks' means the mat is on two sticks and he sits under it",
+  "find": "இரண்டு குச்சிகளின் மேல் விரித்த பாயின் கீழ் உட்கார்ந்திருந்தான்",
+  "replace": "இரண்டு குச்சிகளின் மேல் விரித்த பாய்க்குக் கீழே உட்கார்ந்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'the whole of heaven would be late' means heaven would be delayed, not 'heaven itself would become late'",
+  "find": "வானமே தாமதமாகிவிடும்",
+  "replace": "வானமே தாமதமாகிப் போகும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'sweeping up' is துடைத்துக்கொண்டிருந்தாள் (wiping), should be sweeping the floor",
+  "find": "அப்போது அவள் துடைத்துக்கொண்டிருந்தாள்",
+  "replace": "அப்போது அவள் தரையைப் பெருக்கிக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'take a bite out of it' — 'அதில் ஒரு கடி கடிக்கும்' is not natural Tamil for the sun being bitten",
+  "find": "பிறகு ஏதோ ஒன்று அதில் ஒரு கடி கடிக்கும்.",
+  "replace": "பிறகு ஏதோ ஒன்று அதைக் கடித்துத் தின்னும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'a learned man' is அறிந்தவர் (one who knows), should be கற்றறிந்தவர் / அறிவாளி",
+  "find": "சோமய்யா என்ற அறிந்தவருக்கு",
+  "replace": "சோமய்யா என்ற கற்றறிந்தவருக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'with his hand ready' — 'கையைத் தயாராக வைத்துக்கொண்டு' is not natural; the hand is held out ready",
+  "find": "கையைத் தயாராக வைத்துக்கொண்டு நின்றிருந்தார்",
+  "replace": "கையை நீட்டி நின்றிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'Could it be late?' means 'could the pouring be late?' — 'பாத்திரம்' (the bowl) is wrong here",
+  "find": "பாத்திரம் தாமதமா இருக்குமோ?",
+  "replace": "தாமதமா ஊத்த வேண்டியிருக்குமோ?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'It had just got later' means time had grown late, not that time was delayed",
+  "find": "நேரம் சற்று தாமதமாகிவிட்டது போலிருந்தது",
+  "replace": "நேரம் சற்று நகர்ந்துவிட்டது போலிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'with his teeth chattering' is teeth knocking together from cold/fear, not biting",
+  "find": "பற்கள் கடித்துக்கொண்டு",
+  "replace": "பற்கள் கடகடவென்று கூச்சலிட",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English left out: 'there might not be' refers to both sun and moon, not just the sun",
+  "find": "சூரியன் இல்லாமல் போகக்கூடும் என்று",
+  "replace": "சூரியனும் நிலவும் இல்லாமல் போகக்கூடும் என்று",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'a post' is a person (a postman) in the English; 'தூண்' means a pillar",
+  "find": "நன்றி சொன்னவர்களில் ஒருவர் ஒரு தூண்",
+  "replace": "நன்றி சொன்னவர்களில் ஒருவர் ஒரு தபால்காரர்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'clapped the teacher on his wet back' — the minister clapped; Tamil reads as if the teacher clapped",
+  "find": "ஆசிரியரின் நனைந்த முதுகில் தட்டிக்கொடுத்தார்",
+  "replace": "ஆசிரியரின் நனைந்த முதுகில் தட்டினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'It'd have been like a fingernail' — the eclipse would have been like a fingernail, not 'would have been there'",
+  "find": "விரல் நகம் மாதிரி இருந்திருக்கும்",
+  "replace": "விரல் நகம் மாதிரி தெரிந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a boat' — the eclipse would have looked like a boat; the added 'மாதிரி' after படகு is fine but the sentence needs the same verb as the previous one",
+  "find": "பிறகு ஒரு படகு மாதிரி",
+  "replace": "பிறகு ஒரு படகு மாதிரி தெரிந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'There are stars out' — stars come out, not 'வெளியே வருமாம்' with an extra வெளியே; keep natural",
+  "find": "நட்சத்திரங்கள் வெளியே வருமாம்",
+  "replace": "நட்சத்திரங்கள் தெரியுமாம்",
+  "kept": false
+ }
+]

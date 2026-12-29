@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'Orugallu' mistranslated as 'ஒருகல்' (one stone)",
+  "find": "ஒருகல்லில் உள்ள யாரிடமும்",
+  "replace": "ஒருகல்லூரில் உள்ள யாரிடமும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'raw white patch' means fresh/unhealed, not 'green'",
+  "find": "ஒரு பச்சை வெள்ளைத் தழும்பு",
+  "replace": "ஒரு புதிய வெள்ளைத் தழும்பு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'would tell him' is future intention, not 'can tell'; 'before he had finished chewing' is past perfect",
+  "find": "காலையில் அவரிடம் சொல்லிவிடலாம் என்று நினைத்தான். அதை மெல்லுவதற்கு முன்பே முடிவு செய்திருந்தான்.",
+  "replace": "காலையில் அவரிடம் சொல்லிவிடுவான் என்று நினைத்தான். அதை மெல்லி முடிப்பதற்கு முன்பே அதை முடிவு செய்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'across the last two swans' means beyond them, not 'on top of' them",
+  "find": "கடைசி இரண்டு அன்னங்களின் மேல், தொலைவில் கிடந்தது",
+  "replace": "கடைசி இரண்டு அன்னங்களுக்கு அப்பால், தொலைவில் கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'Orugallu' is a place name, not 'one stone'",
+  "find": "ஒருகல்லில் நடமாடிக்கொண்டிருக்கிற",
+  "replace": "ஒருகல்லூரில் நடமாடிக்கொண்டிருக்கிற",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'studied them' means looked at them closely, not merely 'saw'",
+  "find": "பிறகு ஒவ்வொருவரையும் பார்த்தார்",
+  "replace": "பிறகு ஒவ்வொருவரையும் உற்றுப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'கல்' (stone) is added; the English says 'the grain' of the wood",
+  "find": "கல்லின் இழை எப்படி ஓடுகிறது",
+  "replace": "மரத்தின் இழை எப்படி ஓடுகிறது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'folded swans' mistranslated as 'மடித்த கழுத்து அன்னங்கள்' (folded-neck swans)",
+  "find": "மடித்த கழுத்து அன்னங்களைச் செதுக்கிக்கொண்டிருந்தார்",
+  "replace": "மடித்த அன்னங்களைச் செதுக்கிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'setter' (one who sets the swans in place) rendered as 'சாரம் போட்டவர்' (one who poured essence)",
+  "find": "மூன்று, சாரம் போட்டவர்.",
+  "replace": "மூன்று, அன்னங்களை நிறுவுபவர்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "English 'haulers' (people who haul) turned into 'ஆட்கள்' (people); the haulers are the ones carrying the swans",
+  "find": "நாற்பது ஆட்கள் சும்மா சாப்பிட்டுக்கிட்டு இருக்காங்க",
+  "replace": "நாற்பது இழுத்துச் செல்பவர்கள் சும்மா சாப்பிட்டுக்கிட்டு இருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "English 'a master with a grey face, and one apprentice, the small one, standing up as stiff as a post' — the Tamil splits it into two sentences and loses that the master too is standing stiff; also 'குரு ஒருவர் நிற்பதைப் பார்த்தார்' is acceptable, but 'சாம்பல் நிற முகத்துடன்' should read naturally",
+  "find": "சாம்பல் நிற முகத்துடன் குரு ஒருவர் நிற்பதைப் பார்த்தார். ஒரு சீடன், சிறியவன், தூண் போல் விறைப்பாக நிற்பதைப் பார்த்தார்.",
+  "replace": "சாம்பல் நிற முகத்துடன் ஒரு குரு, ஒரு சீடன் — சிறியவன் — தூண் போல் விறைப்பாக நிற்பதைப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "English 'with a hand on each of his arms' — Tamil says 'இரண்டு கைகளைப் பிடித்துக்கொண்டு' which means holding his two hands, not one hand on each arm",
+  "find": "இரண்டு கைகளைப் பிடித்துக்கொண்டு பசுலப்பை",
+  "replace": "இரு கைகளையும் பிடித்துக்கொண்டு பசுலப்பை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'கிண்கிணிச் சத்தம்' means a tinkling bell, not a gong; 'வாசல் வாயில்' is a doubled word and 'நின்றது' needs the subject 'வாசல்'",
+  "find": "முதல் ஜாமத்தின் கிண்கிணிச் சத்தம் கேட்டது; பிறகு இரண்டாவது. ஒரு எலி ஓடிப்போனது. வாசல் வாயில் நட்சத்திரங்களுக்கு எதிரே கருப்பாக நின்றது;",
+  "replace": "முதல் ஜாமத்தின் கேடயச் சத்தம் கேட்டது; பிறகு இரண்டாவது. ஒரு எலி ஓடிப்போனது. வாசல் நட்சத்திரங்களுக்கு எதிரே கருப்பாக நின்றது;",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'மெதுவாக வந்த சத்தம் அல்ல' says the sound was not slow, but the English says they were not creeping; 'முணுமுணுப்பு' is muttering, not a grunt",
+  "find": "மெதுவாக வந்த சத்தம் அல்ல. சாதாரண வேகத்தில், சற்றுக் கனமாக முற்றத்தைக் கடந்து வந்தது.",
+  "replace": "ஒளிந்து நடந்து வரும் சத்தம் அல்ல. சாதாரண வேகத்தில், சற்றுக் கனமாக முற்றத்தைக் கடந்து வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'முணுமுணுப்பு' is muttering; the English is a grunt",
+  "find": "பக்கத்தில் உட்காரும்போது ஒரு முணுமுணுப்பு வந்தது.",
+  "replace": "பக்கத்தில் உட்காரும்போது ஒரு குரல் முனகல் வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'முடிச்சுப் பூட்டிய நூல்' is not natural Tamil for a knotted thread",
+  "find": "ஒரு முடிச்சுப் பூட்டிய நூலை நீட்டி",
+  "replace": "முடிச்சுப் போட்ட ஒரு நூலை நீட்டி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'அது ராவுலய்யாதான்' — 'அது' refers to the face, but the English says 'it was Ravulayya'",
+  "find": "அது ராவுலய்யாதான்.",
+  "replace": "அவர்தான் ராவுலய்யா.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'One short beak' means one beak that is short, not one beak missing",
+  "find": "ஒரு அலகு குறைஞ்சா அது தவறு",
+  "replace": "ஒரு அலகு குட்டையா இருந்தா அது தவறு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Twelve's a style' — twelve short beaks is a style, not twelve missing",
+  "find": "பன்னிரண்டும் குறைஞ்சா அது ஒரு பாணி",
+  "replace": "பன்னிரண்டும் குட்டையா இருந்தா அது ஒரு பாணி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'before I've got my sandals off' — he has not yet taken them off",
+  "find": "நான் செருப்பைக் கழட்டுறதுக்குள்ளேயே காலையில வந்து நிப்பான்",
+  "replace": "நான் செருப்பைக் கழட்டுவதற்கு முன்பே காலையில் வந்து நிற்பான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'sensible' left out; 'like anyone's' means like anyone else's beaks",
+  "find": "முடிந்தவை எல்லாம் சுருக்கமான, அளவான, எல்லோரையும் போன்ற அலகுகளுடன் இருந்தன",
+  "replace": "முடிந்தவை எல்லாம் சுருக்கமான, அளவான, நேரான அலகுகளுடன், மற்றவற்றைப் போலவே இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'watched them take Pasulappa by the arms' — they took him by the arms, not held hands",
+  "find": "இன்னைக்குப் பசுலப்பைக் கை பிடிச்சுக் கூட்டிப் போறதைப் பார்த்தேன்",
+  "replace": "இன்னைக்குப் பசுலப்பைக் கையைப் பிடிச்சுக் கூட்டிப் போறதைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'He moved the whetstone' is not 'lifted it'; and 'on the other side of the shed' is a place, not 'took it and kept it'",
+  "find": "சாணைக்கல்லையும் தூக்கி, கொட்டகையின் மறுபக்கம் வைத்துக்கொண்டான்",
+  "replace": "சாணைக்கல்லை நகர்த்தி, கொட்டகையின் மறுபக்கத்தில் வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 7,
+  "p": 1,
+  "why": "wrong place name: ஒருகல்லின் should be ஒருகல்லூரின்",
+  "find": "ஒருகல்லின் எல்லாக் கூரைகளும்",
+  "replace": "ஒருகல்லூரின் எல்லாக் கூரைகளும்",
+  "kept": true
+ },
+ {
+  "page": 7,
+  "p": 1,
+  "why": "'setter' is the man who sets the beam; earlier pages fixed it as அன்னங்களை நிறுவுபவர்",
+  "find": "சாரம் போட்டவர் கையில் கம்பியுடன்",
+  "replace": "அன்னங்களை நிறுவுபவர் கையில் கம்பியுடன்",
+  "kept": false
+ },
+ {
+  "page": 7,
+  "p": 1,
+  "why": "'ropes creaking in their fists' — the men were holding the ropes, not pulling them",
+  "find": "தலை குனிந்து கயிறுகளைப் பிடித்து இழுத்துக்கொண்டிருந்த ஆட்களைக் கடந்து",
+  "replace": "தலை குனிந்து கயிறுகளைப் பிடித்துக்கொண்டிருந்த ஆட்களைக் கடந்து",
+  "kept": false
+ },
+ {
+  "page": 7,
+  "p": 2,
+  "why": "same term for 'setter'",
+  "find": "என்றார் சாரம் போட்டவர்",
+  "replace": "என்றார் அன்னங்களை நிறுவுபவர்",
+  "kept": false
+ },
+ {
+  "page": 7,
+  "p": 5,
+  "why": "'top joint of his finger' is the fingertip joint, not the upper knuckle",
+  "find": "அவன் விரலின் மேல் மூட்டி அளவு நீளம் இருந்தது",
+  "replace": "அவன் விரலின் நுனி மூட்டி அளவு நீளம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 7,
+  "p": 8,
+  "why": "same term for 'setter'",
+  "find": "பிறகு சாரம் போட்டவர் அவன் பிடரியைப் பிடித்துக்கொண்டார்",
+  "replace": "பிறகு அன்னங்களை நிறுவுபவர் அவன் பிடரியைப் பிடித்துக்கொண்டார்",
+  "kept": false
+ }
+]

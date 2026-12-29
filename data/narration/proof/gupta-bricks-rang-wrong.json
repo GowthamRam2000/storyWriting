@@ -1,0 +1,74 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "wrong meaning: 'knock back' here means to knock in reply, not 'behind'",
+  "find": "பின்னால் தட்டாதே",
+  "replace": "பதிலுக்குத் தட்டாதே",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "same wrong meaning as the title",
+  "find": "ஆனால் பின்னால் தட்டக் கூடாது.",
+  "replace": "ஆனால் பதிலுக்குத் தட்டக் கூடாது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'It was his turn to look' means it was his turn to seek, not 'his turn'",
+  "find": "முறை அவருடையது.",
+  "replace": "தேடும் முறை அவருடையது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'he put the rule on' means he imposed the rule, not 'put the rule'",
+  "find": "அந்த விதியையும் போட்டார்.",
+  "replace": "அந்த விதியையும் அமல்படுத்தினார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'made a fist' is 'கைப்பிடியாக மூடினார்' (closed like a handle); should be 'முஷ்டியாக மூடினார்'. Also 'knuckles' was translated as 'முழங்கால்' (knee) instead of 'விரல் மூட்டுகள்'",
+  "find": "கைப்பிடியாக மூடினார். பெரிய, விரிசல் விழுந்த கைகள், அறுபது வருடக் களிமண் படிந்தவை. உள்ளே யாரோ தூங்குவது போல மிக மெதுவாக முழங்காலைச் செங்கலில் வைத்தார்.",
+  "replace": "முஷ்டியாக மூடினார். பெரிய, விரிசல் விழுந்த கைகள், அறுபது வருடக் களிமண் படிந்தவை. உள்ளே யாரோ தூங்குவது போல மிக மெதுவாக விரல் மூட்டுகளைச் செங்கலில் வைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'heard them at it' means heard them playing/tapping the brick, not 'விளையாடுவது' (playing a game); also 'three, and two and two' is the tapping pattern",
+  "find": "இரவு முழுக்க அவர்கள் விளையாடுவது கேட்டது",
+  "replace": "இரவு முழுக்க அவர்கள் அதைத் தட்டுவது கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'stood in a row' left out; 'with the wind blowing them' means the wind blew their robes, not that the robes swayed by themselves",
+  "find": "துறவிகள் பார்க்க வந்திருந்தார்கள். காற்றில் அவர்களின் பழுப்பு உடைகள் அசைந்தன.",
+  "replace": "துறவிகள் பார்க்க வந்திருந்தார்கள். பழுப்பு உடைகளுடன் வரிசையாக நின்றார்கள், காற்று அவர்களை அடித்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'he was too old for it, and he went' — Vela told him he was too old for it and he stopped going; the Tamil says he went",
+  "find": "வேலா, இதுக்கு நீங்க ரொம்ப வயசானவர் என்றார். அவரும் போனார்.",
+  "replace": "வேலா, இதுக்கு நீங்க ரொம்ப வயசானவர் என்றார். அவரும் போவதை நிறுத்தினார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "knuckles mistranslated as knee",
+  "find": "முழங்கால் செங்கலைத் தொடாமலேயே நின்றுவிட்டான்.",
+  "replace": "விரல் மூட்டுகள் செங்கலில் முழுமையாகத் தொடாமலேயே நின்றுவிட்டான்.",
+  "kept": true
+ }
+]

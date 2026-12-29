@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'the leaf' is the palm-leaf document, not a leaf; 'இலை' should be 'ஓலை",
+  "find": "இலை அப்படித்தான் சொன்னது. அதுதான் ஒரே ஆவணம்.",
+  "replace": "ஓலை அப்படித்தான் சொன்னது. அதுதான் ஒரே ஆவணம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'put it slantwise to the light' means holding it at an angle to the light, not facing it straight at the light",
+  "find": "விளக்கு வெளிச்சத்துக்கு நேராகச் சாய்த்துப் பிடித்தாள்.",
+  "replace": "விளக்கு வெளிச்சத்துக்குக் குறுக்காகச் சாய்த்துப் பிடித்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong word: ஸ்தூலம் means body/gross, not stool",
+  "find": "பிறகு ஸ்தூலத்தைத் திருப்பி",
+  "replace": "பிறகு ஸ்டூலைத் திருப்பி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'next to nothing on them' is not 'worn away'",
+  "find": "அவற்றில் எழுத்தே இல்லாத அளவுக்கு அழிந்திருந்தன",
+  "replace": "அவற்றில் எழுத்தே இல்லாத அளவுக்கு இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'He' is the judge, not Kuttan; the Tamil makes Kuttan the one holding the stick and the one in white",
+  "find": "குட்டன் தன் கைத்தடியைப் பிடித்துக்கொள்ள ஒரு ஆளை அழைத்து வந்திருந்தான். அவன் அழகானவன், நரைத்திருந்தான், தூய வெள்ளை வேட்டை உடுத்திருந்தான்.",
+  "replace": "குட்டன் தன் கைத்தடியைப் பிடித்துக்கொள்ள ஒரு ஆளை அழைத்து வந்திருந்தான். நீதிபதி அழகானவர், நரைத்திருந்தார், தூய வெள்ளை வேட்டை உடுத்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'the case' is the file/cover, not a box; and 'leaf' should be the same word as elsewhere (ஓலை)",
+  "find": "அம்பலவாணன் கையில் அந்தப் பெட்டியை வைத்திருந்தார். அதைத் திறந்தார், இலையை எடுத்தார்",
+  "replace": "அம்பலவாணன் கையில் அந்தக் கோப்பை வைத்திருந்தார். அதைத் திறந்தார், ஓலையை எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'இலையின்' should match the word used for the leaf (ஓலை)",
+  "find": "இலையின் நரம்புகள் தெரிந்தன.",
+  "replace": "ஓலையின் நரம்புகள் தெரிந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "இலை should be ஓலை, as fixed on earlier pages",
+  "find": "அவளுடைய விரல் இலையை நோக்கிக் காட்டியது.",
+  "replace": "அவளுடைய விரல் ஓலையை நோக்கிக் காட்டியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "இலை should be ஓலை, as fixed on earlier pages",
+  "find": "\"வெறும் இலையை என்னால படிக்க முடியாது, பெண்ணே.",
+  "replace": "\"வெறும் ஓலையை என்னால படிக்க முடியாது, பெண்ணே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a song isn't a deed' mistranslated as 'a song isn't a document'",
+  "find": "ஒரு பாடல் ஒரு பத்திரம் இல்லை என்றார்.",
+  "replace": "ஒரு பாடல் ஒரு செயல் இல்லை என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'forty who know it, and then until there are nine' — the Tamil says 'only forty' and drops the sense of waiting until the number falls",
+  "find": "அறுபது பேர்ல நாற்பது பேர் மட்டும் தெரிஞ்சிருக்கிற வரைக்கும் காத்திருப்பாங்க. பிறகு ஒம்பதுபேர் ஆகிற வரைக்கும்.",
+  "replace": "அறுபது பேர்ல நாற்பது பேருக்குத்தான் தெரிஞ்சிருக்கிற வரைக்கும் காத்திருப்பாங்க. பிறகு ஒம்பதுபேர் ஆகிற வரைக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'It was rather round' refers to her handwriting, not to the copy",
+  "find": "அது கொஞ்சம் உருண்டையாக இருந்தது.",
+  "replace": "அவள் கையெழுத்து கொஞ்சம் உருண்டையாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'leaf' should be the same word as elsewhere in the story (ஓலை), not இலை",
+  "find": "படிகளில் இன்னும் முந்நூறு இலைகள் கிடந்தன.",
+  "replace": "படிகளில் இன்னும் முந்நூறு ஓலைகள் கிடந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'leaf' should be ஓலை throughout",
+  "find": "பெரும்பாலானவற்றில் இலையின் நரம்புத் தழும்பு மட்டும்தான்.",
+  "replace": "பெரும்பாலானவற்றில் ஓலையின் நரம்புத் தழும்பு மட்டும்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'a clean one' is a clean leaf — ஓலை",
+  "find": "பிறகு ஒரு புது இலையை எடுத்தாள்.",
+  "replace": "பிறகு ஒரு புது ஓலையை எடுத்தாள்.",
+  "kept": true
+ }
+]

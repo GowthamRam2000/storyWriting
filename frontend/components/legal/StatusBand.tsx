@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
@@ -14,11 +15,11 @@ export function StatusBand({
   image = "/images/capitals/hoysala-empire.jpg",
   className,
 }: {
-  title: string;
-  children: React.ReactNode;
-  actions: React.ReactNode;
+  title: ReactNode;
+  children: ReactNode;
+  actions: ReactNode;
   /** Short HUD line above the headline, e.g. "Error 404". */
-  kicker?: string;
+  kicker?: ReactNode;
   /** Painting behind the band; kept dim, never the focus. */
   image?: string;
   className?: string;

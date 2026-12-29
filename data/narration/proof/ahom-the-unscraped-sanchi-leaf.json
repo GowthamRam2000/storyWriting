@@ -1,0 +1,162 @@
+[
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'until a pen would run over it without catching' means the leaf is smooth enough for a pen to glide, not 'until the pen runs'",
+  "find": "பேனா தடங்கல் இல்லாமல் ஓடும் வரை சிப்பியால் தேய்ப்பாள்",
+  "replace": "பேனா தடங்காமல் ஓடும்படி சிப்பியால் தேய்ப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'anyone who made them' means anyone who made the leaves, not anyone who does it",
+  "find": "அதைச் செய்கிற யாருக்கும் அது தெரியும்",
+  "replace": "அவற்றைச் செய்கிற யாருக்கும் அது தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'many' is an amount, not 'பலர்' (many people)",
+  "find": "*பலர்* என்ற சொல்லை",
+  "replace": "*நிறைய* என்ற சொல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'as lightly as she could' is முடிந்தவரை மெதுவாக (slowly), should be மெல்லிதாக",
+  "find": "முடிந்தவரை மெதுவாகச் சுரண்டினாள்",
+  "replace": "முடிந்தவரை மெல்லிதாகச் சுரண்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'gold shawl' is பொன்னிறம் (golden colour), not பொன்னிறப் போர்வை; and the clerk asked for one word to be removed",
+  "find": "பொன்னிறப் போர்வையில் ஒரு சொல்லைக் கேட்ட எழுத்தரை நினைத்தாள்",
+  "replace": "பொன்னிறப் போர்வை அணிந்த எழுத்தர் ஒரு சொல்லைக் கேட்டதை நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'no wider than her finger' means as wide as her finger, not narrower than it",
+  "find": "அவளது விரலை விட அகலமில்லாத ஒரு இடம்",
+  "replace": "அவளது விரல் அளவுக்கு அகலமுள்ள ஒரு இடம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong place name: Garhgaon is கார்கான், not கர்கா",
+  "find": "கர்காவிலிருந்து வந்தார்",
+  "replace": "கார்கானிலிருந்து வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong word: inkpot is மைக்கூடை (basket), should be மைக்குடுவை",
+  "find": "மைக்கூடையோடு அவர் பக்கத்தில்",
+  "replace": "மைக்குடுவையோடு அவர் பக்கத்தில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'That's right' is ஆமாம், not ஆமாம் சார் (sir added)",
+  "find": "\"ஆமாம் சார்,\" என்றான் திடீரென.",
+  "replace": "\"ஆமாம்,\" என்றான் திடீரென.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "same wrong word for inkpot",
+  "find": "மைக்கூடையை அவரது முழங்காலில்",
+  "replace": "மைக்குடுவையை அவரது முழங்காலில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong word: 'sleeve' is கைக்குள்/சட்டைக் கை, not கையுறை (glove)",
+  "find": "காப்பாளர் கையுறையில் ஏதோ தேடிக்கொண்டிருந்தார்",
+  "replace": "காப்பாளர் சட்டைக் கையில் ஏதோ தேடிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'she was looking at the side of his face' — the Tamil says her gaze was on the side of his face, losing that she was watching him",
+  "find": "அவளது பார்வை அவரது முகத்தின் பக்கவாட்டில் இருந்தது",
+  "replace": "அவள் அவரது முகத்தின் பக்கவாட்டைப் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'not quite softly enough' means he spoke too loudly; the Tamil says he did not speak softly, which is unclear",
+  "find": "மெதுவாகச் சொல்லவில்லை",
+  "replace": "அவ்வளவு மெதுவாகச் சொல்லவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'going for a walk' is a walk, not 'what is going to happen'",
+  "find": "நடக்கப் போறது போல இருக்குன்னு சொல்வான்",
+  "replace": "காற்றாடப் போறது போல இருக்குன்னு சொல்வான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'with a straight face' means without shame, not 'with a straight face' literally",
+  "find": "நேரான முகத்தோட எப்படிச் சொல்வேன்னு எனக்குப் புரியலை",
+  "replace": "வெட்கமில்லாம எப்படிச் சொல்வேன்னு எனக்குப் புரியலை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong word: 'ferns' is a leafy plant, not 'செடிகள்' (plants/bushes); the story uses ferns for supper",
+  "find": "இரவு உணவுக்கு மீண்டும் செடிகள்தான்",
+  "replace": "இரவு உணவுக்கு மீண்டும் ஃபெர்ன் இலைகள்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'passed under the elephant-apple tree' means she went beneath it, not past its base",
+  "find": "யானை ஆப்பிள் மரத்தின் அடியைக் கடந்தாள்",
+  "replace": "யானை ஆப்பிள் மரத்தின் கீழே கடந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "same word for ferns as paragraph 1",
+  "find": "செடிகளைக் கட்ட ஒரு துண்டுக் கயிறாக",
+  "replace": "ஃபெர்ன் இலைகளைக் கட்ட ஒரு துண்டுக் கயிறாக",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'wrapped the point in a twist of cloth' — the cloth is twisted around the nib, not tied",
+  "find": "முனையைத் துணியில் சுற்றிக் கட்டியிருந்தார்",
+  "replace": "முனையை ஒரு துணிச் சுருளில் சுற்றியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'struggling with the latch' means he was having trouble with it, not trying to open it",
+  "find": "வாசலின் தாழ்ப்பாளைத் திறக்க முயன்றுகொண்டிருந்தார்",
+  "replace": "வாசலின் தாழ்ப்பாளோடு சிரமப்பட்டுக்கொண்டிருந்தார்",
+  "kept": true
+ }
+]

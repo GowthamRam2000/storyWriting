@@ -1,0 +1,27 @@
+{
+ "text": "152cdcff27a5d2369a3a0d88ac8d0d8f49bc435fb4acd9bf701d700eaa63aba2",
+ "marks": {
+  "0.3.0": "happy",
+  "0.8.0": "sad",
+  "1.0.4": "angry",
+  "1.1.4": "shout",
+  "1.2.0": "confused",
+  "2.2.0": "happy",
+  "2.6.7": "confused",
+  "2.10.4": "fear",
+  "3.0.5": "fear",
+  "3.3.4": "happy",
+  "3.3.7": "happy",
+  "4.0.0": "shout",
+  "4.3.0": "shout",
+  "4.3.4": "shout",
+  "4.5.0": "shout",
+  "4.6.2": "whisper",
+  "4.11.0": "happy",
+  "5.1.0": "shout",
+  "5.1.1": "happy",
+  "5.3.5": "fear",
+  "5.5.0": "happy",
+  "5.10.0": "sad"
+ }
+}

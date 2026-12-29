@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says she is washing roots in water dirtier than they are; the Tamil says the water was dirtier than the roots, which is the same, but 'அவன் அம்மா' should be 'அவனுடைய அம்மா' for natural Tamil",
+  "find": "அவன் அம்மா சேற்றுக் குட்டையில்",
+  "replace": "அவனுடைய அம்மா சேற்றுக் குட்டையில்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'goes through the whole village in his mind' is rendered as 'கொண்டு போனான்' (took it along), which is not what is meant; he runs through it in his mind",
+  "find": "மனதுக்குள்ளேயே கிராமம் முழுவதையும் வீடு வீடாகக் கொண்டு போனான்",
+  "replace": "மனதுக்குள்ளேயே கிராமம் முழுவதையும் வீடு வீடாக அலசிப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'a sheet of bare granite' is 'கருங்கல் தட்டை' (a granite tray); the English means a flat expanse of rock, and 'தட்டை' is not the word for it",
+  "find": "வெறும் கருங்கல் தட்டை இருந்தது",
+  "replace": "வெறும் கருங்கல் பரப்பு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'who used to be a stone-carver' is written in the present tense; it should be past",
+  "find": "அவன் முன்பு கல்லைச் செதுக்குகிறவன்.",
+  "replace": "அவன் முன்பு கல்லைச் செதுக்கிக்கொண்டிருந்தவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'all shoulder' mistranslated as 'தோள் முழுவதும் தோள்' — meaningless; should say he is broad-shouldered",
+  "find": "தோள் முழுவதும் தோள்.",
+  "replace": "தோள்பட்டை முழுவதும் அகலமான தோள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'stone dust in the creases of him' — 'சுருக்கங்கள்' is wrinkles; here it means the folds/creases of his body",
+  "find": "அவன் சுருக்கங்களில் கல் தூசி இருந்தது.",
+  "replace": "அவன் உடம்பின் மடிப்புகளில் கல் தூசி படிந்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'I don't want women coming up here with dishes' — the Tamil 'தட்டு கொண்டு வர்றதும் வேண்டாம்' loses the sense of women bringing food; also 'பொம்பளைங்க' is fine in speech, but the sentence should read naturally",
+  "find": "பொம்பளைங்க இங்கே வந்து தட்டு கொண்டு வர்றதும் வேண்டாம்.",
+  "replace": "பொம்பளைங்க இங்கே வந்து தட்டு கொண்டு வர்றதும் எனக்கு வேண்டாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'be told' and 'answer me back' — the Tamil adds 'நான் சொல்றதைக் கேக்கணும்' which is not in the English, and 'தங்க குறையைச் சொல்லி' is a misreading of 'answer me back with one of their own' (their own complaint)",
+  "find": "நிக்கணும். நான் சொல்றதைக் கேக்கணும். அதுக்கு அவங்க தங்க குறையைச் சொல்லி எனக்குப் பதில் சொல்லணும்.",
+  "replace": "நிக்கணும். அவங்களுக்கு ஒரு குறை சொல்லப்படும். அதுக்கு அவங்க தங்க குறையைச் சொல்லி எனக்குப் பதில் சொல்லணும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'There is some work to be done first' is present, not past; 'the wet comes up' is the damp rising through the crack, not 'it came up'",
+  "find": "முதலில் கொஞ்சம் வேலை இருந்தது. மேற்கூரை ஒரு மூலையில் கசிந்தது. தரையில் ஒரு விரிசல் இருந்தது. அதன் வழியாக ஈரம் மேலே வந்தது.",
+  "replace": "முதலில் கொஞ்சம் வேலை இருக்கிறது. மேற்கூரை ஒரு மூலையில் கசிகிறது. தரையில் ஒரு விரிசல் இருக்கிறது. அதன் வழியாக ஈரம் மேலே வருகிறது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'You go up and down in it to your shins' means the mortar comes up to your shins, not that you step in up to your knees",
+  "find": "கால்சட்டை முழங்கால் வரைக்கும் அதில் இறங்கி மேலும் கீழும் மிதிக்க வேண்டும்.",
+  "replace": "கெண்டைக்கால் வரைக்கும் அதில் இறங்கி மேலும் கீழும் மிதிக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'You're not strolling in a garden!' is a rebuke; the Tamil is a question meaning 'you aren't strolling, are you?'",
+  "find": "நீ தோட்டத்துல உலாத்திக்கிட்டு இருக்கலையா!",
+  "replace": "நீ தோட்டத்துல உலாத்திக்கிட்டு இருக்கிறதா நினைச்சியா!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'joints crack like sticks' — the joints crack, not the bones break",
+  "find": "எலும்பு குச்சி போல ஒடியும் வரைக்கும் குனிந்து",
+  "replace": "மூட்டுகள் குச்சி போல ஒடியும் வரைக்கும் குனிந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'as if it had been her' means as if she were the one who had said it",
+  "find": "அவள் தான் கேட்டது போல.",
+  "replace": "அவள் தான் சொன்னது போல.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'had there been one' — the sun would have been over the trees if there had been a sun; the Tamil order makes it read as 'if the sun existed'",
+  "find": "சூரியன் மரங்களுக்கு மேல் வந்திருக்கும் வரைக்கும் அது நீடித்தது. சூரியன் இருந்திருந்தால்.",
+  "replace": "சூரியன் இருந்திருந்தால், அது மரங்களுக்கு மேல் வந்திருக்கும் வரைக்கும் நீடித்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'put it down over there' means write it down in the record, not 'write it and keep it'",
+  "find": "அதை அங்கே எழுதி வையுங்க.",
+  "replace": "அதை அங்கே எழுதி வையுங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'குறை சொன்னாள்' means 'complained'; here they are doing a comic turn/imitation, and the English says 'does one about'",
+  "find": "குயவன் மனைவி அவன் தும்மும் சத்தத்தைப் பற்றி ஒரு குறை சொன்னாள்.",
+  "replace": "குயவன் மனைவி அவன் தும்மும் சத்தத்தைப் பற்றி ஒரு கதை அடித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'குறை சொன்னான்' again means 'complained'; the barber performs a whole comic piece",
+  "find": "முடிதிருத்துபவன் கடன் வாங்கிய வாளியைப் பற்றி ஒரு முழுக் குறை சொன்னான்.",
+  "replace": "முடிதிருத்துபவன் கடன் வாங்கிய வாளியைப் பற்றி ஒரு முழுக் கதை அடித்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'தரை முழுவதும் குறுக்கே நின்று' is not Tamil; the brothers start on each other right across the floor",
+  "find": "தரை முழுவதும் குறுக்கே நின்று ஒருவரோடு ஒருவர் சண்டையிடத் தொடங்கினார்கள்",
+  "replace": "தரை முழுவதும் குறுக்கும் நெடுக்குமாக ஒருவரோடு ஒருவர் சண்டையிடத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'சூடாக இருக்கிறது' is 'hot'; the English says warm",
+  "find": "சூடாக இருக்கிறது.",
+  "replace": "கதகதப்பாக இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'ரெண்டு குறை கூடாது' means 'no two complaints'; the English means you can't have two helpings",
+  "find": "ரெண்டு குறை கூடாது.",
+  "replace": "ரெண்டு தடவை கிடையாது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'sick' means ill, not vomiting; 'வாந்தி எடுத்த பிறகு' adds vomiting",
+  "find": "வாந்தி எடுத்த பிறகு இருக்கிற உணர்வு போல.",
+  "replace": "உடம்பு சரியில்லாமல் இருந்து குணமாகும்போது இருக்கிற உணர்வு போல.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'He hasn't got one' means he has no complaint, not 'no shortage'",
+  "find": "அவனிடம் குறை இல்லை.",
+  "replace": "அவனிடம் சொல்ல ஒரு குறையும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'left out in the weather' is rain and wind, not sunshine",
+  "find": "வெயிலில் விட்டுவிட்ட",
+  "replace": "வானிலையில் விட்டுவிட்ட",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'they'll be able to ask what they want for it' means they can name their own price, not 'ask as much as you like'",
+  "find": "முசிறிஸுக்குப் போனால், எவ்வளவு வேண்டுமானாலும் கேட்கலாம்.",
+  "replace": "முசிறிஸுக்குப் போனதும், அதுக்கு எவ்வளவு வேணும்னாலும் கேட்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "word order makes 'he said' attach to the sleeplessness; and 'these last evenings' is plural",
+  "find": "கடந்த சில மாலைகளில், வாசனையால் தூக்கம் வரவில்லை என்று அவன் சொன்னான், அந்தத் தூணில் ஏதோ செதுக்கிக்கொண்டிருந்தான்.",
+  "replace": "கடந்த சில மாலைகளில், வாசனையால் தூக்கம் வரவில்லை என்று அவன் சொன்னான்; அப்போது அந்தத் தூணில் ஏதோ செதுக்கிக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'keep people out' means prevent them from coming in, not put them outside",
+  "find": "மனிதர்களை வெளியே வைக்க",
+  "replace": "மனிதர்களை உள்ளே வராமல் தடுக்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'He'd had it all arranged' means he had arranged everything (past perfect), not that everything was as he arranged",
+  "find": "எல்லாம் அவன் ஏற்பாடு செய்தபடி இருந்தது.",
+  "replace": "எல்லாம் அவன் ஏற்பாடு செய்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'forty years of silence up there, with a wall round it' — the wall was round the silence/place, not 'a silence surrounded by a wall' as a noun phrase; needs a verb",
+  "find": "நாற்பது வருஷம் அங்கே சுவர் சூழ்ந்த அமைதி.",
+  "replace": "அங்கே சுவர் சூழ்ந்த நாற்பது வருஷ அமைதி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'with a noise of sticks' — his joints creak like sticks; 'குச்சிகள் ஒடியும் சத்தம்' means sticks breaking",
+  "find": "குச்சிகள் ஒடியும் சத்தத்தோடு குனிந்து",
+  "replace": "குச்சிகள் போல மூட்டுகள் ஒடியும் சத்தத்தோடு குனிந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'You'll hold it wrong' is a prediction, not a prohibition; 'தப்பாத் தான் பிடிப்பே' reads as 'you must not hold it wrong'",
+  "find": "தப்பாத் தான் பிடிப்பே.",
+  "replace": "தப்பாத்தான் பிடிப்பே.",
+  "kept": true
+ }
+]

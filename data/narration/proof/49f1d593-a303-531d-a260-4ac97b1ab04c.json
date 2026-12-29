@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says he spent on copying the copper plates, not on taking them; the Tamil reads as if he took the plates",
+  "find": "அங்கே செப்புத் தகடுகளை எழுத எடுத்துக்கொண்டதற்காக, அவருக்குக் கட்டளைப்படி.",
+  "replace": "அங்கே செப்புத் தகடுகளை எழுதுவதற்காகச் செலவழித்ததை, அவருக்குக் கட்டளைப்படி.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says he is resting his eyes, not that he has put his eyes to rest",
+  "find": "ஏனென்றால் அவர் கண்களை ஓய்வெடுக்க வைத்திருக்கிறார்.",
+  "replace": "ஏனென்றால் அவர் கண்களுக்கு ஓய்வு கொடுத்திருக்கிறார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says you rub the soot round on a stone with a bit of oil, not grind it until your arm falls off",
+  "find": "பிறகு கொஞ்சம் எண்ணெய் விட்டு ஒரு கல்லில் அதை அரைக்க வேண்டும், கை விழும் வரை.",
+  "replace": "பிறகு கொஞ்சம் எண்ணெய் விட்டு ஒரு கல்லில் அதைத் தேய்க்க வேண்டும், கை விழும் வரை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says he sat by the window with a leaf on his knee and practised; the Tamil says he sat down and practised, leaving out the leaf",
+  "find": "அப்பா ஜன்னல் பக்கத்தில் உட்கார்ந்து மடியில் ஒரு ஓலையை வைத்துக்கொண்டு பயிற்சி செய்தார்.",
+  "replace": "அப்பா ஜன்னல் பக்கத்தில் மடியில் ஒரு ஓலையை வைத்துக்கொண்டு உட்கார்ந்து பயிற்சி செய்தார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the English says he could see it as well as she could; the Tamil says both of them can see it",
+  "find": "என்னாலும் பார்க்க முடியும், உங்களாலும் பார்க்க முடியும் என்று நான் சொன்னேன்.",
+  "replace": "என்னைப் போலவே உங்களாலும் பார்க்க முடியும் என்று நான் சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "the English says there was one that my brother sat on; the Tamil says he sat down on one",
+  "find": "ஒன்றில் என் தம்பி உட்கார்ந்துவிட்டான்.",
+  "replace": "என் தம்பி உட்கார்ந்த ஒன்று அதில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "the English says you only sent for one, not that you sent one person",
+  "find": "ஒருத்தரைத்தான் அனுப்பினீர்கள், அப்புறம் ஏன் மூன்று பேர் வந்தோம் என்று கேட்பீர்கள்.",
+  "replace": "ஒருத்தரைத்தான் வரச் சொன்னீர்கள், அப்புறம் ஏன் மூன்று பேர் வந்தோம் என்று கேட்பீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "the English says he walked into a well, not that he fell into it",
+  "find": "ஒரு கிணற்றில் நடந்து விழுந்துவிட்டான்.",
+  "replace": "ஒரு கிணற்றுக்குள் நடந்தே போய்விட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'whose turn it is to have the water' is about whose turn, not when",
+  "find": "தண்ணீர் யாருக்கு எப்போது என்றதுதான் பிரச்சினை.",
+  "replace": "தண்ணீர் யாருக்கு என்ற முறைதான் பிரச்சினை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'what's left' is the remainder of the water, not what was left over",
+  "find": "மீதி இருந்ததைக் கீழ் கல்கெரே எடுத்துக்கொள்ளட்டும்",
+  "replace": "மீதித் தண்ணீரைக் கீழ் கல்கெரே எடுத்துக்கொள்ளட்டும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'stuck together on their ring' means stuck to each other on the ring",
+  "find": "தகடுகள் எல்லாம் வளையத்தில் ஒட்டிக்கொண்டு பச்சை பிடித்திருந்தன.",
+  "replace": "தகடுகள் எல்லாம் வளையத்தில் ஒன்றோடொன்று ஒட்டிக்கொண்டு பச்சை பிடித்திருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: the horse was lying down, not the spear",
+  "find": "அவனிடம் ஒரு விரிசல் பிடித்த கம்பு இருந்தது, ஒரு குதிரை படுத்துக்கிடந்தது.",
+  "replace": "அவனிடம் விரிசல் பிடித்த கம்பு ஒன்று இருந்தது, அவனுக்கு ஒரு குதிரை இருந்தது, அது படுத்துக்கிடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "English 'found him down on the steps' — he was sitting, not lying; and 'tank' is the water tank/pond, not a lake",
+  "find": "ஏரியின் படிகளில் அவன் கிடப்பதைக் கண்டேன்",
+  "replace": "தண்ணீர்த் தொட்டியின் படிகளில் அவன் உட்கார்ந்திருப்பதைக் கண்டேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "word order makes it read as if he was sitting in the water; the English has him sitting on the steps with his feet in the water",
+  "find": "சிறிய சட்டையைப் போட்டுக்கொண்டு, கால்களைத் தண்ணீரில் வைத்து, அங்கே உட்கார்ந்திருந்தான்",
+  "replace": "சிறிய சட்டையைப் போட்டுக்கொண்டு அங்கே உட்கார்ந்திருந்தான், கால்களைத் தண்ணீரில் வைத்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'chink' is the clink of coins, not a whine",
+  "find": "அது *சிணுங்கி*, நின்று, மறுபடி *சிணுங்கி* என்று சத்தம் போட்டது",
+  "replace": "அது *சிணுங்கு* என்று சத்தம் போட்டு, நின்று, மறுபடி *சிணுங்கு* என்றது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'since he had a saddle' means since he owned a saddle, not since he bought one",
+  "find": "சேணம் வாங்கியதிலிருந்து",
+  "replace": "சேணம் வைத்திருந்ததிலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'cross it out' is கோடி விடுவது, not கோடி விடுவது; also 'before you cross it out' = கோடி போடுவதற்கு முன்னே",
+  "find": "கோடி விடுவதற்கு முன்னே இதை முழுவதும் படித்துப் பாருங்கள்",
+  "replace": "கோடி போடுவதற்கு முன்னே இதை முழுவதும் படித்துப் பாருங்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'He could have kept both' is past possibility, not present ability",
+  "find": "இரண்டையும் வைத்துக்கொள்ள அவனுக்கு முடியும்",
+  "replace": "இரண்டையும் வைத்துக்கொள்ள அவனால் முடிந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'counted it out for him' = அவனுக்கு எண்ணிக் கொடுத்தான், not அவனுக்காக",
+  "find": "அவனுக்காக எண்ணிக் கொடுத்தான்",
+  "replace": "அவனுக்கு எண்ணிக் கொடுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'if you aren't carrying Konda' — the Tamil says 'if we didn't carry Konda', changing the person",
+  "find": "கொண்டாவைத் தூக்கிக்கொண்டு வரவில்லை என்றால்",
+  "replace": "கொண்டாவைத் தூக்கிக்கொண்டு வராமல் இருந்தால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'a little bundle of clean leaves' is not 'ஓலைகள்' (palm leaves); and 'lying ready' is left out",
+  "find": "சுத்தமான ஓலைகளின் ஒரு சிறிய கட்டு, கயிறு கட்டி, தயாராக வைத்திருந்தேன்.",
+  "replace": "சுத்தமான இலைகளின் ஒரு சிறிய கட்டு, கயிறு கட்டி, தயாராக வைத்திருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'Upper' and 'Lower' are the two quarters of the town; 'கல்கெரே' is not a Tamil word and the English names are left in Tamil letters",
+  "find": "மேல் கல்கெரே ஒரு பக்கம் உட்கார்ந்தது, கீழ் கல்கெரே மறு பக்கம்",
+  "replace": "மேல் தெருவார் ஒரு பக்கம் உட்கார்ந்தார்கள், கீழ் தெருவார் மறு பக்கம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கீழ் கல்கெரேயைச் சேர்ந்த' repeats the untranslated name",
+  "find": "கீழ் கல்கெரேயைச் சேர்ந்த ஒரு கிழவி",
+  "replace": "கீழ் தெருவைச் சேர்ந்த ஒரு கிழவி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'யாரோ' is singular but the verb is feminine; 'somebody' is not a woman",
+  "find": "அப்போது யாரோ பெஞ்சை வீசினாள்.",
+  "replace": "அப்போது யாரோ பெஞ்சை வீசினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'bound to pay some of it' is 'நீங்கள் கொஞ்சமாவது தருவீர்கள் என்றார்' — 'என்றார்' makes it a quote; and 'he knows that I know' is turned into 'அது எனக்குத் தெரியும் என்று அவருக்கும் தெரியும்' (he knows it's known to me), losing 'I know'",
+  "find": "நீங்கள் கொஞ்சமாவது தருவீர்கள் என்றார்.",
+  "replace": "நீங்கள் கொஞ்சமாவது தருவீர்கள் என்று சொன்னார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'he knows that I know' — the English is that he knows I know (about his fear of being stopped), not that he knows it is known to me",
+  "find": "அது எனக்குத் தெரியும் என்று அவருக்கும் தெரியும்.",
+  "replace": "அது எனக்குத் தெரியும் என்று அவருக்குத் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'There's a whole wall of claims, on hooks' — 'சுவர் முழுவதும் கணக்குகள்' reads as accounts covering the wall; the claims hang on hooks along the wall",
+  "find": "சுவர் முழுவதும் கணக்குகள், கொக்கிகளில் மாட்டியிருக்கின்றன.",
+  "replace": "சுவர் முழுவதும் கொக்கிகளில் கணக்குகள் மாட்டியிருக்கின்றன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "wrong meaning: 'since the rains before last' is 'போன வருட மழைக்காலத்திலிருந்தே' (since last year's rains); 'before last' means the rains of the year before last",
+  "find": "போன வருட மழைக்காலத்திலிருந்தே தெரியாது.",
+  "replace": "முன் வருடம் மழைக்காலத்திலிருந்தே தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "grammar: the sentence has no finite verb — 'படித்ததும், கீறியதும், கரி தேய்த்ததும், சரிபார்த்ததும் நானே' needs 'செய்தேன்'",
+  "find": "தகடுகளைப் படித்ததும், கீறியதும், கரி தேய்த்ததும், செப்புத் தகட்டோட இரண்டு முறை சரிபார்த்ததும் நானே, என் கண்ணாலேயே.",
+  "replace": "தகடுகளைப் படித்ததும், கீறியதும், கரி தேய்த்ததும், செப்புத் தகட்டோட இரண்டு முறை சரிபார்த்ததும் நானே, என் கண்ணாலேயே செய்தேன்.",
+  "kept": true
+ }
+]

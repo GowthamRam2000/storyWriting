@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'Every length they sent him' means the lengths sent to him, not the cloth he sent",
+  "find": "அவர் அனுப்பிய ஒவ்வொரு துணியும் அளவில் குறைவாகவே இருந்தது. அவர் ஒருமுறை கூடக் குறை சொன்னதில்லை",
+  "replace": "அவருக்கு அனுப்பிய ஒவ்வொரு துணியும் அளவில் குறைவாகவே இருந்தது. அவர் ஒருமுறை கூடக் குறை சொன்னதில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "missing subject: 'It made her feel quite ill' — the subject is the aunt's honesty, not stated",
+  "find": "அது ஜானகிக்கு உடலே கலங்கும் உணர்வைக் கொடுத்தது.",
+  "replace": "அதை நினைத்து ஜானகிக்கு உடலே கலங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'By the third day he had a white beard' means she imagined him growing old; 'முளைத்துவிட்டது' says a beard actually sprouted",
+  "find": "மூன்றாம் நாளுக்குள் அவருக்கு வெள்ளைத் தாடி முளைத்துவிட்டது.",
+  "replace": "மூன்றாம் நாளுக்குள் அவருக்கு வெள்ளைத் தாடி வந்துவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'he' is Abaji Shet, so the verb should be respectful, not 'அவன்'",
+  "find": "அப்படியா, அவனுக்குத் தெரியுமா!",
+  "replace": "அப்படியா, அவருக்குத் தெரியுமா!",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'went on being polite about it' is past tense, matching the English",
+  "find": "அதைப் பற்றிப் பணிவாகவே இருந்துகொண்டிருக்கிறார்.",
+  "replace": "அதைப் பற்றிப் பணிவாகவே இருந்துகொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'இன்னொண்ணு' is not natural Tamil for 'And'",
+  "find": "இன்னொண்ணு, இப்போ எனக்கு",
+  "replace": "அதோட, இப்போ எனக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'எல்லாக் குறையையும்' is wrong; she cannot make up all twenty-three short pieces at once",
+  "find": "ஒரே நேரத்தில் எல்லாக் குறையையும் அவருக்குச் சரிசெய்து தர முடியாது.",
+  "replace": "ஒரே நேரத்தில் அவற்றையெல்லாம் அவருக்குச் சரிசெய்து தர முடியாது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'laid it along' means he laid the thread along the cloth, not 'kept it with the cloth'",
+  "find": "அதைத் துணியோட வைத்தார்.",
+  "replace": "அதைத் துணியின் நீளத்துக்கு வைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'went back to the beginning and did it all over again' is measuring again, not 'measured the whole thing'",
+  "find": "திரும்பவும் ஆரம்பத்துக்கே போய், மறுபடியும் முழுசா அளந்தார்.",
+  "replace": "திரும்பவும் ஆரம்பத்துக்கே போய், மறுபடியும் முழுசா அதே வேலையைச் செய்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'he said to say—' is 'சொல்லச் சொன்னார்', not 'he said, tell her'",
+  "find": "அவர் சொன்னார், அவளுக்குச் சொல்லு, எனக்கு அது கிடைச்சிருக்கு, அது உண்மையான்னு கேளு.",
+  "replace": "அவர் சொல்லச் சொன்னார், அவளுக்குச் சொல்லு, எனக்கு அது கிடைச்சிருக்கு, அது உண்மையான்னு கேளு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'too polite to say so' is not 'மனம் இல்லாத அளவுக்கு நல்லவர்' (good-hearted enough not to say it); he is too polite to mention it",
+  "find": "அதைச் சொல்ல மனம் இல்லாத அளவுக்கு நல்லவர்.",
+  "replace": "அதைச் சொல்ல மனம் வராத அளவுக்குப் பணிவானவர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "ungrammatical: 'ஒரு மலையை அங்கே இருக்கிறது என்று' — the hill is the subject, not an object",
+  "find": "ஒரு மலையை அங்கே இருக்கிறது என்று சொல்வது போல இருந்தது.",
+  "replace": "ஒரு மலை அங்கே இருக்கிறது என்று சொல்வது போல இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'He'd got a tongue like honey' means he spoke sweetly, not that honey dripped in his mouth",
+  "find": "வாயில் தேன் ஊறும்.",
+  "replace": "வாயில் தேன் போல இனிக்கும் பேச்சு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'He'd tied himself another one, in blue' — he had tied another rod for himself, not another thread; the blue rod is what he waves",
+  "find": "அவர் தனக்கு இன்னொரு நூல் கட்டியிருந்தார். நீல நூல். அதை ஆட்டிக்கொண்டிருந்தார்.",
+  "replace": "அவர் தனக்கு இன்னொரு கம்பியைக் கட்டியிருந்தார். நீலக் கம்பி. அதை ஆட்டிக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "consistency with the corrected 'blue rod' and the English 'live with it'",
+  "find": "உனக்கு அந்த நீல நூலை அவ்வளவு பிடிச்சிருந்தா, போய் அதோடவே வாழ்ந்துக்கோ என்று.",
+  "replace": "உனக்கு அந்த நீலக் கம்பியை அவ்வளவு பிடிச்சிருந்தா, போய் அதோடவே வாழ்ந்துக்கோ என்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'eight knots of blue' means eight knots of blue thread, not blue cloth",
+  "find": "எட்டு முடி நீலத் துணி கேட்டிருந்தார்",
+  "replace": "எட்டு முடி நீல நூல் கேட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'by whose thread' — the question is whose thread he is counting by",
+  "find": "எட்டு முடியா, எந்த நூல்ல கணக்கிட்டு?",
+  "replace": "எட்டு முடியா, எந்த நூல்ல எண்ணுறார்னு?",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'he wasn't going to give me the satisfaction' — the meaning is that he won't give her the satisfaction",
+  "find": "ஆனா எனக்கு திருப்தி கொடுக்க மாட்டேன்னு அர்த்தம்",
+  "replace": "ஆனா எனக்குத் திருப்தி கொடுக்க மாட்டார்னு அர்த்தம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'send another' is a request, not a statement",
+  "find": "இன்னொன்று அனுப்புங்கள்னும் எழுதியிருந்தார்",
+  "replace": "இன்னொன்று அனுப்பச் சொல்லி எழுதியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'there's some over' means there is a little extra thread",
+  "find": "அதோட கொஞ்சம் அதிகமா இருக்கிறதுன்னும்",
+  "replace": "அதோட கொஞ்சம் அதிகமா நூல் இருக்கிறதுன்னும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'down the street' means further along the street, not below the street",
+  "find": "தெரு கீழேதான் இருக்கு",
+  "replace": "தெருவிலேயே கொஞ்சம் தூரத்தில்தான் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'chipped' means cracked or damaged, not a chip stuck in it",
+  "find": "அதில் சிப்பு விழுந்திருக்கிறதா என்று பார்த்தாள்",
+  "replace": "அதில் சேதம் ஏதும் ஆகியிருக்கிறதா என்று பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'he'll be so nice about it' — she feared how nice he would be, not that he would speak nicely",
+  "find": "இதைப் பத்தி அவர் எவ்வளவு அருமையா பேசுவாரோன்னு",
+  "replace": "இதைப் பத்தி அவர் எவ்வளவு அருமையா நடந்துக்குவாரோன்னு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'wouldn't send' is 'அனுப்ப மாட்டேன் என்றாள்' (she said she wouldn't send), not 'அனுப்ப மாட்டேன் என்றாள்' as a statement of refusal; also 'she said' should be 'என்றாள்'",
+  "find": "அவள் எந்தச் செய்தியும் அனுப்ப மாட்டேன் என்றாள்.",
+  "replace": "அவள் எந்தச் செய்தியும் அனுப்ப மாட்டாள் என்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'He was grinning so hard that it must have hurt' — 'அவன் சிரித்த சிரிப்பில் முகம் வலித்திருக்கும்' is awkward; should say his face must have ached from grinning",
+  "find": "அவன் சிரித்த சிரிப்பில் முகம் வலித்திருக்கும்.",
+  "replace": "அவன் சிரித்ததில் முகம் வலித்திருக்கும்.",
+  "kept": true
+ }
+]

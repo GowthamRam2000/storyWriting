@@ -1,0 +1,450 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'cousin' mistranslated as 'younger brother'; Kutila is his cousin",
+  "find": "அவன் தம்பி முறையான குதில",
+  "replace": "அவன் தமையன் முறையான குதில",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'a man called Varana' — the name is left out",
+  "find": "மேலே வரணன்னு ஒருத்தன் இருக்கான்",
+  "replace": "மேலே வரணன் என்று ஒருத்தன் இருக்கான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "'clay' mistranslated as 'mud/சேறு'; it is a clay jar",
+  "find": "சிவப்புச் சேறு",
+  "replace": "சிவப்புக் களிமண்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "clay is களிமண், not சேறு (mud); earlier pages fixed சேறு → களிமண்",
+  "find": "சேறு மெலிச்சிருக்கிற இடமா இருக்கலாம்",
+  "replace": "களிமண் மெலிச்சிருக்கிற இடமா இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'போதவால்' is not a Tamil form of the name; the name is போத",
+  "find": "போதவால் அவற்றைப் படிக்க முடியவில்லை",
+  "replace": "போதவுக்கு அவற்றைப் படிக்க முடியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'a carrying pad on his shoulder so old that it had taken the shape of the bone beneath' — the pad is old, not the shoulder; also 'கீழே இருக்கிற எலும்பு' is unclear",
+  "find": "தோளில் ஒரு சுமைத்துணி. அது மிகப் பழமையானது. கீழே இருக்கிற எலும்பின் வடிவத்தை அது எடுத்துக்கொண்டிருந்தது",
+  "replace": "தோளில் ஒரு சுமைத்துணி. அது மிகப் பழமையானது. அதன் கீழே இருக்கிற எலும்பின் வடிவத்தை அது எடுத்துக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'sweet as you like' means easily/without trouble, not 'சுகமாக'",
+  "find": "நல்ல சுகமாக மேலே சுமந்து வந்தாங்க",
+  "replace": "எளிதாக மேலே சுமந்து வந்தாங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'He pays them' — the merchant's man pays the two brothers, not 'கூலி கொடுத்தான்' alone; also 'அண்ணன்' vs 'தமையன்' consistency",
+  "find": "கூலி கொடுத்தான்",
+  "replace": "அவர்களுக்குக் கூலி கொடுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'One brother died' — the elder brother; 'அண்ணன்' should match the story's word for elder brother",
+  "find": "ஒரு அண்ணன் செத்துப் போனான்",
+  "replace": "ஒரு தமையன் செத்துப் போனான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'Half a jar is worth more than none' — Tamil word order makes 'மதிப்பு அதிகம்' awkward; natural phrasing",
+  "find": "பாதி பானை ஒண்ணுமே இல்லாததை விட மதிப்பு அதிகம்",
+  "replace": "பாதி பானையும் ஒண்ணுமே இல்லாததை விட மதிப்பு அதிகம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'white cap' is the jar's lid/cover, not 'கவசம்' (armour)",
+  "find": "வெள்ளைக் கவசத்தைப் பார்த்தான்",
+  "replace": "வெள்ளை மூடியைப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'plaster did not quite meet the clay' — 'சேறு' was already fixed to 'களிமண்' on earlier pages; keep one word",
+  "find": "சுண்ணாம்பு சுற்றிலும் சேற்றோடு முழுமையாகச் சேரவில்லை",
+  "replace": "சுண்ணாம்பு சுற்றிலும் களிமண்ணோடு முழுமையாகச் சேரவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'no wider than a grain of rice' means not wider, i.e. at most that wide; 'அதிகம் இல்லை' reverses it",
+  "find": "அகலம் ஒரு அரிசி மணியை விட அதிகம் இல்லை",
+  "replace": "அகலம் ஒரு அரிசி மணியை விட அதிகமாக இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'cap' was fixed earlier as மூடி; கவசம் is wrong here",
+  "find": "முழு வெள்ளைக் கவசமும் அதனோடு வந்தது",
+  "replace": "முழு வெள்ளை மூடியும் அதனோடு வந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'cap' should be மூடி, as fixed earlier",
+  "find": "கவசம் இருந்த இடத்தில் வெளிர் நிறத்தில்",
+  "replace": "மூடி இருந்த இடத்தில் வெளிர் நிறத்தில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'cap' should be மூடி",
+  "find": "கையில் இருக்கிற கவசம் குறையற்றது",
+  "replace": "கையில் இருக்கிற மூடி குறையற்றது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'cap' should be மூடி",
+  "find": "பிறகு வெள்ளைக் கவசத்தை அடைப்பின் மேல் வைத்தான்",
+  "replace": "பிறகு வெள்ளை மூடியை அடைப்பின் மேல் வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'cap' should be மூடி",
+  "find": "கவசத்தின் அடிப்பக்கத்தில் உமிழ்நீரைத் துப்பி",
+  "replace": "மூடியின் அடிப்பக்கத்தில் உமிழ்நீரைத் துப்பி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'cap' should be மூடி",
+  "find": "கவசத்தை அழுத்தி வைத்தான்",
+  "replace": "மூடியை அழுத்தி வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'filling of a cake' is not 'sweet inside a cake'; it is the filling squeezed out",
+  "find": "அப்பத்தின் உள்ளே இருக்கிற இனிப்பு போல",
+  "replace": "அப்பத்தின் உள்ளே இருக்கிற பூரணம் போல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'clay' was fixed earlier as களிமண், not சேறு",
+  "find": "சுத்தமான சிவப்புச் சேற்றில் ஒரு அழுக்கு வளையம் ஆனது",
+  "replace": "சுத்தமான சிவப்புக் களிமண்ணில் ஒரு அழுக்கு வளையம் ஆனது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'mud' should be களிமண், matching the earlier fix",
+  "find": "இப்போ அதுல சேத்தைப் பூசுறீங்க",
+  "replace": "இப்போ அதுல களிமண்ணைப் பூசுறீங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'mud' should be களிமண்",
+  "find": "அது சேறு இல்ல",
+  "replace": "அது களிமண் இல்ல",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'spit mud' should be எச்சில் களிமண்",
+  "find": "அது எச்சில் சேறு",
+  "replace": "அது எச்சில் களிமண்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'cap' should be மூடி",
+  "find": "போத கவசத்தை உள்ளங்கையால் அழுத்திப் பிடித்தான்",
+  "replace": "போத மூடியை உள்ளங்கையால் அழுத்திப் பிடித்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'cap' should be மூடி",
+  "find": "கையை எடுத்தபோது கவசம் அங்கேயே இருந்தது",
+  "replace": "கையை எடுத்தபோது மூடி அங்கேயே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'கவசம்' means armour; the cap is 'மூடி' (as fixed earlier)",
+  "find": "கவசத்தைப் பார்த்தான்",
+  "replace": "மூடியைப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'சேற்றில்' is mud; the clay ring is 'களிமண்ணில்' (fixed earlier)",
+  "find": "சேற்றில் பரவிய வளையம்",
+  "replace": "களிமண்ணில் பரவிய வளையம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'முழு வழியிலும்' is not Tamil; the jar emptied itself all the way up",
+  "find": "ஒரு பானை முழு வழியிலும் தானாகக் காலியாகிடுச்சு",
+  "replace": "ஒரு பானை மேலே வரை தானாகக் காலியாகிடுச்சு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'கண்டுப்பான்' is a misspelling of 'கண்டுபிடிப்பான்'",
+  "find": "முகத்தால் அடையாளம் கண்டுப்பான்",
+  "replace": "முகத்தால் அடையாளம் கண்டுபிடிப்பான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'கவசம்' means armour; the cap is 'மூடி'",
+  "find": "கவசத்தின் விளிம்பைத் தொட்டான்",
+  "replace": "மூடியின் விளிம்பைத் தொட்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'கவசத்தை' means armour; the cap is 'மூடி'",
+  "find": "கவசத்தை நேராக வைத்தான்",
+  "replace": "மூடியை நேராக வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'சிறப்பாக இருந்தது' means excellent; the English is 'It was better'",
+  "find": "அது சிறப்பாக இருந்தது",
+  "replace": "அது கொஞ்சம் சரியாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'எங்கிருந்தோ வெற்றிடத்தின் மேல்' is a word-for-word rendering of 'over nothing' and means nothing in Tamil",
+  "find": "எங்கிருந்தோ வெற்றிடத்தின் மேல் நீண்ட தூரம் வந்த ஒரு காற்று வீசியது",
+  "replace": "எதுவுமில்லாத வெட்டவெளியின் மேல் நீண்ட தூரம் கடந்து வந்த ஒரு காற்று வீசியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'கையின் மடிப்பில்' is not how a Tamil speaker says 'in the crook of his arm'",
+  "find": "கையின் மடிப்பில் ஒரு பலகை",
+  "replace": "கை மடிப்பில் ஒரு பலகை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "subject-verb agreement: கால்கள் ... கொண்டு போனது should be போனது with plural subject? 'கால்கள்' plural takes 'போனது' is wrong; use 'கொண்டு போயின'",
+  "find": "போதவின் கால்கள் அவனை வரிசையில் முன்னால் கொண்டு போனது",
+  "replace": "போதவின் கால்கள் அவனை வரிசையில் முன்னால் கொண்டு போயின",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கை காற்றில் நின்றது' is a literal rendering of 'stopped in the air'; Tamil says 'காற்றில் நின்றது' is odd — 'கை காற்றில் அசையாமல் நின்றது'",
+  "find": "பிறகு அவர் கை காற்றில் நின்றது",
+  "replace": "பிறகு அவர் கை காற்றில் அசையாமல் நின்றது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'கவசம்' means armour; the story's word for the seal is 'மூடி' (fixed earlier)",
+  "find": "கவசத்தைத் தொடவில்லை",
+  "replace": "மூடியைத் தொடவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'அவன் தோள்கள் உயர்ந்து இறங்குவதைப் போத பார்த்தான்' is garbled; the English is 'Bhoda saw his cousin's shoulders rise and set'",
+  "find": "கனமான சுமையைத் தூக்குவதற்கு முன் தோள்கள் உயர்ந்து இறங்குவது போல அவன் தோள்கள் உயர்ந்து இறங்குவதைப் போத பார்த்தான்",
+  "replace": "கனமான சுமையைத் தூக்குவதற்கு முன் தோள்கள் உயர்ந்து இறங்குவது போல அவன் தமையனின் தோள்கள் உயர்ந்து இறங்குவதைப் போத பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'அவன் சொல்வான். வரண நம்புவார்.' — 'அவன்' refers to Kutila; fine, but 'அதிகம் நம்பக்கூடிய கதை' is awkward for 'the more likely story'",
+  "find": "ஏனெனில் அதுதான் அதிகம் நம்பக்கூடிய கதை",
+  "replace": "ஏனெனில் அதுதான் நம்புவதற்கு அதிக வாய்ப்புள்ள கதை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'எச்சில்ல' is a typo for 'எச்சிலால்'",
+  "find": "பிறகு எச்சில்ல மீண்டும் ஒட்டினேன்",
+  "replace": "பிறகு எச்சிலால் மீண்டும் ஒட்டினேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'அரிசி அவருடையது' is unclear; the English is 'The rice was him' — meaning the rice on the seal was Kutila's doing",
+  "find": "அரிசி அவருடையது. நான் செய்ததைச் சரி செய்யப் பார்த்தார்.",
+  "replace": "அந்த அரிசி அவருடைய வேலை. நான் செய்ததைச் சரி செய்யப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'யாருமே ஒரு பானையில தண்ணீர் கலந்து' — English 'Nobody waters a jar' means nobody dilutes the wine; 'தண்ணீர் கலந்து' is fine but 'யாருமே' with 'மாட்டாங்க' is acceptable spoken Tamil; leave. However 'அப்படிப்பட்ட பானைக்கு விற்கிற விலைக்குத்தான் போகும்' is clumsy",
+  "find": "அது அப்படிப்பட்ட பானைக்கு விற்கிற விலைக்குத்தான் போகும். அதாவது பாதி.",
+  "replace": "அது அப்படிப்பட்ட பானைக்குக் கிடைக்கிற விலைக்குத்தான் போகும். அதாவது பாதி.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 20,
+  "why": "'வரண ஒருவரையொருவர் பார்த்தார்' — Varana looked from one to the other, i.e. at the two of them, not at each other",
+  "find": "வரண ஒருவரையொருவர் பார்த்தார்",
+  "replace": "வரண ஒருவரை ஒருவராகப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 20,
+  "why": "'பாதிக் கடன் தீர்ந்திருக்கும்' — English 'the half is paid' means the half is settled/paid off; 'கடன் தீர்ந்திருக்கும்' is fine, but 'பாதிக் கடன்' should be 'பாதி' owed",
+  "find": "மழை வரும்போது பாதிக் கடன் தீர்ந்திருக்கும்",
+  "replace": "மழை வரும்போது அந்தப் பாதி தீர்ந்திருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 21,
+  "why": "'அண்ணன்' — the story uses 'தமையன்' for cousin/elder brother (fixed earlier)",
+  "find": "மூன்றாவது, அண்ணனின் முகம்",
+  "replace": "மூன்றாவது, தமையனின் முகம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong word: 'கவசம்' means armour; the cap is 'மூடி' (as fixed earlier)",
+  "find": "பால் போலச் சுத்தமான வெள்ளைக் கவசம்",
+  "replace": "பால் போலச் சுத்தமான வெள்ளை மூடி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'குதில' is the boy; the one who said 'No' is Bhoda, and 'he' is masculine",
+  "find": "குதில அவன் பார்ப்பதைப் பார்த்துவிட்டு ஒரே ஒரு வார்த்தை சொன்னான்",
+  "replace": "குதில அவன் பார்ப்பதைப் பார்த்துவிட்டு போத ஒரே ஒரு வார்த்தை சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'அடிவாரத்தில்' means at the foot of the mountain; the English is 'at the bottom' of the jar",
+  "find": "அடிவாரத்தில், கம்பிக்குக் கீழே நுழையும் முன் போத அதைப் பார்த்தான்",
+  "replace": "அடிப்பகுதியில், கம்பிக்குக் கீழே நுழையும் முன் போத அதைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'அண்ணன்' should be 'தமையன்' for cousin, as fixed earlier",
+  "find": "போதவும் அவன் அண்ணனும் அதற்குப் பதிலாகச் சமையல் அடுப்புக்குப் போனார்கள்",
+  "replace": "போதவும் அவன் தமையனும் அதற்குப் பதிலாகச் சமையல் அடுப்புக்குப் போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'எச்சில் சேத்து வச்சவர்' is unclear; the girl means the one who spat mud",
+  "find": "எச்சில் சேத்து வச்சவர்",
+  "replace": "எச்சில் களிமண் பூசினவர்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'உயரமானது' is a literal rendering of the nickname 'High one'; a nickname is needed",
+  "find": "\"உயரமானது,\" என்றான்",
+  "replace": "\"உயரமானவனே,\" என்றான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'பானையின் மேல் நின்றுகொண்டிருப்பான்' says he stands on the jar; English is 'stood over it'",
+  "find": "போத போகும்போது பானையின் மேல் நின்றுகொண்டிருப்பான்",
+  "replace": "போத போகும்போது பானையின் அருகில் நின்றுகொண்டிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'கவசம்' should be 'மூடி'",
+  "find": "கவசத்தைப் பார்த்தான். வெள்ளை. முழுமை. கப்பல் நேராக.",
+  "replace": "மூடியைப் பார்த்தான். வெள்ளை. முழுமை. கப்பல் நேராக.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'தான் செய்ததை விடத் திறமையாக' reverses the meaning: the sailor sealed it more cleverly than he had done before",
+  "find": "தான் செய்ததை விடத் திறமையாக மீண்டும் மூடியிருப்பான்",
+  "replace": "முன்பு செய்ததை விடத் திறமையாக மீண்டும் மூடியிருப்பான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 15,
+  "why": "'அண்ணன்' should be 'தமையன்' for cousin, as fixed earlier",
+  "find": "என்றான் அண்ணன், திரும்பாமலேயே",
+  "replace": "என்றான் தமையன், திரும்பாமலேயே",
+  "kept": true
+ }
+]

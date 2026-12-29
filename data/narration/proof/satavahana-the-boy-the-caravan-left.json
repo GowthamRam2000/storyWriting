@@ -1,0 +1,290 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'big grey man' — grey hair/beard, not 'big body, grey beard'; 'நரைத்த தாடி' adds a beard the English doesn't mention",
+  "find": "பெரிய உடம்பு, நரைத்த தாடி கொண்ட அவர் பெயர் சேனன்க",
+  "replace": "பெரிய உடம்பும் நரைத்த தலையுமான அவர் பெயர் சேனன்க",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'for the good of his name' means for his reputation, not for punya",
+  "find": "பெயருக்குப் புண்ணியம் சேர்க்க வேண்டும் என்று ஒரு செல்வர்",
+  "replace": "தன் பெயருக்குப் பெருமை சேர்க்க வேண்டும் என்று ஒரு செல்வர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'never been further from it than the market' — she has gone as far as the market, not beyond it",
+  "find": "சந்தைக்கு மேலே அவள் ஒருபோதும் போனதில்லை",
+  "replace": "சந்தைக்கு அப்பால் அவள் ஒருபோதும் போனதில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'see the country' — the boy was to see the country, not the uncle",
+  "find": "இவனை என்கூட விட்டுட்டுப் போனாரு, நாட்டைப் பார்க்கட்டும்னு",
+  "replace": "இவனை என்கூட அனுப்பி வைச்சுட்டுப் போனாரு, நாட்டைப் பார்க்கட்டும்னு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'melon' is a fruit, not 'வெள்ளரிப்பழம்' (cucumber)",
+  "find": "ஒரு வெள்ளரிப்பழம் சாப்பிட்டான்",
+  "replace": "ஒரு முலாம்பழம் சாப்பிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'if my cotton is not on the beach' — cotton must reach the beach, not 'இறங்க'",
+  "find": "என் பருத்தி ஆறு நாளுக்குள்ள கடற்கரையில இறங்கலையின்னா",
+  "replace": "என் பருத்தி ஆறு நாளுக்குள்ள கடற்கரையில சேரலையின்னா",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "'a physician if you can find one' — the purse is for a physician too, not 'to make one available'",
+  "find": "வைத்தியரைக் கிடைக்க வைக்க முடிஞ்சா அவருக்கும் ஆகும்",
+  "replace": "வைத்தியர் யாரையாவது கிடைக்க வைக்க முடிஞ்சா அவருக்கும் ஆகும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "'strong little beast' — 'பிராணி' is a stiff word; 'உயிரி' is natural for a creature",
+  "find": "கொஞ்சம் உறுதியான சிறு பிராணி",
+  "replace": "கொஞ்சம் உறுதியான சிறு உயிரி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'burned' with fever means he was burning hot; கொதித்தான் is too strong (boiled)",
+  "find": "படுத்திருந்து கொதித்தான்",
+  "replace": "படுத்திருந்து சுட்டான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'cloths' here are the cloths used for the fever; 'துணிகள்தான்' is fine but 'cloths' plural should be துணிகள்",
+  "find": "சாகரிகவின் வேலை துணிகள்தான்",
+  "replace": "சாகரிகவின் வேலை அந்தத் துணிகள்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'thatch' is the thatched roof, ஓலை is a leaf; also 'mud wall' is சேற்றுச் சுவர் (mud) — fine, but thatch should be கூரை",
+  "find": "ஓலையைப் பார்த்தான்",
+  "replace": "கூரையைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'hiss' is a hissing sound, not ஊதல் (blowing/flute-like); earlier hissing was ஊதல் போன்ற ஒலிகள், but here 'ended in a hiss' should be a hissing sound",
+  "find": "ஊதல் போன்ற ஒலியில் முடிந்தது",
+  "replace": "உஸ் என்ற ஒலியில் முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'It was astonishing how far that went' means it was surprising how much they could do with so few words; the Tamil says 'if you look at how far it went, it was surprising', which is clumsy and loses the point",
+  "find": "அவ்வளவுதான். அதுவே எவ்வளவு தூரம் போனது என்று பார்த்தால் ஆச்சரியமாக இருந்தது.",
+  "replace": "அவ்வளவுதான். அவ்வளவு சொற்களை வைத்துக்கொண்டே எவ்வளவு தூரம் போக முடிந்தது என்று பார்த்தால் ஆச்சரியமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'made her fingers walk up her arm like oxen, toward him' — the Tamil drops 'up her arm'",
+  "find": "விரல்களை மாடுகளைப் போல அவன் பக்கம் நடத்திக் காட்டினாள்.",
+  "replace": "விரல்களை மாடுகளைப் போல அவன் பக்கம் தன் கையின் மேல் நடத்திக் காட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'நடுவைத்தான் எடுத்துக்கொள்வான்' is ungrammatical; should be 'நடுவைத்தானே'",
+  "find": "அவன் எப்போதும் நடுவைத்தான் எடுத்துக்கொள்வான்",
+  "replace": "அவன் எப்போதும் நடுவைத்தானே எடுத்துக்கொள்வான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'கோட்டை' means a line; the board is 'கோட்டம்' or 'பலகை' — here 'கோட்டை உற்றுப் பார்த்தான்' is wrong",
+  "find": "கோட்டை உற்றுப் பார்த்தான்",
+  "replace": "கோட்டத்தை உற்றுப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'கோட்டு' is not a word; the board is 'கோட்டம்'",
+  "find": "அவன் கீறிய கோட்டு அப்படியே",
+  "replace": "அவன் கீறிய கோட்டம் அப்படியே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'கோட்டின் அருகில்' means near a line; the board is 'கோட்டத்தின் அருகில்'",
+  "find": "வந்து கோட்டின் அருகில் உட்கார்ந்து",
+  "replace": "வந்து கோட்டத்தின் அருகில் உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'he lost his waist-cloth' is Torika's own cloth slipping, not 'even his waist-cloth fell off' — but the real error is 'அச்சாணி அளவு சேற்றில் புதைந்து' (axle-deep in mud) is fine; the mistake is 'இரண்டு இரண்டாக, மூன்று மூன்றாக வந்தார்கள்' — English 'in twos and threes' is fine. The actual error: 'அவன் இடுப்புத் துணி கூடக் கழன்று விழுந்தது' adds 'கூட' (even), which is not in the English.",
+  "find": "அவன் இடுப்புத் துணி கூடக் கழன்று விழுந்தது",
+  "replace": "அவன் இடுப்புத் துணி கழன்று விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong animal: 'oxen' is மாடுகள், but 'மாடுகள்' is acceptable; the real error is 'நான்கு *தெத்தர*' — English 'Four was tettara' needs a verb, and 'ஐந்து *பெந்தெ*' etc. also lack it; but more importantly 'ஆறு *ஹெக்ஸ்*, தும்மல் போல' is fine. The clear error: 'நான்கு *தெத்தர*' should be 'நான்கு *தெத்தரா*' to match the English 'tettara'.",
+  "find": "நான்கு *தெத்தர*. அது அவளுக்குப் பிடித்திருந்தது.",
+  "replace": "நான்கு *தெத்தரா*. அது அவளுக்குப் பிடித்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'it would not stay in her head' means she could not remember it, not 'it did not stand in her head' — 'அவள் தலையில் நிற்கவில்லை' is not natural Tamil for remembering.",
+  "find": "ஆனால் அவள் தலையில் நிற்கவில்லை.",
+  "replace": "ஆனால் அவள் நினைவில் நிற்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "wrong meaning: 'a house, and it had a roof that came to a point' — 'அதன் கூரை கூர்மையாக உயர்ந்தது' says the roof rose sharply, not that it came to a point.",
+  "find": "அதன் கூரை கூர்மையாக உயர்ந்தது.",
+  "replace": "அதன் கூரை ஒரு முனையில் கூர்மையாக முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "wrong meaning: 'until he ran out of yard' means he reached the end of the yard, not 'the yard ran out'. Also 'முற்றத்தின் மறு முனையில், நெடுந்தூரத்தில்' — English 'a long way off across the yard' is fine. The error is 'முற்றம் தீர்ந்துவிட்டது' which reads as the yard ended.",
+  "find": "முற்றம் தீர்ந்துவிட்டது.",
+  "replace": "முற்றத்தின் மறு முனை வந்துவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "wrong meaning: 'four squares in a row with a line over them' — 'மேலே ஒரு கோடு' is fine, but 'அந்தப் பொருள்களுக்கு அப்பால் இருப்பதே அதுதான்' for 'which was all there was beyond those things' is awkward; better 'அவை தவிர அப்பால் இருப்பதே அதுதான்'.",
+  "find": "அந்தப் பொருள்களுக்கு அப்பால் இருப்பதே அதுதான்.",
+  "replace": "அவை தவிர அப்பால் இருப்பதே அதுதான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'hard red crust' — the Tamil says 'firm red coating', missing 'crust' of dried mud; also 'with ruts in it' is fine",
+  "find": "பாதை வறண்டு, உறுதியான சிவப்பு மேலோட்டமாக மாறியிருந்தது",
+  "replace": "பாதை வறண்டு, உறுதியான சிவப்பு மேலோடாக மாறியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'set your heart on its sinking' — 'நினைச்சு உன் மனசைக் கெடுத்துக்காத' means 'don't spoil your mind thinking', not 'don't set your heart on'; also 'ஒட்டிக்கொண்டிருந்த பாய்' should be 'ஒட்டிப் போட்டுக்கொண்டிருந்த பாய்' (mending a mat)",
+  "find": "ஒட்டிக்கொண்டிருந்த பாயிலிருந்து",
+  "replace": "ஒட்டிப் போட்டுக்கொண்டிருந்த பாயிலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'Do not set your heart on its sinking' mistranslated",
+  "find": "அது மூழ்கிப்போகணும்னு நினைச்சு உன் மனசைக் கெடுத்துக்காத, குழந்தை",
+  "replace": "அது மூழ்கிப்போகணும்னு உன் மனசை வைச்சுக்காத, குழந்தை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'with the hiss and the click at the back of the throat' — 'உள்ளே ஊதலும் தொண்டையின் பின்புறத்தில் சொடக்கும் இருந்தன' is awkward; 'உள்ளே' should be 'அதில்'",
+  "find": "உள்ளே ஊதலும் தொண்டையின் பின்புறத்தில் சொடக்கும் இருந்தன",
+  "replace": "அதில் ஊதல் ஒலியும் தொண்டையின் பின்புறத்தில் சொடக்கும் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'Somebody had already found the stitched tunic' — 'யாரோ தைத்த அங்கியை ஏற்கனவே எடுத்து வந்திருந்தார்கள்' adds 'brought' and changes singular to plural; should be 'எடுத்திருந்தார்கள்'",
+  "find": "யாரோ தைத்த அங்கியை ஏற்கனவே எடுத்து வந்திருந்தார்கள்",
+  "replace": "யாரோ தைத்த அங்கியை ஏற்கனவே எடுத்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'He stopped in the middle of a word' — 'ஒரு வார்த்தையின் நடுவே அவன் நின்றான்' means 'he stood in the middle of a word'; should be 'நிறுத்தினான்' (stopped speaking)",
+  "find": "ஒரு வார்த்தையின் நடுவே அவன் நின்றான்",
+  "replace": "ஒரு வார்த்தையின் நடுவே அவன் பேச்சை நிறுத்தினான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'He was on his knees, holding the back rail' — 'முழங்காலில் நின்று' means 'standing on his knees'; should be 'முழங்காலில் இருந்து'",
+  "find": "முழங்காலில் நின்று, பின்பக்கக் கம்பியைப் பிடித்துக்கொண்டான்",
+  "replace": "முழங்காலில் இருந்து, பின்பக்கக் கம்பியைப் பிடித்துக்கொண்டான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'fetch the hook' means go and get it; the Tamil adds 'to recover' which is not in the English and reads oddly",
+  "find": "கொக்கியை எடுத்துக்கிட்டு வந்து மீட்கிறதுதான் சரி",
+  "replace": "கொக்கியை எடுத்துக்கிட்டு வர்றதுதான் சரி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'The board' is the game board, which earlier pages call கோட்டம்; கோட்டு means a line",
+  "find": "கோட்டு அங்கே இருந்தது. பெட்டிக்குள் ஒரு சக்கரம்.",
+  "replace": "கோட்டம் அங்கே இருந்தது. பெட்டிக்குள் ஒரு சக்கரம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'trod on the board' — கோட்டை is a line; the board is கோட்டம்",
+  "find": "கோட்டைப் பாராமல் அதன் மேல் மிதித்தான்",
+  "replace": "கோட்டத்தைப் பாராமல் அதன் மேல் மிதித்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'the second post's patch of floor' — the Tamil is clumsy and repeats 'of'",
+  "find": "இரண்டாவது தூணின் தரைப் பகுதியின் மேலும் விளக்குமாற்றை ஓட்டினாள்",
+  "replace": "இரண்டாவது தூண் இருக்கும் தரைப் பகுதியின் மேலும் விளக்குமாற்றை ஓட்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 19,
+  "why": "'a brown-haired boy' — பழுப்பு முடி கொண்ட is not natural; and 'at her elbow' is 'அருகில்', not 'முழங்கைக்கு அருகில்'",
+  "find": "பழுப்பு முடி கொண்ட ஒரு சிறுவன் எப்போதும் அவள் முழங்கைக்கு அருகில் நின்று",
+  "replace": "பழுப்பு நிற முடியுள்ள ஒரு சிறுவன் எப்போதும் அவள் அருகில் நின்று",
+  "kept": false
+ }
+]

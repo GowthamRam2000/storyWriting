@@ -1,0 +1,282 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'never let her win' means he never allowed her to win, not 'he never won against her'",
+  "find": "அவன் ஒருமுறை கூட அவளை வெல்ல விட்டதில்லை",
+  "replace": "அவன் ஒருமுறை கூட அவளை வெல்ல விடவில்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'whoever had the fattest hank had won' — 'கொழுத்ததோ' is wrong form and 'நூல் சுருள்' should match 'நூல் சுருள்' used elsewhere",
+  "find": "யாருடைய நூல் சுருள் கொழுத்ததோ அவர் வெற்றி.",
+  "replace": "யாருடைய நூல் சுருள் கொழுத்ததோ அவரே வெற்றி.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'never have dreamed of not cheating' means they would never think of not cheating; the Tamil says the opposite",
+  "find": "ஏமாற்றாமல் இருக்க வேண்டும் என்று அவர்கள் கனவிலும் நினைத்ததில்லை.",
+  "replace": "ஏமாற்றாமல் இருக்கலாம் என்று அவர்கள் கனவிலும் நினைத்ததில்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English says he drank standing up, with the cow's rope wound round his fist; Tamil says he drank while standing and separately that the rope was wound round his hand, losing 'fist' and the connection",
+  "find": "நின்றுகொண்டே தண்ணீர் குடித்தான். பசுவின் கயிறு அவன் கையில் சுற்றியிருந்தது.",
+  "replace": "பசுவின் கயிறு அவன் முஷ்டியில் சுற்றியிருக்க, நின்றுகொண்டே தண்ணீர் குடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'they'd come over the hills to take it out of the villages' is future 'will come' in Tamil; should be past 'had come'",
+  "find": "அவர்கள் மலைகளைக் கடந்து வந்து கிராமங்களிலிருந்து பிடுங்கிக்கொள்ளப் போகிறார்கள்.",
+  "replace": "அவர்கள் மலைகளைக் கடந்து வந்து கிராமங்களிலிருந்து பிடுங்கிக்கொள்ள வந்துவிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'put your rice in the ground' means sowing paddy, not 'நெல்லை நடுவீர்கள்' (transplanting seedlings); and 'when you looked up' is 'திரும்பிப் பார்த்தால்' which is acceptable, but the sowing verb is wrong",
+  "find": "போய் நெல்லை நடுவீர்கள்.",
+  "replace": "போய் நெல்லை விதைப்பீர்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'she was just going to say' is 'சொல்லப் போனாள்' (past, 'she went to say'); should be 'சொல்லப் போகிறாள்'",
+  "find": "அவன் முன்னதாகவே தொடங்கிவிட்டான் என்று சொல்லப் போனாள்.",
+  "replace": "அவன் முன்னதாகவே தொடங்கிவிட்டான் என்று சொல்லப் போகிறாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'meeting somebody who was carrying it back' — the Tamil says they met those who had brought it, not those carrying it back",
+  "find": "கொண்டு வந்தவர்களை எதிரே சந்தித்தார்கள், அவர்கள் திரும்பக் கொண்டு போய்க்கொண்டிருந்தார்கள்.",
+  "replace": "திரும்பக் கொண்டு போய்க்கொண்டிருப்பவர்களை எதிரே சந்தித்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "spelling: ஏன்னா should be ஏனெனில்/ஏன்னா is colloquial; 'ஏன்னா' is spoken form, but 'ஏன்னா' used twice — leave? Actually 'ஏன்னா' is spoken Tamil, acceptable in dialogue but this is narration. Fix to 'ஏனென்றால்'",
+  "find": "ஏன்னா அங்கே சுவர்கள் கல்லால் ஆனவை",
+  "replace": "ஏனென்றால் அங்கே சுவர்கள் கல்லால் ஆனவை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "same spelling issue in narration",
+  "find": "ஏன்னா அவர் பணக்காரர்",
+  "replace": "ஏனென்றால் அவர் பணக்காரர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'the buyer's yard' — வீட்டுக்கு is house, not yard; and 'he had a gate' — the Tamil is fine but 'வாங்குபவரின்' is odd; keep. Fix 'வீட்டுக்கு' to 'முற்றத்துக்கு'",
+  "find": "வாங்குபவரின் வீட்டுக்குப் போக விரும்பியது",
+  "replace": "வாங்குபவரின் முற்றத்துக்குப் போக விரும்பியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'sitting in front of her door with her stick across her knees' — Tamil says sitting on a chair, and the stick is 'in her hand', not across her knees",
+  "find": "வாசலில் நாற்காலியில் அமர்ந்திருந்தாள். கையில் கைத்தடி குறுக்காக இருந்தது.",
+  "replace": "வாசலில் அமர்ந்திருந்தாள். முழங்கால்களின் மேல் கைத்தடி குறுக்காக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'the broken arm of the swift' — 'சுற்றும் கருவி' is a spinning device, not a swift (a yarn-winding tool); also 'கையைக் கையில்' is garbled",
+  "find": "உடைந்த சுற்றும் கருவியின் கையைக் கையில் வைத்திருந்தான்.",
+  "replace": "உடைந்த நூல் சுற்றும் கருவியின் கையைக் கையில் வைத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'The nearest of the posts had fallen across the sun' — 'அருகில் இருந்த கம்பங்களில் ஒன்று' is fine, but 'சூரியனுக்கு குறுக்கே' should be 'சூரியனுக்குக் குறுக்கே' (sandhi)",
+  "find": "அருகில் இருந்த கம்பங்களில் ஒன்று சூரியனுக்கு குறுக்கே விழுந்திருந்தது.",
+  "replace": "அருகில் இருந்த கம்பங்களில் ஒன்று சூரியனுக்குக் குறுக்கே விழுந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'he'll wait till he's got the rest of them sat down' — Tamil omits 'wait' and says 'after everyone sits down he'll leave', losing the waiting",
+  "find": "மத்தவங்க எல்லாம் உட்கார்ந்ததும் கிளம்பிடுவாராம்!",
+  "replace": "மத்தவங்க எல்லாம் உட்காரும் வரை காத்திருப்பாராம், அப்புறம் கிளம்பிடுவாராம்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I'll be on four hundred and twelve' means he will be the one who reaches the count of 412 (the winning number), not that he won a race at 412",
+  "find": "நான் நானூற்று பன்னிரண்டு போட்டியில் வென்றவனா இருப்பேன்.",
+  "replace": "நான்தான் நானூற்று பன்னிரண்டு எண்ணிக்கையை எட்டியவனா இருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'saying that you let me' — she would say she let him win, not that he won her",
+  "find": "நான் உன்னை வெல்ல விட்டேன் என்று சொல்லிக்கொண்டே திரிவே.",
+  "replace": "நீ என்னை வெல்ல விட்டே என்று சொல்லிக்கொண்டே திரிவே.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'He'd hitched up his cloth, and he was tucking the end in at the back' — the tucking is part of hitching up the cloth, not a separate act after it",
+  "find": "அவன் துணியை மடித்து இடுப்பில் சொருகிக்கொண்டிருந்தான். பின்பக்கம் முனையைச் செருகினான்.",
+  "replace": "அவன் துணியை மடித்து இடுப்பில் சொருகி, பின்பக்கம் முனையைச் செருகிக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'the wooden arm' — the wooden arm of the cot, not a piece of wood",
+  "find": "மரத்துண்டு அவள் விலாவில் குத்தியது.",
+  "replace": "கட்டிலின் மரக்கை அவள் விலாவில் குத்தியது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'All along the side of the road' means along one side of the road, not both sides",
+  "find": "சாலையின் இரு பக்கமும் மக்கள் நடந்துகொண்டிருந்தார்கள்.",
+  "replace": "சாலையின் ஓரமாக மக்கள் நடந்துகொண்டிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'a very old man in a basket' — the old man was being carried in a basket; the Tamil reads as if he was in a basket by himself",
+  "find": "ஒரு கூடையில் ஒரு மிக வயதான மனிதர்.",
+  "replace": "ஒரு கூடையில் சுமக்கப்பட்ட ஒரு மிக வயதான மனிதர்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'landing' is the riverbank/ghat, not a boat jetty; and 'வெச்சிட்டேன்' is not the right word for winning a race",
+  "find": "அவள் படகுத் துறையில் அந்த வேகத்தில் வந்து மோதியதில், விளிம்பைத் தாண்டி நேராகப் படகுக்குள் விழுந்தாள். மூட்டையோடு, பல கால்களின் மேல். \"நான் வெச்சிட்டேன்!\" என்று கத்தினாள் மாதவி. \"நான் வெச்சிட்டேன்! நான் வெச்சிட்டேன்!\"",
+  "replace": "அவள் கரையில் அந்த வேகத்தில் வந்து மோதியதில், விளிம்பைத் தாண்டி நேராகப் படகுக்குள் விழுந்தாள். மூட்டையோடு, பல கால்களின் மேல். \"நான் ஜெயிச்சிட்டேன்!\" என்று கத்தினாள் மாதவி. \"நான் ஜெயிச்சிட்டேன்! நான் ஜெயிச்சிட்டேன்!\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'shoved off' means pushed the boat away from the bank, not pushed with an oar",
+  "find": "என்று சொல்லி, துடுப்பால் தள்ளினார்.",
+  "replace": "என்று சொல்லி, படகைத் தள்ளிவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'little cousins' are cousins, not younger brothers and sisters",
+  "find": "சிறிய தம்பி தங்கைகள் எல்லா இடங்களிலும் இறுக்கமாக அமர்ந்திருந்தார்கள்.",
+  "replace": "சிறிய தம்பி தங்கை முறை உறவினர்கள் எல்லா இடங்களிலும் இறுக்கமாக அமர்ந்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'telling her beads' means reciting prayers on a rosary, not rolling beads",
+  "find": "வெள்ளை உடை அணிந்த ஒரு வயதான பெண்மணி மணிகளை உருட்டிக்கொண்டிருந்தாள்.",
+  "replace": "வெள்ளை உடை அணிந்த ஒரு வயதான பெண்மணி ஜெபமாலையை எண்ணிக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'bent double' means bent right over, not bent at the waist",
+  "find": "இடுப்பில் குனிந்து, முழங்கால்களைப் பிடித்துக்கொள்வான்.",
+  "replace": "இரட்டிப்பாகக் குனிந்து, முழங்கால்களைப் பிடித்துக்கொள்வான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'You let me' means you deliberately let me win",
+  "find": "நீ வேணும்னே என்னை வெல்ல விட்டே!",
+  "replace": "நீ வேணும்னே என்னை ஜெயிக்க விட்டே!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'let you win' is the opposite of the English; and 'getting better' is about running, not learning to run",
+  "find": "என் வாழ்க்கையில் ஒருபோதும் உன்னை வெல்ல விடலை! நீதான் நல்லா ஓடக் கத்துக்கிட்டே!",
+  "replace": "என் வாழ்க்கையில் ஒருபோதும் உன்னை ஜெயிக்க விடலை! நீதான் நாளுக்கு நாள் நல்லா ஓடுறே!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'I'm not having it' means I won't accept it, not 'it won't suit me'",
+  "find": "எனக்கு அது சரிப்பட்டு வராது!",
+  "replace": "அதை நான் ஒத்துக்க மாட்டேன்!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'leaning on the pole' is the ferryman's punting pole, not an oar",
+  "find": "படகுக்காரர் துடுப்பில் சாய்ந்திருந்தார்.",
+  "replace": "படகுக்காரர் கம்பில் சாய்ந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'on the other side' — the far bank — was left out",
+  "find": "மழைக்காலத்தில் அந்தப் பக்கத்தில் ஒரு ஆளைக்கூடப் பார்க்க முடியாது.",
+  "replace": "மழைக்காலத்தில் அக்கரையில் ஒரு ஆளைக்கூடப் பார்க்க முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'Nayan's father' is added; the English says 'his father'",
+  "find": "நயனின் அப்பா இரண்டு கம்பங்களும் ஒரு போர்வையும் வைத்து நாற்காலி செய்துகொண்டிருந்ததை மாதவி நினைத்தாள்.",
+  "replace": "அவன் அப்பா இரண்டு கம்பங்களும் ஒரு போர்வையும் வைத்து நாற்காலி செய்துகொண்டிருந்ததை மாதவி நினைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It was much too early for that' means the pink sky is too early for evening; the Tamil says there is too much time",
+  "find": "அதற்கு இன்னும் நேரம் மிக அதிகம்.",
+  "replace": "அதற்கு இன்னும் மிகவும் நேரமாகவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'with his back to all of it' — the Tamil fragment is unclear",
+  "find": "முதுகு அந்தப் பக்கம்.",
+  "replace": "எல்லாவற்றுக்கும் முதுகைக் காட்டி நின்றிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'I'm not falling for that' is an idiom; the Tamil is word-for-word and unnatural",
+  "find": "அந்த ஏமாத்தில் நான் விழமாட்டேன்!",
+  "replace": "அந்த ஏமாத்தை நான் நம்பமாட்டேன்!",
+  "kept": false
+ }
+]

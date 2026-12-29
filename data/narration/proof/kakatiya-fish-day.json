@@ -1,0 +1,266 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'என் கையை விட நீளமா' means 'longer than my arm', but the English says 'as long as my arm'",
+  "find": "என் கையை விட நீளமா இருந்தது!",
+  "replace": "என் கை அளவுக்கு நீளமா இருந்தது!",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'நம்ம ஊரார்' means 'our villagers' but the English says 'our hamlet' (one side of the village)",
+  "find": "நம்ம ஊரார் எல்லாரும் கிழக்குப் பக்கம்",
+  "replace": "நம்ம குடியிருப்பார் எல்லாரும் கிழக்குப் பக்கம்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'மேற்கு ஊரார்' means 'west villagers' but the English says 'the west hamlet'",
+  "find": "மேற்கு ஊரார் எல்லாரும் மேற்குப் பக்கம்",
+  "replace": "மேற்குக் குடியிருப்பார் எல்லாரும் மேற்குப் பக்கம்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'மறு பக்கத்துக்கு' drops 'belongs to' — the answer to the chant is 'belongs to the other side'",
+  "find": "\"மறு பக்கத்துக்கு!\" என்று நாங்கள் எல்லாரும் கத்தினோம்.",
+  "replace": "\"மறு பக்கத்துக்குச் சொந்தம்!\" என்று நாங்கள் எல்லாரும் கத்தினோம்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'தலையாட்டி' means a nodding person; a headband is 'தலைப்பட்டை'",
+  "find": "நீலத் தலையாட்டியில் செட்டண்ணா நின்றான்",
+  "replace": "நீலத் தலைப்பட்டையில் செட்டண்ணா நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'ஊர் முழுக்க' means the whole village; the English says the entire hamlet",
+  "find": "ஊர் முழுக்கச் சமையல் அவள் தான்.",
+  "replace": "குடியிருப்பு முழுக்கச் சமையல் அவள் தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: 'trap' here is the fish trap, பொறி; 'jab down your trap in the mud' is fine, but 'எண்பது பேர் தான் இருந்தாலும் இருந்தார்கள்' is awkward; keep meaning 'at least eighty'",
+  "find": "எண்பது பேர் தான் இருந்தாலும் இருந்தார்கள்",
+  "replace": "எண்பது பேர் ஆனாலும் இருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'I saw it go over' is the fish crossing the rope, not 'I saw it cross'",
+  "find": "நான் தாண்டிப் போவதைப் பார்த்தேன்",
+  "replace": "அது தாண்டிப் போவதைப் பார்த்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'That's west's!' means it belongs to the west side, not 'to the west'",
+  "find": "அது மேற்குக்குத்தான்!",
+  "replace": "அது மேற்குப் பக்கத்துக்குத்தான்!",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'boot-shaped one' is a fish shaped like a boot, not a slipper",
+  "find": "செருப்பு வடிவ மீனும்",
+  "replace": "பூட்ஸ் வடிவ மீனும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'It went on and on moving, there was such a lot of him' — 'அவ்வளவு பெரிய உடம்பு' adds 'big body'; should be 'அவன் அவ்வளவு பெரியவன்' / 'அவ்வளவு பெரிய உருவம்'",
+  "find": "அவ்வளவு பெரிய உடம்பு",
+  "replace": "அவ்வளவு பெரிய உருவம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'he took the top of the trap with him' — 'அவனே கொண்டு வந்துவிட்டான்' is fine; but 'மேல் பாகத்தையும்' should be 'மேல் பகுதியையும்'",
+  "find": "பொறியின் மேல் பாகத்தையும் அவனே கொண்டு வந்துவிட்டான்",
+  "replace": "பொறியின் மேல் பகுதியையும் அவனே கொண்டு வந்துவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'slapping me in the face with the wet end' means the wet tail end of the fish, not 'the wet side of his tail'",
+  "find": "அவன் தன் ஈரமான வால் பக்கத்தால் என் முகத்தில் அடித்துக்கொண்டிருந்தான்.",
+  "replace": "அவன் தன் ஈரமான வால் நுனியால் என் முகத்தில் அடித்துக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'we went over, and over again' means they rolled over repeatedly, not 'we rolled again and again' — but 'புரண்டோம்' is fine; the real slip is 'I had my teeth in him' rendered as 'I had bitten him' (past perfect) instead of holding him with teeth in him",
+  "find": "ஒரு கட்டத்தில் அவனைப் பல்லால் கடித்திருந்தேன்.",
+  "replace": "ஒரு கட்டத்தில் அவனைப் பல்லால் கவ்வியிருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "added words: 'நல்ல பிள்ளை என்று' is not in the English; the English is simply 'that's nice of him'",
+  "find": "அவன் இப்படிச் செய்கிறானே என்று நினைத்தேன், நல்ல பிள்ளை என்று.",
+  "replace": "அவன் இப்படிச் செய்கிறானே என்று நினைத்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'It was on the wrong side of me' means the rope was on the side away from him (the wrong side for him), not 'on my wrong side'",
+  "find": "அது என் தவறான பக்கத்தில் இருந்தது.",
+  "replace": "அது எனக்கு எதிர்ப் பக்கத்தில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'what goes over the rope' is a question about the thing, not 'for whom'",
+  "find": "கயிற்றைத் தாண்டிப் போகிறது யாருக்கு?",
+  "replace": "கயிற்றைத் தாண்டிப் போகிறது எது?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'the funniest thing' mistranslated as 'most laughable/ridiculous'",
+  "find": "இதுவரை கேட்டதிலேயே மிகச் சிரிப்பான விஷயம் என்று நினைத்தார்கள்",
+  "replace": "இதுவரை கேட்டதிலேயே மிகவும் சிரிப்பு வரும் விஷயம் என்று நினைத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'felt funny' means strange/odd, not 'different'",
+  "find": "கால்கள் வித்தியாசமாக உணர்ந்தன",
+  "replace": "கால்கள் வினோதமாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'got to the rope' means she reached the rope, not the rope's place",
+  "find": "கயிற்று இடத்துக்கு வந்தாள்.",
+  "replace": "கயிறு இருக்கும் இடத்துக்கு வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'couldn't be bothered with them' means she didn't care about them, not that she disliked them",
+  "find": "அவளுக்கு அவங்களைப் பிடிக்காது என்று தான் நினைத்திருந்தேன்.",
+  "replace": "அவளுக்கு அவங்களைப் பற்றிக் கவலையில்லை என்று தான் நினைத்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'two whole hamlets' is two settlements, not two towns; and 'looking past me' is not 'looking at my side'",
+  "find": "இரு ஊரும் சேர்ந்து, யாரும் ஒரு வார்த்தை சொல்லவில்லை.",
+  "replace": "இரு குடியிருப்பும் சேர்ந்து, யாரும் ஒரு வார்த்தை சொல்லவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'looking past me' means looking beyond me, not looking towards my side",
+  "find": "அவள் என் பக்கமாகப் பார்த்து, என்னைத் தாண்டி பொக்காட்டைப் பார்த்தாள்.",
+  "replace": "அவள் என்னைத் தாண்டி பொக்காட்டைப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'fell over the rope' is falling across the rope, not jumping over it",
+  "find": "கயிற்றைத் தாண்டி விழுந்தாள்",
+  "replace": "கயிற்றின் மேல் விழுந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: the east man shouted 'Over the rope!' meaning she belongs over the rope, not that she jumped it",
+  "find": "\"கயிற்றைத் தாண்டிட்டா!\" என்று கத்தினார்",
+  "replace": "\"கயிற்றுக்கு அந்தப் பக்கம்!\" என்று கத்தினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: the east side waited for the west to say 'Give her back'",
+  "find": "கிழக்குப் பக்கம், \"அவளைத் திரும்பக் கொடுங்கள்\" என்று மேற்குப் பக்கம் சொல்லும் வரைக்கும் காத்திருந்தது",
+  "replace": "மேற்குப் பக்கம், \"அவளைத் திரும்பக் கொடுங்கள்\" என்று சொல்லும் வரைக்கும் கிழக்குப் பக்கம் காத்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'lit her' means lit her up like a lamp, not lifted her",
+  "find": "யாரோ அவளை ஏற்றிவிட்டது போல சிரித்தாள்!",
+  "replace": "யாரோ அவளை விளக்கேற்றியது போல சிரித்தாள்!",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'banged on the ground' is with a stick, but English does not say a stick; the added 'குச்சியால்' is an addition",
+  "find": "தரையில் குச்சியால் தட்டினார்",
+  "replace": "தரையில் தட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'their fish' means the fish they were catching, not 'gold fish'",
+  "find": "எல்லாரும் தங்க மீனில் மிகவும் கவனமாக இருந்தார்கள்",
+  "replace": "எல்லாரும் தங்கள் மீனில் மிகவும் கவனமாக இருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'I'll wait for the pan' means wait until the pan is done, not 'wait up to the pan'",
+  "find": "பாத்திரம் வரைக்கும் காத்திருக்கிறேன்",
+  "replace": "பாத்திரம் முடியும் வரைக்கும் காத்திருக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'our side' should match the story's word 'குடியிருப்பு'",
+  "find": "எங்க பக்கத்தைப் பார்த்தாள்",
+  "replace": "எங்க குடியிருப்பைப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'the biggest fish that anyone ever caught' — the Tamil says 'bigger than anyone caught', and 'rolled the wrong way' is misread as 'rolled on the wrong side'",
+  "find": "அந்தத் தொட்டியில் யாரும் பிடித்திராத அளவுக்குப் பெரிய மீன். ஆனால் தவறான பக்கம் புரண்டேன்.",
+  "replace": "அந்தத் தொட்டியில் யாரும் இதுவரை பிடித்திராத அளவுக்குப் பெரிய மீன். ஆனால் தவறான பக்கம் புரண்டு விழுந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'shout at people' is 'மக்களைக் கத்துவது' which is not Tamil; should be 'மக்களைப் பார்த்துக் கத்துவது'",
+  "find": "மக்களைக் கத்துவதற்கு மட்டும் போகிறவங்க",
+  "replace": "மக்களைப் பார்த்துக் கத்துவதற்கு மட்டும் போகிறவங்க",
+  "kept": true
+ }
+]

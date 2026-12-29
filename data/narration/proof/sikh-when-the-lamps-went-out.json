@@ -1,0 +1,162 @@
+[
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong person: English says 'You may think you have', i.e. the reader may think so; Tamil says 'we may think we have'",
+  "find": "இருந்திருக்கிறோம் என்று நினைக்கலாம்",
+  "replace": "இருந்திருக்கிறோம் என்று நீங்கள் நினைக்கலாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong word: 'காட்டேரி' means a demon, not a gully",
+  "find": "காட்டேரி வழியா வெளியே வரலாம்",
+  "replace": "குழி வழியா வெளியே வரலாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'warm' is not 'burning hot'",
+  "find": "பெரியதும் சூடானதுமான ஒன்று",
+  "replace": "பெரியதும் வெதுவெதுப்பானதுமான ஒன்று",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'உட்கார்ந்திருந்தாள்' (sat) for 'scrambled up'",
+  "find": "அவள் எழுந்து உட்கார்ந்திருந்தாள்",
+  "replace": "அவள் எழுந்து நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'மீசை போன்ற உதட்டை' (moustache-like lip) for 'whiskery chin'",
+  "find": "கடினமான, மீசை போன்ற உதட்டைக் கண்டுபிடித்தாள்",
+  "replace": "கடினமான, முடி போன்ற தாடையைக் கண்டுபிடித்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'அவ சின்னப் பொண்ணா இருந்தப்ப' (when she was a little girl) for 'when she was young'",
+  "find": "அவ சின்னப் பொண்ணா இருந்தப்ப",
+  "replace": "அவ இளமையா இருந்தப்ப",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: the air comes on the left side of your face, not 'a wind blew'",
+  "find": "பிறகு ஒரு காற்று வீசினாள், இடது பக்கம் முகத்தில்.",
+  "replace": "பிறகு இடது பக்கம் முகத்தில் ஒரு காற்று வந்து பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "added 'in water'; the English only says they waded through something",
+  "find": "ஏதோ ஒன்றில் தண்ணீரில் நடந்தார்கள்.",
+  "replace": "ஏதோ ஒன்றில் நடந்து கடந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: the horse ran away with him, not 'carried him off'",
+  "find": "குதிரை அவரைத் தூக்கிக்கொண்டு ஓடியது.",
+  "replace": "குதிரை அவரைத் தூக்கிக்கொண்டு ஓடிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: he was married by mistake to the wrong end of the procession",
+  "find": "தவறுதலாக, ஊர்வலத்தின் தவறான முனையில் அவருக்குக் கல்யாணம் ஆகிவிட்டது.",
+  "replace": "தவறுதலாக, ஊர்வலத்தின் தவறான முனையில் இருந்தவருக்கு அவருக்குக் கல்யாணம் ஆகிவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "the man whose grandfather had told him — the Tamil says 'the one who told the grandfather's story'",
+  "find": "தாத்தா சொன்ன கதை சொன்னவன்",
+  "replace": "தாத்தாவிடம் இதைக் கேட்டவன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a ledge as wide as a pony' — குதிரைக்குட்டி is a foal, not a pony",
+  "find": "அது ஒரு குதிரைக்குட்டியின் அகலம்",
+  "replace": "அது ஒரு குதிரையின் அகலம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'looked at it for quite a while' — நேரம் எடுத்துப் பார்த்துக்கொண்டிருந்தாள் is not natural Tamil",
+  "find": "அதை நேரம் எடுத்துப் பார்த்துக்கொண்டிருந்தாள்",
+  "replace": "அதை நல்ல நேரம் பார்த்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'gully' was earlier fixed as குழி; காட்டேரி is wrong and inconsistent",
+  "find": "காட்டேரியின் பக்கத்தில் இருந்த ஒரு வெடிப்பிலிருந்து",
+  "replace": "குழியின் பக்கத்தில் இருந்த ஒரு வெடிப்பிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'walked into a tree' — இடித்து நடந்தாள் is not how Tamil says it",
+  "find": "ஒரு மரத்தின் மேல் இடித்து நடந்தாள்",
+  "replace": "ஒரு மரத்தில் மோதி நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'the only green one for ten kos' — the Tamil says 'within ten kos', losing 'only'",
+  "find": "பத்து கோஸ் தூரத்துக்குள் அதுதான் ஒரே பசுமையான வயல்",
+  "replace": "பத்து கோஸ் தூரத்துக்கு அதுதான் ஒரே பசுமையான வயல்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'she was never to do another day's work' — the Tamil reads as a command, not a statement about her",
+  "find": "அவள் உயிரோடு இருக்கும் வரை இனி ஒரு நாளும் வேலை செய்யக்கூடாது",
+  "replace": "அவள் உயிரோடு இருக்கும் வரை இனி ஒரு நாளும் வேலை செய்யவேண்டியதில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'legs a bit apart' is not 'கால்களைச் சற்று அகற்றி'",
+  "find": "அவள் கால்களைச் சற்று அகற்றி நின்றாள்",
+  "replace": "அவள் கால்களைச் சற்று விரித்து நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "English word 'pink' left in Tamil letters",
+  "find": "பிங்க் நிற மூக்கிலும்",
+  "replace": "சிவந்த மூக்கிலும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'pointing down the tunnel' means ears were directed into the tunnel, not stretched toward it",
+  "find": "காதுகள் சுரங்கப்பாதையை நோக்கி நீட்டியிருந்தன",
+  "replace": "காதுகள் சுரங்கப்பாதைக்குள் நோக்கி இருந்தன",
+  "kept": true
+ }
+]

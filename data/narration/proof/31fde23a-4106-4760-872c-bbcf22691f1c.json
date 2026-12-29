@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'cousin' is not 'தங்கை' (younger sister); use a word for cousin",
+  "find": "புன்னையும் அவள் தங்கையும்",
+  "replace": "புன்னையும் அவள் ஒன்றுவிட்ட சகோதரியும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the English says each sent the other one message, and neither message was nice; the Tamil says 'one sent the other a message' and 'both messages'",
+  "find": "ஒருவர் மற்றவருக்கு ஒரு செய்தி அனுப்பியிருந்தார், இரண்டு செய்திகளுமே நல்ல செய்திகள் இல்லை.",
+  "replace": "இருவருமே ஒருவருக்கொருவர் ஒரு செய்தி அனுப்பியிருந்தார்கள், இரண்டு செய்திகளுமே நல்ல செய்திகள் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the shed is where the bead-makers keep their fire; 'நெருப்பு வைத்திருக்கும்' reads as 'who have set a fire'",
+  "find": "மணி செய்பவர்கள் நெருப்பு வைத்திருக்கும் திறந்த கொட்டகையில்",
+  "replace": "மணி செய்பவர்கள் நெருப்பு மூட்டும் திறந்த கொட்டகையில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'பெறும்' is wrong; the necklace is worth forty cows",
+  "find": "இதுக்கு நாற்பது மாடு பெறும்.",
+  "replace": "இதன் மதிப்பு நாற்பது மாடு.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'கெடைச்சிருக்கு' is not the right word for a promise given before",
+  "find": "உன் வாக்கு எனக்கு முன்னாடியே கெடைச்சிருக்கு,",
+  "replace": "உன் வாக்கை நான் முன்னாடியே கேட்டிருக்கேன்,",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "the English says he picked the necklace up and was shaking it; the Tamil says he was shaking it while holding it",
+  "find": "அவன் அதை எடுத்துக் குலுக்கிக்கொண்டிருந்தான்.",
+  "replace": "அவன் அதை எடுத்து, குலுக்கிக்கொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "glass goes soft and sticks together; 'ஒட்டிக்கும்' alone is unclear",
+  "find": "கண்ணாடி கரைஞ்சு ஒட்டிக்கும்.",
+  "replace": "கண்ணாடி கரைஞ்சு ஒட்டிக்கொள்ளும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'caught it' is simply பிடித்தாள்; 'பிடித்துப் பிடித்துப் பழக்கப்பட்டவள்' adds a repeated catching and a habit not in the English",
+  "find": "அந்தத் தரையில் விழப்போகும் பொருட்களை வாழ்நாள் முழுவதும் பிடித்துப் பிடித்துப் பழக்கப்பட்டவள்.",
+  "replace": "அந்தத் தரையில் விழப்போகும் பொருட்களை வாழ்நாள் முழுவதும் பிடித்துக்கொண்டே இருப்பவள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'go off like green bamboo' is about the stones bursting, not a big noise; 'பெரிய சத்தத்தோடு' is added",
+  "find": "பச்சை மூங்கில் போல அது வெடிக்கும்—பெரிய சத்தத்தோடு வெடிக்கும், எல்லாமே.",
+  "replace": "பச்சை மூங்கில் போல அது வெடிக்கும்—எல்லாமே வெடிக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'She wasn't being brave' is about her not being brave, not about her not acting bravely",
+  "find": "அவள் தைரியமாக நடந்துகொள்ளவில்லை.",
+  "replace": "அவள் தைரியமாகப் பேசவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'She just couldn't see what else there was to say about it' means she could see no other answer to give, not that she did not understand",
+  "find": "இதைப் பற்றிச் சொல்ல வேறு என்ன இருக்கிறது என்று அவளுக்குப் புரியவில்லை, அவ்வளவுதான்.",
+  "replace": "இதைப் பற்றி வேறு என்ன சொல்வது என்று அவளுக்குத் தெரியவில்லை, அவ்வளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'You're making a draught' is about the wind blowing on the fire, not about standing",
+  "find": "காத்து அடிக்கிற மாதிரி நிக்கிறீங்க.",
+  "replace": "காத்து அடிக்க வைக்கிறீங்க.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "English 'put on a stick' means adding firewood to the fire; 'போட்டாள்' alone is unclear, and 'விறகை' should be 'விறகை' consistently — the verb needs 'நெருப்பில்'",
+  "find": "புன்னை ஒரு விறகைப் போட்டாள்.",
+  "replace": "புன்னை நெருப்பில் ஒரு விறகைப் போட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "same phrase, second occurrence",
+  "find": "சிறிது நேரம் கழித்து இன்னொன்றைப் போட்டாள்.",
+  "replace": "சிறிது நேரம் கழித்து இன்னொன்றை நெருப்பில் போட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "same phrase, third occurrence",
+  "find": "புன்னை ஒரு விறகைப் போட்டாள்.",
+  "replace": "புன்னை நெருப்பில் ஒரு விறகைப் போட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'I never wished it to be him' means he did not want it to be him; 'நினைக்கவே இல்லை' says he never thought it was him",
+  "find": "அவனா இருக்கும்னு நான் நினைக்கவே இல்லை,",
+  "replace": "அவனா இருக்கணும்னு நான் விரும்பவே இல்லை,",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'hadn't liked to say' means he did not want to say it, not that he was unwilling to speak at all",
+  "find": "அவன் அதைச் சொல்ல விரும்பவில்லை என்றும்",
+  "replace": "அவன் அதைச் சொல்லத் தயங்கினான் என்றும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'held it out a bit further than she needed' — the Tamil says she spread it out, and the sentence is broken off from the previous one",
+  "find": "தேவையானதை விடக் கொஞ்சம் அதிகமாகவே அதை விரித்திருந்தாள்.",
+  "replace": "தேவையானதை விடக் கொஞ்சம் அதிகமாகவே அதை நீட்டிப் பிடித்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the stones were coming up to where they changed' — the stones are heating up to the point where they change colour",
+  "find": "கற்கள் மாறும் நிலைக்கு வந்துகொண்டிருந்தன.",
+  "replace": "கற்கள் நிறம் மாறும் அளவுக்குச் சூடாகிக்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'got hold of something to hang on to' — he did not search for it; he simply caught hold of something",
+  "find": "பெருந்துறை பிடித்துக்கொள்ள ஏதாவது ஒன்றைத் தேடிப் பிடித்திருந்தான்.",
+  "replace": "பெருந்துறை பிடித்துக்கொள்ள ஏதாவது ஒன்றைப் பிடித்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'groaned' is a low sound of distress, not longing",
+  "find": "ஒன்றாக ஏங்கி முனகினார்கள்.",
+  "replace": "ஒன்றாக முனகினார்கள்.",
+  "kept": true
+ }
+]

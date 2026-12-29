@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "the idiom 'the skin off her rice' means even the husk of her rice; 'அரிசியில் தோல்' is not natural Tamil",
+  "find": "அவள் அரிசியில் தோலைக் கூட அவர்களுக்குக் கொடுக்க மாட்டாள்",
+  "replace": "அவள் அரிசியின் உமியைக் கூட அவர்களுக்குக் கொடுக்க மாட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "Kesava is on the other side of the wall, not on top of it",
+  "find": "என்றான் கேசவா, சுவர்மேல் இருந்து",
+  "replace": "என்றான் கேசவா, சுவருக்கு அந்தப் பக்கம் இருந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'looked over the wall' means she looked across the wall, not from on top of it",
+  "find": "அதனால் ஆடு வளர்க்கிற அம்மா சுவர்மேல் இருந்து பார்த்தாள்.",
+  "replace": "அதனால் ஆடு வளர்க்கிற அம்மா சுவருக்கு அந்தப் பக்கம் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'warm' is not 'burning hot'",
+  "find": "அது சூடாக இருந்தது",
+  "replace": "அது குளிர் காய்ந்ததாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'sit up' means sit upright, not just sit",
+  "find": "அதில் உட்கார்ந்துதான் இருக்க முடியும்.",
+  "replace": "அதில் நிமிர்ந்து உட்கார்ந்துதான் இருக்க முடியும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'come out to the wall' means come out as far as the wall, not outside it",
+  "find": "சுவருக்கு வெளியே வருவாள்",
+  "replace": "சுவருக்கு வருவாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong word: 'கம்பி' means wire, not stick",
+  "find": "அலுவலகத்திலிருந்து ஒரு கம்பி பிடித்த ஆள் வருவான்",
+  "replace": "அலுவலகத்திலிருந்து ஒரு தடி பிடித்த ஆள் வருவான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "number agreement: two oxen needs plural",
+  "find": "எங்களுக்கு இரண்டு மாடு இருந்தது",
+  "replace": "எங்களுக்கு இரண்டு மாடுகள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "English name left in Tamil letters; the nickname should be translated",
+  "find": "துக்கின்னு போடு",
+  "replace": "துக்கி என்று போடு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'I've got it here' means the measuring man has the line/measure here, not 'that's how it is with me'",
+  "find": "என்கிட்டே அப்படித்தான் இருக்கு",
+  "replace": "அது என்கிட்டே இங்கே இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'clonk' is the sound of the spade hitting the stone, not 'கலீர்' (a ringing sound)",
+  "find": "மண்வெட்டி கலீர் என்று பட்டது",
+  "replace": "மண்வெட்டி கலீர் என்று கல்லில் பட்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'the line goes' — 'போகணும்' is a command; the line runs there",
+  "find": "கோடு அங்கேதான் போகணும்",
+  "replace": "கோடு அங்கேதான் போகும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'looking at it' — the cow was looking at the grass/line, not at the stone; and 'he thought...' is left incomplete",
+  "find": "அதைப் பார்த்துக்கொண்டே இருந்தது",
+  "replace": "அந்தப் பக்கத்தைப் பார்த்துக்கொண்டே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'he thought...' — the husband thought the line was in the right place; the Tamil leaves it hanging",
+  "find": "அவரும் நினைச்சார்... அவர்களைக் கத்தினார்",
+  "replace": "அவரும் அதுதான் சரியான கோடுன்னு நினைச்சார்... அவர்களைக் கத்தினார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'I moved it forty years' means she kept moving it for forty years; 'நகர்த்திக்கொண்டிருந்தேன்' is fine but 'நாற்பது வருஷமா' should read 'நாற்பது வருஷமாக'",
+  "find": "நான் அதை நாற்பது வருஷமா நகர்த்திக்கொண்டிருந்தேன்",
+  "replace": "நான் அதை நாற்பது வருஷமாக நகர்த்திக்கொண்டே இருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'over the wall' means from beyond the wall, not standing on top of it",
+  "find": "எல்லோரும் சுவர்மேல் இருந்து பழைய நாகவ்வேயையே பார்த்துக்கொண்டிருந்தார்கள்",
+  "replace": "எல்லோரும் சுவருக்கு அந்தப் பக்கம் இருந்த பழைய நாகவ்வேயையே பார்த்துக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'kept your place' means reserved her spot, not kept it there",
+  "find": "கிணத்துல உங்க இடத்தை நான் வச்சிருந்தேன்",
+  "replace": "கிணத்துல உங்க இடத்தை நான் ஒதுக்கி வச்சிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'I called them what I called them' is about the names she called them, not about saying a name",
+  "find": "அவங்களை நான் என்ன பேரு சொன்னேனோ அதான் சொன்னேன்",
+  "replace": "அவங்களை நான் என்ன பேரு கூப்பிட்டேனோ அதான் கூப்பிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'If they'd be so good' is a polite request, not 'if they wish'",
+  "find": "அவங்க இஷ்டப்பட்டா.",
+  "replace": "அவங்க கருணை காட்டினா.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'kept looking round at everybody' is not 'looked all around'; she kept glancing at everyone",
+  "find": "எல்லோரையும் சுற்றிப் பார்த்துக்கொண்டே இருந்தாள்",
+  "replace": "எல்லோரையும் ஒவ்வொருத்தராகப் பார்த்துக்கொண்டே இருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'bird's foot' is the mark, not 'the mark of the bird's foot'",
+  "find": "பறவையின் கால் குறி உள்ள பச்சைக் கல்",
+  "replace": "பறவையின் கால் அடையாளம் உள்ள பச்சைக் கல்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: 'where it came from' means the place it was taken from, not 'where it was first'",
+  "find": "அது முதலில் இருந்த இடத்தில்",
+  "replace": "அது எடுத்து வந்த இடத்தில்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "wrong meaning: 'shouts over' means shouts across the wall, not from on top of the wall",
+  "find": "சுவர்மேல் இருந்து கத்துவான்",
+  "replace": "சுவருக்கு அந்தப் பக்கம் இருந்து கத்துவான்",
+  "kept": true
+ }
+]

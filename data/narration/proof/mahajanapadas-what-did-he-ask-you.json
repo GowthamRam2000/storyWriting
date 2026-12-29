@@ -1,0 +1,50 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'his poor bald head' is not 'பாவம் பார்த்த' (which means 'sinful'); it means a pitiable bald head",
+  "find": "தன் பாவம் பார்த்த மொட்டைத் தலையோடு",
+  "replace": "தன் பரிதாபமான மொட்டைத் தலையோடு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'You'd see the shaved head bend down' is a passive observation; the Tamil says 'make the shaved head bend', which is wrong meaning",
+  "find": "மொட்டைத் தலையைக் குனியச் செய்வதைப் பார்ப்பீர்கள்",
+  "replace": "மொட்டைத் தலை குனிவதைப் பார்ப்பீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'that he'd be so careful not to tell you' — the Tamil turns it into a question ('why would he be so careful'), changing the meaning",
+  "find": "அதை உன்னிடம் சொல்லாமல் இருக்க அவன் இவ்வளவு கவனமாக இருப்பானே.",
+  "replace": "அதை உன்னிடம் சொல்லாமல் இருக்க அவன் எவ்வளவு கவனமாக இருப்பான் என்று.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'asked Nandiya if it was true that he was poor' — the Tamil repeats 'உண்மையா' awkwardly and drops 'that he was poor'",
+  "find": "அவன் ஏழையா என்று உண்மையா என்று கேட்டான்",
+  "replace": "அவன் ஏழை என்பது உண்மையா என்று கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'whether it was so that he'd fainted' is a yes/no question, not 'did he faint once'",
+  "find": "கொஞ்சம் ரத்தத்தைப் பார்த்ததும் ஒருமுறை மயங்கி விழுந்தது உண்மையா என்று கேட்டிருந்தார்கள்",
+  "replace": "கொஞ்சம் ரத்தத்தைப் பார்த்ததும் ஒருமுறை மயங்கி விழுந்தானா என்று கேட்டிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong person: 'I will wait' instead of 'he would wait'",
+  "find": "காத்திருப்போம்",
+  "replace": "காத்திருப்பான்",
+  "kept": true
+ }
+]

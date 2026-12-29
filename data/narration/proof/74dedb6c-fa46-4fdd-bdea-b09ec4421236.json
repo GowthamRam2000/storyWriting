@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'ஒரு கரையிலிருந்து மறு கரைக்குக் கூப்பிட முடியாது' is not natural; the English means you cannot shout across it",
+  "find": "ஒரு கரையிலிருந்து மறு கரைக்குக் கூப்பிட முடியாது",
+  "replace": "ஒரு கரையிலிருந்து மறு கரைக்குக் கூப்பிட்டால் கேட்காது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'கல் வாயிலால்' is a misspelling; the word is வாய்க்கால்",
+  "find": "ஒரே கல் வாயிலால்",
+  "replace": "ஒரே கல் வாய்க்காலால்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'அதன் அடிப்பாதி உயரமும்' is not Tamil; the English is 'half of its foot'",
+  "find": "அதன் அடிப்பாதி உயரமும்",
+  "replace": "அதன் அடிப்பகுதியில் பாதியும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'ஊசி அளவுக்குக் கூட பெரிதில்லாத' is clumsy; the English is 'no bigger than a pin'",
+  "find": "ஊசி அளவுக்குக் கூட பெரிதில்லாத ஒரு ஓட்டை",
+  "replace": "ஊசியை விடப் பெரியதில்லாத ஒரு ஓட்டை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'சாலையில் உறிஞ்சியிருந்தது' is wrong; the water soaked into the road",
+  "find": "சாலையில் உறிஞ்சியிருந்தது",
+  "replace": "சாலையில் இறங்கியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'திரும்ப வைக்கிற அளவுக்குக் கூட அவனுக்கு நாணம் இல்லை' is not natural; the English is 'not even had the decency to put it down again'",
+  "find": "திரும்ப வைக்கிற அளவுக்குக் கூட அவனுக்கு நாணம் இல்லை",
+  "replace": "திரும்பக் கீழே வைக்கவும் அவனுக்கு வெட்கமில்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'கிணற்றின் மீது சாய்த்து' is wrong; the staves were stood up against the well",
+  "find": "கிணற்றின் மீது சாய்த்து வைக்கப்பட்டன",
+  "replace": "கிணற்றின் பக்கத்தில் சாய்த்து நிற்கவைக்கப்பட்டன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'without a bowl' — the English says 'without a watch' (a clock); 'bowl' is a misreading, and 'பாத்திரம்' makes no sense here",
+  "find": "பாத்திரம் இல்லாமலே நேரம் அறிய அதுதான் உதவியது",
+  "replace": "கடிகாரம் இல்லாமலே நேரம் அறிய அதுதான் உதவியது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'it goes outwards, in a ring' — the Tamil says the quiet spreads, but the English is the croaking stopping in a ring",
+  "find": "அவர் இருக்கும் இடத்திலிருந்து வட்டமாக வெளிப்புறமாக அது பரவும்",
+  "replace": "அவர் இருக்கும் இடத்திலிருந்து வட்டமாக வெளிப்புறமாக அமைதி பரவும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'knocked out the peg' — உதறிவிட்டிருந்தார் means shook off; he knocked the peg out",
+  "find": "அவர் ஆப்பை உதறிவிட்டிருந்தார்",
+  "replace": "அவர் ஆப்பை அடித்துத் தள்ளிவிட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'my rice hasn't been glad of it' means his rice has been glad of the water; the Tamil says the opposite",
+  "find": "என் நெல்லு அதைக் கண்டு சந்தோஷப்பட்டதில்லைன்னு நான் சொல்ல மாட்டேன்",
+  "replace": "என் நெல்லு அதைக் கண்டு சந்தோஷப்படவில்லைன்னு நான் சொல்ல மாட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong tense: 'I'll sit up' is future, not past",
+  "find": "இன்று இரவு நானே அவரோடு விழித்திருக்கிறேன் என்று நினைத்தேன்",
+  "replace": "இன்று இரவு நானே அவரோடு விழித்திருப்பேன் என்று நினைத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'he was to have gone' — the going was to happen, not a past obligation",
+  "find": "கடைசிப் பாத்திரம் மூழ்கியதும் அவர்களுடன் போயிருக்க வேண்டும்",
+  "replace": "கடைசிப் பாத்திரம் மூழ்கியதும் அவர்களுடன் போயிருக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'he'd heard it' — he heard the sound, not 'came because he heard'",
+  "find": "சத்தம் கேட்டு அவர் வந்திருந்தார்",
+  "replace": "அவர் அதைக் கேட்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'He had his arms over his head' — arms raised, not tied",
+  "find": "அவர் கைகளைத் தலைக்கு மேல் கட்டியிருந்தார்",
+  "replace": "அவர் கைகளைத் தலைக்கு மேல் உயர்த்தியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'seeing to the gate' means checking it, not 'I'll go and see'",
+  "find": "கதவைப் பார்த்துவிட்டு வருகிறேன் என்றார்",
+  "replace": "கதவைப் பார்த்துக்கொண்டிருந்தேன் என்றார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'He was telling me not to' — he was signalling, not speaking",
+  "find": "சொல்லாதே என்று சொன்னார்",
+  "replace": "சொல்லாதே என்று சைகை காட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'You ought to have the next one' — the next turn should be his",
+  "find": "அடுத்த முறை உனக்குத்தான் இருக்கணும்",
+  "replace": "அடுத்த முறை உனக்குத்தான் வரணும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'take hold of his arm' — hold, not pull",
+  "find": "அவர் கையைப் பிடித்து இழுக்க வேண்டியிருந்தது",
+  "replace": "அவர் கையைப் பிடிக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He asked them who it was' means he asked who would get the gate, not 'who are you giving it to'",
+  "find": "அது யாருக்குக் கொடுக்கிறீர்கள் என்று கேட்டார்.",
+  "replace": "அதை யாருக்குக் கொடுக்கப் போகிறீர்கள் என்று கேட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'They don't stop any longer when I come' — the Tamil says they do not stop now, losing 'any longer'",
+  "find": "நான் வந்தால் இப்போது அவை நிற்கவில்லை.",
+  "replace": "நான் வந்தால் இப்போது அவை நிற்பதே இல்லை.",
+  "kept": true
+ }
+]

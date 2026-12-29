@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'sorry' is 'வருத்தம்', not 'பெருந்தன்மை' (generosity); the English says people thought it was wonderful of him, which is a separate sentence",
+  "find": "மக்கள் அதை அவரது பெருந்தன்மை என்றார்கள்.",
+  "replace": "மக்கள் அதை அவரது பெருந்தன்மை என்று பாராட்டினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'a leg on him like a hammer handle' is one leg, not 'a leg in the leg'; also the subject of waking is the peacock, not 'they'",
+  "find": "மயிலுக்குக் காலில் சுத்தியல் கைப்பிடி போன்ற ஒரு கால் இருக்கும். பின்பக்கம் ஆள்விரல் நீளத்துக்கு ஒரு கூர்வால் இருக்கும். இதை யாரோ தட்டியதால் இரண்டு முறை எழுப்பிவிட்டிருந்தார்கள்.",
+  "replace": "மயிலுக்குச் சுத்தியல் கைப்பிடி போன்ற ஒரு கால் இருக்கும். அதன் பின்பக்கம் ஆள்விரல் நீளத்துக்கு ஒரு கூர்வால் இருக்கும். இதை யாரோ தட்டியதால் இரண்டு முறை அது எழுப்பப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'கோட்டின்' is wrong word for the crack; should be 'வெடிப்பு' as used in paragraph 4",
+  "find": "கோட்டின் இரு பக்கமும் கைகளை வைத்திருந்தான்",
+  "replace": "வெடிப்பின் இரு பக்கமும் கைகளை வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'ஆறுது' is a misspelling; should be 'ஆறுகிறது'",
+  "find": "\"ஆறுது,\" என்றான் மிருது.",
+  "replace": "\"ஆறுகிறது,\" என்றான் மிருது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'It was really a very good peacock' — the peacock call, not the peacock itself; 'குரல்' is right but 'மிக நல்ல' should read naturally as 'மிகச் சிறந்த'",
+  "find": "அது உண்மையிலேயே மிக நல்ல மயில் குரல்.",
+  "replace": "அது உண்மையிலேயே மிகச் சிறந்த மயில் குரல்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'grinning like a skull' — the English compares the grin to a skull; 'மண்டையோடு போலப் பற்களைக் காட்டிச் சிரிக்கும்' is awkward, better 'மண்டையோடு போல் பற்களைக் காட்டிச் சிரிக்கும்'",
+  "find": "மண்டையோடு போலப் பற்களைக் காட்டிச் சிரிக்கும் சிறுவனைப் பார்த்தார்.",
+  "replace": "மண்டையோடு போல் பற்களைக் காட்டிச் சிரிக்கும் சிறுவனைப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English 'crick' left in Tamil letters; it is a made-up noise word, but the earlier pages used a Tamil rendering, so keep it consistent",
+  "find": "இன்னொரு *கிரிக்*.",
+  "replace": "இன்னொரு *கிரிக்* சத்தம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "missing 'and then' link; the Tamil reads as a fragment",
+  "find": "பிறகு ஒரு விதமான தடால் சத்தம்.",
+  "replace": "பிறகு ஒரு விதமான தடால் சத்தம் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'walked up the woodpile, and up the roof of the shed' — the Tamil splits it into two sentences and loses the 'one step at a time' connection",
+  "find": "பிறகு விறகுக் குவியலில் ஏறினான். கொட்டகைக் கூரை மேலே ஏறினான். ஒவ்வொரு படியாக, யாரோ ஒரு மாமா படுக்கப் போகிற மாதிரி.",
+  "replace": "பிறகு விறகுக் குவியலில் ஏறினான், அங்கிருந்து கொட்டகைக் கூரை மேலே ஏறினான், ஒவ்வொரு படியாக, யாரோ ஒரு மாமா படுக்கப் போகிற மாதிரி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'he was over' — the Tamil adds 'சுவரைத் தாண்டினான்' which is fine, but 'swear' is 'திட்டிக்கொண்டே' — should be 'திட்டிக்கொண்டே' attached to shuffling; also 'crash into the tree' lost 'heard him'",
+  "find": "மரத்தில் மோதும் சத்தம் கேட்டது. திட்டிக்கொண்டே நகர்ந்தான்.",
+  "replace": "மரத்தில் அவன் மோதும் சத்தம் கேட்டது, திட்டிக்கொண்டே நகர்ந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "\"a cheerful man with no front teeth\" — the Tamil says \"smiling face\", not a cheerful man",
+  "find": "முன்பல் இல்லாத சிரிப்பு முகம் கொண்ட ஆள்",
+  "replace": "முன்பல் இல்லாத சந்தோஷமான மனிதன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "\"They'd got them all in\" — the peacocks were brought in, not loaded",
+  "find": "எல்லாம் ஏற்றாச்சு என்றான்",
+  "replace": "எல்லாத்தையும் உள்ளே கொண்டு வந்துட்டாங்க என்றான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "\"You'd have thought that it was the crown jewels\" — the Tamil says \"like the jewels of the crown went\", which is not the meaning",
+  "find": "கிரீடத்தின் மணிகள் போன மாதிரி ஆகிடுச்சு",
+  "replace": "அது கிரீடத்தின் மணிகள் மாதிரி இருந்துச்சு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "\"till the king says different\" — \"வேற மாதிரி\" is vague; the king has to say otherwise",
+  "find": "அரசர் வேற மாதிரி சொல்லற வரைக்கும்",
+  "replace": "அரசர் வேற மாதிரி சொல்லும் வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "\"the places are full of them\" — \"அந்த இடமெல்லாம்\" is not natural; the places are full of peacocks",
+  "find": "அந்த இடமெல்லாம் அவை நிறைஞ்சிருக்கு",
+  "replace": "அந்த இடங்களெல்லாம் அவை நிறைஞ்சிருக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "\"How big a jar could you fire, if you had to? The biggest.\" — the Tamil asks \"as big as you can\" and drops \"if you had to\"",
+  "find": "உன்னால முடிஞ்ச அளவு பெரிய பானையை எவ்வளவு பெரிசா சுட முடியும்?",
+  "replace": "வேணும்னா எவ்வளவு பெரிய பானையைச் சுட முடியும்?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "\"If they were friends\" — \"அவை\" is for animals; here it is people",
+  "find": "அவை நண்பர்களா இருந்தா?",
+  "replace": "அவங்க நண்பர்களா இருந்தா?",
+  "kept": true
+ }
+]

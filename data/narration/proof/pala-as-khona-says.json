@@ -1,0 +1,114 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "aunt is not 'சிறிய அம்மா' (younger mother); the English says 'her aunt'",
+  "find": "அவளுடைய சிறிய அம்மா உத்தக",
+  "replace": "அவளுடைய அத்தை உத்தக",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "aunt is not 'சிறிய அம்மா'",
+  "find": "சிறிய அம்மாவிடம் தோற்றாள்",
+  "replace": "அத்தையிடம் தோற்றாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "aunt is not 'சிறிய அம்மா'",
+  "find": "என்றாள் சிறிய அம்மா உத்தக",
+  "replace": "என்றாள் அத்தை உத்தக",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "aunt is not 'சிறிய அம்மா'",
+  "find": "என்றாள் சிறிய அம்மா. பானையைப் பார்த்தாள்",
+  "replace": "என்றாள் அத்தை. பானையைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "aunt is not 'சிறிய அம்மா'",
+  "find": "என்றாள் சிறிய அம்மா உத்தக. பிறகு",
+  "replace": "என்றாள் அத்தை உத்தக. பிறகு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'rhyme' is about sound, not 'olikka' (to sound/ring); 'rhyme' should be expressed as matching sound/rhyme",
+  "find": "அது ஒலிக்க வேண்டும், அல்லது கிட்டத்தட்ட ஒலிக்க வேண்டும்.",
+  "replace": "அது ஒரே மாதிரி ஒலிக்க வேண்டும், அல்லது கிட்டத்தட்ட ஒலிக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'bad hips' is hip trouble, not 'hip pain' — acceptable, but 'he'd hear her out' means he would listen to her fully; 'கேட்டு முடிப்பார்' is fine. 'She's getting quite chatty, for a dead woman' — 'for a dead woman' means considering she is dead, not 'a dead woman has started talking well'",
+  "find": "செத்துப் போன ஒரு பெண், இப்போது நன்றாகப் பேசத் தொடங்கிவிட்டாள்.",
+  "replace": "செத்துப் போனவளாக இருந்தும், இப்போது நன்றாகப் பேசத் தொடங்கிவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'no time for it to ripen' is about ripening, not sprouting",
+  "find": "முளைத்து வளர நேரமே இருக்காது",
+  "replace": "முதிர நேரமே இருக்காது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'as hot as a kiln' is about the heat, not the sun burning",
+  "find": "வெயில் சூளையைப் போல் கொதித்தது",
+  "replace": "சூளையைப் போல் கொதித்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'Aunt Uddaka' was already fixed to 'அத்தை உத்தக' on earlier pages; 'சிறிய அம்மா' is the wrong kinship word",
+  "find": "சிறிய அம்மா உத்தக கூட வாயை மூடிக்கொண்டிருந்தாள்",
+  "replace": "அத்தை உத்தக கூட வாயை மூடிக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "who does what is mixed up: she saw him from the bank, not he saw her",
+  "find": "கரையிலிருந்து அவளைப் பார்த்தாள்",
+  "replace": "கரையிலிருந்து அவள் அவரைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'rhyme' is a rhyme, not a 'sounding sentence'",
+  "find": "என்னிடம் ஒரு ஒலிக்கும் வாக்கியம் இல்லை",
+  "replace": "என்னிடம் ஒரு எதுகை இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'stool' mistranslated as 'statue' (ஸ்தூலம்); should be a small stool",
+  "find": "யாரோ ஒரு சிறிய மர ஸ்தூலத்தைக் கொண்டு வந்து கொடுத்தார்கள்",
+  "replace": "யாரோ ஒரு சிறிய மர ஸ்டூலைக் கொண்டு வந்து கொடுத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'rhymed' should match the earlier fix 'எதுகை'",
+  "find": "எறும்பு என்ற சொல்லுடன் ஒலிக்கும் ஒரு சொல்லை நினைக்க",
+  "replace": "எறும்பு என்ற சொல்லுடன் எதுகை சேர்ந்த ஒரு சொல்லை நினைக்க",
+  "kept": true
+ }
+]

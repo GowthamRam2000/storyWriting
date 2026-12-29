@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'warm' is not 'hot' (சூடு); and 'it's warm' needs a verb",
+  "find": "ஏனென்றால் அது சூடு",
+  "replace": "ஏனென்றால் அது கதகதப்பாக இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'on water' means living on water, not 'in water'",
+  "find": "தண்ணீரில் ஒரு மனிதன் நீண்ட நாள் இருக்கலாம்",
+  "replace": "தண்ணீரை மட்டும் குடித்து ஒரு மனிதன் நீண்ட நாள் இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'not on his feet' means he cannot keep standing/walking, not 'cannot walk with his feet'",
+  "find": "ஆனால் கால்களால் நடக்க முடியாது",
+  "replace": "ஆனால் காலில் நின்று கொண்டிருக்க முடியாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'If anything it was a bit quicker' — the Tamil reads as 'if there was any change', losing the sense",
+  "find": "ஏதாவது மாற்றம் என்றால், கொஞ்சம் வேகமாகவே இருந்தது.",
+  "replace": "ஏதாவது ஒன்று என்றால், கொஞ்சம் வேகமாகவே இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'as flat as anything' means completely flat; the Tamil is a word-for-word rendering that means nothing",
+  "find": "அது எதைப் போலவும் தட்டையாக இருந்தது.",
+  "replace": "அது முற்றிலும் தட்டையாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'took it off' means she removed the grain of rice; 'எடுத்தாள்' alone means she picked it up",
+  "find": "அவள் அதை எடுத்தாள்.",
+  "replace": "அவள் அதை எடுத்துவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'a captain' is a military officer, not a leader",
+  "find": "தலைப்பாகையில் இறகு வைத்த ஒரு தலைவன்",
+  "replace": "தலைப்பாகையில் இறகு வைத்த ஒரு கேப்டன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'like a girl's' means like a girl's hair, not a female child",
+  "find": "பெண் குழந்தையைப் போல முடியைத் தொங்கவிட்டுக்கொண்டு வந்தாள்",
+  "replace": "பெண்ணின் முடி போல முடியைத் தொங்கவிட்டுக்கொண்டு வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: the captain looked in her basket and shook out her shawl (her shawl, not his)",
+  "find": "தலைவன் கூடையைப் பார்த்தான், சால்வையை உதறினான்",
+  "replace": "கேப்டன் அவள் கூடையைப் பார்த்தான், அவள் சால்வையை உதறினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'they'd got thick soles' — the soles had been made thick, and 'a good deal too thick' is much too thick",
+  "find": "அவற்றுக்கு அடித்தளம் தடிமனாக இருந்தது. அது தேவையை விட மிகவும் தடிமனாக இருந்தது.",
+  "replace": "அவற்றுக்கு அடித்தளம் தடிமனாக்கப்பட்டிருந்தது. அது தேவையை விட மிகவும் அதிகமாகத் தடிமனாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "added words: 'முகம் முழுவதும்' is not in the English; 'gone quite grey' is his face turning grey",
+  "find": "அவர் முகம் முழுவதும் சாம்பலாகிவிட்டது.",
+  "replace": "அவர் முகம் முற்றிலும் சாம்பலாகிவிட்டது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'he looked at the captain' — the captain, not a leader",
+  "find": "அவர் தலைவனைப் பார்த்தார்",
+  "replace": "அவர் கேப்டனைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'captain' should be கேப்டன், as fixed on earlier pages; 'தலைவன்' means leader",
+  "find": "தலைவனைத் தேடிக்கொண்டிருக்கும்போது",
+  "replace": "கேப்டனைத் தேடிக்கொண்டிருக்கும்போது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'boil' is a pus-filled swelling (கொப்புளம்), not a wound (காயம்)",
+  "find": "விரலில் ஒரு காயம் இருந்தது",
+  "replace": "விரலில் ஒரு கொப்புளம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'his father' is the king, not 'அப்பா' (my father)",
+  "find": "அப்பா சிம்மாசனத்தில் அமர்ந்திருந்தார்",
+  "replace": "அவன் அப்பா சிம்மாசனத்தில் அமர்ந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'தலைவன்' should be 'கேப்டன்' as fixed earlier",
+  "find": "தலைவன் உத்தரவுடன் வந்தான்",
+  "replace": "கேப்டன் உத்தரவுடன் வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'தலைவன்' should be 'கேப்டன்' as fixed earlier",
+  "find": "தலைவன் அவரையே நீண்ட நேரம் பார்த்தான்",
+  "replace": "கேப்டன் அவரையே நீண்ட நேரம் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'அவன்' contradicts 'யாரோ' and the English 'him'; the speaker is unknown, so use a neutral form",
+  "find": "அவன் பேசுவதை நான் அதுவரை கேட்டதே இல்லை",
+  "replace": "அவர் பேசுவதை நான் அதுவரை கேட்டதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'எட்டவில்லை' means 'did not reach'; the English is 'couldn't reach'",
+  "find": "எட்டவில்லை.",
+  "replace": "என்னால் எட்ட முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'captain' was translated as தலைவன்; earlier pages fixed it to கேப்டன்",
+  "find": "முன்னால் தலைவன்",
+  "replace": "முன்னால் கேப்டன்",
+  "kept": true
+ }
+]

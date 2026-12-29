@@ -1,0 +1,146 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: 'கலைஞி' is not a Tamil word; the feminine of கலைஞன் is கலைஞர்",
+  "find": "அவள் ஒரு கலைஞி.",
+  "replace": "அவள் ஒரு கலைஞர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'ஒரு கல்யாண வீட்டுக்காரர்கள்' is ungrammatical; the English is 'There was a wedding party'",
+  "find": "ஒரு கல்யாண வீட்டுக்காரர்கள் இருந்தார்கள்.",
+  "replace": "ஒரு கல்யாண வீடு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'ஏன்னா' is spoken slang; the narration needs 'ஏன்னா' → 'ஏனென்றால்'",
+  "find": "ஏன்னா, அது அங்கேயே இருக்கிறது என்று எல்லோருக்கும் தெரியும்.",
+  "replace": "ஏனென்றால், அது அங்கேயே இருக்கிறது என்று எல்லோருக்கும் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'ஏன்னா' is spoken slang in narration",
+  "find": "ஏன்னா சரியான பதில் சொல்ல அவளுக்குப் பிடிக்கும்.",
+  "replace": "ஏனென்றால் சரியான பதில் சொல்ல அவளுக்குப் பிடிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'கல் கொத்திகள்' is not the word for stone-cutters; it is 'கல் வெட்டிகள்'",
+  "find": "ராஜாவின் கோயில்களில் வேலை செய்த கல் கொத்திகள்",
+  "replace": "ராஜாவின் கோயில்களில் வேலை செய்த கல் வெட்டிகள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'யாரோ ... சொல்லிவிட்டார்கள்' mixes singular and plural; English is 'somebody told'",
+  "find": "யாரோ ராஜாவுக்குச் சொல்லிவிட்டார்கள்.",
+  "replace": "யாரோ ராஜாவுக்குச் சொல்லிவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'couldn't be asked' means the king cannot be expected to, not 'cannot be told'",
+  "find": "ராஜா போக வேண்டும் என்று சொல்ல முடியாது",
+  "replace": "ராஜா போக வேண்டும் என்று எதிர்பார்க்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'pull it down' is demolish, not drag and fell",
+  "find": "நான் அதை இழுத்து விழுத்துவேன்",
+  "replace": "நான் அதை இழுத்து வீழ்த்துவேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "who does what mixed up: it was she who lost to him, not he who lost to her",
+  "find": "அவளிடம் நான் தோற்றுப் போனதைப் பார்த்த ஒரே ஆள் அவர்தான்",
+  "replace": "அவள் தோற்றுப் போனதை நான் பார்த்த ஒரே ஆள் அவர்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'கல் கொத்திகள்' should be 'கல் வெட்டிகள்', the term already fixed on earlier pages",
+  "find": "கல் கொத்திகளுக்கு அன்று காலை விடுமுறை",
+  "replace": "கல் வெட்டிகளுக்கு அன்று காலை விடுமுறை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'backed off down the hill' means they stepped back down the slope, not climbed down slowly",
+  "find": "பிறகு அவர்கள் மெதுவாகச் சரிவில் கீழே இறங்கினார்கள்",
+  "replace": "பிறகு அவர்கள் பின்வாங்கிச் சரிவில் கீழே இறங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'hitched up' means the elephants were harnessed to the ropes, not merely tied",
+  "find": "எட்டு யானைகளும் பூட்டப்பட்டன",
+  "replace": "எட்டு யானைகளும் கயிற்றில் பூட்டப்பட்டன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'began to creak' is 'கீறின' — 'கீறின' alone reads as 'scratched'",
+  "find": "கயிறுகள் நேராக விரிந்து கீறின",
+  "replace": "கயிறுகள் நேராக விரிந்து கீறத் தொடங்கின",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'கல் கொத்திகள்' should be 'கல் வெட்டிகள்' as fixed earlier; and the boy went off with the sunshade, not Kandan with the boy",
+  "find": "கல் கொத்திகளில் ஒருவராக இருக்கும் என்று நினைக்கிறேன். புழுதியில் சாம்பலாகிப்போன கந்தன், குடையை விட்டுவிட்டு மோர் வாங்கப் போய்விட்ட சிறுவனோடு, அந்த யானையின் பின்னால் மேலே போனார்.",
+  "replace": "கல் வெட்டிகளில் ஒருவராக இருக்கும் என்று நினைக்கிறேன். புழுதியில் சாம்பலாகிப்போன கந்தன், குடையோடு மோர் வாங்கப் போய்விட்ட தன் மகனை விட்டு, அந்த யானையின் பின்னால் மேலே போனார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'கல் கொத்திகள்' should be 'கல் வெட்டிகள்' as fixed earlier",
+  "find": "கல் கொத்திகள் நடுவில், நான் உட்காரும் இடத்திலேயே இடம் பிடித்தார்கள்.",
+  "replace": "கல் வெட்டிகள் நடுவில், நான் உட்காரும் இடத்திலேயே இடம் பிடித்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong animal: 'them' are the goats, not people inside",
+  "find": "உள்ளே இருக்கிறவர்களை எல்லாம் பார்த்துக்கொண்டிருக்கும்",
+  "replace": "உள்ளே இருக்கும் ஆடுகளை எல்லாம் பார்த்துக்கொண்டிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'stone-cutters' should match the term used all through the story",
+  "find": "கல் கொத்திகள் சொல்வது சரிதான்",
+  "replace": "கல் வெட்டிகள் சொல்வது சரிதான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'I ought to have known her better' misread as 'I should have known her well'",
+  "find": "அவளை நான் நன்றாகத் தெரிந்துகொண்டிருக்க வேண்டியிருந்தது",
+  "replace": "அவளை நான் இன்னும் நன்றாகத் தெரிந்துகொண்டிருக்க வேண்டியிருந்தது",
+  "kept": true
+ }
+]

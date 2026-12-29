@@ -3,6 +3,7 @@
 import { useId } from "react";
 import { Search, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /**
  * Labelled search field shared by the library and empire pages. The clear
@@ -21,6 +22,7 @@ export function LibrarySearch({
   placeholder: string;
   className?: string;
 }) {
+  const say = useSay();
   const id = useId();
   return (
     <div className={cn("relative", className)}>
@@ -43,7 +45,7 @@ export function LibrarySearch({
         <button
           type="button"
           onClick={() => onChange("")}
-          aria-label="Clear search"
+          aria-label={say("Clear search")}
           className="absolute right-0.5 top-1/2 flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-ink-soft transition-colors hover:bg-tint/10 hover:text-ink"
         >
           <X className="size-4.5" aria-hidden />

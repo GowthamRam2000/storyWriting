@@ -1,0 +1,130 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'it was only asking' means the bellow was a question, not 'a voice that asks'",
+  "find": "சத்தமாக இல்லை, கேட்கும் குரல் மட்டும்தான்",
+  "replace": "சத்தமாக இல்லை, வெறுமனே கேட்டுக்கொண்டிருந்தது மட்டும்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'கால்களை அகற்றி' means 'removing the legs'; English is 'legs apart'",
+  "find": "சாலையின் நடுவே கால்களை அகற்றி நின்றுகொண்டிருந்தான்",
+  "replace": "சாலையின் நடுவே கால்களை விரித்து நின்றுகொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'சுட்ட காற்று' is burning hot; English says hot",
+  "find": "சுட்ட காற்று, பக்கவாட்டிலிருந்து வந்தது",
+  "replace": "வெப்பமான காற்று, பக்கவாட்டிலிருந்து வந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'haul him round' is pulling him to turn, not just pulling; 'ten steps' is steps, not feet",
+  "find": "அவன் அவனை இழுத்துத் திருப்புவான். காரி பத்து அடி பணிவாகக் கழுத்தை நீட்டிக்கொண்டு போகும்.",
+  "replace": "அவன் அவனை இழுத்துச் சுற்றி வளைப்பான். காரி பத்து அடி பணிவாகக் கழுத்தை நீட்டிக்கொண்டு போகும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'ten steps' is steps, not feet",
+  "find": "காரி பத்து அடி பணிவாகக் கழுத்தை நீட்டிக்கொண்டு போகும்.",
+  "replace": "காரி பத்து அடிகள் பணிவாகக் கழுத்தை நீட்டிக்கொண்டு போகும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'hot' turned into 'burning hot' (சுட்டது); earlier fix used வெப்பமான",
+  "find": "அது சுட்டது, உள்ளங்கையின் கீழ் அசைந்தது.",
+  "replace": "அது வெப்பமாக இருந்தது, உள்ளங்கையின் கீழ் அசைந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the English says the rump went forward to the left; the Tamil has lost 'forward' and the order is muddled",
+  "find": "பிறகு அவன் கையின் கீழ் பின்பக்கம் இடப்பக்கம் நகர்ந்தது.",
+  "replace": "பிறகு அவன் கையின் கீழ் பின்பக்கம் முன்னோக்கி, இடப்பக்கம் நகர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "the English says the pool is no bigger than a cart; the Tamil says it is not bigger than a cart, which is the same, but 'வண்டியை விடப் பெரியதல்ல' reads as 'not bigger than the cart' — keep as is; the real slip is 'தரையில் நீட்டி படுத்து' for 'lain down flat'",
+  "find": "தும்பி தரையில் நீட்டி படுத்து, தலையை அதன் அருகில் வைத்திருந்தாள்.",
+  "replace": "தும்பி தரையில் நீட்டி நீளமாகப் படுத்து, தலையை அதன் அருகில் வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "the English says the stream came out through some reeds; the Tamil drops 'வெளியே வந்தது' subject and reads awkwardly",
+  "find": "அது ஒரு சிற்றோடையாக மாறியது, சில நாணல்களின் வழியாக வெளியே வந்தது.",
+  "replace": "அது ஒரு சிற்றோடையாக மாறி, சில நாணல்களின் வழியாக வெளியே வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "the English says they lost two bulls that could see (i.e. that were not blind); 'பார்க்கக்கூடிய' is right, but 'இழந்திருந்தார்கள்' should be 'இழந்திருந்தனர்' for the plural subject",
+  "find": "பார்க்கக்கூடிய இரண்டு காளைகளை இழந்திருந்தார்கள்.",
+  "replace": "பார்க்கக்கூடிய இரண்டு காளைகளை இழந்திருந்தனர்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'He'd drunk' means liquor, not water; 'தண்ணீர்' is wrong",
+  "find": "தண்ணீர் குடித்தார், வாந்தி எடுத்தார், மீண்டும் குடித்தார்",
+  "replace": "கள் குடித்தார், வாந்தி எடுத்தார், மீண்டும் குடித்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'grass sticking out of the side of his mouth' — the grass is sticking out, not hanging from the edge",
+  "find": "அதன் வாயின் ஓரத்திலிருந்து புல் தொங்கிக்கொண்டிருந்தது",
+  "replace": "அதன் வாயின் ஓரத்தில் புல் தொங்கிக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'There's a man here would give me something for the hide' — Nagan says the man would give him something, not that the man said so",
+  "find": "இங்க ஒருத்தன் இருக்கான், தோலுக்கு ஏதாவது தருவானாம்",
+  "replace": "இங்க ஒருத்தன் இருக்கான், தோலுக்கு ஏதாவது தருவான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'full to the top' means heaped full, not overflowing",
+  "find": "மேலே வழிந்துகொள்ளும் அளவுக்கு நிரம்பிய கூடை",
+  "replace": "மேலே நிரம்பிய கூடை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'till he drops' means till he falls dead, not 'till he dies' — but 'செத்துப் போற வரைக்கும்' is acceptable; 'a day's work left in him' is mistranslated as 'not a day's work left'",
+  "find": "அதுல ஒரு நாள் வேலையும் மிச்சமில்லை",
+  "replace": "அதுல ஒரு நாள் வேலைக்குக் கூட திறமை மிச்சமில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'big hot neck' — 'சுட்ட' means burning hot; earlier pages fixed this to 'வெப்பமான'",
+  "find": "அந்தப் பெரிய சுட்ட கழுத்தில்",
+  "replace": "அந்தப் பெரிய வெப்பமான கழுத்தில்",
+  "kept": true
+ }
+]

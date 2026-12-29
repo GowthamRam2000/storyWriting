@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "Orugallu is a place name; 'ஒருகல்லுக்கு' means 'to one stone'",
+  "find": "அது ஒருகல்லுக்கு வடக்கே இருக்கிறது",
+  "replace": "அது ஒருகல்லூருக்கு வடக்கே இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'you—' is singular, not 'you all'",
+  "find": "நீங்க எல்லோரும்—",
+  "replace": "நீங்க—",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "repeated 'நின்றார்' and awkward word order; 'with a rock against his stomach' is 'வயிற்றில் பாறையை வைத்துக்கொண்டு'",
+  "find": "வயிற்றில் ஒரு பாறையை வைத்துக்கொண்டு நின்றவர் நின்றார், குவியலிடம் பேசினார்.",
+  "replace": "வயிற்றில் ஒரு பாறையை வைத்துக்கொண்டு நின்றார், குவியலிடம் பேசினார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I'd see you looking at my new roof' means he saw the other man looking at his roof, not the other man looking at him",
+  "find": "என் புது கூரையைப் பார்த்துட்டு நீ என்னைப் பார்ப்பியே, அப்போ நினைப்பேன், இவனுக்குத் தெரியும்னு.",
+  "replace": "என் புது கூரையை நீ பார்க்கிறதைப் பார்ப்பேன், அப்போ நினைப்பேன், இவனுக்குத் தெரியும்னு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'leave one of us there' means to leave one behind in the river, not to let one go",
+  "find": "ஒருவரை மட்டும் விட்டுவிட முடிந்தால்",
+  "replace": "ஒருவரை மட்டும் அங்கே விட்டுவிட்டு வர முடிந்தால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'a bar' here is a bar of the heap, not a wire",
+  "find": "எங்கோ ஒரு கம்பி விழுந்தது.",
+  "replace": "எங்கோ ஒரு தண்டு விழுந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'I kept you off the ledge' means he kept the boy from going onto the ledge, not away from the step",
+  "find": "நான் உங்களைப் படியிலிருந்து விலக்கி வச்சேன்.",
+  "replace": "நான் உன்னைப் பாறை விளிம்புக்குப் போகாமல் தடுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'I'd sooner it had been me' means he wishes it had been himself, not that it would have been good",
+  "find": "என்னையே போயிருந்தா நல்லதாயிருக்கும்.",
+  "replace": "அது நானாகவே இருந்திருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It'd been standing there' — the rice was waiting, not 'it'; 'நெருப்புக் கருகில்' is awkward, should be 'நெருப்புக் கிட்டே'",
+  "find": "நண்பகலிலிருந்தே அது அங்கே, நெருப்புக் கருகில், காத்திருந்தது.",
+  "replace": "நண்பகலிலிருந்தே அது அங்கே, நெருப்புக் கிட்டே, காத்திருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'Each one of us sat down' — the Tamil switches to singular 'உட்கார்ந்தார்' in the middle of a 'we' narration",
+  "find": "ஒவ்வொருவரும் ஒரு இலையின் முன்னால் உட்கார்ந்தார்.",
+  "replace": "ஒவ்வொருவரும் ஒரு இலையின் முன்னால் உட்கார்ந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'Who's eaten his?' — 'அவன் இலையை' is missing the possessive 'அவனோட'; also 'சாப்பிட்டா' should agree with 'யார்' as 'சாப்பிட்டது'",
+  "find": "அவன் இலையை யார் சாப்பிட்டா?",
+  "replace": "அவனோட இலையை யார் சாப்பிட்டது?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'We heard Kaluvadu begin' — the Tamil says 'the beginning was heard', losing who began",
+  "find": "கலுவாடு தொடங்குவது கேட்டது.",
+  "replace": "கலுவாடு தொடங்குவது கேட்டோம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'the shelf' is the rock ledge, not a plate",
+  "find": "தட்டின் மேல் சுற்றி நின்றோம்",
+  "replace": "பாறை விளிம்பில் சுற்றி நின்றோம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "wrong meaning: 'nobody wanted to be the one to pick up a tool' is not 'nobody wanted to be the boss'",
+  "find": "கருவியை எடுக்க யாரும் முதலாளாக விரும்பவில்லை",
+  "replace": "கருவியை எடுக்க யாரும் முதலில் விரும்பவில்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "wrong meaning: 'two words' is not 'two words' as a fortnight; 'இரண்டு வார்த்தைதான்' is fine but 'இரண்டு வார்த்தைகள்தான்' is natural",
+  "find": "இரண்டு வார்த்தைதான்",
+  "replace": "இரண்டு வார்த்தைகள்தான்",
+  "kept": true
+ }
+]

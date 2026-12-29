@@ -17,6 +17,7 @@ import { parseEra } from "@/lib/empires";
 import { SEATS, emblemInk, moodOf } from "@/lib/geo";
 import { FIRST_YEAR, START_YEAR, hasSeenOpening, rememberOpening, trackOf, useVoyageStore, yearAt } from "@/stores/voyageStore";
 import { cn, shortName } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /** The bar across the top of every page. */
 const HEADER_PX = 64;
@@ -46,6 +47,7 @@ export function Voyage({
   /** On a phone: back to the paintings. */
   onTimeline?: () => void;
 }) {
+  const say = useSay();
   const { year, selectedId, opened, setYear, select, setOpened } = useVoyageStore();
   const reduceMotion = useReducedMotionPref();
   const wide = useMediaQuery("(min-width: 64rem)");
@@ -274,7 +276,7 @@ export function Voyage({
       className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "relative overflow-hidden px-5 max-[24rem]:px-4 max-lg:bg-indigo-night/60")}
     >
       {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
-      {playing ? "Pause" : "Play the tour"}
+      {playing ? say("Pause") : say("Play the tour")}
       {/* Fills while the tour rests, so a still year does not look stuck. */}
       {restMs ? (
         <span
@@ -291,18 +293,18 @@ export function Voyage({
     <button
       type="button"
       onClick={() => setPlaying((v) => !v)}
-      aria-label={playing ? "Pause the tour" : "Play the tour"}
+      aria-label={playing ? say("Pause the tour") : say("Play the tour")}
       className={cn("absolute bottom-0 right-0 flex h-14 items-center gap-2 overflow-hidden rounded-full border border-tint/25 bg-indigo-night/60 pl-4 pr-5 font-sans text-[1rem] font-semibold tracking-normal text-on-dark transition active:scale-95 light:bg-paper", curtain)}
     >
       {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="size-5 fill-current" aria-hidden />}
-      {playing ? "Pause" : "Play"}
+      {playing ? say("Pause") : say("Play")}
     </button>
   );
 
   const otherTimes = (
     <div className="page-shell mt-4 px-4 pb-10 sm:px-6 lg:mt-4 lg:pb-0 lg:flex lg:items-center lg:gap-4 light:mt-0 light:pt-4">
       <h2 id="elsewhen" className="shrink-0 font-sans text-[1rem] font-semibold text-on-dark lg:pb-1">
-        At other times
+        {say("At other times")}
       </h2>
       <ul
         aria-labelledby="elsewhen"
@@ -313,19 +315,19 @@ export function Voyage({
             <button
               type="button"
               onClick={() => jumpTo(empire, era)}
-              aria-label={`${shortName(empire.name)}, ${empire.timePeriod}. Go to that time`}
+              aria-label={say("{0}, {1}. Go to that time", shortName(empire.name), empire.timePeriod)}
               style={{ "--dye": emblemInk(empire.color) } as React.CSSProperties}
               className="group inline-flex min-h-11 items-center gap-1.5 rounded-full border border-tint/20 bg-indigo-night/60 py-1 pl-2.5 pr-3 text-[1rem] font-medium text-on-dark transition-[background-color,border-color,translate,scale] duration-200 ease-page hover:border-[var(--dye)] hover:bg-indigo-raised active:scale-95 motion-safe:hover:-translate-y-0.5 light:bg-paper/60"
             >
               <EmpireEmblem id={empire.id} className="size-5 text-[var(--dye)] transition-transform duration-300 ease-bounce group-hover:scale-125" />
-              {shortName(empire.name)}
+              {say(shortName(empire.name))}
             </button>
           </li>
         ))}
       </ul>
       <Link href="/time/" className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "mt-5 bg-indigo-night/60 max-md:w-full lg:mt-0 lg:min-h-11 lg:shrink-0 lg:px-4 lg:py-1 lg:text-[1rem]")}>
         <ChevronsDown className="size-5" aria-hidden />
-        Scroll through time
+        {say("Scroll through time")}
       </Link>
     </div>
   );
@@ -422,7 +424,7 @@ export function Voyage({
                     chosen && "hidden",
                   )}
                 >
-                  {seat.place}
+                  {say(seat.place)}
                 </span>
                 {chosen && lit ? (
                   <span
@@ -443,7 +445,7 @@ export function Voyage({
                       <EmpirePlate empireId={empire.id} />
                     </span>
                     <span className="whitespace-nowrap font-display text-[1rem] font-semibold [text-shadow:0_1px_3px_var(--color-indigo-night),0_0_14px_var(--color-indigo-night)] light:rounded-full light:bg-paper light:px-2 light:py-0.5 light:text-[0.95rem] light:leading-tight light:[text-shadow:none] max-lg:hidden">
-                      {seat.place}
+                      {say(seat.place)}
                     </span>
                   </span>
                 ) : null}
@@ -464,10 +466,10 @@ export function Voyage({
           <div ref={words} className="pointer-events-auto max-w-[34rem] 3xl:max-w-[44rem] light:max-lg:portrait:-mx-4 light:max-lg:portrait:max-w-none light:max-lg:portrait:rounded-t-[1.5rem] light:max-lg:portrait:border-t light:max-lg:portrait:border-line light:max-lg:portrait:bg-limewash light:max-lg:portrait:px-4 light:max-lg:portrait:pt-5 light:sm:max-lg:portrait:-mx-6 light:sm:max-lg:portrait:px-6">
             <div className="relative">
             <h1 id="voyage-title" className="font-display">
-              <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">India in</span>
+              <span className="block text-[clamp(1.15rem,1rem+0.6vw,1.75rem)] font-semibold leading-tight">{say("India in")}</span>
               <span className="font-title mt-1 flex items-baseline gap-[0.12em] text-[min(clamp(4.5rem,2rem+9vw,13rem),21svh)] lg:short:text-[16svh] leading-[0.86] tabular-nums tracking-[-0.02em]">
                 {Math.abs(year)}
-                <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}</span>
+                <span className="text-[0.3em] tracking-normal text-gold-ink">{say(year < 0 ? "BCE" : "CE")}</span>
               </span>
             </h1>
             {onTimeline ? phonePlay : null}
@@ -475,11 +477,11 @@ export function Voyage({
             {/* From the paintings the reader knows what this is, and the map needs the room. While it plays the line only keeps its place. */}
             {onTimeline ? null : (
               <p className={cn("mt-1 text-[1rem] font-medium leading-snug text-gold-ink sm:text-[1.125rem] lg:mt-3 lg:short:mt-1 [@media(max-height:520px)]:hidden", curtain, playing && "invisible")}>
-                Choose a year and a kingdom, then step into its stories.
+                {say("Choose a year and a kingdom, then step into its stories.")}
               </p>
             )}
 
-            <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden", playing && "lg:min-h-24 lg:content-start")} aria-label="Empires ruling in this year">
+            <ul className={cn("scrollbar-none -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-6 lg:short:mt-3 lg:flex-wrap lg:overflow-visible lg:px-0", curtain, !opened && "h-11 lg:h-24 lg:overflow-hidden", playing && "lg:min-h-24 lg:content-start")} aria-label={say("Empires ruling in this year")}>
               {ruling.map((empire) => {
                 const chosen = empire.id === selected?.id;
                 return (
@@ -506,7 +508,7 @@ export function Voyage({
                       >
                         <EmpireEmblem id={empire.id} className="size-5 transition-transform duration-300 ease-bounce group-hover:-rotate-12 group-hover:scale-125" />
                       </span>
-                      {shortName(empire.name)}
+                      {say(shortName(empire.name))}
                     </button>
                   </li>
                 );
@@ -522,7 +524,7 @@ export function Voyage({
                   playing && "motion-safe:animate-[title-rise_600ms_var(--ease-page)_both]",
                 )}
               >
-                <strong className="font-semibold">{told.name}.</strong> {told.description}
+                <strong className="font-semibold">{say(told.name)}.</strong> {say(told.description ?? "")}
               </p>
             ) : null}
             <div className={cn("mt-4 flex flex-wrap items-center gap-3 lg:mt-6 lg:short:mt-3", curtain)}>
@@ -532,14 +534,14 @@ export function Voyage({
                   onClick={(e) => enter(told, e)}
                   className={cn(buttonVariants({ variant: "primary", size: "lg" }), "max-[24rem]:px-4")}
                 >
-                  Fly to {SEATS[told.id]?.place ?? shortName(told.name)}
+                  {say("Fly to {0}", SEATS[told.id]?.place ?? shortName(told.name))}
                 </Link>
               ) : null}
               {onTimeline ? (
                 <button type="button" onClick={onTimeline} className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "px-5 bg-indigo-night/60 max-[24rem]:px-4")}>
                   <GalleryVertical className="size-5" aria-hidden />
                   {/* Beside a long capital's name the narrowest phones have room for the icon only. */}
-                  <span className="max-[24rem]:sr-only">Paintings</span>
+                  <span className="max-[24rem]:sr-only">{say("Paintings")}</span>
                 </button>
               ) : (
                 playButton

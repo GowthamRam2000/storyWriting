@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'Stop too soon' means 'too soon stop', not 'stop beforehand'",
+  "find": "முன்னதாகவே நிறுத்து",
+  "replace": "விரைவாக நிறுத்து",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "same rule phrase, and 'too soon' not 'beforehand'",
+  "find": "ஏன் முன்னதாகவே?",
+  "replace": "ஏன் விரைவாக?",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'coarse sand' is கரடுமுரடான மணல், fine sand is நுட்பமான மணல் — but 'coarse' should be கரடுமுரடான; 'fine' should be நுட்பமான is acceptable; 'brick-dust' செங்கல் தூள் ok. 'turners' = கடைசல் செய்பவர்கள், not கடைசல்காரர்கள் (which means lathe operators but ok). Main error: 'no skin to speak of' = சொல்லிக்கொள்ளும்படி தோல் இல்லை is literal; natural: சொல்லும்படி தோல் இல்லை. Leave. 'plum' = பிளம், not பிளம்மரம் (plum tree).",
+  "find": "பிளம்மரத்தில் பூக்கும் பூ மாதிரி",
+  "replace": "பிளம் பழத்தில் இருக்கும் பூ மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'left out the coconut' means omitted the coconut, not 'there is no coconut in it'",
+  "find": "ஆனால் அதில் தேங்காய் இல்லை",
+  "replace": "ஆனால் தேங்காயை மட்டும் சொல்லவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'மிகவும் வெயில்' is not natural Tamil for 'It was very hot'",
+  "find": "மிகவும் வெயில்.",
+  "replace": "மிகவும் வெயிலாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'கைகளைக் கழுவ' is incomplete; the English means 'to wash them'",
+  "find": "கொஞ்சம் கொடுத்தான், கைகளைக் கழுவ.",
+  "replace": "கொஞ்சம் கொடுத்தான், கைகளைக் கழுவுவதற்கு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'கைகளே தெரியவில்லை' means he could not see his hands; the English is he could hardly feel them",
+  "find": "அவனுக்குக் கைகளே தெரியவில்லை.",
+  "replace": "கைகளே அவனுக்குத் தெரியாத அளவுக்கு உணர்வற்றுப் போயிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "beetle mistranslated as 'cart' (வண்டி); should be வண்டு",
+  "find": "வண்டியின் கால்கள் மாதிரி",
+  "replace": "வண்டின் கால்கள் மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'run her hand down the shaft' means sliding the hand along the pillar, not 'driving' it; 'for company' is not 'as company for herself'",
+  "find": "தன் கையைத் தண்டின் வழியே இன்னொரு முறை தனக்குத் துணையாக ஓட்டிப் பார்த்தாள்",
+  "replace": "தன் கையைத் தண்டின் வழியே இன்னொரு முறை வருடிப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'sweep' mistranslated as 'wipe' (துடைக்க); the priests came to sweep with brooms",
+  "find": "தாங்கள் துடைக்கலாமா என்று கேட்க வந்தார்கள்",
+  "replace": "தாங்கள் பெருக்கலாமா என்று கேட்க வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 16,
+  "why": "'without sweeping' should match 'sweep' (பெருக்காமல்), not 'wipe'",
+  "find": "துடைக்காமலேயே திரும்பிப் போய்விட்டார்கள்",
+  "replace": "பெருக்காமலேயே திரும்பிப் போய்விட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 20,
+  "why": "'cousin' (female) mistranslated as 'sister's daughter'; Nagi is his cousin",
+  "find": "அவனுடைய சகோதரி மகள் நகி",
+  "replace": "அவனுடைய சித்தி மகள் நகி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'yours' means the other mother, not a pillar; 'தூணை' is wrong",
+  "find": "அப்புறம் உங்க தூணைப் பார்த்தாங்க",
+  "replace": "அப்புறம் உங்க அம்மாவைப் பார்த்தாங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'bare' means hairless/smooth, not empty",
+  "find": "எலியின் கால்கள் மாதிரி வெளிர் சிவப்பாக, வெறுமையாக இருந்தன",
+  "replace": "எலியின் கால்கள் மாதிரி வெளிர் சிவப்பாக, மயிர் இல்லாமல் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'put soot on it' is not 'smoke it'",
+  "find": "அதுல புகை பிடிச்சு வைக்கலாம்",
+  "replace": "அதுல புகையைப் பூசலாம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'come down' means climb down from the scaffold, not come down below",
+  "find": "அப்போது கீழே வர வழி இருக்கும்",
+  "replace": "அப்போது கீழே இறங்க வழி இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'got at him' means someone influenced him, not took him in hand",
+  "find": "இவனை யாரோ கையில எடுத்துட்டாங்க",
+  "replace": "இவனை யாரோ தூண்டிவிட்டுட்டாங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'dinner' is evening meal, not night meal; 'இரவு உணவு' is acceptable but 'மாலை உணவு' is closer; also 'கட்டைவிரலை' should be 'கட்டைவிரலை' — spelling is fine. Main error: 'உட்கார்ந்தே செய்யக்கூடிய இடம் அது' is a word-for-word rendering that reads oddly; better 'உட்கார்ந்துகொண்டே செய்யக்கூடிய இடம் அது'.",
+  "find": "உட்கார்ந்தே செய்யக்கூடிய இடம் அது",
+  "replace": "உட்கார்ந்துகொண்டே செய்யக்கூடிய இடம் அது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'மெலிந்தது' means 'the thin one' but refers to the ring; 'மெலிந்த வளையம்' is clearer. Also 'கையைக் கிழிச்சுக்கிட்டேன்' is fine spoken Tamil.",
+  "find": "இதுதான். மெலிந்தது.",
+  "replace": "இதுதான். மெலிந்த வளையம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'சாரத்தில்' is not the word for scaffold; 'சாரம்' means essence. Use 'சாரங்கட்டில்' or 'மேடையில்'. Also 'அசைவதை நிறுத்தியிருந்தது' is awkward; 'அசைவது நின்றிருந்தது'.",
+  "find": "அவர் தலைக்கு மேலே சாரத்தில் துணி அசைவதை நிறுத்தியிருந்தது",
+  "replace": "அவர் தலைக்கு மேலே சாரங்கட்டில் துணி அசைவது நின்றிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'மறு சாரத்திலும்' — same scaffold word error.",
+  "find": "சிறிது நேரத்தில் மறு சாரத்திலும் நின்றது",
+  "replace": "சிறிது நேரத்தில் மறு சாரங்கட்டிலும் நின்றது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'கடைசல்காரர்' is not a word for the turner (lathe worker); 'கடைசல் வேலை செய்தவர்' or 'தூண் செதுக்கியவர்'. Also 'வெட்கப்படும் முதியவர்' should be 'வெட்கமான முதியவர்'.",
+  "find": "கடைசல்காரர் அவற்றை நினைத்து எவ்வளவு பெருமைப்பட்டிருந்தார்",
+  "replace": "கடைசல் வேலை செய்தவர் அவற்றை நினைத்து எவ்வளவு பெருமைப்பட்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'வெட்கப்படும் முதியவர்' is not natural; 'வெட்கமான முதியவர்'.",
+  "find": "வளைந்த முதுகுடன் ஒரு வெட்கப்படும் முதியவர்",
+  "replace": "வளைந்த முதுகுடன் ஒரு வெட்கமான முதியவர்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'அதிகப்படியாகக் கவலைப்படுகிறார்' is a literal rendering of 'fussing'; natural Tamil 'வீணாகக் கவலைப்படுகிறார்' or 'அலட்டிக்கொள்கிறார்'.",
+  "find": "அப்போது அவர் அதிகப்படியாகக் கவலைப்படுகிறார் என்று அவள் நினைத்தாள்",
+  "replace": "அப்போது அவர் வீணாக அலட்டிக்கொள்கிறார் என்று அவள் நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'சாரத்திலிருந்து' — scaffold word error again.",
+  "find": "சாரத்திலிருந்து கீழே இறங்கினாள்",
+  "replace": "சாரங்கட்டிலிருந்து கீழே இறங்கினாள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'நனைந்த மீன்' means a wet fish, but the English is 'wet eel' — eel is 'விலாங்கு மீன்'.",
+  "find": "நனைந்த மீன் மாதிரி பளபளத்தது",
+  "replace": "நனைந்த விலாங்கு மீன் மாதிரி பளபளத்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'பக்கத்தில் யாரோ நின்றார்கள்' — 'யாரோ' means 'someone' but the English is 'somebody' who turns out to be Yamunabbe; acceptable, but 'நின்றார்கள்' plural for one person is odd. Better 'பக்கத்தில் யாரோ நின்றார்'.",
+  "find": "பக்கத்தில் யாரோ நின்றார்கள்",
+  "replace": "பக்கத்தில் யாரோ நின்றார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'பக்கத்து பக்கத்தில்' should be 'பக்கத்துக்குப் பக்கத்தில்' or 'அருகருகே'.",
+  "find": "இருவரும் பக்கத்து பக்கத்தில் நின்றார்கள்",
+  "replace": "இருவரும் அருகருகே நின்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong word: 'thin rings' is மெலிந்த வளையங்கள், not 'emaciated'",
+  "find": "மெலிந்த வளையங்களில் ஒன்றை",
+  "replace": "மெல்லிய வளையங்களில் ஒன்றை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'by the pillar' — தூணருகே is not a word; needs தூண் அருகே",
+  "find": "வலது பக்கத் தூணருகே போனார்",
+  "replace": "வலது பக்கத் தூண் அருகே போனார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'scaffold poles' should match சாரங்கட்டு used elsewhere",
+  "find": "சாரக் கம்பிகளுக்குப் பின்னால்",
+  "replace": "சாரங்கட்டுக் கம்பிகளுக்குப் பின்னால்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'scaffold poles' should match சாரங்கட்டு used elsewhere",
+  "find": "போய்ச் சாரக் கம்பிகளை எடுத்து",
+  "replace": "போய்ச் சாரங்கட்டுக் கம்பிகளை எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'on a scaffold' should match சாரங்கட்டில் used elsewhere",
+  "find": "ஒருமுறை ஒரு சாரத்தில் சண்டையே நடந்தது",
+  "replace": "ஒருமுறை ஒரு சாரங்கட்டில் சண்டையே நடந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'basadi' is a Jain temple; பசதி is not a Tamil word",
+  "find": "அவர்களைப் பசதிக்கு அழைத்துப் போனார்கள்",
+  "replace": "அவர்களைப் பசதி கோயிலுக்கு அழைத்துப் போனார்கள்",
+  "kept": false
+ }
+]

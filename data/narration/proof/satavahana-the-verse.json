@@ -1,0 +1,426 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "cricket is a cricket (insect), not a sparrow; and the last sentence is ungrammatical",
+  "find": "அது வீட்டில் ஒரு சிட்டுக்குருவி இருப்பது போல என்று. கொஞ்ச நேரம் கழித்தால் அதைக் கவனிக்காமல் போய்விடுவாய். பிறகு ஒரு நாள் அது ஏதாவது சொல்லும், நீ திரும்பிப் பார்க்கும்படி.",
+  "replace": "அது வீட்டில் ஒரு சிள்வண்டு இருப்பது போல என்று. கொஞ்ச நேரம் கழித்தால் அதைக் கவனிக்காமல் போய்விடுவாய். பிறகு ஒரு நாள் அது ஏதாவது சொல்லும், நீ திரும்பிப் பார்க்க வேண்டியிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "same animal word must be kept all through the story",
+  "find": "நீதானே சிட்டுக்குருவி.",
+  "replace": "நீதானே சிள்வண்டு.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 18,
+  "why": "'hot' means the stranger is hot and thirsty, not that the sun is scorching",
+  "find": "கிணத்தடியில நிக்கிற வெளியூக்காரனுக்கு வெயில் கொளுத்துது.",
+  "replace": "கிணத்தடியில நிக்கிற வெளியூக்காரன் வெயிலில் வேர்த்து விறுவிறுக்கிறான்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 22,
+  "why": "'a hand at a time' is a hand's length, not an inch",
+  "find": "ஒரு அங்குலம் அங்குலமாக இறக்கினேன்.",
+  "replace": "ஒரு கை அளவு ஒரு கை அளவாக இறக்கினேன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 25,
+  "why": "she makes another verse, not 'says' one; keep the verb used for making verses",
+  "find": "பிறகு அவள் இன்னொன்றைச் சொல்வாள்.",
+  "replace": "பிறகு அவள் இன்னொன்றைச் செய்வாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'quieter' mistranslated as 'மெதுவாக' (slowly); should be மெல்லிய குரலில்/மெதுவான குரலில்",
+  "find": "வேண்டியதை விட மெதுவாகவே வந்தது",
+  "replace": "வேண்டியதை விட மெல்லிய குரலிலேயே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'I made it' = நான்தான் இதைச் செய்தேன்/இயற்றினேன்; 'நானே சொன்னேன்' means 'I said it myself'",
+  "find": "\"நானே சொன்னேன்.\"",
+  "replace": "\"நான்தான் இதைச் செய்தேன்.\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'She made it' should match 'made' = செய்தேன், not சொன்னா (said)",
+  "find": "\"இவதான் சொன்னா,\"",
+  "replace": "\"இவதான் செய்தா,\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'I had some of them from men who had them from court poets' — the chain is left out; also 'men with gold on their arms' refers to court poets",
+  "find": "அவற்றில் சில அரசவைக் கவிஞர்களிடமிருந்து வந்தவை. கையில தங்கம் போட்டுக்கிட்டு, நாள் முழுக்க இதையே செய்துகிட்டிருக்கிற ஆட்கள்.",
+  "replace": "அவற்றில் சில, அரசவைக் கவிஞர்களிடமிருந்து பெற்ற ஆட்களிடமிருந்து எனக்குக் கிடைத்தவை. கையில தங்கம் போட்டுக்கிட்டு, நாள் முழுக்க இதையே செய்துகிட்டிருக்கிற ஆட்கள் அந்தக் கவிஞர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "'forgetting who was on the verandah' — the Tamil says she forgot, but the sense is she sang forgetting; acceptable. However 'ஒரு பாடல் கூரை மேல் மழை பற்றி' is awkward; should be 'கூரை மேல் மழை பற்றிய ஒன்று'",
+  "find": "ஒரு பாடல் கூரை மேல் மழை பற்றி.",
+  "replace": "கூரை மேல் மழை பற்றிய ஒன்று.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 20,
+  "why": "'I will take that with me, if I may' — 'உத்தரவு இருந்தா' is too formal/odd; natural: 'அனுமதி இருந்தா'",
+  "find": "அதை நான் எடுத்துக்கிட்டுப் போகிறேன், உத்தரவு இருந்தா.",
+  "replace": "அதை நான் எடுத்துக்கிட்டுப் போகிறேன், அனுமதி இருந்தா.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 24,
+  "why": "'What rhymes with Bhaduka?' — 'எதுக்கு ஒத்துப்போகுது' is unclear; should be 'எந்தச் சொல் ஒத்துப்போகுது'",
+  "find": "\"பதுகவோட எதுக்கு ஒத்துப்போகுது?\"",
+  "replace": "\"பதுகவோட எந்தச் சொல் ஒத்துப்போகுது?\"",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 25,
+  "why": "'laughed until the headman's wife came out' — the Tamil adds 'சிரிப்பு நின்றதே இல்லை' (the laughter never stopped), which reverses the meaning",
+  "find": "தலைவர் வீட்டு ஆத்தாள் வெளியே வரும் வரைக்கும் சிரிப்பு நின்றதே இல்லை.",
+  "replace": "தலைவர் வீட்டு ஆத்தாள் வெளியே வரும் வரைக்கும் சிரித்துக்கொண்டே இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'walked about feeling taller' — the Tamil says she walked tall, losing 'feeling'",
+  "find": "சில நாட்கள் சோமிக உயரமாக நடந்தாள். உள்ளுக்குள் உயரம் கூடியது போல் இருந்தது.",
+  "replace": "சில நாட்கள் சோமிக உள்ளுக்குள் உயரம் கூடியது போல் உணர்ந்து நடந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'with nothing in them that turned' means nothing in them that had a twist; 'முடிவில் திரும்பும் தன்மை' is unclear",
+  "find": "முடிவில் திரும்பும் தன்மை அவற்றில் இல்லை.",
+  "replace": "திருப்பம் என்று ஒன்று அவற்றில் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'by the end of the cold weather it was understood in both families that something would come of it' — 'முடியும்' is wrong for a marriage coming of it",
+  "find": "இரண்டு வீட்டிலும் இதில் ஏதாவது ஒன்று முடியும் என்று பேச்சு வந்துவிட்டது.",
+  "replace": "இரண்டு வீட்டிலும் இதில் ஏதாவது ஒன்று நடக்கும் என்று பேச்சு வந்துவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'it rhymed with something not altogether shameful' — 'ஒத்துப்போனது' loses the rhyme; earlier pages use 'ஒத்துப்போகுது' for rhyme, so keep it but say 'ஒரு சொல்லோடு'",
+  "find": "வெட்கப்படாத ஒன்றோடு அது ஒத்துப்போனது.",
+  "replace": "வெட்கப்படாத ஒரு சொல்லோடு அது ஒத்துப்போனது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'A cricket does not stop' — earlier pages fixed சிட்டுக்குருவி to சிள்வண்டு (cricket)",
+  "find": "சிட்டுக்குருவி நிற்காது.",
+  "replace": "சிள்வண்டு நிற்காது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'the dog in the road' — the Tamil adds 'தூங்குற' (sleeping), which is not in the English",
+  "find": "சாலையில தூங்குற நாயைப் பத்தி ஒரு தடவை கூடக் கேக்கலை.",
+  "replace": "சாலையில இருக்கிற நாயைப் பத்தி ஒரு தடவை கூடக் கேக்கலை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'town men' mistranslated as 'village people'",
+  "find": "ஊர்ப்பசங்கள் அவர்கள்.",
+  "replace": "ஊரிலிருந்து வந்தவர்கள் அவர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'hot' here means the prince is eager/impatient, not sunburnt; earlier pages fixed this as sweating",
+  "find": "குதிரை மேல இருக்கிற இளவரசனுக்கு வெயில் கொளுத்துது",
+  "replace": "குதிரை மேல இருக்கிற இளவரசன் வெயிலில் வேர்த்து விறுவிறுக்கிறான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'hot' again mistranslated as burning sun",
+  "find": "காத்திருப்பவன், வெயில் கொளுத்துவது, முடிவில் திருப்பம், எல்லாம் இருந்தன.",
+  "replace": "காத்திருப்பவன், வெயிலில் வேர்த்து விறுவிறுப்பது, முடிவில் திருப்பம், எல்லாம் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'a lady with a jar' — the lady is carrying the jar, not lifting it",
+  "find": "குடம் தூக்கும் அம்மா.",
+  "replace": "குடம் சுமக்கும் அம்மா.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'the queen's ladies' mistranslated as 'queen's friends'",
+  "find": "ராணியோட தோழிகளுக்காகச் சொன்னானாம்",
+  "replace": "ராணியோட அந்தப்புரப் பெண்களுக்காகச் சொன்னானாம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'made it' should match the earlier fix 'செய்தேன்'",
+  "find": "அதை நான்தான் சொன்னேன்.",
+  "replace": "அதை நான்தான் செய்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'made that verse' should match 'செய்தேன்'",
+  "find": "அந்தப் பாடலை நான்தான் சொன்னேன்.",
+  "replace": "அந்தப் பாடலை நான்தான் செய்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'hot season' mistranslated as 'sunny season'",
+  "find": "வெயில்காலத்தில",
+  "replace": "வெயிற்காலத்தில",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 16,
+  "why": "'Should have come when?' — the carter is asking when the girl's version should have been sung",
+  "find": "எப்போ வந்திருக்கணும்?",
+  "replace": "எப்போ பாடியிருக்கணும்?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "'the city's verse' mistranslated as 'village song'",
+  "find": "ஊர்ப் பெண் ஒருத்தி ஊர்ப் பாட்டைக் கேட்டு",
+  "replace": "ஊர்ப் பெண் ஒருத்தி நகரப் பாட்டைக் கேட்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "'heard it in the city first' mistranslated as 'heard it in the village first'",
+  "find": "ஒருவேளை உங்க பாடகன் இதை முதலில் ஊர்ல கேட்டிருப்பான்",
+  "replace": "ஒருவேளை உங்க பாடகன் இதை முதலில் நகரத்தில கேட்டிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'in the town' mistranslated as 'ஊரில்' (in the village); should be 'நகரத்தில்'",
+  "find": "ஊரின் கன்றுக்குட்டி ஊரில் நல்ல விலை போட்டதைப் போலவே அவர்களுக்குச் சந்தோஷம்.",
+  "replace": "ஊரின் கன்றுக்குட்டி நகரத்தில் நல்ல விலை போனதைப் போலவே அவர்களுக்குச் சந்தோஷம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'hot' turned into 'burning hot'; earlier pages fixed to 'வெயிலில் வேர்த்து விறுவிறுக்கிறான்'",
+  "find": "கிணத்தடியில நிக்கிற வெளியூக்காரனுக்கு வெயில் கொளுத்துது, மழைக்காலத்தில வந்திருக்கணும்.",
+  "replace": "கிணத்தடியில நிக்கிற வெளியூக்காரன் வெயிலில் வேர்த்து விறுவிறுக்கிறான், மழைக்காலத்தில வந்திருக்கணும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'a lady' mistranslated as 'அம்மா உயரத்துல' (a mother's height) — meaningless; should be 'ஒரு பெண்மணி'",
+  "find": "அவ ஒரு அம்மா உயரத்துல இருப்பது நல்லா இருக்கு. நம்மை மாதிரியே ஒரு அம்மாவும் அப்படிச் செய்வாங்கன்னு தோணுது.",
+  "replace": "அவ ஒரு பெண்மணியா இருப்பது நல்லா இருக்கு. நம்மை மாதிரியே ஒரு பெண்மணியும் அப்படிச் செய்வாங்கன்னு தோணுது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'hot' turned into 'burning hot'; earlier pages fixed to 'வெயிலில் வேர்த்து விறுவிறுக்கிறான்'",
+  "find": "குதிரை மேல இருக்கிற இளவரசனுக்கு வெயில் கொளுத்துது, அவ கால்கொலுசுக்கு...",
+  "replace": "குதிரை மேல இருக்கிற இளவரசன் வெயிலில் வேர்த்து விறுவிறுக்கிறான், அவ கால்கொலுசுக்கு...",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 20,
+  "why": "'sounded like a hen' — 'முட்டை போட்ட கோழி' (a hen that laid an egg) adds something not in the English",
+  "find": "நான் முட்டை போட்ட கோழி மாதிரி இருக்கேன்னு சொன்னியே.",
+  "replace": "நான் கோழி மாதிரி கத்துறேன்னு சொன்னியே.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 25,
+  "why": "'I do not see why you cannot have made both' mistranslated as 'எனக்குத் தெரியலை' (I don't know)",
+  "find": "ரெண்டையும் நீயே சொல்லியிருக்கலாமேன்னு எனக்குத் தெரியலை.",
+  "replace": "ரெண்டையும் நீயே செய்திருக்கலாமேன்னு எனக்குப் புரியலை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 26,
+  "why": "'make' translated as 'சொல்லலை' (say); earlier pages fixed 'make' to 'செய்'",
+  "find": "ஏன்னா ரெண்டாவதை நான் சொல்லலை.",
+  "replace": "ஏன்னா ரெண்டாவதை நான் செய்யலை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 27,
+  "why": "'made the bones of it' translated as 'சொன்னே' (said); should be 'செய்தே'",
+  "find": "அதோட எலும்பை நீதான் சொன்னே,",
+  "replace": "அதோட எலும்பை நீதான் செய்தே,",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'She knew the walk and the staff' — the staff was left out of the first sentence and the two were split oddly; keep both together",
+  "find": "நடையை அடையாளம் கண்டாள். தடியையும் கண்டாள்.",
+  "replace": "நடையையும் தடியையும் அடையாளம் கண்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'the lady' was mistranslated as 'அம்மா உயரத்துல ஒருத்தி' (a woman of mother's height); it means a lady, a woman of rank",
+  "find": "அம்மா உயரத்துல ஒருத்தியைப் போட்டேன், அதை ஒப்புக்கிறேன். அவங்களுக்கு அம்மா உயரம் தெரியும்னு நினைச்சேன்.",
+  "replace": "ஒரு பெண்மணியைப் போட்டேன், அதை ஒப்புக்கிறேன். அவங்களுக்குப் பெண்மணிகளைத் தெரியும்னு நினைச்சேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'The pool was a cloth-dealer's wife' — the pool (water) came from a cloth-dealer's wife; the Tamil drops the wife and says 'குளம் அப்படி வந்தது'",
+  "find": "குளம் அப்படி வந்தது. மூணு நாள் கழித்து ஒரு துணி வியாபாரியோட பொண்டாட்டி அதைத் தப்பாப் பாடிக் காட்டினா.",
+  "replace": "குளம் ஒரு துணி வியாபாரியோட பொண்டாட்டியிடமிருந்து வந்தது. மூணு நாள் கழித்து அவ அதைத் தப்பாப் பாடிக் காட்டினா.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'the girl was in the verse' — 'அந்தப் பெண்ணே' adds 'she herself'; the girl (not the maker) got into the verse",
+  "find": "பத்தாவது தடவைக்கு அந்தப் பெண்ணே பாட்டுக்குள்ளே வந்துட்டா.",
+  "replace": "பத்தாவது தடவைக்கு அந்தப் பெண் பாட்டுக்குள்ளே வந்துட்டா.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 21,
+  "why": "'She was sure he knew' — the Tamil drops 'she was sure' and repeats 'தெரிந்தது'",
+  "find": "அவனுக்குத் தெரிந்தது. நிச்சயமாகத் தெரிந்தது.",
+  "replace": "அவனுக்குத் தெரிந்தது. அவனுக்கு நிச்சயமாகத் தெரிந்தது என்று அவளுக்குப் புரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong word: வெயில்காலம் is summer, not the hot season; earlier pages fixed this to வெயிற்காலம்",
+  "find": "அந்த வெயில்காலம் முடியும் சமயத்தில்",
+  "replace": "அந்த வெயிற்காலம் முடியும் சமயத்தில்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "English says she learned it in the city, not in the village",
+  "find": "ஊரில் கற்றுக்கொண்ட ஒருத்தி பாடிக்காட்டினாள்.",
+  "replace": "நகரத்தில் கற்றுக்கொண்ட ஒருத்தி பாடிக்காட்டினாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "English says the lady (the woman in the song), not the mother",
+  "find": "அம்மாவைக் குறும்புக்காரியாக்கினாள்.",
+  "replace": "அந்தப் பெண்ணைக் குறும்புக்காரியாக்கினாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "English says the song was made, not spoken; earlier pages fixed சொன்னேன் to செய்தேன்",
+  "find": "என் உரல்ல அது சொல்லப்பட்டது. அந்தப் பொண்ணுதான் சொன்னா.",
+  "replace": "என் உரல்ல அது செய்யப்பட்டது. அந்தப் பொண்ணுதான் செய்தா.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "English says made, not spoken",
+  "find": "அரசவைக் கவிஞன் ஒருத்தன் சொன்னான்னுதானே",
+  "replace": "அரசவைக் கவிஞன் ஒருத்தன் செய்தான்னுதானே",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "English says made, not spoken",
+  "find": "என் பதுகவுக்காக இவதான் சொன்னா.",
+  "replace": "என் பதுகவுக்காக இவதான் செய்தா.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "English says the maker, not the one who spoke",
+  "find": "அப்போ சொன்னவளிடமே கேக்கணும்.",
+  "replace": "அப்போ செய்தவளிடமே கேக்கணும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "English says a rough sort of song, not a rough song",
+  "find": "அவள் தோழி ஒரு கரடுமுரடான பாட்டுச் சொன்னாள்,",
+  "replace": "அவள் தோழி ஒரு கரடுமுரடான பாட்டு மாதிரி செய்தாள்,",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 15,
+  "why": "English says the city's tune; earlier pages fixed ஊர்ப் பாட்டை to நகரப் பாட்டை",
+  "find": "ஊர்ப் பாட்டின் மெட்டில் கொடுத்தாள்.",
+  "replace": "நகரப் பாட்டின் மெட்டில் கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 18,
+  "why": "English says made, not spoken",
+  "find": "வேற ஏதாவது சொல்லியிருக்கியா, குழந்தே? நிச்சயமா சொல்லியிருப்ப.",
+  "replace": "வேற ஏதாவது செய்திருக்கியா, குழந்தே? நிச்சயமா செய்திருப்ப.",
+  "kept": true
+ }
+]

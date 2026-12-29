@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'bell-metal' is a metal, not a sound; 'மணியோசை உலோகம்' means 'bell-sound metal'",
+  "find": "மணியோசை உலோகத்தை முடிந்தவரை பலமாக அடிப்பதைக் கேட்டுக்கொண்டே இருந்திருக்கிறார்",
+  "replace": "மணியுலோகத்தை முடிந்தவரை பலமாக அடிப்பதைக் கேட்டுக்கொண்டே இருந்திருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "same wrong term for bell-metal",
+  "find": "மணியோசை உலோகத்தில் செம்பு அதிகம்",
+  "replace": "மணியுலோகத்தில் செம்பு அதிகம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'crack like a biscuit' — 'பிஸ்கட்' is a biscuit, not a cracker; 'உடைந்துவிடும்' is fine but the simile should be a crisp thing",
+  "find": "பிஸ்கட் போல உடைந்துவிடும்",
+  "replace": "அப்பளம் போல உடைந்துவிடும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'striker' is a worker who strikes metal, not a hammer",
+  "find": "ஹோரேன் என்ற சுத்தியல் ஆளிடம்",
+  "replace": "ஹோரேன் என்ற அடிப்பவனிடம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'ten years younger' is about age, not ten years of youth",
+  "find": "பத்து வயது இளமையாகத் தெரிந்தவராக வீட்டுக்குப் போனார்",
+  "replace": "பத்து வயது குறைந்தவராகத் தெரிந்தவராக வீட்டுக்குப் போனார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong word: 'mother' is அம்மா, not அன்னை (which here reads as a different person from அத்தை)",
+  "find": "அன்னையைப் பற்றிக் கனவு கண்டேன்",
+  "replace": "அம்மாவைப் பற்றிக் கனவு கண்டேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'couldn't finish his' means couldn't finish his food, not 'couldn't finish the food'",
+  "find": "மாமாவால் இந்த நாட்களில் சாப்பாட்டை முடிக்க முடியவில்லை என்று அத்தை சொன்னாள்",
+  "replace": "மாமாவால் இந்த நாட்களில் தன் பங்கை முடிக்க முடியவில்லை என்று அத்தை சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "English word left in Tamil letters: 'stool' should be a Tamil word",
+  "find": "தன் சிறிய ஸ்டூலில் உட்கார்ந்து",
+  "replace": "தன் சிறிய முக்காலியில் உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'out of the soot' means away from the soot; 'புகைக்கு வெளியே' says out of the smoke",
+  "find": "அடிக்கடி புகைக்கு வெளியே இழுத்து விட்டுக்கொண்டே இருப்பார்",
+  "replace": "அடிக்கடி புகையிலிருந்து விலக்கி இழுத்து விட்டுக்கொண்டே இருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'treading' is stepping on the bellows, not 'துருத்தியை' (a pipe)",
+  "find": "நிர்மல் முழங்கால் தளரும் வரை துருத்தியை மிதித்தான்",
+  "replace": "நிர்மல் முழங்கால் தளரும் வரை துருத்தியை மிதித்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'last heat' is the final heating, not 'சூடு' alone",
+  "find": "இன்னும் கடைசி ஒரு சூடும், கடைசி சில அடிகளும், தண்ணீரும் மட்டுமே தேவை",
+  "replace": "இன்னும் கடைசியாக ஒரு முறை சூடாக்குவதும், கடைசி சில அடிகளும், தண்ணீரும் மட்டுமே தேவை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'nephew' is மருமகன் only for a daughter's husband; here it is the brother's son, மருமகப் பையன்",
+  "find": "சுரேன் அவரது மருமகன்.",
+  "replace": "சுரேன் அவரது மருமகப் பையன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'jerk of his head' is a nod/toss of the head, not 'குலுக்கிக் காட்டி'",
+  "find": "தலையைக் குலுக்கிக் காட்டி",
+  "replace": "தலையை உதறிக் காட்டி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'தன் சொந்தக் கொல்லனையிலிருந்து' — the speaker is Dharanidhar, so it should be 'என் சொந்தக் கொல்லனையிலிருந்து'; also 'கொல்லனை' means a blacksmith woman, the forge is 'கொல்லன் களம்'",
+  "find": "தன் சொந்தக் கொல்லனையிலிருந்து வந்தது என்றே சொல்வேன்",
+  "replace": "என் சொந்தக் கொல்லன் களத்திலிருந்து வந்தது என்றே சொல்வேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'கொல்லனை' means a blacksmith woman; the forge is 'கொல்லன் களம்'",
+  "find": "உங்களுக்குக் கொல்லனையே இல்லையே",
+  "replace": "உங்களுக்குக் கொல்லன் களமே இல்லையே",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'கொல்லனை' means a blacksmith woman; the forge is 'கொல்லன் களம்'",
+  "find": "எனக்கு ஒரு கொட்டகை இருக்கு",
+  "replace": "எனக்கு ஒரு கொல்லன் களம் இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'கீறலாக' means scratchy; the English is a shriek, 'கீச்சுக் குரலில்'",
+  "find": "குரலைக் கீறலாக உயர்த்தினார்",
+  "replace": "குரலைக் கீச்சுக் குரலில் உயர்த்தினார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'ஒருவாட்டி' is not standard Tamil; 'ஒருமுறை'",
+  "find": "ஒருவாட்டி அந்த இடத்தில் உட்கார வைச்சிருந்தா",
+  "replace": "ஒருமுறை அந்த இடத்தில் உட்கார வைச்சிருந்தா",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'என் உசுரு போற வரைக்கும்' means 'until my life ends'; the English is 'all my life'",
+  "find": "என் உசுரு போற வரைக்கும் இங்கேயே இருப்பேன்",
+  "replace": "என் உயிர் இருக்கிற வரைக்கும் இங்கேயே இருப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'தலையில' means on the head; the English is 'in my head'",
+  "find": "இரவில் படுத்தா, தலையில தட்டுகளைத் திருப்பிக்கிட்டே இருப்பேன்",
+  "replace": "இரவில் படுத்தா, மனசுக்குள்ளே தட்டுகளைத் திருப்பிக்கிட்டே இருப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'சுட்டெரிக்கிற' means scorch; the English is 'burn him with them'",
+  "find": "அந்த இடுக்கி அவரைச் சுட்டெரிக்கிற வரைக்கும் அதைப் பிடிச்சுக்கிட்டே இருப்பார்",
+  "replace": "அந்த இடுக்கியால் அவரைச் சுட்டெரிக்கிற வரைக்கும் அதைப் பிடிச்சுக்கிட்டே இருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'thirty fingers of it' means thirty finger-widths long, not wide",
+  "find": "முப்பது விரல் அகலம்",
+  "replace": "முப்பது விரல் நீளம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'everybody could hear him but one' — the one who could not hear was Uncle, not 'everyone heard'",
+  "find": "ஏனென்றால் ஒருவரைத் தவிர எல்லோரும் கேட்கத்தானே செய்தார்கள்",
+  "replace": "ஏனென்றால் ஒருவரைத் தவிர மற்ற எல்லோரும் அவரைக் கேட்கத்தானே செய்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'I can't take' means 'I can't accept this position', not 'buy'",
+  "find": "என்னால இதை வாங்க முடியாது",
+  "replace": "என்னால இதை ஏத்துக்க முடியாது",
+  "kept": true
+ }
+]

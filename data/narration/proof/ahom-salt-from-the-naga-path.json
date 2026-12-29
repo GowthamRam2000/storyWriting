@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'the path went down the hill with him on it' means the path gave way and he fell down the hill, not that the path came down along with him",
+  "find": "பாதை அவரோடு சேர்ந்துகொண்டு கீழே இறங்கிவிட்டது",
+  "replace": "பாதை அவரோடு சேர்ந்து கீழே இறங்கிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'my age' became 'whatever age Tali is'",
+  "find": "தாலிக்கு என்ன வயசோ அதே வயசில் ஒரு பொண்ணு இருக்கு",
+  "replace": "தாலிக்கு என் வயசிலேயே ஒரு பொண்ணு இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'They bake the salt in them, over the fire' — the salt is baked inside the bamboos over the fire, not 'in it' (அதற்குள்) ambiguous; also 'அது கறுப்பாக வரும்' should be 'அவை கறுப்பாக வரும்' (bamboos come out black)",
+  "find": "அதற்குள் உப்பை நெருப்பில் சுட்டு எடுக்கிறார்கள், அது கறுப்பாக வரும்",
+  "replace": "அவற்றுக்குள் உப்பை நெருப்பில் சுட்டு எடுக்கிறார்கள், அவை கறுப்பாக வரும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "grammar: 'பத்து கோடு' should be 'பத்துக் கோடு'",
+  "find": "அவர் பத்து கோடு வரைந்திருந்தார்",
+  "replace": "அவர் பத்துக் கோடு வரைந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'He was going to tell everybody' — 'சொல்லப்போனார்' means 'he was about to tell' but reads oddly; better 'சொல்லப்போகிறார்' or 'சொல்லவிருந்தார்'",
+  "find": "என்று எல்லாரிடமும் சொல்லப்போனார்",
+  "replace": "என்று எல்லாரிடமும் சொல்லவிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'If the gate's shut at noon' — 'அடைந்தால்' means 'if it is reached/attained'; should be 'அடைக்கப்பட்டால்'",
+  "find": "வாசல் மத்தியானத்தில் அடைந்தால்",
+  "replace": "வாசல் மத்தியானத்தில் அடைக்கப்பட்டால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "English 'speaks our language' rendered as 'Tamil', which is an addition; the story's language is not named",
+  "find": "காகேனைவிட நல்ல தமிழ் பேசுவார்",
+  "replace": "காகேனைவிட நல்லா நம்ம பாஷை பேசுவார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'split it down the middle' is simply splitting lengthwise; 'கீழிருந்து மேலாக' (from bottom to top) is added",
+  "find": "கத்தியால் நடுவில் கீழிருந்து மேலாகக் கிழித்தார்",
+  "replace": "கத்தியால் நடுவில் கிழித்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'plantain ash' is the ash of the plantain plant, not the stem (தண்டு)",
+  "find": "வாழைத் தண்டு சாம்பலையே",
+  "replace": "வாழைச் சாம்பலையே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "the gate is being shut, not 'reaching' (அடையும்); earlier fix used அடைக்கப்பட்டால்",
+  "find": "வாசல் மத்தியானத்தில் அடையும் என்று சொல்றாங்க",
+  "replace": "வாசல் மத்தியானத்தில் அடைக்கப்படும் என்று சொல்றாங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'one needle for a whole tube' — 'ஒரு முழுக் குழாய்' is not natural Tamil for a tube of salt; 'குழாய்' means pipe",
+  "find": "ஒரு முழுக் குழாய் உப்புக்கு ஒரு ஊசிதான் கிடைத்தது",
+  "replace": "ஒரு முழுக் குழாய் நிறைய உப்புக்கு ஒரு ஊசிதான் கிடைத்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'standing right up against the gate' — 'வாசலோடு சேர்ந்தாற்போல' is not a natural phrase",
+  "find": "தாலி வாசலோடு சேர்ந்தாற்போல நின்று",
+  "replace": "தாலி வாசலோடு ஒட்டி நின்று",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'He's had them in his belt' — 'இடுப்புப் பட்டியில்' is a belt, not the waistband where things are tucked",
+  "find": "ஒன்பது வருஷமாக அவற்றை அவர் இடுப்புப் பட்டியில் வைத்திருந்தார்",
+  "replace": "ஒன்பது வருஷமாக அவற்றை அவர் இடுப்பில் வைத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'Go safely!' is a farewell to someone leaving, not 'போங்க' (plural/respect) — and 'போயிட்டு வா' then 'போங்க' mixes address",
+  "find": "\"அப்போ சரி, போயிட்டு வா!\" என்றார். \"நல்லபடியா போங்க! வாசலைத் தவறவிடாதீங்க!\"",
+  "replace": "\"அப்போ சரி, போயிட்டு வா!\" என்றார். \"நல்லபடியா போ! வாசலைத் தவறவிடாதே!\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'He'd lost by a mile' is an idiom meaning he lost by a huge margin, not literally one mile",
+  "find": "ஒரு மைல் தூரத்துக்கு தோற்றுவிட்டார்",
+  "replace": "வெகு தூரம் பின்தங்கிவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'glowing' here means beaming with pleasure, not shining/glittering",
+  "find": "என் அப்பா ஒரு காலில் நின்றுகொண்டு பளிச்சென்று மின்னிக்கொண்டிருந்தார்",
+  "replace": "என் அப்பா ஒரு காலில் நின்றுகொண்டு முகம் மலர்ந்து நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'the top stripe' — 'மேலே இருக்கிற கோட்டின் மேல்' is clumsy; and 'laid her hand flat on' means pressed her palm on it",
+  "find": "முடிந்தவரை உயரமாக கையை நீட்டி, மேலே இருக்கிற கோட்டின் மேல் உள்ளங்கையை வைத்தாள்",
+  "replace": "முடிந்தவரை உயரமாக கையை நீட்டி, மேலே இருக்கிற கோட்டின் மேல் உள்ளங்கையை அழுத்தி வைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'eighteen bamboos of salt' is eighteen bamboo tubes of salt, not 'eighteen bamboo salt'",
+  "find": "பதினெட்டு மூங்கில் உப்பு சுமக்க வேண்டியிருந்தது",
+  "replace": "பதினெட்டு மூங்கில் குழாய் உப்பு சுமக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a coat' is a shirt/coat to carry, not 'a shirt' alone; and 'them' refers to salt and coat",
+  "find": "ஒரு சட்டையும். அவற்றை வைக்க எதுவுமே இல்லை.",
+  "replace": "ஒரு கோட்டும். அவற்றை வைக்க எதுவுமே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'rubbed her raw' means chafed her skin sore, not 'rubbed and made a wound' awkwardly; also 'shins' is கணுக்கால்",
+  "find": "சேறு கால்கணுக்கால் வரை இருந்தது",
+  "replace": "சேறு கணுக்கால் வரை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'so that they'd both be able to see what I thought of them' — the Tamil says 'to see what I think about them', losing 'both' and the sense of showing them",
+  "find": "அவர்கள் இரண்டு பேரும் அவர்களைப் பற்றி நான் என்ன நினைக்கிறேன் என்று பார்க்க வேண்டும் என்பதற்காக.",
+  "replace": "அவர்கள் இரண்டு பேரும் அவர்களைப் பற்றி நான் என்ன நினைக்கிறேன் என்று பார்க்க வேண்டும் என்பதற்காகவே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'those two tusks on his chest' — the Tamil omits 'on his chest' attachment; it reads as a list. Also 'Tali' is a person's name, not the marriage thread 'தாலி'",
+  "find": "தாலி இங்கே வர முடியாது",
+  "replace": "டாலி இங்கே வர முடியாது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'It was the one that my father came home without' — the Tamil says 'the shirt my father came home without', but 'it' is the buffalo",
+  "find": "என் அப்பா சட்டை இல்லாமல் வீட்டுக்கு வந்த அந்தச் சட்டைதான்.",
+  "replace": "என் அப்பா வீட்டுக்கு வராமல் விட்டுவந்த அதுதான்.",
+  "kept": true
+ }
+]

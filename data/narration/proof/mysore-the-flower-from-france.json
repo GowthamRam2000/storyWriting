@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'வயிற்றுச் சுருக்கங்கள்' means belly wrinkles; the English is wrinkles of his skin",
+  "find": "சுருக்கம் சுருக்கமாக எல்லா வயிற்றுச் சுருக்கங்களிலும் மண் இருந்தது",
+  "replace": "சுருக்கம் சுருக்கமாக எல்லாச் சுருக்கங்களிலும் மண் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'so that it could see' means the chair was sent to watch, not for the chair to see; the Tamil 'அது பார்ப்பதற்காக' is ambiguous but reads as the chair seeing. Better: so that it could see the bud — 'மொட்டைப் பார்க்கும்படி'",
+  "find": "ஆனால் தன் சொந்த நாற்காலியை அனுப்பியிருந்தார். அது பார்ப்பதற்காக.",
+  "replace": "ஆனால் தன் சொந்த நாற்காலியை அனுப்பியிருந்தார். அது மொட்டைப் பார்க்கும்படி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'Any moment now' is 'இப்போது எப்போதும்' — should be 'எப்போது வேண்டுமானாலும்' / 'இப்போதே மலரலாம்'",
+  "find": "\"இப்போ எப்போதும் மலரலாம்,\" என்றார் லல்லு.",
+  "replace": "\"இப்போது எப்போது வேண்டுமானாலும் மலரலாம்,\" என்றார் லல்லு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'strong green smell' is a sharp green smell, not 'காரமான' (pungent/spicy); 'பச்சை மணம்' is fine but 'காரமான' misreads 'strong'",
+  "find": "காற்றில் ஒரு காரமான பச்சை மணம் வீசியது",
+  "replace": "காற்றில் ஒரு கூர்மையான பச்சை மணம் வீசியது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'It was as if he'd met his mother' — the Frenchman's face looked as if he had met his mother; the Tamil 'தன் அம்மாவைச் சந்தித்தது போல் இருந்தது' is ambiguous but reads as Mari's mother. Clarify 'அவர் தன் அம்மாவைச் சந்தித்தது போல்'",
+  "find": "தன் அம்மாவைச் சந்தித்தது போல் இருந்தது.",
+  "replace": "அவர் தன் அம்மாவைச் சந்தித்தது போல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'someone might have been beaten' is singular possibility, not plural; also 'அடிக்கப்பட்டிருப்பார்கள்' mixes singular/plural",
+  "find": "யாராவது அடிக்கப்பட்டிருப்பார்கள்.",
+  "replace": "யாராவது அடிக்கப்பட்டிருப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'ladies behind her curtain' are the ladies of the court, not palace women; 'அரண்மனைப் பெண்கள்' adds palace",
+  "find": "அரண்மனைப் பெண்களில் ஒருவள்",
+  "replace": "பெண்களில் ஒருவள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'He was only explaining how it had been' means he was just saying what had happened, not 'how to explain'",
+  "find": "நடந்ததை எப்படி விளக்குவது என்று மட்டும்தான் சொன்னார்",
+  "replace": "நடந்ததை மட்டும்தான் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "Mari is a woman; 'சொன்னான்' is masculine",
+  "find": "மாரிதான் அதைச் சொன்னான்",
+  "replace": "மாரிதான் அதைச் சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "Mari is a woman; 'என்றான்' is masculine",
+  "find": "என்றான் மாரி",
+  "replace": "என்றாள் மாரி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'He hadn't known that he was going to' refers to Govinda, not Mari; the Tamil says 'அவனுக்கே' (to him, the boy)",
+  "find": "அவன் அதைச் சொல்வான் என்று அவனுக்கே தெரியாது",
+  "replace": "அவர் அதைச் சொல்வார் என்று அவருக்கே தெரியாது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'carried water to it in his hands' — 'கையிலேயே' means in his own hand; should be 'கையால்' (by hand)",
+  "find": "அவன் கையிலேயே தண்ணீர் கொண்டு போய் விட்டிருந்தான்",
+  "replace": "அவர் கையால் தண்ணீர் கொண்டு போய் விட்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'silk trousers' is not 'பட்டு வேட்டி' (silk dhoti)",
+  "find": "பட்டு வேட்டியுடன் வட்டமான பாத்தியில் மண்டியிட்டார்",
+  "replace": "பட்டுக் கால்சட்டையுடன் வட்டமான பாத்தியில் மண்டியிட்டார்",
+  "kept": true
+ }
+]

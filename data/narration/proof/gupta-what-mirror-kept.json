@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "Lady Vasumati is the mistress, not the steward's mother",
+  "find": "வசுமதி அம்மாவின் வீட்டு மேலாளரிடமிருந்து",
+  "replace": "வசுமதி அம்மையின் வீட்டு மேலாளரிடமிருந்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "My lady is the mistress, not the speaker's mother",
+  "find": "என் அம்மாவின் கண்ணாடி நேற்று வந்து சேர்ந்தது",
+  "replace": "என் அம்மையின் கண்ணாடி நேற்று வந்து சேர்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "My lady is the mistress, not the speaker's mother",
+  "find": "என் அம்மாவுக்கு இரட்டைத் தாடை இல்லை",
+  "replace": "என் அம்மைக்கு இரட்டைத் தாடை இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "My lady is the mistress, not the nephew's mother",
+  "find": "என் அம்மா சந்தோஷப்படுவார் என்று நம்புகிறேன்",
+  "replace": "என் அம்மை சந்தோஷப்படுவார் என்று நம்புகிறேன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "a lady, not a mother",
+  "find": "ஒரு அம்மாவின் பார்வைக்கு உகந்தது அல்ல",
+  "replace": "ஒரு அம்மையின் பார்வைக்கு உகந்தது அல்ல",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'my lady' is the mistress, not 'my mother'; the earlier pages already use அம்மை for her",
+  "find": "அது என் அம்மாவுக்கு ஒரு மீசையைக் கொடுத்திருக்கிறது",
+  "replace": "அது என் அம்மைக்கு ஒரு மீசையைக் கொடுத்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'my lady' is the mistress, not 'my mother'",
+  "find": "என் அம்மா அதைப் பார்ப்பதை எந்த உலகத்திலும் நான் விரும்பமாட்டேன்",
+  "replace": "என் அம்மை அதைப் பார்ப்பதை எந்த உலகத்திலும் நான் விரும்பமாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'mould-boy' is the boy who makes the moulds, not an insect-boy",
+  "find": "பூச்சுப் பையனுக்குப் படித்துக் காட்டச் சொன்னார்",
+  "replace": "அச்சு வேலை செய்யும் பையனுக்குப் படித்துக் காட்டச் சொன்னார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'my lady' is the mistress of the house, not 'my mother'; earlier pages fixed அம்மா to அம்மை",
+  "find": "என் அம்மா ஒருமுறை தானே அதில் பார்த்தால் என்ன?",
+  "replace": "என் அம்மை ஒருமுறை தானே அதில் பார்த்தால் என்ன?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'my lady' is the mistress, not 'my mother'",
+  "find": "என் அம்மாவைத் தொந்தரவு செய்யக்கூடாது",
+  "replace": "என் அம்மையைத் தொந்தரவு செய்யக்கூடாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'this doubtless makes one more particular' — the sleeplessness makes him more particular, not more attentive",
+  "find": "அதனால் நான் இன்னும் கொஞ்சம் கூர்ந்து கவனிக்கிறேன்",
+  "replace": "அதனால் நான் இன்னும் கொஞ்சம் கூர்ந்து கவனமாக இருக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'I looked into it for quite some time' means he gazed into the mirror for a while, not 'had a good time'",
+  "find": "அதில் நான் நல்ல நேரம் பார்த்தேன்",
+  "replace": "அதில் நான் நல்ல நேரம் பார்த்துக்கொண்டே இருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'delivered' is the entry in the book, not 'joined'",
+  "find": "\"சேர்ந்தது\" என்று குறித்திருக்கிறேன்",
+  "replace": "\"அனுப்பப்பட்டது\" என்று குறித்திருக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'My lady' is the mistress, not 'my mother'",
+  "find": "என் அம்மா தன்னிடம் இருக்கும் ஒன்றை வைத்துக்கொள்ளலாம்",
+  "replace": "என் அம்மை தன்னிடம் இருக்கும் ஒன்றை வைத்துக்கொள்ளலாம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'My lady' is the mistress, not 'my mother'",
+  "find": "என் அம்மா திருப்தியாக இல்லை",
+  "replace": "என் அம்மை திருப்தியாக இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'delivered' was earlier fixed as அனுப்பப்பட்டது; keep one word",
+  "find": "நான்கு முறை \"சேர்ந்தது\" என்று இருக்கிறது",
+  "replace": "நான்கு முறை \"அனுப்பப்பட்டது\" என்று இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'looked in them' means examined them; 'பார்த்தார்' alone is incomplete and 'மேலாளர்தான்' wrongly stresses 'only the steward'",
+  "find": "உங்கள் மேலாளர்தான் அவற்றில் பார்த்தார்.",
+  "replace": "உங்கள் மேலாளர் அவற்றைப் பார்வையிட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'nephew' is மருமகன் (son-in-law); nephew is மருமகப் பிள்ளை / தம்பி",
+  "find": "நான் மருமகன் சந்தகா",
+  "replace": "நான் மருமகப் பிள்ளை சந்தகா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'sooner than let you think so' — he returned them rather than let her think so; the Tamil says 'so that you shouldn't think so', losing 'sooner than'",
+  "find": "நீங்கள் அப்படி நினைக்கக்கூடாது என்பதற்காக மூன்று கண்ணாடிகளைத் திருப்பி அனுப்பிவிட்டார்",
+  "replace": "நீங்கள் அப்படி நினைப்பதைவிட மூன்று கண்ணாடிகளைத் திருப்பி அனுப்பிவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'nor will you' means 'you won't either' (you also cannot tell him), not 'you must not'",
+  "find": "நீங்களும் சொல்லக்கூடாது",
+  "replace": "உங்களாலும் சொல்ல முடியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'with his back to me' means his back was turned to her, not behind her back",
+  "find": "என் முதுகுக்குப் பின்னால் கொஞ்ச நேரம் அங்கேயே நின்றார்",
+  "replace": "எனக்கு முதுகைக் காட்டி கொஞ்ச நேரம் அங்கேயே நின்றார்",
+  "kept": true
+ }
+]

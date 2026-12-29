@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'had something on his neighbour' means he had a hold over him, not a hand placed on him; 'wonderful' is left out",
+  "find": "அவன் அடுத்தவன் மேல் ஒரு கை வைத்திருந்தான். அது அற்புதமான கை",
+  "replace": "அவனிடம் அடுத்தவனைப் பற்றி ஒரு விஷயம் இருந்தது. அது அற்புதமான விஷயம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the notch is cut on the tally-stick, not on the pole; 'for every climb' is 'ஒவ்வொரு முறை மேலே ஏறும்போதும்'",
+  "find": "ஒவ்வொரு முறை மேலே ஏறும்போதும் அதிகாரி கம்பில் ஒரு கீறல் போட்டார்",
+  "replace": "ஒவ்வொரு முறை மேலே ஏறும்போதும் அதிகாரி கணக்குக் கம்பில் ஒரு கீறல் போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'through the driving rain' (heavy rain) is lost; 'folded' means his body doubled up, not his head bowed",
+  "find": "மழையில் தலைகுனிந்து, வாய் திறந்தபடி மேட்டில் ஏறி வந்தார். உடல் மடங்கியது.",
+  "replace": "பெருமழையில் வாய் திறந்தபடி மேட்டில் ஏறி வந்தார். உடல் மடங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "Cheniram is denying it, not asking a question",
+  "find": "\"உங்களுக்கு ஒண்ணும் இல்லையா?\" என்றான் சேனிராம்.",
+  "replace": "\"உங்களுக்கு ஒண்ணும் இல்லை,\" என்றான் சேனிராம்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'stood over them' means he stood above them; the word order is awkward",
+  "find": "போரா அவர்கள் மேல் நின்றார். அகன்ற ஈரத் தொப்பி அவர் தலையில்.",
+  "replace": "போரா அகன்ற ஈரத் தொப்பியுடன் அவர்களுக்கு மேலே நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'or for whatever could be found' is a single alternative, not a separate 'no'",
+  "find": "அரசனின் அதிகாரிகள் நாலு பேரில் இரண்டு பேரைக் கேட்டார்கள். இல்லை, கிடைக்கிறவர்களைக் கேட்டார்கள்.",
+  "replace": "அரசனின் அதிகாரிகள் நாலு பேரில் இரண்டு பேரைக் கேட்டார்கள். அல்லது கிடைக்கிறவர்களை எல்லாம் கேட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "the cloth had to be pulled away from the wound, not just pulled off",
+  "find": "ஒவ்வொரு காலையும் வேலையைத் தொடங்கும் முன் துணியை இழுத்து விட வேண்டியிருந்தது.",
+  "replace": "ஒவ்வொரு காலையும் வேலையைத் தொடங்கும் முன் துணியை உரித்து விட வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'that anybody could remember' misread; the Tamil says 'whatever anyone remembered'",
+  "find": "யாருக்காவது நினைவிருந்ததெல்லாம், பெரும்பாலான சாயங்காலங்களில்",
+  "replace": "யாருக்கு நினைவிருந்ததோ அத்தனை சாயங்காலங்களிலும், பெரும்பாலும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'feeling a bit easier' means a little better, not 'slow'",
+  "find": "கொஞ்சம் மெதுவா இருந்தது",
+  "replace": "கொஞ்சம் தேவலாம்போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'done your sixty' means worked the sixty days for him, not 'put'",
+  "find": "உங்க அறுபதையும் நான் தான் போட்டேன்",
+  "replace": "உங்க அறுபதையும் நான் தான் முடிச்சேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'see it by' means see the shoulder by the moonlight",
+  "find": "நிலா பார்த்துக்கொள்ளும் அளவுக்குப் பிரகாசமாக இருந்தது",
+  "replace": "அதைப் பார்க்கும்படி நிலா பிரகாசமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'I really did have a stomach' means he really had a stomach ache",
+  "find": "எனக்கு உண்மையாவே வயிறு சரியில்லை",
+  "replace": "எனக்கு உண்மையாவே வயிற்று வலி இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'they'd take me' means they would take him away",
+  "find": "என்னை கூட்டிக்கிட்டு போயிடுவாங்க",
+  "replace": "என்னைக் கூட்டிக்கிட்டுப் போயிடுவாங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'used to' is past, not 'before'",
+  "find": "அதுக்கு முன்னாடி ஆளோட காதை அறுத்துடுவாங்க",
+  "replace": "அதுக்கு முன்னாடியெல்லாம் ஆளோட காதை அறுத்துடுவாங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'you can do it' is addressed to Cheniram, so singular, not 'பண்ணுங்க'",
+  "find": "நிலாவுல பண்ணுங்க.",
+  "replace": "நிலாவுல பண்ணு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'His father, lying with his leg propped on a log' mistranslated: 'காலை' (morning) instead of 'காலை' (leg) and the father's name is wrong",
+  "find": "காலை ஒரு மரக்கட்டையில் தூக்கி வைத்து, தனிராம் வாசல் வழியாக அதைப் பார்த்தார்.",
+  "replace": "காலை ஒரு மரக்கட்டையில் தூக்கி வைத்தபடி படுத்திருந்த தனிராம் வாசல் வழியாக அதைப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'with the shutters closed' — 'கதவுகளை' (doors) instead of shutters/windows",
+  "find": "பகல் முழுக்க கதவுகளை மூடி வீட்டுக்குள்ளேயே படுத்திருக்க வேண்டியிருந்தது.",
+  "replace": "பகல் முழுக்க ஜன்னல்களை மூடி வீட்டுக்குள்ளேயே படுத்திருக்க வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'groan' is 'அலற' (scream) — too strong; and 'whenever anybody passed' means passed by the house",
+  "find": "யார் கடந்து போனாலும் அலற வேண்டியிருந்தது.",
+  "replace": "யார் வீட்டைக் கடந்து போனாலும் அங்கலாய்த்துக்கொள்ள வேண்டியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'You've got a full bin' — 'நிறைய இருக்கு' drops the full bin; should say the bin is full",
+  "find": "உங்களுக்கு நிறைய இருக்கு.",
+  "replace": "உங்க குதிர் நிறைய இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'விடுமுறை' means a holiday; the Bora gave his men time until noon",
+  "find": "போரா தன் ஆட்களுக்கு நண்பகல் வரை விடுமுறை கொடுத்திருந்தார்",
+  "replace": "போரா தன் ஆட்களுக்கு நண்பகல் வரை அவகாசம் கொடுத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'உடம்பு கொண்டவள்' is not natural; 'a small woman'",
+  "find": "சிறிய உடம்பு கொண்டவள் அவள்",
+  "replace": "சிறிய உருவம் கொண்டவள் அவள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'he was sick' is 'உடம்பு சரியில்லை', not vomiting; 'வாந்தி எடுத்தார்' adds vomiting",
+  "find": "உண்மையாவே சரியில்லை, முற்றத்துலயே வாந்தி எடுத்தார்",
+  "replace": "உண்மையாவே சரியில்லை, முற்றத்துலயே அப்படி ஆனார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'held you' is 'தூக்கிப் பிடித்தேன்', not 'raised you'",
+  "find": "நான்தான் உன்னைத் தூக்கி வளர்த்தேன்",
+  "replace": "நான்தான் உன்னைத் தூக்கிப் பிடித்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'பக்கத்து பக்கத்தில்' needs sandhi and 'கிடந்தன' is wrong for fields lying side by side",
+  "find": "தூறலில் பக்கத்து பக்கத்தில் கிடந்தன",
+  "replace": "தூறலில் பக்கத்துப் பக்கத்தில் அமைந்திருந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'எப்பவும் பங்கு போட்டுக்கொள்வார்கள்' means they always share; English is 'had always shared'",
+  "find": "இரண்டு வீட்டாரும் எப்பவும் பங்கு போட்டுக்கொள்வார்கள் என்று சொல்லலாம்",
+  "replace": "இரண்டு வீட்டாரும் எப்பவும் பங்கு போட்டுக்கொண்டுதான் வந்தார்கள் என்று சொல்லலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'நம்பப்படாமல் இருக்காது' is awkward; 'it was not impossible that he would be believed'",
+  "find": "நம்பப்படாமல் இருக்காது",
+  "replace": "அவன் சொல்வதை நம்பாமல் இருக்க மாட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'could not feel his hands' means he had no sensation in his hands, not that he could not see them",
+  "find": "சேனிராமுக்குக் கைகளே தெரியவில்லை.",
+  "replace": "சேனிராமுக்குக் கைகளில் உணர்வே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'seemed surprised to be asked' — he was surprised that he was asked, not that he expected the question",
+  "find": "இந்தக் கேள்வி கேட்பார்கள் என்று அவன் எதிர்பார்க்கவே இல்லை என்பது போல இருந்தது.",
+  "replace": "இப்படிக் கேட்பார்கள் என்று அவன் எதிர்பார்க்கவே இல்லை என்பது போல இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'washed out the bank' is the field's edge/bund being cut away, not the ridge being carried off; 'அடித்துக்கொண்டு போனது' is odd",
+  "find": "மேல் பக்கத்து வரப்பை அடித்துக்கொண்டு போனது",
+  "replace": "மேல் பக்கத்து வரப்பை அடித்துச் சென்றது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'late as it was' means it was already late, not that the season had gone wrong",
+  "find": "காலம் தவறிப் போயிருந்தது",
+  "replace": "காலம் தாமதமாகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'the yoke swung round' — the yoke turned around, not spun",
+  "find": "நுகம் சுற்றிக்கொண்டது",
+  "replace": "நுகம் திரும்பியது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "unnatural Tamil: 'படிக்கத் தொடங்கியிருந்தான்' for 'beginning to learn the way of it'",
+  "find": "அதன் போக்கை அவன் படிக்கத் தொடங்கியிருந்தான்",
+  "replace": "அதன் போக்கை அவன் புரிந்துகொள்ளத் தொடங்கியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "unnatural Tamil: 'கால்வாய் அருகே முடிவில்' is not how a Tamil speaker says 'at the end by the ditch'",
+  "find": "கால்வாய் அருகே முடிவில், அதைத் திருப்ப கழுத்தில் கை வைத்தான்",
+  "replace": "கால்வாய் அருகே வயிலின் முடிவில், அதைத் திருப்பக் கழுத்தில் கை வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "missing verb: the sentence 'அந்த இடத்தில் எப்போதும் நின்று, மற்றொன்று கடந்து வரக் காத்திருக்கும்' has no finite verb",
+  "find": "அந்த இடத்தில் எப்போதும் நின்று, மற்றொன்று கடந்து வரக் காத்திருக்கும்",
+  "replace": "அந்த இடத்தில் எப்போதும் நின்று, மற்றொன்று கடந்து வரக் காத்திருக்கும் வழக்கம் அதற்கு",
+  "kept": true
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong word: 'hinge' is கீல், not கிள்ளு",
+  "find": "கத்தியைக் கீழே கிள்ளு இடத்தில் வைப்போம்",
+  "replace": "கத்தியைக் கீல் இருக்கும் இடத்தில் வைப்போம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "sandhi/spelling: சுற்றிச் தடவுவோம் should be சுற்றித் தடவுவோம்",
+  "find": "கட்டைவிரலால் மென்மையான பகுதியில் சுற்றிச் தடவுவோம்",
+  "replace": "கட்டைவிரலால் மென்மையான பகுதியில் சுற்றித் தடவுவோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English colour word left in Tamil letters; the story uses பிங்க் elsewhere, so keep it consistent but fix the phrase 'the pink that you get inside your own eyelid' which reads oddly",
+  "find": "என் கண்ணிமைக்கு உள்ளே தெரியும் பிங்க் நிறம் அது.",
+  "replace": "என் கண்ணிமைக்கு உள்ளே தெரியும் பிங்க் நிறம்தான் அது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'lying down flat with her ear on the hill' is not 'மல்லாந்து படுத்திருந்தாள்' (lying on her back); she was lying flat, ear to the hill",
+  "find": "அவள் மலையில் காதை வைத்து மல்லாந்து படுத்திருந்தாள்.",
+  "replace": "அவள் மலையில் காதை வைத்து வயிற்றில் குப்புறப் படுத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'held it against the lamp' is not 'held it near the lamp' but held it up to the lamp to look through it",
+  "find": "முத்தை விளக்கின் அருகில் பிடித்துப் பார்த்தான்",
+  "replace": "முத்தை விளக்கின் முன்னால் பிடித்துப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'he was a long time about it' means he took a long time over it, not 'took a long time in it'",
+  "find": "அதில் நீண்ட நேரம் எடுத்துக்கொண்டான்",
+  "replace": "அதற்கு நீண்ட நேரம் எடுத்துக்கொண்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'she was shaking so much' is her shaking, not 'because of her shaking'",
+  "find": "அவள் நடுங்கியதில் எல்லா நிழல்களும் குதித்தன",
+  "replace": "அவள் நடுங்கியதால் எல்லா நிழல்களும் குதித்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'I have had grown men look for a week' means he made grown men search for a week, not that he kept them searching",
+  "find": "வளர்ந்த ஆட்களையே ஒரு வாரம் தேட வைத்திருக்கிறேன்",
+  "replace": "வளர்ந்த ஆட்களையே ஒரு வாரம் தேடச் சொல்லியிருக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'thin on one side' means the ring was thin on one side, not 'it was thin'",
+  "find": "ஒரு பக்கம் மெல்லிசா இருந்தது",
+  "replace": "ஒரு பக்கம் மெல்லிதாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'I thought that she'd take the fish' means she would choose the ring with the fish, not 'take the fish'",
+  "find": "அவள் மீன் இருப்பதைத்தான் எடுத்துக்கொள்வாள் என்று நினைத்தேன்",
+  "replace": "அவள் மீன் இருந்த மோதிரத்தைத்தான் எடுத்துக்கொள்வாள் என்று நினைத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'It's a better one than you have lost' means the ring is better than the one she lost, not 'this is good'",
+  "find": "அது நல்லதுதான் என்று தனக்குத் தெரியும் என்றாள்",
+  "replace": "அது இழந்ததை விட நல்லதுதான் என்று தனக்குத் தெரியும் என்றாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'turning round the place on her finger' is about the spot where the ring used to be, not turning the finger",
+  "find": "மோதிரம் இருந்த விரல் இடத்தைச் சுற்றிச் சுற்றித் திருப்பிக்கொண்டிருந்தாள்",
+  "replace": "மோதிரம் இருந்த விரல் இடத்தைச் சுற்றிச் சுற்றித் தடவிக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'a cup one' means a shell shaped like a cup, not 'in a cup shell'",
+  "find": "ஒரு கோப்பை சங்கில் காதை வைத்து",
+  "replace": "கோப்பை வடிவ சங்கில் காதை வைத்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'stamp' here means stamping the feet, not kicking",
+  "find": "காலை உதைக்காதீர்கள் என்று கேட்டுக்கொள்ள வேண்டும்",
+  "replace": "காலை மிதிக்காதீர்கள் என்று கேட்டுக்கொள்ள வேண்டும்",
+  "kept": true
+ }
+]

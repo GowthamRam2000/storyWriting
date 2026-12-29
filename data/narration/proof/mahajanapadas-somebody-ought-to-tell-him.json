@@ -1,0 +1,154 @@
+[
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'It didn't mention anybody' means it named no one; the Tamil says 'not by name' awkwardly and misses 'anybody'",
+  "find": "அது யாரையும் பெயர் சொல்லி அல்ல.",
+  "replace": "அது யாரையும் பெயர் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'a hundred silver pieces a day' is a daily payment, not 'for tomorrow'",
+  "find": "உனக்கு நாளைக்கு நூறு வெள்ளிக் காசு தருவேன்",
+  "replace": "உனக்கு நாளொன்றுக்கு நூறு வெள்ளிக் காசு தருவேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'against my wall' is leaning on the wall, not 'on my wall'",
+  "find": "அவர்கள் என் சுவரில் சாய்ந்து அப்பம் சாப்பிடுவார்கள்",
+  "replace": "அவர்கள் என் சுவரில் சாய்ந்துகொண்டு அப்பம் சாப்பிடுவார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: the lump of rice was rolled up and shiny with butter, not the butter itself",
+  "find": "வெண்ணெயில் புரண்டு பளபளத்தது",
+  "replace": "உருண்டையாகி வெண்ணெயில் பளபளத்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'that many less' means that many grains fewer, not the same amount less",
+  "find": "அதே அளவு குறைவாகவே வேகவைத்தார்",
+  "replace": "அத்தனை மணி குறைவாகவே வேகவைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'out of the room' is the room, not the hall",
+  "find": "அது மண்டபத்திலிருந்து பின்னோக்கி",
+  "replace": "அது அறையிலிருந்து பின்னோக்கி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'I'd got a way of doing it' is a method, not a habit",
+  "find": "எனக்கு ஒரு வழக்கம் இருந்தது",
+  "replace": "அதைச் செய்ய எனக்கு ஒரு வழி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'He was up' means he had got up, not climbed up",
+  "find": "அவர் ஏறியிருந்தார்",
+  "replace": "அவர் எழுந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'his turban fell' is a past event, not a habitual one; 'விழும்' reads as a general statement",
+  "find": "வயிறு குலுங்கச் சிரிப்பார், அவர் தலைப்பாகை ஒரு நீரோடையில் விழும்.",
+  "replace": "வயிறு குலுங்கச் சிரிப்பார், அவர் தலைப்பாகை ஒரு நீரோடையில் விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'I heard that voice' — the narrator heard it, not 'the voice was heard'",
+  "find": "சுவரின் வழியாக அந்தக் குரல் கேட்டது",
+  "replace": "சுவரின் வழியாக அந்தக் குரலை நான் கேட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'you'd miss it' means you would feel its absence; the Tamil as written is ungrammatical and unclear",
+  "find": "ஆனால் உங்களுக்கு அது இல்லாமல் போயிருக்கும்.",
+  "replace": "ஆனால் அது இல்லாமல் உங்களுக்குக் கஷ்டமாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'I missed the old one a little, in the feet' — the narrator felt the old laugh in her feet; 'குறைந்தது போல் இருந்தது' changes the meaning",
+  "find": "பழைய சிரிப்பு என் கால்களில் கொஞ்சம் குறைந்தது போல் இருந்தது.",
+  "replace": "பழைய சிரிப்பு என் கால்களில் கொஞ்சம் குறைந்தது போல் எனக்குத் தோன்றியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'keep me going' means to keep me alive/fed, not to drive me",
+  "find": "என்னை ஓட்டுவதற்கு நிறைய வேண்டும்",
+  "replace": "என்னை உயிரோடு வைத்திருக்க நிறைய வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'putting it down in front of you' is addressed to the listener, not 'your' in the story",
+  "find": "அவர்கள் அதை உங்கள் முன்னால், ஒரு இலையில், எவ்வளவு அழகாக வைப்பார்கள்",
+  "replace": "அவர்கள் அதை உன் முன்னால், ஒரு இலையில், எவ்வளவு அழகாக வைப்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'feeling so well' is about his own health, not 'உடல்நலம்' alone; 'sorry for everyone who wasn't him' means pitying all others",
+  "find": "அவருக்கு உடல்நலம் மிக நன்றாக இருக்கும், தன்னைத் தவிர மற்ற எல்லோரையும் பற்றி மிகவும் பரிதாபப்படுவார்",
+  "replace": "அவருக்கு மனநிலை மிக நன்றாக இருக்கும், தன்னைத் தவிர மற்ற எல்லோரையும் பற்றி மிகவும் பரிதாபப்படுவார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'my dinner' is not 'இரவு உணவு' (supper); it is simply his meal",
+  "find": "என் இரவு உணவை வைத்துவிட்டார்கள்",
+  "replace": "என் உணவை வைத்துவிட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "the English says the bananas are where he can see them; the Tamil says 'where I know'",
+  "find": "எனக்குத் தெரியும் இடத்தில் இருக்கிறது",
+  "replace": "எனக்குக் கண்ணில் படும் இடத்தில் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the English is a quoted thought, not an instruction; 'வேண்டும்' makes it a rule",
+  "find": "தான் செய்கிற செயலில் மனதை வைத்திருக்க வேண்டும். அவன் எனக்காக அதை மாற்றியிருக்கிறான். போதுமென்று தெரிந்துகொள்ள வேண்டும்.",
+  "replace": "தான் செய்கிற செயலில் மனதை வைத்திருக்கிறாள். அவன் எனக்காக அதை மாற்றியிருக்கிறான். போதுமென்று தெரிந்துகொள்கிறாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'I've felt my knees thanking him' is a wish, not a memory; 'உணர்ந்திருக்கிறேன்' says it already happened",
+  "find": "என் முழங்கால்கள் அவனுக்கு நன்றி சொல்வதை உணர்ந்திருக்கிறேன்",
+  "replace": "என் முழங்கால்கள் அவனுக்கு நன்றி சொல்வதாக இருக்கட்டும் என்று தோன்றுகிறது",
+  "kept": false
+ }
+]

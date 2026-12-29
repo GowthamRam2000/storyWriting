@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "English idiom 'calves like two coconuts' translated word for word; 'கன்றுக்குட்டி போன்ற' means like a calf, not like coconuts",
+  "find": "கன்றுக்குட்டி போன்ற இரண்டு கெண்டைக்கால்கள்",
+  "replace": "தேங்காய் போன்ற இரண்டு கெண்டைக்கால்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong word: 'பூச்சி வண்ணப் பானை' means 'insect-coloured pot'; it is a pot of paint",
+  "find": "கையில் ஒரு பூச்சி வண்ணப் பானை.",
+  "replace": "கையில் ஒரு பானை வண்ணப்பூச்சு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'புதுப் பெயர்கள்' is a sandhi slip; 'புதிய பெயர்கள்' is the natural form",
+  "find": "அதில் புதுப் பெயர்களும் இல்லை",
+  "replace": "அதில் புதிய பெயர்களும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'பட்டியல்ல இல்லை' is a misspelling of 'பட்டியலில் இல்லை'",
+  "find": "அது பட்டியல்ல இல்லை",
+  "replace": "அது பட்டியலில் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'கட்டுப்போட்டு' is not the word for a bandage; 'கட்டு' is",
+  "find": "கடைசி நாளை ஒரு கட்டுப்போட்டுக்கொண்டுதான் ஓடியிருந்தார்",
+  "replace": "கடைசி நாளை ஒரு கட்டுடன் ஓடியிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'It was three huts and a well' — the Tamil sentence has no verb, so it reads as a fragment; also 'great-grandfather' is கொள்ளுத் தாத்தா, and the sentence order should make clear he was named Bhima too",
+  "find": "பாலஹள்ளிக்கு அப்பால் உள்ள சாலையில் மூன்று குடிசைகளும் ஒரு கிணறும். அதற்குப் பீமாவின் திருப்பம் என்று பெயர். அவளுடைய கொள்ளுத் தாத்தாவும் பீமாதான். ஒரு நாள் அவர் அங்கே திரும்பி, தொப்பியை எடுக்கத் திரும்பிப் போனார். அதனால்தான் அந்தப் பெயர்.",
+  "replace": "பாலஹள்ளிக்கு அப்பால் உள்ள சாலையில் மூன்று குடிசைகளும் ஒரு கிணறும் இருந்தன. அதற்குப் பீமாவின் திருப்பம் என்று பெயர். அவளுடைய கொள்ளுத் தாத்தாவின் பெயரும் பீமாதான். ஒரு நாள் அவர் அங்கே திரும்பி, தொப்பியை எடுக்கத் திரும்பிப் போனார். அதனால்தான் அந்தப் பெயர்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'a pot of paint' was mistranslated as 'பூச்சி வண்ணப் பானை' (insect paint pot); earlier pages fixed this to பானை வண்ணப்பூச்சு",
+  "find": "இந்த வழியாக யாரும் பூச்சி வண்ணப் பானையுடன் வந்ததே இல்லை.",
+  "replace": "இந்த வழியாக யாரும் பானை வண்ணப்பூச்சுடன் வந்ததே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'in case it had come to the wrong tree' means in case the letter had been delivered to the wrong place, not 'wrong tree'",
+  "find": "தவறான மரத்துக்கு வந்துடுச்சோன்னு பார்த்துக்க நின்னுக்கிட்டே இருப்பாள்.",
+  "replace": "தவறான இடத்துக்கு வந்துடுச்சோன்னு பார்த்துக்க நின்னுக்கிட்டே இருப்பாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'she would like it read' means she would like it to be read to her, not 'she would like to hear it'",
+  "find": "அவளுக்கும் அது கேக்கணும்னு நினைக்கிறேன்.",
+  "replace": "அவளுக்கும் அது படிச்சுக் காட்டணும்னு நினைக்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'scraped off their paint' means they scraped the paint off; the Tamil says they scraped away their paint and destroyed it, and 'பூச்சியை' is a wrong word for paint (should be 'வண்ணப்பூச்சு' as fixed earlier)",
+  "find": "சிப்பாய்கள் தங்கள் பூச்சியை அழித்துச் சுரண்டிவிட்டார்கள்.",
+  "replace": "சிப்பாய்கள் தங்கள் வண்ணப்பூச்சைச் சுரண்டி எடுத்துவிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'Girls weren't supposed to' means girls were not expected to carry the bag; 'சுமக்கக் கூடாது' says they must not carry it, and 'வழக்கம்' is added",
+  "find": "பெண்கள் சுமக்கக் கூடாது என்பது வழக்கம்.",
+  "replace": "பெண்கள் பையைச் சுமக்கக் கூடாது என்றிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'do the hills' means she had to go over the hills; 'மலைப்பகுதிகளில் ஓடவும்' says run in the hills",
+  "find": "உறைகளில் உள்ளதைப் படிக்கவும் மலைப்பகுதிகளில் ஓடவும் வேறு யாரும் இல்லை.",
+  "replace": "உறைகளில் உள்ளதைப் படிக்கவும் மலைப்பகுதிகளுக்குச் செல்லவும் வேறு யாரும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'old wrappers' are old paper wrappers; 'காகித உறைகள்' means envelopes, which is the word used for envelopes elsewhere",
+  "find": "பழைய காகித உறைகளைத் தைத்து அவளே செய்த ஒரு பருமனான புத்தகம்.",
+  "replace": "பழைய காகிதச் சுற்றுகளைத் தைத்து அவளே செய்த ஒரு பருமனான புத்தகம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'What do you call it?' is repeated for emphasis; the second one is turned into 'நீங்க என்ன சொல்றீங்க?' which loses 'call'",
+  "find": "\"இல்லை, காகிதத்தில் இருக்கிறதல்ல. நீங்க என்ன சொல்றீங்க?\"",
+  "replace": "\"இல்லை, காகிதத்தில் இருக்கிறதல்ல. நீங்க இதுக்கு என்ன பேர் சொல்றீங்க?\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'She had made certain that she'd be on that road' means she made sure she herself would be on that road; the Tamil says she made sure he would come on that road",
+  "find": "அவன் அந்தச் சாலையில் நிச்சயம் வருவான் என்று அவள் உறுதி செய்திருந்தாள்.",
+  "replace": "அவள் அந்தச் சாலையில் நிச்சயம் இருப்பாள் என்று உறுதி செய்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'swinging along' means walking with a swinging stride; 'ஊஞ்சலாடிக்கொண்டே' means swinging on a swing",
+  "find": "இடுப்புக் கச்சையில் கரண்டியைச் செருகிக்கொண்டு ஊஞ்சலாடிக்கொண்டே வந்தான்.",
+  "replace": "இடுப்புக் கச்சையில் கரண்டியைச் செருகிக்கொண்டு ஆடிக்கொண்டே வந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'Two Mango Trees' is a place name; 'இரண்டு மாமரங்களில்' means 'in two mango trees'",
+  "find": "என் கடிதம் அவங்களுக்குக் கிடைச்சதா? இரண்டு மாமரங்களில்?",
+  "replace": "என் கடிதம் அவங்களுக்குக் கிடைச்சதா? இரண்டு மாமரங்களில?",
+  "kept": false
+ }
+]

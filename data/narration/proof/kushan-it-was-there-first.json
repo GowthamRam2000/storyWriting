@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong tense: the tower was going to be four hundred cubits high, not 'is going to grow'",
+  "find": "அது நானூறு முழம் உயரம் வளரப்போகிறது.",
+  "replace": "அது நானூறு முழம் உயரம் ஆகப்போகிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'pad on the head' is a head-pad (தலையணை is a pillow); also 'carrying four at a time on a pad on the head'",
+  "find": "ஒவ்வொருவரும் ஒரு தலையணையின் மேல் நான்கு செங்கற்களை வைத்துக்கொண்டு",
+  "replace": "ஒவ்வொருவரும் தலைமேல் ஒரு துணிப்பட்டையை வைத்து அதன் மேல் நான்கு செங்கற்களைச் சுமந்துகொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'uneasy' mistranslated as 'a calmness went away'",
+  "find": "அதைப் பார்க்கும் வரை எங்களுக்கு ஒரு அமைதியில்லாமல் போய்விட்டது.",
+  "replace": "அதைப் பார்க்கும் வரை எங்களுக்கு ஒரு கவலையாகவே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "Bactrians rendered as 'பக்திரியர்கள்', not a Tamil word",
+  "find": "கூட்டத்தில் இருந்த பக்திரியர்கள் அது எங்களில் ஒருவரின் வேலை என்று நினைத்தார்கள். எங்களில் இருந்தவர்கள் அது பக்திரியர்களின் வேலை என்று நினைத்தார்கள்.",
+  "replace": "கூட்டத்தில் இருந்த பாக்திரியர்கள் அது எங்களில் ஒருவரின் வேலை என்று நினைத்தார்கள். எங்களில் இருந்தவர்கள் அது பாக்திரியர்களின் வேலை என்று நினைத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'about twenty' turned into 'twenty years, you may reckon'",
+  "find": "இருபது வயது மதிக்கலாம்.",
+  "replace": "இருபது வயது மதிப்புள்ளவன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'full moon' is நிறைமாதம் (full month of pregnancy), not full moon",
+  "find": "நிறைமாதத்தில் அரசர் வருகிறார்",
+  "replace": "முழு நிலவு நாளில் அரசர் வருகிறார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'break his arm' is கையை ஒடித்துவிடுவேன், not கையை ஒடித்துவிடுவேன் with 'கையை' alone; also 'it'll be over with' rendered as past tense",
+  "find": "கையை ஒடித்துவிடுவேன். பிறகு அது முடிந்தது.",
+  "replace": "அவன் கையை ஒடித்துவிடுவேன். பிறகு அது முடிந்துவிடும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'we didn't' (hear it all together) is turned into 'we didn't tell each other'",
+  "find": "ஆனால் அப்போது நாங்கள் ஒருவருக்கொருவர் சொல்லவில்லை.",
+  "replace": "ஆனால் அப்போது நாங்கள் அதைச் சேர்த்துக் கேட்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "spelling: பக்திரியர்கள் should be பாக்திரியர்கள் (as fixed earlier)",
+  "find": "பக்திரியர்களில் ஒருவன் நானாவுக்காகச் செய்தான்.",
+  "replace": "பாக்திரியர்களில் ஒருவன் நானாவுக்காகச் செய்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'it's mine' means the name would be his own name, not 'my name'",
+  "find": "பெயர் இல்லையென்றால் அது என் பெயர்தான்.",
+  "replace": "பெயர் இல்லையென்றால் அது என் பெயராகிவிடும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'each one of us, once' — the Tamil splits it so 'once' dangles; also 'It was me, on the ninth night' should be 'நான்தான்'",
+  "find": "நாங்கள் என்ன செய்தோம் என்று எங்களில் ஒவ்வொருவருக்கும் தெரியும். ஒரு தடவை.",
+  "replace": "நாங்கள் ஒவ்வொருவரும் ஒரு தடவை என்ன செய்தோம் என்று எங்களுக்குத் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'hadn't' refers to not having been near it; 'செய்யாதவன்' is vague",
+  "find": "முழுக் கூட்டத்திலும் அவன் ஒருவன்தான் செய்யாதவன்.",
+  "replace": "முழுக் கூட்டத்திலும் அவன் ஒருவன்தான் அதன் அருகில் போகாதவன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'He got to that line, and he stopped' — 'வந்து நின்றான்' then 'நிறுத்திவிட்டான்' is redundant and misreads; he reached the line and stopped singing",
+  "find": "அந்த வரியில் வந்து நின்றான். பிறகு நிறுத்திவிட்டான்.",
+  "replace": "அந்த வரிக்கு வந்ததும் பாடுவதை நிறுத்திவிட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'எங்களுக்கும் தெரியாது' means 'we too don't know'; the English is 'we didn't know that the rest weren't sleeping'",
+  "find": "மற்றவர்கள் தூங்கவில்லை என்று எங்களுக்கும் தெரியாது.",
+  "replace": "மற்றவர்கள் தூங்கவில்லை என்று எங்களுக்குத் தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'எங்களுக்குத் தெரிந்தது ஒன்றே' is not natural; the English is 'We only know that...'",
+  "find": "எங்களுக்குத் தெரிந்தது ஒன்றே. இருளில் ஒருவன்",
+  "replace": "எங்களுக்குத் தெரிந்ததெல்லாம் இதுதான்: இருளில் ஒருவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'கையில் களிமண் நிறைந்திருந்தது' loses 'his hands full of clay' as a description of the man coming down",
+  "find": "கையில் களிமண் நிறைந்திருந்தது.",
+  "replace": "கையில் களிமண் நிறைந்திருந்தது அவனுக்கு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'முதல் காவலின் இரண்டு பேரும்' is not natural Tamil for 'the two from the first watch'",
+  "find": "முதல் காவலின் இரண்டு பேரும்",
+  "replace": "முதல் காவலில் இருந்த இரண்டு பேரும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'ஒரு வார்த்தை சொன்னால் போதும் என்று சவால் விடும் முகம்' is awkward; the English is 'a look on his face that dared us to say a word'",
+  "find": "ஒரு வார்த்தை சொன்னால் போதும் என்று சவால் விடும் முகம் அவன் முகத்தில் இருந்தது.",
+  "replace": "ஒரு வார்த்தை சொல்லிப் பார் என்று சவால் விடுவது போன்ற பார்வை அவன் முகத்தில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'காரணமானவனின்' is not the right word for 'the man responsible'",
+  "find": "காரணமானவனின் பெயரைக் கேட்டார்.",
+  "replace": "இதற்குப் பொறுப்பானவனின் பெயரைக் கேட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'தூபிக்கு இன்னும் நானூறு முழம் குறைவாக இருந்தது' is unclear; the English is 'They were four hundred cubits short of a stupa'",
+  "find": "தூபிக்கு இன்னும் நானூறு முழம் குறைவாக இருந்தது.",
+  "replace": "தூபத்தை முடிக்க இன்னும் நானூறு முழம் குறைவாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'பிடிக்கவில்லை' means 'did not catch'; the English is 'never came up with him' (did not find/trace him)",
+  "find": "ஆனால் அவனை நாங்கள் பிடிக்கவில்லை.",
+  "replace": "ஆனால் அவனை நாங்கள் கண்டுபிடிக்கவே முடியவில்லை.",
+  "kept": true
+ }
+]

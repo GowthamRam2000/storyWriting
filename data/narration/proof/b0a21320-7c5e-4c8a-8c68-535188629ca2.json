@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 0,
+  "why": "wrong meaning: 'The High Part' is the high register of the voice, not 'high voice'",
+  "find": "உயர்ந்த குரல்",
+  "replace": "உயர்ந்த பகுதி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'a kind of scrape' is a scraping sound, not a grinding sound",
+  "find": "பிறகு ஒரு அரைக்கும் சத்தம்",
+  "replace": "பிறகு ஒரு உரசும் சத்தம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'the lamp that won't stay lit' means the lamp that keeps going out, not one that won't stay unlit",
+  "find": "அணையாமல் நிற்காத விளக்கைப் பற்றிய மெதுவான பாட்டு",
+  "replace": "எரிந்துகொண்டே இருக்காத விளக்கைப் பற்றிய மெதுவான பாட்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'the end of the reeds' is the edge/end of the reed screen, not its tip",
+  "find": "நாணலின் முனையைச் சுற்றி ஒரு முகம் வந்தது",
+  "replace": "நாணல் திரையின் ஓரத்திலிருந்து ஒரு முகம் வந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "bullock is a bull/ox, not a buffalo; 'எருமை மாடு' is wrong animal",
+  "find": "அவள் எருமை மாடு போல மூச்சு விடுகிறாள் என்றார்",
+  "replace": "அவள் காளை மாடு போல மூச்சு விடுகிறாள் என்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'nephew' is தம்பி/மருமகன்? — 'சிறிய மருமகன்' means little nephew-in-law; the English is his small nephew, so 'சிறிய மருமகன்' is wrong",
+  "find": "பக்கத்தில் சிறிய மருமகன்",
+  "replace": "பக்கத்தில் அவருடைய சிறிய தம்பி மகன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'top' here is the high part of the song (already fixed earlier as உயர்ந்த பகுதி), not 'உயர்ந்த குரல்' (high voice)",
+  "find": "அதற்கு உயர்ந்த குரல் தேவையில்லை",
+  "replace": "அதற்கு உயர்ந்த பகுதி தேவையில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'fiddling with his cushion' means fidgeting with it, not stroking it",
+  "find": "தலையணையைத் தடவிக்கொண்டிருந்ததை நிறுத்திவிட்டார்",
+  "replace": "தலையணையைப் பிடித்துத் திருகிக்கொண்டிருந்ததை நிறுத்திவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'long stroke' is a long bow-stroke; 'நீண்ட வில் இழுப்பு' is awkward and unclear",
+  "find": "நான் என் நீண்ட வில் இழுப்பைத் தயார் செய்தேன்",
+  "replace": "நான் என் நீண்ட வில்லிழுப்பைத் தயார் செய்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'She was dead on it' means she was exactly on the note/pitch, not 'at that place'",
+  "find": "சரியாக அந்த இடத்தில் இருந்தாள்",
+  "replace": "சரியாக அந்தச் சுரத்தில் இருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'had them all by the nose' is an idiom; the literal Tamil means nothing. It means he held them all in his grip.",
+  "find": "வழக்கமாக அவர்கள் அனைவரையும் மூக்கைப் பிடித்து இழுத்து வருவார்.",
+  "replace": "வழக்கமாக அவர்கள் அனைவரையும் தன் கட்டுக்குள் வைத்திருப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'white sheet' is the paper with the words, not a mat; 'விரிப்பு' means a spread/mat.",
+  "find": "கீழே வெள்ளை விரிப்பைப் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "கீழே வெள்ளைத் தாளைப் பார்த்துக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'swell' here is to swell the sound (sing louder), not 'ஒலியைப் பெருக்க' — the Tamil is acceptable but 'குரலை உயர்த்த' is what a singer does; keep as is if unsure.",
+  "find": "ஒலியைப் பெருக்கத் தயாரானேன்",
+  "replace": "குரலை உயர்த்தத் தயாரானேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'I missed my entry' means he missed his cue to come in, not 'lost his place'.",
+  "find": "என் இடத்தில் நான் தவறவிட்டேன்.",
+  "replace": "என் வரிசையை நான் தவறவிட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'the bow in the air' — the bow was raised in the air, not 'standing in the wind'.",
+  "find": "வில் காற்றில் நின்றுகொண்டிருந்தது.",
+  "replace": "வில் காற்றில் உயர்ந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'nephew' was fixed earlier as 'தம்பி மகன்'; 'மருமகன்' means son-in-law.",
+  "find": "சிறிய மருமகன் முழங்காலில் எழுந்து உட்கார்ந்தான்.",
+  "replace": "சிறிய தம்பி மகன் முழங்காலில் எழுந்து உட்கார்ந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'She could hear there was nothing under her' — 'கேட்க' (hear) is wrong; she feels there is nothing under her, and 'கீழே ஒன்றுமில்லை' should be 'கீழே தனக்கு ஆதரவாக ஒன்றுமில்லை'",
+  "find": "தனக்குக் கீழே ஒன்றுமில்லை என்று அவளால் கேட்க முடிந்தது",
+  "replace": "தனக்குக் கீழே ஆதரவாக ஒன்றுமில்லை என்று அவளுக்குத் தோன்றியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'she'd got four beats still to go' is past perfect; 'இருந்தன' says they were left, but the sense is she still had four beats to go",
+  "find": "இன்னும் நான்கு தாளங்கள் மீதம் இருந்தன",
+  "replace": "இன்னும் நான்கு தாளங்கள் அவளுக்கு மீதம் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'He could have had it all' — 'அடித்துக்கொள்ள' means grab/cheat; the sense is he could have won it all",
+  "find": "அவரால் எல்லாவற்றையும் அடித்துக்கொள்ள முடியும்",
+  "replace": "அவரால் எல்லாவற்றையும் வென்றிருக்க முடியும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'one couldn't very well send out for a girl' — 'வெளியில் அழைத்து வரச் சொல்ல' is not the idiom; it means sending someone out to fetch a girl",
+  "find": "ஆனால் ஒரு பெண்ணை வெளியில் அழைத்து வரச் சொல்ல முடியாது",
+  "replace": "ஆனால் ஒரு பெண்ணை அனுப்பி வரவழைக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'I'm coming up under her' — 'கீழே ஏறிக்கொண்டிருக்கிறேன்' says climbing below; the sense is coming up beneath her",
+  "find": "நான் அவளுக்குக் கீழே ஏறிக்கொண்டிருக்கிறேன்",
+  "replace": "நான் அவளுக்குக் கீழிருந்து மேலே வந்துகொண்டிருக்கிறேன்",
+  "kept": true
+ }
+]

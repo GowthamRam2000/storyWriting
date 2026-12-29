@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong animal name: 'Patches' is a translated nickname, not 'green spot'",
+  "find": "பச்சை புள்ளி என்று ஒரு குதிரை இருந்தது",
+  "replace": "துண்டு என்று ஒரு குதிரை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong word: 'stool' is not 'ஸ்தூலம்' (a lingam/statue)",
+  "find": "இரண்டு கூடையும் ஒரு ஸ்தூலமும் இருந்தது",
+  "replace": "இரண்டு கூடையும் ஒரு முக்காலியும் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'bad foot' is a sore/injured foot, not a wound on one leg",
+  "find": "அவருக்கு ஒரு கால்ல காயம் இருந்தது",
+  "replace": "அவருக்கு ஒரு கால்ல புண் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'brother' (அண்ணன்) turned into 'younger brother' (தம்பி)",
+  "find": "இல்லைனா அது என் தம்பி, இல்லைனா என் மகன்",
+  "replace": "இல்லைனா அது என் அண்ணன், இல்லைனா என் மகன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'in purple' is a colour of clothing, not 'wearing purple cloth' as a garment; also 'a tall man in purple' should not add 'துணி கட்டின'",
+  "find": "இன்னொருத்தர் ஊதா நிறத் துணி கட்டின, தாடி வச்ச ஒரு உயரமான ஆம்பிளை",
+  "replace": "இன்னொருத்தர் ஊதா நிற உடை அணிந்த, தாடி வச்ச ஒரு உயரமான ஆம்பிளை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'sucked his teeth' is a disapproving click, not biting the teeth",
+  "find": "அவன் வந்து, பல்லைக் கடிச்சான்.",
+  "replace": "அவன் வந்து, பல்லைக் கடிச்சுக்கிட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'It'd be more like three' means it would probably take three days, not 'I feel it will be three days'",
+  "find": "மூணு நாள் தான் ஆகும்னு தோணுது என்றான்.",
+  "replace": "மூணு நாள் ஆகும்னு தான் தோணுது என்றான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'hauled it into the yard, load and all' means the cart with its load, not 'everything, load with load'",
+  "find": "எல்லாத்தையும், சுமையோட சுமையா, முற்றத்துக்கு இழுத்தாங்க.",
+  "replace": "வண்டியை, சுமையோட சேர்த்து, முற்றத்துக்கு இழுத்தாங்க.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong meaning: 'I've always remembered that' means I never forgot it, not 'I will never forget it'",
+  "find": "அதை நான் எப்பவும் மறக்க மாட்டேன்.",
+  "replace": "அதை நான் எப்பவும் மறக்கலை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'for water' means to fetch water, not to drink it",
+  "find": "தண்ணி குடிக்க வந்தார்",
+  "replace": "தண்ணி எடுக்க வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I'd have missed it' means he would have missed the pickle, not that it wouldn't have reached him",
+  "find": "அது எனக்குக் கிடைச்சிருக்காது",
+  "replace": "அது எனக்குக் கிடைச்சிருக்காதே",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'stool' was already fixed as முக்காலி earlier; ஸ்தூலம் is wrong",
+  "find": "அவங்க சித்தியோட ஸ்தூலத்தை",
+  "replace": "அவங்க சித்தியோட முக்காலியை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'down' here is southward, not east",
+  "find": "கீழ்த் திசையில போய்க்கிட்டிருந்தார்",
+  "replace": "தெற்கே போய்க்கிட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'bad with his chest' means chest trouble, not chest pain",
+  "find": "மார்பு வலிக்கிற ஒரு அண்ணன்",
+  "replace": "மார்புல கோளாறு இருக்கிற ஒரு அண்ணன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'swapped Patches for the loan of two oxen' — the pony's name was fixed earlier as துண்டு, and 'மாற்றிக் கொடுத்தேன்' is fine but the name must match",
+  "find": "பச்சை புள்ளியை இரண்டு மாடு கடனுக்கு வாங்க மாற்றிக் கொடுத்தேன்.",
+  "replace": "துண்டை இரண்டு மாடு கடனுக்கு வாங்க மாற்றிக் கொடுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'his cloths spread out round him to sell' — 'அவரைச் சுத்தி' is wrong; it is around him, and 'துணிகள்' should be 'துணிகளை'",
+  "find": "அவரைச் சுத்தி விற்கத் துணிகள் பரப்பி இருந்தது.",
+  "replace": "அவரைச் சுத்தி விற்கத் துணிகளைப் பரப்பி இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'given him up for a thief' means he concluded his partner was a thief, not 'let him go as a thief'",
+  "find": "கடைசியில அவனைத் திருடன் என்று விட்டுட்டார்.",
+  "replace": "கடைசியில அவனைத் திருடன் என்று முடிவு கட்டிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'The light came up on his chin' — 'வெளிச்சம் விழுந்தது' is acceptable, but 'தாடையில' should be 'தாடையில்'",
+  "find": "அவர் தாடையில வெளிச்சம் விழுந்தது.",
+  "replace": "அவர் தாடையில் வெளிச்சம் விழுந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'the oxen looked on' — plural subject needs plural verb 'நின்றன', not 'நின்னது'",
+  "find": "மாடுகள் பார்த்துக்கிட்டு நின்னது.",
+  "replace": "மாடுகள் பார்த்துக்கிட்டு நின்றன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'delivered thirty-nine of them' — 'பொருளை' should be 'பொட்டலங்களை' to match 'பொட்டலத்தோட'",
+  "find": "முப்பத்தொன்பது பொருளைச் சேர்த்துட்டேன்.",
+  "replace": "முப்பத்தொன்பது பொட்டலங்களைச் சேர்த்துட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'You could set up here' is advice to the narrator, not an order to sit down",
+  "find": "இங்கேயே உக்கார்ந்துக்கோ, என்றார்.",
+  "replace": "இங்கேயே ஒரு கடை வச்சுக்கலாம், என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'she could do with someone to sit still' means she would like someone to sit still for her, not that it would be good for her",
+  "find": "சும்மா உக்காந்துக்க ஒருத்தர் இருந்தா தனக்கும் நல்லதுன்னு.",
+  "replace": "சும்மா உக்காந்துக்க ஒருத்தர் இருந்தா தனக்கு நல்லதுன்னு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong case marker: 'யாரு கிட்ட' should be 'யாரு கிட்டே'",
+  "find": "நாற்பதாவது யாரு கிட்ட?",
+  "replace": "நாற்பதாவது யாரு கிட்டே?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong word: 'அவுரி' is not the word for bales; the story uses மூட்டை",
+  "find": "நாலு மூட்டை அவுரி தான் இருந்தது",
+  "replace": "நாலு மூட்டை தான் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong word: 'பொட்டலம்' should be 'மூட்டை' as used throughout",
+  "find": "அது முதல் பொட்டலம்.",
+  "replace": "அது முதல் மூட்டை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'dried mango slices' is plural, so the verb should be plural",
+  "find": "உலர்ந்த மாங்காய்த் துண்டுகள் இருந்தது, எல்லாம் பொடியாயிருந்தது.",
+  "replace": "உலர்ந்த மாங்காய்த் துண்டுகள் இருந்தன, எல்லாம் பொடியாயிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'a paid man's writing' means a scribe's handwriting, not 'a man who takes money'",
+  "find": "காசு வாங்கி எழுதுறவங்க கையெழுத்து அது என்று தெரிந்தது.",
+  "replace": "காசு வாங்கி எழுதுற ஒருத்தரோட கையெழுத்து அது என்று தெரிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'It was the first day' — the speaker is answering when she gave it, so 'முதல் நாள்' alone loses the sense",
+  "find": "\"முதல் நாள்,\" என்றேன்.",
+  "replace": "\"முதல் நாள்தான் கொடுத்தா,\" என்றேன்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'a cartload of gravel' — 'சரளை கட்டி' is not a natural Tamil phrase for gravel",
+  "find": "ஒரு வண்டி நிறைய சரளை கட்டியைக் கொட்டின மாதிரி",
+  "replace": "ஒரு வண்டி நிறைய சரளையைக் கொட்டின மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'his cloths' — 'துணிகளைப் பத்திக் கத்திக்கொண்டே' is awkward; he was shouting about his cloths",
+  "find": "தனதத்தா தன் துணிகளைப் பத்திக் கத்திக்கொண்டே ஓடினார்.",
+  "replace": "தனதத்தா தன் துணிகளைப் பத்தி கத்திக்கொண்டே ஓடினார்.",
+  "kept": false
+ }
+]

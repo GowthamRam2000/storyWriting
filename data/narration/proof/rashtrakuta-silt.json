@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'instead of being angry with him' is missing; the English says they were angry with her instead of him",
+  "find": "அதனால் அவர்கள் அவன் மேல் கோபப்படுவதற்குப் பதிலாக அவள் மேல் கோபப்பட்டார்கள்.",
+  "replace": "அதனால் அவன் மேல் கோபப்படுவதற்குப் பதிலாக அவள் மேல் கோபப்பட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'looked at every spring' is not 'பார்த்துப் பார்க்கிறார்கள்' (repeatedly looked); and 'spring' here is the season, not a water spring",
+  "find": "ஒவ்வொரு வசந்தத்திலும் வடிகாலைப் பார்த்துப் பார்க்கிறார்கள் என்றார்.",
+  "replace": "ஒவ்வொரு வசந்த காலத்திலும் வடிகாலைப் பார்த்து வருகிறார்கள் என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'a proper carpenter, from the town' — 'ஊரிலிருந்து' means from the village, not the town",
+  "find": "ஊரிலிருந்து ஒரு சரியான தச்சன் வந்து செய்வான் என்றார்.",
+  "replace": "பட்டணத்திலிருந்து ஒரு நல்ல தச்சன் வந்து செய்வான் என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'ten paces' is ten steps, not ten feet",
+  "find": "அவள் அதற்கு பத்தடி தூரத்துக்குள் வந்தால்",
+  "replace": "அவள் அதற்குப் பத்தடி எடுத்து வைத்தால்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'could have told you the length of each' — she could have told, not that she would tell",
+  "find": "ஒவ்வொன்றின் நீளத்தையும் சொல்லிவிடுவாள்.",
+  "replace": "ஒவ்வொன்றின் நீளத்தையும் சொல்லியிருப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'when the moon was late' means late in the night, not that the moon comes late",
+  "find": "நிலா தாமதமாக வரும் போது",
+  "replace": "நிலா தாமதமாக உதிக்கும் நேரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'மெலன்' means melons (cucumbers/musk melons), not வெள்ளரிப் பழம் (cucumber); the English says melons",
+  "find": "வெள்ளரிப் பழத்தைக் காத்துக்கொண்டிருந்தவன்தான்",
+  "replace": "முலாம்பழத்தைக் காத்துக்கொண்டிருந்தவன்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ஏரி' is a lake; the English says tank (water tank/pond)",
+  "find": "ஏரியின் அடியில் இரண்டு சாம்பல் நிறப் பொருட்கள்",
+  "replace": "தொட்டியின் அடியில் இரண்டு சாம்பல் நிறப் பொருட்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'நாரத்தை' is a different citrus; 'pickled lime' is ஊறுகாய் எலுமிச்சை",
+  "find": "ஊறுகாய் நாரத்தை",
+  "replace": "ஊறுகாய் எலுமிச்சை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'knock a bit' means hammering lightly, not 'சுத்தியல் அடிக்க' (strike with a hammer); and 'he would be at it already' means he would already be working at it",
+  "find": "அவனும் கொஞ்சம் சுத்தியல் அடிக்கலாம். இருட்ட ஆரம்பிக்கும்போதே அவன் அங்கே இருப்பான்",
+  "replace": "அவனும் கொஞ்சம் சுத்தி அடிக்கலாம். இருட்ட ஆரம்பிக்கும்போதே அவன் அதில் மூழ்கியிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'lump' here is a bump on the wood; 'கட்டு' means a bundle",
+  "find": "பகலில் கண்ணுக்கே தெரியாத ஒரு கட்டு அங்கே இருக்கும்",
+  "replace": "பகலில் கண்ணுக்கே தெரியாத ஒரு புடை அங்கே இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'until it squeaks' — 'சிறு சத்தம் வரும் வரை' is vague; the clay must squeak",
+  "find": "களிமண்ணை ஒரு மணி நேரம் மிதிக்க வேண்டும், சிறு சத்தம் வரும் வரை என்றும்",
+  "replace": "களிமண்ணை ஒரு மணி நேரம் மிதிக்க வேண்டும், அது கீச்சிடும் வரை என்றும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'her other one' means her sister's other baby, not 'another one'",
+  "find": "இன்னொன்றைக் கையைப் பிடித்து அழைத்திருந்தேன்",
+  "replace": "தங்கையின் இன்னொரு குழந்தையைக் கையைப் பிடித்து அழைத்திருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'put me out' means turn me out of the village; 'ஊரை விட்டுத் துரத்தியிருக்க' is right but 'அதுக்குத்தான்' should read 'அதற்காகத்தான்'",
+  "find": "அதுக்குத்தான் என்னை ஊரை விட்டுத் துரத்தியிருக்க வேண்டும்",
+  "replace": "அதற்காகத்தான் என்னை ஊரை விட்டுத் துரத்தியிருக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'They'd put out a new leaf' — a fresh leaf had been spread out; 'விரித்திருந்தார்கள்' is fine but 'புது இலையை' needs 'ஒரு'",
+  "find": "புது இலையை விரித்திருந்தார்கள்",
+  "replace": "ஒரு புது இலையை விரித்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong word: 'ஏபென்' is not Tamil; the moon had only just risen",
+  "find": "நிலா ஏபென் இப்போதுதான் எழுந்திருந்தது",
+  "replace": "நிலா இப்போதுதான் உதித்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "missing subject: she had taken a turn of the rope about the tamarind root",
+  "find": "கரையின் மேல் உள்ள புளிய மர வேர் சுற்றி ஒரு திருப்பு போட்டு",
+  "replace": "கரையின் மேல் உள்ள புளிய மர வேரைச் சுற்றி ஒரு திருப்பு போட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'lying flat out on the rope' is not 'வயிற்றை வைத்து'",
+  "find": "அவள் கயிற்றின் மேல் வயிற்றை வைத்துப் படுத்திருந்தாள்",
+  "replace": "அவள் கயிற்றின் மேல் நீட்டி வயிற்றை வைத்துப் படுத்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: 'tank' was translated as 'ஏரி' (lake); earlier pages fixed it to 'தொட்டி'",
+  "find": "அந்த ஏரியின் அடியில் நின்று",
+  "replace": "அந்தத் தொட்டியின் அடியில் நின்று",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'Her voice cracked' means it broke, not spread out",
+  "find": "அவள் குரல் விரிந்து, ஆந்தை குரல் போல உயர்ந்தது.",
+  "replace": "அவள் குரல் உடைந்து, ஆந்தைக் குரல் போல உயர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'shutters' are window shutters, not door frames",
+  "find": "கதவுச் சட்டங்கள் ஒன்றன் பின் ஒன்றாக மூடுவதைக் கேட்டார்கள்",
+  "replace": "ஜன்னல் கதவுகள் ஒன்றன் பின் ஒன்றாக மூடுவதைக் கேட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "spelling: 'வேற்றில்' should be 'வேரில்'",
+  "find": "புளிய மர வேற்றில் கால்களை ஊன்றியிருந்தாள்",
+  "replace": "புளிய மர வேரில் கால்களை ஊன்றியிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'It was black, and it roared' — the water was black and roared; 'இருட்டு' alone loses the subject",
+  "find": "இருட்டு; சத்தம் முழங்கியது.",
+  "replace": "இருட்டாக இருந்தது; அது முழங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "banana leaf is வாழை இலை, not பலா இலை (jackfruit leaf)",
+  "find": "புதுப் பலா இலையை விரித்து",
+  "replace": "புது வாழை இலையை விரித்து",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "post is கம்பம், not கம்பி (wire)",
+  "find": "கம்பியின் மேல், கீழ்ப்பகுதியில், உள்ளங்கையை வைத்தாள்",
+  "replace": "கம்பத்தின் மேல், கீழ்ப்பகுதியில், உள்ளங்கையை வைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "lime is சுண்ணாம்பு; நாரத்தை is a citrus fruit",
+  "find": "நாரத்தையின் வாசனை அடித்தது",
+  "replace": "சுண்ணாம்பின் வாசனை அடித்தது",
+  "kept": false
+ }
+]

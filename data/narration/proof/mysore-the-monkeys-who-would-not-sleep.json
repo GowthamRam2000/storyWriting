@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'குரங்கு' (monkey) is added; the English says only 'a very small one'",
+  "find": "எங்கள் கூரையில் ஒரு மிகச் சிறிய குரங்கு இருந்தது.",
+  "replace": "எங்கள் கூரையில் ஒரு மிகச் சிறியது இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'put on his dinner' misread as wearing dinner like a shoe; he tried to eat his shoe",
+  "find": "இரவு உணவைக் காலணி போல் அணிய முயன்றார்.",
+  "replace": "காலணியை இரவு உணவாகச் சாப்பிட முயன்றார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'தன்னிலை இல்லை' is not natural Tamil for 'not himself'",
+  "find": "அது தன்னிலை இல்லை",
+  "replace": "அது இயல்பாக இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'top of the garden' is the far end of the garden, not its peak; 'உச்சி' means summit",
+  "find": "தோட்டத்தின் உச்சிக்குப் போனேன்",
+  "replace": "தோட்டத்தின் கடைசி வரைக்கும் போனேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'rows' means many rows; 'வரிசை வரிசையாக' is fine but the sentence lacks the subject 'they' and reads oddly; also 'came down out of the trees' should say they came down",
+  "find": "மரங்களிலிருந்து வரிசை வரிசையாகக் கீழே இறங்கின.",
+  "replace": "அவை மரங்களிலிருந்து வரிசை வரிசையாகக் கீழே இறங்கின.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'too tired even to be cross with me' means they were so tired they could not even be angry; the Tamil says they were very tired to be angry, which is unclear",
+  "find": "என்மேல் கோபப்படக்கூட மிகவும் சோர்வாக இருந்தார்கள்.",
+  "replace": "என்மேல் கோபப்படக்கூட முடியாத அளவுக்குச் சோர்வாக இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'They came down to listen' — the monkeys came down, not 'அவை கேட்கக் கீழே வந்தன' is fine; but 'அவற்றின் கைகளை' should be 'தங்கள் கைகளை'",
+  "find": "அவற்றின் கைகளை முழங்காலில் வைத்துக்கொண்டு அவரைச் சுற்றி உட்கார்ந்தன.",
+  "replace": "தங்கள் கைகளை முழங்காலில் வைத்துக்கொண்டு அவரைச் சுற்றி உட்கார்ந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'the one with the story' — the small monkey who had the story, not 'கதை சொன்னது' (it told a story)",
+  "find": "முதலில் போனது அந்த மிகச் சிறிய குரங்குதான். கதை சொன்னது. அது கதையின் முடிவுக்கு ஒருபோதும் வரவே இல்லை.",
+  "replace": "முதலில் போனது அந்த மிகச் சிறிய குரங்குதான். கதை இருந்தது அதற்கு. அது கதையின் முடிவுக்கு ஒருபோதும் வரவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'it was the ones who were still up in the trees' — 'மரங்களில் இன்னும் இருந்தவைதான்' is fine, but 'பலாப்பழங்கள் போல் கீழே விழுந்தன' should be 'பலாப்பழங்கள் போல் கீழே வந்தன' (coming down, not falling)",
+  "find": "மரங்களில் இன்னும் இருந்தவைதான். பலாப்பழங்கள் போல் கீழே விழுந்தன.",
+  "replace": "மரங்களில் இன்னும் இருந்தவைதான். பலாப்பழங்கள் போல் கீழே வந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'with their arms round each other' means each one's arms around another, not one's hand around another",
+  "find": "ஒன்றின் கையை மற்றொன்று சுற்றியிருந்தது.",
+  "replace": "ஒன்றின் கையை மற்றொன்று சுற்றியிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'read the whole way' means he read aloud the whole journey, not 'went reading'",
+  "find": "வழி முழுவதும் படித்துக்கொண்டே போனார்.",
+  "replace": "வழி முழுவதும் படித்துக்கொண்டே வந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'He's late' refers to a person, not 'it'",
+  "find": "\"அது இன்னும் வரலையே,\"",
+  "replace": "\"அவர் இன்னும் வரலையே,\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'they all looked like him' means they resembled him, not 'they were all like him'",
+  "find": "எல்லாம் அவன் போலவே இருந்தன.",
+  "replace": "எல்லாமே அவனைப் போலவே தோற்றமளித்தன.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'about that time' means around that time of day, not 'at the same time'",
+  "find": "இப்போது மாலைகளில், அதே நேரத்தில், மேலே போய்",
+  "replace": "இப்போது மாலைகளில், அந்த நேரத்தில், மேலே போய்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'how you make it' is how to prepare/brew it, not how to boil it",
+  "find": "அதை எப்படிக் காய்ச்சுவது என்று",
+  "replace": "அதை எப்படிச் செய்வது என்று",
+  "kept": true
+ }
+]

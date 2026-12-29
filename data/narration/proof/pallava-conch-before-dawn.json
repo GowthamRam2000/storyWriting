@@ -1,0 +1,226 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'woken at a particular bowl' means woken by a particular bowl (the conch), not woken in a bowl",
+  "find": "ஒரு குறிப்பிட்ட பாத்திரத்தில் எழுப்பிக்கொள்ள வேண்டுமென்றால்",
+  "replace": "ஒரு குறிப்பிட்ட பாத்திரத்தின் சத்தத்தில் எழுப்பிக்கொள்ள வேண்டுமென்றால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'for one morning' is one single morning, not the whole morning",
+  "find": "ஒரு காலை முழுவதும் ஒரு ஊரே",
+  "replace": "ஒரு காலை மட்டும் ஒரு ஊரே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'by three, or by ten' means three or ten naazhigai earlier, not three or ten naazhigai",
+  "find": "மூன்று நாழிகை என்றோ, பத்து நாழிகை என்றோ செய்து பார்க்கவில்லை",
+  "replace": "மூன்று நாழிகை முன்னதாகவோ, பத்து நாழிகை முன்னதாகவோ செய்து பார்க்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'swept them' — the steps were swept, the sweeping was left out",
+  "find": "அவர்கள் வாசலுக்கு வந்து கூட்டுவார்கள்.",
+  "replace": "அவர்கள் வாசலுக்கு வந்து படிகளைக் கூட்டுவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'strung shut' means tied shut, not 'kept shut'",
+  "find": "மல்லிகை மொட்டு கட்டி வைத்தால் மூடியே இருக்கும்",
+  "replace": "மல்லிகை மொட்டைக் கட்டிப் போட்டால் அது மூடியே இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: the garlands are wanted half a night before a single bud opens, not half a night before the buds open",
+  "find": "இப்போது ஒரு மொட்டுகூடத் திறப்பதற்கு அரை இரவு முன்னதாகவே மாலைகள் கேட்கத் தொடங்கின",
+  "replace": "இப்போது ஒரு மொட்டுகூடத் திறக்கும் முன்னமே, அரை இரவு முன்னதாகவே மாலைகள் கேட்கத் தொடங்கின",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'Blow second' is a command to Vengan; the Tamil makes it a statement",
+  "find": "ஒரு நாள் தானே. நீ இரண்டாவதாக ஊது.",
+  "replace": "ஒரு நாள் தானே. நீ இரண்டாவதாக ஊதேன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'I would' means he is willing; the Tamil says 'I don't blow'",
+  "find": "நான் ஊதாமலா இருக்கேன்",
+  "replace": "நான் ஊதுவேனே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "the condition is left hanging; 'if he'd stop' needs a matching clause",
+  "find": "அவன் முதலாவதாக இருக்கிற முயற்சியை விட்டாத் தானே",
+  "replace": "அவன் முதலாவதாக இருக்கிற முயற்சியை விட்டால் தானே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'It's him' means he is the one who minds; the Tamil reads as 'he is the first'",
+  "find": "யார் முதலாவதாக இருக்கிறார்கள் என்று எனக்குக் கவலையில்லை,\" என்றான் நம்பி. \"அவன் தான்.",
+  "replace": "யார் முதலாவதாக ஊதுகிறார்கள் என்று எனக்குக் கவலையில்லை,\" என்றான் நம்பி. \"அவன் தான் குறை சொல்கிறான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'strictly speaking' is rendered as 'if one must say strictly', which is not natural Tamil",
+  "find": "தன் இறைவன் கண்டிப்பாகச் சொல்ல வேண்டுமென்றால் ஒருபோதும் தூங்குவதே இல்லை",
+  "replace": "தன் இறைவன் உண்மையில் சொல்ல வேண்டுமென்றால் ஒருபோதும் தூங்குவதே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'twenty-four naazhigai before the proper time' — the Tamil word order makes it read as 'at twenty-four naazhigai, before the proper time'",
+  "find": "சரியான நேரத்திற்கு இருபத்து நான்கு நாழிகை முன்னதாகச் சங்கு ஊதினான்",
+  "replace": "சரியான நேரத்திற்கு இருபத்து நான்கு நாழிகைக்கு முன்னதாகச் சங்கு ஊதினான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'swept their steps' — steps are படிகள், as fixed earlier",
+  "find": "வாசலைக் கூட்டினார்கள்",
+  "replace": "படிகளைக் கூட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'On the seventeenth morning ... in the late afternoon' — the Tamil says 'பதினேழாம் நாள் காலையில்' (on the seventeenth morning) and then 'மாலை நேரத்தில்', which contradicts the English; the English says the conch was blown in the late afternoon on the seventeenth morning's day, i.e. the seventeenth day. The Tamil 'காலையில்' is wrong.",
+  "find": "பதினேழாம் நாள் காலையில் சங்கு மாலை நேரத்தில் ஊதப்பட்டது.",
+  "replace": "பதினேழாம் நாள் மாலை நேரத்தில் சங்கு ஊதப்பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'He was seen in a village to the south, living quietly' — the Tamil 'அது தெரிந்தது' (it was seen) loses the person; the rooster was seen. Also 'நம்பியின் சேவல் போய்விட்டது' is fine. Fix to 'அது தெற்கே ஒரு கிராமத்தில் அமைதியாக வாழ்வதாகத் தெரிந்தது' is acceptable, but the subject 'அது' is ambiguous; better 'அது தெற்கே ஒரு கிராமத்தில் அமைதியாக வாழ்வது தெரிந்தது'.",
+  "find": "தெற்கே ஒரு கிராமத்தில் அமைதியாக வாழ்வதாக அது தெரிந்தது.",
+  "replace": "அது தெற்கே ஒரு கிராமத்தில் அமைதியாக வாழ்வது தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'nobody was in bed' — 'யாரும் கட்டிலில் இல்லை' is literal; the sense is nobody was asleep/lying down. Natural Tamil: 'யாரும் படுத்துக்கிடக்கவில்லை'.",
+  "find": "யாரும் கட்டிலில் இல்லை.",
+  "replace": "யாரும் படுத்துக்கிடக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'shading its eyes' — 'கையை வைத்து கண்ணை மறைத்துக்கொண்டு' is clumsy; natural: 'கையால் கண்ணை மறைத்துக்கொண்டு'.",
+  "find": "கையை வைத்து கண்ணை மறைத்துக்கொண்டு",
+  "replace": "கையால் கண்ணை மறைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'at a distance of a hundred and six houses' — 'நூற்று ஆறு வீடுகள் இடைவெளியில்' is acceptable, but 'இந்த நேரத்தில் ஒருவரைப் பற்றி ஒருவர்' is awkward; English 'They had got to know each other rather well by this time'. Natural: 'இந்த நேரத்தில் ஒருவரை ஒருவர் நன்றாகவே தெரிந்துகொண்டிருந்தார்கள்'.",
+  "find": "இந்த நேரத்தில் ஒருவரைப் பற்றி ஒருவர் நன்றாகவே தெரிந்துகொண்டிருந்தார்கள்.",
+  "replace": "இந்த நேரத்தில் ஒருவரை ஒருவர் நன்றாகவே தெரிந்துகொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'Neither had slept for more than a bowl or two at a stretch' — the Tamil 'ஒரு பாத்திரம் அல்லது இரண்டு பாத்திரம் நேரத்திற்கு மேல் தொடர்ச்சியாகத் தூங்கியதில்லை' is garbled; 'நேரத்திற்கு மேல்' is wrong. Should be 'ஒரு பாத்திரம் அல்லது இரண்டு பாத்திரம் நேரத்திற்கு மேல்' → 'ஒரு பாத்திரம் அல்லது இரண்டு பாத்திரம் நேரம் தொடர்ச்சியாகத் தூங்கியதில்லை'.",
+  "find": "இருவரும் ஒரு பாத்திரம் அல்லது இரண்டு பாத்திரம் நேரத்திற்கு மேல் தொடர்ச்சியாகத் தூங்கியதில்லை.",
+  "replace": "இருவரும் ஒரு பாத்திரம் அல்லது இரண்டு பாத்திரம் நேரம் தொடர்ச்சியாகத் தூங்கியதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'She did it on her fingers, and then in the dust with a stick' — 'தரையில் குச்சியால் கோடு கிழித்து எண்ணினாள்' adds 'கோடு கிழித்து' (drawing lines) not in the English; simply 'தரையில் குச்சியால் எண்ணினாள்'.",
+  "find": "பிறகு தரையில் குச்சியால் கோடு கிழித்து எண்ணினாள்.",
+  "replace": "பிறகு தரையில் குச்சியால் எண்ணினாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'since nothing was going to stop it until it had come right round again' — 'அது முழுசாக ஒரு சுற்று சுற்றி மறுபடி வரும் வரை' is awkward; natural: 'அது முழுசாக ஒரு சுற்று சுற்றி மறுபடி வரும் வரை' → 'அது முழுசாக ஒரு சுற்று சுற்றி மறுபடியும் வரும் வரை'.",
+  "find": "அது முழுசாக ஒரு சுற்று சுற்றி மறுபடி வரும் வரை எதுவும் அதை நிறுத்தப்போவதில்லை.",
+  "replace": "அது முழுசாக ஒரு சுற்று சுற்றி மறுபடியும் வரும் வரை எதுவும் அதை நிறுத்தப்போவதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'very nearly full again' means the moon was almost full, not that it had become full",
+  "find": "நிலா மறுபடி கிட்டத்தட்ட முழு நிலவாகி, மேற்கே இறங்கிக்கொண்டிருந்தது",
+  "replace": "நிலா மறுபடி கிட்டத்தட்ட முழுமையாகி, மேற்கே இறங்கிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'four naazhigai before sunrise' is four naazhigai before sunrise, not four naazhigai after sunrise",
+  "find": "சூரியன் உதிக்கும் நான்கு நாழிகை முன்னால்",
+  "replace": "சூரியன் உதிக்க நான்கு நாழிகைக்கு முன்னால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'the other one was slow' means the other boy might be late, not that he might delay",
+  "find": "மற்றவன் தாமதிப்பானோ என்று",
+  "replace": "மற்றவன் தாமதமாக ஊதுவானோ என்று",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'swept their steps' should be steps, not doorstep",
+  "find": "வாசலைக் கூட்டினார்கள்",
+  "replace": "படிகளைக் கூட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'two naazhigai too early for tomorrow' means two naazhigai earlier than tomorrow's time, not early for tomorrow",
+  "find": "நாளைக்கு இரண்டு நாழிகை சீக்கிரமாகவும்",
+  "replace": "நாளைய நேரத்தைவிட இரண்டு நாழிகை சீக்கிரமாகவும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'comb' is சீப்பு, not கிரீடம் (crown)",
+  "find": "தலையில் ஒரு புதுக் கிரீடம் வைத்துக்கொண்டு",
+  "replace": "தலையில் ஒரு புதுச் சீப்பு வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'side by side' — பக்கத்து பக்கத்தில் is not natural; use பக்கத்துக்குப் பக்கத்தில்",
+  "find": "பக்கத்து பக்கத்தில் உட்காருவார்கள்",
+  "replace": "பக்கத்துக்குப் பக்கத்தில் உட்காருவார்கள்",
+  "kept": true
+ }
+]

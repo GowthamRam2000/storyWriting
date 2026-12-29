@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 15,
+  "why": "wrong meaning: the wife has got a new scarf, not bought one",
+  "find": "என் மனைவிக்குப் புதிய தாவணி வாங்கியிருக்கிறாள்",
+  "replace": "என் மனைவிக்குப் புதிய தாவணி கிடைத்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'I had this from my dear friend' means I heard it from my friend, not I asked my friend",
+  "find": "இதை என் அன்புக்குரிய நண்பன் தமித்ராவிடம் கேட்டேன்",
+  "replace": "இதை என் அன்புக்குரிய நண்பன் தமித்ராவிடமிருந்து கேள்விப்பட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'pass it on with the bale when you sell' means tell the story along with the bale; 'அனுப்பி வைத்தால்' says send it, wrong verb",
+  "find": "இதை மூட்டையோடு, நான் சொன்ன அதேபடி அப்படியே அனுப்பி வைத்தால்",
+  "replace": "இதை மூட்டையோடு, நான் சொன்ன அதேபடி அப்படியே சொல்லி அனுப்பினால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'the man with the bells' means the man who has bells, not 'the man kept with bells'",
+  "find": "மணி வைத்திருக்கிற ஆளுக்குப் பக்கத்தில்",
+  "replace": "மணிகள் வைத்திருக்கிற ஆளுக்குப் பக்கத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'mark' is a mark, not a scar",
+  "find": "மூலையில் இருக்கிற தழும்பு தண்ணீர்",
+  "replace": "மூலையில் இருக்கிற குறி தண்ணீர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'make it' refers to silk; 'இது செய்யும் இடம்' is unclear",
+  "find": "இது செய்யும் இடத்திலிருந்து வந்தவள்",
+  "replace": "பட்டு செய்யும் இடத்திலிருந்து வந்தவள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'you feed them' — the worms are fed leaves, not 'looked after'",
+  "find": "பகலும் இரவும் இலைகளைக் கொடுத்துப் பராமரிப்பார்கள்",
+  "replace": "பகலும் இரவும் அவற்றுக்கு இலைகளைக் கொடுத்துக்கொண்டே இருப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'hot water' is hot water, not scalding water",
+  "find": "அந்த முட்டையைச் சுடுநீரில் போட்டு",
+  "replace": "அந்த முட்டையைச் சுடுதண்ணீரில் போட்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'she let me feel them' — she let me touch her fingertips",
+  "find": "அவள் என்னைத் தொட்டுப் பார்க்க வைத்தாள்",
+  "replace": "அவள் என் கையால் அவற்றைத் தொட்டுப் பார்க்க வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'moonlight one' is a kind of cloth; 'நிலவொளி வகை' is unclear and the sentence is garbled",
+  "find": "இன்னொருத்தி எதிர்த் தெருவில் இருக்கிற கடையில் நிலவொளி வகை ஒன்று வாங்கியிருக்கிறேன், அதுவே எனக்குப் போதும் என்றாள்",
+  "replace": "இன்னொருத்தி எதிர்த் தெருவில் இருக்கிற கடையில் நிலவொளி என்ற ஒன்று வாங்கியிருக்கிறேன், அதுவே எனக்குப் போதும் என்றாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'sleeve' is கைக்குள்/சட்டைக் கை, not கையுறை (glove)",
+  "find": "ஷு அத்தை வரும்போது கையுறையில் வைத்திருந்தாள்",
+  "replace": "ஷு அத்தை வரும்போது சட்டைக் கையில் வைத்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'his cousin' is 'ஒன்றுவிட்ட சகோதரன்' (male cousin) but the English says the boy heard it from his cousin, who had it from the woman herself — the Tamil reverses who heard from whom: 'அவனுக்கு அந்தப் பெண்ணிடமே கிடைத்தது' makes it the boy who got it from the woman.",
+  "find": "புழுக் கதையை அவன் தன் ஒன்றுவிட்ட சகோதரனிடம் கேட்டிருந்தான். அவனுக்கு அந்தப் பெண்ணிடமே கிடைத்தது.",
+  "replace": "புழுக் கதையை அவன் தன் ஒன்றுவிட்ட சகோதரனிடம் கேட்டிருந்தான். அவனுக்கு அது அந்தப் பெண்ணிடமே கிடைத்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'don't let the ship's cat have it' means keep the cat from getting at the silk, not let it loose on it",
+  "find": "கடந்த வருடம் மாதிரி கப்பல் பூனையை அதன் மேல் விடாதீர்கள்.",
+  "replace": "கடந்த வருடம் மாதிரி கப்பல் பூனை அதைத் தொடாமல் பார்த்துக்கொள்ளுங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'the one who lost money' is the man who wrote the label; the Tamil says a woman",
+  "find": "அதில் பணத்தை இழந்தவள்தான்.",
+  "replace": "அதில் பணத்தை இழந்தவர்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'Mind the cat' is a warning to watch out for the cat, not to look after it",
+  "find": "பூனையைக் கவனமாக வையுங்கள்.",
+  "replace": "பூனையைக் கவனமாகப் பார்த்துக்கொள்ளுங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'with a new pen' is the instrument, not 'having a new pen'",
+  "find": "புதிய பேனா வைத்திருக்கிற படித்த ஒருவரால் எழுதப்பட்டது",
+  "replace": "புதிய பேனாவால் படித்த ஒருவரால் எழுதப்பட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "awkward doubled 'இருக்கிற'",
+  "find": "மலையின் மேல் இருக்கிற தன் வீட்டில் இருக்கிற மிகச் சிறப்புமிக்க அம்மையாருக்கு",
+  "replace": "மலையின் மேல் இருக்கிற தன் வீட்டில் வாழும் மிகச் சிறப்புமிக்க அம்மையாருக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'a mild and silent people' — 'சாந்தமான' is fine but 'அமைதியான' is repeated; keep meaning clear",
+  "find": "அமைதியான, சாந்தமான மக்களிடையே",
+  "replace": "மென்மையான, அமைதியான மக்களிடையே",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'tablets' = writing tablets; 'எழுதுபலகைகள்' is unclear, use 'எழுதும் பலகைகள்'",
+  "find": "என் சொந்த எழுதுபலகைகள் எல்லாம் கட்டப்பட்டுவிட்டன",
+  "replace": "என் சொந்த எழுதும் பலகைகள் எல்லாம் கட்டப்பட்டுவிட்டன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'she presses so hard' — 'அவள்' refers to the servant, but the English 'she' is the writer pressing hard; clarify as 'அந்த எழுத்து'",
+  "find": "அவள் மிகவும் அழுத்தி எழுதியிருக்கிறாள்",
+  "replace": "அந்த எழுத்து மிகவும் அழுத்தமாக இருக்கிறது",
+  "kept": false
+ }
+]

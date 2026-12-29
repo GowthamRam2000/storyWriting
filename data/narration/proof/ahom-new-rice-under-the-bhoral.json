@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'ate his belt' is a saying for going hungry, not literally eating a belt; the Tamil reads as if he ate his belt",
+  "find": "என் அப்பா ஒரு வசந்தத்தில் இடுப்புப் பட்டியையே சாப்பிட்டார்",
+  "replace": "என் அப்பா ஒரு வசந்தத்தில் பட்டினி கிடந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'உருண்டை' means a ball; the English is 'globe' (a round gourd used as a grain container)",
+  "find": "பின்னால் இருந்த மூன்றாவது உருண்டையை எடுத்தார்",
+  "replace": "பின்னால் இருந்த மூன்றாவது சுரைக்காயை எடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "same wrong word repeated",
+  "find": "பிறகு உருண்டை சிதையாமல் இருக்க கொஞ்சம் பதரை உள்ளே திணித்து",
+  "replace": "பிறகு சுரைக்காய் சிதையாமல் இருக்க கொஞ்சம் பதரை உள்ளே திணித்து",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong name: the neighbour is Ghana, not கனா",
+  "find": "அடுத்த வீட்டு கனாவின் பிள்ளைகள். கனாவுக்கு",
+  "replace": "அடுத்த வீட்டு கானாவின் பிள்ளைகள். கானாவுக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "the English says his father had eaten his belt (i.e. gone hungry), not that the man himself ate it; the earlier fix used 'பட்டினி கிடந்தார்'",
+  "find": "அப்பா இடுப்புப் பட்டியையே சாப்பிட்ட ஒருவர்",
+  "replace": "அப்பா பட்டினி கிடந்த ஒருவர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "name spelling should match earlier pages (கானா)",
+  "find": "கனா நின்றிருந்தார்",
+  "replace": "கானா நின்றிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "name spelling should match earlier fix (கானா)",
+  "find": "அடுத்த வாரம் கனா வந்தார்",
+  "replace": "அடுத்த வாரம் கானா வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "name spelling should match earlier fix (கானா)",
+  "find": "என்றார் கனா",
+  "replace": "என்றார் கானா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "name spelling should match earlier fix (கானா)",
+  "find": "என்றார் கனா, கொஞ்ச நேரம்",
+  "replace": "என்றார் கானா, கொஞ்ச நேரம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "name spelling should match earlier fix (கானா)",
+  "find": "கனா ஒரு கம்பம் போல்",
+  "replace": "கானா ஒரு கம்பம் போல்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'warm rain' is முதல் மழை/இளவேனில் மழை, not 'hot rain' (சூடான மழை); also 'bullocks' is காளைகள், and 'shouting to their bullocks' is காளைகளைக் கூப்பிடும் சத்தம்",
+  "find": "பிறகு முதல் சூடான மழை வந்தது. தவளைகள் கத்தத் தொடங்கின. ஊரின் ஒரு முனையிலிருந்து மறு முனை வரை மாடுகளைக் கூப்பிடும் சத்தம் கேட்டது.",
+  "replace": "பிறகு முதல் இளவேனில் மழை வந்தது. தவளைகள் கத்தத் தொடங்கின. ஊரின் ஒரு முனையிலிருந்து மறு முனை வரை காளைகளைக் கூப்பிடும் சத்தம் கேட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'because they were heavy' was turned into 'thinking it would be heavy'; and 'came off the rung' is slipped off the step, not 'fell from her feet'",
+  "find": "முதல் உருண்டையை இரண்டு கைகளாலும் பிடித்தாள், கனமாக இருக்கும் என்று. அவள் கைகள் தலைக்கு மேல் பறந்தன, அவள் காலடியிலிருந்து கிட்டத்தட்ட விழுந்துவிட்டாள்.",
+  "replace": "கனமாக இருந்ததால் முதல் சுரைக்காயை இரண்டு கைகளாலும் பிடித்தாள். அவள் கைகள் தலைக்கு மேல் பறந்தன, படியிலிருந்து கிட்டத்தட்ட நழுவிவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'whispered' is a soft rustling sound, not 'spoke secretly'; and 'stream of chaff' is a stream, not a flood",
+  "find": "அது ரகசியமாக ஏதோ சொல்வது போல் சத்தம் போட்டது.",
+  "replace": "அது ஏதோ மெதுவாகக் கிசுகிசுப்பது போல் சத்தம் போட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'stream' is a stream, not a flood (வெள்ளம்)",
+  "find": "ஒரு நீண்ட சாம்பல் நிற பதர் வெள்ளம் கொட்டியது",
+  "replace": "ஒரு நீண்ட சாம்பல் நிற பதர் ஓடை கொட்டியது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I thought that they'd stop coming' and 'I was afraid that they would' are opposites; the Tamil has both as 'not coming'",
+  "find": "\"அவங்க வராம போயிடுவாங்கன்னு நினைச்சேன்,\" என்றார். \"பிறகு வராம போயிடுவாங்களோன்னு பயமாச்சு.\"",
+  "replace": "\"அவங்க வர்றதை நிறுத்திடுவாங்கன்னு நினைச்சேன்,\" என்றார். \"பிறகு அவங்க நிறுத்திடுவாங்களோன்னு பயமாச்சு.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'I was never so proud of anyone' means he had never been so proud of anyone; the Tamil says no one else can be thought of",
+  "find": "உன்னை நினைச்சு இவ்வளவு பெருமைப்பட வேற யாரையும் நினைக்க முடியாது.",
+  "replace": "உன்னை நினைச்சு இவ்வளவு பெருமைப்பட நான் வேற யாரையும் நினைச்சதே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'He had no trouble in remembering Jonaki' means he remembered her easily; the Tamil says he did not forget her, which is a different statement",
+  "find": "ஜோனாகியை அவர் மறக்கவில்லை",
+  "replace": "ஜோனாகியை அவர் எளிதாக நினைவில் வைத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'There was one in every six' — the Tamil drops the 'in every' and reads as 'one in six' of nothing",
+  "find": "ஆறில் ஒன்று. பெரிய மூட்டை.",
+  "replace": "ஆறு விதைகளில் ஒன்று கருப்பு. பெரிய மூட்டை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "Ghana's name is spelled கானா throughout the story (as fixed on earlier pages)",
+  "find": "கனா உள்ளே வந்தார்",
+  "replace": "கானா உள்ளே வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "Ghana's name is spelled கானா throughout the story",
+  "find": "\"பார்க்கலாம்,\" என்றார் கனா.",
+  "replace": "\"பார்க்கலாம்,\" என்றார் கானா.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'hold every grain out at the end of his arm' means stretching his arm out to hold the grain at arm's length; the Tamil says he held it on the tip of his hand",
+  "find": "கையை நீட்டி முனையில் வைத்துத்தான் பார்ப்பார்",
+  "replace": "கையை நீட்டி விரல் நுனியில் வைத்துத்தான் பார்ப்பார்",
+  "kept": true
+ }
+]

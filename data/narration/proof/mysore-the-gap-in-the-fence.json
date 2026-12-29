@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "the English says the thief was tidy, not that he worked neatly; the Tamil adds 'works'",
+  "find": "அது மிகவும் ஒழுங்காக வேலை செய்கிற ஒரு திருடன்",
+  "replace": "அது மிகவும் ஒழுங்கான ஒரு திருடன்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'nasty tidy mind' is a coined phrase; the Tamil drops 'nasty' and turns it into a plain 'works neatly'",
+  "find": "அது ஒரு மனிதன், மிகவும் ஒழுங்காக வேலை செய்யும் மனம் கொண்டவன்.",
+  "replace": "அது ஒரு மனிதன், மிகவும் ஒழுங்காக எல்லாவற்றையும் அடுக்கி வைக்கும் கொடிய மனம் கொண்டவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: வேலி (fence) for the English 'gap in theirs' — the gap was in their line of poles, not a fence",
+  "find": "அடுத்த இரவு அவர்கள் வேலியில் ஒரு இடைவெளி இருந்தது.",
+  "replace": "அடுத்த இரவு அவர்கள் கம்பங்களில் ஒரு இடைவெளி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'since the ladder' is 'ஏணியிலிருந்து' (from the ladder); it should be 'ஏணிச் சம்பவத்திலிருந்து'",
+  "find": "ஏணியிலிருந்து அவர்கள் இருவரும் ஒருவருக்கொருவர் ஒரு நல்ல வார்த்தை கூடச் சொல்லியிருந்ததில்லை",
+  "replace": "ஏணிச் சம்பவத்திலிருந்து அவர்கள் இருவரும் ஒருவருக்கொருவர் ஒரு நல்ல வார்த்தை கூடச் சொல்லியிருந்ததில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'sat up to watch' is 'காவல் காத்து உட்கார்ந்திருந்தாள்' (sat guarding); it should be 'காவலுக்கு உட்கார்ந்திருந்தாள்'",
+  "find": "என் தங்கையின் மகள்தான் காவல் காத்து உட்கார்ந்திருந்தாள்.",
+  "replace": "என் தங்கையின் மகள்தான் காவலுக்கு உட்கார்ந்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'nobody even tells them how' — 'யாரும் அவற்றுக்குச் சொல்லித் தருவதில்லை' drops 'how'; add 'எப்படி'",
+  "find": "யாரும் அவற்றுக்குச் சொல்லித் தருவதில்லை.",
+  "replace": "யாரும் அவற்றுக்கு எப்படிச் செய்வதென்று சொல்லித் தருவதில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'wore a bush' means he wore a bush as a disguise, not a plant stuck on him",
+  "find": "என் மைத்துனன் ஒரு செடியை மாட்டிக்கொண்டான்.",
+  "replace": "என் மைத்துனன் ஒரு புதரை உடம்பில் சுற்றிக்கொண்டான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'ஒருவன் ஏதோ சாப்பிட்டுவிட்டான்' reads as he ate something; the English means he had eaten something bad",
+  "find": "ஒருவன் ஏதோ சாப்பிட்டுவிட்டான்.",
+  "replace": "ஒருவன் ஏதோ கெட்டதைச் சாப்பிட்டுவிட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'பால் காய்ச்சிக் கொதிக்கும் பாத்திரம்' is a pot boiling milk; the English is a pan of milk coming to the boil",
+  "find": "கரும்பு எல்லாம் பால் காய்ச்சிக் கொதிக்கும் பாத்திரம் போல ஆடிக்கொண்டிருந்தது.",
+  "replace": "கரும்பு எல்லாம் பால் கொதிக்கும் பாத்திரம் போல ஆடிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'கடன் வைத்திருக்கிறார்கள்' is not idiomatic; they owe me money",
+  "find": "சிலர் எனக்குக் கடன் வைத்திருக்கிறார்கள்.",
+  "replace": "சிலர் எனக்குக் கடன் பட்டிருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'tidy person' means neat and orderly, not 'works neatly'; 'supper' is evening meal, not night meal",
+  "find": "அவள் ஒழுங்காக வேலை செய்கிறவள். அவள் வாழ்நாள் முழுவதும் ஒரு மரத்துறையில் வேலை செய்திருந்தாள். இங்கேயோ யாரோ ஒரு அஜாக்கிரதையான ஆள் இரவு உணவுக்கு வீட்டுக்குப் போய்விட்டு",
+  "replace": "அவள் ஒழுங்காக எல்லாவற்றையும் அடுக்கி வைக்கும் இயல்புடையவள். அவள் வாழ்நாள் முழுவதும் ஒரு மரத்துறையில் வேலை செய்திருந்தாள். இங்கேயோ யாரோ ஒரு அஜாக்கிரதையான ஆள் மாலை உணவுக்கு வீட்டுக்குப் போய்விட்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'clicked her tongue' is a disapproving tsk sound, not a click of the tongue as a sound; 'turned him round' is turning him to face the other way",
+  "find": "அவள் நாக்கைச் சொடுக்கி, அவனைத் திருப்பிப் போட்டாள்.",
+  "replace": "அவள் நாக்கைச் சுழட்டி, அவனைத் திருப்பிப் போட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'Oh, my dear' is an exclamation of dismay, not 'my darling'",
+  "find": "அய்யோ, என் செல்லமே.",
+  "replace": "அய்யோ, கடவுளே.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'She started on her row' means she began eating her row of cane; 'தன் வரிசையைத் தொடங்கினாள்' is unclear and 'சுவையாகச் சாப்பிட்டாள்' adds 'tasty'",
+  "find": "மிகவும் மெதுவாகத் தன் வரிசையைத் தொடங்கினாள், சுவையாகச் சாப்பிட்டாள், அவர்களைக் கண்காணித்துக்கொண்டே இருந்தாள்.",
+  "replace": "மிகவும் மெதுவாகத் தன் வரிசையைச் சாப்பிடத் தொடங்கினாள், சுவையாகச் சாப்பிட்டாள், அவர்களைக் கண்காணித்துக்கொண்டே இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'You run out' means the glaring runs out, not patience; 'பொறுமை தீர்ந்துவிடும்' changes the meaning",
+  "find": "பொறுமை தீர்ந்துவிடும்.",
+  "replace": "முறைப்பு தீர்ந்துவிடும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'after an hour or so' is 'ஒரு மணி நேரம் கழித்து' — missing 'or so'",
+  "find": "ஒரு மணி நேரம் கழித்து.",
+  "replace": "ஒரு மணி நேரம் இரண்டு மணி நேரம் கழித்து.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'He'd had a bush on' — earlier fix used 'புதரை உடம்பில் சுற்றிக்கொண்டான்'; here 'ஒரு செடியை மாட்டியிருந்தான்' is inconsistent and wrong (bush, not plant)",
+  "find": "அவன் ஒரு செடியை மாட்டியிருந்தான்.",
+  "replace": "அவன் ஒரு புதரை உடம்பில் சுற்றியிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'It was coming light' means dawn was breaking; 'விடியப் போகிறது' is fine. 'nobody could feel his legs' — 'யாருக்கும் கால்கள் தெரியவில்லை' means nobody could see legs, not feel them",
+  "find": "விடியப் போகிறது, யாருக்கும் கால்கள் தெரியவில்லை.",
+  "replace": "விடியப் போகிறது, யாருக்கும் கால்கள் உணரவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'At the yard' is the timber yard; 'துறையில்' is wrong word (should be 'மரத்துறையில்' as used earlier)",
+  "find": "துறையில் ஒரு ஆள் மாலையில் வெளியே வருவார்",
+  "replace": "மரத்துறையில் ஒரு ஆள் மாலையில் வெளியே வருவார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a cow elephant' is a female elephant, not 'a cow'; 'ஒரு பெண் யானை' is right, but 'தந்தத்தில் ஒரு துண்டு மட்டும் உள்ளவள்' should say a stump of a tusk — 'ஒரு துண்டுத் தந்தம் உள்ளவள்'",
+  "find": "தந்தத்தில் ஒரு துண்டு மட்டும் உள்ளவள்",
+  "replace": "ஒரு துண்டுத் தந்தம் உள்ளவள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the driver had died in the rains' — the rains are a season, 'மழைக்காலத்தில்' is right; but 'வேறு யாருக்கும் அவளிடம் எப்படிப் பேசுவது என்று தெரியவில்லை' is fine. 'துறை முழுவதையும்' should be 'மரத்துறை முழுவதையும்' for consistency",
+  "find": "துறை முழுவதையும், வாசல்களையும்",
+  "replace": "மரத்துறை முழுவதையும், வாசல்களையும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'she eats like a wedding' means she eats a lot, like at a wedding feast; 'கல்யாண விருந்தைப் போலச் சாப்பிடுகிறாள்' is word-for-word and means nothing in Tamil",
+  "find": "கல்யாண விருந்தைப் போலச் சாப்பிடுகிறாள்",
+  "replace": "கல்யாண விருந்தில் சாப்பிடுவது போலக் கொட்டிக் கொட்டிச் சாப்பிடுகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'they've gone and put in two' — 'அவர்கள் போய் இரண்டு வரிசை போட்டிருக்கிறார்கள்' is a word-for-word rendering of 'gone and'; natural Tamil is 'அவர்களோ இரண்டு வரிசை போட்டிருக்கிறார்கள்'",
+  "find": "அவர்கள் போய் இரண்டு வரிசை போட்டிருக்கிறார்கள்",
+  "replace": "அவர்களோ இரண்டு வரிசை போட்டிருக்கிறார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'they were seen washing her' — the subject is 'they' (the other side), so 'அவர்கள் அவளைக் குளிப்பாட்டுவதைப் பார்த்தார்கள்' wrongly makes them the seers; it should be 'அவர்கள் அவளைக் குளிப்பாட்டுவது பார்க்கப்பட்டது'",
+  "find": "கடந்த வாரம் அவர்கள் அவளைக் குளிப்பாட்டுவதைப் பார்த்தார்கள்.",
+  "replace": "கடந்த வாரம் அவர்கள் அவளைக் குளிப்பாட்டுவது பார்க்கப்பட்டது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'in the evenings' is 'மாலைகளில்' — should be 'மாலை நேரங்களில்'",
+  "find": "அவள் மாலைகளில் போய்விடுகிறாள்",
+  "replace": "அவள் மாலை நேரங்களில் போய்விடுகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'You'll have to go home by the ford' — 'ஆற்றைக் கடந்து' omits the ford; 'ஆற்றின் துறை வழியாக' is the ford",
+  "find": "நீங்கள் ஆற்றைக் கடந்து போய் வீட்டுக்குப் போக வேண்டியிருக்கும்",
+  "replace": "நீங்கள் ஆற்றின் துறை வழியாக வீட்டுக்குப் போக வேண்டியிருக்கும்",
+  "kept": true
+ }
+]

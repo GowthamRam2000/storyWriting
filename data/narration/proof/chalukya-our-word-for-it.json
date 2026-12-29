@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'thrown off the cliff' means thrown down from the cliff, not from the top of the hill",
+  "find": "குன்றின் மேலிருந்து தள்ளிவிடுவார்கள்",
+  "replace": "குன்றிலிருந்து கீழே தள்ளிவிடுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'sergeant of ten' means he led ten men, not 'more than ten'",
+  "find": "ஆனால் பத்து பேருக்கு மேல் இருந்தவர்.",
+  "replace": "ஆனால் பத்து பேருக்குத் தலைவர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'the late one' means the one that comes late, not 'the delayed woman'",
+  "find": "கடைசியில் அதை *தாமதமானவள்* என்று அழைத்தோம்.",
+  "replace": "கடைசியில் அதை *தாமதமாக வருபவள்* என்று அழைத்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'Speckle-Neck' is a nickname; it should be translated, not left in English letters",
+  "find": "ஸ்பெக்கிள்-நெக் என்று ஒரு குதிரை",
+  "replace": "புள்ளிக்கழுத்து என்று ஒரு குதிரை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'the late one' is the nickname fixed earlier as தாமதமாக வருபவள்; here it is wrongly rendered as தாமதமானவள்",
+  "find": "தாமதமானவள் வரும் வரை",
+  "replace": "தாமதமாக வருபவள் வரும் வரை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'he couldn't see them anyhow' means he was blind anyway, not 'he had no sight' as a separate statement — the Tamil is acceptable but 'எப்படியும் அவருக்குப் பார்வை இல்லை' reads as a new fact; better as 'எப்படியும் அவருக்குப் படிகள் தெரியாது'",
+  "find": "எப்படியும் அவருக்குப் பார்வை இல்லை",
+  "replace": "எப்படியும் அவருக்குப் படிகள் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'dents' means dings/bruises on his body, not 'scars' (வடுக்கள்); 'உடம்பு முழுவதும் வடுக்கள்' should be 'உடம்பு முழுவதும் காயங்கள்'",
+  "find": "உடம்பு முழுவதும் வடுக்கள்",
+  "replace": "உடம்பு முழுவதும் காயங்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'speckled horse' must match the earlier fix 'புள்ளிக்கழுத்து' for consistency",
+  "find": "புள்ளிக் குதிரையின் மேல்",
+  "replace": "புள்ளிக்கழுத்துக் குதிரையின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'the Kanchi captain' is a captain, not a 'தலைவன்' (leader); use 'காஞ்சிப் படைத்தலைவன்'",
+  "find": "காஞ்சியின் தலைவன் தப்பிவிட்டான்",
+  "replace": "காஞ்சிப் படைத்தலைவன் தப்பிவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English 'just some men with bedding' — 'வந்த சில ஆட்கள்தான்' adds 'came' and drops 'just'; also 'படுக்கைப் பொருட்களுடன்' is fine but the sentence should read naturally",
+  "find": "அவர்கள் படுக்கைப் பொருட்களுடன் வந்த சில ஆட்கள்தான்.",
+  "replace": "அவர்கள் படுக்கைப் பொருட்களுடன் இருந்த சாதாரண ஆட்கள்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "English 'drew his arm back' means he raised/pulled his arm back to throw; 'தன் கையைப் பின்னால் இழுத்தான்' reads as pulling his arm behind his back",
+  "find": "என் பின்னால் இருந்த ஒருவன் தன் கையைப் பின்னால் இழுத்தான்.",
+  "replace": "என் பின்னால் இருந்த ஒருவன் தன் கையைப் பின்னுக்கு இழுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "English 'I'd be there still' means he would still be standing there (unable to speak); Tamil 'நான் அங்கேயே நின்றிருப்பேன்' is acceptable but 'still' is better as 'இன்னும் அங்கேயே நின்றுகொண்டிருப்பேன்'",
+  "find": "நான் அங்கேயே நின்றிருப்பேன்.",
+  "replace": "நான் இன்னும் அங்கேயே நின்றுகொண்டிருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "English 'All the stairs were in her voice, going up' — 'மேலே ஏறிக்கொண்டே போகும் படிகள்' is a literal addition; the stairs in her voice are the ones going up, so 'மேலே போகும் படிகள்' is enough and natural",
+  "find": "அவள் குரலில் எல்லாப் படிகளும் இருந்தன, மேலே ஏறிக்கொண்டே போகும் படிகள்.",
+  "replace": "அவள் குரலில் எல்லாப் படிகளும் இருந்தன, மேலே போகும் படிகள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "English 'where it buzzes' — 'அங்கேதான் அது ரீங்காரம் செய்யும்' is a literal, unnatural phrase for the buzzing feeling in the chest",
+  "find": "அங்கேதான் அது ரீங்காரம் செய்யும்.",
+  "replace": "அங்கேதான் அது ரீங்காரமிடும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'a sergeant of ten' is a leader of ten men, not 'more than ten'",
+  "find": "மீசையுடன் பத்து பேருக்கு மேல் இருந்த ஒரு தலைவனைப் பற்றித் தெரிந்தவர் யாரும் இல்லை.",
+  "replace": "மீசையுடன் பத்து பேருக்குத் தலைவனாக இருந்த ஒருவரைப் பற்றித் தெரிந்தவர் யாரும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'the first rain hits the cliff' — the rain falls on the cliff, not on top of it",
+  "find": "முதல் மழை குன்றின் மேல் விழும் போது",
+  "replace": "முதல் மழை குன்றில் விழும் போது",
+  "kept": true
+ }
+]

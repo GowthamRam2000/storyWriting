@@ -1,0 +1,258 @@
+[
+ {
+  "page": 0,
+  "p": 20,
+  "why": "spelling mistake: மூலைையே should be மூலையையே",
+  "find": "அவன் வடக்கு மூலைையே பார்த்துக்கொண்டிருந்தான்.",
+  "replace": "அவன் வடக்கு மூலையையே பார்த்துக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'Otherwise' here means 'apart from that', not 'if not'",
+  "find": "இல்லையென்றால் கைகளைத் தனக்குள்ளேயே வைத்துக்கொள்வார்",
+  "replace": "அதைத் தவிர கைகளைத் தனக்குள்ளேயே வைத்துக்கொள்வார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'get it' means he will succeed, not 'hold it correctly'",
+  "find": "இவன் அதைச் சரியா பிடிச்சிருக்கான்.",
+  "replace": "இவன் அதைச் சரியா செய்வான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "missing subject: the legs were hidden",
+  "find": "அவற்றில் பெரும்பாலும் அப்பாவின் யானையின் கால்களுக்குப் பின்னால் மறைந்திருந்தன.",
+  "replace": "அவற்றில் பெரும்பாலானவை அப்பாவின் யானையின் கால்களுக்குப் பின்னால் மறைந்திருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'straight along the stone' means the light came along the stone, not through it",
+  "find": "தாழ்வான வெளிச்சம் கல்லின் வழியே நேராக வந்தது.",
+  "replace": "தாழ்வான வெளிச்சம் கல்லின் வழியாக நேராக வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'joint' misread as 'meeting'; 'சந்திப்பில்' means at the meeting",
+  "find": "சந்திப்பில் சாந்து இல்லை",
+  "replace": "இணைப்பில் சாந்து இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ten courses' needs the plural marker; 'பத்து அடுக்கு கல்' reads as ten stones",
+  "find": "பத்து அடுக்கு கல் நின்றது",
+  "replace": "பத்து அடுக்கு கற்கள் நின்றன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'hands behind him' turned into 'hands tied behind'",
+  "find": "கைகளைப் பின்னால் கட்டிக்கொண்டு",
+  "replace": "கைகளைப் பின்னால் வைத்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'the front one's' — the front elephant's legs — is garbled",
+  "find": "முன்னால இருக்கிறதோடதை நீ எடுத்துடணும்",
+  "replace": "முன்னால இருக்கிற யானையோடதை நீ எடுத்துடணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'snorted' is not 'laughed through the nose'",
+  "find": "யாரோ மூக்கால் சிரித்தார்",
+  "replace": "யாரோ மூக்குச் சத்தம் போட்டார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'forgotten to be anything else' means he was only the craftsman then; the Tamil says he had ceased to be anything else",
+  "find": "ஒரு நிமிடம் அவர் வேறு எதுவும் இல்லாமல் போயிருந்தார்.",
+  "replace": "ஒரு நிமிடம் அவர் வேறு எதுவும் அல்லாமல் கைவினைஞராகவே இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'folded himself down' — he sat down on his heels; the Tamil omits the sitting down",
+  "find": "முன்னால் தள்ளிக்கொண்டு வந்து, கால்களில் உட்கார்ந்து,",
+  "replace": "முன்னால் தள்ளிக்கொண்டு வந்து, குனிந்து குதிகால்களில் உட்கார்ந்து,",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'not one of them worth looking at' means none of those men's elephants was worth seeing; the Tamil says the men themselves are not worth looking at",
+  "find": "அதுல ஒண்ணு கூட பார்க்கத் தகுந்ததா இருக்காது",
+  "replace": "அவங்க யானைகள்ல ஒண்ணு கூட பார்க்கத் தகுந்ததா இருக்காது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'handful after handful' — the Tamil 'கைக்கு கை' is not a phrase anyone says",
+  "find": "கைக்கு கை கல் தூசியை ஊதினான்.",
+  "replace": "கை நிறைய கை நிறையாகக் கல் தூசியை ஊதினான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "'the whole yard ran' — the yard itself cannot run; the people in the yard ran",
+  "find": "முழு முற்றமும் கொட்டகைகளை நோக்கி ஓடியது.",
+  "replace": "முற்றத்தில் இருந்த எல்லோரும் கொட்டகைகளை நோக்கி ஓடினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "ferry is a boat crossing, not a harbour",
+  "find": "துறைமுகத்துக்குப் போய்விட்டது",
+  "replace": "படகுத் துறைக்குப் போய்விட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'lifted up the small ones' means lifted them up, not made them stand",
+  "find": "அப்பாக்கள் சிறியவர்களைத் தூக்கி நிறுத்தினார்கள்",
+  "replace": "அப்பாக்கள் சிறியவர்களைத் தூக்கினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'who had done it' is the person who made it, not 'who did this'",
+  "find": "யாராவது இதை யார் செய்தார்கள் என்று கேட்டால், அது செய்தவர் ஊரைவிட்டுப் போய்விட்டார் என்று சொல்வான்.",
+  "replace": "யாராவது அதை யார் செய்தார் என்று கேட்டால், அதைச் செய்தவர் ஊரைவிட்டுப் போய்விட்டார் என்று சொல்வான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "mother is telling him he will be sorry for saying he has gone away; the Tamil reads as 'you will be sorry for that'",
+  "find": "\"அதுக்கு நீ வருத்தப்படுவே,\" என்றாள் அவன் அம்மா. \"போய்விட்டதா என்று சொல்றியே!",
+  "replace": "\"அதுக்கு நீ வருத்தப்படுவே,\" என்றாள் அவன் அம்மா. \"நீயே போய்விட்டதா என்று சொல்றியே!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'the row was full' means the row of elephants was full",
+  "find": "அவனுக்கு இனி யானைகள் கொடுக்கவில்லை, வரிசை நிறைந்துவிட்டது.",
+  "replace": "அவனுக்கு இனி யானைகள் கொடுக்கவில்லை, யானை வரிசை நிறைந்துவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'there were geese to be done' — the Tamil drops the subject and reads awkwardly",
+  "find": "ஆனா அந்த மழைக்காலத்தில் வாத்துகள் செய்ய வேண்டியிருந்தது, மண்டபத்தின் உள்ளே ஒரு நீண்ட வாத்து வரிசை.",
+  "replace": "ஆனா அந்த மழைக்காலத்தில் வாத்துகள் செய்ய வேண்டியிருந்தது, மண்டபத்தின் உள்ளே ஒரு நீண்ட வாத்து வரிசைக்கு.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "'a leg and a half deep' is depth of the leg, not 'one and a half legs'",
+  "find": "அது ஒன்றரைக் கால் ஆழம் தான் இருந்தது!",
+  "replace": "அது ஒரு காலும் அரைக்காலும் ஆழம் தான் இருந்தது!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 20,
+  "why": "'stopped at that goose' — நின்றார் alone does not say he stopped there",
+  "find": "அந்த வாத்துவில் நின்றார், சத்தமாகச் சிரித்தார்.",
+  "replace": "அந்த வாத்துவிடம் வந்து நின்றார், சத்தமாகச் சிரித்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 22,
+  "why": "'left Boka standing there' — the Tamil omits 'left'",
+  "find": "போகா நாற்பத்திரண்டு சரியான வாத்துகளுக்கு அருகில் நின்று கொண்டிருந்தான்.",
+  "replace": "போகாவை அங்கே நாற்பத்திரண்டு சரியான வாத்துகளுக்கு அருகில் நிற்கவிட்டு இருவரும் போய்விட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'a sour way of looking' is Boka's own habit, not the apprentices'; Tamil says the apprentices had it",
+  "find": "அவர்களின் வேலையை ஒரு கண்ணை மூடிக்கொண்டு கடுகடுப்பாகப் பார்க்கும் பழக்கம் இருந்தது.",
+  "replace": "அவர்களின் வேலையை ஒரு கண்ணை மூடிக்கொண்டு கடுகடுப்பாகப் பார்ப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'whom he missed' means he missed him, not that he remembered him",
+  "find": "அவனுக்கு அவரை நினைவு வந்தது.",
+  "replace": "அவரை அவன் மிகவும் மிஸ் செய்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'forgotten to go by the well' means he had forgotten his usual way past the well, not that he went round the well",
+  "find": "கிணற்றின் வழியாகச் சுற்றி வர மறந்துவிட்டான்.",
+  "replace": "கிணற்றின் பக்கம் வழக்கமாக வருவதை மறந்துவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'holding up' is தூக்கி நிறுத்தியிருந்தார்; earlier pages fixed this to தூக்கினார்கள்",
+  "find": "அப்பா ஒரு சிறு பையனைத் தூக்கி நிறுத்தியிருந்தார்.",
+  "replace": "அப்பா ஒரு சிறு பையனைத் தூக்கியிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'held me up' should match the same wording as above",
+  "find": "என்னை இப்படியே தூக்கி நிறுத்தினார்.",
+  "replace": "என்னை இப்படியே தூக்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'hard as iron' — the stone had become hard, not 'hardened like iron' as a separate event; also 'as it does' refers to stone going dark",
+  "find": "கல் கருமையாகிவிட்டிருந்தது, இரும்பு போல கடினமாகிவிட்டிருந்தது, அது அப்படித்தான் ஆகும்.",
+  "replace": "கல் கருமையாகிவிட்டிருந்தது, இரும்பு போலக் கடினமாக இருந்தது, கல் அப்படித்தான் ஆகும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'So he is' means 'yes, he is stealing it', not 'that's how it is'",
+  "find": "\"ஆமா, அப்படித்தான்,\" என்றார் அந்த ஆள், மேலே பார்த்து.",
+  "replace": "\"ஆமா, திருடுதான்,\" என்றார் அந்த ஆள், மேலே பார்த்து.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'a hard old general' — கடினமான வயதான படைத்தலைவன் reads as 'a hard old general' but 'வயதான' is fine; the real error is 'அவற்றில் எதற்கு வேண்டுமானாலும்' — 'any of them' should be 'அவற்றில் எதற்கும்'",
+  "find": "அவன் அந்த ஆளை அவற்றில் எதற்கு வேண்டுமானாலும் அழைத்துச் சென்றிருக்கலாம்.",
+  "replace": "அவன் அந்த ஆளை அவற்றில் எதற்கும் அழைத்துச் சென்றிருக்கலாம்.",
+  "kept": false
+ }
+]

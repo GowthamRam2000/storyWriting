@@ -1,0 +1,114 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'in the front of the crowd' is 'கூட்டத்தின் முன்னால்', not 'முன்னால் நின்றுகொண்டிருந்தான்' — the boy was standing at the front of the crowd, which is fine; but 'got him by the ear' means she was holding his ear, and 'She wasn't in a temper' is fine. The real error is 'மேடையிலிருந்து' — the English says 'from up on the stool', a stool, not a stage/platform.",
+  "find": "பிரகாஷ் மேடையிலிருந்து எல்லாவற்றையும் பார்க்க முடிந்தது",
+  "replace": "பிரகாஷ் ஸ்டூலின் மேலிருந்து எல்லாவற்றையும் பார்க்க முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'a great big porter' is a strong man who carries loads; 'கூலிக்காரன்' means a labourer/wage-worker, not a porter. Use 'பொதி சுமக்கும் பெரிய ஆள்' or 'பெரிய சுமைதூக்கி'.",
+  "find": "கிணற்றருகில் நின்ற பெரிய கூலிக்காரன்",
+  "replace": "கிணற்றருகில் நின்ற பெரிய சுமைதூக்கி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "stool was mistranslated as a platform; earlier pages use ஸ்டூல்",
+  "find": "ஒரு மேடையை எடுத்துக்கொண்டு வெளியே வந்து அதில் உட்கார்ந்திருந்தார்",
+  "replace": "ஒரு ஸ்டூலை எடுத்துக்கொண்டு வெளியே வந்து அதில் உட்கார்ந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "bride's grandmother, not bridegroom's",
+  "find": "மணமகனின் பாட்டி சுவர் வழியாக",
+  "replace": "மணமகளின் பாட்டி சுவர் வழியாக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'second bell' mistranslated as 'two o'clock'",
+  "find": "நண்பகலுக்கும் இரண்டாம் மணிக்கும் இடையில்",
+  "replace": "நண்பகலுக்கும் இரண்டாம் மணியோசைக்கும் இடையில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'cried again' means the proclamation was cried out again; 'கத்தின' is fine but 'மறுபடி கத்தச் சொல்கிறேன்' is unclear about who is to cry it — the English says he will have each one cried again at every crossroads where Prakash cried it, and Prakash is to tell them it isn't the law",
+  "find": "நீ கத்தின ஒவ்வொரு சதுக்கத்திலும் ஒவ்வொன்றையும் மறுபடி கத்தச் சொல்கிறேன். அது சட்டம் இல்லை என்று சொல்ல வேண்டும்.",
+  "replace": "நீ கத்தின ஒவ்வொரு சதுக்கத்திலும் ஒவ்வொன்றையும் மறுபடியும் கத்தச் செய்கிறேன். அது சட்டம் இல்லை என்று நீயே அவர்களிடம் சொல்ல வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'tanners' crossing' is a place where tanners cross, not where they gather; 'கூடும் இடம்' is wrong",
+  "find": "தோல்காரர் கூடும் இடத்தில்",
+  "replace": "தோல்காரர் கடக்கும் இடத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'They'd nobody to send but Prakash' means Prakash was the only one they could send, not that no one else existed to tell it",
+  "find": "அதைச் சொல்ல பிரகாஷைத் தவிர வேறு யாரும் இல்லை.",
+  "replace": "அதைச் சொல்ல அனுப்ப பிரகாஷைத் தவிர வேறு யாரும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'the big porter' must match the earlier fix 'சுமைதூக்கி'",
+  "find": "பெரிய கூலிக்காரன்",
+  "replace": "பெரிய சுமைதூக்கி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'yoke' is the carrying pole/வில், not 'தோள்பட்டை' (shoulder)",
+  "find": "அவனுடைய தோள்பட்டையை விற்க வேண்டியிருந்தது",
+  "replace": "அவனுடைய வில்லை விற்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'stool' should be ஸ்டூல், as fixed earlier; 'மேடை' means platform/stage",
+  "find": "சிறிய மேடையைப் பக்கத்தில் வைத்திருந்தான்",
+  "replace": "சிறிய ஸ்டூலைப் பக்கத்தில் வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'கையின் கீழ்' is not natural Tamil for 'under his arm'",
+  "find": "பலகை கையின் கீழ் இருந்தது",
+  "replace": "பலகை அவன் கக்கத்தின் கீழ் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'கூலிக்காரன்' should be சுமைதூக்கி, as fixed earlier",
+  "find": "கூலிக்காரனின் படியில்",
+  "replace": "சுமைதூக்கியின் படியில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'மேடை' should be ஸ்டூல், as fixed earlier",
+  "find": "மேடையை எடுக்கக் குனிந்தான்",
+  "replace": "ஸ்டூலை எடுக்கக் குனிந்தான்",
+  "kept": true
+ }
+]

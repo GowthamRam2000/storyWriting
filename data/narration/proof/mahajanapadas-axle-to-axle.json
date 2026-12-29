@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "the wheel-pin is what she hears ticking; the Tamil sentence makes it sound like the pin itself needed attention, and the tick is separated from it",
+  "find": "ஒரு சக்கர ஆப்பு கவனிக்க வேண்டியிருந்தது. ஒவ்வொரு சுற்றிலும் ஒரு சிறு *டிக்* சத்தம் அவளுக்குக் கேட்டது.",
+  "replace": "ஒரு சக்கர ஆப்பைக் கவனிக்க வேண்டியிருந்தது; ஒவ்வொரு சுற்றிலும் ஒரு சிறு *டிக்* சத்தம் அவளுக்குக் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'could hardly see over the front' means she could barely see past the front of the cart, not that she could not see beyond the front",
+  "find": "அப்போது முன்பக்கம் தாண்டி எட்டிப் பார்க்கவே முடியாது.",
+  "replace": "அப்போது வண்டியின் முன்பக்கத்துக்கு மேல் எட்டிப் பார்க்கவே முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "wrong meaning: 'bank' here is the raised bank of the ditch, not a slope",
+  "find": "வலதுபக்கம் சரிவு",
+  "replace": "வலதுபக்கம் வரப்பு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong gender for the fat boy (பையன் is masculine, so பிடித்திருந்தார் should be பிடித்திருந்தான்)",
+  "find": "பூவைப் பிடிப்பது போல சாட்டையைப் பிடித்திருந்தார். சரிவுக்குப் பக்கத்தில் கொஞ்சம் இடம் விட்டிருந்தார்.",
+  "replace": "பூவைப் பிடிப்பது போல சாட்டையைப் பிடித்திருந்தான். சரிவுக்குப் பக்கத்தில் கொஞ்சம் இடம் விட்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong gender for the fat boy again",
+  "find": "பருமனான பையன் அவர்களைப் பார்த்துவிட்டார். அவர் வாய் ஒரு கச்சிதமான வட்டமாக இருந்தது.",
+  "replace": "பருமனான பையன் அவர்களைப் பார்த்துவிட்டான். அவன் வாய் ஒரு கச்சிதமான வட்டமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "குடம் is a pot; the hub of a wheel is சக்கரக் குடம்",
+  "find": "அவன் குடத்தின் மேலிருந்த மசகு எண்ணெய்",
+  "replace": "அவன் சக்கரக் குடத்தின் மேலிருந்த மசகு எண்ணெய்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'with the whole city' means the whole city is invited, not the city joining together",
+  "find": "பெரிய மண்டபத்தில், நகரம் முழுவதும் சேர்ந்து, அவரை உணவுக்கு அழைக்க",
+  "replace": "பெரிய மண்டபத்தில், நகரம் முழுவதையும் சேர்த்து, அவரை உணவுக்கு அழைக்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'groaning' is a groan of dismay, not a sigh of relief",
+  "find": "விரல் சொடுக்கி, பெருமூச்சு விட்டார்கள்.",
+  "replace": "விரல் சொடுக்கி, அங்கலாய்த்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'Hold on!' means 'wait / stop', not 'catch it'",
+  "find": "\"பிடிச்சுக்கோ!\" என்றாள் ரோகிணி.",
+  "replace": "\"நில்லுங்க!\" என்றாள் ரோகிணி.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'the near wheel' is the wheel on her side, not 'the wheel that was nearby'",
+  "find": "அருகில் இருந்த சக்கரம் விலகியது.",
+  "replace": "அவள் பக்கத்துச் சக்கரம் விலகியது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'plough along' means they rush along, not that they plough the ground",
+  "find": "அவை நிலத்தை உழுதுகொண்டு போயின.",
+  "replace": "அவை பறக்கும் நெருப்புப் பொறிகளோடு வேகமாகப் போயின.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'sleeve' is கை முனை / கையுறை? — here it is her sleeve, not a glove",
+  "find": "கையுறையிலிருந்து சில வைக்கோல்களை எடுத்தாள்.",
+  "replace": "கை முனையிலிருந்து சில வைக்கோல்களை எடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'leaning on a temple' — the wheel is leaning against the temple, not 'in' it",
+  "find": "தெருவின் தூரத்தில் ஒரு கோயிலில் சாய்ந்திருந்த சக்கரத்தைப் பார்த்தாள்.",
+  "replace": "தெருவின் தூரத்தில் ஒரு கோயிலின் மேல் சாய்ந்திருந்த சக்கரத்தைப் பார்த்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'the one with the whip' is a single phrase; the repeated 'முகத்தை' is added",
+  "find": "\"சாட்டை பிடிச்சவனோட முகத்தை?\"",
+  "replace": "\"சாட்டை பிடிச்சவனோட முகத்தைப் பார்த்தீங்களா?\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'a yellow robe, a long way off' is one thing, not 'a yellow robe in the distance' plus a separate back; also 'bending' should describe the lady bending, not the back",
+  "find": "தூரத்தில் ஒரு மஞ்சள் உடை, அம்மாளின் முதுகு, குனிந்திருந்தது.",
+  "replace": "தூரத்தில் ஒரு மஞ்சள் உடை, அம்மாள் குனிந்திருப்பது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'it's so quiet' means the place is quiet, not that she spoke quietly",
+  "find": "ஏனென்றால் மிக அமைதியாக இருந்தது.",
+  "replace": "ஏனென்றால் சுற்றிலும் மிக அமைதியாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'the house in it' means the house inside the grove, not a house that was part of it",
+  "find": "எல்லா மரங்களும், குளமும், அதிலிருந்த வீடும் சேர்ந்தது.",
+  "replace": "எல்லா மரங்களும், குளமும், அதற்குள் இருந்த வீடும் சேர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'the sun goes off the yard' means the sun leaves the yard, not that it moves away from the yard",
+  "find": "முற்றத்திலிருந்து வெயில் விலகியது.",
+  "replace": "முற்றத்தை வெயில் விட்டு விலகியது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'feeling the whites' legs' is about the white horses, not 'white horses' legs' — but the Tamil says 'வெள்ளைக் குதிரைகளின் கால்களைத் தடவிப் பார்த்துக்கொண்டிருந்தார்', which is fine; the real error is 'He's a decent man. He's got a farm.' rendered in past tense 'இருந்தது' — should be present",
+  "find": "அவருக்கு ஒரு பண்ணை இருந்தது.",
+  "replace": "அவருக்கு ஒரு பண்ணை இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'The near one' means the nearer horse of the pair, not 'the one that was near' — and 'doesn't like to be touched on the left' is about its left side",
+  "find": "அருகில் இருந்த குதிரை இடது பக்கம் தொடுவதை விரும்பாது.",
+  "replace": "அருகில் நிற்கும் குதிரை இடது பக்கம் தொடுவதை விரும்பாது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'There's the bank' is the river bank (வரப்பு), not 'சரிவு' (slope); 'a groove cut in the side of it' is a hollow in the bank",
+  "find": "சரிவு வந்தது. அதன் பக்கத்தில் ஒரு வீட்டின் நீளத்துக்கு ஒரு பள்ளம் வெட்டப்பட்டிருந்தது.",
+  "replace": "வரப்பு வந்தது. அதன் பக்கத்தில் ஒரு வீட்டின் நீளத்துக்கு ஒரு பள்ளம் வெட்டப்பட்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'She hadn't known that there was a bird's nest there, or that you could smell the river' — the Tamil says 'தெரியவில்லை' (didn't know) but the second clause is garbled: 'ஆற்றின் வாசனை அடிக்கிறது என்றோ' should be 'ஆற்றின் வாசனை அடிக்கும் என்றோ'",
+  "find": "அங்கே ஒரு பறவைக் கூடு இருக்கிறது என்றோ, ஆற்றின் வாசனை அடிக்கிறது என்றோ அவளுக்குத் தெரியவில்லை.",
+  "replace": "அங்கே ஒரு பறவைக் கூடு இருக்கிறது என்றோ, ஆற்றின் வாசனை அடிக்கும் என்றோ அவளுக்குத் தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'ditch' is a roadside ditch/கால்வாய் is a canal; here it is the ditch by the road — 'கால்வாய்' is acceptable but 'குழி' fits the roadside ditch; keep consistent with 'பள்ளம்' used earlier",
+  "find": "அம்பபாலி கால்வாயில் இறங்கி நின்றாள்.",
+  "replace": "அம்பபாலி பள்ளத்தில் இறங்கி நின்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'if you put a wheel up' means putting a wheel up onto the bank/edge, not 'சரிவின் மேல்' (on the slope)",
+  "find": "சக்கரத்தைச் சரிவின் மேல் ஏற்றினால் போதும்.",
+  "replace": "சக்கரத்தை வரப்பின் மேல் ஏற்றினால் போதும்.",
+  "kept": false
+ }
+]

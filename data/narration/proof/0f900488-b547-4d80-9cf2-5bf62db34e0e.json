@@ -1,0 +1,170 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'I noticed it because I could see the road' — the Tamil says 'it was known to me' and then 'the road was visible', losing the causal link",
+  "find": "அது எனக்குத் தெரிந்தது. ஏனென்றால் சாலை தெரிந்தது.",
+  "replace": "சாலை தெரிந்ததால் அது எனக்குத் தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'as high as my chin' — 'என் தாடை உயரம்' is not natural; also the sentence is broken",
+  "find": "இடையில் ஒரு முள்ளு வேலி இருக்கும். இருந்தது. என் தாடை உயரம், மூன்று பக்கமும் சுற்றி.",
+  "replace": "இடையில் ஒரு முள்ளு வேலி இருந்தது, என் தாடை உயரம், மூன்று பக்கமும் சுற்றி.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'There was a wheel left, leaning on the wall' — the Tamil adds 'they had kept it' and 'he was saving it' is fine, but 'வைத்திருந்தார்கள்' makes it a different actor; also 'மிச்சப்படுத்தி' is odd",
+  "find": "ஒரு சக்கரம் மட்டும் மிஞ்சியிருந்தது, சுவரில் சாய்த்து வைத்திருந்தார்கள். பிறகு தெரிந்துகொண்டேன், அதை அவன் மிச்சப்படுத்தி வைத்திருந்தான்.",
+  "replace": "ஒரு சக்கரம் மட்டும் மிஞ்சியிருந்தது, சுவரில் சாய்த்து வைக்கப்பட்டிருந்தது. பிறகு தெரிந்துகொண்டேன், அதை அவன் மிச்சப்படுத்தி வைத்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'the thatch had come down, naturally, because there wasn't anything to hold it up' — 'தானாகவே' (by itself) is not 'naturally' in the sense of 'of course'",
+  "find": "புல்லுக்கூரை தானாகவே கீழே விழுந்தது. ஏனென்றால் அதைத் தாங்க நிற்க எதுவும் இல்லை.",
+  "replace": "புல்லுக்கூரை இயற்கையாகவே கீழே விழுந்தது. ஏனென்றால் அதைத் தாங்க நிற்க எதுவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'It ought to feel like a loaf when you'd thought you were going to pick up a stone' — 'அப்பம்' is a sweet appam, not a loaf; 'நினைத்தால்' loses 'when you'd thought'",
+  "find": "கல்லைத் தூக்குவேன் என்று நினைத்தால், அது ஒரு அப்பம் போல இருக்க வேண்டும்.",
+  "replace": "கல்லைத் தூக்கப் போகிறோம் என்று நினைத்திருக்கும்போது, அது ஒரு ரொட்டி போல இலகுவாக இருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong meaning: 'roaring hot' — 'கொதிக்க வைத்திருந்தான்' means boiling; the kiln was kept roaring hot",
+  "find": "சிறந்த சூளையை இரவும் பகலும் கொதிக்க வைத்திருந்தான்.",
+  "replace": "சிறந்த சூளையை இரவும் பகலும் கொதித்துக் கொண்டிருக்க வைத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'You keep that kiln smoking' means keep it burning, not stop the smoke",
+  "find": "அந்த சூளையை புகை போகாம பார்த்துக்கோ",
+  "replace": "அந்தச் சூளையை எப்பவும் புகைய விட்டுக்கொண்டே இரு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'The woman' is a woman, not a girl",
+  "find": "அந்தப் பொண்ணு வந்தா",
+  "replace": "அந்தப் பெண் வந்தா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'It doesn't matter to the smoke if there's stone in it' misread as 'whether there is stone inside'",
+  "find": "ஆனா உள்ளே கல் இருந்தா இல்லையான்னு புகைக்கு ஒண்ணும் இல்லை.",
+  "replace": "ஆனா அதுல கல் இருந்தா இல்லையான்னு புகைக்கு ஒண்ணும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'every hour and a half' turned into 'once every one and a half hours' — wrong order",
+  "find": "முப்பத்தொரு இரவும் ஒன்றரை மணி நேரத்துக்கு ஒரு தடவை எழுந்திருப்பான் என்று சொன்னான்.",
+  "replace": "முப்பத்தொரு இரவும் ஒன்றரை மணி நேரத்துக்கு ஒரு தடவை என்று அவன் சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'அரக்கால்' is wrong; the English is 'raked out' (கிளறி வெளியே எடுத்தேன்)",
+  "find": "சூளையின் அடித்தளத்தை அரக்கால் கிளறினேன்",
+  "replace": "சூளையின் அடித்தளத்தைக் கிளறி வெளியே எடுத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'எரிந்தும் எரிந்தும் போயிருந்தது' is not natural; the stone had been cooked and cooked",
+  "find": "அது எரிந்தும் எரிந்தும் போயிருந்தது",
+  "replace": "அது சுட்டும் சுட்டும் போயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'அடிக்கடி' (often) is added; the English is 'had to keep lying down'",
+  "find": "நான் அடிக்கடி படுத்துக்கொள்ள வேண்டியிருந்தது",
+  "replace": "நான் படுத்துக்கொண்டே இருக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'கையை வாயில் வைத்துக்கொண்டாள்' is not the English; her hand was on her mouth",
+  "find": "கையை வாயில் வைத்துக்கொண்டாள்",
+  "replace": "கையை வாயின் மேல் வைத்துக்கொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'put her shawl over her hair' — the Tamil says 'over her shoulder', wrong place",
+  "find": "தோளில் சால்வையைப் போட்டுக்கொண்டு",
+  "replace": "தலையில் சால்வையைப் போட்டுக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'கோழிக்கூட்டின் கடைசி விறகில்' means 'on the last firewood of the hen-house'; the English is 'on the last of the hen-house' (the last of the hen-house wood)",
+  "find": "கோழிக்கூட்டின் கடைசி விறகில் கொஞ்சம் அரிசி வேகவைத்திருந்தோம்",
+  "replace": "கோழிக்கூட்டின் கடைசி விறகை வைத்துக் கொஞ்சம் அரிசி வேகவைத்திருந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'இப்போது சாலை கேட்கும்' is word-for-word and means nothing; English is 'You can hear the road now'",
+  "find": "இப்போது சாலை கேட்கும். வேலி இல்லை.",
+  "replace": "இப்போது சாலைச் சத்தம் கேட்கும். வேலி இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'ஒரு அடி சத்தம் இருந்தது' is unclear; English is 'with a slap in them'",
+  "find": "ஒரு அடி சத்தம் இருந்தது.",
+  "replace": "அடிக்கும் சத்தம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'அதைத் தான் கொண்டு வந்தது அவருக்குத் தெரிந்திருக்குமோ என்று நினைக்கிறேன், தெரியாது' reverses the meaning; English is 'I don't think he knew that he'd brought it'",
+  "find": "அதைத் தான் கொண்டு வந்தது அவருக்குத் தெரிந்திருக்குமோ என்று நினைக்கிறேன், தெரியாது.",
+  "replace": "அதைத் தான் கொண்டு வந்திருக்கிறார் என்று அவருக்குத் தெரிந்திருக்காது என்று நினைக்கிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'காலைச் சாப்பாட்டைச் சாப்பிட்டுக்கிட்டிருக்கீங்க' is redundant; English is 'you're having your breakfast'",
+  "find": "நீங்க என்னடான்னா காலைச் சாப்பாட்டைச் சாப்பிட்டுக்கிட்டிருக்கீங்க!",
+  "replace": "நீங்க என்னடான்னா காலைச் சாப்பாடு சாப்பிட்டுக்கிட்டிருக்கீங்க!",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'அணைய விடச் சொன்னது' means 'told to let it go out'; English is 'Who told you to put it out?' (put out the fire)",
+  "find": "அதை அணைய விடச் சொன்னது யாரு?",
+  "replace": "அதை அணைக்கச் சொன்னது யாரு?",
+  "kept": true
+ }
+]

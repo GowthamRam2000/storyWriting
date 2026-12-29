@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'steersman' is சுக்கான், not சுக்கான் (the helmsman is சுக்கான்காரன்/சுக்கான்பிடிப்பவன்); 'சுக்கானை' means 'the rudder'",
+  "find": "சுக்கானைப் பற்றியும்",
+  "replace": "சுக்கான்காரனைப் பற்றியும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'bilge' is not அடித்தளம் (foundation); it is the bottom of the ship's hold",
+  "find": "அதற்கு அடித்தளம் என்று பெயர்",
+  "replace": "அதற்கு அடிப்பகுதி என்று பெயர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "English idiom 'isn't it terrible down there?' turned into a statement about cruelty; should be a question about how bad it is",
+  "find": "அங்கே கீழே எவ்வளவு கொடுமை என்று?",
+  "replace": "அங்கே கீழே எவ்வளவு கொடுமையாக இருக்கும் என்று?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'who fell off something' refers to the husband, but the Tamil says 'someone fell off something'",
+  "find": "அவளுக்கு ஒரு கணவன் இருந்தான், யாரோ ஒருவர் ஏதோ ஒன்றிலிருந்து கீழே விழுந்துவிட்டான்.",
+  "replace": "அவளுக்கு ஒரு கணவன் இருந்தான், அவன் ஏதோ ஒன்றிலிருந்து கீழே விழுந்துவிட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'in the hold' is the ship's hold, not a room",
+  "find": "எனக்கு முன்னால் இருந்த அறையில் போர்வீரர்கள் இருந்தார்கள்.",
+  "replace": "எனக்கு முன்னால் இருந்த கப்பல் அறையில் போர்வீரர்கள் இருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'It was up nearly as high as a mosquito' means the sound was as high as a mosquito's; 'ஒலி' is added, and 'அதன்' refers wrongly to the ship",
+  "find": "அதன் ஒலி கொசுவின் சத்தம் அளவுக்கு உயர்ந்திருந்தது.",
+  "replace": "அதன் சத்தம் கொசுவின் சத்தம் அளவுக்கு உயர்ந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'அடித்தளம்' was already corrected to 'அடிப்பகுதி' on an earlier page; keep one word",
+  "find": "அடித்தளத்தில் தண்ணீர் ஓடிய விதத்திலேயே",
+  "replace": "அடிப்பகுதியில் தண்ணீர் ஓடிய விதத்திலேயே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "word order makes the wave's white top read as 'stood with a white head'; the English says the wave stood up with white on top",
+  "find": "எங்கள் பக்கத்தில் ஒரு அலை தலை வெள்ளையாக நின்றுகொண்டிருந்தது.",
+  "replace": "எங்கள் பக்கத்தில் ஒரு அலை உயர்ந்து நின்றுகொண்டிருந்தது, அதன் மேல் வெள்ளையாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "the English says she pushed him along the deck on his hands and knees; the Tamil has her walking on hands and knees and omits 'as far as'",
+  "find": "என் கழுத்தைப் பிடித்து, கையூன்றி நடக்க வைத்து, தனக்கு முன்னால் தளத்தின் வழியே தள்ளிக்கொண்டே கப்பல் தலைவன் வரை வந்தாள்.",
+  "replace": "என் கழுத்தைப் பிடித்து, கையூன்றி நடக்க வைத்து, தனக்கு முன்னால் தளத்தின் வழியே தள்ளிக்கொண்டே கப்பல் தலைவன் இருக்கும் இடம் வரை கொண்டு வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "காளை மாடு is a bullock; the English is a bull",
+  "find": "காளை மாடு போன்ற குரல் உண்டு.",
+  "replace": "காளை போன்ற குரல் உண்டு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "கீறிக்கொண்டிருந்த means scratching; the English is squeaking",
+  "find": "அந்தக் கப்பலில் கீறிக்கொண்டிருந்த ஒரே பொருள் நான்தான் என்பதால் கேட்டிருப்பார்.",
+  "replace": "அந்தக் கப்பலில் கீச்சிட்டுக்கொண்டிருந்த ஒரே பொருள் நான்தான் என்பதால் கேட்டிருப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "the English says 'there's no water under us' meaning not enough; the Tamil says there is no water at all, then contradicts it",
+  "find": "\"நமக்குக் கீழே தண்ணீர் இல்லை,\" என்றேன். \"அதாவது போதுமான தண்ணீர் இல்லை.",
+  "replace": "\"நமக்குக் கீழே தண்ணீர் இல்லை,\" என்றேன். \"அதாவது, போதுமான தண்ணீர் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'he knew the stars' means he knew how to read the stars; the Tamil says the stars were visible to him",
+  "find": "நட்சத்திரங்கள் தெரியும் என்று அவருக்குத் தெரியும்",
+  "replace": "நட்சத்திரங்களைப் படிக்கத் தெரியும் என்று அவர் சொல்லியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'feeling for a step in the dark' is a person groping with the foot; the Tamil says 'searching and placing'",
+  "find": "இருட்டில் படியைத் தேடி வைக்கும்போது",
+  "replace": "இருட்டில் காலால் படியைத் துழாவும்போது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'shouting so loud ... in order not to hear it' — the Tamil says 'so as not to hear that sound', which is unclear",
+  "find": "அவர் அந்தச் சத்தத்தைக் கேட்காமல் இருக்கத்தான் அப்படி உரக்கக் கத்திக்கொண்டிருந்தார்",
+  "replace": "அதைக் கேட்காமல் இருக்கத்தான் அவர் அப்படி உரக்கக் கத்திக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'lay down' (the ship heeled over) is not 'படுத்தது' alone; needs the ship as subject",
+  "find": "கப்பல் தன் பக்கத்தைக் கடலுக்குக் காட்டித் திரும்பியது. படுத்தது.",
+  "replace": "கப்பல் தன் பக்கத்தைக் கடலுக்குக் காட்டித் திரும்பியது. ஒருக்களித்துப் படுத்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'a lead and line' is a sounding lead on a rope; the Tamil says 'a rope with a heavy ball tied to it'",
+  "find": "கனமான குண்டு கட்டிய கயிற்றை வைத்திருந்தார்",
+  "replace": "கனமான ஈயக் குண்டு கட்டிய கயிற்றை வைத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'hardly made any splash' — the Tamil says no big sound arose, losing the splash",
+  "find": "தண்ணீரில் பெரிய சத்தம் எழவில்லை",
+  "replace": "தண்ணீரில் அது பெரிய சத்தம் எழுப்பவே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'got forty off her' means forty people were saved from the ship, not that they took the boats and went; 'நாற்பது பேரைக் காப்பாற்றினார்கள்' is fine but 'அதிலிருந்து' is unclear — the English says forty were taken off her (the ship)",
+  "find": "அவர்கள் படகுகளை எடுத்துக்கொண்டு போய், அதிலிருந்து நாற்பது பேரைக் காப்பாற்றினார்கள்.",
+  "replace": "அவர்கள் படகுகளை எடுத்துக்கொண்டு போய், அந்தக் கப்பலிலிருந்து நாற்பது பேரைக் காப்பாற்றினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'bent double' means doubled over, not 'இரட்டிப்பாகக் குனிந்து' which is not natural Tamil",
+  "find": "என் அடித்தளத்தில் இருட்டில் இரட்டிப்பாகக் குனிந்து நின்றார்.",
+  "replace": "என் அடிப்பகுதியில் இருட்டில் இரட்டிப்பாக மடங்கிக் குனிந்து நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'got stuck in the second hatch, and he had to be let through sideways' — the Tamil omits that he was let through sideways, and 'வெளியே விட' adds 'out'",
+  "find": "இரண்டாவது திறப்பில் சிக்கிக்கொண்டார். பக்கவாட்டாக வெளியே விட வேண்டியிருந்தது.",
+  "replace": "இரண்டாவது திறப்பில் சிக்கிக்கொண்டார். பக்கவாட்டாகத்தான் உள்ளே விட வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'கையூன்றி, பிறகு முழங்கால் போட்டு' — English is 'got down on his hands and his knees and then on his stomach', i.e. on hands and knees together, then on his stomach",
+  "find": "கையூன்றி, பிறகு முழங்கால் போட்டு, பிறகு வயிற்றின் மேல் படுத்தார்.",
+  "replace": "கையையும் முழங்காலையும் ஊன்றி, பிறகு வயிற்றின் மேல் படுத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'the little slappy sound' is the small lapping/slapping sound of water, not 'தண்ணீர்ச் சத்தம்' alone; 'சிறிய தண்ணீர்ச் சத்தம்' loses the slapping quality",
+  "find": "கப்பல் நின்றுகொண்டிருக்கும்போது வரும் சிறிய தண்ணீர்ச் சத்தம் மட்டும்தான் இருந்தது.",
+  "replace": "கப்பல் நின்றுகொண்டிருக்கும்போது வரும் சிறிய தண்ணீர் தட்டும் சத்தம் மட்டும்தான் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'He'd listen until he was sure of it' — 'உறுதியாகக் கேட்கும் வரை' means 'until he hears firmly', not 'until he is sure of it'",
+  "find": "உறுதியாகக் கேட்கும் வரை அவர் கேட்டுக்கொண்டிருப்பார்.",
+  "replace": "அது என்னவென்று உறுதியாகத் தெரியும் வரை அவர் கேட்டுக்கொண்டிருப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'I put my ear down flat to the ground' — 'காதைத் தரையில் பட்டையாக வைத்து' is not natural Tamil; 'பட்டையாக' means 'flatly' but is odd here",
+  "find": "காதைத் தரையில் பட்டையாக வைத்து, மூச்சை அடக்கி, காத்திருக்கிறேன்.",
+  "replace": "காதைத் தரையில் அழுத்தி வைத்து, மூச்சை அடக்கி, காத்திருக்கிறேன்.",
+  "kept": false
+ }
+]

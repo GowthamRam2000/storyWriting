@@ -1,0 +1,130 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'காலடிச் சத்தம்' means the sound of footsteps; the English asks whose feet they are",
+  "find": "அது யாருடைய காலடிச் சத்தம்?",
+  "replace": "அது யாருடைய காலடி?",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'நிக்கிறான்' is not standard Tamil; use 'நிற்கிறான்'",
+  "find": "அவன் அங்கேயே நிக்கிறான்",
+  "replace": "அவன் அங்கேயே நிற்கிறான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'கையால் அணைத்து' is clumsy; 'கைகளால்' is natural",
+  "find": "மாமா அதைக் கையால் அணைத்து",
+  "replace": "மாமா அதைக் கைகளால் அணைத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'great awkward thing' means a big clumsy object, not 'confusing'; also 'squatted' is குந்தி உட்கார்ந்தாள், redundant",
+  "find": "அவள் அந்தப் பெரிய குழப்பமான பொருளைக் கையில் அணைத்துக்கொண்டு நெருப்புக்கு அருகில் குந்தி உட்கார்ந்தாள்.",
+  "replace": "அவள் அந்தப் பெரிய, அசௌகரியமான பொருளைக் கையில் அணைத்துக்கொண்டு நெருப்புக்கு அருகில் குந்தினாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'He can't play' means he cannot play the instrument, not 'cannot read'",
+  "find": "வாசிக்கத் தெரியாது.",
+  "replace": "வாசிக்கத் தெரியாதவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'smelled like a goat' — ஆட்டுப் புணை is not the word; goat smell is ஆட்டு வாடை",
+  "find": "ஆட்டுப் புணை போன்ற வாடை.",
+  "replace": "ஆட்டு வாடை போன்ற வாசனை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'one thing and another' means various things, not 'one and one'",
+  "find": "ஒண்ணும் ஒண்ணுமா இருந்தது.",
+  "replace": "இன்னதென்று சொல்ல முடியாத பல விஷயங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'That was the most of it' means the bark was the largest part of the debt, not 'the main part'",
+  "find": "அதுதான் பெரும்பகுதி, அந்தப் பட்டை.",
+  "replace": "அதுதான் அதில் பெரிய தொகை, அந்தப் பட்டைக்கு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'He wouldn't look at her' is past, not present",
+  "find": "அவன் அவளைப் பார்க்கவில்லை.",
+  "replace": "அவன் அவளைப் பார்க்காமல் தலைகுனிந்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'the one' and 'the other one' are the baby and the harp, not two harps",
+  "find": "ஒன்றை அந்த மேசையில் வைத்தார், இன்னொன்றை அதுக்குப் பக்கத்தில்.",
+  "replace": "குழந்தையை அந்த மேசையில் வைத்தார், யாழை அதுக்குப் பக்கத்தில்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'She must have cost such a lot' — the Tamil says 'how much price she must have given', which reverses who paid; it should be about what she cost",
+  "find": "அவள் எவ்வளவு பெரிய விலை கொடுத்திருப்பாள்.",
+  "replace": "அவளுக்கு எவ்வளவு பெரிய விலை கொடுத்திருப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'I'd had her since I was seven' — 'அதுவரைக்கும்' adds 'until then' which is not in the English",
+  "find": "அதுவரைக்கும் எனக்கு அவ இருந்தா, எனக்கு ஏழு வயசிலிருந்தே.",
+  "replace": "எனக்கு ஏழு வயசிலிருந்தே அவ இருந்தா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'as if it was hot' is 'சுட்டுப் போன பொருளைப் போல' (like a burnt thing), not 'as if it was hot'",
+  "find": "சுட்டுப் போன பொருளைப் போல அதைப் பிடித்துக்கொண்டான்",
+  "replace": "சுட்ட பொருளைப் போல அதைப் பிடித்துக்கொண்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'take the greatest care of it' is 'கவனமாகப் பார்த்துக்கொள்வேன்' (look after), not 'கவனமாகப் பார்த்துக்கொள்வேன்' with 'பார்த்து' meaning see; use 'கவனமாகப் பாதுகாப்பேன்'",
+  "find": "அதை மிகக் கவனமாகப் பார்த்துக்கொள்வேன் என்றான்",
+  "replace": "அதை மிகக் கவனமாகப் பாதுகாப்பேன் என்றான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'nine paces' is 'ஒன்பது அடி' (nine feet); should be 'ஒன்பது அடிகள்' (steps)",
+  "find": "சுமார் ஒன்பது அடி போயிருப்பான்",
+  "replace": "சுமார் ஒன்பது அடிகள் போயிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'smelled of goat' is rendered as 'goat's rope smell'; the earlier fix used ஆட்டு வாடை, so keep one word",
+  "find": "ஆட்டுப் புணை வாடை.",
+  "replace": "ஆட்டு வாடை.",
+  "kept": true
+ }
+]

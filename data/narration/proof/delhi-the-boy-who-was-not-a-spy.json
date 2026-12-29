@@ -1,0 +1,338 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'do not let Billu carry it' is not 'do not give it into Billu's hand'",
+  "find": "பில்லு கையில கொடுக்காதே",
+  "replace": "பில்லு கையில் வாங்கிக்கொள்ள விடாதே",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'Anything farther off than my elbow has got fur on it' means he sees only a blur; 'முடி மட்டுமே தெரியும்' says he sees hair",
+  "find": "என் முழங்கைக்கு அப்பால் இருப்பதற்கெல்லாம் முடி மட்டுமே தெரியும்",
+  "replace": "என் முழங்கைக்கு அப்பால் இருப்பதெல்லாம் எனக்கு மங்கலாகத் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "the English 'warm one' is a fresh loaf; 'சூடா இருக்கு' is fine, but 'நல்ல எடை தான் இருக்கும்னு பார்ப்பீங்க' is a word-for-word rendering of 'you will find that they are very good weight' and means nothing in Tamil",
+  "find": "நல்ல எடை தான் இருக்கும்னு பார்ப்பீங்க",
+  "replace": "நல்ல எடை இருக்கும்னு பார்ப்பீங்க",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'watching a snake decide to leave' — the snake's decision is left out, so the simile reads oddly",
+  "find": "பாம்பு போகிறதா என்று பார்க்கிற ஆள் மாதிரி",
+  "replace": "பாம்பு போகலாமா என்று யோசிக்கிறதைப் பார்க்கிற ஆள் மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'a tongue that could take the skin off milk' — the verb is missing, so the sentence has no predicate",
+  "find": "பால் தோலை உரிக்கிற நாக்கு",
+  "replace": "பால் தோலை உரிக்கிற நாக்கு அவளுக்கு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'the scale went down with a bump' — 'கனமாக' is an addition; the bump is the point",
+  "find": "தராசு கனமாக இறங்கியது",
+  "replace": "தராசு டமார் என்று இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'that is only the sample' — 'அது மாதிரி தான்' means 'it is like that', not 'sample'",
+  "find": "அது மாதிரி தான்",
+  "replace": "அது வெறும் மாதிரித் துண்டு தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'So thorough' — 'கவனம்' means attention/care, not thoroughness",
+  "find": "எவ்வளவு கவனம்",
+  "replace": "எவ்வளவு நுட்பமா இருக்கான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'young master' is a respectful address, not 'தம்பி' (little brother); use a translated nickname consistently",
+  "find": "என்னைத் தம்பி என்று கூப்பிட்டார்கள்",
+  "replace": "என்னைச் சின்ன ஐயா என்று கூப்பிட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'melon' is தர்பூசணி, not வெள்ளரிப்பழம்; and 'ripest' is மிகப் பழுத்த, not 'best'",
+  "find": "வெள்ளரிப்பழக் கடைக்காரன் முன்னால் நின்று காலைச் சொறிந்தால், அவன் கையை நெஞ்சில் வைத்து, தன் பிள்ளைகளைச் சத்தியம் செய்து, இந்த வெள்ளரிப்பழங்கள் தான் இந்துஸ்தானிலேயே மிகச் சிறந்தவை என்று சொல்வான்",
+  "replace": "தர்பூசணிப் பழக் கடைக்காரன் முன்னால் நின்று காலைச் சொறிந்தால், அவன் கையை நெஞ்சில் வைத்து, தன் பிள்ளைகளைச் சத்தியம் செய்து, இந்தத் தர்பூசணிப் பழங்கள் தான் இந்துஸ்தானிலேயே மிகப் பழுத்தவை என்று சொல்வான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'sneezed near it' means he sneezed near the cap and got it, not 'sneezed beside it'",
+  "find": "அதற்கு அருகில் ஒரு தும்மல் தான் போட்டேன்",
+  "replace": "அதன் அருகில் ஒரு தும்மல் போட்டதுதான் தாமதம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'young master' must match the nickname used in p8",
+  "find": "\"தம்பி ஏதாவது அளந்து பார்க்கணுமா?\"",
+  "replace": "\"சின்ன ஐயா ஏதாவது அளந்து பார்க்கணுமா?\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'arcade' is a covered market street, not a 'வளைவு' (arch)",
+  "find": "பெரிய வளைவுச் சந்தையில் ஒரு துணி வியாபாரி இருந்தான்",
+  "replace": "பெரிய மூடப்பட்ட சந்தையில் ஒரு துணி வியாபாரி இருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'arcade' repeated wrongly as 'வளைவுச் சந்தை'",
+  "find": "அவன் அதைப் பற்றி முழு வளைவுச் சந்தைக்கும் சொன்னான்",
+  "replace": "அவன் அதைப் பற்றி முழு மூடப்பட்ட சந்தைக்கும் சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'He is getting thin' means the kebab man is getting thin (poor), not 'he is getting slim'",
+  "find": "அவன் ஒல்லியாகிக்கிறான்",
+  "replace": "அவன் ஒல்லியாகிப் போகிறான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'our end of the city' is our part of the city, not 'our neighbouring city'",
+  "find": "எங்கள் பக்கத்து நகரமே கொழுத்துப் போனது",
+  "replace": "எங்கள் பக்கத்து நகரப் பகுதியே கொழுத்துப் போனது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'bread' mistranslated as 'அப்பம்' (appam); the story's word is ரொட்டி",
+  "find": "அப்பம் வாங்குவதில் மிச்சம் பிடித்த காசில்",
+  "replace": "ரொட்டி வாங்குவதில் மிச்சம் பிடித்த காசில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'over the lamp' means across the lamp, not 'மேல் வழியாக'",
+  "find": "ஆனால் விளக்கின் மேல் வழியாக, என்னால் பார்க்க முடியாது என்று நினைக்கும் போது, என்னைப் பார்க்கத் தொடங்கியிருந்தாள்.",
+  "replace": "ஆனால் விளக்கின் வழியாக, என்னால் பார்க்க முடியாது என்று நினைக்கும் போது, என்னைப் பார்க்கத் தொடங்கியிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'tooth' (toothache) mistranslated as 'பல் வலி'",
+  "find": "பல் வலி பழகிப் போவது மாதிரி",
+  "replace": "பல் பழகிப் போவது மாதிரி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'loaf' should be ரொட்டி, not அப்பம்",
+  "find": "எப்போதும் என் அப்பத்தைக் கொடுப்பான்",
+  "replace": "எப்போதும் என் ரொட்டியைக் கொடுப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'loaf' should be ரொட்டி",
+  "find": "அருகில் இருந்த அப்பத்தின் நுனியைக் கிழித்து எடுப்பான்",
+  "replace": "அருகில் இருந்த ரொட்டியின் நுனியைக் கிழித்து எடுப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'loaf' should be ரொட்டி",
+  "find": "அதை என் அப்பத்தின் மேல் வைத்துக் கொடுப்பான்",
+  "replace": "அதை என் ரொட்டியின் மேல் வைத்துக் கொடுப்பான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'loaf' should be ரொட்டி",
+  "find": "\"ஒரு அப்பம்,\" என்றான்",
+  "replace": "\"ஒரு ரொட்டி,\" என்றான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'He did not look at anything' mistranslated as 'எதையும் பார்க்கவில்லை' (he looked at nothing) — should be 'எங்கும் பார்க்கவில்லை'",
+  "find": "எதையும் பார்க்கவில்லை. ஒரு ஜித்தலை வைத்தான்",
+  "replace": "எங்கும் பார்க்கவில்லை. ஒரு ஜித்தலை வைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'It did not make me think of anything at all' mistranslated — 'நினைவுக்கு வரவில்லை' means 'did not come to mind'",
+  "find": "அது எனக்கு எதுவும் நினைவுக்கு வரவில்லை.",
+  "replace": "அதைப் பார்த்து எனக்கு எதுவும் தோன்றவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'loaf' should be ரொட்டி",
+  "find": "அவர்களிடம் அப்பம் ஒரு பித்தளைத் தட்டில் இருந்தது",
+  "replace": "அவர்களிடம் ரொட்டி ஒரு பித்தளைத் தட்டில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'loaf' should be ரொட்டி",
+  "find": "அப்பத்தை மறு தட்டில் வைத்தார். அப்பம் மேலே போனது.",
+  "replace": "ரொட்டியை மறு தட்டில் வைத்தார். ரொட்டி மேலே போனது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'ரொட்டிக்காரன்' should be 'ரொட்டி விற்பவன்' or consistent with 'ரொட்டிக்காரன்' used elsewhere; also 'அதில் நான் மட்டும், ரொட்டிக்காரன், தராசு' needs a verb to read naturally",
+  "find": "அங்கே ஒரு காலி இடம் இருந்தது, அதில் நான் மட்டும், ரொட்டிக்காரன், தராசு.",
+  "replace": "அங்கே ஒரு காலி இடம் இருந்தது, அதில் நான் மட்டும், ரொட்டிக்காரன், தராசு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'I never told them that I did not' means he never denied it; the Tamil says 'I never told them either' which loses the meaning",
+  "find": "\"சொல்லலை என்றும் சொல்லவே இல்லை.",
+  "replace": "\"சொல்லலை என்று அவங்களிடம் சொல்லவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'crust' is translated 'மொறுமொறுப்பு' which is not a word for bread crust; elsewhere 'மொறுமொறுப்புத் துண்டு' is used, but here it should be 'ரொட்டித் தோல்' or 'ரொட்டியின் மேல் தோல்'",
+  "find": "அது ஃபரஜின் மொறுமொறுப்பு, அன்று காலையில், கடைசி நல்ல துண்டு.",
+  "replace": "அது ஃபரஜின் ரொட்டித் தோல், அன்று காலையில், கடைசி நல்ல துண்டு.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'I do get there' means he is slow but eventually understands; 'எங்கேயாவது போய்ச் சேர்வேன்' means 'I will reach somewhere' which is wrong",
+  "find": "நான் மெதுவாக இருப்பேன், ஆனால் எங்கேயாவது போய்ச் சேர்வேன்.",
+  "replace": "நான் மெதுவாக இருப்பேன், ஆனால் எப்படியாவது புரிந்துகொள்வேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'அப்பம்' should be 'ரொட்டி' consistently",
+  "find": "தட்டில் அருகில் இருந்த அப்பத்துக்குப் போனதை நினைத்தேன். எந்த அப்பம்? என்று நினைத்தேன்.",
+  "replace": "தட்டில் அருகில் இருந்த ரொட்டிக்குப் போனதை நினைத்தேன். எந்த ரொட்டி? என்று நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'அப்பத்துக்குப் பக்கத்தில்' should be 'ரொட்டிக்குப் பக்கத்தில்' consistently",
+  "find": "அது தட்டில் அப்பத்துக்குப் பக்கத்தில் கிடந்தது",
+  "replace": "அது தட்டில் ரொட்டிக்குப் பக்கத்தில் கிடந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'மொறுமொறுப்பை' should be 'ரொட்டித் தோலை' consistently",
+  "find": "அவர் அந்த மொறுமொறுப்பைப் பொருத்தினார்",
+  "replace": "அவர் அந்த ரொட்டித் தோலைப் பொருத்தினார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "'இதைப் புரிஞ்சுக்கிறேன்' means 'I understand this' but the English 'Let me understand it' is the overseer working it out aloud; better 'இதைப் புரிஞ்சுக்கலாம்'",
+  "find": "\"இதைப் புரிஞ்சுக்கிறேன்,\" என்றார் மேற்பார்வையாளர்.",
+  "replace": "\"இதைப் புரிஞ்சுக்கலாம்,\" என்றார் மேற்பார்வையாளர்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'to nobody at all' means to people who are nobody, not 'for those who have nothing'",
+  "find": "யாருக்கும் இல்லாதவங்களுக்கு",
+  "replace": "யாரும் இல்லாதவங்களுக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'at better prices' means cheaper, not 'excellent price'",
+  "find": "விலையும் சிறப்பாக",
+  "replace": "விலையும் குறைவாக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "bread is ரொட்டி throughout the story, not அப்பம்",
+  "find": "\"அது அப்பத்துக்கு,\" என்றார். \"சுல்தான் தன் அப்பத்துக்குக் காசு கொடுப்பார்.",
+  "replace": "\"அது ரொட்டிக்கு,\" என்றார். \"சுல்தான் தன் ரொட்டிக்குக் காசு கொடுப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "bread is ரொட்டி throughout the story",
+  "find": "அதுவே ஒரே அப்பச் சந்தை, அம்மாவுக்கு இன்னும் ஒரு அப்பம் வேண்டும்.",
+  "replace": "அதுவே ஒரே ரொட்டிச் சந்தை, அம்மாவுக்கு இன்னும் ஒரு ரொட்டி வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "bread is ரொட்டி throughout the story",
+  "find": "எனக்கு இனி சாதாரண அப்பம் கிடைக்கவே இல்லை.",
+  "replace": "எனக்கு இனி சாதாரண ரொட்டி கிடைக்கவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "bread is ரொட்டி throughout the story",
+  "find": "நான் அப்பத்தை வெளியே எடுத்துக்கொண்டு போய் அவன் படியில் உட்காருவேன்.",
+  "replace": "நான் ரொட்டியை வெளியே எடுத்துக்கொண்டு போய் அவன் படியில் உட்காருவேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'It was perfectly good bread' — bread is ரொட்டி",
+  "find": "அது நல்ல அப்பம் தான்.",
+  "replace": "அது நல்ல ரொட்டி தான்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'knows one knot better than anyone' is not 'a knot that nobody knows'",
+  "find": "மின்னலுக்கு ஒரு முடிச்சு தெரியும், அது யாருக்கும் தெரியாத அளவுக்கு;",
+  "replace": "மின்னலுக்கு ஒரு முடிச்சு மற்ற எல்லாரையும் விட நன்றாகத் தெரியும்;",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong word: 'sail' is பாய், not கப்பல்",
+  "find": "அந்தக் கப்பலில் ஒன்பது ஓட்டைகள் உள்ள ஒரு பாய் இருக்கிறது",
+  "replace": "ஒன்பது ஓட்டைகள் உள்ள ஒரு பாய் இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong word: 'mooring post' is கட்டுத்தறி/தூண், not கட்டும் தூண்",
+  "find": "மூன்றாவது கட்டும் தூண் வரை",
+  "replace": "மூன்றாவது கட்டுத்தூண் வரை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong word: 'cousin' is உறவினன், but here he is her cousin; 'உறவினன்' is vague, use 'ஒன்றுவிட்ட சகோதரன்'",
+  "find": "அவன் அவளுக்கு உறவினன்.",
+  "replace": "அவன் அவளுக்கு ஒன்றுவிட்ட சகோதரன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong word: 'sailor' is மாலுமி, not மாலுமி misspelt as மாலுமிடமும்",
+  "find": "எல்லா மாலுமிடமும் கேட்டுவிட்டாள்",
+  "replace": "எல்லா மாலுமிகளிடமும் கேட்டுவிட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'It lets the wind through' means the wind passes through the tear, not that it goes inside",
+  "find": "காற்று உள்ளே போகுது.",
+  "replace": "காற்று உள்ளே வருது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'With a seam' means in a stitched seam; 'தையல்ல' is not a word for seam",
+  "find": "\"தையல்ல,\" என்றான் நிக்கோன் மெதுவாக,",
+  "replace": "\"தையலில்,\" என்றான் நிக்கோன் மெதுவாக,",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'two hundred paces' is distance walked, not feet; 'அடி' means feet",
+  "find": "படகுக்கு இருநூறு அடி;",
+  "replace": "படகுக்கு இருநூறு அடி தூரம்;",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'sail' is a sail, not a net; 'heavier than any net' is a comparison",
+  "find": "எந்த வலையையும் விட அது கனமாக இருந்தது",
+  "replace": "எந்த வலையைக் காட்டிலும் அது கனமாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'hummed' is a low tune, not a snort",
+  "find": "அவன் மூக்குச் சுருக்கமாக ஏதோ ஒரு சத்தம் போடுவான் என்று தெரிந்துகொண்டாள்",
+  "replace": "அவன் மூக்கில் ஏதோ ஒரு மெல்லிய பாட்டை முணுமுணுப்பான் என்று தெரிந்துகொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'hot' is வெப்பம், not 'burning'",
+  "find": "\"சுடும். ஈக்கள் இருக்கும்.\"",
+  "replace": "\"வெப்பமாக இருக்கும். ஈக்கள் இருக்கும்.\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'stopped feeling like fingers' turned into 'stopped feeling'",
+  "find": "அவள் விரல்கள் விரல்கள் போல உணர்வதை நிற்கச்செய்து சிறிது நேரமாகிவிட்டது",
+  "replace": "அவள் விரல்கள் விரல்கள் போல உணர்வதை நிறுத்தி நிறைய நேரமாகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'leave me the eighth' means let me have it, not leave it to me",
+  "find": "\"எட்டாவதை எனக்கு விட்டுடு,\"",
+  "replace": "\"எட்டாவதை எனக்கு விடு,\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'she'd got the ninth' means the ninth fell to her, not came to her",
+  "find": "ஒன்பதாவது அவளிடம் வந்தது.",
+  "replace": "ஒன்பதாவது அவளுக்குக் கிடைத்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'chanting' is a chant, not a group song",
+  "find": "ஒரு கூட்டுப் பாடல், ஒரு அரைக்கும் சத்தம்.",
+  "replace": "ஒரு மந்திரப் பாடல், ஒரு அரைக்கும் சத்தம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'row' here is a row of stitches, not a line",
+  "find": "\"இன்னும் ஒரு வரி,\"",
+  "replace": "\"இன்னும் ஒரு வரிசை,\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'hill like a hand' is a hill shaped like a hand, not a hand-like hill",
+  "find": "கை போன்ற மலை இருக்கும்.",
+  "replace": "கை வடிவம் கொண்ட மலை இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'third post' should match the earlier fix 'கட்டுத்தூண்'",
+  "find": "மூன்றாவது தூணில்",
+  "replace": "மூன்றாவது கட்டுத்தூணில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'mended things' is mending, not pasting",
+  "find": "பொருள்களை ஒட்டுபவன் அவன்;",
+  "replace": "பொருள்களைத் தைப்பவன் அவன்;",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'humming' is humming a tune, not snorting",
+  "find": "மூக்குச் சுருக்கச் சத்தத்தைத் தொடங்கினான்.",
+  "replace": "மூக்கில் ஒரு பாட்டை முணுமுணுக்கத் தொடங்கினான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'palm' here is the sailmaker's palm (a leather guard worn on the palm), not the palm of the hand; 'உள்ளங்கையில் கட்டிக்கொள்ளும்' reads as tied on the palm",
+  "find": "அது அவன் ஊசியைத் தள்ள உள்ளங்கையில் கட்டிக்கொள்ளும் தோல் பொருள்.",
+  "replace": "அது அவன் ஊசியைத் தள்ள உள்ளங்கையில் மாட்டிக்கொள்ளும் தோல் பொருள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'yard' is the spar that carries the sail, not 'பாரம்' (weight/load)",
+  "find": "பாரம் திமிறிக்கொண்டு மேலே ஏறியது",
+  "replace": "பாய்மரக் கம்பு திமிறிக்கொண்டு மேலே ஏறியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'lumps' on the sail are the nine patches/holes already mentioned; 'கட்டிகள்' means bundles",
+  "find": "அதில் ஒன்பது அசிங்கமான கட்டிகள் இருந்தன",
+  "replace": "அதில் ஒன்பது அசிங்கமான திட்டுகள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'that left her with none' means she had no working leg left to walk on; the Tamil says there was no leg at all",
+  "find": "அதனால் நடக்க ஒரு காலும் இல்லை",
+  "replace": "அதனால் நடக்க ஒரு காலும் மிச்சமில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'up from the third post' means the distance measured up from the third post; the Tamil word order makes it read as 'above the third post'",
+  "find": "மூன்றாவது தூணிலிருந்து மேலே, எப்போதும் போல அதே தூரம்தான்.",
+  "replace": "மூன்றாவது கட்டுத்தூணிலிருந்து மேலே வரை, எப்போதும் போல அதே தூரம்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'She'd been going to tell him' means she was about to tell him, not 'she could have told him'",
+  "find": "அவள் சொல்லியிருக்கலாம்.",
+  "replace": "அவள் சொல்லவே இருந்தாள்.",
+  "kept": true
+ }
+]

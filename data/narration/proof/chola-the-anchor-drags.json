@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'so that you won't be expecting anybody better' means expecting anyone better than me, not 'better than me' as a person to be expected; also 'half a man's pay' is half of one man's pay",
+  "find": "அப்போது நீங்கள் என்னைவிடச் சிறந்தவன் யாரையும் எதிர்பார்க்க மாட்டீர்கள்",
+  "replace": "அப்போது நீங்கள் என்னைவிடச் சிறந்தவர் யாரையும் எதிர்பார்க்க மாட்டீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'half a man's pay' = one man's pay cut in half, not half of a man's salary",
+  "find": "ஆள் ஒருவனின் சம்பளத்தில் பாதியில்",
+  "replace": "ஒரு ஆளுக்குக் கிடைக்கும் சம்பளத்தில் பாதியில்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong word: 'drum' is தமுக்கு/பறை, not மேளம் (a wind instrument)",
+  "find": "யாரோ மேளம் அடித்தார்",
+  "replace": "யாரோ தமுக்கு அடித்தார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'waiting for the morning to unload' — the ship waits for morning, not for unloading",
+  "find": "காலையில் இறக்குமதிக்காகக் காத்திருந்தது",
+  "replace": "காலையில் சரக்கு இறக்குவதற்காகக் காத்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'she'd come from Kadaram' — the ship came, not 'brought'",
+  "find": "கடாரத்திலிருந்து கற்பூரமும் தகரமும் கொண்டு வந்திருந்தது",
+  "replace": "கடாரத்திலிருந்து கற்பூரமும் தகரமும் ஏற்றிக்கொண்டு வந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'fast to her bow' means tied firmly to the ship's bow, not tied to the ship's front end of the rope; 'bow' here is the ship's bow",
+  "find": "அது கப்பலின் முனையில் இறுக்கிக் கட்டியிருந்தது",
+  "replace": "அது கப்பலின் முன்பக்கத்தில் இறுக்கிக் கட்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'as thick as a man' misread as 'heavy as a man's height'",
+  "find": "ஆள் உயரத்துக்குக் கனமானது",
+  "replace": "ஆள் உடம்பு அளவுக்குத் தடிமனானது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'down the wind' means away from the wind, not 'on the wind's side'",
+  "find": "காற்றின் பக்கம் அதிகமாக விலகியிருந்தது",
+  "replace": "காற்றுக்கு எதிர்ப்புறமாக அதிகமாக விலகியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'whom I never saw' means I never saw them, not 'I never looked at them'",
+  "find": "அவர்களை நான் ஒருபோதும் பார்க்கவில்லை",
+  "replace": "அவர்களை நான் ஒருபோதும் பார்த்ததே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'burned' is 'சுட்டது' (burnt), but the rope burned the hands — 'சுட்டது' is acceptable for burning; however 'என் கையின் நீளம் அளவுக்கு' is awkward; 'the length of my arm' = 'என் கையின் நீளத்துக்கு'",
+  "find": "என் கையின் நீளம் அளவுக்கு அது என் கைகளுக்குள் ஓடியது",
+  "replace": "என் கையின் நீளத்துக்கு அது என் கைகளுக்குள் ஓடியது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'I wasn't knocked over' is not 'தள்ளப்பட்டு விழவில்லை' (I wasn't pushed and fell); it means nobody knocked me down — 'யாரும் என்னைத் தள்ளிவிடவில்லை'",
+  "find": "தள்ளப்பட்டு விழவில்லை",
+  "replace": "யாரும் என்னைத் தள்ளிவிடவில்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'It was one too many to lose' means losing one more was too much — 'இழக்க இன்னும் ஒருவன் அதிகம்தான்'",
+  "find": "இழக்க ஒருவன் அதிகம்தான்",
+  "replace": "இழக்க இன்னும் ஒருவன் அதிகம்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'pulled down on their faces' = they were dragged down face-first, not 'விழுந்து இழுபட்டார்கள்'",
+  "find": "சகோதரர்கள் முகம் குப்புற விழுந்து இழுபட்டார்கள்",
+  "replace": "சகோதரர்கள் முகம் குப்புற இழுபட்டு விழுந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'the man with one ear' is a man who has one ear, not 'ஒரு காது இல்லாதவன்' (a man with no ear)",
+  "find": "ஒரு காது இல்லாதவன் மேல்",
+  "replace": "ஒரு காதுள்ளவன் மேல்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'lying straight back' = leaning straight back, 'நேராகப் பின்னால் சாய்ந்து' is fine; but 'காலைக் கல்லில் ஊன்றி' should be 'காலைக் கல்லில் வைத்து' — 'ஊன்றி' is acceptable; leave. Instead fix 'கர்ஜித்துக்கொண்டிருந்தார்' — 'roaring' = 'கத்திக்கொண்டிருந்தார்' is more natural",
+  "find": "கர்ஜித்துக்கொண்டிருந்தார்",
+  "replace": "கத்திக்கொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'It must have checked her for a moment' — 'தடுத்திருக்கும்' is fine; but 'விளக்கு' for 'the light' should be consistent; leave. 'பெரிய சத்தம் என்று நினைப்பீர்கள்' — 'You'd think it'd be a crash' = 'பெரிய சத்தம் கேட்கும் என்று நினைப்பீர்கள்'",
+  "find": "பெரிய சத்தம் என்று நினைப்பீர்கள்",
+  "replace": "பெரிய சத்தம் கேட்கும் என்று நினைப்பீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'pointing out over the broken post' — 'உடைந்த தூணுக்கு அப்பால் ... காட்டிக்கொண்டிருந்தாள்' is awkward; 'உடைந்த தூணுக்கு அப்பால் விளக்கை உயர்த்திப் பிடித்துக் காட்டினாள்'",
+  "find": "உடைந்த தூணுக்கு அப்பால் விளக்கை உயர்த்திப் பிடித்துக் காட்டிக்கொண்டிருந்தாள்",
+  "replace": "உடைந்த தூணுக்கு அப்பால் விளக்கை உயர்த்திப் பிடித்துக் காட்டினாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'though it doesn't make any difference' = 'அதனால் எந்த மாற்றமும் இல்லை என்றாலும்' is wrong; it means it makes no difference — 'அதனால் எந்த வித்தியாசமும் இல்லை என்றாலும்'",
+  "find": "அதனால் எந்த மாற்றமும் இல்லை என்றாலும்",
+  "replace": "அதனால் எந்த வித்தியாசமும் இல்லை என்றாலும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'the tin gone out of the bottom of her' means the tin lining was gone from her bottom, not that tin had left from the bottom",
+  "find": "அடிப்பகுதியிலிருந்து தகரம் போய்விட்டிருந்தது",
+  "replace": "அடிப்பகுதியிலிருந்த தகரம் போய்விட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'on the heap' is the heap of what was left of the rope, not a heap of rope; and 'eight of us and Angai' means eight including Angai",
+  "find": "மிச்சமிருந்த கயிற்றுக் குவியலின் மேல் நாங்கள் உட்கார்ந்திருந்தோம், எட்டுப் பேரும் அங்கையும்.",
+  "replace": "அது மிச்சமிருந்த குவியலின் மேல் நாங்கள் உட்கார்ந்திருந்தோம், எட்டுப் பேரும் அங்கையும் சேர்த்து.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'Put it down to me' means blame me / count it against me, not 'put it on my head'",
+  "find": "என் தலையிலேயே போட்டுடுங்க",
+  "replace": "அதை என் மேலேயே போட்டுடுங்க",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'being leaned on by a cow' — the Tamil reads as if a cow is leaning, not someone leaning on him like a cow",
+  "find": "ஒரு மாட்டு சாய்ந்து நிற்பது போல இருந்தது",
+  "replace": "ஒரு மாடு மேல் சாய்ந்து நிற்பது போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'the two of us left' — the Tamil says 'two people' instead of 'we two'",
+  "find": "கயிற்றின் மேல் உட்கார்ந்த இரண்டு பேர் மட்டும்தான் மிச்சமிருந்தோம்",
+  "replace": "கயிற்றின் மேல் உட்கார்ந்த நாங்கள் இரண்டு பேர் மட்டும்தான் மிச்சமிருந்தோம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'a little proud' turned into a meaningless passive phrase",
+  "find": "கொஞ்சம் பெருமைகூடப்பட்டிருந்தேன்",
+  "replace": "கொஞ்சம் பெருமைப்பட்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'பேரன் பேத்தி' means grandson and granddaughter; English is 'grandchildren' — 'பேரப்பிள்ளைகள்' is the natural word",
+  "find": "பேரன் பேத்தி வந்த பிறகும்",
+  "replace": "பேரப்பிள்ளைகள் வந்த பிறகும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'வெயில்ல கிடந்து காலம் தள்ள' means lying in the sun; English is 'sit in the sun'",
+  "find": "நான் வெயில்ல கிடந்து காலம் தள்ள வேண்டியதுதான்",
+  "replace": "நான் வெயில்ல உட்கார்ந்து காலம் தள்ள வேண்டியதுதான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'இல்லையிருந்தும்' is not a word; should be 'இல்லாதிருந்தும்'",
+  "find": "அறிந்தவர் யாரும் இல்லையிருந்தும்",
+  "replace": "அறிந்தவர் யாரும் இல்லாதிருந்தும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'இனி அவருக்கு எந்த வலியும் இல்லை' says he feels no pain; English means it can't hurt him any more",
+  "find": "இனி அவருக்கு எந்த வலியும் இல்லை என்று நினைத்தேன்",
+  "replace": "இனி அது அவருக்கு வலி கொடுக்காது என்று நினைத்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'அது ஒருபோதும் அவருக்குத்தான் வலி கொடுக்கப் போவதில்லை' reverses the meaning; English: it had never been him it would hurt",
+  "find": "அது ஒருபோதும் அவருக்குத்தான் வலி கொடுக்கப் போவதில்லை என்று",
+  "replace": "அது ஒருபோதும் அவருக்கு வலி கொடுக்கப் போவதில்லை என்று",
+  "kept": false
+ }
+]

@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'took us out' is not 'அள்ளி எடுத்தாள்' (scooped up); she took them out of the river",
+  "find": "கையை விட்டு எங்களை அள்ளி எடுத்தாள்",
+  "replace": "கையை விட்டு எங்களை வெளியே எடுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'lip' here is the rim of the lamp, not 'உதடு' (a human lip)",
+  "find": "ஒரு பக்கம் கிள்ளி உதடு வைத்து",
+  "replace": "ஒரு பக்கம் கிள்ளி விளிம்பு செய்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'the shock' is the heat of the fire, not 'அந்த அதிர்ச்சி'",
+  "find": "அந்த அதிர்ச்சி தீர ஒரு நாள்",
+  "replace": "அந்தச் சூடு தீர ஒரு நாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'She'd been fresh' means she was fresh/not tired, but the Tamil says 'she had no tiredness' — wrong; also 'அவர்கள்' should be 'அவை' for pots, and 'கொஞ்சம் திமிரும் இருந்தது' should be 'கொஞ்சம் திமிரும் இருந்தார்கள்'",
+  "find": "முதல் வரிசைகளைச் செய்தபோது அவளுக்குக் களைப்பில்லை. அவர்கள் அழகாக வட்டமாக இருந்தார்கள். கொஞ்சம் திமிரும் இருந்தது.",
+  "replace": "முதல் வரிசைகளைச் செய்தபோது அவள் புத்துணர்ச்சியாக இருந்தாள். அவை அழகாக வட்டமாக இருந்தன. கொஞ்சம் திமிரும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'If it's cold, it's wet' — the Tamil adds 'இன்னும்' (still), which is not in the English",
+  "find": "குளிர்ந்தால் இன்னும் ஈரம் இருக்கிறது.",
+  "replace": "குளிர்ந்தால் ஈரம் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'She said that they last' — 'அது நிறைய நாள் உழைக்குமாம்' is wrong: 'உழைக்கும்' means 'work', not 'last'; and 'அது' singular for 'they'",
+  "find": "அது நிறைய நாள் உழைக்குமாம்.",
+  "replace": "அவை நிறைய நாள் நீடிக்குமாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'were cold at her as hard as we could' — 'அவளுக்காக ... சில்லென்று இருந்தோம்' means 'we were cold for her', wrong direction; should be 'அவளை நோக்கி' / 'அவளைப் பார்த்து'",
+  "find": "அங்கேயே உட்கார்ந்து அவளுக்காக எவ்வளவு முடியுமோ அவ்வளவு சில்லென்று இருந்தோம்.",
+  "replace": "அங்கேயே உட்கார்ந்து அவளைப் பார்த்து எவ்வளவு முடியுமோ அவ்வளவு சில்லென்று இருந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'it leaned over' left out; 'couldn't keep still' mistranslated as 'couldn't stay in one place'",
+  "find": "ஓரிடத்தில் இருக்க முடியாமல் குனிந்து ஒவ்வொருவரையும் எட்டிப் பார்த்தது.",
+  "replace": "அது அசைந்துகொண்டே இருந்தது; குனிந்து ஒவ்வொருவரையும் முறைவைத்துப் பார்த்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'which way up you were' means not knowing up from down; 'serious' left out",
+  "find": "எது மேல் எது கீழ் என்றே புரியாதாம். மக்கள் மனமுருகி வேண்டிக்கொள்வார்களாம்.",
+  "replace": "எது மேலென்று கூடத் தெரியாதாம். மக்கள் மிகவும் பக்தியாக வேண்டிக்கொள்வார்களாம்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'They got lovely and warm' — the twenty got warm, not 'they had pleasant heat'",
+  "find": "அவர்களுக்கு இதமான சூடு.",
+  "replace": "அவர்களுக்கு அருமையாக இதமாக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'becoming a better colour' means his colour was improving, not 'getting a good colour'",
+  "find": "தனக்கு இப்போதுதான் நல்ல நிறம் வருவதாக ஒருவன் சொன்னான்.",
+  "replace": "தன் நிறம் இப்போது நன்றாக வருவதாக ஒருவன் சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'another of them' means another of the twenty, not 'another noise'",
+  "find": "பிறகு இன்னொன்று.",
+  "replace": "பிறகு இன்னொருவனிடமிருந்து.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'It goes in at the lip' — the crack goes in from the lip",
+  "find": "உதட்டில் தொடங்கி பாதி வழியில் நின்றுவிடும்.",
+  "replace": "உதட்டில் உள்ளே சென்று பாதி வழியில் நின்றுவிடும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'It makes you a bit deaf' — the fire makes you deaf, not 'at such a time'",
+  "find": "அப்படிப்பட்ட நேரத்தில் காது கொஞ்சம் மந்தமாகிவிடும்.",
+  "replace": "அது காதைக் கொஞ்சம் மந்தமாக்கிவிடும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'fired' here means baked in a kiln, not shot; 'under a heap' is அதற்கடியில், not 'on top of'",
+  "find": "வைக்கோலும் சாணமும் குவித்து அதற்கடியில் எங்களைச் சுட்டார்கள்",
+  "replace": "வைக்கோலும் சாணமும் குவித்து அதற்குள் எங்களைச் சுட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'Are they sound?' asks whether they ring properly, not whether they are well",
+  "find": "எல்லாம் நன்றாக இருக்கிறதா? என்று கேட்டார்.",
+  "replace": "இவை ஒலிக்கிறதா? என்று கேட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'They'll do' means they are good enough; சமாளிக்கலாம் means 'we can manage'",
+  "find": "சமாளிக்கலாம், என்றாள் கனியல்.",
+  "replace": "இவை போதும், என்றாள் கனியல்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "same 'They'll do' mistake",
+  "find": "சமாளிக்கலாம் அப்பா.",
+  "replace": "இவை போதும் அப்பா.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'steps' is படிகள், not படித்துறை (river steps); 'breathless' is மூச்சு வாங்கியபடி, not past tense",
+  "find": "இருட்டும் நேரத்தில் படித்துறையில் வடிவு எங்களைச் சந்தித்தாள். பருத்த உடம்பு. மூச்சு வாங்கியது.",
+  "replace": "இருட்டும் நேரத்தில் படிகளில் வடிவு எங்களைச் சந்தித்தாள். பருத்த உடம்பு. மூச்சு வாங்கியபடி இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'There now' is a gentle exclamation, not 'அடடா எவ்வளவு அழகு'",
+  "find": "அடடா, எவ்வளவு அழகு! என்று எங்களைத் தூக்கினாள் வடிவு.",
+  "replace": "இதோ பார், என்று எங்களைத் தூக்கினாள் வடிவு. ஓ, எவ்வளவு அழகு!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'laid the wick in our lips' — the wick is placed at our lips, not 'on' them; and 'went along with a taper' means she went along lighting each one, not 'one by one'",
+  "find": "எங்கள் உதட்டில் திரியை வைத்து, ஒவ்வொன்றாகத் தீபம் ஏற்றினாள்",
+  "replace": "எங்கள் உதட்டில் திரியை வைத்து, ஒரு தீக்குச்சியுடன் ஒவ்வொன்றாக வந்து ஏற்றினாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'a thread of smoke' — natural Tamil is 'ஒரு இழை புகை'",
+  "find": "பிறகு ஒரு நூலிழை புகை.",
+  "replace": "பிறகு ஒரு இழை புகை எழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'a black gap' — the gap is dark/black; 'இருட்டு இடைவெளி' is awkward, and 'கருமையான இடைவெளி' reads naturally",
+  "find": "படிகளின் நடுவில் ஓர் இருட்டு இடைவெளி.",
+  "replace": "படிகளின் நடுவில் ஒரு கருமையான இடைவெளி திறந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'People noticed. They slowed down' — 'நடை தளர்ந்தது' means their walk weakened; 'மெதுவாக நடந்தார்கள்' is what the English says",
+  "find": "மக்கள் கவனித்தார்கள். நடை தளர்ந்தது.",
+  "replace": "மக்கள் கவனித்தார்கள். மெதுவாக நடக்கத் தொடங்கினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'I knew that they were, I heard it' — the Tamil dropped 'I knew that they were cracked' and reads as if she heard a sound; restore the meaning",
+  "find": "எனக்குத் தெரியும். சத்தம் கேட்டது.",
+  "replace": "விரிசல் விழுந்திருக்கிறது என்று எனக்குத் தெரியும்; சத்தம் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'அணைந்த விளக்கின்' means the extinguished lamp; the English is 'the dead one' (the lamp that had gone out) — but the child tipped the oil over the dead lamp on the seventh step; 'அணைந்த விளக்கின் மேல்' is acceptable, but 'குனிந்து' lacks subject clarity; also 'சின்ன விளக்குகளில் ஒன்று அதன் கையில் இருந்தது' is fine. Leave.",
+  "find": "குனிந்து ஏழாம் படியில் அணைந்த விளக்கின் மேல் சாய்த்தது",
+  "replace": "குனிந்து ஏழாம் படியில் அணைந்து கிடந்த விளக்கின் மேல் அதைச் சாய்த்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'பட்டாடைகளுடன்' means with silk sarees; English is 'in their good clothes' — good clothes, not silk sarees",
+  "find": "பட்டாடைகளுடன் படியெங்கும் மண்டியிட்டிருந்தார்கள்",
+  "replace": "நல்ல உடைகளுடன் படியெங்கும் மண்டியிட்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'ஆற்றில் விழுந்தான்' adds 'in the river'; English is just 'did fall in' (fell in)",
+  "find": "ஒருவன் உண்மையாகவே ஆற்றில் விழுந்தான்",
+  "replace": "ஒருவன் உண்மையாகவே விழுந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'ஆற்றைப் பூசினாள்' means smeared the river; English is 'rubbing river into the cracks' — river mud/clay",
+  "find": "விரிசல்களில் ஆற்றைப் பூசினாள்",
+  "replace": "விரிசல்களில் ஆற்றுக் களிமண்ணைப் பூசினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'எண்ணெயை அவள் கைக்கு மாற்றினார்கள்' is odd; English is 'passed her the oil'",
+  "find": "எண்ணெயை அவள் கைக்கு மாற்றினார்கள்",
+  "replace": "எண்ணெயை அவளிடம் கொடுத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'கட்டைவிரல்காரன்' means the man with thumbs; English is 'the one with the thumb' (the man who used his thumb)",
+  "find": "கட்டைவிரல்காரன் கடைசியாக அணைந்தான்",
+  "replace": "கட்டைவிரலால் தேய்த்தவன் கடைசியாக அணைந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'உதடெல்லாம் கருகி எங்களைப் பார்க்கச் சகிக்கவில்லை' means 'we couldn't bear to look at ourselves'; English is 'we weren't much to look at' — not much of a sight",
+  "find": "உதடெல்லாம் கருகி எங்களைப் பார்க்கச் சகிக்கவில்லை",
+  "replace": "உதடெல்லாம் கருகி, எங்களைப் பார்ப்பதற்கு அப்படி ஒன்றும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'பழைய அகலை' means old clay pot; English is 'an old lamp' — should be விளக்கு",
+  "find": "பழைய அகலை வைத்து என்ன செய்வது?",
+  "replace": "பழைய விளக்கை வைத்து என்ன செய்வது?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'அந்த இருபதுக்கு நான் கொடுத்த பாதிப் பணத்தைத் திருப்பிக் கொடு' adds 'பணத்தை' (money) and 'கொடுத்த'; English is 'I want my half back for the twenty'",
+  "find": "அந்த இருபதுக்கு நான் கொடுத்த பாதிப் பணத்தைத் திருப்பிக் கொடு",
+  "replace": "அந்த இருபதுக்கு என் பாதியைத் திருப்பிக் கொடு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'பனி' means snow; English is 'fog' — புகைமூட்டம்/மூடுபனி",
+  "find": "பனி வருவதற்கு முன்பே நீ வரலாம்",
+  "replace": "மூடுபனி வருவதற்கு முன்பே நீ வரலாம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'முழங்கால் வரை ஆறு வரும்வரை' is awkward; English is 'carried us down until the river was round her knees'",
+  "find": "முழங்கால் வரை ஆறு வரும்வரை கனியல் எங்களைத் தூக்கிச் சென்றாள்",
+  "replace": "ஆறு அவள் முழங்கால் வரை வரும் வரை கனியல் எங்களைத் தூக்கிச் சென்றாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'ஒரு வார்த்தைகூட' should be 'ஒரு வார்த்தை கூட' — sandhi/spacing; also 'நம்பவில்லை' fine",
+  "find": "அவர்கள் ஒரு வார்த்தைகூட நம்பவில்லை",
+  "replace": "அவர்கள் ஒரு வார்த்தை கூட நம்பவில்லை",
+  "kept": true
+ }
+]

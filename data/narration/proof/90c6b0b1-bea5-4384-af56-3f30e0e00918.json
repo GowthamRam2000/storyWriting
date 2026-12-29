@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'we could have' is not 'will get'; also 'மீன்களை' should be 'மீன்கள்'",
+  "find": "ஏதாவது விலைமதிப்புள்ள பொருளை அங்கே விட்டுவிட்டால், மீன்களை நமக்குக் கிடைக்கும்",
+  "replace": "ஏதாவது விலைமதிப்புள்ள பொருளை அங்கே விட்டுவிட்டால், மீன்கள் நமக்குக் கிடைக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'where you got the wettest' means the deepest water, not 'most wetness'",
+  "find": "அங்கேதான் மிகவும் நனைவு அதிகம்",
+  "replace": "அங்கேதான் தண்ணீர் மிகவும் ஆழமாக இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'flat as an empty bed' — the net came out flat like an empty bed, not 'like an empty cot'",
+  "find": "அலைகளிலிருந்து வலை வெறுமையான கட்டிலைப் போல தட்டையாக வெளியே வந்தது",
+  "replace": "அலைகளிலிருந்து வலை காலியான கட்டிலைப் போல தட்டையாக வெளியே வந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'ochre shawl' is a saffron/ochre-coloured shawl, not 'yellow'",
+  "find": "மஞ்சள் சால்வையோடு",
+  "replace": "காவி நிறச் சால்வையோடு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'They're over the river mouth' — the birds are above the river mouth, not 'on' it",
+  "find": "ஆற்று வாயின் மேலே இருக்கின்றன",
+  "replace": "ஆற்று வாய்க்கு மேலே இருக்கின்றன",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'before anyone was up' mistranslated as 'எழும்புக்குள்ளேயே'",
+  "find": "யாரும் எழும்புக்குள்ளேயே திரும்பி வந்துடலாம்",
+  "replace": "யாரும் எழும்புக்கு முன்னாடியே திரும்பி வந்துடலாம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'going in rather close' means going close to shore/rocks, not into the water",
+  "find": "அவர் தண்ணீருக்குள் ரொம்பவும் நெருக்கமாகப் போகிறார்",
+  "replace": "அவர் ரொம்பவும் கரைக்கு நெருக்கமாகப் போகிறார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'It was pouring' means the fish were pouring in, not 'it poured'",
+  "find": "அது வெள்ளியாகவே இருந்தது. கொட்டியது.",
+  "replace": "அது வெள்ளியாகவே இருந்தது. மீன்கள் கொட்டிக்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'oldest man' mistranslated as 'biggest man'",
+  "find": "எங்க கடற்கரையில நான்தான் மிகப் பெரிய ஆள்",
+  "replace": "எங்க கடற்கரையில நான்தான் மிக வயதான ஆள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'Hardly at all' means he eats very little, not that he never eats",
+  "find": "அப்படியேதும் சாப்பிட மாட்டார்",
+  "replace": "எப்பவாவது கொஞ்சம் சாப்பிடுவேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'up at Ponni's' means he is at Ponni's house, not physically above her",
+  "find": "அவர் பொன்னியிடம் மேலே இருந்தார்.",
+  "replace": "அவர் பொன்னி வீட்டில் இருக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'their own headman's basket' — the basket belongs to their headman, not 'the headman of their own'",
+  "find": "தங்கள் தலைவரின் கூடையை",
+  "replace": "தங்கள் ஊர்த் தலைவரின் கூடையை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'It was the best of the whole lot, with leaves on the top' — the leaves-on-top detail is left out",
+  "find": "அதுதான் எல்லாத்திலும் சிறந்தது. மேலே இலைகள் இருந்தன.",
+  "replace": "அதுதான் எல்லாத்திலும் சிறந்தது; மேலே இலைகள் போட்டிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'They were on the wall' — people were sitting/standing on the wall, not 'on the wall' as a bare phrase; natural Tamil needs a verb",
+  "find": "சுவத்தின் மேல் இருந்தார்கள்.",
+  "replace": "சுவத்தின் மேல் ஏறி உட்கார்ந்திருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'There was a big man who was crying, he'd had to hold on to the fence' — the subject is missing in Tamil, so it reads as if the fence had to hold on",
+  "find": "ஒரு பெரிய ஆள் அழுதுகொண்டிருந்தார். வேலியைப் பிடித்துக்கொள்ள வேண்டியிருந்தது.",
+  "replace": "ஒரு பெரிய ஆள் அழுதுகொண்டிருந்தார்; அவர் வேலியைப் பிடித்துக்கொள்ள வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'looking a bit to one side of it' means looking slightly away from it, not 'leaving it and looking sideways'",
+  "find": "ஆனால் அதைவிட்டு கொஞ்சம் பக்கவாட்டில் பார்த்தார்",
+  "replace": "ஆனால் அதைவிட்டுக் கொஞ்சம் பக்கவாட்டில் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 20,
+  "why": "'Well, I never' is an exclamation of surprise, not 'I never heard'",
+  "find": "அடடா, நான் கேட்டதே இல்லையே",
+  "replace": "அடடா, அப்படியா!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 20,
+  "why": "'He was more pleased than she'd ever seen him' means she had never seen him so pleased; the Tamil reverses it",
+  "find": "அவளை விட அவர் அதிகமாக மகிழ்ந்திருந்தார்",
+  "replace": "அவரை அவள் இதுவரை பார்த்ததில் இல்லாத அளவுக்கு அவர் மகிழ்ந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'I've paid for you' means paid the price for you, not 'given for you'",
+  "find": "உங்களுக்காகக் கொடுத்துட்டேன்",
+  "replace": "உங்களுக்காகக் காசு கொடுத்துட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'they'd something to see to' means they had something to attend to, not something to see",
+  "find": "மனுஷங்களுக்குப் பார்ப்பதற்கு ஏதோ ஒன்று இருக்கிறது என்று நினைவு வரும்",
+  "replace": "மனுஷங்களுக்கு ஏதோ ஒரு வேலை இருக்கிறது என்று நினைவு வரும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I wouldn't give you half that' — 'இருந்தா' is wrong; it should be 'நான் இருந்தால்' meaning 'if it were up to me'",
+  "find": "நான் இருந்தா அதில் பாதிகூடக் கொடுக்க மாட்டேன்",
+  "replace": "நான் இருந்தால் அதில் பாதிகூடக் கொடுக்க மாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'You'll tell them I was eaten' — 'மீனுக்குள்ள போயிட்டேன்' means 'went inside the fish', not 'was eaten'",
+  "find": "நான் மீனுக்குள்ள போயிட்டேன்னு அவங்களுக்குச் சொல்லு",
+  "replace": "நான் மீனுக்கு இரையாயிட்டேன்னு அவங்களுக்குச் சொல்லு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'it took six men to hold the fish' — 'தேவைப்பட்டதா' is a question form; should be a statement",
+  "find": "அந்த மீனைப் பிடிக்க ஆறு பேர் தேவைப்பட்டதா சொல்லு",
+  "replace": "அந்த மீனைப் பிடிக்க ஆறு பேர் வேணும்னு சொல்லு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'by himself' means alone, not 'தானாகவே' (by itself)",
+  "find": "அவர் தடியோடு தானாகவே கடற்கரைக்கு இறங்கி வந்திருந்தார்",
+  "replace": "அவர் தடியோடு தனியாகவே கடற்கரைக்கு இறங்கி வந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'waved back' is 'திரும்பக் கை காட்டினாள்', not 'மறுபடியும்' (again)",
+  "find": "சந்திரி கையை உயர்த்தி மறுபடியும் கை காட்டினாள்",
+  "replace": "சந்திரி கையை உயர்த்தி திரும்பக் கை காட்டினாள்",
+  "kept": true
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'toll shed' is சுங்கக் கொட்டகை, not சுங்கச் சாலை; 'kept the shed' is கொட்டகையைப் பார்த்துக்கொண்டார்",
+  "find": "அவை ஒவ்வொன்றும் சுங்கச் சாலையைக் கடக்க வேண்டியிருந்தது",
+  "replace": "அவை ஒவ்வொன்றும் சுங்கக் கொட்டகையைக் கடக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'kept the shed' mistranslated as 'kept the road'",
+  "find": "நதிகாவின் அப்பா அந்தச் சாலையைப் பார்த்துக்கொண்டார்",
+  "replace": "நதிகாவின் அப்பா அந்தக் கொட்டகையைப் பார்த்துக்கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'toll-keeper' is சுங்கக் காவலர், not சுங்கச் சாலை",
+  "find": "அது சுங்கச் சாலையை விடப் பழமையானது",
+  "replace": "அது சுங்கக் கொட்டகையை விடப் பழமையானது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'behind the shed' mistranslated as 'behind the road'",
+  "find": "அதோடு சாலைக்குப் பின்னால் உள்ள வீட்டைப் பயன்படுத்தும் உரிமை",
+  "replace": "அதோடு கொட்டகைக்குப் பின்னால் உள்ள வீட்டைப் பயன்படுத்தும் உரிமை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'You missed your calling' means you chose the wrong profession; current Tamil says 'you have no work here'",
+  "find": "\"உனக்கு இது வேலை இல்லையே,\" என்றான் ஒரு வண்டிக்காரன் அன்று காலை.",
+  "replace": "\"நீ வேற வேலைக்குப் போயிருக்க வேண்டியவ,\" என்றான் ஒரு வண்டிக்காரன் அன்று காலை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong animal: 'ox' is காளை/எருது, not மாடு (cow)",
+  "find": "ஒரு வயதான மாட்டின் பின்னால்",
+  "replace": "ஒரு வயதான எருதின் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'long after the others had thinned out' mistranslated as 'after a long time'",
+  "find": "மற்ற வண்டிகள் குறைந்து போன பிறகு, நீண்ட நேரத்திற்குப் பிறகு அவருடைய வண்டி",
+  "replace": "மற்ற வண்டிகள் குறைந்து போன பிறகு, நீண்ட நேரம் கழித்து அவருடைய வண்டி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'A bowshot either way' means a bowshot to either side, not 'moved a bowshot'",
+  "find": "இரு பக்கம் ஒரு அம்பு எறிஞ்ச தூரம் நகர்ந்திருந்தா நான் உலர்ந்திருப்பேன்.",
+  "replace": "இரு பக்கமும் ஒரு அம்பு எறிஞ்ச தூரம் விலகியிருந்தா நான் உலர்ந்திருப்பேன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'wet fleece' is wet sheep's wool, not wet hide",
+  "find": "ஈரமான ஆட்டுத் தோலில் கையை விட்டது போல் இருந்தது",
+  "replace": "ஈரமான ஆட்டுக் கம்பளியில் கையை விட்டது போல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'worth a third' means worth one third, not 'only a third of the value'",
+  "find": "ஆனால் மூன்றில் ஒரு பங்குதான் மதிப்பு",
+  "replace": "ஆனால் மூன்றில் ஒரு பங்கு மதிப்புதான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'the lord' here is the god of the shrine; தலைவர் means a leader",
+  "find": "இதை விட்டா தலைவருக்கு நீங்க நல்லது செய்ததா ஆகும்",
+  "replace": "இதை விட்டா இறைவனுக்கு நீங்க நல்லது செய்ததா ஆகும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'never a false basket' means never a dishonest basket, not 'not even one false basket'",
+  "find": "ஒரு பொய்க் கூடை கூட இல்ல",
+  "replace": "ஒரு பொய்யான கூடையும் இல்ல",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 21,
+  "why": "'led his ox under the pole' — the ox is an எருது, and 'under the pole' is the barrier gate",
+  "find": "மாட்டை அழைத்துக்கொண்டு தண்டின் கீழே போனார்",
+  "replace": "எருதை அழைத்துக்கொண்டு தண்டின் கீழே போனார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'சுங்கச் சாலை' means toll road; the shed is 'சுங்கக் கொட்டகை' as fixed earlier",
+  "find": "சுங்கச் சாலைக்கு வந்தாள்",
+  "replace": "சுங்கக் கொட்டகைக்கு வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'சுங்கச் சாலையிலிருந்து' should be the shed, consistent with earlier fixes",
+  "find": "சுங்கச் சாலையிலிருந்து இருநூறு அடி தூரத்தில்",
+  "replace": "சுங்கக் கொட்டகையிலிருந்து இருநூறு அடி தூரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'கடவுள் போல்' (like a god) is not in the English; 'bless him' is a blessing on the toll-keeper",
+  "find": "சுங்கக் காவலர், கடவுள் போல், ஈரப் பஞ்சை",
+  "replace": "சுங்கக் காவலர், அவருக்குக் கடவுள் அருள் புரியட்டும், ஈரப் பஞ்சை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'fluffy' is soft and airy, not 'like cotton' (பஞ்சு போல்)",
+  "find": "மேலே வெள்ளையாக, பஞ்சு போல் மென்மையாக",
+  "replace": "மேலே வெள்ளையாக, மென்மையாகப் பொலிவாக",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "'driving board' is the driver's seat, not the front part of the cart",
+  "find": "வண்டியின் முன்பகுதியில் இருந்த அவன் அப்பா",
+  "replace": "வண்டியின் ஓட்டும் இடத்தில் இருந்த அவன் அப்பா",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 24,
+  "why": "the English says waiting to see whether the owner can run (catch them), not whether they can run",
+  "find": "உரிமையாளரால் ஓட முடியுமா என்று பார்த்துக்கொண்டிருக்கும்",
+  "replace": "உரிமையாளர் ஓடி வந்து பிடிக்க முடியுமா என்று பார்த்துக்கொண்டிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'உள்ளங்கை வரைக்கும்' means 'up to the palm'; the English is 'through and through' — should be 'உள்ளுக்குள்ளே வரைக்கும்'",
+  "find": "முழுசா, உள்ளங்கை வரைக்கும் கெட்டுப்போயிருந்தா",
+  "replace": "முழுசா, உள்ளுக்குள்ளே வரைக்கும் கெட்டுப்போயிருந்தா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'பெரிய அளவுக்கு அடிபட்டவன் போல் நடித்து' is garbled; 'with a great show of injury' means pretending to be greatly wronged",
+  "find": "பெரிய அளவுக்கு அடிபட்டவன் போல் நடித்து",
+  "replace": "பெரிதாகப் புண்பட்டவன் போல் நடித்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'அடிப்பகுதி தான் விற்கிறதல்ல' — the English is 'the bottom was not what he was selling'; Tamil word order is awkward and 'தான்' should be 'தான்' after the subject; better: 'அடிப்பகுதியைத்தான் தான் விற்கவில்லை'",
+  "find": "அடிப்பகுதி தான் விற்கிறதல்ல என்றான் உரிமையாளன்",
+  "replace": "அடிப்பகுதியைத்தான் தான் விற்கவில்லை என்றான் உரிமையாளன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'தலைவரோட கொட்டகையில' — earlier fixes changed 'தலைவர்' to 'இறைவன்' (the lord); should be consistent: 'இறைவனோட கொட்டகையில'",
+  "find": "தலைவரோட கொட்டகையில ஈரப் பஞ்சை நான் போட மாட்டேன்",
+  "replace": "இறைவனோட கொட்டகையில ஈரப் பஞ்சை நான் போட மாட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 19,
+  "why": "'வடக்குச் சாலையின் கொழுத்த மனிதன்' — earlier the fat carter was 'கொழுத்த வண்டிக்காரன்'; 'மனிதன்' is acceptable but 'வண்டிக்காரன்' keeps one word for one thing",
+  "find": "வடக்குச் சாலையின் கொழுத்த மனிதன்",
+  "replace": "வடக்குச் சாலையின் கொழுத்த வண்டிக்காரன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 19,
+  "why": "'அதை எல்லோரிடமும் சொல்வேன் என்றும்' — English 'he would tell everybody'; Tamil 'சொல்வேன்' is first person, should be 'சொல்வான்'",
+  "find": "அதை எல்லோரிடமும் சொல்வேன் என்றும் கூப்பிட்டுச் சொன்னான்",
+  "replace": "அதை எல்லோரிடமும் சொல்வான் என்றும் கூப்பிட்டுச் சொன்னான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "pony is a small horse, not just 'a horse'",
+  "find": "ஒரு குதிரையின் மேல் வந்தார்",
+  "replace": "ஒரு சிறிய குதிரையின் மேல் வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'not a person who was ever expected' — the Tamil reads as 'a person who can never be expected', losing the sense that he was not due/expected",
+  "find": "எதிர்பார்க்கவே முடியாத ஆள்",
+  "replace": "எப்போதும் எதிர்பார்க்கப்படாத ஆள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'of forty or so' — the approximate age is left out",
+  "find": "நாற்பது வயது மனிதர்",
+  "replace": "நாற்பது வயது மாதிரி மனிதர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'I seem to be the last to know' — the Tamil 'நான்தான் கடைசியா தெரிஞ்சவன் போல' is awkward; natural Tamil needs 'தெரிந்துகொண்டவன்'",
+  "find": "நான்தான் கடைசியா தெரிஞ்சவன் போல",
+  "replace": "நான்தான் கடைசியா தெரிந்துகொண்டவன் போல",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'starting with the old man and the cloud and the forty harvests' — the Tamil breaks the list into a fragment; needs a verb",
+  "find": "முதியவரிலிருந்து ஆரம்பித்தார். மேகம், நாற்பது அறுவடை.",
+  "replace": "முதியவரிலிருந்து ஆரம்பித்தார். மேகத்தைப் பற்றியும் நாற்பது அறுவடைகளைப் பற்றியும் சொன்னார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'the bin does not care which' — the Tamil says 'the bin does not know who is the cause', which is a different meaning",
+  "find": "கொட்டகைக்கு யார் காரணம்னு தெரியாது",
+  "replace": "கொட்டகைக்கு யார் கொடுத்ததுன்னு கவலையில்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'the house behind the shed' — the Tamil says 'behind the road' (சாலை), wrong word",
+  "find": "சாலைக்குப் பின்னால் உள்ள வீட்டைப் பார்த்தார்",
+  "replace": "கொட்டகைக்குப் பின்னால் உள்ள வீட்டைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'every cart pays' — 'கட்டணும்' is not a word; should be 'கட்ட வேண்டும்'",
+  "find": "ஒவ்வொரு வண்டியும் கட்டணும்",
+  "replace": "ஒவ்வொரு வண்டியும் கட்ட வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 22,
+  "why": "'he has had it spread on a threshing floor these two days' — 'ரெண்டு நாளா' is fine, but 'கட்டணும்' again is not a word",
+  "find": "எல்லோரும் கட்டணும்னா, அவரும் கட்டணும்",
+  "replace": "எல்லோரும் கட்ட வேண்டும்னா, அவரும் கட்ட வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 23,
+  "why": "'Naturally' — 'இயற்கையாகவே' is a literal, unnatural reply in speech; 'இயல்பாகவே' or 'அப்படித்தான்' is natural",
+  "find": "இயற்கையாகவே",
+  "replace": "அப்படித்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: 'நண்பகல்ல' is not a word; 'நண்பகலில்' is noon",
+  "find": "நான் நண்பகல்ல வதுககிட்ட போவேன்",
+  "replace": "நான் நண்பகலில் வதுககிட்ட போவேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'சாலை காலியா' should be the shed (கொட்டகை), as in the English",
+  "find": "சாலை காலியா இருக்குன்னு சொல்லி",
+  "replace": "கொட்டகை காலியா இருக்குன்னு சொல்லி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'ஒரு போர்வை அளவுக்கு மெல்லிய' says as thin as a blanket; English is 'as thin as a blanket' spread over the floor — 'ஒரு போர்வை போல் மெல்லிய' is natural",
+  "find": "ஒரு போர்வை அளவுக்கு மெல்லிய அடுக்காகப் பரவியிருந்தது",
+  "replace": "ஒரு போர்வை போல் மெல்லிய அடுக்காகப் பரவியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'முற்றம்' means courtyard; English is 'in the yards' (the threshing floors) — 'களங்களில்'",
+  "find": "முற்றம் முழுக்கச் சொன்னேன்",
+  "replace": "களங்களில் எல்லாம் சொன்னேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'எல்லாரையும் விட நீங்கதான் முதல்ல' misreads 'you most of all, because you were first' — it should say you above all, because you were first",
+  "find": "எல்லாரையும் விட நீங்கதான் முதல்ல, அதனால உங்களிடம்தான் ஆரம்பிக்கணும்",
+  "replace": "எல்லாரையும் விட நீங்கதான் முக்கியம், ஏன்னா நீங்கதான் முதல்ல வந்தவர்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'தன் உதவியை' means her own help; English is 'her kindness' — 'அவளுடைய உதவியை'",
+  "find": "அவர் ஊர் முழுக்கத் தன் உதவியைப் பற்றிச் சொல்லியிருந்தார்",
+  "replace": "அவர் ஊர் முழுக்க அவளுடைய உதவியைப் பற்றிச் சொல்லியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'shed' is the toll shed (சுங்கக் கொட்டகை), not 'சுங்கச் சாலை' (toll road); earlier pages already fixed this",
+  "find": "சுங்கச் சாலையில் பயன்படுத்திய அதே கூடை",
+  "replace": "சுங்கக் கொட்டகையில் பயன்படுத்திய அதே கூடை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'as she filled it at the shed' — same shed word",
+  "find": "சுங்கச் சாலையில் நிரப்புவது போலவே",
+  "replace": "சுங்கக் கொட்டகையில் நிரப்புவது போலவே",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'the flat of her arm' is the flat of her forearm, not 'கையின் அகன்ற பகுதி' (broad part of the hand)",
+  "find": "கையின் அகன்ற பகுதியால் அழுத்தினாள்",
+  "replace": "முன்கையின் அகன்ற பகுதியால் அழுத்தினாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'behind one ox' — earlier pages fixed 'மாடு' to 'எருது' for ox",
+  "find": "ஒரு மாட்டின் பின்னால்",
+  "replace": "ஒரு எருதின் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'to keep a pole' is the toll pole (தண்டு), not 'தண்டை' (a staff/punishment); the story's word is தண்டு",
+  "find": "தண்டைப் பார்த்துக்கிறது கஷ்டமான காரியம்",
+  "replace": "தண்டைக் காவல் காக்கிறது கஷ்டமான காரியம்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'the drivers paid' — 'கட்டினார்கள்' alone is unclear; the story's word for paying the toll is கட்டணம் கட்டுதல்",
+  "find": "ஓட்டுபவர்கள் முகத்தை இறுக்கிக்கொண்டு கட்டினார்கள்",
+  "replace": "ஓட்டுபவர்கள் முகத்தை இறுக்கிக்கொண்டு கட்டணம் கட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'At the shed' — same shed word",
+  "find": "சுங்கச் சாலையில் தண்டு இறங்கியிருந்தது",
+  "replace": "சுங்கக் கொட்டகையில் தண்டு இறங்கியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 19,
+  "why": "'the lord's bin' — earlier pages fixed 'தலைவர்' to 'இறைவன்' for the lord",
+  "find": "தலைவரின் கொட்டகைக்குப் போயின",
+  "replace": "இறைவனின் கொட்டகைக்குப் போயின",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 22,
+  "why": "'fetch a pot' — the English says somebody will go and fetch a pot; 'ஓடி வருவாங்க' (come running) is wrong direction",
+  "find": "யாராவது பானையை எடுத்துக்கிட்டு ஓடி வருவாங்க",
+  "replace": "யாராவது போய்ப் பானையை எடுத்துக்கிட்டு வருவாங்க",
+  "kept": true
+ }
+]

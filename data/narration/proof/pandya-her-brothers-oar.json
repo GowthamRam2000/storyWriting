@@ -1,0 +1,98 @@
+[
+ {
+  "page": 1,
+  "p": 8,
+  "why": "English 'saving it up' means keeping the news to tell him; 'மனதில் வைத்திருந்தாள்' is fine, but 'அண்ணனிடம் சொல்ல வேண்டும் என்று' is a little off — she was saving it up to tell him, not resolving to. Also 'வெறும் தண்ணீருக்கு மேலே' is a mistranslation of 'over nothing' (no fish, nothing there).",
+  "find": "இடப்பக்கம், வெகு தூரத்தில், வெறும் தண்ணீருக்கு மேலே பறவைகள் வேலை செய்வதை நாள்தோறும் பார்த்திருந்தாள். அதை அண்ணனிடம் சொல்ல வேண்டும் என்று மனதில் வைத்திருந்தாள்.",
+  "replace": "இடப்பக்கம், வெகு தூரத்தில், எதுவுமில்லாத இடத்துக்கு மேலே பறவைகள் வேலை செய்வதை நாள்தோறும் பார்த்திருந்தாள். அதை அண்ணனிடம் சொல்லலாம் என்று மனதில் வைத்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "gull is கடற்காக்கை throughout; காக்கை is a crow",
+  "find": "ஒரு காக்கை ஏதோ சத்தம் போட்டது",
+  "replace": "ஒரு கடற்காக்கை ஏதோ சத்தம் போட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "gull is கடற்காக்கை throughout; காக்கை is a crow",
+  "find": "காக்கைகளுக்கு எறிந்தாள்",
+  "replace": "கடற்காக்கைகளுக்கு எறிந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'said to him' is 'அவனிடம் சொன்னாள்', not 'அவன் பெயரைச் சொல்லி'",
+  "find": "ஏழு வாரங்களுக்குப் பிறகு அவன் பெயரைச் சொல்லி அவள் பேசிய முதல் வார்த்தை அதுதான்.",
+  "replace": "ஏழு வாரங்களுக்குப் பிறகு அவனிடம் அவள் சொன்ன முதல் வார்த்தை அதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'heaved' means the net rose up with a jerk; 'ஒரு தூக்கு தூக்கியது' is not natural Tamil",
+  "find": "பிறகு அது தானாகவே ஒரு தூக்கு தூக்கியது",
+  "replace": "பிறகு அது தானாகவே ஒரு தூக்கு தூக்கியது போல் மேலே எழுந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'hit her, thumping' — the fish thumped against her; 'தட்டுப்பட்டன' is wrong word",
+  "find": "மரக்கட்டைகளுக்கு மேலே வந்து அவள் மேல் தட்டுப்பட்டன",
+  "replace": "மரக்கட்டைகளுக்கு மேலே வந்து அவள் மேல் தட்டுத்தட்டென மோதின",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'She turned right round' means she turned all the way around, not to the right",
+  "find": "அவள் வலப்பக்கம் திரும்பினாள்",
+  "replace": "அவள் முழுவதுமாகத் திரும்பினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'ropes on it' is ropes on the log/raft, not 'மரக்கட்டைகளில் கயிறு கட்டி' (ropes tied on planks); and 'hauling her up' is pulling her up, not 'இழுத்து மேலே கொண்டு வந்தார்கள்' which is fine but the log is missing",
+  "find": "அவர்கள் மரக்கட்டைகளில் கயிறு கட்டி அவளை இழுத்து மேலே கொண்டு வந்தார்கள்",
+  "replace": "அவர்கள் அதில் கயிறு கட்டி அவளை இழுத்து மேலே கொண்டு வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "Kuyili is a woman; 'அவனுடைய' is masculine",
+  "find": "குயிலி நுரையில், அவனுடைய துடுப்புடன் நின்றாள்",
+  "replace": "குயிலி நுரையில், அவளுடைய துடுப்புடன் நின்றாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'He'd have been sick' means he would have been upset/angry, not 'பொறந்து போயிருப்பான்' (would have died)",
+  "find": "அவன் இருந்திருந்தா பொறந்து போயிருப்பான்!",
+  "replace": "அவன் இருந்திருந்தா பொறந்து போயிருப்பான்! அப்படி ஒரு ஆத்திரம் வந்திருக்கும்!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'A big sea broke' is a big wave broke, not 'ஒரு பெரிய கடல் உடைந்து'",
+  "find": "அவர்கள் பின்னால் ஒரு பெரிய கடல் உடைந்து, மணலில் ஏறி வந்து",
+  "replace": "அவர்கள் பின்னால் ஒரு பெரிய அலை உடைந்து, மணலில் ஏறி வந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 15,
+  "why": "'a good while' = a long while; 'நல்ல நேரம்' reads as 'good fortune'",
+  "find": "நல்ல நேரம் அதைக் கையில் வைத்திருந்தாள்",
+  "replace": "நெடுநேரம் அதைக் கையில் வைத்திருந்தாள்",
+  "kept": true
+ }
+]

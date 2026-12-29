@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'about thirteen' is not 'மதிக்கத்தக்க' (respectable); it should be 'சுமார் பதின்மூன்று வயது'",
+  "find": "துப்பண்ணா என்ற பதின்மூன்று வயது மதிக்கத்தக்க சிறுவனுக்குக்",
+  "replace": "துப்பண்ணா என்ற சுமார் பதின்மூன்று வயது சிறுவனுக்குக்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'notches cut' is 'கீறல் வெட்டப்பட்டது', not 'அழிக்கப்பட்டது' (erased)",
+  "find": "பன்னிரண்டு கீறல் அழிக்கப்பட்டது",
+  "replace": "பன்னிரண்டு கீறல் வெட்டப்பட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: notches were cut, not erased",
+  "find": "பன்னிரண்டு கீறல் அழிக்கப்பட்டது",
+  "replace": "பன்னிரண்டு கீறல் வெட்டப்பட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: the notch is cut, not erased",
+  "find": "நீங்க அதை அப்புறம் கீறல் அழிக்கிறீங்க",
+  "replace": "நீங்க அதை அப்புறம் கீறல் வெட்டுறீங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: the notch is cut, not erased",
+  "find": "வாக்குக்காகவே நீங்க கீறலை அழிக்கலாம்",
+  "replace": "வாக்குக்காகவே நீங்க கீறலை வெட்டலாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong meaning: the notch is cut, not erased",
+  "find": "ஏடோஜு வாக்குகளுக்காகக் கீறல் அழிப்பான்",
+  "replace": "ஏடோஜு வாக்குகளுக்காகக் கீறல் வெட்டுவான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'wore out one knife' means the knife got blunt from use, not that he ground it away; 'தேய்த்துக் கரைத்துவிட்டேன்' says he rubbed it down to nothing",
+  "find": "ஒரு கத்தியைத் தேய்த்துக் கரைத்துவிட்டேன்",
+  "replace": "ஒரு கத்தி தேய்ந்து கூர்மையிழந்துவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'cut three for the boy's three notches' — the notches are cut (வெட்டு), not erased; earlier pages fixed அழிக்க → வெட்டு",
+  "find": "சிறுவனின் மூன்று கீறலுக்காக மூன்று அழித்தேன்",
+  "replace": "சிறுவனின் மூன்று கீறலுக்காக மூன்று வெட்டினேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'Notches cut' is வெட்டப்பட்ட கீறல், not அழிக்கப்பட்ட கீறல்",
+  "find": "அழிக்கப்பட்ட கீறல், நாற்பத்தொன்று",
+  "replace": "வெட்டப்பட்ட கீறல், நாற்பத்தொன்று",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'Slept late' means got up late in the morning, not 'sleep was disturbed'",
+  "find": "தூக்கம் கெட்டு எழுந்தார்கள்",
+  "replace": "காலையில் தாமதமாக எழுந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'Notches cut' is வெட்டப்பட்ட கீறல், not அழிக்கப்பட்ட கீறல்",
+  "find": "அழிக்கப்பட்ட கீறல், இருபத்தைந்து",
+  "replace": "வெட்டப்பட்ட கீறல், இருபத்தைந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'cutting for promises' is cutting tally marks for promises, not erasing them",
+  "find": "வாக்குக்காகக் கீறல் அழிக்கத் தொடங்குவதற்கு முன்",
+  "replace": "வாக்குக்காகக் கீறல் வெட்டத் தொடங்குவதற்கு முன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'mat' is a mat, not a mat-and-blanket; 'got down off my mat' means rose from sitting on it",
+  "find": "என் பாய்மட்டையிலிருந்து இறங்கி",
+  "replace": "என் பாயிலிருந்து எழுந்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "word-for-word idiom: 'two later for one now' means two days later for one day now",
+  "find": "இப்போது ஒன்றுக்குப் பிறகு இரண்டு",
+  "replace": "இப்போது ஒன்றுக்கு அப்புறம் இரண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "meaning reversed: she had been laughing at him at the start, not all along",
+  "find": "ஆரம்பத்திலிருந்தே அப்படித்தான் சிரித்துக்கொண்டிருந்தாள்",
+  "replace": "ஆரம்பத்தில் அப்படித்தான் சிரித்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "wrong meaning: he never before wished he couldn't count",
+  "find": "இதுவரைக்கும் எண்ணத் தெரியாதவனா இருந்திருக்கலாம்னு நினைத்ததே இல்லை",
+  "replace": "இதுவரைக்கும் எண்ணத் தெரியாதவனா இருந்திருக்கலாம்னு இப்போதுதான் நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'hear people's knees' means the creaking of knees, not the sound of knees moving",
+  "find": "மக்களின் முழங்கால்கள் அசையும் சத்தம் கேட்கும் அளவுக்கு",
+  "replace": "மக்களின் முழங்கால்கள் முட்டும் சத்தம் கேட்கும் அளவுக்கு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'under his arm' is கக்கத்தில், not கையின் கீழ்",
+  "find": "கையின் கீழ் ஒரு கூடையுடன்",
+  "replace": "கக்கத்தில் ஒரு கூடையுடன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'He took a step on it' means he stepped up as he said it, not 'said it and took a step'",
+  "find": "அதைச் சொல்லி ஒரு அடி எடுத்து வைத்தான்",
+  "replace": "அதைச் சொல்லிக்கொண்டே ஒரு அடி எடுத்து வைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 18,
+  "why": "'column' in the leaf is a column of the record, not a paragraph",
+  "find": "அதற்கு ஒரு பத்தி இல்லை",
+  "replace": "அதற்கு ஒரு நிரல் இல்லை",
+  "kept": true
+ }
+]

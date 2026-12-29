@@ -1,0 +1,106 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'I did the bullock' means I mimicked the bullock; 'காளையைக் கேலி செய்தேன்' (mocked the bullock) is wrong",
+  "find": "காளையைக் கேலி செய்தேன்",
+  "replace": "காளையைப் போல நடித்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'crying' is crying, not laughing and crying",
+  "find": "சிலர் சிரித்து அழுதார்கள்",
+  "replace": "சிலர் அழுதுகொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'had to be held up' means he had to be supported, not lifted",
+  "find": "தாங்கிக்கொள்ள முடியாமல் ஆட்கள் பிடித்துத் தூக்க வேண்டியிருந்தது",
+  "replace": "ஆட்கள் பிடித்துத் தாங்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'give them a pat' means a gentle pat, not 'a plate' (தட்டு)",
+  "find": "பதினைந்து வயசில் ஒரு தட்டு கொடுத்து, விற்றுவிடுவார்கள்",
+  "replace": "பதினைந்து வயசில் ஒரு தட்டு தட்டிக் கொடுத்து, விற்றுவிடுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'grind it' means the bullock cannot grind the food (chew it), not 'cannot grind' in general",
+  "find": "ஆனா கொழுக்க முடியலை, அரைக்கவும் முடியலை",
+  "replace": "ஆனா கொழுக்க முடியலை, அரைச்சு ஜீரணிக்கவும் முடியலை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'We had the rice load' — the load of rice was theirs, not 'they got' it",
+  "find": "எங்களுக்கு அரிசி சுமை கிடைச்சிருந்தது",
+  "replace": "எங்ககிட்ட அரிசி சுமை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'We'd got as far as the price' means they had come to the point of the price, not 'settled the price'",
+  "find": "விலை பேசி முடிவாக்கிட்டோம்",
+  "replace": "விலை பேச்சு வரைக்கும் வந்துட்டோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'said that about the sample' — the Tamil says 'showing one like that', losing 'sample'",
+  "find": "அந்த மாதிரி ஒண்ணு காட்டுறது பத்தி நீங்கதான சொன்னீங்க?",
+  "replace": "மாதிரியைப் பத்தி அந்த மாதிரி நீங்கதான சொன்னீங்க?",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'I didn't know one of the faces' means he knew none of them; 'ஒரு முகமும் தெரியவில்லை' is right, but 'ஒன்பது வண்டிகள் மட்டுமே இருந்தன' adds 'only', which is not in the English",
+  "find": "ஒன்பது வண்டிகள் மட்டுமே இருந்தன. ஒரு முகமும் எனக்குத் தெரியவில்லை.",
+  "replace": "ஒன்பது வண்டிகள் இருந்தன. ஒரு முகமும் எனக்குத் தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'He sits up and chews it' — 'உட்கார்ந்து' is sitting down, not sitting up",
+  "find": "உட்கார்ந்து மெல்றான்.",
+  "replace": "எழுந்து உட்கார்ந்து மெல்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'She had sat down on the ground with her arms round that beast's neck' — the Tamil splits it and loses 'arms round the neck'",
+  "find": "அந்தப் பெண் தரையில் உட்கார்ந்து, அந்தக் காளையின் கழுத்தைக் கட்டிக்கொண்டாள். முகத்தை அதன் மேல் வைத்திருந்தாள்.",
+  "replace": "அந்தப் பெண் தரையில் உட்கார்ந்து, அந்தக் காளையின் கழுத்தைக் கைகளால் கட்டிக்கொண்டு, முகத்தை அதன் மேல் வைத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'hit me' means strike, not 'one blow'; 'அடி அடித்திருந்தால்' is clumsy and 'ஒரு' is added",
+  "find": "அவர் என்னை ஒரு அடி அடித்திருந்தால் நான் நிறைய கொடுத்திருப்பேன்.",
+  "replace": "அவர் என்னை அடித்திருந்தால் நான் நிறைய கொடுத்திருப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'do' here means imitate/mimic, not 'act in a play'; and 'never done another man's beast' means never mocked another man's animal — 'கேலி செய்ததில்லை' is wrong, should be imitating",
+  "find": "ஆனால் வேறொருவரின் மிருகத்தை நான் ஒருபோதும் கேலி செய்ததில்லை.",
+  "replace": "ஆனால் வேறொருவரின் மிருகத்தை நான் ஒருபோதும் நடித்துக் காட்டியதில்லை.",
+  "kept": true
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'only Vira walked up' means Vira alone walked up, not 'it was only Vira who walked up' with a stray 'ஒருவன்'",
+  "find": "நடந்து வந்தது வீர ஒருவன் மட்டுமே",
+  "replace": "நடந்து வந்தான் வீர ஒருவன் மட்டுமே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'ஒரு முற்றம்' reads as one courtyard; the English says it had four sides and a court",
+  "find": "நான்கு பக்கமும் ஒரு முற்றம், இரண்டு மாடி.",
+  "replace": "நான்கு பக்கமும் சுற்று மதிலும் ஒரு முற்றமும், இரண்டு மாடி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'எழுதி எடுக்க' is not a natural phrase for copying books",
+  "find": "புத்தகங்களை எழுதி எடுக்க.",
+  "replace": "புத்தகங்களைப் பிரதி எடுக்க.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'வீர ஒன்றை' is missing the subject marker; should be வீரன்",
+  "find": "வீர ஒன்றை உடுத்திக்கொண்டு",
+  "replace": "வீரன் ஒன்றை உடுத்திக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "the English says he put his head round the gate; the Tamil has the rain sentence before it and 'வாசலில் தலையை நுழைத்து' is a little off, but the real slip is that 'வாசலில்' should be 'வாசலின்' with the head put round it",
+  "find": "வாசலில் தலையை நுழைத்து",
+  "replace": "வாசலின் வழியே தலையை நுழைத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'கையின் கீழே' is a word-for-word rendering of 'under his arm'; Tamil says 'கக்கத்தில்'",
+  "find": "கையின் கீழே வைத்திருந்தார்",
+  "replace": "கக்கத்தில் வைத்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'ஒருவர் மேல் ஒருவர் படுத்துக்கொண்டிருந்தார்கள்' means they were lying on each other; the English is 'on top of one another', i.e. crowded together",
+  "find": "அவர்கள் ஒருவர் மேல் ஒருவர் படுத்துக்கொண்டிருந்தார்கள்",
+  "replace": "அவர்கள் ஒருவரோடு ஒருவர் நெருக்கிச் சேர்ந்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'கியூ' is English 'queue' in Tamil letters; use the Tamil word",
+  "find": "கிணற்றுக்குக் கியூ நின்றது",
+  "replace": "கிணற்றுக்கு வரிசை நின்றது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'இருமலில் அவன் நல்ல பழக்கமாகிவிட்டான்' means he got used to coughing; the English is that he had got good at coughs",
+  "find": "இருமலில் அவன் நல்ல பழக்கமாகிவிட்டான்",
+  "replace": "இருமலைக் கேட்டே அடையாளம் கண்டுபிடிப்பதில் அவன் தேர்ச்சி பெற்றுவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the English says 'a hot drink', not 'boiling water'; 'சுடுநீர்' means scalding water",
+  "find": "அது ஒரு சுடுநீர் போல அவனுக்குள் இறங்கியது",
+  "replace": "அது ஒரு சுட்ட பானம் போல அவனுக்குள் இறங்கியது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the English says 'It was his mother, calling him' — the Tamil splits it into two sentences and loses the link",
+  "find": "அது அவன் அம்மா. இந்த ஆட்டைப் பிடித்துக்கொண்டு வா என்று அவனைக் கூப்பிடும் அவன் அம்மா.",
+  "replace": "அது அவன் அம்மா, இந்த ஆட்டைப் பிடித்துக்கொண்டு வா என்று அவனைக் கூப்பிடும் அவன் அம்மா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "the English says he held the man's sleeve; the Tamil says 'his shirt' without saying whose, so it reads as Vira's own",
+  "find": "அவன் சட்டையைப் பிடித்துக்கொண்டு விடாமல் இருந்தான்",
+  "replace": "அந்த மனிதனின் சட்டையைப் பிடித்துக்கொண்டு விடாமல் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "English 'It needed honey' refers to the sick monk (number forty-one), but Tamil 'அதற்கு' makes it a thing; also the old monk's hair standing on end is lost",
+  "find": "அதற்குத் தேன் வேண்டும். பிறகு ஒரு கதவு திறந்தது. மலைகளிலிருந்து வந்த வயதான துறவி. தலைமுடி கலைந்து நின்றது.",
+  "replace": "அவருக்குத் தேன் வேண்டும். பிறகு ஒரு கதவு திறந்தது. மலைகளிலிருந்து வந்த வயதான துறவிதான், தலைமுடி பரக்கென்று நின்றுகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'அப்படியானா' is a question ('is that so?'), but the English is an exclamation 'Well, then!'",
+  "find": "\"அப்படியானா!\" என்றார் வயதானவர், கொஞ்சம் கோபமாகவே.",
+  "replace": "\"அப்படியென்றால் சரி!\" என்றார் வயதானவர், கொஞ்சம் கோபமாகவே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "Tamil says the blankets were being wrapped around themselves; English says they had blankets round them",
+  "find": "போர்வைகளைச் சுற்றிக்கொண்டிருந்தார்கள்.",
+  "replace": "போர்வைகளைப் போர்த்தியிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'எப்போதுமே சேர்ந்து இருக்கலாம் என்று சொன்னதாக' is muddled; English is 'they'd always said that they could share'",
+  "find": "தாங்கள் எப்போதுமே சேர்ந்து இருக்கலாம் என்று சொன்னதாக விளக்கம் சொல்லிக்கொண்டிருந்தார்கள்.",
+  "replace": "தாங்கள் எப்போதுமே சேர்ந்து இருக்கலாம் என்று சொல்லியிருந்ததாக விளக்கம் சொல்லிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'ஒரு செருப்பை மட்டும் போட்டுக்கொண்டும்' reads as wearing only one sandal; English is 'one sandal on' (the other off)",
+  "find": "ஒரு செருப்பை மட்டும் போட்டுக்கொண்டும் ஓடி வந்தபோது",
+  "replace": "ஒரு காலில் மட்டும் செருப்புப் போட்டுக்கொண்டு ஓடி வந்தபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "English 'abbot' is the head of a monastery; 'தலைவர்' is too vague",
+  "find": "\"நீங்கதான் தலைவரா?\"",
+  "replace": "\"நீங்கதான் மடாதிபதியா?\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'தோல் அரிப்பு' is itching; English 'rash' is a skin eruption",
+  "find": "தோல் அரிப்பு இருக்கிற ஒரு பையனைக் கவனமா பாருங்க என்று சொன்னாங்க. அது நீங்கதானே?",
+  "replace": "உடம்பில் தடிப்பு இருக்கிற ஒரு பையனைக் கவனமா பாருங்க என்று சொன்னாங்க. அது நீங்கதானே?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'இவங்களை எல்லாம் கொஞ்சம் சரி செய்து வைக்கிறேன்' is not natural; English is 'get this lot settled'",
+  "find": "\"இவங்களை எல்லாம் கொஞ்சம் சரி செய்து வைக்கிறேன் என்று சொல்லுங்க.\"",
+  "replace": "\"இவங்களை எல்லாம் கொஞ்சம் சேர்த்து வைக்கிறேன் என்று சொல்லுங்க.\"",
+  "kept": false
+ }
+]

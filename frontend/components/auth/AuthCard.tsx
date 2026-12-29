@@ -1,8 +1,11 @@
+"use client";
+
 import Image from "next/image";
 import { KeyArtCanvas } from "@/components/fx/KeyArtCanvas";
 import type { ReactNode } from "react";
 import { BackButton } from "@/components/auth/BackButton";
 import { empires } from "@/lib/empires";
+import { useSay } from "@/stores/languageStore";
 
 interface AuthCardProps {
   title: string;
@@ -29,6 +32,7 @@ function lockupName(name: string): string {
  * the same painting is a dimmed backdrop that fades to obsidian behind the form.
  */
 export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50% 40%", children, footer }: AuthCardProps) {
+  const say = useSay();
   const empire = empires.find((e) => e.id === empireId);
   const src = `/images/capitals/${empireId}.jpg`;
   const name = empire?.name ?? "";
@@ -69,10 +73,10 @@ export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50
                   style={{ fontSize: "clamp(3.5rem, 1.2rem + 4.6vw, 8rem)" }}
                   aria-hidden
                 >
-                  {name ? lockupName(name) : "Tales of Indian Empires"}
+                  {name ? lockupName(say(name)) : say("Tales of Indian Empires")}
                 </p>
                 <p className="mt-5 max-w-[34ch] font-display text-[1.3rem] font-medium leading-snug text-on-dark/90 xl:text-[1.45rem] 3xl:text-[1.7rem]">
-                  {line}
+                  {say(line)}
                 </p>
               </div>
             </div>
@@ -85,13 +89,13 @@ export function AuthCard({ title, subtitle, empireId, line, objectPosition = "50
           {name ? (
             <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-tint/15 bg-indigo-night/70 light:bg-paper px-3.5 py-1.5 backdrop-blur-sm max-md:hidden lg:hidden">
               <span className="size-2 rounded-full" style={{ backgroundColor: glow }} aria-hidden />
-              <span className="hud-label text-on-dark-soft">{name}</span>
+              <span className="hud-label text-on-dark-soft">{say(name)}</span>
             </p>
           ) : null}
 
           <div className="on-dark rounded-[var(--radius-card)] border border-tint/[0.12] bg-paper/95 p-5 shadow-float phone:rounded-b-none phone:rounded-t-[1.75rem] phone:border-0 phone:pb-[max(1.5rem,env(safe-area-inset-bottom))] backdrop-blur-xl sm:p-8 lg:bg-paper/80 light:bg-paper">
-            <h1 className="text-display-3 text-ink">{title}</h1>
-            <p className="mt-2 text-[1.0625rem] leading-relaxed text-ink-soft">{subtitle}</p>
+            <h1 className="text-display-3 text-ink">{say(title)}</h1>
+            <p className="mt-2 text-[1.0625rem] leading-relaxed text-ink-soft">{say(subtitle)}</p>
 
             <div className="mt-7">{children}</div>
 

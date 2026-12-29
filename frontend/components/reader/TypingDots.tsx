@@ -1,5 +1,7 @@
 "use client";
 
+import { useSay } from "@/stores/languageStore";
+
 interface TypingDotsProps {
   className?: string;
   color?: string;
@@ -7,11 +9,12 @@ interface TypingDotsProps {
 }
 
 /** Three dots pulsing in turn; globals.css stills them under reduced motion. */
-export function TypingDots({ className = "", color = "currentColor", label = "Writing an answer" }: TypingDotsProps) {
+export function TypingDots({ className = "", color = "currentColor", label }: TypingDotsProps) {
+  const say = useSay();
   return (
     <span
       className={`inline-flex items-center gap-1 ${className}`}
-      aria-label={label}
+      aria-label={label ?? say("Writing an answer")}
       role="status"
     >
       {[0, 1, 2].map((i) => (

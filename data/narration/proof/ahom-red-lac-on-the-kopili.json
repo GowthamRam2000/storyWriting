@@ -1,0 +1,274 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'minded' means he cared about/noticed the treetop, not that his mind stopped there",
+  "find": "மரத்தின் உச்சியில்தான் அவன் மனம் நின்றது",
+  "replace": "மரத்தின் உச்சியைத்தான் அவன் கவனித்தான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: the river lay across the valley in loops like a dropped rope, not that it fell like a rope",
+  "find": "ஆறு கயிறு போல் விழுந்து வளைந்து கிடந்தது",
+  "replace": "ஆறு கீழே விழுந்த கயிறு போல் வளைந்து பள்ளத்தாக்கு முழுவதும் கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: she leaned back against the ring over forty feet of air, not 'above the air'",
+  "find": "நாற்பது அடி காற்றுக்கு மேல் அதில் சாய்ந்து கொண்டிருந்தாள்",
+  "replace": "நாற்பது அடி உயரக் காற்றுக்கு நடுவே அதில் சாய்ந்து கொண்டிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'you broke off the twig and scraped it' — the twig is broken off, not the lac",
+  "find": "கிளையை ஒடித்து அதைச் சுரண்டி எடுப்பார்கள்",
+  "replace": "சிறு கிளையை ஒடித்து அதைச் சுரண்டி எடுப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'nowhere she would sooner be' means there is no place she would rather be",
+  "find": "அவள் இருக்க விரும்பும் இடம் அதுவே",
+  "replace": "அவள் வேறு எங்கும் இருக்க விரும்பமாட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'taken the buffalo for it' means he took the buffalo as payment, not 'caught and kept it'",
+  "find": "அதற்காக எருமையைப் பிடித்து வைத்திருந்தார்.",
+  "replace": "அதற்காக எருமையை எடுத்துக் கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'bullocks' are bullocks, not 'load-carrying cattle'",
+  "find": "அன்று அது சுமை மாடுகளுக்குப் பின்னால் வந்திருந்தது.",
+  "replace": "அன்று அது காளைகளுக்குப் பின்னால் வந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'they might care to see that it was well' means they might like to see it is well looked after, not 'they would like to see that it is good'",
+  "find": "அது நன்றாக இருக்கிறதை அவர்கள் பார்க்க விரும்புவார்கள் என்று அவர் நினைத்திருந்தார்.",
+  "replace": "அது நன்றாகப் பராமரிக்கப்படுவதை அவர்கள் பார்க்க விரும்புவார்கள் என்று அவர் நினைத்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'I know that I've got two fields' is a statement of fact, not 'I know that I have two fields' as a question of knowledge; also 'turn them over' is ploughing",
+  "find": "\"எனக்கு ரெண்டு வயலு இருக்குன்னு எனக்குத் தெரியும்,\" என்றார் மாமா. \"மரத்தை வச்சு அவற்றை உழ முடியாது.",
+  "replace": "\"எனக்கு ரெண்டு வயலு இருக்கு,\" என்றார் மாமா. \"மரத்தை வச்சு அவற்றை உழ முடியாது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'It's no use to me that there's lac in the spring if I've buried somebody by then' — the Tamil says 'what use is lac to me if I bury someone by then', which is close, but 'அதுக்குள்ள' should be 'அதற்குள்' and the sentence needs 'என்ன பயன்' to read naturally",
+  "find": "வசந்தத்தில் அரக்கு இருக்கும்னு எனக்கு என்ன பயன், அதுக்குள்ள யாரையாவது புதைச்சிட்டா?",
+  "replace": "வசந்தத்தில் அரக்கு இருக்கும்னு எனக்கு என்ன பயன், அதற்குள் யாரையாவது புதைச்சிட்டா?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "wrong meaning: 'They'd never take' means the new sticks would never take root, not 'they would never catch'",
+  "find": "\"அவை ஒருபோதும் பிடிக்காது. பிடிக்க பல வருடம் ஆச்சு.",
+  "replace": "\"அவை ஒருபோதும் வேர்பிடிக்காது. வேர்பிடிக்க பல வருடம் ஆச்சு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'thick with red' means thick with red (bark/colour), not 'red mound'",
+  "find": "சிவப்பு மேடு கட்டியவை",
+  "replace": "சிவப்பு நிறம் மிகுந்தவை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'a hundred thousand of them' refers to the insects, not 'a lakh insects' as a fixed count; also 'new bark' should be 'புதுப் பட்டை'",
+  "find": "இங்கே புதிய பட்டை ஒரு லட்சம் பூச்சிகளுக்குப் போதும்",
+  "replace": "இங்கே புதுப் பட்டை ஒரு லட்சம் பூச்சிகளுக்குப் போதும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'stripped everything between the grass and the fork' means they stripped the bark off the tree, not 'உரிச்சு எடுத்திருந்தார்கள்' (scraped off)",
+  "find": "புல்லுக்கும் கவட்டுக்கும் நடுவே இருந்த எல்லாவற்றையும் அவர்கள் உரிச்சு எடுத்திருந்தார்கள்",
+  "replace": "புல்லுக்கும் கவட்டுக்கும் நடுவே இருந்த எல்லாப் பட்டைகளையும் அவர்கள் உரித்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'boiled down the red water' is boiling it down to concentrate, not 'காய்ச்சிச் சுண்டக் காய்ச்சினார்கள்' (boiled and boiled again)",
+  "find": "சிவப்பு நீரைக் காய்ச்சிச் சுண்டக் காய்ச்சினார்கள்",
+  "replace": "சிவப்பு நீரைக் காய்ச்சிச் சுண்டினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "missing subject: 'they had scrubbed them ready and not used them' — the Tamil drops 'அவர்கள்' and reads as if the moulds did the scrubbing",
+  "find": "அருகில் நான்கு மர அச்சுகள். துடைத்துத் தயார் செய்து வைத்திருந்தார்கள். ஆனால் பயன்படுத்தவில்லை.",
+  "replace": "அருகில் நான்கு மர அச்சுகள் இருந்தன. அவற்றைத் துடைத்துத் தயார் செய்து வைத்திருந்தார்கள். ஆனால் பயன்படுத்தவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'there were good thick sticks on every one of them' — 'sticks' here are the branches of the trees, not 'குச்சிகள்' (twigs)",
+  "find": "ஒவ்வொண்ணிலும் நல்ல தடிமனான குச்சிகள் இருந்தன",
+  "replace": "ஒவ்வொரு மரத்திலும் நல்ல தடிமனான கிளைகள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'her uncle's face was quite grey' — 'முழுவதும் சாம்பல் நிறமாக' says the whole face was grey; 'quite' means very",
+  "find": "மாமாவின் முகம் முழுவதும் சாம்பல் நிறமாக இருந்தது",
+  "replace": "மாமாவின் முகம் மிகவும் சாம்பல் நிறமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'the nearest tree' is the closest tree, not 'அருகில் இருந்த மரத்தின்' (a nearby tree)",
+  "find": "அருகில் இருந்த மரத்தின் உச்சியில்",
+  "replace": "அருகில் இருந்த மரத்தின் உச்சியில்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'ten feet short' means the hook fell ten feet short of the sticks, not 'பத்து அடி குறைவு' (ten feet less)",
+  "find": "கொக்கி குச்சிகளுக்குக் கீழே ஆடியது. பத்து அடி குறைவு.",
+  "replace": "கொக்கி குச்சிகளுக்குக் கீழே ஆடியது. பத்து அடி தூரம் குறைந்து போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'she heard it all the way down to the ford' — the Tamil says the sound kept being heard, not that she heard it the whole way",
+  "find": "ஆற்றங்கரைத் துறை வரை அதன் காலடிச் சத்தம் அவளுக்குக் கேட்டுக் கொண்டிருந்தது",
+  "replace": "ஆற்றங்கரைத் துறை வரை அதன் காலடிச் சத்தம் அவளுக்குக் கேட்டுக் கொண்டே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'with his hand' — the hand is Chandra's, not the father's; Tamil reads as the father's hand",
+  "find": "தந்தையின் கால்களை ஒவ்வொன்றாகக் கிளைகளில் கையால் வைத்தான்",
+  "replace": "தந்தையின் கால்களை ஒவ்வொன்றாகக் கிளைகளில் தன் கையால் வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'arms' mistranslated as 'hands'",
+  "find": "கைகளில் ஒட்டியிருந்த பட்டைத் துண்டுகளை",
+  "replace": "கைகளிலும் முழங்கைகளிலும் ஒட்டியிருந்த பட்டைத் துண்டுகளை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'glance' is a quick look, not a full 'பார்வை பார்த்தான்'",
+  "find": "தொழுவத்தை நோக்கி ஒரு பார்வை பார்த்தான்",
+  "replace": "தொழுவத்தை நோக்கி ஒரு கண்ணோட்டம் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'you'd better have a fever' — they wanted her to believe she had a fever, not that she should get one",
+  "find": "உனக்கும் காய்ச்சல் வந்திருக்கலாம்னு அவங்க நினைச்சாங்க",
+  "replace": "உனக்குக் காய்ச்சல் இருந்ததா அவங்க சொல்ல விரும்பினாங்க",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'clearing' is an open space in the forest, not 'திறந்த வெளி'",
+  "find": "திறந்த வெளியில் மிக அமைதியாக இருந்தது",
+  "replace": "காடு வெட்டப்பட்ட அந்த இடத்தில் மிக அமைதியாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'It was the top' — the top of the tree, not 'உச்சி' alone",
+  "find": "\"உச்சி. அவ குச்சிகள்",
+  "replace": "\"மரத்தின் உச்சி. அவ குச்சிகள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'They'd had words' is a quarrel, not 'சண்டை போனது' (which reads as a fight)",
+  "find": "அதைப் பத்தி அவங்களுக்குள்ளே சண்டை போனது",
+  "replace": "அதைப் பத்தி அவங்களுக்குள்ளே வாக்குவாதம் நடந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'pulled to' means the door was drawn shut, not bolted; 'சாத்தியிருந்தார்கள்' suggests locking",
+  "find": "குளிருக்காகக் கதவைச் சாத்தியிருந்தார்கள்",
+  "replace": "குளிருக்காகக் கதவைச் சார்த்தியிருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'breaking up the field by hand' is digging/loosening the soil, not ploughing; also 'உழுது' is wrong for hoe work",
+  "find": "வயலைக் கையால் உழுது கொண்டிருந்தார்கள்",
+  "replace": "வயலைக் கையால் கிளறிக் கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'ஒரு சிவப்புக் கட்டி' is a clod of earth; 'கட்டி' alone is unclear",
+  "find": "ஒரு சிவப்புக் கட்டி புரண்டு விழும்",
+  "replace": "ஒரு சிவப்பு மண்கட்டி புரண்டு விழும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'hang it up' is hanging the hoe, not removing it; 'கழற்றி வைப்பதை' means taking it off",
+  "find": "கோடாலியைத் துடைத்துச் சுத்தமாக்கிக் கழற்றி வைப்பதைக் கேட்டாள்",
+  "replace": "கோடாலியைத் துடைத்துச் சுத்தமாக்கித் தொங்கவிட்டு வைப்பதைக் கேட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'The step creaked and sank' — 'கீறி இறங்கியது' means it scratched and descended; the step creaked and gave way under him",
+  "find": "படி கீறி இறங்கியது",
+  "replace": "படி கிரீச்சிட்டு அழுந்தியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'an arm's length away' — 'ஒரு கை நீளத்தில்' is not natural; needs 'தூரத்தில்'",
+  "find": "ஒரு கை நீளத்தில்",
+  "replace": "ஒரு கை நீளத் தூரத்தில்",
+  "kept": false
+ }
+]

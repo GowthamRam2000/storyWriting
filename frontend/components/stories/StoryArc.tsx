@@ -10,6 +10,7 @@ import { StoryCover } from "@/components/stories/StoryCover";
 import { storyCover, type StoryStatus } from "@/lib/stories";
 import type { Story } from "@/types";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 const DRAG_STEP = 90;
 /** A quick swipe this long moves one story even if it never reached a full step. */
@@ -46,6 +47,7 @@ export function StoryArc({
   /** The story now in front, to warm its pages. */
   onNear?: (story: Story) => void;
 }) {
+  const say = useSay();
   const stageRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; from: number } | null>(null);
@@ -185,7 +187,7 @@ export function StoryArc({
           </p>
         </div>
         <div className="mt-4 flex items-center justify-center gap-3">
-          <ArcButton label="Previous story" disabled={!ring && index === 0} onClick={() => go(index - 1)}>
+          <ArcButton label={say("Previous story")} disabled={!ring && index === 0} onClick={() => go(index - 1)}>
             <ChevronLeft className="size-6" aria-hidden />
           </ArcButton>
           <Link
@@ -196,13 +198,13 @@ export function StoryArc({
             <BookGlyph className="size-6" />
             {action.label}
           </Link>
-          <ArcButton label="Next story" disabled={!ring && index === stories.length - 1} onClick={() => go(index + 1)}>
+          <ArcButton label={say("Next story")} disabled={!ring && index === stories.length - 1} onClick={() => go(index + 1)}>
             <ChevronRight className="size-6" aria-hidden />
           </ArcButton>
         </div>
       </div>
 
-      <ol className="mx-auto mt-4 flex max-w-full flex-wrap justify-center" aria-label="All stories">
+      <ol className="mx-auto mt-4 flex max-w-full flex-wrap justify-center" aria-label={say("All stories")}>
         {stories.map((s, i) => {
           const st = statusOf(s);
           return (
@@ -211,7 +213,7 @@ export function StoryArc({
                 type="button"
                 onClick={() => go(i)}
                 aria-current={i === index ? "true" : undefined}
-                aria-label={`${s.title}, ${st === "finished" ? "finished" : st === "reading" ? "started" : "not read yet"}`}
+                aria-label={`${s.title}, ${say(st === "finished" ? "finished" : st === "reading" ? "started" : "not read yet")}`}
                 title={s.title}
                 className={cn(
                   "grid h-11 w-9 place-items-center rounded-lg transition-[color,translate,scale] duration-200 ease-page sm:w-11",

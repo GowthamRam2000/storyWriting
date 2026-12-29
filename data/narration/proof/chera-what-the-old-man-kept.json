@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong pronoun: 'he' (Grandfather) turned into 'him' (Mazhai)",
+  "find": "மழை மட்டும் அவனுக்குத் தெரியாது",
+  "replace": "மழை மட்டும் அவருக்குத் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'chin' mistranslated as 'beard'",
+  "find": "பாட்டன் தாடையால் எண்ணி",
+  "replace": "பாட்டன் தாடையால் காட்டி எண்ணி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'கூட' means 'also/with', should be 'கூடவே' or 'ஒரு கழுதையோடு'",
+  "find": "அழுக்கான, ஒல்லியான ஒரு மனிதர், கூட ஒரு கழுதை.",
+  "replace": "அழுக்கான, ஒல்லியான ஒரு மனிதர், கூடவே ஒரு கழுதை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "English 'this gentleman' turned into 'இந்த ஆள்' (this fellow), which is disrespectful; the point is Grandfather's courtesy",
+  "find": "இந்த ஆளுக்குக் கொஞ்சம் தண்ணி கொண்டு வா",
+  "replace": "இந்த ஐயாவுக்குக் கொஞ்சம் தண்ணி கொண்டு வா",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "added 'குடிச்சிட்டு' (after drinking) which is not in the English",
+  "find": "குடிச்சிட்டு அப்புறம் அதை அதே இடத்துல வைக்கணும், சரியா.",
+  "replace": "அப்புறம் அதை அதே இடத்துல வைக்கணும், சரியா.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'ரொம்ப நல்லதா இருக்கு' means 'it is very good'; the English is 'That's very good of you' — a word of thanks",
+  "find": "ரொம்ப நல்லதா இருக்கு",
+  "replace": "ரொம்ப நல்ல மனசு உங்களுக்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "who does what mixed up: Mazhai is the one telling, not Grandfather",
+  "find": "சொன்னார். பிறகு அத்தி வேர்களுக்குக் கீழே இருப்பதைப் பற்றிச் சொன்னார்",
+  "replace": "சொன்னான். பிறகு அத்தி வேர்களுக்குக் கீழே இருப்பதைப் பற்றிச் சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "who does what mixed up: Mazhai held up his hand",
+  "find": "என்று காட்ட கையை உயர்த்தினார்",
+  "replace": "என்று காட்டக் கையை உயர்த்தினான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "grammar: இடங்களைக் கிடைத்தன is wrong; and 'got three' means three places found",
+  "find": "அன்று மூன்று இடங்களைக் கிடைத்தன",
+  "replace": "அன்று மூன்று இடங்கள் கிடைத்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: a bit of rope is a short piece, not a coil",
+  "find": "கயிற்றுச் சுருளை மழையின் மணிக்கட்டில்",
+  "replace": "கயிற்றுத் துண்டை மழையின் மணிக்கட்டில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'a brother' is a brother of the grandfather, not a younger brother; and 'Mazhai hadn't ever heard of him' means Mazhai never heard about him",
+  "find": "ஒரு தம்பி இருந்தான், ஒருமுறை, மழை அவனைப் பற்றிக் கேட்டதே இல்லை",
+  "replace": "ஒரு சகோதரன் இருந்தான், ஒருமுறை, அவனைப் பற்றி மழை கேட்டதே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'camp in a dry stream' is the stream bed, not the bank",
+  "find": "வறண்ட ஆற்றங்கரையில் ஒருபோதும் முகாமிடக் கூடாது",
+  "replace": "வறண்ட ஆற்றுப் படுகையில் ஒருபோதும் முகாமிடக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: she was filling a pot, not filling a pot with water",
+  "find": "ஒரு பெண் குடத்தில் தண்ணீர் நிரப்புவதைத் தான் பார்த்ததாகவும்",
+  "replace": "ஒரு பெண் குடம் நிரப்புவதைத் தான் பார்த்ததாகவும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'when he'd still known them all' means when he still knew everyone, not when he recognised them",
+  "find": "எல்லாரையும் அவர் அடையாளம் கண்டிருந்த காலத்தில்",
+  "replace": "எல்லாரையும் அவருக்கு இன்னும் தெரிந்திருந்த காலத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'he'd think, he likes me' is Mazhai thinking the grandfather likes him",
+  "find": "அவருக்கு என்னைப் பிடிக்கும் என்று நினைப்பான்",
+  "replace": "என்னை அவருக்குப் பிடிக்கும் என்று நினைப்பான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'The hands had begun' means the shaking hands had started, not that the hands began to move",
+  "find": "கைகள் ஆடத் தொடங்கியிருந்தன",
+  "replace": "கைகள் நடுங்கத் தொடங்கியிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'pushed each other to get at it' is not 'rushed towards it'",
+  "find": "மாடுகள் ஒன்றையொன்று தள்ளிக்கொண்டு அதை நோக்கிப் பாய்ந்தன",
+  "replace": "மாடுகள் ஒன்றையொன்று தள்ளிக்கொண்டு அதை நோக்கி விரைந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "missing 'cows' in the second clause",
+  "find": "மற்றவர்களுடைய மாடுகளும் நிறைய திரும்பின",
+  "replace": "மற்றவர்களுடைய மாடுகளும் நிறைய வீடு திரும்பின",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "unnatural word order; 'எங்கும் நின்றன இல்லை' is not Tamil",
+  "find": "எங்கும் நின்றன இல்லை",
+  "replace": "எங்கும் நிற்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "fix already made on earlier pages: 'That's very good of you'",
+  "find": "ரொம்ப நல்லதா இருக்கு",
+  "replace": "ரொம்ப நல்ல மனசு உங்களுக்கு",
+  "kept": true
+ }
+]

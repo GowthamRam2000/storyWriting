@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong verb for inanimate things; 'இருந்தார்கள்' is for people",
+  "find": "ஹொன்னாலேவிடம் இரண்டு தறிகள், நான்கு தொட்டிகள், ஒரு பயிற்சிக்காரி இருந்தார்கள்.",
+  "replace": "ஹொன்னாலேவிடம் இரண்டு தறிகள், நான்கு தொட்டிகள், ஒரு பயிற்சிக்காரி இருந்தனர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'a chip in its edge' is a small notch, not a 'சிப்பு' (shell); and 'the eye passed over it' means it was too small to notice, not 'கண்ணுக்கே தெரியாத அளவு' which says invisible",
+  "find": "அளவுகோலின் விளிம்பில் ஒரு சிறு சிப்பு இருந்தது தெரிந்தது. கண்ணுக்கே தெரியாத அளவு சிறியது.",
+  "replace": "அளவுகோலின் விளிம்பில் ஒரு சிறு சேதம் இருந்தது தெரிந்தது. கண்ணுக்குத் தெரியாத அளவு சிறியது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'ran her thumb along the fault' means along the flawed line, not 'குறையின் வழியாக' (through the fault)",
+  "find": "குறையின் வழியாகக் கட்டைவிரலை ஓட்டிப் பார்த்து",
+  "replace": "குறை உள்ள கோட்டின் வழியாகக் கட்டைவிரலை ஓட்டிப் பார்த்து",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'all wrists and ankles' describes a lanky, gangly boy, not a body made only of elbows and ankles",
+  "find": "முழங்கையும் கணுக்காலும் மட்டுமே கொண்ட உடம்பு அவனுடையது.",
+  "replace": "மெலிந்து நீண்ட கைகளும் கால்களும் கொண்டவன் அவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'the foot of it' is the foot of the pole, not 'கம்பின் அடிப்பகுதி' (bottom end of the pole) — the pole is braced against the hip",
+  "find": "கம்பின் அடிப்பகுதியை இடுப்பில் எப்படி உறுதியாக வைக்க வேண்டும்",
+  "replace": "கம்பின் அடிப்பாகத்தை இடுப்பில் எப்படி உறுதியாக வைக்க வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'அப்படி அவள் செய்ததே இல்லை' says she never did it, but the English says Honnale had never done it before",
+  "find": "அப்படி அவள் செய்ததே இல்லை.",
+  "replace": "அப்படி அவள் அதுவரை செய்ததே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'half' means half rations, not half wages",
+  "find": "அவங்களுக்குப் பாதிக் கூலியிலேயே வைத்திருக்காங்க.",
+  "replace": "அவங்களுக்கு ஏற்கனவே பாதி உணவுதான் போட்டிருக்காங்க.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'drop' is கீழே போடுவது, not விடுவது; 'down the hill' is மலையிலிருந்து கீழே, not 'by way of the hill'",
+  "find": "மூட்டையை அவள் கீழே போடவில்லை. படியில் மிகவும் ஒழுங்காக வைத்தாள். பிறகு மலை வழியே திரும்பக் கீழே இறங்கிப் போனாள்.",
+  "replace": "மூட்டையை அவள் கையிலிருந்து கீழே போடவில்லை. படியில் மிகவும் ஒழுங்காக வைத்தாள். பிறகு மலையிலிருந்து திரும்பக் கீழே இறங்கிப் போனாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'bad foot' is a bad leg/foot, not a wound; 'காலில் காயம்' adds an injury",
+  "find": "அந்த வருடம் அவளுக்குக் காலில் காயம் இருந்தது.",
+  "replace": "அந்த வருடம் அவளுக்குக் காலில் ஏதோ கோளாறு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: 'ruled' (drew lines) is not 'கிழித்த' (tore)",
+  "find": "அவர்கள் கிழித்த கோடுகளுக்குக் கீழே",
+  "replace": "அவர்கள் கோட்டிய கோடுகளுக்குக் கீழே",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'rolled her sleeves up' mistranslated as taking off gloves; 'blue to the wrist' and 'no longer saw it' garbled",
+  "find": "கையுறையை மேலே தள்ளிவிட்டாள். அவளுடைய கைகள் மணிக்கட்டு வரை நீலமாகி எவ்வளவு நாளாகிவிட்டது என்றே அவளுக்குத் தெரியாது. அதை அவள் இப்போது பார்ப்பதே இல்லை.",
+  "replace": "கையுறைகளை மேலே தள்ளிவிட்டாள். அவளுடைய கைகள் மணிக்கட்டு வரை நீலமாகி எவ்வளவு நாளாகிவிட்டது என்றே அவளுக்குத் தெரியாது. அதை அவள் இப்போது கவனிப்பதே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'bullocks' is 'காளைகள்', not 'கால்நடைகள்' (cattle)",
+  "find": "எண்ணெய் வியாபாரியின் கால்நடைகளின் ஓசையும்",
+  "replace": "எண்ணெய் வியாபாரியின் காளைகளின் ஓசையும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'send them' (the companies) turned into sending people; 'I sent the king' should be 'I sent for the king'",
+  "find": "எனக்குத் தோணுறவங்க எல்லாரையும் ஒவ்வொருத்தரா அனுப்பிக்கிட்டே இருப்பேன். ராஜாவையே அனுப்பினேன்.",
+  "replace": "எனக்குத் தோணுற படைகளை எல்லாம் ஒவ்வொன்றா அனுப்பிக்கிட்டே இருப்பேன். ராஜாவையே வரவழைத்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'hardly see' turned into 'cannot see at all'",
+  "find": "கண்ணுக்குக் காணாத ஒரு ஓட்டை விழுந்திருந்தது.",
+  "replace": "கண்ணுக்குக் கஷ்டமாகத் தெரியும் ஒரு ஓட்டை விழுந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "missing subject: 'She did not let Sankave help' has no 'she'",
+  "find": "அதில் சங்கவ்வேவை உதவ விடவில்லை.",
+  "replace": "அதில் சங்கவ்வேவை உதவ அவள் விடவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "the English says the white border ran beside the cord with no gap where a hair could be put between them; the Tamil says there was no place where a hair could not be put, the opposite",
+  "find": "இரண்டுக்கும் நடுவே ஒரு முடி கூட நுழைக்க முடியாத இடமில்லை.",
+  "replace": "இரண்டுக்கும் நடுவே ஒரு முடி கூட நுழைக்க முடியாத அளவுக்கு நெருக்கமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "the English says he gathered the flag against his chest; the Tamil says he took it embracing it, and 'கொடி' is not the word used for the cloth elsewhere",
+  "find": "கொடியை மார்போடு அணைத்து எடுத்தான்.",
+  "replace": "அதை மார்போடு அணைத்துக் கொண்டான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "the English says he will be the easiest one there to find; the Tamil says you can find him easily, losing the comparison",
+  "find": "அங்கே எல்லாரையும் விட என்னை எளிதாகக் கண்டுபிடித்துவிடலாம்.",
+  "replace": "அங்கே எல்லாரையும் விட என்னைத்தான் எளிதாகக் கண்டுபிடிக்க முடியும்.",
+  "kept": true
+ }
+]

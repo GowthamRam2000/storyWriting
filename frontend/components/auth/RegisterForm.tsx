@@ -29,6 +29,7 @@ import {
   TextField,
   authErrorMessage,
 } from "@/components/auth/fields";
+import { useSay } from "@/stores/languageStore";
 
 /** Field ids double as the key that places a validation message under its field. */
 type FieldId = "terms" | "password";
@@ -39,6 +40,7 @@ const ALERT_ID = "register-error";
 const linkClass = "font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink";
 
 export default function RegisterForm() {
+  const say = useSay();
   const [step, setStep] = useState<"age" | "details" | "confirm">("age");
   // Each step is shorter or longer than the last, so it starts from its own top.
   useEffect(() => window.scrollTo({ top: 0, behavior: "instant" }), [step]);
@@ -67,13 +69,13 @@ export default function RegisterForm() {
     } catch (err) {
       console.error("Failed to save consent record:", err);
       if (isNew) await deleteUser(user);
-      throw new Error("We couldn't finish setting up your account. Check your connection and try again.");
+      throw new Error(say("We couldn't finish setting up your account. Check your connection and try again."));
     }
   };
 
   const agreedToTerms = () => {
     if (agreed) return true;
-    setError("Read and agree to the Terms and Privacy Policy to continue.", "terms");
+    setError(say("Read and agree to the Terms and Privacy Policy to continue."), "terms");
     return false;
   };
 
@@ -81,7 +83,7 @@ export default function RegisterForm() {
     e.preventDefault();
     setError("");
     if (password.length < 8) {
-      setError("Password must be at least 8 characters.", "password");
+      setError(say("Password must be at least 8 characters."), "password");
       return;
     }
     if (!agreedToTerms()) return;
@@ -89,14 +91,14 @@ export default function RegisterForm() {
     setLoading(true);
     try {
       const { user } = await createUserWithEmailAndPassword(getFirebaseAuth(), email, password);
-      await recordConsent(user, name.trim() || "Reader", true);
+      await recordConsent(user, name.trim() || say("Reader"), true);
       if (name.trim()) await updateProfile(user, { displayName: name.trim() });
       localStorage.setItem("id_token", await user.getIdToken());
       // The next step can send it again, so a failure here isn't the end.
       await sendEmailVerification(user).catch((err) => console.error("Failed to send confirmation email:", err));
       setStep("confirm");
     } catch (err: unknown) {
-      setError(authErrorMessage(err, "We couldn't create your account."));
+      setError(authErrorMessage(err, say("We couldn't create your account.")));
     } finally {
       setLoading(false);
     }
@@ -110,11 +112,11 @@ export default function RegisterForm() {
     try {
       const cred = await signInWithPopup(getFirebaseAuth(), new GoogleAuthProvider());
       const isNew = getAdditionalUserInfo(cred)?.isNewUser ?? false;
-      await recordConsent(cred.user, cred.user.displayName || "Reader", isNew);
+      await recordConsent(cred.user, cred.user.displayName || say("Reader"), isNew);
       localStorage.setItem("id_token", await cred.user.getIdToken());
       finish();
     } catch (err: unknown) {
-      setError(authErrorMessage(err, "Google sign-up failed."));
+      setError(authErrorMessage(err, say("Google sign-up failed.")));
     } finally {
       setLoading(false);
     }
@@ -132,10 +134,10 @@ export default function RegisterForm() {
   if (step === "confirm") {
     return (
       <div className="space-y-4">
-        <h2 className="font-display text-[1.5rem] font-semibold leading-tight text-ink">Confirm your email</h2>
+        <h2 className="font-display text-[1.5rem] font-semibold leading-tight text-ink">{say("Confirm your email")}</h2>
         <ConfirmEmail email={email} onConfirmed={finish} />
         <Link href={redirect} className={`inline-flex min-h-11 items-center ${linkClass}`}>
-          Do this later and read
+          {say("Do this later and read")}
         </Link>
       </div>
     );
@@ -149,8 +151,8 @@ export default function RegisterForm() {
       <form onSubmit={handleRegister} className="space-y-5">
         <TextField
           id="name"
-          label="Name (optional)"
-          hint="Shown only to you."
+          label={say("Name (optional)")}
+          hint={say("Shown only to you.")}
           value={name}
           onChange={(e) => setName(e.target.value)}
           maxLength={80}
@@ -159,7 +161,7 @@ export default function RegisterForm() {
 
         <TextField
           id="register-email"
-          label="Email address"
+          label={say("Email address")}
           type="email"
           inputMode="email"
           value={email}
@@ -170,8 +172,8 @@ export default function RegisterForm() {
 
         <PasswordField
           id="password"
-          label="Password"
-          hint="At least 8 characters."
+          label={say("Password")}
+          hint={say("At least 8 characters.")}
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           required
@@ -180,25 +182,23 @@ export default function RegisterForm() {
         />
 
         <CheckboxField id="terms" checked={agreed} onChange={setAgreed} error={fieldError("terms")}>
-          I am 18 or older, I agree to the{" "}
+          {say("I am 18 or older, I agree to the")}{" "}
           <Link href="/terms/" target="_blank" className={linkClass}>
-            Terms
+            {say("Terms")}
           </Link>
-          , and I consent to my data being used as the{" "}
+          {say(", and I consent to my data being used as the")}{" "}
           <Link href="/privacy/" target="_blank" className={linkClass}>
-            Privacy Policy
-          </Link>{" "}
-          describes, including storage in the United States.
+            {say("Privacy Policy")}
+          </Link>{" "}{say("describes, including storage in the United States.")}
         </CheckboxField>
 
         <p className="text-[0.95rem] leading-relaxed text-ink-soft">
-          We keep your name, email, this agreement and your questions to the owl. Questions are answered by Sarvam AI. You
-          can delete all of it from your profile at any time.
+          {say("We keep your name, email, this agreement and your questions to the owl. Questions are answered by Sarvam AI. You can delete all of it from your profile at any time.")}
         </p>
 
         <Button type="submit" size="lg" disabled={loading} className="w-full text-[1.0625rem]">
           {loading ? <Loader2 className="size-5 animate-spin" aria-hidden /> : null}
-          {loading ? "Creating your account…" : "Create account"}
+          {loading ? say("Creating your account…") : say("Create account")}
         </Button>
       </form>
 
@@ -206,9 +206,9 @@ export default function RegisterForm() {
 
       <div>
         <GoogleButton onClick={handleGoogleSignIn} disabled={loading}>
-          Sign up with Google
+          {say("Sign up with Google")}
         </GoogleButton>
-        <p className="mt-2.5 text-[0.95rem] text-ink-soft">Tick the agreement above first.</p>
+        <p className="mt-2.5 text-[0.95rem] text-ink-soft">{say("Tick the agreement above first.")}</p>
       </div>
     </div>
   );

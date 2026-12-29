@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "English 'halfway down the cliff' means the middle of the cliff face, not 'நடுப்பகுதி' of the rock; also the water comes out, not 'வந்தது' in past tense alone — keep natural",
+  "find": "பாறையின் நடுப்பகுதியில் ஒரு கல் பசுவின் வாயிலிருந்து அது வந்தது",
+  "replace": "பாறையின் நடுவில் ஒரு கல் பசுவின் வாயிலிருந்து அது வருகிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'dropped' is தவறவிட்டார் / கீழே போட்டார், not 'வீசினார்' (threw)",
+  "find": "நேற்று அவர் சாவிகளைக் கீழே வீசினார்",
+  "replace": "நேற்று அவர் சாவிகளைக் கீழே போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'rows of ten' means ten sacks in each row, not ten rows",
+  "find": "பத்து வரிசைகளாக அடுக்கியிருந்தார்கள்",
+  "replace": "பத்து பத்தாக வரிசையாக அடுக்கியிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'dark patch' is a damp stain, not a black dot",
+  "find": "ஒரு கதவின் அளவுக்கு ஒரு கரும்புள்ளி இருந்தது",
+  "replace": "கதவின் அளவுக்கு ஒரு கரும்புள்ளி போல இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'நல்ல நேரம் பார்த்துக்கொண்டிருந்தான்' means he waited for an auspicious time; the English is that he looked for a good while",
+  "find": "ஆனால் அவன் நல்ல நேரம் பார்த்துக்கொண்டிருந்தான்",
+  "replace": "ஆனால் அவன் சிறிது நேரம் பார்த்துக்கொண்டே இருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'all the hair is standing up along his arms' — 'கைகளில்' means hands; should be arms (கைகளில் is acceptable for arms in Tamil, but 'எல்லா முடியும்' is odd; 'கைகளில் உள்ள முடி எல்லாம்' is natural)",
+  "find": "அவனுடைய கைகளில் எல்லா முடியும் நின்றுவிட்டது",
+  "replace": "அவனுடைய கைகளில் உள்ள முடி எல்லாம் குத்திட்டு நின்றது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'not taking the steps one foot at a time' means he is leaping up several steps at once; the Tamil says he is not placing one foot beside the other, which is a literal and unclear rendering",
+  "find": "ஒரு காலை வைத்து மற்றொரு காலை பக்கத்தில் வைத்து அவன் படிகளில் ஏறவில்லை",
+  "replace": "ஒவ்வொரு அடியாக அல்ல, படிகளில் பாய்ந்து பாய்ந்து ஏறிக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'steward' is the officer in charge of the stores, not an accountant; 'கணக்கர்' means bookkeeper",
+  "find": "ஜைதா முழுக் கோட்டையின் கணக்கர்",
+  "replace": "ஜைதா முழுக் கோட்டையின் பொறுப்பாளர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'guard' is singular, one man, not a plural",
+  "find": "இரண்டு எழுத்தர்களையும் காவலனையும் அழைத்து வந்திருந்தார்",
+  "replace": "இரண்டு எழுத்தர்களையும் ஒரு காவலனையும் அழைத்து வந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'stream' is a flow of grain, not water; 'நீரோடை' means a water stream",
+  "find": "கம்பியின் பக்கத்தில் ஒரு மெல்லிய நீரோடை வந்தது",
+  "replace": "கம்பியின் பக்கத்தில் ஒரு மெல்லிய ஓட்டம் வந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'thickens' means the flow grows fuller, not that it becomes heavy",
+  "find": "அது கனமாகியது",
+  "replace": "அந்த ஓட்டம் பெருகியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'nobody will believe that it is more' means nobody should think there is more than this count; the Tamil says 'nobody should think it is more than that', which is close but 'நினைக்கக்கூடாது' should be 'நம்பக்கூடாது'",
+  "find": "அது அதைவிட அதிகம் என்று யாரும் நினைக்கக்கூடாது என்பதற்காக",
+  "replace": "அதைவிட அதிகம் இல்லை என்று யாரும் நம்பக்கூடாது என்பதற்காக",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "plural verb for 'somebody' (யாரோ) should be singular",
+  "find": "தெருக்களில் யாரோ பாடத் தொடங்கினார்கள். பிறகு நிறுத்திவிட்டார்கள்.",
+  "replace": "தெருக்களில் யாரோ பாடத் தொடங்கினார். பிறகு நிறுத்திவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'how much it would have taken' asks how much food would have been enough to save her boy; the Tamil is vague and ungrammatical",
+  "find": "எவ்வளவு இருந்திருந்தால் போதுமானதாக இருந்திருக்கும் என்று கேட்டாள்.",
+  "replace": "எவ்வளவு இருந்திருந்தால் அவன் பிழைத்திருப்பான் என்று கேட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'he made you swear' is 'he made you take an oath', not 'he made you swear (something)' — the Tamil reads as if the uncle made him swear an oath, which is right, but 'சத்தியம் செய்ய வைத்தார்' is fine; however 'உயிரோடு இருக்கிற எவரிடமும்' should be 'உயிரோடு இருக்கும் எவரிடமும்'",
+  "find": "உயிரோடு இருக்கிற எவரிடமும் சொல்லக்கூடாது என்று.",
+  "replace": "உயிரோடு இருக்கும் எவரிடமும் சொல்லக்கூடாது என்று.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'he'll see it tomorrow' refers to Vira seeing the wall/secret, not 'this fellow will see it' — but 'இவன்' is acceptable; 'உனக்கு இவ்வளவு நாள் ஆச்சு' is a mistranslation of 'You took such a time' (you took so long to find out)",
+  "find": "\"உனக்கு இவ்வளவு நாள் ஆச்சு,\" என்றார்.",
+  "replace": "\"நீ இவ்வளவு நாள் எடுத்துக்கிட்டே,\" என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'I had my mouth open' means he was about to speak; 'என் வாய் திறந்திருந்தது' is literal and odd, and 'அதை நீ தெரிஞ்சுக்கணும்' should be 'அதை நீ தெரிஞ்சுக்க வேணும்'",
+  "find": "என் வாய் திறந்திருந்தது. அதை நீ தெரிஞ்சுக்கணும்.",
+  "replace": "என் வாய் திறந்தே இருந்தது. அதை நீ தெரிஞ்சுக்க வேணும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'I'll make them give you back the—' refers to the keys, which the Tamil adds correctly; but 'உங்க சாவிகளைத் திரும்பக் கொடுக்க வைக்கிறேன்' is awkward — should be 'உங்க சாவிகளைத் திரும்பக் கொடுக்கச் சொல்றேன்'",
+  "find": "உங்க சாவிகளைத் திரும்பக் கொடுக்க வைக்கிறேன்—",
+  "replace": "உங்க சாவிகளைத் திரும்பக் கொடுக்கச் சொல்றேன்—",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "English present tense turned into past; the people sit at this hour",
+  "find": "இந்த நேரத்தில் மக்கள் மேற்குப் பக்க மேடையில் உட்கார்ந்தார்கள்.",
+  "replace": "இந்த நேரத்தில் மக்கள் மேற்குப் பக்க மேடையில் உட்கார்ந்திருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'She has her bowl in her lap' — the bowl is in her lap now, not merely was",
+  "find": "அவளுடைய கிண்ணம் மடியில் இருந்தது.",
+  "replace": "அவளுடைய கிண்ணம் மடியில் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'what is in it is thicker than it was, and has wheat in it' — present state",
+  "find": "அதில் இருந்தது முன்பை விடக் கெட்டியாக இருந்தது. அதில் கோதுமை இருந்தது.",
+  "replace": "அதில் இருப்பது முன்பை விடக் கெட்டியாக இருக்கிறது. அதில் கோதுமை இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'the two empty rings on his belt have caught the last of the light' — present perfect",
+  "find": "இடுப்புப் பட்டையில் இருந்த இரண்டு காலி வளையங்களில் கடைசி வெளிச்சம் பட்டது.",
+  "replace": "இடுப்புப் பட்டையில் இருக்கும் இரண்டு காலி வளையங்களில் கடைசி வெளிச்சம் பட்டிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'he can't' means he is unable to lie, not unable to speak",
+  "find": "அவரால் சொல்ல முடியாது.",
+  "replace": "அவரால் பொய் சொல்ல முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'the talk stops as he comes to it' — present tense",
+  "find": "அவன் அங்கே வந்தபோது பேச்சு நின்றது. அவன் பின்னால் மீண்டும் தொடங்கவில்லை.",
+  "replace": "அவன் அங்கே வந்தபோது பேச்சு நின்றது. அவன் பின்னால் மீண்டும் தொடங்குவதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'somebody says' — singular, present",
+  "find": "கண்டுபிடித்த பையன் அவன்தான் என்று யாரோ சொன்னார்கள்.",
+  "replace": "கண்டுபிடித்த பையன் அவன்தான் என்று யாரோ சொல்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'hardly moving his lips' — the Tamil word order makes it mean he did not move his lips",
+  "find": "உதட்டை அசைக்காமல் கிட்டத்தட்ட.",
+  "replace": "உதட்டைக் கிட்டத்தட்ட அசைக்காமல்.",
+  "kept": true
+ }
+]

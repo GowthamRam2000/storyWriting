@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'hot' is heat, not burning; 'சுட்டது' means it burned",
+  "find": "அந்தக் கொட்டகையின் கீழே எவ்வளவு சுட்டது என்று நினைவிருக்கிறதா?",
+  "replace": "அந்தக் கொட்டகையின் கீழே எவ்வளவு வெப்பமாக இருந்தது என்று நினைவிருக்கிறதா?",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'bread' (work/employment) turned into 'வேலை' — the English says bread, i.e. a living",
+  "find": "பருவம் முடிந்ததும் ஒரு பெண்ணுக்கு மட்டும்தான் வேலை இருக்கும் என்று",
+  "replace": "பருவம் முடிந்ததும் ஒரு பெண்ணுக்கு மட்டும்தான் சம்பளம் இருக்கும் என்று",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'அரிப்பாய்' means scratch; the English is sieve, and the second one is 'stamp' again — the sentence order is also jumbled",
+  "find": "காலால் மிதிப்பாய், துணியில் அரிப்பாய். பிறகு அது பாளத்தின் மேல் நின்று, வைத்த இடத்தில் அப்படியே இருக்கும் வரை அரிப்பாய்.",
+  "replace": "காலால் மிதிப்பாய், துணியில் அரித்து வடிப்பாய். பாளத்தின் மேல் வைத்த இடத்தில் அப்படியே நின்று கொள்ளும் வரை அதை மிதித்து அழுத்துவாய்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'அதற்கு முன்னால்' means 'before that'; English is 'in front of it' (the paste)",
+  "find": "நாம் கோலம் போடுவதில்லை, அதற்கு முன்னால் நின்று கொள்கிறோம்.",
+  "replace": "நாம் கோலம் போடுவதில்லை, அதன் முன்னால் நின்று கொள்கிறோம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "awning is a tarpaulin/roof, not a shed (கொட்டகை)",
+  "find": "நீ கொட்டகையின் மறுபக்கம் இருந்தாய்",
+  "replace": "நீ பந்தலின் மறுபக்கம் இருந்தாய்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'a bride's' means the cloth belongs to a bride, not that it is a bride's cloth in the sense of a garment; also 'shook it' is fine, but 'கரைந்து போனது' (dissolved) is wrong for mud coming away in a cloud",
+  "find": "ஏனென்றால் அது மணப்பெண்ணின் துணி. தண்ணீரில் விட்டு, குலுக்கினார். சேறு எல்லாம் ஒரு மேகம் போல நீரோட்டத்தில் கரைந்து போனது.",
+  "replace": "ஏனென்றால் அது மணப்பெண்ணுக்கான துணி. தண்ணீரில் விட்டு, குலுக்கினார். சேறு எல்லாம் ஒரு மேகம் போல நீரோட்டத்தில் கழுவிச் சென்றது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'bled' is the lotuses bleeding (the dye ran), not 'looked like they bled'; and 'smears' is not 'தழும்புகள்' (scars)",
+  "find": "அவை இரத்தம் கசிந்தது போல இருந்தன. அழுத பிறகு கண்ணில் தெரியும் காட்சி போல. வெறும் வெளிரிய தழும்புகள், ஒன்றன் பின் ஒன்றாக, எல்லாம் சரியாக ஒரே இடைவெளியில்.",
+  "replace": "அவை இரத்தம் கசிந்திருந்தன. அழுத பிறகு கண்ணில் தெரியும் காட்சி போல இருந்தன. வெறும் வெளிரிய கறைகள், ஒன்றன் பின் ஒன்றாக, எல்லாம் சரியாக ஒரே இடைவெளியில்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'ஏழு நாள் அவுரி நீரில் போட்டதை' adds 'in indigo water' which is not in the English; the English is just 'the seven days of dipping'",
+  "find": "துணியைப் பற்றியும், ஏழு நாள் அவுரி நீரில் போட்டதைப் பற்றியும் நினைத்துக்கொண்டிருந்தார்.",
+  "replace": "துணியைப் பற்றியும், ஏழு நாள் அதைத் தண்ணீரில் முக்கியதைப் பற்றியும் நினைத்துக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'உனக்கு முன்னால்' means 'in front of you' but reads as 'before you'; 'உன் முன்னால்' is the natural form for holding it out in front of oneself",
+  "find": "இரண்டு கைகளாலும் அதை உனக்கு முன்னால் நீட்டிப் பிடித்து",
+  "replace": "இரண்டு கைகளாலும் அதை உன் முன்னால் நீட்டிப் பிடித்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'spring' here is the water source, not the season",
+  "find": "அந்த வசந்த காலத்தில் எலும்பு போல வறண்டு போயிருந்தது",
+  "replace": "அந்த ஊற்று எலும்பு போல வறண்டு போயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'ten steps' is distance, not feet",
+  "find": "வாசலின் மறுபக்கம் பத்து அடி தூரத்தில்",
+  "replace": "வாசலின் மறுபக்கம் பத்து அடி எடுத்து வைக்கும் தூரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'worth two of mine' means twice as good, not double",
+  "find": "அவன் என் கணவனை விட இரண்டு மடங்கு சிறந்தவன் என்று சொல்ல வேண்டும்",
+  "replace": "அவன் என் கணவனை விட இரண்டு பங்கு சிறந்தவன் என்று சொல்ல வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "English idiom 'got soup' (the dye paste turned to liquid) rendered as 'பசை நீல நீராகக் கரைந்துவிட்டது' — the paste is not blue; the English says only that it became soup/liquid",
+  "find": "தன் பசை நீல நீராகக் கரைந்துவிட்டது தெரியாத",
+  "replace": "தன் பசை கரைந்து நீராகிவிட்டது தெரியாத",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'noble' is said of the man (you), not the woman; Tamil has feminine உயர்ந்தவள்",
+  "find": "நீ எவ்வளவு உயர்ந்தவள் என்று சொல்லியிருக்கிறேன். ஆனால் நீ உயர்ந்தவளாக நடந்துகொள்ளவே இல்லை",
+  "replace": "நீ எவ்வளவு உயர்ந்தவன் என்று சொல்லியிருக்கிறேன். ஆனால் நீ உயர்ந்தவனாக நடந்துகொள்ளவே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'never so much as looked round' — ஒரு முறைகூட is ungrammatical; needs ஒரு முறை கூட",
+  "find": "ஒரு முறைகூடத் திரும்பிப் பார்க்கவில்லை",
+  "replace": "ஒரு முறை கூடத் திரும்பிப் பார்க்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'I don't mean the once' means 'not just that one time'; current Tamil says 'I am not saying that one time'",
+  "find": "அந்த ஒரு முறையைச் சொல்லவில்லை.",
+  "replace": "அந்த ஒரு முறையை மட்டும் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'she wouldn't have had to look' — the line would have come straight without her having to check",
+  "find": "இவள் பார்க்க வேண்டியிருக்காதே என்று நினைப்பேன்",
+  "replace": "இவள் பார்த்துச் சரி பார்க்க வேண்டியிருக்காதே என்று நினைப்பேன்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'in front' and 'your two' — the two are behind Kisni, not 'பின்னால்' as a separate group; keep 'அவர்களுக்குப் பின்னால்'",
+  "find": "முன்னால் பெரிய கூடையுடன் என் கிஸ்னி, பின்னால் உன் இரண்டு பேரும்",
+  "replace": "முன்னால் பெரிய கூடையுடன் என் கிஸ்னி, அவளுக்குப் பின்னால் உன் இரண்டு பேரும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'they weren't born' — 'அவர்கள் பிறக்கவே இல்லை' reads as they were never born; means they were not yet born then",
+  "find": "அவர்கள் *குழந்தைகள்*, அவர்கள் பிறக்கவே இல்லை.",
+  "replace": "அவர்கள் *குழந்தைகள்*, அப்போது அவர்கள் பிறந்திருக்கவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'Let me get my feet under me' — idiom; current Tamil is not natural",
+  "find": "என் கால்களை நன்றாக ஊன்றிக்கொள்ளட்டும்.",
+  "replace": "நான் என் கால்களை நன்றாக ஊன்றிக்கொள்ளட்டும்.",
+  "kept": false
+ }
+]

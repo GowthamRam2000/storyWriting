@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'pull with your legs' means use your legs to pull, not 'put your leg'",
+  "find": "காலை வைத்து இழு",
+  "replace": "கால்களை வைத்து இழு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'pulled with his legs' means he used his legs to pull, not 'put his legs'",
+  "find": "கால்களை வைத்து இழுத்தான்",
+  "replace": "கால்களால் இழுத்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong word: 'மருமகன்' means son-in-law; nephew is 'மருமகப் பிள்ளை'",
+  "find": "அவளுடைய மருமகன் அதைக் கொண்டு வந்திருந்தான்",
+  "replace": "அவளுடைய மருமகப் பிள்ளை அதைக் கொண்டு வந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'தன்னை ... அளக்க' says she herself would be measured; the English is about measuring the field with another's rod",
+  "find": "தன்னை வேறு யாரோட கம்பை வைத்து அளக்க முடியாது என்றாள்",
+  "replace": "வேறு யாருடைய கம்பை வைத்தும் தங்கள் வயலை அளக்க முடியாது என்றாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'அவர்களை அப்படியே அளக்க விட்டார்' says he let them be measured; he let them have their way",
+  "find": "அவர்களை அப்படியே அளக்க விட்டார்",
+  "replace": "அவர்கள் சொன்னபடியே செய்ய விட்டார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'அவர்களுக்குப் பாதியிலேயே அதிகம் இருக்கிறதாம்' is unclear; the English is that their half has more",
+  "find": "அவர்களுக்குப் பாதியிலேயே அதிகம் இருக்கிறதாம்",
+  "replace": "அவர்கள் பாதியிலேயே அதிகம் இருக்கிறதாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'listening' turned into 'giving ear and listening' is fine, but 'காது கொடுத்துக் கேட்டுக்கொண்டிருப்பது' is awkward; more importantly 'as if they'd been listening' should be 'கேட்டுக்கொண்டிருப்பது போல'",
+  "find": "நெடுநேரமாகக் காது கொடுத்துக் கேட்டுக்கொண்டிருப்பது போல.",
+  "replace": "நெடுநேரமாகக் கேட்டுக்கொண்டிருப்பது போல.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'stake' is a small post/peg, not 'கட்டை' (log); and 'the far end where he had started off' — 'கடைசி முனை' is acceptable but 'கட்டையிலிருந்து' should be 'கம்பத்திலிருந்து'",
+  "find": "காலையில் ஒரு சிறிய கட்டையிலிருந்து அவன் தொடங்கிய அந்தக் கடைசி முனைக்குப் பார்த்தான். அங்கே கட்டை இல்லை.",
+  "replace": "காலையில் ஒரு சிறிய கம்பத்திலிருந்து அவன் தொடங்கிய அந்தக் கடைசி முனைக்குப் பார்த்தான். அங்கே கம்பம் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'quite gently' is 'மிக மெதுவாகவே' — but 'gently' here means softly/without force; 'மெதுவாக' is acceptable for slow, but 'மிக மெதுவாகவே போனது' repeats 'போனது' awkwardly; better 'மிக மென்மையாகவே நகர்ந்தது'",
+  "find": "அது மிக மெதுவாகவே போனது.",
+  "replace": "அது மிக மென்மையாகவே நகர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'Put what on the ground?' is 'எதைத் தரையில் வைக்கிறது?' — should be 'எதைத் தரையில் வைக்கிறாய்?' or 'எதைத் தரையில் வைப்பது?'",
+  "find": "எதைத் தரையில் வைக்கிறது?",
+  "replace": "எதைத் தரையில் வைப்பது?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'hoes' is களைகளை எடுக்கத் தொடங்கினார்கள் — wrong tool; they picked up their hoes, i.e. மண்வெட்டிகளை",
+  "find": "பிறகு மக்கள் களைகளை எடுக்கத் தொடங்கினார்கள்",
+  "replace": "பிறகு மக்கள் மண்வெட்டிகளை எடுக்கத் தொடங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'boil' is a skin swelling, not a wound (காயம்)",
+  "find": "எழுத்தருக்கு ஒரு காயம் இருந்தது",
+  "replace": "எழுத்தருக்கு ஒரு கட்டி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'put down both the rods, one above the other' means writing the two measurements one below the other, not 'எழுதினான்' with 'ஒன்றுக்கு மேல் ஒன்றாக'",
+  "find": "இரண்டு கம்புகளையும் ஒன்றுக்கு மேல் ஒன்றாக எழுதினான்",
+  "replace": "இரண்டு கம்புகளின் அளவையும் ஒன்றின் கீழ் ஒன்றாக எழுதினான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'they each used to say I was the other's' means each village claimed him as belonging to the other village; the Tamil says the opposite",
+  "find": "அதான், அவங்க ரெண்டு பேரும் நான் மற்றவங்களுக்குத்தான் சொந்தம்னு சொல்வாங்க",
+  "replace": "அதான், ரெண்டு ஊர்க்காரங்களும் நான் மற்ற ஊருக்குத்தான் சொந்தம்னு சொல்வாங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'where it's put it' means where the river has placed the new land; the Tamil reads as 'wherever it has been put'",
+  "find": "அது எங்கே போட்டிருக்கோ, அங்கே அது எனக்குத்தான் சொந்தம்னு நினைச்சேன்",
+  "replace": "ஆறு அதை எங்கே போட்டிருக்கோ, அங்கே அது எனக்குத்தான் சொந்தம்னு நினைச்சேன்",
+  "kept": true
+ }
+]

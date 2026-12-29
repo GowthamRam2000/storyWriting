@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says the customs men search 'him' (each boatman) and take a tenth; the Tamil 'அவரை' reads as Hemdhar himself, and 'ராஜாவுக்காக' is a little off for 'for the king'",
+  "find": "சுங்க அதிகாரிகள் அவரை மேலிருந்து கீழ் வரை சோதித்து, ராஜாவுக்காக பத்தில் ஒரு பங்கை எடுத்துக்கொள்ளும் வரை யாரும் கடக்க முடியாது.",
+  "replace": "சுங்க அதிகாரிகள் அவனை மேலிருந்து கீழ் வரை சோதித்து, ராஜாவுக்குப் பத்தில் ஒரு பங்கை எடுத்துக்கொள்ளும் வரை யாரும் கடக்க முடியாது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'that was a smuggler' — the Tamil 'அது கள்ளக்கடத்தல்' says 'that is smuggling', not 'that is a smuggler'",
+  "find": "அதற்கு முன்னே ஏதாவது தட்டுப்பட்டால், அது கள்ளக்கடத்தல்.",
+  "replace": "அதற்கு முன்னே ஏதாவது தட்டுப்பட்டால், அது கள்ளக்கடத்தல்காரன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'A really good one' — 'நல்ல கெட்டியான ஒருத்தனை' is not natural Tamil for a really good catch; 'கெட்டி' means strong/firm, not 'good'",
+  "find": "நல்ல கெட்டியான ஒருத்தனை",
+  "replace": "நல்ல திறமையான ஒருத்தனை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'sat up with her' means stayed awake at her bedside; 'அவளருகில் விழித்திருப்பார்' is understandable but 'அவளருகில்' should be 'அவளருகே'",
+  "find": "இரவில் அவர் அவளருகில் விழித்திருப்பார்",
+  "replace": "இரவில் அவர் அவளருகே விழித்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'he was a tidy boy' is a boy, not 'a boy who works neatly'; and 'thought of moving them' is 'thought of moving them', not 'thought he could move them'",
+  "find": "அவர் ஒழுங்காக வேலை செய்கிற பையன் என்பதால்தான் அவற்றை நகர்த்தலாம் என்று நினைத்தார்",
+  "replace": "அவன் ஒழுங்காக இருக்கிற பையன் என்பதால்தான் அவற்றை நகர்த்த வேண்டும் என்று நினைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'I should be sorry to have it upset' means he would be sorry if it were disturbed/spilled, not 'if it fell over'",
+  "find": "அது கவிழ்ந்திருந்தா எனக்குக் கஷ்டமா இருக்கும்",
+  "replace": "அது கலங்கிப் போனா எனக்குக் கஷ்டமா இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'money had gone from one hand to the other' is a completed event, not a general statement",
+  "find": "பணம் ஒரு கையிலிருந்து இன்னொரு கைக்குப் போனது.",
+  "replace": "பணம் ஒரு கையிலிருந்து இன்னொரு கைக்குப் போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'There was the honey, and the goat's milk' means he had to pay for them, not that he wanted them",
+  "find": "தேன் வேண்டும், வெள்ளாட்டுப் பால் வேண்டும்.",
+  "replace": "தேனுக்கும், வெள்ளாட்டுப் பாலுக்கும் காசு கொடுக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'or else' here means 'otherwise', not 'இல்லையேல்' repeated as a question",
+  "find": "இல்லையேல் அவர் பொய் சொல்லமாட்டார், அப்போது தெரிந்தவர்கள் இரண்டு பேர் ஆவார்கள். இல்லையேல், சோதனையாளர் நபினிடம் போய் நேராகச் சொன்னால்,",
+  "replace": "இல்லையேல் அவர் பொய் சொல்லமாட்டார், அப்போது தெரிந்தவர்கள் இரண்டு பேர் ஆவார்கள். அல்லது சோதனையாளர் நபினிடம் போய் நேராகச் சொன்னால்,",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'glugging noise' is a liquid sound, not 'cool/cold'",
+  "find": "உள்ளே குளுகுளு என்று ஒரு சத்தம் கேட்டது",
+  "replace": "உள்ளே குழுகுழு என்று ஒரு சத்தம் கேட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'stamping their feet' is not 'tapping their feet'",
+  "find": "இரண்டு காவலர்கள் கால்களைத் தட்டிக்கொண்டிருந்தார்கள்",
+  "replace": "இரண்டு காவலர்கள் கால்களைத் தரையில் மிதித்துக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "English word 'please' left in Tamil letters",
+  "find": "நபின், ப்ளீஸ்.",
+  "replace": "நபின், தயவுசெய்து.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'seal it' is not 'seal with wax'",
+  "find": "ஒரு பூசாரி அதை மெழுகால் அடைத்தார்.",
+  "replace": "ஒரு பூசாரி அதை முத்திரை போட்டு அடைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'keep it dry' is not 'keep it dry (unwet)' — he tried to keep the water from spilling",
+  "find": "அதை உலர்வா வைக்க நான் முயற்சி பண்ணேன்.",
+  "replace": "அது சிந்தாமல் பார்த்துக்கொள்ள நான் முயற்சி பண்ணேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'a crate that said one thing and held another' — the crate's label said one thing, its contents were another",
+  "find": "அது ஒன்றைச் சொன்னது, உள்ளே இன்னொன்று இருந்தது.",
+  "replace": "அதன் அட்டையில் ஒன்று சொல்லியிருந்தது, உள்ளே இன்னொன்று இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'I was going to tell the boy' — he meant to tell him, not 'say to him'",
+  "find": "பையன்கிட்ட சொல்லலாம்னு இருந்தேன்.",
+  "replace": "பையன்கிட்ட சொல்லவேண்டும்னு இருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "the English says he could see the lamp through the weave of the bamboo; the Tamil drops 'he could see' and makes it a bare statement",
+  "find": "மூங்கில் வேலியின் இடைவெளி வழியாக விளக்கு வெளிச்சம் தெரிந்தது.",
+  "replace": "மூங்கில் வேலியின் இடைவெளி வழியாக விளக்கு வெளிச்சத்தை அவரால் பார்க்க முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the English says the rowers were bent double; the Tamil adds 'pulled'",
+  "find": "துடுப்புக்காரர்கள் முதுகை வளைத்து இழுத்தார்கள்.",
+  "replace": "துடுப்புக்காரர்கள் முதுகை வளைத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the English says the clerk was surprised to be troubled about it; the Tamil says he was surprised at being asked",
+  "find": "இதைப் பற்றிக் கேட்டதற்கு ஆளுநரின் எழுத்தர் மிகவும் ஆச்சரியப்பட்டார்.",
+  "replace": "இதைப் பற்றித் தொந்தரவு செய்ததற்கு ஆளுநரின் எழுத்தர் மிகவும் ஆச்சரியப்பட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "the English says he washed between each of her fingers; the Tamil says between the fingers",
+  "find": "விரல்களுக்கு நடுவேயும் கழுவினார்.",
+  "replace": "ஒவ்வொரு விரலுக்கு நடுவேயும் கழுவினார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'let him sweep' is not 'allowed him'; and 'உப்புக் கிடங்கை' should be 'உப்புக் கிடங்கில்'",
+  "find": "அதனால் அவரை உப்புக் கிடங்கைப் பெருக்க அனுமதித்தார்கள்.",
+  "replace": "அதனால் அவரை உப்புக் கிடங்கில் பெருக்க விட்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'lower post' is a lower post/station, not 'கீழ்ப் பகுதி சாவடி'",
+  "find": "ஹேம்தர் கீழ்ப் பகுதி சாவடிக்குப் போக வேண்டும்.",
+  "replace": "ஹேம்தர் கீழ்ச் சாவடிக்குப் போக வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'with his name in it' — the name was in the report sent up, not 'எழுதப்பட்டிருந்தது, அவர் பெயரோடு' awkwardly split",
+  "find": "முழு விஷயமும் ஆளுநருக்கு எழுதப்பட்டிருந்தது, அவர் பெயரோடு. எப்படி அவர் ஒரு சந்தேகம் கொண்டு சரியாகச் செயல்பட்டார் என்று.",
+  "replace": "முழு விஷயமும் அவர் பெயரோடு ஆளுநருக்கு எழுதப்பட்டிருந்தது — எப்படி அவர் ஒரு சந்தேகம் கொண்டு சரியாகச் செயல்பட்டார் என்று.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'landing' is a landing/step, 'படித்துறை' means a bathing ghat",
+  "find": "படித்துறை வரை போய்விட்டார்.",
+  "replace": "படிக்கட்டு வரை போய்விட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'might have been put there' — deliberately placed, not 'வேண்டுமென்றே' added wrongly; also 'ஜன்னல் அடியில்' should be 'ஜன்னல் சட்டத்தில்' (sill)",
+  "find": "ஜன்னல் அடியில் ஒரு இலையில் அரை அரிசி அப்பம் கிடந்தது. காலையிலிருந்தே அது அங்கே இருக்கலாம், அல்லது வேண்டுமென்றே வைத்திருக்கலாம்.",
+  "replace": "ஜன்னல் சட்டத்தில் ஒரு இலையில் அரை அரிசி அப்பம் கிடந்தது. காலையிலிருந்தே அது அங்கே இருக்கலாம், அல்லது யாராவது வைத்திருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'He could not remember how it began' — 'எப்படித் தொடங்கினார்' means how he began, wrong person",
+  "find": "எப்படித் தொடங்கினார் என்று நினைவில்லை.",
+  "replace": "அது எப்படித் தொடங்கியது என்று நினைவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'lost his place in a column of figures and was going back up to the top to find it' — 'மேலிருந்து மறுபடியும் பார்க்க' reverses the direction",
+  "find": "எண்களின் பட்டியலில் தன் இடத்தைத் தொலைத்துவிட்டு, அதைத் தேடி மேலிருந்து மறுபடியும் பார்க்கப் போகிறவர் போல அவர் தெரிந்தார்.",
+  "replace": "எண்களின் பட்டியலில் தன் இடத்தைத் தொலைத்துவிட்டு, அதைத் தேடி மேலே முதல் வரியிலிருந்து மறுபடியும் பார்க்கப் போகிறவர் போல அவர் தெரிந்தார்.",
+  "kept": true
+ }
+]

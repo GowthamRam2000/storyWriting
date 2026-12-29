@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the English joke 'impossible to tell the headman's fields from anybody else's soup' is mistranslated; the Tamil says 'between the headman's field and others' gruel' which is meaningless",
+  "find": "தலைவரின் வயலுக்கும் மற்றவர்களின் கஞ்சிக்கும் இடையே எந்த வித்தியாசமும் தெரியவில்லை",
+  "replace": "தலைவரின் வயலுக்கும் மற்றவர்களின் வயலுக்கும் இடையே எந்த வித்தியாசமும் தெரியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong word: 'தாலி ஓலை' means a wedding-thread palm leaf; the English is 'palm leaf'",
+  "find": "அது ஒரு தாலி ஓலையில் எழுதப்பட்டிருந்தது",
+  "replace": "அது ஒரு பனை ஓலையில் எழுதப்பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'மூக்குக்கு நேராக' means straight in front of the nose; the English is 'held up to his nose'",
+  "find": "ஓலையை மூக்குக்கு நேராக உயர்த்திப் பிடித்தார்",
+  "replace": "ஓலையை மூக்கருகில் உயர்த்திப் பிடித்தார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "the English says she was doing an imitation, not that she imitated once; and 'போல நடித்துக்காட்டினாள்' is fine but the tense should match the ongoing action",
+  "find": "பயறுக் காயைத் தாடியாக வைத்துக்கொண்டு கஞ்சிப்பாவைப் போல நடித்துக்காட்டினாள்",
+  "replace": "பயறுக் காயைத் தாடியாக வைத்துக்கொண்டு கஞ்சிப்பாவைப் போல நடித்துக்காட்டிக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'good ear went with the good hand' mistranslated as 'good handwriting'",
+  "find": "அது நல்ல கையெழுத்தோடு சேர்ந்தே வரும்",
+  "replace": "அது நல்ல கையோடு சேர்ந்தே வரும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'get rid of' mistranslated as 'drive away'",
+  "find": "அதை அவனால் துரத்த முடியவில்லை",
+  "replace": "அதை அவனால் மனதிலிருந்து அகற்ற முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'on top of his own work' mistranslated as 'leaving his work'",
+  "find": "தன் வேலையை விட்டு, மனைவியோடு",
+  "replace": "தன் வேலையோடு சேர்த்து, மனைவியோடு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'come by for Chittayya' means to fetch him, not just to come",
+  "find": "சிட்டய்யா விடுமுறை நாட்களில் வருவான்",
+  "replace": "விடுமுறை நாட்களில் சிட்டய்யாவை அழைத்துச் செல்வார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'lining' of the well is the inner wall, not 'to tie inside'",
+  "find": "கிணற்றின் உள்ளே கட்டுவதற்குக் கல் வாங்க",
+  "replace": "கிணற்றின் உட்புறச் சுவருக்குக் கல் வாங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'nine men deep' is a depth measure, not 'nine people'",
+  "find": "ஒன்பது ஆள் ஆழத்தில்",
+  "replace": "ஒன்பது ஆள் உயர ஆழத்தில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'held it to the glow' is not 'held it in the light'",
+  "find": "குனிந்து அதை நெருப்பின் ஒளியில் பிடித்தான்.",
+  "replace": "குனிந்து அதை நெருப்பின் ஒளிக்கு அருகில் பிடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'ten-four' is a number, not 'ten four' as two words; and 'square old-fashioned letters' should read naturally",
+  "find": "சதுரமான பழைய எழுத்துகளில் தெளிவாகப் பத்து நாலு என்று எழுதியிருந்தது.",
+  "replace": "பழைய பாணியிலான சதுர எழுத்துகளில் தெளிவாகப் பத்து-நான்கு என்று எழுதியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'threshing floor' is களம், but 'cut in half' here means the threshing floor was halved (shared), and 'Oddadu's eggs' should keep the name as in the story",
+  "find": "பயிறு, வெங்காயம், பாதியாக வெட்டப்பட்ட களம், பிள்ளைகள், ஊஞ்சல்.",
+  "replace": "பயிறு, வெங்காயம், பாதியாகப் பிரிக்கப்பட்ட களம், பிள்ளைகள், ஊஞ்சல்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'rattled' means it made a dry rattling sound, not 'like a rattle'",
+  "find": "மற்றொன்று மிகவும் காய்ந்து கிலுகிலுப்பை போல ஒலித்தது.",
+  "replace": "மற்றொன்று மிகவும் காய்ந்து கிலுகிலுவென்று ஒலித்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong word: 'தாலி ஓலை' is a garland leaf, not a palm leaf; earlier pages fixed this to 'பனை ஓலை'",
+  "find": "பகல் வெளிச்சத்தில் தாலி ஓலை வெறும் பழுப்பு நிறம்தான்",
+  "replace": "பகல் வெளிச்சத்தில் பனை ஓலை வெறும் பழுப்பு நிறம்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'கரிகளுக்கு முன்னால்' means in front of the coals; the English is 'in front of the coals at a slant' — fine, but 'அவை பளிச்சென்று ஊடுருவிப் பார்த்தன' makes the coals look, not the light shine through",
+  "find": "இப்போது பின்னால் இருந்து அவை பளிச்சென்று ஊடுருவிப் பார்த்தன",
+  "replace": "இப்போது பின்னால் இருந்து அவற்றின் ஒளி பளிச்சென்று ஊடுருவியது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'ஒரு எண்ணின் நீளத்திற்குச் சரியாக' is unclear; the English is 'just as long as a number'",
+  "find": "ஒரு எண்ணின் நீளத்திற்குச் சரியாக, நேர்த்தியான, வழுவழுப்பான, நீள்சதுர வடிவம்",
+  "replace": "ஒரு எண்ணின் அளவுக்குச் சரியாக நீளமான, நேர்த்தியான, வழுவழுப்பான, நீள்சதுர வடிவம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'அவர்கள்' (they) for the single person who scraped and wrote; English says 'Somebody'",
+  "find": "அவர்கள் பத்து நாலு என்று எழுதியிருந்தார்கள்",
+  "replace": "அவர் பத்து-நாலு என்று எழுதியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'முடி கிட்டத்தட்ட அடுப்புக்குள் போகும் அளவுக்கு நெருங்கினார்கள்' is awkward; English: their hair was nearly in the hearth",
+  "find": "முடி கிட்டத்தட்ட அடுப்புக்குள் போகும் அளவுக்கு நெருங்கினார்கள்",
+  "replace": "முடி கிட்டத்தட்ட அடுப்புக்குள் விழும் அளவுக்கு நெருக்கமாகக் குனிந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'with his own head in it' — the head is reflected in the sky seen at the bottom of the well; 'அதில்' is ambiguous and 'பிரதிபலித்தது' is added",
+  "find": "கிணற்றின் அடியில் வானம் தெரிந்தது. அதில் அவரது சொந்தத் தலை பிரதிபலித்தது.",
+  "replace": "கிணற்றின் அடியில் வானம் தெரிந்தது. அதில் அவரது சொந்தத் தலையும் தெரிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'a hand like that' means the boy's handwriting, not 'கையெழுத்து உள்ள' (which reads as 'having a signature')",
+  "find": "அப்படிப்பட்ட கையெழுத்து உள்ள பிள்ளையை அடிக்க முடியாது",
+  "replace": "அப்படிப்பட்ட கையெழுத்துள்ள பிள்ளையை அடிக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'They walked it out' means they measured it by pacing; 'அடி எடுத்து அளந்தாங்க' is fine, but 'கற்களை நட்டாங்க' should be 'கம்பை நட்டாங்க' — the English says stones were put in later, and the stake was driven in; also 'அது சரியாயிடுத்து' is a bit off, but the real error is 'கற்களை நட்டாங்க'",
+  "find": "கற்களை நட்டாங்க",
+  "replace": "கம்பை நட்டாங்க",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'There was a pause' is 'சிறு அமைதி' / 'ஒரு நிறுத்தம்', not 'நிச்சயம்' (certainty)",
+  "find": "இதை யோசிக்க ஒரு நிச்சயம் இருந்தது",
+  "replace": "இதை யோசிக்க ஒரு நிறுத்தம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'Nobody was very happy with it' — 'யாருக்கும் அது திருப்தியாக இல்லை' is acceptable, but 'ஆனால் யாரிடமும் சிறந்த யோசனையும் இல்லை' should be 'யாரிடமும் சிறந்த யோசனை இல்லை' (no better one)",
+  "find": "ஆனால் யாரிடமும் சிறந்த யோசனையும் இல்லை",
+  "replace": "ஆனால் யாரிடமும் சிறந்த யோசனை இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'They had not asked for it' means they had not asked for the well; 'அதைக் கேட்கவில்லை' reads as 'did not hear it'",
+  "find": "அவர்கள் அதைக் கேட்கவில்லை",
+  "replace": "அவர்கள் அதைக் கேட்டுக்கொள்ளவில்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'where he'd eaten his supper every feast day' — the Tamil drops 'he' and reads as a fragment; needs 'அவர் சாப்பிட்டுவந்தார்'",
+  "find": "திருமணமானதிலிருந்து ஒவ்வொரு பண்டிகை நாளிலும் அங்கேதான் சாப்பாடு",
+  "replace": "திருமணமானதிலிருந்து ஒவ்வொரு பண்டிகை நாளிலும் அங்கேதான் அவர் சாப்பிட்டுவந்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'smoothed out a fresh leaf' is 'விரித்து வழவழப்பாக்கியிருந்தார்' — 'வழவழப்பாக்கியிருந்தார்' is not natural; 'வழவழப்பாக்கி' should be 'வழவழப்பாக்கி' is odd, better 'விரித்து வழவழப்பாக இருந்தார்' — but the clearer error is 'எண்ணுக்கான இடத்துக்கு' should be 'எண்ணுக்கான இடத்திற்கு'",
+  "find": "எண்ணுக்கான இடத்துக்கு வந்து",
+  "replace": "எண்ணுக்கான இடத்திற்கு வந்து",
+  "kept": false
+ }
+]

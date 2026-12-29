@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'He got into the boat... you took him over' — the holy man is the passenger, so 'you' is the ferryman; the Tamil 'உங்களுக்கு ஆசி வழங்குவார்' makes the holy man bless the reader, and 'நீங்கள்' should be the ferryman. Also 'cured his bad knee' is the holy man's own knee, not 'தன்' ambiguous; and 'about three a week' = 'வாரத்திற்கு சுமார் மூன்று பேர்'.",
+  "find": "அவர் படகில் ஏறுவார், உங்களுக்கு ஆசி வழங்குவார், நீங்கள் அவரை அக்கரைக்குக் கொண்டு போவீர்கள். வாரத்திற்கு மூன்று பேர் வருவார்கள்.",
+  "replace": "அவர் படகில் ஏறுவார், படகுக்காரருக்கு ஆசி வழங்குவார், படகுக்காரர் அவரை அக்கரைக்குக் கொண்டு போவார். வாரத்திற்குச் சுமார் மூன்று பேர் வருவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'one of them had cured his bad knee' — 'his' is Jiwan's knee, not the holy man's own; 'தன்' reads as the holy man's own knee.",
+  "find": "அவர்களில் ஒருவர் தன் மோசமான முழங்காலைப் பார்த்தே குணப்படுத்திவிட்டார்.",
+  "replace": "அவர்களில் ஒருவர் ஜீவனின் மோசமான முழங்காலைப் பார்த்தே குணப்படுத்திவிட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'a crate of hens' is a crate (பெட்டி), not a basket (கூடை).",
+  "find": "ஒரு கூடைக் கோழிகள்",
+  "replace": "ஒரு பெட்டி கோழிகள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'moneylender' is a person who lends money, not one who borrows it",
+  "find": "ஒரு கடன் வாங்கிக் கொடுப்பவரின் மனைவி",
+  "replace": "ஒரு கடன் கொடுப்பவரின் மனைவி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'wild look' is not 'angry face'; 'let him on' means let him board the boat, not 'tried to'",
+  "find": "கோபமான முகத்துடன் ஒரு ஒல்லியான ஆள் இருந்தார்.",
+  "replace": "காட்டுமிராண்டி போன்ற தோற்றத்துடன் ஒரு ஒல்லியான ஆள் இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'nearly let him on' = almost let him board; 'பார்த்தாள்' means tried",
+  "find": "அதற்காகவே அவரைப் படகில் ஏற்றிவிடப் பார்த்தாள்.",
+  "replace": "அதற்காகவே அவரைப் படகில் ஏற்றிவிடப் போனாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'looking at them down her nose' is an idiom, not literally through her nose",
+  "find": "மூக்கின் வழியாக அவர்களைப் பார்க்கும் பழக்கம்",
+  "replace": "மூக்கை உயர்த்தி அவர்களை ஏளனமாகப் பார்க்கும் பழக்கம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'snatch off' = pull off quickly, not grip tightly",
+  "find": "பொய் தாடியைக் கெட்டியாகப் பிடித்து இழுத்துவிடுவாள்.",
+  "replace": "பொய் தாடியைப் பிடுங்கி எறிந்துவிடுவாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'bullock' is a bull/ox, not a cow",
+  "find": "உங்க மாடு அவிழ்ந்துட்டு!",
+  "replace": "உங்க காளை அவிழ்ந்துட்டு!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'she thought she would have them beaten' — subject is she, not 'we'",
+  "find": "இன்னும் ஒரு வாரத்தில் அவர்களை முழுவதுமாக வென்றுவிடுவோம் என்று நினைத்தாள்.",
+  "replace": "இன்னும் ஒரு வாரத்தில் அவர்களை முழுவதுமாக வென்றுவிடுவாள் என்று நினைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'grey afternoon' is a grey-coloured afternoon, not 'ash-coloured'",
+  "find": "குளிர்ந்த சாம்பல் நிற மதியம்",
+  "replace": "குளிர்ந்த சாம்பல் நிறமான மதியம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'ashes on' means smeared with ash, not 'no ash on the body'",
+  "find": "உடம்பில் சாம்பல் இல்லை, மணிகளும் இல்லை.",
+  "replace": "உடம்பில் சாம்பல் பூசியிருக்கவில்லை, மணிகளும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'He hasn't so much as put on a bead' means he has not even worn a single bead; the Tamil says he has not even put on one bead, which is close but 'போட்டுக்கல' is a question form; also 'ஒரு மணி கூடப் போட்டுக்கல!' reads as a question. Fix to a statement.",
+  "find": "ஒரு மணி கூடப் போட்டுக்கல!",
+  "replace": "ஒரு மணி கூடப் போட்டுக்கவில்லை!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'I suppose I could' means 'I could, I suppose' — the Tamil 'அடிச்சிருக்கலாம்' is a past potential ('could have swum'), wrong tense.",
+  "find": "அடிச்சிருக்கலாம்.",
+  "replace": "அடிக்கலாம்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'got in' means he got into the water/river; 'தண்ணீரில் இறங்கினார்' is fine, but 'கரையில் இறங்கி' means 'got down on the bank', which is not in the English and is confusing.",
+  "find": "பிறகு கரையில் இறங்கி, படகுத் துறையைக் கடந்து, தண்ணீரில் இறங்கினார்.",
+  "replace": "பிறகு கரையில் நடந்து, படகுத் துறையைக் கடந்து, தண்ணீரில் இறங்கினார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'The current was carrying him down' means downstream; 'கீழ்நோக்கி' can mean downward, but 'நீரோட்டம் அவரை அடித்துக்கொண்டு போனது' is the natural Tamil for being carried by the current.",
+  "find": "நீரோட்டம் அவரைக் கீழ்நோக்கிக் கொண்டு போனது.",
+  "replace": "நீரோட்டம் அவரை அடித்துக்கொண்டு போனது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'roaring out the time' means shouting the rhythm/count; 'தாளம் போட்டுக் கத்திக்கொண்டிருந்தார்' is acceptable, but 'தாளம் போட்டு' usually means clapping/keeping beat. Better: 'குரலெழுப்பித் தாளம் சொல்லிக்கொண்டிருந்தார்'.",
+  "find": "தாளம் போட்டுக் கத்திக்கொண்டிருந்தார்.",
+  "replace": "குரலெழுப்பித் தாளம் சொல்லிக்கொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'bad colour' means his face was a sickly colour; 'வெளிறிப்போயிருந்தது' (pale) is close but the English is about a bad, unhealthy colour — acceptable; however 'படகின் பக்கத்தின் வழியாக' is awkward Tamil, 'over the side' is simply 'படகின் பக்கத்திலிருந்து'",
+  "find": "அவரைப் படகின் பக்கத்தின் வழியாக இழுத்து ஏற்றினார்கள்.",
+  "replace": "அவரைப் படகின் பக்கத்திலிருந்து இழுத்து ஏற்றினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'turning their caps round in their hands' — 'கையில் தொப்பியைப் புரட்டிக்கொண்டே' is acceptable; 'கடன் வாங்கிக் கொடுப்பவரின்' should match the earlier fix 'கடன் கொடுப்பவரின்'",
+  "find": "கடன் வாங்கிக் கொடுப்பவரின் மனைவி தலையணையை அனுப்பினாள்.",
+  "replace": "கடன் கொடுப்பவரின் மனைவி தலையணையை அனுப்பினாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'ஸ்டூல்' is English left in Tamil letters; use the Tamil word for stool",
+  "find": "அவள் ஸ்டூலின் மேல் ஒரு பாத்திரம் இருந்தது.",
+  "replace": "அவள் முக்காலியின் மேல் ஒரு பாத்திரம் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'stool' was translated as ஸ்டூல் here, but earlier pages fixed it as முக்காலி; keep one word",
+  "find": "பணத்தை ஸ்டூலின் மேல் வைத்தார்.",
+  "replace": "பணத்தை முக்காலியின் மேல் வைத்தார்.",
+  "kept": false
+ }
+]

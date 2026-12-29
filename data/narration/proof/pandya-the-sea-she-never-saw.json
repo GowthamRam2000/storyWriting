@@ -1,0 +1,66 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'put his back out' means strained his back, not just 'had back pain'",
+  "find": "முதுகு வலித்துக்கொண்டார்",
+  "replace": "முதுகு குத்திக்கொண்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "spoken English 'get into trouble' translated as 'தண்டனை கிடைக்கும்' (punishment) — the child's thought is that someone would be blamed/scolded, and the sentence is ungrammatical ('நினைத்ததாகச் சொன்னாள்' after 'அப்போது')",
+  "find": "அப்போது அதற்காக யாருக்காவது தண்டனை கிடைக்கும்னு நினைத்ததாகச் சொன்னாள்.",
+  "replace": "அப்போது அதற்காக யாருக்காவது குறை சொல்லப்படும்னு நினைத்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'who'd do the beans' mistranslated as 'who would look after him'",
+  "find": "அப்பா, அவரைக் கேட்டதெல்லாம் அவரை யார் பார்ப்பார்கள் என்பதுதான்.",
+  "replace": "அப்பா, அவன் கேட்டதெல்லாம் அவரை யார் பீன்ஸ் செய்வார்கள் என்பதுதான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'Go on. Go.' means 'go ahead, go', not 'go and come back'",
+  "find": "\"போ. போயிட்டு வா,\" என்றார்.",
+  "replace": "\"சரி போ. போயிட்டு வா,\" என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'their hair all blown to one side' — the trees' hair, not his",
+  "find": "அவற்றின் தலைமுடி எல்லாம் ஒரு பக்கம் அடித்துக்கொண்டிருந்தது.",
+  "replace": "அவற்றின் தலைமுடி எல்லாம் ஒரு பக்கமாகக் காற்றில் அடித்துக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'by the track' is a path, not a 'curved way'",
+  "find": "நான் இவற்றை வளைந்த வழியா கூட்டிக்கொண்டு வருகிறேன்.",
+  "replace": "நான் இவற்றைப் பாதை வழியா கூட்டிக்கொண்டு வருகிறேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'with his back against the palm tree' is written as 'on the palm tree's back' — wrong meaning",
+  "find": "பனை மரத்தின் முதுகில் சாய்ந்து",
+  "replace": "பனை மரத்தில் முதுகைச் சாய்த்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'who tipped it out' — the Tamil says 'who pours it out' (present tense), missing the past sense of who did it",
+  "find": "யார் அதைக் கொட்டி விடுகிறது என்று கேட்பாள்",
+  "replace": "யார் அதைக் கொட்டி விட்டது என்று கேட்பாள்",
+  "kept": true
+ }
+]

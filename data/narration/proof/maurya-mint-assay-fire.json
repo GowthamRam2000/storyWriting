@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "splash mistranslated as a sound of anklets",
+  "find": "அப்போது ஒரு சலங்கைச் சத்தம்.",
+  "replace": "அப்போது தண்ணீர் சலசலக்கும் சத்தம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'limped' is 'நொண்டி நடந்தான்', not 'சாய்ந்து சாய்ந்து நடந்தான்'",
+  "find": "சாய்ந்து சாய்ந்து நடந்தான். கையில் காயம் என்றால் ஏன் சாய்ந்து நடக்கிறான் என்று கேட்டேன்.",
+  "replace": "நொண்டி நடந்தான். கையில் காயம் என்றால் ஏன் நொண்டி நடக்கிறான் என்று கேட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'sniffed at it' is 'முகர்ந்தார்', not 'நுகர்ந்தார்' (tasted)",
+  "find": "அதை நுகர்ந்தார்.",
+  "replace": "அதை முகர்ந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'sore thumb' is a wounded thumb, not a bandage",
+  "find": "சந்திரவின் புண் கட்டியை அவிழ்க்கச் சொன்னார்",
+  "replace": "சந்திரவின் காயம்பட்ட கட்டைவிரலைக் கட்டவிழ்க்கச் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'a daughter who's to be married' means a daughter to be given in marriage, not a wife",
+  "find": "அவனுக்கு ஒரு பெண் இருக்கிறாள். வசந்த காலத்தில் அவளுக்குக் கல்யாணம்.",
+  "replace": "அவனுக்கு ஒரு மகள் இருக்கிறாள். வசந்த காலத்தில் அவளுக்குக் கல்யாணம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'He's quite different' means he has changed, not 'not like before'",
+  "find": "முன்னே போல இல்லை",
+  "replace": "முன்னைவிட முற்றிலும் மாறியிருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'I lie awake' means lying without sleep, not 'sleep comes to me'",
+  "find": "எனக்குத் தூக்கம் வருது தெரியுமா?",
+  "replace": "விழித்துக்கொண்டே படுத்திருப்பேன், தெரியுமா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'He was so pleased with himself' is about the boy's pride, not 'about himself'",
+  "find": "தன்னைப் பற்றி அவ்வளவு பெருமை.",
+  "replace": "அவன் அவ்வளவு பெருமையாக இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: lattice is a window grille, not a window",
+  "find": "மழை ஜன்னல் வழியாக உள்ளே வந்தது.",
+  "replace": "மழை ஜன்னல் கம்பிகளுக்கு வழியாக உள்ளே வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: bench is a bench, not a table",
+  "find": "மேசையை நகர்த்தினோம்.",
+  "replace": "பெஞ்சை நகர்த்தினோம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'under the tin' means under the tin roof, not under the tin sheet",
+  "find": "தகரத்தின் கீழே வெளியே போனார்கள்.",
+  "replace": "தகரக் கூரையின் கீழே வெளியே போனார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "bench mistranslated as table",
+  "find": "இன்று மேசையில் உட்கார்ந்து",
+  "replace": "இன்று பெஞ்சில் உட்கார்ந்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "the blank is a coin blank, not 'bad blank coin'; 'கெட்ட' is wrong",
+  "find": "கெட்ட வெற்றுக் காசு மேலே பலகையில் தொங்கியது",
+  "replace": "வெற்றுக் காசு மேலே பலகையில் தொங்கியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "the hill with the moon on it — moon is on the hill, not above it",
+  "find": "சூரியன், நிலா மேலே உள்ள மலை, யானை",
+  "replace": "சூரியன், நிலா உள்ள மலை, யானை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'One finds it' means one manages to get it; 'யாராவது கொடுத்துடுவாங்க' is a different meaning",
+  "find": "யாராவது கொடுத்துடுவாங்க",
+  "replace": "ஏதாவது வழி பண்ணிடுவாங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'That is eleven' — the count is 199, i.e. one short of two hundred; 'பதினொன்று' is wrong",
+  "find": "அது பதினொன்று",
+  "replace": "அது இருநூறுக்கு ஒன்று குறைவு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "meaning reversed: he says he will run because of the rain, not run away from it",
+  "find": "மழையால் ஓடிப்போகிறேன் என்றேன்",
+  "replace": "மழை வருவதால் ஓடிவருகிறேன் என்றேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'He's still at it' means he is still doing it, not 'still a boy'",
+  "find": "இன்னும் விடலை!",
+  "replace": "இன்னும் அதையேதான் செய்கிறான்!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'plums' is a fruit, not just 'fruits'; and 'he got in front of me' is the dog, not a person",
+  "find": "பழங்களைப் பற்றி நினைத்துக்கொண்டிருந்தேன். ஒரு வாரத்துக்கு முன்னால் ஒரு இரவு நினைவுக்கு வந்தது. அன்று நாய்கள் வந்தன. அவன் எனக்கு முன்னால் வந்து நின்றான்.",
+  "replace": "பிளம்களைப் பற்றி நினைத்துக்கொண்டிருந்தேன். ஒரு வாரத்துக்கு முன்னால் ஒரு இரவு நினைவுக்கு வந்தது. அன்று நாய்கள் வந்தன. அது எனக்கு முன்னால் வந்து நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'to keep it dry' means to protect it from the rain, not 'to dry it'",
+  "find": "மழையிலும் இரண்டு கைகளாலும் கட்டிக்கொண்டு உலர வைத்துக்கொண்டு வந்திருக்கிறேன்.",
+  "replace": "மழையிலும் இரண்டு கைகளாலும் கட்டிக்கொண்டு நனையாமல் காத்து வந்திருக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'கட்டைக் கட்டைக்' is a repeated word, a typo",
+  "find": "கட்டைக் கட்டைக் கட்டைவிரலால் அழுத்தினார்.",
+  "replace": "கட்டைக் கட்டைவிரலால் அழுத்தினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'while I did my sandal' means while I put on my sandal",
+  "find": "நான் செருப்பை மாட்டும்போது",
+  "replace": "நான் செருப்பை மாட்டிக்கொண்டிருக்கும்போது",
+  "kept": true
+ }
+]

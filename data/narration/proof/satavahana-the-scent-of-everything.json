@@ -1,0 +1,290 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'பழுத்த' means ripe, not old",
+  "find": "பழுத்த மனிதனின் விரல் போல",
+  "replace": "வயதான மனிதனின் விரல் போல",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'a splinter' is a thin sliver of wood, not 'a small piece of cloth'",
+  "find": "ஒரு சிறு துண்டால் வாடிய பூக்களை எடுத்து",
+  "replace": "ஒரு சிறு மரத்துண்டால் வாடிய பூக்களை எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'hold a scent down' means keep it from escaping, not 'keep it low'",
+  "find": "எது வாசனையைத் தாழவைத்துப் பிடிக்கும் என்று",
+  "replace": "எது வாசனையை அடக்கிப் பிடிக்கும் என்று",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'spikenard' is a herb (சடாமாஞ்சி), not 'ஜடாமாஞ்சி'",
+  "find": "ஒரு சிட்டிகை ஜடாமாஞ்சித் தூளைத் திருடினாள்",
+  "replace": "ஒரு சிட்டிகை சடாமாஞ்சித் தூளைத் திருடினாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'try it on' means test it on someone, not 'try to see'",
+  "find": "அதை யாராவது ஒருத்தரிடம் முயற்சி பார்க்க வேண்டும்",
+  "replace": "அதை யாராவது ஒருத்தரிடம் முயற்சி செய்து பார்க்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'He said it tickled' — the subject is the paste, not 'it' as a thing said",
+  "find": "அது கூச்சம் என்றான்",
+  "replace": "அது கூச்சமாக இருக்கிறது என்றான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'hugged herself' is a gesture of delight; 'கட்டிக்கொண்டாள்' alone reads as hugging someone",
+  "find": "பாவிக தன்னைத் தானே கட்டிக்கொண்டாள்",
+  "replace": "பாவிக மகிழ்ச்சியில் தன்னைத் தானே கட்டிக்கொண்டாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'of the bluish kind' — the fly is bluish, not 'like blue colour'",
+  "find": "நீல நிறம் போன்றது",
+  "replace": "நீலம் கலந்த நிறமானது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "cousin (elder sister's daughter) is not a younger sister; 'தங்கை முறைப் பெண்' is wrong",
+  "find": "ஒரு தங்கை முறைப் பெண் இருந்தாள்",
+  "replace": "ஒரு அக்கா முறைப் பெண் இருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'stop in the road' means halt in their tracks, not stand in the street",
+  "find": "அவங்க தெருவுல நின்னு நிற்கணும்",
+  "replace": "அவங்க தெருவுல அப்படியே நின்று போகணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'father's uncle' is the father's uncle, not the father's younger brother",
+  "find": "அப்பாவின் தம்பி கோஷ்டத்தில் இஞ்சி போட்டார்",
+  "replace": "அப்பாவின் சித்தப்பா கோஷ்டத்தில் இஞ்சி போட்டார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'It is not finished' means the work is not complete, not 'it is not done'",
+  "find": "இது முடியல.",
+  "replace": "இது இன்னும் முடியல.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'Uncle need not know until afterward' — the Tamil says he only needs to know afterward, losing 'need not'",
+  "find": "மாமாவுக்கு அப்புறம் தெரிஞ்சா போதும்.",
+  "replace": "மாமாவுக்கு அப்புறம் தெரியும் வரைக்கும் தெரிய வேண்டாம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 21,
+  "why": "'stop in the road' again rendered as standing in the street",
+  "find": "தெருவில் நின்று நிற்கப் போகிறார்கள்",
+  "replace": "தெருவில் அப்படியே நின்று போகப் போகிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'cousins' rendered as 'தம்பி முறை ஆட்கள்' (younger-brother-in-law men); should be 'தம்பி முறை' relatives, and 'ஆட்கள்' is wrong for the four cousins carrying the litter",
+  "find": "நான்கு தம்பி முறை ஆட்களின் தோளில்",
+  "replace": "நான்கு தம்பி முறை உறவினர்களின் தோளில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'They were stopping in the road' — present continuous; 'நின்று நிற்கிறார்கள்' is ungrammatical",
+  "find": "அவர்கள் தெருவில் நின்று நிற்கிறார்கள்",
+  "replace": "அவர்கள் தெருவில் நின்று கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'cliffs' translated as 'பாறைகள்' (rocks); should be 'பாறை மலைகள்' / 'செங்குத்துப் பாறைகள்' — and 'rock-bees' nests under the overhangs",
+  "find": "அங்கே தான் பாறைகள் இருந்தன. பெரிய கருப்பு பாறைத் தேனீக்கள் அங்கே பாறைகளின் கீழ் தேன்கூடுகளைத் தொங்கவிட்டிருக்கும்",
+  "replace": "அங்கே தான் செங்குத்துப் பாறைகள் இருந்தன. பெரிய கருப்பு பாறைத் தேனீக்கள் அங்கே பாறைகளின் மேற்கூரைப் பகுதிகளின் கீழ் தேன்கூடுகளைத் தொங்கவிட்டிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 16,
+  "why": "'cousins' again as 'தம்பி முறை ஆட்கள்'",
+  "find": "நான்கு தம்பி முறை ஆட்கள் பல்லக்கைக் கீழே போட்டார்கள்",
+  "replace": "நான்கு தம்பி முறை உறவினர்கள் பல்லக்கைக் கீழே போட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'in a blizzard of petals' — 'பனிப்புயல்' means snowstorm; petals flying like a blizzard should be 'இதழ்களின் சுழல்'",
+  "find": "இதழ்களின் பனிப்புயலுக்கு நடுவே சிதறி ஓடினார்கள்",
+  "replace": "இதழ்களின் சுழலுக்கு நடுவே சிதறி ஓடினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'a stout man of great dignity' — word order garbled; 'பெரிய கம்பீரமான, பருமனான ஆள்' is unnatural",
+  "find": "பெரிய கம்பீரமான, பருமனான ஆள்",
+  "replace": "மிகக் கம்பீரமான, பருமனான ஆள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a great many people' is not 'a thousand people'",
+  "find": "ஆனால் ஆயிரம் பேர் அப்படியும் கொட்டு வாங்கினார்கள்",
+  "replace": "ஆனால் நிறைய பேர் அப்படியும் கொட்டு வாங்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'no flesh to spare' means there is no spare flesh, not 'unnecessary flesh'",
+  "find": "கண் இமையில் தேவையற்ற சதை எதுவும் இல்லை",
+  "replace": "கண் இமையில் மிச்சம் வைக்கிற அளவுக்குச் சதை இல்லை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'pedlar' is a travelling seller, not a partner",
+  "find": "ஏதோ ஒரு கூட்டாளிக் கிட்ட வாங்கினான்னு",
+  "replace": "ஏதோ ஒரு நாடோடி வியாபாரிக் கிட்ட வாங்கினான்னு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'my uncle' is the father's younger brother, so 'தம்பி' is wrong",
+  "find": "என் தம்பி மூணு பேருக்குத் தான் தடிப்பு வர வச்சார்",
+  "replace": "என் சித்தப்பா மூணு பேருக்குத் தான் தடிப்பு வர வச்சார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'பாவித்திருந்தாள்' means 'imagined'; the English is 'practised'",
+  "find": "என்ன சொல்வது என்று பாவித்திருந்தாள்",
+  "replace": "என்ன சொல்வது என்று பயிற்சி செய்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'தங்கை முறைப் பெண்' contradicts the earlier fix to 'அக்கா முறைப் பெண்' (cousin)",
+  "find": "தங்கை முறைப் பெண் சுருக்கமாகச் சிரித்தாள்",
+  "replace": "அக்கா முறைப் பெண் சுருக்கமாகச் சிரித்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'பாதி முழுக்க' is not Tamil; the English is 'the half of it'",
+  "find": "நான் பாதி முழுக்கப் பயன்படுத்திட்டேன்",
+  "replace": "நான் அதில் பாதியைப் பயன்படுத்திட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'ஒரு கண்ணை மூடிக்கிட்டு' means 'with one eye closed'; the English is 'with one eye' (swollen)",
+  "find": "ஒரு கண்ணை மூடிக்கிட்டு நான் கல்யாணம் ஆனதை",
+  "replace": "ஒரு கண்ணோட நான் கல்யாணம் ஆனதை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I can do both quite easily' is mistranslated as 'I can do both easily'",
+  "find": "ரெண்டையும் என்னால சுலபமா செய்ய முடியுது",
+  "replace": "ரெண்டையும் என்னால சுலபமா செய்ய முடியும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'கோஷ்டம்' is a different root; the English is 'costus' (கோஸ்டம்)",
+  "find": "கோஷ்டம் இருந்தா பூக்களோட சண்டை போட்டிருக்கும்",
+  "replace": "கோஸ்டம் இருந்தா பூக்களோட சண்டை போட்டிருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "'வானிலையில' means 'in the weather' but reads oddly; the English is 'in the weather' — keep meaning, fix to natural 'வெளியில'",
+  "find": "தெருவுல. வானிலையில.",
+  "replace": "தெருவுல. வெளியில.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'வியாபாரம்' means business/trade; the English is 'custom' (habit, practice of the house)",
+  "find": "வீட்டின் வியாபாரம் மெதுவாகத் திரும்பியது",
+  "replace": "வீட்டின் வழக்கம் மெதுவாகத் திரும்பியது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'மணமகளின்' is the bride; the English is the bride's scent, i.e. the scent used at the wedding — 'கல்யாணப் பெண்ணுக்குப் போட்ட வாசனை' is what is meant",
+  "find": "மணமகளின் வாசனை எங்கிருந்து வந்தது",
+  "replace": "கல்யாணப் பெண்ணுக்குப் போட்ட வாசனை எங்கிருந்து வந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'ஜடாமாஞ்சிக்' spelling; earlier pages fixed to 'சடாமாஞ்சி'",
+  "find": "புதிதாக வந்த ஜடாமாஞ்சிக் கட்டு",
+  "replace": "புதிதாக வந்த சடாமாஞ்சிக் கட்டு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'வில்வ மரம்' is bael; the English is wood-apple (விளாம்பழம்)",
+  "find": "பழுத்த வில்வ மரத்தின் வாசனையைக் கொண்டு வந்தது",
+  "replace": "பழுத்த விளாம்பழத்தின் வாசனையைக் கொண்டு வந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'ஜடாமாஞ்சி' spelling; earlier pages fixed to 'சடாமாஞ்சி'",
+  "find": "அது ஜடாமாஞ்சியை விட கொடியின் அடியில்",
+  "replace": "அது சடாமாஞ்சியை விட கொடியின் அடியில்",
+  "kept": false
+ }
+]

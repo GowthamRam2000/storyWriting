@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'lets her toes find out about it' means she feels the wet rope with her toes, not 'lets her toes and makes them feel'",
+  "find": "அவள் கால் விரல்களை அதில் விட்டு உணர வைத்தாள்.",
+  "replace": "அவள் கால் விரல்களால் அதை உணர்ந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'so that Appa can walk' — the low tide is so that Appa can walk (in the water), not 'Appa can walk' as a condition",
+  "find": "குறைந்த அலையில் தான் காட்சி, அப்பா நடக்க முடியும் என்று.",
+  "replace": "அப்பா நடக்க முடியும் என்பதற்காகவே குறைந்த அலையில் தான் காட்சி.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'he does the being frightened' — he acts the frightened one, not 'he will be afraid'",
+  "find": "அவள் நடப்பாள், அவர் பயப்படுவார்.",
+  "replace": "அவள் நடப்பாள், அவர் பயந்தவர் போல நடிப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'It is in the act' means it is part of his act/show, not 'it is in the scene'",
+  "find": "அது காட்சியில் உண்டு.",
+  "replace": "அது அவருடைய காட்சியின் ஒரு பகுதி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'to make it go over him' means to let the wave pass over him, not to submerge him",
+  "find": "அவரை மூழ்கடிக்க அவர் முழங்காலை மடக்க வேண்டும்.",
+  "replace": "அலை அவர் மேல் போக அவர் முழங்காலை மடக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "the English says she walked on the rope when she was four, not that he walked; the Tamil makes it sound like he walked",
+  "find": "அவளுக்கு நான்கு வயது இருந்தபோது, அவர் முழங்கால் உயரக் கயிற்றில் நடந்தாள், அவரே மேளம் அடித்தார்.",
+  "replace": "அவளுக்கு நான்கு வயது இருந்தபோது, அவர் முழங்கால் உயரக் கயிற்றில் அவள் நடந்தாள், அவரே மேளம் அடித்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'smack' here is the sound of a wave hitting, not a slap; 'அறை' means a room/slap",
+  "find": "பிறகு அறை, பிறகு சீறல்.",
+  "replace": "பிறகு அடி, பிறகு சீறல்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: the spray comes up onto the soles of her feet, not 'in' them",
+  "find": "நேராக மேலே வந்தது, குளிராக, அவள் காலின் அடிப்பாகத்தில்.",
+  "replace": "நேராக மேலே வந்தது, குளிராக, அவள் காலின் அடிப்பாகத்தில் பட்டது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "the second 'When you like' is left out; the Tamil repeats 'வரும்போது' alone",
+  "find": "*உனக்கு விருப்பம் வரும்போது. வரும்போது.*",
+  "replace": "*உனக்கு விருப்பம் வரும்போது. விருப்பம் வரும்போது.*",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "the English means 'the drum, she means', not 'she said drum'",
+  "find": "மேளம் என்று சொன்னாள்.",
+  "replace": "மேளத்தைத் தான் சொல்கிறாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'கால்களை அகற்றி' means 'removing the legs'; English is 'legs apart'",
+  "find": "கால்களை அகற்றி நின்றார்",
+  "replace": "கால்களை அகற்றி விரித்து நின்றார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'கோடி' means crore; a line of light is 'கோடு'",
+  "find": "உச்சியில் ஒரு கோடி வெளிச்சத்துடன்",
+  "replace": "உச்சியில் ஒரு கோடு வெளிச்சத்துடன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'அடி' here is steps, not feet; 'அடிகளை வந்து சேர்ந்தார்' is unnatural",
+  "find": "அவர் மீண்டும் அந்த இரண்டு அடிகளை வந்து சேர்ந்தார்.",
+  "replace": "அவர் மீண்டும் அந்த இரண்டு அடிகளை எடுத்து முன்பு நின்ற இடத்துக்கே வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'walk' (நடப்பது) mistranslated as 'happening'",
+  "find": "அது நடப்பது தான்.",
+  "replace": "அது நடப்பது தான் — நடப்பது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'he'll try to come and get her' means he will try to come after her, not rescue her",
+  "find": "அவர் அவளைக் காப்பாற்ற வர முயற்சிப்பார்.",
+  "replace": "அவர் அவளைத் தேடி வர முயற்சிப்பார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'It is more of a croak' means it sounds more like a croak, not that it is not a shout",
+  "find": "அது கத்தல் அல்ல, கரகரப்பு.",
+  "replace": "அது கத்தலைவிடக் கரகரப்பாகத் தான் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'The big ones are coming, one' — the wave hits him; 'one' is the count of the big waves",
+  "find": "பெரிய அலைகள் வந்தன, ஒன்று. பாறை வழியாகவும், கயிறு வழியாகவும், கால் எலும்பு வழியாகவும் அது அவரைத் தாக்கியதை உணர்ந்தாள்.",
+  "replace": "பெரிய அலைகள் வந்தன. ஒன்று. பாறை வழியாகவும், கயிறு வழியாகவும், கால் எலும்பு வழியாகவும் அது அவரைத் தாக்கியதை உணர்ந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "word order makes the drum hang under her; the water runs out of the drum",
+  "find": "தோல் கிழிந்து, தண்ணீர் வடிந்துகொண்டிருந்தது, அவர் கீழே தொங்கியது.",
+  "replace": "அது தோல் கிழிந்த நிலையில் அவர் கீழே தொங்கியது, அதிலிருந்து தண்ணீர் வடிந்துகொண்டிருந்தது.",
+  "kept": true
+ }
+]

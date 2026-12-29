@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "black sesame is கருஎள், not black gram",
+  "find": "கருஞ்செம்பருப்பு",
+  "replace": "கருஎள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'People had been known to walk over' is a statement of fact, not 'it was known that they would come'",
+  "find": "அவை காய்ந்து முடியும் நேரத்தில், ஏதாவது ஒரு சாக்குச் சொல்லி அடுத்த பள்ளத்தாக்கிலிருந்து மனிதர்கள் நடந்து வருவார்கள் என்று தெரிந்திருந்தது.",
+  "replace": "அவை காய்ந்து முடியும் நேரத்தில், ஏதாவது ஒரு சாக்குச் சொல்லி அடுத்த பள்ளத்தாக்கிலிருந்து மனிதர்கள் நடந்து வருவதுண்டு.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "cousin is தங்கை (younger sister), not cousin; should be cousin",
+  "find": "ஒரு தங்கை, நான்கு வயது பூரோ",
+  "replace": "ஒரு தம்பி/தங்கை, நான்கு வயது பூரோ",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "cousin again rendered as தங்கை",
+  "find": "தங்கை, மலையின் சுவையே",
+  "replace": "ஒரு தம்பி/தங்கை, மலையின் சுவையே",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'hot face' is a warm face, not a burning one",
+  "find": "முகம் சுட்டது",
+  "replace": "முகம் சூடாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'grit' is coarse grains, not sand",
+  "find": "உள்ளே மணல் இருந்தது",
+  "replace": "உள்ளே கரகரப்பான பொடி இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 16,
+  "why": "'white hot' means glowing white-hot, not 'burning white'",
+  "find": "வெண்சுடராக எரிந்தன",
+  "replace": "வெள்ளைச் சுடராகக் காய்ந்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 16,
+  "why": "'a team of bullocks could not have got one out' — the bullocks are the team, not tied bullocks",
+  "find": "காளைகள் கட்டிய கூட ஒன்றை வெளியே எடுத்திருக்க முடியாது",
+  "replace": "காளைகள் பூட்டிய கூட ஒன்றை வெளியே எடுத்திருக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'smelled better than anything had ever smelled' means it smelled better than anything else ever had, not 'than a smell that had never struck'",
+  "find": "அந்தக் குழியில் இதுவரை அடித்திராத வாசனையை விட அது நன்றாக வாசனை அடித்தது.",
+  "replace": "அந்தக் குழியில் இதுவரை எதுவும் வாசனை அடித்ததை விட அது நன்றாக வாசனை அடித்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "added words not in the English: 'வெயிலில் நின்றான்'",
+  "find": "பின்னோக்கி வெளியே வந்தான். வெயிலில் நின்றான்.",
+  "replace": "பின்னோக்கி வெளியே வந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'cracked open' means opened the flasks, not broke them",
+  "find": "புட்டிகளை ஒன்று, இரண்டு, மூன்று என்று உடைத்து",
+  "replace": "புட்டிகளை ஒன்று, இரண்டு, மூன்று என்று திறந்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'as well' (Kesar too) left out",
+  "find": "கேசர் மிகவும் பணிவாக அவனோடு முழங்காலிட்டு",
+  "replace": "கேசர் மிகவும் பணிவாக அவனைப் போலவே முழங்காலிட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'feed' is animal feed, not fuel; wrong word throughout",
+  "find": "அப்படியென்றால், நேத்து இரவு அவங்க உங்க வீட்டுக்காரங்களுக்குக் கொடுத்தது எரிபொருள்.",
+  "replace": "அப்படியென்றால், நேத்து இரவு அவங்க உங்க வீட்டுக்காரங்களுக்குக் கொடுத்தது தீவனம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'feed' mistranslated as fuel",
+  "find": "\"எரிபொருளா,\" என்றார் கேசர்.",
+  "replace": "\"தீவனமா,\" என்றார் கேசர்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'furnace people' means people of the furnace; 'பாவம் பண்ண அம்மா' is wrong and unnatural",
+  "find": "அவங்க உலைக்காரங்க. உலையோட சம்பந்தப்பட்டதா ஏதாவது இருக்கும். எப்படியிருந்தாலும் அந்தப் பாவம் பண்ண அம்மாவின் மனசைக் கஷ்டப்படுத்திடாதே.",
+  "replace": "அவங்க உலை மனிதர்கள். உலையோட சம்பந்தப்பட்டதா ஏதாவது இருக்கும். எப்படியிருந்தாலும் அந்தப் பாவம் பண்ண அம்மாவின் மனசைக் கஷ்டப்படுத்திடாதே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'cousin' is தங்கை (younger sister), not cousin; and 'shook out her sleeve' is கையங்கியை உதிரி, which is not a word — should be கையங்கியை உதறி",
+  "find": "கையங்கியை உதிரி",
+  "replace": "கையங்கியை உதறி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'cousin's' mistranslated as தங்கையின் (younger sister's)",
+  "find": "தங்கையின் இரண்டும் எண்ணெய்க் குடத்தில் இருந்தன",
+  "replace": "உறவினரின் இரண்டும் எண்ணெய்க் குடத்தில் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'his own son-in-law' is மருமகன்; the sentence says the son-in-law would owe it, not give it as a loan",
+  "find": "அடுத்த மாதம் அதை அவருடைய மருமகனே கடனாகக் கொடுக்க வேண்டும்",
+  "replace": "அடுத்த மாதம் அதை அவருடைய மருமகனே கடனாகக் கொடுக்க வேண்டியிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'கால்களை அகற்றி' means 'removing the legs'; English is 'with his feet apart'",
+  "find": "கால்களை அகற்றி நின்றுகொண்டிருப்பான்",
+  "replace": "கால்களை விரித்து நின்றுகொண்டிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'யாரும் அவரைச் சொல்லவில்லை' is not Tamil for 'Nobody had told him to'",
+  "find": "யாரும் அவரைச் சொல்லவில்லை.",
+  "replace": "யாரும் அவரிடம் சொல்லவில்லை.",
+  "kept": true
+ }
+]

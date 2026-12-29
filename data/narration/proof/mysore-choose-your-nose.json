@@ -1,0 +1,202 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'kept his nose' means they cut it off and kept it, not that they left it with him",
+  "find": "அவனுடைய மூக்கை மட்டும் வைத்துக்கொண்டார்கள்.",
+  "replace": "அவனுடைய மூக்கை மட்டும் அவர்கள் வைத்துக்கொண்டார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'get fat' is about gaining weight, not growing the body",
+  "find": "கொஞ்சம் உடல் பெருக்க வேண்டும்",
+  "replace": "கொஞ்சம் கொழுத்து வர வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he had the board next to his bed' means the board was placed there for him, not that it happened to be there",
+  "find": "பலகை அவனுடைய கட்டிலுக்குப் பக்கத்திலேயே இருந்தது.",
+  "replace": "பலகையை அவனுடைய கட்டிலுக்குப் பக்கத்தில் வைத்திருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he couldn't leave them alone' means he couldn't stop thinking about the noses, not that he couldn't leave them unattended",
+  "find": "அவற்றை அவனால் தனியாக விட முடியவில்லை.",
+  "replace": "அவற்றை அவனால் மனதில் விட்டு விலக முடியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he'd gone over to the parrot' means he changed his choice to the parrot nose",
+  "find": "செவ்வாய்க்கிழமை வந்தபோது கிளி மூக்குக்கு மாறிவிட்டான்.",
+  "replace": "செவ்வாய்க்கிழமை வந்தபோது கிளி மூக்குப் பக்கம் சாய்ந்துவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he'd had his shirt chosen for him' means someone chose his shirt for him, not that he chose it too",
+  "find": "மாடுகளையும், சட்டையையும் கூட.",
+  "replace": "மாடுகளையும், சட்டையையும் கூட அவனுக்காகவே தேர்ந்தெடுத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'he laughed till his stitches hurt, and he hadn't even had them yet' means he laughed as if the stitches hurt though they were not yet made",
+  "find": "தையல் இன்னும் போடவே இல்லை, அதற்குள்ளேயே சிரித்துச் சிரித்து அவனுக்குத் தையல் வலிக்கும் அளவுக்குச் சிரித்தான்.",
+  "replace": "தையல் இன்னும் போடவே இல்லை, அதற்குள்ளேயே தையல் வலிக்கும் அளவுக்குச் சிரித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'took him out his rice' means she brought his rice out to him; 'எடுத்துக்கொண்டு போனாள்' reads as she took it away",
+  "find": "அவள் அவனுக்குச் சோற்றை எடுத்துக்கொண்டு போனாள்.",
+  "replace": "அவள் அவனுக்குச் சோற்றை எடுத்துக்கொண்டு வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'all nine of them' refers to the noses, not nine noses of his own",
+  "find": "ஒன்பது மூக்குகளையும் செங்கற்களின் மேல் வரிசையாக வைத்திருந்தான்.",
+  "replace": "அந்த ஒன்பது மூக்குகளையும் செங்கற்களின் மேல் வரிசையாக வைத்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'a silly one' describes the nose, not a fool",
+  "find": "அது ஒரு முட்டாள் மூக்குன்னு சொன்னா.",
+  "replace": "அது ஒரு அசட்டு மூக்குன்னு சொன்னா.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'much better one' is a comparison of quality, not of quantity",
+  "find": "இது அதைவிட நிறைய சிறப்பா இருக்கும்.",
+  "replace": "இது அதைவிட நிறைய மேலா இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'held up on business' means delayed by work, not staying because of work",
+  "find": "வேலை இருப்பதால் தான் தங்கியிருக்கிறேன் என்று செய்தி அனுப்பியிருந்தான்.",
+  "replace": "வேலை நிமித்தம் தான் தாமதமாகிறது என்று செய்தி அனுப்பியிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'There you are' is her recognition of him, not a question",
+  "find": "'இதோ வந்துட்டியா'ன்னு சொல்வா.",
+  "replace": "'இதோ இருக்கியே'ன்னு சொல்வா.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'brother' is not specifically elder brother",
+  "find": "உங்களுக்கு ஒரு அண்ணன் தம்பி இருக்காங்களா?",
+  "replace": "உங்களுக்கு ஒரு சகோதரன் இருக்கிறானா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "English says 'one' (one brother), not 'a younger brother'",
+  "find": "அவனுக்கு ஒரு தம்பி இருந்தான்.",
+  "replace": "அவனுக்கு ஒரு சகோதரன் இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "English says 'a day's walk', not 'one day's walk'",
+  "find": "ஒரு நாள் நடை தூரம்.",
+  "replace": "ஒரு நாள் நடையில் போகக்கூடிய தூரம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "English says 'sleepy man', not 'drowsy'",
+  "find": "அவர் கொழுத்த, தூக்கக் கலக்கமான ஆள்.",
+  "replace": "அவர் கொழுத்த, தூக்கமே வராத மாதிரி சோம்பலான ஆள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'grain of rice' is a rice-grain-shaped scar, not 'like rice'; and 'lump' is the bump, not a swelling",
+  "find": "அரிசி மாதிரி தழும்புடன்",
+  "replace": "அரிசி மணி போன்ற தழும்புடன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'lump' here is the bump on the nose, not a swelling",
+  "find": "அந்தப் புடைப்பைத் தொட்டான்",
+  "replace": "அந்தக் குமிழைத் தொட்டான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'silly one' was already fixed earlier as அசட்டு; keep one word through the story",
+  "find": "அது ஒரு முட்டாள் மூக்குன்னு அவள் சொன்னாள்",
+  "replace": "அது ஒரு அசட்டு மூக்குன்னு அவள் சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'grain of rice' must match paragraph 1",
+  "find": "அரிசி மாதிரி தழும்பை ஒரு கூடுதல் தையலால் செய்தார்கள்",
+  "replace": "அரிசி மணி போன்ற தழும்பை ஒரு கூடுதல் தையலால் செய்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'ointment' is a medicinal ointment, not incense (சாம்பிராணி)",
+  "find": "சாம்பிராணிப் பூச்சைச் சுமப்பதற்காக",
+  "replace": "மருந்துக் களிம்பைச் சுமப்பதற்காக",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'her face all folded up like a purse' — சுருங்கியிருந்தது means shrunken, not folded",
+  "find": "அவளுடைய முகம் ஒரு பணப்பையைப் போலச் சுருங்கியிருந்தது",
+  "replace": "அவளுடைய முகம் ஒரு பணப்பையைப் போல மடிந்து கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'the bridge' of the nose is the ridge, not 'மேல் பகுதி'; and the grain of rice is a scar, not 'அரிசி மாதிரி'",
+  "find": "மூக்கின் மேல் பகுதிக்கு வந்தாள். அதன் வழியே போனாள். இடப்பக்கம் திரும்பினாள். குழியைக் கண்டுபிடித்தாள். வெங்காயத்துக்கு வந்தாள். ஒரு கணம் அதைக் கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் நடுவே பிடித்து வைத்தாள். பிறகு அரிசி மாதிரி தழும்பைத் தேடினாள்.",
+  "replace": "மூக்கின் மேடு வரை வந்தாள். அதன் வழியே போனாள். இடப்பக்கம் திரும்பினாள். குழியைக் கண்டுபிடித்தாள். வெங்காயத்துக்கு வந்தாள். ஒரு கணம் அதைக் கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் நடுவே பிடித்து வைத்தாள். பிறகு அரிசி மணி போன்ற தழும்பைத் தேடினாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'the lump' is the same bump already called குமிழ்; keep one word",
+  "find": "புடைப்பைக் கடந்து",
+  "replace": "குமிழைக் கடந்து",
+  "kept": false
+ }
+]

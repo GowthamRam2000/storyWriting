@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "boars come down out of the forest, not out of the trees",
+  "find": "இரவில் காட்டுப்பன்றிகள் மரங்களிலிருந்து இறங்கி வரும்.",
+  "replace": "இரவில் காட்டுப்பன்றிகள் காட்டிலிருந்து இறங்கி வரும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'first time he had been in charge of anything bigger than a hen' — the Tamil says he had never seen such responsibility, losing 'first time'",
+  "find": "கோழியை விடப் பெரிய பொறுப்பு எதையும் அவன் இதுவரை பார்த்ததில்லை. இதுதான் முதல் முறை.",
+  "replace": "கோழியை விடப் பெரிய பொறுப்பு எதையும் அவன் இதுவரை ஏற்றுக்கொண்டதில்லை. இதுதான் முதல் முறை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 18,
+  "why": "'got it wrong in the middle, and had to go back' refers to Jenu telling the story, not to the girl in it",
+  "find": "நடுவில் தவறு செய்துவிட்டு, திரும்பவும் ஆரம்பத்துக்குப் போக வேண்டியிருந்தது.",
+  "replace": "நடுவில் கதையைத் தவறாகச் சொல்லிவிட்டு, திரும்பவும் ஆரம்பத்திலிருந்து சொல்ல வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 21,
+  "why": "'He talked about it for years' — past tense, not 'kept talking for years'",
+  "find": "அதைப் பற்றி அவன் வருஷக்கணக்கில் பேசிக்கொண்டிருந்தான்.",
+  "replace": "அதைப் பற்றி அவன் வருஷக்கணக்கில் பேசுவான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 29,
+  "why": "'a bunch of plantains' is a bunch of plantain fruits, not plantain fruits to eat; 'வாழைப்பழங்களை' should be 'வாழைக்காய்களை'",
+  "find": "ஒரு கட்டு வாழைப்பழங்களைக் கட்டிக்கொண்டு",
+  "replace": "ஒரு கட்டு வாழைக்காய்களைக் கட்டிக்கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'ferry' is a boat crossing, not a harbour",
+  "find": "துறைமுகம் வரைக்கும் அவரைப் பற்றிப் பேச்சு போய்விட்டது",
+  "replace": "படகுத் துறை வரைக்கும் அவரைப் பற்றிப் பேச்சு போய்விட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'hardly even got thinner' means he had barely lost any weight; the Tamil says he was not even thin",
+  "find": "அவர் கொஞ்சம் கூட ஒல்லியாகக் கூட இல்லையாம்.",
+  "replace": "அவர் கொஞ்சம் கூட ஒல்லியாகக் கூட இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'There was a skin over his ear' — the Tamil says above his ear",
+  "find": "அவர் காதுக்கு மேலே ஒரு தோல் இருந்தது.",
+  "replace": "அவர் காதின் மேல் ஒரு தோல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'He looked up at them' — the Tamil drops 'at them'",
+  "find": "அவர் மேலே பார்த்தார். பெரிய மீசை தொங்கியது.",
+  "replace": "அவர் அவர்களை நோக்கி மேலே பார்த்தார். பெரிய மீசை தொங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'handed him down' — she handed it down to him from the platform; the Tamil says she gave it down",
+  "find": "அவர் முகத்தைத் துடைக்க ஒரு துணியைக் கீழே கொடுத்தாள்.",
+  "replace": "அவர் முகத்தைத் துடைக்க ஒரு துணியைக் கீழே இறக்கிக் கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 18,
+  "why": "'been begged for anything' — the Tamil says he had never seen anyone beg",
+  "find": "ஒன்பது வயதுக்கு மேற்பட்ட ஒருவர் தன்னிடம் ஏதாவது கேட்டு கெஞ்சுவது அதுவரை அவன் பார்த்ததே இல்லை.",
+  "replace": "ஒன்பது வயதுக்கு மேற்பட்ட ஒருவர் தன்னிடம் ஏதாவது கேட்டு கெஞ்சுவதை அதுவரை அவன் கண்டதே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 22,
+  "why": "'pulled up his cloth' means he hitched up his dhoti; 'இழுத்து விட்டு' means let it go",
+  "find": "பிறகு துணியை இழுத்து விட்டு, ஆச்சரியப்படும் அளவுக்கு வேகமாக மரங்களுக்கு நடுவே போனார்.",
+  "replace": "பிறகு துணியை மேலே இழுத்துக் கட்டிக்கொண்டு, ஆச்சரியப்படும் அளவுக்கு வேகமாக மரங்களுக்கு நடுவே போனார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'clean patch round his mouth' means a clean-shaven/clean-shaven-looking patch, not a 'separate clean track'",
+  "find": "வாயைச் சுற்றி ஒரு தனிச் சுத்தமான தடம் இருந்தது.",
+  "replace": "வாயைச் சுற்றி ஒரு சுத்தமான இடம் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'I hit it' — he threw a stone, but 'கல்லை விட்டேன்' means 'I let go of the stone'; the English says he hit it",
+  "find": "நான் அதுல கல்லை விட்டேன்",
+  "replace": "நான் அதுல கல்லை எறிஞ்சேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'torn the bunch down' — the bunch of plantains, not 'கட்டை' (log)",
+  "find": "எப்படிக் கட்டைக் கிழித்துப் போட்டிருக்கு!",
+  "replace": "எப்படிக் குலையைக் கிழித்துப் போட்டிருக்கு!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'It's all in a smear' — the track is smeared, not 'dirty'",
+  "find": "எல்லாம் ஒரே அழுக்குத் தடமா இருக்கு.",
+  "replace": "எல்லாம் ஒரே அழிஞ்ச தடமா இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'sat on a thorn' — a thorn, not 'முள்ளங்கால்' (radish)",
+  "find": "முள்ளங்கால்ல உட்கார்ந்தேன்னு சொன்னேன்",
+  "replace": "முள்ளம்பொத்துல உட்கார்ந்தேன்னு சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'carried off a blacksmith' — 'தூக்கிக்கொண்டு போய்விட்டதாம்' is fine, but 'கொல்லனையே' with 'ஏ' adds 'even the blacksmith'; keep simple",
+  "find": "அது ஒரு கொல்லனையே தூக்கிக்கொண்டு போய்விட்டதாம்.",
+  "replace": "அது ஒரு கொல்லனைத் தூக்கிக்கொண்டு போய்விட்டதாம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'put his hand on the headman's arm' — arm, not hand",
+  "find": "அவன் தலைவரின் கையைப் பிடித்தான்",
+  "replace": "அவன் தலைவரின் கையைத் தொட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'turned to stone' is an idiom; 'சமைந்து' (cooked) is wrong",
+  "find": "முப்பது ஆண்களும் கல்லாகச் சமைந்து நின்றார்கள்",
+  "replace": "முப்பது ஆண்களும் கல்லாகச் சமைந்து போய் நின்றார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'speared in the sandal' means his sandal was pierced, not that the spear fell into it",
+  "find": "குள்ளயாவின் சித்தப்பாவின் செருப்பில் ஈட்டி பாய்ந்தது",
+  "replace": "குள்ளயாவின் சித்தப்பாவின் செருப்பை ஈட்டி துளைத்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'On seven leaves!' is a made-up exclamation; 'இலைல' is a misspelling of 'இல்லை'",
+  "find": "ஏழு இலைல!",
+  "replace": "ஏழு இலையில!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'when you first let it go' means when you first set the story free, not 'if you let it'",
+  "find": "முதலில் அதை விட்டால், அது ஒரு நாய்க்குட்டியை விடப் பெரிசில்லை.",
+  "replace": "முதலில் அதை விட்டுவிட்டால், அது ஒரு நாய்க்குட்டியை விடப் பெரிசில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'borrow the headman' means ask to have him lent to them, not 'borrow and give'",
+  "find": "அடுத்த கிராமம், தலைவர் முடித்ததும் அவரைக் கடன் வாங்கித் தர முடியுமா என்று கேட்டு அனுப்பியிருந்தது.",
+  "replace": "அடுத்த கிராமம், தலைவர் முடித்ததும் அவரைத் தங்களுக்குக் கடன் வாங்கித் தர முடியுமா என்று கேட்டு அனுப்பியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'a stone, with a boar on it, and a boy' — the stone is to be carved with a boar and a boy; 'செதுக்க வேண்டும்' was added as if it were a plan",
+  "find": "ஒரு கல்லில் பன்றியும் ஒரு பையனும் செதுக்க வேண்டும் என்ற பேச்சு எழுந்தது.",
+  "replace": "பன்றியும் ஒரு பையனும் பொறிக்கப்பட்ட ஒரு கல் பற்றிப் பேச்சு எழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'being brushed down' means the headman was being brushed clean; 'துடைத்துவிடுவது போன்ற சத்தம்' says only a sound like wiping",
+  "find": "கொஞ்சம் தூரத்தில் தலைவரைத் துடைத்துவிடுவது போன்ற சத்தம் கேட்டது.",
+  "replace": "கொஞ்சம் தூரத்தில் தலைவரைத் துடைத்துக் கொண்டிருப்பது கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'the line' is the line of men, not a queue standing to rest; 'very late' rendered oddly",
+  "find": "நேரம் மிகவும் இரவாகிவிட்டது. வரிசை ஓய்வெடுக்க நின்றிருந்தது.",
+  "replace": "நேரம் மிகவும் இரவாகிவிட்டது. ஆட்கள் வரிசை ஓய்வெடுக்க நின்றிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'felt it' is not 'உணர்ந்தது' with dative; natural Tamil needs 'உணர்ந்தான்'",
+  "find": "நெருப்புக்கு அக்கரையிலிருந்தே குள்ளயாவுக்கு அது உணர்ந்தது.",
+  "replace": "நெருப்புக்கு அக்கரையிலிருந்தே குள்ளயா அதை உணர்ந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'grain-chest' is a granary box, not a horse ('குதிரை')",
+  "find": "என் சொந்த நெல்லுக் குதிரையின் பின்னால",
+  "replace": "என் சொந்த நெல் பெட்டியின் பின்னால",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'making fools of the entire village' mistranslated as 'doing whatever it wants'",
+  "find": "அது ஊரு முழுக்க என்ன வேணும்னாலும் செய்யுது.",
+  "replace": "அது ஊரு முழுக்க முட்டாள்களாக்குது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'break your fast' is to end the fast by eating, not 'finish the vow'",
+  "find": "புருஷா, நீங்க விரதத்தை முடிச்சிடுங்க.",
+  "replace": "புருஷா, நீங்க சாப்பிட்டு விரதத்தை முடிச்சிடுங்க.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'There's only one of me' means only one figure of her on the stone, not 'about me'",
+  "find": "என்னைப் பற்றி ஒண்ணு மட்டும்தான்",
+  "replace": "என்னோட ஒண்ணு மட்டும்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'got the cakes' means brought/took the cakes, not 'came'",
+  "find": "அப்பங்களைக் கொண்டு வந்தது நான்தான் என்று",
+  "replace": "அப்பங்களை எடுத்தது நான்தான் என்று",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I could not' is a refusal, not a question",
+  "find": "\"சொல்லவா முடியும். என்னால முடியாதுன்னு உனக்குத் தெரியும்.\"",
+  "replace": "\"சொல்லவே முடியாது. என்னால முடியாதுன்னு உனக்குத் தெரியும்.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'very softly, in a deep voice' — both describe the voice; 'மிக மெல்லிய குரலில்' says thin voice",
+  "find": "மிக மெல்லிய குரலில், கனமான குரலில் சொல்வார்",
+  "replace": "மிக மெதுவாக, கனமான குரலில் சொல்வார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'until they were weak' means weak from laughing, not losing strength",
+  "find": "பலம் இழக்கும் வரை சிரிப்பார்கள்",
+  "replace": "சிரித்துச் சிரித்து உடல் தளரும் வரை இருப்பார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'handed the headman the largest' — he leaned across the fire and gave it; 'அக்கரையிலிருந்து குனிந்து' is unclear",
+  "find": "நெருப்புக்கு அக்கரையிலிருந்து குனிந்து, மிகப் பெரிய அப்பத்தைத் தலைவரிடம் கொடுத்து, வணங்கினான்",
+  "replace": "நெருப்புக்கு அக்கரையிலிருந்து குனிந்து, மிகப் பெரிய அப்பத்தைத் தலைவரிடம் நீட்டிக் கொடுத்து, வணங்கினான்",
+  "kept": true
+ }
+]

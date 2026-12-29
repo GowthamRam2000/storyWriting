@@ -1,0 +1,186 @@
+[
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'he was supposed to have a grand name' means the name was meant to be grand, not that it had to exist",
+  "find": "ராஜாவுக்காக ஒரு பெரிய பெயர் இருக்க வேண்டும் என்று இருந்தது.",
+  "replace": "ராஜாவுக்காக ஒரு பெரிய பெயர் வைக்க வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'I'd lie down in the straw with my back against him' — the back is against him, not beside him",
+  "find": "அப்போது நான் வைக்கோலில் அதன் பக்கத்தில் முதுகை வைத்துப் படுத்துக்கொள்வேன்.",
+  "replace": "அப்போது நான் வைக்கோலில் அதன் முதுகில் என் முதுகை வைத்துப் படுத்துக்கொள்வேன்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'his sides went out and touched' — the sides swelled out, not came out",
+  "find": "அது இருமும்போது அதன் பக்கவாட்டு வெளியே வந்து இடதுபக்கம் இருந்த எண்ணெய்ப் பானையைத் தொட்டது. பிறகு வெளியே வந்து வலதுபக்கம் இருந்த பானையையும் தொட்டது.",
+  "replace": "அது இருமும்போது அதன் பக்கங்கள் விரிந்து இடதுபக்கம் இருந்த எண்ணெய்ப் பானையைத் தொட்டன. பிறகு விரிந்து வலதுபக்கம் இருந்த பானையையும் தொட்டன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'Tell him to have it somewhere else' means scratch his itch elsewhere; the Tamil says 'tell him to say it somewhere else'",
+  "find": "வேற எங்காவது போய் அதைச் சொல்லச் சொல்லு.",
+  "replace": "வேற எங்காவது போய் அதை உரசிக்கச் சொல்லு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'steering-place' is the helm, not the chief sailor; 'steersman' is the one who steers",
+  "find": "மாலுமிகள் ஆறு பேரும் தலைமை மாலுமியின் இடத்தின் கூரையில் ஒன்றாகக் குவிந்து படுத்துக்கொண்டார்கள்.",
+  "replace": "மாலுமிகள் ஆறு பேரும் சுக்கானின் கூரையில் ஒன்றாகக் குவிந்து படுத்துக்கொண்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'steersman' mistranslated as chief sailor",
+  "find": "தலைமை மாலுமி என்னைக் கூப்பிட்டுச் சொல்வார்",
+  "replace": "சுக்கான்காரன் என்னைக் கூப்பிட்டுச் சொல்வார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'pushed me through the floor' — the Tamil says it would break through the floor and go, wrong subject",
+  "find": "அது என்னைத் தரையை உடைத்துக்கொண்டு போய்விடும் போல இருந்தது.",
+  "replace": "அது என்னைத் தரையை உடைத்துக்கொண்டு போய்விடும்போல் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'his' (the calf's) turned into 'அதன்' (its); the English stresses 'his'",
+  "find": "நான் அதன் மூக்கு வரைக்கும் வளர்ந்திருந்தேன்.",
+  "replace": "நான் அவனுடைய மூக்கு வரைக்கும் வளர்ந்திருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: 'quay' is a wharf/embankment, not a harbour",
+  "find": "செங்கல்லால் கட்டப்பட்ட ஒரு துறைமுகம்.",
+  "replace": "செங்கல்லால் கட்டப்பட்ட ஒரு துறை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "unnatural Tamil: 'முயற்சி பார்த்தோம்' is not how a Tamil speaker says 'we tried'",
+  "find": "முயற்சி பார்த்தோம். நாங்கள் முயற்சி பார்த்தோம் என்று மக்களுக்குத் தெரிய வேண்டும்.",
+  "replace": "முயற்சி செய்தோம். நாங்கள் முயற்சி செய்தோம் என்று மக்களுக்குத் தெரிய வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'got down behind him' is 'climbed down behind him', not 'went down'",
+  "find": "நான் அதன் பின்னால் இறங்கி தள்ளினேன்.",
+  "replace": "நான் அதன் பின்னால் இறங்கி அதைத் தள்ளினேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'she'd been leaned on' means the ship had been leaned on / strained, not 'they leaned on it'",
+  "find": "அதன் மேல் சாய்ந்திருந்தார்கள்.",
+  "replace": "அதன் மேல் சாய்ந்து அழுத்தியிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'low tide' is இறங்கு அலை, not 'the time the sea went down'",
+  "find": "கடல் இறங்கும் நேரம் வந்தது.",
+  "replace": "இறங்கு அலை நேரம் வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'He walked off' means he walked away, not 'it happened'",
+  "find": "அது நடந்து போனது.",
+  "replace": "அது நடந்து சென்றது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'went right down' means he went all the way down, not 'was completely submerged'",
+  "find": "முழுக்க மூழ்கிவிட்டது.",
+  "replace": "முழுக்க மூழ்கும் வரைக்கும் இறங்கியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'smoothed something out' is smoothed the paper flat, not rubbed it smooth",
+  "find": "ஏதோ ஒன்றை மேலே தேய்த்து வழவழப்பாக்கினார்.",
+  "replace": "ஏதோ ஒன்றைப் பரப்பி விரித்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'a smaller one built' — the captain had it built, not built it himself",
+  "find": "கேப்டன் சிறிய கப்பல் ஒன்று கட்டினார்.",
+  "replace": "கேப்டன் சிறிய கப்பல் ஒன்று கட்டிக்கொண்டார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'hatch' should be a Tamil word, not English in Tamil letters",
+  "find": "மிகப் பெரிய ஹேட்ச் இருந்தது",
+  "replace": "மிகப் பெரிய திறப்பு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'put down' means wrote down, not 'wrote' as if from dictation; also 'what I told them' is the list of instructions",
+  "find": "நான் சொன்னதை உபார் எழுதிக்கொண்டார்.",
+  "replace": "நான் சொன்னதையெல்லாம் உபார் எழுதி வைத்துக்கொண்டார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'when it's hot' is about the weather, not 'when the sun is strong'",
+  "find": "வெயில் அதிகமாக இருந்தால் அதன் மேல் தண்ணீர் ஊற்ற வேண்டும்.",
+  "replace": "வெயில் காலத்தில் அதன் மேல் தண்ணீர் ஊற்ற வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He doesn't like bands' means bands/straps, not music bands",
+  "find": "இசைக்குழு என்றால் அதற்குப் பிடிக்காது.",
+  "replace": "பட்டைகள் என்றால் அதற்குப் பிடிக்காது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'stood on my toes' is கால் நுனியில், not கால்விரல்களில்",
+  "find": "கால்விரல்களில் நின்றால் மட்டுமே அதன் முதுகுக்கு மேல் என்னால் பார்க்க முடியும்.",
+  "replace": "கால் நுனியில் நின்றால் மட்டுமே அதன் முதுகுக்கு மேல் என்னால் பார்க்க முடியும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'as far as the turning' means up to the bend, not 'I would have gone'",
+  "find": "திருப்பம் வரைக்கும் போயிருப்பேன்.",
+  "replace": "திருப்பம் வரைக்கும் போயிருந்தேன்.",
+  "kept": true
+ }
+]

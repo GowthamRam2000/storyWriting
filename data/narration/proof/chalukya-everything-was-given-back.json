@@ -1,0 +1,122 @@
+[
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'I can't read much' means he can read a little, not that he cannot read at all",
+  "find": "எனக்குப் படிக்கத் தெரியாது.",
+  "replace": "எனக்குப் படிக்க அதிகம் தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'They were ours at first, and afterwards theirs' refers to the guards, not the treasury; the Tamil says 'they were our people, then their people'",
+  "find": "முதலில் அவர்கள் நம்மவர்கள், பிறகு அவர்களுடையவர்கள்.",
+  "replace": "முதலில் காவல்காரர்கள் நம்மவர்களாக இருந்தார்கள், பிறகு அவர்களுடையவர்களாக மாறினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'lying in the yard' mistranslated as 'came out'",
+  "find": "பிறகு வெளியே வந்தேன். முற்றத்தில், இருட்டில்",
+  "replace": "பிறகு உள்ளே வந்துவிட்டேன். முற்றத்தில், இருட்டில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'face' turned into 'cheek'",
+  "find": "கன்னம் குளிர்ந்த கல்லில் பதிந்திருக்க",
+  "replace": "முகம் குளிர்ந்த கல்லில் பதிந்திருக்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'as far as it would go' left as 'this much gap'",
+  "find": "கம்பிகளுக்கு நடுவே இவ்வளவு இடைவெளி",
+  "replace": "கம்பிகளுக்கு நடுவே இவ்வளவு இடைவெளி இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'on the near side of the heap' rendered as 'near the heap'",
+  "find": "குவியலின் அருகில் இருந்தது",
+  "replace": "குவியலின் இந்தப் பக்கத்தில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'giving it a bit of a turn' mistranslated",
+  "find": "கொஞ்சம் திருப்பிக் கொடுத்துக்கொண்டிருந்தேன்",
+  "replace": "கொஞ்சம் திருப்பிப் பார்த்துக்கொண்டிருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'I told them' — the speaker is missing in Tamil",
+  "find": "திரும்ப வைக்கத்தான் வந்தேன் என்று சொன்னேன்.",
+  "replace": "அவர்களிடம் திரும்ப வைக்கத்தான் வந்தேன் என்று சொன்னேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'very nearly thought so' means he almost believed me; 'நினைத்திருப்பார்' loses 'almost'",
+  "find": "அவரும் கிட்டத்தட்ட அதையே நினைத்திருப்பார் என்று நம்புகிறேன்.",
+  "replace": "அவரும் கிட்டத்தட்ட அதையே நம்பியிருப்பார் என்று நினைக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'returning something' is கொடுத்ததைத் திரும்பக் கொடுத்தது, not 'திரும்பக் கொடுத்ததற்காக' with கொடுத்ததை left dangling",
+  "find": "கொடுத்ததைத் *திரும்பக் கொடுத்ததற்காக* ஒருத்தனைச் சிறைக்கு அனுப்பியதை",
+  "replace": "ஏதாவது ஒன்றைத் *திரும்பக் கொடுத்ததற்காக* ஒருத்தனைச் சிறைக்கு அனுப்பியதை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'that wasn't' — keeping it nine days was not an accident; Tamil says the opposite",
+  "find": "ஒன்பது நாள் வைத்திருந்தேன், அது தவறுதலாக நடக்கவில்லை.",
+  "replace": "ஒன்பது நாள் வைத்திருந்தேன், அது தவறுதலாக நடந்ததில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'putting anything in' is உள்ளே போடுவது, not வைத்துக்கொண்டிருப்பது",
+  "find": "ஏதாவது *உள்ளே வைத்துக்கொண்டிருந்த* ஒரே ஆள் நான்தான்",
+  "replace": "ஏதாவது *உள்ளே போட்டுக்கொண்டிருந்த* ஒரே ஆள் நான்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'count the tree' — the tree's petals; 'மரத்தை எண்ணிப் பார்த்தால்' is unclear",
+  "find": "யாராவது அந்த மரத்தை எண்ணிப் பார்த்தால், தெரியும்—",
+  "replace": "யாராவது அந்த மரத்தின் இதழ்களை எண்ணிப் பார்த்தால், தெரியும்—",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'If it's all the same to you' = உங்களுக்கு ஒன்றுதான் என்றால்; current phrase is not Tamil",
+  "find": "அதுவே ஆனால், இடது கையிலேயே போட்டால் நல்லது.",
+  "replace": "உங்களுக்கு ஒன்றுதான் என்றால், இடது கையிலேயே போட்டால் நல்லது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'give it a bit of a turn' is கொஞ்சம் திருப்பி விட வேண்டும், not 'திருப்பிக் கொடுக்க'",
+  "find": "கொஞ்சம் திருப்பிக் கொடுக்க வேண்டும்.",
+  "replace": "கொஞ்சம் திருப்பி விட வேண்டும்.",
+  "kept": true
+ }
+]

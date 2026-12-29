@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'புது பார்த்ததில்' is not natural Tamil for 'that Budhu had ever seen'; Budhu's name is missing",
+  "find": "புது பார்த்ததில் அதுவே மிக உயரமான பொருள்",
+  "replace": "புது பார்த்ததிலேயே அதுவே மிக உயரமான பொருள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a bundle of books' left out the plural; 'a bundle of books' = புத்தகங்களின் மூட்டை",
+  "find": "முதுகில் ஒரு மூட்டை புத்தகம்.",
+  "replace": "முதுகில் புத்தகங்களின் ஒரு மூட்டை இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'he had sold them all' — the Tamil says 'விற்றுவிட்டார்' but the subject is unclear after 'அவருக்கு'; also 'books he had been holding' is fine. Main error: 'எழுதுகிற சிறுவன்' should be 'எழுத்து எழுதும் சிறுவன்' (writing boy)",
+  "find": "அவரிடம் எழுதுகிற சிறுவன் சம்பளம் கிடைக்காததால் ஓடிப்போய்விட்டான்.",
+  "replace": "அவரிடம் எழுத்து எழுதும் சிறுவன் சம்பளம் கிடைக்காததால் ஓடிப்போய்விட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'பாடம் பாட' is wrong; 'பாடம்' means lesson. Should be 'பாடப் பாட'",
+  "find": "அந்த வண்டிக்கு ஏற்ற அளவு மெதுவாகப் பாடம் பாட யாராலும் முடியவில்லை.",
+  "replace": "அந்த வண்டிக்கு ஏற்ற அளவு மெதுவாகப் பாடப் பாட யாராலும் முடியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'எடையைத் தாங்கி அவை கரகரத்தன' — 'groaned' = ஊளையிட்டன/குமுறின; 'கரகரத்தன' means rattled. Also 'ஒரு பெருமூச்சு போல' fine.",
+  "find": "எடையைத் தாங்கி அவை கரகரத்தன.",
+  "replace": "எடையைத் தாங்கி அவை குமுறின.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'Is it not wonderful?' is a rhetorical question meaning 'இது அற்புதமில்லையா?' — the Tamil 'அற்புதமா இல்லையா?' asks whether it is wonderful or not, wrong sense",
+  "find": "இது அற்புதமா இல்லையா?",
+  "replace": "இது அற்புதமில்லையா?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'stone rooms' mistranslated as 'graves' (கல்லறைகள்); should be கல் அறைகள்",
+  "find": "கல்லறைகளால் ஆன ஒரு பெரிய படிக்கட்டு போல இருந்தது",
+  "replace": "கல் அறைகளால் ஆன ஒரு பெரிய படிக்கட்டு போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'charts' mistranslated as 'படமும் கோலுமாக' (with pictures and lines); should be வரைபடங்களுடன்",
+  "find": "படமும் கோலுமாக நட்சத்திரம் பார்க்கிறவர்கள் வந்தார்கள்",
+  "replace": "வரைபடங்களுடன் நட்சத்திரம் பார்க்கிறவர்கள் வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'hold the door for one another' means hold the door open for each other, not open it",
+  "find": "ஒருவருக்கு ஒருவர் கதவைத் திறந்து விடுவார்கள்",
+  "replace": "ஒருவருக்கு ஒருவர் கதவைப் பிடித்துத் திறந்து விடுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'what he meant by day' — the scholar questions the word 'day', not 'hot day'",
+  "find": "\"எந்த வெயில்? 'நாள்'னா என்ன அர்த்தம்?\"",
+  "replace": "\"எந்த நாள்? 'நாள்'னா என்ன அர்த்தம்?\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'with their hands behind them' is hands clasped behind the back, not tied",
+  "find": "கைகளை முதுகுக்குப் பின்னால் கட்டிக்கொண்டு நடப்பார்கள்",
+  "replace": "கைகளை முதுகுக்குப் பின்னால் வைத்துக்கொண்டு நடப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "name spelled புது here but புதுவு elsewhere; keep one form",
+  "find": "என்றான் புது.",
+  "replace": "என்றான் புதுவு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'By noon' is நண்பகலுக்குள், not 'by evening'; 'chart' here is a chart/plan, and 'படம்' was used for picture — use வரைபடம் as earlier pages did",
+  "find": "நண்பகலுக்குள் அவர்கள் கத்திக்கொண்டிருந்தார்கள்",
+  "replace": "மத்தியானத்திற்குள் அவர்கள் கத்திக்கொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'chart' should be வரைபடம், consistent with earlier pages",
+  "find": "யாரோ ஒருவரை ஒரு படத்தால் அடித்துவிட்டார்கள்",
+  "replace": "யாரோ ஒருவரை ஒரு வரைபடத்தால் அடித்துவிட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'made a chart' is வரைபடம், not படம்",
+  "find": "ஒரு படம் போட்டார்கள்",
+  "replace": "ஒரு வரைபடம் போட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "English left in Tamil letters; the greeting should be in Tamil",
+  "find": "யாரோ \"குட் ஈவ்னிங்\" சொல்வது போல",
+  "replace": "யாரோ \"மாலை வணக்கம்\" சொல்வது போல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'poor tired eyes' means பரிதாபமான சோர்ந்த கண்கள்; 'பாவம் தெரிந்த' is wrong",
+  "find": "அவரது பாவம் தெரிந்த சோர்ந்த கண்களில்",
+  "replace": "அவரது பரிதாபமான சோர்ந்த கண்களில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'பனாரஸ்' is added; the English says only 'stout pandit'",
+  "find": "என்றார் பனாரஸ் பருமனான பண்டிதர்.",
+  "replace": "என்றார் பருமனான பண்டிதர்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "word-for-word 'until' at the end makes no sense in Tamil",
+  "find": "\"ஃபிரூஸ் என்ற பெயரில் ஒரு பெரிய ராஜா வருவார் வரை.\"",
+  "replace": "\"ஃபிரூஸ் என்ற பெயரில் ஒரு பெரிய ராஜா வரும் வரை.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'புது' should be 'புதுவு' as fixed earlier",
+  "find": "என்று புது அதற்கு முன்பே கவனித்திருந்தான்.",
+  "replace": "என்று புதுவு அதற்கு முன்பே கவனித்திருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'புது' should be 'புதுவு' as fixed earlier",
+  "find": "அவர் புதுவை நோக்கி விரக்தியாகத் திரும்பினார்.",
+  "replace": "அவர் புதுவுவை நோக்கி விரக்தியாகத் திரும்பினார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'புது' should be 'புதுவு' as fixed earlier",
+  "find": "புது அந்த ஓட்டையைப் பார்த்தான்.",
+  "replace": "புதுவு அந்த ஓட்டையைப் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'புது' should be 'புதுவு' as fixed earlier",
+  "find": "என்றான் புது. \"தெரிஞ்சிருந்தா",
+  "replace": "என்றான் புதுவு. \"தெரிஞ்சிருந்தா",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'held on to the ninth wheel' is about the porter himself, not a separate person",
+  "find": "தோப்ராவிலிருந்து ஒன்பதாவது சக்கரத்தைப் பிடித்துக்கொண்டு வந்தவர்.",
+  "replace": "தோப்ராவிலிருந்து ஒன்பதாவது சக்கரத்தைப் பிடித்துக்கொண்டே வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "the groove was deep enough to lay a finger in; the Tamil says only that a finger can be placed there",
+  "find": "கயிறு இரண்டிலும் ஒரு வரி போட்டிருந்தது. அதில் ஒரு விரல் வைக்கலாம்.",
+  "replace": "கயிறு இரண்டிலும் ஒரு விரலை வைக்கக்கூடிய அளவுக்கு ஆழமான வரியைப் போட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'anything else learned' means other learned work, not 'what was learned'",
+  "find": "அந்த நகரத்தில் வேறு ஏதாவது கற்றதுக்கான வேலை வந்தால்",
+  "replace": "அந்த நகரத்தில் படித்தவர்கள் செய்ய வேறு ஏதாவது வேலை வந்தால்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'fifty-three signs or thereabouts' is not 'around that'",
+  "find": "ஐம்பத்து மூன்று குறிகள் இருக்கும், அதைச் சுற்றி.",
+  "replace": "ஐம்பத்து மூன்று குறிகள் இருக்கும், அதைச் சுற்றி இருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'beard' is தாடி, not மீசை (moustache)",
+  "find": "புதுவுக்கே மீசை முளைக்கத் தொடங்கியபோது",
+  "replace": "புதுவுக்கே தாடி முளைக்கத் தொடங்கியபோது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'under the wall' is சுவரின் அடியில், not 'building wall'",
+  "find": "கட்டிடச் சுவரின் அடியில் உட்கார்ந்திருந்த",
+  "replace": "சுவரின் அடியில் உட்கார்ந்திருந்த",
+  "kept": true
+ }
+]

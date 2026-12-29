@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'square' (stocky, broad-built) turned into 'உருமாறிய' (changed shape); 'serious' turned into 'கனத்த மனம் கொண்ட' (heavy-hearted)",
+  "find": "அவன் உருமாறிய, கனத்த மனம் கொண்ட சிறுவன்.",
+  "replace": "அவன் கட்டையான உடல்வாகும் தீவிரமான மனநிலையும் கொண்ட சிறுவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'shutters up' means the shutters were closed, not the doors",
+  "find": "எல்லாக் கடைகளும் கதவுகளை அடைத்திருந்தன.",
+  "replace": "எல்லாக் கடைகளும் சன்னல்களை அடைத்திருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: the baker had run out of bread, not flour",
+  "find": "ரொட்டிக்காரன் தன்னிடம் இப்போதுதான் மாவு தீர்ந்துவிட்டது என்று சொன்னான்.",
+  "replace": "ரொட்டிக்காரன் தன்னிடம் இப்போதுதான் ரொட்டி தீர்ந்துவிட்டது என்று சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong person: 'she was going to ask' became 'we were going to ask'",
+  "find": "அதைக் கேட்கப் போகிறோம் என்று அவளுக்கே தெரியாது.",
+  "replace": "அதைக் கேட்கப் போகிறாள் என்று அவளுக்கே தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'we left' means they went away, not 'we abandoned'",
+  "find": "ஏன்னா நாம கைவிட்டு வந்துட்டோம்.",
+  "replace": "ஏன்னா நாம விட்டுவிட்டு வந்துட்டோம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'out of flour' means the flour ran out, not 'the flour was finished off'",
+  "find": "அந்தப் பக்கம் மாவு தீர்ந்துவிட்டது.",
+  "replace": "அந்தப் பக்கம் மாவு தீர்ந்துபோயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'pulling it to and fro' is not 'pulling and pulling'",
+  "find": "அவர்கள் அதை இழுத்து இழுத்துப் பார்த்தார்கள்.",
+  "replace": "அவர்கள் அதை இங்கும் அங்குமாக இழுத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "English word 'tune' left in Tamil letters; use the Tamil word already used for the song",
+  "find": "அந்தத் தியூனை அவள் அறிந்திருந்தாள்",
+  "replace": "அந்தப் பாட்டை அவள் அறிந்திருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'I'd never have thought it of you' means 'I never expected this of you', not 'I would never think about you like that'",
+  "find": "உன்னைப் பத்தி நான் இப்படி நினைக்கவே மாட்டேன்",
+  "replace": "உன்னைப் பத்தி நான் இப்படி நினைச்சிருக்கவே மாட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'she would wake them' means she would wake them up, not 'we would wake them'",
+  "find": "அவர்களை எழுப்பிவிடுவோம் என்று நினைத்தாள்",
+  "replace": "அவர்களை எழுப்பிவிடுவாள் என்று நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'glad to see the back of them' means glad they had gone; the Tamil says he was glad to send them out",
+  "find": "அவர்களை வெளியே அனுப்பியதில் தனக்கு சந்தோஷம் என்று அவன் மக்களிடம் சொன்னான்.",
+  "replace": "அவர்கள் போனதில் தனக்கு சந்தோஷம் என்று அவன் மக்களிடம் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'the other way' means the opposite direction from the army, not 'the enemy side'",
+  "find": "எதிர்ப் பக்கம் போனார்கள்.",
+  "replace": "எதிர்த்திசையில் போனார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'you couldn't get anything like it now' is a statement about the mutton, not a separate speaker",
+  "find": "இப்போது அது போல எதுவும் கிடைக்காது என்றார்.",
+  "replace": "இப்போது அது போல எதுவும் கிடைக்காது என்றார்கள்.",
+  "kept": false
+ }
+]

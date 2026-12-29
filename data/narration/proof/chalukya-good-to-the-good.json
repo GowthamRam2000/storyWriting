@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "the name of the letter-cutter and his trade are left out; 'cutter of letters' is not translated",
+  "find": "துக்கண என்பவன் இலையில் எழுதியது. நான் தொடங்குவதற்கு முன்னே எல்லாம் நேராக இருக்க வேண்டும் என்பதற்காக.",
+  "replace": "எழுத்து வெட்டுபவனான துக்கண இலையில் எழுதியது. நான் தொடங்குவதற்கு முன்னே எல்லாம் நேராக இருக்க வேண்டும் என்பதற்காக.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'ill' is 'sick', not 'not eating'",
+  "find": "என் பையன் சாப்பிடாம படுத்திருந்தப்போ",
+  "replace": "என் பையன் உடம்பு சரியில்லாம படுத்திருந்தப்போ",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'sweet' is a word for a person's character here, not 'sweet-tasting'",
+  "find": "இன்னும் கொஞ்சம் சொல்றேன், அவன் இனிப்பானவன்.",
+  "replace": "இன்னும் கொஞ்சம் சொல்றேன், அவன் இனிமையானவன்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'sweet' should match the word used in paragraph 5",
+  "find": "\"இனிப்பானவன்\" என்று எழுதுங்க.",
+  "replace": "\"இனிமையானவன்\" என்று எழுதுங்க.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong word: 'கட்டை' means a log/block, not a big lump of a man",
+  "find": "அப்போ இந்தப் பெரிய கட்டை படிகளில் வருது.",
+  "replace": "அப்போ இந்தப் பெரிய உருவம் படிகளில் வருது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'கையிலும் காலிலும் தவழ்ந்து' is crawling on hands and feet; the English is on hands and knees",
+  "find": "நான் கையிலும் காலிலும் தவழ்ந்து போய்",
+  "replace": "நான் கையிலும் முழங்காலிலும் தவழ்ந்து போய்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "missing subject: 'அவரையின் விலையை' has no one sending it; the English says he sent somebody round",
+  "find": "அவரையின் விலையை ஒருத்தர் மூலமா அனுப்பினான்.",
+  "replace": "அவன் அவரையின் விலையை ஒருத்தர் மூலமா அனுப்பினான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'not if they paid' means they never hurt anyone who paid; the Tamil says they didn't hurt if paid, which is the opposite",
+  "find": "நாங்க உண்மையிலேயே யாரையும் காயப்படுத்தலை, காசு கொடுத்தா காயப்படுத்தலை.",
+  "replace": "நாங்க உண்மையிலேயே யாரையும் காயப்படுத்தலை, காசு கொடுத்தவங்களைக் காயப்படுத்தவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'the rope go' means the rope is let go/slipped, not snapped",
+  "find": "கயிறு அறுந்து போறதைப் பார்க்கிறீங்க",
+  "replace": "கயிறு அவிழ்வதைப் பார்க்கிறீங்க",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'he'd sent us word' is a message sent by him; the Tamil says 'you were told'",
+  "find": "உங்களுக்குச் சொல்லியிருந்தாங்க.",
+  "replace": "உங்களுக்குச் சொல்லியிருந்தாங்களே.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'on my side of a door' means on my side of the door, not 'என் பக்கத்தில்' (beside me)",
+  "find": "இரவில் ஒரு கதவின் என் பக்கத்தில் யாரை வேணும்னு கேட்டா",
+  "replace": "இரவில் ஒரு கதவின் என் பக்கம் யாரை வேணும்னு கேட்டா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'a cutter' is a stone-cutter, not a letter-cutter; earlier fix says எழுத்து வெட்டுபவன், so keep one word",
+  "find": "இருபது வருஷமா எழுத்துக் கல்லைச் செதுக்குறேன்",
+  "replace": "இருபது வருஷமா கல்லைச் செதுக்குறவன் நான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'a boundary keeps still' — 'நிக்கும்' is colloquial for 'stands'; 'அசையாம இருக்கும்' is natural",
+  "find": "எல்லைக்கல் அசையாம நிக்கும்",
+  "replace": "எல்லைக்கல் அசையாம இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'bench' is a bench, not a table (மேசை)",
+  "find": "அங்கே இருக்கிற மேசையில் உட்கார்ந்து",
+  "replace": "அங்கே இருக்கிற பெஞ்சில் உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'this is it' — 'அதோ இது' means 'there, this'; should be 'இதோ அது'",
+  "find": "அதோ இது",
+  "replace": "இதோ அது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'the last one' is the last person in the list, not 'லொக்க' (a made-up word)",
+  "find": "கடைசியா லொக்கவைப் படித்துக் காட்டினேன்",
+  "replace": "கடைசியா அவனைப் படித்துக் காட்டினேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'இனிப்பானவன்' should match the earlier fix 'இனிமையானவன்'",
+  "find": "இனிப்பானவனுக்கு இனிப்பானவன்",
+  "replace": "இனிமையானவனுக்கு இனிமையானவன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'get the spring in' means the spring/water source; 'ஊற்றைச் சேர்த்து' is unclear",
+  "find": "ஊற்றை எப்படிச் சேர்த்துன்னு வேற வழி தெரியலை.",
+  "replace": "ஊற்றை எப்படிச் சேர்ப்பதுன்னு வேற வழி தெரியலை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'came up' means he came up to the spot, not 'மேலே வந்தான்'",
+  "find": "அவன் மேலே வந்தான், கீழே உள்ள பாதையில் நின்றான்.",
+  "replace": "அவன் அங்கே வந்தான், கீழே உள்ள பாதையில் நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'இனிப்பானவன்' should match the earlier fix 'இனிமையானவன்'",
+  "find": "\"*இனிப்பானவன்*\" என்று சொல்றாள்.",
+  "replace": "\"*இனிமையானவன்*\" என்று சொல்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'since it's only a leaf, and I shall want it to light the stove with' — the Tamil says 'I'll tell you I can use it', losing the reason",
+  "find": "இது ஒரு இலையில்தானே இருக்கு, அதை நான் அடுப்பு மூட்டப் பயன்படுத்திக்கலாம்னு சொல்றேன்.",
+  "replace": "இது ஒரு இலையில்தானே இருக்கு, அதை நான் அடுப்பு மூட்டப் பயன்படுத்திக்கணும். அதான் சொல்றேன்.",
+  "kept": true
+ }
+]

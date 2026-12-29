@@ -1,0 +1,282 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'hollow where the beast would stand up' means the recessed areas are where the elephant will stand out in relief; the Tamil says the opposite (cut the places where it should stand deep)",
+  "find": "காசில் யானை எழுந்து நிற்க வேண்டிய இடங்களை உள்ளே தாழ்வாக வெட்டினான்.",
+  "replace": "காசில் யானை புடைத்து எழுந்து நிற்க வேண்டிய இடங்களைத் தவிர மற்ற இடங்களை உள்ளே தாழ்வாக வெட்டினான்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'the ball of his thumb' is the fleshy pad of the thumb, not the tip",
+  "find": "கட்டைவிரலின் நுனியை வெட்டிய முனையில் வைத்து",
+  "replace": "கட்டைவிரலின் பருத்த பகுதியை வெட்டிய முனையில் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'the bar with the elephant' is the upper die, not a bar; 'கட்டையை' (the block) is wrong, the hammer hits the bar",
+  "find": "அடிப்பவர் யானை உள்ள மேல் அச்சை அதன் மேல் வைத்து, கட்டையை ஒரு சுத்தியல் அடியால் அடிப்பார்.",
+  "replace": "அடிப்பவர் யானை உள்ள மேல் அச்சை அதன் மேல் வைத்து, அந்தத் தண்டை ஒரு சுத்தியல் அடியால் அடிப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'wine' is கள், not எண்ணெய்; oil is a different word",
+  "find": "எண்ணெய் வாங்க ஒரு பெண் தன் துணியின் முனையில் கட்டி வைக்கும் வகை.",
+  "replace": "கள் வாங்க ஒரு பெண் தன் துணியின் முனையில் கட்டி வைக்கும் வகை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'strikers' means those who strike the die (the hammerers), not 'அடிப்பவர்கள்' as people who beat; also 'the hand' is a nickname for the father's skill, so it should read as a name",
+  "find": "அடிப்பவர்கள் \"கை\" என்று அழைக்கும் தந்தையைப் பற்றிப் பெருமைப்பட்டான்",
+  "replace": "அச்சடிப்பவர்கள் \"கை\" என்று அழைக்கும் தந்தையைப் பற்றிப் பெருமைப்பட்டான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'singed his eyebrows' — 'கருகடித்தது' is not a Tamil word; the verb is 'கருகியது' or 'எரித்தது'",
+  "find": "அது அவருடைய புருவ முடியைக் கருகடித்தது",
+  "replace": "அது அவருடைய புருவ முடியைக் கருகச் செய்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'the iron mushrooms' means the iron spreads out like a mushroom; 'காளானாக விரிந்து' is understandable but 'காளான் போல விரிந்து' is natural",
+  "find": "இரும்பு காளானாக விரிந்து",
+  "replace": "இரும்பு காளான் போல விரிந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'lean' and 'ease off' are instructions about pressure on the graver; 'அழுத்து' (press) reverses 'lean' (lessen pressure)",
+  "find": "அழுத்து, மெதுவாக இறக்கு, நீ சறுக்குகிறாய்",
+  "replace": "அழுத்தத்தைக் குறை, மெதுவாக இறக்கு, நீ சறுக்குகிறாய்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 21,
+  "why": "'Its ear was a great flap' — 'துணி' (cloth) is wrong; a flap is a broad hanging piece, here the ear itself",
+  "find": "அதன் காது ஒரு பெரிய துணி போன்றது",
+  "replace": "அதன் காது ஒரு பெரிய தொங்கும் தோல் போன்றது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 22,
+  "why": "'He lay awake' is past habitual; 'படுத்திருப்பான்' reads as future/habitual future, should be 'படுத்திருந்தான்'",
+  "find": "நினைத்துக்கொண்டே படுத்திருப்பான்",
+  "replace": "நினைத்துக்கொண்டே படுத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a dip behind the shoulder' is a hollow, not a dip in the cutting; the Tamil 'தாழ்வு' is unclear and the sentence is broken into fragments",
+  "find": "ஆனால் தோளுக்குப் பின்னால் அதற்கு ஒரு தாழ்வு கொடுத்தான். உயிரோடு இருக்கும் யானைக்கு அங்கே ஒரு தாழ்வு உண்டு.",
+  "replace": "ஆனால் தோளுக்குப் பின்னால் அதற்கு ஒரு பள்ளம் கொடுத்தான். உயிரோடு இருக்கும் யானைக்கு அங்கே ஒரு பள்ளம் உண்டு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'as if the beast were reaching for a branch' left as a fragment with no verb",
+  "find": "கிளையை நீட்டிப் பிடிப்பது போல.",
+  "replace": "மிருகம் ஒரு கிளையை நீட்டிப் பிடிப்பது போல.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a single curved stroke with a notch in it' left as a fragment",
+  "find": "ஒரு வளைந்த கோடு, அதில் ஒரு கீறல்.",
+  "replace": "அதில் ஒரு கீறலுடன் ஒரே ஒரு வளைந்த கோட்டை வெட்டினான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'more slowly than Vasula had ever seen it go' left as a fragment",
+  "find": "வசுல அதுவரை பார்த்ததை விட மிக மெதுவாக.",
+  "replace": "வசுல அதுவரை பார்த்ததை விட மிக மெதுவாக அது நகர்ந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'It will strike' mistranslated as 'அடிபடும்' (it will get hit); the die will strike coins",
+  "find": "அடிபடும்.",
+  "replace": "அது அடிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'I think it is better' weakened to 'சிறப்பா இருக்கும்' (will be great)",
+  "find": "இது சிறப்பா இருக்கும் என்று நினைக்கிறேன்.",
+  "replace": "இது இன்னும் நல்லா இருக்கும் என்று நினைக்கிறேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'I do not suppose any of us had looked at an elephant' turned into a question about whether anyone had seen one",
+  "find": "நாங்கள் சிறுவர்களாக இருந்ததிலிருந்து யாராவது ஒரு யானையைப் பார்த்திருப்போமா என்று தெரியவில்லை.",
+  "replace": "நாங்கள் சிறுவர்களாக இருந்ததிலிருந்து எங்களில் யாரும் ஒரு யானையைப் பார்த்திருப்போம் என்று நினைக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'I have carried in nineteen of your dies' — the father carried them in to the mint, not 'brought' them; and 'each was a little better than my last ones' is muddled",
+  "find": "உன் பத்தொன்பது அச்சுகளை நான் கொண்டு வந்தேன். ஒவ்வொன்றும் என் கடைசி அச்சுகளை விடச் சற்று சிறப்பாக இருந்தது.",
+  "replace": "உன் பத்தொன்பது அச்சுகளை நான் உள்ளே கொண்டு போயிருக்கிறேன். ஒவ்வொன்றும் என் கடைசி அச்சுகளை விடச் சற்று நல்லதாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'Mitrasena has put that down to a good lamp' — 'put down to' means attributed to; 'சொல்லிவிட்டார்' loses the sense",
+  "find": "மித்ரசேன அதை நல்ல விளக்கு என்று சொல்லிவிட்டார்.",
+  "replace": "மித்ரசேன அதை நல்ல விளக்கத்தால் வந்தது என்று சொல்லிவிட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'cut pegs for the rest of your life' addressed as an imperative to the son, but the father is asking a question",
+  "find": "வாழ்நாள் முழுக்க ஆப்புகளை வெட்டிக்கொண்டிரு, கையில் இது இருந்துகொண்டேயா?",
+  "replace": "வாழ்நாள் முழுக்க ஆப்புகளை வெட்டிக்கொண்டே, கையில் இது இருந்துகொண்டே இருக்கிறதா?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'கடைசியாக' means 'finally'; English is 'at last' after a pause — 'நிறுத்தி' is not needed, but 'கடைசியாக' is acceptable; the real error is 'காசை' for 'block' (கட்டை)",
+  "find": "முதல் காசை நானே அடிக்கிறேன்",
+  "replace": "முதல் கட்டையை நானே அடிக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'கை சுட்டிருக்கும்' is a statement; English says 'though it must have burned him'",
+  "find": "அது கை சுட்டிருக்கும்.",
+  "replace": "அது கையைச் சுட்டிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'யார் உனக்குக் கற்றுக்கொடுக்கிறாள்?' uses feminine; Haridata is a man",
+  "find": "யார் உனக்குக் கற்றுக்கொடுக்கிறாள்?",
+  "replace": "யார் உனக்குக் கற்றுக்கொடுக்கிறான்?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'ஒரேயடியாக' means 'all at once'; English is 'rough me the beast' — a rough cut",
+  "find": "மிருகத்தை எனக்கு ஒரேயடியாக வெட்டிக் காட்டு",
+  "replace": "மிருகத்தை எனக்கு ஒரே ஒரு தடவை வெட்டிக் காட்டு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'கால்களை எப்படிச் செய்கிறாய் என்று நான் பார்க்கிறேன்' is present tense; English is 'where I can watch'",
+  "find": "கால்களை எப்படிச் செய்கிறாய் என்று நான் பார்க்கிறேன்.",
+  "replace": "கால்களை எப்படிச் செய்கிறாய் என்று நான் பார்க்க முடியும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'சமமான முனை' means 'equal end'; English is 'flat end'",
+  "find": "தண்டின் சமமான முனையிலிருந்து",
+  "replace": "தண்டின் தட்டையான முனையிலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "'பார்க்க முடியல' is colloquial; the rest of the paragraph is formal — and 'என்னால பார்க்க' is spoken form",
+  "find": "இப்போது உங்களையும் என்னால் பார்க்க முடியல. சுவர் எந்தப் பக்கம் திறந்திருக்கு என்று பார்க்க முடியும். அவ்வளவுதான் என்னால பார்க்க முடியும்.",
+  "replace": "இப்போது உங்களையும் என்னால் பார்க்க முடியவில்லை. சுவர் எந்தப் பக்கம் திறந்திருக்கிறது என்று பார்க்க முடியும். அவ்வளவுதான் என்னால் பார்க்க முடியும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "bench is a workbench, not a table",
+  "find": "ஒரு மேசை கிடைத்தது",
+  "replace": "ஒரு வேலைமேசை கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'stop while a lamp was filled' means waiting for the lamp to be refilled, not pouring oil himself",
+  "find": "விளக்கில் எண்ணெய் ஊற்றுவதற்காக நிற்க வேண்டியதில்லை",
+  "replace": "விளக்கில் எண்ணெய் நிரப்புவதற்காகக் காத்திருக்க வேண்டியதில்லை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'gathered the worst of them when they came in as tax' — the coins come in as tax, not the men collecting tax",
+  "find": "அதிகாரியின் ஆட்கள் வரி வசூலிக்கும் போது மிக மோசமானவற்றைச் சேகரித்தார்கள்",
+  "replace": "அதிகாரியின் ஆட்கள் வரியாக வந்த காசுகளில் மிக மோசமானவற்றைச் சேகரித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'fed the furnace' means he stoked it, not added fuel",
+  "find": "அடுப்புக்கு எரிபொருள் போட்டான்",
+  "replace": "அடுப்பை எரித்தான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'learned the yard by steps' — he learned the yard by counting steps",
+  "find": "முற்றத்தை அடிகளால் கற்றுக்கொண்டார்",
+  "replace": "முற்றத்தை எத்தனை அடி என்று எண்ணிக் கற்றுக்கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'a coin from that day's baskets' — the baskets of that day",
+  "find": "அன்றைய கூடையிலிருந்து ஒரு காசை",
+  "replace": "அன்றைய கூடைகளிலிருந்து ஒரு காசை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'timber elephants' are working elephants, not logs",
+  "find": "மரக்கட்டை யானைகளின் காதுகள்",
+  "replace": "மரம் இழுக்கும் யானைகளின் காதுகள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 17,
+  "why": "'how the last one was made' — the last die he made",
+  "find": "என்னால் கடைசியாக எப்படிச் செய்தேன் என்று மட்டும்தான் உனக்குச் சொல்ல முடியும்",
+  "replace": "என்னால் கடைசியாக ஒன்றை எப்படிச் செய்தேன் என்று மட்டும்தான் உனக்குச் சொல்ல முடியும்",
+  "kept": true
+ }
+]

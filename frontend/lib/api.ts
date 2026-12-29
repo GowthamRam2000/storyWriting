@@ -1,7 +1,7 @@
 import { API_BASE, apiUrl } from "@/lib/backend-url";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { onShelf } from "@/lib/story-index";
-import type { Story, StoryIndexEntry } from "@/types";
+import type { Story, StoryAudio, StoryText, StoryIndexEntry } from "@/types";
 
 export type ReaderQaTurn = { role: "user" | "assistant"; content: string };
 
@@ -404,6 +404,11 @@ export const api = {
     ),
   getStoryIndex: () => publicGet<{ items?: StoryIndexEntry[] }>("/story-index").then((data) => ({ items: onShelf(data.items) })),
   getStory: (id: string) => publicGet<Story>(`/stories/${id}`),
+  /** A story's words in another language, page for page. Rejects when it has none yet. */
+  getStoryText: (id: string, language: "ta") => publicGet<StoryText>(`/stories/${id}/text/${language}`),
+  getStoryTitles: (language: "ta") =>
+    publicGet<{ titles?: Record<string, Pick<StoryText, "title" | "subtitle">> }>(`/story-titles/${language}`).then((data) => data.titles ?? {}),
+  getStoryAudio: (id: string) => publicGet<{ tracks?: StoryAudio }>(`/stories/${id}/audio`).then((data) => data.tracks ?? {}),
   askReaderQuestion: (storyId: string, body: ReaderQaRequest) =>
     apiFetch(`/stories/${storyId}/reader-qa`, {
       method: "POST",

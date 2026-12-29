@@ -1,0 +1,218 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'for spite' means out of spite, not 'as a joke' (வம்புக்காக = teasingly)",
+  "find": "எல்லோரும் வம்புக்காகவே தன்னிடம் பேசுவதை நிறுத்திவிட்டார்கள் என்று அவள் நினைத்தாள்",
+  "replace": "எல்லோரும் வெறுப்பில் தன்னிடம் பேசுவதை நிறுத்திவிட்டார்கள் என்று அவள் நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'pulled her up into the fork by the wrists' — the Tamil drops 'up' and reads as if she pulled her by the wrists and then sat her down; also 'sat her down' should be 'made her sit'",
+  "find": "பாகி அவளது மணிக்கட்டுகளைப் பிடித்து இழுத்து அந்தக் கவட்டையில் உட்காரவைத்தாள்",
+  "replace": "பாகி அவளது மணிக்கட்டுகளைப் பிடித்து மேலே இழுத்து அந்தக் கவட்டையில் உட்காரவைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'feels it going on and on, deep down' — 'ஆழத்தில்' alone is vague; the wind's sound going on deep inside the tree",
+  "find": "ஆழத்தில் அது தொடர்ந்து கொண்டே போவதை உணர்வாள்",
+  "replace": "உள்ளுக்குள் அது தொடர்ந்து கொண்டே போவதை உணர்வாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'player' here is a musician; 'வாத்தியக்காரர்' is not a natural word — use 'இசைக்கலைஞர்'",
+  "find": "தென்னாட்டின் மிகப்பெரிய வாத்தியக்காரர் அவர்",
+  "replace": "தென்னாட்டின் மிகப்பெரிய இசைக்கலைஞர் அவர்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'brown and knotted' — 'கருப்பாக' means black; the hands are brown",
+  "find": "கருப்பாக, முடிச்சுகள் பிடித்திருந்தன",
+  "replace": "பழுப்பு நிறத்தில், முடிச்சுகள் பிடித்திருந்தன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong tense: the English is present tense, and the rest of the paragraph is past",
+  "find": "கோகிலே முன்னால் ஒரு கட்டையை வைப்பார்.",
+  "replace": "கோகிலே முன்னால் ஒரு கட்டையை வைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'Grey' is a colour, not 'ash'",
+  "find": "*சாம்பல். சாம்பல். செத்துப்போச்சு.",
+  "replace": "*சாம்பல் நிறம். சாம்பல் நிறம். செத்துப்போச்சு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'build' here is making the instrument, not a veena specifically",
+  "find": "அவர் வீணை செய்யத் தொடங்கினார்",
+  "replace": "அவர் அதைச் செய்யத் தொடங்கினார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'not eating much' is not 'eating less and less'",
+  "find": "அவர் சாப்பிடுவதே குறைந்துவிட்டது.",
+  "replace": "அவர் சரியாகச் சாப்பிடுவதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'warm' is வெதுவெதுப்பு, not 'burning hot'",
+  "find": "சுற்றிலும் வெதுவெதுப்பாக, பொன்நிறமாக, ஓரங்கள் இல்லாமல் பரவும்.",
+  "replace": "சுற்றிலும் வெதுவெதுப்பாக, பொன்நிறமாக, ஓரங்கள் இல்லாமல் ஒலிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'It's bad again' refers to the father's trouble, not to him being unwell",
+  "find": "*அப்பாவுக்கு இன்னும் சரியில்லை*, என்றாள் கோகிலே பாகியிடம்.",
+  "replace": "*அப்பாவுக்கு மறுபடியும் கெட்டதாகத்தான் போகிறது*, என்றாள் கோகிலே பாகியிடம்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'You sit on them' means sitting on your hands, not placing them underneath",
+  "find": "கைகளை அடியில் அமர்த்திக்கொள்வது.",
+  "replace": "கைகளின் மேல் உட்கார்ந்துகொள்வது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Don't you dare' is a warning, not 'don't even dream'",
+  "find": "*அதுக்குக் கனவு கூடக் காணாதே. அவரிடம் சொல்லவே கூடாது.*",
+  "replace": "*அதுக்குத் துணியாதே. அவரிடம் சொல்லவே துணியாதே.*",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'has to be lifted down' is misread as 'had to be lifted and lifted'",
+  "find": "வண்டியிலிருந்து இறக்கி இறக்க வேண்டியிருந்தது",
+  "replace": "வண்டியிலிருந்து இறக்கிவிட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'he sees her looking' — the subject is the old man, not her",
+  "find": "அவள் பார்ப்பதைப் பார்த்து, சிரித்தார்",
+  "replace": "அவள் பார்ப்பதைக் கண்டு, சிரித்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'he can feel his foot on the floor' — the foot is his, not hers",
+  "find": "அவரது காலடி தரையில் இருப்பதை உணர்ந்தாள்",
+  "replace": "அவரது காலடி தரையில் இருப்பதை அவள் உணர்ந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'looking up into the leaves' — he looks up at the leaves, not 'looks up the leaves'",
+  "find": "இலைகளை நிமிர்ந்து பார்த்துக்கொண்டிருந்தார்",
+  "replace": "இலைகளை நோக்கி நிமிர்ந்து பார்த்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'ears in the way' — his ears block the sound; the Tamil says the ears stand across",
+  "find": "காதுகள் குறுக்கே நிற்கும்போது",
+  "replace": "காதுகள் குறுக்கே வரும்போது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'a bit of blue sewing' — 'தையல்' alone is a stitch; the English is a piece of sewing",
+  "find": "அங்கே ஒரு நீலத் தையல் தொங்கிக்கொண்டிருந்தது",
+  "replace": "அங்கே ஒரு நீலத் துணித்தையல் தொங்கிக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'let her hand fall over, like a fish' — 'குப்புறச் சாய்த்துவிடலாம்' is not natural for a hand falling over",
+  "find": "கையை மீன் போல குப்புறச் சாய்த்துவிடலாம்",
+  "replace": "கையை மீன் போல சாய்த்துவிடலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'her sister' is not 'தங்கை' (younger sister); the English does not say younger",
+  "find": "அவள் தங்கையின் முன்னால் வந்து நின்றாள்",
+  "replace": "அவள் அக்காவின் முன்னால் வந்து நின்றாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "the finger is crooked, not bent like a hook; 'கொக்கி போல வளைத்துக் காட்டினார்' adds a hook",
+  "find": "மடங்காத அந்த விரலைக் கொக்கி போல வளைத்துக் காட்டினார்",
+  "replace": "மடங்காத அந்த விரலை வளைத்துக் காட்டினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "word order makes the sentence read as 'until its back comes towards her'; the English is 'until its back is towards her'",
+  "find": "அதன் பின்பக்கம் அவளை நோக்கி வரும் வரை",
+  "replace": "அதன் பின்பக்கம் அவளை நோக்கி இருக்கும் வரை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'gets down on the floor' is not 'sits down'; she crouches down to the veena",
+  "find": "அவள் தரையில் உட்கார்ந்தாள்",
+  "replace": "அவள் தரையில் குனிந்து அமர்ந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "the wind is warm and gold and goes off all round her; 'பரவுகிறது' (spreads) is not what the English says",
+  "find": "வெதுவெதுப்பாக, பொன்நிறமாக, ஓரங்கள் இல்லாமல் சுற்றிலும் பரவுகிறது",
+  "replace": "வெதுவெதுப்பாக, பொன்நிறமாக, ஓரங்கள் இல்லாமல் சுற்றிலும் கிளம்பிச் செல்கிறது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'There is a jolt' is a sudden shock, not 'அதிர்ச்சி' alone; and 'somebody has knelt down' is one person, not plural",
+  "find": "ஒரு அதிர்ச்சி. யாரோ அவள் பக்கத்தில் மண்டியிட்டு உட்கார்ந்திருக்கிறார்கள்",
+  "replace": "ஒரு உстிர்ச்சி. யாரோ அவள் பக்கத்தில் மண்டியிட்டு உட்கார்ந்திருக்கிறார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'for the first time in three years' — 'மூன்று வருடத்தில்' should be 'மூன்று வருடங்களில்'",
+  "find": "மூன்று வருடத்தில் முதல் தடவையாக",
+  "replace": "மூன்று வருடங்களில் முதல் தடவையாக",
+  "kept": true
+ }
+]

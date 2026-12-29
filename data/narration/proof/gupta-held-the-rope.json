@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'brown' is muddy brown, not 'cloudy'",
+  "find": "தண்ணீர் கலங்கலாக இருந்தது",
+  "replace": "தண்ணீர் மண்ணிறமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "the rope is compared to a snake, not to a snake going home; 'like a snake going home' is fine but 'வீட்டுக்குத் திரும்பும்' adds 'returning'",
+  "find": "வீட்டுக்குத் திரும்பும் பாம்பு போல",
+  "replace": "வீட்டுக்குப் போகும் பாம்பு போல",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'as good as gold' means obedient/steady, not 'golden'; and the bull simile is garbled",
+  "find": "தங்கமாகத் தொங்கியது. கயிற்றில் கட்டப்பட்ட எருது, அது இன்னும் தன்னைக் கவனிக்காத நேரம் போல.",
+  "replace": "அடக்கமாகத் தொங்கியது. எருது இன்னும் தன்னைக் கவனிக்காத நேரத்தில் ஒரு சிறு நூலில் கட்டப்பட்ட எருது போல.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'somebody put me up on his shoulders' — the person who lifted him is not Ghosha",
+  "find": "யாரோ என்னை அவர் தோளில் தூக்கி வைத்தார்கள்.",
+  "replace": "யாரோ என்னைத் தன் தோளில் தூக்கி வைத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'missed every single one' means she failed to hit any of them, not that she didn't miss any",
+  "find": "ஒன்றையும் அது தவறவிட்டதில்லை!",
+  "replace": "ஒன்றையும் அது தவறவிடவில்லை!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'I'm not joking' means 'I am not joking', not 'I did not play'",
+  "find": "நான் விளையாடவில்லை.",
+  "replace": "நான் விளையாட்டாகச் சொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'raw meat' is raw flesh, not green meat",
+  "find": "என் உள்ளங்கைகள் பச்சை இறைச்சி போல இருந்தன.",
+  "replace": "என் உள்ளங்கைகள் பச்சைத் தோல் போல இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'They went along the side of her' — the holes are along the side, not 'their side'; also 'planks' should be consistent with the plank man",
+  "find": "அவற்றின் பக்கவாட்டில் ஒரு வரிசையாகக் கருப்பாக இருந்தன. பலகைகள் உள்ளே நோக்கி நீட்டிக்கொண்டிருந்தன.",
+  "replace": "அவள் பக்கவாட்டில் ஒரு வரிசையாகக் கருப்பாக இருந்தன. பலகைகள் உள்ளே நோக்கி நீட்டிக்கொண்டிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'The plank man' is a nickname for the man, not 'a plank man'; keep one word for him all through",
+  "find": "மரப்பலகை ஆளுக்குத் தலையில் ஒரு பட்டை கட்டியிருந்தது.",
+  "replace": "பலகைக்காரனுக்குத் தலையில் ஒரு பட்டை கட்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "same nickname, one word all through",
+  "find": "என்றான் மரப்பலகை ஆள்.",
+  "replace": "என்றான் பலகைக்காரன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "same nickname, one word all through",
+  "find": "என்றான் மரப்பலகை ஆள்.",
+  "replace": "என்றான் பலகைக்காரன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "same nickname, one word all through",
+  "find": "என்றான் மரப்பலகை ஆள் மெதுவாக.",
+  "replace": "என்றான் பலகைக்காரன் மெதுவாக.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'splinters' are splinters of wood, not wedges (ஆப்பு)",
+  "find": "எல்லா ஆப்புகளும் தப்பான பக்கம் போயிருக்கு.",
+  "replace": "எல்லாச் செதில்களும் தப்பான பக்கம் போயிருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'She'd have let me go home' means she would have allowed me to go home, not 'could have'",
+  "find": "என்னை வீட்டுக்குப் போகவிட்டிருக்கலாம் அவள்.",
+  "replace": "என்னை வீட்டுக்குப் போகவிட்டிருப்பாள் அவள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'a bag of rice' is a bag, not a sack (மூட்டை); and 'said that I was only small' is about me being small, not a small boy",
+  "find": "அவள்தான் எனக்கு ஒரு மூட்டை அரிசி அனுப்பி, நான் சின்னப் பையன் தானே என்றாள்.",
+  "replace": "அவள்தான் எனக்கு ஒரு பை அரிசி அனுப்பி, நான் சின்னவன் தானே என்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'Another boat's length and she'd have been in it' means the boat would have been in the mud, not that it would sit in the mud already",
+  "find": "இன்னும் ஒரு படகு நீளம் போயிருந்தால் அது சேற்றுக்குள் உட்கார்ந்திருக்கும்.",
+  "replace": "இன்னும் ஒரு படகு நீளம் போயிருந்தால் அது சேற்றுக்குள் போயிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'they had none of them ever' — the sentence is left incomplete; the meaning is they had never known it before",
+  "find": "அவர்களுக்கு அதுவரைக்கும் தெரிந்திருக்கவே இல்லை.",
+  "replace": "அவர்களுக்கு அதுவரைக்கும் அது தெரிந்திருக்கவே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I was saying them' refers to the names of the posts, not the posts themselves",
+  "find": "எது எது என்று எனக்குத் தெரிந்திருந்தது. பெயர்களைச் சொல்லிக்கொண்டிருந்தேன்.",
+  "replace": "எந்தக் கம்பம் எது என்று எனக்குத் தெரிந்திருந்தது. அவற்றின் பெயர்களைச் சொல்லிக்கொண்டிருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'மரப்பலகை ஆள்' should be the one word used all through the story: பலகைக்காரன்",
+  "find": "கோஷா, மரப்பலகை ஆள், பார்க்க வந்தவர்கள்.",
+  "replace": "கோஷா, பலகைக்காரன், பார்க்க வந்தவர்கள்.",
+  "kept": true
+ }
+]

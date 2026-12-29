@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: பூர்ச்ச is not birch; birch bark is பிர்ச் மரப்பட்டை",
+  "find": "ஆனால் பூர்ச்ச மரப்பட்டை தளர்ந்துவிடும்",
+  "replace": "ஆனால் பிர்ச் மரப்பட்டை தளர்ந்துவிடும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'cram them' means stuff them in tightly, not 'keep them suppressed'",
+  "find": "இவற்றை அடக்கி வைக்கக் கூடாது",
+  "replace": "இவற்றைத் திணிக்கக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'மேல்சட்டை' is a vest; the English is a coat, and the story uses 'coat' throughout",
+  "find": "மேல்சட்டையின் பின்பக்கத்தில் அவனைப் பிடித்திருந்தது",
+  "replace": "கோட்டின் பின்பக்கத்தில் அவனைப் பிடித்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'கல்யாணத்தைப் பார்த்துட்டு வரட்டும்' is a command to someone else; the man is asking to be let go",
+  "find": "கல்யாணத்தைப் பார்த்துட்டு வரட்டும்.",
+  "replace": "கல்யாணத்தைப் பார்த்துட்டு வர என்னை விடு.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'மேல்சட்டையைப் போட்டுக்கொண்டு' is a vest; the English is his coat",
+  "find": "அவன் மேல்சட்டையைப் போட்டுக்கொண்டு",
+  "replace": "அவன் கோட்டைப் போட்டுக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'மரத்திடம்' is not natural Tamil for coming to a tree",
+  "find": "அந்த மரத்திடம் வந்தான்",
+  "replace": "அந்த மரத்தின் அருகில் வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'வெயில் சுவரில் ஏறிவிட்டது' is not what the English says; the sun had gone up the wall (i.e. it was late afternoon)",
+  "find": "வெயில் சுவரில் ஏறிவிட்டது",
+  "replace": "வெயில் சுவரின் மேலே ஏறிவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'It might mean that somebody had made a fair copy of it, and so this one was finished with' — 'இது முடிந்தது' says 'this was finished', not that this copy was no longer needed",
+  "find": "அதனால் இது முடிந்தது என்று அர்த்தமாகலாம்",
+  "replace": "அதனால் இந்தப் பிரதி தேவையில்லாமல் போயிருக்கலாம் என்று அர்த்தமாகலாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'this was only to help him remember it' — 'நினைவூட்ட' means to remind someone, not to help remember",
+  "find": "இது அவருக்கு நினைவூட்ட மட்டும்தான்",
+  "replace": "இது அவருக்கு நினைவில் வைத்துக்கொள்ள மட்டும்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'his mark' is a mark he made, not a sign belonging to him",
+  "find": "இது அவருடைய குறி என்றும் இருக்கலாம்",
+  "replace": "இது அவர் போட்ட குறி என்றும் இருக்கலாம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "the English says 'he put that one in last' — 'அந்தச் சுருளை' adds 'scroll', which is not in the English",
+  "find": "அந்தச் சுருளைக் கடைசியாக, மேலே வைத்தான்",
+  "replace": "அதைக் கடைசியாக, மேலே வைத்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'since it was going round and round in his own head and he couldn't stop it' — the Tamil says he couldn't stop it from going round, which is close, but 'நிற்க முடியவில்லை' reads as 'could not stand'; better to say he could not stop thinking about it",
+  "find": "அது அவன் தலையிலேயே சுற்றிச் சுற்றி வந்து நிற்க முடியவில்லை என்பதால்",
+  "replace": "அது அவன் தலையிலேயே சுற்றிச் சுற்றி வந்து அதை நிறுத்த முடியவில்லை என்பதால்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'மேல்சட்டை' was already corrected to 'கோட்' on earlier pages; keep one word for coat",
+  "find": "மனிதன் மேல்சட்டையைப் போட்டுக்கொண்டபோது",
+  "replace": "மனிதன் கோட்டைப் போட்டுக்கொண்டபோது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'got hold of his sleeve' is the sleeve, not the hand",
+  "find": "ஒரு கை வந்து அவன் கையைப் பிடித்துக்கொண்டது",
+  "replace": "ஒரு கை வந்து அவன் சட்டையின் கையைப் பிடித்துக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'all of them said they'd come back' — the Tamil says 'those who said they'd come back', changing the meaning",
+  "find": "எல்லோருமே திரும்பி வருவேன்னு சொன்னவர்கள்தான்",
+  "replace": "எல்லோருமே திரும்பி வருவேன்னு சொன்னார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'he was so pleased with himself that it was some time before his own shut' — the Tamil breaks the sentence and loses the 'that' connection",
+  "find": "அவனுக்கே அவ்வளவு சந்தோஷம். தன் கண்கள் மூடுவதற்கு கொஞ்சம் நேரம் ஆனது.",
+  "replace": "அவனுக்கே அவ்வளவு சந்தோஷம் என்றால், தன் கண்கள் மூடுவதற்கே கொஞ்சம் நேரம் ஆனது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'He'd been held up by a flood' means he was delayed by a flood, not that he was stuck in it",
+  "find": "வெள்ளத்தில் சிக்கிக்கொண்டிருந்தார்.",
+  "replace": "வெள்ளத்தால் தாமதமாக வந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'hadn't done it any good' means the five days had harmed it, not that no good happened",
+  "find": "ஐந்து நாட்களில் அதற்கு எந்த நன்மையும் நடக்கவில்லை.",
+  "replace": "ஐந்து நாட்களில் அதற்கு எந்த நல்லதும் நடக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'And the ogre said' is the start of the ogre's speech, not 'then the ogre said'",
+  "find": "*அப்போ அரக்கன் சொன்னது,*",
+  "replace": "*அப்போ அரக்கன் சொன்னான்,*",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'Only, could I—' has no 'nothing' in it; the added phrase changes the meaning",
+  "find": "\"ஒண்ணுமில்லை. நான் கொஞ்சம்—\"",
+  "replace": "\"ஒண்ணும் இல்லை, ஐயா. நான் கொஞ்சம்—\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'It could've been nearly anything' means the half letter could be almost any letter",
+  "find": "எதுவும் அதுவாகவே இருக்கலாம்.",
+  "replace": "எந்த எழுத்தாகவும் இருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'Don't cram them' was already fixed on an earlier page; the old wording is still here",
+  "find": "இவற்றை அடக்கி வைக்கக் கூடாது.",
+  "replace": "இவற்றைத் திணிக்கக் கூடாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'You have come too late?' is a question about being late, not 'did you come late'",
+  "find": "நீ தாமதமாக வந்தாயா?",
+  "replace": "நீ வரக் காலம் கடந்துவிட்டதா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'You have kept your word?' is a question, not a statement",
+  "find": "நீ வாக்கைக் காத்தாயா?",
+  "replace": "நீ வாக்கைக் காத்துவிட்டாயா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'there were so many' means the pilgrims were many, not 'too many people'",
+  "find": "மிகவும் அதிகமானவர்கள் என்பதால்",
+  "replace": "மிகவும் அதிகமானவர்கள் வந்திருந்ததால்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'I hoped you wouldn't' means he hoped the man would not come",
+  "find": "\"நீ வருவேன்னு நான் நினைக்கவே இல்லை\"",
+  "replace": "\"நீ வரமாட்டேன்னு நான் நினைத்தேன்\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'It was broken off' means the story was cut off, not that it broke there",
+  "find": "அது அங்கேயே உடைந்திருந்தது.",
+  "replace": "அது அங்கேயே நின்றுபோயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'It must be' means it must be written, not 'that is how it will be'",
+  "find": "\"அப்படித்தான் இருக்கும்.",
+  "replace": "\"அப்படித்தான் இருக்க வேண்டும்.",
+  "kept": true
+ }
+]

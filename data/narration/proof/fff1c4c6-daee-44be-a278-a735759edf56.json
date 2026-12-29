@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "English 'somebody's door' means a door belonging to someone; the Tamil says 'someone's door also went', which is close but 'யாரோ ஒருவரின் கதவும் போய்க்கொண்டிருந்தது' is acceptable. However 'மரங்களை முழுசாகவே சுமந்துகொண்டு போய்க்கொண்டிருந்தது' is awkward; 'முழு மரங்களையும் சுமந்துகொண்டு போய்க்கொண்டிருந்தது' is natural.",
+  "find": "மரங்களை முழுசாகவே சுமந்துகொண்டு போய்க்கொண்டிருந்தது",
+  "replace": "முழு மரங்களையும் சுமந்துகொண்டு போய்க்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "English 'It's drawn up under the trees' means pulled up/beached; 'கட்டப்பட்டிருந்தது' means 'was tied', which is wrong meaning.",
+  "find": "மரங்களுக்குக் கீழே அது கட்டப்பட்டிருந்தது",
+  "replace": "மரங்களுக்குக் கீழே அது இழுத்து வைக்கப்பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 13,
+  "why": "English 'she can't be the one to do it' — 'அவளால் அதைச் சொல்ல முடியாது' means 'she cannot say it', losing 'be the one'. Better: 'அதைச் சொல்ல அவளாக இருக்க முடியாது'.",
+  "find": "அவளால் அதைச் சொல்ல முடியாது",
+  "replace": "அதைச் சொல்ல அவளாக இருக்க முடியாது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'because' is not the reason for the river being over the step; the river was over the step and someone's wife was having a baby",
+  "find": "ஆறு ஏழாவது படிக்கு மேல் இருந்தது. ஏனென்றால் அக்கரையில்",
+  "replace": "ஆறு ஏழாவது படிக்கு மேல் இருந்தது. அக்கரையில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: he is looking down along the bank at them, not looking at them along the bank",
+  "find": "கரையோரமாக அவர்கள் எல்லோரையும் பார்த்தான்.",
+  "replace": "கரையோரமாக அவர்கள் எல்லோரையும் கீழே இருந்து பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'his brother' is Bhima, the elder brother; 'அண்ணன்' is right, but the English says 'his brother' — keep as is only if consistent; the real error is 'படிகளில் ஏறி' (climbing the steps) where the merchant is puffing up the path",
+  "find": "வியாபாரி கையில் பணப்பையோடு படிகளில் ஏறி அவனிடம் போய்க்கொண்டிருந்தார்.",
+  "replace": "வியாபாரி கையில் பணப்பையோடு படிகளில் மூச்சிரைக்க ஏறி அவனிடம் போய்க்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'You'll be down to the rim' means the water will be down to the boat's rim, not that he will go to the rim",
+  "find": "நீ விளிம்பு வரைக்கும் போயிடுவே!",
+  "replace": "தண்ணி படகின் விளிம்பு வரைக்கும் வந்துடும்!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'in the air' mistranslated as 'in the wind'",
+  "find": "வேர்கள் காற்றில் தலைகீழாக",
+  "replace": "வேர்கள் காற்றில் அல்லாமல் மேல்நோக்கி",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'they don't stop for God or the king' means nothing stops them, not that they don't halt for God or king",
+  "find": "கடவுளுக்காகவோ அரசனுக்காகவோ நிற்காது.",
+  "replace": "கடவுளையோ அரசனையோ கண்டு நிற்காது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "missing 'both the same way' — 'இரண்டும் ஒரே பக்கம்' is incomplete and unnatural",
+  "find": "கழுத்துகளை நீட்டியிருந்தன. இரண்டும் ஒரே பக்கம்.",
+  "replace": "கழுத்துகளை நீட்டியிருந்தன. இரண்டும் ஒரே பக்கம் திரும்பியிருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'Not my beauties!' means don't throw my beauties, not 'no beauties'",
+  "find": "என் *அழகுகளை* வேண்டாம்!",
+  "replace": "என் *அழகுகளை* எறியாதீங்க!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'They go round' means the boat swings round, not 'it went round'",
+  "find": "படகு சுற்றியது.",
+  "replace": "படகு சுற்றி வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'spray' is தெளிப்பு (a spray of water), not தெளிப்பு alone; 'only spray' needs the water-spray word",
+  "find": "அதற்கு அப்பால் தெளிப்பு மட்டுமே.",
+  "replace": "அதற்கு அப்பால் தெளிக்கும் நீர்த்துளிகள் மட்டுமே.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'He puts it to the nose rope himself' — the merchant is the one crying and cutting; 'அவர்' wrongly points to the father",
+  "find": "அவர் அழுதுகொண்டிருந்தார்.",
+  "replace": "அவன் அழுதுகொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "same person, the merchant, must be 'அவன்' throughout",
+  "find": "அவரே அதை மூக்குக் கயிற்றில் வைத்தார்.",
+  "replace": "அவனே அதை மூக்குக் கயிற்றில் வைத்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'he saws' — the merchant saws, so the verb must agree with 'அவன்'",
+  "find": "அறுத்தார்.",
+  "replace": "அறுத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'hum' mistranslated as 'ஈரெழுத்து' (two letters); should be a humming sound",
+  "find": "ஈரெழுத்து போல ஒலித்தன",
+  "replace": "ஈம்மென்று ஒலித்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'by a hand' means a hand's breadth, not 'ஒரு கை அளவு'",
+  "find": "ஒரு கை அளவு, பிறகு இன்னொரு கை அளவு",
+  "replace": "ஒரு கை அளவு தூரம், பிறகு இன்னொரு கை அளவு தூரம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'There's a hand, and an arm' — the arm was dropped",
+  "find": "ஒரு கை, ஒரு கை, நிறைய நனைந்த கருப்பு முடி",
+  "replace": "ஒரு கை, ஒரு கை, ஒரு கரம், நிறைய நனைந்த கருப்பு முடி",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'ஆறு' (six) is added; the English says 'on the twelfth step'",
+  "find": "காலையில் ஆறு பன்னிரண்டாவது படிக்கு வந்திருந்தது.",
+  "replace": "காலையில் பன்னிரண்டாவது படிக்கு வந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'the trees have stopped' means the trees have stopped coming down, not 'stopped coming'",
+  "find": "ஆனால் மரங்கள் வருவது நின்றிருந்தது.",
+  "replace": "ஆனால் மரங்கள் வருவது நின்றுவிட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'ten fares' is the fare for ten people, not ten people's fare",
+  "find": "பத்து பேர் பயணக் கட்டணம் எவ்வளவு என்றும்",
+  "replace": "பத்து பேர் பயணக் கட்டணம் சேர்ந்து எவ்வளவு என்றும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'put out his bowl' means she set it out for him; 'எடுத்து வைத்தாள்' then 'எடுத்து வைத்துவிட்டாள்' repeats the same verb and loses the putting-away",
+  "find": "பாட்டி அவனுக்கான கிண்ணத்தை எடுத்து வைத்தாள். பிறகு அதை எடுத்து வைத்துவிட்டாள்.",
+  "replace": "பாட்டி அவனுக்கான கிண்ணத்தை வெளியே வைத்தாள். பிறகு அதை எடுத்து வைத்துவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'she squeezes into that gap as though it had been left for her' — the boat is 'she', not 'he'",
+  "find": "அந்த இடைவெளியில், அது அவனுக்காகவே விடப்பட்டது போல, படகு நுழைந்தது.",
+  "replace": "அந்த இடைவெளியில், அது அவளுக்காகவே விடப்பட்டது போல, படகு நுழைந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'He might be just going' means he might be about to leave",
+  "find": "அவன் போய்க்கொண்டிருப்பானோ என்னவோ.",
+  "replace": "அவன் இப்போதே கிளம்பிவிடுவானோ என்னவோ.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'water going past her knees' means the water is up to her knees, not flowing past them",
+  "find": "தண்ணீர் அவள் முழங்கால்களைத் தாண்டிப் போய்க்கொண்டிருந்தது.",
+  "replace": "தண்ணீர் அவள் முழங்கால்கள் வரை இருந்தது.",
+  "kept": false
+ }
+]

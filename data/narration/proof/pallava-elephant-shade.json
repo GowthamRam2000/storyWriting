@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "warm is not burning hot; 'சூடானது' means hot, 'வெதுவெதுப்பானது' is warm",
+  "find": "அது பெரிய சரிவு, சூடானது.",
+  "replace": "அது பெரிய சரிவு, வெதுவெதுப்பானது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "cliff is a steep rock face, not a slope; 'மலைச்சரிவு' means hillside/slope",
+  "find": "தினமும் அவன் என்னை மலைச்சரிவுக்கு அழைத்து வந்தான்.",
+  "replace": "தினமும் அவன் என்னைப் பாறைக்கு அழைத்து வந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "cliff should be the same word as in p5",
+  "find": "பிறகு ஓடி சரிவை அடித்தான்.",
+  "replace": "பிறகு ஓடிப் பாறையை அடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "cliff should be the same word as in p5",
+  "find": "மீண்டும் ஓடி சரிவை அடித்தான்.",
+  "replace": "மீண்டும் ஓடிப் பாறையை அடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "cliff should be the same word as in p5",
+  "find": "என் முன்னால், சரிவின் பக்கத்தில்,",
+  "replace": "என் முன்னால், பாறையின் பக்கத்தில்,",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'hammers' mistranslated as 'sickles' (சுத்திகள்); should be சுத்தியல்கள்",
+  "find": "தங்கள் சிறிய சுத்திகளுடன்",
+  "replace": "தங்கள் சிறிய சுத்தியல்களுடன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'poles' mistranslated as 'tambangam' (தம்பங்கள்); should be கம்பங்கள்",
+  "find": "தம்பங்களின் மேலிருந்து",
+  "replace": "கம்பங்களின் மேலிருந்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'They came with his dinner' means they brought his food; 'அவன் சாப்பாட்டுடன் வந்தார்கள்' reads as they came along with his food",
+  "find": "நண்பகலில் அவன் சாப்பாட்டுடன் வந்தார்கள்.",
+  "replace": "நண்பகலில் அவனுக்குச் சாப்பாடு கொண்டு வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'cliff' is பாறை throughout the story, not சரிவு",
+  "find": "அந்தச் சரிவின் முன்னால் நண்பகலில் எந்த நிழலும் இல்லை.",
+  "replace": "அந்தப் பாறையின் முன்னால் நண்பகலில் எந்த நிழலும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'underneath' is under the rock, not under its feet",
+  "find": "அவர்கள் என் அடியில் வந்து படுத்துக்கொள்வார்கள்.",
+  "replace": "அவர்கள் என் கீழே வந்து படுத்துக்கொள்வார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'against my back foot' means leaning on the back foot, not lying beside it",
+  "find": "ஒருத்தன் எப்போதும் என் பின்னங்காலைச் சேர்ந்து படுத்திருப்பான்.",
+  "replace": "ஒருத்தன் எப்போதும் என் பின்னங்காலில் சாய்ந்து படுத்திருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'I could feel the voice' — the subject is missing in Tamil",
+  "find": "அந்தக் குரல் என் விலாவில் உணர்ந்தேன்.",
+  "replace": "அந்தக் குரலை என் விலாவில் உணர முடிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'warm stones' is வெதுவெதுப்பான கற்கள், not சூடான (hot)",
+  "find": "சூடான கற்களைப் போல உணர்வேன்",
+  "replace": "வெதுவெதுப்பான கற்களைப் போல உணர்வேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'in the cliff' is பாறையில், not சரிவுக்குள்",
+  "find": "மற்றவன் என் எதிரே, சரிவுக்குள், நின்று பார்த்துக்கொண்டிருந்தான்.",
+  "replace": "மற்றவன் என் எதிரே, பாறையில், நின்று பார்த்துக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'coat' here is a covering/blanket put on the elephant, not a garment; 'போர்வை' is fine but 'மேலே ஒரு தடிமனான போர்வை' reads naturally",
+  "find": "எனக்கு ஒரு தடிமனான போர்வை போட்டார்கள்",
+  "replace": "என் மேல் ஒரு தடிமனான போர்வை போட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'cliff' is பாறை throughout the story (earlier fixes), not சரிவு",
+  "find": "சரிவைத்தான் கை காட்டினான் என்று நினைக்கிறேன்",
+  "replace": "பாறையைத்தான் கை காட்டினான் என்று நினைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'high up' on the leg means the upper part of the leg; 'உயரத்தில்' alone is unclear",
+  "find": "என் காலில், உயரத்தில், கையை வைத்து",
+  "replace": "என் காலின் மேற்பகுதியில் கையை வைத்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'from the size of you' means judging by your size; 'உங்கள் அளவைப் பார்த்தால்' is awkward",
+  "find": "உங்கள் அளவைப் பார்த்தால் நீங்கள் இன்னும் சிறியவர்தான்",
+  "replace": "உங்கள் உருவத்தைப் பார்த்தால் நீங்கள் இன்னும் சிறியவர்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'I went along the line of feet' — 'கால்களின் வரிசையில் போய்ப் பார்த்தேன்' is unclear; the line of feet is the row of people standing",
+  "find": "அமைதியாக இருந்தபோது கால்களின் வரிசையில் போய்ப் பார்த்தேன்",
+  "replace": "அமைதியாக இருந்தபோது கால்கள் நின்ற வரிசையில் போய்த் தேடினேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'cliff' was translated as 'சரிவு' (slope); earlier pages fixed it to 'பாறை'",
+  "find": "காலையில் சரிவின் பக்கம் வளைந்து வந்தோம்.",
+  "replace": "காலையில் பாறையின் பக்கம் வளைந்து வந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'cliff' should be 'பாறை' as fixed earlier",
+  "find": "சரிவு முழுவதும் ஆட்களால்",
+  "replace": "பாறை முழுவதும் ஆட்களால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'poles' is 'கம்பங்கள்', not 'தம்பங்கள்' (fixed earlier)",
+  "find": "தம்பங்களும் இல்லை, கயிறுகளும் இல்லை.",
+  "replace": "கம்பங்களும் இல்லை, கயிறுகளும் இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'cliff' was translated as 'சரிவு' (slope) instead of 'பாறை', which the story uses throughout",
+  "find": "சரிவின் முன்னால் ஒரு ஆள்",
+  "replace": "பாறையின் முன்னால் ஒரு ஆள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'cliff' again rendered as 'சரிவு'",
+  "find": "சூரியன் சரிவின் உச்சியைக் கடந்து",
+  "replace": "சூரியன் பாறையின் உச்சியைக் கடந்து",
+  "kept": true
+ }
+]

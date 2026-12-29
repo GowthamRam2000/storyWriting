@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'a satchel of blank leaves and a peeling nose' — the Tamil says 'had a bag and a nose', losing that the nose was peeling; also 'உரிந்து போன மூக்கும் இருந்தன' is ungrammatical (singular nose with plural verb)",
+  "find": "காலியான ஓலைகள் நிறைந்த ஒரு பையும், உரிந்து போன மூக்கும் இருந்தன.",
+  "replace": "காலியான ஓலைகள் நிறைந்த ஒரு பையும், உரிந்து போன மூக்கும் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'shuttle' is the weaver's tool, not 'நாடா' (ribbon/tape); the story needs one word for it",
+  "find": "மரியாதைக்குரிய நாடா",
+  "replace": "மரியாதைக்குரிய நாட்கட்டி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'leaf' (ஓலை) is a palm leaf, but the scholar's leaf is a writing leaf; also the Tamil splits the sentence oddly",
+  "find": "அறிஞர் பஞ்சு மேட்டின் மேல் தூங்கிக்கொண்டிருந்தார். மார்பில் ஒரு ஓலை வைத்திருந்தார்.",
+  "replace": "அறிஞர் பஞ்சு மேட்டின் மேல், மார்பில் ஒரு ஓலை வைத்துக்கொண்டு தூங்கிக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'web' here is the woven cloth on the loom, not 'பாவு' (the warp)",
+  "find": "முழுப் பாவும் பழைய கட்டிலைப் போல தொய்ந்துபோனது",
+  "replace": "முழு நெய்தலும் பழைய கட்டிலைப் போல தொய்ந்துபோனது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'as tight as a tick' means very tight, not 'like a comb'",
+  "find": "உன்னை உள்ளே பேனைப் போல இறுக்கிப் பிடித்திருந்தேனே!",
+  "replace": "உன்னை உள்ளே மிக இறுக்கமாகப் பிடித்திருந்தேனே!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'spindle-shanked' means thin, spindly legs, not 'ஒல்லி காலுள்ள' which reads as 'having a thin leg'",
+  "find": "ஒல்லி காலுள்ள",
+  "replace": "ஒல்லியான கால்களுள்ள",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'son of a door-peg' is a nickname; 'கதவுக் கம்பியின் வழுக்கும் மகனே' adds 'slippery' and breaks the nickname",
+  "find": "ஓ, கதவுக் கம்பியின் வழுக்கும் மகனே.",
+  "replace": "ஓ, கதவுக் கம்பியின் மகனே.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'crack' is a gap in the floor, not 'விரலிடுக்கு' (between the fingers)",
+  "find": "விரலிடுக்கில் போய்விட்டது. அந்தக் கெட்ட விரலிடுக்கில் போய்விட்டது!",
+  "replace": "விரிசலில் போய்விட்டது. அந்தக் கெட்ட விரிசலில் போய்விட்டது!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "wrong word: 'cricket' here is the insect, not 'சிள்வண்டு' (a beetle); and 'his pen' should be 'அவரது எழுத்தாணி'",
+  "find": "அவர் எழுத்தாணி ஒரு சிள்வண்டு போல ஓடிக்கொண்டிருந்தது",
+  "replace": "அவரது எழுத்தாணி ஒரு சிள்வண்டு போல ஓடிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'crack' was earlier fixed as விரிசல்; 'விரலிடுக்கில்' means between fingers, and 'குச்சி' is a stick, not a pin",
+  "find": "விரலிடுக்கில் ஒரு தளர்ந்த நூல் முனை கிடந்தது. அது குச்சி இருக்கும் இடத்திற்கு வழிகாட்டியது.",
+  "replace": "விரிசலில் ஒரு தளர்ந்த நூல் முனை கிடந்தது. அது ஊசி இருக்கும் இடத்திற்கு வழிகாட்டியது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'He had enough of those' means he was fed up with them, not that waving was enough for him",
+  "find": "அதுவே அவருக்குப் போதுமானதாக இருந்தது.",
+  "replace": "அவற்றால் அவருக்கு அலுத்துப் போயிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "wrong meaning: 'a stroke or two' is a couple of strokes of the loom, not two threads",
+  "find": "தறி தானாகவே இரண்டு இழைகள் ஓடியது.",
+  "replace": "தறி தானாகவே இரண்டு அடிகள் ஓடியது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "English 'good' means good leaves/words, not 'good words'",
+  "find": "ஆனால் இவை நல்ல வார்த்தைகளே!",
+  "replace": "ஆனால் இவை நல்லவையே!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "bench is a bench, not a table; and he sat on the leaves, not on the bench",
+  "find": "அதனால் அவற்றை மேசையின் மேல் வைத்து, அதன் மேல் உட்கார்ந்தார்.",
+  "replace": "அதனால் அவற்றை பெஞ்சின் மேல் வைத்து, அவற்றின் மேல் உட்கார்ந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "the section title is a Tamil phrase, not English left in Tamil letters",
+  "find": "\"நெசவாளர்களின் வசவு\"",
+  "replace": "\"வசவு, நெசவாளர்கள்\"",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: the cord is run along the side to check the cloth, not a rope to climb down",
+  "find": "ஒரு கயிற்றை வைத்து பக்கவாட்டு முழுவதும் கீழே இறங்க வேண்டியிருந்தது",
+  "replace": "ஒரு கயிற்றை வைத்து பக்கவாட்டு முழுவதும் கீழே இறங்கி அதைச் சரிபார்க்க வேண்டியிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong meaning: she reached the end of the cloth, not 'came up to the end'",
+  "find": "அவள் முடிவு வரைக்கும் வந்துவிட்டாள்.",
+  "replace": "அவள் துணியின் முடிவு வரைக்கும் வந்துவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: the looms were not fast, i.e. slow",
+  "find": "அவை வேகமாக இல்லை.",
+  "replace": "அவை மெதுவாக ஓடின.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: the two could not see each other because of the frames",
+  "find": "சட்டங்களால் இருவரும் ஒருவரை ஒருவர் பார்க்க முடியாது.",
+  "replace": "சட்டங்களால் இருவரும் ஒருவரை ஒருவர் பார்க்க முடியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong meaning: he had told the scholar about thirty leaves of the others",
+  "find": "மற்றவற்றை முப்பது ஓலைகளில் சொல்லியிருந்தார்.",
+  "replace": "மற்றவற்றைப் பற்றி முப்பது ஓலைகளில் அறிஞரிடம் சொல்லியிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "wrong meaning: 'hot' here is warmth, not burning",
+  "find": "அவள் முகம் சூடாகிறது என்று உணர்ந்தாள்.",
+  "replace": "அவள் முகம் வெப்பமாகிறது என்று உணர்ந்தாள்.",
+  "kept": false
+ }
+]

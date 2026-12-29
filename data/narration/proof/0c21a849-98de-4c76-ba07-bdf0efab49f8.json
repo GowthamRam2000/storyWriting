@@ -1,0 +1,290 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'the man' (singular) turned into 'ஆட்களை' (people); also tense",
+  "find": "நூர் ஆட்களைப் பார்ப்பதற்கு முன்பே இரத்தத்தைப் பார்த்தாள்.",
+  "replace": "நூர் அந்த ஆளைப் பார்ப்பதற்கு முன்பே இரத்தத்தைப் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'sleeves pushed up' mistranslated as 'hands pushed up'",
+  "find": "கையை மேலே தள்ளிவிட்டு",
+  "replace": "கை சட்டையை மேலே தள்ளிவிட்டு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'to wet it with' — the water is for wetting the stone, not the basin",
+  "find": "கல்லுக்குப் பக்கத்தில் ஒரு பாத்திரம் தண்ணீர் இருந்தது, அதை நனைக்க.",
+  "replace": "கல்லுக்குப் பக்கத்தில் அதை நனைக்க ஒரு பாத்திரம் தண்ணீர் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'under her arm' mistranslated as 'under her hand'",
+  "find": "அவள் கையின் கீழ் சுருட்டி இருந்தது",
+  "replace": "அவள் கக்கத்தின் கீழ் சுருட்டி இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'whose they are' — the soldiers' side, not the city's",
+  "find": "அது இப்போது யாருடையது என்று யாரும் கேட்கவில்லை",
+  "replace": "அவர்கள் யாருடையவர்கள் என்று யாரும் கேட்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'they aren't her business' — the drops, not the shop step",
+  "find": "அது அவள் வேலை இல்லை",
+  "replace": "அவை அவள் வேலை இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'shin' is முழங்கால் கீழ்ப்பகுதி, not கால் (leg)",
+  "find": "காலில் ஒரு துணி சுற்றியிருந்தது",
+  "replace": "கணுக்காலுக்கு மேல் ஒரு துணி சுற்றியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'with swords on' means wearing swords, not hanging them",
+  "find": "வாள்களைத் தொங்கவிட்ட மூன்று ஆட்கள் நின்றார்கள்",
+  "replace": "வாள்களை உடம்பில் கட்டியிருந்த மூன்று ஆட்கள் நின்றார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'stopping at each door' is நின்று கொண்டிருந்தார்கள், not நின்று கொண்டிருந்தார்கள் with wrong sense; also 'one of them' is ஒருவன்",
+  "find": "அவர்கள் ஒவ்வொரு வீட்டு வாசலிலும் நின்று கொண்டிருந்தார்கள்.",
+  "replace": "அவர்கள் ஒவ்வொரு வீட்டு வாசலிலும் நின்று தேடிக்கொண்டிருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'porter' is கூலி ஆள்; 'lump' is கழுத்தில் கட்டி; 'anybody could tell her' means anyone could tell her, not ask anyone",
+  "find": "அவர் ஒரு கூலி ஆள், எல்லாருக்கும் இருப்பது போல அவருக்கும் அங்கே ஒரு கட்டி இருந்தது. அவள் போய்விட வேண்டும். அவளுக்கு வயது பதினாறு, அவளுக்கு நேரமாகிக்கொண்டிருந்தது. படைவீரர்களோடு சேர்ந்தவர்களுக்கு என்ன ஆகும் என்று தெருவில் யாரிடமும் கேட்டுக்கொள்ளலாம்.",
+  "replace": "அவர் ஒரு கூலி ஆள், எல்லாருக்கும் இருப்பது போல அவருக்கும் கழுத்தில் ஒரு கட்டி இருந்தது. அவள் போய்விட வேண்டும். அவளுக்கு வயது பதினாறு, அவளுக்கு நேரமாகிக்கொண்டிருந்தது. படைவீரர்களோடு சேர்ந்தவர்களுக்கு என்ன ஆகும் என்று தெருவில் யாரும் அவளிடம் சொல்லியிருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'puts her arm under his' means supporting his arm, not giving her hand under his hand",
+  "find": "அவள் கையை அவர் கையின் கீழ் கொடுத்தாள்.",
+  "replace": "அவள் தன் கையை அவர் கைக்குக் கீழே கொடுத்துத் தாங்கினாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'He weighs almost nothing, for somebody who carries' — the Tamil reads as a question and drops 'for somebody who carries'",
+  "find": "சுமக்கிற ஆள் என்றால் இவ்வளவு குறைவான எடையா என்று தோன்றியது.",
+  "replace": "சுமக்கிற ஆள் என்றால் இவ்வளவு குறைவான எடை இருக்குமா என்று தோன்றியது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'forty steps' is நாற்பது அடி (steps as paces); 'pattern' is வடிவம் but here it is the dropped thing — keep; 'He does the whole forty' means walks all forty",
+  "find": "அப்பாவின் வாசல் வரை நாற்பது அடி. அந்த நாற்பதையும் அவர் ஒரு காலிலும் கைத்தடியிலும் கடந்தார்.",
+  "replace": "அப்பாவின் வாசல் வரை நாற்பது அடி. அந்த நாற்பது அடியையும் அவர் ஒரு காலிலும் கைத்தடியிலும் கடந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'without lifting the brush' means without lifting the brush from the cloth, not raising his hand",
+  "find": "கையை உயர்த்தாமலேயே கையின் நீளத்திற்கு ஒரு கோடு இழுக்கக்கூடியவர்",
+  "replace": "தூரிகையைத் தூக்காமலேயே கையின் நீளத்திற்கு ஒரு கோடு இழுக்கக்கூடியவர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'what we owe on this' is the debt owed on the cloth, not money borrowed",
+  "find": "இதுக்கு நாம எவ்வளவு கடன் வாங்கியிருக்கோம், தெரியுமா?",
+  "replace": "இதுக்கு நாம எவ்வளவு கடன் பட்டிருக்கோம், தெரியுமா?",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'very shrill' is a high-pitched voice, not a high voice",
+  "find": "மிக உயர்ந்த குரலில்",
+  "replace": "மிகக் கூர்மையான குரலில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'right at the back' means right at the back of the cloth, not 'all the way to the end'",
+  "find": "கடைசி வரைக்கும் பின்னால",
+  "replace": "துணியின் கடைசி வரைக்கும் பின்னால",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'So that's the man' means 'so it is that man (who did it)', not 'that man is right'",
+  "find": "அதனால் அந்த ஆள் சரி.",
+  "replace": "அதனால் அந்த ஆள்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'She's got a rag' is present tense, not past",
+  "find": "நூரிடம் ஒரு துணி இருந்தது, அவள் முழங்காலில் இருந்தாள்.",
+  "replace": "நூரிடம் ஒரு துணி இருக்கிறது, அவள் முழங்காலில் இருக்கிறாள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'It goes pink' means it turns pink, not red",
+  "find": "அது சிவப்பாக மாறியது, பரவியது.",
+  "replace": "அது ரோஜா நிறமாக மாறியது, பரவியது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'boots' is காலணிகள், not காலணிச் சத்தம் (sound of boots)",
+  "find": "அவர்களின் காலணிச் சத்தம் அவளுக்குக் கேட்டது.",
+  "replace": "அவர்களின் காலணிகளின் சத்தம் அவளுக்குக் கேட்டது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'looks round for water' means she searched around for water, not looked around the water",
+  "find": "தண்ணீரைச் சுற்றிப் பார்த்தாள்",
+  "replace": "தண்ணீருக்காகச் சுற்றிப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'all the red there is' means all the red dye available, not 'it is the red'",
+  "find": "ஓரம் முழுவதற்கும் அதுவே சிவப்பு, அதைத் தவிர வேறு இல்லை.",
+  "replace": "ஓரம் முழுவதற்கும் இருக்கிற சிவப்பு அதுவே, அதைத் தவிர வேறு இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'thick as cream' is cream, not butter",
+  "find": "அது வெண்ணெய் போல கெட்டியாக இருந்தது.",
+  "replace": "அது கிரீம் போலக் கெட்டியாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'stops just short' means stops just before reaching, not 'just ahead'",
+  "find": "கொஞ்சம் முன்னாலேயே நின்றது.",
+  "replace": "கொஞ்சம் தூரத்திலேயே நின்றது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'red to the elbows' means her arms are red up to the elbows, not that she is red; 'howling' is crying loudly, and the sentence needs a subject",
+  "find": "நடுவே உட்கார்ந்து, முழங்கை வரை சிவப்பாக, கதறிக்கொண்டிருந்தாள்.",
+  "replace": "நடுவே உட்கார்ந்து, முழங்கை வரை சிவப்பாகக் கையை வைத்துக்கொண்டு கதறிக்கொண்டிருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'the officer's looking down at the red' is present tense; 'It goes right down to his belt' means the sigh goes down to his belt",
+  "find": "அதிகாரி அந்தச் சிவப்பைப் பார்த்தார்.",
+  "replace": "அதிகாரி அந்தச் சிவப்பைப் பார்த்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'put your thumb to it' means to give your thumb impression as a mark, not to sign",
+  "find": "அவன் கிடைக்கலைன்னு நீங்க கையெழுத்துப் போடலாம்.",
+  "replace": "அவன் கிடைக்கலைன்னு நீங்க கைரேகை போடலாம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'her uncle was only going along to the camp' means he too was merely taken along to the camp, not that it was the same thing",
+  "find": "அவள் மாமா முகாமுக்குப் போனதும் அதேதான்.",
+  "replace": "அவள் மாமாவும் முகாமுக்கு அழைத்துப் போகப்பட்டவர்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'round the end of the wet cloth' misread; he is going around the end of the wet cloth, not around its tip",
+  "find": "நனைந்த துணியின் முனையைச் சுற்றி",
+  "replace": "நனைந்த துணியின் மறுமுனையைச் சுற்றி வந்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'Well, you did' means 'you did tell me not to' — the Tamil says 'you said, didn't you' with a stray நீங்க",
+  "find": "சொன்னீங்கள்ல, நீங்க.",
+  "replace": "சொன்னீங்கதானே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'kitchen chests' — பெட்டிகள் is fine, but 'ஆத்தங்கரையிலிருந்து' should be 'ஆற்றங்கரையிலிருந்து'",
+  "find": "ஆத்தங்கரையிலிருந்து",
+  "replace": "ஆற்றங்கரையிலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'What in God's name did you run away for?' — 'எதுக்கு ஓடிப்போனே, சொல்லு?' drops 'in God's name' but is acceptable; 'பன்னிரண்டாவது நாளையும்' should be 'பன்னிரண்டாவது நாளுக்கும்'",
+  "find": "பன்னிரண்டாவது நாளையும் உனக்கே போட்டிருக்காங்க",
+  "replace": "பன்னிரண்டாவது நாளுக்கும் உனக்கே போட்டிருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'she wishes she hadn't seen it' turned into a vague 'it seemed she could avoid seeing'",
+  "find": "பார்க்காமல் இருக்கலாம் என்று தோன்றியது",
+  "replace": "பார்த்திருக்கக் கூடாது என்று தோன்றியது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'get that seen to' means have it treated, not 'show it'",
+  "find": "அதைக் காட்டிக்கணும்",
+  "replace": "அதை ஒரு வைத்தியரிடம் காட்டணும்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'You might have asked me what I wanted' — the officer is asking her why she didn't ask him what he wanted; current Tamil says 'you could have asked me why I came'",
+  "find": "நான் என்ன கேக்க வந்தேன்னு என்கிட்டயே கேட்டிருக்கலாம்",
+  "replace": "நான் என்ன வேணும்னு என்கிட்டயே கேட்டிருக்கலாம்",
+  "kept": true
+ }
+]

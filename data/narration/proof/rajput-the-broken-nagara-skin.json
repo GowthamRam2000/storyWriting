@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'rushed the fifth' means he struck the fifth stroke too fast, not that he hurried and finished it",
+  "find": "அந்தத் தம்பி ஐந்தாவது அடியை அவசரப்பட்டு அடித்துவிட்டார் என்று அப்பா சொல்வார்.",
+  "replace": "அந்தத் தம்பி ஐந்தாவது அடியை அவசரமாக அடித்துவிட்டார் என்று அப்பா சொல்வார்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'see me out' means the drum will last as long as he lives, not carry him away",
+  "find": "இது என்னைக் கடத்திக்கொண்டு போய்விடும்.",
+  "replace": "இது என் காலம் முடியும் வரை நீடிக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'hold the coals under the skin' means keeping the coals beneath the hide, not holding them; 'skin' here is the hide, not the person's skin",
+  "find": "தணலைத் தோலுக்குக் கீழே பிடித்து",
+  "replace": "தணலைத் தோலுக்குக் கீழே வைத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'a hand's breadth off' means the coals are kept a hand's breadth away from the hide, not the hide held at that distance",
+  "find": "ஒரு கை அகலம் தூரத்தில், அதற்கு நெருக்கமாக அல்ல",
+  "replace": "தோலிலிருந்து ஒரு கை அகலம் தூரத்தில், அதற்கு நெருக்கமாக அல்ல",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'not find it there' left out; the Tamil says only 'it was not there'",
+  "find": "அவர் அதைத் தேடிப் போனதை நான் பார்த்தேன். அங்கே அது இல்லை.",
+  "replace": "அவர் அதைத் தேடிப் போனதை நான் பார்த்தேன். ஆனால் அங்கே அது அவருக்குக் கிடைக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'pass' (mountain pass) mistranslated as 'மலைக்கணவாய்' (military pass)",
+  "find": "மலைக்கணவாய் பிடிபட்டால்",
+  "replace": "மலைவழி பிடிபட்டால்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'gong' mistranslated as 'காங்குசா' (a vegetable)",
+  "find": "\"காங்குசா இருக்கு,\" என்றேன்.",
+  "replace": "\"கொட்டு இருக்கு,\" என்றேன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'sunset' mistranslated as 'வெயில் மறைந்தது' (sun went behind clouds)",
+  "find": "பாதை வெயில் மறைந்ததிலிருந்தே தண்ணீரில் மூழ்கியிருந்தது.",
+  "replace": "பாதை சூரியன் மறைந்ததிலிருந்தே தண்ணீரில் மூழ்கியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'mallet' mistranslated as 'கொடி' (flag)",
+  "find": "நான் கொடியை மாட்டிலிருந்து எடுத்துவிட்டிருந்தேன்.",
+  "replace": "நான் சுத்தியலை மாட்டிலிருந்து எடுத்துவிட்டிருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'mallet' is consistently 'சுத்தியல்' (as fixed earlier), not 'கொடி'",
+  "find": "கொடியை இறுக்கிப் பிடித்திருந்தேன்",
+  "replace": "சுத்தியலை இறுக்கிப் பிடித்திருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'ironwood' is a kind of tree/wood, not 'இரும்புக்கட்டை'",
+  "find": "அது இரும்புக்கட்டை, ஒரு ஆட்டின் எடை இருந்தது",
+  "replace": "அது இரும்பு மரம், ஒரு ஆட்டின் எடை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'It turned right over' means the foot twisted over, not 'the whole foot turned around'",
+  "find": "கால் முழுக்கத் திரும்பிவிட்டது",
+  "replace": "கால் சுளுக்கிக்கொண்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'mallet' should be 'சுத்தியல்'",
+  "find": "அதனால் கொடியைத் தலையில் பிடித்து",
+  "replace": "அதனால் சுத்தியலைத் தலையில் பிடித்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'mallet' should be 'சுத்தியல்'",
+  "find": "மறு கையால் கொடியை வீசினேன்",
+  "replace": "மறு கையால் சுத்தியலை வீசினேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'shutter' is a window shutter, not a door",
+  "find": "என் தலைக்கு மேலே ஒரு கதவு திறந்தது",
+  "replace": "என் தலைக்கு மேலே ஒரு சன்னல் திறந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'called him several things' means he insulted him, not called him by names",
+  "find": "அவரை பல பெயர்களால் அழைத்துவிட்டேன் என்று நினைக்கிறேன்",
+  "replace": "அவரைப் பலவிதமாகத் திட்டிவிட்டேன் என்று நினைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'ford' is a shallow crossing, not a bank",
+  "find": "ஆற்றின் கடவை வரைக்கும்",
+  "replace": "ஆற்றின் துறை வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'have that foot looked at' means get the foot examined, not look at it once",
+  "find": "அந்தக் காலை ஒரு முறை பார்த்துக்கிறது நல்லது",
+  "replace": "அந்தக் காலை ஒரு மருத்துவரிடம் காட்டுவது நல்லது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'his floor' means the gatekeeper's floor, not 'he sat'",
+  "find": "அவர் தரையில் உட்கார்ந்தேன்",
+  "replace": "அவர் வீட்டுத் தரையில் உட்கார்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'காலில் கட்டியிருந்த கட்டை' adds 'on the leg'; the English is just the splint",
+  "find": "காலில் கட்டியிருந்த கட்டைப் பார்த்தார்",
+  "replace": "கட்டைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'ஏழு அடியும்' is not natural; the English is 'All seven' (the seven strokes)",
+  "find": "நான் கேட்டேன். ஏழு அடியும்.",
+  "replace": "நான் கேட்டேன். ஏழு அடியும் கேட்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'வழியில இறங்கிட்டாங்களா' means 'did they get down on the road'; the English asks whether they were on the road",
+  "find": "\"வழியில இறங்கிட்டாங்களா?\"",
+  "replace": "\"வழியில இருந்தாங்களா?\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'மாட்டில்' is wrong; the sticks hang on a hook (கொக்கியில்)",
+  "find": "குச்சிகளை மாட்டில் தொங்கவிட்டார்",
+  "replace": "குச்சிகளைக் கொக்கியில் தொங்கவிட்டார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'cool' is not 'cold'; 'high cloud' is cloud high in the sky",
+  "find": "அந்த இலையுதிர்காலம் குளிராக இருந்தது, மேலே நிறைய மேகம்",
+  "replace": "அந்த இலையுதிர்காலம் குளிர்ச்சியாக இருந்தது, வானத்தில் நிறைய மேகம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'the pass' is a mountain pass, not a military camp",
+  "find": "மலைக்கணவாயைப் பார்த்துக்கொண்டிருப்பார்",
+  "replace": "மலைவழியைப் பார்த்துக்கொண்டிருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'Are you warm enough?' is about being warm, not about heat",
+  "find": "\"உங்களுக்குப் போதுமா சூடு?\"",
+  "replace": "\"உங்களுக்குப் போதும்படி கதகதப்பாக இருக்கிறதா?\"",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'woke up' is not 'sleep came and got up'",
+  "find": "தூக்கம் வந்து எழுந்தேன்",
+  "replace": "தூக்கத்திலிருந்து எழுந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'creaked' is not 'scratched'",
+  "find": "கதவு கீறியது",
+  "replace": "கதவு கீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'well past' means long past midnight, not 'good time has passed'",
+  "find": "\"நல்ல நேரம் ஆயிடுச்சு.\"",
+  "replace": "\"நல்ல நேரம் தாண்டிடுச்சு.\"",
+  "kept": false
+ }
+]

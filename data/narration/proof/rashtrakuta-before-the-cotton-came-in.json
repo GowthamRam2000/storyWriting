@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'no reasonable person' is not 'நேரம் தெரிந்த எந்த மனிதனும்'; also 'notched stick' is a stick with notches, not a stick with a line drawn on it",
+  "find": "சூரியன் உதிக்கும் முன், நேரம் தெரிந்த எந்த மனிதனும் பருத்திக் காட்டில் இருக்க மாட்டான். அந்த நேரத்தில் பத்மலே பருத்திக் காய்களிலிருந்து தலையை உயர்த்திப் பார்த்தாள். அவள் அப்பாவின் நிலத்தின் ஓரமாக ஒரு ஆள் நடந்து வந்தான். கையில் ஒரு நீண்ட கோடு போட்ட கம்பு.",
+  "replace": "சூரியன் உதிக்கும் முன், அறிவுள்ள எந்த மனிதனும் பருத்திக் காட்டில் இருக்க மாட்டான். அந்த நேரத்தில் பத்மலே பருத்திக் காய்களிலிருந்து தலையை உயர்த்திப் பார்த்தாள். அவள் அப்பாவின் நிலத்தின் ஓரமாக ஒரு ஆள் நடந்து வந்தான். கையில் கீறல்கள் உள்ள ஒரு நீண்ட கம்பு.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'he has always just gone out at the back' means the father himself had just gone out the back, not that people say so",
+  "find": "எப்பவும் பின்பக்கம் போயிட்டதா சொல்வாங்க.",
+  "replace": "எப்பவும் பின்பக்கம் போயிட்டதா இருக்கார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'long, mild man' means tall and gentle, not 'grown for a long time'",
+  "find": "நெடுங்காலமாக வளர்ந்த, மென்மையான மனிதன் அவன்.",
+  "replace": "உயரமான, மென்மையான மனிதன் அவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'laid' refers to the cord, not a line drawn; and the speaker is Dandi, not Kadeyiga",
+  "find": "\"கோடு நல்லா போட்டிருக்கே,\" என்றான் கடேயிகாவிடம்.",
+  "replace": "\"கயிறு நல்லா போட்டிருக்கே,\" என்றான் கடேயிகாவிடம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'worth ninety' is about value, not 'will get'",
+  "find": "மொத்தமும் தொண்ணூறு பெறும்.",
+  "replace": "மொத்தமும் தொண்ணூறு பெறுமதி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'a cousin's wedding' — the cousin is not specified as male",
+  "find": "ஒன்பதாம் தேதி ஒரு சொந்தக்காரனின் கல்யாணம்.",
+  "replace": "ஒன்பதாம் தேதி ஒரு உறவினர் வீட்டுக் கல்யாணம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'in full view of the street' means the whole street could see him, not that he was looking at the street",
+  "find": "சாலை முழுவதும் பார்க்க, அவன் குனிந்து",
+  "replace": "சாலையில் உள்ள அனைவரும் பார்க்க, அவன் குனிந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'hoping it would turn out to be somebody else' — the Tamil says 'must not turn out', reversing the hope",
+  "find": "வேறு யாராவது என்று வந்துவிடக்கூடாது என்று அவன் நினைப்பது தெரிந்தது.",
+  "replace": "வேறு யாராவதாக இருந்துவிடக்கூடாதா என்று அவன் நினைப்பது தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'let out' (released) mistranslated as 'வெளியே விடப்படும்' — the man in the field is not released, he is let out of the cord; also 'கடன் தீர்க்க' should match 'pay' consistently",
+  "find": "ஒருவன் வயலில், வெளியே விடப்படும் வரை கடன் தீர்க்க முடியாதவன்",
+  "replace": "ஒருவன் வயலில், கயிறு அவிழ்த்து விடப்படும் வரை பணம் கொடுக்க முடியாதவன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'கடன் வாங்கியவன்' adds 'borrower' not in the English; the trader cannot let him out until he is paid",
+  "find": "இன்னொருவன் வீட்டில், கடன் வாங்கியவன் தீர்க்கும் வரை அவனை வெளியே விட முடியாதவன்",
+  "replace": "இன்னொருவன் வீட்டில், பணம் கிடைக்கும் வரை அவனை வெளியே விட முடியாதவன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'அதைக் கொண்டு போய்ச் சேர்த்தான்' — 'சேர்த்தான்' is wrong; he carried the compliments",
+  "find": "கடேயிகா அதைக் கொண்டு போய்ச் சேர்த்தான்",
+  "replace": "கடேயிகா அதைக் கொண்டு போய்ச் சொன்னான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'நாற்பதை' — the forty (திரம்மா) is left vague; earlier pages use நாற்பது திரம்மா",
+  "find": "\"நீங்க முதலில் நாற்பதை அனுப்பினா—\"",
+  "replace": "\"நீங்க முதலில் நாற்பது திரம்மாவை அனுப்பினா—\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'கோட்டை' means fort; the line/cord is 'கயிறு' as fixed earlier",
+  "find": "\"அவர் தன் கோட்டை எடுத்ததும், நானே கொண்டு வந்து கொடுக்கிறேன் என்று சொல்லுங்க.\"",
+  "replace": "\"அவர் தன் கயிற்றை எடுத்ததும், நானே கொண்டு வந்து கொடுக்கிறேன் என்று சொல்லுங்க.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'கோட்டை' means fort; should be கயிறு",
+  "find": "\"நீங்க கொண்டு வந்து கொடுத்ததும், நான் கோட்டை எடுக்கிறேன் என்று சொல்றாரு.\"",
+  "replace": "\"நீங்க கொண்டு வந்து கொடுத்ததும், நான் கயிற்றை எடுக்கிறேன் என்று சொல்றாரு.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'கயிற்றின் விளிம்பு' — 'edge of the cord' is the cord boundary; 'விளிம்பு' is acceptable but 'ஓரம்' is natural; also 'கிணற்றின் விளிம்பில்' fine. Leave.",
+  "find": "கயிற்றின் விளிம்பு வரை வந்து பரிதாபப்படும் எல்லோரிடமும் சொல்வார்",
+  "replace": "கயிற்றின் ஓரம் வரை வந்து பரிதாபப்படும் எல்லோரிடமும் சொல்வார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'அதை மக்களிடம் சொன்னவர்கள் அவர்கள்தான்' — English says 'That was what they told people', i.e. they told people he had gone out the back; the Tamil says 'they were the ones who told people that', which is muddled",
+  "find": "அதை மக்களிடம் சொன்னவர்கள் அவர்கள்தான்.",
+  "replace": "அதைத்தான் அவர்கள் மக்களிடம் சொல்வார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'கோட்டை' means fort; should be கயிறு",
+  "find": "கடேயிகா தன் கோட்டை பண்ணையைச் சுற்றி",
+  "replace": "கடேயிகா தன் கயிற்றை பண்ணையைச் சுற்றி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'கோடு' means line; the rope is 'கயிறு' (as fixed earlier)",
+  "find": "வியாபாரியின் கோடு பண்ணையைச் சுற்றியிருந்து எடுக்கப்பட வேண்டும்",
+  "replace": "வியாபாரியின் கயிறு பண்ணையைச் சுற்றியிருந்து எடுக்கப்பட வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'கோட்டை' means fort; should be 'கயிற்றை'",
+  "find": "அவர் தன் கோட்டை எடுக்கலேன்னா?",
+  "replace": "அவர் தன் கயிற்றை எடுக்கலேன்னா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'துணிச்சல்' means courage; the red cloth is 'துணி'",
+  "find": "ஒரு சிவப்புத் துணிச்சல் காற்றில் தெரிந்தது",
+  "replace": "ஒரு சிவப்புத் துணித் துண்டு தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'barely light' means it is just getting light, not 'no light at all'",
+  "find": "வெளிச்சம் வரவே இல்லை, ஆனால் அவர் உதட்டோரம் வியர்வை.",
+  "replace": "வெளிச்சம் வரத் தொடங்கியிருந்தது, ஆனால் அவர் உதட்டோரம் வியர்வை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'stood on the other side of the bullock's head' — she stood at the other side of the head, not in front of it",
+  "find": "காளையின் தலைக்கு முன்பக்கம் வந்து, மறுபக்கத்தில் நின்றாள்.",
+  "replace": "காளையின் தலைக்கு மறுபக்கத்தில் வந்து நின்றாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'turned round to them all' means he turned to face them, not looked back at them",
+  "find": "எல்லோரையும் திரும்பிப் பார்த்து, ஒரு மரத்தில் ஏதோ ஒன்றைக் காட்ட ஆரம்பித்தான்.",
+  "replace": "எல்லோரையும் நோக்கித் திரும்பி, ஒரு மரத்தில் ஏதோ ஒன்றைக் காட்ட ஆரம்பித்தான்.",
+  "kept": true
+ }
+]

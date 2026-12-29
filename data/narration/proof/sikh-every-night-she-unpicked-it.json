@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'sat down with it in the doorway' — the cloth was not spread out; she sat in the doorway holding it",
+  "find": "நல்ல வெளிச்சத்தில் வாசலில் அதை விரித்து உட்கார்ந்தார்",
+  "replace": "நல்ல வெளிச்சத்தில் வாசலில் அதை எடுத்துக்கொண்டு உட்கார்ந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'blazing with gold flowers' — the flowers are gold, not golden-coloured light",
+  "find": "பொன்னிறப் பூக்களால் முழுவதும் பிரகாசிக்கும்",
+  "replace": "பொன்னிறப் பூக்கள் முழுவதும் பிரகாசிக்கும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'worked from the back' means she worked on the back side of the cloth, not 'backwards'",
+  "find": "பின்பக்கமாகத்தான் வேலை செய்வார்",
+  "replace": "பின்பக்கத்தில்தான் வேலை செய்வார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'the flower came up on the other side' means the flower appeared on the front side, not 'rose up'",
+  "find": "பூ மறுபக்கத்தில் வளர்ந்தது போல மேலே வரும்",
+  "replace": "பூ மறுபக்கத்தில் வளர்ந்தது போல தோன்றும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'took out a whole day' means she undid a whole day's work, not 'unwound a whole day'",
+  "find": "ஒரு நாள் முழுவதையும் அவிழ்த்தாள்",
+  "replace": "ஒரு நாள் முழுவதும் தைத்ததை அவிழ்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'smoothed down the cloth' means she pressed it flat, not 'rubbed and spread it'",
+  "find": "உள்ளங்கையால் துணியைத் தேய்த்து விரித்தாள்",
+  "replace": "உள்ளங்கையால் துணியைத் தேய்த்து சமப்படுத்தினாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'held it up a long way off' means she held it far away, not 'lifted it from far'",
+  "find": "சால்வையை வெகு தூரத்தில் தூக்கிப் பார்த்தார்",
+  "replace": "சால்வையை வெகு தூரத்தில் பிடித்துப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'which stitches were from the morning, when her grandmother was fresh' — the morning stitches are the fresh ones, not the grandmother",
+  "find": "எந்தத் தையல் காலைச் சுறுசுறுப்பில் பாட்டி போட்டது",
+  "replace": "எந்தத் தையல் பாட்டி சுறுசுறுப்பாக இருந்த காலையில் போட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'taking its time' means it is slow, not 'taking good time'",
+  "find": "உங்களுடையது நல்ல நேரம் எடுக்குதே",
+  "replace": "உங்களுடையது ரொம்ப நேரம் எடுக்குதே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'from the first light until the last' — the Tamil drops the starting point and says only 'until dawn'",
+  "find": "விடியும் வரை வாசலில் இரட்டிப்பாகக் குனிந்து உட்கார்ந்தார்",
+  "replace": "விடியும் வரை முதல் வெளிச்சத்திலிருந்து இறுதி வெளிச்சம் வரை வாசலில் இரட்டிப்பாகக் குனிந்து உட்கார்ந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'pedlar' is a travelling seller, not a folk performer (கூத்தாடி)",
+  "find": "ஒரு கூத்தாடியிடமிருந்து வாங்கிய கண்ணாடியை",
+  "replace": "ஒரு நாடோடி வியாபாரியிடமிருந்து வாங்கிய கண்ணாடியை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'She used to rub' — the English is past habitual, not future",
+  "find": "கட்டைவிரலால் தேய்ப்பார்",
+  "replace": "கட்டைவிரலால் தேய்ப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'She'd be going by' — the English is past habitual, not future",
+  "find": "வாச்சியுடன் கடந்து போகும்போது அந்தக் கட்டைவிரலைப் பார்ப்பாள்",
+  "replace": "வாச்சியுடன் கடந்து போகும்போது அந்தக் கட்டைவிரலைப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'as green as paint' — the comparison to paint is left out",
+  "find": "வயல்கள் பச்சைப் பசேலென இருந்தன",
+  "replace": "வயல்கள் பச்சைப் பூச்சு போலப் பசேலென இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'கூத்தாடி' means a street performer, not a pedlar; earlier pages use 'நாடோடி வியாபாரி'",
+  "find": "கூத்தாடிதான் அவளுக்குச் சொன்னான்",
+  "replace": "நாடோடி வியாபாரிதான் அவளுக்குச் சொன்னான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'பட்டுநூல்' is silk thread; the pedlar brings yellow silk (cloth), and 'நூல்' is used wrongly throughout",
+  "find": "அவளுக்கு மஞ்சள் பட்டுநூல் வாங்கிட்டு வந்திருக்கேன்",
+  "replace": "அவளுக்கு மஞ்சள் பட்டுத் துணி வாங்கிட்டு வந்திருக்கேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'தீர்க்கிறாள்' means solves/finishes; here she uses it up",
+  "find": "அந்தக் கிழவி எப்படி அதைத் தீர்க்கிறாள்!",
+  "replace": "அந்தக் கிழவி எப்படி அதைத் தீர்த்துக்கொண்டே போகிறாள்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'குச்சி' is a stick; the English means nine sticks (of silk) — 'குச்சி' alone reads as a plain stick, so say silk sticks",
+  "find": "புத்தாண்டிலிருந்து ஒன்பது குச்சி ஆச்சு",
+  "replace": "புத்தாண்டிலிருந்து ஒன்பது குச்சி பட்டு ஆச்சு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'பட்டுநூல்' should be silk cloth/thread consistent with the story; here it is the silk thread",
+  "find": "அதே பட்டுநூல் துண்டு, திரும்பத் திரும்ப",
+  "replace": "அதே பட்டுத் துண்டு, திரும்பத் திரும்ப",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'பட்டுநூல் துண்டால்' — silk thread piece; should be silk piece",
+  "find": "ஒரு பட்டுநூல் துண்டால் தைக்க முடியாது",
+  "replace": "ஒரு பட்டுத் துண்டால் தைக்க முடியாது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'யாரும் ... சொல்லிவிடுவார்' — 'யாரும்' with singular verb is ungrammatical; and 'பார்த்துச் சொல்லிவிடுவார்' is awkward",
+  "find": "அறுபது வருடம் தையல் போட்டவர் யாரும் பார்த்துச் சொல்லிவிடுவார்",
+  "replace": "அறுபது வருடம் தையல் போட்டவர் எவரும் பார்த்துச் சொல்லிவிடுவார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'பட்டுநூலால்' — silk thread; the bag is full of yellow silk ends",
+  "find": "அது மஞ்சள் பட்டுநூலால் நிறைந்திருந்தது",
+  "replace": "அது மஞ்சள் பட்டுத் துண்டுகளால் நிறைந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'கையில் போட்டிருந்தார்' means put on the hand; the shawl was over her arm",
+  "find": "சால்வையைக் கையில் போட்டிருந்தார்",
+  "replace": "சால்வையைக் கையில் தொங்கவிட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'இடதுபக்கம் வலதுபக்கம் மடித்தாய்' — left over right means left folded over right; the Tamil reads as two separate sides",
+  "find": "நீ அதை இடதுபக்கம் வலதுபக்கம் மடித்தாய்",
+  "replace": "நீ அதை இடதை வலதின் மேல் மடித்தாய்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "same for right over left",
+  "find": "நான் எப்போதும் வலதுபக்கம் இடதுபக்கம் மடிப்பேன்",
+  "replace": "நான் எப்போதும் வலதை இடதின் மேல் மடிப்பேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'You let me go on and on' means she let her keep talking; the Tamil says 'let me keep doing like this'",
+  "find": "நீங்க என்னை இப்படியே தொடர்ந்து செய்ய விட்டுட்டீங்களே!",
+  "replace": "நீங்க என்னை இப்படியே பேசிக்கொண்டே இருக்க விட்டுட்டீங்களே!",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'I couldn't tell them' is past tense; 'முடியாது' reads as present",
+  "find": "அவங்களுக்கு என்னால் சொல்ல முடியாது.",
+  "replace": "அவங்களுக்கு என்னால் சொல்ல முடியலை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'She had taken out' is past perfect; 'அவிழ்த்திருப்பாள்' reads as a habitual future",
+  "find": "அந்தப் பூக்களில் சிலவற்றை முப்பது முறை அவிழ்த்திருப்பாள்.",
+  "replace": "அந்தப் பூக்களில் சிலவற்றை முப்பது முறை அவிழ்த்திருந்தாள்.",
+  "kept": true
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'as brown as a nut' means brown like a nut (a brown colour), not 'the size of a lentil'",
+  "find": "பருப்பு அளவுக்குக் கருப்பு நிறம்",
+  "replace": "கொட்டை போல பழுப்பு நிறம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'old Sabbai's mother' is the mother of old Sabbai, not 'பழைய சப்பையின் தாய்' (the mother of an old mat)",
+  "find": "அவள்தான் பழைய சப்பையின் தாய்",
+  "replace": "அவள்தான் முதிர்ந்த சப்பையின் தாய்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'a bad leg' is a sore/ailing leg, not 'கால் வலி' (leg pain)",
+  "find": "அவனுக்குக் கால் வலி",
+  "replace": "அவனுக்குக் கால் புண்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'skip to it' means recite the counting rhyme, not jump over it",
+  "find": "அதைத் தாண்டிக் குதிப்போம்",
+  "replace": "அதைத் தாவிச் சொல்வோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'I can do one' means she can carry one more, not lift",
+  "find": "ஒன்றை என்னால் தூக்க முடியும்",
+  "replace": "ஒன்றை என்னால் தாங்க முடியும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "the English says 'a man in yellow', not 'anyone in yellow'",
+  "find": "சாலையில் மஞ்சள் உடையில் யாராவது தெரிந்தால்",
+  "replace": "சாலையில் மஞ்சள் உடையில் ஒருவன் தெரிந்தால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "the English says 'She said that it was smiling' — the Tamil has the words in the wrong order",
+  "find": "அது *சிரிக்கிறது* என்றாள்",
+  "replace": "அது *சிரிக்கிறது* என்றாள் அவள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "the English says 'we burned her' — 'buried' is wrong",
+  "find": "குளிர்காலத்தில் அவளைப் புதைத்தோம்",
+  "replace": "குளிர்காலத்தில் அவளை எரித்தோம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "the English says 'We've gone right off it', i.e. we have lost interest in it",
+  "find": "நாங்கள் அதைவிட்டு வெகு தூரம் வந்துவிட்டோம்",
+  "replace": "நாங்கள் அதில் ஆர்வத்தை இழந்துவிட்டோம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'You'll be wanting to get on' means you'll want to move on, not 'you will be wanting to go'",
+  "find": "நீங்கள் போக வேண்டும் என்று இருப்பீர்கள்.",
+  "replace": "நீங்கள் போக விரும்புவீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'You've got a long face' is an idiom for a sad face, not a literally long face",
+  "find": "இளைஞனுக்கு நீளமான முகம்.",
+  "replace": "இளைஞனுக்கு வருத்தமான முகம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong meaning: 'he'd never do it' refers to the man, not the road; the Tamil says 'it will never go straight'",
+  "find": "அது ஒருபோதும் நேராகப் போகாது.",
+  "replace": "அவர் அதை ஒருபோதும் செய்ய மாட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'she was past talking' means she could no longer speak, not that she was in a state of not being able to speak",
+  "find": "அப்போது அவளால் பேச முடியாத நிலை என்றும் சொன்னார்.",
+  "replace": "அப்போது அவளால் பேசவே முடியாது என்றும் சொன்னார்.",
+  "kept": false
+ }
+]

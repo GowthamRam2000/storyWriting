@@ -1,0 +1,122 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'ten years younger' is about her looks, not her age",
+  "find": "பத்து வயது இளையவளாகத் தெரிந்தாள்",
+  "replace": "பத்து வயது குறைந்தவள் போலத் தெரிந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'harder' is harder, not faster",
+  "find": "இன்னும் வேகமாக",
+  "replace": "இன்னும் பலமாக",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong word: ochre is காவிக்கல்/காவி, not காவி alone; and 'thin' means diluted",
+  "find": "சிவப்புக் காவி எடுத்து வந்தாள், மெல்லியதாகக் கலந்தாள்",
+  "replace": "சிவப்புக் காவிக்கல்லை எடுத்து வந்தாள், நீர்த்துக் கலந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'rubbed' is தேய்த்தாள், not அழுத்தித் தேய்த்தாள் (pressed)",
+  "find": "கட்டைவிரலை அதன் மேல் வைத்து அழுத்தித் தேய்த்தாள்",
+  "replace": "கட்டைவிரலை அதன் மேல் வைத்துத் தேய்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'It carries nothing to speak of' means it bears no weight; 'எதையும் தாங்காது' says it won't bear anything at all",
+  "find": "அங்கே எதையும் தாங்காது.",
+  "replace": "அங்கே பெரிசா எந்தச் சுமையும் தாங்காது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'You don't get to have a—' is about not being allowed to have a say, not about rights",
+  "find": "உனக்கு உரிமை இல்லைன்னு சொன்னீங்க",
+  "replace": "உனக்கு அதைப் பற்றிச் சொல்ல உரிமை இல்லைன்னு சொன்னீங்க",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'I'll still know' is about her own knowledge, not 'it will still be known'",
+  "find": "எனக்கு இன்னும் தெரியும்",
+  "replace": "எனக்கு அது இன்னும் தெரிந்தே இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "the English says she made it herself for a four-year-old girl who wanted to do whatever she was doing; the Tamil makes the girl the subject of the wanting and drops 'herself'",
+  "find": "நான்கு வயதுப் பெண், தான் செய்கிற எதையும் அவள் செய்ய வேண்டும் என்று ஆசைப்பட்டாள்; அவளுக்காகத் தானே இதைச் செய்திருந்தாள்.",
+  "replace": "நான்கு வயதுப் பெண், அவள் செய்கிற எதையும் தானும் செய்ய வேண்டும் என்று ஆசைப்பட்டாள்; அவளுக்காகத் தானே இதைச் செய்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "the English says she held the hammer there for so long that Nangai's arm began to ache; the Tamil turns it into 'that time was so long'",
+  "find": "அந்த நேரம் அவ்வளவு நீண்டதாக இருந்தது, நங்கையின் கையே வலிக்கத் தொடங்கியது.",
+  "replace": "அவ்வளவு நேரம் அப்படியே பிடித்து நின்றாள், நங்கையின் கையே வலிக்கத் தொடங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'drat the child' is a mild curse; the Tamil just says 'oh, this child'",
+  "find": "\"ஐயோ, இந்தக் குழந்தை,\" என்றாள் அவள் அம்மா.",
+  "replace": "\"ஐயோ, இந்தக் குழந்தைக்கு என்ன கேடு,\" என்றாள் அவள் அம்மா.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'one foot on her own monkey' — the Tamil 'குரங்கின்' is fine, but 'அதுவா' should be 'அதுவா' meaning 'that one?' — the English is 'Not those, you fool, the long ones!'",
+  "find": "\"ஆப்புகளையும்! அதுவா, முட்டாள், நீளமானதை!",
+  "replace": "\"ஆப்புகளையும்! அதுவா வேண்டாம், முட்டாள், நீளமானதை!",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'the end of it rolled over, with the monkeys on it' — the Tamil says 'மேல்பகுதி' (top part) instead of 'the end of it' (the cut-off end); and 'வந்து நின்றது' should be 'வந்து நின்றது' is okay for came to rest",
+  "find": "அதன் மேல்பகுதி குரங்குகளோடு உருண்டு, அவள் காலின் அருகில் வந்து நின்றது.",
+  "replace": "அதன் வெட்டப்பட்ட முனை குரங்குகளோடு உருண்டு, அவள் காலின் அருகில் வந்து நின்றது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "Aravalli calls up to Nangai to tap the pillar; 'Ask it!' is the call to tap and hear the pillar answer, not 'ask it a question'",
+  "find": "\"போ, தட்டிப் பார்!\" என்று அரவல்லி மேலே கத்தினாள். \"அதைக் கேளு!\"",
+  "replace": "\"போ, தட்டிப் பார்!\" என்று அரவல்லி மேலே கத்தினாள். \"அதைக் கேள்!\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'you can see that it has' means you can see the block is there to make up the height; the Tamil says 'it is just like that'",
+  "find": "அது அப்படித்தான் இருக்கிறது என்று பார்க்கவே தெரிகிறது",
+  "replace": "அப்படி உயரம் ஈடு செய்யப்பட்டிருப்பது பார்க்கவே தெரிகிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a sort of a half-pace' is a half-step, not half a foot",
+  "find": "ஒரு அரை அடி போல",
+  "replace": "ஒரு அரை அடி எடுத்து வைப்பது போல",
+  "kept": true
+ }
+]

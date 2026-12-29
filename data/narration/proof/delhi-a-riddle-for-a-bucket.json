@@ -1,0 +1,194 @@
+[
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'crossroads' is not 'கூடம்' (hall); and 'she hoped that she would be there' is about Fatto, not the narrator",
+  "find": "கூடத்தில் கடலை விற்கும் ஃபத்தோ யாரையும் விரும்பமாட்டாள். ஒரு நாள் என் அளவுக்கு ஒருவர் வருவார் என்றாள். அப்போது தலையணையோடு நான் அங்கே இருக்க வேண்டும் என்றும் ஆசைப்பட்டாள்.",
+  "replace": "சாலைச் சந்தியில் கடலை விற்கும் ஃபத்தோ யாரையும் விரும்பமாட்டாள். ஒரு நாள் என் அளவுக்கு ஒருவர் வருவார் என்றாள். அப்போது தலையணையோடு தான் அங்கே இருக்க வேண்டும் என்றும் ஆசைப்பட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'His clothes had been good' means they were once good, not that they are good now",
+  "find": "அவருடைய உடை நல்லதாக இருந்தது.",
+  "replace": "அவருடைய உடை ஒரு காலத்தில் நல்லதாக இருந்திருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "the riddle is misread: 'the more it dries' is not 'உலர்ந்தால் உலர்ந்தால்'",
+  "find": "*எது உலர்ந்தால் உலர்ந்தால் இன்னும் நனையும்?*",
+  "replace": "*எது உலர உலர இன்னும் நனையும்?*",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'tasting it' (savouring the words) is not 'trying it out'",
+  "find": "அதை மெதுவாக மீண்டும் சொல்லிப் பார்ப்பார்",
+  "replace": "அதை மெதுவாக மீண்டும் சொல்லி ரசிப்பார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'sleeps' and 'lies' are swapped; the English says put 'sleeps' instead of 'lies'",
+  "find": "'படுத்துக்கொள்கிறது' என்பதற்குப் பதிலாக 'இருக்கிறது' போட்டால்",
+  "replace": "'இருக்கிறது' என்பதற்குப் பதிலாக 'படுத்துக்கொள்கிறது' போட்டால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'a good long one' means a long drink, not drinking for a long time",
+  "find": "கையால் நீண்ட நேரம் குடித்தேன்",
+  "replace": "கையால் நன்றாக நீளமாகக் குடித்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'his eyes had filled up with water' means tears welled up, not water filling the eyes",
+  "find": "அவருடைய கண்களில் தண்ணீர் நிறைந்திருந்தது",
+  "replace": "அவருடைய கண்களில் கண்ணீர் நிறைந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "Fatto shook up her cushion, not kicked it",
+  "find": "ஃபத்தோ தன் தலையணையை உதைத்து வைத்தாள்",
+  "replace": "ஃபத்தோ தன் தலையணையை உதறி வைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'more of it than anyone could use' means more than enough, not too much to use",
+  "find": "யாரும் பயன்படுத்த முடியாத அளவுக்கு அது இருக்கிறது",
+  "replace": "யாரும் பயன்படுத்த முடியாத அளவுக்கு அது அதிகமாக இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'a bit disappointed' — கொஞ்சம் needs no extra பற்றி",
+  "find": "அவரைப் பற்றி கொஞ்சம் ஏமாற்றமாகவும் இருந்தது",
+  "replace": "அவரைப் பற்றிக் கொஞ்சம் ஏமாற்றமாகவும் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'I'll get it' means I'll find the answer, not I'll reply",
+  "find": "நான் பதில் சொல்கிறேன்",
+  "replace": "நான் கண்டுபிடிக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'I very nearly forgot to put him in' — he almost left the boy out of the story, not feared forgetting",
+  "find": "இப்போது சொல்ல மறந்துவிடுவேனோ என்று பயந்தேன்",
+  "replace": "இப்போது அவனைக் கதையில் சேர்க்க மறந்துவிடப் போனேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'He'd carried the water in his own shoes' — the Tamil says 'செருப்புகளில்' (sandals); the English is shoes. Also 'held up that big head in his arm' — 'கையில்' is fine, but 'let it in at the corner of his mouth' is rendered as 'ஊற்றினார்' which is acceptable. Main fix: shoes.",
+  "find": "தண்ணீரைத் தன் செருப்புகளில் கொண்டு வந்திருந்தார்",
+  "replace": "தண்ணீரைத் தன் காலணிகளில் கொண்டு வந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'exactly as if I'd given it to him as soon as he asked' — Tamil says 'நான் கேட்ட உடனேயே' (as soon as I asked), reversing who asked.",
+  "find": "நான் கேட்ட உடனேயே கொடுத்தது போலவே எனக்கு நன்றி சொன்னார்",
+  "replace": "அவர் கேட்ட உடனேயே நான் கொடுத்தது போலவே எனக்கு நன்றி சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I made it up' means he invented the riddle, not 'found it out'; 'கண்டுபிடித்தேன்' suggests discovering.",
+  "find": "அங்கே உட்கார்ந்திருக்கும்போது நானே கண்டுபிடித்தேன்",
+  "replace": "அங்கே உட்கார்ந்திருக்கும்போது நானே இதைக் கற்பனை செய்தேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I'm supposed to be rather good at them myself' — Tamil 'நானே இதில் கொஞ்சம் நல்லவன் என்று சொல்வார்கள்' is close but 'நல்லவன்' (good person) instead of 'good at riddles'; also 'குனிந்து வணக்கம் செய்தார்' is acceptable. Fix the meaning.",
+  "find": "நானே இதில் கொஞ்சம் நல்லவன் என்று சொல்வார்கள்",
+  "replace": "நானே புதிர் விடுவதில் கொஞ்சம் கெட்டிக்காரன் என்று சொல்வார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'I took the ox up and I took the ox down' — the Tamil 'எருதை மேலே ஓட்டினேன், கீழே ஓட்டினேன்' is literal and meaningless; it means he drove the ox up and down (the well path).",
+  "find": "எருதை மேலே ஓட்டினேன், கீழே ஓட்டினேன்",
+  "replace": "எருதை மேலும் கீழுமாக ஓட்டினேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'Some of them were quite put out' — 'ஏமாற்றமடைந்தார்கள்' (disappointed) is weaker; 'put out' means annoyed/upset.",
+  "find": "சிலர் ஏமாற்றமடைந்தார்கள்",
+  "replace": "சிலர் கோபப்பட்டார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "cousin is not necessarily younger sister",
+  "find": "என் தங்கையின் கல்யாணத்துக்காக",
+  "replace": "என் ஒன்றுவிட்ட சகோதரியின் கல்யாணத்துக்காக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'I knew every one' means I knew all the riddles, not everything",
+  "find": "எனக்கு எல்லாமே தெரியும்.",
+  "replace": "எனக்கு அவை எல்லாமே தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'the winter after he came' — he came, then the winter after",
+  "find": "அவர் வந்த மறு வருடம் குளிர்காலத்தில்",
+  "replace": "அவர் வந்த பிறகு வந்த குளிர்காலத்தில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "pedlar is a travelling seller, not a street performer",
+  "find": "ஒரு கூத்தாடியை வைத்து",
+  "replace": "ஒரு சுற்றுப் பயண வியாபாரியை வைத்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'Has she got it yet?' means has she solved the riddle, not got a reply",
+  "find": "அவளுக்கு இன்னும் பதில் கிடைக்கவில்லையா?",
+  "replace": "அவளுக்கு இன்னும் அது கிடைக்கவில்லையா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'drinking that' — the drink, not eating",
+  "find": "சாப்பிடுங்க, குடியுங்க, நிறைய இருக்கிறது.",
+  "replace": "குடியுங்க, நிறைய இருக்கிறது.",
+  "kept": true
+ }
+]

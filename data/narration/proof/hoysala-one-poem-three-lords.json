@@ -1,0 +1,330 @@
+[
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'under some radishes' is a joke about hiding under radishes; 'முள்ளங்கிகளுக்குள் ஒளிந்து' says they hid inside radishes, which is not what the English says",
+  "find": "அவசரமாக, முள்ளங்கிகளுக்குள் ஒளிந்து நகரத்தை விட்டு வெளியேறினார்கள்",
+  "replace": "அவசரமாக, முள்ளங்கிகளின் கீழ் ஒளிந்துகொண்டு நகரத்தை விட்டு வெளியேறினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong name spelling: சித்தண்ண should be சித்தன்னா",
+  "find": "தெற்கே சித்தண்ண என்ற ஒருவர் இருந்தார்",
+  "replace": "தெற்கே சித்தன்னா என்ற ஒருவர் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "English idiom 'hardly cheating at all' mistranslated; 'ஏமாற்றுவேலை இல்லை என்று கிட்டத்தட்ட ஆனது' means nothing",
+  "find": "அது ஏமாற்றுவேலை இல்லை என்று கிட்டத்தட்ட ஆனது.",
+  "replace": "அது கிட்டத்தட்ட ஏமாற்றுவேலே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'By sunset' is சூரியன் மறையும் நேரத்தில், not 'when the sun sets' as a time of day; also 'it had very nearly become' — the Tamil reads 'by sunset it became'",
+  "find": "சூரியன் மறையும் நேரத்தில் அது கிட்டத்தட்ட ஒரு உதவியாகவே ஆகிவிட்டது.",
+  "replace": "சூரியன் மறையும் நேரத்தில் அது கிட்டத்தட்ட ஒரு உதவியாகவே ஆகியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'his hair on end' is தலைமுடி சிலிர்த்து நின்று, but 'நின்று' makes him stand; the English has him striding up and down",
+  "find": "மரங்களுக்கு அடியில் தலைமுடி சிலிர்த்து நின்று, கத்திக்கொண்டே நடந்தார்.",
+  "replace": "மரங்களுக்கு அடியில் தலைமுடி சிலிர்த்துக்கொண்டு, கத்திக்கொண்டே அங்கும் இங்கும் நடந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "wrong meaning: 'sniffed' is மூக்கை இழுத்துக்கொண்டிருந்தார், not 'மூக்கைச் சிந்திக்கொண்டிருந்தார்' (which means letting the nose drip)",
+  "find": "ஒரு பந்தலுக்குக் கீழே உட்கார்ந்து மூக்கைச் சிந்திக்கொண்டிருந்தார்.",
+  "replace": "ஒரு பந்தலுக்குக் கீழே உட்கார்ந்து மூக்கை இழுத்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong name spelling: சித்தண்ண should be சித்தன்னா",
+  "find": "ஏழாம் நாள் சித்தண்ணவிடம் அதைச் செய்தார்கள்.",
+  "replace": "ஏழாம் நாள் சித்தன்னாவிடம் அதைச் செய்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong name spelling in the chant and in the dialogue",
+  "find": "\"*இது சித்தண்ண!*\" என்று ஒவ்வொரு பத்தாவது வரியின் முடிவிலும் கையை வீசி விஜ்ஜயா கத்தினார்.",
+  "replace": "\"*இது சித்தன்னா!*\" என்று ஒவ்வொரு பத்தாவது வரியின் முடிவிலும் கையை வீசி விஜ்ஜயா கத்தினார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong name spelling in the dialogue",
+  "find": "\"இதுவரை யாரும் என்னை இப்படிப் புரிந்துகொண்டதே இல்லை,\" என்றார் சித்தண்ண.",
+  "replace": "\"இதுவரை யாரும் என்னை இப்படிப் புரிந்துகொண்டதே இல்லை,\" என்றார் சித்தன்னா.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "wrong name spelling: சித்தண்ண should be சித்தன்னா",
+  "find": "சித்தண்ணவிடம் சமையல்காரரிடம் அது எங்கிருந்து வந்தது என்று கேட்டபோது",
+  "replace": "சித்தன்னாவிடம் சமையல்காரரிடம் அது எங்கிருந்து வந்தது என்று கேட்டபோது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'கவிதையை' (poem) is wrong; the English says 'the last one' — the last wedding/function",
+  "find": "கடைசிக் கவிதையை முத்தய்யவிடம் செய்ய வேண்டியிருந்தது.",
+  "replace": "கடைசி வைபவத்தை முத்தய்யவிடம் செய்ய வேண்டியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'திரைச் சோலையின்' is not a word; the curtain's edge is meant",
+  "find": "கல்லே திரைச் சோலையின் ஓரத்தில் எட்டிப் பார்த்தான்.",
+  "replace": "கல்லே திரையின் ஓரத்தில் எட்டிப் பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'அரசருக்கான' (for the king) is wrong; it is the lord's seat (the deity's)",
+  "find": "அதற்கு முன்னால் அரசருக்கான பெரிய செதுக்கிய இருக்கையைப் பார்த்தான்.",
+  "replace": "அதற்கு முன்னால் இறைவனுக்கான பெரிய செதுக்கிய இருக்கையைப் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'மூக்கைச் சிந்திக்கொண்டிருந்தார்' is not Tamil; earlier pages fixed this to 'மூக்கை இழுத்துக்கொண்டிருந்தார்'",
+  "find": "சோகமான மனிதர் மூக்கைச் சிந்திக்கொண்டிருந்தார்.",
+  "replace": "சோகமான மனிதர் மூக்கை இழுத்துக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "Name spelling must match the earlier fix: சித்தன்னா",
+  "find": "\"நமய்யா அரசரும், சித்தண்ண அரசரும்.",
+  "replace": "\"நமய்யா அரசரும், சித்தன்னா அரசரும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'சித்தி' means stepmother; the bride's aunt is 'அத்தை'",
+  "find": "மணமகளின் சித்தி அவள்.",
+  "replace": "மணமகளின் அத்தை அவள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'உங்கள் கவிதை கிடைத்ததாக' is garbled; the meaning is each boasts he has a poem by him",
+  "find": "காலையிலிருந்தே இருவருமே பெருமை பேசிக்கொண்டிருக்கிறார்கள், உங்கள் கவிதை கிடைத்ததாக.",
+  "replace": "காலையிலிருந்தே இருவருமே தமக்கு உங்கள் கவிதை கிடைத்ததாகப் பெருமை பேசிக்கொண்டிருக்கிறார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'தன் கவிதையைப் போல' is wrong; each says nothing like his (the other's) has ever been",
+  "find": "ஒவ்வொருவரும் தன் கவிதையைப் போல இதுவரை எதுவும் இல்லை என்று சொல்கிறார்கள்.",
+  "replace": "ஒவ்வொருவரும் தன்னுடையதைப் போல இதுவரை எதுவும் இல்லை என்று சொல்கிறார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'அக்னி வேலை' is meaningless; the sacred fire is meant",
+  "find": "\"இது *அக்னி* வேலை,\" என்றார் விஜ்ஜயா மெலிதான குரலில்.",
+  "replace": "\"இது *புனித நெருப்பு* வேலை,\" என்றார் விஜ்ஜயா மெலிதான குரலில்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "'யாரோ ஒருவரின் சித்தப்பா' — English says 'somebody's uncle'; 'மாமா' is the natural Tamil for uncle",
+  "find": "யாரோ ஒருவரின் சித்தப்பா போலத் தெரிந்தார்.",
+  "replace": "யாரோ ஒருவரின் மாமா போலத் தெரிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "சுவை means taste; the wall is சுவர்",
+  "find": "பின்னால் சுவையைத் தவிர வேறு எதுவும் இல்லை.",
+  "replace": "பின்னால் சுவரைத் தவிர வேறு எதுவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "Muttayya is a woman (she says 'I told him'); the verb should be feminine",
+  "find": "என்றார் முத்தய்ய, இருவரையும் பார்த்து",
+  "replace": "என்றாள் முத்தய்ய, இருவரையும் பார்த்து",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "Siddanna's name is spelled சித்தன்னா throughout the story",
+  "find": "என்றார் சித்தண்ண அரசர்",
+  "replace": "என்றார் சித்தன்னா அரசர்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "Siddanna's name is spelled சித்தன்னா throughout the story",
+  "find": "\"சித்தண்ணான்னு சொல்லும்!",
+  "replace": "\"சித்தன்னான்னு சொல்லும்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'a good many of the guests' means many guests, not all of them",
+  "find": "விருந்தினர்களில் நிறைய பேரும் எழுந்தார்கள்.",
+  "replace": "விருந்தினர்களில் பலரும் எழுந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'the lord with the eyebrows' is the father-in-law; 'அரசர்' is wrong here",
+  "find": "புருவங்கள் கொண்ட அரசர் அசையவில்லை.",
+  "replace": "புருவங்கள் கொண்ட மாமனார் அசையவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 21,
+  "why": "'Someone had looked at Siddanna' is past perfect; the Tamil reads as if someone looked now",
+  "find": "யாரோ சித்தண்ணவைப் பார்த்திருந்தார்கள்.",
+  "replace": "யாரோ சித்தன்னாவைப் பார்த்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'under a load of radishes' is not 'hiding among radishes'",
+  "find": "இரவோடு இரவாக முள்ளங்கிகளுக்குள் ஒளிந்து நகரத்தை விட்டு வெளியேறியவன்",
+  "replace": "இரவோடு இரவாக முள்ளங்கிக் கட்டைச் சுமந்துகொண்டு நகரத்தை விட்டு வெளியேறியவன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'jolly' is not 'laughing'",
+  "find": "குதிரையைக் கேட்டு அழுத சிரிப்பான அரசரையும்",
+  "replace": "குதிரையைக் கேட்டு அழுத கலகலப்பான அரசரையும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'shake' here is shaking with laughter, not laughing aloud",
+  "find": "முதலில் ஒருவரும், பிறகு மற்றவரும் சிரிப்பில் குலுங்கத் தொடங்கினார்கள்",
+  "replace": "முதலில் ஒருவரும், பிறகு மற்றவரும் சிரிப்பால் உடல் குலுங்கத் தொடங்கினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'roaring it back at them' — the crowd roars the line back",
+  "find": "எண்ணூறு பேரும் அவர்களை நோக்கிக் கர்ஜித்தார்கள்",
+  "replace": "எண்ணூறு பேரும் அதை அவர்களுக்கே திருப்பிக் கர்ஜித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "name spelling must match the rest of the story (சித்தன்னா)",
+  "find": "சித்தண்ண அரசர் நமய்யா அரசரின் இருக்கையின் கைப்பிடியின் மேல் சாய்ந்துகொண்டிருந்தார்",
+  "replace": "சித்தன்னா அரசர் நமய்யா அரசரின் இருக்கையின் கைப்பிடியின் மேல் சாய்ந்துகொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "name spelling must match the rest of the story (சித்தன்னா)",
+  "find": "நமய்யா அரசர் சித்தண்ணவின் தலைப்பாகையின் ஓரத்தால்",
+  "replace": "நமய்யா அரசர் சித்தன்னாவின் தலைப்பாகையின் ஓரத்தால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'could not hear themselves think' is not 'could not hear anything'",
+  "find": "முடிந்தபோது அவர்களுக்கே எதுவும் கேட்கவில்லை",
+  "replace": "முடிந்தபோது அவர்களுக்குச் சிந்திக்கக்கூட முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong word: 'creaked' is not 'scratched'",
+  "find": "மேடை கீறலிட்டது",
+  "replace": "மேடை கிறீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'a small pat' is a gentle tap, not 'தட்டு தட்டிக்கொடுத்தார்' (which reads as a plate)",
+  "find": "ஒரு சிறிய தட்டு தட்டிக்கொடுத்தார்.",
+  "replace": "ஒரு சிறிய தட்டு கொடுத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'my cousin' — சொந்தக்காரன் means a relative/owner, not cousin",
+  "find": "அவன் என் சொந்தக்காரன்.",
+  "replace": "அவன் என் ஒன்றுவிட்ட சகோதரன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'there was not a feast that did not want him' — the Tamil says the opposite (no feast that did not like him)",
+  "find": "அவரை விரும்பாத விருந்து நாட்டில் ஒன்றுகூட இல்லை.",
+  "replace": "அவரைக் கேட்காத விருந்து நாட்டில் ஒன்றுகூட இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'he would start upon something else' — தொடங்குவார் means he would begin; here it means he would try/attempt something else",
+  "find": "அப்பப்போ வேறு ஏதாவது ஒன்றைத் தொடங்குவார்.",
+  "replace": "அப்பப்போ வேறு ஏதாவது ஒன்றை முயற்சிப்பார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'It had made him put down the drumsticks' — the Tamil says he put them down and went and stood, losing the 'made him'",
+  "find": "நெருப்பின் அருகில் அதைக் கேட்டபோது, உடுக்கைக் குச்சிகளைக் கீழே வைத்துவிட்டு, காளையின் அருகில் சிறிது நேரம் போய் நின்றான்.",
+  "replace": "நெருப்பின் அருகில் அதைக் கேட்டபோது, உடுக்கைக் குச்சிகளைக் கீழே வைத்துவிட்டு, காளையின் அருகில் சிறிது நேரம் போய் நிற்க வைத்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "wrong meaning: 'how greedy he had been, and how vain' — the Tamil says 'he was' (past) instead of 'he had been'",
+  "find": "தான் எவ்வளவு பேராசைக்காரனாக, எவ்வளவு தற்பெருமைக்காரனாக இருந்தான் என்று சொன்னார்.",
+  "replace": "தான் எவ்வளவு பேராசைக்காரனாக, எவ்வளவு தற்பெருமைக்காரனாக இருந்திருந்தான் என்று சொன்னார்.",
+  "kept": false
+ }
+]

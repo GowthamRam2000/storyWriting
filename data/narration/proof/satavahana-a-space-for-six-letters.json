@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong meaning: 'enough for nothing at all' means she has nothing at all, not 'not enough for anything'",
+  "find": "அவளிடம் எதற்கும் போதுமானதாக ஒன்றுமே இல்லை",
+  "replace": "அவளிடம் ஒன்றுமே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong word: 'கும்பம்' is a pot; a dome is 'குவிமாடம்'",
+  "find": "ஒரு மலையைப் போல உயரமான செங்கல் கும்பம்",
+  "replace": "ஒரு மலையைப் போல உயரமான செங்கல் குவிமாடம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'eleven days by river' is the journey, not 'eleven days' journey comes'",
+  "find": "கல் ஆற்றில் பதினொரு நாள் பயணம் வரும்",
+  "replace": "கல் ஆற்றில் பதினொரு நாள் பயணத்தில் வரும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "wrong meaning: the rows of people are carved on the slab, not standing and looking up",
+  "find": "இரு பக்கமும் வரிசையாக மக்கள் மேல்நோக்கிப் பார்த்துக்கொண்டிருந்தார்கள்",
+  "replace": "இரு பக்கமும் வரிசையாக மக்கள் மேல்நோக்கிப் பார்த்தபடி செதுக்கப்பட்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "wrong measure: 'length of a forearm' is 'முழங்கை நீளம்' but 'ஒரு முழங்கை நீளம்' reads as one elbow; also 'plain' means uncarved, not empty",
+  "find": "அதற்குக் கீழே கல் வெறுமையாக இருந்தது. கரடுமுரடாகச் செதுக்கப்பட்டு, ஒரு முழங்கை நீளம் கீழே இறங்கி, சதுரமான முனையில் முடிந்தது",
+  "replace": "அதற்குக் கீழே கல் செதுக்கப்படாமல் இருந்தது. கரடுமுரடாகச் செதுக்கப்பட்டு, முழங்கை நீளம் கீழே இறங்கி, சதுரமான முனையில் முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'She was about his own age' — the Tamil says 'he was about her age', mixing up who is compared to whom",
+  "find": "அவனுக்கு ஏறக்குறைய அவள் வயதே.",
+  "replace": "அவள் வயது அவனுக்கு ஏறக்குறைய அதேதான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'short-sighted eyes' turned into 'faded eyes'; the master is near-sighted",
+  "find": "மங்கிய கண்களால் காசுகளைப் பார்த்தார்",
+  "replace": "கிட்டப்பார்வைக் கண்களால் காசுகளைப் பார்த்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 23,
+  "why": "'the question had gone home' rendered as a phrase no Tamil speaker would say",
+  "find": "அந்தக் கேள்வி அவரை உள்ளங்கையில் குத்தியது",
+  "replace": "அந்தக் கேள்வி அவரை நேராகத் தாக்கியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'இசலக' is a misspelling of the name 'இசலகா' used elsewhere",
+  "find": "இசலக அவளை மரத்தட்டிகளுக்குப் பின்னால்",
+  "replace": "இசலகா அவளை மரத்தட்டிகளுக்குப் பின்னால்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'ச வை' has a wrong spacing/sandhi; should be 'ச-வை'",
+  "find": "*ச* வை மெதுவாக",
+  "replace": "*ச*-வை மெதுவாக",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 21,
+  "why": "'ஐந்தாவது தடவைக்கு' is not natural; and 'he was not looking at him for help' means she was not looking at him for help — subject mixed up",
+  "find": "ஐந்தாவது தடவைக்கு அவன் உதவி கேட்கவில்லை",
+  "replace": "ஐந்தாவது தடவைக்கு அவள் அவனிடம் உதவி கேட்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 23,
+  "why": "'நாற்பதுக்கு மேல இல்ல' means 'not more than forty', but English says 'only about forty'",
+  "find": "மொத்தம் நாற்பதுக்கு மேல இல்ல",
+  "replace": "மொத்தம் நாற்பதுக்கு மேலேயே இல்ல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 28,
+  "why": "'சிறிய சத்தம்' should be 'சிறிய ஒலி' or 'குறுகிய சத்தம்'; 'short sound' means brief",
+  "find": "சிறிய சத்தம் அது",
+  "replace": "குறுகிய சத்தம் அது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "கும்பம் means pot; the dome is குவிமாடம் (as fixed earlier)",
+  "find": "பெரிய கும்பத்தின் அடியைச் சுற்றி",
+  "replace": "பெரிய குவிமாடத்தின் அடியைச் சுற்றி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'short-sighted master' was rendered as 'மங்கிய கண்கள்' (dim eyes); earlier pages fixed this as கிட்டப்பார்வைக் கண்கள், and 'தலைவர்' should stay one word for master",
+  "find": "மங்கிய கண்களுக்குச் சொந்தக்காரரான தலைவர்",
+  "replace": "கிட்டப்பார்வைக் கண்களுக்குச் சொந்தக்காரரான தலைவர்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'the turn of the sa' — the letter is written *ச* with the asterisk attached, as fixed earlier",
+  "find": "*ச* வின் திருப்பத்தையும்",
+  "replace": "*ச*-வின் திருப்பத்தையும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "the name is misspelled; elsewhere it is நாகதத",
+  "find": "நாகதத காத்திருந்தார்",
+  "replace": "நாகததா காத்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "the name is misspelled; elsewhere it is இசலக",
+  "find": "இசலக நின்றான்",
+  "replace": "இசலகா நின்றான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "the name is misspelled; elsewhere it is சங்கக",
+  "find": "இந்தச் சங்கக?",
+  "replace": "இந்தச் சங்ககனா?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "the name is misspelled; elsewhere it is நாகதத",
+  "find": "நாகதத அவற்றைத் தொடாமல்",
+  "replace": "நாகததா அவற்றைத் தொடாமல்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "the name is misspelled; elsewhere it is நாகதத",
+  "find": "நாகதத தலையை ஆட்டினார்",
+  "replace": "நாகததா தலையை ஆட்டினார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "the name is misspelled; elsewhere it is நாகதத",
+  "find": "என்றார் நாகதத,",
+  "replace": "என்றார் நாகததா,",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong name: Isalaka is இசலகா, and Nagadata is நாகததா (as fixed earlier)",
+  "find": "இசலக சுத்தியலைக் கீழே வைத்துவிட்டுப் பின்னால் போனான். நாகதத அவன் போவதைப் பார்த்தார்",
+  "replace": "இசலகா சுத்தியலைக் கீழே வைத்துவிட்டுப் பின்னால் போனான். நாகததா அவன் போவதைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "கும்பம் is a pot; the dome was fixed earlier as குவிமாடம்",
+  "find": "வெள்ளைக் கும்பத்துக்கு எதிராக",
+  "replace": "வெள்ளைக் குவிமாடத்துக்கு எதிராக",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "wrong name and unclear word; 'in the setting' means when they were set up",
+  "find": "என்றான் இசலக. \"நிறுவுறப்போ அவங்க அவற்றை நகர்த்திப் போட்டாங்க",
+  "replace": "என்றான் இசலகா. \"அவற்றை நிறுவியபோது அவங்க அவற்றை நகர்த்திப் போட்டாங்க",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "wrong name",
+  "find": "என்றான் இசலக.",
+  "replace": "என்றான் இசலகா.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 19,
+  "why": "'was asking him for more' — she was asking him for more letters, not still asking",
+  "find": "இன்னும் கேட்டுக்கொண்டிருந்தாள்",
+  "replace": "இன்னும் அவனிடம் கேட்டுக்கொண்டிருந்தாள்",
+  "kept": true
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'bamboo-worker' is a person who works with bamboo, not a servant; 'வேலைக்காரர்' means servant",
+  "find": "கோல ஒரு மூங்கில் வேலைக்காரர்",
+  "replace": "கோல ஒரு மூங்கில் வேலை செய்பவர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'porters' are people who carry loads, not labourers; 'கூலிகள்' is wrong here",
+  "find": "கூலிகள் முதுகில் சுமக்கும் உயரமான சுமைக் கூடைகள்",
+  "replace": "சுமை தூக்குபவர்கள் முதுகில் சுமக்கும் உயரமான சுமைக் கூடைகள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'ribs' of a basket are 'விலாங்குகள்'? no — the word used is wrong; basket ribs are 'விலா எலும்புகள்'/'விலாக்கள்'; 'விலாங்குகள்' means fish",
+  "find": "கட்டைவிரல் அளவு தடிமனா விலாங்குகள் வேணும்",
+  "replace": "கட்டைவிரல் அளவு தடிமனா விலாக்கள் வேணும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "same wrong word for basket ribs",
+  "find": "திசக, தடிமனான விலாங்குகளை எடுத்து வா",
+  "replace": "திசக, தடிமனான விலாக்களை எடுத்து வா",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "'strips' are split bamboo strips, not fibre ('நார்கள்')",
+  "find": "முதல் கட்டு நார்களை ஊற விடு",
+  "replace": "முதல் கட்டு பிளவுகளை ஊற விடு",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "'crossed the first two ribs over each other' — 'குறுக்காக' alone loses 'over each other'; also 'stood on them' is fine, but the phrase reads awkwardly",
+  "find": "முதல் இரண்டு விலாங்குகளை ஒன்றன் மேல் ஒன்றாகக் குறுக்காக வைத்து",
+  "replace": "முதல் இரண்டு விலாக்களை ஒன்றன் மேல் ஒன்றாகக் குறுக்கே வைத்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: 'விலாங்குகளை' means eels; the ribs are 'விலாக்கள்' (as fixed earlier)",
+  "find": "பிறகு விலாங்குகளை மேல்நோக்கி வளைத்துக் கட்டினார்கள்",
+  "replace": "பிறகு விலாக்களை மேல்நோக்கி வளைத்துக் கட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong word: 'விலாங்குகள்' means eels; should be 'விலாக்கள்'",
+  "find": "அங்கே இரண்டு விலாங்குகள் இன்னும் கட்டப்படவில்லை",
+  "replace": "அங்கே இரண்டு விலாக்கள் இன்னும் கட்டப்படவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong word: 'விலாங்குகளை' means eels; should be 'விலாக்களை'",
+  "find": "அவன் விலாங்குகளை அசையாமப் பிடிச்சிட்டு இருக்கான்",
+  "replace": "அவன் விலாக்களை அசையாமப் பிடிச்சிட்டு இருக்கான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'பலாச் சுளைகள்' are jackfruit bulbs, not seeds; seeds are 'விதைகள்'",
+  "find": "வறுத்த பலாச் சுளைகளைச் சாப்பிட்டுட்டு இருக்கான்",
+  "replace": "வறுத்த பலா விதைகளைச் சாப்பிட்டுட்டு இருக்கான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'வாத்து அலகு' is a duck's beak, but the English says beaks like ducks' (goose beaks shaped like ducks')",
+  "find": "வாத்துகளுக்கு வாத்து அலகு போன்ற அலகுகள்",
+  "replace": "வாத்துகளுக்கு வாத்துகளின் அலகு போன்ற அலகுகள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong meaning: 'இலையுதிர் தட்டு' means a falling-leaf plate; it is a leaf plate, 'இலைத் தட்டு'",
+  "find": "இலையுதிர் தட்டை வாங்கி",
+  "replace": "இலைத் தட்டை வாங்கி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: 'விலாங்குகள்' means eels; the ribs are 'விலாக்கள்' (as fixed earlier)",
+  "find": "கடைசி இரண்டு விலாங்குகளையும் கட்டினார்கள்",
+  "replace": "கடைசி இரண்டு விலாக்களையும் கட்டினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'தானிய வண்டிகள் ... வந்து கொண்டிருந்தன' says the carts were already coming; the English says they were on the road from the three villages",
+  "find": "தானிய வண்டிகள் மூன்று ஊரிலிருந்து வந்து கொண்டிருந்தன",
+  "replace": "தானிய வண்டிகள் மூன்று ஊரிலிருந்தும் புறப்பட்டு வழியில் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'விரிந்தது' means it spread out; the English says it grew wider behind the rim",
+  "find": "விளிம்புக்குப் பின்னால் கூடை விரிந்தது, அது விரிய வேண்டியதுதான்",
+  "replace": "விளிம்புக்குப் பின்னால் கூடை அகலமாக விரிந்தது, அது அப்படி விரிய வேண்டியதுதான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'நிலைகள்' means stages; the doorposts are 'நிலைகள்' only as 'கதவு நிலை' — here it should be 'கதவு நிலைகள்'",
+  "find": "வயிறு இரண்டு நிலைகளிலும் மோதி, அவற்றுக்கு நடுவே வீங்கி, கிறீச்சிட்டது",
+  "replace": "வயிறு இரண்டு கதவு நிலைகளிலும் மோதி, அவற்றுக்கு நடுவே வீங்கி, கிறீச்சிட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "'வட்டத்தைத் தானே கிழித்தாள்' means she tore the circle; the English says she drew the circle herself",
+  "find": "வட்டத்தைத் தானே கிழித்தாள்",
+  "replace": "வட்டத்தைத் தானே வரைந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 21,
+  "why": "'அன்னைக்கே' is a spoken form; the narrator's line should read 'அன்றே'",
+  "find": "அன்னைக்கே அவ சொன்னா, பத்தொன்பதுன்னு",
+  "replace": "அன்றே அவ சொன்னா, பத்தொன்பதுன்னு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong word: 'groaned' is குமுறியது (anger); a basket creaks/groans = கிறீச்சிட்டது, and the story already uses கிறீச்சிட்டது for the basket",
+  "find": "கூடை குமுறியது",
+  "replace": "கூடை கிறீச்சிட்டது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong word: 'ribs' of the basket are விலாக்கள், not விலாங்குகள் (fish)",
+  "find": "தடிமனான விலாங்குகளில் ஒன்று",
+  "replace": "தடிமனான விலாக்களில் ஒன்று",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 17,
+  "why": "'tray' is தட்டு, not பாய் (mat)",
+  "find": "கவிழ்த்த பாயின் மேல்",
+  "replace": "கவிழ்த்த தட்டின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 20,
+  "why": "'two things' needs the plural பொருள்கள்",
+  "find": "பொருந்தாத இரண்டு பொருள் இருந்தன",
+  "replace": "பொருந்தாத இரண்டு பொருள்கள் இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong animal: English says geese, Tamil says ducks (வாத்து)",
+  "find": "வாத்து அலகுகளோடு மூன்று வாத்துகள் இருந்தன",
+  "replace": "வாத்துகளின் அலகு போன்ற அலகுகளோடு மூன்று வாத்துகள் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "wrong meaning: 'pushed up against the lotus post' is not 'pressed by the basket'; the basket is what she leans on",
+  "find": "ஒருபோதும் குறை சொல்லாத ஒரு கூடையால் தாமரை நிலைக்கு அழுத்தப்பட்டு, அதன் மேல் சாய்ந்திருந்தார்",
+  "replace": "தாமரை நிலையில் சாய்ந்து, ஒருபோதும் குறை சொல்லாத ஒரு கூடையின் மேல் சாய்ந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'post' is நிலை elsewhere; 'leaned on' is சாய்ந்திருந்த, not 'stood facing the post'",
+  "find": "திரும்பி, நாற்பது வருஷமாகத் தான் சாய்ந்திருந்த நிலையை எதிர்கொண்டு நின்றார்",
+  "replace": "திரும்பி, நாற்பது வருஷமாகத் தான் சாய்ந்திருந்த நிலையை நேராகப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'He bled on the petals' — blood fell on the petals, not 'blood dripped'",
+  "find": "இதழ்களில் ரத்தம் சிந்துச்சு",
+  "replace": "இதழ்களில் ரத்தம் விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'good luck' — சகுனம் is an omen; நல்ல அதிர்ஷ்டம் is good luck",
+  "find": "அது நல்ல சகுனம்னு சொன்னார்",
+  "replace": "அது நல்ல அதிர்ஷ்டம்னு சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'carried in' and 'carried out' — the children were carried in, he was carried out; passive is right but 'உள்ளே தூக்கி வரப்பட்டிருக்கு' is awkward; keep meaning, fix agreement",
+  "find": "மூணு குழந்தைகள் உள்ளே தூக்கி வரப்பட்டிருக்கு",
+  "replace": "மூணு குழந்தைகள் உள்ளே தூக்கி வரப்பட்டிருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'cut them low and clean' — தாழ்வா is not a word; use தாழ்வாக",
+  "find": "தாழ்வா, சுத்தமா அறுத்திடு",
+  "replace": "தாழ்வாக, சுத்தமா அறுத்திடு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'before I am too old to sit in it' — the Tamil says 'not wanted after I am too old', reversing the sense",
+  "find": "உட்கார முடியாத அளவு நான் வயசான பிறகு வேண்டாம்",
+  "replace": "உட்கார முடியாத அளவு நான் வயசாகறதுக்கு முன்னாடியே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'two props' — தூண்கள் means pillars; the props are temporary supports, and 'உத்தரம்' is the lintel",
+  "find": "உத்தரத்தைத் தாங்க இரண்டு தூண்களையும் கொண்டு வந்தார்",
+  "replace": "உத்தரத்தைத் தாங்க இரண்டு முட்டுகளையும் கொண்டு வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'drew it back and forth between them' — 'இழுத்து இழுத்து அறுத்தார்கள்' loses 'between them' and the back-and-forth",
+  "find": "அவரும் கோலவும் இழுத்து இழுத்து அறுத்தார்கள்",
+  "replace": "அவரும் கோலவும் இருவரும் சேர்ந்து ரம்பத்தை முன்னும் பின்னும் இழுத்து அறுத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'knocked out the pegs' — ஆணிகள் means nails; pegs are ஆப்புகள்",
+  "find": "உத்தரத்திலிருந்து ஆணிகளைத் தட்டி எடுத்தார்கள்",
+  "replace": "உத்தரத்திலிருந்து ஆப்புகளைத் தட்டி எடுத்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'two props' must match the word used in p9",
+  "find": "அதில் இரண்டு தூண்கள் நின்றன",
+  "replace": "அதில் இரண்டு முட்டுகள் நின்றன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'I expect you are' — 'நீ சொல்வேன்னு எனக்குத் தெரியும்' means 'I know you will say it', not 'I expect so'",
+  "find": "நீ சொல்வேன்னு எனக்குத் தெரியும்",
+  "replace": "ஆமா, அப்படித்தான் இருப்பேன்னு நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'with a hand to spare' means a hand's width of room to spare, not 'on both sides'",
+  "find": "இரு பக்கமும் ஒரு கை இடைவெளி இருந்தது",
+  "replace": "ஒரு கை அளவு இடைவெளி மீதம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'seasoned wood' is dry, well-cured timber, not 'ripe' wood",
+  "find": "பழுத்த மரம் தேட நேரம் இல்லை",
+  "replace": "காய்ந்த மரம் தேட நேரம் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'goose post' is the post carved like a goose; 'வாத்து நிலை' reads as a post for geese",
+  "find": "வாத்து நிலை மாட்டுக் கொட்டகையில் இருந்தது",
+  "replace": "வாத்து வடிவ நிலை மாட்டுக் கொட்டகையில் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'smallest goose' is the smallest of the carved goose posts, not a live goose",
+  "find": "அவர்களின் ஒரே பசு சிறிய வாத்தின் மேல் கழுத்தை யோசனையோடு தேய்த்துக்கொண்டிருந்தது",
+  "replace": "அவர்களின் ஒரே பசு சிறிய வாத்து நிலையின் மேல் கழுத்தை யோசனையோடு தேய்த்துக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'lotus post' is the post carved like a lotus; 'தாமரை நிலை' reads as a lotus-shaped post only if consistent, but 'நிலை' alone is unclear here",
+  "find": "தாமரை நிலை பின்பக்க இறைவாரத்தின் கீழே",
+  "replace": "தாமரை வடிவ நிலை பின்பக்க இறைவாரத்தின் கீழே",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'That was never the trouble with it' means the size was never the problem; the Tamil says 'that was the trouble'",
+  "find": "அதுதான் இருந்தது. அதுல ஒருபோதும் பிரச்சினை இல்ல",
+  "replace": "அதுதான் சரி. அதுல ஒருபோதும் பிரச்சினை இல்ல",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'as it does late in the rains' means as happens late in the rainy season; 'மழைக் கடைசியில் அடிக்கடி நடப்பது போல' is awkward and says 'often'",
+  "find": "மழைக் கடைசியில் அடிக்கடி நடப்பது போல",
+  "replace": "மழைக் காலத்தின் கடைசியில் நடப்பது போல",
+  "kept": true
+ }
+]

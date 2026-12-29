@@ -7,6 +7,7 @@ import { emblemInk } from "@/lib/geo";
 import { FIRST_YEAR, LAST_YEAR, trackOf, yearAt } from "@/stores/voyageStore";
 import type { Empire } from "@/types";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 const at = (year: number) => trackOf(year) * 100;
 const TICKS = [-500, 0, 500, 1000, 1500];
@@ -27,6 +28,7 @@ export function TimeLoom({
   selectedId: string | null;
   onYear: (year: number) => void;
 }) {
+  const say = useSay();
   const ref = useRef<HTMLDivElement>(null);
 
   const { threads, rows } = useMemo(() => {
@@ -72,11 +74,11 @@ export function TimeLoom({
         ref={ref}
         role="slider"
         tabIndex={0}
-        aria-label="Year"
+        aria-label={say("Year")}
         aria-valuemin={FIRST_YEAR}
         aria-valuemax={LAST_YEAR}
         aria-valuenow={year}
-        aria-valuetext={year < 0 ? formatYear(year) : `${year} CE`}
+        aria-valuetext={say(year < 0 ? formatYear(year) : `${year} CE`)}
         onKeyDown={onKeyDown}
         onPointerDown={(e) => {
           e.currentTarget.setPointerCapture(e.pointerId);
@@ -133,7 +135,7 @@ export function TimeLoom({
       <div className="relative mt-1 h-6 text-sm font-medium text-on-dark sm:text-[1rem]" aria-hidden>
         {TICKS.map((t) => (
           <span key={t} className={cn("absolute tabular-nums", "sm:-translate-x-1/2", at(t) > 6 && "max-sm:-translate-x-1/2")} style={{ left: `${at(t)}%` }}>
-            {t === 0 ? "1 CE" : formatYear(t)}
+            {say(t === 0 ? "1 CE" : formatYear(t))}
           </span>
         ))}
       </div>

@@ -11,6 +11,7 @@ import { prefetchEmpireDetail } from "@/lib/api";
 import { emblemInk, lightOf } from "@/lib/geo";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /**
  * A doorway into an empire: its painting seen through an arch, its emblem on
@@ -26,6 +27,7 @@ export function EmpireCard({
   priority?: boolean;
   sizes?: string;
 }) {
+  const say = useSay();
   const soon = empire.status === "soon";
   const count = empire.liveStoryCount;
   const door = useRef<HTMLSpanElement>(null);
@@ -93,11 +95,11 @@ export function EmpireCard({
         />
       </span>
       <h3 className="mt-4 text-balance font-display text-[1.2rem] font-bold leading-[1.1] tracking-[-0.01em] text-ink transition-colors duration-300 group-hover:text-[var(--dye)] sm:text-[1.4rem] 3xl:text-[1.6rem]">
-        {empire.name}
+        {say(empire.name)}
       </h3>
-      <span className="mt-1.5 block text-[0.95rem] leading-snug text-ink-soft">{empire.timePeriod}</span>
+      <span className="mt-1.5 block text-[0.95rem] leading-snug text-ink-soft">{say(empire.timePeriod)}</span>
       <span className={cn("mt-0.5 block text-[0.95rem] leading-snug", soon ? "text-ink-faint" : "text-gold-ink")}>
-        {soon ? "Stories on the way" : `${count} ${count === 1 ? "story" : "stories"}`}
+        {soon ? say("Stories on the way") : say(count === 1 ? "{0} story" : "{0} stories", count)}
       </span>
     </Link>
   );

@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'the near ox' is the ox on the near side of the cart, not 'the ox cart near by'",
+  "find": "அருகில் இருந்த மாட்டு வண்டி மாடு நின்றது",
+  "replace": "அருகில் இருந்த மாடு நின்றது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'puddles' is a small pool of water, not 'small coconut water'",
+  "find": "சிறு தேங்காய் தண்ணீருக்கே அது பயந்தது",
+  "replace": "சிறு தேங்காய் தண்ணீர் போன்ற சிறு குட்டைகளுக்கே அது பயந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'puddle' mistranslated again as coconut water",
+  "find": "இந்தத் தேங்காய் தண்ணீர் வழியின் அகலம் மட்டும்தான் இருந்தது",
+  "replace": "இந்தக் குட்டை வழியின் அகலம் மட்டும்தான் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'a knot that he was proud of' — the pride is in the knot, not a statement that it is his pride",
+  "find": "அப்பாவே அதைக் கயிற்றால் கட்டியிருந்தார். அந்தக் கட்டு அவருக்குப் பெருமை.",
+  "replace": "அப்பாவே அதைக் கயிற்றால் கட்டியிருந்தார். அந்தக் கட்டைப் பற்றி அவருக்குப் பெருமை.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'from left to right' — 'இடத்திலிருந்து' means 'from the place', not 'from the left'",
+  "find": "இடத்திலிருந்து வலப்பக்கம் ஓடிக்கொண்டிருந்தது",
+  "replace": "இடப்பக்கத்திலிருந்து வலப்பக்கம் ஓடிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "wrong meaning: 'blunt thing' is not 'மழையான கத்தி' (rainy knife); it means a blunt knife",
+  "find": "அந்த மழையான கத்தியை வச்சு",
+  "replace": "அந்த மொக்கையான கத்தியை வச்சு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'I thought, that girl's never going to get those beasts out' mistranslated as 'how will she lift them'; 'get out' means pull them out of the mud",
+  "find": "அந்தப் பொண்ணு இந்த மாடுகளை எப்படித் தூக்குவான்னு நினைச்சேன். ஆனா இவ தூக்கிட்டா!",
+  "replace": "அந்தப் பொண்ணு இந்த மாடுகளை எப்படிச் சேற்றிலிருந்து மீட்கப்போறான்னு நினைச்சேன். ஆனா இவ மீட்டிட்டா!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'put himself where he was needed' mistranslated as 'stood himself'",
+  "find": "தேவைப்படும் இடத்தில் தன்னை நிறுத்தியிருப்பார்",
+  "replace": "தேவைப்படும் இடத்துக்கே தானே போய்ச் சேர்ந்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'So that's let off' means the matter is settled/cleared, not 'tax is postponed'",
+  "find": "அப்போ வரி தள்ளிப்போகுது.",
+  "replace": "அப்போ அது தீர்ந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'எந்த வழியா இருந்தாலும் சரின்னு வச்சா' is unclear; the English means 'if any road counted'",
+  "find": "எந்த வழியா இருந்தாலும் சரின்னு வச்சா",
+  "replace": "எந்த வழியும் சரின்னு வச்சா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'அடிச்சுப் போயிடுச்சுன்னு சொல்லிடுவாங்க' adds 'they would say'; the English says it would be washed away",
+  "find": "வெள்ளத்திலே அடிச்சுப் போயிடுச்சுன்னு சொல்லிடுவாங்க",
+  "replace": "வெள்ளத்திலே அடிச்சுப் போயிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'அந்த அளவு வேகமாக' is not in the English; 'so hard' is simply very fast",
+  "find": "வஞ்சியின் இதயம் அந்த அளவு வேகமாக அடித்துக்கொண்டிருந்தது",
+  "replace": "வஞ்சியின் இதயம் மிக வேகமாக அடித்துக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'குத்த' means stab; the crow wanted to peck at the wound",
+  "find": "அதைக் குத்த ஒரு காக்கா வந்திருந்தது",
+  "replace": "அதைக் கொத்த ஒரு காக்கா வந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'எதுக்கு?' means 'why?'; the father asks 'who didn't?'",
+  "find": "\"எதுக்கு?\" என்றார் அப்பா.",
+  "replace": "\"யாருக்கு?\" என்றார் அப்பா.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'அது நின்னுடுச்சு' is wrong; the ox stopped",
+  "find": "அது நின்னுடுச்சு",
+  "replace": "அது நின்றுடுச்சு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'யாராவது ஒருத்தரா இருக்கலாம்' means 'it could be somebody'; the English is 'it could have been anybody'",
+  "find": "யாராவது ஒருத்தரா இருக்கலாம்",
+  "replace": "யாராகவும் இருக்கலாம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'அவர்கிட்ட' is wrong; the clerk would hand the leaf to her father",
+  "find": "அவர்கிட்ட கொடுக்க வேண்டியதுதான்",
+  "replace": "அவர்கிட்ட கொடுத்திருப்பேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'ஒன்றன் பின் ஒன்றாக' is a sentence fragment; join it to the dots clause so it reads naturally",
+  "find": "எழுத்தாணியின் நுனியால் \"மேல்\" என்ற சொல்லின் மேல் ஒரு வரிசைப் பொட்டுகளைப் போட்டார். ஒன்றன் பின் ஒன்றாக. மிகச் சிறியதாக, நேர்த்தியாக.",
+  "replace": "எழுத்தாணியின் நுனியால் \"மேல்\" என்ற சொல்லின் மேல் ஒன்றன் பின் ஒன்றாக, மிகச் சிறியதாக, நேர்த்தியாக ஒரு வரிசைப் பொட்டுகளைப் போட்டார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'எட்டு நம்முடையதுன்னு சொன்னா' is garbled; the aunt says eight are ours",
+  "find": "எட்டு நம்முடையதுன்னு சொன்னா, எட்டு,",
+  "replace": "எட்டு நம்முடையதுதான், எட்டு,",
+  "kept": false
+ }
+]

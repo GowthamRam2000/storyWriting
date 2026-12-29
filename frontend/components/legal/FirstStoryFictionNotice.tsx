@@ -5,6 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { BookOpenCheck, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useSay } from "@/stores/languageStore";
 import { FICTION_NOTICE_VERSION } from "@/lib/user-consent";
 
 const STORAGE_KEY = `indian-empires-fiction-notice:${FICTION_NOTICE_VERSION}`;
@@ -34,6 +35,7 @@ export function useNoticePending(): boolean {
 
 /** Shown once per device, before the first story, to every reader. */
 export default function FirstStoryFictionNotice() {
+  const say = useSay();
   const open = useNoticePending();
   const dialogRef = useRef<HTMLElement>(null);
   const reduceMotion = useReducedMotion();
@@ -110,10 +112,10 @@ export default function FirstStoryFictionNotice() {
                     id="fiction-notice-title"
                     className="font-display text-[1.6rem] font-bold leading-tight tracking-[-0.015em] text-on-dark sm:text-[1.85rem]"
                   >
-                    A note before the story begins
+                    {say("A note before the story begins")}
                   </h2>
                   <p className="mt-1 text-[0.95rem] text-on-dark-soft">
-                    Read, imagine, enjoy — and remember that a story is not a history book.
+                    {say("Read, imagine, enjoy — and remember that a story is not a history book.")}
                   </p>
                 </div>
               </div>
@@ -121,16 +123,14 @@ export default function FirstStoryFictionNotice() {
               <div className="px-5 py-6 sm:px-8 sm:py-7">
                 <div id="fiction-notice-description" className="max-w-[60ch] space-y-4 text-[1.0625rem] leading-relaxed text-ink">
                   <p>
-                    These stories and pictures are{" "}
-                    <strong className="font-semibold">historical fiction made with AI</strong>. The empires are real.
-                    Many of the people, conversations and events are imagined, and some details may be wrong.
+                    {say("These stories and pictures are")}{" "}
+                    <strong className="font-semibold">{say("historical fiction made with AI")}</strong>{say(". The empires are real. Many of the people, conversations and events are imagined, and some details may be wrong.")}
                   </p>
                   <p>
-                    They are told with respect. Nothing here is meant to insult any faith, community, region or person
-                    from history.
+                    {say("They are told with respect. Nothing here is meant to insult any faith, community, region or person from history.")}
                   </p>
                   <p className="rounded-[var(--radius-control)] bg-tint/[0.07] px-4 py-3 font-semibold">
-                    Enjoy them as stories. For schoolwork or facts, check a history book, a museum or a library.
+                    {say("Enjoy them as stories. For schoolwork or facts, check a history book, a museum or a library.")}
                   </p>
                 </div>
 
@@ -141,12 +141,12 @@ export default function FirstStoryFictionNotice() {
                     rel="noopener"
                     className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-md font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink sm:justify-start"
                   >
-                    Read the full disclaimer
+                    {say("Read the full disclaimer")}
                     <ExternalLink className="size-4" aria-hidden />
-                    <span className="sr-only">(opens in a new tab)</span>
+                    <span className="sr-only">{say("(opens in a new tab)")}</span>
                   </Link>
                   <Button type="button" size="lg" autoFocus onClick={acknowledge}>
-                    Start reading
+                    {say("Start reading")}
                   </Button>
                 </div>
               </div>

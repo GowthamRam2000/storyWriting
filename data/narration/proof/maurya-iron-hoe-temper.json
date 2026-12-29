@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'proud to hit a rock with' — the Tamil says only 'suitable for hitting a rock', losing the sense of pride in the tool",
+  "find": "பாறையில் அடிக்கத் தகுந்த ஒரு மண்வெட்டியை என்னால் செய்ய முடிந்தது",
+  "replace": "பாறையில் அடிக்கும்போது பெருமைப்படும் அளவுக்கு நல்ல ஒரு மண்வெட்டியை என்னால் செய்ய முடிந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'bark' (tree bark) mistranslated as 'பட்டைத் துண்டு' (a strip of cloth)",
+  "find": "ஒரு பட்டைத் துண்டில் வரைந்திருந்தார்",
+  "replace": "ஒரு மரப்பட்டையில் வரைந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'blade' of a hoe is 'கத்தி' (knife); should be the hoe's blade",
+  "find": "கத்தி ரொம்ப நீளம், குறுகலாக இருந்தது",
+  "replace": "அதன் கத்தி ரொம்ப நீளமாகவும் குறுகலாகவும் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "'good iron that's had its time in the charcoal' — the charcoal part is left out",
+  "find": "நல்ல இரும்பை எடுத்து, அதைச் சிவப்பாக்கி, தண்ணீரில் அமிழ்த்தினால்",
+  "replace": "காரியத்தில் நேரம் கழித்த நல்ல இரும்பை எடுத்து, அதைச் சிவப்பாக்கி, தண்ணீரில் அமிழ்த்தினால்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "barley is பார்லி, not கோதுமை (wheat)",
+  "find": "அவருக்கு ஒரு கோதுமை வயல் இருந்தது",
+  "replace": "அவருக்கு ஒரு பார்லி வயல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'The sun was going down' has no 'in the west'",
+  "find": "சூரியன் மேற்கில் இறங்கிக்கொண்டிருந்தது",
+  "replace": "சூரியன் இறங்கிக்கொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'I could've cried' means I felt like crying, not 'it was like crying'",
+  "find": "அழலாம் போல இருந்தது",
+  "replace": "அழுதுவிடலாம் போல இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'on no account' is 'எந்தக் காரணத்துக்காகவும்' (for no reason) instead of 'எக்காரணம் கொண்டும்' (on no account)",
+  "find": "அதைச் சுற்றி எந்தக் காரணத்துக்காகவும் சுவர் போடக் கூடாது",
+  "replace": "அதைச் சுற்றி எக்காரணம் கொண்டும் சுவர் போடக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'she had them inside of it' means the hoes were hidden inside the load of greens, not that she hid them in it",
+  "find": "தலையில் கீரைக் கட்டு. மண்வெட்டிகளை அதற்குள் மறைத்து வைத்திருந்தாள்.",
+  "replace": "தலையில் கீரைக் கட்டு. மண்வெட்டிகள் அதற்குள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong word: 'துருவிப் பார்ப்பான்' means to drill; the toll man pokes about, so 'துழாவிப் பார்ப்பான்'",
+  "find": "சுங்கக்காரன் துருவிப் பார்ப்பான்.",
+  "replace": "சுங்கக்காரன் துழாவிப் பார்ப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong word: 'sword blade' is a வாள், not a வாள் கத்தி",
+  "find": "வீட்டில் ஒரு வாள் கத்தி இருந்தால்",
+  "replace": "வீட்டில் ஒரு வாள் இருந்தால்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong word: 'anvil' is 'பட்டடை', not 'சம்மட்டி' (hammer)",
+  "find": "சம்மட்டியின் மேல் தட்டையாகக் கிடந்த",
+  "replace": "பட்டடையின் மேல் தட்டையாகக் கிடந்த",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a hand taller' is a hand's breadth, not an inch",
+  "find": "அதனால் ஒரு அங்குலம் உயரமாகத் தெரிந்தார்",
+  "replace": "அதனால் ஒரு கை அளவு உயரமாகத் தெரிந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'a blue cloak on, a good one' — the good one is left out",
+  "find": "நல்ல நீலமான போர்வை",
+  "replace": "நல்ல ஒரு நீலப் போர்வை அணிந்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'hissed at me' — 'பார்த்து' is added",
+  "find": "அது என்னைப் பார்த்துச் சீறியது",
+  "replace": "அது என்னை நோக்கிச் சீறியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'as long as my arm' — the comparison is lost",
+  "find": "என் கை நீளம் இருந்தது",
+  "replace": "என் கையின் நீளம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'drew it' means drew the shape, not painted",
+  "find": "அதை வரைந்ததே நீங்கள்தான்",
+  "replace": "அதன் வடிவத்தை வரைந்ததே நீங்கள்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'seeing to' means attending to the men, not looking at them",
+  "find": "அவர்கள் எல்லோருக்கும் ஒரே நாளில் பார்த்து வேலை செய்ய வேண்டும்",
+  "replace": "அவர்கள் எல்லோரையும் ஒரே நாளில் கவனிக்க வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'blade' is the hoe blade, not a knife",
+  "find": "சேனப் கத்தியைப் போர்வைக்குள் மறைத்தார்",
+  "replace": "சேனப் மண்வெட்டியைப் போர்வைக்குள் மறைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'sign for mine' means sign for his own hoe, not sign for the hoe",
+  "find": "என் மண்வெட்டிக்கும் நானும் கையெழுத்துப் போட வேண்டும்",
+  "replace": "என் மண்வெட்டிக்கு நானே கையெழுத்துப் போட வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'a good long time' mistranslated as 'good time'",
+  "find": "நல்ல நேரம் எடுத்தது",
+  "replace": "நல்ல நீண்ட காலம் எடுத்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'anvil' is சம்மட்டி (hammer); earlier pages fixed it to பட்டடை",
+  "find": "சம்மட்டியின் மேல் வைத்தார்",
+  "replace": "பட்டடையின் மேல் வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'that blade' — the hoe's blade, not a knife; and 'knocked the edge off' means broke off the old edge",
+  "find": "அந்தக் கத்தியின் விளிம்பை உடைத்து",
+  "replace": "அந்த மண்வெட்டியின் பழைய விளிம்பை உடைத்து",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'They weren't worth it' means the roads, canals and safety were not worth the cost; the Tamil says 'they were not worthy'",
+  "find": "அவர்கள் அதற்குத் தகுதியானவர்கள் இல்லை என்று நான் சொல்லவில்லை",
+  "replace": "அவை அதற்குத் தகுதியானவை இல்லை என்று நான் சொல்லவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'keep the fire in at night, till quite late' means keeping the fire burning late into the night; the Tamil is garbled and says 'not put out'",
+  "find": "வேலை இல்லாத இரவுகளில் கூட நெருப்பை நன்றாகத் தாமதமாக வரை அணைக்காமல் வைத்திருப்பார்",
+  "replace": "வேலை இல்லாத இரவுகளில் கூட நெருப்பை நன்றாக நேரம் ஆகும் வரை அணைக்காமல் வைத்திருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'in their gold' means dressed in gold, not 'on gold'",
+  "find": "எல்லாத் தலைவர்களும் தங்கத்தில், யானைகளின் மேல் போனார்கள்",
+  "replace": "எல்லாத் தலைவர்களும் தங்க அணிகலன்களுடன் யானைகளின் மேல் போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'He had his broom up against the wall' — the grandson held the broom against the wall; the Tamil says the broom was leaning by itself",
+  "find": "விளக்குமாறு சுவரில் சாய்ந்திருந்தது",
+  "replace": "விளக்குமாறைச் சுவரில் சாய்த்துப் பிடித்திருந்தான்",
+  "kept": false
+ }
+]

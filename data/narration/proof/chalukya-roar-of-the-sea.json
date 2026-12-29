@@ -1,0 +1,82 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'the next day but one' means the day after tomorrow, not 'the next day'",
+  "find": "மறுநாள் அன்று வரை அவை திரும்பி வரவில்லை",
+  "replace": "நாளை மறுநாள் வரை அவை திரும்பி வரவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'the two hundred there, in their places' means the two hundred people were standing in their places, not 'இருநூறு ஆட்களும் அவரவர் இடத்தில் நின்றிருந்தார்கள்' — the English has no 'stood'; also 'I'd got the two hundred there' is the narrator's arrangement",
+  "find": "இருநூறு ஆட்களும் அவரவர் இடத்தில் நின்றிருந்தார்கள்.",
+  "replace": "இருநூறு பேரையும் அவரவர் இடத்தில் நிற்க வைத்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'it' is the instrument, not the silver; 'with the silver polished' describes the instrument's silver being polished",
+  "find": "அதை நடுவே அதன் தாங்கியில் நிற்க வைத்திருந்தேன். வெள்ளியை மெருகேற்றியிருந்தேன்.",
+  "replace": "அதை நடுவே அதன் தாங்கியில் வைத்திருந்தேன். அதன் வெள்ளியை மெருகேற்றியிருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'put his hands behind his back' is simply placing his hands behind his back, not tying them",
+  "find": "பிறகு கைகளை முதுகுக்குப் பின்னால் கட்டிக்கொண்டார்.",
+  "replace": "பிறகு கைகளை முதுகுக்குப் பின்னால் வைத்துக்கொண்டார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'Would you sooner that nobody ever heard it again?' asks whether he would prefer that nobody ever heard it again, not 'இனி யாரும் அதைக் கேக்கக்கூடாதுன்னா நினைக்கிறீங்களா?'",
+  "find": "இனி யாரும் அதைக் கேக்கக்கூடாதுன்னா நினைக்கிறீங்களா?",
+  "replace": "இனி யாரும் அதைக் கேக்கவே கூடாதுன்னு நினைக்கிறீங்களா?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'I would sooner' answers the previous question — 'I would sooner that nobody ever heard it again' — so it means 'ஆமா, அப்படியே' not 'ஆமா, அப்படியே நினைக்கிறேன்'",
+  "find": "\"ஆமா, அப்படியே நினைக்கிறேன்,\" என்றார் வெள்ளான் மெதுவாக.",
+  "replace": "\"ஆமா, அப்படியே,\" என்றார் வெள்ளான் மெதுவாக.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'It was so that we would know where we were' means knowing their own place/standing, not physical location 'எங்க இருக்கோம்னு'",
+  "find": "நாங்க எங்க இருக்கோம்னு எங்களுக்குத் தெரியணும்கிறதுக்காக இருந்தது.",
+  "replace": "நாங்க எந்த நிலையில இருக்கோம்னு எங்களுக்குத் தெரியணும்கிறதுக்காக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'hummed' is not humming through the nose; the added 'மூக்கால்' is wrong",
+  "find": "கண்களை மூடி, மூக்கால் ஒரு முணுமுணுப்பு எழுப்பினார்.",
+  "replace": "கண்களை மூடி, மெல்ல முணுமுணுத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "English word 'moo' left in Tamil letters; the English means the lowing sound, so it should be the Tamil word for that sound",
+  "find": "அதில் மூ என்ற சத்தம் கிட்டத்தட்ட இல்லாமல் போய்விட்டது",
+  "replace": "அதில் கன்றின் குரல் போன்ற சத்தம் கிட்டத்தட்ட இல்லாமல் போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I get the floor' and 'a bit of the drawing back' are word-for-word; in Tamil they mean nothing",
+  "find": "தரையைப் பெறுகிறேன். பின்னுக்கு இழுக்கும் பகுதியையும் பெறுகிறேன்.",
+  "replace": "தரையில் கிடைக்கும் பகுதியைப் பெறுகிறேன். பின்னுக்கு இழுக்கும் பகுதியையும் கொஞ்சம் பெறுகிறேன்.",
+  "kept": true
+ }
+]

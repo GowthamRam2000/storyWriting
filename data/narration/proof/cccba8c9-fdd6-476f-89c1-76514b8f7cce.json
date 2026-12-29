@@ -1,0 +1,258 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong animal: 'பன்றிக்குட்டி' means piglet, but the English says the boar came out as a pig (a plain pig, not a boar)",
+  "find": "பெரும்பாலும் அது பன்றிக்குட்டியாகவே வந்தது",
+  "replace": "பெரும்பாலும் அது சாதாரண பன்றியாகவே வந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'கூலியாகப் பெற்றவர்கள்' means those who received it as wages, but 'paid in him' means people who were paid using this coin",
+  "find": "அந்தப் பன்றியைக் கூலியாகப் பெற்றவர்கள்",
+  "replace": "அந்தப் பன்றி நாணயத்தில் கூலி பெற்றவர்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong tool: 'உளி' is a chisel; the English says a steel punch",
+  "find": "ஒரு எஃகு உளியின் நுனியில்",
+  "replace": "ஒரு எஃகு தமாரின் நுனியில்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'கொம்புகள்' means horns; a boar has tusks (கோரைப் பற்கள்)",
+  "find": "எனக்குக் கொம்புகள் எதுவும் இல்லை",
+  "replace": "எனக்குக் கோரைப் பற்கள் எதுவும் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'அரிசிப் பாத்திரத்தின் அருகில் போனார்' says he went near the rice jar; the English says he went to the rice jar and dug out a coin",
+  "find": "பிறகு அரிசிப் பாத்திரத்தின் அருகில் போனார். என் அத்தை பணத்தை வைத்திருந்த இடம் அது. தானே அடித்த ஒரு நாணயத்தை எடுத்தார்.",
+  "replace": "பிறகு என் அத்தை பணத்தை வைத்திருந்த அரிசிப் பாத்திரத்திடம் போய், தானே அடித்த ஒரு நாணயத்தைத் தோண்டி எடுத்தார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 15,
+  "why": "unnatural Tamil: 'அதுக்கு அது நல்லா இருக்கு' is not what a Tamil speaker would say for 'It rather suits him'",
+  "find": "அதுக்கு அது நல்லா இருக்கு",
+  "replace": "அதுக்கு அது கொஞ்சம் பொருத்தமாத்தான் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'one eye shut' is a state, not an action; the Tamil reads as if she is shutting her eye",
+  "find": "முன்னால் ஒரு கருப்புக் கல், ஒரு கண்ணை மூடியிருக்கும்.",
+  "replace": "முன்னால் ஒரு கருப்புக் கல், ஒரு கண்ணை மூடியபடி இருப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'without her temper' means she had lost her temper, not that she had no anger",
+  "find": "எண்ணெயும் இல்லாமல், கோபமும் இல்லாமல் வீடு திரும்பினாள்.",
+  "replace": "எண்ணெயும் இல்லாமல், கோபத்தையும் தொலைத்து வீடு திரும்பினாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'turning out his sash' means emptying it out, not tying it",
+  "find": "ஒரு முடிதிருத்துபவன் தன் இடுப்புக் கச்சையைக் கொட்டிக் கொண்டிருந்தான்.",
+  "replace": "ஒரு முடிதிருத்துபவன் தன் இடுப்புக் கச்சையைக் கொட்டிக் கொட்டி உதறிக்கொண்டிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'he didn't waste words' is said of Tirumalappa, not of the messenger",
+  "find": "அவர் பெயர் திருமலப்பா. வார்த்தைகளை வீணாக்குகிற ஆள் அல்ல.",
+  "replace": "அவர் பெயர் திருமலப்பா. வார்த்தைகளை வீணாக்குகிற ஆள் அல்ல அவர்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'I'd got there a moment before he did' means he had already worked it out before the overseer arrived, not that he had thought it through earlier",
+  "find": "அவருக்கு முன்னமே நான் அதை யோசித்து முடித்திருந்தேன்.",
+  "replace": "அவர் வருவதற்குச் சற்று முன்னமே நான் அதை யோசித்து முடித்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'plain ones' is translated as 'பன்றிகள்' (pigs) instead of plain boars; also 'அது' singular for plural whiskered boars",
+  "find": "அது கெட்டதில்லை! அதுதான் உண்மையானது. வெறும் பன்றிகள்தான் கெட்டவை.",
+  "replace": "அவை கெட்டதில்லை! அவைதான் உண்மையானவை. வெறும் பன்றிகள்தான் கெட்டவை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 12,
+  "why": "'the bazaar was shutting up' mistranslated as 'மார்க்கெட் கூடும் நேரம்' (time to gather)",
+  "find": "நான் திரும்பி வந்தபோது மார்க்கெட் கூடும் நேரம்.",
+  "replace": "நான் திரும்பி வந்தபோது மார்க்கெட் மூடும் நேரம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong word: நாணயம் is coin, not 'ours' (the boar coin); 'எங்கள் நாணயத்தை' should be 'எங்களுடையதை'",
+  "find": "எங்கள் நாணயத்தை முதலில் வெட்டினேன்",
+  "replace": "எங்களுடையதை முதலில் வெட்டினேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'struck a bit fat' means made it a little thicker, not heavier",
+  "find": "எடையை ஈடு செய்ய அதைச் சற்று கனமாகவும் அடித்திருந்தான்",
+  "replace": "எடையை ஈடு செய்ய அதைச் சற்று தடிமனாகவும் அடித்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'with both her eyes' is simply looking closely, not opening her eyes",
+  "find": "இரண்டு கண்களையும் திறந்து சிறிது நேரம் அதைப் பார்த்தாள்",
+  "replace": "இரண்டு கண்களாலும் சிறிது நேரம் அதை உற்றுப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "awkward doubled case: 'என் பொண்ணுக்கு கல்யாணத்துக்கு'",
+  "find": "அது என் பொண்ணுக்கு கல்யாணத்துக்கு வைச்சிருந்தது",
+  "replace": "அது என் பொண்ணுக்குக் கல்யாணத்துக்கு வைச்சிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'tidied' means made neat, not cleaned",
+  "find": "அவன் அதைச் *சுத்தம்* செய்திட்டான்!",
+  "replace": "அவன் அதைச் *சரி* செய்திட்டான்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'wasn't much taller on it' means she was only a little taller, not that she wasn't tall",
+  "find": "அதில் நின்றால் அவள் அவ்வளவு உயரமாக இல்லை",
+  "replace": "அதில் நின்றால் அவள் கொஞ்சம் மட்டுமே உயரமாக இருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'the whole day' is one day, not two days",
+  "find": "அவர்கள் இரண்டு நாள் முழுக்க",
+  "replace": "அவர்கள் நாள் முழுக்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'plain ones' means plain coins, not pigs",
+  "find": "நாணயச் சாலை வெறும் பன்றிகளை வாங்கிக்கும்",
+  "replace": "நாணயச் சாலை வெறும் நாணயங்களை வாங்கிக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'turned round on the stool' — he turned on the stool, not turned and sat",
+  "find": "ஸ்டூலில் திரும்பி உட்கார்ந்து, மீதியை என்னிடம் சொன்னார்",
+  "replace": "ஸ்டூலில் திரும்பி, மீதியை என்னிடம் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'tidied it' is not 'cleaned it'; earlier fix used சரி செய்தான்",
+  "find": "கள்ளன் அதை எப்படிச் சுத்தம் செய்தான் என்றும் சொன்னேன்",
+  "replace": "கள்ளன் அதை எப்படிச் சரி செய்தான் என்றும் சொன்னேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'beat gold leaf' — he beats gold into leaf, not a gold plate",
+  "find": "தங்கத் தகட்டை அடிப்பவன்",
+  "replace": "தங்க இலை அடிப்பவன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'as fine as you please' — the hair was very fine, not 'very thin'",
+  "find": "மூக்குக்குப் பக்கத்தில் ஒரு தங்க முடி. மிகவும் மெல்லியதாக.",
+  "replace": "மூக்குக்குப் பக்கத்தில் ஒரு தங்க முடி. மிகவும் நுட்பமானது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'wrapped in the silk' — 'பட்டில்' reads as 'in silk' but the English has 'the silk'; more importantly 'பட்டில்' is ambiguous with 'in the mat'; use 'பட்டுத் துணியில்'",
+  "find": "அச்சைப் பட்டில் சுற்றி, தானே அங்கே கொண்டு போயிருந்தார்",
+  "replace": "அச்சைப் பட்டுத் துணியில் சுற்றி, தானே அங்கே கொண்டு போயிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'there'll be two of him' means two boars, not 'two kinds'",
+  "find": "இந்தப் பன்றி இருக்கிற வரைக்கும் அதன் இரண்டு வகை இருக்கும்",
+  "replace": "இந்தப் பன்றி இருக்கிற வரைக்கும் அது இரண்டு பன்றிகளாக இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'So there had better be none' — 'none' means no such boar, not 'nothing at all'",
+  "find": "அதனால் எதுவுமே இருக்கக் கூடாது",
+  "replace": "அதனால் இனி இப்படி ஒன்று இருக்கக் கூடாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'dropped him in the box' — 'போட்டார்' is fine, but 'அதை' should match the boar consistently; also 'hit it twice' refers to the chisel on the boar's back",
+  "find": "இரண்டு முறை அடித்தார். அதைப் பெட்டியில் போட்டார்",
+  "replace": "இரண்டு முறை அடித்தார். பன்றியைப் பெட்டியில் போட்டார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'a little like a pig' — 'பன்றிக்குட்டி' means piglet, not pig",
+  "find": "என்னுடையது கொஞ்சம் பன்றிக்குட்டி போலத் தெரியும்",
+  "replace": "என்னுடையது கொஞ்சம் பன்றி போலத் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'all the whiskers' — 'மீசைப் பன்றிகள்' means 'moustache boars'; the whiskers are the boar's bristles/whiskers",
+  "find": "அவர்கள் எல்லா மீசைப் பன்றிகளையும் வாங்கினார்கள்",
+  "replace": "அவர்கள் எல்லா மீசை முடிகளையும் வாங்கினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'the tusk' — earlier pages fixed 'கோரைப் பற்கள்'; keep one word",
+  "find": "முதுகிலும், கொம்பிலும், மூக்கிலும்",
+  "replace": "முதுகிலும், கோரைப் பல்லிலும், மூக்கிலும்",
+  "kept": true
+ }
+]

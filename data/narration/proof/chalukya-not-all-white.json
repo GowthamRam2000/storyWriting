@@ -1,0 +1,130 @@
+[
+ {
+  "page": 1,
+  "p": 3,
+  "why": "chalk mistranslated as calcium",
+  "find": "பசையோட கால்சியத்தை முயற்சித்தார்கள்",
+  "replace": "பசையோட சுண்ணாம்பை முயற்சித்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong word: காலிக் is not a Tamil word for empty",
+  "find": "தேவியின் காலிக் கையின் மேல்",
+  "replace": "தேவியின் காலியான கையின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "meaning reversed: English says she must be white",
+  "find": "அவ வெள்ளையா இருக்கணும்னு அவசியம் இல்லையா? கவிதையிலேயே அப்படித்தானே இருக்கு.",
+  "replace": "அவ வெள்ளையா இருக்கணும்னு அவசியம் இருக்கு! கவிதையிலேயே அப்படித்தானே இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'warmer' is a little warm, not 'burning hot'",
+  "find": "நிறம் சூடாக இருந்தது",
+  "replace": "நிறம் சற்று வெதுவெதுப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'went over it' means she painted over the face again, not 'went on top of it'",
+  "find": "எழுந்து, அதன் மேல் போனாள்.",
+  "replace": "எழுந்து, அதன் மேல் மீண்டும் வரைந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'burning wick' is a lit wick, not a wick that is on fire",
+  "find": "எரியும் திரியோடு",
+  "replace": "எரியும் திரியைக் கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "spelling: கவிஞை should be கவிஞர்",
+  "find": "கவிஞை. பெரிய நதிக்குத்",
+  "replace": "கவிஞர். பெரிய நதிக்குத்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong word: ஸ்தூலம் means a statue, not a stool",
+  "find": "ஒரு ஸ்தூலத்தில் ஏறி",
+  "replace": "ஒரு ஸ்டூலில் ஏறி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong word: 'கவிஞை' is not the word for the poet; earlier pages fixed it to 'கவிஞர்'",
+  "find": "கவிஞை செருப்பைக் கையில் பிடித்துக்கொண்டு",
+  "replace": "கவிஞர் செருப்பைக் கையில் பிடித்துக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "wrong meaning: 'I did her out of what I'd got' means she took away what she had got, not 'made her with what I got'",
+  "find": "எனக்குக் கிடைத்ததை வச்சுத்தான் அவளைச் செய்தேன்",
+  "replace": "எனக்குக் கிடைத்ததை அவளிடமிருந்து பறித்துக்கொண்டேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "wrong word: 'கவிஞை' should be 'கவிஞர்' as fixed earlier",
+  "find": "என்றாள் கவிஞை. \"என்னோடது வம்புக்குத்தான்.\"",
+  "replace": "என்றார் கவிஞர். \"என்னோடதுதான் வம்புக்கு.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'was quite nice about it' means he was reasonable/agreeable, not 'did not make it a big deal'",
+  "find": "மல்லய அதைப் பெரிய விஷயமாக்கவில்லை.",
+  "replace": "மல்லய அதைப் பற்றி நல்ல மனதோடுதான் இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "wrong meaning: 'it was a room for eating in' is a statement, not a question",
+  "find": "ஆனா அது சாப்பிட உட்காரும் அறை, தெரியும்ல.",
+  "replace": "ஆனா அது சாப்பிட உட்காரும் அறை, தெரியும்தானே.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'It would hit you in the eye' means it would catch the eye/stand out, not 'pierce the eye'",
+  "find": "கண்ணைக் குத்தும்.",
+  "replace": "கண்ணைக் கவரும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'came to the hand' means she reached the hand, not 'the line of the hand came'",
+  "find": "நரம்பைத் தொடப்போகிற கையின் வரிசை வந்தது.",
+  "replace": "நரம்பைத் தொடப்போகிற கைக்கு வந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "wrong meaning: 'You'd have to know that it was there' means only someone who knew would notice it",
+  "find": "அது அங்கே இருக்கிறது என்று தெரிந்திருக்க வேண்டும்.",
+  "replace": "அது அங்கே இருக்கிறது என்று தெரிந்தவர்கள்தான் கவனிக்க முடியும்.",
+  "kept": true
+ }
+]

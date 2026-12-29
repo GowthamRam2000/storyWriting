@@ -1,0 +1,306 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "missing full stop; 'he has known' is 'அவனுக்குத் தெரியும்', not 'he found out'",
+  "find": "அவன் நான்கு முறை தெரிந்துகொண்டான்",
+  "replace": "அவனுக்கு நான்கு முறை தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'between us' means between the two houses, not 'between the two of us'",
+  "find": "எங்கள் இருவருக்கும் நடுவே ஒரு சுவர் இருக்கு",
+  "replace": "எங்கள் இரண்டு வீடுகளுக்கும் நடுவே ஒரு சுவர் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'mend' is 'சரிசெய்', not 'ஒட்டு' (paste)",
+  "find": "அதை அவர்கள் சேர்ந்து ஒட்டி வைத்தார்கள்",
+  "replace": "அதை அவர்கள் சேர்ந்து சரிசெய்வார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'mended' again rendered as 'ஒட்டப்படவே'",
+  "find": "இன்னும் அந்தச் சுவர் ஒட்டப்படவே இல்லை",
+  "replace": "இன்னும் அந்தச் சுவர் சரிசெய்யப்படவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'a cloth with big white blotches all over it' — the blotches are on the cloth, not 'all of it'",
+  "find": "அதெல்லாம் பெரிய வெள்ளைப் பாளங்கள்",
+  "replace": "அதில் முழுக்கப் பெரிய வெள்ளைப் பாளங்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "Guildsman Nampi's name is given as just நம்பி; the English says 'Guildsman Nampi'",
+  "find": "அவர் பெயர் நம்பி.",
+  "replace": "அவர் பெயர் சங்கத்தலைவர் நம்பி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'with nothing in it' is about the jar being empty, not lying empty on the wall",
+  "find": "சுவரின் மேலே பக்கவாட்டில் காலியாகக் கிடந்தது.",
+  "replace": "சுவரின் மேலே பக்கவாட்டில் கிடந்தது; அதில் ஒன்றுமில்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'I'm sure not' means he is sure the father did not touch it",
+  "find": "அப்படியெல்லாம் இல்லைன்னு எனக்குத் தெரியும்",
+  "replace": "நீங்க தொடலைன்னு எனக்கு நிச்சயமா தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'make good the sixty cloths' means compensate for them, not make them",
+  "find": "அந்த அறுபது துணியையும் ஈடு செய்யணும்",
+  "replace": "அந்த அறுபது துணிக்கும் ஈடு கொடுக்கணும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'done it to his own vat' — Ezhil poured something into his own vat, not 'ஊற்றியிருப்பான்' without an object",
+  "find": "எங்களை சிக்கலில் மாட்ட அவனே தன் தொட்டியில் ஊற்றியிருப்பான்.",
+  "replace": "எங்களை சிக்கலில் மாட்ட அவனே தன் தொட்டியில் ஏதோ ஊற்றியிருப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'He was telling it that it would be all right' — he was telling the vat, not 'அதுக்குச் சொல்லிக்கொண்டிருந்தான்'",
+  "find": "அது சரியாகிவிடும் என்று அதுக்குச் சொல்லிக்கொண்டிருந்தான்.",
+  "replace": "அது சரியாகிவிடும் என்று தொட்டியிடம் சொல்லிக்கொண்டிருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'a bit of fluff' is a small tuft, not a handful",
+  "find": "ஒரு பிடி பஞ்சைச் சாப்பிட்டுக்கொண்டிருந்தான்",
+  "replace": "கொஞ்சம் பஞ்சைச் சாப்பிட்டுக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'comes in' means enters the house, not sits down",
+  "find": "இது வெறுமனே வந்து உட்காரும்",
+  "replace": "இது வெறுமனே வந்து உள்ளே நுழையும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'tries what everybody's got for dinner' is about tasting the food, not looking at it",
+  "find": "எல்லோர் வீட்டிலும் சாப்பாட்டுக்கு என்ன இருக்குன்னு பார்க்கும்",
+  "replace": "எல்லோர் வீட்டிலும் சாப்பாட்டுக்கு என்ன இருக்குன்னு சுவைத்துப் பார்க்கும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'lay on its back' is lying, not lying down to sleep",
+  "find": "அது மல்லாந்து படுத்திருந்தது",
+  "replace": "அது மல்லாந்து கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'got down on the floor' is crouching down, not lying down",
+  "find": "நான் மெதுவாகத் தரையில் படுத்தேன்",
+  "replace": "நான் மெதுவாகத் தரையில் உட்கார்ந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: the fluff got all over him, it did not scatter",
+  "find": "பஞ்சு எல்லாம் அவன் மேலே சிதறியது",
+  "replace": "பஞ்சு எல்லாம் அவன் மேலே ஒட்டிக்கொண்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "wrong meaning: 'I've got him' means I have caught the culprit, not 'that's all'",
+  "find": "\"அவ்வளவுதான்,\" என்றேன். \"நான் தீர்த்துட்டேன்.\"",
+  "replace": "\"அவனைப் பிடிச்சிட்டேன்,\" என்றேன். \"நான் தீர்த்துட்டேன்.\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'by the well' means beside the well, not 'through the way of the well'",
+  "find": "கிணற்றுப் பக்கத்து வழியாகச் சாலையைக் கடந்தன",
+  "replace": "கிணற்றின் அருகில் சாலையைக் கடந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'brass on it' — the gate had brass fittings, not brass workmanship",
+  "find": "அது ரொம்ப நல்ல வாசல், பித்தளையால் வேலைப்பாடு",
+  "replace": "அது ரொம்ப நல்ல வாசல், அதில் பித்தளை வேலைப்பாடு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'gold edge' — the edge was gold, not gold lying on the edge",
+  "find": "விளிம்பில் தங்கம்",
+  "replace": "அதன் விளிம்பில் தங்கம்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'It'd had a nap on it' — the cat had slept on the cloth, not the cloth on itself",
+  "find": "அது அதன் மேலே ஒரு தூக்கம் போட்டிருந்தது",
+  "replace": "அதன் மேலே அது ஒரு தூக்கம் போட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'fish in milk' is fish in milk, not fish boiled in milk",
+  "find": "பாலில் வேகவைத்த மீன் தட்டை",
+  "replace": "பாலில் போட்ட மீன் தட்டை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'he was going to give judgment' — the judge, not the cat",
+  "find": "அவர் நாளைக்கு சாயங்காலம், சாப்பிட்ட பிறகு தீர்ப்பு சொல்லப் போகிறார்",
+  "replace": "அவர் நாளைக்குச் சாயங்காலம், சாப்பிட்ட பிறகு தீர்ப்புச் சொல்லப் போகிறார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'outside in' means the cloth was worn inside out (wrong side out), not swapped inside and outside",
+  "find": "அதை உள்ளேயும் வெளியேயும் மாற்றிப் போட்டிருந்தார்.",
+  "replace": "அதை தலைகீழாக, உள்ளே வெளியே தெரியும்படி போட்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'to see if it's any better' — the Tamil says 'if it's a bit right', losing 'better'",
+  "find": "\"இது கொஞ்சம் சரியாகிடுச்சான்னு பார்க்கலாம்னு தோணுது,\"",
+  "replace": "\"இது கொஞ்சம் நல்லா இருக்கான்னு பார்க்கலாம்னு தோணுது,\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'the ones from when it had turned round' — the Tamil says 'the marks that fell when it went round', wrong meaning",
+  "find": "சுற்றி வட்டமிட்டபோது விழுந்த தடங்களும்",
+  "replace": "அது சுற்றி வந்தபோது ஏற்பட்ட தடங்களும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'make good the sixty cloths' means compensate for them, not 'do' them; 'out of the guild' is 'வெளியேற வேண்டும்'",
+  "find": "யார் செய்திருந்தாலும் அந்த அறுபது துணியையும் ஈடு செய்ய வேண்டும், சங்கத்தை விட்டும் போக வேண்டும்.",
+  "replace": "யார் செய்திருந்தாலும் அந்த அறுபது துணிக்கும் ஈடு கொடுக்க வேண்டும், சங்கத்தை விட்டும் வெளியேற வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'got up on the wall to see' — they climbed up, not sat down",
+  "find": "பார்க்க சுவரின் மேலே ஏறி உட்கார்ந்திருந்தார்கள்.",
+  "replace": "பார்க்க சுவரின் மேலே ஏறி நின்றார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'each pay for thirty cloths' — the Tamil says 'thirty cloths for thirty cloths'",
+  "find": "அவங்க ரெண்டு பேரும் முப்பது துணிக்கு முப்பது துணி பணம் கட்டணும்.",
+  "replace": "அவங்க ரெண்டு பேரும் தலா முப்பது துணிக்குப் பணம் கட்டணும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'I make no charge for this' — no charge for the torn garment, not 'I didn't take any fee'",
+  "find": "\"இதுக்கு நான் எந்தக் கட்டணமும் வாங்கலை,\" என்றார், தன் முன்பக்கத்தைக் காட்டி, \"புதுசா இருந்தாலும் சரி.\"",
+  "replace": "\"இதுக்கு நான் எந்தக் கட்டணமும் கேட்கலை,\" என்றார், தன் முன்பக்கத்தைக் காட்டி, \"புதுசா இருந்ததுதான்.\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'it was sitting on him' — the cat was sitting on him; 'அது அவர் மேலேயே' is unclear",
+  "find": "அது அவர் மேலேயே உட்கார்ந்திருந்தது என்று சொன்னேன்.",
+  "replace": "அது அவர்மேலேயே உட்கார்ந்திருந்தது என்று சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'The vat came round' means the dye vat recovered, not 'became right'",
+  "find": "தொட்டி சரியானது, ஆனால் ஒன்பது நாள் ஆனது.",
+  "replace": "தொட்டி மீண்டும் சரியானது, ஆனால் ஒன்பது நாள் ஆனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'it's got a temper now' — the vat has become temperamental",
+  "find": "அதுக்கு இப்போது கோபம் இருக்கு.",
+  "replace": "அதுக்கு இப்போது மூடு இருக்கு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'went up plain' — the cloths were hung up without dye, not 'went empty'",
+  "find": "மற்ற துணிகள் வெறுமையாகப் போயின.",
+  "replace": "மற்ற துணிகள் சாயம் இல்லாமல் போயின.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'pay for our half' — pay for our share, not 'half the money'",
+  "find": "அடுத்த வருஷம் வரைக்கும் எங்கள் பாதிப் பணத்தைக் கட்ட வேண்டும்.",
+  "replace": "அடுத்த வருஷம் வரைக்கும் எங்கள் பாதியைக் கட்ட வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'They did the whole of it' — they built the wall, not 'stuck' it",
+  "find": "ஓட்டையைத் தவிர முழுச் சுவரையும் அவர்கள் ஒட்டினார்கள்.",
+  "replace": "ஓட்டையைத் தவிர முழுச் சுவரையும் அவர்கள் கட்டினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'Somebody's been eating' — the Tamil uses the honorific plural for an unknown person",
+  "find": "எங்கள் கூரையில் உலர வைத்த மீனை யாரோ சாப்பிட்டுக்கொண்டிருக்கிறார்.",
+  "replace": "எங்கள் கூரையில் உலர வைத்த மீனை யாரோ சாப்பிட்டுக்கொண்டிருக்கிறான்.",
+  "kept": true
+ }
+]

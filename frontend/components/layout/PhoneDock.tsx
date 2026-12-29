@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import { BookGlyph, CompassGlyph, LampGlyph } from "@/components/icons/Glyphs";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 const TABS = [
   { href: "/", label: "Journey", Glyph: CompassGlyph, match: (p: string) => p === "/" },
@@ -17,11 +18,12 @@ const TABS = [
  * Its height is --dock in globals.css, which full-screen pages subtract.
  */
 export function PhoneDock() {
+  const say = useSay();
   const pathname = usePathname() || "/";
   const still = useReducedMotion();
   return (
     <nav
-      aria-label="Main"
+      aria-label={say("Main")}
       className="phone-dock on-dark fixed inset-x-0 bottom-0 z-50 hidden h-[var(--dock)] grid-cols-3 border-t border-tint/10 bg-indigo-night px-2 pb-[env(safe-area-inset-bottom)] text-on-dark phone:grid light:border-line"
     >
       {TABS.map(({ href, label, Glyph, match }) => {
@@ -43,7 +45,7 @@ export function PhoneDock() {
               ) : null}
               <Glyph className="relative size-6" />
             </span>
-            {label}
+            {say(label)}
           </Link>
         );
       })}

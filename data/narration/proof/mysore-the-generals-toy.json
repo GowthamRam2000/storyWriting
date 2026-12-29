@@ -1,0 +1,226 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'laughed so much' is not 'அளவுக்கு அதிகமாக' (excessively); the English says she laughed so much that she fell",
+  "find": "அவனுடைய தோழி திம்மி அளவுக்கு அதிகமாகச் சிரித்தாள். சிரித்துச் சிரித்து அரத்துச் சீவல்களுக்குள் விழுந்துவிட்டாள்.",
+  "replace": "அவனுடைய தோழி திம்மி அப்படிச் சிரித்தாள், சிரித்துச் சிரித்து அரத்துச் சீவல்களுக்குள் விழுந்துவிட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "the English says he leaned down, breathing hard; the Tamil splits it into two separate actions and adds 'with difficulty'",
+  "find": "பெரிய மனிதர் குனிந்தார். கஷ்டப்பட்டு மூச்சு விட்டார்.",
+  "replace": "பெரிய மனிதர் மூச்சிரைக்கக் குனிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'pick something up between his finger and thumb' — 'விரல் நுனியால்' loses the 'between finger and thumb'",
+  "find": "விரல் நுனியால் ஏதோ ஒன்றை எடுத்தார்.",
+  "replace": "கட்டைவிரலுக்கும் ஆள்காட்டி விரலுக்கும் இடையில் ஏதோ ஒன்றை எடுத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'It's just any general' means it is not meant to be any particular general; the Tamil reads as 'it is not wanted by anyone'",
+  "find": "\"யாருக்குமே இது வேண்டாம்தான். எந்த தளபதியோ ஒருத்தர் மாதிரி.\"",
+  "replace": "\"இது யாரையும் குறித்ததல்ல. ஏதோ ஒரு தளபதி மாதிரிதான்.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'there were to be no more' means no more tops were to be made, not 'nothing more to be done'",
+  "find": "இனி ஒன்றும் செய்யக் கூடாது.",
+  "replace": "இனி ஒன்றும் செய்யக்கூடாது என்றும் சொல்லியிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'turning tops' means making tops on the lathe, not spinning them",
+  "find": "யாரும் பம்பரம் திருப்பவில்லை.",
+  "replace": "யாரும் பம்பரம் செய்யவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'sheds full of stomachs' means sheds full of the wooden stomachs (parts of the toys), not stomachs filling sheds",
+  "find": "வயிறுகள் நிறைந்த கிடங்குகள்.",
+  "replace": "வயிறுகள் நிறைந்த கிடங்குகள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the English says the three hundred were ready (the money/order), not 'it was three hundred'; 'முந்நூறு தயாராக இருந்தது' is unclear",
+  "find": "சனிக்கிழமை முந்நூறு தயாராக இருந்தது.",
+  "replace": "சனிக்கிழமை முந்நூறு ரூபாய் தயாராக இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'அவை எங்கும் இருந்தன' — 'they' are the black rings, but the next sentences are about the generals; the English 'And they were everywhere' refers to the generals",
+  "find": "கண்களைச் சுற்றி பெரிய கருப்பு வளையங்கள். அவை எங்கும் இருந்தன.",
+  "replace": "கண்களைச் சுற்றி பெரிய கருப்பு வளையங்கள். தளபதிகள் எங்கும் இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'கட்டிலின் காலடியில்' means at the foot of the bed; the English is 'all along the end of the bed' — the generals were lined along the bed's end",
+  "find": "கட்டிலின் காலடியில் வரிசையாகத் தளபதிகள்.",
+  "replace": "கட்டிலின் முனைகளிலும் வரிசையாகத் தளபதிகள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'எல்லாவற்றின் மீசையும்' — the generals' moustaches, not 'everything's'",
+  "find": "எல்லாவற்றின் மீசையும் ஒரே பக்கம் சுட்டிக்கொண்டிருந்தது.",
+  "replace": "எல்லாத் தளபதிகளின் மீசையும் ஒரே பக்கம் சுட்டிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'முழங்காலிலும் கையிலும் தவழ்ந்து' is not natural Tamil for being on hands and knees",
+  "find": "முழங்காலிலும் கையிலும் தவழ்ந்து, மேல்சட்டை இல்லாமல், தளபதி மீர் காசிம் இருந்தார்.",
+  "replace": "கைகளையும் முழங்கால்களையும் தரையில் ஊன்றி, மேல்சட்டை இல்லாமல், தளபதி மீர் காசிம் இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'துருப்பிடித்ததுமான சத்தம்' is a literal rendering of 'rusty' that means nothing in Tamil",
+  "find": "அவ்வளவு சிறியதும் துருப்பிடித்ததுமான சத்தம்.",
+  "replace": "அவ்வளவு சிறியதும் கரகரப்பானதுமான சத்தம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'குதிகாலில் சாய்ந்து உட்கார்ந்தார்' — 'sat back on his heels' means he sat back on his heels (knelt back), not leaning on his heel",
+  "find": "தளபதி குதிகாலில் சாய்ந்து உட்கார்ந்தார்.",
+  "replace": "தளபதி குதிகால்களின் மேல் சாய்ந்து உட்கார்ந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'passage' is a corridor, not 'shortcut'",
+  "find": "குறுக்கு வழி முழுவதையும் நிரப்பினார்",
+  "replace": "நடைபாதை முழுவதையும் நிரப்பினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'lungs' misspelled",
+  "find": "நுரையீரல்ல அது இருக்கு",
+  "replace": "நுரையீரலில் அது இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'She was asking for it' means she kept asking for it, not 'kept listening'",
+  "find": "அதைக் கேட்டுக்கிட்டே இருந்தா",
+  "replace": "அதையே கேட்டுக்கிட்டே இருந்தா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'The horse sat down' — the horse is a toy; 'sat down' is wrong, the General sat down",
+  "find": "குதிரை உட்கார்ந்தது. தளபதி இறங்கினார்.",
+  "replace": "தளபதி உட்கார்ந்தார். குதிரையை இறக்கினார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'somebody listening for whether there'd be a laugh' — the girl listening, not 'waiting'",
+  "find": "யாரோ ஒருத்தி சிரிப்பாளா என்று காத்திருப்பதை உணர்வான்",
+  "replace": "யாரோ ஒருத்தி சிரிப்பாளா என்று காது கொடுத்துக் கேட்பதை உணர்வான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'with his coat off' — 'உடை இல்லாமல்' means naked; and 'Did it go up and down?' refers to the thing, not the man",
+  "find": "உடை இல்லாமல்? அது மேலேயும் கீழேயும் போகுமா?",
+  "replace": "மேல்சட்டை இல்லாமல்? அது மேலேயும் கீழேயும் போகுமா?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'with his real one' — his own real one, not 'with his body'",
+  "find": "அவரே செய்றாரு, தன் உடம்போட.",
+  "replace": "அவரே செய்றாரு, தன் உண்மையானதை வச்சு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'The stomach' is the General's big stomach (a nickname); 'வயிறு' alone reads as a stray belly, and 'கொஞ்சம் காத்திருப்பு' is not a sentence",
+  "find": "வயிறு மூலையைச் சுற்றி வந்தது. கொஞ்சம் காத்திருப்பு.",
+  "replace": "அந்த வயிறு மூலையைச் சுற்றி வந்தது. கொஞ்ச நேரம் காத்திருப்பு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'to show her something' — 'அவள் முன்னால்' means 'in front of her', not 'to her'",
+  "find": "அவள் முன்னால் ஏதோ ஒன்றைக் காட்ட வந்திருந்தார்.",
+  "replace": "அவளுக்கு ஏதோ ஒன்றைக் காட்ட வந்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "cricket is a cricket insect, not a sparrow",
+  "find": "சிட்டுக்குருவி போன்ற குரல்.",
+  "replace": "கிரிக்கெட் பூச்சி போன்ற குரல்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'over the tops of all their heads' — 'எல்லோர் தலைக்கு மேலேயே' is clumsy and repeats the previous sentence",
+  "find": "தெருவெல்லாம் பார்த்தார். எல்லோர் தலைக்கு மேலேயே பார்த்தார்.",
+  "replace": "எல்லோர் தலைக்கும் மேலாகத் தெருவெல்லாம் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'shutter' is a shop shutter, not a window lock; 'துருப்பிடித்த' (rusty) was already corrected to 'கரகரப்பான' earlier",
+  "find": "யாரோ ஒருவரின் பலகணிப் பூட்டுக்குப் பின்னாலிருந்து.",
+  "replace": "யாரோ ஒருவரின் கடைக் கதவுக்குப் பின்னாலிருந்து.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "same word for the small rough noise as fixed earlier",
+  "find": "அந்தச் சிறிய துருப்பிடித்த சத்தம் அவளிடமிருந்து வந்தது.",
+  "replace": "அந்தச் சிறிய கரகரப்பான சத்தம் அவளிடமிருந்து வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'rolled up his eyes' means he turned his eyes upward, not rolled them about",
+  "find": "கண்களை உருட்டினார்.",
+  "replace": "கண்களை மேல்நோக்கித் திருப்பினார்.",
+  "kept": false
+ }
+]

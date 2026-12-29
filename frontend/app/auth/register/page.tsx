@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import RegisterForm from "@/components/auth/RegisterForm";
+import { Said } from "@/components/ui/Said";
 import { AuthCard } from "@/components/auth/AuthCard";
 import { LeafLoader } from "@/components/ui/LeafLoader";
 import { buttonVariants } from "@/components/ui/button";
@@ -25,9 +26,9 @@ export default async function RegisterPage(props: {
       line="Bronze, stone and sea: the Chola stories start here."
       footer={
         <p>
-          Already have an account?{" "}
+          <Said>Already have an account?</Said>{" "}
           <Link href={loginHref} className={buttonVariants({ variant: "link" })}>
-            Sign in
+            <Said>Sign in</Said>
           </Link>
         </p>
       }

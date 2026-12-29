@@ -1,0 +1,20 @@
+{
+ "text": "c9d724ce81225934aeff2d3fcf766e274de5d3d39fd79a123c7c68cee00fe4e5",
+ "marks": {
+  "0.9.0": "confused",
+  "0.11.0": "shout",
+  "1.4.0": "happy",
+  "1.7.0": "happy",
+  "2.8.0": "happy",
+  "2.11.0": "sad",
+  "3.2.2": "sad",
+  "3.4.0": "happy",
+  "4.1.0": "happy",
+  "4.6.0": "shout",
+  "4.6.3": "fear",
+  "5.1.0": "happy",
+  "5.4.0": "fear",
+  "5.6.0": "confused",
+  "5.8.0": "laugh"
+ }
+}

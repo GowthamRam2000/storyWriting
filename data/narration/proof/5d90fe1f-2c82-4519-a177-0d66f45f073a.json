@@ -1,0 +1,90 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong animal/tool word: 'quay' is a wharf, not 'ship's yard'; and 'Oosi' is a name, not the Tamil word for needle",
+  "find": "ஒருவன் கப்பல் துறையில் இருக்கிற ஊசி என்ற ஆள்",
+  "replace": "ஒருவன் துறைமுகத்தில் இருக்கிற ஊசி என்ற ஆள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'how she's getting on' means how she is doing, not how she does her work",
+  "find": "அவள் வேலையை எப்படிச் செய்கிறாள் என்று பார்க்க தினமும் போகிறேன்",
+  "replace": "அவள் எப்படி இருக்கிறாள் என்று பார்க்க தினமும் போகிறேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'more like' means 'rather like', not 'more than that'",
+  "find": "அது அதைவிட வியந்துபோன ஆடு போல இருக்கிறது என்றார்",
+  "replace": "அது வியந்துபோன ஆடு போலத்தான் இருக்கிறது என்றார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'neck' is கழுத்து, not the jar's neck; 'warm' is not 'heat'",
+  "find": "முதலில் ஒவ்வொரு ஜாடியின் கழுத்தையும் சூடாக்குவாள்",
+  "replace": "முதலில் ஒவ்வொருவரின் கழுத்தையும் சூடாக்குவாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'by means of eyebrows' — the eyebrows are the means, not shaking them",
+  "find": "அது எதற்கு என்று புருவங்களை ஆட்டிக் கேட்டேன்",
+  "replace": "அது எதற்கு என்று புருவங்களால் கேட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'to the kiln' means she said it to the kiln, not 'also to the kiln'",
+  "find": "அவள் அதையே சூளையிடமும் சொன்னாள்",
+  "replace": "அவள் அதையே சூளையிடம் சொன்னாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'so that you'd get it done well' is a purpose, not a prediction",
+  "find": "நீ நன்றாகச் செய்வாய் என்று.",
+  "replace": "நீ நன்றாகச் செய்ய வேண்டும் என்று.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'for it' — she gave bad work in return for the money",
+  "find": "அதுக்காக எனக்கு மோசமான வேலையைக் கொடுத்திருக்கிறாள்!",
+  "replace": "அதற்குப் பதிலாக எனக்கு மோசமான வேலையைக் கொடுத்திருக்கிறாள்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'I almost wanted her to' means he almost wished she would ask for ten, not that he wanted her to say it",
+  "find": "அவள் அப்படிச் சொல்லவேண்டும் என்று கூட எனக்கு ஆசைப்பட்டது",
+  "replace": "அவள் அப்படிச் சொல்லட்டுமே என்று கூட எனக்குக் கொஞ்சம் ஆசையாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'two hundred coppers' is இரண்டு நூறு, not இரண்டு நூறு செப்புக் காசு; the English says two hundred coppers, so 'இரண்டு நூறு' is wrong word order",
+  "find": "அவளுக்கு நான் இரண்டு நூறு செப்புக் காசு கடன்பட்டிருக்கிறேன்",
+  "replace": "அவளுக்கு நான் இருநூறு செப்புக் காசு கடன்பட்டிருக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'It'll be a year, all but two months' means a year minus two months, i.e. ten months; the Tamil says 'two months less, a year' which is awkward and unclear",
+  "find": "இரண்டு மாதம் குறைவாக ஒரு வருடம் ஆகும்",
+  "replace": "இரண்டு மாதம் குறைந்தால் ஒரு வருடம் ஆகும்",
+  "kept": false
+ }
+]

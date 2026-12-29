@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'as long as a man's arm' is the length of an arm, not 'like a man's hand'",
+  "find": "ஒரு மனிதனின் கையைப் போல நீளமான இரும்புத் தாழ்ப்பாள்",
+  "replace": "ஒரு மனிதனின் கையின் நீளமுள்ள இரும்புத் தாழ்ப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "missing verb: 'his uncle had been the lamp man' needs 'இருந்தார்'",
+  "find": "அவனுடைய மாமன் விளக்கு ஆள். மாமனுடைய கண்கள் போய்விட்டன.",
+  "replace": "அவனுடைய மாமன் விளக்கு ஆள் இருந்தார். மாமனுடைய கண்கள் போய்விட்டன.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'couldn't leave anything alone' means he couldn't keep his hands off things, not 'wouldn't touch anything'",
+  "find": "எதையும் தொட்டு விடாமல் இருக்க மாட்டான்.",
+  "replace": "எதையும் விட்டு வைக்க மாட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "English 'He was a big log' misread as 'பெரிய மரக்கட்டை' — the joke is that the log is a person who came to see the king; the Tamil drops the 'he' and reads as a plain log",
+  "find": "பெரிய மரக்கட்டை, என்றான் அவன் தன் கனமான குரலில். கடலிலிருந்து ராஜாவைப் பார்க்க வந்தது, என்றான்.",
+  "replace": "பெரிய மரக்கட்டை மாதிரி ஒருத்தன், என்றான் அவன் தன் கனமான குரலில். கடலிலிருந்து ராஜாவைப் பார்க்க வந்தவன், என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "sleeve is கை சட்டை/சட்டைக் கை, not கையுறை (glove)",
+  "find": "கையுறையால் எல்லாவற்றையும் அழித்து",
+  "replace": "சட்டைக் கையால் எல்லாவற்றையும் அழித்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "ferry is a boat, not a ship (கப்பல்); 'went over' means it capsized",
+  "find": "சோன் கடத்தில் கவிழ்ந்த அந்தக் கப்பலில் இருந்தான்",
+  "replace": "சோன் கடத்தில் கவிழ்ந்த அந்தப் படகில் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "English says 'tonight it would be five' (five of them), not 'the fifth'",
+  "find": "இன்று இரவு ஐந்தாவது.",
+  "replace": "இன்று இரவு ஐந்து.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'sill' is the threshold of the gate, not a window plank",
+  "find": "ஜன்னல் பலகை வழியாகத் தண்ணீர் பீறிட்டு உள்ளே வந்தது.",
+  "replace": "வாசல் படி வழியாகத் தண்ணீர் பீறிட்டு உள்ளே வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'hull' is the body of the boat; 'படகின் உடல்தான்' is not natural Tamil",
+  "find": "\"படகின் உடல்தான்!\" என்று கத்தினான் குஷ்.",
+  "replace": "\"படகின் உடம்புதான்!\" என்று கத்தினான் குஷ்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'rail' is the railing of the barge; 'கைப்பிடிச் சுவர்' is not the word",
+  "find": "அது கைப்பிடிச் சுவர் இல்லாத பழைய கறுப்புப் படகு.",
+  "replace": "அது கைப்பிடி வேலி இல்லாத பழைய கறுப்புப் படகு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'gate down' means the gate broken down, not 'torn'",
+  "find": "வாயிலைத் தகர்த்திருந்திருக்கும்",
+  "replace": "வாயிலை உடைத்திருந்திருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'make it fast' (tie it) is left out; 'sill' should be the same word as elsewhere (வாசல் படி)",
+  "find": "அவர்களில் ஒருவர் போய் அதைக் கட்ட வேண்டும்.",
+  "replace": "அவர்களில் ஒருவர் போய் அதை இறுக்கிக் கட்ட வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'sill' should match the word used on earlier pages",
+  "find": "ஜன்னல் பலகையெல்லாம் சேறு",
+  "replace": "வாசல் படியெல்லாம் சேறு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "spelling mistake in அவிழவும்ாது",
+  "find": "அவிழவும்ாது",
+  "replace": "அவிழவுமாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'one leaf' of the window is a shutter, not a leaf",
+  "find": "ஒரு இலையைப் பின்னால் தள்ளினார்",
+  "replace": "ஒரு பலகையைப் பின்னால் தள்ளினார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'sill' should match the word used on earlier pages",
+  "find": "ரேகன் காலை ஜன்னல் பலகையின் மேல் வைத்தான்",
+  "replace": "ரேகன் காலை வாசல் படியின் மேல் வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'done something to you' means played a trick on you, not teased",
+  "find": "யாரையாவது கிண்டல் செய்தபோது வரும் சிரிப்பு அது அல்ல",
+  "replace": "யாருக்காவது ஒரு கேடு செய்தபோது வரும் சிரிப்பு அது அல்ல",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'sill' was fixed earlier as வாசல் படி; also 'arm after arm' means hand over hand, and 'lit up the mist' is fine",
+  "find": "ஜன்னல் பலகைக்கு மேல் கைக்குக் கை விட்டான்",
+  "replace": "வாசல் படிக்கு மேல் கைக்குக் கை விட்டான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'the other posts' are the other posts/guards; 'காவல்காரர்கள்' is acceptable but 'மற்ற காவல் நிலைகள்' matches 'posts waking up and calling'",
+  "find": "மதில் முழுவதும் மற்ற காவல்காரர்கள் விழித்து எழுந்து கூப்பிடுவது கேட்டது",
+  "replace": "மதில் முழுவதும் மற்ற காவல் நிலைகள் விழித்து எழுந்து கூப்பிடுவது கேட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'sill' consistency",
+  "find": "ஜன்னல் பலகையில் கால்களை ஊன்றி இழுத்தனர்",
+  "replace": "வாசல் படியில் கால்களை ஊன்றி இழுத்தனர்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'sill' consistency",
+  "find": "கயிற்றின் முனை ஜன்னல் பலகைக்கு மேல்",
+  "replace": "கயிற்றின் முனை வாசல் படிக்கு மேல்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "barges are not boats; 'படகுகள்' was already used for the boats from the fish steps",
+  "find": "நகரத்தில் இருந்த எல்லாப் படகுகளும் எண்ணப்பட்டிருந்தன.",
+  "replace": "நகரத்தில் இருந்த எல்லாப் பெரிய படகுகளும் எண்ணப்பட்டிருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "the sash is folded in half, not 'two-folded' awkwardly; also 'நாடா' is a tape, a sash is 'இடுப்புப் பட்டை'",
+  "find": "நாடா ஒரு முனையில், இரண்டாக மடிக்கப்பட்டிருந்தது.",
+  "replace": "இடுப்புப் பட்டை ஒரு முனையில், இரண்டாக மடிக்கப்பட்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'laid it round, one ring on another' — 'வைத்தான்' loses the coiling sense",
+  "find": "ஒரு வளையம் மேல் ஒரு வளையமாக வைத்தான்.",
+  "replace": "ஒரு வளையம் மேல் ஒரு வளையமாகச் சுருட்டி வைத்தான்.",
+  "kept": true
+ }
+]

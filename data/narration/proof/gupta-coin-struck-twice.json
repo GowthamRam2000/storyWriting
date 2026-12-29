@@ -1,0 +1,234 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'hollow, and back to front' describes the carving, not 'inside, upside down'",
+  "find": "உள்ளே, தலைகீழாக, பின்பக்கமாக.",
+  "replace": "உள்ளே வெற்றிடமாக, தலைகீழாக, பின்பக்கமாக.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: the dogs crossed the yard to keep out of his way, not to avoid his path",
+  "find": "நாய்கள் அவன் வழியை விட்டு விலக முற்றத்தைக் கடந்து போகும்.",
+  "replace": "நாய்கள் அவனுக்குத் தெரியாமல் முற்றத்தைக் கடந்து போகும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'kicked a basket clean over the furnace' means he kicked it so it went over the furnace; the Tamil says it fell onto the furnace, and 'naturally' is a word-for-word rendering of 'naturally'",
+  "find": "அது நேராக அடுப்பின் மேல் போய் விழுந்தது. என் கூடைதான், இயற்கையாகவே.",
+  "replace": "அது அடுப்பைத் தாண்டிப் போய் விழுந்தது. என் கூடைதான், சொல்லவே வேண்டாம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'which one do we make them for?' asks which of the two; the Tamil asks 'for what'",
+  "find": "ஆனா எதுக்காகச் செய்யறோம், யாருக்காகச் செய்யறோம்?",
+  "replace": "ஆனா யாருக்காகச் செய்யறோம், எந்த ஒருத்தருக்காக?",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'whatever kept you?' is a greeting ('what kept you so long?'); the Tamil reads as a question about what stopped him",
+  "find": "இதோ இருக்கு ஐயா, உங்களை எது தடுத்துச்சுன்னு?",
+  "replace": "இதோ இருக்கு ஐயா, இவ்வளவு நேரம் எங்கே போனீங்க?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'the bead belt' is a belt of beads; 'முத்து வாரிய பெல்ட்' is not natural Tamil",
+  "find": "முத்து வாரிய பெல்ட்",
+  "replace": "மணி வாரிய பெல்ட்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'I had my back to them' means my back was turned towards them; the Tamil says the back was facing them, which is the opposite",
+  "find": "என் முதுகு அவர்களை நோக்கி இருந்தது.",
+  "replace": "என் முதுகு அவர்களை நோக்கியிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'he had to keep wiping his breath off it' — the Tamil drops the object (the iron) and reads awkwardly",
+  "find": "மூக்கு இரும்புக்கு அவ்வளவு அருகில் இருக்கும், மூச்சை அடிக்கடி துடைத்துக்கொண்டே இருக்க வேண்டும்.",
+  "replace": "மூக்கு இரும்புக்கு அவ்வளவு அருகில் இருக்கும், அதில் படும் மூச்சை அடிக்கடி துடைத்துக்கொண்டே இருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'The left hip' is a separate sentence in English; the Tamil repeats 'இடுப்பு' without 'இடது'",
+  "find": "இடுப்பு. இடது பக்கம்.",
+  "replace": "இடது இடுப்பு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'think of it hollow' was already fixed earlier as 'உள்ளே வெற்றிடமாக'; this page still has the old wording",
+  "find": "அவன் அதை உள்ளேயும், தலைகீழாகவும் நினைத்துச் செதுக்க வேண்டியிருந்தது.",
+  "replace": "அவன் அதை உள்ளே வெற்றிடமாகவும், தலைகீழாகவும், பின்பக்கமாகவும் நினைத்துச் செதுக்க வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'in the passage' is a passage, not a footpath; 'இருண்ட நடைபாதையில்' suggests an outdoor path",
+  "find": "இருண்ட நடைபாதையில், மேலே இருந்த ஒன்றை எடுத்து",
+  "replace": "இருண்ட நடைவழியில், மேலே இருந்த ஒன்றை எடுத்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Mind out of the way, there' means 'get out of the way'; 'வழி விடு' is not what people say",
+  "find": "\"வழி விடு, அங்கே,\" என்று சொல்லிக்கொண்டிருந்தார்கள்.",
+  "replace": "\"வழியை விட்டு விலகு, அங்கே,\" என்று சொல்லிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'Out went our three hundred' means the three hundred coins were spent, not that they went out; 'struck' means minted",
+  "find": "எங்கள் முந்நூறு வெளியே போனது. இன்னும் முந்நூறு அடித்தோம்.",
+  "replace": "எங்கள் முந்நூறும் செலவாகிவிட்டது. இன்னும் முந்நூறு அச்சடித்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'kept my head' means stayed calm, not 'managed my head'",
+  "find": "என் தலையை நான் சமாளித்துக்கொண்டேன் என்று உங்களிடம் சொல்ல முடிந்தால் நன்றாக இருக்கும்.",
+  "replace": "நான் சமநிலை தவறாமல் இருந்தேன் என்று உங்களிடம் சொல்ல முடிந்தால் நன்றாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'paid her with one of me' — the coin is the speaker; 'என்னைக் கொடுத்தான்' loses 'as payment'",
+  "find": "சில்லறை இல்லாததால், என்னைக் கொடுத்தான்.",
+  "replace": "சில்லறை இல்லாததால், என்னைக் கொடுத்துக் கூலி தீர்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'melon' is தர்பூசணி, not வெள்ளரிப் பழம் (cucumber)",
+  "find": "ஒரு வெள்ளரிப் பழம் வாங்கினேன். வெள்ளரி விற்பவனிடம்",
+  "replace": "ஒரு தர்பூசணிப் பழம் வாங்கினேன். தர்பூசணி விற்பவனிடம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'was gracious to him' means treated him kindly, not 'behaved with mercy'",
+  "find": "அவனிடம் கருணையாகவே நடந்துகொண்டேன்.",
+  "replace": "அவனிடம் கனிவாகவே நடந்துகொண்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'a cold young man' means a young man with a cold, not a cold-bodied person",
+  "find": "அந்த ஆற்றங்கரையில் எங்கோ ஒரு குளிரான இளைஞன் இருந்தான்.",
+  "replace": "அந்த ஆற்றங்கரையில் எங்கோ சளி பிடித்த ஒரு இளைஞன் இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'would be glad of his coins' means he would be pleased to receive the coins, not that he would be glad if Danti gave them",
+  "find": "தன் நாணயங்களைக் கொடுத்தால் மகிழ்வான் என்றான்.",
+  "replace": "தன் நாணயங்களைப் பெற்றால் மகிழ்வான் என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'off eight dead men' means taken from eight dead men; the Tamil says 'எடுத்தவை' without the source, and 'எட்டு செத்தவர்களிடமிருந்து' is awkward",
+  "find": "எட்டு செத்தவர்களிடமிருந்து எடுத்தவை.",
+  "replace": "எட்டு இறந்தவர்களிடமிருந்து எடுத்தவை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'ஒவ்வொண்ணா' is not natural Tamil; 'ஒவ்வொன்றாக' is the correct form",
+  "find": "ஒவ்வொண்ணா எழுதி வச்சுக்கட்டும்",
+  "replace": "ஒவ்வொன்றாக எழுதி வச்சுக்கட்டும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'கை பின்னால் வரும் இடம்' is a word-for-word rendering of 'where the hand comes back' and means nothing in Tamil; it is the back of the hand",
+  "find": "கை பின்னால் வரும் இடத்தின் மேல் கட்டைவிரலை ஓடவிட்டான்.",
+  "replace": "கையின் பின்பக்கத்தின் மேல் கட்டைவிரலை ஓடவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'உட்கார்ந்து கொடுத்தானா' is not how a Tamil speaker says 'sat for you' (posed for the portrait)",
+  "find": "உங்களுக்கு உட்கார்ந்து கொடுத்தானா?",
+  "replace": "உங்களுக்காக உட்கார்ந்து போஸ் கொடுத்தானா?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'since, nor before' — the Tamil says 'never before that day, nor after', which is right; but 'that's how I know I didn't dream it' is mistranslated as 'I did not dream'",
+  "find": "அதனால்தான் நான் கனவு காணவில்லை என்று எனக்குத் தெரியும்",
+  "replace": "அதனால்தான் அது கனவு இல்லை என்று எனக்குத் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'twenty men on their knees after it' — they were on their knees chasing the gold, not falling to their knees",
+  "find": "இருபது ஆட்கள் முழங்காலில் விழுந்து அதைப் பொறுக்கினார்கள்",
+  "replace": "இருபது ஆட்கள் முழங்காலில் இருந்து அதைப் பொறுக்கினார்கள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'had me jump up and down' — the Tamil leaves out 'up and down'",
+  "find": "என்னைக் குதிக்கச் சொன்னான்.",
+  "replace": "என்னை மேலேயும் கீழேயும் குதிக்கச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'shook his head' means no; 'தலையை ஆட்டவில்லை' says he did not nod",
+  "find": "தந்தி தலையை ஆட்டவில்லை.",
+  "replace": "தந்தி தலையை அசைத்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'He's a martyr to it' — 'அதை நினைச்சே பாடு படுறார்' is not what is meant; he suffers from the tooth",
+  "find": "அதை நினைச்சே அவர் பாடு படுறார்.",
+  "replace": "அந்தப் பல்லாலேயே அவர் பாடு படுறார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'when he was dying and couldn't throw anything' — the Tamil splits it into two sentences and loses the link",
+  "find": "அப்போ அவனால் எதையும் வீச முடியாது.",
+  "replace": "அப்போ அவனால் எதையும் வீச முடியாத நிலை.",
+  "kept": true
+ }
+]

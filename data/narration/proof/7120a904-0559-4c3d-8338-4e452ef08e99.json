@@ -1,0 +1,90 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'other things that aren't' means things that are not his name, not things that don't exist",
+  "find": "அது இல்லாத வேறு விஷயங்களையும் கத்தினார்கள்.",
+  "replace": "அது அல்லாத வேறு விஷயங்களையும் கத்தினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'left through the rail' means he went out by breaking through the rail, not 'left the rail'",
+  "find": "நான் தண்டவாளத்தை உடைத்துக்கொண்டு வெளியேறினேன்.",
+  "replace": "நான் தண்டவாளத்தை உடைத்துக்கொண்டு வெளியே வந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'He'll be in front of the king' means he will appear before the king, not stand in front of him",
+  "find": "நாற்பது நாளில் அவர் அரசருக்கு முன்னால் நிற்பார்.",
+  "replace": "நாற்பது நாளில் அவர் அரசர் முன்னால் போய் நிற்பார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'as far off as the tamarind' means as far away as the tamarind tree, not 'like the tamarind'",
+  "find": "ஆனால் அவள் புளி மரத்தைப் போல தூரத்தில் இருந்தாள்.",
+  "replace": "ஆனால் அவள் புளி மரம் இருக்கும் தூரத்தில் இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'rumbled' is a low approving sound, not 'muttered slowly'",
+  "find": "அவள் நன்றாகச் செய்தால் நான் மெல்ல முணுமுணுப்பேன்.",
+  "replace": "அவள் நன்றாகச் செய்தால் நான் மெல்ல முணுமுணுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'warm side' is the elephant's warm flank, not 'hot side'; and 'one on each side' is 'ஒவ்வொரு பக்கமும் ஒன்று', not 'ஒன்று வீதம்'",
+  "find": "ஒரு சுவரைப் போல ஒரு சூடான பக்கம் இருக்கிறது.",
+  "replace": "ஒரு சுவரைப் போல ஒரு வெதுவெதுப்பான பக்கம் இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'one on each side' miswritten as 'ஒன்று வீதம்'",
+  "find": "இரண்டு பக்கமும் ஒன்று வீதம் கட்டி வைத்திருப்பார்கள்.",
+  "replace": "இரண்டு பக்கமும் ஒவ்வொன்றாகக் கட்டி வைத்திருப்பார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'bare heels' means bare feet/heels, not 'no sandals on the heels'",
+  "find": "கால்குதிகளில் செருப்பில்லை.",
+  "replace": "கால்குதிகள் வெறுமையாக இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'felt him along the line' is about the railway line, not the legs; 'கால்களால்' is wrong",
+  "find": "தண்டவாளத்தின் ஓரமாக அவர் வருவதை முழுவதும் என் கால்களால் உணர்ந்தேன்",
+  "replace": "தண்டவாளத்தின் ஓரமாக அவர் வருவதை முழுவதும் உணர்ந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'You'd say it down low' means he would say it softly, not 'they would say'",
+  "find": "மெதுவா சொல்வாங்க. உடனே அவ நிப்பா.",
+  "replace": "மெதுவா சொன்னா, உடனே அவ நிப்பா.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'warm wall' should match the earlier fix 'வெதுவெதுப்பான', not 'சூடான' (hot)",
+  "find": "அந்தச் சூடான சுவர்",
+  "replace": "அந்த வெதுவெதுப்பான சுவர்",
+  "kept": true
+ }
+]

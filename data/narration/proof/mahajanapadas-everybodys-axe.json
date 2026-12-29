@@ -1,0 +1,114 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'gone soft in the head' means he had lost his wits, not that his mind was disturbed/confused in a passing way; also 'அவரை முடிந்த இடத்திலிருந்து' is unclear for 'where the beans leave off'",
+  "find": "அவர்களுடைய அவரை முடிந்த இடத்திலிருந்து காடு தொடங்குகிறது",
+  "replace": "அவர்களுடைய அவரை வயல் முடியும் இடத்திலிருந்து காடு தொடங்குகிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'gone soft in the head' = lost his senses / became foolish",
+  "find": "அவர் மனசு கலங்கிவிட்டது என்று மக்கள் சொன்னார்கள்",
+  "replace": "அவருக்குப் புத்தி கெட்டுவிட்டது என்று மக்கள் சொன்னார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: he hits the tree as if the tree had insulted his mother, not as if he thought the tree had said something",
+  "find": "தன் அம்மாவைப் பற்றி ஏதோ சொன்ன மரம் என்று நினைத்து வெட்டுவான்",
+  "replace": "தன் அம்மாவை ஏதோ திட்டிய மரம் என்று நினைத்து வெட்டுவான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'She thinks that I'm somebody to swear at' = she thinks I am someone she can curse",
+  "find": "நான் திட்டுவதற்கு ஒரு ஆள் என்று நினைக்கிறாள்",
+  "replace": "நான் திட்டுவதற்கு ஏற்ற ஒருவன் என்று நினைக்கிறாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'as thick as my arm' means the tree's girth, not its weight",
+  "find": "அது என் கையைப் போல கனமாக இருந்ததை நினைவில் இருக்கிறது",
+  "replace": "அது என் கையைப் போல கனமாக இருந்ததை நினைவிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'thick' mistranslated as 'heavy'; should be girth like his arm",
+  "find": "அது என் கையைப் போல கனமாக இருந்ததை நினைவிருக்கிறது",
+  "replace": "அது என் கையைப் போல தடிமனாக இருந்ததை நினைவிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'They went out together' means they went out to work, not to the forest",
+  "find": "எல்லோரும் சேர்ந்து காட்டுக்குப் போனார்கள்",
+  "replace": "எல்லோரும் சேர்ந்து வெளியே போனார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'They were still at it when it got dark' means they were still working, not that they hadn't finished",
+  "find": "இருட்டியபோதும் அவர்கள் வேலையை முடிக்கவில்லை",
+  "replace": "இருட்டியபோதும் அவர்கள் வேலையை முடித்திருக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'hit anything' (struck) turned into 'cut anything'",
+  "find": "அவற்றில் ஒன்றுகூட தன் வாழ்நாளில் எதையும் வெட்டியதில்லை",
+  "replace": "அவற்றில் ஒன்றுகூட தன் வாழ்நாளில் எதையும் வெட்டவில்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: 'how cheap they'd got' is about the axes being cheap, not about the cow",
+  "find": "அவனுக்குப் பசு வேண்டாம். எவ்வளவு மலிவாகக் கிடைத்தன என்று ஆச்சரியமாக இருந்தது.",
+  "replace": "அவனுக்குப் பசு வேண்டாம். அவை எவ்வளவு மலிவாகக் கிடைத்தன என்று ஆச்சரியமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong meaning: 'tried them on the end of the fence' means testing the axes on the fence, not cutting",
+  "find": "நந்தகவின் வேலியின் முனையில் வைத்து வெட்டிப் பார்த்தார்கள்",
+  "replace": "நந்தகவின் வேலியின் முனையில் வைத்துப் பரிசோதித்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'cousins' means உறவினர்கள், not சொந்தக்காரர்கள் (owners)",
+  "find": "தங்களுக்குச் சொந்தக்காரர்கள் இருக்கிறார்கள் என்று அவற்றுக்குத் தெரியாது",
+  "replace": "தங்களுக்கு உறவினர்கள் இருக்கிறார்கள் என்று அவற்றுக்குத் தெரியாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'runs her thumb down the edge' — விரலை விளிம்பில் வைத்து நீட்டுகிறாள் is wrong; she slides her thumb along the edge",
+  "find": "விரலை விளிம்பில் வைத்து நீட்டுகிறாள்",
+  "replace": "கட்டைவிரலை விளிம்பில் வைத்து நீட்டுகிறாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'You needn't stop' means நீ இங்கே நிற்க வேண்டியதில்லை, not 'you may stay here'",
+  "find": "நீ இங்கேயே இருக்கலாம்",
+  "replace": "நீ இங்கே நிற்க வேண்டியதில்லை",
+  "kept": true
+ }
+]

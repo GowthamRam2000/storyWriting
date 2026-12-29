@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "repeated words 'அதற்கு அதற்கு'",
+  "find": "அதற்கு அதற்கு பதில் இல்லை",
+  "replace": "அதற்குப் பதில் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'மேல் பாகம்' is not natural Tamil for 'the top of it'; 'மேற்பகுதி' is the right word",
+  "find": "அதன் மேல் பாகத்தை யாரும் மதிக்க மாட்டாங்க",
+  "replace": "அதன் மேற்பகுதியை யாரும் மதிக்க மாட்டாங்க",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'முதல் மழை பெய்ததும் மண்ணிலிருந்து வரும் வாசனை' says the smell comes out of the earth; the English is the smell of the ground just after the first rain",
+  "find": "முதல் மழை பெய்ததும் மண்ணிலிருந்து வரும் வாசனை மாதிரி அதற்கு வாசனை இருக்கும்",
+  "replace": "முதல் மழை பெய்த உடனே மண்ணுக்கு வரும் வாசனை மாதிரி அதற்கு வாசனை இருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'நனைந்த விறகு அடுப்பு' means a wet firewood stove; the English is a wet bonfire",
+  "find": "நனைந்த விறகு அடுப்பு மாதிரி பற்றிக்கொள்ளும்",
+  "replace": "நனைந்த விறகுக் குவியல் மாதிரி பற்றிக்கொள்ளும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'அதற்குக் குதிரை வாசனை' is incomplete; the English says they smelled like a horse",
+  "find": "அதற்குக் குதிரை வாசனை",
+  "replace": "அவற்றுக்குக் குதிரை வாசனை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'அவற்றுக்குத் தெரியும் தான் என்ன செய்கிறது என்று' is ungrammatical; the English is 'They know what they're doing'",
+  "find": "அவற்றுக்குத் தெரியும் தான் என்ன செய்கிறது என்று",
+  "replace": "அவற்றுக்குத் தெரியும் அவை என்ன செய்கின்றன என்று",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'மெதுவாக' means slowly/softly; the English is 'squashy' (soft, yielding)",
+  "find": "இன்னும் மெதுவாக இருக்கிறதா என்று",
+  "replace": "இன்னும் மெத்தென்று இருக்கிறதா என்று",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'a red eye at the top' is a red eye, not a dot; 'quite steady' means still",
+  "find": "மேலே சிவந்த கண் போல ஒரு புள்ளி, அசையாமல்",
+  "replace": "மேலே சிவந்த கண், மிக அசையாமல்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'a sort of wobble' is a slight shimmer, not a wind wave",
+  "find": "லேசாக ஒரு காற்று அலைவு மட்டும்தான்",
+  "replace": "லேசாக ஒரு நடுக்கம் மட்டும்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong meaning: she was so happy that she had gone pale",
+  "find": "அவளுக்கு அவ்வளவு சந்தோஷம் வந்ததால் முகம் வெளிறிப்போயிருந்தது",
+  "replace": "அவள் அவ்வளவு சந்தோஷப்பட்டதால் முகம் வெளிறிப்போயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: it smoked like a wet kitchen (a kitchen fire), not smoke came like a wet kitchen",
+  "find": "நனைந்த சமையலறை மாதிரி புகை வந்தது",
+  "replace": "நனைந்த அடுப்பு மாதிரி புகைந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'It got like a battle' means the room became like a battlefield",
+  "find": "அது ஒரு போர் மாதிரி ஆகிவிட்டது",
+  "replace": "அது ஒரு போர்க்களம் மாதிரி ஆகிவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "wrong meaning: 'going right in' means the hole goes deep inside",
+  "find": "நடுவில் ஒரு துவாரம் இருந்தது, உள்ளே நேராகப் போகிறது",
+  "replace": "நடுவில் ஒரு துவாரம் இருந்தது, உள்ளே ஆழமாகப் போகிறது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'fiddle about' is not 'வெட்டி வேலை செய்' (do useless work); it means to meddle/tamper",
+  "find": "வெட்டி வேலை செய்யாதே என்று அவள் ஆயிரம் தடவை சொல்லியிருக்கிறாள்",
+  "replace": "அதைத் தொட்டுத் திரியாதே என்று அவள் ஆயிரம் தடவை சொல்லியிருக்கிறாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "the English means 'unless it was for a king'; the Tamil says the opposite",
+  "find": "ராஜாவுக்காக இல்லாமல்.",
+  "replace": "ராஜாவுக்காக இல்லாவிட்டால்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'you could've cut the musk with a knife' means the musk was very hard, not that it seemed cuttable",
+  "find": "கஸ்தூரியைக் கத்தியால் வெட்டலாம் போல இருந்தது.",
+  "replace": "கஸ்தூரியைக் கத்தியால் வெட்டக்கூடிய அளவுக்குக் கெட்டியாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "word-for-word idiom: 'don't mind me' means don't be bothered by it",
+  "find": "நான் இருமினா தயவுசெய்து மனத்தில் வைக்காதீங்க",
+  "replace": "நான் இருமினா தயவுசெய்து தப்பா நினைக்காதீங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "missing object: they fanned the prince, not just 'fanned'",
+  "find": "கதவால் விசிற வேண்டியதாயிற்று.",
+  "replace": "கதவால் அவரை விசிற வேண்டியதாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'I used to be let go out in it' means he was allowed out in the rain, not that he was let out when small",
+  "find": "நான் சின்ன வயசில மழையில வெளியே போக விடுவாங்க.",
+  "replace": "முன்னெல்லாம் மழையில என்னை வெளியே போக விடுவாங்க.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'It has to do with—' is cut off mid-sentence; 'சம்பந்தம்' alone does not read naturally",
+  "find": "இதற்கு சம்பந்தம்—",
+  "replace": "இதற்குச் சம்பந்தம் இருப்பது—",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong meaning: 'He was one of those' means he was that sort of person, not 'of that caste/kind'",
+  "find": "அவர் அந்த ரகத்தைச் சேர்ந்தவர்தான்",
+  "replace": "அவரும் அந்த மாதிரி ஆள்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong meaning: the hole was too narrow for his fingertip, not that the fingertip was thin",
+  "find": "விரல் நுனியை உள்ளே விட்டார், அது மிகவும் மெலிதாக இருந்தது.",
+  "replace": "விரல் நுனியை உள்ளே விட்டார், துவாரம் மிகவும் குறுகலாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'She had told him two hundred years' — the Tamil says 'she told him two hundred years' but the English means she told him it had been in the family two hundred years; also 'not ten breaths ago' is missing",
+  "find": "பத்து மூச்சுக்கு முன்னால்தான் அவரிடமே இருநூறு வருஷம் என்று சொன்னாள்",
+  "replace": "பத்து மூச்சுக்கு முன்னால்தான் அவரிடமே இருநூறு வருஷமாக இருக்கிறது என்று சொன்னாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'I stick it in' is not 'I will put it in' — it is what she does",
+  "find": "நான் உள்ளே விடுவேன்.",
+  "replace": "நான் அதை உள்ளே விடுவேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'She hasn't shouted at me. I wish she'd get it over.' — 'திட்டி முடித்துவிட்டால் நன்றாக இருக்கும்' is unclear; English means I wish she would scold me and be done with it",
+  "find": "திட்டி முடித்துவிட்டால் நன்றாக இருக்கும்.",
+  "replace": "ஒரு தடவை திட்டி முடித்துவிட்டால் நன்றாக இருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'still soft' — 'இன்னும் மெதுவாக இருந்தன' means 'still slow'; earlier pages fixed this to 'மெத்தென்று'",
+  "find": "இன்னும் மெதுவாக இருந்தன",
+  "replace": "இன்னும் மெத்தென்றாக இருந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'Fiddle' here means to fiddle with/touch it, not 'do useless work'",
+  "find": "வெட்டி வேலை செய்.",
+  "replace": "தொட்டுத் திரி.",
+  "kept": false
+ }
+]

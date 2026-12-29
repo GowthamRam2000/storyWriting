@@ -1,0 +1,346 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'warm as a hearthstone' is not 'hot as a stove stone'",
+  "find": "அடுப்புக் கல் போல் சூடான",
+  "replace": "அடுப்புக் கல் போல் வெதுவெதுப்பான",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'a sack of grain' is not 'a sack of paddy'",
+  "find": "ஒரு மூட்டை நெல்லை விட",
+  "replace": "ஒரு மூட்டை தானியத்தை விட",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'the near hind' is the hind leg on the side nearest the rider, not just 'the hind leg'",
+  "find": "நேத்து பின்னங்காலை வலிக்குதுன்னு தூக்கி வைச்சுது",
+  "replace": "நேத்து அருகில் இருக்கிற பின்னங்காலை வலிக்குதுன்னு தூக்கி வைச்சுது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'the lord' is a great man, not a king",
+  "find": "காட்டை ஆளும் அரசனுக்குச் சொந்தம்",
+  "replace": "காட்டை ஆளும் பெரிய மனிதருக்குச் சொந்தம்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "same word for 'the lord' throughout",
+  "find": "அரசனின் மரங்கள் மலைகளில் வெட்டப்படும்",
+  "replace": "அந்தப் பெரிய மனிதரின் மரங்கள் மலைகளில் வெட்டப்படும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 11,
+  "why": "same word for 'the lord' throughout",
+  "find": "அரசனின் முத்திரை வைத்திருப்பவர்",
+  "replace": "அந்தப் பெரிய மனிதரின் முத்திரை வைத்திருப்பவர்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 21,
+  "why": "wrong meaning: 'a forearm clear' is a forearm's height, not an elbow",
+  "find": "இப்போது ஒரு முழங்கை உயரம் வெளியே தெரிந்தது",
+  "replace": "இப்போது ஒரு முன்கை உயரம் வெளியே தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "brand is a burning stick, not a matchstick; and 'விளக்கை' (lamp) is wrong for the brand",
+  "find": "நெருப்பிலிருந்து ஒரு தீக்குச்சியை எடுத்துக்கொண்டு, நொண்டிக்கொண்டு வந்தார். அருகில் போகவில்லை. விலங்கைச் சுற்றி தூரத்திலிருந்தே நடந்து வந்தார், விளக்கை உயர்த்திப் பிடித்துக்கொண்டு.",
+  "replace": "நெருப்பிலிருந்து ஒரு எரிகொள்ளியை எடுத்துக்கொண்டு, நொண்டிக்கொண்டு வந்தார். அருகில் போகவில்லை. விலங்கைச் சுற்றி தூரத்திலிருந்தே நடந்து வந்தார், அந்த வெளிச்சத்தை உயர்த்திப் பிடித்துக்கொண்டு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'தீக்குச்சி' again for the brand",
+  "find": "பத்ரசாம தீக்குச்சியைக் கீழே இறக்கினார்.",
+  "replace": "பத்ரசாம எரிகொள்ளியைக் கீழே இறக்கினார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'தீட்டை' is wrong word for feed; should be தீவனம், matching the next sentence",
+  "find": "தீட்டை பாதியாக்குவோம்.",
+  "replace": "தீவனத்தைப் பாதியாக்குவோம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "'முழங்கை' (elbow) was already corrected to 'முன்கை' (arm's length) on an earlier page; keep one word",
+  "find": "அமாவாசைக்குப் பிறகு ஒரு முழங்கை இறங்கியிருக்கு.",
+  "replace": "அமாவாசைக்குப் பிறகு ஒரு முன்கை இறங்கியிருக்கு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'சுடுறதுக்கு' means burning hot; the English is 'before the sun heats him' — warm, not burn",
+  "find": "வெயில் அதைச் சுடுறதுக்கு முன்னாடி",
+  "replace": "வெயில் அதை வெதுவெதுப்பாக்குறதுக்கு முன்னாடி",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'நல்ல நேரம்' means a good while in the sense of a long time, but here it reads as 'good time'; 'நல்ல நேரம் பேசிய பிறகுதான்' is unclear — the English is 'talked to him for a good while'",
+  "find": "பத்ரசாம நல்ல நேரம் பேசிய பிறகுதான் மேலே நடந்தது",
+  "replace": "பத்ரசாம நேரம் பிடித்து அவனிடம் பேசிய பிறகுதான் மேலே நடந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 20,
+  "why": "'உதை' means a kick; the English is 'a great blind heave of the head and shoulder' — a heave, not a kick",
+  "find": "தலை மற்றும் தோளின் ஒரு பெரிய, குருட்டு உதை",
+  "replace": "தலை மற்றும் தோளின் ஒரு பெரிய, குருட்டு உதறல்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'ஒரு அடி முன்னால்' means one foot ahead, but 'a pace' is a step; also 'முதல் மரக்கட்டையை விட' is fine, the measure is wrong",
+  "find": "முதல் மரக்கட்டையை விட ஒரு அடி முன்னால் அவளை அடைந்தான்",
+  "replace": "முதல் மரக்கட்டை வருவதற்கு ஒரு அடி முன்னால் அவளை அடைந்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'the hut sat down' means it collapsed; 'உட்கார்ந்தது' reads as the hut literally sat",
+  "find": "குடிசை உட்கார்ந்தது",
+  "replace": "குடிசை சரிந்து விழுந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'நூறு அடி' is a hundred feet; the English says a hundred paces",
+  "find": "நூறு அடி.",
+  "replace": "நூறு அடி தூரம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'இரும்புக் கவசம்' is armour; the cuff is an iron ring/shackle",
+  "find": "இரும்புக் கவசத்தைக் காளையின்",
+  "replace": "இரும்பு வளையத்தைக் காளையின்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'அது என்னை விட்டுச்சு' reads 'it let me go'; the meaning is the bull allowed him to do it",
+  "find": "அது என்னை விட்டுச்சு.",
+  "replace": "அது என்னை அனுமதிச்சுது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 19,
+  "why": "'தன்னைத்தானே அதன் மேல் வீசி எறிஞ்சா' is garbled; the bull throws himself against the chain",
+  "find": "தன்னைத்தானே அதன் மேல் வீசி எறிஞ்சா",
+  "replace": "தன்னை அதன் மேல் வீசி எறிஞ்சா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'கழுத்தெலும்பு' is neck-bone; collar-bone is 'காரை எலும்பு'",
+  "find": "கழுத்தெலும்பு முறிந்திருந்தது",
+  "replace": "காரை எலும்பு முறிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'பின்னால் பார்த்தார்' means looked behind; he looked back at the camp",
+  "find": "முகாமைப் பின்னால் பார்த்தார்",
+  "replace": "திரும்பி முகாமைப் பார்த்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 16,
+  "why": "'ஆற்றங்கரை முகாமில்' adds a camp at the riverbank; the post is at the ford",
+  "find": "ஆற்றங்கரை முகாமில் அரசனோட ஈட்டிக்காரர்கள் ஒரு படை இருக்காங்க",
+  "replace": "ஆற்றைக் கடக்கும் இடத்தில் அரசனோட ஈட்டிக்காரர்கள் ஒரு படை இருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'இதை இழக்கிறதான்னு' is unclear; the English asks whether he would rather lose sixty logs",
+  "find": "அறுபது மரக்கட்டையை இழக்கிறதா, இதை இழக்கிறதான்னு கேளுங்க",
+  "replace": "அறுபது மரக்கட்டையை இழக்கிறதா, இல்லை இந்த யானையை இழக்கிறதான்னு கேளுங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 26,
+  "why": "'கீழே' wrongly suggests down below; the people are to move down to the rafts",
+  "find": "ஆட்களைத் தெப்பங்களுக்குக் கீழே கூட்டிட்டுப் போங்க",
+  "replace": "ஆட்களைத் தெப்பங்களிடம் கூட்டிட்டுப் போங்க",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 28,
+  "why": "'மருமகன்' is nephew by marriage; Kodakha is his brother's son, so 'மருமகன்' should be 'தம்பி மகன்'",
+  "find": "தன் மருமகனைப் பார்க்கவில்லை",
+  "replace": "தன் தம்பி மகனைப் பார்க்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'இருட்டும் நேரத்தில்' is not natural; dusk is 'அந்தி நேரம்'",
+  "find": "இருட்டும் நேரத்தில் முகாம் தெப்பங்களுக்கு மாறியது",
+  "replace": "அந்தி நேரத்தில் முகாம் தெப்பங்களுக்கு மாறியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'எழுப்பிய' means raised; the bull made the sound",
+  "find": "இருபத்திரண்டு வருஷ வேலையில் அது எழுப்பிய எந்தச் சத்தத்தையும் போல அது இல்லை",
+  "replace": "இருபத்திரண்டு வருஷ வேலையில் அது எப்போதும் எழுப்பிய எந்தச் சத்தத்தையும் போல அது இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'சுதந்திரமா சுத்துற' is spoken slang; the line is a saying, keep it plain",
+  "find": "முகாமில் சுதந்திரமா சுத்துற பைத்தியம் யானையைக் கொல்லுவாங்க",
+  "replace": "முகாமில் திரிந்துகொண்டிருக்கும் பைத்தியம் யானையைக் கொல்லுவார்கள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'எதிரில்' is wrong; the animal is chained, not opposite",
+  "find": "எதிரில், ஒரு காலால் மரத்தில் கட்டப்பட்ட ஒரு விலங்கு",
+  "replace": "ஒரு காலால் மரத்தில் கட்டப்பட்ட ஒரு விலங்குக்கு எதிராக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'நெஞ்சில் இதயம் வாய் வரை' is a word-for-word idiom; natural Tamil is 'இதயம் தொண்டையில்'",
+  "find": "நெஞ்சில் இதயம் வாய் வரை வந்திருக்க, பாதையில் மேலே நடந்தான்",
+  "replace": "இதயம் தொண்டையில் வந்து நிற்க, பாதையில் மேலே நடந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'தவிர்த்து வளைந்து சென்றான்' is unclear; he kept well away from the fig",
+  "find": "அத்தி மரத்தை நன்றாகத் தவிர்த்து வளைந்து சென்றான்",
+  "replace": "அத்தி மரத்திலிருந்து நன்றாக விலகி வளைந்து சென்றான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'கோடு' is a line; the streak on the bull is 'வடு'",
+  "find": "கோடுடன் வந்த கூர்மையான, புளிப்பான நாற்றம்",
+  "replace": "வடுவுடன் வந்த கூர்மையான, புளிப்பான நாற்றம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'கண்ணிகளுக்கு நடுவே' is wrong; the pin goes through the last two links",
+  "find": "கடைசி இரண்டு கண்ணிகளுக்கு நடுவே நேராக நின்றிருந்தது",
+  "replace": "கடைசி இரண்டு கண்ணிகளின் வழியாக நேராக நின்றிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'கயிறு' is rope; the bull is on a chain",
+  "find": "காளை தன் கயிற்றின் முடிவு வரை நடந்து சாய்ந்தது",
+  "replace": "காளை தன் சங்கிலியின் முடிவு வரை நடந்து சாய்ந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'சுவரோடு ஒட்டியது போல' adds a wall; he stood flat against the tree",
+  "find": "இருளில், மரத்தின் பின்புறம் சுவரோடு ஒட்டியது போல நின்றான்",
+  "replace": "இருளில், மரத்தின் பின்புறம் ஒட்டி நின்றான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 16,
+  "why": "'நிலைகள்' means stages; the gate has posts",
+  "find": "இரண்டு நிலைகளையும் தொடாமல் வாசல் வழியாகப் போனது",
+  "replace": "இரண்டு கம்பங்களையும் தொடாமல் வாசல் வழியாகப் போனது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'a mercy' is not 'அதிர்ஷ்டம்' (luck); it means a blessing/mercy",
+  "find": "காட்டுக்குப் போனதே அதிர்ஷ்டம் என்றான்",
+  "replace": "காட்டுக்குப் போனதே பெரிய கருணை என்றான்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'The lord has lost an elephant' — the lord is the subject, not 'அரசனுக்கு' with இழந்துட்டார்",
+  "find": "அரசனுக்கு யானையை இழந்துட்டார்",
+  "replace": "அரசன் ஒரு யானையை இழந்துட்டார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'neither of them was to open it' — the sentence is left incomplete in Tamil",
+  "find": "இருவரும் அதைத் திறக்கக் கூடாது என்று முடிவு செய்துவிட்டவர்.",
+  "replace": "இருவரும் அதைத் திறக்கக் கூடாது என்று முடிவு செய்துவிட்டவர் மூடி வைத்த கதவு.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'six of them, big white beasts' — the sentence is broken; 'ஆறு.' alone does not read",
+  "find": "எருதுகள் வந்தன. ஆறு. சமவெளியிலிருந்து பெரிய வெள்ளை மிருகங்கள்.",
+  "replace": "எருதுகள் வந்தன. ஆறு எருதுகள். சமவெளியிலிருந்து வந்த பெரிய வெள்ளை மிருகங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 18,
+  "why": "'a forearm clear of the water' — earlier pages fixed முழங்கை to முன்கை; use முன்கை consistently",
+  "find": "ஒரு முழங்கை உயரம் தண்ணீருக்கு மேல் தெரிந்தது",
+  "replace": "ஒரு முன்கை உயரம் தண்ணீருக்கு மேல் தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 18,
+  "why": "'Nothing knelt' — 'எதுவும் முழங்கால் மடக்கவில்லை' is a literal rendering; the elephant did not kneel",
+  "find": "எதுவும் முழங்கால் மடக்கவில்லை.",
+  "replace": "யானை முழங்காலில் இறங்கவில்லை.",
+  "kept": false
+ }
+]

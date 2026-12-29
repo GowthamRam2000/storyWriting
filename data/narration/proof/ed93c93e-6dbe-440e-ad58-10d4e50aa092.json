@@ -1,0 +1,138 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'hot' here means hot-tempered, not physically hot; 'சூடாக' reads as burning hot",
+  "find": "இரண்டாமவன் குட்டையாக, சூடாக இருந்தான்",
+  "replace": "இரண்டாமவன் குட்டையாக, மூர்க்கமாக இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'unpleasant' is about character, not discomfort",
+  "find": "அவர்கள் மிகவும் அசௌகரியமான இரண்டு ஆட்கள்",
+  "replace": "அவர்கள் மிகவும் கெட்ட மனிதர்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'hot one' must match the word used in paragraph 1",
+  "find": "என்றான் சூடானவன்",
+  "replace": "என்றான் மூர்க்கக்காரன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'You were not!' is a denial of the other's claim, not 'you are not'",
+  "find": "\"நீ *இல்லை!*\"",
+  "replace": "\"நீ *வரலை!*\"",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'older order' means the earlier-dated order, not 'first order'",
+  "find": "யாருடைய உத்தரவு முதலில் வந்தது?",
+  "replace": "யாருடைய உத்தரவு பழையது?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'clear the road' means to make the road safe/free of trouble, not to clean it",
+  "find": "அவன் சாலையைச் சுத்தம் செய்ய வேண்டும்",
+  "replace": "அவன் சாலையைக் காலி செய்ய வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'hot one' must match the word used in paragraph 1",
+  "find": "என்றாள் சோனாபாய், சூடானவனிடம்",
+  "replace": "என்றாள் சோனாபாய், மூர்க்கக்காரனிடம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 15,
+  "why": "wrong word for the hot-tempered man; earlier pages fixed this as மூர்க்கக்காரன்",
+  "find": "என்றான் சூடானவன்",
+  "replace": "என்றான் மூர்க்கக்காரன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 17,
+  "why": "'I hope it drops dead' — the hope is left out",
+  "find": "\"அது செத்துப் போகணும்.\"",
+  "replace": "\"அது செத்துப் போகணும்னு நினைக்கிறேன்.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'the hot man' is the nickname already fixed as மூர்க்கக்காரன்; 'சூடானவன்' is a literal misreading",
+  "find": "அது சூடானவன். தலைப்பாகையைக் கழற்றியிருந்தான்.",
+  "replace": "அது மூர்க்கக்காரன். தலைப்பாகையைக் கழற்றியிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'gram' here is the horse feed, கம்பு; 'கம்பு தானியம்' is not the word used for it",
+  "find": "அந்த வாரத்தில் அந்த நாளில் கம்பு தானியம், கொஞ்சம் உமியோடு.",
+  "replace": "அந்த வாரத்தில் அந்த நாளில் கம்பு, கொஞ்சம் உமியோடு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'The hot man' is the nickname already fixed as மூர்க்கக்காரன் on earlier pages; 'சூடானவன்' is the wrong word and breaks consistency",
+  "find": "சூடானவன் தாண்டிப் போய்விட்டான்",
+  "replace": "மூர்க்கக்காரன் தாண்டிப் போய்விட்டான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'sergeant' is a military rank, not 'சிப்பாய்' (soldier); also 'a sergeant came and got me' — 'அழைத்துக்கொண்டு போனான்' is fine. Fix sergeant.",
+  "find": "பிறகு ஒரு சிப்பாய் வந்து என்னை அழைத்துக்கொண்டு போனான்",
+  "replace": "பிறகு ஒரு சார்ஜென்ட் வந்து என்னை அழைத்துக்கொண்டு போனான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'hot man' was already fixed on earlier pages as 'மூர்க்கக்காரன்'; here it is still 'சூடானவன்'.",
+  "find": "அன்று சூடானவனை முதுகில் வைத்துக்கொண்டு அவள் கிளம்பிப் போனாள்",
+  "replace": "அன்று மூர்க்கக்காரனை முதுகில் வைத்துக்கொண்டு அவள் கிளம்பிப் போனாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'put my nose over and breathed on her' — 'அதன் மேல்' (on it) is wrong; it should be over her (அவள் மேல்).",
+  "find": "நான் என் மூக்கை அதன் மேல் நீட்டி அவள் மேல் மூச்சு விட்டேன்",
+  "replace": "நான் என் மூக்கை அவள் பக்கம் நீட்டி அவள் மேல் மூச்சு விட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'She'd got no medal on' means she had no medal on her (no identification), not 'on top of her'.",
+  "find": "அவள் மேல் பதக்கம் இல்லை",
+  "replace": "அவளிடம் பதக்கம் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'mind the dog' is a warning to be careful of the dog; 'நாயைக் கவனமா இரு' is not natural Tamil.",
+  "find": "நாயைக் கவனமா இரு",
+  "replace": "நாயைக் கவனமாக இரு",
+  "kept": true
+ }
+]

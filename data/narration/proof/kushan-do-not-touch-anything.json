@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong word: 'stool' is a seat, not 'ஸ்தூல்' (a pillar/stone)",
+  "find": "ஒரு ஸ்தூல்",
+  "replace": "ஒரு சிறிய நாற்காலி",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'ஒட்டு வாங்கியதில்லை' is not natural Tamil for 'needed mending'",
+  "find": "ஒருபோதும் ஒட்டு வாங்கியதில்லை — எண்ணுவது",
+  "replace": "ஒருபோதும் பழுது பார்க்க வேண்டியதில்லை — எண்ணுவது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "cupboard translated as shelf (அலமாரி); the English says a cupboard made by hanging a mat across a corner",
+  "find": "ஒரு வகை அலமாரி அது",
+  "replace": "ஒரு வகை அலமாரி போன்ற அறை அது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'one and a half ostrich eggs' — the Tamil drops 'ostrich'",
+  "find": "அவை ஒன்றரை முட்டைகள்தான்",
+  "replace": "அவை ஒன்றரை நெருப்புக்கோழி முட்டைகள்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'minded a good deal' means cared a lot, not worried",
+  "find": "ரொம்பவே கவலைப்பட்டிருந்தார்",
+  "replace": "ரொம்பவே அக்கறைப்பட்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'loved the fish' — the Tamil says stared at the fish",
+  "find": "விளக்கோடு அப்படியே கிடந்து மீன்களை வெறித்துப் பார்த்துக்கொண்டிருந்தான்",
+  "replace": "விளக்கோடு அப்படியே கிடந்து மீனை நேசித்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'wooden tag' — மரத்துண்டு அட்டை is not natural; a tag is a தகடு/அட்டை",
+  "find": "ஒரு மரத்துண்டு அட்டை அதில் தொங்கிக்கொண்டிருப்பதைக் கவனித்தான்",
+  "replace": "ஒரு மர அட்டை அதில் தொங்கிக்கொண்டிருப்பதைக் கவனித்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'went back to the sea' — the Tamil says they went to the sea again, losing the sense of the labels returning to 'lost at sea'",
+  "find": "அதற்குப் பிறகு எல்லாமே மறுபடியும் கடலுக்குத்தான் போயிருந்தன",
+  "replace": "அதற்குப் பிறகு எல்லாமே மறுபடியும் கடலில் தொலைந்தவைதான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'forty years of it' — the Tamil says 'record of forty years', adding a word",
+  "find": "நாற்பது வருடங்களின் பதிவு அது",
+  "replace": "நாற்பது வருடங்களின் அளவு அது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'going carefully up and down this room' — the Tamil turns it into 'how carefully he would walk' and drops 'up and down'",
+  "find": "கணவ்ஹ்ரியக தினமும் இந்த அறையில் மென்மையான குரலோடும் நல்ல நடத்தையோடும் எவ்வளவு கவனமாக நடந்து வருவார் என்று நினைத்துப் பார்த்தான்",
+  "replace": "கணவ்ஹ்ரியக தினமும் இந்த அறையில் மேலும் கீழுமாக எவ்வளவு கவனமாக நடந்து வருவார் என்று நினைத்துப் பார்த்தான். அவருக்கு மென்மையான குரல், நல்ல நடத்தை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'nephew' is மருமகன் (son-in-law); nephew is மருமகப் பிள்ளை/தம்பி மகன்",
+  "find": "அவர் தன் மருமகனைக் கூட்டிக்கிட்டு வர்றாரு",
+  "replace": "அவர் தன் மருமகப் பிள்ளையைக் கூட்டிக்கிட்டு வர்றாரு",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "same wrong word for nephew again",
+  "find": "அந்த மருமகன் ஆர்வமா இருக்கிறான்னு",
+  "replace": "அந்த மருமகப் பிள்ளை ஆர்வமா இருக்கிறான்னு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'He had his own pen, tied to his belt' — the Tamil sentence has no verb linking the pen to the belt; it reads as if he tied himself.",
+  "find": "அவனுக்குச் சொந்தமாக ஒரு பேனா இருந்தது. இடுப்புப் பட்டையில் கட்டியிருந்தான்.",
+  "replace": "அவனுக்குச் சொந்தமாக ஒரு பேனா இருந்தது, அதை இடுப்புப் பட்டையில் கட்டியிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'Alabaster' is a white stone, not bronze; 'வெண்கல்' means bronze and contradicts 'வெண்கலத் தட்டுகள்' (bronze dishes) in the next sentence.",
+  "find": "\"வெண்கல் பெட்டிகள், ஏழு,\"",
+  "replace": "\"வெண்சிலைப் பெட்டிகள், ஏழு,\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It hadn't come up' means the occasion never arose; the Tamil says the occasion never came, which is close but the idiom is better as 'அப்படி ஒரு சந்தர்ப்பமே வந்ததில்லை'.",
+  "find": "அப்படி ஒரு சந்தர்ப்பம் வந்ததே இல்லை.",
+  "replace": "அப்படி ஒரு சந்தர்ப்பமே வந்ததில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'You counted these yesterday, they tell me' — the Tamil 'நீயதான்' adds emphasis ('you yourself') not in the English.",
+  "find": "நேத்து நீயதான் இதை எண்ணினியாம்.",
+  "replace": "நேத்து நீ இதை எண்ணினியாம்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'He heard it go' means he heard the word come out of his mouth; 'அது வெளியேறுவதைக் கேட்டான்' is unclear in Tamil.",
+  "find": "அது வெளியேறுவதைக் கேட்டான்.",
+  "replace": "அது வாயிலிருந்து வந்து விழுவதைக் கேட்டான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'with his arms wrapped round his knees where they couldn't do any more harm' — the Tamil 'அங்கே அவை வேறு எந்தக் கெடுதலும் செய்ய முடியாது' is a separate sentence and reads oddly; should be joined as 'அங்கே அவை வேறு எந்தக் கெடுதலும் செய்ய முடியாதபடி'",
+  "find": "கைகளை முழங்கால்களைச் சுற்றி வளைத்துப் பிடித்திருந்தான். அங்கே அவை வேறு எந்தக் கெடுதலும் செய்ய முடியாது.",
+  "replace": "கைகளை முழங்கால்களைச் சுற்றி வளைத்துப் பிடித்திருந்தான். அங்கே அவை வேறு எந்தக் கெடுதலும் செய்ய முடியாதபடி.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the bad knee, which had never been bad' — Tamil says 'ஒருபோதும் கெட்டுப்போகாத அந்த முழங்கால்' which is fine; but 'வால்நட்டை உடைப்பது போல' — walnut is 'வால்நட்' not 'வால்நட்டை'; also 'வால்நட்டாலதான்' should be 'வால்நட்டால்தான்'",
+  "find": "வால்நட்டை உடைப்பது போலச் சொடுக்கியது",
+  "replace": "வால்நட் உடைப்பது போலச் சொடுக்கியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'வால்நட்டாலதான்' sandhi should be 'வால்நட்டால்தான்'",
+  "find": "வால்நட்டாலதான் தூக்கம் வந்ததுன்னு",
+  "replace": "வால்நட்டால்தான் தூக்கம் வந்ததுன்னு",
+  "kept": false
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'a dear worried man' means a lovable, anxious man, not 'a poor man who worries'",
+  "find": "எங்களைப் பார்த்துக்கொள்ளும் துறவி ஒரு பாவம், கவலைப்படுகிற மனிதர்.",
+  "replace": "எங்களைப் பார்த்துக்கொள்ளும் துறவி ஒரு பாசமான, கவலைப்படுகிற மனிதர்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'hot nights' is not 'burning hot nights'",
+  "find": "களிமண் வியர்க்கிற சுட்ட இரவுகளில் ஒன்று அது.",
+  "replace": "களிமண் வியர்க்கிற வெப்பமான இரவுகளில் ஒன்று அது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: the wedge holds the sawn log open, not keeps it from splitting",
+  "find": "அது விரியாம இருக்க ஒரு ஆப்பை அடிச்சு வச்சிட்டு",
+  "replace": "அது விரிந்து நிற்க ஒரு ஆப்பை அடிச்சு வச்சிட்டு",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: the crocodile's wife wanted to eat the monkey's heart, not thought about it",
+  "find": "மந்தியின் இதயத்தைச் சாப்பிடணும்னு நினைச்ச முதலைப் பெண்சாதி",
+  "replace": "மந்தியின் இதயத்தைச் சாப்பிடணும்னு ஆசைப்பட்ட முதலைப் பெண்சாதி",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'whoever got the picture first' — the one who drew it first, not 'felt like drawing'; also 'that one was theirs'",
+  "find": "யாருக்கு முதலில் படம் வரையத் தோணுதோ அவன் கத்துவான், அது அவனுக்கே",
+  "replace": "யாருக்கு முதலில் படம் வரையத் தோணுமோ அவன் கத்துவான், அது அவனுக்கே",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'we cried into the others' — cried over them, not 'in some'",
+  "find": "சிலதுல அழுவோம்",
+  "replace": "சிலதை வச்சு அழுவோம்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'that's why the mouse said no' — said no, not 'said don't want'",
+  "find": "அதனால தான் எலி வேண்டாம்னு சொன்னது",
+  "replace": "அதனால தான் எலி இல்லைன்னு சொன்னது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'by the cold weather' means by the time cold weather came, not 'until'",
+  "find": "குளிர் காலம் வரைக்கும் ஆயிரம் வரைக்கும் போயிட்டோம்",
+  "replace": "குளிர் காலம் வருவதற்குள் ஆயிரம் வரைக்கும் போயிட்டோம்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'lost the tortoise' is 'ஆமையைத் தொலைத்துவிட்டாள்', not 'forgot'",
+  "find": "பிறகு ஆமையை மறந்துவிட்டாள்.",
+  "replace": "பிறகு ஆமையைத் தொலைத்துவிட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'Oh, the poor thing!' is sympathy, not relief; 'அப்பாடா' means 'thank goodness'",
+  "find": "\"அப்பாடா, பாவம்!\"",
+  "replace": "\"அட, பாவம்!\"",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'monkey' is 'குரங்கு' throughout the story, not 'மந்தி'",
+  "find": "\"நல்ல மந்தி,\" என்றாள் வதுக.",
+  "replace": "\"நல்ல குரங்கு,\" என்றாள் வதுக.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'interested' means curious/attentive, not 'eager'",
+  "find": "மிகவும் ஆர்வமாகத் தெரிந்தாள்.",
+  "replace": "மிகவும் கவனமாகக் கேட்பது போலத் தெரிந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'pat his arm' is his arm, not his hand",
+  "find": "பிறகு அவன் கையைத் தட்டினாள்.",
+  "replace": "பிறகு அவன் கையைத் தட்டிக் கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'hadn't got anything left to carry' means nothing left to carry on with, not nothing left to carry",
+  "find": "சுமக்க எதுவும் அவளுக்கு மீதியில்லை.",
+  "replace": "தொடர்ந்து சுமக்க எதுவும் அவளுக்கு மீதியில்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'went up' means the figures were put up, not that they climbed",
+  "find": "மறுபடி வெயில் வந்ததும் அவை மேலே ஏறின.",
+  "replace": "மறுபடி வெயில் வந்ததும் அவை மேலே அமைக்கப்பட்டன.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'put them up' means he set them up, not loaded them",
+  "find": "வந்த வரிசையிலேயே அவற்றை ஏற்றினார்:",
+  "replace": "வந்த வரிசையிலேயே அவற்றை அமைத்தார்:",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'அதோ இருக்கிறது' is 'there it is over there'; the English is simply 'there it is'",
+  "find": "அதனால அதோ இருக்கிறது, சுற்றி முழுக்க",
+  "replace": "அதனால அதோ, சுற்றி முழுக்க",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'எல்லா இடத்திலுமிருந்து' is not natural; 'from all over' is 'எல்லா ஊரிலுமிருந்து'",
+  "find": "எல்லா இடத்திலுமிருந்து வர்றாங்க",
+  "replace": "எல்லா ஊரிலுமிருந்து வர்றாங்க",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "மந்தி was corrected to குரங்கு earlier; keep one word",
+  "find": "இதோ ஒரு மந்தி.",
+  "replace": "இதோ ஒரு குரங்கு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "மந்தி was corrected to குரங்கு earlier; keep one word",
+  "find": "அது மந்தி தான், சிறையிலிருந்து விட்ட பிறகு",
+  "replace": "அது குரங்கு தான், சிறையிலிருந்து விட்ட பிறகு",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'பாருங்க, வருத்தப்படுறது தெரியுது' is addressed to the woman but the English is 'You can see that he's sorry'",
+  "find": "பாருங்க, வருத்தப்படுறது தெரியுது.",
+  "replace": "பார்த்தா வருத்தப்படுறது தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'திரும்பி மூலையைச் சுற்றி' means 'turning back round the corner'; the English is 'went off round the corner'",
+  "find": "அவங்க திரும்பி மூலையைச் சுற்றிப் போயிட்டாங்க.",
+  "replace": "அவங்க மூலையைச் சுற்றிப் போயிட்டாங்க.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'நினைவுபடுத்திக்கொண்டிருந்தான்' means 'reminding himself'; 'trying to remember' is 'நினைவுக்குக் கொண்டுவர முயற்சி செய்தான்'",
+  "find": "உள்ளே எப்படிப் போனதுன்னு நினைவுபடுத்திக்கொண்டிருந்தான்.",
+  "replace": "உள்ளே எப்படிப் போனதுன்னு நினைவுக்குக் கொண்டுவர முயற்சி செய்தான்.",
+  "kept": true
+ }
+]

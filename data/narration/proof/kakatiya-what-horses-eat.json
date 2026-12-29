@@ -1,0 +1,258 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'so that he won't burn his lip' means the horse's lip, not the pot's edge",
+  "find": "உதட்டு சுடாமல் இருக்கக் குளிரவிட வேண்டும்",
+  "replace": "அதன் உதடு சுடாமல் இருக்கக் குளிரவிட வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "English idiom 'You could have counted it' (its ribs) translated word for word; the ribs are left out",
+  "find": "எலும்புகளை எண்ணிவிடலாம்",
+  "replace": "அதன் விலா எலும்புகளை எண்ணிவிடலாம்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'unpleasant look' is a hostile look, not an uncomfortable one",
+  "find": "மிகவும் அசௌகரியமான பார்வை அது",
+  "replace": "மிகவும் விரும்பத்தகாத பார்வை அது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'groom' here is a horse groom, not a bridegroom; 'off the ship' means he came off the ship",
+  "find": "அவன் கப்பலிலிருந்து வந்த குதிரைப் பராமரிப்பாளன்",
+  "replace": "அவன் கப்பலிலிருந்து இறங்கி வந்த குதிரைப் பராமரிப்பாளன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong subject: the English says he was to stay a month, not that it was necessary",
+  "find": "குதிரைகளுக்கு நிலத்தில் நடக்கும் பழக்கம் வரும் வரை ஒரு மாதம் தங்க வேண்டியிருந்தது",
+  "replace": "குதிரைகளுக்கு நிலத்தில் நடக்கும் பழக்கம் வரும் வரை அவன் ஒரு மாதம் தங்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'landing master' is the harbour official, not the head of the port",
+  "find": "துறைமுகத் தலைவன் ஒரு மாலை கொடுத்தபோது",
+  "replace": "துறைமுக அதிகாரி ஒரு மாலை கொடுத்தபோது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'because of the ribs' means because the horse was thin, not looking at ribs",
+  "find": "விலா எலும்புகளைப் பார்த்து அதிக வெண்ணெய் போட்டிருந்தேன்",
+  "replace": "அதன் விலா எலும்புகள் தெரிந்ததால் அதிக வெண்ணெய் போட்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'a coconut of butter' is a coconut-shell measure of butter, not coconut-sized butter",
+  "find": "தேங்காய் அளவு வெண்ணெய் இருந்தது",
+  "replace": "ஒரு தேங்காய்ச் சிரட்டை நிறைய வெண்ணெய் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: he was checking me out, not confirming me",
+  "find": "என்னை உறுதிப்படுத்திக் கொள்வது போல் இருந்தது",
+  "replace": "என்னை ஊன்றிப் பார்ப்பது போல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'வயிற்று வலி' adds 'stomach'; the English is just 'a pain'",
+  "find": "வயிற்று வலி வந்து படுத்துக்குது",
+  "replace": "வலி வந்து படுத்துக்குது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'கப்பல் தலைவன்' should match the earlier fix 'துறைமுக அதிகாரி' for ship's master",
+  "find": "கப்பல் தலைவன் வரிசையில் வருவதைப் பார்த்தான்",
+  "replace": "துறைமுக அதிகாரி வரிசையில் வருவதைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'கீழே போகும்' adds 'down'; the English is simply 'went to the water'",
+  "find": "அவன் குளிக்கத் தண்ணீருக்குக் கீழே போகும் வரைக் காத்திருந்தேன்",
+  "replace": "அவன் குளிக்கத் தண்ணீருக்குப் போகும் வரைக் காத்திருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'blouse' is சட்டை elsewhere; 'என் சட்டையெல்லாம் வெண்ணெய்' is a fragment, and the English says butter was all down the blouse",
+  "find": "என் சட்டையெல்லாம் வெண்ணெய்.",
+  "replace": "என் சட்டை முழுக்க வெண்ணெய் வழிந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "torch is a light, not a firebrand (தீவட்டி)",
+  "find": "கையில் ஒரு தீவட்டி இருந்தது.",
+  "replace": "கையில் ஒரு டார்ச் விளக்கு இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'black with sweat' means dark with sweat, not blackened",
+  "find": "வியர்வையில் கறுத்துப் போயிருந்தது.",
+  "replace": "வியர்வையில் கருத்துப் போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'on his knees' is kneeling, not standing on the knees",
+  "find": "அதன் அருகில் முழங்காலில் நின்றான்.",
+  "replace": "அதன் அருகில் முழங்காலில் அமர்ந்திருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'by one torch' means one torch was the only light; the Tamil says they stuck a torch in the sand, and 'torch' was already fixed to டார்ச் விளக்கு earlier",
+  "find": "மணலில் ஒரு தீவட்டி குத்தி வைத்திருந்தோம்.",
+  "replace": "மணலில் குத்தி வைத்திருந்த ஒரு டார்ச் விளக்கின் வெளிச்சத்தில் தான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'he'd made me put my ear there' — the groom made me do it, not 'he put my ear'",
+  "find": "அவன் என் காதை அங்கே வைத்துப் பார்க்கச் சொன்னான்.",
+  "replace": "அவன்தான் என் காதை அங்கே வைத்துக் கேட்கச் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'It is not the air' means the trouble is not the air; the Tamil says 'there is no air'",
+  "find": "\"காற்று இல்லை.",
+  "replace": "\"காற்றுதான் காரணம் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'with the rings' — the man wore rings; the Tamil says 'the man who put rings'",
+  "find": "மோதிரம் போட்ட அந்த ஆள் சிரித்த சிரிப்பையும் யோசித்தேன்.",
+  "replace": "மோதிரங்கள் அணிந்த அந்த ஆள் சிரித்த சிரிப்பையும் யோசித்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'A dead horse is a horse sold' — the Tamil 'விற்ற குதிரை' reads as 'a horse that was sold'; needs the sense of 'sold' as a done deal",
+  "find": "செத்த குதிரைன்னா விற்ற குதிரை.",
+  "replace": "செத்த குதிரைன்னா விற்றுத் தீர்ந்த குதிரை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'torch' was already fixed to டார்ச் விளக்கு on earlier pages; தீவட்டி is a firebrand",
+  "find": "தீவட்டி எரிந்து போனது. இன்னொன்று ஏற்றினார்கள்.",
+  "replace": "டார்ச் விளக்கு எரிந்து போனது. இன்னொன்றை ஏற்றினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'a ditch by the end that you could have planted' — the ditch was at the end of the round, and 'you could have planted' means it was big enough to plant in, not that one could plant in it",
+  "find": "முடிவில் ஒரு கால்வாய் இருந்தது. அதில் நடவு செய்யலாம்.",
+  "replace": "வட்டத்தின் முடிவில் ஒரு கால்வாய் இருந்தது. அதில் நடவு செய்யக்கூடிய அளவுக்குப் பெரியது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'landing master' was fixed to துறைமுக அதிகாரி on earlier pages",
+  "find": "நேராகத் துறைமுகத் தலைவனிடம் ஓடினேன்.",
+  "replace": "நேராகத் துறைமுக அதிகாரியிடம் ஓடினேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "same word for 'landing master' throughout",
+  "find": "என்றார் துறைமுகத் தலைவர்.",
+  "replace": "என்றார் துறைமுக அதிகாரி.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'the men who sweep' are the sweepers, not men who throw things",
+  "find": "தூக்கிப் போடுகிற ஆட்களிடம் சொன்னேன்.",
+  "replace": "துடைக்கிற ஆட்களிடம் சொன்னேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'It was that or be sent inland' means the choice was between taking the goats and being sent inland; the Tamil reverses it",
+  "find": "இதுவா, இல்லை நாட்டுக்குள்ளே அனுப்பப்படுவதா — அதில் இதைத்தான் தேர்ந்தெடுத்தேன்.",
+  "replace": "இதை ஏற்றுக்கொள்வதா, இல்லை நாட்டுக்குள்ளே அனுப்பப்படுவதா — அதில் இதைத்தான் தேர்ந்தெடுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "term for the landing master should match the earlier fix (துறைமுக அதிகாரி)",
+  "find": "அவை துறைமுகத் தலைவருடையவை.",
+  "replace": "அவை துறைமுக அதிகாரியுடையவை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "wrong place name: Orugallu is a town, not 'one stone'",
+  "find": "சாம்பல் நிறக் குதிரை ஒருகல்லுக்கு நடந்தே போனது.",
+  "replace": "சாம்பல் நிறக் குதிரை ஒருகல்லூருக்கு நடந்தே போனது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "term for the ship's master should match the earlier fix (துறைமுக அதிகாரி)",
+  "find": "கப்பல் தலைவன் அவன் பக்கத்தில் கைகளைக் கட்டிக்கொண்டு நின்றான்.",
+  "replace": "துறைமுக அதிகாரி அவன் பக்கத்தில் கைகளைக் கட்டிக்கொண்டு நின்றான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "term for the ship's master should match the earlier fix (துறைமுக அதிகாரி)",
+  "find": "கப்பல் தலைவன் கண்களுக்குக் கைகளைக் கூரையாக வைத்துப் பார்த்தான்.",
+  "replace": "துறைமுக அதிகாரி கண்களுக்குக் கைகளைக் கூரையாக வைத்துப் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "wrong meaning: 'I'd have understood it' means he would have understood if the groom had stayed silent, not 'if he had stayed silent'",
+  "find": "அவன் பேசாமல் இருந்திருந்தால் எனக்குப் புரிந்திருக்கும்.",
+  "replace": "அவன் பேசாமல் இருந்திருந்தால் அவனுக்குப் புரிந்திருக்கும்.",
+  "kept": true
+ }
+]

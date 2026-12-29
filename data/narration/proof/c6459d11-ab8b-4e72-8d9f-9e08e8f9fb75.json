@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "Gopal is her cousin, not younger brother",
+  "find": "என் தம்பி முறைக் கோபாலிடம் தட்டு இருந்தது",
+  "replace": "என் தம்பி முறை கோபாலிடம் தட்டு இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'shook his clothes out' means he shook out his clothes (to check for the stone), not 'உதிரி பார்த்தான்' which reads as 'checked the loose bits'",
+  "find": "தன் துணிகளை உதிரி பார்த்தான்",
+  "replace": "தன் துணிகளை உதறிப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'She put her arm across' means she stretched her arm across (to stop him), not 'threw her hand away'",
+  "find": "அவள் கையை அப்பால் வீசினாள்",
+  "replace": "அவள் கையைக் குறுக்கே நீட்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'have it out of us one by one' means he would get the truth out of each of us, not 'question and bring it outside'",
+  "find": "ஒவ்வொருவரிடமும் ஒவ்வொருவராக விசாரித்து வெளியே கொண்டுவருவேன் என்றார்",
+  "replace": "உங்களில் ஒவ்வொருவரிடமிருந்தும் ஒவ்வொருவராக வெளியே கொண்டுவருவேன் என்றார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "'as she'd have looked at a handful of gravel' — the comparison is to how she would look at gravel, not 'as if looking at'",
+  "find": "ஒரு கைப்பிடி சரளையைப் பார்ப்பது போலவே பார்த்தாள்",
+  "replace": "ஒரு கைப்பிடி சரளையைப் பார்ப்பது போலவே அவர்களைப் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'It was too late by then to have been a mistake' means it was too late for it to count as a mistake; the Tamil says 'too late to say it was a mistake'",
+  "find": "அப்போது சொல்வதற்கு அது ஒரு தவறு என்று சொல்ல மிகவும் தாமதமாகிவிட்டது",
+  "replace": "அதை ஒரு தவறு என்று சொல்வதற்கு அப்போது மிகவும் தாமதமாகிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'laid out on the cloths' is not 'ஆராயப்பட்டு' (examined); and 'I went over the rest of it' means checked the rest, not 'ஆராய்ந்தேன்' repeated wrongly",
+  "find": "முழுவதும் ஆராயப்பட்டு, துணிகளில் வரிசைகளாக வைக்கப்பட்டிருந்தது",
+  "replace": "முழுவதும் ஒவ்வொன்றாகப் பார்த்து, துணிகளில் வரிசைகளாக வைக்கப்பட்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'went over the rest of it myself' = checked the rest myself, not 'ஆராய்ந்தேன்' after already using that word for sorting",
+  "find": "மீதியை நானே ஆராய்ந்தேன்",
+  "replace": "மீதியை நானே ஒவ்வொன்றாகப் பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'By the end of that week' is 'அந்த வாரத்தின் இறுதிக்குள்', not 'அந்த வார இறுதிக்குள்' (weekend)",
+  "find": "அந்த வார இறுதிக்குள்",
+  "replace": "அந்த வாரத்தின் இறுதிக்குள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'got down on the floor' = sat down on the floor; 'உட்கார்ந்து' is fine but 'கன்னத்தை அதில்' should refer to the cloth, not 'it' ambiguously; keep as is — no fix needed",
+  "find": "தரையில் உட்கார்ந்து கன்னத்தை அதில் வைத்தாள்",
+  "replace": "தரையில் உட்கார்ந்து கன்னத்தை அந்தத் துணியில் வைத்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "English left out: 'and you'd look again' — the Tamil stops at 'மறுபடி பார்ப்பீர்கள்' without saying what you see",
+  "find": "பார்ப்பீர்கள், அது ஒரு ரொட்டியின் அளவு இருக்கும். மறுபடி பார்ப்பீர்கள்.",
+  "replace": "பார்ப்பீர்கள், அது ஒரு ரொட்டியின் அளவு இருக்கும். மறுபடி பார்ப்பீர்கள், அது இன்னும் சிறுத்திருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'எங்கள் பக்கத்து துணியின் முனையில்' is not natural Tamil for 'our end of the cloth'",
+  "find": "எங்கள் பக்கத்து துணியின் முனையில் இருந்தது.",
+  "replace": "துணியின் எங்கள் பக்க முனையில் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong meaning: 'sat at the floor' is 'on the floor', not 'on the platform'",
+  "find": "தளத்தில் உட்கார்ந்து வகைப்படுத்தினேன்",
+  "replace": "தரையில் உட்கார்ந்து வகைப்படுத்தினேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "missing 'this time'",
+  "find": "இந்த முறையாவது சம்பளம் கிடைக்குமா என்று பார்க்க",
+  "replace": "இந்த முறையாவது சம்பளம் கிடைக்குமா என்று பார்க்கவாவது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning: 'held his hand out for it' means he asked for it by holding out his hand, not 'asked for it by stretching his hand'",
+  "find": "கையை நீட்டி அதைக் கேட்டார்",
+  "replace": "அதற்காகக் கையை நீட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'with my left arm over the drain' means the left arm was held over the drain, not stretched toward it",
+  "find": "கழுவும் தண்ணீர் போகும் கால்வாய்க்கு மேல் இடது கையை நீட்டி",
+  "replace": "கழுவும் தண்ணீர் போகும் கால்வாய்க்கு மேல் இடது கையை வைத்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'being seen to before the scales were' means the women were paid before the weighing, not that anyone could not imagine it",
+  "find": "தராசுக்கு முன்பே அந்தப் பெண்களுக்குக் காசு கொடுக்கப்படுவதை யாரும் அதுவரை நினைத்துப் பார்த்திருக்க முடியாது",
+  "replace": "தராசில் எடை போடுவதற்கு முன்பே அந்தப் பெண்களுக்குக் காசு கொடுக்கப்படுவதை யாரும் அதுவரை பார்த்ததில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'that way of holding her head' is a mannerism, not a way of holding the head; the Tamil reads as a shared habit",
+  "find": "தலையைப் பிடிக்கும் அதே வழி அவளுக்கும் இருந்தது",
+  "replace": "தலையை அப்படி வைத்திருக்கும் பழக்கம் அவளுக்கு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'sit up' and 'lamp lit' both left out; the Tamil only says she would keep a light on",
+  "find": "அவ வெளிச்சத்தைப் போட்டு வச்சிருப்பா",
+  "replace": "அவ விளக்கை ஏற்றி வைத்துக்கொண்டு விழித்திருப்பா",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'got his place' means he got his job back, not 'his work came back'",
+  "find": "கோபாலுக்கு அவன் வேலை திரும்பக் கிடைத்தது",
+  "replace": "கோபாலுக்கு அவன் இடம் திரும்பக் கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong meaning: 'What else was there?' is a question, not a statement",
+  "find": "இனி என்ன இருக்கிறது?",
+  "replace": "இனி வேறு என்ன இருக்கிறது?",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'let myself down' means lowered himself, not jumped",
+  "find": "இருளுக்குள் குதித்து",
+  "replace": "இருளுக்குள் மெதுவாக இறங்கி",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "the sentence is broken: 'a lamp in a window ... that I'd gone home the long way round' — the lamp and the going home are not joined properly",
+  "find": "குயவர் தெருவின் முனையில் ஒரு ஜன்னலில் எரிந்த விளக்கைப் பார்க்காமல் இருக்க, நான் வீட்டுக்கு வளைந்து நெடுந்தூரம் போவேன்.",
+  "replace": "குயவர் தெருவின் முனையில் ஒரு ஜன்னலில் எரிந்த விளக்கைப் பார்க்காமல் இருக்க, நான் வீட்டுக்கு வளைந்து நெடுந்தூரம் போவேன் என்று.",
+  "kept": false
+ }
+]

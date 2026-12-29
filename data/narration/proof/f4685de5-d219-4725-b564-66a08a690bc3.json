@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 7,
+  "why": "indigo is அவுரி/நீலம், not கருவேல (a tree)",
+  "find": "கருவேல நீல நிறத்தில் கரை",
+  "replace": "அவுரி நீல நிறத்தில் கரை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong direction: 'lower down' means further down the river, not 'below'",
+  "find": "ஆற்றைக் கடந்து கீழே, யாரும் பார்க்காத இடத்தில் வந்திருந்தார்கள்",
+  "replace": "ஆற்றின் கீழ்ப்பகுதியில், யாரும் பார்க்காத இடத்தில் கடந்து வந்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "missing 'our' — 'நம்ம படை' is spoken; keep it but the sentence reads better as 'நம் படை'",
+  "find": "நம்ம படை வடக்கே போய்விட்டது",
+  "replace": "நம் படை வடக்கே போய்விட்டது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'nobody was ever going to come and ask for them' — they would not come to claim them, not 'ask and buy'",
+  "find": "அவற்றைக் கேட்டு வாங்க யாரும் இனி வரப்போவதில்லை",
+  "replace": "அவற்றைக் கேட்டு வாங்கிக்கொள்ள யாரும் இனி வரப்போவதில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'I got very good at not looking' — she became skilled at it, not 'good habit'",
+  "find": "சிலவற்றைப் பார்க்காமல் இருக்க நான் நல்ல பழக்கம் ஆனேன்",
+  "replace": "சிலவற்றைப் பார்க்காமல் இருக்க நான் கெட்டிக்காரியாகிவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'Banu didn't ask me where' — where I got them, not where they came from",
+  "find": "பானு எங்கிருந்து கிடைத்தது என்று கேட்கவில்லை",
+  "replace": "பானு அவை எங்கிருந்து கிடைத்தன என்று கேட்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "word order makes 'with pots and babies' a fragment; join it to the sentence",
+  "find": "அந்தச் சாலையில் எல்லாரும் அசாயேவை விட்டு வெளியேறிக்கொண்டிருந்தார்கள். பானைகளும் குழந்தைகளும் தூக்கிக்கொண்டு.",
+  "replace": "அந்தச் சாலையில் எல்லாரும் பானைகளையும் குழந்தைகளையும் தூக்கிக்கொண்டு அசாயேவை விட்டு வெளியேறிக்கொண்டிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'as if she'd be pleased' is a supposition, not 'I thought she would be pleased'",
+  "find": "அவள் சந்தோஷப்படுவாள் என்று நினைத்தேன்.",
+  "replace": "அவள் சந்தோஷப்படுவாள் போல என்று நினைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'I'm sure he had it done for him' means he got his washing done by someone, not 'you would have washed for him'",
+  "find": "கண்டிப்பா அவனுக்குத் துவைச்சுக் கொடுத்திருப்பீங்க.",
+  "replace": "கண்டிப்பா அவனுக்கு யாரோ துவைச்சுக் கொடுத்திருப்பாங்க.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'hemmed' is தையல் விளிம்பு, not 'folded the edge'",
+  "find": "மறுபாதியை ரஃபீக் ஓரம் மடிச்சு தைச்சிட்டான்",
+  "replace": "மறுபாதியை ரஃபீக் விளிம்பு தைச்சிட்டான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'carrying water for the guns' — the guns are the cannons, not 'பீரங்கிகள்' only; also 'he'd been carrying' is past continuous, fine; but 'we hadn't seen him since' is 'அதிலிருந்து', missing",
+  "find": "பிறகு அவனைப் பார்க்கவே இல்லை.",
+  "replace": "அதிலிருந்து அவனைப் பார்க்கவே இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'the English had got the guns' — the English captured the guns; 'போய்விட்டன' says the guns went to them, which is close but 'கைப்பற்றிவிட்டார்கள்' is the meaning",
+  "find": "பீரங்கிகள் ஆங்கிலேயர்கள் கையில் போய்விட்டன.",
+  "replace": "பீரங்கிகளை ஆங்கிலேயர்கள் கைப்பற்றிவிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'he wished he hadn't' means he wished he had not seen it",
+  "find": "பார்த்திருக்கக் கூடாது என்றும் சொன்னான்.",
+  "replace": "அதைப் பார்த்திருக்கக் கூடாது என்று நினைப்பதாகவும் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'sold her hen to a man who already owned it' means the man already owned the hen, not that he was its owner in general; also 'ஏற்கனவே அதற்குச் சொந்தக்காரனான ஒருவனுக்கே' is clumsy",
+  "find": "ஒருமுறை அவளுடைய கோழியை, ஏற்கனவே அதற்குச் சொந்தக்காரனான ஒருவனுக்கே விற்றானாம்.",
+  "replace": "ஒருமுறை அவளுடைய கோழியை, ஏற்கனவே அந்தக் கோழி சொந்தமான ஒருவனுக்கே விற்றானாம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'he was going to carry her home on his back' — the Tamil says he would carry her on his own back, which is right, but 'தன் முதுகில்' after 'அவன்' is ambiguous; clearer as 'தன்னை முதுகில் தூக்கிக்கொண்டு'",
+  "find": "பிறகு கால்கள் ஒடிந்த நிலையில், நான்கு நாள் முழுக்க அவன் தன் முதுகில் அவளைத் தூக்கிக்கொண்டு வீட்டுக்கு வர வேண்டும்.",
+  "replace": "பிறகு கால்கள் ஒடிந்த நிலையில், நான்கு நாள் முழுக்க அவன் அவளைத் தன் முதுகில் தூக்கிக்கொண்டு வீட்டுக்கு வர வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'pushed it down over my eyes' — 'கண்கள் வரை இறக்கிவிட்டான்' means lowered it as far as the eyes, not over them",
+  "find": "என் சிவப்புத் தலைப்பாகையின் மேல் கையை வைத்து, கண்கள் வரை இறக்கிவிட்டான்.",
+  "replace": "என் சிவப்புத் தலைப்பாகையின் மேல் கையை வைத்து, கண்களை மூடும்படி இறக்கிவிட்டான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'the border' is the border of the cloth, not the river bank ('கரை')",
+  "find": "கரையின் அழகை அவன் ரசிக்கிறான் என்று நினைத்தேன்.",
+  "replace": "துணியின் விளிம்பை அவன் ரசிக்கிறான் என்று நினைத்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'I'd like to say that I was quicker' means he wishes he had understood faster; the Tamil says he wants to say he understood at once, which reverses the meaning",
+  "find": "நான் சட்டென்று புரிந்துகொண்டேன் என்று சொல்ல விரும்புகிறேன். ஆனால் அப்படி நடக்கவில்லை.",
+  "replace": "நான் சட்டென்று புரிந்துகொண்டேன் என்று சொல்லலாம். ஆனால் அப்படி நடக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "missing 'with her back to us' detail: 'எங்களுக்கு முதுகு காட்டி' is fine, but 'தன் பாதியைத் தலையணையாக வைத்துக்கொண்டு' loses 'half rolled up under her cheek'",
+  "find": "தன் பாதியைத் தலையணையாக வைத்துக்கொண்டு படுத்தாள்",
+  "replace": "தன் பாதியைச் சுருட்டிக் கன்னத்தின் கீழ் வைத்துக்கொண்டு படுத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'I got this in the arm' means he was hit in the arm, not 'something touched my hand'",
+  "find": "அப்போது எனக்குக் கையில் இது பட்டது",
+  "replace": "அப்போது எனக்குக் கையில் இது பட்டுவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I've got to stop and see to you' means he must stop and tend to him, not 'see' him",
+  "find": "நான் நின்னு உன்னைப் பார்க்க வேண்டியிருக்கு",
+  "replace": "நான் நின்னு உன்னைக் கவனிக்க வேண்டியிருக்கு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I could hear him, up there' — 'சத்தம்' (noise) is added; he heard him, not just a sound",
+  "find": "மேலே அவன் சத்தம் எனக்குக் கேட்டது. கேலி பண்ணிக்கொண்டிருந்தான். சிறிது நேரம் அவன் சத்தம் கேட்டுக்கொண்டிருந்தது.",
+  "replace": "மேலே அவன் எனக்குக் கேட்டான். கேலி பண்ணிக்கொண்டிருந்தான். சிறிது நேரம் அவன் பேச்சு கேட்டுக்கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'a fool with big ears' — 'பெரிய காது உள்ள' should be 'பெரிய காதுகள் உள்ள'",
+  "find": "பெரிய காது உள்ள முட்டாள் ஒருத்தனைக் கேட்டுக்கொண்டே இருப்பா",
+  "replace": "பெரிய காதுகள் உள்ள முட்டாள் ஒருத்தனைக் கேட்டுக்கொண்டே இருப்பா",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'want washing' means he would want to be washed, not 'wash it'",
+  "find": "அவனுக்குத் துவைக்க வேணும் என்று நினைச்சேன்",
+  "replace": "அவனுக்குக் கழுவிக் கொடுக்க வேணும் என்று நினைச்சேன்",
+  "kept": true
+ }
+]

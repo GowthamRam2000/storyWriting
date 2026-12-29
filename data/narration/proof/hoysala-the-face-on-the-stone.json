@@ -1,0 +1,314 @@
+[
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'கையைத் தொடர்ந்து கையைப் பார்த்தான்' repeats 'hand' where the English says arm",
+  "find": "கையைத் தொடர்ந்து கையைப் பார்த்தான்",
+  "replace": "கையைத் தொடர்ந்து கையைப் பார்த்தான். கையைத் தொடர்ந்து கையைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'setting each foot down flat' is about the foot, not the knee; 'முழங்காலையும்' is added",
+  "find": "ஒவ்வொரு காலையும் தரை சூடாக இருப்பது போல் முழங்காலையும் பாதத்தையும் தட்டையாக வைத்தான்",
+  "replace": "ஒவ்வொரு காலையும் தரை சூடாக இருப்பது போல் பாதத்தைத் தட்டையாக வைத்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'There was a pause' mistranslated as 'ஒரு நிச்சயம்'",
+  "find": "துணியை எடுத்தான். ஒரு நிச்சயம்.",
+  "replace": "துணியை எடுத்தான். ஒரு கணம் அமைதி நிலவியது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'noble' rendered as 'உயர்ந்த' (tall); should be noble/dignified",
+  "find": "மிக உயர்ந்ததும் மிக மென்மையானதும்",
+  "replace": "மிகக் கம்பீரமானதும் மிக மென்மையானதும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 19,
+  "why": "'something to do with his neck' rendered as 'சம்பந்தப்பட்ட' which is unnatural; use 'தொடர்பு'",
+  "find": "அது அவன் கழுத்துக்கு சம்பந்தப்பட்ட ஏதோ ஒன்று என்று நினைத்திருந்தான்",
+  "replace": "அது அவன் கழுத்துக்குத் தொடர்பான ஏதோ ஒன்று என்று நினைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'It would not have been respectful' is a conditional; Tamil says 'it would be disrespectful'",
+  "find": "அது மரியாதை குறைவாகும்.",
+  "replace": "அது மரியாதைக்குறைவாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'the man was in the lane with them' — he was not with them, he was in the lane",
+  "find": "ஒரு கணம் அந்த மனிதர் அவர்களுடனேயே தெருவில் இருந்தார்.",
+  "replace": "ஒரு கணம் அந்த மனிதர் அவர்கள் இருக்கும் தெருவிலேயே இருப்பது போல் தோன்றியது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'a man he had once told not to beat a dog' — the teacher told the man, not the other way",
+  "find": "அந்த மனிதனுக்கு ஆசிரியர் ஒருமுறை நாயை அடிக்காதே என்று சொல்லியிருந்தார்.",
+  "replace": "ஆசிரியர் ஒருமுறை நாயை அடிக்காதே என்று சொல்லியிருந்த மனிதனிடமும் போயிருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'jolly' is cheerful, not 'laughing stock'",
+  "find": "அவர் மிகவும் சிரிப்புமூட்டையாக இருந்தார்.",
+  "replace": "அவர் மிகவும் கலகலப்பாக இருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'push it about with his thumbs' is pressing/shaping the clay, not rubbing",
+  "find": "கட்டைவிரல்களால் அதைத் தேய்த்துப் பிடிப்பான்.",
+  "replace": "கட்டைவிரல்களால் அதை அழுத்தி வடிவம் கொடுப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'The man with the dog' is the man who owned the dog, not 'நாய்க்காரன்' (dog-man)",
+  "find": "நாய்க்காரன் தான் சிறந்தவன்.",
+  "replace": "நாய் வைத்திருந்தவன்தான் சிறந்தவன்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'blew his nose on his fingers' is blowing the nose, not letting it drip",
+  "find": "விரல்களில் மூக்கைச் சிந்தினான்.",
+  "replace": "விரல்களில் மூக்கைச் சிந்திக்கொண்டான்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'Low down' describes his height when sitting, not 'lowly'",
+  "find": "\"தாழ்வா,\" என்றான்.",
+  "replace": "\"தாழ்வாக,\" என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'did' refers to laughing, not smiling; 'looked to see' is 'பார்க்கப் போனதில்லை', not 'பார்க்கணும்னு பார்க்கலை'",
+  "find": "அவர் எப்பவாவது சிரிச்சிருக்காரான்னு எனக்குத் தெரியலை,\" என்றான். \"பார்க்கணும்னு நான் ஒருபோதும் பார்க்கலை.",
+  "replace": "அவர் எப்பவாவது சிரித்திருக்கிறாரான்னு எனக்குத் தெரியலை,\" என்றான். \"நான் ஒருபோதும் பார்க்கப் போனதில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'Go on' is 'சரி, பாரு' — the English 'Look at me' is already translated; the added 'பாரு' is a repeat, and 'Properly' should attach to it",
+  "find": "\"என்னைப் பாரு,\" என்றான். \"சரி, பாரு. ஒழுங்கா. இப்போ கண்ணை மூடு.",
+  "replace": "\"என்னைப் பாரு,\" என்றான். \"சரி, ஒழுங்கா பாரு. இப்போ கண்ணை மூடு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'A chisel did that' — the scar was made by a chisel, not 'உளியால் ஆன தழும்பு' (a scar made of a chisel)",
+  "find": "\"உளியால் ஆன தழும்பு,\" என்றான் சிற்பி.",
+  "replace": "\"அதை உளி செய்தது,\" என்றான் சிற்பி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'his head ached worse than it ever had from verses' — the comparison with verses is lost",
+  "find": "சூரியன் மறையும் நேரத்தில், பாடங்களால் எப்போதும் வந்திராத அளவுக்குத் தலை வலித்தது.",
+  "replace": "சூரியன் மறையும் நேரத்தில், பாடங்களால் எப்போதாவது வந்ததை விட அதிகமாகத் தலை வலித்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'He used to stop there' means he would pause there, not 'நிற்பாரு' (stand); and 'stand and look' is 'நின்று பார்ப்பார்'",
+  "find": "\"அவர் அங்கே நிற்பாரு,\" என்றான் முடிதிருத்துபவன். \"எதுவும் வாங்கமாட்டாரு. வெறுமனே நின்னு பார்த்துக்கிட்டிருப்பாரு.\"",
+  "replace": "\"அவர் அங்கே வழியில் நின்று கொஞ்ச நேரம் தங்குவாரு,\" என்றான் முடிதிருத்துபவன். \"எதுவும் வாங்கமாட்டாரு. வெறுமனே நின்னு பார்த்துக்கிட்டிருப்பாரு.\"",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 11,
+  "why": "'We used to have the cat' — the cat was theirs, not just 'ஒரு பூனை இருந்துச்சு'",
+  "find": "எங்களுக்கு ஒரு பூனை இருந்துச்சு.",
+  "replace": "எங்களுக்கு அந்தப் பூனை இருந்துச்சு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'count the others' — the cat counts the other kittens, not 'மற்றவங்களை' (other people)",
+  "find": "பிறகு போய் மற்றவங்களை எண்ணி, திரும்ப வரும்.",
+  "replace": "பிறகு போய் மற்றக் குட்டிகளை எண்ணி, திரும்ப வரும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'did not look in the least like a holy man' — 'போலவே தெரியவில்லை' is too weak; 'சிறிதும்' carries 'in the least'",
+  "find": "ஒரு புனிதரைப் போலவே தெரியவில்லை.",
+  "replace": "ஒரு புனிதரைப் போல் சிறிதும் தெரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'put off' = delayed/distracted, not 'blocked'",
+  "find": "தடைப்பட்டதில் எரிச்சலாக இருந்தது",
+  "replace": "தன் ஒப்புவிப்பு தடைபட்டதில் எரிச்சலாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "missing subject: the face's eyes, not the face, were bright and wet",
+  "find": "பிறகு கண்களைத் திறந்தது. அந்தக் கண்கள் நேராகத் தட்டவையே பார்த்தன. பிரகாசமாக, ஈரமாக, உள்ளே வா என்று அழைப்பது போல.",
+  "replace": "பிறகு அது கண்களைத் திறந்தது. அந்தக் கண்கள் நேராகத் தட்டவையே பார்த்தன. பிரகாசமாக, ஈரமாக, உள்ளே வா என்று அழைப்பது போல.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'they were giving the money' = they were the ones paying",
+  "find": "பணம் போடுபவர்கள் அவர்கள்தான்",
+  "replace": "பணம் கொடுப்பவர்கள் அவர்கள்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'now and then' = sometimes",
+  "find": "அவர் அப்பப்ப இப்படித்தான் இருந்திருப்பாரு",
+  "replace": "அவர் அப்பப்ப இப்படி இருந்திருப்பாரு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong meaning: 'They would mind' = they would object",
+  "find": "*அவங்களுக்குத்தான்* கவலைப்படும்",
+  "replace": "*அவங்களுக்குத்தான்* அது பிடிக்காது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'What would your honours like?' — the polite address to the merchants is missing",
+  "find": "\"உங்களுக்கு எப்படி வேணும்?\" என்றான்.",
+  "replace": "\"ஐயா பெரியவர்களுக்கு எப்படி வேணும்?\" என்றான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'He held it up' — the merchant held it up, not Bireya",
+  "find": "அதை உயர்த்திக் காட்டினான்.",
+  "replace": "அதை உயர்த்திக் காட்டினார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong word: ஸ்தூலம் means statue/idol, not stool; and the teacher sits on his stool",
+  "find": "ஆசிரியர் ஸ்தூலத்தில் உட்கார்ந்திருக்கிறார்",
+  "replace": "ஆசிரியர் தன் ஸ்தூலத்தில் உட்கார்ந்திருக்கிறார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'looks out over your head at nothing' is not 'looks at emptiness above your head'",
+  "find": "உங்கள் தலைக்கு மேலே வெறுமையைப் பார்த்துக்கொண்டிருக்கிறார்",
+  "replace": "உங்கள் தலைக்கு மேலே வெறுமையை நோக்கிப் பார்த்துக்கொண்டிருக்கிறார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'the last day but one' is the day before the last day, not the day before the last day's day",
+  "find": "கடைசி நாளுக்கு முந்தைய நாள்",
+  "replace": "கடைசி நாளுக்கு முந்தின நாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'put you with your nose in the leaves' means nose down in the leaves, not nose placed in the leaf",
+  "find": "மூக்கை ஓலையில வைச்சுத்தான் செய்ய வேண்டியிருக்கும்",
+  "replace": "மூக்கை ஓலைகளில் வைத்துத்தான் செய்ய வேண்டியிருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "wrong meaning: 'his head is tipped right back' is not 'the whole head is leaning back'",
+  "find": "தலை முழுவதும் பின்னால் சாய்ந்திருக்கிறது",
+  "replace": "தலை முழுவதுமாகப் பின்னால் சாய்ந்திருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: he was looking forward to the buffaloes, not waiting for them",
+  "find": "அவற்றுக்காகக் காத்திருந்தான்",
+  "replace": "அவற்றை எதிர்பார்த்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "wrong meaning: 'got the word' means got the order, not got the name",
+  "find": "பெயர் கிடைத்த பிறகும் கொஞ்ச நேரம் அப்படியே நின்றான்",
+  "replace": "ஆர்டர் கிடைத்த பிறகும் கொஞ்ச நேரம் அப்படியே நின்றான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'he was learning them' means he was studying the boys, not learning them by heart",
+  "find": "உண்மையில் அவன் அவர்களைக் கற்றுக்கொண்டிருந்தான்",
+  "replace": "உண்மையில் அவன் அவர்களைப் படித்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "wrong meaning: 'he could have told a carver anything about them' is not 'could have told any carver'",
+  "find": "எந்தச் சிற்பியிடமும் அவர்களைப் பற்றி எதையும் சொல்லியிருக்கக்கூடும்",
+  "replace": "ஒரு சிற்பியிடம் அவர்களைப் பற்றி எதையும் சொல்லியிருக்கக்கூடும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "wrong meaning: 'it could not last' is not 'it will not last'",
+  "find": "அது நிலைக்காது என்று அவனுக்குத் தெரியும்",
+  "replace": "அது நிலைக்காது என்று அவனுக்குத் தெரிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "wrong meaning: 'all folded up' is not 'completely folded up'",
+  "find": "முழுவதும் மடிந்துபோனவர்",
+  "replace": "எல்லாம் மடிந்துபோனவர்",
+  "kept": false
+ }
+]

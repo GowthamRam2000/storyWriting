@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'let it settle' is not 'leave it as it is and let it rest'; it means let the stone settle down",
+  "find": "அதை அப்படியே விட்டு அமைய விட வேண்டும்",
+  "replace": "அது அமைந்து கொள்ளட்டும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'put it back' means returned it, not pulled it back",
+  "find": "நூற்று தொண்ணூறு அடிகள் திரும்ப இழுத்து வைத்தோம்",
+  "replace": "நூற்று தொண்ணூறு அடிகள் பின்னால் கொண்டு வந்து வைத்தோம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'with a father to show off' means he had a father to show off to, not that he wanted to show off to his father",
+  "find": "அவனுக்கு அப்பா இருக்கிறார், அவரிடம் காட்ட வேண்டும் என்று நினைத்திருப்பான் என்று நாங்கள் நினைத்தோம்",
+  "replace": "அவனுக்கு அப்பா இருக்கிறார், அவரிடம் காட்டிக்கொள்ள வேண்டும் என்று நினைத்திருப்பான் என்று நாங்கள் நினைத்தோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong gender/respect: Guttiya is a boy, 'என்றார்' is for elders",
+  "find": "\"இப்போ எங்கே இருக்கு?\" என்றார் குத்தியா",
+  "replace": "\"இப்போ எங்கே இருக்கு?\" என்றான் குத்தியா",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong gender/respect: Guttiya is a boy, 'என்றார்' is for elders",
+  "find": "\"அப்போ சரிதானே,\" என்றார் குத்தியா",
+  "replace": "\"அப்போ சரிதானே,\" என்றான் குத்தியா",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'a row of beans' is a row of bean plants, not a row of paddy",
+  "find": "கேசா ஒரு வரிசை அவரைப் பயிர் செய்திருந்தான்",
+  "replace": "கேசா ஒரு வரிசை அவரைச் செடி வைத்திருந்தான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong verb ending: குத்தியா is a boy, so 'என்றார்' should be 'என்றான்'",
+  "find": "\"முதுகால,\" என்றார் குத்தியா. கயிறு போகிற இடத்தைக் காட்டி அவன் தோளையும் காட்டினார்.",
+  "replace": "\"முதுகால,\" என்றான் குத்தியா. கயிறு போகிற இடத்தைக் காட்டி அவன் தோளையும் காட்டினான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'அது அமைய விட வேண்டும்' is the phrase already corrected on an earlier page; use the agreed wording",
+  "find": "கல்லைப் பற்றியும், அது அமைய விட வேண்டும் என்பதையும் அவளுக்கு விளக்கினோம்.",
+  "replace": "கல்லைப் பற்றியும், அது அமைந்து கொள்ளட்டும் என்பதையும் அவளுக்கு விளக்கினோம்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong gender for Guttiya (male, as fixed earlier)",
+  "find": "என்றார் குத்தியா கடைசியில்",
+  "replace": "என்றான் குத்தியா கடைசியில்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'How much longer would you say he'd be?' means how long until he is done/finished, not how much time will pass",
+  "find": "இன்னும் எவ்வளவு காலம் ஆகும் என்று சொல்வீங்க?",
+  "replace": "இன்னும் எவ்வளவு காலம் ஆகும்னு சொல்வீங்க?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'into the bed' is the river bed, not the bank",
+  "find": "சாலை ஆற்றங்கரைக்குள் இறங்கும் இடம்",
+  "replace": "சாலை ஆற்றுப் படுகைக்குள் இறங்கும் இடம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'it' is the stone, not 'the stone' — 'கல்' was added and 'உச்சி' (top) is not in the English",
+  "find": "கல்லின் உச்சியைக் கடந்து பார்க்க முடிந்த இடத்தில்",
+  "replace": "அதன் மேல்பகுதியைக் கடந்து பார்க்க முடிந்த இடத்தில்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'குதிகால் வரை' says 'up to the heels'; the English is 'till our heels went in'",
+  "find": "குதிகால் வரை மண்ணில் புதைந்தது",
+  "replace": "குதிகால் வரை மண்ணில் புதைந்து போனது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'ஆற்றங்கரை' is the bank; the stone lay in the river bed",
+  "find": "ஆற்றங்கரையில் முகம் குப்புறக் கிடந்தது",
+  "replace": "ஆற்றுப் படுகையில் முகம் குப்புறக் கிடந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "Guttiya is a boy; the earlier pages fixed his verb to என்றான், so the honorific என்றார்/பார்த்துக்கொண்டிருந்தார் must match",
+  "find": "குத்தியா தன் கைகளைப் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "குத்தியா தன் கைகளைப் பார்த்துக்கொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "Guttiya's verb should be என்றான் as fixed on earlier pages",
+  "find": "என்றார் குத்தியா. குரல் கரகரத்தது",
+  "replace": "என்றான் குத்தியா. குரல் கரகரத்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "Guttiya's verbs should be என்றான்/சொன்னான் as fixed on earlier pages",
+  "find": "குத்தியா அவளிடம் சொன்னார். வேறு யாரும் சொல்லியிருக்க மாட்டார்கள். நேராக நின்று, அவள் முன்னால், தலைப்பாகையைக் கழற்றி வைத்து, இருநூறு அடிகளையும், நூற்று தொண்ணூறு அடிகளையும் சொன்னார். எத்தனை நாள் என்றும் சொன்னார்.",
+  "replace": "குத்தியா அவளிடம் சொன்னான். வேறு யாரும் சொல்லியிருக்க மாட்டார்கள். நேராக நின்று, அவள் முன்னால், தலைப்பாகையைக் கழற்றி வைத்து, இருநூறு அடிகளையும், நூற்று தொண்ணூறு அடிகளையும் சொன்னான். எத்தனை நாள் என்றும் சொன்னான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "Guttiya's verb should be என்றான் as fixed on earlier pages",
+  "find": "என்றார் குத்தியா",
+  "replace": "என்றான் குத்தியா",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "Guttiya is male; the verb should be masculine",
+  "find": "குத்தியா சொன்னார், போய்த் தூக்கிக்கொண்டு வர விருப்பம் இருந்தால் ஆற்றில் கிடைக்கும் என்று.",
+  "replace": "குத்தியா சொன்னான், போய்த் தூக்கிக்கொண்டு வர விருப்பம் இருந்தால் ஆற்றில் கிடைக்கும் என்று.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'he looked at him' is a single look, not 'kept looking'",
+  "find": "அவர் அவரைப் பார்த்துக்கொண்டே இருந்தார், அவர் வீட்டுக்குள் போகும் வரை.",
+  "replace": "அவர் அவரைப் பார்த்தார், அவர் வீட்டுக்குள் போகும் வரை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'sat on her step' — the step is her own, and 'உட்கார்ந்து' needs the locative",
+  "find": "அதை எடுத்து, படியில் உட்கார்ந்து, அளவையை கால்களுக்கு நடுவே வைத்து, ஒழுங்காக அளந்து கொடுத்தாள்.",
+  "replace": "அதை எடுத்து, தன் படியில் உட்கார்ந்து, அளவையைக் கால்களுக்கு நடுவே வைத்து, ஒழுங்காக அளந்து கொடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'held out our cloths' — the cloths were held out, not spread",
+  "find": "துணியை விரித்து அதை வாங்கினோம்",
+  "replace": "துணியை நீட்டி அதை வாங்கினோம்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'You can go and see him, if you're that way' — the Tamil says 'those who go that way', losing the 'if you're that way'",
+  "find": "அந்தப் பக்கம் போகிறவர்கள் போய்ப் பார்க்கலாம்.",
+  "replace": "அந்த மாதிரி ஆளாக இருந்தால், நீயே போய்ப் பார்க்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'see her sitting beside him' — the Tamil omits 'her'",
+  "find": "அப்போது போனால், அவன் பக்கத்தில் கால்களைத் தண்ணீரில் வைத்து உட்கார்ந்திருப்பதைப் பார்ப்பீர்கள், பொதுவாக அவள் ஏதாவது பேசிக்கொண்டிருப்பாள்.",
+  "replace": "அப்போது போனால், அவன் பக்கத்தில் கால்களைத் தண்ணீரில் வைத்து அவள் உட்கார்ந்திருப்பதைப் பார்ப்பீர்கள், பொதுவாக அவள் ஏதாவது பேசிக்கொண்டிருப்பாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'The top' is the top part of the stone, not a piece of cloth",
+  "find": "மேல் துண்டு இன்னும் ஆற்றில் கிடக்கிறது.",
+  "replace": "அதன் மேல்பகுதி இன்னும் ஆற்றில் கிடக்கிறது.",
+  "kept": false
+ }
+]

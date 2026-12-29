@@ -1,0 +1,138 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'old melons' mistranslated as 'old cucumbers' (வெள்ளரிப் பழங்கள்)",
+  "find": "பழைய வெள்ளரிப் பழங்கள்",
+  "replace": "பழைய வெள்ளரிக்காய்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "wrong meaning: 'stopped being frightened' is not 'fear gradually subsided'; also 'the last one' refers to the last 'Boo'",
+  "find": "முதல் ஒன்றைப் பார்த்து பயம் கொஞ்சம் கொஞ்சமாகத் தான் அடங்கியிருந்தது",
+  "replace": "முந்தையதைக் கேட்ட பயம் தான் இப்போது அடங்கியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong meaning: 'oldest man' is 'வயதில் மிகப் பெரியவர்', not 'மிகப் பெரியவர்' (biggest)",
+  "find": "வாசலில் அவர் தான் மிகப் பெரியவர்",
+  "replace": "வாசலில் அவர் தான் வயதில் மிகப் பெரியவர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "wrong tense: he says he has had a cannon-ball stuck there (experience), not that one is stuck there now",
+  "find": "ஒரு பீரங்கிக் குண்டு அங்கே சிக்கியிருக்கிறது. ஒரு பூனை கூட சிக்கியிருக்கிறது.",
+  "replace": "ஒரு பீரங்கிக் குண்டு அங்கே சிக்கியிருக்கும். ஒரு பூனை கூட சிக்கியிருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'Never mind about the cat' is 'பூனையைப் பற்றிக் கவலைப்படாதே', not 'forget the cat'",
+  "find": "பூனையை மறந்துவிடு",
+  "replace": "பூனையைப் பற்றிக் கவலைப்படாதே",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong meaning: 'it was warm' is not 'it was hot'",
+  "find": "அது சூடாக இருந்தது. வெண்ணெய்.",
+  "replace": "அது வெதுவெதுப்பாக இருந்தது. வெண்ணெய்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "wrong meaning: 'warm' is not 'hot'",
+  "find": "\"இது *சூடாக* இருக்கிறது,\" என்றேன்.",
+  "replace": "\"இது *வெதுவெதுப்பாக* இருக்கிறது,\" என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'in a gun' is the cannon, not inside a rifle",
+  "find": "நீ ஒரு துப்பாக்கிக்குள் இருக்கும்போது",
+  "replace": "நீ ஒரு பீரங்கிக்குள் இருக்கும்போது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'the Gate and the Ditch' are the names of the two groups of children, not 'gate children and ditch children'",
+  "find": "வாசல் பிள்ளைகளும் குழிப் பிள்ளைகளும், எல்லோரும்.",
+  "replace": "வாசல் கும்பலும் குழிக் கும்பலும், எல்லோரும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'I could tell which was Ratni by the elbows' means he recognised her by her elbows, not that he identified who Ratni was by placing an elbow",
+  "find": "முழங்கையை வைத்து யார் ரத்னி என்று அடையாளம் கண்டேன்.",
+  "replace": "முழங்கையைப் பார்த்தே யார் ரத்னி என்று தெரிந்துகொண்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "wrong meaning: 'crack' is a sharp crack, not a creak",
+  "find": "ஏதோ ஒன்று *கிரீச்* என்று உடைந்தது.",
+  "replace": "ஏதோ ஒன்று *கடக்* என்று உடைந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'until you've been buttered' means until you have been greased (like the cannon), not 'after applying butter to yourself'",
+  "find": "வெண்ணெய் பூசிக்கொண்ட பிறகு எவ்வளவு வேகமாகப் போக முடியும் என்று உனக்குத் தெரியாது.",
+  "replace": "உனக்கு வெண்ணெய் பூசப்படும் வரை எவ்வளவு வேகமாகப் போக முடியும் என்று உனக்குத் தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'melon' is வெள்ளரிக்காய், not வெள்ளரிப் பழம் (fruit); keep one word all through",
+  "find": "ஒரு அழகான வெள்ளரிப் பழம் இருந்தது",
+  "replace": "ஒரு அழகான வெள்ளரிக்காய் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'gun' here is the cannon, already fixed as பீரங்கி on earlier pages",
+  "find": "துப்பாக்கியின் மேல் ஒரே வரிசையில்",
+  "replace": "பீரங்கியின் மேல் ஒரே வரிசையில்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'melons' should be வெள்ளரிக்காய்கள், as fixed earlier",
+  "find": "அங்கே வெள்ளரிப் பழங்கள் எல்லாம் வீணாகக் கிடந்தன",
+  "replace": "அங்கே வெள்ளரிக்காய்கள் எல்லாம் வீணாகக் கிடந்தன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'melon' should be வெள்ளரிக்காய்",
+  "find": "ஒரு வெள்ளரிப் பழம் கிடைத்தது",
+  "replace": "ஒரு வெள்ளரிக்காய் கிடைத்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'underneath' is கீழே, not அடிப்பகுதி; 'quiet' is அமைதியாக இருப்பவன்",
+  "find": "அவர்கள் ஒருபோதும் பார்க்காத அடிப்பகுதியில் வழியாகப் போனேன்",
+  "replace": "அவர்கள் ஒருபோதும் பார்க்காத கீழே வழியாகப் போனேன்",
+  "kept": false
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "missing verb in second sentence",
+  "find": "குரலும் மிகவும் நல்ல குரல்",
+  "replace": "குரலும் மிகவும் நன்றாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: the tide is going out, not coming in",
+  "find": "அலை வாங்கிக்கொண்டிருந்தது",
+  "replace": "அலை வற்றிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: shallow water, not deep water",
+  "find": "ஆழம் குறைந்த தண்ணீருக்கு அப்பால்",
+  "replace": "ஆழம் குறைவான தண்ணீருக்கு அப்பால்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: hardly wet your knees",
+  "find": "முழங்கால் நனையாது",
+  "replace": "முழங்கால் கூட நனையாது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: kings do the same with a road",
+  "find": "அரசர்களும் ஒரு வழியை வைத்துக்கொண்டு அப்படித்தான் செய்கிறார்கள்",
+  "replace": "அரசர்களும் ஒரு சாலையை வைத்துக்கொண்டு அப்படித்தான் செய்கிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'three hundred paces' is 300 steps, not 300 feet",
+  "find": "முந்நூறு அடி பாறை",
+  "replace": "முந்நூறு அடி நடை தூரப் பாறை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'white-topped stakes' means stakes with white tops, not 'white on top'",
+  "find": "வெள்ளை மேல் உள்ள இரண்டு கம்பங்களின்",
+  "replace": "வெள்ளை நிற மேல் உள்ள இரண்டு கம்பங்களின்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'the Teeth' is a place name, not 'teeth rocks'",
+  "find": "பற்கள் என்ற பாறைகளின் மேல்",
+  "replace": "பற்கள் என்ற இடத்தின் மேல்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'all bumps and shoulders' describes the ship's body, not 'bumped all over'",
+  "find": "உடல் முழுவதும் இடித்துக்கொண்டது.",
+  "replace": "உடல் முழுவதும் புடைத்தும் தோள்கள் நீட்டியும் இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "wrong meaning: 'call' here is a decision/command, not 'a call'",
+  "find": "இதுதான் சிறந்த அழைப்பு",
+  "replace": "இதுதான் சிறந்த முடிவு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'anything's covered' means protected, not 'safe' as a thing; also 'with cannon' is 'cannon' not 'cannons'",
+  "find": "ஒரு கட்டு அவர்களுடைய பொருள் இருந்தால் எதுவும் பாதுகாப்பானது என்று",
+  "replace": "ஒரு கட்டு அவர்களுடைய பொருள் இருந்தால் எதுவும் பாதுகாப்பு பெறும் என்று",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'a flag over him' means a flag is held over him, not 'on him'",
+  "find": "அவர் மேல் ஒரு கொடி இருந்தது",
+  "replace": "அவர் மேல் ஒரு கொடி பிடிக்கப்பட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'call you out again' means call them out again, not 'call you'",
+  "find": "நான் உங்களை மறுபடியும் வெளியே அழைத்து விட முடியும்",
+  "replace": "நான் அவங்களை மறுபடியும் வெளியே அழைத்து விட முடியும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'the weather caught her' means the weather overtook/caught up with the ship, not 'until the weather caught it'",
+  "find": "வானிலை அதைப் பிடிக்கும் வரை",
+  "replace": "வானிலை அதைத் தாக்கும் வரை",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "wrong meaning: 'creeping' means sneaking, not 'crawling'",
+  "find": "அது ஊர்ந்து வந்தது",
+  "replace": "அது பதுங்கி வந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'before the tide drops' means before the tide goes out; 'அலை வாங்குவதற்கு முன்' means before the wave receives, which is wrong",
+  "find": "அலை வாங்குவதற்கு முன்",
+  "replace": "அலை வற்றுவதற்கு முன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He's got manners' is about good manners, not a greeting; 'வணங்கினார்' adds a bow",
+  "find": "அவளை மறுபடியும் தலையசைத்து வணங்கினார்",
+  "replace": "அவளை மறுபடியும் தலையசைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "wrong meaning: 'nineteen days before it blows again' means nineteen days remain, not nineteen days have passed",
+  "find": "மறுபடியும் காற்று வீசுவதற்கு பத்தொன்பது நாள் ஆனது",
+  "replace": "மறுபடியும் காற்று வீச இன்னும் பத்தொன்பது நாள் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'from where she sits you can see' — the Tamil says the window was visible from where she sat, losing the general 'you can see' and the people in it",
+  "find": "அவள் உட்கார்ந்திருக்கும் இடத்திலிருந்து கடல் சுவரில் உள்ள உயரமான சாளரம் தெரிந்தது. அங்கேதான் மக்கள் இருந்தார்கள்.",
+  "replace": "அவள் உட்கார்ந்திருக்கும் இடத்திலிருந்து கடல் சுவரில் உள்ள உயரமான சாளரம் தெரியும். அங்கேதான் மக்கள் இருப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'She's a small ship, this one, and she's got two masts' — the Tamil splits it into two sentences and loses 'this one'",
+  "find": "சிறிய கப்பல் அது. இரண்டு பாய்மரங்கள் இருந்தன.",
+  "replace": "இது சிறிய கப்பல், இதற்கு இரண்டு பாய்மரங்கள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'She might have the Angre's seal in a box in the cabin with a ribbon on it' — the ribbon is on the box, not tied by a ribbon; and 'in a box in the cabin' is garbled",
+  "find": "அங்க்ரேவின் முத்திரை ஒரு ரிப்பன் கட்டிய பெட்டியில் அதன் அறையில் இருக்கலாம்.",
+  "replace": "அங்க்ரேவின் முத்திரை அதன் அறையில் ஒரு ரிப்பன் கட்டிய பெட்டியில் இருக்கலாம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'She's coming on fast, with the wind on her tail' — 'காற்று பின்னால் வீச' is unclear; the wind is behind her, pushing her",
+  "find": "காற்று பின்னால் வீச, அது வேகமாக வந்துகொண்டிருந்தது.",
+  "replace": "காற்று பின்னால் தள்ள, அது வேகமாக வந்துகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'The men are running down the big boats' means running down to the big boats; 'நோக்கி' is acceptable but 'கீழே' is clearer — leave if unsure",
+  "find": "ஆண்கள் பெரிய படகுகளை நோக்கி ஓடினார்கள்.",
+  "replace": "ஆண்கள் பெரிய படகுகளை நோக்கி கீழே ஓடினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'She can see the whole of the cut' — 'வழி' (path) is wrong; the cut is the channel through the rocks",
+  "find": "இங்கிருந்து வழி முழுவதையும் பார்க்க முடிந்தது.",
+  "replace": "இங்கிருந்து வெட்டு முழுவதையும் பார்க்க முடிந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 9,
+  "why": "'She looks across at the window' — 'திரும்பி' (turning back) is not in the English; she looks across",
+  "find": "அவள் திரும்பி சாளரத்தைப் பார்த்தாள்.",
+  "replace": "அவள் சாளரத்தைக் குறுக்கே பார்த்தாள்.",
+  "kept": true
+ }
+]

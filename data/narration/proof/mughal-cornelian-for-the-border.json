@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'like being given a horse' — the Tamil says 'a horse prize was received', which is close; but 'மூக்கின் வழியே ஒரு சத்தம் போட்டார்' is a natural rendering of grunted. Leave. The real error: 'ஒரு குதிரை பரிசு கிடைத்தது போன்றது' should be 'ஒரு குதிரை பரிசாகக் கிடைத்தது போன்றது'",
+  "find": "ஒரு குதிரை பரிசு கிடைத்தது போன்றது",
+  "replace": "ஒரு குதிரை பரிசாகக் கிடைத்தது போன்றது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'keeping him awake' means it kept him from sleeping (preoccupied him), not 'waking him from sleep'",
+  "find": "இது அவனைத் தூக்கத்திலிருந்து எழுப்பிக்கொண்டிருந்தது என்பது தெரிந்தது",
+  "replace": "இது அவனைத் தூங்க விடாமல் செய்துகொண்டிருந்தது என்பது தெரிந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'came after the dog' means he ranked below the dog, not that he came after it in time",
+  "find": "நாய்க்குப் பிறகு தான் அவன்.",
+  "replace": "நாய்க்குக் கீழே தான் அவன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'had been somebody else's twice' means the tunic had been worn by two others before him, not that it changed twice",
+  "find": "இன்னொருவருடையது, இரண்டு தடவை மாறி வந்தது.",
+  "replace": "இரண்டு பேரிடம் மாறி வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'poured off' is pouring the fine grit away, not scooping it out",
+  "find": "அதை வார்த்து எடுக்கலாம்.",
+  "replace": "அதைக் கொட்டிவிடலாம்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "wrong meaning: 'he was going to have me for it' means the uncle was going to take him in to teach him, not take him along for that reason",
+  "find": "அதுக்காக என்னை அவர் கூட்டிக்கொண்டு போகப் போனார்.",
+  "replace": "என்னை அவரிடம் வைத்துக்கொள்ளப் போனார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: he drew a line above the letters, not cut a line",
+  "find": "அவற்றின் மேல் ஒரு கோடு கிழித்தான், அவை அதில் தொங்குவது போல.",
+  "replace": "அவற்றின் மேல் ஒரு கோடு போட்டான், அவை அதில் தொங்குவது போல.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "English 'I can feel it' means he can feel the grit with his fingers; 'எனக்குத் தெரியும்' means 'I know', which is a different thing",
+  "find": "எனக்குத் தெரியும். அது அவற்றைக் கீறிக்கொண்டிருக்கிறது.",
+  "replace": "எனக்கு அது உணர முடிகிறது. அது அவற்றைக் கீறிக்கொண்டிருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "the English says he would like it to be known; the Tamil says 'அது தெரிய வேண்டும் என்று அவன் விரும்பினான்', which reads as 'he wanted that to be known' but the subject is unclear — better as 'இது எல்லோருக்கும் தெரிய வேண்டும் என்று அவன் விரும்பினான்'",
+  "find": "அது தெரிய வேண்டும் என்று அவன் விரும்பினான்.",
+  "replace": "இது எல்லோருக்கும் தெரிய வேண்டும் என்று அவன் விரும்பினான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'He did not feel nice about it' means he felt bad about what he had said; 'இதைச் சொல்வதில் அவனுக்கு நல்ல உணர்வு இல்லை' is awkward and unclear",
+  "find": "இதைச் சொல்வதில் அவனுக்கு நல்ல உணர்வு இல்லை.",
+  "replace": "இப்படிச் சொன்னதில் அவனுக்கு நல்ல உணர்வு இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "the English 'He was going to turn it over, wasn't he?' refers to Danish himself (he would turn it over); the Tamil 'அவர் அதைப் புரட்டப் போகிறார்' wrongly makes it Mohan",
+  "find": "அவர் அதைப் புரட்டப் போகிறார், இல்லையா? புரட்டுவார், பார்ப்பார்.",
+  "replace": "அவன் அதைப் புரட்டப் போகிறான், இல்லையா? புரட்டுவான், பார்ப்பான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'at the back' means behind Mohan's place, not behind him; 'a low desk at the back' is his own desk at the rear",
+  "find": "மோகனுக்குப் பின்புறம் ஒரு தாழ்ந்த மேசை இருந்தது",
+  "replace": "மோகனுக்குப் பின்பக்கத்தில் ஒரு தாழ்ந்த மேசை இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'take a saw to it' means saw it open, not read it",
+  "find": "அதை வாசிக்க ஒரு ரம்பம் எடுத்தா கூடப் போதும்",
+  "replace": "அதை அறுக்க ஒரு ரம்பம் எடுத்தா கூடப் போதும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'gone hot all over' means flushed with heat/embarrassment, not burning",
+  "find": "தானிஷ் உடம்பெல்லாம் சுட்டது",
+  "replace": "தானிஷ் உடம்பெல்லாம் சூடானது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'sixty-three' is அறுபத்து மூன்று, not அறுபத்து மூணு",
+  "find": "அறுபத்து மூணு செய்தேன்",
+  "replace": "அறுபத்து மூன்று செய்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 20,
+  "why": "'You'd just told them it was my grit' — the Tamil word order makes it sound like 'before that'",
+  "find": "அதுக்கு முன்னாடி தான் என் மணல்னு அவங்ககிட்ட சொல்லிட்டீங்க",
+  "replace": "என் மணல்னு தான் அவங்ககிட்ட சொல்லிட்டீங்க",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'They could hear him' means they heard him, not that his laughter went on being heard; 'laughing' is also not in the English",
+  "find": "தண்ணீருக்கு அருகில் அவன் சிரிப்பது நீண்ட நேரம் கேட்டுக்கொண்டிருந்தது.",
+  "replace": "தண்ணீருக்கு அருகில் அவன் இருப்பது நீண்ட நேரம் அவர்களுக்குக் கேட்டுக்கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'laid out all the petals upside down' — the petals were turned face down, not the paper",
+  "find": "எல்லா இதழ்களையும் தாளின் மேல் முகம் கவிழ்த்து, வரிசையாக வைத்தார்.",
+  "replace": "எல்லா இதழ்களையும் தாளின் மேல் புரட்டிப் போட்டு, வரிசையாக வைத்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'It was across the river bend' — the subject is the wall, not the bamboo",
+  "find": "ஆற்றின் வளைவுக்கு அப்பால், மிகப் பெரியதாக, வெள்ளையாக, மூங்கில் இன்னும் நின்றுகொண்டிருந்தது.",
+  "replace": "ஆற்றின் வளைவுக்கு அப்பால், மிகப் பெரியதாக, வெள்ளையாக, மூங்கில் இன்னும் நின்றுகொண்டிருந்த சுவர்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "word order makes it sound as if the wall has 'Pratap' written on its back; the petals do",
+  "find": "அப்படின்னா அந்தச் சுவர்ல பதினொண்ணு இதழ்கள் இருக்கு, முதுகுல 'பிரதாப்' எழுதியிருக்கு,",
+  "replace": "அப்படின்னா அந்தச் சுவர்ல பதினொண்ணு இதழ்கள் இருக்கு, அவற்றின் முதுகுல 'பிரதாப்' எழுதியிருக்கு,",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'the thickness of a fingernail' — 'நகத்தின் தடிமன்' is not natural Tamil",
+  "find": "நகத்தின் தடிமன் இருக்கணும்",
+  "replace": "ஒரு விரல் நகத்தின் தடிமன் இருக்கணும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'the ones that are gone from the sweepings' — the chips that disappear from the swept-up dust",
+  "find": "கூட்டிப் பெருக்கறதுல காணாமப் போறவை.",
+  "replace": "கூட்டிப் பெருக்கி எடுத்த சிதறல்கள்ல காணாமப் போறவை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'grunted' is a grunt, not a sound through the nose",
+  "find": "அவர் மூக்கின் வழியே ஒரு சத்தம் போட்டார்.",
+  "replace": "அவர் ஒரு முணுமுணுப்புச் சத்தம் போட்டார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'mortar' is உரல், not தொட்டி (a trough)",
+  "find": "இடுப்பு உயரத்துக்கு ஒரு இரும்புத் தொட்டி இருந்தது",
+  "replace": "இடுப்பு உயரத்துக்கு ஒரு இரும்பு உரல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'grit' is மணல் அல்ல, சிறு கற்கள்/கடினத் துகள்கள்; here the coarse grit used for polishing",
+  "find": "மணல் அப்படித்தான் கிடைக்கும்",
+  "replace": "சிறு கற்கள் அப்படித்தான் கிடைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'very bad at it' means he was no good at the work, not that it didn't suit him",
+  "find": "அவனுக்கு அது ஒட்டவே இல்லை.",
+  "replace": "அதில் அவன் மிகவும் மோசமாக இருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'coarse' here is about the grit being coarse, not rough to touch; and 'rubbed it' is the grit",
+  "find": "\"இது கரடுமுரடு,\" என்றான் பிரதாப், இரண்டாவது வாரத்தில். இன்னும் கொஞ்சம் வாங்க பின்புறம் வந்திருந்தான். விரல்களுக்கு நடுவே அதைத் தேய்த்துப் பார்த்தான்.",
+  "replace": "\"இது பருப்பு பருப்பா இருக்கு,\" என்றான் பிரதாப், இரண்டாவது வாரத்தில். இன்னும் கொஞ்சம் வாங்க பின்புறம் வந்திருந்தான். விரல்களுக்கு நடுவே அதைத் தேய்த்துப் பார்த்தான்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "same word for 'coarse' as in paragraph 4",
+  "find": "\"கரடுமுரடு தான்னு எனக்குத் தெரியும்,\" என்றான் தானிஷ்.",
+  "replace": "\"பருப்பு பருப்பா இருக்குன்னு எனக்குத் தெரியும்,\" என்றான் தானிஷ்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'let it stand longer' is to leave it to settle, not to leave it as it is",
+  "find": "கொஞ்சம் நேரம் அதை அப்படியே விடு",
+  "replace": "கொஞ்சம் நேரம் அதை அப்படியே ஊற விடு",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'fine stuff' is the fine grit, not 'thin sand'",
+  "find": "பலகையில் மெல்லிய மணலின் ஒரு துண்டு மீதம் இருந்தது.",
+  "replace": "பலகையில் நுட்பமான மணலின் ஒரு துண்டு மீதம் இருந்தது.",
+  "kept": false
+ }
+]

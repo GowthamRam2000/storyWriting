@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'a man and a quarter' means one and a quarter men; 'ஒரு ஆளும் கால்பேரும் சேர்ந்தவன்' reads as a man plus a quarter person joined together, and 'கால்பேரும்' is not the right form",
+  "find": "இவன் ஒரு ஆள் இல்லை, ஒரு ஆளும் கால்பேரும் சேர்ந்தவன் என்றார்.",
+  "replace": "இவன் ஒரு ஆள் இல்லை, ஒன்றே கால் ஆள் என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'அதனால் தான்' (that is why) is wrong; the English is 'That was what they called him afterwards'",
+  "find": "அதனால் தான் பிறகு அவரை அப்படிக் கூப்பிட்டார்கள்.",
+  "replace": "அதனால் தான் பிறகு அவனை அப்படிக் கூப்பிட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'கடந்திருந்தார்' means 'had crossed'; the English is 'gone over every line' = examined/checked each line",
+  "find": "ஒரு தாளில் அதன் ஒவ்வொரு கோட்டையும் அவர் கடந்திருந்தார்",
+  "replace": "ஒரு தாளில் அதன் ஒவ்வொரு கோட்டையும் அவர் பார்த்திருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'வார்த்தை' means 'word'; straps are 'வார்கள்'",
+  "find": "அதுல நிறைய வார்த்தை இருக்கு",
+  "replace": "அதுல நிறைய வார்கள் இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "word order makes it read 'for a radish to a man'; the gold piece is given to the man",
+  "find": "ஒரு முள்ளங்கிக்கு ஒரு மனிதனுக்கு ஒரு பொன் நாணயம் கொடுத்தார்",
+  "replace": "ஒரு முள்ளங்கிக்காக ஒரு மனிதனுக்கு ஒரு பொன் நாணயம் கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'He'd found him an old brown shawl' — Nopal found the shawl for the king, not for himself",
+  "find": "அவனுக்கு ஒரு பழைய பழுப்பு சால்வை கிடைத்திருந்தது",
+  "replace": "அவருக்கு ஒரு பழைய பழுப்புச் சால்வையைக் கண்டுபிடித்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'watching the bread go in' means the bread going into the oven, not going inside",
+  "find": "ரொட்டி உள்ளே போவதை நீண்ட நேரம் பார்த்துக்கொண்டிருந்தார்",
+  "replace": "ரொட்டி அடுப்புக்குள் போவதை நீண்ட நேரம் பார்த்துக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'every week or so' is not 'almost every week'",
+  "find": "கிட்டத்தட்ட ஒவ்வொரு வாரமும் தொடர்ந்தது",
+  "replace": "அதற்குப் பிறகு கிட்டத்தட்ட வாரம் ஒன்றுக்கு ஒருமுறை போனார்கள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'since the rains' means since the rainy season, not since the rainy season began and stayed",
+  "find": "மூலைக் கால்வாய் மழைக்காலத்திலிருந்து அடைத்தே இருக்கிறது",
+  "replace": "மூலைக் கால்வாய் மழைக்காலம் முதல் அடைத்தே இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'He asked Nopal what he thought' — Nopal is the one asked; 'அவன்' wrongly refers to Nopal as a third person",
+  "find": "நோபாலிடம் அவன் என்ன நினைக்கிறான் என்று கேட்பார்",
+  "replace": "நோபால் என்ன நினைக்கிறான் என்று கேட்பார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'whether they would be friends when he was gone' — 'gone' means after his death, not after he left",
+  "find": "தான் போன பிறகு அவர்கள் நண்பர்களாக இருப்பார்களா என்றும் சொல்வார்",
+  "replace": "தான் இறந்த பிறகு அவர்கள் நண்பர்களாக இருப்பார்களா என்றும் பேசுவார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'turned round to look at a horse' then 'when he turned back' — the Tamil says he turned back to look, then looked back again",
+  "find": "நோபால் ஒரு குதிரையைப் பார்க்கத் திரும்பினான். திரும்பிப் பார்த்தபோது பழுப்புச் சால்வை இல்லை.",
+  "replace": "நோபால் ஒரு குதிரையைப் பார்க்கத் திரும்பினான். மறுபடி திரும்பியபோது பழுப்புச் சால்வை இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'The king would have asked him' means the king would have asked Nopal, not 'if the king were there'",
+  "find": "மன்னர் இருந்தால் அவனிடமே கேட்டிருப்பார்.",
+  "replace": "மன்னர் இருந்திருந்தால் அவனிடமே கேட்டிருப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'It was the only time that he ever did it slowly' — 'முதல் தடவை' means first time, not only time",
+  "find": "மெதுவாக அவன் அவிழ்த்தது அதுவே முதல் தடவை.",
+  "replace": "மெதுவாக அவன் அவிழ்த்தது அதுவே ஒரே தடவை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a kind of gasp' is a sharp intake of breath, not 'holding breath'",
+  "find": "முற்றத்திலிருந்து ஒரு வித மூச்சடக்கும் ஒலி எழுந்தது.",
+  "replace": "முற்றத்திலிருந்து ஒரு வித மூச்சிழுப்புச் சத்தம் எழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'The baker's oven had fallen in, over by the potters', with a boy behind it' — the boy was behind the oven, not behind the sentence",
+  "find": "குயவர்கள் பக்கம் ரொட்டிக்காரரின் அடுப்பு இடிந்து விழுந்திருந்தது. அதன் பின்னால் ஒரு பையன் இருந்தான்.",
+  "replace": "குயவர்கள் பக்கம் ரொட்டிக்காரரின் அடுப்பு இடிந்து விழுந்திருந்தது. அதற்குப் பின்னால் ஒரு பையன் இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "the envoy is the one who has a son; the Tamil says the envoy himself had a son, which is right, but 'தூதருக்கும்' adds 'also' — the English is simply 'had a boy of his own'",
+  "find": "தூதருக்கும் ஒரு பையன் இருந்தான்",
+  "replace": "தூதருக்கு ஒரு பையன் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "the first minister 'had gone grey' means his hair turned grey, not his face turned ash-coloured",
+  "find": "முதல் அமைச்சரின் முகம் சாம்பலாகிவிட்டது",
+  "replace": "முதல் அமைச்சருக்கு நரை வந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'they won't say a thing to please me' — the Tamil says they won't say what pleases him, which reverses the meaning",
+  "find": "அவை எனக்குப் பிடிச்சதைச் சொல்லி என்னைச் சந்தோஷப்படுத்தாது",
+  "replace": "என்னைச் சந்தோஷப்படுத்துவதற்காக அவை ஒன்றும் சொல்லாது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'he was a busy man' — 'பிஸியான' is English in Tamil letters",
+  "find": "அவர் ஒரு பிஸியான மனிதர்",
+  "replace": "அவர் ஒரு வேலை அதிகமான மனிதர்",
+  "kept": false
+ }
+]

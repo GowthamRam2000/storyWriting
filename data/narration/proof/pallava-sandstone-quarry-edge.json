@@ -1,0 +1,98 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'The Great Jewel of Kanchi' — 'மணி' means a bell; a jewel is 'மணி' only in compounds like 'மணிமகுடம்'; here 'பெரிய மணி' reads as a big bell. Use 'பெரும் மணி' or 'பெரிய ரத்தினம்'",
+  "find": "காஞ்சியின் பெரிய மணி",
+  "replace": "காஞ்சியின் பெரும் மணி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'I drew out the letters on the stone in red' — 'மையால்' (with ink) is wrong; he draws the letters in red on the stone, i.e. with red colour/chalk",
+  "find": "கல்லில் சிவப்பு மையால் எழுத்துகளை வரைந்தேன்",
+  "replace": "கல்லில் சிவப்பு நிறத்தில் எழுத்துகளை வரைந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'They will always take the end off a curl' — 'உடைத்துவிடுவார்கள்' (break) is not 'take the end off'; the cutters chip the tip off a curl",
+  "find": "அவர்கள் எப்போதும் ஒரு சுருளின் நுனியை உடைத்துவிடுவார்கள்",
+  "replace": "அவர்கள் எப்போதும் ஒரு சுருளின் நுனியைச் சீவிவிடுவார்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'Sunrise' is 'சூரிய உதயம்', not 'உதயம்' alone",
+  "find": "மழை, மேகம், இடி, உதயம் ஆகியிருந்தான்",
+  "replace": "மழை, மேகம், இடி, சூரிய உதயம் ஆகியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'He was Kind to the Poor, he was Always Busy' — the Tamil drops the subject 'அவன்' and reads as a list of names; add 'அவன்'",
+  "find": "ஏழைகளுக்கு அருள்பவன், எப்போதும் வேலையில் இருப்பவன்.",
+  "replace": "அவன் ஏழைகளுக்கு அருள்பவன், எப்போதும் வேலையில் இருப்பவன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'by the full moon' is wrongly translated as 'by the new moon' (அமாவாசை); full moon is பௌர்ணமி",
+  "find": "இன்னும் எழுபத்தாறு சொல்ல வேண்டும், அமாவாசைக்குள்.",
+  "replace": "இன்னும் எழுபத்தாறு சொல்ல வேண்டும், பௌர்ணமிக்குள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "The English says 'I asked her' — the Tamil omits 'her'",
+  "find": "\"உங்களுக்கு எப்படித் தெரியும்?\" என்று கேட்டேன்.",
+  "replace": "\"உங்களுக்கு எப்படித் தெரியும்?\" என்று அவளிடம் கேட்டேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "The English says 'She did not seem to think' — 'seem' is left out",
+  "find": "இன்னும் சொல்ல வேண்டியது எதுவும் இல்லை என்று அவள் நினைத்தாள்.",
+  "replace": "இன்னும் சொல்ல வேண்டியது எதுவும் இல்லை என்று அவள் நினைத்தது போல இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "full moon mistranslated as new moon (amāvācai); earlier pages fixed this to paurṇami",
+  "find": "அமாவாசைக்கு ஒரு நாள் மிச்சமிருக்கும்போதே வரிசையை முடித்தேன்",
+  "replace": "பௌர்ணமிக்கு ஒரு நாள் மிச்சமிருக்கும்போதே வரிசையை முடித்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'Somebody would murmur each time' — 'ஒவ்வொன்றுக்கும்' means 'for each one', not 'each time'",
+  "find": "ஒவ்வொன்றுக்கும் யாராவது எவ்வளவு உண்மை என்று முணுமுணுப்பார்கள்",
+  "replace": "ஒவ்வொரு முறையும் யாராவது எவ்வளவு உண்மை என்று முணுமுணுப்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'He went round behind the jut on the north side by himself' — 'அவன் மட்டும்' reads as 'only he', but 'by himself' means alone; also 'சுற்றி வந்தான்' is fine, but 'அவன் மட்டும்' should be 'தனியாக'",
+  "find": "அவன் மட்டும் வடக்குப் பக்கத்தில் அந்தப் புடைப்புக்குப் பின்னால் சுற்றி வந்தான்",
+  "replace": "அவன் தனியாக வடக்குப் பக்கத்தில் அந்தப் புடைப்புக்குப் பின்னால் சுற்றி வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "wrong meaning: 'it was the grand hand' — 'பெரிய எழுத்து' means 'big letter'; 'hand' here is handwriting, so 'பெரிய கையெழுத்து'",
+  "find": "அது பெரிய எழுத்து என்பதால்",
+  "replace": "அது பெரிய கையெழுத்து என்பதால்",
+  "kept": true
+ }
+]

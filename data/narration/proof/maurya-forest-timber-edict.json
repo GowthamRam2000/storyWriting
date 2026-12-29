@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the officer is described as a tall young man; the Tamil splits it into a fragment and drops the link",
+  "find": "அவர் புதிய காட்டதிகாரி. உயரமான இளைஞர். மிகவும் சுத்தமான ஆடை, நீல நிற இடுப்புப் பட்டை, கையின் நீளமுள்ள ஒரு இலை.",
+  "replace": "அவர் புதிய காட்டதிகாரி. உயரமான இளைஞர். மிகவும் சுத்தமான ஆடை அணிந்து, நீல நிற இடுப்புப் பட்டை கட்டி, கையின் நீளமுள்ள ஒரு இலையை வைத்திருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'about four steps' is a distance, not 'four feet'",
+  "find": "அதிகாரியின் முதுகுக்குப் பின்னால் நாலு அடி தூரத்தில்.",
+  "replace": "அதிகாரியின் முதுகுக்குப் பின்னால் சுமார் நாலு அடி எடுத்து வைக்கும் தூரத்தில்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "English plural 'squirrels' rendered as plural; the list names one animal each, and the English is singular",
+  "find": "'*அணில்கள்,*'",
+  "replace": "'*அணில்,*'",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'the new moon before last' means the one before the last, not 'after the last new moon'",
+  "find": "கடந்த அமாவாசைக்குப் பிறகு பிறந்திருக்கும்",
+  "replace": "கடந்த அமாவாசைக்கு முந்தைய அமாவாசையில் பிறந்திருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'she-goats, ewes and sows' are three kinds of female animals; 'குட்டி போட்ட ஆடுகள்' is not one of them and 'பெண் ஆடுகள்' repeats ஆடுகள்",
+  "find": "'*குட்டி போட்ட ஆடுகள், பெண் ஆடுகள், பெண் பன்றிகள்,*'",
+  "replace": "'*பெண் வெள்ளாடுகள், பெண் செம்மறியாடுகள், பெண் பன்றிகள்,*'",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'their mother' is the tigress, a female animal; 'நின்றது' is neuter and clashes with 'தாய்'",
+  "find": "பிறகு அவர்களின் தாய் கட்டைகளுக்குப் பின்னால் எழுந்து நின்றது.",
+  "replace": "பிறகு அவர்களின் தாய் கட்டைகளுக்குப் பின்னால் எழுந்து நின்றாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'across the clearing' means across the open ground, not 'past the foot of the trees'",
+  "find": "பிறகு அதை ஆட்டிக்கொண்டே மரத்தடியைக் கடந்து போனது.",
+  "replace": "பிறகு அதை ஆட்டிக்கொண்டே திறந்த வெளியைக் கடந்து போனது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'quarter of a coin' is a fine of a quarter coin; 'கால் நாணயம் அபராதம்' is not natural Tamil",
+  "find": "அவங்களுக்குக் கால் நாணயம் அபராதம்",
+  "replace": "அவங்களுக்குக் கால் நாணயம் தண்டம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'the king's timber' means the king's forest/trees, not timber logs; and 'she' is a tigress, so the pronoun should be feminine",
+  "find": "அது அரசரின் மரக்கட்டைகளுக்கு நடுவே வாழ்கிறது. அதைக் கொல்ல வேண்டும்.",
+  "replace": "அவள் அரசரின் காட்டுக்கு நடுவே வாழ்கிறாள். அவளைக் கொல்ல வேண்டும்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'keeping things in her head' is a count kept in memory, not 'எண்ணிக்கை'; and 'you couldn't always find somewhere to put a notch' is about finding a place to make a notch",
+  "find": "எண்ணிக்கையை மனசில் வைத்திருக்கப் பழக்கம் அவளுக்கு. கட்டைகள் நிறைய. கீறல் போட இடம் எப்போதும் கிடைக்காது.",
+  "replace": "எண்ணங்களை மனசில் வைத்திருக்கப் பழக்கம் அவளுக்கு. கட்டைகள் நிறைய. கீறல் போட இடம் எப்போதும் கிடைக்காது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'They could hear him saying it' — the subject 'they could hear' is missing",
+  "find": "என்று முணுமுணுப்பது கேட்டது.",
+  "replace": "என்று அவர் முணுமுணுப்பது அவர்களுக்குக் கேட்டது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'if he'd be sorry about a goat' — the conditional is left hanging; needs a question form",
+  "find": "ஆனா ஒரு ஆட்டைப் பத்தி அவர் வருத்தப்படுவார்னா.",
+  "replace": "ஆனா ஒரு ஆட்டைப் பத்தி அவர் வருத்தப்படுவார்னா என்ன?",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "'long and narrow' is 'நீளமானவை, குறுகலானவை', not 'குறுகியவை' (short)",
+  "find": "நீளமானவை, குறுகியவை, அருகருகே.",
+  "replace": "நீளமானவை, குறுகலானவை, அருகருகே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'it' (the creature) is feminine in the story; 'அதைக் கொல்லவில்லை' should be 'அவளைக் கொல்லவில்லை'",
+  "find": "அதனால் யாரும் அதைக் கொல்லவில்லை.",
+  "replace": "அதனால் யாரும் அவளைக் கொல்லவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'ஆனால்' (but) is not in the English; the sentence is a plain statement",
+  "find": "ஆனால் கேட்கிற கட்டைகளின் எண்ணிக்கை அதே அளவுதான்.",
+  "replace": "கேட்கிற கட்டைகளின் எண்ணிக்கை அதே அளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'காய்கனி' means vegetables and fruit; the English is berries",
+  "find": "குழந்தைகளால் காய்கனி பறிக்கப் போக முடியவில்லை.",
+  "replace": "குழந்தைகளால் காட்டுப் பழங்கள் பறிக்கப் போக முடியவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'கொல்லனைக் கேட்டு அவனிடம் வனஜாவைக் கேட்பார்' is garbled; the smith is asked to ask her",
+  "find": "எண்ணிக்கை வேண்டும்போது கொல்லனைக் கேட்டு அவனிடம் வனஜாவைக் கேட்பார்.",
+  "replace": "எண்ணிக்கை வேண்டும்போது கொல்லனிடம் சொல்லி அவளைக் கேட்பார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'the others' are the tracks on top of the deer tracks, not 'more tracks'; 'three lots' means three sets of tracks",
+  "find": "அந்த மான்களின் மேல் இன்னும் சில தடங்கள் இருந்தன.",
+  "replace": "அந்த மான்களின் தடங்களின் மேல் வேறு சில தடங்கள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'three lots of them' means three sets of tracks, not three groups",
+  "find": "மூன்று தொகுதிகள் இருந்தன.",
+  "replace": "அப்படி மூன்று தொகுதித் தடங்கள் இருந்தன.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'in stripes' is sunlight falling in stripes, not 'line by line'",
+  "find": "சூரிய வெளிச்சம் கோடி கோடியாக விழுந்தது.",
+  "replace": "சூரிய வெளிச்சம் கோடுகள் கோடுகளாக விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'the clearing' is the open space, not 'under the tree'",
+  "find": "மரத்தடியின் நடுவே, கட்டைகளிலிருந்து நல்ல தூரத்தில் நின்றார்.",
+  "replace": "திறந்த வெளியின் நடுவே, கட்டைகளிலிருந்து நல்ல தூரத்தில் நின்றார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'sixty-three of them, and the babies' — the babies are in addition, not included",
+  "find": "அறுபத்து மூன்று பேர், குழந்தைகளும் சேர்த்து.",
+  "replace": "அவர்கள் அறுபத்து மூன்று பேர், குழந்தைகளும் சேர்ந்து.",
+  "kept": true
+ }
+]

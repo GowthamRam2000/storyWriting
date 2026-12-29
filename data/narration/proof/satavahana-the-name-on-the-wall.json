@@ -1,0 +1,306 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'who was called something else' is about Ravaka, not about the rock; the Tamil says 'they will call him by another name' but the sense of the English is that he is called something else (not Ahila)",
+  "find": "ஒருநாள் அது அவளுடைய அண்ணன் ரவக ஆவான். அவனை வேறொரு பெயரில் அழைப்பார்கள்.",
+  "replace": "ஒருநாள் அது அவளுடைய அண்ணன் ரவகாவாக இருக்கும். அவனை வேறொரு பெயரால்தான் அழைப்பார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'to see her teeth go red' means Lalika's own teeth, not the girl's",
+  "find": "ஒருமுறை லலிகவின் பற்கள் சிவக்குமா என்று பார்க்க, ஒரு கைப்பிடி மஞ்சட்டி வேர் கொடுத்திருந்தாள்.",
+  "replace": "ஒருமுறை லலிகவின் பற்கள் சிவக்குமா என்று பார்க்க, அவள் ஒரு கைப்பிடி மஞ்சட்டி வேர் கொடுத்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'down the pass' is the mountain pass, not Kalyana; and the dealer is at Kalyana, not 'in a wedding'",
+  "find": "குளிர்காலத்தின் முடிவில் மலையிறங்கிப் போய், கல்யாணத்தில் உள்ள ஒரு வணிகரிடம் சேர்ந்திருந்தது",
+  "replace": "குளிர்காலத்தின் முடிவில் மலைவழியாகக் கீழே போய், கல்யானத்தில் உள்ள ஒரு வணிகரிடம் சேர்ந்திருந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 15,
+  "why": "'failed us' is not 'cheated us'",
+  "find": "அவர் நம்மை ஒருநாளும் ஏமாத்தியதில்லை.",
+  "replace": "அவர் நம்மை ஒருநாளும் கைவிட்டதில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'gifts to the dyer's house' became 'gifts that went to the dyer's house'",
+  "find": "சாயக்காரர் வீட்டுக்குப் போன பரிசுகளைப் பார்த்து",
+  "replace": "சாயக்காரர் வீட்டுக்குக் கொடுத்த பரிசுகளைப் பார்த்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'two quarters' mistranslated as 'two streets'",
+  "find": "இரண்டு தெருவுக்கும், கடந்து போகிற யாருக்கும் போதுமான அரிசி.",
+  "replace": "இரண்டு பகுதிக்கும், கடந்து போகிற யாருக்கும் போதுமான அரிசி.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'Wait until you see' reversed into 'wait until you have not seen'",
+  "find": "அவன் துணியைப் பார்த்தாத வரைக்கும் காத்திருங்க.",
+  "replace": "அவன் துணியைப் பார்க்கிற வரைக்கும் காத்திருங்க.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'leaf plates' mistranslated as 'food on a leaf'",
+  "find": "இலையில் உணவை எடுத்துச் சென்றுகொண்டிருந்த லலிக",
+  "replace": "இலைத் தட்டுகளை எடுத்துச் சென்றுகொண்டிருந்த லலிக",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 16,
+  "why": "Kalyana (a place) turned into 'wedding'",
+  "find": "ஆனால் கல்யாணத்தில் உள்ள வணிகர்",
+  "replace": "ஆனால் கல்யானத்தில் உள்ள வணிகர்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'She had nothing to put there' mistranslated as 'nothing to draw'",
+  "find": "அதில் வரைய அவளிடம் எதுவும் இல்லை.",
+  "replace": "அதில் வைக்க அவளிடம் எதுவும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'beams' of a loom is தறிக்கட்டை, not பீம் (English word in Tamil letters)",
+  "find": "பீம்களின் தட்டு",
+  "replace": "தறிக்கட்டைகளின் தட்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "same English word left in Tamil letters",
+  "find": "பீம்களுக்கு எண்ணெய் விடுங்க",
+  "replace": "தறிக்கட்டைகளுக்கு எண்ணெய் விடுங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "same English word left in Tamil letters",
+  "find": "பீம்களுக்கு எண்ணெய் விட்டார்கள்",
+  "replace": "தறிக்கட்டைகளுக்கு எண்ணெய் விட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'grew short in his temper' means he became quick to anger, not that his anger became short",
+  "find": "அவருடைய கோபம் குறுகியதாகிவிட்டது. அப்படி அவர் ஒருபோதும் இருந்ததில்லை.",
+  "replace": "அவர் சீக்கிரம் கோபப்படுகிறவராகிவிட்டார். அப்படி அவர் ஒருபோதும் இருந்ததில்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'at last' is கடைசியாக, not 'finally' meaning 'in the end' — here it means 'at long last'",
+  "find": "ஒரு வண்டிக்காரன் கடைசியாகச் செய்தி கொண்டுவந்தான்",
+  "replace": "ஒரு வண்டிக்காரன் நீண்ட நாள் கழித்துச் செய்தி கொண்டுவந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'Kalyana' place name should match the earlier fix கல்யானம்",
+  "find": "கல்யாணத்தில் உள்ள வணிகர்",
+  "replace": "கல்யானத்தில் உள்ள வணிகர்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'at two thirds of last year's price' — the Tamil says 'at two-thirds price', losing 'of last year's'",
+  "find": "போன ஆண்டு விலையில் மூன்றில் இரண்டு பங்குக்கு",
+  "replace": "போன ஆண்டு விலையில் மூன்றில் இரண்டு பங்கு விலைக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "'I let you do it' — 'உன்னை அப்படிச் செய்ய விட்டேன்' is ambiguous; English means he allowed her to fix the wall",
+  "find": "உன்னை அப்படிச் செய்ய விட்டேன்.",
+  "replace": "அதைச் செய்ய உன்னை அனுமதித்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 18,
+  "why": "'All of them' — 'எல்லோருக்கும்' means 'to everyone', should be 'எல்லோரும்' to match 'they will know'",
+  "find": "\"எல்லோருக்கும்.\"",
+  "replace": "\"எல்லோரும்.\"",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'with their bowls beside them' — பிக்குகள் means monks, not bowls; should be பாத்திரங்கள் (bowls).",
+  "find": "அவர்களுக்குப் பக்கத்தில் பிக்குகள்.",
+  "replace": "அவர்களுக்குப் பக்கத்தில் பாத்திரங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'beam' was already fixed as தறிக்கட்டை on earlier pages; 'பீமை' is English left in Tamil letters.",
+  "find": "ஒரு முழு பீமைத் தறியில் தூக்குவதற்கு முன்",
+  "replace": "ஒரு முழு தறிக்கட்டையைத் தறியில் தூக்குவதற்கு முன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'the month before last' is the month before the last one, i.e. two months ago; 'முந்தைய மாசம்' means last month.",
+  "find": "முந்தைய மாசம் நான் நூல் வாங்கலை.",
+  "replace": "அதற்கு முந்தைய மாசம் நான் நூல் வாங்கலை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'the increase for this year' is the extra cloth due this year, not 'வளர்ச்சி' (growth).",
+  "find": "ஆனா இந்த வருஷத்தின் வளர்ச்சியில் நாலு உடை குறை.",
+  "replace": "ஆனா இந்த வருஷம் கூடுதலாகத் தர வேண்டியதில் நாலு உடை குறை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 19,
+  "why": "'We are not the ones you have wronged' — the Tamil says 'you are not the ones who did wrong', reversing who wronged whom.",
+  "find": "வீட்டுக்காரரே, நாங்கதான் நீங்க தவறு செய்தவங்க இல்ல.",
+  "replace": "வீட்டுக்காரரே, நீங்க தவறு செய்தவங்க நாங்க இல்ல.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 21,
+  "why": "'reached for his bowl' — 'பிக்கை' means monk, not bowl; should be பாத்திரத்தை.",
+  "find": "முதிய துறவி தன் பிக்கை நோக்கிக் கை நீட்டினார்.",
+  "replace": "முதிய துறவி தன் பாத்திரத்தை நோக்கிக் கை நீட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'said' should be 'spoke of' — 'பேசினார்' alone means 'spoke'; the English is 'spoke of him as a friend'",
+  "find": "தனமித அவரை ஒரு நண்பராகப் பேசினார்.",
+  "replace": "தனமித அவரை ஒரு நண்பராகப் பற்றிப் பேசினார்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'said' is missing — English 'Then he had said that'",
+  "find": "பிறகு சொன்னார், என்றென்றும் கொடுக்கப்பட்ட ஒரு பொருளை",
+  "replace": "பிறகு அவர் சொன்னார், என்றென்றும் கொடுக்கப்பட்ட ஒரு பொருளை",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'as that would look ill' means it would look bad; the Tamil sentence is a bare statement, not a reason",
+  "find": "அது நன்றாக இருக்காது.",
+  "replace": "அப்படிச் செய்தால் நன்றாக இருக்காது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 3,
+  "why": "'the dealer at Kalyana' — place name must match earlier fix 'கல்யானம்'",
+  "find": "கல்யாணத்தில் உள்ள வணிகர்",
+  "replace": "கல்யானத்தில் உள்ள வணிகர்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'a pot of madder' — 'பானி' is not a word; it is a pot (பானை) of madder root",
+  "find": "ஒரு பானி மஞ்சட்டி வேர் அனுப்பினார்",
+  "replace": "ஒரு பானை மஞ்சட்டி வேர் அனுப்பினார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "'greeted her father' — 'வணக்கம் சொல்லி அழைத்தார்கள்' means 'called out greeting'; natural Tamil is 'வணக்கம் சொன்னார்கள்'",
+  "find": "முன்பு போலவே அவளுடைய தந்தையை வணக்கம் சொல்லி அழைத்தார்கள்",
+  "replace": "முன்பு போலவே அவளுடைய தந்தையை வணக்கம் சொன்னார்கள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'rubbed out the wall' — 'சுவரைத் துடைத்தாள்' means wiped the wall; 'அழித்தாள்' is rubbed out",
+  "find": "லலிக சுவரைத் துடைத்தாள்.",
+  "replace": "லலிக சுவரை அழித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'would not come off cleanly' — 'வரவில்லை' is wrong; it did not come off cleanly",
+  "find": "கடைசி வட்டம் சுத்தமாக வரவில்லை.",
+  "replace": "கடைசி வட்டம் சுத்தமாக அழியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'in their own money' — 'பணத்தில்' is wrong; the rows were drawn in their own money (i.e. their own account)",
+  "find": "அவர்களுடைய சொந்தப் பணத்தில்.",
+  "replace": "அவர்களுடைய சொந்தப் பணத்தைக் கொண்டு.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'the new house had taken up its twenty lengths' — 'மலைக்கு ஏற்றிச் சென்றிருந்தது' adds 'to the hill'; the house took them up (received them)",
+  "find": "புது வீடு தன் இருபது நீளங்களைப் பத்து நாட்களுக்கு முன்பே, சரியான நேரத்தில், மலைக்கு ஏற்றிச் சென்றிருந்தது.",
+  "replace": "புது வீடு தன் இருபது நீளங்களைப் பத்து நாட்களுக்கு முன்பே, சரியான நேரத்தில், வாங்கிக்கொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'a cutter' — 'செதுக்குபவன்' is fine, but 'உறுதியான பாறை' for 'solid rock' is unnatural; 'கெட்டியான பாறை' is natural",
+  "find": "உறுதியான பாறையிலிருந்து ஒரு வரியை உளியால் செதுக்கி",
+  "replace": "கெட்டியான பாறையிலிருந்து ஒரு வரியை உளியால் செதுக்கி",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'the increase' — 'வளர்ச்சி' is growth; here it is the increase/interest, 'கூடுதல்'",
+  "find": "வளர்ச்சி மட்டுமே பயன்படுத்தப்பட வேண்டும்.",
+  "replace": "கூடுதல் மட்டுமே பயன்படுத்தப்பட வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'taught her to read so that she could say that line aloud to him' — the Tamil says 'for her to say it aloud to herself' (தனக்கு), wrong person",
+  "find": "அந்த வரியைத் தனக்குச் சத்தமாகச் சொல்வதற்காகவே அவளுடைய தந்தை அவளுக்குப் படிக்கக் கற்றுக்கொடுத்திருந்தார்.",
+  "replace": "அந்த வரியை அவருக்குச் சத்தமாகச் சொல்வதற்காகவே அவளுடைய தந்தை அவளுக்குப் படிக்கக் கற்றுக்கொடுத்திருந்தார்.",
+  "kept": true
+ }
+]

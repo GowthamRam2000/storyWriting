@@ -1,0 +1,106 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'water gate' is a gate on the water, not a 'watery gate'",
+  "find": "நீர்வாழ் வாசல்",
+  "replace": "நீர்வாசல்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'pushing in' means cutting into the queue, not 'entering in the middle'",
+  "find": "நீங்கள் இடையில் புகுந்தவர்",
+  "replace": "நீங்கள் வரிசையில் புகுந்தவர்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "wrong meaning: 'go under' means pass beneath the raised beam, not 'go down'",
+  "find": "நீங்கள் கீழே போவீர்கள்",
+  "replace": "நீங்கள் அதன் கீழே போவீர்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "barley is பார்லி, not wheat (கோதுமை)",
+  "find": "எல்லாம் கோதுமை",
+  "replace": "எல்லாம் பார்லி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'tick' is a small sound, not 'suddenly snapped'",
+  "find": "அது சிட்டென்று அறுந்தது",
+  "replace": "அது 'டிக்' என்று சத்தம் போட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "knocked over means overturned, not tapped",
+  "find": "மேசையைத் தட்டிவிட்டிருந்தாள்",
+  "replace": "மேசையைக் கவிழ்த்துவிட்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'bang' is a loud sound, not just 'a sound'",
+  "find": "பிறகு ஒரு சத்தம், நான் மல்லாந்து",
+  "replace": "பிறகு ஒரு படார் சத்தம், நான் மல்லாந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: the clerk was tying the rope end down with string, not with rope",
+  "find": "அதைக் கயிற்றால் கட்டிக்கொண்டிருந்தார்",
+  "replace": "அதை நூலால் கட்டிக்கொண்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "English 'If it was rotten, and you'd known it was' is misread as 'it is rotten'; the second clause should be past conditional",
+  "find": "அது அழுகிப்போயிருந்தது, அது அழுகிப்போயிருக்கிறது என்று உங்களுக்குத் தெரிந்திருந்தால்",
+  "replace": "அது அழுகிப்போயிருந்தது, அது அழுகிப்போயிருந்தது என்று உங்களுக்குத் தெரிந்திருந்தால்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'with her back to me' means her back was towards me, not behind my back",
+  "find": "என் முதுகுக்குப் பின்னால் நேராக நின்றாள்",
+  "replace": "என் பக்கம் முதுகைக் காட்டி நேராக நின்றாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'barley' was fixed as பார்லி earlier; கோதுமை is wheat",
+  "find": "கோதுமை மூட்டைகளோடு",
+  "replace": "பார்லி மூட்டைகளோடு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'stool' mistranslated as 'ஸ்தலம்' (place); should be 'ஸ்டூல்'",
+  "find": "எதுவும் இல்லை, ஒரு ஸ்தலம் மட்டும்தான்.",
+  "replace": "எதுவும் இல்லை, ஒரு ஸ்டூல் மட்டும்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'the ring behind her not quite shut' — 'வட்டம்' is a circle, not the ring/gate; 'முழுவதும்' is added",
+  "find": "பின்னால் வட்டம் முழுவதும் மூடப்படவில்லை",
+  "replace": "பின்னால் இருந்த வளையம் முழுமையாக மூடப்படவில்லை",
+  "kept": false
+ }
+]

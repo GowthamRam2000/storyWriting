@@ -24,6 +24,25 @@ export interface Story {
   readerQaStarters?: string[];
 }
 
+/** A story's words in another language. */
+export interface StoryText {
+  title: string;
+  subtitle: string;
+  /** Paragraphs of each page, matching the English one for one. */
+  pages: string[][];
+}
+
+export interface AudioTrack {
+  url: string;
+  duration: number;
+  /** For each page, the second at which each of its paragraphs begins. */
+  starts: number[][];
+  /** The words spoken, when they are not the English on the page. */
+  pages?: string[][] | null;
+}
+
+export type StoryAudio = Partial<Record<"en" | "ta", AudioTrack>>;
+
 /** One line of the story index: enough to find a story by name. */
 export interface StoryIndexEntry {
   id: string;

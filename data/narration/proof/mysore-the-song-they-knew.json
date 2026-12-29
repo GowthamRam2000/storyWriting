@@ -1,0 +1,122 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'came to a river' means reached the river, not the riverbank",
+  "find": "ஒரு ஆற்றங்கரைக்கு வந்தார்கள்",
+  "replace": "ஒரு ஆற்றுக்கு வந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'brass knob' is a brass knob, not a handle",
+  "find": "ஒவ்வொரு கொம்பிலும் ஒரு பித்தளைப் பிடி",
+  "replace": "ஒவ்வொரு கொம்பிலும் ஒரு பித்தளைக் குமிழ்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: the river tugs at the spokes, not 'pulls the spokes'",
+  "find": "ஆறு சக்கரக் கம்பிகளை இழுத்தது",
+  "replace": "ஆறு சக்கரக் கம்பிகளை இழுத்துக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "missing subject: the song went up like a kite, not 'it'",
+  "find": "பட்டம் போல மேலே ஏறியது",
+  "replace": "பாட்டு பட்டம் போல மேலே ஏறியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'so as to get a run at it' mistranslated as 'ஓட்டம் எடுத்துக்கொள்ளலாம்' (to take a run); it means to get a start/lead-in for the note",
+  "find": "ஓட்டம் எடுத்துக்கொள்ளலாம் என்று.",
+  "replace": "ஒரு தொடக்கமாக அமையட்டும் என்று.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'one for each of them' means one half for each of the two men, not 'one for him, one for the other'",
+  "find": "ஒன்று அவனுக்கு, ஒன்று மற்றவருக்கு.",
+  "replace": "ஒரு துண்டு ஒவ்வொருவருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'they were starting to join in' means the soldiers began to join the singing, not join a crowd",
+  "find": "அவர்கள் கூட்டத்தில் சேரத் தொடங்கினார்கள்.",
+  "replace": "அவர்களும் பாட்டில் கலந்துகொள்ளத் தொடங்கினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "missing 'say' — 'on a hill, say' means 'for example, on a hill'",
+  "find": "ஒரு மோசமான காலை போதும், ஒரு மலையில் என்று வைத்துக்கொள்ளுங்கள்.",
+  "replace": "ஒரு மோசமான காலை போதும், சொல்லுங்கள், ஒரு மலையில் என்று வைத்துக்கொள்ளுங்கள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "wrong meaning — 'stood there with his mouth open and nothing coming out' is one continuous picture, not two separate statements",
+  "find": "கெஞ்சா படை முழுவதுக்கும் முன்னால் வாயைத் திறந்து நிற்பான். எந்த நல்ல சத்தும் வெளியே வராது.",
+  "replace": "கெஞ்சா படை முழுவதுக்கும் முன்னால் வாயைத் திறந்து, எந்த நல்ல சத்தும் வெளியே வராமல் நிற்பான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "wrong meaning: 'hadn't pulled an honest pound' means he never did his share of pulling, not 'didn't pull honestly'",
+  "find": "முன் வருடத்திலிருந்து ஒரு பவுண்டு கூட நேர்மையாக இழுக்கவில்லை",
+  "replace": "முன் வருடத்திலிருந்து ஒரு பவுண்டு கூட மனதார இழுக்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "word order makes 'nobody had the heart' read as 'nobody felt like leaving him behind'",
+  "find": "யாருக்கும் மனசு வரவில்லை, பின்னால் விட்டுவிட. அதனால்தான் அதை இழுத்துக்கொண்டு வந்தார்கள்.",
+  "replace": "யாருக்கும் அவனைப் பின்னால் விட்டுவிட மனசு வரவில்லை. அதனால்தான் அவனை இழுத்துக்கொண்டு வந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'It had settled' refers to the feeling, not the song; 'அந்தப் பாட்டு' is added",
+  "find": "அந்தப் பாட்டு அப்போது கொஞ்சம் அடங்கியிருந்தது. அவன் இடுப்புக்குக் கீழே எங்கோ.",
+  "replace": "அது அப்போது கொஞ்சம் அடங்கியிருந்தது. அவன் இடுப்புக்குக் கீழே எங்கோ.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'bumped him' means Ganda bumped into him, not 'it hit him'",
+  "find": "அது அவனை இடித்தது",
+  "replace": "கண்டா அவனில் முட்டியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'in case it stopped' means in case Ganda stopped following",
+  "find": "நிற்காமல் இருக்கட்டும் என்று எதையும் காட்டிக்கொள்ளவில்லை",
+  "replace": "கண்டா நின்றுவிடக்கூடாது என்று எதையும் காட்டிக்கொள்ளவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'the last of all' describes the group coming up, not 'after everyone'",
+  "find": "அவர்கள் வந்து மேலே ஏறுவதைப் பார்த்தான். எல்லோருக்கும் கடைசியாக.",
+  "replace": "எல்லோருக்கும் கடைசியாக அவர்கள் வந்து மேலே ஏறுவதைப் பார்த்தான்.",
+  "kept": true
+ }
+]

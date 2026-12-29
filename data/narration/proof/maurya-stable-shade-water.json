@@ -1,0 +1,154 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'hot' is 'சுடுகிறது' (burning), but the English says he is hot, not burning; also 'boiling' is the exaggeration Devaki uses, so keep 'கொதிக்கிறான்'",
+  "find": "அவனுக்கு உடம்பு சுடுகிறது",
+  "replace": "அவனுக்கு உடம்பு சூடாக இருக்கிறது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'cold fingers' is not 'hands that are cold' but fingers that are cold; also 'keeps them for the soft places' means he uses them on soft places",
+  "find": "அவருக்குக் கைகள் குளிர்ச்சியாக இருக்கும். அந்தக் கைகளை மென்மையான இடங்களுக்கு மட்டுமே வைத்திருப்பார்.",
+  "replace": "அவருக்கு விரல்கள் குளிர்ச்சியாக இருக்கும். அந்த விரல்களை மென்மையான இடங்களுக்கு மட்டுமே வைப்பார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'wind' here is the illness (gas/vayu), not air",
+  "find": "இன்னொரு மருத்துவர் காற்று என்றார்.",
+  "replace": "இன்னொரு மருத்துவர் வாயு என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'peg' is a peg, not 'மாட்டில்' (in the cattle)",
+  "find": "ஒரு பெரிய தாழை இலையை மாட்டில் தொங்கவிட்டு வைத்திருக்கிறார்.",
+  "replace": "ஒரு பெரிய தாழை இலையை ஒரு ஆணியில் தொங்கவிட்டு வைத்திருக்கிறார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'I knew what he wanted before he did' — the Tamil says he knows before himself, losing 'I knew'",
+  "find": "அவன் விரும்புவதை அவனுக்கே தெரியும் முன்பே எனக்குத் தெரியும்.",
+  "replace": "அவன் விரும்புவதை அவனுக்கே தெரியும் முன்பே எனக்குத் தெரிந்திருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'before I could see over her knee' means before the speaker was tall enough to see over his mother's knee, not before his eyesight reached above her knee",
+  "find": "அவள் முழங்காலுக்கு மேல் எனக்குக் கண் பார்வை எட்டுவதற்கு முன்பே.",
+  "replace": "அவள் முழங்காலுக்கு மேல் எனக்குப் பார்வை எட்டுவதற்கு முன்பே.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'it got hot and still' is about the weather turning hot and still, not the sunshine increasing",
+  "find": "வெயில் அதிகமாகி, அசைவில்லாமல் போனது",
+  "replace": "வெப்பமாகி, அசைவில்லாமல் போனது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'அரிசி மதுவை' is wrong case ending; should be 'அரிசி மது'",
+  "find": "அது அரிசி மதுவை",
+  "replace": "அது அரிசி மது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'கெட்டியானது' means hard/solid; the drink is strong",
+  "find": "அது கெட்டியானது",
+  "replace": "அது காரமானது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong person: Danta is a man, so என்றார் is right, but 'இவன்' (this fellow) should be 'அவன்' (he) as in the English",
+  "find": "இவன் ஒரு போர் வரப்போகுதுன்னு நினைக்கிறான்னா",
+  "replace": "அவன் ஒரு போர் வரப்போகுதுன்னு நினைக்கிறான்னா",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong person: 'இவன்' should be 'அவன்'",
+  "find": "இவன் அதைக் குடிக்காதவரைக்கும்",
+  "replace": "அவன் அதைக் குடிக்காதவரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'you've never seen why you shouldn't' means you never saw any reason not to, not that you never knew",
+  "find": "ஏன் குடிக்கக் கூடாது என்று உங்களுக்கு ஒருபோதும் தெரிந்ததில்லை",
+  "replace": "ஏன் குடிக்கக் கூடாது என்று உங்களுக்கு ஒருபோதும் தெரியாது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'கைக்கொடுக்காது' is not natural Tamil for 'no good to anyone'",
+  "find": "யோசிக்கிற யானை யாருக்கும் கைக்கொடுக்காது",
+  "replace": "யோசிக்கிற யானை யாருக்கும் பயன்படாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "English 'Give me a month' was mistranslated as 'give a month' without 'me'",
+  "find": "ஒரு மாசமோ ரெண்டு மாசமோ குடுங்க. ஒரு மாசம் குடுங்க.",
+  "replace": "ஒரு மாசமோ ரெண்டு மாசமோ எனக்குக் குடுங்க. ஒரு மாசம் குடுங்க.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'விரல் நுனியாலும் கட்டைவிரலாலும்' says fingertip and thumb; the English is between finger and thumb",
+  "find": "விரல் நுனியாலும் கட்டைவிரலாலும்",
+  "replace": "விரலுக்கும் கட்டைவிரலுக்கும் நடுவே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'தந்த' is not a name; the name is Danta, and 'மாட்டுக் கம்பம்' is wrong for a post",
+  "find": "தந்த தன் மாட்டுக் கம்பத்தின் அருகில் இருந்தார்.",
+  "replace": "தந்தா தன் கம்பத்தின் அருகில் இருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'மாட்டியிருந்த' is wrong; the leaf was hanging on its peg",
+  "find": "மாட்டியிருந்த தாழை இலையை உற்றுப் பார்த்துக் கொண்டிருந்தார்.",
+  "replace": "ஆணியில் தொங்கவிட்டிருந்த தாழை இலையை உற்றுப் பார்த்துக் கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'என்னைப் பார்க்காதபடி ... பார்த்ததால்' contradicts itself; he was not looking at me",
+  "find": "என்னைப் பார்க்காதபடி அவ்வளவு கடுமையாகப் பார்த்ததால் ஒரு கம்பத்தில் இடித்துக்கொண்டான்.",
+  "replace": "என்னைப் பார்க்காமல் இருக்க அவ்வளவு கடுமையாக முயன்றதால் ஒரு கம்பத்தில் இடித்துக்கொண்டான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'அது போகக் காத்திருந்தேன்' is unclear; I waited for the frog",
+  "find": "ஒரு தவளை இருந்தது. அது போகக் காத்திருந்தேன்.",
+  "replace": "ஒரு தவளை இருந்தது. அது போகும் வரை காத்திருந்தேன்.",
+  "kept": false
+ }
+]

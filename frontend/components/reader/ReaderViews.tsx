@@ -3,7 +3,7 @@
 import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from "react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
-import { ArrowLeft, ArrowRight, Bookmark, Play, RotateCcw } from "lucide-react";
+import { ArrowLeft, ArrowRight, Bookmark, Headphones, Play, RotateCcw } from "lucide-react";
 import type { Page, Story } from "@/types";
 import { useReaderStore, type TextPrefs, type Theme } from "@/stores/readerStore";
 import { LampGlyph } from "@/components/icons/Glyphs";
@@ -20,6 +20,7 @@ import { useTravelStore } from "@/stores/travelStore";
 import { StageBackdrop, StageContent, StoryArt } from "@/components/reader/Stage";
 import { OrnamentRule } from "@/components/reader/PageOrnament";
 import { cn } from "@/lib/utils";
+import { useSay, useTitled } from "@/stores/languageStore";
 
 export interface ReaderViewProps {
   story: Story;
@@ -95,15 +96,21 @@ export function TitleView({
   empireArt,
   resumePage,
   bookmarkPages = [],
+  onListen,
+  listenMinutes,
   onStart,
   onResume,
 }: ReaderViewProps & {
   resumePage: number | null;
   /** 1-based pages the reader bookmarked in this story. */
   bookmarkPages?: number[];
+  onListen?: () => void;
+  /** How long the recording runs, in minutes. */
+  listenMinutes?: number;
   onStart: () => void;
   onResume: (page: number) => void;
 }) {
+  const say = useSay();
   const keepStill = useReaderStore((s) => s.still);
   const still = (useReducedMotion() ?? false) || keepStill;
   const own = useArtFailure(storyCover(story));
@@ -144,8 +151,8 @@ export function TitleView({
   }, []);
 
   const meta = [
-    timePeriod,
-    story.estimatedReadTimeMin ? `${story.estimatedReadTimeMin} min` : null,
+    timePeriod ? say(timePeriod) : null,
+    story.estimatedReadTimeMin ? say("{0} min", story.estimatedReadTimeMin) : null,
   ].filter(Boolean);
 
   return (
@@ -171,7 +178,7 @@ export function TitleView({
 
       <StageContent narrow>
         <p className="hud-label flex flex-wrap items-center gap-x-3 gap-y-1.5" {...cue(1600)}>
-          <span className="text-gold-ink">{empireName}</span>
+          <span className="text-gold-ink">{say(empireName)}</span>
           {meta.map((item) => (
             <span key={item} className="flex items-center gap-3 text-ink-soft">
               <span className="size-1 rounded-full bg-tint/40" aria-hidden />
@@ -219,10 +226,10 @@ export function TitleView({
                 className={buttonVariants({ variant: "primary", size: "lg" })}
               >
                 <Play className="size-5 fill-current" aria-hidden />
-                Continue from part {resumePage}
+                {say("Continue from part {0}", resumePage)}
               </button>
               <button type="button" onClick={onStart} className={glassOutline()}>
-                Start from the beginning
+                {say("Start from the beginning")}
               </button>
             </>
           ) : (
@@ -233,21 +240,28 @@ export function TitleView({
               className={cn(buttonVariants({ variant: "primary", size: "lg" }), "min-[420px]:min-w-56")}
             >
               <Play className="size-5 fill-current" aria-hidden />
-              Begin reading
+              {say("Begin reading")}
             </button>
           )}
+          {onListen ? (
+            <button type="button" className={glassOutline()} onClick={onListen}>
+              <Headphones aria-hidden />
+              {say("Listen to the story")}
+              {listenMinutes ? <span className="font-normal opacity-80">{say("{0} min", listenMinutes)}</span> : null}
+            </button>
+          ) : null}
         </div>
-        <p {...cue(titled + 700)} className="mt-3 hidden text-[0.95rem] text-ink-soft lg:block">Space and the arrow keys turn the pages.</p>
+        <p {...cue(titled + 700)} className="mt-3 hidden text-[0.95rem] text-ink-soft lg:block">{say("Space and the arrow keys turn the pages.")}</p>
 
         {bookmarkPages.length > 0 ? (
-          <nav aria-label="Your bookmarks" className="mt-6" {...cue(titled + 700)}>
-            <p className="text-[0.95rem] font-semibold text-ink-soft">Your bookmarks</p>
+          <nav aria-label={say("Your bookmarks")} className="mt-6" {...cue(titled + 700)}>
+            <p className="text-[0.95rem] font-semibold text-ink-soft">{say("Your bookmarks")}</p>
             <ul className="mt-2 flex flex-wrap gap-2">
               {bookmarkPages.map((page) => (
                 <li key={page}>
                   <button type="button" onClick={() => onResume(page)} className={glassOutline("md")}>
                     <Bookmark aria-hidden />
-                    Part {page}
+                    {say("Part {0}", page)}
                   </button>
                 </li>
               ))}
@@ -277,11 +291,11 @@ export function TitleView({
                 onClick={() => setWholeSummary((v) => !v)}
                 className={cn(buttonVariants({ variant: "link" }), "min-h-11 text-[0.95rem]", story.summary.length <= SHORT_SUMMARY && "md:hidden")}
               >
-                {wholeSummary ? "Show less" : "More about this story"}
+                {wholeSummary ? say("Show less") : say("More about this story")}
               </button>
             ) : null}
             <Link href="/disclaimer/" className={cn(buttonVariants({ variant: "link" }), "min-h-11 text-[0.95rem] md:hidden")}>
-              AI-written fiction
+              {say("AI-written fiction")}
             </Link>
           </div>
         </div>
@@ -321,9 +335,10 @@ export function PageView({
   /** The reader wants the picture up close. */
   onLook: (picture: Looking) => void;
 }) {
+  const say = useSay();
   const art = useArtFailure(page.imageUrl);
   const hasArt = Boolean(page.imageUrl && !art.failed);
-  const alt = page.imageDescription || `Illustration for page ${pageNumber}`;
+  const alt = page.imageDescription || say("Illustration for page {0}", pageNumber);
   // One object per page: React rewrites the markup whenever this changes identity,
   // which would drop the reader's selection and the read-aloud highlight.
   const html = useMemo(() => ({ __html: renderStoryMarkdown(page.content || "") }), [page.content]);
@@ -351,7 +366,7 @@ export function PageView({
         "sm:max-w-[calc(68ch+6rem)] xl:max-w-none",
         hasArt && "[@media(orientation:landscape)_and_(max-height:520px)]:max-w-none [@media(orientation:landscape)_and_(max-height:520px)]:flex-row @min-[70rem]:flex-row",
       )}
-      aria-label={`Part ${pageNumber} of ${totalPages}`}
+      aria-label={say("Part {0} of {1}", pageNumber, totalPages)}
     >
       {hasArt && (
         // xl: a banner across the top of the page (at most 40% of its height);
@@ -394,7 +409,7 @@ export function PageView({
           // Focusable, so the arrow keys can scroll it.
           tabIndex={0}
           role="group"
-          aria-label="Story text"
+          aria-label={say("Story text")}
           className={cn(
             "min-h-0 flex-1 overflow-y-auto scrollbar-thin",
             // The shared thumb is white; on a light sheet it would vanish.
@@ -404,7 +419,8 @@ export function PageView({
           <div
             className={cn(
               "mx-auto max-w-[68ch] px-5 pb-10 pt-5 sm:px-12 sm:pt-10 xl:px-10 xl:pt-12 3xl:px-16",
-              "[@media(orientation:landscape)_and_(max-height:520px)]:px-6 [@media(orientation:landscape)_and_(max-height:520px)]:pt-4",
+              "[@media(orientation:landscape)_and_(max-height:520px)]:pr-[max(1.5rem,env(safe-area-inset-right))] [@media(orientation:landscape)_and_(max-height:520px)]:pt-4",
+              hasArt ? "[@media(orientation:landscape)_and_(max-height:520px)]:pl-6" : "[@media(orientation:landscape)_and_(max-height:520px)]:pl-[max(1.5rem,env(safe-area-inset-left))]",
               // The spread's text page runs to the screen edge; keep the right
               // margin clear for the floating Ask launcher.
               hasArt && "xl:pr-24 3xl:pr-24",
@@ -448,12 +464,13 @@ export function PageView({
         <nav
           className={cn(
             "grid shrink-0 grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] items-center gap-2 border-t px-3 py-3 font-sans sm:gap-3 sm:px-6",
-            "[@media(orientation:landscape)_and_(max-height:520px)]:py-1.5",
+            "[@media(orientation:landscape)_and_(max-height:520px)]:py-1.5 [@media(orientation:landscape)_and_(max-height:520px)]:pr-[max(1.5rem,env(safe-area-inset-right))]",
+            hasArt ? "" : "[@media(orientation:landscape)_and_(max-height:520px)]:pl-[max(1.5rem,env(safe-area-inset-left))]",
             CHROME.bar,
             // Beats the sheet's navy ring (light themes), which would vanish on the dark bar.
             "[&_:focus-visible]:outline-gold-ink!",
           )}
-          aria-label="Page navigation"
+          aria-label={say("Page navigation")}
         >
           <button
             type="button"
@@ -464,10 +481,10 @@ export function PageView({
               "h-12 w-12 justify-self-start px-0 sm:h-14 sm:w-auto sm:px-5",
               "[@media(orientation:landscape)_and_(max-height:520px)]:h-11 [@media(orientation:landscape)_and_(max-height:520px)]:w-11! [@media(orientation:landscape)_and_(max-height:520px)]:px-0!",
             )}
-            aria-label={pageNumber === 1 ? "Back to the title page" : "Previous page"}
+            aria-label={pageNumber === 1 ? say("Back to the title page") : say("Previous page")}
           >
             <ArrowLeft aria-hidden />
-            <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{pageNumber === 1 ? "Title page" : "Previous"}</span>
+            <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{pageNumber === 1 ? say("Title page") : say("Previous")}</span>
           </button>
 
           {showAsk ? (
@@ -477,7 +494,7 @@ export function PageView({
               onClick={onAsk}
               aria-expanded={qaOpen}
               aria-haspopup="dialog"
-              aria-label="Ask about this story"
+              aria-label={say("Ask about this story")}
               className={cn(
                 "inline-flex h-12 items-center gap-2 justify-self-center rounded-full pl-1.5 pr-4 text-[0.95rem] font-semibold transition-colors sm:h-14 sm:pr-5",
                 "[@media(orientation:landscape)_and_(max-height:520px)]:h-11",
@@ -490,8 +507,8 @@ export function PageView({
               >
                 <StoryOwl size={28} crown={false} pose="think" animate={false} />
               </span>
-              <span className={"sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!"}>Ask</span>
-              <span className={"hidden whitespace-nowrap sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>Ask about this story</span>
+              <span className={"sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!"}>{say("Ask")}</span>
+              <span className={"hidden whitespace-nowrap sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{say("Ask about this story")}</span>
             </button>
           ) : (
             <span aria-hidden />
@@ -507,8 +524,8 @@ export function PageView({
             )}
           >
             {/* Short labels on phones keep Ask centred between the two edges. */}
-            <span className={"sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!"}>{isLast ? "Finish" : "Next"}</span>
-            <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{isLast ? "Finish story" : "Next page"}</span>
+            <span className={"sm:hidden [@media(orientation:landscape)_and_(max-height:520px)]:inline!"}>{isLast ? say("Finish") : say("Next")}</span>
+            <span className={"hidden sm:inline [@media(orientation:landscape)_and_(max-height:520px)]:hidden!"}>{isLast ? say("Finish story") : say("Next page")}</span>
             <ArrowRight aria-hidden />
           </button>
         </nav>
@@ -527,6 +544,7 @@ export function FinishView({
   onReadAgain,
   onBack,
 }: ReaderViewProps & { onReadAgain: () => void; onBack: () => void }) {
+  const say = useSay();
   const lastArt = [...(story.pages || [])].reverse().find((p) => p.imageUrl);
   const src = lastArt?.imageUrl || empireArt || null;
   const art = useArtFailure(src);
@@ -535,6 +553,7 @@ export function FinishView({
   const shelf = useMemo(() => getCachedEmpireDetail(story.empireId)?.stories ?? [], [story.empireId]);
   const lit = shelf.filter((s) => s.id === story.id || finished.includes(s.id)).length;
   const at = shelf.findIndex((s) => s.id === story.id);
+  const titled = useTitled();
   const next =
     [...shelf.slice(at + 1), ...shelf.slice(0, Math.max(0, at))].find((s) => !finished.includes(s.id)) ?? null;
 
@@ -565,12 +584,11 @@ export function FinishView({
           </span>
 
           <h1 id="reader-finished" className="text-title mt-4 text-balance text-[clamp(2.5rem,1.6rem+4vw,6rem)]! light:md:text-[clamp(2.25rem,0.9rem+3vw,5rem)]!">
-            This lamp is yours
+            {say("This lamp is yours")}
           </h1>
           {/* The lamps below show it; this says it to a screen reader. */}
           <p className="sr-only">
-            You finished {story.title}
-            {shelf.length ? `. ${lit} of ${shelf.length} lamps are lit for the ${empireName}.` : "."}
+            {say("You finished {0}.", story.title)} {shelf.length ? say("{0} of {1} lamps are lit for the {2}.", lit, shelf.length, empireName) : null}
           </p>
 
           {shelf.length ? (
@@ -586,25 +604,25 @@ export function FinishView({
           <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:justify-center">
             {next ? (
               <Link href={`/empires/${story.empireId}/story/${next.id}/`} className={cn(buttonVariants({ variant: "primary", size: "lg" }), "h-auto min-h-14 max-w-full py-3 whitespace-normal")}>
-                Read {next.title}
+                {say("Read {0}", titled(next).title)}
               </Link>
             ) : (
               <Link href="/" className={buttonVariants({ variant: "primary", size: "lg" })}>
-                Back to the map
+                {say("Back to the map")}
               </Link>
             )}
             <Link href={empireHref} className={glassOutline()}>
-              Choose another story
+              {say("Choose another story")}
             </Link>
           </div>
           <div className="mt-3 flex flex-wrap justify-center gap-3">
             <button type="button" onClick={onBack} className={glassOutline("md")}>
               <ArrowLeft aria-hidden />
-              Last page
+              {say("Last page")}
             </button>
             <button type="button" onClick={onReadAgain} className={glassOutline("md")}>
               <RotateCcw aria-hidden />
-              Read it again
+              {say("Read it again")}
             </button>
           </div>
         </div>

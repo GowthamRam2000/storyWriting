@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says she rubbed the plate until she could see her own teeth in it; the Tamil says 'until she saw her teeth', losing the reflection",
+  "find": "அவள் தன் பற்களைப் பார்க்கும்வரை அது நடந்தது",
+  "replace": "அதில் தன் பற்களைப் பார்க்கும்வரை அது நடந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "English says 'remarks' (comments), not praise",
+  "find": "பாராட்டுகளுக்காக நான் காத்திருந்தேன்.",
+  "replace": "கருத்துகளுக்காக நான் காத்திருந்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "English says 'You can hear it, can't you? You can nearly hear it' — the Tamil turns it into a question about whether the listener can hear",
+  "find": "கேட்கிறதா? கிட்டத்தட்டக் கேட்க முடிகிறதா?",
+  "replace": "அதைக் கேட்க முடியும், இல்லையா? கிட்டத்தட்டக் கேட்கவே முடியும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "English 'if one was reading for the sound of it' — the Tamil 'சத்தத்துக்காகப் படித்தால்' is unclear; make it natural",
+  "find": "ஒருவர் அதைச் சத்தத்துக்காகப் படித்தால், இயல்பாகவே—",
+  "replace": "ஒருவர் அதைச் சத்தத்தைக் கேட்க வேண்டும் என்று படித்தால், இயல்பாகவே—",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'I will say that for him' means 'I must give him that credit', not 'I must say it for him'",
+  "find": "அதை அவனுக்காகச் சொல்ல வேண்டும்.",
+  "replace": "அதற்காக அவனைப் பாராட்டத்தான் வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'took out their leaves' means they would take out their palm-leaf records (to check), not 'take and look'",
+  "find": "எல்லோரும் தங்கள் ஓலைகளை எடுத்துப் பார்த்தால் என்ன ஆகும்",
+  "replace": "எல்லோரும் தங்கள் ஓலைகளை எடுத்து வெளியே காட்டினால் என்ன ஆகும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "the English 'Where it says this, read that' is a correction formula; the Tamil reads as a statement about the plate rather than the instruction, and 'இங்கே இப்படி இருக்கிறது' is awkward",
+  "find": "இங்கே இப்படி இருக்கிறது, அதற்குப் பதிலாக இதைப் படிக்கவும்.",
+  "replace": "இங்கே இப்படி என்றால், அதற்குப் பதிலாக இதைப் படிக்கவும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'nobody could think that anyone had been at it in secret' is turned into 'nobody would think anyone had done something secretly' — the point is that no one could suspect tampering",
+  "find": "தகடே அதைச் சொன்னால், அதே கையெழுத்தில், யாரும் ரகசியமாக ஏதோ செய்திருப்பார்கள் என்று யாரும் நினைக்க மாட்டார்கள்.",
+  "replace": "தகடே அதைச் சொன்னால், அதே கையெழுத்தில், யாரும் ரகசியமாக அதில் கை வைத்திருப்பதாக யாரும் நினைக்க மாட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'a plate owning up' — 'தன் தவறை ஒப்புக்கொள்ளும் தகடாக' adds 'its mistake' which is not in the English",
+  "find": "அது தன் தவறை ஒப்புக்கொள்ளும் தகடாக இருக்கும்.",
+  "replace": "அது தானே ஒப்புக்கொள்ளும் தகடாக இருக்கும்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'for Nallur, read Nallurpattu' is the correction formula; 'நல்லூர் என்ற இடத்தில்' makes it a place, not the word written on the plate",
+  "find": "நான்காவது தகட்டில், நல்லூர் என்ற இடத்தில், நல்லூர்ப்பட்டு என்று படிக்கவும்.",
+  "replace": "நான்காவது தகட்டில், நல்லூர் என்று இருக்கும் இடத்தில், நல்லூர்ப்பட்டு என்று படிக்கவும்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'there was a man from the palace at the gate, with a bullock, saying that they wanted the plates tonight' — the Tamil splits it and drops that the man is the one saying it",
+  "find": "வாசலில் அரண்மனையிலிருந்து ஒரு ஆள் மாட்டுடன் வந்து நின்றான். இன்று இரவே தகடுகள் வேண்டும் என்றான்.",
+  "replace": "வாசலில் அரண்மனையிலிருந்து ஒரு ஆள் மாட்டுடன் வந்து நின்றான்; இன்று இரவே தகடுகள் வேண்டும் என்றான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'In the' is not 'நான்காவது' (fourth)",
+  "find": "\"நான்காவது—\"",
+  "replace": "\"அதில்—\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'Fourth plate' is not 'தகட்டில்'",
+  "find": "\"தகட்டில்—\"",
+  "replace": "\"நான்காவது தகட்டில்—\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'For Nallur' means 'நல்லூருக்கு', not 'நல்லூர் என்ற இடத்தில்'",
+  "find": "\"நல்லூர் என்ற இடத்தில்,\"",
+  "replace": "\"நல்லூருக்கு,\"",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'breathing on us' means his breath fell on us, not 'எங்கள் மேல் மூச்சு விழுந்தது'",
+  "find": "எங்கள் மேல் மூச்சு விழுந்தது.",
+  "replace": "எங்கள் மேல் அவன் மூச்சு விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'I was wiped' means wiped clean, not 'என்னைத் துடைத்தார்கள்' (they wiped me)",
+  "find": "என்னைத் துடைத்தார்கள்.",
+  "replace": "நான் துடைக்கப்பட்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'nobody could see my face any more' — 'any more' left out",
+  "find": "என் முகத்தை யாரும் பார்க்க முடியாது.",
+  "replace": "என் முகத்தை இனி யாரும் பார்க்க முடியாது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'fanned us out' means spread the plates out in a fan; 'விசிறி விரித்து' reads as 'spread a fan'",
+  "find": "எங்களை விசிறி விரித்து",
+  "replace": "எங்களை விசிறி போல் விரித்து",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'brought me up to his eyes' — he lifted the plate to his eyes; the Tamil says he brought me near his eyes, missing the lifting",
+  "find": "என்னைக் கண்ணுக்கு அருகில் கொண்டு வந்தார்",
+  "replace": "என்னைக் கண்ணுக்கு அருகில் உயர்த்திக் கொண்டு வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "the inscription reads 'read Nallurputru' — the Tamil drops 'என்று' after the name",
+  "find": "படிக்க நல்லூர்ப்புற்று என்று இருக்கிறது",
+  "replace": "நல்லூர்ப்புற்று என்று படிக்க என்று இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'He said that in his opinion there had been three villages' — 'சொன்னதெல்லாம்' wrongly implies 'all he said was'",
+  "find": "அவர் சொன்னதெல்லாம், அவர் அபிப்பிராயத்தில்",
+  "replace": "அவர் சொன்னது, அவர் அபிப்பிராயத்தில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'They don't seem to mind it as much as I should' — the Tamil says they don't think much of it, not that they don't mind it as much as I would",
+  "find": "நான் நினைப்பதை விட அவர்கள் அதைப் பெரிதாக நினைக்கவில்லை போலிருக்கிறது",
+  "replace": "நான் நினைக்கும் அளவுக்கு அவர்கள் அதைப் பெரிதாக நினைக்கவில்லை போலிருக்கிறது",
+  "kept": true
+ }
+]

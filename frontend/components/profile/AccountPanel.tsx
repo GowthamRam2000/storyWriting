@@ -9,6 +9,7 @@ import { CheckboxField, FormAlert } from "@/components/auth/fields";
 import { Button } from "@/components/ui/button";
 import { accountStep } from "@/lib/user-consent";
 import type { UserConsentProfile } from "@/types/user-consent";
+import { useSay } from "@/stores/languageStore";
 
 const linkClass = "font-semibold text-ink underline decoration-turmeric decoration-2 underline-offset-4 hover:decoration-ink";
 
@@ -41,9 +42,10 @@ export function AccountPanel({
   onAgree: () => Promise<void>;
   onDelete: () => Promise<void>;
 }) {
+  const say = useSay();
   if (loading) {
     return (
-      <div className="space-y-2.5" aria-busy="true" aria-label="Loading account details">
+      <div className="space-y-2.5" aria-busy="true" aria-label={say("Loading account details")}>
         <div className="h-4 w-48 rounded-full bg-tint/10" />
         <div className="h-4 w-64 max-w-full rounded-full bg-tint/10" />
       </div>
@@ -56,25 +58,22 @@ export function AccountPanel({
   return (
     <div className="max-w-xl space-y-6 text-[0.95rem] leading-relaxed text-ink-soft">
       {failed ? (
-        <p role="alert">We couldn&apos;t load your account details. Check your connection and reload the page.</p>
+        <p role="alert">{say("We couldn't load your account details. Check your connection and reload the page.")}</p>
       ) : step === "consent" ? (
         <AgreeForm onAgree={onAgree} />
       ) : step === "minor" ? (
         <p>
-          Accounts are now for readers aged 18 and over, so this one can&apos;t ask the owl questions. Every story is still
-          open to you without it. Please delete the account below. If the age on it is wrong, use the email address at the
-          foot of this page.
+          {say("Accounts are now for readers aged 18 and over, so this one can't ask the owl questions. Every story is still open to you without it. Please delete the account below. If the age on it is wrong, use the email address at the foot of this page.")}
         </p>
       ) : (
         <>
           <p>
-            You confirmed you are 18 or older and agreed to the{" "}
+            {say("You confirmed you are 18 or older and agreed to the")}{" "}
             <Link href="/terms/" className={linkClass}>
-              Terms
-            </Link>{" "}
-            and{" "}
+              {say("Terms")}
+            </Link>{" "}{say("and")}{" "}
             <Link href="/privacy/" className={linkClass}>
-              Privacy Policy
+              {say("Privacy Policy")}
             </Link>
             {agreedOn ? ` on ${agreedOn}` : ""}.
           </p>
@@ -88,6 +87,7 @@ export function AccountPanel({
 
 /** For accounts from before the December 2026 terms. */
 function AgreeForm({ onAgree }: { onAgree: () => Promise<void> }) {
+  const say = useSay();
   const [adult, setAdult] = useState(false);
   const [agreed, setAgreed] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -96,7 +96,7 @@ function AgreeForm({ onAgree }: { onAgree: () => Promise<void> }) {
   if (!adult) {
     return (
       <div className="space-y-5">
-        <p>Our terms and privacy policy have changed. Answer this once to keep asking the owl questions.</p>
+        <p>{say("Our terms and privacy policy have changed. Answer this once to keep asking the owl questions.")}</p>
         <AgeStep onAdult={() => setAdult(true)} />
       </div>
     );
@@ -105,7 +105,7 @@ function AgreeForm({ onAgree }: { onAgree: () => Promise<void> }) {
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
     if (!agreed) {
-      setError("Tick the box to agree.");
+      setError(say("Tick the box to agree."));
       return;
     }
     setSaving(true);
@@ -114,7 +114,7 @@ function AgreeForm({ onAgree }: { onAgree: () => Promise<void> }) {
       await onAgree();
     } catch (err) {
       console.error("Failed to save consent record:", err);
-      setError("We couldn't save that. Check your connection and try again.");
+      setError(say("We couldn't save that. Check your connection and try again."));
       setSaving(false);
     }
   };
@@ -123,25 +123,25 @@ function AgreeForm({ onAgree }: { onAgree: () => Promise<void> }) {
     <form onSubmit={submit} className="space-y-5">
       <FormAlert id="agree-error" message={error} />
       <CheckboxField id="profile-terms" checked={agreed} onChange={setAgreed}>
-        I am 18 or older, I agree to the{" "}
+        {say("I am 18 or older, I agree to the")}{" "}
         <Link href="/terms/" target="_blank" className={linkClass}>
-          Terms
+          {say("Terms")}
         </Link>
-        , and I consent to my data being used as the{" "}
+        {say(", and I consent to my data being used as the")}{" "}
         <Link href="/privacy/" target="_blank" className={linkClass}>
-          Privacy Policy
-        </Link>{" "}
-        describes. That includes storage in the United States and sending my questions to Sarvam AI.
+          {say("Privacy Policy")}
+        </Link>{" "}{say("describes. That includes storage in the United States and sending my questions to Sarvam AI.")}
       </CheckboxField>
       <Button type="submit" disabled={saving}>
         {saving ? <Loader2 className="size-4 animate-spin" aria-hidden /> : null}
-        Agree
+        {say("Agree")}
       </Button>
     </form>
   );
 }
 
 function DeleteAccount({ onDelete }: { onDelete: () => Promise<void> }) {
+  const say = useSay();
   const [asking, setAsking] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState("");
@@ -153,7 +153,7 @@ function DeleteAccount({ onDelete }: { onDelete: () => Promise<void> }) {
       await onDelete();
     } catch (err) {
       console.error("Failed to delete account:", err);
-      setError("The account wasn't fully deleted. Try again in a moment.");
+      setError(say("The account wasn't fully deleted. Try again in a moment."));
       setDeleting(false);
     }
   };
@@ -163,7 +163,7 @@ function DeleteAccount({ onDelete }: { onDelete: () => Promise<void> }) {
   if (!asking) {
     return (
       <Button type="button" variant="outline" className={danger} onClick={() => setAsking(true)}>
-        Delete my account
+        {say("Delete my account")}
       </Button>
     );
   }
@@ -171,20 +171,19 @@ function DeleteAccount({ onDelete }: { onDelete: () => Promise<void> }) {
   return (
     <div className="rounded-[var(--radius-control)] bg-tint/[0.06] p-4" role="group" aria-labelledby="delete-title">
       <p id="delete-title" className="font-semibold text-ink">
-        Delete your account for good?
+        {say("Delete your account for good?")}
       </p>
       <p className="mt-1">
-        This removes your sign-in, your agreement record and your questions to the owl. It can&apos;t be undone. The pages
-        you&apos;ve read stay on this device.
+        {say("This removes your sign-in, your agreement record and your questions to the owl. It can't be undone. The pages you've read stay on this device.")}
       </p>
       <FormAlert id="delete-error" message={error} />
       <div className="mt-4 flex flex-wrap gap-3">
         <Button type="button" variant="outline" className={danger} disabled={deleting} onClick={remove}>
           {deleting ? <Loader2 className="size-4 animate-spin" aria-hidden /> : null}
-          Delete for good
+          {say("Delete for good")}
         </Button>
         <Button type="button" variant="outline" autoFocus disabled={deleting} onClick={() => setAsking(false)}>
-          Keep my account
+          {say("Keep my account")}
         </Button>
       </div>
     </div>

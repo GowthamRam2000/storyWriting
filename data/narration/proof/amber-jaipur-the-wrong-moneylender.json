@@ -1,0 +1,98 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'old Dhapu's own dead sister's husband' — the Tamil drops 'old' and 'own'",
+  "find": "தாபுவின் செத்துப் போன தங்கையின் புருஷனாகவே வருவான்",
+  "replace": "வயதான தாபுவின் செத்துப் போன சொந்தத் தங்கையின் புருஷனாகவே வருவான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'for a whole meal' is 'ஒரு வேளை' (one meal) but 'ஒரு வேளை' also reads as 'perhaps'; 'முழுக்க' is misplaced",
+  "find": "ஒரு வேளை முழுக்க மணப்பெண்ணுக்குப் பின்னால் உட்கார்ந்திருந்தான்",
+  "replace": "ஒரு வேளை முழுவதும் மணப்பெண்ணுக்குப் பின்னால் உட்கார்ந்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "English says he went away without his umbrella; Tamil says he forgot it, which is a different meaning",
+  "find": "குடையை மறந்துவிட்டு, சாலையில் நடந்து போனான்",
+  "replace": "குடையை எடுத்துக்கொள்ளாமலேயே சாலையில் நடந்து போனான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'every step' is each doorstep/step, not 'vaasal' (doorway); and 'at dusk' is 'இருட்டும் நேரத்தில்', not 'இருட்டும் நேரத்திலும்'",
+  "find": "மறுபடியும் ஒவ்வொரு வாசலுக்கும் போனான்",
+  "replace": "மறுபடியும் ஒவ்வொரு படியிலும் போனான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'இருட்டும் நேரத்திலும்' means 'even at dusk'; the English is simply 'at dusk'",
+  "find": "இருட்டும் நேரத்திலும் அவர்கள் சதுக்கத்திலேயே நின்றுகொண்டிருந்தார்கள்",
+  "replace": "இருட்டும் நேரத்தில் அவர்கள் சதுக்கத்திலேயே நின்றுகொண்டிருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'hot' here means hot-tempered, not 'burning hot'",
+  "find": "காவல்காரன் இளையவன், சுட்டெரிக்கும் கோபம் கொண்டவன்",
+  "replace": "காவல்காரன் இளையவன், மூர்க்கமான கோபம் கொண்டவன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'the man that they owed money to' is the moneylender, not 'those who borrowed'",
+  "find": "கடன் வாங்கியவர்கள் கடன் கொடுத்தவரைப் பார்த்தார்கள்",
+  "replace": "கடன் கொடுத்தவரைப் பார்த்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "'they could hear him shouting' — the Tamil says the shouting was heard, missing 'they'",
+  "find": "சாலைத் திருப்பம் வரைக்கும் அவன் கத்துவது அவர்களுக்குக் கேட்டுக்கொண்டிருந்தது",
+  "replace": "சாலைத் திருப்பம் வரைக்கும் அவன் கத்துவது அவர்களுக்குக் கேட்டுக்கொண்டே இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'He wasn't anybody in particular' means he was an ordinary, unremarkable man, not 'he was nobody'",
+  "find": "அவன் யாருமே இல்லை.",
+  "replace": "அவன் சாதாரணமான ஆள்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'do you a tiger' means paint a tiger for them, not wear a tiger costume",
+  "find": "அடுத்த தடவை உங்களுக்கு ஒரு புலி வேடம் போடலாம்னு இருந்தேன்.",
+  "replace": "அடுத்த தடவை உங்களுக்கு ஒரு புலி வரைஞ்சு தரலாம்னு இருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'It took them until the spring after next' means paying took until the spring after next, not 'kept holding it'",
+  "find": "அடுத்த வருஷம் வசந்தம் வரைக்கும் அதைக் கட்டிக்கொண்டிருந்தார்கள்.",
+  "replace": "அதைக் கட்டி முடிக்க அடுத்த வருஷம் வசந்தம் வரைக்கும் ஆனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'in case he's the moneylender' — the Tamil turns it into a negative wish ('should not be')",
+  "find": "அவன் கடன் கொடுப்பவனாக இருக்கக்கூடாது என்று.",
+  "replace": "அவன் கடன் கொடுப்பவனாக இருக்கக்கூடுமே என்று.",
+  "kept": true
+ }
+]

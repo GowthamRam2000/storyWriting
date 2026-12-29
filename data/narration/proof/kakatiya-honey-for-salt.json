@@ -1,0 +1,114 @@
+[
+ {
+  "page": 2,
+  "p": 0,
+  "why": "The English says she wanted it remembered later, when she could hardly bear to remember it; the Tamil reverses the sense into 'when she could not even think of it, she wanted to remember it'.",
+  "find": "அதைப் பின்னர் நினைத்துப் பார்க்கக்கூட முடியாத நிலை வந்தபோது, இதை நினைவில் வைத்திருக்க வேண்டும் என்று அவள் விரும்பினாள்.",
+  "replace": "அதைப் பின்னர் நினைத்துப் பார்க்கவே முடியாத நிலை வந்தபோதும், இதை நினைவில் வைத்திருக்க வேண்டும் என்று அவள் விரும்பினாள்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'It was his name' refers to the father's moustache; 'அவரின்' is right, but 'அது அவரின் பெயராகிவிட்டது' reads as the moustache's name; the English means the gesture became his name.",
+  "find": "அது அவரின் பெயராகிவிட்டது.",
+  "replace": "அது அவரது பெயராகிவிட்டது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'beard' left out; 'white beard' is not in the English",
+  "find": "வெள்ளைத் தாடிக்காரர்",
+  "replace": "தாடிக்காரர்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'sticky at the necks' is plural, the gourds' necks, not one neck",
+  "find": "கழுத்துப் பகுதி ஒட்டிக்கொண்டிருந்தது",
+  "replace": "கழுத்துப் பகுதிகள் ஒட்டிக்கொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'the woman's skirt' — the woman, not the girl",
+  "find": "அந்தப் பெண்ணின் பாவாடைக்குப் பின்னால்",
+  "replace": "அந்தப் பெண்மணியின் பாவாடைக்குப் பின்னால்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'an offer' is not 'a chance'",
+  "find": "அவள் அவருக்கு ஒரு வாய்ப்புக் கொடுக்கிறாள்!",
+  "replace": "அவள் அவருக்கு ஒரு வாய்ப்பு வைக்கிறாள்!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'with the sun in it' means lit by the sun, not dried in it",
+  "find": "வெயிலில் காய்ந்த முகமாக இருந்தது",
+  "replace": "வெயிலில் குளிர்ந்த முகமாக இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "who does what mixed up: in the English Kokilamma sees the girl look at the old man's back, swallow, and look at the ground",
+  "find": "கோகிலம்மா அவளைப் பார்த்தாள்: முதியவரின் முதுகைப் பார்த்தாள், விழுங்கினாள், தரையைப் பார்த்தாள்.",
+  "replace": "கோகிலம்மா அவள் முதியவரின் முதுகைப் பார்ப்பதையும், விழுங்குவதையும், தரையைப் பார்ப்பதையும் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'The wreath had come right off' means it had fallen off completely, not 'the whole garland'; 'முழுவதும்' is wrong",
+  "find": "மாலை முழுவதும் கழன்று விழுந்துவிட்டது",
+  "replace": "மாலை முழுக்கக் கழன்று விழுந்துவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "spelling mistake: தலைையை",
+  "find": "தலைையை முடிந்தவரை வேகமாக ஆட்டினாள்",
+  "replace": "தலையை முடிந்தவரை வேகமாக ஆட்டினாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'What did she want?' is 'அவள் என்ன வேண்டும் என்றாள்?' — wrong meaning; she is asking what the girl wanted",
+  "find": "அவள் என்ன வேண்டும் என்றாள்?",
+  "replace": "அவள் என்ன கேட்டாள்?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "place name Orugallu miswritten as ஒருகல்லு",
+  "find": "ஒருகல்லுவில்",
+  "replace": "ஒருகல்லூவில்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'blue beads' is கண்ணாடி மணிகள் (glass beads); the English says beads, not glass",
+  "find": "நீலக் கண்ணாடி மணிகள் அவளின் கைப்பிடியில் இருந்தன",
+  "replace": "நீல மணிகள் அவளின் கைப்பிடியில் இருந்தன",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'pretend to be blinded' — கண் கூச்சமடைந்தது போல் நடிப்பது is not natural; she pretends the brightness blinds her",
+  "find": "பிறகு பின்னால் விலகி நின்று கண் கூச்சமடைந்தது போல் நடிப்பது எப்படி",
+  "replace": "பிறகு பின்னால் விலகி நின்று கண் கூசியது போல் நடிப்பது எப்படி",
+  "kept": true
+ }
+]

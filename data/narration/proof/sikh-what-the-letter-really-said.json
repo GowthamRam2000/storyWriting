@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'ink-pot' is மைக்கூடை (ink basket); should be மைக்கிண்ணம்",
+  "find": "அதில் ஒரு மைக்கூடை இருந்தது",
+  "replace": "அதில் ஒரு மைக்கிண்ணம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'mosque' mistranslated as பள்ளிக்கூடம் (school); should be பள்ளிவாசல்",
+  "find": "பள்ளிக்கூடத்துக்குப் போகிறவர்கள் நின்று கேட்பார்கள்",
+  "replace": "பள்ளிவாசலுக்குப் போகிறவர்கள் நின்று கேட்பார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English 'his shoulder' is Grandfather's, not 'தாத்தா' — but the bigger error is 'கீழே பார்த்தாள்' (looked down) where she looks down over his shoulder; also 'தாத்தாவின்' is added, English says 'his'",
+  "find": "தாத்தாவின் தோளுக்கு மேலே கீழே பார்த்தாள்",
+  "replace": "அவர் தோளுக்கு மேலே கீழே பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'gone for a gunner' means he went to become a gunner (soldier), not 'பீரங்கிப் படையில் சேரப் போனான்' — acceptable, but 'மாதம் ஒன்றுக்கு' is unnatural; 'மாதம் ஒன்றுக்கு ஒரு கடிதம்' should be 'மாதம் ஒரு கடிதம்'",
+  "find": "மாதம் ஒன்றுக்கு ஒரு கடிதம் வீட்டுக்கு எழுதுவான்",
+  "replace": "மாதம் ஒரு கடிதம் வீட்டுக்கு எழுதுவான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'உன் கையில் அடித்த ரொட்டி' means bread you slapped/baked by hand; English is 'a piece of bread that tasted like yours' — the Tamil adds 'அடித்த' and drops the taste comparison structure",
+  "find": "ஆனால் உன் கையில் அடித்த ரொட்டி போல சுவையான ஒரு துண்டு ரொட்டி எங்கும் கிடைக்கவில்லை",
+  "replace": "ஆனால் உன்னுடைய ரொட்டி போல சுவையான ஒரு துண்டு ரொட்டி எங்கும் கிடைக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'தான் தவறான வரியைப் படித்துவிட்டோம்' — wrong person ending; should be 'படித்துவிட்டேன்'",
+  "find": "தான் தவறான வரியைப் படித்துவிட்டோம் என்று நினைத்தாள்",
+  "replace": "தான் தவறான வரியைப் படித்துவிட்டேன் என்று நினைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'People aren't any good at it' means people are not good at saying such things, not that it doesn't stick to them",
+  "find": "மனிதர்களுக்கு அதில் ஒட்டாது, என் செல்லமே",
+  "replace": "மனிதர்களுக்கு அதைச் சொல்றதில் திறமை இல்லை, என் செல்லமே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'held on to her sleeve' — sleeve is கை, not the hand itself",
+  "find": "அவள் கையைப் பிடித்துக்கொண்டார்",
+  "replace": "அவள் சட்டையின் கையைப் பிடித்துக்கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'soft porter' mistranslated as 'மென்மையான கூலிக்காரன்' (soft labourer); 'porter' is a bearer/coolie, and 'soft' describes him as gentle",
+  "find": "ஒரு பெரிய, மென்மையான கூலிக்காரன்",
+  "replace": "ஒரு பெரிய, மென்மையான சுமைதூக்கி",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'heard that his brother was well and wanted his shovel back' — the brother wants the shovel back, not the porter",
+  "find": "தன் தம்பி நல்லா இருக்கிறான், தன் மண்வெட்டியைத் திரும்பக் கேட்கிறான் என்று கேட்டான்",
+  "replace": "தன் தம்பி நல்லா இருக்கிறான், தன் மண்வெட்டியைத் திரும்பக் கேட்கிறான் என்று கேள்விப்பட்டான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'in his voice' mistranslated as 'தாத்தாவின் குரலில்' (grandfather's voice); the letter is from Nihal",
+  "find": "தாத்தாவின் குரலில் கொட்டியது",
+  "replace": "அவனுடைய குரலில் கொட்டியது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'She could do it just as well as he could' — 'தாத்தாவைப் போலவே' wrongly names grandfather",
+  "find": "தாத்தாவைப் போலவே அவளும் செய்ய முடியும்",
+  "replace": "அவனைப் போலவே அவளும் செய்ய முடியும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'warm stone' is a warm stone, not 'hot stone'",
+  "find": "சூடான கல் வரை போனாள்",
+  "replace": "வெதுவெதுப்பான கல் வரை போனாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "wrong animal: 'nightingale' is a nightingale (இரவுப் பாடல் பறவை), not 'night bird'",
+  "find": "அதில் ஒரு இரவுப் பறவையைப் பற்றியும் இருந்தது",
+  "replace": "அதில் ஒரு இரவுப் பாடல் பறவையைப் பற்றியும் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "the cloth is tied over the jar, not 'it was tied' with a wrong subject",
+  "find": "அதன் மேல் ஒரு துணியால் கட்டப்பட்டிருந்தது",
+  "replace": "அதன் மேல் ஒரு துணி கட்டப்பட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I'd got fond of the other one' means she had grown fond of the other boy, not 'I caught the other one'",
+  "find": "அது மட்டும் தான், நான் மற்றவனைப் பிடிச்சுப் போயிட்டேன்",
+  "replace": "அது மட்டும் தான், எனக்கு மற்றவனைப் பிடிச்சுப் போயிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'She doesn't let them get away with boots' — the Tamil 'பூட்ஸை வைத்து' is meaningless; the sense is she doesn't let them get away with lies",
+  "find": "பூட்ஸை வைத்து அவர்களைத் தப்பிக்க விடமாட்டாள்",
+  "replace": "பொய் சொல்லி அவர்களைத் தப்பிக்க விடமாட்டாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "the conditional 'if you give them long enough' is left hanging without a main clause",
+  "find": "அவர்களுக்கு நீங்கள் போதுமான நேரம் கொடுத்தால், யாரும் அவர்கள் முகத்தைப் பார்க்க முடியாதபடி குடையைப் பிடித்தால்.",
+  "replace": "அவர்களுக்கு நீங்கள் போதுமான நேரம் கொடுத்து, யாரும் அவர்கள் முகத்தைப் பார்க்க முடியாதபடி குடையைப் பிடித்தால், ஆச்சரியப்படுவீர்கள்.",
+  "kept": false
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'by the morning of the full moon' is the morning of the full-moon day, not when the moon is full",
+  "find": "நிலா முழுமையாகும் காலைக்குள்",
+  "replace": "பௌர்ணமி நாள் காலைக்குள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'It wanted twenty measures' means twenty measures were needed, not 'twenty measures of rice'",
+  "find": "இருபது அளவு அரிசி வேண்டும்",
+  "replace": "இருபது அளவு வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'the best arm' is the strongest arm for pounding, not the best hand",
+  "find": "கிராமத்திலேயே சிறந்த கையெனக்குத்தான் இருக்கிறது",
+  "replace": "கிராமத்திலேயே உலக்கை போடுவதற்கு எனக்குத்தான் சிறந்த கை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'never dropped a beat' means she did not miss the rhythm",
+  "find": "தாளம் ஒரு தடவை கூடத் தவறவில்லை",
+  "replace": "தாளத்தில் ஒரு தடவை கூடத் தவறவில்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'You've got to have a song, or you'll have each other's fingers off' — the fingers are cut off, not 'cut off each other's fingers'",
+  "find": "இல்லாவிட்டால் ஒருவர் மற்றவரின் விரலைத் துண்டித்துவிடுவீர்கள்",
+  "replace": "இல்லாவிட்டால் ஒருவர் மற்றவரின் விரல் துண்டாகிவிடும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'I'd usually got someone' means she usually had someone to pound with, not 'someone would be available'",
+  "find": "எனக்குப் பொதுவாக யாராவது ஒருத்தர் கிடைப்பார்",
+  "replace": "பொதுவாக எனக்கு யாராவது ஒருத்தர் துணைக்கு இருப்பார்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'off you go about kings' means you start talking about kings, not 'start talking'",
+  "find": "நீங்கள் அரசர்களைப் பற்றிப் பேசத் தொடங்கிவிடுகிறீர்கள்",
+  "replace": "நீங்கள் அரசர்களைப் பற்றிப் பேச ஆரம்பித்துவிடுகிறீர்கள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'you can't see across' means the lake is too wide to see the far shore, not that the shore is invisible",
+  "find": "கரை தெரியாது.",
+  "replace": "அக்கரை தெரியாது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'I went up after it' means he climbed up chasing the goat, not that he chased it up",
+  "find": "நான் அதைத் துரத்திக்கொண்டு மேலே ஏறினேன்.",
+  "replace": "நான் அதைப் பிடிக்க மேலே ஏறினேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'That was to wave' refers to the last time he was on the roof, not to the summer",
+  "find": "அப்போது கையசைக்கத்தான் ஏறினேன்.",
+  "replace": "அப்போது கையசைக்கத்தான் ஏறியிருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'That's what I'd got to' means 'that's how far I had got', not 'that's what I had pounded'",
+  "find": "அதுதான் நான் குத்தியிருந்தேன்",
+  "replace": "அதுதான் நான் வந்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'It's getting it up again' is the hard part, not 'lifting it up is the difficulty'",
+  "find": "மேலே தூக்குவதுதான் கஷ்டம்",
+  "replace": "அதை மறுபடி மேலே தூக்குவதுதான் கஷ்டம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'He never once came in on my breath' means he never missed the beat, not that he never came into my breath",
+  "find": "என் மூச்சில் அவன் ஒரு தடவை கூட வரவில்லை",
+  "replace": "என் மூச்சுக்கு அவன் ஒரு தடவை கூடத் தவறவில்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: he was tapping the gate with the stick, not knocking the door",
+  "find": "வாசலில் யாரோ கதவைத் தட்டிக்கொண்டிருந்தார். அவரிடம் ஒரு கோல் இருந்தது. அதனால் தட்டிக்கொண்டிருந்தார்.",
+  "replace": "வாசலில் யாரோ தட்டிக்கொண்டிருந்தார். அவரிடம் ஒரு கோல் இருந்தது. அதனால் வாசலைத் தட்டிக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'he couldn't see a straight line if you laid it on him' means he couldn't judge straightness even if shown, not that he wouldn't know a line placed on him",
+  "find": "ஒரு நேர்கோட்டை அவர் மேலே வைத்தாலும் அவருக்குத் தெரியாது",
+  "replace": "ஒரு நேர்கோட்டை அவர் முன்னால் வைத்தாலும் அவருக்கு நேராகத் தெரியாது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'a cousin' is not necessarily an aunt's daughter; 'உறவினர்' is safer",
+  "find": "என் அத்தை மகள் ஒருத்தி அங்கே போயிருந்தாள்",
+  "replace": "என் உறவினர் ஒருத்தி அங்கே போயிருந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'kept on filling' is not 'every day'",
+  "find": "நான் அவர் கிண்ணத்தில் தினமும் நிரப்பிக்கொண்டே இருந்தேன்",
+  "replace": "நான் அவர் கிண்ணத்தில் நிரப்பிக்கொண்டே இருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'It's funny what you see' mistranslated as 'we don't know what we'll see'",
+  "find": "என்ன பார்ப்போம் என்று தெரியாது.",
+  "replace": "பார்க்கிறதைப் பாருங்கள், வேடிக்கையாக இருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'got over by' means the moon had passed over the tree, not come towards it",
+  "find": "நிலா பலாமரத்தின் பக்கம் வந்துவிட்டிருந்தது",
+  "replace": "நிலா பலாமரத்தைக் கடந்து போய்விட்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'came in on my breath' means he moved with my breath, not came into my breath",
+  "find": "என் மூச்சில் வந்தான்",
+  "replace": "என் மூச்சுக்கு ஏற்ப வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'husk a cupful' means to remove the husk from a cupful of paddy; 'குத்தாது' (won't pound) is wrong",
+  "find": "ஒரு குவளையைக் கூடக் குத்தாது.",
+  "replace": "ஒரு குவளை அரிசியைக் கூட உரிக்காது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'got a hole in him' means he was wounded, not just 'had an injury' — the Tamil is acceptable but 'காயம்' is fine; however 'அதைக் கேட்டு வந்தார்கள்' mistranslates 'came for it' (came to fetch it)",
+  "find": "யாரோ அதைக் கேட்டு வந்தார்கள் என்று எனக்குத் தெரியும்.",
+  "replace": "யாரோ அதை வாங்கிக்கொண்டு போக வந்தார்கள் என்று எனக்குத் தெரியும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'I've got the best arm in the village' means the strongest throwing arm; 'சிறந்த கை' is not natural Tamil for this",
+  "find": "கிராமத்திலேயே சிறந்த கை எனக்குத்தான் இருக்கிறது.",
+  "replace": "கிராமத்திலேயே உலக்கை போடுவதற்கு எனக்குத்தான் சிறந்த கை.",
+  "kept": true
+ }
+]

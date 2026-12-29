@@ -1,0 +1,194 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "the English 'Old Ines' is rendered with a wrong name (பார்வதி) and a stray 'no'",
+  "find": "முதிய பார்வதி... இல்லை, முதிய இனெஸுக்கு",
+  "replace": "முதிய இனெஸுக்கு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'guns and mines' mistranslated as cannons and mineshafts; here mines are underground explosives",
+  "find": "மராத்தியர்கள் பீரங்கிகளாலும் சுரங்கங்களாலும் ஊரைப் பிடித்திருந்தார்கள்",
+  "replace": "மராத்தியர்கள் துப்பாக்கிகளாலும் நிலத்தடி வெடிகளாலும் ஊரைப் பிடித்திருந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'when they carry me in' turned into 'when I carry myself in'; and 'toll' is a bell stroke, not a plate",
+  "find": "நான் என்னைத் தூக்கிக்கொண்டு வாசலில் நுழையும்போது ஒரு தட்டு",
+  "replace": "அவர்கள் என்னைத் தூக்கிக்கொண்டு வாசலில் நுழையும்போது ஒரு மணியடிப்பு",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 14,
+  "why": "'inland' mistranslated as 'உள்ளூருக்கு' (to the local place); should be உள்நாட்டுக்கு",
+  "find": "மராத்தியர்களின் சொந்தக் கோயில்களில் தொங்கவைக்க உள்ளூருக்கு அவை போய்க்கொண்டிருந்தன",
+  "replace": "மராத்தியர்களின் சொந்தக் கோயில்களில் தொங்கவைக்க உள்நாட்டுக்கு அவை போய்க்கொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'clapper' is the bell's clapper (உளியால்/அடிக்கும் இரும்பு), but 'பெரிய இரும்புப் பேரிக்காய் போல அடிக்கும் இரும்பு' is clumsy; also 'rigger' is the one who rigs ropes, 'கயிறு கட்டும் ஆள்' is acceptable but 'கயிறு இழுக்கும் ஆள்' is not needed. Main error: 'அடிக்கும் இரும்பு' is used for clapper throughout, which is fine, but here the sentence reads oddly. Leave if unsure.",
+  "find": "அங்கே ஒரு சாக்கின் மேல் பெரிய இரும்புப் பேரிக்காய் போல அடிக்கும் இரும்பு கிடந்தது",
+  "replace": "அங்கே ஒரு சாக்கின் மேல் பெரிய இரும்புப் பேரிக்காய் போன்ற மணியின் உளி கிடந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'நின்னு' should be 'நின்று' in this formal speech; also 'பொம்பளையின் மேலே' is fine. Minor spelling.",
+  "find": "அங்கே படுத்துக்கிட்டு கேட்டுக்கிட்டிருக்கிற ஒரு பொம்பளையின் மேலே நின்னு அந்த வார்த்தைகளை நான் சொல்லமாட்டேன்",
+  "replace": "அங்கே படுத்துக்கிட்டு கேட்டுக்கிட்டிருக்கிற ஒரு பொம்பளையின் மேலே நின்று அந்த வார்த்தைகளை நான் சொல்லமாட்டேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'the real thing' is a real funeral, not a funeral procession",
+  "find": "உண்மையான சவ ஊர்வலம் போலவே இருந்தது",
+  "replace": "உண்மையான சவ அடக்கம் போலவே இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'you both' is two people, not 'you and I'",
+  "find": "நீயும் நானும் ஒரே துண்டாகக் கீழே இறங்கணும்",
+  "replace": "நீங்க ரெண்டு பேரும் ஒரே துண்டாகக் கீழே இறங்கணும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'he did look as he always looked' means he looked just as usual, not 'he looked the way he always looks'",
+  "find": "அவர் எப்போதும் பார்க்கிற மாதிரியேதான் இப்போதும் பார்த்தார்",
+  "replace": "அவர் எப்போதும் இருப்பது போலவேதான் இப்போதும் இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "the English says 'took hold' of the clapper rope, not 'the rope' — but more importantly 'அதற்காகத்தான் ஏணியின் மேல் வந்திருந்தானே' adds 'ladder' which is not in the English; the English is 'what he'd come up there for'",
+  "find": "அதனால் அவன் அதற்காகத்தான் ஏணியின் மேல் வந்திருந்தானே, அதைச் செய்தான்.",
+  "replace": "அதனால் அவன் அதற்காகத்தான் அங்கே வந்திருந்தானே, அதைச் செய்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'அந்த மணிக்கு' means 'to that bell' — the English is 'that close to it' (the bell's sound); 'அந்த மணிக்கு இவ்வளவு அருகில்' is wrong",
+  "find": "அந்த மணிக்கு இவ்வளவு அருகில் அவன் இதுவரை நின்றதே இல்லை.",
+  "replace": "அந்த மணியின் சத்தத்துக்கு இவ்வளவு அருகில் அவன் இதுவரை நின்றதே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'last May twelvemonth' means a year ago last May; 'கடந்த மே மாதம்' drops the year",
+  "find": "கடந்த மே மாதம், சுரங்கங்கள் வெடித்த அந்த வாரத்திலேயே",
+  "replace": "கடந்த ஆண்டு மே மாதம், சுரங்கங்கள் வெடித்த அந்த வாரத்திலேயே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'that's the bell they were christened under' means the bell under which they were baptised, not the bell they were baptised with",
+  "find": "ஆனா அவங்க ஞானஸ்நானம் பெற்றது அந்த மணியில்தான்.",
+  "replace": "ஆனா அவங்க ஞானஸ்நானம் பெற்றது அந்த மணியின் கீழ்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'you had yourself carried past me dead' — she was carried past him pretending to be dead, not 'as if dead' in a vague sense; also 'I bowed to you' is fine, but the first clause needs 'செத்தவள் போல' → 'செத்தவளாக'",
+  "find": "நீ செத்தவள் போல என்னைக் கடந்து போனாய், நான் உனக்கு வணக்கம் தெரிவித்தேன்.",
+  "replace": "நீ செத்தவளாக என்னைக் கடந்து போனாய், நான் உனக்கு வணக்கம் தெரிவித்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong word: 'apron' is not 'முந்தானை' (sari end); it is 'கவசம்' or 'மேலாடை' — here 'கவசம்' is the natural word",
+  "find": "அவள் கையில் இருந்த முந்தானையை வாயில் அழுத்திப் பிடித்திருந்தாள்.",
+  "replace": "அவள் கவசத்தை வாயில் அழுத்திப் பிடித்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 13,
+  "why": "wrong meaning: 'go on' means continue (ring the bell), not 'அடி' (hit)",
+  "find": "\"சரி, அடி,\" என்றார் சுபேதார்.",
+  "replace": "\"சரி, தொடருங்கள்,\" என்றார் சுபேதார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "wrong meaning: 'he didn't' means he did not read those words over a living person; the Tamil says 'அதை அவர் செய்யவில்லை' which reads as he did not do it (i.e. did not read at all) — needs to say he did not read over a living person",
+  "find": "உயிரோடு இருப்பவர் மேல் அந்த வார்த்தைகளைப் படிக்கமாட்டேன் என்று அவர் சொல்லியிருந்தார். அதை அவர் செய்யவில்லை.",
+  "replace": "உயிரோடு இருப்பவர் மேல் அந்த வார்த்தைகளைப் படிக்கமாட்டேன் என்று அவர் சொல்லியிருந்தார். அதன்படியே அவர் படிக்கவில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'four days inland' means four days' journey into the interior, not 'four days from the town'",
+  "find": "உள்ளூருக்கு நான்கு நாள் தூரத்தில்",
+  "replace": "உள்நாட்டுக்கு நான்கு நாள் பயணத் தூரத்தில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'toll' here is the bell's toll, not a plate; and 'Rosa's cousin's coffin' is a coffin belonging to Rosa's cousin, not the cousin himself",
+  "find": "அவள் தன் தட்டைச் செலவழித்துவிட்டாள். ரோசாவின் உறவினன் சவப்பெட்டியில்",
+  "replace": "அவள் தன் மணியடிப்பை முடித்துவிட்டாள். ரோசாவின் உறவினரின் சவப்பெட்டியில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'frame' is the bell's wooden frame, not a 'சட்டம்'",
+  "find": "சட்டத்தின் கீழே ஒரு கையை",
+  "replace": "மரச்சட்டத்தின் கீழே ஒரு கையை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'mines' should match the earlier fix 'நிலத்தடி வெடிகள்'",
+  "find": "சுரங்கங்களை வச்சிருந்தாங்க",
+  "replace": "நிலத்தடி வெடிகளை வச்சிருந்தாங்க",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'Does it only work for yours?' asks whether the bell answers only their prayers, not whether it works only for their people",
+  "find": "அது உங்க ஆட்களுக்கு மட்டும்தானா வேலை செய்யும்?",
+  "replace": "அது உங்க பிரார்த்தனைக்கு மட்டும்தானா பதில் சொல்லும்?",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "Diogo is a boy, so the verb should be masculine singular",
+  "find": "டியோகோ பக்கத்தின் மேல் விரலை வைத்து நிறுத்தியிருந்தார். சுவரையும், பள்ளத்தையும், முதியவரையும் பார்த்தார். பிறகு முதல் பக்கத்துக்குத் திரும்பினார்.",
+  "replace": "டியோகோ பக்கத்தின் மேல் விரலை வைத்து நிறுத்தியிருந்தான். சுவரையும், பள்ளத்தையும், முதியவரையும் பார்த்தான். பிறகு முதல் பக்கத்துக்குத் திரும்பினான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'toll' is the bell's toll, not a plate; keep the same word as in paragraph 1",
+  "find": "எனக்கு என் தட்டு கிடைச்சாச்சு",
+  "replace": "எனக்கு என் மணியடிப்பு கிடைச்சாச்சு",
+  "kept": true
+ }
+]

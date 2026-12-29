@@ -1,0 +1,322 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'பிடிமானம் ஆகிவிட்டன' is not Tamil for 'they were taken'; it means nothing here",
+  "find": "மாடுகள் இனி வாடகைக்கு இல்லை. பிடிமானம் ஆகிவிட்டன.",
+  "replace": "மாடுகள் இனி வாடகைக்கு இல்லை. பறிமுதல் செய்யப்பட்டுவிட்டன.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'அவளிடம் மட்டுமே அதைச் சொல்ல முடியும்' says she alone could tell it, but the English means she was the only one who could have told Malli",
+  "find": "கொட்டகையில் அவளிடம் மட்டுமே அதைச் சொல்ல முடியும்.",
+  "replace": "கொட்டகையில் அவளால் மட்டுமே அதைச் சொல்ல முடியும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong word: 'தீவிர்த்திகள்' is not a Tamil word; torches = தீவட்டிகள்",
+  "find": "மதிலில் தீவிர்த்திகள்.",
+  "replace": "மதிலில் தீவட்டிகள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "unnatural phrase; 'counted' = எண்ணிக்கை எடுப்பார்கள் / எண்ணுவார்கள்",
+  "find": "ஆனால் வாசலில் அவர்களை எண்ணிக்கை போடுவார்கள்.",
+  "replace": "ஆனால் வாசலில் அவர்களை எண்ணுவார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'கால்வாய்' is a canal; a ditch is 'குழி' / 'பள்ளம்'",
+  "find": "அதுக்கு அப்பால் ஒரு கால்வாய்.",
+  "replace": "அதுக்கு அப்பால் ஒரு பள்ளம்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong tense/meaning: 'மேகமும் மூடியிருந்தது' says clouds had covered; English is future 'it was going to be cloudy'",
+  "find": "மேகமும் மூடியிருந்தது.",
+  "replace": "மேகம் மூடப் போகிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'சுட்டி போன்ற' means like a mouse; 'fierce' = சுட்டி (sharp-tempered) / கோபக்காரி",
+  "find": "குட்டையான, சுட்டி போன்ற பெண்.",
+  "replace": "குட்டையான, சுட்டித்தனமான பெண்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'தூக்கிட்டுப் போகணுமா' means carry us away; 'hanged' = தூக்கிலிடுவாங்க",
+  "find": "\"ஆமா, நம்ம எல்லாரையும் தூக்கிட்டுப் போகணுமா?\"",
+  "replace": "\"ஆமா, நம்ம எல்லாரையும் தூக்கிலிடுவாங்க!\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'கொட்டகை' means shed/barn; the English is the yard (open ground)",
+  "find": "கொட்டகையின் நடுவே இருந்த மேசையில் உட்கார்ந்தாள்",
+  "replace": "முற்றத்தின் நடுவே இருந்த மேசையில் உட்கார்ந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'இருப்பார்' is future; the English is past ('she'd known that there would be')",
+  "find": "அவர் இருப்பார் என்று அவளுக்கு ஏற்கனவே தெரியும்",
+  "replace": "அவர் இருப்பார் என்று அவளுக்கு ஏற்கனவே தெரிந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'சாம்பல் நிற' (ash-coloured) is a misreading of 'grey' meaning grey-haired",
+  "find": "சாம்பல் நிற, கவலைப்பட்ட மனிதர்",
+  "replace": "நரைத்த, கவலைப்பட்ட மனிதர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'இருபது வருஷமா ... இருக்கிற' is present tense; the English is past",
+  "find": "இருபது வருஷமா தன் வேலை போய்விடுமோ என்ற பயத்தில் இருக்கிற",
+  "replace": "இருபது வருஷமா தன் வேலை போய்விடுமோ என்ற பயத்தில் இருந்த",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 13,
+  "why": "'தேய்த்து வியர்வையை உலர்த்தினார்' adds sweat that is not in the English; he wiped his palms on his coat",
+  "find": "கையைத் தன் அங்கியில் தேய்த்து வியர்வையை உலர்த்தினார்",
+  "replace": "கையைத் தன் அங்கியில் தேய்த்துக் கொண்டார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'வாக்குக் கொடுத்தாங்க' (they promised) reverses who promised; the English is 'They were promised money'",
+  "find": "பணம் தருவாங்கன்னு வாக்குக் கொடுத்தாங்க",
+  "replace": "பணம் தருவதாக வாக்குக் கொடுத்திருந்தாங்க",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: தீவிர்த்திகள் is not a word; the earlier page already fixed this to தீவட்டிகள்",
+  "find": "இரண்டு தீவிர்த்திகள் ஏற்றினார்கள்",
+  "replace": "இரண்டு தீவட்டிகள் ஏற்றினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong word: கொட்டகை is a shed; the English is the yard (முற்றம்), as fixed on an earlier page",
+  "find": "மாடுகள் இருட்டில் கொட்டகை முழுக்க நின்றன",
+  "replace": "மாடுகள் இருட்டில் முற்றம் முழுக்க நின்றன",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: the bullocks were blowing (snorting), not breathing through their noses",
+  "find": "மூக்கால் சுவாசித்துக்கொண்டிருந்தன",
+  "replace": "மூக்கால் புசுபுசுவென்று மூச்சு விட்டுக்கொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: thirty steps is a distance, not 'distance is thirty steps'",
+  "find": "அவருக்கு தூரம் முப்பது அடிதான்",
+  "replace": "அவரை நெருங்க முப்பது அடிதான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong word: சட்டை is a shirt; the English is sleeve (கை)",
+  "find": "கையை அவள் சட்டையில் பிடித்ததை உணர்ந்தாள்",
+  "replace": "கையை அவள் கையில் பிடித்ததை உணர்ந்தாள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong word: காடு is forest; the English is the thorns (முட்கள்)",
+  "find": "அவ காட்டை விலக்கிக் கொடுப்பா",
+  "replace": "அவ முட்களை விலக்கிக் கொடுப்பா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "wrong meaning: 'he'd been dealt with' means his business was finished, not that his work was over",
+  "find": "அவனுக்கு வேலை முடிந்துவிட்டது",
+  "replace": "அவன் காரியம் முடிந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong meaning: 'mind the wheel, it sticks out' — the wheel juts out, it is not 'sticking out' as a state",
+  "find": "சக்கரத்தைக் கவனம், அது வெளியே நீட்டியிருக்கு",
+  "replace": "சக்கரத்தைக் கவனம், அது வெளியே நீட்டிக்கொண்டிருக்கு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: கொட்டகை (shed) for yard; earlier pages fixed yard as முற்றம்",
+  "find": "கொட்டகை வெறிச்சோடியது போல் ஒலித்தது",
+  "replace": "முற்றம் வெறிச்சோடியது போல் ஒலித்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong word: கொட்டகை (shed) for yard; earlier pages fixed yard as முற்றம்",
+  "find": "அவர் கொட்டகையைக் கடந்து வந்திருந்தார்",
+  "replace": "அவர் முற்றத்தைக் கடந்து வந்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "wrong word: தீவிர்த்தி for torch; earlier pages fixed as தீவட்டி",
+  "find": "தீவிர்த்தி வெளிச்சம் அவர் முகத்தின்",
+  "replace": "தீவட்டி வெளிச்சம் அவர் முகத்தின்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'cow-hocked' means the hind legs bend inward; 'வளைந்த கால்' is vague and 'மாடு' should be 'காளை' for bullock, as used elsewhere",
+  "find": "வளைந்த கால், உடைந்த கொம்பு கொண்ட ஒரு பழைய வெள்ளை மாடு",
+  "replace": "உள்நோக்கி வளைந்த பின்கால், உடைந்த கொம்பு கொண்ட ஒரு பழைய வெள்ளைக் காளை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'She calls him' — the subject is the old woman, not the bullock",
+  "find": "அவன் அவனைத் தம்பி என்று கூப்பிடுவா",
+  "replace": "அவள் அவனைத் தம்பி என்று கூப்பிடுவா",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'the same as she used to sing to me' — 'எனக்கு முன்னாடி' means 'before me'",
+  "find": "எனக்கு முன்னாடி பாடின மாதிரியே",
+  "replace": "எனக்குப் பாடின மாதிரியே",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'I've been quite jealous' — 'பொறாமையா இருந்தது' is flat; 'நல்ல பொறாமையா இருந்துச்சு' carries 'quite'",
+  "find": "எனக்குப் பொறாமையா இருந்தது",
+  "replace": "எனக்கு நல்ல பொறாமையா இருந்துச்சு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'yard' is 'முற்றம்' throughout the story, not 'கொட்டகை'",
+  "find": "கொட்டகை முழுவதும் கேட்கும்படி",
+  "replace": "முற்றம் முழுவதும் கேட்கும்படி",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'along the wall' is 'மதிலோரமாக' as in p1; 'மதிலோரமாக' is fine but 'மதிலோரம்' is the form used",
+  "find": "மதிலோரமாக நடந்து போனார்",
+  "replace": "மதிலோரம் நடந்து போனார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'a big red coat' — 'அங்கி' is a garment; 'சிவப்பு அங்கி' is right, but 'போவதைப் பார்த்தாள்' loses 'go by'; also 'bent down low' belongs to the coat",
+  "find": "ஒரு பெரிய சிவப்பு அங்கி வைக்கோல் வண்டிகளுக்குப் பின்னால் போவதைப் பார்த்தாள். தாழக் குனிந்து, பக்கத்தில் ஒரு வெள்ளை நிறம்.",
+  "replace": "ஒரு பெரிய சிவப்பு அங்கி வைக்கோல் வண்டிகளுக்குப் பின்னால் கடந்து போவதைப் பார்த்தாள். அது தாழக் குனிந்திருந்தது, பக்கத்தில் ஒரு வெள்ளை நிறம்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'strolled away again' — 'மறுபடி நடந்து போனார்' drops 'away' and repeats 'நடந்து'",
+  "find": "மறுபடி நடந்து போனார்",
+  "replace": "மறுபடியும் நடந்து போனார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'He was grey' means his hair was grey, not his face",
+  "find": "முகம் சாம்பல். வியர்வை.",
+  "replace": "நரைத்திருந்தார். வியர்த்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'stretched' means stretched his body, not 'spoke at length'",
+  "find": "நீட்டி முழக்கினார்",
+  "replace": "நீட்டி முடக்கினார்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "wrong word: torches are தீவட்டிகள், not தீவிர்த்திகள்",
+  "find": "தீவிர்த்திகளைச் சுற்றி உட்கார்ந்திருந்தார்கள்",
+  "replace": "தீவட்டிகளைச் சுற்றி உட்கார்ந்திருந்தார்கள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'pot-bangers' means those who banged pots, not the last pot that banged",
+  "find": "கடைசி பாத்திரம் தட்டியவனும் போயிருப்பான்",
+  "replace": "பாத்திரம் தட்டியவர்களில் கடைசியானவனும் போயிருப்பான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 2,
+  "why": "'Minister' is the bull's name; 'Lakshmi pulling at him' means Lakshmi pulling him along, not Lakshmi herself climbing",
+  "find": "லக்ஷ்மி இழுத்துக்கொண்டு அந்த மலையில் ஏறிக்கொண்டிருப்பாள்",
+  "replace": "லக்ஷ்மி அவனை இழுத்துக்கொண்டு அந்த மலையில் ஏறிக்கொண்டிருப்பாள்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'yard' is முற்றம் throughout the story, not கொட்டகை",
+  "find": "கொட்டகை முழுக்கக் கேட்கும்படி",
+  "replace": "முற்றம் முழுக்கக் கேட்கும்படி",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'yard' is முற்றம் throughout the story, not கொட்டகை",
+  "find": "இப்போது கொட்டகை முழுவதும்",
+  "replace": "இப்போது முற்றம் முழுவதும்",
+  "kept": false
+ }
+]

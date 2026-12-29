@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 8,
+  "why": "warm is not burning hot; 'சூடாக' means hot, 'வெதுவெதுப்பாக' is warm",
+  "find": "காற்று தெற்கிலிருந்து வீசியது. சூடாக, மணல் துகள்களோடு.",
+  "replace": "காற்று தெற்கிலிருந்து வீசியது. வெதுவெதுப்பாக, மணல் துகள்களோடு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'she had it' means she saw it clearly, not 'she looked'",
+  "find": "ஒரு அலையில் அது மேலே வந்தது. அவள் பார்த்தாள்.",
+  "replace": "ஒரு அலையில் அது மேலே வந்தது. அப்போது அவளுக்கு அது தெரிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: the cloth blew off a line, it did not fly in the wind from the rope",
+  "find": "இன்னொரு முறை ஒரு பெண்ணின் துணி கயிற்றிலிருந்து காற்றில் பறந்து வந்திருந்தது.",
+  "replace": "இன்னொரு முறை ஒரு பெண்ணின் துணி கயிற்றிலிருந்து காற்றில் பறந்து போயிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'all wrinkled' describes the water's surface, not 'wrinkles fell'",
+  "find": "பழுப்பு நிறத் தண்ணீர் பரந்து கிடந்தது. சுருக்கம் விழுந்து அசைந்து கொண்டிருந்தது.",
+  "replace": "பழுப்பு நிறத் தண்ணீர் பரந்து கிடந்தது. சுருக்கம் விழுந்தது போல அசைந்து கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: the wave put her down on her face, not 'threw sand on her face'",
+  "find": "பின்கழுத்தில் அவளைப் பிடித்துத் தூக்கி, முகத்தில் மணல் நிறைய அடித்து மீண்டும் குப்புறக் கிடத்தியது.",
+  "replace": "பின்கழுத்தில் அவளைப் பிடித்துத் தூக்கி, வாய் நிறைய மணலோடு மீண்டும் குப்புறக் கிடத்தியது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'coughing' left out; 'pulled up' should be 'pulled her up'",
+  "find": "அவளைத் தூக்கி நிறுத்தினார்கள். அவள் இருமினாள்.",
+  "replace": "அவளைத் தூக்கி நிறுத்தினார்கள். அவள் இருமிக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'you were looking at the sea' turned into a question 'what were you doing'",
+  "find": "நீ என்ன பண்ணிக்கிட்டிருந்தே? *கடலைப்* பார்த்துக்கிட்டிருந்தே!",
+  "replace": "நீ *கடலைப்* பார்த்துக்கிட்டிருந்தே!",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'I thought that it was—' left out",
+  "find": "\"அது தான்—\"",
+  "replace": "\"அது தான் என்று நினைச்சேன்—\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'a good deal smaller' mistranslated as 'fortunately smaller'",
+  "find": "மணல் குவியல் முன்பை விட நல்லவேளையாகச் சிறுத்திருந்தது.",
+  "replace": "மணல் குவியல் முன்பை விட நன்றாகவே சிறுத்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'pole' is துடுப்பு (oar) elsewhere; here it is a pole",
+  "find": "அண்ணத்தா துடுப்பால் தள்ளினாள்.",
+  "replace": "அண்ணத்தா கம்பால் தள்ளினாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'warm' turned into 'hot'",
+  "find": "சூடாக, சீராகத் தண்ணீர் மேலே வந்துகொண்டிருந்தது.",
+  "replace": "வெதுவெதுப்பாக, சீராகத் தண்ணீர் மேலே வந்துகொண்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'pole' is துடுப்பு (oar) elsewhere; here it is a pole",
+  "find": "இரண்டு கைகளாலும் துடுப்பைக் கட்டிக்கொண்டு",
+  "replace": "இரண்டு கைகளாலும் கம்பைக் கட்டிக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "wrong word: 'மூச்சுக்குழலில்' means in the windpipe; English is 'under her breath' (மெல்ல/முணுமுணுத்து)",
+  "find": "ஒவ்வொரு துடுப்பு வீச்சிலும் மூச்சுக்குழலில் ஏதோ சொல்லிக்கொண்டிருந்தாள்.",
+  "replace": "ஒவ்வொரு துடுப்பு வீச்சிலும் மெல்ல முணுமுணுத்துக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'துடுப்பு' was changed to 'கம்பால்' on earlier pages; keep one word",
+  "find": "அம்மா துடுப்பால் தள்ளிக்கொண்டிருந்தாள்.",
+  "replace": "அம்மா கம்பால் தள்ளிக்கொண்டிருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'துடுப்பு வீச்சு' should follow the same word for the pole",
+  "find": "ஒவ்வொரு துடுப்பு வீச்சிலும்",
+  "replace": "ஒவ்வொரு கம்பு வீச்சிலும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'வாய்க்கால் முனை' is a canal mouth; here it is the mouth of the river/bar",
+  "find": "இன்னும் ஒரு நொடியில் அவன் வாய்க்கால் முனையைக் கடந்துவிடுவான்.",
+  "replace": "இன்னும் ஒரு நொடியில் அவன் ஆற்று வாய் முனையைக் கடந்துவிடுவான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'a thing that hens lived in' is a henhouse/coop, not 'a thing hens lived in'",
+  "find": "கோழிகள் வாழ்ந்த ஒரு பொருளில் தான் அவள் இங்கே வந்திருந்தாள்.",
+  "replace": "கோழிக் கொட்டகை போன்ற ஒன்றில் தான் அவள் இங்கே வந்திருந்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'துடுப்பு' was already corrected to 'கம்பு' on earlier pages; keep one word",
+  "find": "துடுப்பு வில்லைப் போல வளைந்திருந்தது.",
+  "replace": "கம்பு வில்லைப் போல வளைந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'pole' was fixed to கம்பு earlier; துடுப்பு means oar",
+  "find": "அண்ணத்தா துடுப்பை விட்டாள்.",
+  "replace": "அண்ணத்தா கம்பை விட்டாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'She'd run up on the bank' — it is Thamizhi who would run up, not the mother",
+  "find": "அம்மா கரையில் ஓடி ஏறுவாள்.",
+  "replace": "அவள் கரையில் ஓடி ஏறுவாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'mended the toni' is சேர்த்தார்கள்; ஒட்டிச் சேர்த்தார்கள் means glued together",
+  "find": "தொனியை ஒட்டிச் சேர்த்தார்கள்.",
+  "replace": "தொனியை ஒட்டினார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'warm' was fixed to வெதுவெதுப்பாக earlier; சூடான means hot",
+  "find": "தெற்கிலிருந்து ஒரு விதமான சூடான காற்று வீசும்போது",
+  "replace": "தெற்கிலிருந்து ஒரு விதமான வெதுவெதுப்பான காற்று வீசும்போது",
+  "kept": true
+ }
+]

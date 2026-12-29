@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong name: Ravikirti misread as பாரவி",
+  "find": "கவிதையைப் பாரவி செய்தார்",
+  "replace": "கவிதையை ரவிகீர்த்தி செய்தார்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong animal/object: chick-pea is கடலை, not கடல்",
+  "find": "கடலை விதையை விடப் பெரியதில்லாத எழுத்துகள்",
+  "replace": "கொண்டைக்கடலை விதையை விடப் பெரியதில்லாத எழுத்துகள்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'went off' means they burst out laughing again, not fell down",
+  "find": "எல்லோரும் மீண்டும் விழுந்து சிரித்தார்கள்.",
+  "replace": "எல்லோரும் மீண்டும் சிரிக்கத் தொடங்கினார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'cutting it' refers to carving the inscription, not cutting a person",
+  "find": "அதை ஐந்து நாள் செதுக்க வேண்டியவன் நீங்களாக இருந்தால்",
+  "replace": "அதை ஐந்து நாள் செதுக்க வேண்டியவர் நீங்களாக இருந்தால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "Sister Prabhavati's name is given without 'Sister' (சகோதரி), unlike the English",
+  "find": "அவர்களில் ஒருவர், பிரபாவதி, ஒரு புலவர்.",
+  "replace": "அவர்களில் ஒருவர், சகோதரி பிரபாவதி, ஒரு புலவர்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'உருவம்' (figure) is not a person; the English says she was a little woman",
+  "find": "உலர்ந்த அத்திப்பழம் போன்ற முகம் கொண்ட சிறிய உருவம்.",
+  "replace": "உலர்ந்த அத்திப்பழம் போன்ற முகம் கொண்ட சிறிய பெண்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'புலவர்' means poet; the English is 'scholar'",
+  "find": "ஒரு புலவர்",
+  "replace": "ஒரு அறிஞர்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'கருணையான விஷயம்' is not natural Tamil for 'not kind'",
+  "find": "இது கருணையான விஷயம் இல்லை.",
+  "replace": "இது கருணையான செயல் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'I had to ask Chatta' is 'சட்டாவைக் கேட்க வேண்டியிருந்தது', not 'சட்டவைக் கேட்க'",
+  "find": "அவர்கள் யார் என்று சட்டவைக் கேட்க வேண்டியிருந்தது.",
+  "replace": "அவர்கள் யார் என்று சட்டாவைக் கேட்க வேண்டியிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'as if it had just been sat on' means the letter looks as if someone just sat on it, not 'அமர்ந்தது போல'",
+  "find": "'ஹ'வை அப்படியே அமர்ந்தது போல வைத்திருக்கிறீர்கள்.",
+  "replace": "'ஹ'வை யாரோ இப்போதுதான் அதன் மேல் உட்கார்ந்தது போல வைத்திருக்கிறீர்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'Look at the poor fellow!' refers to the letter, not 'பாவத்தைப் பாருங்கள்'",
+  "find": "பாவத்தைப் பாருங்கள்!",
+  "replace": "பாவம், அந்த எழுத்தைப் பாருங்கள்!",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'I expect it's me' means 'I suppose the fault is mine', not 'என் தலையெழுத்துதான்' (fate)",
+  "find": "\"என் தலையெழுத்துதான்,\" என்றேன்.",
+  "replace": "\"என்னால்தான் இருக்கும்,\" என்றேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'put out' means upset/disappointed, not 'அயர்ந்தாற்போல்' (dazed)",
+  "find": "அவர் சற்று அயர்ந்தாற்போல் தெரிந்தார்.",
+  "replace": "அவர் சற்று ஏமாற்றமாகத் தெரிந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "wrong meaning: 'I'd have liked you to have it' means he wished the narrator could get the joke, not 'புரிந்திருக்க வேண்டும்'",
+  "find": "\"உங்களுக்கும் புரிந்திருக்க வேண்டும் என்று ஆசைப்பட்டேன்,\" என்றார்.",
+  "replace": "\"இதை நீங்களும் அறிந்திருக்க வேண்டும் என்று ஆசைப்பட்டேன்,\" என்றார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'water under my chin' means up to the chin, not below it",
+  "find": "தண்ணீர் தாடைக்குக் கீழே",
+  "replace": "தண்ணீர் தாடை வரைக்கும் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'sour fellow' means a grumpy, ill-tempered man, not 'hard-hearted'",
+  "find": "பெரிய உடம்பு, கடுமையான மனம், கதவு போன்ற குரல்",
+  "replace": "பெரிய உடம்பு, கடுகடுப்பான மனிதன், கதவு போன்ற குரல்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'in a temper' means angry, not 'in a mood'",
+  "find": "மகிழ்ச்சிக்கு மூடு இருக்கு",
+  "replace": "மகிழ்ச்சிக்குக் கோபம் வந்திருக்கு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'It came up from my feet' means the feeling rose from his feet, not 'climbed up from the leg'",
+  "find": "காலிலிருந்து ஏறி வந்தது",
+  "replace": "காலிலிருந்து எழுந்து வந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'I'd opened my mouth to laugh' is a past perfect, not a conditional 'would have opened'",
+  "find": "சிரிக்க வாயைத் திறந்திருப்பேன், பாருங்கள்.",
+  "replace": "சிரிக்க வாயைத் திறந்திருந்தேன், பாருங்கள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'Every time I thought that I'd finished' means every time he thought his laughing was over, not 'whenever he thought of stopping'",
+  "find": "சிரிப்பு அடங்கியது என்று நினைக்கும் போதெல்லாம்",
+  "replace": "சிரிப்பு முடிந்துவிட்டது என்று நினைக்கும் போதெல்லாம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'harsha' is a Sanskrit word meaning joy; it should be in Tamil letters, not English letters",
+  "find": "ஹர்ஷனை",
+  "replace": "ஹர்ஷாவை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'clothes' is plural; 'துணிகளை' should be 'துணிகளை' → 'உடைகளை' is not needed, but 'Sister Prabhavati' lost 'Sister' (சகோதரி) which was fixed earlier",
+  "find": "பிரபாவதியைக் கேட்டேன். பிரபாவதி மழைக்காலத்தில்",
+  "replace": "சகோதரி பிரபாவதியைக் கேட்டேன். சகோதரி பிரபாவதி மழைக்காலத்தில்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'He said' is 'சொன்னான்', not 'கேட்டான்' (asked)",
+  "find": "மிகவும் பொறுமையாகக் கேட்டான்.",
+  "replace": "மிகவும் பொறுமையாகச் சொன்னான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'they all go' means they leave, not laugh; 'சிரிப்பார்கள்' is wrong",
+  "find": "பிறகு எல்லோரும் சிரிப்பார்கள். நானும் சிரிப்பேன்!",
+  "replace": "பிறகு எல்லோரும் கிளம்பிவிடுவார்கள். நானும் கிளம்பிவிடுவேன்!",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'most weeks' is 'பெரும்பாலான வாரங்களில்', not 'வாரம் தவறாமல்' (every week)",
+  "find": "நானும் வாரம் தவறாமல் அங்கே போகிறேன்",
+  "replace": "நானும் பெரும்பாலான வாரங்களில் அங்கே போகிறேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'chalk in the cracks of his hands' — 'கை விரல்களின் இடுக்குகள்' means between fingers; should be cracks of the hands",
+  "find": "கை விரல்களின் இடுக்குகளில் சுண்ணாம்பு படிந்த",
+  "replace": "கைகளின் விரிசல்களில் சுண்ணாம்பு படிந்த",
+  "kept": true
+ }
+]

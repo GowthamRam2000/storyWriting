@@ -1,0 +1,202 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "'spilling half of what they carried' — the pots spilled, not 'it'; Tamil 'அவை சுமந்ததில் பாதி கொட்டிவிட்டது' is acceptable but 'கொட்டிவிட்டது' singular; better 'கொட்டியது'",
+  "find": "அவை சுமந்ததில் பாதி கொட்டிவிட்டது",
+  "replace": "அவை சுமந்ததில் பாதி கொட்டியது",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "'in case they change their minds and come back' — the Tamil 'என்ன ஆகுறதுன்னு' is a wrong idiom, meaning 'what will happen'; should be 'திரும்பி வந்தா என்னவோ' or 'வந்தால் என்ன என்று'",
+  "find": "அவங்க மனசு மாறி திரும்பி வந்தா என்ன ஆகுறதுன்னு",
+  "replace": "அவங்க மனசு மாறி திரும்பி வந்தால் என்ன என்று",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 17,
+  "why": "'her sister' — Salima was his mother's sister; Tamil 'தங்கை' means younger sister, but English doesn't say younger; 'சகோதரி' is safer",
+  "find": "சலீமா அவளுடைய தங்கை",
+  "replace": "சலீமா அவளுடைய சகோதரி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong meaning: 'I was a girl' means she was young then, not 'I was a woman'",
+  "find": "அப்போ நான் ஒரு பெண்.",
+  "replace": "அப்போ நான் சிறுமி.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "wrong meaning: 'It took them years' is about how long the building took, not 'how many years they had'",
+  "find": "அவங்களுக்கு எத்தனை வருஷம் ஆச்சு.",
+  "replace": "அதுக்கு அவங்களுக்குப் பல வருஷம் ஆச்சு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "English says 'since before there was a palace at the top of it'; Tamil says 'before building a palace at the foot of the hill'",
+  "find": "மலையின் அடியில் அரண்மனை கட்டுவதற்கு முன்னாடியே",
+  "replace": "மலையின் உச்சியில் அரண்மனை கட்டுவதற்கு முன்னாடியே",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "name spelled கோவிந்த் here but கோவிந்தை in the same paragraph",
+  "find": "கோவிந்த் முற்றத்தில்",
+  "replace": "கோவிந்த முற்றத்தில்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'sick yellow-green' is a pale, unhealthy yellow-green, not 'வெளுத்த' (whitened)",
+  "find": "வெளுத்த பச்சை-மஞ்சள் நிறமாக வரும்",
+  "replace": "நோயாளி முகம் போன்ற பச்சை-மஞ்சள் நிறமாக வரும்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'hung the bolt over the line' — the cloth is hung over the line, not put on it",
+  "find": "துணியைக் கயிற்றில் போட்டாள்",
+  "replace": "துணியைக் கயிற்றின் மேல் போட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'things did run over his feet' means creatures ran over his feet, not 'things that run leaving the feet'",
+  "find": "காலை விட்டு ஓடும் பொருள்கள் ஓடத்தான் செய்தன.",
+  "replace": "ஏதோ பொருள்கள் அவன் கால்களின் மேல் ஓடின.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'thirty paces' is steps, not feet (அடி)",
+  "find": "முப்பது அடி எண்ணி",
+  "replace": "முப்பது அடிகள் எண்ணி",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "unnatural Tamil: 'அவ்வளவு குளிர்ச்சி, விரல்களில் வலித்தது' is not a sentence a Tamil speaker would say",
+  "find": "அவ்வளவு குளிர்ச்சி, விரல்களில் வலித்தது.",
+  "replace": "அவ்வளவு குளிர்ச்சியாக இருந்தது, விரல்களில் வலித்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'pink' is இளஞ்சிவப்பு, not இளஞ்சிவப்பாக; the lime squeezed up pink",
+  "find": "கற்களுக்கு நடுவே அது இளஞ்சிவப்பாக வெளியே வந்தது.",
+  "replace": "கற்களுக்கு நடுவே அது இளஞ்சிவப்பு நிறத்தில் வெளியே வந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'Well' is a filler, not 'appa' (father)",
+  "find": "\"அப்பா,\" என்றாள் சலீமா.",
+  "replace": "\"அப்படியா,\" என்றாள் சலீமா.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'bolts' of cloth is துணி, not 'cloth' alone; 'nearest' misread as 'nearest to all'",
+  "find": "கயிறு இன்னும் இருக்கிற கிணறு எங்கே இருக்கு, எல்லாத்துக்கும் அருகில்?",
+  "replace": "கயிறு இன்னும் இருக்கிற கிணறு எங்கே இருக்கு, எல்லாத்துலயும் அருகில்?",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'four hundred steps' is அடிகள், not அடி (feet)",
+  "find": "நானூறு அடி!",
+  "replace": "நானூறு அடிகள்!",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'as long as' (duration) mistranslated as 'at the same time'",
+  "find": "நல்ல துணிகளைப் பார்த்த அதே நேரம் பார்த்தாள்.",
+  "replace": "நல்ல துணிகளைப் பார்த்த அதே அளவு நேரம் பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'piece of chalk' is சாக்குக்கட்டி, not 'matchbox'",
+  "find": "ஒரு சாக்குப் பொட்டியை எடுத்தாள்.",
+  "replace": "ஒரு சாக்குக் கட்டியை எடுத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "wrong fruit: melons are தர்பூசணி, not வெள்ளரிக்காய் (cucumber)",
+  "find": "ரோஷன் வெள்ளரிக்காய் வைக்கிற இடத்துல",
+  "replace": "ரோஷன் தர்பூசணி வைக்கிற இடத்துல",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'thirty steps' is distance walked, not thirty feet; and 'low down' should read naturally",
+  "find": "முப்பது அடி நேராகப் போனா, தாழ்வா, இடது பக்கத்துல",
+  "replace": "முப்பது அடி நடந்து போனா, கீழே, இடது பக்கத்துல",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 21,
+  "why": "'low down' translated as தாழ்வா (low caste/level question) instead of கீழே",
+  "find": "\"தாழ்வா.\"",
+  "replace": "\"கீழே.\"",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 17,
+  "why": "'toe of the slipper' is செருப்பின் நுனி, not கால் விரல்",
+  "find": "செருப்பின் கால் விரல் நீலமாக இருந்தது",
+  "replace": "செருப்பின் நுனி நீலமாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 17,
+  "why": "'his shoe' is காலணி/செருப்பு; here it should be his shoe, not her slipper word repeated",
+  "find": "அவனுடைய செருப்பைத் தொடும் வரை",
+  "replace": "அவனுடைய காலணியைத் தொடும் வரை",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'spoiled bolts' are துணிச் சுருள்கள் (bolts of cloth), not துணிகள்",
+  "find": "கெட்டுப்போன நான்கு துணிகளும்",
+  "replace": "கெட்டுப்போன நான்கு துணிச் சுருள்களும்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 18,
+  "why": "'a long road' means the journey is long; 'வழி நீளம்' is not natural Tamil",
+  "find": "வழி நீளம்.",
+  "replace": "வழி ரொம்ப நீளம்.",
+  "kept": true
+ }
+]

@@ -17,11 +17,15 @@ import { StoryDeck } from "@/components/stories/StoryDeck";
 import { usePhone } from "@/hooks/usePhone";
 import { EmpireHero, empireFacts } from "@/components/empires/EmpireHero";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
+import { useSay, useTitled } from "@/stores/languageStore";
 
 export function EmpireScreen({ empire }: { empire: Empire }) {
+  const say = useSay();
   const empireId = empire.id;
 
-  const [stories, setStories] = useState<Story[]>([]);
+  const [fetched, setStories] = useState<Story[]>([]);
+  const titled = useTitled();
+  const stories = useMemo(() => fetched.map(titled), [fetched, titled]);
   // Starts true so the first paint is the loader, not a false "no stories".
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -124,7 +128,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
 
   const overviewParagraphs = (details.overview || empire.description || "")
     .split(/\n\s*\n/)
-    .map((p) => p.trim())
+    .map((p) => say(p.trim()))
     .filter(Boolean);
   const storyHref = (story: Story) => `/empires/${empireId}/story/${story.id}/`;
   const actionOf = (story: Story) => {
@@ -134,7 +138,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
     const href = status === "unread" ? storyHref(story) : `${storyHref(story)}?page=${page}`;
     return {
       href,
-      label: status === "reading" ? `Continue from part ${page}` : status === "finished" ? "Read it again" : "Read this story",
+      label: status === "reading" ? say("Continue from part {0}", page) : status === "finished" ? say("Read it again") : say("Read this story"),
     };
   };
   const openStory = (event: React.MouseEvent, story: Story, cover: HTMLImageElement | null) => {
@@ -147,14 +151,14 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
 
   // What stands where the stories go until there are some. Null once there are.
   const waiting = loading || !hydrated ? (
-    <LeafLoader label="Fetching the stories" className="py-24" onDark />
+    <LeafLoader label={say("Fetching the stories")} className="py-24" onDark />
   ) : error ? (
     <div className="mx-auto max-w-[36rem] rounded-[var(--radius-card)] bg-indigo-night/85 px-6 py-10 text-center">
-      <h2 className="text-display-3">{error}</h2>
-      <p className="mt-2 text-[1.0625rem] text-on-dark-soft">The connection may have dropped. Check it and try again.</p>
+      <h2 className="text-display-3">{say(error)}</h2>
+      <p className="mt-2 text-[1.0625rem] text-on-dark-soft">{say("The connection may have dropped. Check it and try again.")}</p>
       <Button variant="outline" className="mt-6" onClick={() => setAttempt((n) => n + 1)}>
         <RefreshCw aria-hidden />
-        Try again
+        {say("Try again")}
       </Button>
     </div>
   ) : stories.length === 0 ? (
@@ -171,7 +175,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
       <div className="hidden phone:block">
         <StoryDeck
           empire={empire}
-          facts={empireFacts(empire, details.capital)}
+          facts={empireFacts(empire, details.capital, say)}
           about={overviewParagraphs}
           stories={phone && !waiting ? stories : []}
           active={phone}
@@ -186,10 +190,10 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
       </div>
       {phone ? null : <div className="phone:hidden">
       <EmpireHero empire={empire} capital={details.capital}>
-        <section aria-label={`Stories from the ${empire.name}`}>
+        <section aria-label={say("Stories from the {0}", empire.name)}>
           {waiting ?? (
             <>
-              <h2 className="sr-only">Choose a story</h2>
+              <h2 className="sr-only">{say("Choose a story")}</h2>
               <StoryArc
                 stories={stories}
                 index={Math.min(picked ?? restingIndex, stories.length - 1)}
@@ -208,7 +212,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
       <section aria-labelledby="about-heading" className="page-shell phone:hidden px-4 pb-20 pt-14 sm:px-6 md:pb-28 md:pt-20">
         <div className="grid gap-x-16 gap-y-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           <h2 id="about-heading" className="text-display-2 text-ink">
-            The real {empire.name}
+            {say("The real {0}", empire.name)}
           </h2>
           <div className="max-w-[66ch] space-y-4 text-[1.1875rem] leading-[1.7] text-ink 3xl:text-[1.4rem]">
             {overviewParagraphs.map((p, i) => (
@@ -223,6 +227,7 @@ export function EmpireScreen({ empire }: { empire: Empire }) {
 
 /** An empire whose stories are still being written: say so, and point somewhere with stories. */
 function ComingSoon({ empire }: { empire: { name: string; imageUrl?: string; color?: string } }) {
+  const say = useSay();
   return (
     <div className="over-art film-grain relative isolate overflow-hidden rounded-[var(--radius-card)] border border-tint/10 bg-indigo-night">
       <div className="absolute inset-0 -z-10" aria-hidden>
@@ -243,16 +248,15 @@ function ComingSoon({ empire }: { empire: { name: string; imageUrl?: string; col
       </div>
       <div className="relative z-10 flex flex-col items-start px-6 py-12 sm:px-10 md:py-16 3xl:px-14 3xl:py-20">
         <Feather className="size-7 text-gold-ink" aria-hidden />
-        <h3 className="text-display-3 mt-4 max-w-[24ch] text-on-dark">Stories from the {empire.name} are still being written</h3>
+        <h3 className="text-display-3 mt-4 max-w-[24ch] text-on-dark">{say("Stories from the {0} are still being written", empire.name)}</h3>
         <p className="mt-4 max-w-[60ch] text-[1.0625rem] leading-relaxed text-on-dark-soft">
-          Each empire gets its own set of illustrated stories, researched and written one at a time. These are not
-          ready yet. Until they are, other empires have stories you can open today.
+          {say("Each empire gets its own set of illustrated stories, researched and written one at a time. These are not ready yet. Until they are, other empires have stories you can open today.")}
         </p>
         <Link
           href="/empires/"
           className={cn(buttonVariants({ variant: "outline-dark", size: "md" }), "mt-7 bg-indigo-night/45 backdrop-blur-sm")}
         >
-          See every empire
+          {say("See every empire")}
         </Link>
       </div>
     </div>

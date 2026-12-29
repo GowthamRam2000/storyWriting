@@ -1,0 +1,210 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'cousins' mistranslated as 'சொந்தக்காரர்கள்' (relatives/owners); should be 'உறவினர்கள்' or 'ஒன்றுவிட்ட சகோதரர்கள்'",
+  "find": "ஆம்பரின் மகாராஜாக்களுக்கு சொந்தக்காரர்கள் இருக்கிறார்கள்",
+  "replace": "ஆம்பரின் மகாராஜாக்களுக்கு ஒன்றுவிட்ட சகோதரர்கள் இருக்கிறார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "'melon' is தர்பூசணி, not வெள்ளரிக்காய் (cucumber)",
+  "find": "வெள்ளரிக்காயில் எனக்குக் காட்டியிருந்தார்",
+  "replace": "தர்பூசணியில் எனக்குக் காட்டியிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "chamberlain is a palace official, not a room-keeper",
+  "find": "அறைக்காரன் கைகளைப் பிசைந்துகொண்டிருந்தான்",
+  "replace": "அரண்மனை அதிகாரி கைகளைப் பிசைந்துகொண்டிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "same word for chamberlain all through",
+  "find": "அறைக்காரனிடம், நீ போய்",
+  "replace": "அரண்மனை அதிகாரியிடம், நீ போய்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'how much blood there was in a person' is about the amount of blood in a body, not 'ஒருவனுக்கு'",
+  "find": "ஒருவனுக்கு எவ்வளவு இரத்தம் இருக்கும் என்று கேட்டான்",
+  "replace": "ஒருவனுடம்பில் எவ்வளவு இரத்தம் இருக்கும் என்று கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'I'd never been all the way down' means he had never gone all the way down (to the ground/floor), not 'இறங்கிப் பார்த்ததே இல்லை'",
+  "find": "நான் முழுக்கக் கீழே இறங்கிப் பார்த்ததே இல்லை என்றேன்",
+  "replace": "நான் ஒருபோதும் முழுக்கக் கீழே விழுந்ததே இல்லை என்றேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'he had me there' means he caught me out / I had no answer, not 'அங்கே அவன் என்னை மடக்கிவிட்டான்' with 'அங்கே'",
+  "find": "அங்கே அவன் என்னை மடக்கிவிட்டான்",
+  "replace": "அவன் என்னை மடக்கிவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "wrong meaning: 'what you're supposed to say' is what one is expected to say, not 'நினைக்கிறீங்க'",
+  "find": "நீங்க என்ன சொல்லணும்னு நினைக்கிறீங்க?",
+  "replace": "நீங்க என்ன சொல்ல வேண்டும்னு தெரியுமா?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'waiting to be told' is waiting for someone to tell him something, not 'ஏதாவது சொல்வார்களா என்று காத்திருந்தான்' (which is close but 'ஏதாவது' weakens it); also 'I don't believe' is 'எனக்குத் தோன்றுகிறது' which is 'it seems to me'",
+  "find": "ஏதாவது சொல்வார்களா என்று காத்திருந்தான்",
+  "replace": "ஏதாவது சொல்லக் காத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong meaning: 'I don't believe that anybody had told him anything' is 'யாரும் சொல்லியிருக்க மாட்டார்கள் என்று நான் நினைக்கவில்லை' — the Tamil says 'it seems to me'",
+  "find": "ஒரு வாரமாக எந்தப் பக்கம் நடக்கணும்னு தவிர வேறு எதுவும் யாரும் அவனுக்குச் சொல்லியிருக்க மாட்டார்கள் என்று எனக்குத் தோன்றுகிறது",
+  "replace": "ஒரு வாரமாக எந்தப் பக்கம் நடக்கணும்னு தவிர வேறு எதுவும் யாரும் அவனுக்குச் சொல்லியிருக்க மாட்டார்கள் என்று நான் நினைக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'was ours' is a statement, not a question",
+  "find": "\"இது எங்களுடையதா இருந்தது,\" என்றேன் நான்.",
+  "replace": "\"இது எங்களுடையதாக இருந்தது,\" என்றேன் நான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'before there was a wall on them' means before a wall was built on the hills, not 'no wall at all'",
+  "find": "இந்த மலைகளில் சுவரே இல்லாத காலத்திலேயே மீனாக்கள் இருந்தார்கள்.",
+  "replace": "இந்த மலைகளில் சுவர் எழுவதற்கு முன்பே மீனாக்கள் இருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'his people' refers to the boy's people, not 'that man's people'",
+  "find": "பிறகு அவனுடைய மக்கள் கிழக்கிலிருந்து குதிரைகளில் வந்தார்கள்.",
+  "replace": "பிறகு உங்கள் மக்கள் கிழக்கிலிருந்து குதிரைகளில் வந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'You could win it' means you could have won it by force, not 'you could have won'",
+  "find": "\"நீங்க அதை வென்றிருக்கலாம்,\" என்றேன் அவனிடம்.",
+  "replace": "\"நீங்க அதை வென்றெடுத்திருக்கலாம்,\" என்றேன் அவனிடம்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'That's only being stronger' means winning is merely being stronger, not 'that is only being a strong man'",
+  "find": "\"அது வெறும் பலசாலியாக இருப்பது தான்.",
+  "replace": "\"அது வெறும் பலசாலியாக இருப்பது மட்டும்தான்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "wrong meaning: 'That's what it's for' refers to the asking, not 'this is for that'",
+  "find": "அதற்குத் தான் இது.",
+  "replace": "அதற்குத்தான் அந்தக் கேள்வி.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "wrong meaning: 'I don't believe that you would' means I don't think you would say no, not 'you would say that'",
+  "find": "\"நீங்க அப்படிச் சொல்வீங்க என்று எனக்குத் தோன்றவில்லை.\"",
+  "replace": "\"நீங்க அப்படிச் சொல்வீங்க என்று நான் நினைக்கவில்லை.\"",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "'He wanted to know' means he wanted to know the answer, not 'he needed to know the truth'",
+  "find": "அவனுக்கு உண்மையைத் தெரிந்துகொள்ள வேண்டியிருந்தது",
+  "replace": "அவன் அதைத் தெரிந்துகொள்ள விரும்பினான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'under anything' misread as 'under everything'; the boy was hidden under something",
+  "find": "அவன் எதற்கும் அடியில் இருந்தான் என்று தெரியவே இல்லை",
+  "replace": "அவன் எதன் அடியிலாவது இருந்தான் என்று தெரியவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'suck his teeth' is a disapproving click, not growling",
+  "find": "பேரரசரின் ஆள் பல்லைக் கடித்து உறுமுவது கேட்டது",
+  "replace": "பேரரசரின் ஆள் பல்லைக் கடித்து 'சீ' என்று ஒலி எழுப்பியது கேட்டது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'warm' turned into 'hot'",
+  "find": "அது சூடாக இருந்தது",
+  "replace": "அது வெதுவெதுப்பாக இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'stop for the dinner' means staying on for the meal, not standing",
+  "find": "விருந்துக்கு நான் நின்றிருக்க வேண்டியிருந்தது",
+  "replace": "விருந்துக்கு நான் தங்கியிருக்க வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'only my brother-in-law on the door' means he was the only one guarding the door",
+  "find": "கதவில் என் மைத்துனன் ஒருவன் தான் இருந்தான்",
+  "replace": "கதவில் என் மைத்துனன் ஒருவன் மட்டும்தான் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'a rag round it' — the rag was tied round the foot, not the leg",
+  "find": "காலில் ஒரு துணியைக் கட்டியிருந்தேன்",
+  "replace": "காலை ஒரு துணியால் சுற்றிக் கட்டியிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'And that was.' is a broken sentence; the Tamil adds 'ours'",
+  "find": "அதுவும் எங்களுடையது.",
+  "replace": "அதுவும் அதுதான்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'counted them over' means counting the days, not just counting",
+  "find": "எப்போதாவது யாராவது கேட்டால் என்று எண்ணிப் பார்த்தேன்",
+  "replace": "எப்போதாவது யாராவது கேட்டால் என்று அந்த நாட்களை எண்ணிப் பார்த்தேன்",
+  "kept": true
+ }
+]

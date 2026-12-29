@@ -3,13 +3,14 @@
 from __future__ import annotations
 
 import json
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Iterator
 from typing import Any
 
+import pytest
 from fastapi.testclient import TestClient
 
 from app.config import get_settings
-from app.dependencies import get_sarvam_client
+from app.dependencies import get_sarvam_client, get_storage_service
 from app.main import app
 from app.models.page import Page
 from app.models.story import Story
@@ -705,3 +706,63 @@ def test_blank_admin_key_never_opens_admin(client: TestClient) -> None:
     get_settings().admin_api_key = ""
     response = client.post("/admin/seed/empires", headers={"X-Admin-API-Key": ""})
     assert response.status_code == 403
+
+
+class _FakeStorage:
+    def __init__(self, tracks: dict[str, object]) -> None:
+        self.tracks = tracks
+
+    async def story_audio(self, story_id: str) -> dict[str, object]:
+        return self.tracks
+
+    async def story_text(self, language: str, name: str) -> object | None:
+        return self.tracks.get(f"{language}/{name}")
+
+
+@pytest.fixture
+def story_audio() -> Iterator[dict[str, object]]:
+    tracks: dict[str, object] = {}
+    app.dependency_overrides[get_storage_service] = lambda: _FakeStorage(tracks)
+    yield tracks
+    app.dependency_overrides.pop(get_storage_service, None)
+
+
+def test_story_audio_lists_the_languages_it_has(
+    client: TestClient, story_audio: dict[str, object]
+) -> None:
+    assert client.get("/api/v1/stories/story-1/audio").json() == {"tracks": {}}
+    story_audio["ta"] = {
+        "url": "https://example.test/a.mp3",
+        "duration": 12.5,
+        "starts": [[1.2, 4.0]],
+        "pages": [["ஒன்று", "இரண்டு"]],
+    }
+    body = client.get("/api/v1/stories/story-1/audio").json()
+    assert body["tracks"]["ta"] == story_audio["ta"]
+
+
+def test_story_audio_needs_a_live_story(
+    client: TestClient, story_audio: dict[str, object]
+) -> None:
+    assert client.get("/api/v1/stories/missing/audio").status_code == 404
+
+
+def test_story_text_in_tamil(
+    client: TestClient, story_audio: dict[str, object]
+) -> None:
+    url = "/api/v1/stories/story-1/text/ta"
+    assert client.get(url).status_code == 404
+    assert client.get("/api/v1/story-titles/ta").json() == {"titles": {}}
+    title = {"title": "கதை", "subtitle": "ஒரு வரி"}
+    story_audio["ta/story-1"] = {**title, "pages": [["ஒன்று", "இரண்டு"]]}
+    story_audio["ta/index"] = {"story-1": title}
+    assert client.get(url).json() == story_audio["ta/story-1"]
+    assert client.get("/api/v1/story-titles/ta").json()["titles"]["story-1"] == title
+
+
+def test_story_text_needs_a_live_story_and_a_known_language(
+    client: TestClient, story_audio: dict[str, object]
+) -> None:
+    story_audio["ta/missing"] = {"title": "கதை", "pages": [["ஒன்று"]]}
+    assert client.get("/api/v1/stories/missing/text/ta").status_code == 404
+    assert client.get("/api/v1/stories/story-1/text/xx").status_code == 422

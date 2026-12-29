@@ -1,0 +1,170 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'in a shroud' is a burial cloth, not 'a cover'",
+  "find": "ஒரு மூடியில் சுற்றி",
+  "replace": "ஒரு கஃபனில் சுற்றி",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "Guliyanna is a man; 'அவளுக்கு' is feminine",
+  "find": "அவளுக்கு உடம்பு சரியில்லையா?",
+  "replace": "அவருக்கு உடம்பு சரியில்லையா?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "'turned to go' — he turned to leave, not just turned",
+  "find": "திரும்பினார். ஒரு காலை",
+  "replace": "புறப்படத் திரும்பினார். ஒரு காலை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'like a river that somebody had tipped out of bed' — the river is what was tipped out, not the water",
+  "find": "யாரோ கட்டிலிலிருந்து தண்ணீரைக் கொட்டியது போல ஒரு நதியாகக் கொட்டியது",
+  "replace": "யாரோ கட்டிலிலிருந்து ஒரு நதியையே கொட்டியது போலக் கொட்டியது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "wrong word: 'shuttle' is the weaver's boat-shaped bobbin holder, 'நாடாவு' means a measuring tape; the story uses 'நாடாவு' wrongly for shuttle throughout",
+  "find": "அவருக்கு *நாடாவு* தெரியும். நாடாவை எடுத்துட்டியா?",
+  "replace": "அவருக்கு *நூலோடை* தெரியும். நூலோடையை எடுத்துட்டியா?",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "same wrong word for shuttle",
+  "find": "அது தெளிவாக ஒரு நாடாவுதான்",
+  "replace": "அது தெளிவாக ஒரு நூலோடைதான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "grammar: 'அவள் அதைச் சொல்லப் போகிறோம்' mixes persons; should be 'அவள் அதைச் சொல்லப் போகிறாள்'",
+  "find": "அவள் அதைச் சொல்லப் போகிறோம் என்று அறியவில்லை",
+  "replace": "அவள் அதைச் சொல்லப் போகிறாள் என்று அறியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'ஸ்டூல்' is English left in Tamil letters; use Tamil word",
+  "find": "ஒரு ஸ்டூலைச் சரிசெய்தார்",
+  "replace": "ஒரு முக்காலியைச் சரிசெய்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 19,
+  "why": "wrong meaning: 'the bride's people' is the bride's family, not the groom's ('மாப்பிள்ளை வீட்டுக்காரங்க'); also 'ஆளு அனுப்பியிருக்காங்க' is awkward",
+  "find": "மாப்பிள்ளை வீட்டுக்காரங்க ஆளு அனுப்பியிருக்காங்க",
+  "replace": "மணப்பெண் வீட்டுக்காரங்க ஆளை அனுப்பியிருக்காங்க",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 20,
+  "why": "wrong meaning: 'What did you say I had?' asks what illness she named, not 'what did you say to me'",
+  "find": "எனக்கு என்னன்னு சொன்னே?",
+  "replace": "எனக்கு என்ன காய்ச்சல்னு சொன்னே?",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'reed' left in English letters; the Tamil word for the loom's reed is needed",
+  "find": "ஒரு ரீடையின் ஒரு முனை",
+  "replace": "ஒரு பனையின் ஒரு முனை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'heddle' left in English letters; the Tamil word for the loom's heddle is needed",
+  "find": "ஒரு ஹெட்டில் விழுந்திருந்தது",
+  "replace": "ஒரு நூலோடை விழுந்திருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'Even Chikka' mistranslated as 'சிக்கக்கூட' (wrong word order/meaning)",
+  "find": "சிக்கக்கூட அதைப் பார்த்தான்",
+  "replace": "சிக்ககூட அதைப் பார்த்தான்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'shuttle' should be the same word used earlier (நூலோடை), not நாடா",
+  "find": "பாட்டிக்கு நாடாவைப் பிடிக்கவே பிடிக்காது",
+  "replace": "பாட்டிக்கு நூலோடையைப் பிடிக்கவே பிடிக்காது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'loom counter' (a person) misread as 'தறி எண்ணுபவர்' (one who counts the loom)",
+  "find": "தறி எண்ணுபவர் விளக்கைப் பிடித்திருந்தார்",
+  "replace": "தறிக் கடைக்காரர் விளக்கைப் பிடித்திருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'heddle' left as English 'ஹெட்டில்' instead of the Tamil word used earlier (நூலோடை)",
+  "find": "ஹெட்டில் ஒரு காதுக்கு மேல் தொங்கியது",
+  "replace": "நூலோடை ஒரு காதுக்கு மேல் தொங்கியது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "word order; the Tamil reads as if he read it to them before saying he liked things to be known",
+  "find": "நேர்மையான மனிதர் அவர், விஷயங்கள் எல்லோருக்கும் தெரிய வேண்டும் என்று விரும்பினார். அவர்களுக்கு அதைப் படித்துக் காட்டினார்.",
+  "replace": "நேர்மையான மனிதர் அவர், விஷயங்கள் எல்லோருக்கும் தெரிய வேண்டும் என்று விரும்பினார். அதனால் அவர்களுக்கு அதைப் படித்துக் காட்டினார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'string for the cat's cradle' is a specific string game, not a generic rope game",
+  "find": "கயிற்று விளையாட்டுக்கான கயிற்றைச் சிக்கனிடம்",
+  "replace": "கைவிரல் கயிற்று விளையாட்டுக்கான கயிற்றைச் சிக்கனிடம்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'in bed, on the floor' — she was lying on the floor, not in a bed",
+  "find": "பேசலே தரையில் படுத்துக்கொண்டு விரல்களில் கணக்குப் போட்டாள்.",
+  "replace": "பேசலே தரையில் படுத்துக்கொண்டே விரல்களில் கணக்குப் போட்டாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'bought enough of it to dress all seven of them' — the family bought the cloth, not the people",
+  "find": "அடுத்த ஊரில் ஒரு குடும்பம் அதை வாங்கி ஏழு பேருக்கும் உடுத்திக்கொண்டார்கள்.",
+  "replace": "அடுத்த ஊரில் ஒரு குடும்பம் அதை வாங்கி, ஏழு பேருக்கும் உடுத்திக்கொள்ளும் அளவுக்கு வைத்திருந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'So I see' means 'I see it, yes' — the Tamil 'அப்படியா பார்க்கிறேன்' means 'Oh, do I see?'",
+  "find": "\"அப்படியா பார்க்கிறேன்,\" என்று தறி எண்ணுபவர் சொல்வார்",
+  "replace": "\"ஆமாம், பார்க்கிறேன்,\" என்று தறி எண்ணுபவர் சொல்வார்",
+  "kept": false
+ }
+]

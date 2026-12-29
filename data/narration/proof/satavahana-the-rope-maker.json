@@ -1,0 +1,466 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "'He cannot get past' refers to the father, not the son; Tamil says 'he' (the son) cannot pass",
+  "find": "ஆனால் அவனால் ஒரு வாசல் உயரத்தைத் தாண்ட முடியவில்லை",
+  "replace": "ஆனால் அவரால் ஒரு வாசல் உயரத்தைத் தாண்ட முடியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'grizzled man' means grey-haired, not grey-bearded",
+  "find": "நரைத்த தாடியுடைய",
+  "replace": "நரைத்த தலைமுடியுடைய",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "'Twice your own height' is the height he reached, not twice his height; and 'the same as last time' was dropped",
+  "find": "உன் உயரத்தை விட இரண்டு மடங்கு",
+  "replace": "உன் உயரத்தை விட இரண்டு மடங்கு உயரம். கடந்த முறை பார்த்த இடமும் அதே",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'as tough as a sandal' means tough like a sandal (footwear), not 'the size of a sandal'",
+  "find": "செருப்பு அளவுக்குக் கெட்டியானது",
+  "replace": "செருப்பைப் போலக் கெட்டியானது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "wrong meaning: 'a lump' is a bump/knot in the rope, not a tied bundle",
+  "find": "ஒரு கட்டு இருக்கு",
+  "replace": "ஒரு கட்டி இருக்கு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'the flat of her hand' is her palm, not the width of her hand",
+  "find": "கையின் அகலத்தால்",
+  "replace": "உள்ளங்கையால்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 7,
+  "why": "wrong meaning: 'every woman on that shore' is compared with her, not all women's lives",
+  "find": "அந்தக் கரையில் எல்லாப் பெண்களையும் போலவே வாழ்நாள் முழுவதும் நாரைத் தொடையில்",
+  "replace": "அந்தக் கரையில் உள்ள எல்லாப் பெண்களையும் போலவே வாழ்நாள் முழுவதும் நாரைத் தொடையில்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'as long as the grove path allowed' — the path is the measure, not a permission",
+  "find": "தோப்புப் பாதை அனுமதிக்கும் அளவு நீளம்",
+  "replace": "தோப்புப் பாதையின் நீளத்துக்கு ஏற்ற அளவு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "wrong meaning: 'He would not believe me' — he did not believe the father",
+  "find": "நான் சொன்னதை நம்பல",
+  "replace": "நான் சொன்னதை நம்பவே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "wrong meaning: 'we gave it away' means they gave it free, not 'we would give'",
+  "find": "அதை இலவசமா கொடுப்போம்",
+  "replace": "அதை இலவசமாகக் கொடுத்துவிடுவோம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 16,
+  "why": "wrong meaning: 'I had forgotten that I ever had to' — he had forgotten he ever needed to change it",
+  "find": "மாத்த வேண்டியிருக்கும் என்றே மறந்து போயிட்டேன்",
+  "replace": "மாத்த வேண்டியிருக்கும் என்றே மறந்து போயிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "wrong meaning: 'bouncing' — he bounced on it to test it, not jumped",
+  "find": "குதித்துச் சோதித்திருந்தான்",
+  "replace": "துள்ளிக் குதித்துச் சோதித்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'as high as he always did, twice his own height' — the Tamil splits it into two heights; should be one: as high as always, twice his height",
+  "find": "எப்போதும் ஏறும் உயரம் வரைக்கும், தன் உயரத்தை விட இரண்டு மடங்கு வரைக்கும் போனான்",
+  "replace": "எப்போதும் ஏறும் உயரம் வரைக்கும், அதாவது தன் உயரத்தை விட இரண்டு மடங்கு உயரம் வரைக்கும் போனான்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'with his eyes covered' is கண்களைக் கட்டியிருந்ததால், not 'closed' (மூடியிருந்ததால்)",
+  "find": "கண்களை மூடியிருந்ததால்",
+  "replace": "கண்களைக் கட்டியிருந்ததால்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'the glare' is வெயிலின் பிரகாசம் / கூர்ந்த வெளிச்சம், not வெயில் (heat)",
+  "find": "ஒருவேளை வெயில் காரணமோ",
+  "replace": "ஒருவேளை வெளிச்சம் காரணமோ",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'he nearly let go altogether' — he nearly let go of the trunk, not 'his hand'",
+  "find": "கிட்டத்தட்ட கையையே விட்டுவிடுவான் போலிருந்தது",
+  "replace": "கிட்டத்தட்ட மரத்தையே விட்டுவிடுவான் போலிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'hardly out of its childhood' — the palm was hardly past childhood; the Tamil says it had not passed childhood",
+  "find": "குழந்தைப் பருவத்தைத் தாண்டாதது",
+  "replace": "குழந்தைப் பருவத்தைத் தாண்டியதே இல்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 14,
+  "why": "'a forearm short of the lowest frond' — the hands stopped a forearm below the lowest frond; the Tamil says the hands 'stood' at that distance",
+  "find": "கைகள் கீழ் ஓலையிலிருந்து ஒரு முழங்கை தூரத்தில் நின்றன",
+  "replace": "கைகள் கீழ் ஓலையிலிருந்து ஒரு முழங்கை தூரத்துக்குக் கீழே நின்றன",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 18,
+  "why": "'it had a beat that went with the push of the feet' — the song had a beat matching the push of the feet; the Tamil repeats 'தாளம்' twice",
+  "find": "கால்களைத் தள்ளும் தாளத்துக்கு ஏற்ற தாளம் அதற்கு இருந்தது",
+  "replace": "கால்களைத் தள்ளுவதற்கு ஏற்ற தாளம் அதற்கு இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 21,
+  "why": "'He knocked with his left and he knocked with...' — the English is cut off mid-line; the Tamil invents 'வலதுல தட்டுனது'",
+  "find": "*இடதுல தட்டுனது, வலதுல தட்டுனது...*",
+  "replace": "*இடதுல தட்டுனது, பிறகு தட்டுனது...*",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 22,
+  "why": "'He knocked with his...' — the Tamil again supplies 'இடதுல' where the English is cut off",
+  "find": "*இடதுல தட்டுனது...* அப்பா, என்னால முடியல.",
+  "replace": "*அவன் தட்டுனது...* அப்பா, என்னால முடியல.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 26,
+  "why": "'her mother came out of the drying yard to see who had been killed' — she came out, not ran; 'ஓடி வந்தாள்' adds running",
+  "find": "பார்க்க ஓடி வந்தாள்",
+  "replace": "பார்க்க வெளியே வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 27,
+  "why": "'He has given you four fair trials' — the son gave the father four fair trials; the Tamil reverses who gave to whom",
+  "find": "நாலு நியாயமான முயற்சியைக் கொடுத்திருக்கான்",
+  "replace": "உங்களுக்கு நாலு நியாயமான முயற்சியைக் கொடுத்திருக்கான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'the steward's cousin' is சித்தப்பா/பெரியப்பா மகன், not சித்தப்பா மகன் (which is 'cousin' only loosely); the English says cousin, so 'காரியக்காரரின் ஒன்றுவிட்ட சகோதரன்' is the natural Tamil for a male cousin",
+  "find": "காரியக்காரரோட சித்தப்பா மகன்",
+  "replace": "காரியக்காரரோட ஒன்றுவிட்ட சகோதரன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 23,
+  "why": "'they do not break' — 'அது அறியாது' means 'it does not know'; the rope is what does not break",
+  "find": "அது அறியாதுன்னு உனக்குத் தெரியும்",
+  "replace": "அவை அறியாதுன்னு உனக்குத் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'did thirty-eight palms' means climbed thirty-eight palm trees, not 'ஏறியிருந்தார்' alone; also 'hard dry wind' is 'கடுமையான உலர்ந்த காற்று' — acceptable, but the count of palms is missing",
+  "find": "அவருக்கு ஐம்பத்தொன்று வயது. அன்று காலையில் கடுமையான உலர்ந்த காற்றில் முப்பத்தெட்டு மரம் ஏறியிருந்தார்.",
+  "replace": "அவருக்கு ஐம்பத்தொன்று வயது. அன்று காலையில் கடுமையான உலர்ந்த காற்றில் முப்பத்தெட்டு தென்னை மரங்களில் ஏறியிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'forearm' is முழங்கை நீளம் — but 'முழங்கை நீளமுள்ள' is fine; 'clamped together by a ring' — 'இறுக்கப்பட்ட' is okay. 'in a jerk' rendered as 'சீரற்ற இழுவை' is wrong: it means a sudden jerk",
+  "find": "அவரது முழு எடையும் ஒரே சீரற்ற இழுவையாக அதன் மேல் விழுந்தது.",
+  "replace": "அவரது முழு எடையும் ஒரே திடீர் இழுவையாக அதன் மேல் விழுந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'clawing air' — 'காற்றைக் கீறின' means scratching the air; the idiom is 'காற்றைப் பிடிக்க முயன்றன'",
+  "find": "விரல்கள் காற்றைக் கீறின.",
+  "replace": "விரல்கள் காற்றைப் பிடிக்கத் தவித்தன.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "'Your mother's would have gone' means her loop would have broken; 'உன் அம்மா செய்தது அறிஞ்சிருக்கும்' is wrong — it says 'what your mother made would have been known'",
+  "find": "உன் அம்மா செய்தது அறிஞ்சிருக்கும். அவளைக் குறை சொல்லல. யார் செய்ததும் அறிஞ்சிருக்கும்.",
+  "replace": "உன் அம்மா கட்டினது அறுந்திருக்கும். அவளைக் குறை சொல்லல. யார் கட்டினதும் அறுந்திருக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'Your eyes miss trees' means your eyesight fails to see trees; 'கண்ணு மரங்களை விட்டுப் போகுது' is unclear/wrong",
+  "find": "கண்ணு மரங்களை விட்டுப் போகுது.",
+  "replace": "கண்ணு மரங்களைக் காணாம போகுது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 14,
+  "why": "'the steward will hold to it' — 'காரியக்காரர் அதைப் பிடிப்பார்' is literal and unnatural; should be 'காரியக்காரர் அதையே பிடித்திருப்பார்'",
+  "find": "காரியக்காரர் அதைப் பிடிப்பார்.",
+  "replace": "காரியக்காரர் அதையே பிடித்திருப்பார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 15,
+  "why": "'made himself meet it' — 'தன்னை அதை எதிர்கொள்ள வைத்துக்கொண்டான்' is ungrammatical; should be 'தானே அதை எதிர்கொண்டான்'",
+  "find": "கமலக தன்னை அதை எதிர்கொள்ள வைத்துக்கொண்டான்.",
+  "replace": "கமலக தானே அதை எதிர்கொண்டான்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'I was sick on, for it' means he was sick with worry over it; 'அதுக்காகத்தான் வாந்தி எடுத்தேன்' means he vomited, wrong",
+  "find": "அதுக்காகத்தான் வாந்தி எடுத்தேன்.",
+  "replace": "அதை நினைச்சே நான் பதறிப் போயிட்டேன்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'not to the height of a cooking pot' — 'சமையல் பாத்திரம் உயரம் கூட இல்ல' is awkward; should be 'சமையல் பாத்திரம் உயரம் கூட ஏறக்கூடாது'",
+  "find": "ஒரு தடவை கூட இல்ல, சமையல் பாத்திரம் உயரம் கூட இல்ல.",
+  "replace": "ஒரு தடவை கூட இல்ல, சமையல் பாத்திரம் உயரம் கூட ஏறக்கூடாது.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 19,
+  "why": "'you will do the tall ones by the backwater' — 'நீயே செய்' is wrong; it means you will climb them, not do them yourself",
+  "find": "பின்கழிமுகப் பக்கம் இருக்கிற உயரமான மரங்களை நீயே செய்.",
+  "replace": "பின்கழிமுகப் பக்கம் இருக்கிற உயரமான மரங்களில் நீயே ஏறு.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 20,
+  "why": "'did not so much brighten as open' — 'மலர்ந்தது என்று சொல்வதை விடத் திறந்தது' is literal and meaningless; should convey her face opened up rather than merely brightened",
+  "find": "சலிலவின் முகம் மலர்ந்தது என்று சொல்வதை விடத் திறந்தது.",
+  "replace": "சலிலவின் முகம் மலர்ந்ததை விட, திறந்து கொண்டது போல இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 21,
+  "why": "'It ought to have been him' — 'அது அவனாகத்தான் இருக்க வேண்டும்' is ambiguous; the meaning is that he should have been the one to climb",
+  "find": "அது அவனாகத்தான் இருக்க வேண்டும்.",
+  "replace": "அவன்தான் ஏறியிருக்க வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'hardly bigger than a bracelet' means slightly smaller, not bigger",
+  "find": "வளர்ந்த பெண்ணின் வளையலை விடச் சற்றே பெரியது",
+  "replace": "வளர்ந்த பெண்ணின் வளையலை விடச் சற்றே சிறியது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'walked the strands out' means he walked out the strands, not that he walked slowly in life",
+  "find": "ஆப்பிலிருந்து இழைகளை விரித்தான். வாழ்க்கையில் இதுவரை நடந்ததை விட மெதுவாக நடந்தான்.",
+  "replace": "ஆப்பிலிருந்து இழைகளை விரித்துக்கொண்டு நடந்தான். வாழ்க்கையில் இதுவரை நடந்ததை விட மெதுவாக நடந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'a lump' is a thick place in the rope, not a bundle",
+  "find": "ஒரு கட்டும் அவற்றில் விழவில்லை",
+  "replace": "ஒரு கட்டியும் அவற்றில் விழவில்லை",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'went over every finger's length with his nail' means he felt along it with his fingernail, not measured it",
+  "find": "ஒவ்வொரு விரல் நீளத்தையும் நகத்தால் அளந்து பார்த்தான்",
+  "replace": "ஒவ்வொரு விரல் நீளத்தையும் நகத்தால் தடவிப் பார்த்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 18,
+  "why": "'palm' is a palmyra palm, not a generic tree",
+  "find": "வீட்டருகே இருந்த ஒரு நடுத்தர மரத்தில் அவளுடைய முதல் ஒழுங்கான ஏற்றம்",
+  "replace": "வீட்டருகே இருந்த ஒரு நடுத்தர பனை மரத்தில் அவளுடைய முதல் ஒழுங்கான ஏற்றம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 22,
+  "why": "'her feet took over' means her feet took control, not pulled her",
+  "find": "பிறகு கால்கள் அவளை இழுத்துக்கொண்டன",
+  "replace": "பிறகு கால்களே அவளை இழுத்துக்கொண்டன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 22,
+  "why": "'palm' is a palmyra palm, not a generic tree",
+  "find": "அந்த மரத்தில் ஏறினாள்",
+  "replace": "அந்தப் பனை மரத்தில் ஏறினாள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'மரம்' should be 'பனை மரம்' for consistency with earlier pages; 'மார்பு ஏறி இறங்குகிறது' is not natural for 'chest going'",
+  "find": "முன்பு நாற்பது மரம் ஏறியவர், இப்போது காலையில் முப்பது மரம் ஏறுகிறார்.",
+  "replace": "முன்பு நாற்பது பனை மரத்தில் ஏறியவர், இப்போது காலையில் முப்பது பனை மரத்தில் ஏறுகிறார்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'மார்பு ஏறி இறங்குகிறது' means the chest rises and falls; the English is heavy breathing",
+  "find": "இறங்கும்போது மார்பு ஏறி இறங்குகிறது.",
+  "replace": "இறங்கும்போது மூச்சு வாங்குகிறது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 1,
+  "why": "'பிடிக்காத விஷயம்' means dislikes; the English is 'cannot get used to'",
+  "find": "அதுதான் கமலகவுக்குப் பிடிக்காத விஷயம்.",
+  "replace": "அதுதான் கமலகவால் பழக முடியாத விஷயம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'தம்பி முறைகள்' is not a kinship term; cousins are 'தம்பி முறை' only loosely — here 'தம்பி முறை' is wrong, should be 'தம்பி முறையினர்' or 'ஒன்றுவிட்ட சகோதரர்கள்'",
+  "find": "இரண்டு தம்பி முறைகள் அவனுக்கு நார் அடித்துக் கொடுத்தார்கள்.",
+  "replace": "இரண்டு ஒன்றுவிட்ட சகோதரர்கள் அவனுக்கு நார் அடித்துக் கொடுத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 5,
+  "why": "'நடை பாதை' repeats 'பாதை'; the English is 'a walk of his own, pegged out'",
+  "find": "கரைப் பாதையோரம் அவனுக்கென்று ஆப்பு அடித்து ஒரு நடை பாதை இருந்தது.",
+  "replace": "கரைப் பாதையோரம் அவனுக்கென்று ஆப்பு அடித்து ஒரு நடை இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 6,
+  "why": "'புதுப் பாடல்களை' — 'புதுப்' is not a word; should be 'புதுப் பாடல்கள்' → 'புதிய பாடல்கள்'",
+  "find": "மேலும் மூன்று புதுப் பாடல்களைச் சேர்த்திருந்தாள்.",
+  "replace": "மேலும் மூன்று புதிய பாடல்களைச் சேர்த்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'அதுதான் அவன் விதித்த நிபந்தனை' — 'அதுதான்' is fine, but 'அவன்' should be 'அவர்' for Bhutila per earlier fixes",
+  "find": "அதுதான் அவன் விதித்த நிபந்தனை.",
+  "replace": "அதுதான் அவர் விதித்த நிபந்தனை.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 7,
+  "why": "'அவன் ஒரு கிழவி என்று அவள் சொல்வாள்' — 'அவன்' should be 'அவர்' for Bhutila",
+  "find": "அவன் ஒரு கிழவி என்று அவள் சொல்வாள்.",
+  "replace": "அவர் ஒரு கிழவி என்று அவள் சொல்வாள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'அவன் சொல்ல வந்ததைச் சொல்வதற்கு முன்பே' — 'அவன்' should be 'அவர்' for Bhutila",
+  "find": "அவன் சொல்ல வந்ததைச் சொல்வதற்கு முன்பே,",
+  "replace": "அவர் சொல்ல வந்ததைச் சொல்வதற்கு முன்பே,",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 11,
+  "why": "'கை மணிக்கட்டில்' is awkward; 'மணிக்கட்டில்' is enough",
+  "find": "கை மணிக்கட்டில் மாற்று வளையமும் இருந்தது.",
+  "replace": "மணிக்கட்டில் மாற்று வளையமும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 12,
+  "why": "'முதல் முறை அவளைப் பிடித்த அந்த மரம்' — 'பிடித்த' is wrong; the English is 'the one she had first been caught in' (caught in the loop)",
+  "find": "முதல் முறை அவளைப் பிடித்த அந்த மரம்.",
+  "replace": "முதல் முறை அவள் சிக்கிய அந்த மரம்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 13,
+  "why": "'எங்கே கயிறு இழுக்கத் தொடங்கும்' — the English is 'the string began to draw' (the loop/string tightening), not 'கயிறு'",
+  "find": "எங்கே கயிறு இழுக்கத் தொடங்கும் என்று அவனுக்குச் சரியாகத் தெரியும்.",
+  "replace": "எங்கே வளையம் இறுகத் தொடங்கும் என்று அவனுக்குச் சரியாகத் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 14,
+  "why": "'மரத்தில் வளையம் தனக்கென்று ஒரு சத்தம் உண்டாக்கும்' — awkward; 'தனக்கென்று' is not natural here",
+  "find": "மரத்தில் வளையம் தனக்கென்று ஒரு சத்தம் உண்டாக்கும்.",
+  "replace": "மரத்தில் வளையம் தனக்கே உரிய ஒரு சத்தம் உண்டாக்கும்.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 15,
+  "why": "'உபயோகித்திருக்கிறான்' — tense/person mismatch; should be 'உபயோகித்திருந்தான்'",
+  "find": "முன்பே அதை உபயோகித்திருக்கிறான்.",
+  "replace": "முன்பே அதை உபயோகித்திருந்தான்.",
+  "kept": true
+ }
+]

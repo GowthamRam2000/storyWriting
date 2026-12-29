@@ -1,0 +1,178 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "wrong meaning: 'square' (in build) turned into 'round'",
+  "find": "சர்ரோ உருண்டையாக, மெதுவாக இருந்தாள்.",
+  "replace": "சர்ரோ சதுரமாக, மெதுவாக இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "English 'he' is not gendered in Tamil; 'one of them' is natural, not 'one woman'",
+  "find": "முதலில் ஒருத்தியின் வாய், பிறகு மற்றவளின் வாய்",
+  "replace": "முதலில் ஒருவரின் வாய், பிறகு மற்றவரின் வாய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'வரிசையாக' means in a row, not 'in good deep furrows'",
+  "find": "முழு வயலையும் வடக்கிலிருந்து தெற்காக வரிசையாக, ஆழமான உழவு கீறல்களாக உழுது முடித்தாள்",
+  "replace": "முழு வயலையும் வடக்கிலிருந்து தெற்காக, ஆழமான நல்ல உழவுக் கீறல்களாக உழுது முடித்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'தலைக்கு விரகு விரகாக' is not a Tamil phrase; English is 'hair on end'",
+  "find": "மென்னோ தலைக்கு விரகு விரகாக ஓடி வந்தாள்",
+  "replace": "மென்னோ தலைமுடி சிலிர்த்து ஓடி வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'படுக்கையில் எழுந்திருக்கும் போதெல்லாம்' adds 'in bed' and says getting up; English is waking up in the night",
+  "find": "இரவில் ஊரின் தன் முனையில் படுக்கையில் எழுந்திருக்கும் போதெல்லாம்",
+  "replace": "இரவில் ஊரின் தன் முனையில் விழித்துக்கொள்ளும் போதெல்லாம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'walk up it' means walk along the furrows; 'நடந்து போவீர்கள்' loses 'up/along' but is acceptable; the real error is 'வயல்காரர்' for 'the man from the next field' — should be 'அடுத்த வயலைச் சேர்ந்தவர்'",
+  "find": "என்றார் அடுத்த வயல்காரர்",
+  "replace": "என்றார் அடுத்த வயலைச் சேர்ந்தவர்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'furrows' was translated 'கீறல்கள்' here but 'வரிசைகள்' in paragraph 9; use one word throughout — 'உழவுக் கீறல்கள்'",
+  "find": "நான் *என்* கீறல்களில் விதைக்கிறேன்",
+  "replace": "நான் *என்* உழவுக் கீறல்களில் விதைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'கீறல்கள்' should match paragraph 6 and 9 — use 'உழவுக் கீறல்கள்'",
+  "find": "நான் என் கீறல்களில் விதைக்கிறேன்",
+  "replace": "நான் என் உழவுக் கீறல்களில் விதைக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "'in the wide rows' and 'in the narrow ones' refer to the furrows; 'வரிசைகள்' is acceptable but should match 'உழவுக் கீறல்கள்' used elsewhere",
+  "find": "அகலமான வரிசைகளில்",
+  "replace": "அகலமான உழவுக் கீறல்களில்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "same consistency for 'narrow ones'",
+  "find": "குறுகிய வரிசைகளில்",
+  "replace": "குறுகிய உழவுக் கீறல்களில்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "வரிசை should be உழவுக் கீறல், as fixed earlier",
+  "find": "தன் சிறிய வரிசைகளை நிரப்பிக்கொண்டு",
+  "replace": "தன் சிறிய உழவுக் கீறல்களை நிரப்பிக்கொண்டு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "வரிசை should be உழவுக் கீறல், as fixed earlier",
+  "find": "அகலமான வரிசைகளில், சர்ரோவின் தாடை உயரம் வரை",
+  "replace": "அகலமான உழவுக் கீறல்களில், சர்ரோவின் தாடை உயரம் வரை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "வயல்காரர் was corrected earlier to வயலைச் சேர்ந்தவர்",
+  "find": "அடுத்த வயல்காரரும் வந்தார்",
+  "replace": "அடுத்த வயலைச் சேர்ந்தவரும் வந்தார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "threshing peas and mustard is not 'அடித்து நெல்லாக்கும்' (pounding paddy); and 'மூட்டை' is a sack, but the English says nine sacks of one and seven of the other — the Tamil 'ஒன்று ஒன்பது மூட்டைகள்' is awkward",
+  "find": "அடித்து நெல்லாக்கும் வேலை பதினொரு நாள் நடந்தது. ஒன்று ஒன்பது மூட்டைகள், மற்றொன்று ஏழு மூட்டைகள்.",
+  "replace": "கதிரடிக்கும் வேலை பதினொரு நாள் நடந்தது. ஒன்றில் ஒன்பது மூட்டைகள், மற்றொன்றில் ஏழு மூட்டைகள்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'It only gave it something to live on' means the quarrel now had something to feed on; the Tamil reads as if the quarrel itself got something to live",
+  "find": "சண்டை வாழ்வதற்கு ஏதாவது கிடைத்தது போலாயிற்று.",
+  "replace": "அது சண்டைக்கு வாழ்வதற்கு ஏதாவது கொடுத்தது போலாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'It was warm there' is 'அங்கே வெதுவெதுப்பாக இருந்தது', not 'வெயில் காய்ந்துகொண்டிருந்தது' (the sun was burning)",
+  "find": "அங்கே வெயில் காய்ந்துகொண்டிருந்தது.",
+  "replace": "அங்கே வெதுவெதுப்பாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'I put them in my sleeve' — 'கையுறை' is a glove; the sleeve is 'கை' or 'சட்டைக் கை'",
+  "find": "ரெண்டையும் என் கையுறையில வைத்தேன்.",
+  "replace": "ரெண்டையும் என் சட்டைக் கையில வைத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: 'keep an eye on her' means watch over the field (வயலை), not 'her' (அவளை)",
+  "find": "ஏன்னா அவளைக் கண் காத்து பார்க்க யாராவது இருக்கணும்",
+  "replace": "ஏன்னா அதைக் கண் காத்து பார்க்க யாராவது இருக்கணும்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'the man from the next field' should match the earlier fix 'அடுத்த வயலைச் சேர்ந்தவர்'",
+  "find": "அடுத்த வயல்காரரும் இரு வழியிலும் செய்தார்",
+  "replace": "அடுத்த வயலைச் சேர்ந்தவரும் இரு வழியிலும் செய்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'groan' is a low moan, not a sigh (பெருமூச்சு); the ox's breath was already பெருமூச்சு",
+  "find": "ஒரு வகையான பெருமூச்சு போல",
+  "replace": "ஒரு வகையான அலறல் போல",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'rows' should be 'உழவுக் கீறல்கள்' as fixed on earlier pages",
+  "find": "அகலமான வரிசைகளைக் காலையில் செய்வார்கள்",
+  "replace": "அகலமான உழவுக் கீறல்களைக் காலையில் செய்வார்கள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'rows' should be 'உழவுக் கீறல்கள்' as fixed on earlier pages",
+  "find": "குறுகிய வரிசைகளைக் குளிர்வானபோது செய்வார்கள்",
+  "replace": "குறுகிய உழவுக் கீறல்களைக் குளிர்வானபோது செய்வார்கள்",
+  "kept": false
+ }
+]

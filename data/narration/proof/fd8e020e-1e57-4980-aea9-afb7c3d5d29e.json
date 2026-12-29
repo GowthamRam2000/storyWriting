@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "the English says 'It won't say a thing unless somebody means it'; the Tamil says the opposite ('it will say')",
+  "find": "யாராவது அதை உண்மையாகச் சொன்னாதான் அது எதையும் சொல்லும்",
+  "replace": "யாராவது அதை உண்மையாகச் சொன்னாதான் அது எதையும் சொல்லாது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "added sentence 'அவ்வளவுதான்' not in English; 'It'd look bad' means it would look shameful to them, not 'it would be shameful'",
+  "find": "என்னைப் பிடிக்கிற பாசத்தால அல்ல. அவ்வளவுதான். அவமானமா இருக்கும்னு.",
+  "replace": "என்னைப் பிடிக்கிற பாசத்தால அல்ல. அவங்களுக்கு அவமானமா இருக்கும்னு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'One niece, of the house' is a single phrase; the translation splits it into two and adds 'வந்த'",
+  "find": "*வீட்டுப் பெண் ஒருத்தி, சமையலுக்கு உதவ வந்த சொந்தக்காரப் பெண்.*",
+  "replace": "*வீட்டுச் சொந்தக்காரப் பெண் ஒருத்தி, சமையலுக்கு உதவ.*",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "who thinks is mixed up: Ganga thinks, not Bhagirathi",
+  "find": "என்று நினைத்தாள் பாகீரதி",
+  "replace": "என்று நினைத்தாள் கங்கா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "Ganga couldn't make out the muttering, not Bhagirathi",
+  "find": "பாகீரதிக்கு ஒரு வார்த்தையும் புரியவில்லை",
+  "replace": "கங்காவுக்கு ஒரு வார்த்தையும் புரியவில்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "who thinks is mixed up: Ganga thinks, not Bhagirathi",
+  "find": "என்று நினைத்தாள் பாகீரதி",
+  "replace": "என்று நினைத்தாள் கங்கா",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "Ganga counted and ran, not Bhagirathi",
+  "find": "பாகீரதி நூறு வரை எண்ணி, ஓடினாள்",
+  "replace": "கங்கா நூறு வரை எண்ணி, ஓடினாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "Ganga's name was translated as பாகீரதி; earlier fixes use கங்கா",
+  "find": "என்றாள் பாகீரதி. நினைக்கவே",
+  "replace": "என்றாள் கங்கா. நினைக்கவே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "Ganga's name was translated as பாகீரதி; earlier fixes use கங்கா",
+  "find": "பாகீரதி பாத்திரத்தைக் கையில்",
+  "replace": "கங்கா பாத்திரத்தைக் கையில்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'her cousin' is a cousin, not a younger sister's daughter; and 'being the niece' is the role of the owner's niece",
+  "find": "அவள் தங்கை மகள் அங்கே உட்கார்ந்து, அந்தச் சொந்தக்காரப் பெண்ணாக நடித்து",
+  "replace": "அவள் சொந்தக்காரப் பெண் அங்கே உட்கார்ந்து, அந்த வீட்டுப் பெண்ணாக நடித்து",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "Ganga's name was translated as பாகீரதி; earlier fixes use கங்கா",
+  "find": "பாகீரதிக்கு அவள் தாடையின்",
+  "replace": "கங்காவுக்கு அவள் தாடையின்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'somebody' is singular; கத்தினார்கள் is plural",
+  "find": "அப்போது யாரோ கத்தினார்கள்.",
+  "replace": "அப்போது யாரோ கத்தினார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "who does what mixed up: Bhagirathi comes straight for Ganga, not for herself",
+  "find": "நேராகப் பாகீரதியை நோக்கி வந்துகொண்டிருந்தாள்",
+  "replace": "நேராகக் கங்காவை நோக்கி வந்துகொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "speaker mixed up: Ganga answers, not Bhagirathi",
+  "find": "\"இல்லை!\" என்றாள் பாகீரதி.",
+  "replace": "\"இல்லை!\" என்றாள் கங்கா.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "who does what mixed up: the coin is in Ganga's fingers, not Bhagirathi's",
+  "find": "அது இன்னும் பாகீரதியின் விரல்களில்தான் இருந்தது",
+  "replace": "அது இன்னும் கங்காவின் விரல்களில்தான் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "wrong meaning: 'rang' is the coin ringing, not jute",
+  "find": "அது சணல் என்று ஒலித்தது",
+  "replace": "அது சலங்கை போல ஒலித்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "who does what mixed up: the pot is pulled from Ganga's arms",
+  "find": "பாத்திரம் அவள் கையிலிருந்து பிடுங்கப்பட்டு",
+  "replace": "பாத்திரம் கங்காவின் கையிலிருந்து பிடுங்கப்பட்டு",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "who does what mixed up: Ganga sees the wrinkles and the wet eyes",
+  "find": "பாகீரதிக்கு ஒவ்வொரு சுருக்கமும் தனித்தனியாகத் தெரிந்தது. கிழவியின் கண்கள் நனைந்திருப்பதைப் பார்த்தாள். அவை பாத்திரத்தையும் பார்க்கவில்லை, பாகீரதியையும் பார்க்கவில்லை.",
+  "replace": "கங்காவுக்கு ஒவ்வொரு சுருக்கமும் தனித்தனியாகத் தெரிந்தது. கிழவியின் கண்கள் நனைந்திருப்பதைப் பார்த்தாள். அவை பாத்திரத்தையும் பார்க்கவில்லை, கங்காவையும் பார்க்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "the earlier fix to the nickname was not applied here; the added words are not in the English",
+  "find": "*வீட்டுப் பெண் ஒருத்தி, சமையலுக்கு உதவ வந்த சொந்தக்காரப் பெண்.*",
+  "replace": "*வீட்டுச் சொந்தக்காரப் பெண் ஒருத்தி, சமையலுக்கு உதவ.*",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 4,
+  "why": "Ganga is the one who sees, not Bhagirathi",
+  "find": "பாகீரதி பார்த்தாள், அவள் மணிக்கட்டுகள்",
+  "replace": "கங்கா பார்த்தாள், அவள் மணிக்கட்டுகள்",
+  "kept": true
+ }
+]

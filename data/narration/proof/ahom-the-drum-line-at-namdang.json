@@ -1,0 +1,146 @@
+[
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong word: 'beans' is அவரைக்காய் (broad beans), not அவரைக்காய்; the English says beans, so use பீன்ஸ்",
+  "find": "ஆரம்பத்தில் அவரைக்காய் பந்தயம்",
+  "replace": "ஆரம்பத்தில் பீன்ஸ் பந்தயம்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'she'd found out' means the mother-in-law came to know, not 'the matter became known'",
+  "find": "அவர் விஷயம் தெரிந்துவிட்டது",
+  "replace": "அவருக்கு அது தெரிந்துவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'pier' is தூண், but 'change his pier' is about changing one's side/pier; the sentence is fine, but 'whoever had to change his pier' should read naturally",
+  "find": "யாருடைய தூணை மாற்ற வேண்டியிருக்கிறதோ அவர் தோற்றார்",
+  "replace": "யாருக்குத் தன் தூணை மாற்ற வேண்டியிருக்கிறதோ அவர் தோற்றார்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'banged about' means the river thrashed/roared, not 'rolled about' (உருண்டு புரண்டது); use 'மோதி மோதி'",
+  "find": "காலை வரை உருண்டு புரண்டது",
+  "replace": "காலை வரை மோதி மோதிக் கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 13,
+  "why": "'gangway' is a walkway/bridge; 'பாலத்தின் வழியே' is acceptable. 'walking stick' = நடக்கும் கம்பு is odd; use 'கைத்தடி'",
+  "find": "கையில் நடக்கும் கம்பு",
+  "replace": "கையில் கைத்தடி",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 14,
+  "why": "'I don't see any post' — 'காணல' is colloquial but should be 'காணலே' or 'காணவில்லை'; use 'காணவில்லை'",
+  "find": "நான் எந்தக் கம்பத்தையும் காணல என்று",
+  "replace": "நான் எந்தக் கம்பத்தையும் காணவில்லை என்று",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'as thick as a man' is not 'man's height'; also 'உயரம்' repeated",
+  "find": "மனிதன் உயரம் தடிமன், கோயில் உயரம் உயரம்",
+  "replace": "மனிதன் உடம்பு அளவு தடிமன், கோயில் அளவு உயரம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'closed the ends with a bit of board with a notch' mistranslated as 'a board soaked in vinegar in shops'",
+  "find": "கடைகளில் காடி வைத்த பலகை.",
+  "replace": "காடி வெட்டிய ஒரு பலகையால் இரு முனைகளையும் அடைத்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'Watch the notch' mistranslated as 'look at the vinegar'",
+  "find": "\"காடியைப் பாரு.\"",
+  "replace": "\"காடியைக் கவனி.\"",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'Drip' (noise) turned into 'தொட்டி' (trough)",
+  "find": "தொட்டி, தொட்டி, என்றது காடி, நாற்பத்திரண்டு முழம் தூரத்தில். தொட்டி. தொட்டி.",
+  "replace": "சொட்டு, என்றது காடி, நாற்பத்திரண்டு முழம் தூரத்தில். சொட்டு. சொட்டு.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "the trough was propped up on the gangway, not the other way round",
+  "find": "நடுவில் பாலத்தின் மேல் தாங்கிப்பிடித்திருந்தார்கள்.",
+  "replace": "நடுவில் பாலத்தின் மேல் அது தாங்கப்பட்டிருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "the notch is the lip of the trough; 'உதட்டு விளிம்பு' is not what is meant",
+  "find": "உதட்டு விளிம்பு வரை வந்தது.",
+  "replace": "காடியின் விளிம்பு வரை வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "bending double means bending right down, not folding the waist",
+  "find": "இடுப்பை மடித்து",
+  "replace": "இரட்டிப்பாகக் குனிந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "the water poured off the end of the trough and ran down the front of the stonework; 'வழிந்தது' loses the pouring",
+  "find": "தொட்டியின் முனையிலிருந்து கொட்டியது. உபேந்திராவின் அழகான கல் வேலையின் முன்பக்கம் வழிந்தது.",
+  "replace": "தொட்டியின் முனையிலிருந்து கொட்டியது. உபேந்திராவின் அழகான கல் வேலையின் முன்பக்கம் வழிந்து இறங்கியது.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'pause' mistranslated as 'certainty'",
+  "find": "ஒரு நிச்சயம்.",
+  "replace": "சிறிது நேரம் அமைதி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 17,
+  "why": "'ferry' is a river ferry, not a harbour",
+  "find": "துறைமுகத்திலிருந்து வந்த ஒருவர்தான்",
+  "replace": "ஆற்றுப் படகுத் துறையிலிருந்து வந்த ஒருவர்தான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'turnip' left in Tamil letters; also the sentence is garbled and adds 'ஒரு வார்த்தை சொன்னாள்'",
+  "find": "சிலருக்கு டர்னிப்பைப் பற்றியே ஒரு அறிவு கிடையாது என்று ஒரு வார்த்தை சொன்னாள், அவ்வளவுதான்.",
+  "replace": "சிலருக்கு டர்னிப்பைப் பற்றியே ஒரு அறிவு கிடையாது என்று மட்டும்தான் சொன்னாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'They'd been told off for it' means they were scolded, not sent; and the last sentence is garbled",
+  "find": "ஆய்வாளரேதான் அவர்களை அதற்கு அனுப்பியிருந்தார். இரண்டு பேரும் இருந்தால் இருந்தால் என்று அவர் நினைத்திருப்பார்.",
+  "replace": "ஆய்வாளரேதான் அவர்களை அதற்காகத் திட்டியிருந்தார். இரண்டு பேரும் இருந்தால் இருந்தால் என்று அவர் நினைத்திருப்பார்.",
+  "kept": true
+ }
+]

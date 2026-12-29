@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong word: 'bean' is அவரை, not அவரை விதி (bean seed)",
+  "find": "எல்லாவற்றிலும் பெரியது ஒரு அவரை விதி அளவுதான்",
+  "replace": "எல்லாவற்றிலும் பெரியது ஒரு அவரை அளவுதான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "wrong meaning: 'owes' means he owes the man, not that the man lent him money",
+  "find": "மற்றவர் அவள் அண்ணனுக்குக் கடன் கொடுத்தவர்",
+  "replace": "மற்றவர் அவள் அண்ணன் கடன் வாங்கியவர்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'has come as far as the ledge' is 'வரைக்கும் வந்திருந்தது', which reads as 'came up to'; the sun has reached the ledge, and 'it isn't warm' is 'வெதுவெதுப்பு இல்லை' — fine, but 'இருந்தன' should be 'இருக்கின்றன' for present tense",
+  "find": "அவளுக்கு உணர்ச்சியே இல்லாத இரண்டு விரல்கள் இருந்தன.",
+  "replace": "அவளுக்கு உணர்ச்சியே இல்லாத இரண்டு விரல்கள் இருக்கின்றன.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "wrong meaning: 'crusted' is a crust on the outside, not 'ஓட்டு படிந்திருந்தது' (which suggests a shell/egg); 'ஓட்டு' is also a spelling slip for 'ஓடு'",
+  "find": "மேலே ஓட்டு படிந்திருந்தது.",
+  "replace": "மேலே ஓடு போல உறைந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'It's all the way through' means the blue goes right through the stone, not 'முழுக்க முழுக்க நீலம்'",
+  "find": "அது ஒரு நரம்பு அல்ல. முழுக்க முழுக்க நீலம்.",
+  "replace": "அது ஒரு நரம்பு அல்ல. கல்லின் உள்ளேயே முழுக்க ஊடுருவி இருக்கிறது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'so blue that at first it looks like a hole' — 'அந்த நீலம் மிகவும் அடர்த்தி' says the blue is very dense, not that it is so blue it looks like a hole",
+  "find": "அந்த நீலம் மிகவும் அடர்த்தி — முதலில் பார்த்தால் ஒரு துவாரம் போலத் தெரியும்.",
+  "replace": "அந்த நீலம் அவ்வளவு அழகானது — முதலில் பார்த்தால் ஒரு துவாரம் போலத் தெரியும்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "wrong meaning: 'gets down in the snow' means he crouches/kneels down, not 'உட்கார்ந்தான்' (sat down)",
+  "find": "அவள் அண்ணன் அதன் முன்னால் பனியில் உட்கார்ந்தான்.",
+  "replace": "அவள் அண்ணன் அதன் முன்னால் பனியில் முழங்காலிட்டு அமர்ந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'never known to pay more than he need' means he never pays more than necessary; the Tamil says the opposite",
+  "find": "தேவையானதைவிட அதிகம் கொடுத்ததாக யாரும் அறிந்ததில்லை",
+  "replace": "தேவையானதைவிட அதிகம் கொடுத்ததாக யாரும் அறியவில்லை",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'goes on looking for so long that the hot water stops steaming' — the Tamil says 'until the hot water comes to give steam', which is wrong",
+  "find": "சுடுநீர் ஆவி விடும் நிலைக்கு வந்த பிறகும் பார்த்துக்கொண்டே இருந்தார்",
+  "replace": "சுடுநீர் ஆவி விடாமல் போகும் அளவுக்கு நீண்ட நேரம் பார்த்துக்கொண்டே இருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 8,
+  "why": "'this or nothing' — the Tamil 'இதுவோ இல்லையோ' is not the idiom; it should say this or nothing at all",
+  "find": "இதுவோ இல்லையோ",
+  "replace": "இதுதான், இல்லையென்றால் ஒன்றுமே இல்லை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'He looks across at Yara' mistranslated as 'யாரைக் குறுக்காகப் பார்த்தார்' (looked across at whom)",
+  "find": "யாரைக் குறுக்காகப் பார்த்தார்.",
+  "replace": "யாராவைக் குறுக்காகப் பார்த்தார்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'He's standing' is the man, but Tamil says the horse was stamping its feet; also 'he's got a rope on his saddle' is a rope tied to the saddle, not hanging",
+  "find": "பாதையின் திருப்பத்தில் குதிரையோடு நின்றுகொண்டிருந்தான், கால்களைத் தரையில் தட்டிக்கொண்டு. சேணத்தில் ஒரு கயிறு தொங்கியது.",
+  "replace": "பாதையின் திருப்பத்தில் குதிரையோடு நின்றுகொண்டிருந்தான், கால்களைத் தரையில் தட்டிக்கொண்டே. சேணத்தில் ஒரு கயிறு கட்டியிருந்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'he shakes his head at her' — the head-shake is directed at her, and 'Don't you do it for me' is addressed to her",
+  "find": "அவன் தலையை ஆட்டினான். எனக்காக அதைச் செய்யாதே",
+  "replace": "அவன் அவளைப் பார்த்துத் தலையை ஆட்டினான். எனக்காக அதைச் செய்யாதே",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'They'll grind up the chips for paint' — the chips are ground up to make paint, not 'ground and paint made' loosely; also 'holy things' painting is fine but 'வண்ணம் தயாரிப்பாங்க' should be 'வண்ணப் பொடி'",
+  "find": "சீவல்களை அரைச்சு வண்ணம் தயாரிப்பாங்க.",
+  "replace": "சீவல்களை அரைச்சு வண்ணப் பொடி தயாரிப்பாங்க.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'learns' is not 'கற்றுக்கொண்டாள்' here; she notes/observes the place",
+  "find": "தங்கம் கொக்கி போல வளைந்திருக்கும் இடத்தைக் கற்றுக்கொண்டாள். தங்கம் சிறிதும் இல்லாத இடத்தையும் கற்றுக்கொண்டாள்.",
+  "replace": "தங்கம் கொக்கி போல வளைந்திருக்கும் இடத்தைக் கவனித்தாள். தங்கம் சிறிதும் இல்லாத இடத்தையும் கவனித்தாள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'felt' is a thick woollen cloth, not leather (தோல்)",
+  "find": "கல்லை ஒரு துண்டு தோல் துணியில் சுருட்டினார்",
+  "replace": "கல்லை ஒரு துண்டு கம்பளித் துணியில் சுருட்டினார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'scarf' is not சால்வை (shawl)",
+  "find": "பிறகு தன் சால்வையைக் கழற்றி",
+  "replace": "பிறகு தன் கழுத்துத் துணியைக் கழற்றி",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'Don't you take forty' means don't accept forty (coins) — the Tamil reads as 'don't buy forty'",
+  "find": "நீ நாற்பதை வாங்காத.",
+  "replace": "நீ நாற்பது வாங்காதே.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'watches the grey hat all the way to the river, and along beside it, and round' — the Tamil breaks the sentence so it reads as if she stood watching till the river",
+  "find": "அவள் பாறை மேட்டில் நின்று சாம்பல் தொப்பியைப் பார்த்துக்கொண்டிருந்தாள். நதி வரைக்கும், நதியின் ஓரமாகவும், பிறகு திரும்பி, ஒரு விதை அளவுக்குச் சிறுத்துப் போகும் வரைக்கும்.",
+  "replace": "அவள் பாறை மேட்டில் நின்று சாம்பல் தொப்பியைப் பார்த்துக்கொண்டிருந்தாள். நதி வரைக்கும், நதியின் ஓரமாகவும், பிறகு திரும்பி, ஒரு விதை அளவுக்குச் சிறுத்துப் போகும் வரைக்கும் தொடர்ந்து பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'an armful of thorn' is a கைநிறைய, not a கைப்பிடி (a handful)",
+  "find": "முட்கொடி ஒரு கைப்பிடி மீதி இருக்கு.",
+  "replace": "முட்கொடி ஒரு கைநிறைய மீதி இருக்கு.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'the place' is the place where the blue is, not a crack (விரிசல்)",
+  "find": "விரிசல் இருக்கும் இடத்தைத் தேடிப் புரட்டினாள்.",
+  "replace": "அந்த இடத்தைத் தேடிப் புரட்டினாள்.",
+  "kept": false
+ }
+]

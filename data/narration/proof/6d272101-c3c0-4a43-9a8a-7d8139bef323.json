@@ -1,0 +1,146 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'hot' (glowing) turned into 'burning'; the flags looked hot, not burning",
+  "find": "அவளுடையவை சுடுகிற மாதிரி தெரியும்",
+  "replace": "அவளுடையவை சுட்டெரிப்பது போல் தெரியும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'skimmed the vat' is not 'floating on top'; it means taking a little from the surface of the vat",
+  "find": "தொட்டியின் மேலே மிதந்து நிற்கும் கலவையை வாரி எடுத்துப் பார்ப்பாய்",
+  "replace": "தொட்டியின் மேலிருந்து கொஞ்சம் கலவையை வாரி எடுத்துப் பார்ப்பாய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'sandy ground' is மணல் மண், not 'sand soil'",
+  "find": "மணல் மண்ணில் தோண்டி எடுக்கும் சாயவேர்",
+  "replace": "மணல் நிலத்தில் தோண்டி எடுக்கும் சாயவேர்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "wrong meaning: 'a wet year's root is weak' means the root from a rainy year, not 'the root of a year in which it rained a lot'",
+  "find": "மழை அதிகம் பெய்த வருடத்து வேர் மெலிந்தது",
+  "replace": "மழை வருடத்து வேர் மெலிந்தது",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "wrong meaning: 'dipped a rag' is not 'soaked a cloth in water'",
+  "find": "ஒரு துணியைத் தண்ணீரில் நனைத்தாள்",
+  "replace": "ஒரு துணியைக் கலவையில் நனைத்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'a cock's comb' is சேவலின் கொண்டை, not 'a hen's comb'",
+  "find": "கோழி கோபப்படும்போது அதன் கொண்டை",
+  "replace": "சேவல் கோபப்படும்போது அதன் கொண்டை",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "wrong meaning: 'She had to try and remember which ones she'd said' means she had to try to remember, not 'we had to remind ourselves'",
+  "find": "எது சொன்னோம் என்று நினைவுபடுத்திக்கொள்ள வேண்டியிருந்தது",
+  "replace": "எவை சொன்னோம் என்று நினைவுபடுத்திக்கொள்ள முயன்றாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'with her back to a tree' means leaning against a tree, not sitting on its back",
+  "find": "ஒரு மரத்தின் முதுகில் சாய்ந்து உட்கார்ந்து",
+  "replace": "ஒரு மரத்தில் முதுகைச் சாய்த்து உட்கார்ந்து",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'stool' mistranslated as 'statue' (ஸ்தூலம்)",
+  "find": "யாராவது ஒரு ஸ்தூலத்தை வெயிலில் கொண்டு வந்து போடுவார்கள்",
+  "replace": "யாராவது ஒரு சிறிய மேசையை வெயிலில் கொண்டு வந்து போடுவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'car' is a car, not a temple chariot (தேர்)",
+  "find": "இரண்டு முறை பழுப்புத் தேர் கிடைத்தது",
+  "replace": "இரண்டு முறை பழுப்பு நிறக் கார் கிடைத்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'கல்லின் மேல்' should be 'கட்டையின் மேல்' — the English says 'on the block by the well', a wooden block, not a stone",
+  "find": "கிணற்றுப் பக்கத்து கல்லின் மேல் தன் பொருட்களை வைத்தார்",
+  "replace": "கிணற்றுப் பக்கத்து கட்டையின் மேல் தன் பொருட்களை வைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'மேலே வரக்கூடாது' means 'should not come up'; the English is 'oughtn't to be up' — she should not be up and about",
+  "find": "அவள் மேலே வரக்கூடாது",
+  "replace": "அவள் எழுந்து நடக்கக்கூடாது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 5,
+  "why": "'இது என்ன நிறம்?' is singular 'this'; the English asks about the cloths, 'What colour are they?'",
+  "find": "\"இது என்ன நிறம்?\" என்றாள் முத்தாச்சி",
+  "replace": "\"இவை என்ன நிறம்?\" என்றாள் முத்தாச்சி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 11,
+  "why": "'தோட்டத்தைக் கடந்து' means 'crossed the garden'; the English is 'came across the yard' — the courtyard",
+  "find": "தோட்டத்தைக் கடந்து வந்தாள்",
+  "replace": "முற்றத்தைக் கடந்து வந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'I should think not' means 'of course not', not 'that is how it should be'",
+  "find": "அப்படித்தான் இருக்கணும்",
+  "replace": "அப்படியெல்லாம் இருக்காது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'gone a dark colour' means her face flushed dark with shame, not that she became black",
+  "find": "அவளே கறுப்பாகிவிட்டாள்",
+  "replace": "அவள் முகமே கறுத்துப்போனது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'it had cost her more than the eyes' means it hurt her more than her eyes did",
+  "find": "கண்களை விட அது அவளுக்கு அதிகமாகக் கஷ்டம் கொடுத்தது என்று வள்ளிமலர் பார்த்தாள்",
+  "replace": "அது அவளுக்குக் கண்களை விட அதிகமாக வலித்தது என்று வள்ளிமலர் பார்த்தாள்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 20,
+  "why": "'as red as anything Vallimalar had ever seen' means redder than anything she had ever seen",
+  "find": "வள்ளிமலர் வாழ்நாளில் பார்த்த எதையும் விட அது சிவப்பாக இருந்தது",
+  "replace": "வள்ளிமலர் வாழ்நாளில் பார்த்த எதையும் விட அது அதிக சிவப்பாக இருந்தது",
+  "kept": false
+ }
+]

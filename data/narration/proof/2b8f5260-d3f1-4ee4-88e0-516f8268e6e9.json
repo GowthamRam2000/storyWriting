@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 4,
+  "why": "the English says no block the size of a door was unspoken for, i.e. every one was already promised; the Tamil says the opposite (no block was unspoken for)",
+  "find": "ஒரு கதவு அளவு கூட, யாருக்கும் சொல்லப்படாத ஒரு கல் இல்லை",
+  "replace": "ஒரு கதவு அளவு கூட, யாருக்கும் வாக்குக் கொடுக்கப்படாத ஒரு கல் இல்லை",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "'the two of them carrying it' means Hameed and the cutter together carried the block; the Tamil makes the cutter merely stand at the other end",
+  "find": "ஒரு பழைய சாம்பல் நிறக் கல் வெட்டி ஒரு தொகுதியின் மறுபக்கத்தில் இருந்தது. இரண்டு பேரும் அதை இருளை நோக்கிச் சுமந்து சென்றார்கள்.",
+  "replace": "ஒரு பழைய சாம்பல் நிறக் கல் வெட்டியுடன் சேர்ந்து, ஒரு தொகுதியின் மறுபக்கத்தில் இருந்து அதை இருவரும் இருளை நோக்கிச் சுமந்து சென்றார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'block' is a stone slab, not a 'தொகுதி' (group/volume); also 'claws' is நகங்கள் (nails) — a scorpion has கொடுக்குகள்/இடுக்கிகள்",
+  "find": "அப்போது அருகில் ஒரு புதிய தொகுதி இருந்தது. பாலைப் போல வெள்ளை.",
+  "replace": "அப்போது அருகில் ஒரு புதிய கல் பலகை இருந்தது. பாலைப் போல வெள்ளை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "scorpion's claws are not nails",
+  "find": "அதற்கு எட்டுக் கால்களும் நகங்களும் கொடுத்தேன்.",
+  "replace": "அதற்கு எட்டுக் கால்களும் இடுக்கிகளும் கொடுத்தேன்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "Big Daulat is male in the English (his sandals, he)",
+  "find": "சிறிது நேரத்தில் பெரிய தௌலத் வந்தாள். உட்கார்ந்து செருப்பைக் கழற்றுவதற்காக வந்தாள். கீழே பார்த்தாள். மயிலைப் போல கத்தினாள். செருப்பை எடுத்து அந்தத் தேளை பதினொரு முறை அடித்தாள்.",
+  "replace": "சிறிது நேரத்தில் பெரிய தௌலத் வந்தான். உட்கார்ந்து செருப்பைக் கழற்றுவதற்காக வந்தான். கீழே பார்த்தான். மயிலைப் போல கத்தினான். செருப்பை எடுத்து அந்தத் தேளை பதினொரு முறை அடித்தான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 5,
+  "why": "'cut' here is the cutting/embankment, not 'பகுதி'",
+  "find": "என் பெயர் இந்தப் பகுதியின் ஒரு முனையிலிருந்து மறு முனை வரை போய்ச் சேர்ந்தது.",
+  "replace": "என் பெயர் இந்த வெட்டின் ஒரு முனையிலிருந்து மறு முனை வரை போய்ச் சேர்ந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'joint' of the tail is கணு, not கண் (eye)",
+  "find": "வாலின் கடைசிக் கண்ணைக் கொடுத்துக்கொண்டிருந்தேன்",
+  "replace": "வாலின் கடைசிக் கணுவைக் கொடுத்துக்கொண்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong word: 'block' here is the stone block, தொகுதி is not the word used for it",
+  "find": "தொலைவில் இருந்த ஒரு சிறிய தொகுதியின் முன்",
+  "replace": "தொலைவில் இருந்த ஒரு சிறிய கல் பலகையின் முன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "statement turned into a question",
+  "find": "\"இது நீயா?\" என்றார் ஹமீத்.",
+  "replace": "\"இது நீதான்\" என்றார் ஹமீத்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "the snake is the one by the water-trough; the Tamil reads as if the trough itself was there",
+  "find": "தண்ணீர்த் தொட்டியருகே இருந்தது.",
+  "replace": "தண்ணீர்த் தொட்டியருகே இருந்த பாம்பு.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "wrong meaning: 'speak lower' is மெதுவாக (slowly), should be மெல்லிய குரலில் / தாழ்ந்த குரலில்",
+  "find": "இங்கே நான் மெதுவாகப் பேச வேண்டும், ஐயா.",
+  "replace": "இங்கே நான் தாழ்ந்த குரலில் பேச வேண்டும், ஐயா.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "wrong meaning: 'block' is the stone block, not 'தொகுதி' (group); earlier pages fixed it as 'கல் பலகை'",
+  "find": "அந்தத் தொகுதியின் மேல், என் தேளின் மேலேயே",
+  "replace": "அந்தக் கல் பலகையின் மேல், என் தேளின் மேலேயே",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "wrong meaning: 'held his two hands apart' is not 'அகற்றிப் பிடித்து' (removed and held)",
+  "find": "அவர் இரு கைகளையும் அகற்றிப் பிடித்து, நடுவே இருந்த இடத்தைப் பார்த்தார்.",
+  "replace": "அவர் இரு கைகளையும் விலக்கிப் பிடித்து, நடுவே இருந்த இடத்தைப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "English word 'ஆர்டர்' left in Tamil letters where a Tamil word is needed",
+  "find": "ஆர்டரை நானே பலகையில எழுதினேன்.",
+  "replace": "உத்தரவை நானே பலகையில எழுதினேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'the cut' was fixed earlier as 'வெட்டு', not 'பகுதி'",
+  "find": "பகுதியின் கடைசியில், அவர்கள் அதைத் தூக்கி நிறுத்திய அப்படியே.",
+  "replace": "வெட்டின் கடைசியில், அவர்கள் அதைத் தூக்கி நிறுத்திய அப்படியே.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong meaning: 'on my back' means lying on his back, not 'looking up'",
+  "find": "மல்லாந்து படுத்து ஒரு கூரையையும் வரைந்திருக்கிறேன்",
+  "replace": "மல்லாந்து படுத்துக்கொண்டு ஒரு கூரையையும் வரைந்திருக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'burnt twigs' are charcoal sticks, not twigs that have burned",
+  "find": "மடியில் நிறைய எரிந்த குச்சிகளையும்",
+  "replace": "மடியில் நிறைய கரிக்கோல்களையும்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "the English 'if it were going to' is left out",
+  "find": "அது உடையப் போகிறதா என்று தெரியும் வரை பார்த்தேன்",
+  "replace": "அது உடையப் போகிறதா என்று தெரியும் வரை பார்த்தேன்; உடையப் போகிறதென்றால் எங்கே உடையும் என்று தெரியும் வரை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'a hair of light' is a hairline of light, not 'a hair's amount of light'",
+  "find": "ஒரு முடி அளவு வெளிச்சம் போட்டேன்",
+  "replace": "ஒரு முடி போன்ற மெல்லிய வெளிச்சக் கோடு போட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'marble-dust' is marble dust, not washing powder",
+  "find": "சுத்தமான சலவைக்கல் தூளைக் கொண்டு",
+  "replace": "சுத்தமான பளிங்குத் தூளைக் கொண்டு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "wrong meaning: 'in the trade' means in this craft, not 'in this business'",
+  "find": "இந்தத் தொழிலில் அவர் முப்பத்தொரு வருஷம் இருந்தார்",
+  "replace": "இந்தக் கல்வேலைத் தொழிலில் அவர் முப்பத்தொரு வருஷம் இருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'clerk behind him in a pale one with the book' — the clerk is behind him, wearing a pale turban, carrying the book; the Tamil reads as if the inspector had the book",
+  "find": "பின்னால் ஒரு எழுத்தர், வெளிர் நிறத் தலைப்பாகையோடு புத்தகத்தை வைத்திருந்தார்.",
+  "replace": "பின்னால் ஒரு எழுத்தர், வெளிர் நிறத் தலைப்பாகை அணிந்து புத்தகத்தை வைத்திருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'burnt twigs' — the earlier pages fixed this as கரிக்கோல்; keep one word",
+  "find": "என் எரிந்த குச்சிகளுக்கு நடுவே",
+  "replace": "என் கரிக்கோல்களுக்கு நடுவே",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'had not let himself think as far as this' — the Tamil says he did not let himself think at all",
+  "find": "இந்த அளவுக்கு யோசிக்கவே அவர் தன்னை விடவில்லை",
+  "replace": "இந்த அளவு தூரம் யோசிக்கவே அவர் தன்னை அனுமதிக்கவில்லை",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'There was a toe next to them' — the Tamil says 'a leg finger' (கால் விரல்), not the natural கால்விரல்",
+  "find": "அதன் அருகில் ஒரு கால் விரல் இருந்தது.",
+  "replace": "அதன் அருகில் ஒரு கால்விரல் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'up by the knee, which was black, and by the hand, and as far as the elbow' — the Tamil drops 'up' and the hand, and reads as a list of black things",
+  "find": "தொடர்ந்து பார்த்தார். முழங்கால் வரை, அதுவும் கறுப்பு. கை வரை, முழங்கை வரை.",
+  "replace": "தொடர்ந்து பார்த்தார். முழங்கால் வரை, அதுவும் கறுப்பு; கையைத் தாண்டி முழங்கை வரை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'in the cut' — earlier pages fixed this as வெட்டு; பகுதி is a different word",
+  "find": "பகுதியில் அறுபது ஆட்கள் இருந்தார்கள்.",
+  "replace": "வெட்டில் அறுபது ஆட்கள் இருந்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 0,
+  "why": "'உருளைகளின் மேல்' is a literal rendering of 'upon rollers'; natural Tamil is 'உருளைகள் மேல்'",
+  "find": "உருளைகளின் மேல் அதை முட்கிளைகள் இருக்கும் இடத்துக்கு எடுத்துச் சென்றார்கள்",
+  "replace": "உருளைகள் மேல் அதை முட்கிளைகள் இருக்கும் இடத்துக்கு எடுத்துச் சென்றார்கள்",
+  "kept": false
+ },
+ {
+  "page": 6,
+  "p": 8,
+  "why": "'carrier' means a messenger/courier, not a watchman (காவலாளி)",
+  "find": "ஒரு வருஷம் ஒரு காவலாளி வந்தான்",
+  "replace": "ஒரு வருஷம் ஒரு தூதுவன் வந்தான்",
+  "kept": true
+ },
+ {
+  "page": 6,
+  "p": 10,
+  "why": "'தொகுதி' was corrected earlier to 'கல் பலகை' for block; keep one word",
+  "find": "\"ஒரு தொகுதி, விரிசலோட,\" என்று படித்தார்",
+  "replace": "\"ஒரு கல் பலகை, விரிசலோட,\" என்று படித்தார்",
+  "kept": false
+ }
+]

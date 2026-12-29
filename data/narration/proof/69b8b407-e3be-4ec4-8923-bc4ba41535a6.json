@@ -1,0 +1,162 @@
+[
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'by weight' mistranslated as 'in kilos'",
+  "find": "கிலோ அளவில் பொன் தருவார்கள்",
+  "replace": "எடைக்குப் பொன் தருவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 9,
+  "why": "'bench' mistranslated as 'table'",
+  "find": "மேசையின் முனையில்",
+  "replace": "பெஞ்சின் முனையில்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 10,
+  "why": "'ford' mistranslated as 'river bank'",
+  "find": "ஆற்றங்கரைத் துறைக்கு மேலே",
+  "replace": "ஆற்றின் துறைக்கு மேலே",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "bench was earlier fixed to பெஞ்சு; மேசை is a table, and the same object must keep one word",
+  "find": "மேசையின் முனையைப் பார்க்கவில்லை",
+  "replace": "பெஞ்சின் முனையைப் பார்க்கவில்லை",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "the stone was the one he had been working on, not one Kanakan had been working on",
+  "find": "அவர் வேலை செய்துகொண்டிருந்த ஒரு கல்லை எடுத்து",
+  "replace": "தான் வேலை செய்துகொண்டிருந்த ஒரு கல்லை எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "குருவாரின் is a wrong spelling; the master is குருவார்",
+  "find": "குருவாரின் சக்கரத்துக்கு மேலே",
+  "replace": "குருவாருடைய சக்கரத்துக்கு மேலே",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "added 'தேடி' not in the English; he is only crawling",
+  "find": "கரையில் தவழ்ந்து தேடிக்கொண்டிருந்த முருகனைப் பார்த்தாள்",
+  "replace": "கரையில் தவழ்ந்துகொண்டிருந்த முருகனைப் பார்த்தாள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 9,
+  "why": "wrong word: 'சுழிப்புகள்' means whirlpools, not rapids",
+  "find": "சில சுழிப்புகளைக் கடந்து",
+  "replace": "சில விரைந்து ஓடும் நீர்ப்பகுதிகளைக் கடந்து",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'sweep' here means panning/sweeping the pan, not sweeping inside; 'உள்ளே போய்த் துடைக்க' says go inside and sweep",
+  "find": "உள்ளே போய்த் துடைக்க வேண்டிய நேரம் வரைக்கும்",
+  "replace": "தட்டியைத் துடைக்க வேண்டிய நேரம் வரைக்கும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "wrong meaning: 'dull stuff' is the dull-coloured bits, not 'faded things'",
+  "find": "மங்கலான பொருள் எல்லாம் தண்ணீரோடு போய்விடும்",
+  "replace": "மங்கலான நிறமுள்ள பொருள் எல்லாம் தண்ணீரோடு போய்விடும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "wrong meaning: 'slate' is கருங்கல், not கற்பலகை (writing slate)",
+  "find": "சில கற்பலகைத் துண்டுகளும் ஒரு நத்தையும்",
+  "replace": "சில கருங்கல் துண்டுகளும் ஒரு நத்தையும்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "wrong word: 'ford' is ஆற்றின் துறை, not ஆற்றங்கரைத் துறை",
+  "find": "ஆற்றங்கரைத் துறையிலிருந்து கத்தி",
+  "replace": "ஆற்றின் துறையிலிருந்து கத்தி",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "wrong meaning: 'It wasn't Pugal' means 'புகழ் செய்தது அல்ல' (it wasn't Pugal who did it), not 'புகழ் இல்லை'",
+  "find": "கல்லைக் கழுவிக்கொண்டிருந்தது இல்லை. புகழ் இல்லை.",
+  "replace": "கல்லைக் கழுவிக்கொண்டிருந்தது இல்லை. புகழ் செய்தது அல்ல.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'bench' is the workbench, already fixed as பெஞ்ச் on earlier pages; மேசை is a table",
+  "find": "அவற்றை மேசையில் வரிசையாக வைத்தார்",
+  "replace": "அவற்றைப் பெஞ்சில் வரிசையாக வைத்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'I put it out' means he leaves the stone out for the boy to take; 'அதை வெளியே வைப்பேன்' is unclear",
+  "find": "அதை வெளியே வைப்பேன்.",
+  "replace": "அதை வெளியே விட்டுவைப்பேன்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'It's no use my trying it on somebody who wouldn't be tempted' — the Tamil says 'what's the use of trying it on someone who won't be tempted', which is the opposite sense",
+  "find": "ஆசைப்படாத ஒருவன் கிட்ட இதை முயற்சி செய்து பார்த்து என்ன பயன்.",
+  "replace": "ஆசைப்படாத ஒருவன் கிட்ட இதை முயற்சி செய்து பார்த்தால் பயனில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'warm feeling' is a mild, pleasant feeling; சூடான உணர்வு sounds like a hot sensation",
+  "find": "ஒரு மாதிரி சூடான உணர்வு வந்தது.",
+  "replace": "ஒரு மாதிரி இதமான உணர்வு வந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 10,
+  "why": "'count the bench' — the bench, not the table (already fixed as பெஞ்ச்)",
+  "find": "நான் மேசையை எண்ணிப் பார்ப்பேன்.",
+  "replace": "நான் பெஞ்சை எண்ணிப் பார்ப்பேன்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'It was a year, too' means the year really passed; 'ஒரு வருஷம்தான் ஆனது' reads as 'only one year passed'",
+  "find": "ஒரு வருஷம்தான் ஆனது.",
+  "replace": "ஒரு வருஷமும் அப்படியே கழிந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'put the blue stone to the wheel' — he held it against the wheel; 'வைத்திருந்தார்' means he kept it there",
+  "find": "நீலக் கல்லைச் சக்கரத்தில் வைத்திருந்தார்",
+  "replace": "நீலக் கல்லைச் சக்கரத்தில் வைத்தார்",
+  "kept": true
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'had got to come out right' means the count must come out right, not 'must be written'",
+  "find": "எத்தனை பயன்படுத்தினோம் என்று எழுத வேண்டும். கணக்கு சரியாகத்தான் வர வேண்டும்.",
+  "replace": "எத்தனை பயன்படுத்தினோம் என்று எழுதிக்கொள்ள வேண்டும். கணக்கு சரியாகத்தான் வர வேண்டும்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "wrong meaning: 'one leaf out' means one leaf missing/used up, not 'decreased'",
+  "find": "இருபத்திரண்டு வருடங்களில் ஒரு தகடுகூடக் குறைந்ததே இல்லை.",
+  "replace": "இருபத்திரண்டு வருடங்களில் ஒரு தகடுகூட வெளியே போனதே இல்லை.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "wrong meaning: 'went by the water' means along the water, not through it",
+  "find": "அவர்கள் தண்ணீரின் வழியாகப் போனார்கள்.",
+  "replace": "அவர்கள் தண்ணீரின் ஓரமாகப் போனார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "wrong meaning: 'That was all that he said' is not 'அதுவரைக்கும்தான்' (until then)",
+  "find": "அவர் சொன்னது அதுவரைக்கும்தான்.",
+  "replace": "அவர் சொன்னது அவ்வளவுதான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "wrong meaning: 'turn up his cuffs' is shirt cuffs, not 'கை சட்டை'",
+  "find": "தங்கள் கை சட்டையைத் தேவையானதை விடச் சற்று அதிகமாகவே மடித்து விட்டார்கள்",
+  "replace": "தங்கள் சட்டைக் கையைத் தேவையானதை விடச் சற்று அதிகமாகவே மடித்து விட்டார்கள்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "wrong meaning: 'you showed your hands' is not 'கைகளைக் காட்ட வேண்டியிருந்தது' (had to show); and 'you' became 'they'",
+  "find": "இப்போது அந்த அறையிலிருந்து வெளியே போகும்போது கைகளைக் காட்ட வேண்டியிருந்தது. யாரும் அதைச் சொல்லவில்லை. கடந்து போகும்போது கைகளை நீட்டிக் காட்டிவிட்டுப் போனார்கள்.",
+  "replace": "இப்போது அந்த அறையிலிருந்து வெளியே போகும்போது கைகளைக் காட்டினாய். யாரும் அதைச் சொல்லவில்லை. கடந்து போகும்போது கைகளை நீட்டிக் காட்டிவிட்டுப் போனாய்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "wrong word: 'shoes' is காலணி/செருப்பு; 'செருப்பு' is slippers, not shoes",
+  "find": "சூர்ஜன் சிங்குக்குப் புதிய செருப்பு வந்திருப்பதைக் கவனித்தான்",
+  "replace": "சூர்ஜன் சிங்குக்குப் புதிய காலணி வந்திருப்பதைக் கவனித்தான்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "apron is not a shield; 'கவசம்' means armour",
+  "find": "கவசத்தைக் கழற்றி மடித்து வைத்தார்",
+  "replace": "முன்னாடியைக் கழற்றி மடித்து வைத்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'மிகவும் மெதுவாகத்தான் சொன்னார்' means very slowly; English is quite quietly",
+  "find": "மிகவும் மெதுவாகத்தான் சொன்னார்",
+  "replace": "மிகவும் மெதுவாகச் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'கவிழ்த்துக் காட்டினார், புரட்டிக் காட்டினார்' reverses the order; he turned them over, then back",
+  "find": "கவிழ்த்துக் காட்டினார், புரட்டிக் காட்டினார்",
+  "replace": "புரட்டிக் காட்டினார், திருப்பிக் காட்டினார்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'தகட்டடிக்கும் வேலை' is not a Tamil word; beating the gold leaf",
+  "find": "தன் தகட்டடிக்கும் வேலையை",
+  "replace": "தன் தகடு அடிக்கும் வேலையை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "bench is a bench, not a table (மேசை)",
+  "find": "அகமது மட்டும் மேசையில் மல்லாந்து படுத்திருந்தான்",
+  "replace": "அகமது மட்டும் பெஞ்சில் மல்லாந்து படுத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "bench is a bench, not a table (மேசை)",
+  "find": "பிறகு மேசையின் மேல் ஏறினான். பிறகு ஒரு பெட்டியை எடுத்து மேசையின் மேல் வைத்து",
+  "replace": "பிறகு பெஞ்சின் மேல் ஏறினான். பிறகு ஒரு பெட்டியை எடுத்து பெஞ்சின் மேல் வைத்து",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "warm draught is a gentle warm breeze, not hot air",
+  "find": "சூடான காற்று அதைக் கொண்டு போய் போட்டிருக்கக்கூடிய இடத்தில்",
+  "replace": "வெதுவெதுப்பான காற்று அதைக் கொண்டு போய் போட்டிருக்கக்கூடிய இடத்தில்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "splinter is a thin sliver of wood, not a piece of wood",
+  "find": "அது ஒரு மரத் துண்டின் மேல் சுற்றிக்கொண்டிருந்தது",
+  "replace": "அது ஒரு மரச் செதிலின் மேல் சுற்றிக்கொண்டிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "the uncle had to feel for it; the Tamil says the uncle could feel it with a fingertip, losing 'had to'",
+  "find": "ஒரு விரலின் நுனியால் தடவித்தான் அதை உணர முடிந்தது",
+  "replace": "ஒரு விரலின் நுனியால் தடவித்தான் அதை உணர வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "apron is not armour; earlier pages fixed it as முன்னாடி",
+  "find": "கவசத்தோடு அப்படியே ஊரைக் கடந்து போனார்",
+  "replace": "முன்னாடியோடு அப்படியே ஊரைக் கடந்து போனார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: he had to run, not Ahmad",
+  "find": "அகமது ஓடித்தான் வேண்டியிருந்தது",
+  "replace": "அகமது ஓட வேண்டியிருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "wrong meaning: mending a bucket, not pasting it",
+  "find": "ஒரு வாளியை ஒட்டு போட்டுக்கொண்டிருந்தார்",
+  "replace": "ஒரு வாளியை ஒட்டு வேலை செய்துகொண்டிருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "bench, not table (fixed earlier as பெஞ்ச்)",
+  "find": "அவர்களுக்கு ஒரே மேசைதான்",
+  "replace": "அவர்களுக்கு ஒரே பெஞ்சுதான்",
+  "kept": true
+ }
+]

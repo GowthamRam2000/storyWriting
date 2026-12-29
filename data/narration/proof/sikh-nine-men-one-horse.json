@@ -1,0 +1,322 @@
+[
+ {
+  "page": 0,
+  "p": 2,
+  "why": "'muster' (roll-call/parade) misread as 'drum' (மேளம்); the night before the muster",
+  "find": "மேளம் அடிக்கும் முந்திய இரவில்",
+  "replace": "பரிசோதனைக்கு முந்திய இரவில்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 7,
+  "why": "'niece' is மருமகள் (daughter-in-law); niece is மருமகள் only in some dialects — here Chuhar's brother's daughter, so 'மருமகள்' is wrong; use 'சகோதரியின் மகள்'",
+  "find": "அவள் சுஹாரின் மருமகள்.",
+  "replace": "அவள் சுஹாரின் சகோதரியின் மகள்.",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'down in there' means recorded in the register, not 'in that book' — and the register is a list, not a book; also 'star' is a white mark on the forehead, so 'நட்சத்திரக் குறி'",
+  "find": "என்னுடையது அந்தப் புத்தகத்தில் கருஞ்சிவப்பு நிறம் என்று இருக்கிறது. ஒரு நட்சத்திரத்தோடு.",
+  "replace": "என்னுடையது அந்தப் பட்டியலில் கருஞ்சிவப்பு நிறம் என்று இருக்கிறது. நெற்றியில் ஒரு வெள்ளைக் குறியோடு.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'What's brown?' asks what colour brown is made from; the Tamil asks 'how to make brown' — better as 'பழுப்பு நிறம் எதிலிருந்து வரும்?'",
+  "find": "பழுப்பு நிறம் எப்படிச் செய்வது?",
+  "replace": "பழுப்பு நிறம் எதிலிருந்து வரும்?",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'down as a chestnut' means recorded in the register as chestnut; 'புத்தகத்தில்' should be the same list word used elsewhere",
+  "find": "அது புத்தகத்தில் செம்பழுப்பு நிறம் என்று இருந்தது.",
+  "replace": "அது பட்டியலில் செம்பழுப்பு நிறம் என்று இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'more of an orange' means it was closer to orange than chestnut; the Tamil says 'more orange than that', which loses the comparison",
+  "find": "பிபோவைக் கேட்டால் அது அதைவிட ஆரஞ்சு நிறமாக இருந்தது.",
+  "replace": "பிபோவைக் கேட்டால் அது செம்பழுப்பைவிட ஆரஞ்சு நிறத்துக்கு நெருக்கமாக இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'she had a broom' — the broom was hers, not merely present",
+  "find": "ஒரு துடைப்பமும் இருந்தது.",
+  "replace": "அவளிடம் ஒரு துடைப்பமும் இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'He went up as himself' means he went up as his own horse, not 'by himself'",
+  "find": "அவன் தானாகவே தன் குதிரையோடு மேலே போனான்.",
+  "replace": "அவன் தன் குதிரையாகவே மேலே போனான்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'Sound' here means the horse is healthy/sound in body, not 'health' as a noun",
+  "find": "ஆரோக்கியம். குறி. அடுத்தவன்.",
+  "replace": "உடல் நலமாக இருக்கிறது. குறி. அடுத்தவன்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'Bay!' is a horse colour, not a hiss; 'hissed' is missing",
+  "find": "\"கருஞ்சிவப்பு!\" என்றாள் பிபோ, பல்லைக் கடித்துக்கொண்டு.",
+  "replace": "\"கருஞ்சிவப்பு!\" என்றாள் பிபோ, சீறிக்கொண்டு.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'It went on like batter' means the work went on non-stop, not that batter was smeared",
+  "find": "குழம்பு போல அது பூசப்பட்டது.",
+  "replace": "குழம்பு ஊற்றுவது போல அது தொடர்ந்து நடந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'somebody else' is a person, not 'இன்னொருவன்' (a man)",
+  "find": "இன்னொருவன் காலைச் செய்தான்.",
+  "replace": "வேறு ஒருவர் காலைச் செய்தார்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'blew his nose' is nose-blowing, not spitting",
+  "find": "மூக்கைச் சிந்தினார்.",
+  "replace": "மூக்கைச் சிந்திக்கொண்டார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'dun' is a horse colour (greyish-brown), not 'faded brown'",
+  "find": "அது ஒரு மங்கிய பழுப்பு நிறக் குதிரை.",
+  "replace": "அது ஒரு சாம்பல் பழுப்பு நிறக் குதிரை.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'pause' mistranslated as 'நிச்சயதாம்பம்' (a nonsense word)",
+  "find": "ஒரு நிச்சயதாம்பம் இருந்தது.",
+  "replace": "ஒரு சிறு அமைதி இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'orange up to her elbows' — the Tamil says her elbows were orange, not that she was orange up to them",
+  "find": "பிபோவின் முழங்கை வரை ஆரஞ்சு நிறமாக இருந்தது.",
+  "replace": "பிபோ முழங்கை வரை ஆரஞ்சு நிறமாக இருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'skewbald' is a white-and-coloured patched horse; 'வெள்ளைக் கலப்பைக் குதிரை' means a white plough horse",
+  "find": "\"ஒரு வெள்ளைக் கலப்பைக் குதிரை,\" என்றார் எழுத்தர்.",
+  "replace": "\"ஒரு வெள்ளைத் திட்டுக் குதிரை,\" என்றார் எழுத்தர்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'It had taken three of them' — 'தேவைப்பட்டார்கள்' says they were needed, not that it took three of them",
+  "find": "அதைச் செய்ய மூன்று பேர் தேவைப்பட்டார்கள்.",
+  "replace": "அதைச் செய்ய அவர்களில் மூன்று பேர் பிடித்தார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'sleeve' is கைக்குள்/சட்டைக் கை, not கையுறை (glove)",
+  "find": "அவர் கையுறையில் கேரட் இருக்கிறதா என்று கவனமாகத் துழாவியது",
+  "replace": "அவர் சட்டைக் கையில் கேரட் இருக்கிறதா என்று கவனமாகத் துழாவியது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'cuff' is சட்டைக் கை முனை, not கையுறை; skewbald is வெள்ளைக் கலப்பு நிறம்",
+  "find": "அவர் கையுறையில் கொஞ்சம் வெள்ளைக் கலப்பை நிறம் இருந்தது",
+  "replace": "அவர் சட்டைக் கை முனையில் கொஞ்சம் வெள்ளைக் கலப்பு நிறம் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 8,
+  "why": "'Tick' is the sound of a pen marking, not குறி (mark)",
+  "find": "\"குறி,\" என்றார் மெதுவாக",
+  "replace": "\"டிக்,\" என்றார் மெதுவாக",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'ninth' means the ninth horse, not the ninth time",
+  "find": "ஒன்பதாவது தடவைக்கு அவர்கள் அதைக் கொண்டு வந்தார்கள்",
+  "replace": "ஒன்பதாவது குதிரையாக அவர்கள் அதைக் கொண்டு வந்தார்கள்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'roan' is a mixed coat colour; 'சிவப்பும் வெள்ளையும் கலந்த நிறம்' is the meaning, but 'அது ஒரு ... நிறம்' reads as 'it was a colour'",
+  "find": "அது ஒரு சிவப்பும் வெள்ளையும் கலந்த நிறம்",
+  "replace": "அது சிவப்பும் வெள்ளையும் கலந்த நிறக் குதிரை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'roan' repeated; keep one word for the colour",
+  "find": "ஈரமான சுவர் சிவப்பும் வெள்ளையும் கலந்தது போல அது இருந்தது",
+  "replace": "ஈரமான சுவர் சிவப்பும் வெள்ளையும் கலந்த நிறமாக இருப்பது போல அது இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'roan' is a horse colour, not 'red and white mixed'; the earlier fix used 'சிவப்பும் வெள்ளையும் கலந்த நிறக் குதிரை'",
+  "find": "ஒரு சிவப்பும் வெள்ளையும் கலந்த குதிரை",
+  "replace": "ஒரு சிவப்பும் வெள்ளையும் கலந்த நிறக் குதிரை",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'line' here means the army ranks/line of horses, not 'படை வரிசை' repeated oddly; also 'எல்லா படை வரிசையிலும்' is unnatural",
+  "find": "இங்கிருந்து அட்டக் வரை எல்லா படை வரிசையிலும் போயிருக்கிறேன்",
+  "replace": "இங்கிருந்து அட்டக் வரை எல்லாப் படை வரிசைகளிலும் போயிருக்கிறேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'He's been bitten twice' means the boy was bitten, not 'they bit him'; Tamil 'கடித்துவிட்டார்கள்' is ambiguous but the subject should be the horse",
+  "find": "இரண்டு தடவை கடித்துவிட்டார்கள்",
+  "replace": "இரண்டு தடவை குதிரை கடித்துவிட்டது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "'a leg at each corner' is an idiom meaning a plain, ordinary horse; word-for-word 'நான்கு மூலைகளிலும் ஒரு கால்' means nothing in Tamil",
+  "find": "ஆனால் ஒவ்வொன்றுக்கும் நான்கு மூலைகளிலும் ஒரு கால் இருக்கும்",
+  "replace": "ஆனால் ஒவ்வொன்றுக்கும் நான்கு கால்கள் இருக்கும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'skewbald' was fixed earlier as 'வெள்ளைத் திட்டுக் குதிரை'; 'வெள்ளைக் கலப்பை நிறம்' is wrong and inconsistent",
+  "find": "பிறகு கொஞ்சம் வெள்ளைக் கலப்பை நிறம், ஆரஞ்சு நிறம்",
+  "replace": "பிறகு கொஞ்சம் வெள்ளைத் திட்டு நிறம், ஆரஞ்சு நிறம்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'the black from the third time' — the black dye from the third time; 'மூன்றாவது தடவையின் கருப்பு நிறம்' is acceptable but 'முடியின் வேர்களில் இருந்தது' reads as if it stayed there rather than being washed out",
+  "find": "மூன்றாவது தடவையின் கருப்பு நிறம், முடியின் வேர்களில் இருந்தது",
+  "replace": "மூன்றாவது தடவையின் கருப்பு நிறம், முடியின் வேர்களிலிருந்தும் கரைந்தது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'He kept looking about for the table' means he was searching for the table, not going round it",
+  "find": "அது மேசையைச் சுற்றிப் பார்த்துக்கொண்டே போனது.",
+  "replace": "அது எங்கே மேசை இருக்கிறது என்று சுற்றிப் பார்த்துக்கொண்டே போனது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'a leg at each corner' is an idiom meaning four legs; the literal 'four corners' is wrong",
+  "find": "ஆனால் ஒவ்வொன்றுக்கும் நான்கு மூலைகளிலும் ஒரு கால் இருந்தது.",
+  "replace": "ஆனால் ஒவ்வொன்றுக்கும் நான்கு கால்கள் இருந்தன.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'a bay that was a bay and a roan that was a roan' means each horse was truly of its colour; the Tamil says the colour was the colour",
+  "find": "கருஞ்சிவப்பு நிறம் கருஞ்சிவப்பாகவே இருந்தது. சிவப்பும் வெள்ளையும் கலந்த நிறம் அதே நிறமாகவே இருந்தது.",
+  "replace": "கருஞ்சிவப்பு நிறக் குதிரை கருஞ்சிவப்பாகவே இருந்தது. சிவப்பும் வெள்ளையும் கலந்த நிறக் குதிரை அதே நிறமாகவே இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'Tick' is a sound, not the word 'குறி' (mark); earlier pages fixed it as 'டிக்'",
+  "find": "\"குறி. அடுத்தவன்.\"",
+  "replace": "\"டிக். அடுத்தவன்.\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'shouting' is missing; the grooms were shouting, not chasing",
+  "find": "இரண்டு குதிரைப் பராமரிப்பாளர்கள் வெகு தூரத்தில் துரத்திக்கொண்டு வந்தார்கள், கத்திக்கொண்டு.",
+  "replace": "இரண்டு குதிரைப் பராமரிப்பாளர்கள் வெகு தூரத்தில் கத்திக்கொண்டே வந்தார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 7,
+  "why": "'They heard him go round the hedge' — the Tamil drops who heard and says 'the sound was heard'",
+  "find": "வேலியைச் சுற்றிப் போகிற சத்தம் கேட்டது.",
+  "replace": "அவன் வேலியைச் சுற்றிப் போவதை அவர்கள் கேட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'the spring' is the spring of the year (spring season), not 'வசந்த காலம்' as a time to return to; the clerk turned back to the spring list",
+  "find": "அவர் வசந்த காலத்திற்குத் திரும்பிப் பார்த்தார்.",
+  "replace": "அவர் வசந்தக் காலப் பட்டியலுக்குத் திரும்பிப் பார்த்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'It took them until the next summer' means they needed until next summer to pay it back, not that they waited",
+  "find": "அடுத்த கோடை வரை அதற்காகக் காத்திருந்தார்கள்.",
+  "replace": "அடுத்த கோடை வரை அதைத் திரும்பக் கொடுக்க அவர்களுக்கு நேரமாயிற்று.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'his sides going' means his flanks were heaving from running; 'விலாப்பகுதி' is not the natural word and 'ஏறி இறங்கிக்கொண்டிருந்தது' is unclear",
+  "find": "அதன் விலாப்பகுதி ஏறி இறங்கிக்கொண்டிருந்தது.",
+  "replace": "அதன் விலாப்பகுதி மூச்சிரைப்பால் ஏறி இறங்கிக்கொண்டிருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 17,
+  "why": "'he'd been frightened of a third' means he was afraid of a third horse, not that he saw it and got scared",
+  "find": "மூன்றாவது குதிரையை அவன் பார்த்துப் பயந்திருந்தான்.",
+  "replace": "மூன்றாவது குதிரையைக் கண்டு அவன் பயந்திருந்தான்.",
+  "kept": true
+ }
+]

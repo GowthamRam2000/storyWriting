@@ -1,0 +1,218 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "the river came over the road, not 'came up over' in a wrong sense; 'மேலே வந்துவிட்டது' is awkward — the road was flooded",
+  "find": "ஆறு சாலையை மேலே வந்துவிட்டது",
+  "replace": "ஆறு சாலையை மூடிவிட்டது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "eleven carts of salt came down the highway; the Tamil sentence has no subject and reads as if the salt came",
+  "find": "எங்களிடம் பதினொரு வண்டி உப்பு இருந்தது. மேற்கே இருந்து அரச சாலையில் வந்துகொண்டிருந்தது.",
+  "replace": "எங்களிடம் பதினொரு வண்டி உப்பு இருந்தது. மேற்கே இருந்து அரச சாலையில் வந்துகொண்டிருந்தோம்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "the thatched porch is part of the toll house; 'ஒரு கூரை மண்டபம் இருந்தது' is a separate sentence and loses the connection",
+  "find": "நல்ல சாவடி. ஒரு கூரை மண்டபம் இருந்தது. சுற்றி ஒரு சிவப்புக் கோடு இருந்தது.",
+  "replace": "நல்ல சாவடி. கூரை போட்ட மண்டபம் இருந்தது. சுற்றி ஒரு சிவப்புக் கோடு இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'fair' here means light-skinned, not honest",
+  "find": "அவர் மிகவும் நேர்மையான ஆள்.",
+  "replace": "அவர் மிகவும் வெள்ளையான ஆள்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "Yudha was standing behind his table, not standing on it",
+  "find": "யுதா தன் மேசையில் நின்றுகொண்டிருந்தார்.",
+  "replace": "யுதா தன் மேசைக்குப் பின்னால் நின்றுகொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 2,
+  "why": "'got his chalk out of his ear' — the Tamil says 'from behind his ear', which is a different place",
+  "find": "காதுக்குப் பின்னால் இருந்த சுண்ணாம்பை எடுத்து",
+  "replace": "காதுக்குள்ளே இருந்த சுண்ணாம்பை எடுத்து",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 4,
+  "why": "'like people on a ferry' — the Tamil says 'like standing in a boat', losing the ferry",
+  "find": "படகில் இருக்கிற மாதிரி நின்றன",
+  "replace": "படகோட்டத்தில் இருக்கிற மாதிரி நின்றன",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'a big bowl full of ducklings' — the Tamil splits it into a bowl and separate ducklings",
+  "find": "ஒரு பெரிய கிண்ணம் நிறைய வாத்துக் குஞ்சுகள் வந்தன",
+  "replace": "வாத்துக் குஞ்சுகள் நிறைந்த ஒரு பெரிய கிண்ணம் வந்தது",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 11,
+  "why": "'he had an egg' — the Tamil adds that he had brought it",
+  "find": "ஆனால் ஒரு முட்டையை அவர் வாங்கி வந்திருந்தார்",
+  "replace": "ஆனால் அவரிடம் ஒரு முட்டை இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'had it out with him' means argued it through, not 'finished talking'",
+  "find": "ஒரு நாள் இரவு அவரோட நான் பேசி முடிச்சேன்.",
+  "replace": "ஒரு நாள் இரவு அவரோட நான் வாக்குவாதம் பண்ணினேன்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'feel my salt' means check whether the salt was still dry, not touch it",
+  "find": "கொஞ்சம் முன்னாடி தான் போய் என் உப்பைத் தொட்டுப் பார்த்துவிட்டு வந்திருந்தேன்.",
+  "replace": "கொஞ்சம் முன்னாடி தான் போய் என் உப்பு நனையாம இருக்கான்னு பார்த்துவிட்டு வந்திருந்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'relieved' means replaced by another guard, not 'another person comes'",
+  "find": "'மாற்று ஆள் வரும் வரை இங்கேயே இரு.",
+  "replace": "'உன்னை மாற்றி ஒருத்தர் வரும் வரை இங்கேயே இரு.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'it pays' means the toll is paid, not 'the fee must be paid'",
+  "find": "சாலையில் போகுதுன்னா, கட்டணம் கட்டணும்' என்றார்.",
+  "replace": "சாலையில் போகுதுன்னா, கட்டணம் கிடைக்கும்' என்றார்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'scratching' is scratching himself, not scratching his head",
+  "find": "அவர் தலையைச் சொறிந்துகொள்வது எனக்குக் கேட்டது.",
+  "replace": "அவர் உடம்பைச் சொறிந்துகொள்வது எனக்குக் கேட்டது.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'They're busy' is அவங்களுக்கு வேலை இருக்கு, not அவங்க கிட்ட வேலை இருக்கு",
+  "find": "அவங்க கிட்ட வேலை இருக்கு",
+  "replace": "அவங்களுக்கு வேலை இருக்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'for once' means that night there happened to be a moon, not 'a moon was there'",
+  "find": "அந்த இரவில் ஒரு நிலா இருந்தது.",
+  "replace": "அந்த இரவில் அதிசயமா நிலா இருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 9,
+  "why": "'as steady as you like' means very steadily, not 'straight, evenly'",
+  "find": "நேராக, சமமாக.",
+  "replace": "மிகவும் நிதானமாக.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'wading along beside the pillow' means walking through the water beside the pillow, not 'walking in the water near the pillow'",
+  "find": "தலையணைக்குப் பக்கத்தில் தண்ணீரில் நடந்து போவதைப் பார்த்தேன்.",
+  "replace": "தலையணைக்குப் பக்கத்திலேயே தண்ணீரில் நடந்து போவதைப் பார்த்தேன்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'looked over the side' means peeped over the edge of the bed, not 'peeped at the side'",
+  "find": "கட்டிலின் பக்கவாட்டில் எட்டிப் பார்த்தான்.",
+  "replace": "கட்டிலின் விளிம்புக்கு மேலே எட்டிப் பார்த்தான்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "the earlier fix made Yudha stand behind his table; here he is standing on mud, not at the table",
+  "find": "யுதா தன் மேசையில் நின்றுகொண்டிருந்தார். சேற்றில் நின்றுகொண்டிருந்தார்.",
+  "replace": "யுதா தன் மேசைக்குப் பின்னால் நின்றுகொண்டிருந்தார். சேற்றில் நின்றுகொண்டிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'The brushwood held' means the brushwood under the road held firm; 'புதர்கள் தாங்கின' reads as bushes endured",
+  "find": "புதர்கள் தாங்கின",
+  "replace": "புதர்கள் தாங்கிக்கொண்டன",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'carry it loose, all in a heap' — the salt was carried loose in a heap, not 'as a separate heap'",
+  "find": "தனியாகக் கொட்டையாக, மின்னிக்கொண்டு, சுமந்து வந்தேன்",
+  "replace": "குவியலாகக் கொட்டி, மின்னிக்கொண்டு, சுமந்து வந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'paid Pana for his path' — the coin was paid to Pana for his path, not 'to a man'",
+  "find": "ஒரு ஆளுக்கு ஒரு காசு கொடுத்து வட்டமா சுத்த வைத்திருந்தேன்",
+  "replace": "பானுக்கு ஒரு காசு கொடுத்து வட்டமா சுத்த வைத்திருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'grass on the toll board' — grass growing on the board, not sprouted",
+  "find": "சுங்கப் பலகையில் புல் முளைத்திருந்தது",
+  "replace": "சுங்கப் பலகையில் புல் இருந்தது",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 9,
+  "why": "'a hoop, or an arch perhaps' — 'வட்டம்' is a circle; a hoop is a ring",
+  "find": "அது ஒரு வட்டம். அல்லது ஒரு வளைவு.",
+  "replace": "அது ஒரு வளையம். அல்லது ஒரு வளைவு.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'in the dust' mistranslated as 'in the grass'",
+  "find": "புல்லில்.",
+  "replace": "புல்லில். → தூசியில்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 13,
+  "why": "'you can hear for miles' — 'மைல்கணக்கில் கேட்கும்' is not natural Tamil",
+  "find": "மைல்கணக்கில் கேட்கும்.",
+  "replace": "பல மைல் தூரம் வரை கேட்கும்.",
+  "kept": false
+ }
+]

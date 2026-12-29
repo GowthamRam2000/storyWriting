@@ -11,9 +11,11 @@ import type { OwlStrings } from "@/components/reader/owlStrings";
 import type { OwlAccess } from "@/components/reader/useOwlAccess";
 import { useAuthStore } from "@/stores/authStore";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /** Stands in for the conversation until the reader's account can ask questions. */
 export function OwlGate({ access, page, strings }: { access: Exclude<OwlAccess, "ready">; page: number; strings: OwlStrings }) {
+  const say = useSay();
   const email = useAuthStore((s) => s.user?.email) ?? "";
   const pathname = usePathname();
   // Back to this very page with the owl still listening.
@@ -22,7 +24,7 @@ export function OwlGate({ access, page, strings }: { access: Exclude<OwlAccess, 
   if (access === "checking") {
     return (
       <div className="grid flex-1 place-items-center">
-        <TypingDots label="Checking your account" />
+        <TypingDots label={say("Checking your account")} />
       </div>
     );
   }
@@ -49,16 +51,16 @@ export function OwlGate({ access, page, strings }: { access: Exclude<OwlAccess, 
       {access === "signed-out" ? (
         <div className="mt-6 flex flex-wrap gap-3">
           <Link href={`/auth/login/?redirect=${redirect}`} className={buttonVariants({ variant: "primary" })}>
-            Sign in
+            {say("Sign in")}
           </Link>
           <Link href={`/auth/register/?redirect=${redirect}`} className={buttonVariants({ variant: "outline" })}>
-            Create an account
+            {say("Create an account")}
           </Link>
         </div>
       ) : null}
       {access === "consent" || access === "minor" ? (
         <Link href="/profile/#account" className={buttonVariants({ variant: "primary", className: "mt-6" })}>
-          Open your profile
+          {say("Open your profile")}
         </Link>
       ) : null}
     </div>

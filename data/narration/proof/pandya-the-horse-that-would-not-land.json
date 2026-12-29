@@ -1,0 +1,258 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'jetty' is a pier/landing place, not a pond ('கட்டாங்குளம்')",
+  "find": "இப்போது ஒரு கட்டாங்குளம் இருக்கிறது",
+  "replace": "இப்போது ஒரு படகுத்துறை இருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong meaning: 'shoaling' means the water is shallow, not 'ஆழம் குறைவு' as a separate fact; and 'swing the horses over the side' is 'தூக்கி' but 'பக்கவாட்டில்' is added",
+  "find": "இங்கே எல்லாம் மணல், ஆழம் குறைவு. குதிரைகளை வயிற்றுப் பட்டையில் கட்டி, ஒன்றொன்றாகப் பக்கவாட்டில் தூக்கி, கடலில் இறக்கிவிடுவார்கள்.",
+  "replace": "இங்கே எல்லாம் மணல், தண்ணீர் ஆழமில்லாமல் போகும். குதிரைகளை வயிற்றுப் பட்டையில் கட்டி, ஒன்றொன்றாகக் கப்பலின் பக்கத்திலிருந்து தூக்கி, கடலில் இறக்கிவிடுவார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 3,
+  "why": "wrong word: 'halter' is a headstall, not 'கடிவாளம்' (bridle/reins)",
+  "find": "கயிற்றின் மறு முனை குதிரையின் கடிவாளத்தில் இருக்கும்",
+  "replace": "கயிற்றின் மறு முனை குதிரையின் தலைக்கயிற்றில் இருக்கும்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong direction: 'face to the stern' means facing the back of the ship, not 'பின்பக்கத்தை நோக்கி' (towards the rear)",
+  "find": "பின்பக்கத்தை நோக்கி நின்றுகொண்டிருக்கிறது",
+  "replace": "கப்பலின் பின்புறத்தை நோக்கி நின்றுகொண்டிருக்கிறது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'open' hands means sore/raw from rope work, not spread open",
+  "find": "என் கைகள் விரிந்துபோயிருந்தன",
+  "replace": "என் கைகள் தேய்ந்து போயிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'walk them up and down' means leading the horses to and fro, not 'நடத்தி நடத்தி அழைத்துச் செல்வார்கள்'",
+  "find": "பையன்கள் அவற்றை நடத்தி நடத்தி அழைத்துச் செல்வார்கள்",
+  "replace": "பையன்கள் அவற்றை மேலும் கீழுமாக நடத்தி வருவார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'swung out' means hoisted out over the side, not 'தூக்கி வெளியே விட்டார்கள்' (let out)",
+  "find": "சாம்பல் நிறக் குதிரையைத் தூக்கி வெளியே விட்டார்கள்",
+  "replace": "சாம்பல் நிறக் குதிரையைத் தூக்கிக் கப்பலின் பக்கத்திலிருந்து இறக்கினார்கள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'band' is the sling/strap, not 'பட்டை' alone; and 'hung' should read naturally",
+  "find": "இது பட்டையில் தொங்கியது",
+  "replace": "இது கட்டிய பட்டையில் தொங்கியது",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'grander' means more impressive/larger, not 'பெருமையாக' (proudly)",
+  "find": "இன்னும் பெருமையாக இருக்கும் என்று எதிர்பார்த்தேன்",
+  "replace": "இன்னும் பெரியதாக இருக்கும் என்று எதிர்பார்த்தேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 4,
+  "why": "'gave and I took' means giving and taking slack, not 'விட்டும் இழுத்தும்' repeated awkwardly",
+  "find": "அதனால் நான் விட்டும் இழுத்தும், விட்டும் இழுத்தும், வழக்கம்போலச் செய்தேன்",
+  "replace": "அதனால் வழக்கம்போல விட்டும் இழுத்தும் கொண்டிருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 6,
+  "why": "'I was the one doing the swimming' — the horse had stopped, so the narrator was being pulled/swimming; 'நீந்திக்கொண்டிருப்பது நான்தான்' is acceptable but 'நான்தான் நீந்திக்கொண்டிருந்தேன்' is natural",
+  "find": "நீந்திக்கொண்டிருப்பது நான்தான் என்று",
+  "replace": "நான்தான் நீந்திக்கொண்டிருந்தேன் என்று",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "English 'You weren't supposed to' is a general rule, not addressed to the horse; Tamil reads as 'you shouldn't have'",
+  "find": "இறங்கக் கூடாது.",
+  "replace": "இறங்கக் கூடாது என்ற விதி இருந்தது.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'drowning her' is 'மூழ்கடித்து', not 'மூச்சுத் திணறடித்து' (suffocating)",
+  "find": "என் சொந்தக் கைகளால் அதை மூச்சுத் திணறடித்துக் கொண்டிருந்தேன்",
+  "replace": "என் சொந்தக் கைகளால் அதை மூழ்கடித்துக் கொண்டிருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 3,
+  "why": "'Pull! Everybody pull!' is a command to all, not 'all of you pull'",
+  "find": "எல்லோரும் இழுங்க!",
+  "replace": "எல்லோரும் இழுங்க! இழுங்க!",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'let it' means let the sea carry her, not 'give up'",
+  "find": "அது விட்டுக்கொடுத்தால் போதும்",
+  "replace": "அது கடலே கொண்டு போக விட்டால் போதும்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "unnatural Tamil; 'a push' is simply ஒரு தள்ளு",
+  "find": "ஒரு தள்ளும் கொடுத்தேன்",
+  "replace": "ஒரு தள்ளு கொடுத்தேன்",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 4,
+  "why": "'where it was going' is about the horse, not 'we'",
+  "find": "எங்கே போகிறோம் என்று தெரிந்தது போல",
+  "replace": "எங்கே போகிறது என்று தெரிந்தது போல",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'got me by the hair' means grabbed me by the hair, not lifted me out",
+  "find": "என் தலையைப் பிடித்து என்னைத் தூக்கும் வரை",
+  "replace": "என் தலைமுடியைப் பிடித்து என்னைப் பிடித்துக்கொள்ளும் வரை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 7,
+  "why": "'a bit to the left of it' means a little to the left of where she went, not of the place I pointed",
+  "find": "நான் காட்டிய இடத்துக்குக் கொஞ்சம் இடப்பக்கம் காட்டினேன்",
+  "replace": "அது போன பக்கத்துக்குக் கொஞ்சம் இடப்பக்கம் காட்டினேன்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 2,
+  "why": "wrong meaning: 'I was wrapped up' means the narrator wrapped himself, not that the sack wrapped him",
+  "find": "யாரோ ஒருவரின் சாக்கில் என்னைச் சுற்றியிருந்தது",
+  "replace": "யாரோ ஒருவரின் சாக்கை என்னைச் சுற்றிக்கொண்டிருந்தேன்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'mildly' means gently, not slowly",
+  "find": "அவர் மிக மெதுவாகச் சொன்னார்",
+  "replace": "அவர் மிக அமைதியாகச் சொன்னார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "'held on' means kept holding the rope, not pulled it",
+  "find": "நீ இழுத்துப் பிடித்திருந்தால்",
+  "replace": "நீ அதைப் பிடித்துக்கொண்டிருந்திருந்தால்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'flogged' is whipping, not beating with a stick",
+  "find": "எனக்குச் சாட்டை அடி வேண்டும் என்றார்",
+  "replace": "எனக்குச் சாட்டையடி வேண்டும் என்றார்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 7,
+  "why": "'it is the boy's' means the loss is the boy's",
+  "find": "அது பையனின் இழப்பு",
+  "replace": "அது பையனுடைய இழப்பு",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'I'd only to say nothing' means he only had to keep quiet",
+  "find": "நான் சும்மா இருந்தால் போதும்",
+  "replace": "நான் சும்மா இருந்திருந்தால் போதும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 9,
+  "why": "'I let her go' means released her, not left her",
+  "find": "நான் அதை விட்டேன்",
+  "replace": "நான் அதை விட்டுவிட்டேன்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'It was six years' means six years passed, not 'that was six years'",
+  "find": "அது ஆறு வருடம்.",
+  "replace": "ஆறு வருடங்கள் ஆயின.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'he never said he was sorry not to' means he never said he regretted not letting me off",
+  "find": "விடவில்லை என்று அவர் ஒருபோதும் வருத்தப்பட்டதில்லை.",
+  "replace": "விடவில்லை என்று அவர் ஒருபோதும் வருந்தியதில்லை.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'I never lost another' — 'another' is wrongly rendered as 'one more'",
+  "find": "இன்னொன்றை நான் ஒருபோதும் இழக்கவில்லை.",
+  "replace": "அதற்குப் பிறகு ஒரு குதிரையையும் நான் இழக்கவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 2,
+  "why": "'Kanalan' is a name/nickname, not a thing to be 'done'; 'have you done your Kanalan' means 'have you done your Kanalan knot'",
+  "find": "\"உன் கணலனைச் செய்தாயா?\"",
+  "replace": "\"உன் கணலன் கட்டைக் கட்டினாயா?\"",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'It's nothing' means it is of no consequence, not 'there is nothing in it'",
+  "find": "அதில் ஒன்றுமில்லை.",
+  "replace": "அது ஒன்றும் இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'they've got the swell behind them' means the wave is pushing them from behind",
+  "find": "அல்லது அலையின் உதவி கிடைத்திருக்கும்.",
+  "replace": "அல்லது அலை அவற்றைப் பின்னாலிருந்து தள்ளியிருக்கும்.",
+  "kept": true
+ }
+]

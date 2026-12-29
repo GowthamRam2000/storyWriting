@@ -1,0 +1,170 @@
+[
+ {
+  "page": 0,
+  "p": 3,
+  "why": "'மேட்டில் ஏறி' means climbing a hill; the English is walking up from the village to the quarry",
+  "find": "கிராமத்திலிருந்து மேட்டில் ஏறி நடந்து வருவார்கள்",
+  "replace": "கிராமத்திலிருந்து நடந்து வருவார்கள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 16,
+  "why": "'குதிரைக் குட்டை' is a foal; the English is a pony",
+  "find": "குதிரைக் குட்டையின் மேல்",
+  "replace": "குதிரையின் மேல்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'close' (nearby) mistranslated as 'இறுக்கமாக' (tight)",
+  "find": "கல் நேர்த்தியாக இருக்க வேண்டும், இறுக்கமாக இருக்க வேண்டும்",
+  "replace": "கல் நேர்த்தியாக இருக்க வேண்டும், அருகிலேயே கிடைக்க வேண்டும்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 8,
+  "why": "'raw' (bare, unworked) mistranslated as 'பச்சையான' (green)",
+  "find": "வெள்ளை, சதுரமான, பச்சையான இடம்",
+  "replace": "வெள்ளை, சதுரமான, வெற்று இடம்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'pony' is a small horse, not a foal; earlier fix used குதிரை",
+  "find": "குதிரைக் குட்டையின் மேலிருந்து",
+  "replace": "குதிரையின் மேலிருந்து",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 10,
+  "why": "'purple in the face' means flushed red with anger, not blackened",
+  "find": "முகம் கறுத்துப் போன ஒரு பெண்",
+  "replace": "முகம் சிவந்து போன ஒரு பெண்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 17,
+  "why": "'I see' means 'I understand', not 'சரி'",
+  "find": "\"சரி,\" என்றார் அவர். அவருக்குப் புரியவில்லை.",
+  "replace": "\"புரிகிறது,\" என்றார் அவர். அவருக்குப் புரியவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'காதுகள் ஆள்' is not natural Tamil for 'the man with the ears'",
+  "find": "காதுகள் ஆள் நினைவில் இருந்ததையெல்லாம் கொடுத்தார்",
+  "replace": "காதுகள் கொண்ட ஆள் நினைவில் இருந்ததையெல்லாம் கொடுத்தார்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'கொல்லப்பவைப் போல இல்லை' is added; the English says only 'not all of them were like that'",
+  "find": "ஆனால் எல்லோரும் அப்படி இல்லை. கொல்லப்பவைப் போல இல்லை.",
+  "replace": "ஆனால் எல்லோரும் அப்படி இல்லை.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 6,
+  "why": "'சுவரில் அவன் ஒரு நத்தை' is a word-for-word rendering; needs a verb",
+  "find": "சுவரில் அவன் ஒரு நத்தை.",
+  "replace": "சுவரில் அவன் ஒரு நத்தை மாதிரி இருந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "cranes are கொக்குகள், not சேவல்கள் (roosters)",
+  "find": "அங்கே சேவல்கள் சேற்றில் சோம்பேறி வேலைக்காரர்கள் போல நின்றுகொண்டிருந்தன",
+  "replace": "அங்கே கொக்குகள் சேற்றில் சோம்பேறி வேலைக்காரர்கள் போல நின்றுகொண்டிருந்தன",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "pony is குதிரைக் குட்டை, not குதிரைக் குட்டை meaning a small horse; earlier pages fixed this to குதிரை",
+  "find": "குதிரைக் குட்டையின் மேல் வந்தவருக்கு",
+  "replace": "குதிரையின் மேல் வந்தவருக்கு",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'she could see herself cutting the last stroke, squatting, with her chin on her knee' — the Tamil splits it wrongly and says 'she would keep her chin on her knee'",
+  "find": "கடைசிக் கோட்டை வெட்டும்போது தானே குந்தியிருப்பதையும் பார்த்தாள். இடம் இல்லாததால் தாடையை முழங்காலில் வைத்திருப்பாள்.",
+  "replace": "இடம் இல்லாததால் குந்தியபடி, தாடையை முழங்காலில் வைத்துக்கொண்டு, கடைசிக் கோட்டை வெட்டுவதைத் தானே பார்த்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 12,
+  "why": "'Which bit is ours?' means which part of the temple is theirs, not 'which side is our stone'",
+  "find": "\"நம்ம கல் எந்தப் பக்கம்?\" என்றான் தாமி.",
+  "replace": "\"நம்ம பங்கு எந்தப் பக்கம்?\" என்றான் தாமி.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'as thick as I'm tall' means the rubble is packed to the depth of his height, not 'they will pack it up to my height'",
+  "find": "என் உயரத்துக்கு அடிப்பாங்க",
+  "replace": "என் உயரத்துக்கு அடித்து நிரப்புவாங்க",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 8,
+  "why": "'There's no king living' means no king alive today, not 'in this world'",
+  "find": "ராஜா இந்த உலகத்துல இல்ல",
+  "replace": "ராஜா இப்போ உயிரோட இல்ல",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "the mason asked her to put it on the wall (i.e. on credit), not to write it on the wall; and the pronoun is mixed up",
+  "find": "ஒரு கொத்தனார், அதைச் சுவரில் எழுதி வைக்கச் சொன்னார். அவன் பார்வையைப் பார்த்து, தன் நண்பனுக்கும் சேர்த்துப் பணம் கொடுத்தான்.",
+  "replace": "ஒரு கொத்தனார், அதைச் சுவரில் எழுதி வைக்கச் சொன்னார். அவள் பார்வையைப் பார்த்து, தன் நண்பனுக்கும் சேர்த்துப் பணம் கொடுத்தார்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 6,
+  "why": "'finish paying for' means paying off the buffalo, not buying it",
+  "find": "மீதி பணம் கட்டி எருமையை வாங்கணும்",
+  "replace": "எருமைக்கான கடனை முழுசா கட்டி முடிக்கணும்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 11,
+  "why": "'for the men who had paid her honestly' — the Tamil says 'for those who paid honestly', dropping 'her'",
+  "find": "நேர்மையாகப் பணம் கொடுத்தவர்களுக்காக, இல்லை கொடுக்க முயன்றவர்களுக்காக",
+  "replace": "தனக்கு நேர்மையாகப் பணம் கொடுத்தவர்களுக்காக, இல்லை கொடுக்க முயன்றவர்களுக்காக",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 14,
+  "why": "'a man in the village' is 'ஊரில் ஒருவர்', not 'கிராமத்தில்'",
+  "find": "கிராமத்தில் பெயர் எழுதக் கற்றுக்கொடுக்கப் போகிற ஒருவர் இருந்தார்",
+  "replace": "ஊரில் பெயர் எழுதக் கற்றுக்கொடுக்கப் போகிற ஒருவர் இருந்தார்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 20,
+  "why": "'it seemed to lie rather cold on him' — 'ரொம்பக் குளிர்ச்சியாக' is too strong; 'சற்றுக் குளிர்ச்சியாக'",
+  "find": "அது அவனுக்கு ரொம்பக் குளிர்ச்சியாகவே இறங்கியது போல இருந்தது",
+  "replace": "அது அவனுக்குச் சற்றுக் குளிர்ச்சியாகவே இறங்கியது போல இருந்தது",
+  "kept": true
+ }
+]

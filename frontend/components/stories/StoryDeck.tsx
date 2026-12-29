@@ -21,6 +21,7 @@ import { useReaderStore } from "@/stores/readerStore";
 import { storyCover, type StoryStatus } from "@/lib/stories";
 import type { Empire, Story } from "@/types";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /** How far a painting swings as it leaves, like the side of a turning box. */
 const SWING_DEG = 62;
@@ -68,6 +69,7 @@ export function StoryDeck({
   /** Stands in for the deck while there are no stories to show. */
   children?: React.ReactNode;
 }) {
+  const say = useSay();
   const scroller = useRef<HTMLOListElement>(null);
   const still = useReducedMotionPref();
   const keepStill = useReaderStore((s) => s.still);
@@ -155,7 +157,7 @@ export function StoryDeck({
       {(
         <ol
           ref={scroller}
-          aria-label={`Stories from the ${empire.name}`}
+          aria-label={say("Stories from the {0}", empire.name)}
           className="scrollbar-none absolute inset-0 flex snap-x snap-mandatory overflow-x-auto overflow-y-hidden overscroll-x-contain"
         >
           <li className="relative h-full w-full shrink-0 snap-center snap-always" aria-hidden={face !== 0 || undefined}>
@@ -186,19 +188,19 @@ export function StoryDeck({
               {city === "live" && !turned && !still ? (
                 <p className="pointer-events-none mb-5 flex items-center justify-center gap-2 text-[1rem] font-semibold motion-safe:animate-[title-rise_700ms_var(--ease-page)_3200ms_both]">
                   <Rotate3d className="size-5 text-gold-ink" aria-hidden />
-                  Turn it with your thumb
+                  {say("Turn it with your thumb")}
                 </p>
               ) : null}
-              <h2 className="font-title text-balance text-[clamp(2.75rem,14vw,4rem)] leading-none [text-shadow:0_2px_24px_rgb(7_10_31/0.7)]">{place}</h2>
+              <h2 className={cn("font-title text-balance leading-none [text-shadow:0_2px_24px_rgb(7_10_31/0.7)]", say(place).length > 12 ? "text-[clamp(2rem,10vw,3rem)]" : "text-[clamp(2.75rem,14vw,4rem)]")}>{say(place)}</h2>
               <p className="mt-2.5 text-[1.0625rem] leading-snug text-ink-soft">{facts}</p>
               {stories.length ? (
                 <>
                   <p className="mt-2 text-[1.0625rem] font-semibold leading-snug">
                     {done === 0
-                      ? `${stories.length} ${stories.length === 1 ? "story" : "stories"} to read here.`
+                      ? say("{0} {1} to read here.", stories.length, stories.length === 1 ? "story" : "stories")
                       : done === stories.length
-                        ? "You have finished every story here."
-                        : `${done} of ${stories.length} stories finished.`}
+                        ? say("You have finished every story here.")
+                        : say("{0} of {1} stories finished.", done, stories.length)}
                   </p>
                   {upNext && statusOf(upNext) === "reading" ? (
                     <Link
@@ -208,7 +210,7 @@ export function StoryDeck({
                       className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-4 h-auto min-h-14 w-full whitespace-normal py-3")}
                     >
                       <BookGlyph className="size-6 shrink-0" />
-                      Continue {upNext.title}
+                      {say("Continue {0}", upNext.title)}
                     </Link>
                   ) : (
                     <button
@@ -218,7 +220,7 @@ export function StoryDeck({
                       className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-4 w-full")}
                     >
                       <BookGlyph className="size-6" />
-                      {done === 0 || done === stories.length ? "Choose a story" : "Choose the next story"}
+                      {done === 0 || done === stories.length ? say("Choose a story") : say("Choose the next story")}
                     </button>
                   )}
                 </>
@@ -274,7 +276,7 @@ export function StoryDeck({
 
       <div className="absolute inset-x-0 top-0 z-10 px-3 pt-3">
         <div className="flex items-center justify-between gap-2">
-          <Link href="/" aria-label="Back to the journey" className={cn(overPainting, "w-11 shrink-0")}>
+          <Link href="/" aria-label={say("Back to the journey")} className={cn(overPainting, "w-11 shrink-0")}>
             <ChevronLeft className="size-6" aria-hidden />
           </Link>
           <h1 id="deck-title" className="min-w-0">
@@ -282,12 +284,12 @@ export function StoryDeck({
               <span style={{ color: emblemInk(empire.color) }} aria-hidden>
                 <EmpireEmblem id={empire.id} className="size-6" />
               </span>
-              <span className="truncate">{empire.name}</span>
+              <span className="truncate">{say(empire.name)}</span>
               <ChevronDown className="size-5" aria-hidden />
             </button>
           </h1>
           {stories.length ? (
-            <button type="button" onClick={() => setSheet("stories")} aria-haspopup="dialog" aria-label={`All ${stories.length} stories`} className={cn(overPainting, "w-11 shrink-0")}>
+            <button type="button" onClick={() => setSheet("stories")} aria-haspopup="dialog" aria-label={say("All {0} stories", stories.length)} className={cn(overPainting, "w-11 shrink-0")}>
               <LayoutGrid className="size-5" aria-hidden />
             </button>
           ) : (
@@ -311,11 +313,11 @@ export function StoryDeck({
         ) : null}
       </div>
       <p className="sr-only" aria-live="polite">
-        {here ? `${here.title}, story ${index + 1} of ${stories.length}, ${SAID[statusOf(here)]}` : ""}
+        {here ? say("{0}, story {1} of {2}, {3}", here.title, index + 1, stories.length, SAID[statusOf(here)]) : ""}
       </p>
 
-      <Sheet open={sheet === "stories"} onClose={() => setSheet(null)} title={`${stories.length} stories`}>
-        <p className="text-[1.0625rem] leading-snug text-ink-soft">A painting gets its colours back when you finish its story.</p>
+      <Sheet open={sheet === "stories"} onClose={() => setSheet(null)} title={say("{0} stories", stories.length)}>
+        <p className="text-[1.0625rem] leading-snug text-ink-soft">{say("A painting gets its colours back when you finish its story.")}</p>
         <ol className="mt-4 grid grid-cols-2 gap-x-3 gap-y-5">
           {stories.map((story, i) => (
             <li key={story.id}>
@@ -330,13 +332,13 @@ export function StoryDeck({
               >
                 <PaintedCard story={story} status={statusOf(story)} />
                 <span className="mt-2 block font-display text-[1.125rem] font-semibold leading-tight">{story.title}</span>
-                <span className="sr-only">, {SAID[statusOf(story)]}</span>
+                <span className="sr-only">, {say(SAID[statusOf(story)])}</span>
               </button>
             </li>
           ))}
         </ol>
       </Sheet>
-      <Sheet open={sheet === "about"} onClose={() => setSheet(null)} title={`The real ${empire.name}`}>
+      <Sheet open={sheet === "about"} onClose={() => setSheet(null)} title={say("The real {0}", empire.name)}>
         <p className="font-semibold leading-snug text-ink-soft">{facts}</p>
         <div className="mt-4 space-y-4 text-[1.125rem] leading-[1.7]">
           {about.map((p, i) => (

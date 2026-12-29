@@ -1,0 +1,298 @@
+[
+ {
+  "page": 0,
+  "p": 1,
+  "why": "wrong word: 'soup pot' is not 'சூப்பு பானை'; the English is 'soup pot' meaning a pot for soup, and 'copper' should be 'செம்பினால் ஆனது'",
+  "find": "புதிய காசுகள் செம்பு. சூப்பு பானையும் செம்பு",
+  "replace": "புதிய காசுகள் செம்பினால் ஆனவை. சூப்புப் பானையும் செம்பினால் ஆனதுதான்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 2,
+  "why": "wrong meaning: 'soup pot' mistranslated and 'with a soup pot' should be 'ஒரு சூப்புப் பானையை வைத்து'",
+  "find": "அதுவும் ஒரு சூப்பு பானையை வைத்து",
+  "replace": "அதுவும் ஒரு சூப்புப் பானையை வைத்து",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'nothing to stop us' means nothing to stop the noise/sleep, not 'எதுவும் எங்களை நிறுத்தவில்லை'",
+  "find": "ஏன்னா, எதுவும் எங்களை நிறுத்தவில்லை",
+  "replace": "ஏன்னா, எங்களைத் தூங்க விடாமல் தடுக்க எதுவும் இல்லை",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 4,
+  "why": "wrong meaning: 'stood on a brick to stir' — 'கலக்குவதற்கு' is fine but 'குட்டையானவள்' should be 'குள்ளமானவள்'",
+  "find": "அவள் மிகவும் குட்டையானவள். கலக்குவதற்கு ஒரு செங்கல்லில் நின்றுதான் கலப்பாள்",
+  "replace": "அவள் மிகவும் குள்ளமானவள். கலக்குவதற்கு ஒரு செங்கல்லில் நின்றுதான் கலப்பாள்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong word: 'crier' is 'கூக்குரல்காரன்/அறிவிப்பாளன்', not 'உருமியுடன் வந்தான்' (drummer); 'உருமி' is not a Tamil word for drum",
+  "find": "ஒரு சாயங்காலம் ஒருவன் உருமியுடன் வந்தான்",
+  "replace": "ஒரு சாயங்காலம் ஒருவன் மேளத்துடன் வந்தான்",
+  "kept": false
+ },
+ {
+  "page": 0,
+  "p": 8,
+  "why": "wrong meaning: 'forty days' march away' means forty days' journey, not 'நாற்பது நாள் தூரத்தில்'",
+  "find": "நாற்பது நாள் தூரத்தில் தெற்கே குடியேற்ற வேண்டும்",
+  "replace": "நாற்பது நாள் நடந்து செல்லும் தூரத்தில் தெற்கே குடியேற்ற வேண்டும்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'rang it on the doorstep' means struck it to hear the ring, not 'தட்டி ஒலி கேட்டாள்'",
+  "find": "வாசலில் தட்டி ஒலி கேட்டாள்",
+  "replace": "வாசலில் தட்டி ஒலியைக் கேட்டாள்",
+  "kept": true
+ },
+ {
+  "page": 0,
+  "p": 12,
+  "why": "wrong meaning: 'mending a shirt' is 'சட்டையைத் தைத்துக்கொண்டிருந்தாள்' (repairing), not 'சட்டை தைத்துக்கொண்டிருந்தாள்'",
+  "find": "சட்டை தைத்துக்கொண்டிருந்தாள்",
+  "replace": "சட்டையைத் தைத்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 1,
+  "why": "'a man with a punch' — punch is the die/stamp tool, not a chisel (உளி); and 'ஒரு ஆள்' is clumsy",
+  "find": "ஒரு ஆள், ஒரு உளியை வச்சு போட்டான்",
+  "replace": "ஒருத்தன், ஒரு முத்திரைக் கருவியை வச்சு அடிச்சான்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'he was a beautiful workman' means he was a fine craftsman, not 'அழகான வேலைக்காரர்' (a handsome servant)",
+  "find": "அவர் அழகான வேலைக்காரர்",
+  "replace": "அவர் நல்ல திறமையான கைவினைஞர்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 9,
+  "why": "'was supposed to cough' — the duty is left out",
+  "find": "யாராவது வந்தால் இரும வேண்டும்",
+  "replace": "யாராவது வந்தால் இரும வேண்டியது அவள் பொறுப்பு",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 11,
+  "why": "'your cousin's wedding' — சித்தி is aunt; cousin is சித்தி/மாமா's child, so 'cousin' is lost",
+  "find": "உங்க சித்தி கல்யாணத்துக்கும்",
+  "replace": "உங்க சித்தி மகள் கல்யாணத்துக்கும்",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 12,
+  "why": "'muffled' means the sound was dulled/covered, not 'மூடிய சத்தம்' (a closed sound)",
+  "find": "மூடிய சத்தம்",
+  "replace": "அடக்கிய சத்தம்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'coppersmith' is a coppersmith, not a coppersmith's servant; and 'cousin' is not 'சித்தப்பா'",
+  "find": "அவனுக்கு ஒரு செம்பு வேலைக்காரன் சித்தப்பா இருந்தான்",
+  "replace": "அவனுக்குச் செம்பு வேலை செய்யும் ஒரு உறவினன் இருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'if she was a day' means at least thirty years old, not 'not a day less'",
+  "find": "அந்தப் பசுவுக்கு முப்பது வயது இருந்தது, ஒரு நாள் குறைவாக இருந்திருக்காது",
+  "replace": "அந்தப் பசுவுக்கு முப்பது வயது இருந்தது, அதுவும் குறைவில்லாமல்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'my cousin' is the cousin who is to be married, not 'என் சித்தி'",
+  "find": "என் சித்திக்கு, இருமல் இருந்தவனுக்குப் பதிலாக, சொந்தக் குதிரை உள்ள மாப்பிள்ளை வருவான்",
+  "replace": "என் சித்தி மகளுக்கு, இருமல் இருந்தவனுக்குப் பதிலாக, சொந்தக் குதிரை உள்ள மாப்பிள்ளை வருவான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'coat' is a coat, not a shirt; and 'hit coins' is striking coins",
+  "find": "கங்கு மாமா கிளிகள் போட்ட சிவப்புப் பட்டுச் சட்டை வாங்கினார்",
+  "replace": "கங்கு மாமா கிளிகள் போட்ட சிவப்புப் பட்டுக் கோட்டு வாங்கினார்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 7,
+  "why": "'I do not think that he had slept for a week' means he had not slept for a week",
+  "find": "ஒரு வாரமாக அவர் தூங்கியிருப்பார் என்று நினைக்கவில்லை",
+  "replace": "ஒரு வாரமாக அவர் தூங்கியிருக்கவே மாட்டார் என்று நினைக்கிறேன்",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 10,
+  "why": "'frying pan' is a frying pan, not a 'வறுவல் கடாய்'",
+  "find": "வறுவல் கடாயில் அடுப்பில் சமைத்துக்கொண்டிருந்தாள்",
+  "replace": "வறுக்கும் கடாயில் அடுப்பில் சமைத்துக்கொண்டிருந்தாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'தலைகீழ் நேராக' means upside down; the English says the right way up",
+  "find": "அப்போது மாமா அந்த வரியைச் சரியாகத் தலைகீழ் நேராகப் போட்டிருந்தார்",
+  "replace": "அப்போது மாமா அந்த வரியைச் சரியான பக்கமாகப் போட்டிருந்தார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'வாங்க வந்தேன்' means came to buy; he went out to buy",
+  "find": "நேத்து கிராமங்களுக்குப் போய் வெங்காயம் வாங்க வந்தேன்",
+  "replace": "நேத்து கிராமங்களுக்குப் போய் வெங்காயம் வாங்கப் போனேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 6,
+  "why": "'திறந்து வச்சிருந்தான்' means kept it open; the jar was holding the door open",
+  "find": "அதை வச்சுத்தான் கதவைத் திறந்து வச்சிருந்தான்",
+  "replace": "அதை வைத்துத்தான் கதவைத் திறந்து வைத்திருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'செம்பு வேலைக்காரன்' means a coppersmith's servant; it is a coppersmith's kitchen",
+  "find": "ஒரு செம்பு வேலைக்காரனின் சமையலறை",
+  "replace": "ஒரு செம்பு வேலை செய்யும் கைவினைஞனின் சமையலறை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 10,
+  "why": "'சுற்றுலா உணவு' means tourist food; a picnic is a fun outing meal",
+  "find": "அதை ஒரு வகை சுற்றுலா உணவு என்றுதான் நினைத்திருந்தேன்",
+  "replace": "அதை ஒரு வகை வெளியுணவு என்றுதான் நினைத்திருந்தேன்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 13,
+  "why": "'பசு இனிமேல் பசு இல்லை' says the cow is no longer a cow; the English means it was no longer worth fifty",
+  "find": "முதலில், பசு இனிமேல் பசு இல்லை. அதாவது, அதுக்கு ஐம்பது மதிப்பு இல்லை",
+  "replace": "முதலில், அந்தப் பசுவுக்கு இனிமேல் ஐம்பது மதிப்பு இல்லை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 14,
+  "why": "'சித்தியின் மாப்பிள்ளை' means the aunt's son-in-law; it is the cousin's bridegroom's family",
+  "find": "சித்தியின் மாப்பிள்ளை வீட்டார்",
+  "replace": "சித்தி மகளின் மாப்பிள்ளை வீட்டார்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 15,
+  "why": "'உருமி' is not the drum word used earlier in the story (மேளம்)",
+  "find": "பிறகு மறுபடியும் உருமி. எல்லோரும் தெரு முனைக்குப் போனோம். அதே கூக்குரல்காரன். அதே உருமி",
+  "replace": "பிறகு மறுபடியும் மேளம். எல்லோரும் தெரு முனைக்குப் போனோம். அதே கூக்குரல்காரன். அதே மேளம்",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "chamber-pot is a urinal pot, not just any vessel",
+  "find": "லச்சி ஒரு பாத்திரத்துடன் என் பக்கத்தில் ஓடிப் போனாள்",
+  "replace": "லச்சி ஒரு கழிவறைப் பாத்திரத்துடன் என் பக்கத்தில் ஓடிப் போனாள்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 6,
+  "why": "drum was earlier fixed as மேளம்; keep one word",
+  "find": "ஒருவனிடம் உருமி இருந்தது",
+  "replace": "ஒருவனிடம் மேளம் இருந்தது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "clinking noise, not the clinking itself, is what the cloth was for",
+  "find": "*கலக்* சத்தத்துக்காக ஒருவன் தலையில் துணியைக் கட்டியிருந்தான்",
+  "replace": "*கலக்* சத்தம் காதைக் குடையாமல் இருக்க ஒருவன் தலையில் துணியைக் கட்டியிருந்தான்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 10,
+  "why": "as red as sunset — sunset sky, not evening sky",
+  "find": "மாலை வானம் போல சிவப்பு",
+  "replace": "மாலைச் சூரியன் மறையும் வானம் போல சிவப்பு",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 12,
+  "why": "walking sideways is the odd thing; 'அவர் நிலைமை அப்படி இருந்தது' is a word-for-word rendering",
+  "find": "அவர் நிலைமை அப்படி இருந்தது, பக்கவாட்டாக நடந்தார்",
+  "replace": "அவர் அவ்வளவு குதூகலத்தில் இருந்தார், பக்கவாட்டாக நடந்தார்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 1,
+  "why": "'She had her sleeves rolled up' is left out",
+  "find": "பருப்பைத் துணியுடன் தரையில் வைத்தாள்.",
+  "replace": "பருப்பைத் துணியுடன் தரையில் வைத்தாள். கையுறையை மேலே தூக்கி மடித்திருந்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 3,
+  "why": "'It will only take me ...' misread as 'that is all I can do'",
+  "find": "எனக்கு இது மட்டும்தான் ஆகும்...",
+  "replace": "எனக்கு இதுக்கு கொஞ்சம் நேரம்தான் ஆகும்...",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'a dent over the left ear' turned into a scar",
+  "find": "இடது காதுக்கு மேலே ஒரு வெட்டுத் தழும்பு.",
+  "replace": "இடது காதுக்கு மேலே ஒரு வளைவு விழுந்திருந்தது.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 8,
+  "why": "'wiped it out with her sleeve' lost the sleeve",
+  "find": "கையால் துடைத்தாள்.",
+  "replace": "கையுறையால் துடைத்தாள்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 12,
+  "why": "'She got others' misread as 'after grandmother'",
+  "find": "பாட்டிக்குப் பிறகு வேறு பானைகள் கிடைத்தன.",
+  "replace": "அவளுக்கு வேறு பானைகள் கிடைத்தன.",
+  "kept": true
+ }
+]

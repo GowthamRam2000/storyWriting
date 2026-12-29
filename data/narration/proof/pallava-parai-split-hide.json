@@ -1,0 +1,242 @@
+[
+ {
+  "page": 0,
+  "p": 5,
+  "why": "wrong meaning: 'That wants seeing to' means it needs to be mended, not 'must be seen'",
+  "find": "\"அதைப் பார்க்க வேண்டும்\" என்று சொல்வார். மற்றவர் ஆமாம், பார்க்க வேண்டும் என்று சொல்வார்.",
+  "replace": "\"அதைச் சரிசெய்ய வேண்டும்\" என்று சொல்வார். மற்றவர் ஆமாம், சரிசெய்ய வேண்டும் என்று சொல்வார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 0,
+  "why": "'a nephew of the Bana lord' means the lord's nephew, not 'a cousin of the lord' (தம்பி மகன் = brother's son); also 'his father was' is left out",
+  "find": "அவனுடைய தந்தை பாணா அரசரின் ஒரு தம்பி மகன்.",
+  "replace": "அவனுடைய தந்தை பாணா அரசரின் ஒரு தம்பி மகன் ஆவார்.",
+  "kept": true
+ },
+ {
+  "page": 1,
+  "p": 2,
+  "why": "'all the way to the far side' mistranslated as 'எல்லா வழியாகவும் கடைசி வரை'",
+  "find": "மந்தையின் பின்னால் சுற்றி, எல்லா வழியாகவும் கடைசி வரை போய்",
+  "replace": "மந்தையின் பின்னால் சுற்றி, மறுகரை வரை போய்",
+  "kept": false
+ },
+ {
+  "page": 1,
+  "p": 3,
+  "why": "'do him for us, both voices' means imitate/mimic him in both voices, not tease",
+  "find": "தயிர் விற்கும் பெண் அவனை எங்களுக்குக் கேலி செய்வாள். இரண்டு குரலிலும்.",
+  "replace": "தயிர் விற்கும் பெண் அவனை எங்களுக்கு இரண்டு குரலிலும் அப்படியே பேசிக் காட்டுவாள்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 0,
+  "why": "'எல்லாம் கலகலவென்று அடித்துக்கொள்ளும்' is not natural; 'everything bangs' means things bang against each other",
+  "find": "எல்லாம் கலகலவென்று அடித்துக்கொள்ளும்.",
+  "replace": "எல்லாம் கலகலவென்று மோதிக்கொள்ளும்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'கிழிந்ததை' means 'the torn thing'; the English is 'the split' (the tear in the hide)",
+  "find": "கிழிந்ததைப் பற்றிக் கேட்டான்",
+  "replace": "கிழிசலைப் பற்றிக் கேட்டான்",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ஒட்டியது போலத்தான்' is not the idiom; 'as good as mended' means it is as if it were mended",
+  "find": "தோல் கொடுத்தாச்சு, ஒட்டியது போலத்தான் என்று தலைவர் சொல்லியிருந்தார்.",
+  "replace": "தோல் கொடுத்தாச்சு, ஒட்டியது போலத்தான் இருக்கும் என்று தலைவர் சொல்லியிருந்தார்.",
+  "kept": false
+ },
+ {
+  "page": 2,
+  "p": 1,
+  "why": "'ஒட்டியது போல இருக்கிறது' is wrong tense and 'யாராவது அதை ஒட்டியிருப்பார்கள் என்று நினைக்கிறோம்' wrongly makes 'we suppose' apply to the mending; the English says he supposed that someone had mended it",
+  "find": "அவன் வளர்ந்த இடத்தில், ஒரு பொருள் ஒட்டியது போல இருக்கிறது என்றால் யாராவது அதை ஒட்டியிருப்பார்கள் என்று நினைக்கிறோம்.",
+  "replace": "அவன் வளர்ந்த இடத்தில், ஒரு பொருள் ஒட்டியது போல இருக்கிறது என்றால் யாராவது அதை ஒட்டியிருப்பார்கள் என்று அவன் நினைத்திருப்பான்.",
+  "kept": true
+ },
+ {
+  "page": 2,
+  "p": 5,
+  "why": "'உள்ளே சற்று உள்ளே' repeats 'உள்ளே'; English is 'just inside'",
+  "find": "உள்ளே சற்று உள்ளே மல்லாந்து கிடந்தான்.",
+  "replace": "உள்ளே கொஞ்சம் உள்ளே மல்லாந்து கிடந்தான்.",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'Nephew' is the character's name/nickname, not 'தம்பி மகன்' (brother's son); the story uses it as a name throughout",
+  "find": "நாய் தம்பி மகனின் மார்பின் மேல் குறுக்காக நின்றுகொண்டிருந்தது",
+  "replace": "நாய் நெப்பியூவின் மார்பின் மேல் குறுக்காக நின்றுகொண்டிருந்தது",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'worked that out' means she figured it out, not 'found it'",
+  "find": "பாவை அதைக் கண்டுபிடித்தாள்",
+  "replace": "பாவை அதை யூகித்துப் புரிந்துகொண்டாள்",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 0,
+  "why": "'until her mother screamed at her to come back' — 'உள்ளே வா' (come inside) is wrong; she was told to come back",
+  "find": "அம்மா கத்தி உள்ளே வா என்று அழைக்கும் வரை",
+  "replace": "அம்மா கத்தித் திரும்பி வா என்று அழைக்கும் வரை",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 1,
+  "why": "'Someone fetched a stick and was told to put it away' — the person who fetched it was told to put it away, not 'they told'",
+  "find": "யாரோ ஒரு குச்சி கொண்டு வந்தார்கள். அதை எடுத்து வைக்கச் சொன்னார்கள்.",
+  "replace": "யாரோ ஒரு குச்சி கொண்டு வந்தார்கள். அதை எடுத்து வைக்கச் சொல்லப்பட்டார்கள்.",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 2,
+  "why": "'What's he called?' means what is the dog's name, not 'what will you call him'",
+  "find": "இவனை என்ன பேர்ல கூப்பிடுவான்?",
+  "replace": "இவனை என்ன பேர்ல கூப்பிடுவீங்க?",
+  "kept": true
+ },
+ {
+  "page": 3,
+  "p": 3,
+  "why": "'Nephew' should be the name, consistent with p0",
+  "find": "தம்பி மகன் அதை நாளுக்கு இருபது தடவை கூப்பிடுவதை",
+  "replace": "நெப்பியூ அதை நாளுக்கு இருபது தடவை கூப்பிடுவதை",
+  "kept": false
+ },
+ {
+  "page": 3,
+  "p": 5,
+  "why": "'stepped off the Nephew' — name should be consistent",
+  "find": "தம்பி மகனின் மேலிருந்து இறங்கியது",
+  "replace": "நெப்பியூவின் மேலிருந்து இறங்கியது",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "wrong word: 'cutter' is a stone-carver, not a mason; and 'ஒட்டினோம்' means 'we pasted', but the drum was mended",
+  "find": "கல்லைச் செதுக்க ஒரு கல்லாசாரியையும்",
+  "replace": "கல்லைச் செதுக்க ஒரு கல்வெட்டாசாரியையும்",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 0,
+  "why": "'mended it' mistranslated as 'pasted it'",
+  "find": "அந்த வாரமே அதை ஒட்டினோம்.",
+  "replace": "அந்த வாரமே அதைச் சரிசெய்தோம்.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "'nephew' should be the same word used all through the story (நெப்பியூ)",
+  "find": "பாணா அரசரின் தம்பி மகன்.",
+  "replace": "பாணா அரசரின் நெப்பியூ.",
+  "kept": false
+ },
+ {
+  "page": 4,
+  "p": 4,
+  "why": "'the Nephew's home' should use the same word (நெப்பியூ)",
+  "find": "இரண்டு நாள் நடந்து தம்பி மகனின் வீட்டுக்குப் போனார்கள்.",
+  "replace": "இரண்டு நாள் நடந்து நெப்பியூவின் வீட்டுக்குப் போனார்கள்.",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'தம்பி மகன்' (nephew) was already fixed to 'நெப்பியூ' on earlier pages; keep one name throughout",
+  "find": "தம்பி மகனைச் செதுக்கினான்",
+  "replace": "நெப்பியூவைச் செதுக்கினான்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'கல்லாசாரி' was already fixed to 'கல்வெட்டாசாரி' on earlier pages",
+  "find": "கல்லாசாரி தங்கிவிட்டான்",
+  "replace": "கல்வெட்டாசாரி தங்கிவிட்டான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'பள்ளியில் சொல்லித் தருவது போல' adds 'in school', which is not in the English",
+  "find": "பள்ளியில் சொல்லித் தருவது போல.",
+  "replace": "அவர்கள் சொல்லித் தருவது போல.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 0,
+  "why": "'அவளை அனுமதிக்கும்' is a word-for-word rendering of 'let her'; a Tamil speaker would say 'அனுமதிப்பான்'",
+  "find": "அது அவளை அனுமதிக்கும். ஒரு செடியை அனுமதிப்பது போல.",
+  "replace": "அது அவளை அனுமதிப்பான். ஒரு செடியை அனுமதிப்பது போல.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'தான் எங்கே இருக்கிறோம்' mixes singular and plural; the boy is one person",
+  "find": "தான் எங்கே இருக்கிறோம் என்று மறந்துபோனான்",
+  "replace": "தான் எங்கே இருக்கிறான் என்று மறந்துபோனான்",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'அதற்கு அவருக்குப் பெருமை சேர்த்துக்கொள்ளலாம்' is not natural Tamil for 'we give him credit for it'",
+  "find": "அதற்கு அவருக்குப் பெருமை சேர்த்துக்கொள்ளலாம்.",
+  "replace": "அதற்காக அவரைப் பாராட்டலாம்.",
+  "kept": true
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'கோ-வ வரை' — the English is 'koh-va', so the vowel sign is missing",
+  "find": "கோ-வ வரை வந்தோம்",
+  "replace": "கோ-வா வரை வந்தோம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'வ-வின் எல்லா ஒலிகளையும்' — the English is 'all the sounds of va'",
+  "find": "வ-வின் எல்லா ஒலிகளையும் சொன்னோம்",
+  "replace": "வா-வின் எல்லா ஒலிகளையும் சொன்னோம்",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 4,
+  "why": "'மறுபடி வ-வுக்கு வந்தபோது' — the English is 'when we came round to va again'",
+  "find": "மறுபடி வ-வுக்கு வந்தபோது",
+  "replace": "மறுபடி வா-வுக்கு வந்தபோது",
+  "kept": false
+ },
+ {
+  "page": 5,
+  "p": 5,
+  "why": "'யாரோ ஒருத்தரைச் சொல்றா இருந்தா' is ungrammatical; the English is 'if it's somebody'",
+  "find": "யாரோ ஒருத்தரைச் சொல்றா இருந்தா, கடைசியில ஒரு ன் வேணும்.",
+  "replace": "யாரையாவது சொல்றதா இருந்தா, கடைசியில ஒரு ன் வேணும்.",
+  "kept": true
+ }
+]

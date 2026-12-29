@@ -1,0 +1,26 @@
+[
+ {
+  "page": 0,
+  "p": 6,
+  "why": "wrong meaning: 'He was building it in here' means he was building the temple inside himself (in his mind), not 'he was building it here'",
+  "find": "அவர் அதை இங்கேயே கட்டிக்கொண்டிருந்தார்.",
+  "replace": "அவர் அதைத் தன் மனதுக்குள்ளேயே கட்டிக்கொண்டிருந்தார்.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 1,
+  "why": "wrong meaning: 'He wasn't that' means he was not ashamed, not 'not like that'",
+  "find": "அவர் அப்படி இல்லை.",
+  "replace": "அவர் வெட்கப்படவில்லை.",
+  "kept": true
+ },
+ {
+  "page": 4,
+  "p": 3,
+  "why": "wrong word: பூசாரிகள் means priests, but the name is பூசலார்",
+  "find": "பூசாரிகள் சொல்வதை நான் சொல்லவில்லை.",
+  "replace": "பூசலார் சொல்வதை நான் சொல்லவில்லை.",
+  "kept": false
+ }
+]
