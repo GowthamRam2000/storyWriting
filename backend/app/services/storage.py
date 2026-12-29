@@ -1,8 +1,11 @@
 from __future__ import annotations
 
 import asyncio
+import json
 from collections import OrderedDict
 from datetime import timedelta
+from pathlib import Path
+from typing import Any, cast
 from urllib.parse import quote
 
 import google.auth
@@ -11,6 +14,25 @@ from google.auth.transport.requests import Request
 from google.cloud import storage  # type: ignore[attr-defined]
 
 from app.config import Settings, get_settings
+
+AUDIO_LANGUAGES = ("en", "ta")
+# The working copies, when running from the repository. The deployed image has
+# only the backend, so there the texts come from the bucket.
+LOCAL_TEXT = Path(__file__).resolve().parents[3] / "data" / "narration"
+
+
+def _local_text(folder: Path, name: str) -> dict[str, Any] | None:
+    def read(path: Path) -> dict[str, Any]:
+        return cast(dict[str, Any], json.loads(path.read_text(encoding="utf-8")))
+
+    if name == "index":
+        stories = {path.stem: read(path) for path in folder.glob("*.json")}
+        return {
+            key: {"title": text["title"], "subtitle": text["subtitle"]}
+            for key, text in stories.items()
+        }
+    path = folder / f"{name}.json"
+    return read(path) if path.exists() else None
 
 
 class StorageService:
@@ -157,6 +179,44 @@ class StorageService:
             raise RuntimeError(
                 f"Could not generate signed URL for {blob_name}: {e}"
             ) from e
+
+    async def _read_json(self, blob_name: str) -> dict[str, Any] | None:
+        blob = self.bucket.blob(blob_name)
+        try:
+            raw = await asyncio.to_thread(blob.download_as_bytes)
+        except NotFound:
+            return None
+        return cast(dict[str, Any], json.loads(raw))
+
+    async def story_text(self, language: str, name: str) -> dict[str, Any] | None:
+        """A story in another language, or with the name "index" every title in it."""
+        folder = LOCAL_TEXT / language
+        if folder.is_dir():
+            return await asyncio.to_thread(_local_text, folder, name)
+        return await self._read_json(f"text/{language}/{name}.json")
+
+    async def story_audio(self, story_id: str) -> dict[str, dict[str, Any]]:
+        """Timings and a playable address for each language a story is voiced in."""
+
+        async def _track(language: str) -> dict[str, Any] | None:
+            timings = await self._read_json(f"audio/{language}/{story_id}.json")
+            if timings is None:
+                return None
+            # Straight from the bucket, which can serve the ranges that seeking needs.
+            url = await self.get_presigned_url(f"audio/{language}/{timings['file']}")
+            return {
+                "url": url,
+                "duration": timings["duration"],
+                "starts": timings["starts"],
+                "pages": timings.get("pages"),
+            }
+
+        tracks = await asyncio.gather(*(_track(lang) for lang in AUDIO_LANGUAGES))
+        return {
+            language: track
+            for language, track in zip(AUDIO_LANGUAGES, tracks, strict=True)
+            if track
+        }
 
     async def delete_image(self, blob_name: str) -> None:
         self.bucket.blob(blob_name).delete()

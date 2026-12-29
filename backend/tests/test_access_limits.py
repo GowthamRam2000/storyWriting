@@ -172,17 +172,26 @@ async def test_delete_user_data_covers_every_collection(
 @pytest.mark.usefixtures("restore_limits")
 def test_story_limit_is_per_visitor_and_keeps_cors_headers(client: TestClient) -> None:
     get_settings().public_stories_per_hour = 2
-    url = "/api/v1/stories/story-1"
+    first, second, third = (f"/api/v1/stories/story-{n}" for n in (1, 2, 3))
     one = {"X-Forwarded-For": "9.9.9.9, 1.1.1.1", "Origin": "http://localhost:3000"}
     # Changing the made-up part of the header must not buy a fresh allowance.
     same = {**one, "X-Forwarded-For": "8.8.8.8, 1.1.1.1"}
-    assert client.get(url, headers=one).status_code == 200
-    assert client.get(url, headers=same).status_code == 200
-    refused = client.get(url, headers=one)
+    assert client.get(first, headers=one).status_code == 200
+    assert client.get(second, headers=same).status_code != 429
+    refused = client.get(third, headers=one)
     assert refused.status_code == 429
     assert int(refused.headers["retry-after"]) > 0
     assert refused.headers["access-control-allow-origin"] == "http://localhost:3000"
-    assert client.get(url, headers={"X-Forwarded-For": "2.2.2.2"}).status_code == 200
+    assert client.get(third, headers={"X-Forwarded-For": "2.2.2.2"}).status_code != 429
+
+
+@pytest.mark.usefixtures("restore_limits")
+def test_a_story_and_its_parts_count_once(client: TestClient) -> None:
+    get_settings().public_stories_per_hour = 1
+    url = "/api/v1/stories/story-1"
+    parts = (url, f"{url}/", f"{url}/audio", f"{url}/text/ta", f"{url}/pages/1", url)
+    assert 429 not in {client.get(part).status_code for part in parts}
+    assert client.get("/api/v1/stories/story-2/audio").status_code == 429
 
 
 @pytest.mark.usefixtures("restore_limits")
