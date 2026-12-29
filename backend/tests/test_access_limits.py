@@ -15,6 +15,7 @@ from app.dependencies import get_sarvam_client, verify_firebase_token
 from app.main import app
 from app.middleware import client_key
 from app.services.firestore import FirestoreService
+from app.services.storage import StorageService
 from tests.conftest import FakeAuthService, FakeFirestoreService
 
 ASK = "/api/v1/stories/story-1/reader-qa"
@@ -186,7 +187,13 @@ def test_story_limit_is_per_visitor_and_keeps_cors_headers(client: TestClient) -
 
 
 @pytest.mark.usefixtures("restore_limits")
-def test_a_story_and_its_parts_count_once(client: TestClient) -> None:
+def test_a_story_and_its_parts_count_once(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    async def nothing_stored(self: StorageService, blob_name: str) -> None:
+        return None
+
+    monkeypatch.setattr(StorageService, "_read_json", nothing_stored)
     get_settings().public_stories_per_hour = 1
     url = "/api/v1/stories/story-1"
     parts = (url, f"{url}/", f"{url}/audio", f"{url}/text/ta", f"{url}/pages/1", url)
