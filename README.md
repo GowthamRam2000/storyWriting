@@ -4,6 +4,8 @@
 
 A web app for reading and listening to illustrated historical fiction, in Tamil and English. Readers explore a 3D map of India through time, open a story as a book, or have it read aloud.
 
+**[Open the live site](https://story-frontend-p7jtbsjp3a-el.a.run.app)**. It's free, and you don't need an account to read or listen.
+
 This README is about the project and its code: how it started, what changed along the way, how it works now, and how to run it.
 
 ## How it was developed
