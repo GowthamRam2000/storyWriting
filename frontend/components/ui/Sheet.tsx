@@ -4,6 +4,7 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useDragControls } from "framer-motion";
 import { X } from "lucide-react";
+import { useSay } from "@/stores/languageStore";
 
 /** Pulled down this far, or flicked, a sheet goes away. */
 export const PULLED_AWAY = 90;
@@ -16,6 +17,7 @@ export function Sheet({ open, onClose, title, children }: { open: boolean; onClo
 }
 
 function Panel({ onClose, title, children }: { onClose: () => void; title: string; children: ReactNode }) {
+  const say = useSay();
   const panel = useRef<HTMLDivElement>(null);
   const drag = useDragControls();
 
@@ -80,7 +82,7 @@ function Panel({ onClose, title, children }: { onClose: () => void; title: strin
           <span className="mx-auto block h-1.5 w-11 rounded-full bg-tint/25" aria-hidden />
           <div className="mt-2 flex items-center justify-between gap-4">
             <h2 className="font-display text-[1.375rem] font-semibold leading-tight">{title}</h2>
-            <button type="button" onClick={onClose} onPointerDown={(e) => e.stopPropagation()} aria-label="Close" className="-mr-2 grid size-11 shrink-0 place-items-center rounded-full">
+            <button type="button" onClick={onClose} onPointerDown={(e) => e.stopPropagation()} aria-label={say("Close")} className="-mr-2 grid size-11 shrink-0 place-items-center rounded-full">
               <X className="size-6" aria-hidden />
             </button>
           </div>

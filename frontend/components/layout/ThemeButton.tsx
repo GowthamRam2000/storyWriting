@@ -3,9 +3,11 @@
 import { MoonGlyph, SunGlyph } from "@/components/icons/Glyphs";
 import { useThemeStore } from "@/stores/themeStore";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /** Day or night for the whole app: pages, map and the page being read. */
 export function ThemeButton({ className }: { className?: string }) {
+  const say = useSay();
   const light = useThemeStore((s) => s.theme === "light");
   const toggle = useThemeStore((s) => s.toggle);
   const icon = "col-start-1 row-start-1 size-6 transition-[transform,opacity] duration-500 ease-page";
@@ -14,8 +16,8 @@ export function ThemeButton({ className }: { className?: string }) {
       type="button"
       role="switch"
       aria-checked={light}
-      aria-label="Light theme"
-      title={light ? "Switch to the dark theme" : "Switch to the light theme"}
+      aria-label={say("Light theme")}
+      title={light ? say("Switch to the dark theme") : say("Switch to the light theme")}
       onClick={(e) => {
         const box = e.currentTarget.getBoundingClientRect();
         toggle({ x: box.left + box.width / 2, y: box.top + box.height / 2 });

@@ -14,6 +14,7 @@ import { renderStoryMarkdown } from "@/lib/safe-markdown";
 import type { TextPrefs, Theme } from "@/stores/readerStore";
 import type { Page, Story } from "@/types";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /** Just past edge-on, so a turned leaf is gone before it is taken away. */
 const LIFT_DEG = 94;
@@ -74,6 +75,7 @@ export function PhoneBook({
   qaOpen: boolean;
   qaLauncherRef: RefObject<HTMLButtonElement | null>;
 }) {
+  const say = useSay();
   const box = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(page);
   const [turn, setTurn] = useState<Turn | null>(null);
@@ -208,7 +210,7 @@ export function PhoneBook({
         : [leaf(shown, "flat")]}
 
       <nav
-        aria-label="Page navigation"
+        aria-label={say("Page navigation")}
         className={cn(
           "absolute inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-20 flex items-center justify-between gap-1 rounded-[1.375rem] border p-1.5 font-sans shadow-float transition-[translate,opacity] duration-300 ease-page",
           CHROME.bar,
@@ -221,7 +223,7 @@ export function PhoneBook({
           type="button"
           onClick={onPrev}
           className={cn(buttonVariants({ variant: "ghost", size: "icon" }), CHROME.ghost, "size-12 rounded-2xl [&_svg]:size-6")}
-          aria-label={page === 0 ? "Back to the title page" : "Previous part"}
+          aria-label={page === 0 ? say("Back to the title page") : say("Previous part")}
         >
           <ArrowLeft aria-hidden />
         </button>
@@ -232,17 +234,17 @@ export function PhoneBook({
           onClick={onAsk}
           aria-expanded={qaOpen}
           aria-haspopup="dialog"
-          aria-label="Ask about this story"
-          className={cn("inline-flex h-12 items-center gap-2 rounded-full pl-1 pr-3.5 text-[1rem] font-semibold", CHROME.ghost)}
+          aria-label={say("Ask about this story")}
+          className={cn("inline-flex h-12 items-center gap-2 rounded-full pl-1 pr-3.5 text-[1rem] [:lang(ta)_&]:pr-1 font-semibold", CHROME.ghost)}
         >
           <span className={cn("grid size-10 place-items-center rounded-full", CHROME.owlDisc)} aria-hidden>
             <StoryOwl size={28} crown={false} pose="think" animate={false} />
           </span>
-          Ask
+          <span className="[:lang(ta)_&]:sr-only">{say("Ask")}</span>
         </button>
         {settings}
         <button type="button" onClick={onNext} className={cn(buttonVariants({ variant: "primary", size: "md" }), "h-12 rounded-2xl px-4 max-[374px]:[&_svg]:hidden")}>
-          {isLast ? "Finish" : "Next"}
+          {isLast ? say("Finish") : say("Next")}
           <ArrowRight aria-hidden />
         </button>
       </nav>
@@ -284,9 +286,10 @@ function Leaf({
   onLook: (picture: Looking) => void;
   onScene: (over: boolean) => void;
 }) {
+  const say = useSay();
   const [lost, setLost] = useState(false);
   const src = lost ? null : page.imageUrl;
-  const alt = page.imageDescription || `Illustration for part ${number}`;
+  const alt = page.imageDescription || say("Illustration for part {0}", number);
   // One object per page: React rewrites the markup whenever this changes identity,
   // which would drop the reader's selection and the read-aloud highlight.
   const html = useMemo(() => ({ __html: renderStoryMarkdown(page.content || "") }), [page.content]);
@@ -335,7 +338,7 @@ function Leaf({
 
   return (
     <motion.article
-      aria-label={`Part ${number} of ${total}`}
+      aria-label={say("Part {0} of {1}", number, total)}
       aria-hidden={!current || undefined}
       inert={!current}
       style={{ transform, transformOrigin: "0% 50%", zIndex: role === "turning" ? 2 : 1 }}
@@ -347,7 +350,7 @@ function Leaf({
         // Focusable, so the arrow keys can scroll it.
         tabIndex={0}
         role="group"
-        aria-label="Story text"
+        aria-label={say("Story text")}
         className="relative h-full touch-pan-y overflow-y-auto overscroll-y-none outline-none scrollbar-none"
       >
         {src ? (

@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { ChevronUp, Pause, Play } from "lucide-react";
 import type { LiveEmpire } from "@/hooks/useLiveEmpires";
 import { useReducedMotionPref } from "@/hooks/useReducedMotionPref";
+import { LanguageButton } from "@/components/layout/LanguageButton";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { ResumeLink } from "@/components/home/ResumeLink";
 import { TimeFlight } from "@/components/home/TimeFlight";
@@ -20,6 +21,7 @@ import { useThemeStore } from "@/stores/themeStore";
 import { shouldTravel, useTravelStore } from "@/stores/travelStore";
 import { FIRST_YEAR, hasSeenOpening, rememberOpening, useVoyageStore } from "@/stores/voyageStore";
 import { cn, shortName } from "@/lib/utils";
+import { useLanguageStore, useSay } from "@/stores/languageStore";
 
 /** The tour gives every empire two seconds, the flight there included. */
 const STOP_MS = 2000;
@@ -65,6 +67,7 @@ export function TimeStream({
   active: boolean;
   onMap: () => void;
 }) {
+  const say = useSay();
   const stops = useMemo(
     () => empires.flatMap((empire) => {
       const era = parseEra(empire.timePeriod);
@@ -105,7 +108,7 @@ export function TimeStream({
   const showYear = useCallback((year: number) => {
     yearNow.current = year;
     if (digits.current) digits.current.textContent = String(Math.max(1, Math.abs(Math.round(year))));
-    if (age.current) age.current.textContent = year < 0 ? "BCE" : "CE";
+    if (age.current) age.current.textContent = useLanguageStore.getState().say(year < 0 ? "BCE" : "CE");
   }, []);
 
   /** Everything that follows the thumb, written straight to the page. */
@@ -355,7 +358,7 @@ export function TimeStream({
       data-diving={diving || undefined}
       className="stream on-dark relative isolate -mt-16 phone:mt-0 h-[calc(100svh-var(--dock))] min-h-[32rem] overflow-hidden bg-indigo-night text-on-dark"
     >
-      <h1 id="stream-title" className="sr-only">Stories from India&apos;s past, in the order of time</h1>
+      <h1 id="stream-title" className="sr-only">{say("Stories from India's past, in the order of time")}</h1>
 
       <div ref={stage} className="stream-stage film-grain" aria-hidden>
         {stops.map(({ empire }, i) =>
@@ -392,10 +395,10 @@ export function TimeStream({
                   <span style={{ color: emblemInk(empire.color) }}>
                     <EmpireEmblem id={empire.id} className="size-6" />
                   </span>
-                  From {formatYear(era.start)} till {formatYear(era.end)}{era.end > 0 ? " CE" : ""}
+                  {say("From {0} till {1}", formatYear(era.start), era.end > 0 ? `${era.end} CE` : formatYear(era.end))}
                 </p>
-                <h2 className={cn("font-title mt-2 text-balance", shortName(empire.name).length > 11 ? "text-[clamp(2rem,10vw,3rem)]" : "text-[clamp(2.4rem,12vw,3.6rem)]", "leading-[1.02]")}>{shortName(empire.name)}</h2>
-                <p className="stream-blurb mt-2 max-w-[36ch] text-pretty text-[1.0625rem] leading-normal">{empire.description}</p>
+                <h2 className={cn("font-title mt-2 text-balance", shortName(empire.name).length > 11 ? "text-[clamp(2rem,10vw,3rem)]" : "text-[clamp(2.4rem,12vw,3.6rem)]", "leading-[1.02]")}>{say(shortName(empire.name))}</h2>
+                <p className="stream-blurb mt-2 max-w-[36ch] text-pretty text-[1.0625rem] leading-normal">{say(empire.description ?? "")}</p>
               </div>
               <div className="mt-4 flex items-center gap-3">
                 <Link
@@ -404,13 +407,13 @@ export function TimeStream({
                   tabIndex={i === index ? undefined : -1}
                   className={cn(buttonVariants({ variant: "primary", size: "lg" }), "min-w-0 flex-1 px-4")}
                 >
-                  <span className="truncate">Enter {SEATS[empire.id]?.place ?? shortName(empire.name)}</span>
+                  <span className="truncate">{say("Enter {0}", SEATS[empire.id]?.place ?? shortName(empire.name))}</span>
                 </Link>
                 <button
                   type="button"
                   onClick={onMap}
                   tabIndex={i === index ? undefined : -1}
-                  aria-label={`See ${shortName(empire.name)} on the map`}
+                  aria-label={say("See {0} on the map", shortName(empire.name))}
                   className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "w-14 shrink-0 bg-indigo-night/45 px-0 backdrop-blur-sm")}
                 >
                   <CompassGlyph className="size-6" />
@@ -421,7 +424,7 @@ export function TimeStream({
                   <ResumeLink />
                   <span className="stream-hint inline-flex items-center gap-2 text-[1rem] font-semibold">
                     <ChevronUp className="size-5" aria-hidden />
-                    Swipe up through time
+                    {say("Swipe up through time")}
                   </span>
                 </div>
               ) : null}
@@ -432,20 +435,21 @@ export function TimeStream({
 
       <p className="over-art pointer-events-none absolute left-5 top-4 z-20 flex items-center gap-2.5 font-display text-[1.125rem] font-bold leading-none text-on-dark">
         <BrandMark className="size-8" />
-        Tales of Indian Empires
+        <span className="[:lang(ta)_&]:whitespace-nowrap [:lang(ta)_&]:text-[0.8125rem]">{say("Tales of Indian Empires")}</span>
       </p>
+      <LanguageButton className="over-art absolute right-2 top-2.5 z-20 text-on-dark" />
 
       <div className="stream-rail absolute bottom-5 right-0 z-20 flex w-14 flex-col items-center gap-3">
         <div
           ref={rail}
           role="slider"
           tabIndex={0}
-          aria-label="Travel through time"
+          aria-label={say("Travel through time")}
           aria-orientation="vertical"
           aria-valuemin={1}
           aria-valuemax={stops.length}
           aria-valuenow={index + 1}
-          aria-valuetext={`${here.empire.name}, from ${formatYear(here.era.start)}`}
+          aria-valuetext={say("{0}, from {1}", here.empire.name, formatYear(here.era.start))}
           onKeyDown={onRailKey}
           onPointerDown={(e) => {
             e.currentTarget.setPointerCapture(e.pointerId);
@@ -471,7 +475,7 @@ export function TimeStream({
               className="pointer-events-none absolute right-14 -translate-y-1/2 whitespace-nowrap rounded-full bg-paper px-4 py-2 font-display text-[1.0625rem] font-semibold text-ink shadow-float"
               style={{ top: `${(index / (stops.length - 1)) * 100}%` }}
             >
-              {shortName(here.empire.name)}
+              {say(shortName(here.empire.name))}
             </span>
           ) : null}
         </div>
@@ -479,14 +483,14 @@ export function TimeStream({
           <button
             type="button"
             onClick={togglePlay}
-            aria-label={playing ? "Pause the tour" : "Play the tour"}
+            aria-label={playing ? say("Pause the tour") : say("Play the tour")}
             className="grid size-11 place-items-center rounded-full border border-tint/25 bg-indigo-night/45 backdrop-blur-sm transition active:scale-95"
           >
             {playing ? <Pause className="size-5 fill-current" aria-hidden /> : <Play className="ml-0.5 size-5 fill-current" aria-hidden />}
           </button>
         )}
       </div>
-      <p className="sr-only" aria-live="polite">{here.empire.name}</p>
+      <p className="sr-only" aria-live="polite">{say(here.empire.name)}</p>
     </section>
   );
 }

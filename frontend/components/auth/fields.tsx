@@ -4,6 +4,7 @@ import { useState, type InputHTMLAttributes, type ReactNode, type SelectHTMLAttr
 import { AlertCircle, ChevronDown, Eye, EyeOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 // white/35 keeps the field edge at 3:1 against the dark panels it sits on; the
 // gold focus ring is set here because these fields also render outside .on-dark.
@@ -45,6 +46,7 @@ export function ErrorText({ id, children }: { id: string; children: ReactNode })
 
 /** Form-level error (anything not tied to one field), announced on change. */
 export function FormAlert({ id, message }: { id: string; message: string }) {
+  const say = useSay();
   if (!message) return null;
   return (
     <div
@@ -56,7 +58,7 @@ export function FormAlert({ id, message }: { id: string; message: string }) {
       )}
     >
       <AlertCircle className="mt-0.5 size-[1.1rem] shrink-0 text-madder" aria-hidden />
-      <span>{message}</span>
+      <span>{say(message)}</span>
     </div>
   );
 }
@@ -84,6 +86,7 @@ export function TextField({
   className,
   ...props
 }: FieldProps & InputHTMLAttributes<HTMLInputElement>) {
+  const say = useSay();
   const hintId = hint ? `${id}-hint` : undefined;
   const errorId = error ? `${id}-error` : undefined;
   return (
@@ -103,7 +106,7 @@ export function TextField({
           {hint}
         </p>
       ) : null}
-      {error ? <ErrorText id={errorId!}>{error}</ErrorText> : null}
+      {error ? <ErrorText id={errorId!}>{say(error)}</ErrorText> : null}
     </div>
   );
 }
@@ -117,6 +120,7 @@ export function PasswordField({
   className,
   ...props
 }: FieldProps & Omit<InputHTMLAttributes<HTMLInputElement>, "type">) {
+  const say = useSay();
   const [visible, setVisible] = useState(false);
   const hintId = hint ? `${id}-hint` : undefined;
   const errorId = error ? `${id}-error` : undefined;
@@ -138,7 +142,7 @@ export function PasswordField({
           type="button"
           onClick={() => setVisible((v) => !v)}
           className="absolute right-0.5 top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-[0.625rem] text-ink-soft transition-colors hover:text-ink focus-visible:outline-gold-ink"
-          aria-label={visible ? "Hide password" : "Show password"}
+          aria-label={visible ? say("Hide password") : say("Show password")}
           aria-pressed={visible}
         >
           {visible ? <EyeOff className="size-5" aria-hidden /> : <Eye className="size-5" aria-hidden />}
@@ -149,7 +153,7 @@ export function PasswordField({
           {hint}
         </p>
       ) : null}
-      {error ? <ErrorText id={errorId!}>{error}</ErrorText> : null}
+      {error ? <ErrorText id={errorId!}>{say(error)}</ErrorText> : null}
     </div>
   );
 }
@@ -162,6 +166,7 @@ export function SelectField({
   children,
   ...props
 }: Omit<FieldProps, "alertId" | "hint"> & SelectHTMLAttributes<HTMLSelectElement>) {
+  const say = useSay();
   const errorId = error ? `${id}-error` : undefined;
   return (
     <div className={className}>
@@ -180,7 +185,7 @@ export function SelectField({
         </select>
         <ChevronDown className="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2 text-ink-soft" aria-hidden />
       </div>
-      {error ? <ErrorText id={errorId!}>{error}</ErrorText> : null}
+      {error ? <ErrorText id={errorId!}>{say(error)}</ErrorText> : null}
     </div>
   );
 }
@@ -199,6 +204,7 @@ export function CheckboxField({
   children: ReactNode;
 }) {
   const errorId = error ? `${id}-error` : undefined;
+  const say = useSay();
   return (
     <div>
       {/* The row is the 44px target: tapping anywhere in it toggles via the label. */}
@@ -218,7 +224,7 @@ export function CheckboxField({
       </div>
       {error ? (
         <div className="pl-8">
-          <ErrorText id={errorId!}>{error}</ErrorText>
+          <ErrorText id={errorId!}>{say(error)}</ErrorText>
         </div>
       ) : null}
     </div>
@@ -226,10 +232,11 @@ export function CheckboxField({
 }
 
 export function OrDivider() {
+  const say = useSay();
   return (
     <div className="flex items-center gap-4 text-[0.95rem] text-ink-soft" role="separator">
       <span className="h-px flex-1 bg-line" />
-      or
+      {say("or")}
       <span className="h-px flex-1 bg-line" />
     </div>
   );

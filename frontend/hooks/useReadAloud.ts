@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useLanguageStore } from "@/stores/languageStore";
 
 const SENTENCE_MARK = "read-sentence";
 const WORD_MARK = "read-word";
@@ -57,9 +58,12 @@ function mark(name: string, range: Range | null) {
   else CSS.highlights.delete(name);
 }
 
+const inTamil = () => useLanguageStore.getState().language === "ta";
+
 /** An Indian English voice says the names in these stories best; any English one will do. */
 function pickVoice(): SpeechSynthesisVoice | null {
   const voices = window.speechSynthesis.getVoices();
+  if (inTamil()) return voices.find((v) => /^ta/i.test(v.lang)) ?? null;
   return (
     voices.find((v) => /^en[-_]IN/i.test(v.lang)) ??
     voices.find((v) => /^en[-_]GB/i.test(v.lang)) ??
@@ -136,7 +140,7 @@ export function useReadAloud(options: Options) {
       const utterance = new SpeechSynthesisUtterance(sentence.text);
       const voice = pickVoice();
       if (voice) utterance.voice = voice;
-      utterance.lang = voice?.lang ?? "en-IN";
+      utterance.lang = voice?.lang ?? (inTamil() ? "ta-IN" : "en-IN");
       utterance.rate = live.current.rate;
       utterance.onstart = () => {
         if (mine !== run.current) return;

@@ -84,6 +84,15 @@ The table gives the dark values; the light ones sit beside them in the file.
 - **Mukta** (`font-sans`): interface, body copy, labels.
 - `hud-label`: 0.95rem semibold Mukta in sentence case, for **metadata only** (years, page counts). Never a small label above a heading that repeats it.
 
+### Tamil
+
+The whole app reads in English or Tamil, chosen with the button that names the other language (`LanguageButton`: header, phone home, reader bar, reader settings, reading page). The choice is `languageStore`, and it sets `lang` on the page.
+
+- **Noto Serif Tamil** stands in for Rozha and Eczar, **Mukta Malar** for Mukta. Both come after the Latin faces in each stack, so numbers keep the Latin design.
+- `:lang(ta)` in `globals.css` holds the size and spacing changes: Tamil stands taller and its words run longer. Do not set a tight line height or letter spacing on Tamil by hand.
+- Every string a reader sees goes through `say("English text {0}", value)` from `useSay()`, with its Tamil in `lib/tamil.ts`. A missing entry shows English. The text of the legal pages and the consent statements stay in English on purpose, with a line in Tamil saying so; About is in both.
+- Check long names at 390px: ஸ்ரீரங்கப்பட்டணம் is the longest place, பாடலிபுத்திரம் செல் the longest button.
+
 ### Readability (hard requirements)
 
 - Body copy is **17px** with line-height 1.55–1.7. Secondary text ≥ **15px**. 13–14px is for metadata. Nothing smaller than 13px.
@@ -137,6 +146,8 @@ The table gives the dark values; the light ones sit beside them in the file.
 Buttons: `primary` (gold, one per view; lead with a filled `Play` icon when it starts or resumes reading), `outline` (translucent, for secondary actions on any ground), `outline-dark` (on art, add `bg-indigo-night/45 backdrop-blur-sm`), `ghost`/`ghost-dark` (icon buttons in toolbars and menu rows only), `danger`, `link`. Sizes `sm` 36px, `md` 44px, `lg` 56px.
 
 **Icons.** The brand mark is an open book under a lamp flame in a temple doorway. Toolbar and nav glyphs come from `components/icons/Glyphs.tsx` (24px grid, 1.75 stroke, one solid part); lucide is only for everyday controls such as close, search and chevrons.
+
+**Listening (`Storytime`)** is a slow film of the story's paintings, on the night palette in both themes. The painting fills an upright phone and stands full height beside the words when the screen is on its side. `MovingPainting` travels across it in step with the voice, so the edges a phone crops are seen too; paintings dissolve into each other. Under a full-screen painting the controls fade after 4.5 seconds and only the spoken line stays; wherever the full words show, the controls stay. Parts are chosen from a strip of their paintings. The words and title follow the language of the voice, not of the site.
 
 ## Imagery
 

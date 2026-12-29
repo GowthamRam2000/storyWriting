@@ -10,11 +10,13 @@ import { usePhone } from "@/hooks/usePhone";
 import { cn, isReaderPath } from "@/lib/utils";
 import { useUiStore } from "@/stores/uiStore";
 import { ACHIEVEMENTS, AchievementBadge } from "@/components/ui/Badge";
+import { useSay } from "@/stores/languageStore";
 
 /** Long enough for a story's opening to play without a card sliding over it. */
 const AFTER_OPENING_MS = 7000;
 
 export default function AchievementToaster() {
+  const say = useSay();
   const achievements = useUiStore((s) => s.achievements);
   const toastedIds = useRef<Set<string> | null>(null);
   const reduceMotion = useReducedMotion();
@@ -71,16 +73,16 @@ export default function AchievementToaster() {
           >
             <AchievementBadge achievement={a.id} size="sm" showLabel={false} />
             <div className="min-w-0">
-              <p className="hud-label text-ink-soft">Achievement unlocked</p>
+              <p className="hud-label text-ink-soft">{say("Achievement unlocked")}</p>
               <p className="mt-1 font-display text-[1.15rem] font-semibold leading-tight tracking-[-0.01em]">
-                {ACHIEVEMENTS[a.id].label}
+                {say(ACHIEVEMENTS[a.id].label)}
               </p>
-              <p className="mt-0.5 text-[0.95rem] text-ink-soft">Added to your reading page.</p>
+              <p className="mt-0.5 text-[0.95rem] text-ink-soft">{say("Added to your reading page.")}</p>
             </div>
             <button
               onClick={() => toast.dismiss(t.id)}
               className="absolute right-1.5 top-1.5 grid size-11 place-items-center rounded-full text-ink-soft transition hover:bg-tint/10 hover:text-ink"
-              aria-label="Dismiss achievement notification"
+              aria-label={say("Dismiss achievement notification")}
             >
               <X className="size-4" />
             </button>
@@ -90,7 +92,7 @@ export default function AchievementToaster() {
         inStory ? { duration: 4500, position: "top-center" } : { duration: 4500 },
       );
     }
-  }, [achievements, hydrated, reduceMotion, waiting, inStory]);
+  }, [achievements, hydrated, reduceMotion, waiting, inStory, say]);
 
   return null;
 }

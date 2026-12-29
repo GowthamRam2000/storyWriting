@@ -7,6 +7,7 @@ import { Toaster } from "react-hot-toast";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { useAuthStore } from "@/stores/authStore";
 import { followDevice } from "@/stores/themeStore";
+import { followLanguage } from "@/stores/languageStore";
 import { useUiStore } from "@/stores/uiStore";
 import { isReaderPath } from "@/lib/utils";
 import Navbar from "@/components/layout/Navbar";
@@ -58,6 +59,7 @@ export default function ClientProviders({
   }, [setUser, setInitialized]);
 
   useEffect(() => followDevice(), []);
+  useEffect(() => followLanguage(), []);
 
   useEffect(() => {
     if (typeof document === "undefined") return;

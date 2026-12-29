@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 export interface TocSection {
   id: string;
@@ -15,6 +16,7 @@ export interface TocSection {
  * follows the last heading that has scrolled past the top band of the viewport.
  */
 export function TableOfContents({ sections }: { sections: TocSection[] }) {
+  const say = useSay();
   const [active, setActive] = useState(sections[0]?.id ?? "");
 
   useEffect(() => {
@@ -69,7 +71,7 @@ export function TableOfContents({ sections }: { sections: TocSection[] }) {
                   : "border-transparent text-ink-soft hover:border-tint/30 hover:text-ink",
               )}
             >
-              {s.title}
+              {say(s.title)}
             </a>
           </li>
         );
@@ -81,16 +83,16 @@ export function TableOfContents({ sections }: { sections: TocSection[] }) {
     <>
       <details className="group rounded-[var(--radius-card)] border border-tint/15 bg-paper lg:hidden">
         <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 rounded-[var(--radius-card)] px-5 font-semibold text-ink focus-visible:outline-gold-ink [&::-webkit-details-marker]:hidden">
-          On this page
+          {say("On this page")}
           <ChevronDown className="size-5 text-ink-soft transition-transform group-open:rotate-180" aria-hidden />
         </summary>
-        <nav aria-label="On this page" className="px-4 pb-4">
+        <nav aria-label={say("On this page")} className="px-4 pb-4">
           {list}
         </nav>
       </details>
 
-      <nav aria-label="On this page" className="hidden lg:block">
-        <p className="hud-label mb-4 text-ink-faint">On this page</p>
+      <nav aria-label={say("On this page")} className="hidden lg:block">
+        <p className="hud-label mb-4 text-ink-faint">{say("On this page")}</p>
         {list}
       </nav>
     </>

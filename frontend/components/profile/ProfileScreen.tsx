@@ -16,6 +16,7 @@ import type { Story } from "@/types";
 import { LeafLoader } from "@/components/ui/LeafLoader";
 import { ProfileView, type BookmarkItem, type ContinueItem } from "@/components/profile/ProfileView";
 import { AccountPanel } from "@/components/profile/AccountPanel";
+import { useSay, useTitled } from "@/stores/languageStore";
 
 const subscribeNothing = () => () => {};
 
@@ -36,6 +37,8 @@ function formatMonthYear(value?: string | null): string | null {
 }
 
 export function ProfileScreen() {
+  const say = useSay();
+  const titled = useTitled();
   const { user, initialized, logout } = useAuthStore();
   const bookmarks = useReaderStore((s) => s.bookmarks);
   const progress = useReaderStore((s) => s.progress);
@@ -137,7 +140,7 @@ export function ProfileScreen() {
   if (!mounted || !initialized) {
     return (
       <main className="flex min-h-[60vh] items-center justify-center px-4">
-        <LeafLoader label="Loading your reading" />
+        <LeafLoader label={say("Loading your reading")} />
       </main>
     );
   }
@@ -149,13 +152,13 @@ export function ProfileScreen() {
   };
 
   const continueItems: ContinueItem[] = inProgressIds.filter(onShelf).map((id) => {
-    const story = stories[id] ?? null;
+    const story = stories[id] ? titled(stories[id]) : null;
     const p = progress[id];
     return {
       id,
       story,
       href: storyHref(id, storyEmpires, story),
-      title: story?.title || "A story in progress",
+      title: story?.title || say("A story in progress"),
       page: Math.max(1, p.page),
       total: p.total || (story ? pageTotal(story) : 0),
     };
@@ -168,7 +171,7 @@ export function ProfileScreen() {
     return {
       id,
       href: `${storyHref(id, storyEmpires, stories[id])}?page=${pages[0]}`,
-      title: stories[id]?.title || "A bookmarked story",
+      title: (stories[id] && titled(stories[id]).title) || say("A bookmarked story"),
       pages,
     };
   });
@@ -196,7 +199,7 @@ export function ProfileScreen() {
 
   const agree = async () => {
     if (!user) return;
-    await saveAdultConsent({ uid: user.uid, displayName: user.displayName || "Reader", email: user.email ?? "" });
+    await saveAdultConsent({ uid: user.uid, displayName: user.displayName || say("Reader"), email: user.email ?? "" });
     setConsentProfile(await getUserConsentProfile(user.uid));
   };
 

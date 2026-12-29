@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { FormAlert, SelectField } from "@/components/auth/fields";
 import { isAdultByBirth, rememberUnderAge, saidUnderAge } from "@/lib/age";
+import { useSay } from "@/stores/languageStore";
 
 const MONTHS = Array.from({ length: 12 }, (_, i) =>
   new Date(2000, i, 1).toLocaleDateString("en", { month: "long" }),
@@ -17,6 +18,7 @@ const never = () => () => {};
  * behind. The question doesn't hint at which answer opens the form.
  */
 export function AgeStep({ onAdult, readHref = "/empires/" }: { onAdult: () => void; readHref?: string }) {
+  const say = useSay();
   const [month, setMonth] = useState("");
   const [year, setYear] = useState("");
   const [error, setError] = useState("");
@@ -27,12 +29,12 @@ export function AgeStep({ onAdult, readHref = "/empires/" }: { onAdult: () => vo
   if (young || alreadyYoung) {
     return (
       <div role="status">
-        <h2 className="font-display text-[1.5rem] font-semibold leading-tight text-ink">You don&apos;t need an account</h2>
+        <h2 className="font-display text-[1.5rem] font-semibold leading-tight text-ink">{say("You don't need an account")}</h2>
         <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-soft">
-          Every story is open, and your page is remembered on this device. We haven&apos;t kept anything you just told us.
+          {say("Every story is open, and your page is remembered on this device. We haven't kept anything you just told us.")}
         </p>
         <Link href={readHref} className={buttonVariants({ variant: "primary", size: "lg", className: "mt-6 w-full" })}>
-          Start reading
+          {say("Start reading")}
         </Link>
       </div>
     );
@@ -41,7 +43,7 @@ export function AgeStep({ onAdult, readHref = "/empires/" }: { onAdult: () => vo
   const submit = (event: React.FormEvent) => {
     event.preventDefault();
     if (!month || !year) {
-      setError("Choose the month and the year you were born.");
+      setError(say("Choose the month and the year you were born."));
       return;
     }
     if (isAdultByBirth(Number(year), Number(month))) {
@@ -56,22 +58,22 @@ export function AgeStep({ onAdult, readHref = "/empires/" }: { onAdult: () => vo
     <form onSubmit={submit} className="space-y-5" noValidate>
       <FormAlert id="age-error" message={error} />
       <fieldset>
-        <legend className="font-display text-[1.35rem] font-semibold leading-tight text-ink">When were you born?</legend>
-        <p className="mt-1.5 text-[0.95rem] text-ink-soft">We check this once and don&apos;t keep it.</p>
+        <legend className="font-display text-[1.35rem] font-semibold leading-tight text-ink">{say("When were you born?")}</legend>
+        <p className="mt-1.5 text-[0.95rem] text-ink-soft">{say("We check this once and don't keep it.")}</p>
         <div className="mt-4 grid grid-cols-2 gap-4">
-          <SelectField id="birth-month" label="Month" value={month} onChange={(e) => setMonth(e.target.value)} autoComplete="bday-month">
+          <SelectField id="birth-month" label={say("Month")} value={month} onChange={(e) => setMonth(e.target.value)} autoComplete="bday-month">
             <option value="" disabled>
-              Month
+              {say("Month")}
             </option>
             {MONTHS.map((name, i) => (
               <option key={name} value={i + 1}>
-                {name}
+                {say(name)}
               </option>
             ))}
           </SelectField>
-          <SelectField id="birth-year" label="Year" value={year} onChange={(e) => setYear(e.target.value)} autoComplete="bday-year">
+          <SelectField id="birth-year" label={say("Year")} value={year} onChange={(e) => setYear(e.target.value)} autoComplete="bday-year">
             <option value="" disabled>
-              Year
+              {say("Year")}
             </option>
             {Array.from({ length: OLDEST }, (_, i) => thisYear - i).map((y) => (
               <option key={y} value={y}>
@@ -82,7 +84,7 @@ export function AgeStep({ onAdult, readHref = "/empires/" }: { onAdult: () => vo
         </div>
       </fieldset>
       <Button type="submit" size="lg" className="w-full text-[1.0625rem]">
-        Continue
+        {say("Continue")}
       </Button>
     </form>
   );

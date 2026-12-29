@@ -12,12 +12,12 @@
   --breakpoint-3xl: 112.5rem;
   --breakpoint-4xl: 150rem;
   /* Type — see DESIGN.md. Eczar = display + story prose, Mukta = interface. */
-  --font-sans: var(--font-mukta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: var(--font-eczar), Georgia, "Times New Roman", serif;
-  --font-serif: var(--font-eczar), Georgia, "Times New Roman", serif;
-  --font-heading: var(--font-eczar), Georgia, serif;
+  --font-sans: var(--font-mukta), var(--font-mukta-malar), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-eczar), var(--font-serif-tamil), Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-eczar), var(--font-serif-tamil), Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-eczar), var(--font-serif-tamil), Georgia, serif;
   /* Title face for the big lockups only (empire and story titles, heroes). */
-  --font-title: var(--font-rozha), var(--font-eczar), Georgia, serif;
+  --font-title: var(--font-rozha), var(--font-eczar), var(--font-serif-tamil), Georgia, serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -445,7 +445,8 @@ body.kids-mode .text-xs {
 /* Fluid page width: tracks the viewport (92vw) so wide screens aren't left with
    empty gutters, floors at the old 64rem column and caps for ultra-wide displays. */
 @utility page-shell {
-  width: 100%;
+  /* Clear of the camera when a phone is on its side. */
+  width: calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right));
   margin-inline: auto;
   max-width: clamp(64rem, 92vw, 160rem);
 }
@@ -507,6 +508,23 @@ body.kids-mode .text-xs {
   line-height: 1.1;
   letter-spacing: -0.015em;
 }
+
+/* Tamil stands taller than Latin and its words run longer: the tight display
+   sizes would clip its vowel signs and run off the screen. */
+:lang(ta) {
+  letter-spacing: 0 !important;
+  hanging-punctuation: none;
+}
+:lang(ta) :is(.text-title, .text-display-1, .text-display-2, .font-title) {
+  font-weight: 700;
+  line-height: 1.22 !important;
+  zoom: 0.74;
+  font-synthesis-weight: none; /* the year is still set in Rozha, which has one weight */
+  overflow-wrap: anywhere;
+}
+:lang(ta) :is(.text-display-3, .font-display, h1, h2, h3, h4) { line-height: 1.35; }
+:lang(ta) .reader-story-prose { font-size: 0.92em; line-height: 1.85; }
+:lang(ta) .reader-story-prose--opening > p.rs-para:first-child::first-letter { all: unset; }
 
 /* Temple-niche arch for empire art: the signature shape. Empire art only.
    Radii are explicit because one oversized radius makes CSS scale every

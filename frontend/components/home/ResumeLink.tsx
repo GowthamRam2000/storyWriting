@@ -7,9 +7,12 @@ import { buttonVariants } from "@/components/ui/button";
 import { empires } from "@/lib/empires";
 import { useReaderStore } from "@/stores/readerStore";
 import { cn } from "@/lib/utils";
+import { useSay, useTitled } from "@/stores/languageStore";
 
 /** Straight back into the story the reader left open, if there is one. */
 export function ResumeLink() {
+  const say = useSay();
+  const titled = useTitled();
   const hydrated = useSyncExternalStore(
     (onChange) => useReaderStore.persist.onFinishHydration(onChange),
     () => useReaderStore.persist.hasHydrated(),
@@ -26,7 +29,7 @@ export function ResumeLink() {
       className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "max-w-full bg-indigo-night/60")}
     >
       <BookGlyph className="size-6 shrink-0" />
-      <span className="truncate">Continue “{last.title}”</span>
+      <span className="truncate">{say("Continue “{0}”", titled({ id: last.storyId, title: last.title }).title)}</span>
     </Link>
   );
 }

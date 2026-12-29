@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Atkinson_Hyperlegible, Eczar, Lexend, Mukta, Rozha_One } from "next/font/google";
+import { Atkinson_Hyperlegible, Eczar, Lexend, Mukta, Mukta_Malar, Noto_Serif_Tamil, Rozha_One } from "next/font/google";
 import "./globals.css";
 import { HOME_TITLE, SITE_LINE, SITE_URL } from "@/lib/site";
 import ClientProviders from "@/components/providers/ClientProviders";
@@ -44,6 +44,23 @@ const lexend = Lexend({
   preload: false,
 });
 
+// Tamil, for readers who choose it: fetched only when its letters are on the page.
+// Mukta Malar is Mukta's own Tamil; the serif stands in for Eczar and Rozha One.
+const muktaMalar = Mukta_Malar({
+  subsets: ["tamil"],
+  variable: "--font-mukta-malar",
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  preload: false,
+});
+
+const serifTamil = Noto_Serif_Tamil({
+  subsets: ["tamil"],
+  variable: "--font-serif-tamil",
+  display: "swap",
+  preload: false,
+});
+
 export const metadata: Metadata = {
   metadataBase: SITE_URL ?? undefined,
   title: { default: HOME_TITLE, template: "%s | Tales of Indian Empires" },
@@ -64,9 +81,10 @@ export const metadata: Metadata = {
   },
 };
 
-// Runs before the first paint, so a light page never flashes dark. Written out
-// here because it must not wait for the bundle; stores/themeStore.ts takes over.
-const SET_THEME = `(function(){var d=document.documentElement,t;try{t=localStorage.getItem("indian-empires-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";d.dataset.theme=t})()`;
+// Runs before the first paint, so a light page never flashes dark and Tamil gets
+// its own type. Written out here because it must not wait for the bundle;
+// stores/themeStore.ts and stores/languageStore.ts take over.
+const SET_THEME = `(function(){var d=document.documentElement,t;try{t=localStorage.getItem("indian-empires-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";d.dataset.theme=t;try{if(localStorage.getItem("indian-empires-language")==="ta")d.lang="ta"}catch(e){}})()`;
 
 export const viewport: Viewport = {
   themeColor: "#0B0F2B",
@@ -80,7 +98,7 @@ export default function RootLayout({
     <html
       lang="en-IN"
       suppressHydrationWarning
-      className={`${eczar.variable} ${mukta.variable} ${rozha.variable} ${atkinson.variable} ${lexend.variable}`}>
+      className={`${eczar.variable} ${mukta.variable} ${rozha.variable} ${atkinson.variable} ${lexend.variable} ${muktaMalar.variable} ${serifTamil.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: SET_THEME }} />
       </head>

@@ -15,6 +15,7 @@ import { ERA_BANDS, byEra, eraBand, parseEra, type EraBand } from "@/lib/empires
 import { REACH, SEATS, emblemInk, moodOf } from "@/lib/geo";
 import { cn, shortName } from "@/lib/utils";
 import { FIRST_YEAR, LAST_YEAR, trackOf, useVoyageStore } from "@/stores/voyageStore";
+import { useSay } from "@/stores/languageStore";
 
 const HEADER_PX = 64;
 
@@ -45,6 +46,7 @@ function reachIn({ empire, start, end }: Stop, year: number): number {
  * itself is plain text and links, so it reads the same without the map.
  */
 export function TimeTravel() {
+  const say = useSay();
   const { empires } = useLiveEmpires();
   const stops = useMemo(() => {
     const seen = new Set<EraBand>();
@@ -151,7 +153,14 @@ export function TimeTravel() {
   }, [wide]);
 
   const current = stops[index - 1] ?? null;
-  const age = eraBand(year < 0 ? `${-year} BCE` : `${year} CE`);
+  const age = eraBand(year < 0 ? `${-year} BCE` : say("{0} CE", year));
+  const ages = useRef<HTMLUListElement>(null);
+  // Tamil names of the ages are wider than a phone, so the row follows the one being passed.
+  useEffect(() => {
+    const row = ages.current;
+    const chip = row?.querySelector<HTMLElement>("[aria-current]");
+    if (row && chip) row.scrollTo({ left: chip.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2, behavior: "smooth" });
+  }, [age]);
   const lanes = lanesIn(year);
   const newest = lanes[lanes.length - 1];
 
@@ -215,7 +224,7 @@ export function TimeTravel() {
                 </span>
                 {here ? (
                   <span className="absolute left-8 top-0 -translate-y-1/2 whitespace-nowrap font-display text-[1.0625rem] font-semibold rounded-full bg-indigo-night/85 px-2.5 py-0.5 light:bg-paper lg:left-10">
-                    {seat.place}
+                    {say(seat.place)}
                   </span>
                 ) : null}
               </Link>
@@ -227,7 +236,7 @@ export function TimeTravel() {
         <div ref={clock} className={cn("page-shell absolute inset-x-0 top-[calc((100svh-var(--dock))*0.43)] max-lg:[@media(max-height:640px)]:top-[calc((100svh-var(--dock))*0.37)] px-4 transition-opacity duration-300 sm:px-6 lg:top-[calc(4rem+4svh)] max-lg:pt-5", flying && "opacity-0")} aria-hidden>
           <p className="font-title flex items-baseline gap-[0.12em] text-[clamp(3.75rem,18vw,5rem)] max-lg:[@media(max-height:640px)]:text-[3rem] leading-[0.9] tabular-nums tracking-[-0.02em] lg:text-[min(10vw,24svh)]">
             {Math.abs(year)}
-            <span className="text-[0.3em] tracking-normal text-gold-ink">{year < 0 ? "BCE" : "CE"}</span>
+            <span className="text-[0.3em] tracking-normal text-gold-ink">{say(year < 0 ? "BCE" : "CE")}</span>
           </p>
         </div>
         <p
@@ -238,12 +247,12 @@ export function TimeTravel() {
           )}
         >
           <Ship className="size-5 shrink-0 text-gold-ink" aria-hidden />
-          {newest?.note}
+          {say(newest?.note ?? "")}
         </p>
       </div>
 
-      <nav aria-label="Ages" className={cn("pointer-events-none sticky top-16 z-20 -mt-[100svh] h-0 phone:top-2 phone:-mt-[calc(100lvh-var(--dock))]", flying && "invisible")}>
-        <ul className="page-shell pointer-events-auto flex justify-center gap-1 px-2 pt-2 lg:justify-end lg:px-6 lg:pt-4">
+      <nav aria-label={say("Ages")} className={cn("pointer-events-none sticky top-16 z-20 -mt-[100svh] h-0 phone:top-2 phone:-mt-[calc(100lvh-var(--dock))]", flying && "invisible")}>
+        <ul ref={ages} className="scrollbar-none page-shell relative pointer-events-auto flex gap-1 overflow-x-auto px-2 pt-2 [justify-content:safe_center] lg:[justify-content:safe_end] lg:px-6 lg:pt-4">
           {ERA_BANDS.map(({ id, label }) => (
             <li key={id}>
               <a
@@ -262,7 +271,7 @@ export function TimeTravel() {
                   age === id ? "bg-on-dark text-indigo-night" : "bg-indigo-night/60 text-on-dark hover:bg-indigo-raised light:bg-paper/80",
                 )}
               >
-                {label}
+                {say(label)}
               </a>
             </li>
           ))}
@@ -293,6 +302,7 @@ const Chapters = memo(function Chapters({
   onEnter: (empire: LiveEmpire, event: MouseEvent) => void;
   wide: boolean;
 }) {
+  const say = useSay();
   const stories = stops.reduce((sum, s) => sum + s.empire.liveStoryCount, 0);
   const section = "flex h-[100svh] snap-center flex-col justify-end pb-[calc(var(--dock)+4.25rem)] max-lg:[@media(max-height:640px)]:pb-[calc(var(--dock)+1rem)] lg:h-[88svh] lg:pb-[12svh]";
   const words = "pointer-events-auto max-w-[34rem] max-lg:min-h-[29svh]";
@@ -300,9 +310,9 @@ const Chapters = memo(function Chapters({
     <ol ref={listRef} className={cn("page-shell pointer-events-none relative z-10 px-4 transition-opacity duration-300 sm:px-6", hidden && "invisible opacity-0")}>
       <li className={section}>
         <div className={words}>
-          <h1 className="font-display text-[clamp(1.6rem,1.2rem+1.6vw,2.6rem)] font-bold leading-tight">Travel through twenty-five centuries</h1>
+          <h1 className="font-display text-[clamp(1.6rem,1.2rem+1.6vw,2.6rem)] font-bold leading-tight">{say("Travel through twenty-five centuries")}</h1>
           <p className="mt-3 text-[1.0625rem] leading-relaxed md:max-lg:portrait:max-w-[25rem] lg:text-[1.1875rem]">
-            {wide ? "Scroll" : "Swipe up"} and watch the empires rise, spread and fade. Each glow shows roughly how far an empire was felt. It is not a border.
+            {say("{0} and watch the empires rise, spread and fade. Each glow shows roughly how far an empire was felt. It is not a border.", wide ? say("Scroll") : say("Swipe up"))}
           </p>
           <ChevronDown className="mt-4 size-9 text-gold-ink motion-safe:animate-bounce motion-safe:[animation-iteration-count:4]" aria-hidden />
         </div>
@@ -314,16 +324,16 @@ const Chapters = memo(function Chapters({
               <span style={{ color: emblemInk(empire.color) }}>
                 <EmpireEmblem id={empire.id} className="size-9 shrink-0 lg:size-11" />
               </span>
-              {empire.name}
+              {say(empire.name)}
             </h2>
-            <p className="mt-1.5 text-[1.0625rem] font-semibold text-gold-ink">{empire.timePeriod}</p>
-            <p className="mt-2 text-[1.0625rem] leading-relaxed lg:text-[1.1875rem]">{empire.description}</p>
+            <p className="mt-1.5 text-[1.0625rem] font-semibold text-gold-ink">{say(empire.timePeriod)}</p>
+            <p className="mt-2 text-[1.0625rem] leading-relaxed lg:text-[1.1875rem]">{say(empire.description ?? "")}</p>
             <Link
               href={`/empires/${empire.id}/`}
               onClick={(e) => onEnter(empire, e)}
               className={cn(buttonVariants({ variant: "primary", size: "lg" }), "mt-4")}
             >
-              Fly to {SEATS[empire.id]?.place ?? shortName(empire.name)}
+              {say("Fly to {0}", SEATS[empire.id]?.place ?? shortName(empire.name))}
             </Link>
           </div>
         </li>
@@ -331,16 +341,16 @@ const Chapters = memo(function Chapters({
       {/* Ends exactly where the map behind it does. */}
       <li className={cn(section, "h-[calc(100lvh-var(--dock))] pb-[4.25rem] lg:h-svh")}>
         <div className={words}>
-          <h2 className="font-display text-[clamp(1.6rem,1.2rem+1.4vw,2.4rem)] font-bold leading-tight">You have come all the way</h2>
+          <h2 className="font-display text-[clamp(1.6rem,1.2rem+1.4vw,2.4rem)] font-bold leading-tight">{say("You have come all the way")}</h2>
           <p className="mt-2 text-[1.0625rem] leading-relaxed lg:text-[1.1875rem]">
-            {stops.length} empires{stories ? `, and ${stories} stories set in them` : ""}.
+            {stories ? say("{0} empires, and {1} stories set in them.", stops.length, stories) : say("{0} empires.", stops.length)}
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href="/empires/" className={buttonVariants({ variant: "primary", size: "lg" })}>
-              Choose a story
+              {say("Choose a story")}
             </Link>
             <Link href="/" className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "bg-indigo-night/60")}>
-              Back to the map
+              {say("Back to the map")}
             </Link>
           </div>
         </div>

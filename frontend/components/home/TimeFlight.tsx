@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import type { EraBand } from "@/lib/empires";
+import { useLanguageStore } from "@/stores/languageStore";
 
 /** What the flight needs to know about one empire. */
 export interface FlightStop {
@@ -523,7 +524,7 @@ export function TimeFlight({
       };
       const write = (value: number) => {
         const digits = String(Math.max(1, Math.abs(Math.round(value))));
-        const age = value < 0 ? "BCE" : "CE";
+        const age = useLanguageStore.getState().say(value < 0 ? "BCE" : "CE");
         if (written === digits + age) return;
         written = digits + age;
         const s = sheet.width / w;

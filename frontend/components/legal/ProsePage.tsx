@@ -1,8 +1,11 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { Mail } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { TableOfContents, type TocSection } from "@/components/legal/TableOfContents";
+import { useLanguageStore } from "@/stores/languageStore";
 
 const PAGES = [
   { href: "/about/", label: "How the stories are made", note: "How they're written and checked" },
@@ -29,6 +32,7 @@ export function ProsePage({
   kicker = "The fine print",
   intro,
   after,
+  translated = false,
   children,
 }: {
   title: string;
@@ -47,8 +51,12 @@ export function ProsePage({
   intro?: React.ReactNode;
   /** Optional block under the prose, outside .legal-prose (for buttons). */
   after?: React.ReactNode;
+  /** The prose itself is given in the reader's language. The legal pages are not: people agree to the English text. */
+  translated?: boolean;
   children: React.ReactNode;
 }) {
+  const say = useLanguageStore((s) => s.say);
+  const inEnglish = useLanguageStore((s) => s.language !== "en") && !translated;
   const related = PAGES.filter((p) => p.href !== current);
 
   return (
@@ -74,10 +82,10 @@ export function ProsePage({
           )}
         >
           <div className="max-w-[52rem] motion-safe:animate-[title-rise_700ms_var(--ease-page)_both]">
-            <p className="hud-label text-gold-ink">{kicker}</p>
-            <h1 className="text-display-2 mt-4 text-balance text-on-dark">{title}</h1>
-            <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-on-dark/90 md:text-xl">{description}</p>
-            {updated ? <p className="mt-5 text-[0.95rem] text-on-dark-soft">Last updated {updated}</p> : null}
+            <p className="hud-label text-gold-ink">{say(kicker)}</p>
+            <h1 className="text-display-2 mt-4 text-balance text-on-dark">{say(title)}</h1>
+            <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-on-dark/90 md:text-xl">{say(description)}</p>
+            {updated ? <p className="mt-5 text-[0.95rem] text-on-dark-soft">{say("Last updated {0}", updated)}</p> : null}
           </div>
           {art}
         </div>
@@ -92,35 +100,40 @@ export function ProsePage({
           </div>
 
           <div className="min-w-0 3xl:mx-auto 3xl:w-full 3xl:max-w-[42rem]">
-            <article className="legal-prose [&_a]:[overflow-wrap:anywhere] [&_code]:[overflow-wrap:anywhere] [&_h2]:scroll-mt-24 lg:[&_h2]:scroll-mt-28">
+            {inEnglish ? (
+              <p className="mb-8 rounded-[var(--radius-card)] border border-turmeric/25 bg-turmeric-soft p-5 leading-relaxed text-ink">
+                {say("This page is in English only, because the English text is the one that counts in law.")}
+              </p>
+            ) : null}
+            <article lang={inEnglish ? "en" : undefined} className="legal-prose [&_a]:[overflow-wrap:anywhere] [&_code]:[overflow-wrap:anywhere] [&_h2]:scroll-mt-24 lg:[&_h2]:scroll-mt-28">
               {children}
             </article>
             {after}
           </div>
 
           <aside
-            aria-label="Related pages"
+            aria-label={say("Related pages")}
             className="space-y-6 border-t border-tint/10 pt-8 lg:col-start-2 2xl:sticky 2xl:top-24 2xl:col-start-3 2xl:row-start-1 2xl:self-start 2xl:border-t-0 2xl:pt-0"
           >
             <div className="rounded-[var(--radius-card)] border border-tint/10 bg-paper p-5 sm:p-6">
-              <h2 className="font-display text-[1.2rem] font-semibold leading-tight text-ink">Related pages</h2>
+              <h2 className="font-display text-[1.2rem] font-semibold leading-tight text-ink">{say("Related pages")}</h2>
               <ul className="mt-3 divide-y divide-line">
                 {related.map((p) => (
                   <li key={p.href}>
                     <Link href={p.href} className="group block rounded-md py-3 focus-visible:outline-gold-ink">
                       <span className="font-semibold text-ink decoration-turmeric decoration-2 underline-offset-4 group-hover:underline">
-                        {p.label}
+                        {say(p.label)}
                       </span>
-                      <span className="mt-0.5 block text-[0.95rem] text-ink-soft">{p.note}</span>
+                      <span className="mt-0.5 block text-[0.95rem] text-ink-soft">{say(p.note)}</span>
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
             <div className="rounded-[var(--radius-card)] border border-turmeric/25 bg-turmeric-soft p-5 sm:p-6">
-              <h2 className="font-display text-[1.2rem] font-semibold leading-tight text-ink">Questions or a complaint?</h2>
+              <h2 className="font-display text-[1.2rem] font-semibold leading-tight text-ink">{say("Questions or a complaint?")}</h2>
               <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-soft">
-                Email Gowtham Ram M, who built and runs the site. Messages go straight to him.
+                {say("Email Gowtham Ram M, who built and runs the site. Messages go straight to him.")}
               </p>
               <a
                 href="mailto:gowthamm161@gmail.com"

@@ -8,6 +8,7 @@ import type { Story } from "@/types";
 import { EmpirePlate } from "@/components/stories/EmpirePlate";
 import { StoryCover } from "@/components/stories/StoryCover";
 import { pageTotal, storyCover, type StoryStatus } from "@/lib/stories";
+import { useSay } from "@/stores/languageStore";
 
 /** Default `sizes` for the empire page's chapter grid (1 → 2 → 3 → 4 → 5 columns). */
 const GRID_SIZES =
@@ -44,6 +45,7 @@ export function StoryCard({
   /** `sizes` for the cover; override when the tile sits in a different grid. */
   sizes?: string;
 }) {
+  const say = useSay();
   const tilt = useTilt<HTMLAnchorElement>();
   const cover = storyCover(story);
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
@@ -88,7 +90,7 @@ export function StoryCard({
           {finished ? (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-tint/15 bg-indigo-night/60 px-2.5 py-1 text-sm font-semibold text-on-dark backdrop-blur-sm">
               <Check className="size-4 text-gold-ink" strokeWidth={3} aria-hidden />
-              Read
+              {say("Read")}
             </span>
           ) : null}
         </div>
@@ -97,7 +99,7 @@ export function StoryCard({
           <div
             className="absolute inset-x-0 bottom-0 h-1.5 bg-tint/20"
             role="progressbar"
-            aria-label={`${story.title}: ${percent}% read`}
+            aria-label={say("{0}: {1}% read", story.title, percent)}
             aria-valuenow={percent}
             aria-valuemin={0}
             aria-valuemax={100}
@@ -118,16 +120,16 @@ export function StoryCard({
         <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-4 text-sm text-ink-soft">
           {reading ? (
             <span className="font-semibold text-gold-ink">
-              Part {current} of {pages}
+              {say("Part {0} of {1}", current, pages)}
             </span>
           ) : null}
           {story.estimatedReadTimeMin ? (
             <span className="inline-flex items-center gap-1.5">
               <Clock className="size-4" aria-hidden />
-              {story.estimatedReadTimeMin} min
+              {say("{0} min", story.estimatedReadTimeMin)}
             </span>
           ) : null}
-          {pages && !reading ? <span>{pages} parts</span> : null}
+          {pages && !reading ? <span>{say("{0} parts", pages)}</span> : null}
         </div>
       </div>
     </Link>

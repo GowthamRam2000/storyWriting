@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/button";
 import { LeafLoader } from "@/components/ui/LeafLoader";
 import { cn } from "@/lib/utils";
 import { ERA_BANDS, ERA_CLASSES, byEra, eraBand, type EraBand } from "@/lib/empires";
+import { useSay, type Say } from "@/stores/languageStore";
 
 const GRID =
   "grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-4 xl:grid-cols-6 3xl:gap-x-7 4xl:grid-cols-7";
@@ -28,8 +29,9 @@ function parseEraParam(raw: string | null): EraBand | null {
   return raw && (ERA_IDS as string[]).includes(raw) ? (raw as EraBand) : null;
 }
 
-function matchesQuery(empire: LiveEmpire, q: string) {
+function matchesQuery(empire: LiveEmpire, q: string, say: Say) {
   return [empire.name, empire.region, empire.description, empire.timePeriod]
+    .flatMap((field) => [field, say(field ?? "")])
     .filter(Boolean)
     .some((field) => String(field).toLowerCase().includes(q));
 }
@@ -37,11 +39,12 @@ function matchesQuery(empire: LiveEmpire, q: string) {
 // useSearchParams needs a Suspense boundary in a client page (Next 16), or the
 // whole route bails out of static rendering.
 export function LibraryScreen() {
+  const say = useSay();
   return (
     <Suspense
       fallback={
         <main className="flex-1 bg-limewash pt-16">
-          <LeafLoader label="Opening the library…" className="py-32" />
+          <LeafLoader label={say("Opening the library…")} className="py-32" />
         </main>
       }
     >
@@ -51,6 +54,7 @@ export function LibraryScreen() {
 }
 
 function Library() {
+  const say = useSay();
   const { empires } = useLiveEmpires();
   const router = useRouter();
   const pathname = usePathname();
@@ -83,8 +87,8 @@ function Library() {
 
   const results = useMemo(() => {
     const ordered = byEra(empires);
-    return ordered.filter((e) => (!era || eraBand(e.timePeriod) === era) && (!q || matchesQuery(e, q)));
-  }, [empires, era, q]);
+    return ordered.filter((e) => (!era || eraBand(e.timePeriod) === era) && (!q || matchesQuery(e, q, say)));
+  }, [empires, era, q, say]);
 
   const groups = useMemo(
     () =>
@@ -104,18 +108,18 @@ function Library() {
       <div className="page-shell px-4 pb-20 pt-10 phone:pb-10 phone:pt-6 sm:px-6 md:pb-28 md:pt-16">
         <header className="grid gap-6 phone:gap-4 lg:grid-cols-[1fr_minmax(0,34rem)] lg:items-end lg:gap-12 3xl:grid-cols-[1fr_minmax(0,44rem)]">
           <div>
-            <h1 className="text-display-1 text-ink">The library</h1>
+            <h1 className="text-display-1 text-ink">{say("The library")}</h1>
             <p className="mt-3 max-w-[48ch] text-[1.0625rem] leading-relaxed text-ink-soft md:text-xl">
               {totals.stories > 0
-                ? `${totals.stories.toLocaleString("en-IN")} stories behind ${totals.empires} doors.`
-                : `${totals.empires} empires, one door each.`}
+                ? say("{0} stories behind {1} doors.", totals.stories.toLocaleString("en-IN"), totals.empires)
+                : say("{0} empires, one door each.", totals.empires)}
             </p>
           </div>
           <LibrarySearch
             value={query}
             onChange={setQuery}
-            label="Search stories and empires"
-            placeholder="Search stories and empires"
+            label={say("Search stories and empires")}
+            placeholder={say("Search stories and empires")}
             className="w-full"
           />
         </header>
@@ -128,32 +132,32 @@ function Library() {
         </div>
 
         {q && results.length === 0 && stories.state === "loading" ? (
-          <LeafLoader label="Looking along the shelves" className="py-24" />
+          <LeafLoader label={say("Looking along the shelves")} className="py-24" />
         ) : results.length === 0 && stories.matches.length === 0 ? (
           <div className="py-24">
             <h2 className="text-display-3 text-ink">
-              {q ? <>Nothing matches &ldquo;{query.trim()}&rdquo;</> : "No empires in this era yet"}
+              {q ? <>{say("Nothing matches “{0}”", query.trim())}</> : say("No empires in this era yet")}
             </h2>
             <p className="mt-3 max-w-[60ch] text-[1.0625rem] text-ink-soft">
               {q && era
-                ? `Nothing in the ${eraLabel} era matches that search. Try another word or look across every era.`
-                : "Try a different word, such as part of a title, a region or a dynasty."}
+                ? say("Nothing in the {0} era matches that search. Try another word or look across every era.", eraLabel)
+                : say("Try a different word, such as part of a title, a region or a dynasty.")}
               {stories.state === "failed" ? " The list of stories did not load, so only empires were searched." : null}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {stories.state === "failed" ? (
                 <Button variant="outline" onClick={stories.retry}>
-                  Search stories again
+                  {say("Search stories again")}
                 </Button>
               ) : null}
               {q ? (
                 <Button variant="primary" onClick={() => setQuery("")}>
-                  Clear search
+                  {say("Clear search")}
                 </Button>
               ) : null}
               {era ? (
                 <Button variant="outline" onClick={() => setEra(null)}>
-                  Show every era
+                  {say("Show every era")}
                 </Button>
               ) : null}
             </div>
@@ -163,8 +167,8 @@ function Library() {
             {results.length > 0 ? (
               <section aria-labelledby="results-heading">
                 <h2 id="results-heading" className="mb-8 font-sans text-[1.0625rem] font-semibold text-ink">
-                  {results.length} {results.length === 1 ? "empire matches" : "empires match"} &ldquo;{query.trim()}&rdquo;
-                  {eraLabel ? ` in the ${eraLabel} era` : ""}
+                  {results.length} {results.length === 1 ? say("empire matches") : say("empires match")} &ldquo;{query.trim()}&rdquo;
+                  {eraLabel ? ` ${say("in the {0} era", eraLabel)}` : ""}
                 </h2>
                 <div className={GRID}>
                   {results.map((empire, i) => (
@@ -177,17 +181,17 @@ function Library() {
               // Before the empires: a title typed in full is nearly always a story.
               <section aria-labelledby="stories-heading" className="order-first">
                 <h2 id="stories-heading" className="mb-5 font-sans text-[1.0625rem] font-semibold text-ink">
-                  {stories.matches.length} {stories.matches.length === 1 ? "story matches" : "stories match"} &ldquo;{query.trim()}&rdquo;
-                  {eraLabel ? ` in the ${eraLabel} era` : ""}
+                  {stories.matches.length} {stories.matches.length === 1 ? say("story matches") : say("stories match")} &ldquo;{query.trim()}&rdquo;
+                  {eraLabel ? ` ${say("in the {0} era", eraLabel)}` : ""}
                 </h2>
                 <StoryResults key={q} stories={stories.matches} />
               </section>
             ) : null}
             {stories.state === "failed" ? (
               <p className="text-[1.0625rem] text-ink-soft">
-                The list of stories did not load, so only empires were searched.{" "}
+                {say("The list of stories did not load, so only empires were searched.")}{" "}
                 <Button variant="link" onClick={stories.retry}>
-                  Try again
+                  {say("Try again")}
                 </Button>
               </p>
             ) : null}
@@ -197,11 +201,11 @@ function Library() {
             {groups.map(({ band, items }, gi) => (
               <section key={band.id} aria-labelledby={`era-${band.id}`}>
                 <div className="mb-6 phone:mb-3 flex items-end gap-4 md:mb-8">
-                  <div className="flex shrink-0 flex-wrap items-baseline gap-x-4 gap-y-1">
+                  <div className="flex min-w-0 flex-wrap items-baseline gap-x-4 gap-y-1">
                     <h2 id={`era-${band.id}`} className={`text-display-3 ${ERA_CLASSES[band.id].text}`}>
-                      {band.label}
+                      {say(band.label)}
                     </h2>
-                    <p className="hud-label text-ink-soft">{band.span}</p>
+                    <p className="hud-label text-ink-soft">{say(band.span)}</p>
                   </div>
                   <span
                     className={cn("mb-2.5 hidden h-px flex-1 opacity-60 sm:block", ERA_CLASSES[band.id].dot)}
@@ -218,7 +222,7 @@ function Library() {
             {ungrouped.length > 0 ? (
               <section aria-labelledby="era-other">
                 <h2 id="era-other" className="mb-8 text-display-3 text-ink">
-                  Other empires
+                  {say("Other empires")}
                 </h2>
                 <div className={SHELF}>
                   {ungrouped.map((empire) => (

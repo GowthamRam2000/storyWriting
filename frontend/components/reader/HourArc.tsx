@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 const W = 360;
 const H = 46;
@@ -24,6 +25,7 @@ export function HourArc({
   fraction: number;
   onPage: (page: number) => void;
 }) {
+  const say = useSay();
   const sun = point(Math.min(1, fraction));
   const night = fraction > 0.86;
   const path = Array.from({ length: 41 }, (_, i) => {
@@ -44,9 +46,9 @@ export function HourArc({
             key={i}
             type="button"
             onClick={() => onPage(i)}
-            aria-label={`Go to part ${i + 1}`}
+            aria-label={say("Go to part {0}", i + 1)}
             aria-current={i === page ? "page" : undefined}
-            title={`Part ${i + 1}`}
+            title={say("Part {0}", i + 1)}
             className="group absolute grid h-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full"
             style={{ left: p.x, top: p.y, width: Math.min(44, (W - 28) / total) }}
           >

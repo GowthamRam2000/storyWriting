@@ -22,7 +22,7 @@ import {
   READER_QA_SELECTION_MAX,
 } from "@/lib/api";
 import { renderSafeMarkdown } from "@/lib/safe-markdown";
-import { getOwlStrings } from "@/components/reader/owlStrings";
+import { owlStrings } from "@/components/reader/owlStrings";
 import { useOwlAccess } from "@/components/reader/useOwlAccess";
 import { useKeyboardBox } from "@/hooks/useKeyboardBox";
 import { usePhone } from "@/hooks/usePhone";
@@ -36,6 +36,7 @@ import { Story } from "@/types";
 import { StoryOwl } from "@/components/icons/StoryOwl";
 import { TypingDots } from "@/components/reader/TypingDots";
 import { cn } from "@/lib/utils";
+import { useLanguageStore, useSay } from "@/stores/languageStore";
 
 type QaMessage = {
   role: "user" | "assistant";
@@ -136,6 +137,7 @@ export function ReaderQaHelp({
   selection = null,
   onSelectionClear,
 }: ReaderQaHelpProps) {
+  const say = useSay();
   const { user } = useAuthStore();
   const access = useOwlAccess(open);
   const keyboard = useKeyboardBox(open && variant === "sheet");
@@ -163,7 +165,8 @@ export function ReaderQaHelp({
   const recognitionRef = useRef<MinimalSpeechRecognition | null>(null);
   const streamRef = useRef<ReaderQaStream | null>(null);
   const requestIdRef = useRef(0);
-  const strings = useMemo(() => getOwlStrings(), []);
+  const tamil = useLanguageStore((s) => s.language === "ta");
+  const strings = useMemo(() => owlStrings(say), [say]);
   const portalTarget = useSyncExternalStore(
     subscribeToFullscreenChange,
     getReaderPortalTarget,
@@ -188,8 +191,9 @@ export function ReaderQaHelp({
     const fromProps = starters?.filter((item) => item.trim().length > 0) ?? [];
     if (fromProps.length > 0) return fromProps.slice(0, MAX_STARTERS);
     const fromStory = story.readerQaStarters?.filter((item) => item.trim().length > 0) ?? [];
-    return (fromStory.length > 0 ? fromStory : strings.fallbackStarters(empireLabel)).slice(0, MAX_STARTERS);
-  }, [starters, story.readerQaStarters, strings, empireLabel]);
+    // The story's own questions are written in English.
+    return (fromStory.length > 0 && !tamil ? fromStory : strings.fallbackStarters(empireLabel)).slice(0, MAX_STARTERS);
+  }, [starters, story.readerQaStarters, strings, empireLabel, tamil]);
 
   useEffect(() => {
     recordStoryOpened(story.id);
@@ -526,7 +530,7 @@ export function ReaderQaHelp({
                   clearChatHistory(story.id);
                   api.clearReaderThread(story.id).catch((err) => {
                     console.error("Failed to clear conversation:", err);
-                    toast.error("Cleared on this device, but our copy wasn't deleted. Try again in a moment.");
+                    toast.error(say("Cleared on this device, but our copy wasn't deleted. Try again in a moment."));
                   });
                 }}
                 className="grid size-11 shrink-0 place-items-center rounded-[var(--radius-control)] text-ink-soft transition-colors hover:bg-tint/10 hover:text-ink"

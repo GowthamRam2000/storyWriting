@@ -8,13 +8,14 @@ import { api, prefetchStory } from "@/lib/api";
 import { empires } from "@/lib/empires";
 import { emblemInk } from "@/lib/geo";
 import type { StoryIndexEntry } from "@/types";
+import { useLanguageStore, useSay, useTitled } from "@/stores/languageStore";
 
 const FIRST_FEW = 12;
 const EMPIRE_BY_ID = new Map(empires.map((e) => [e.id, e]));
 
 /** Lower case, without accents or punctuation, so "khonas" finds "Khona's". */
 export function plain(text: string): string {
-  return text.normalize("NFD").replace(/[\u0300-\u036f'’]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return text.normalize("NFD").replace(/[\u0300-\u036f'’]/g, "").toLowerCase().replace(/[^a-z0-9\u0b80-\u0bff]+/g, " ").trim();
 }
 
 /** Titles that begin with the words come first, then titles, then the line under them, then the subject. */
@@ -33,6 +34,7 @@ export type StorySearch = { matches: StoryIndexEntry[]; state: "idle" | "loading
 export function useStorySearch(query: string, allowEmpire: (empireId: string) => boolean): StorySearch {
   const [index, setIndex] = useState<StoryIndexEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
+  const titles = useLanguageStore((s) => s.titles);
   const q = plain(query);
   // One letter matches nearly everything, so it finds nothing useful.
   const asking = q.length > 1;
@@ -53,11 +55,15 @@ export function useStorySearch(query: string, allowEmpire: (empireId: string) =>
     if (!asking || !index) return [];
     return index
       .filter((s) => allowEmpire(s.empireId))
-      .map((story) => ({ story, at: rank(story, q) }))
+      .map((story) => {
+        // Found by either name: somebody reading in Tamil may know the English one.
+        const at = [story, { ...story, ...titles[story.id] }].map((s) => rank(s, q)).filter((n) => n >= 0);
+        return { story, at: at.length ? Math.min(...at) : -1 };
+      })
       .filter((m) => m.at >= 0)
       .sort((a, b) => a.at - b.at)
       .map((m) => m.story);
-  }, [asking, index, q, allowEmpire]);
+  }, [asking, index, q, allowEmpire, titles]);
 
   return {
     matches,
@@ -68,8 +74,9 @@ export function useStorySearch(query: string, allowEmpire: (empireId: string) =>
 
 /** Stories found by name: one line each, since the reader already has one in mind. */
 export function StoryResults({ stories }: { stories: StoryIndexEntry[] }) {
+  const say = useSay();
   const [all, setAll] = useState(false);
-  const shown = all ? stories : stories.slice(0, FIRST_FEW);
+  const shown = (all ? stories : stories.slice(0, FIRST_FEW)).map(useTitled());
   return (
     <>
       <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
@@ -89,7 +96,7 @@ export function StoryResults({ stories }: { stories: StoryIndexEntry[] }) {
                 <span className="min-w-0">
                   <span className="block font-display text-[1.2rem] font-semibold leading-tight tracking-[-0.01em] text-ink">{story.title}</span>
                   {story.subtitle ? <span className="mt-1 block text-[0.95rem] leading-snug text-ink-soft">{story.subtitle}</span> : null}
-                  <span className="mt-1.5 block text-[0.95rem] font-medium text-[var(--dye)]">{empire?.name}</span>
+                  <span className="mt-1.5 block text-[0.95rem] font-medium text-[var(--dye)]">{say(empire?.name ?? "")}</span>
                 </span>
               </Link>
             </li>
@@ -98,7 +105,7 @@ export function StoryResults({ stories }: { stories: StoryIndexEntry[] }) {
       </ul>
       {shown.length < stories.length ? (
         <Button variant="outline" className="mt-6" onClick={() => setAll(true)}>
-          Show all {stories.length} stories
+          {say("Show all {0} stories", stories.length)}
         </Button>
       ) : null}
     </>

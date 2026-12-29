@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { Said } from "@/components/ui/Said";
 
 /**
  * Loading indicator: three gold leaves lifting in turn (gold is progress). Says what is loading
@@ -16,7 +17,7 @@ export function LeafLoader({ label, className, onDark = false }: { label: string
           />
         ))}
       </div>
-      <p className={cn("text-[0.95rem] font-medium", onDark ? "text-on-dark-soft" : "text-ink-soft")}>{label}</p>
+      <p className={cn("text-[0.95rem] font-medium", onDark ? "text-on-dark-soft" : "text-ink-soft")}><Said>{label}</Said></p>
     </div>
   );
 }

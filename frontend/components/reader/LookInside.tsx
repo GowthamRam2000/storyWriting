@@ -10,6 +10,7 @@ import { askForTilt, tiltState, watchTilt } from "@/lib/tilt";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { usePhone } from "@/hooks/usePhone";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 /** A same-origin copy WebGL can read, or the file itself where the host allows that. */
 export function readableArt(src: string): string {
@@ -30,6 +31,7 @@ const clamp = (v: number, low: number, high: number) => Math.min(high, Math.max(
 
 /** The words on a picture that offer the way in. On a turning leaf it is only printed. */
 export function LookChip({ onClick, className }: { onClick?: (e: MouseEvent<HTMLButtonElement>) => void; className?: string }) {
+  const say = useSay();
   const look = cn(
     "on-dark inline-flex min-h-11 items-center gap-2 rounded-full bg-[rgb(7_10_31/0.72)] px-4 font-sans text-[0.95rem] font-semibold text-[#FFF6E5] backdrop-blur-sm",
     className,
@@ -37,7 +39,7 @@ export function LookChip({ onClick, className }: { onClick?: (e: MouseEvent<HTML
   const words = (
     <>
       <LookGlyph className="size-5" />
-      Look inside
+      {say("Look inside")}
     </>
   );
   return onClick ? (
@@ -86,6 +88,7 @@ export function LeaningArt({ src }: { src: string }) {
  * stands whole in a dark room and leans with the pointer.
  */
 export function LookInside({ src, alt, from, title, still, onClose }: Looking & { title: string; still: boolean; onClose: () => void }) {
+  const say = useSay();
   const phone = usePhone();
   const dialog = useRef<HTMLDialogElement>(null);
   const frame = useRef<HTMLDivElement>(null);
@@ -170,12 +173,12 @@ export function LookInside({ src, alt, from, title, still, onClose }: Looking & 
   };
 
   const button = "grid size-12 place-items-center rounded-full bg-[rgb(7_10_31/0.72)] text-[#FFF6E5] backdrop-blur-sm transition-colors hover:bg-[rgb(7_10_31/0.95)]";
-  const hint = still || !live ? null : tilts ? "Tilt the phone, or drag" : touch ? "Drag to look around" : "Move the mouse to look around";
+  const hint = still || !live ? null : tilts ? say("Tilt the phone, or drag") : touch ? say("Drag to look around") : say("Move the mouse to look around");
 
   return (
     <dialog
       ref={dialog}
-      aria-label={`The picture up close. ${alt}`}
+      aria-label={say("The picture up close. {0}", alt)}
       onCancel={(e) => {
         e.preventDefault();
         close();
@@ -221,7 +224,7 @@ export function LookInside({ src, alt, from, title, still, onClose }: Looking & 
           {still ? null : <SceneCanvas src={readableArt(src)} front={sceneFile(src)} active look={look} onReady={setLive} className={cn("transition-opacity duration-300", !live && "opacity-0")} />}
         </div>
       </div>
-      <button type="button" onClick={close} aria-label="Close the picture" className={cn(button, "absolute right-3 top-[max(0.75rem,env(safe-area-inset-top))] sm:right-6 sm:top-6")}>
+      <button type="button" onClick={close} aria-label={say("Close the picture")} className={cn(button, "absolute right-3 top-[max(0.75rem,env(safe-area-inset-top))] sm:right-6 sm:top-6")}>
         <X className="size-6" aria-hidden />
       </button>
       <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-[linear-gradient(transparent,rgb(5_7_22/0.55)_35%,rgb(5_7_22/0.92))] px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-16 sm:justify-center sm:px-8">
@@ -235,10 +238,10 @@ export function LookInside({ src, alt, from, title, still, onClose }: Looking & 
             {touch && tilt === "ask" ? (
               <button type="button" onClick={() => void askForTilt().then(() => setTilt(tiltState()))} className={cn(button, "flex w-auto items-center gap-2 px-4 font-sans text-[1rem] font-semibold")}>
                 <Smartphone className="size-5 -rotate-12" aria-hidden />
-                Tilt
+                {say("Tilt")}
               </button>
             ) : null}
-            <button type="button" onClick={() => zoomTo(zoom > 1.4 ? WIDE : NEAR)} aria-label={zoom > 1.4 ? "Step back" : "Step closer"} className={button}>
+            <button type="button" onClick={() => zoomTo(zoom > 1.4 ? WIDE : NEAR)} aria-label={zoom > 1.4 ? say("Step back") : say("Step closer")} className={button}>
               {zoom > 1.4 ? <ZoomOut className="size-6" aria-hidden /> : <ZoomIn className="size-6" aria-hidden />}
             </button>
           </div>

@@ -12,8 +12,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { AchievementBadge } from "@/components/ui/Badge";
 import { BrandMark } from "@/components/brand/BrandMark";
 import { buttonVariants } from "@/components/ui/button";
+import { LanguageButton } from "@/components/layout/LanguageButton";
 import { ThemeButton } from "@/components/layout/ThemeButton";
 import { cn } from "@/lib/utils";
+import { useSay } from "@/stores/languageStore";
 
 const NAV_LINKS = [
   { href: "/empires/", label: "Library", match: (p: string) => p.startsWith("/empires") },
@@ -22,6 +24,7 @@ const NAV_LINKS = [
 ];
 
 export default function Navbar() {
+  const say = useSay();
   const { user, initialized, logout } = useAuthStore();
   const achievements = useUiStore((s) => s.achievements);
   const pathname = usePathname() || "/";
@@ -74,11 +77,11 @@ export default function Navbar() {
         pathname === "/" && !menuOpen ? "bg-gradient-to-b from-indigo-night/80 to-transparent" : "border-b border-tint/[0.06] bg-indigo-night/70 backdrop-blur-xl",
       )}
     >
-      <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label="Main">
-        <Link href="/" className="group flex items-center gap-2.5 rounded-lg sm:gap-3" aria-label="Tales of Indian Empires, home">
+      <nav className="page-shell flex h-16 items-center justify-between gap-4 px-4 sm:px-6" aria-label={say("Main")}>
+        <Link href="/" className="group flex items-center gap-2.5 rounded-lg sm:gap-3" aria-label={say("Tales of Indian Empires, home")}>
           <BrandMark className="size-9 shrink-0 transition-transform duration-300 ease-bounce group-hover:-rotate-6 group-hover:scale-110" />
-          <span className="whitespace-nowrap font-display text-[1.15rem] font-bold leading-none sm:text-[1.35rem] tracking-[-0.01em]">
-            Tales of Indian Empires
+          <span className="whitespace-nowrap font-display text-[1.15rem] font-bold leading-none sm:text-[1.35rem] md:max-lg:text-[1.1rem] md:max-xl:in-[:lang(ta)]:hidden tracking-[-0.01em]">
+            {say("Tales of Indian Empires")}
           </span>
         </Link>
 
@@ -91,14 +94,14 @@ export default function Navbar() {
                 href={link.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "group relative rounded-lg px-3.5 py-2.5 text-[0.95rem] font-semibold transition-colors",
+                  "group relative whitespace-nowrap rounded-lg px-3.5 py-2.5 text-[0.95rem] max-lg:px-2 font-semibold transition-colors",
                   active ? "text-on-dark" : "text-on-dark-soft hover:text-on-dark",
                 )}
               >
-                {link.label}
+                {say(link.label)}
                 <span
                   className={cn(
-                    "absolute inset-x-3.5 -bottom-[11px] h-[3px] rounded-full bg-turmeric transition-transform duration-300 ease-page",
+                    "absolute inset-x-3.5 max-lg:inset-x-2 -bottom-[11px] h-[3px] rounded-full bg-turmeric transition-transform duration-300 ease-page",
                     !active && "scale-x-0 group-hover:scale-x-100",
                   )}
                 />
@@ -110,7 +113,7 @@ export default function Navbar() {
             <button
               onClick={() => setShowAchievements((v) => !v)}
               className="ml-2 flex h-11 items-center gap-1.5 rounded-full border border-tint/20 px-3 text-sm font-semibold text-on-dark transition hover:bg-tint/10"
-              aria-label={`Achievements: ${achievements.length} unlocked`}
+              aria-label={say("Achievements: {0} unlocked", achievements.length)}
               aria-expanded={showAchievements}
             >
               <Award className="size-4 text-gold-ink" />
@@ -118,6 +121,7 @@ export default function Navbar() {
             </button>
           )}
 
+          <LanguageButton />
           <ThemeButton />
 
           <div className="ml-3 flex items-center">
@@ -126,7 +130,7 @@ export default function Navbar() {
                 <button
                   onClick={() => setProfileOpen((v) => !v)}
                   className="flex items-center rounded-full p-0.5 transition hover:bg-tint/10"
-                  aria-label="Open profile menu"
+                  aria-label={say("Open profile menu")}
                   aria-expanded={profileOpen}
                   aria-haspopup="menu"
                 >
@@ -144,7 +148,7 @@ export default function Navbar() {
                       className="absolute right-0 top-full mt-3 w-64 overflow-hidden rounded-[var(--radius-card)] border border-tint/15 bg-paper/95 py-1.5 text-ink shadow-float backdrop-blur-xl"
                     >
                       <div className="border-b border-tint/10 px-4 pb-3 pt-2">
-                        <p className="truncate font-semibold">{user.displayName || "Reader"}</p>
+                        <p className="truncate font-semibold">{user.displayName || say("Reader")}</p>
                         <p className="truncate text-[0.9375rem] text-ink-soft">{user.email}</p>
                       </div>
                       <Link
@@ -153,7 +157,7 @@ export default function Navbar() {
                         className="flex min-h-11 items-center gap-2.5 px-4 py-2.5 text-[0.95rem] hover:bg-tint/[0.06] focus-visible:bg-tint/[0.06]"
                       >
                         <User className="size-4 text-ink-soft" />
-                        Your account
+                        {say("Your account")}
                       </Link>
                       <button
                         role="menuitem"
@@ -164,7 +168,7 @@ export default function Navbar() {
                         className="flex min-h-11 w-full items-center gap-2.5 px-4 py-2.5 text-left text-[0.95rem] text-madder-ink hover:bg-madder-soft focus-visible:bg-madder-soft"
                       >
                         <LogOut className="size-4" />
-                        Sign out
+                        {say("Sign out")}
                       </button>
                     </motion.div>
                   )}
@@ -172,17 +176,18 @@ export default function Navbar() {
               </div>
             ) : (
               <Link href="/auth/login/" className={buttonVariants({ variant: "outline-dark", size: "sm" })}>
-                Sign in
+                {say("Sign in")}
               </Link>
             )}
           </div>
         </div>
 
-        <ThemeButton className="ml-auto md:hidden" />
+        <LanguageButton className="ml-auto md:hidden" />
+        <ThemeButton className="md:hidden" />
         <button
           onClick={() => setMenuOpen((v) => !v)}
           className="-mr-2 grid size-11 place-items-center rounded-lg transition hover:bg-tint/10 md:hidden"
-          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-label={menuOpen ? say("Close menu") : say("Open menu")}
           aria-expanded={menuOpen}
         >
           {menuOpen ? <X className="size-6" /> : <Menu className="size-6" />}
@@ -206,7 +211,7 @@ export default function Navbar() {
                   aria-current={link.match(pathname) ? "page" : undefined}
                   className="block rounded-xl px-3 py-3 text-lg font-semibold text-on-dark hover:bg-tint/10 aria-[current=page]:bg-tint/10"
                 >
-                  {link.label}
+                  {say(link.label)}
                 </Link>
               ))}
               {initialized && user ? (
@@ -218,7 +223,7 @@ export default function Navbar() {
                     }}
                     className="block w-full rounded-xl px-3 py-3 text-left text-lg font-semibold text-madder-ink hover:bg-madder-soft"
                   >
-                    Sign out
+                    {say("Sign out")}
                   </button>
                 </>
               ) : (
@@ -226,7 +231,7 @@ export default function Navbar() {
                   href="/auth/login/"
                   className={cn(buttonVariants({ variant: "outline-dark", size: "lg" }), "mt-3 w-full")}
                 >
-                  Sign in
+                  {say("Sign in")}
                 </Link>
               )}
             </div>
@@ -242,7 +247,7 @@ export default function Navbar() {
             exit={{ opacity: 0, y: -6 }}
             className="absolute right-4 top-full mt-2 w-[min(24rem,calc(100vw-2rem))] rounded-[var(--radius-card)] border border-tint/15 bg-paper/95 p-5 text-ink shadow-float backdrop-blur-xl md:right-24"
           >
-            <h3 className="mb-4 font-display text-[1.2rem] font-semibold leading-tight">Your achievements</h3>
+            <h3 className="mb-4 font-display text-[1.2rem] font-semibold leading-tight">{say("Your achievements")}</h3>
             <div className="grid grid-cols-3 gap-x-3 gap-y-5 pb-5">
               {achievements.map((a) => (
                 <AchievementBadge key={a.id} achievement={a.id} size="sm" />
@@ -252,7 +257,7 @@ export default function Navbar() {
               onClick={() => setShowAchievements(false)}
               className={cn(buttonVariants({ variant: "outline", size: "sm" }), "w-full")}
             >
-              Close
+              {say("Close")}
             </button>
           </motion.div>
         )}
