@@ -48,7 +48,7 @@ async function scenes() {
     for (const { imageUrl } of stories.flatMap((s) => s.pages ?? [])) {
       const [, empire, story, page] = imageUrl?.match(PAGE) ?? [];
       const to = page && join(IMAGES, "scenes", empire, `${story}-${page}.webp`);
-      if (to && (force || !existsSync(to))) wanted.push({ url: imageUrl, to, from: join(work, `${story}-${page}.jpg`), width: SCENE_WIDTH });
+      if (to && (force || !existsSync(to))) wanted.push({ url: imageUrl, proxy: `${api}/api/v1/images/${empire}/${story}/pages/${page}.jpg`, to, from: join(work, `${story}-${page}.jpg`), width: SCENE_WIDTH });
     }
   }
   const queue = [...wanted];
@@ -59,7 +59,8 @@ async function scenes() {
         try {
           // A picture that ships with the site has a path, not an address.
           const own = job.url.startsWith("/") ? join(IMAGES, "..", job.url) : null;
-          const picture = own ? readFileSync(own) : Buffer.from(await (await get(job.url)).arrayBuffer());
+          // Signed links in older stories expire; the backend can still reach the same painting.
+          const picture = own ? readFileSync(own) : Buffer.from(await (await get(job.url).catch(() => get(job.proxy))).arrayBuffer());
           await sharp(picture).resize({ width: 720 }).jpeg({ quality: 88 }).toFile(job.from);
           mkdirSync(dirname(job.to), { recursive: true });
           got.push(job);
